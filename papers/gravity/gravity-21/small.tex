@@ -1,0 +1,175 @@
+\section{What can be checked at finite density?}\label{sec:small}
+
+Return to the original cubes at $R=4$. Write $S_C=S^{[1]}$ for counts
+and $S_V=S^{[0]}$ for exact volumes. Can one see a difference in their
+fluctuations on a small sprinkling? We answer this in two ways. First
+we bound the population variances. Then we compute both readings on the
+same finite samples. Neither calculation assumes the logarithmic limit.
+
+\defn{Theorem 5 (finite separation and exclusion of a crossing).}
+For $1\le T\le1.01$ and $1\le L\le1.01$,
+\[
+ \sd S_C>2.03\,\sd S_V>0.
+\]
+For every $0<\eps\le1$, the full count reading satisfies
+\[
+ \Var S_C <
+ \begin{cases}
+ 1.6\times10^{-13}\eps & (1\le T\le1.01),\\
+ 0.65\eps & (1\le T\le2.5).
+ \end{cases}
+\]
+In particular there is no unit standard deviation crossing at any
+$0<X\le T$ for $1\le T\le2.5$. These are absolute bounds in the
+normalisation of \eqref{eq:det}. The continuum pulse itself is small,
+so the bounds give no guarantee of small \emph{relative} error.
+
+\subsection{Bounding the two variances from opposite sides}
+
+We give the proof structure and the numerical bounds used in it.
+The \src{SEPARATION}{separation proof} and
+\prooflink{detector-threshold/certify_separation.py}{interval calculation}
+supply the subdivisions and remainder estimates.
+Work in smearing units with dilated windows $J_T,W_T$ and set
+\[
+ Y_i=\frac{S_i}{\kappa T^{-6}}\quad(i=C,V),\qquad
+ A=\int J_T^2=\int W_T^2,\qquad B=\int J_T=\int W_T .
+\]
+The normalised variances satisfy
+\begin{equation}\label{eq:finitepair}
+ \frac{\Var Y_V}{\eps^2 A^2}<0.956,\qquad
+ \frac{\Var Y_C}{\eps^2 A^2}>3.95.
+\end{equation}
+Taking the square root of the ratio of bounds gives the separation. The volume reading has positive
+variance since an empty sample gives zero and a single pair just inside
+the light cone gives a nonzero reading, each with positive probability.
+
+\paragraph{Volume upper bound.}
+Only visits contribute to \eqref{eq:chaos} for the volume rule.
+The undamped interior steps in the variance therefore have kernel $r^2$.
+Put $v=\sum_{j\ge1}(r^2)^{*j}$ and
+$U_{ij}=\int J_T(p)^i v(q-p)W_T(q)^j\,dp\,dq$.
+Each end of the unsquared kernel has a direct and a propagated part,
+$J_T+r*J_T$ at the source and the reversed analogue at the receiver.
+Split both ends, use $|r*J_T|^2\le B(r^2*J_T)$, and sum the
+nonnegative interior series with $\eps\le1$. The triangle inequality
+in the orthogonal sum yields
+\[
+ \sd Y_V\le\eps\sqrt{U_{22}}+2\sqrt{\eps B U_{21}}+B\sqrt{U_{11}} .
+\]
+To evaluate it, write $w_j=(2j)!(2j+1)!$. For powers of the diamond
+volume restricted to the future cone, the Riesz identity \cite{johnston} is
+\[
+ V^i*V^j=12\frac{w_iw_j}{w_{i+j+1}}V^{i+j+1}.
+\]
+Compute $r=f+f*r$ coefficient by coefficient, square by ordinary
+multiplication and use the same identity for $v=r^2+r^2*v$.
+For $V\le40$ the tails beyond degree 511 cost less than $10^{-33}$
+for both series. The resulting enclosures, integrated against the pulse
+weights, give the first inequality in \eqref{eq:finitepair}.
+
+\paragraph{Count lower bound.}
+Retain only samples with exactly one point in each window, a timelike
+pair $p,q$. Require their open diamond to contain $k$ points, all outside
+the windows and pairwise causally unrelated, for $1\le k\le4$. The only
+paths are the direct edge and $k$ paths of two edges each. Thus
+\[
+ Y_C=\eps^2J_T(p)W_T(q)
+       \left(\E b_{\mathrm{Bin}(k,\eps)}+k\eps b_0^2\right).
+\]
+Insert $p,q$ at intensity $\eps^{-1}$ each. Outside their diamond the
+probability that the remaining window regions are empty is at least
+$e^{-2T^4/\eps}$. Inside it the count has mean $V/\eps$ and, given $k$,
+the points are uniform and independent. If $c$ is the fraction of
+the diamond in the two windows, the probability of the required event
+conditional on $k$ is at least
+$[(1-c)^k-k(k-1)/20]_+$. Indeed two uniform diamond points are comparable
+with probability $1/10$ by the convolution identity. Apply a union bound.
+
+The \src{SEPARATION}{overlap estimate} bounds $c$ in conditional
+expectation at fixed time gap under the squared pulse weights.
+Convexity of this decreasing lower bound permits that substitution.
+Already $k=1,2,3$ contribute more than $0.7858$, $2.4564$ and $0.7301$
+respectively to $\E Y_C^2/(\eps^2 A^2)$. Subtracting the squared
+normalised mean, bounded above by $(1.10 B^2/(\eps A))^2$ using
+$|r|<1.10$ on these diamonds, gives the second inequality in
+\eqref{eq:finitepair}.
+
+\subsection{Excluding a unit crossing}
+
+The variance series at fixed $T$ has nonnegative coefficients and no
+constant term. Hence $\Var S_C\le\eps\,\E[(S_C|_{\eps=1})^2]$.
+At unit intensity, Cauchy--Schwarz over endpoint pairs and insertion of a
+selected pair leave a factor $(1+N_J)(1+N_W)$ from the remaining window
+counts. For $u$ the reciprocal of a positive integer,
+$1+n\le c_u(1+u)^n$ with $c_u=(1+1/u)/(1+u)^{1/u}$.
+This raises the Poisson intensity within the windows to $1+u$ at a
+cost $c_u^2e^{2uT^4}$, leaving the count weights unchanged.
+
+For the sum $G$ of path weights between the selected endpoints, write
+$j(P)$ for the number of internal vertices on path $P$. With $z=3/20$,
+\[
+ G^2\le
+ \left(\sum_P z^{j(P)}\right)
+ \left(\sum_P z^{-j(P)}\prod_{e\in P} b_{N(e)}^2\right).
+\]
+Insert a path from the second sum. Its open edge intervals are disjoint.
+A path in the first sum can use subsets of the inserted vertices and
+of the points inside these intervals, together with a chain of the
+remaining points. Dropping compatibility conditions gives a positive
+upper bound. Both the inserted and the remaining chain sums admit
+radial bounds by the same convolution identity, using intensity at
+most $1+u$ throughout.
+
+The \src{ABSOLUTE}{full calculation} bounds the resulting positive series
+by polynomials on $V\le1310$ and sums upper pulse masses over 256 bins
+per coordinate. The final bound is convex in $T^4$, since its expansion
+has nonnegative coefficients and integer powers from $-1$ upwards.
+The \prooflink{detector-threshold/certify_absolute.py}{interval certificate}
+checks the two endpoints of each range, with $u=1/4$ for the shorter
+range and $u=1/50$ for the longer one. This proves the absolute bounds.
+
+\subsection{Matched finite samples}
+
+At $T=1$, a window contains $L^2$ points on average. We used the
+\src{TESTS}{predeclared settings} below. A draw is connected if some
+source point precedes some receiver point. The bounded statistic is
+the fraction of connected draws with $|S_C|>|S_V|$. The sample
+standard deviation ratio uses \emph{all} draws, including zeros.
+\par\noindent\begin{minipage}{\linewidth}
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$L$ & Draws & Connected & Larger with counts (95\% interval) & SD ratio\\
+\midrule
+1 & 4,194,304 & 1,066,142 & $98.790\%$ $(98.769$--$98.811\%)$ & 22.462\\
+2 & 262,144   & 235,869   & $87.396\%$ $(87.261$--$87.530\%)$ & 2.274\\
+4 & 16,384    & 16,384    & $64.703\%$ $(63.966$--$65.436\%)$ & 1.274\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\sffamily\color{ink}Separate Clopper--Pearson intervals condition
+on the number of connected draws. They apply only to the comparison of
+absolute magnitudes. A larger reading in magnitude can lie closer to the
+continuum target or further away.\par}
+\end{minipage}\par
+
+After sampling the windows, it suffices to generate the rest of the
+process on the union of the open diamonds of connected pairs. Every
+contributing path and every count it uses lies there or in the windows,
+by transitivity. We sampled disjoint pieces of this union for small
+pair sets and otherwise restricted a larger Poisson box. Forward
+substitution evaluated both full inverses on each shared sample.
+
+A short box repeat at $L=1$ differed from the primary fraction by about
+3.4 pooled standard errors. This prompted fresh full-size box runs.
+The $L=1$ repeat gave $98.799\%$, while the sample
+standard deviation ratio moved to $24.074$. In the primary run alone,
+one draw supplied $1.09\%$ of the sum of squared count readings.
+The \src{SAMPLES}{simulation record} includes that outlying trial,
+the $L=2$ repeat, a separate solver check and
+\prooflink{detector-threshold/finite_sample.py}{reproduction code}.
+Rare draws limit what the empirical ratios can establish. At $T=1$
+these experiments lie outside the logarithmic band and do not measure
+the limiting success probabilities in Table~1.

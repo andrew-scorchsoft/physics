@@ -1,0 +1,117 @@
+\input{style}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 21\quad / \quad RESEARCH DRAFT}
+\vspace{8mm}
+
+{\sffamily\bfseries\fontsize{27}{31}\selectfont\color{ink}When a wave survives on a\\random spacetime\par}
+\vspace{2mm}
+{\sffamily\fontsize{14}{18}\selectfont\color{teal}A sharp smearing threshold for a sampled causal-set inverse\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 5, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\subsection*{Abstract}
+Does averaging a wave over a smooth detector recover the continuum signal on one Poisson sprinkling? We answer this for a six-layer retarded inverse in four-dimensional Minkowski space. The two windows, every intervening vertex and every interval count use the same points. The mean tends to the continuum pulse for every allowed smearing schedule. The reading on a single sample has a sharp transition.
+
+In window units let $\ell$ be the spacing, $h$ the smearing length, $T=1/h$ and $X=\ell^2/h^3$. For cubical supports and fixed smooth pulses centred a null separation $(R,R,0,0)$ apart, the unit standard deviation crossing is asymptotic to $\log T/(2\sqrt R\,\lambda_*)$, with $\lambda_*\simeq1.259324$. We locate it to additive $o(1)$ by a formula involving the signed endpoint response. Across bounded offsets from this crossing the reading has a Gaussian limit. Recovery in probability and in mean square are equivalent. For $h=\ell^\alpha$ the boundary is $\alpha=2/3$, with recovery at equality.
+
+For a pulse with one quartic direction, turning the receiver through a right angle can switch failure to recovery even with the longest proper time fixed. Rotating both windows together instead preserves the continuum target. We derive the variance of the angular mean, including the logarithmic cost of correlations between nearby orientations. It can recover the same signal where an individual reading escapes. A directional readout removes the logarithmic cost for the quadrupole alone. We also exhibit density changes detectable from the points while the standardised wave reading retains its Gaussian limit.
+
+\take{\textbf{How to reduce the noise on one sample.} Keep the points and all interval counts. Turn the source and receiver together, compute each paired reading and average. For the quartic pulse in the logarithmic band, $\lceil X^{1/4}\rceil$ equally spaced orientations on a half-turn match the leading variance of continuous rotation.}
+
+\subsection*{Scope and finite tests}
+For cubes in the logarithmic band, replacing counts by true volumes preserves the mean and reduces the limiting standard deviation by a factor between $5.23$ and $5.46$. Separate computer-assisted bounds prove a factor above two on a small finite parameter range. For $R=4$ a unit crossing is excluded at $1\le T\le2.5$ and guaranteed at $T\ge10^5$. For quartic windows at $R=4,T=1,L=2$, the best deterministic linear angular average of total mass one saves $8.91$--$9.082\%$ of variance at 99\% confidence. Two orientations capture over $97.3\%$ of that saving.
+
+\medskip
+{\small\sffamily\color{teal}\textbf{Reading guide}\enspace
+\hyperref[sec:average]{Rotation, \S\ref{sec:average}}\quad
+\hyperref[sec:experiment]{Trials, \S\ref{sec:experiment}}\quad
+\hyperref[sec:direction]{Direction, \S\ref{sec:direction}}\quad
+\hyperref[sec:local]{Density, \S\ref{sec:local}}\par}
+
+\newpage
+\section{A wave measured on one sample}
+Sorkin asked whether averaging the field after evolution could leave a small fluctuation \cite{sorkin}. There are two reasons this matters even when the averaged equation looks stable. The inverse reuses the random geometry at every step. Also, a large variance might reflect only a vanishing fraction of samples. In a different random evolution, the parabolic Anderson example of Kim and Yi \cite{kim}, one can have convergence in probability together with exponentially growing variance. We test both modes of convergence for the same physical reading.
+
+\subsection{The apparatus}
+Use the sign convention $y^2=(y^0)^2-|\mathbf y|^2$ and write $u\prec v$ if $v-u$ is future timelike. Null ties are negligible. In lab coordinates put
+\[
+ \phi(d)=\exp[-\log^2(d(1-d))]\mathbf1_{0<d<1},\qquad
+ J(x)=\prod_{j=0}^3\phi(x^j+1/2),\qquad W(x)=J(x-(R,R,0,0)).
+\]
+Read $\phi$ as zero outside its interval. These compact smooth functions have unit support width in each coordinate. Fix $R\ge4$. The continuum signal is
+\[
+ S_0=\langle W,G_0*J\rangle>0,\qquad
+ G_0(t,\mathbf x)=\frac{\delta(t-|\mathbf x|)}{4\pi|\mathbf x|}.
+\]
+The strict inequality follows from the light cone crossing the interior of the separation support.
+
+Sprinkle at density $\rho=\ell^{-4}$. Let $\ell\le h$, $\eps=(\ell/h)^4$, and use the following six exact coefficients, written as terminating decimals before division,
+\[
+ (b_0,\ldots,b_5)=\frac{80000}{79403}
+ (1,-11.162625,34.121125,-54.2645,47.01,-16.704).
+\]
+Set $b_j=0$ for $j>5$. Following the binomial smearing construction \cite{asl}, assign the deterministic weight $U_\eps(n)=\eps\,\E[b_{\mathrm{Bin}(n,\eps)}]$ to an interval containing $n$ points. There is no independent thinning at each edge. With $\kappa=170737\sqrt6/(8\cdot79403)$, measure
+\begin{equation}\label{eq:det}
+ S=\frac{\kappa h^2}{\rho}\sum_{j\ge1}
+ \sum_{p_1\prec\cdots\prec p_j}
+ J(p_1)W(p_j)\prod_{i=1}^{j-1}U_\eps(N(p_i,p_{i+1})).
+\end{equation}
+The inner sum is over sampled vertices. $N(u,v)$ counts points strictly between the tips. The one-vertex term vanishes. The causal hull is bounded and the number of chains is at most exponential in its Poisson count, so all moments exist at fixed parameters.
+
+\subsection{What previous results decide}
+Dowker, Henson and Sorkin \cite{dhs} control a detector fed by direct links. Here we sum over chains of all lengths with signed count weights. Kaneko \cite{kaneko} studies the renewal equation and growth of fields, with a different initial-layer experiment. Bai's public record \cite{bai} describes thinning identities and a finite detector calculation. Its underlying files were unavailable for comparison. The related point calculation \cite{point} takes late time first at fixed smearing. It supplies the same exponential coefficient in a subsequent weak-noise limit. It does not determine the polynomial cost of the two windows or the law of their sum.
+
+\section{Threshold and distribution}
+Use smearing units for spacetime displacements in the mean kernel. Set
+\[
+ V(y)=\pi(y^2)^2/24,\quad k(v)=e^{-v}\sum_{j=0}^5 b_j v^j/j!,\quad
+ f(y)=\mathbf1_{y\succ0}k(V(y)),\quad r=\sum_{j\ge1}f^{*j}.
+\]
+The locally absolutely convergent sum is Lorentz invariant on the future cone. We write $r(s)$ also for its value at proper time $s$. Define
+\[
+ T=h^{-1},\quad L=\eps^{-1/2},\quad X=T/L,\quad
+ D=2\sqrt R,\quad
+ \lambda_*^2=\pi\int_0^\infty s\,r(s)^2\,ds,\quad\gamma=D\lambda_*>0.
+\]
+All logarithms are natural. The mean and spectral estimates used below are
+\begin{equation}\label{eq:mean}
+ \E S=S_0+O(T^{-2}),\quad
+ |r(s)|\le C(1+s)^{-5},\quad
+ 4\pi\kappa\int_0^\infty s\,r(s)\,ds=1 .
+\end{equation}
+For the mean, the intervals on a fixed chain are disjoint. Poisson integration gives $\langle W,\kappa h^2(I+r_h*)J\rangle$ with $r_h(x)=h^{-4}r(x/h)$. In the radial integral at time $t$, the replacement of $\sqrt{(t^2-h^2s^2)_+}$ by $t$ costs at most $h^2s^2/t$. Here $t\ge R-1$ and the third absolute moment is finite. The \sm{MEAN}{spectral supplement, \S\S2--4} proves the decay and moment in \eqref{eq:mean}, including the cut and zero exclusion for these rational coefficients. We use the enclosure $1.259323971<\lambda_*<1.259323973$ from \cite{cert} for the numerical bounds and examples.
+
+\defn{Theorem 1 (whole-detector limit).}
+Let $T\to\infty$ with $X/\log T$ in an arbitrary fixed compact subinterval of $(0,\infty)$. Write $\sigma_T(X)=\sd S$. There is a positive constant $K$, given in \eqref{eq:K}, such that
+\begin{align}
+ \sigma_T(X)&=(1+o(1))\frac{K e^{\gamma X}}{T X^{9/4}}\,
+                  I(a_0,X)I(a_1,X),\label{eq:asym}\\
+ (S-\E S)/\sigma_T(X)&\ \Longrightarrow\ \mathcal N(0,1).\label{eq:clt}
+\end{align}
+Here $V_b=(R-1)/(R+1)$, $G=(1-V_b^2)^{-1/2}$, $a_0=\lambda_*G$, $a_1=\lambda_*GV_b$, and
+\[
+ I(a,X)=\int_0^1 \phi(d)^2 e^{-2aXd}\,dd .
+\]
+The $o(1)$ in \eqref{eq:asym} is relative, including the count changes at each end.
+
+\defn{Theorem 2 (location and single-sample recovery).}
+For all sufficiently large $T$ there is a unique $X_*(T)$ with $\sigma_T(X_*)=1$. Set $x=(\log T)/\gamma$. Then
+\begin{equation}\label{eq:centre}
+ X_*=x+\frac{\tfrac94\log x-\log[K I(a_0,x)I(a_1,x)]}{\gamma}+o(1).
+\end{equation}
+For any sequence $0<X\le T$, the following hold as $T\to\infty$.
+\begin{itemize}
+\item $S\to S_0$ in probability exactly when $\E|S-S_0|^2\to0$, equivalently $X-X_*\to-\infty$.
+\item If $X-X_*\to s\in\mathbb R$, then $S\Rightarrow\mathcal N(S_0,e^{2\gamma s})$, with variance as second parameter.
+\item If $X-X_*\to+\infty$, then $\sup_c\Pr(|S-c|\le b)\to0$ for every fixed $b>0$.
+\end{itemize}
+
+\input{interpretation}
+\input{reduction}
+\input{profile}
+\input{renewal}
+\input{gaussian}
+\input{conclusion}
+\end{document}

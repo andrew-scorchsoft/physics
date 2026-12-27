@@ -1,0 +1,144 @@
+
+\section{A finite test of common rotation}\label{sec:experiment}
+Would eight paired orientations reduce variance by at least $10\%$ at
+$R=4$, $T=1$, $L=2$? We fixed this benchmark \src{TESTS}{before sampling}.
+We used the quartic windows of Section~\ref{sec:flat} and the full count
+inverse. The primary run gave $9.050\%$ and a repeat using a larger
+sampling region gave $9.021\%$. Both fell short. These are estimates
+far from the logarithmic regime of Theorem~3B.
+
+\subsection{Two ways of weighting a sample}
+Let $M$ and $Q$ be the mean of the readings and the mean of their squares
+on one grid. The within-grid dispersion $D=Q-M^2$ is the decrease in
+squared error from using $M$ in place of a uniformly chosen reading,
+averaged over that choice. The identity holds for every fixed target.
+With bars denoting averages over independent draws, we measured
+\[
+ G_N=\frac{\overline D}{\overline Q-\overline M^2},
+ \qquad
+ F_N=\frac DQ\quad\text{on draws with }Q>0 .
+\]
+The first quantity is the fractional drop in empirical variance, including
+all zero draws. The second gives a bounded comparison on each nonzero draw.
+Its complement is the coherence factor used in ultrasound
+\cite[eq.~34]{luijten}.
+
+\begin{center}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$L$ & Primary draws & $Q>0$ & Mean $F_8$ & $G_8$ & Repeat $G_8$\\
+\midrule
+1 & 4,194,304 & 7.27\% & 58.47\% & 10.327\% & 10.971\%\\
+2 & 1,048,576 & 52.82\% & 52.23\% & 9.050\% & 9.021\%\\
+4 & 32,768 & 99.32\% & 34.21\% & 8.555\% & 8.380\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\sffamily\color{ink}\textbf{Table 3.} The first four data columns
+use the primary sampler. Independent box repeats used 1,048,576, 524,288
+and 16,384 draws respectively. The same count solver served both samplers.\par}
+
+At $L=2$ the conditional mean of $F_8$ passed its own $10\%$ test.
+A $95\%$ Hoeffding interval on 553,833 nonzero draws was
+$[52.05\%,52.41\%]$. An almost vanishing reading can contribute as much
+to this conditional average as a large one. Such a draw carries little
+weight in $\overline D$, which averages $QF_8$. The interval does not
+apply to $G_8$. The primary delete-block standard error for $G_8$ was
+$0.067$ percentage points. One draw supplied $0.155\%$ of total $Q$
+and unobserved tails could affect the ratio. The direct samples alone give no
+population upper bound of $10\%$.
+
+\subsection{Which angles earned their cost?}
+Use all possible starting phases of a nested subgrid of the sixteen
+angles. At each doubling the old subgrids form pairs with means $u,v$.
+The additional decrease in the mean square is the average of
+$(u-v)^2/4$. These nonnegative increments telescope even on a finite
+sample. At $L=2$ they were $8.8694$, $0.1794$, $0.000961$ and
+$0.000000155$ percentage points of the common single-angle variance.
+
+\take{\textbf{On a fixed sample, try the perpendicular pair first.}
+Two orientations captured about $98\%$ of the observed gain from
+sixteen. When fresh samples were available, timing runs disagreed about whether two angles improved precision per unit of computing time. Eight consistently lost on this implementation.}
+
+We shared the order and counts across all angles. The primary method
+sampled the two endpoint boxes and filled the union of the necessary
+diamonds, using a larger box for many pairs. Rotated pulses can extend
+beyond a unit transverse square. The bound $y^2+z^2\le5/16$ permits a
+box of half-width $0.6$. A repeat generated an entire enclosing region
+of volume $270.4$. The primary and repeat nonzero rates at $L=2$
+differed by about three pooled standard errors. A separate endpoint
+simulation gave a connection rate between them. The
+\src{ANGLE_SAMPLES}{sampling record} includes all runs, tail and timing
+diagnostics and \prooflink{detector-threshold/angle_sample.py}{reproduction code}.
+A reference solver agreed on 576 readings to relative error below
+$1.4\times10^{-13}$. The checks do not determine the angular gain near
+the recovery transition.
+
+\input{population}
+\section{An explicit finite crossing for cubes}\label{sec:bracket}
+The asymptotic law implies a unit crossing eventually. The finite
+exclusion in Section~\ref{sec:small} shows that it need not exist at
+a given scale. Here is a sufficient scale with all constants specified.
+
+\defn{Proposition.}
+For $R=4$ and every $T\ge10^5$ the full count variance is one at
+exactly one $X_*$ in $0<X\le T$, and
+\[
+  10^{-10}T^{-3}<X_*<
+  U(T)=\frac{4\log^2(80T)+15\log T+60}{0.015}<T.
+\]
+In particular $X_*<83\,000$ at $T=100\,000$. This very wide bracket
+proves existence. It leaves the case $T=100$ of Section~\ref{sec:finite}
+open.
+
+\subsection{Controlling cancellation along a long path}
+Use the ordered expansion \eqref{eq:chaos}. For $240\le X\le T$ retain
+just the order $n=N+1$, where $N=2\lfloor X/240\rfloor$. Select long
+nearly null steps of squared proper time between $0.001$ and $0.015$.
+They alternate in the sign of one transverse component. Put the end
+marks at depths between $d$ and $2d$ in smearing units, $d=0.025$,
+and write $E=(5T-3d)/N$. The odd marks lie in boxes about equally
+spaced points on the segment between the ends. In each intervening
+pair of steps, fixing the sum leaves a free direction and two squared
+proper times. The rest-frame Jacobian gives a volume at least
+\[
+ d^2(0.1 E)^2(9.8\times10^{-10}E^4)^{N/2}
+\]
+for these configurations. The transverse alternation makes an edge
+containing two whole steps very unlikely to have a small count.
+
+Divide the signed difference kernel by the contribution $P$ in which
+every mark is visited. A run of $m$ consecutive unvisited marks can
+be split over several changed edges. Sum the subdivisions, retaining
+signs. Its relative weight $w_{i,m}$ for a run ending at position $i$
+satisfies $|w_{i,m}|\le0.095(0.19)^{m-1}$. The
+\src{BRACKET}{geometric proof} bounds the short jumps by the volume of
+a narrow cap and the long jumps by exponential decay of the count
+derivatives. It includes the identity operator between two changed
+edges sharing an ordinary vertex.
+
+A visited point fixes both adjacent endpoints, so distinct runs factor.
+Let $Z_i$ sum products of run weights up to $i$, with later marks
+visited. Splitting by the last run gives
+\[
+ Z_{-1}=Z_0=1,\qquad
+ Z_i=Z_{i-1}+\sum_{m=1}^i w_{i,m}Z_{i-m-1}.
+\]
+If all previous ratios exceed $0.8$, then the loss in $Z_i/Z_{i-1}$
+is at most $0.095/(0.8-0.19)<0.2$. Thus $|F_n|\ge0.8^n|P|$ for
+the ordered kernel of the dimensionless sum. This use of ratios,
+related to partition function bounds for interacting
+polymers \cite{fialho}, controls cancellation for arbitrarily many marks.
+With the pulse weights and the factor $\kappa^2 T^{-12}\eps^n$,
+the retained part alone gives
+\[
+ \log\Var S>0.015X-4\log^2(80T)-15\log T-60 .
+\]
+For the opposite bound the norms of the ordered operations give
+$\sd S\le11Tq/(1-q)$ whenever $q=8\cdot10^8XT^2<1$.
+This is below one at the stated lower endpoint. The positive
+variance series completes the proof. A
+\prooflink{detector-threshold/check_bracket.py}{separate check} matches
+257,114 configurations through order nine and tests the recurrence
+with synthetic signed weights. The inequalities above use the
+all-order proof.

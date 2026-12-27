@@ -4,7 +4,7 @@ Finished papers with their source, code and results. [PAPERS.md](../PAPERS.md) h
 
 - [2024-original](2024-original): the experiment that started it
 - [dark-sector](dark-sector): dark matter and dark energy, versions 9 to 12, with the tests against real data
-- [gravity](gravity): Gravity 01 to 16 and [Gravity 18](gravity/gravity-18/)
+- [gravity](gravity): Gravity 01 to 22
 - [Gravity 24–28](../explorations/horizon-information/manuscripts/README.md) cover clocks, trapping, horizon histories and finite-time absorption. The drafts sit with their calculation scripts.
 - [foundations](foundations): quantum foundations, the price of a conspiracy, and what independent settings cost
 

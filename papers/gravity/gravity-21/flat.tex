@@ -1,0 +1,250 @@
+\section{A quarter turn changes the outcome}\label{sec:flat}
+
+In Section~\ref{sec:shape} the geometry changed the longest proper time.
+Can a rotation reverse the outcome even when that time stays fixed?
+Consider the laboratory pulse
+\[
+ J(t,x,y,z)=\exp[-\log^2(1/4-t^2-x^2-y^2-4z^4)]
+\]
+where the argument of the logarithm is positive, with zero extension.
+Rotate the same pulse by $\theta$ in the $y,z$ plane and translate it by
+$(R,R,0,0)$ to make the receiver. By symmetry take $0\le\theta\le\pi/2$.
+The supports are smooth and strictly convex. Their projections onto $(t,x)$
+are the same discs as for the balls, with zero transverse position on the
+rim. Hence the two extreme events, the boost, $H$, $D$ and $\gamma$ of the
+ball calculation agree for all angles. One principal curvature at each
+tip vanishes.
+
+\take{\textbf{One sample and two orientations.}
+Set $x=(\log T)/\gamma$, $a=\lambda_* H$ and
+$X=x+\gamma^{-1}[(51/16)\log x-\log I(a,x)]$.
+With the two quartic directions aligned the reading escapes every fixed
+bounded interval. After a right-angle turn of the receiver it recovers
+its continuum value in mean square. Both conclusions hold together on
+one sprinkling in the probability sense.}
+
+Both orientations have the same coordinate widths. Their continuum averages
+can differ, but both are positive since the light cone meets the interiors.
+Dividing by the corresponding continuum value leaves the distinction intact.
+The limiting separation develops slowly.
+
+\subsection{Angular resolution}
+Set $\lambda=\lambda_*$ and
+\[
+ \begin{aligned}
+ v_1&=\frac D{2\lambda}+\frac1{2aH^2},&
+ v_2&=\frac D{2\lambda}+\frac1{2a},\\
+ B(\tau)&=\frac{\int_{\mathbb R}\exp[-16a u^4-\tau^2u^2/(2v_2)]\,du}
+                  {2\pi\sqrt{v_1v_2}},&
+ K(\tau)&=\kappa C_0^2 m\,\frac{\pi}{2a}\sqrt{\lambda B(\tau)} .
+ \end{aligned}
+\]
+\defn{Theorem 3A (rotation).}
+Throughout the logarithmic band, uniformly in the angle, put
+$\tau=X^{1/4}\sin\theta$. Then
+\begin{equation}\label{eq:rotation}
+ \sigma_{T,\theta}(X)\sim
+   \frac{e^{\gamma X}I(a,X)}{T X^{25/8}}K(\tau),\qquad
+ \frac{S_\theta-\E S_\theta}{\sigma_{T,\theta}(X)}
+       \Rightarrow\mathcal N(0,1).
+\end{equation}
+The unique unit crossing for large $T$ satisfies
+\[
+ X_{*,\theta}=x+\gamma^{-1}
+ \big[\tfrac{25}{8}\log x-\log\{I(a,x)K(x^{1/4}\sin\theta)\}\big]+o(1),
+\]
+holding $\theta$ fixed at each $T$ while varying $X$. The probability
+conclusions of Theorem~2 apply within the band, relative to each pulse's
+continuum value. The aligned and right-angle fluctuations are independent
+in the joint limit after centring and scaling each by its own standard
+deviation.
+
+Indeed $B(0)>0$ and $B(\tau)\sim1/(\tau\sqrt{2\pi v_1})$ at infinity.
+The power of $X$ in the denominator is $25/8$ for alignment and $13/4$
+for any fixed positive angle. This explains the schedule above. Its two
+standard deviations are asymptotic to positive constants times $x^{1/16}$
+and $x^{-1/16}$ respectively. The union bound gives the simultaneous
+comparison. The full function $B$ matters at angles of order $X^{-1/4}$.
+
+\subsection{Proof of the relative estimate}
+Write $r=X^{1/4}$ just in this proof. Along the quartic direction the
+tilted width is $T X^{-1/4}$, a factor $r$ broader than the propagation
+width $L\sqrt X$. Thus the fraction of pairs reached by propagation
+tends to zero. The absolute endpoint bound in the proof of Theorem~3
+alone would lose the leading term.
+
+\paragraph{The end factors.}
+Use a local orthonormal spatial frame $O_i$ at each end, with the last
+axis quartic. Put $M_i=O_i\operatorname{diag}(1,1,r)$ and
+$\mathbf z_i=M_i u/\sqrt X$ in window units. Write
+$P(u)=H^2u_1^2+u_2^2+4u_3^4$. With $d$ the local defining function,
+\[
+ Xt=H P(u)+HX d+o(1),\qquad \partial_d t\to H
+\]
+uniformly for $P(u),Xd\le\log^3 X$, by the same boost as for the ball.
+Outside these limits the squared tilt costs $O(e^{-c\log^3 X})$ in
+window units, including fixed derivative losses. Thus the squared pulse
+measure, after integration in depth, is to relative precision
+\[
+ T^4 X^{-3/2}r H I(a,X)\,e^{-2aP(u)}\,du.
+\]
+
+The endpoint replacement holds also with derivatives through order two
+in these scaled spatial variables at fixed time. Here are the details
+behind this strengthening. Write $\mathcal D=\nabla_u$. Every fixed
+spatial derivative has $\|\mathcal D^\alpha J_*\|_2=O(N_J)$ since
+derivatives hitting $d$ cost at most a polynomial in $u$ divided by $X$.
+In the explicit boosted defining function the mixed time-space term
+costs $O(t/\sqrt X)$ in addition, and $t\lesssim d+P(u)/X$.
+The resulting factors of $(1+|\log d|)[X^{-1/2}+(Xd)^{-1}]$
+have bounded moments of every fixed order by the weighted saddle estimate.
+The gradient bound of Theorem~3 still holds by the same integration by
+parts. The high-frequency squared mass for derivative $\alpha$ is then
+$o(N_J^2)$ by Cauchy--Schwarz between orders zero and $2\alpha$.
+The multiplier proof of \eqref{eq:profile} now applies to these derivatives.
+The same argument holds at the receiver.
+
+\paragraph{The overlap.}
+Set $M=[M_J\ M_W]$ and $\mathcal J=\sqrt{\det(MM^{\mathsf T})}$.
+For $DT/2\le d^0\le DT$ the spatial local limit in Section~\ref{sec:shape}
+has the envelope
+\[
+ L^2X^{3/2}v_{\ge12}(d)\le C e^{-c|\mathbf d/(L\sqrt X)|^2}.
+\]
+In the two-group deviation estimate, use the largest centred spatial or
+time coordinate. Spatial increments are bounded in norm by the time
+increment. Half the exponent sums the time tails as before. On $n\asymp X$
+the other half gives the displayed Gaussian by $|\mathbf d|\le DT$,
+and off that range the exponential time tail suffices.
+
+Choose three columns of $M$ with largest absolute determinant. It is
+at least $\mathcal J/\sqrt{20}$ by Cauchy--Binet. For any fixed step
+shift $\eta$, integrating $e^{-c|M(u,v)+\eta|^2}$ in the corresponding
+three variables costs $O(1/\mathcal J)$. Take the supremum of each
+squared end in its selected variables. After integration in all the
+others, the cost is bounded by the scaled derivative norms just obtained,
+by $H^2$ embedding in at most three dimensions. Therefore the replacement
+errors gain the same $1/\mathcal J$ in squared norm. The remaining spatial
+overlap is
+\[
+ \mathcal B_X=\int e^{-2a[P(u)+P(v)]}\,G_D(M(u,v))\,du\,dv
+      \asymp1/\mathcal J .
+\]
+For the lower bound use the unit ball in $\ker M$ and impose
+$|M(u,v)|\le1$ in its orthogonal complement. The smallest nonzero singular
+value is at least $\sqrt2$. For the upper bound use the selected columns
+and Gaussian decay. The local limit is uniform on bounded $|M(u,v)|$
+after restricting step times to $L\log^2 X$. The shift then tends to zero.
+The preceding envelope gives error $O(e^{-cK^2}/\mathcal J)$ beyond
+$|M(u,v)|=K$, and the discarded step tails are superpolynomially small.
+This proves the required relative accuracy. Thus in \eqref{eq:curved}
+replace $C(X)$ by $\kappa C_0^2m\,r H I(a,X)\sqrt{\mathcal B_X}$.
+The reduction and martingale estimates are unchanged.
+
+\paragraph{Evaluating the angle.}
+Write $e,f$ for the quadratic and quartic transverse axes, and $e',f'$
+for their rotations. Let $Z=\pi/(2aH)$ and let $\varphi_V$ denote the
+centred normal density with covariance
+\[
+ V=\tfrac D{2\lambda}I_3+
+ \frac{e_1e_1^{\mathsf T}}{2aH^2}
+ +\frac{ee^{\mathsf T}+e'e'^{\mathsf T}}{4a},
+\]
+where $e_1$ is longitudinal. Integrate out the four quadratic variables.
+With $s,t$ the quartic coordinates set $w=r(s+t\cos\theta)$. This gives
+\[
+ \frac{r\mathcal B_X}{Z^2\lambda}=
+ \int e^{-8a[(w/r-t\cos\theta)^4+t^4]}
+       \varphi_V(w f-\tau t e)\,dw\,dt\sim B(\tau).
+\]
+For bounded $\tau$, $\theta\to0$ and integration in $w$ gives the
+assertion by domination by $C e^{-cw^2-8at^4}$. For $\tau\to\infty$
+substitute $y=\tau t$. The quartic factor tends to one on compact sets,
+with uniform Gaussian tails. The remaining density integrates to
+$1/\sqrt{2\pi v_1}$ on this plane for every angle.
+This proves \eqref{eq:rotation}. Under bounded relative changes of
+argument tending to one, $B$ has ratio tending to one also at infinity.
+The previous crossing inversion therefore applies.
+
+\paragraph{Same-sample independence.}
+In the common weighted norm of the retained products, the receiver
+coordinate $X^{1/4}\mathbf z_W\cdot f$ has a continuous limiting law
+under the normalised aligned square by the last display. After a right
+angle it is a quadratic coordinate divided by $r$, so tends to zero
+by its Gaussian tail and the polynomial overlap bound. Splitting at
+absolute value $\eta$ and applying Cauchy--Schwarz on both parts gives
+vanishing correlation as $\eta\downarrow0$. The mixed bracket proof in
+Section~\ref{sec:paired} applies with a common source and two receiver
+kernels. Their relative normalisations cost only $L^{o(1)}$.
+The joint Gaussian limit proves independence.
+
+The \src{FLAT}{full proof} covers other even powers and rotated spatial
+axes. In particular the same determinant estimate determines which broad
+directions change the power of $X$. The \prooflink{detector-threshold/check_flat.py}{numerical check}
+compares six-dimensional and reduced overlap quadratures.
+
+\subsection{Reducing noise without changing the target}\label{sec:mitigation}
+
+Now rotate \emph{both} pulses by $\phi$ about the longitudinal axis,
+keeping their quartic directions aligned. Call the resulting reading $Y_\phi$.
+Use the original count weights on the same points throughout. Rotation
+invariance preserves the continuum target, the finite mean and the
+marginal law exactly. Write $\sigma$ for the common standard deviation.
+
+\defn{Corollary (averaging orientations).}
+At any fixed list of distinct angles modulo $\pi$, the centred readings
+divided by $\sigma$ converge jointly to independent standard normals.
+For $N$ equally spaced angles modulo $\pi$ let $\widehat Y_N$ be their
+average. Uniformly in the logarithmic band,
+\begin{equation}\label{eq:array}
+ \frac{\Var\widehat Y_N}{\sigma^2}
+ =\frac1N+O\!\left(\frac{\log(2N)}{X^{1/4}}\right).
+\end{equation}
+For $N=N(T)$ with $N\log(2N)=o(x^{1/4})$, the standardised average
+has a normal limit and its unit crossing moves by
+$(\log N)/(2\gamma)+o(1)$ from the aligned crossing in
+\eqref{eq:rotation}.
+
+\paragraph{Why distinct orientations decorrelate.}
+The preceding receiver argument now gives a transverse vector
+$X^{1/4}\mathbf z_{W,\perp}$ whose limiting law is supported on the
+rotated quartic line, with no atom at the origin. Distinct lines meet
+only at zero. Split on disjoint double cones around these lines and
+apply the same Cauchy--Schwarz and mixed bracket arguments. This proves
+the fixed-list claim. Bounded convergence of pairwise correlations also
+shows that the continuous angular average has variance $o(\sigma^2)$.
+
+\paragraph{A bound for growing arrays.}
+The \src{MITIGATION}{spatial estimates} give
+\[
+ |\operatorname{Corr}(Y_\phi,Y_\psi)|
+ \le C/(1+r|\sin(\phi-\psi)|),\qquad r=X^{1/4}.
+\]
+Partition space into cells of side $b=L\sqrt X$ with centres $bk$.
+The tilted squared mass in each cell is at most $C T b^3 I(a,X)$
+times the exponential of $-c(|k_1|+|k\cdot e_\phi|+|k\cdot f_\phi|/r)$.
+The same bound times $L^2$ holds for the signed endpoint in squared
+norm. Indeed halve the damping and split time into slabs of width $L$.
+The multiplier norm at half rate is $O(L)$. The remaining damping costs
+an exponential in the slab lag, which by causality controls the number
+of intervening spatial cells. Summing gives the asserted decay, retaining
+an exponential in the step time divided by $L$.
+
+In the mixed second moment apply Cauchy--Schwarz in each cell and
+the spatial bound for the middle. It costs a bounded sum over the
+relative cell displacement. The remaining sum is $O(r)$ by either
+pulse alone, or $O(1/|\sin(\phi-\psi)|)$ using both transverse
+projections onto $e_\phi,e_\psi$. The individual variance has factor
+$r$ by \eqref{eq:rotation}, giving the correlation bound. Summing over
+angles proves \eqref{eq:array}. Fourth moment and mixed bracket estimates
+are uniform in each pair and pass to the average by convexity. Its
+retained variance is still $L^{2+o(1)}$ in the stated range, so the
+martingale and crossing arguments apply unchanged.
+
+For example take $N=\lfloor x^{1/8}\rfloor$ at offset
+$(\log x)/(32\gamma)$ above the single aligned crossing. A prescribed
+individual reading has standard deviation asymptotic to $x^{1/32}$
+and escapes bounded intervals. The average has standard deviation
+asymptotic to $x^{-1/32}$ and recovers the same target in mean square.
+This averages paired readings. Rotating and averaging each pulse
+separately before solving would introduce different relative angles.

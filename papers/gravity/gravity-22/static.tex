@@ -1,0 +1,91 @@
+\newpage
+\section{The scalar energy at the critical scale}\label{scalar}
+The small parameter in the electric curvature is now $\delta=\Lambda k$. Keeping terms of order $k^2$ will let us prescribe a response that G20 could only send to the upper endpoint.
+
+For a homogeneous scalar variation $\delta\phi=eY$ use the constrained form of G15~\cite[Section 2]{g15}. In this section $n=f/R$ everywhere, agreeing with~\eqref{fixed} on the target. With $Y$ real,
+\[
+ P=2[(1+u)C+A],\quad L_s=4bnu,\quad
+ \mathcal E[Y]=\int_0^h(L_s Y_b^2-P_b Y^2)\,\D b .
+\]
+We work with regular piecewise smooth continuous trials, allowing a bounded static value at the horizon. For the wave test one takes the G15 closure. Complex forms add the two real contributions.
+
+\subsection{A square with a small remainder}
+On the target let $a_0=4nG\dot G$, $V=GY$. Since $n(G-1)=I$,
+\[
+ n\dot G=(3-u)I+C(G-1)-(2+S)A/8 .
+\]
+Differentiating this expression and using $\dot S=-\Lambda k G\cos L_x$ gives
+\begin{align}
+ -\dot P+k\dot a_0-\frac{(ka_0)^2}{4nu}
+   &=k^2G^2 B_s,\label{square}\\
+ B_s&=-8 I\dot G+\tfrac12[(2G+S)(2+S)+\Lambda\cos L_x]A\nonumber\\
+ &=-8\dot{(IG)}+\tfrac12[S(2+S)+\Lambda\cos L_x]A .\nonumber
+\end{align}
+Indeed $-\dot P=2k[(G^2+H)A-C\dot{(G^2)}]$, and $\dot a_0-4n\dot G^2=4G\dot{(n\dot G)}$. Adding $\dot{(ka_0Y^2)}$ to the form density in log radius gives $4kn\dot V^2+k^2 B_s V^2$.
+
+The auxiliary functions extend the following integral down to zero. Use $I(0)=c/6$, $G(0)=1$, $I(1)=0$ and~\eqref{centering} to obtain
+\[
+ \int_0^1 B_s\,\D\log x
+ =\frac{4c}3+\frac t2\big[\sigma(2+\sigma)+\Lambda\big]+o(1).
+\]
+Indeed $\int SJ=\sigma$, $|S-\sigma|\le 2\eta$ and $\cos L_x\to1$ at fixed $x>0$. Here $|B_s|\lesssim x^{1-Mk}$ by the estimates on $\dot G$ and $A$. The actual boundary subtracts $2c/3$ from this coefficient.
+\newpage
+\section{A uniform estimate over scalar trials}\label{trial}
+Set $\xi=k^2$, $Y_\xi=Y(h\xi)$, $v_0=G(\xi)Y_\xi$, and define
+\[
+ N_s^2=\int_0^{h\xi} L_sY_b^2\,\D b,\quad
+ D_s^2=\int_\xi^1 n\dot V^2\,\D\log x,\quad
+ M_\Lambda=\frac{2c(4+t)}{9t}+\frac{t\Lambda}2 .
+\]
+Let $I_s,J_s,I_u$ integrate $1,(2c-P)^2,u^2$ respectively against $\D b/L_s$ up to $h\xi$. Their orders are $O(\xi^3/k),O(k\xi^3),O(k\xi^3)$. The part through $b_2$ is negligible by Section~\ref{incoming}. On the rest use $\D b/L_s=\D\log x/(4nu)$, $1/n\lesssim x^{3-Mk}$, $\xi^{-Mk}\to1$, and
+\[
+ 2c-P=-2uC+2kt\int_0^x HJ\,\D s=O(k).
+\]
+Integration by parts against $2c-P$ gives the prefix contribution
+\[
+ N_s^2+(2c-P(h\xi))Y_\xi^2+O(\sqrt{k\xi^3}N_s|v_0|+\xi^3N_s^2)
+\]
+since $|Y|\le |Y_\xi|+\sqrt{I_s}N_s$. On $[\xi,1]$ the square adds the endpoint term $ka_0(\xi)Y_\xi^2$ to the integrated squares and remainder, since $a_0(1)=0$. At $\xi$, $a_0=2c-2ck/3+O(\xi)$ by $I=c/6+O(\xi)$, $G-1=O(\xi^{3-Mk})$. Thus
+\[
+ 2c-P(h\xi)+ka_0(\xi)=-2ck^2/3+O(k\xi).
+\]
+
+\subsection{Only the nearly constant part survives}
+Cauchy--Schwarz gives $|V(x)-v_0|\le D_s w_0(x)$ where
+\[
+ w_0^2(x)=\int_0^x\frac{\D\log s}{n(s)}
+ \le -3\log(1-x).
+\]
+Here use the auxiliary $n$, with $m\ge (1-x^3)/3$ and $r\le x^{3-Mk}$. The right side is log integrable on $(0,1)$. Hence $\int_\xi^1 B_s V^2\,\D\log x=(M_\Lambda+2c/3+o(1))v_0^2+O(|v_0|D_s+D_s^2)$. Combining the estimates gives, uniformly in trials,
+\begin{equation}\label{norm}
+ \mathcal E=N_s^2+4kD_s^2+k^2 M_\Lambda v_0^2+
+ o(N_s^2+kD_s^2+k^2 v_0^2).
+\end{equation}
+This implies positivity and excludes a nonzero regular static kernel. It gives no uniform gap in the wave norm.
+
+\newpage
+\section{A response that can be tuned}\label{response}
+Vary $Q$ locally at fixed $h$ and fixed action, allowing the mass and scalar amplitude to respond. For $\mathcal T Y=-(L_sY_b)_b-P_bY$ with Neumann data at zero and regularity at $h$, let $Z_s=\mathcal T^{-1}u_b$. By G15~\cite[Sections 10--11]{g15}, absence of a kernel gives the local source-free branch and
+\begin{equation}\label{responseid}
+ D_Q=t-\frac{2c-P(h)+4u(h)}4-\langle u_b,Z_s\rangle .
+\end{equation}
+The unscaled G15 multiplier operator and forcing are $g\mathcal T$ and $(g/Q)(-P_b/2+u_b)$. The pairing uses $\D b$. In particular the regular variation $Q(\partial_Q\phi)_h/e$ is $1/2+Z_s$, since the forcing is $-P_b/2+u_b$ and $\mathcal T1=-P_b$. Integrating against $1/2+Z_s$ yields~\eqref{responseid}. No inverse on a continuum of wave states enters.
+
+\subsection{Matching upper and lower estimates}
+By integration by parts on the prefix,
+\begin{align*}
+ \langle u_b,Y\rangle
+ &= kG(\xi)v_0-\int_0^{h\xi}uY_b\,\D b+2k\int_\xi^1\dot G V\,\D\log x\\
+ &= k[2G(1)-G(\xi)]v_0+O(\sqrt{k\xi^3}N_s+kD_s).
+\end{align*}
+Use $I_u$ and the estimate with $w_0$, since $\dot G$ has bounded squared log integral. The error is $o(\sqrt{\mathcal E})$. The coefficient in brackets tends to $(4+t)/3$. As $\mathcal E[Z_s,Y]=\langle u_b,Y\rangle$ by the endpoint conditions,
+\[
+ \langle u_b,Z_s\rangle=\sup_{Y\ne0}
+ \frac{\langle u_b,Y\rangle^2}{\mathcal E[Y]}
+ =\frac{(4+t)^2}{9M_\Lambda}+o(1).
+\]
+Equation~\eqref{norm} gives the upper bound. Take $V=1$ and $Y=1/G(\xi)$ on the prefix for the lower bound. Since $J(1)=1+O(k)$, the explicit bracket in~\eqref{responseid} is $O(k)$. We conclude
+\begin{equation}\label{law}
+ D_Q\longrightarrow d(\Lambda)=t-\frac{(4+t)^2}{9M_\Lambda}.
+\end{equation}
+This maps $(\Lambda_*,\infty)$ increasingly onto $(t^2/(2c),t)$. For later use, $Y=Z_s$ gives $D_s=O(k^{-1/2})$ and $kv_0=(4+t)/(3M_\Lambda)+o(1)$. Hence $kG Z_s=(4+t)/(3M_\Lambda)+o(1)$ uniformly on compact interior intervals, with its log derivative tending to zero in $L^2$ there.

@@ -291,7 +291,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D36](DIRECTIONS.md#d36)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -322,7 +322,7 @@ Real oscillations and Laplace probes have different precision limits for recover
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
 - **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
 - **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
-- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37)
+- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
 
@@ -338,7 +338,7 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
-- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
@@ -354,9 +354,23 @@ Can waves that redistribute charge eliminate the infinite choice of horizon area
 - **Builds on:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15)
 - **Results:** [R125](RESULTS.md#r125)
 - **What it leaves open:** With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?
-- **Questions it raised:** [D37](DIRECTIONS.md#d37)
 - **AI used:** OpenAI Codex with parallel derivation, numerical, literature and review agents
 - **Checks so far:** Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment.
+
+<a id="g17"></a>
+## G17 · Infinitely many areas with a bounded potential
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-17/infinitely-many-areas-with-a-bounded-potential.pdf) · [Source and files](papers/gravity/gravity-17)
+
+A bounded scalar potential permits infinitely many charged horizon areas approaching a positive limit at the same mass, charge and chemical potential. A specified small perturbation restores finiteness. We also quantify what a single noisy shear tone can measure.
+
+**Verdict:** Conditional answer to D37. The potential derivative and inverse gauge coupling are unbounded. The mode statement assumes G16. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16)
+- **Results:** [R128](RESULTS.md#r128), [R129](RESULTS.md#r129), [R130](RESULTS.md#r130)
+- **What it leaves open:** Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?
+- **AI used:** OpenAI Codex with parallel construction, obstruction, search and review agents
+- **Checks so far:** Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments.
 
 <a id="g18"></a>
 ## G18 · The finite Bethe–Cardy correction for orthogonal and symplectic groups
@@ -373,6 +387,52 @@ Why do three different families of black hole index calculations look identical?
 - **AI used:** OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review
 - **Checks so far:** Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation.
 
+<a id="g19"></a>
+## G19 · Bounded forces and charged horizons
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-19/bounded-forces-and-charged-horizons.pdf) · [Source and files](papers/gravity/gravity-19)
+
+One analytic action permits infinitely many charged horizon areas at the same mass, charge and chemical potential even when the potential, Maxwell coefficient and its reciprocal are bounded and all three slopes tend to zero. The limiting couplings determine the limiting area on an escaping scalar ray.
+
+**Verdict:** Conditional answer to D42. Uses G15 and G17 shooting arguments and G16 mode assumptions. The scalar range and gauge curvature remain unbounded. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17)
+- **Results:** [R178](RESULTS.md#r178), [R151](RESULTS.md#r151)
+- **What it leaves open:** Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?
+- **AI used:** OpenAI Codex with parallel construction, obstruction, literature and review agents
+- **Checks so far:** Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny.
+
+<a id="g20"></a>
+## G20 · Charged horizons with vanishing derivatives
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-20/charged-horizons-with-vanishing-derivatives.pdf) · [Source and files](papers/gravity/gravity-20)
+
+One analytic action still permits infinitely many charged horizon areas at the same mass, charge and chemical potential when the first three derivatives of the potential, Maxwell coefficient and its reciprocal all tend to zero at large field magnitude.
+
+**Verdict:** Conditional answer to D53. Uses earlier construction and mode arguments. The fourth derivative of the Maxwell coefficient is unbounded. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17), [G19](PAPERS.md#g19)
+- **Results:** [R179](RESULTS.md#r179)
+- **What it leaves open:** Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?
+- **AI used:** OpenAI Codex with parallel derivation, obstruction, prior-work and review agents
+- **Checks so far:** Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments.
+
+<a id="g22"></a>
+## G22 · Charged horizons with identical response
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-22/charged-horizons-with-identical-response.pdf) · [Source and files](papers/gravity/gravity-22)
+
+One analytic action can realise infinitely many charged planar areas with the same energy, flux, chemical potential and charge response. The full open interval of responses is attainable, with integrable coupling derivatives of every positive order.
+
+**Verdict:** Version 2 answers D57 and D67 conditionally. The sharp range at unit inputs is (1/4, 1). Temperature distinguishes the areas. The all-wavelength mode conclusion assumes the G16 physical reduction and boundary conditions. No external specialist review.
+
+- **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G19](PAPERS.md#g19), [G20](PAPERS.md#g20)
+- **Results:** [R180](RESULTS.md#r180), [R181](RESULTS.md#r181), [R182](RESULTS.md#r182), [R183](RESULTS.md#r183)
+- **What it leaves open:** At a singular Hessian can the longitudinal energy stay nonnegative at every momentum? Does bounded continuation to a fixed complex strip force finitely many areas?
+- **Questions it raised:** [D68](DIRECTIONS.md#d68), [D69](DIRECTIONS.md#d69)
+- **AI used:** OpenAI Codex with parallel derivations and critical readings
+- **Checks so far:** Independent derivations of the necessary bounds, critical readings of shooting, coupled inequalities and analytic correction, exact SymPy checks and 13 numerical cases on the auxiliary profile with a collapsed boundary interval. The full proof has no formal verification.
+
 <a id="f01"></a>
 ## F01 · The price of a conspiracy
 
@@ -383,6 +443,7 @@ How many bits hidden variables must know about the settings to fake quantum enta
 **Verdict:** For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs.
 
 - **What it leaves open:** The paper doesn't know whether its game is as strong as it could be, or whether a perfect game can give close to one bit of evidence per pair at a size someone could build. The price of a conspiracy that works only through ordinary common causes is unknown. So is the limit for impure, noisy entangled states.
+- **Questions it raised:** [D50](DIRECTIONS.md#d50)
 - **AI used:** Claude
 - **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.
 
@@ -397,9 +458,25 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 - **Builds on:** [F01](PAPERS.md#f01)
 - **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
-- **Questions it raised:** [D23](DIRECTIONS.md#d23)
+- **Questions it raised:** [D23](DIRECTIONS.md#d23), [D50](DIRECTIONS.md#d50)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
+
+<a id="g21"></a>
+## G21 · When a wave survives on a random spacetime
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
+
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. Co-rotating a quadrupole delays its loss, and weak changes visible in the points can leave the detector threshold law intact.
+
+**Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
+
+- **Builds on:** [G13](PAPERS.md#g13)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207)
+- **What it leaves open:** Where does the first cube crossing occur? When does a transverse quadrupole in the point intensity change the wave law? How do finite rotation gains evolve towards the transition?
+- **Questions it raised:** [D80](DIRECTIONS.md#d80)
+- **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling.
 
 <a id="g24"></a>
 ## G24 · Can radial clocks and waves distinguish trapping from cosmic expansion?

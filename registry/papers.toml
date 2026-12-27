@@ -344,6 +344,21 @@ checks = "Exact algebra against the original perturbation matrices. Separate rea
 leaves_open = "With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?"
 
 [[paper]]
+id = "G17"
+title = "Infinitely many areas with a bounded potential"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-17"
+pdf = "infinitely-many-areas-with-a-bounded-potential.pdf"
+summary = "A bounded scalar potential permits infinitely many charged horizon areas approaching a positive limit at the same mass, charge and chemical potential. A specified small perturbation restores finiteness. We also quantify what a single noisy shear tone can measure."
+verdict = "Conditional answer to D37. The potential derivative and inverse gauge coupling are unbounded. The mode statement assumes G16. No nonlinear stability claim or outside specialist review."
+builds_on = ["G14", "G15", "G16"]
+ai = "OpenAI Codex with parallel construction, obstruction, search and review agents"
+checks = "Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments."
+leaves_open = "Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?"
+
+[[paper]]
 id = "G18"
 title = "The finite Bethe–Cardy correction for orthogonal and symplectic groups"
 date = "2026-12-27"
@@ -357,6 +372,51 @@ builds_on = []
 ai = "OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review"
 checks = "Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation."
 leaves_open = "Do B and C agree on this orbit at every finite rank? What sets the leading exponentially small discrepancy with D? Can another sector cancel or dominate this contribution?"
+
+[[paper]]
+id = "G19"
+title = "Bounded forces and charged horizons"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-19"
+pdf = "bounded-forces-and-charged-horizons.pdf"
+summary = "One analytic action permits infinitely many charged horizon areas at the same mass, charge and chemical potential even when the potential, Maxwell coefficient and its reciprocal are bounded and all three slopes tend to zero. The limiting couplings determine the limiting area on an escaping scalar ray."
+verdict = "Conditional answer to D42. Uses G15 and G17 shooting arguments and G16 mode assumptions. The scalar range and gauge curvature remain unbounded. No nonlinear stability claim or outside specialist review."
+builds_on = ["G14", "G15", "G16", "G17"]
+ai = "OpenAI Codex with parallel construction, obstruction, literature and review agents"
+checks = "Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny."
+leaves_open = "Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?"
+
+[[paper]]
+id = "G20"
+title = "Charged horizons with vanishing derivatives"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-20"
+pdf = "charged-horizons-with-vanishing-derivatives.pdf"
+summary = "One analytic action still permits infinitely many charged horizon areas at the same mass, charge and chemical potential when the first three derivatives of the potential, Maxwell coefficient and its reciprocal all tend to zero at large field magnitude."
+verdict = "Conditional answer to D53. Uses earlier construction and mode arguments. The fourth derivative of the Maxwell coefficient is unbounded. No nonlinear stability claim or outside specialist review."
+builds_on = ["G15", "G16", "G17", "G19"]
+ai = "OpenAI Codex with parallel derivation, obstruction, prior-work and review agents"
+checks = "Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments."
+leaves_open = "Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?"
+
+[[paper]]
+id = "G22"
+title = "Charged horizons with identical response"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-22"
+pdf = "charged-horizons-with-identical-response.pdf"
+summary = "One analytic action can realise infinitely many charged planar areas with the same energy, flux, chemical potential and charge response. The full open interval of responses is attainable, with integrable coupling derivatives of every positive order."
+verdict = "Version 2 answers D57 and D67 conditionally. The sharp range at unit inputs is (1/4, 1). Temperature distinguishes the areas. The all-wavelength mode conclusion assumes the G16 physical reduction and boundary conditions. No external specialist review."
+builds_on = ["G15", "G16", "G19", "G20"]
+ai = "OpenAI Codex with parallel derivations and critical readings"
+checks = "Independent derivations of the necessary bounds, critical readings of shooting, coupled inequalities and analytic correction, exact SymPy checks and 13 numerical cases on the auxiliary profile with a collapsed boundary interval. The full proof has no formal verification."
+leaves_open = "At a singular Hessian can the longitudinal energy stay nonnegative at every momentum? Does bounded continuation to a fixed complex strip force finitely many areas?"
 
 [[paper]]
 id = "F01"
@@ -387,6 +447,21 @@ leaves_open = "With independent settings, the most evidence per run lies somewhe
 builds_on = ["F01"]
 ai = "Claude"
 checks = "Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read."
+
+[[paper]]
+id = "G21"
+title = "When a wave survives on a random spacetime"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-21"
+pdf = "when-a-wave-survives.pdf"
+summary = "For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. Co-rotating a quadrupole delays its loss, and weak changes visible in the points can leave the detector threshold law intact."
+verdict = "A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only."
+leaves_open = "Where does the first cube crossing occur? When does a transverse quadrupole in the point intensity change the wave law? How do finite rotation gains evolve towards the transition?"
+builds_on = ["G13"]
+ai = "OpenAI Codex with parallel derivations, searches and separate proof readers"
+checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling."
 
 [[paper]]
 id = "G24"

@@ -1,0 +1,82 @@
+\newpage
+\section{Thermodynamics and a worked example}\label{example}
+At fixed action the first law and planar scaling give $E_Q=\mu$, $H_A E_{H_A}=g$ and $\nabla^2 E\,(H_A,Q)^{\mathsf T}=\nabla E/2$ as in G15~\cite[Section 11]{g15}. Section~\ref{upper} derives the first law on the branch itself. Differentiating $H_A E_{H_A}+QE_Q=3E/2$ gives the scaling identity. Consequently
+\begin{align*}
+ H_A E_{H_A Q}&=(g/Q)(t/2-D_Q),\quad
+ H_A^2 E_{H_A H_A}=g\,\mathcal H,\quad \mathcal H=(1-t)/2+D_Q,\\
+ H_A^2\det\nabla^2 E&=(g^2/Q^2)(cD_Q/2-t^2/4).
+\end{align*}
+This proves the lower bound. Inverting the Hessian and differentiating $T$ at fixed $Q$ gives
+\[
+ \chi_T=(\partial_\mu Q)_T=\frac{Q^2}g\frac{\mathcal H}{cD_Q/2-t^2/4},
+ \qquad C_Q/s=1/\mathcal H .
+\]
+In~\eqref{interval}, $2/c<C_Q/s<2c$ and $\mu\chi_T/Q>2c/(2+t)$. These ratios encode the same one independent measurement.
+
+\subsection{Identical or diverging response}
+Take $g=Q=\mu=1$, $L=\sqrt{12/5}$, $L_j=L-(L-1)2^{-j}$. Then $h_\infty=L$, $\kappa=1$. Choose $d_j^*=1/3$. The table rounds only the geometric data.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Label & Area density & $4\pi T$ & $D_Q$ & $\chi_T$ & $C_Q/s$\\
+\midrule
+1 & 0.47454 & 2.10728 & $1/3$ & 4 & 3\\
+2 & 0.44326 & 2.25602 & $1/3$ & 4 & 3\\
+3 & 0.42945 & 2.32857 & $1/3$ & 4 & 3\\
+4 & 0.42294 & 2.36442 & $1/3$ & 4 & 3\\
+8 & 0.41705 & 2.39778 & $1/3$ & 4 & 3\\
+\midrule
+Limit & $5/12$ & $12/5$ & $1/3$ & 4 & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each derivative probes a neighbourhood of its own state. Moving down the table changes the state and the temperature. In a second construction choose $d_j^*=1/4+4^{-j}$. Then $\chi_{T,j}=1+4^{j-1}$ even as $T_j$ tends to a finite positive limit. Any growth sequence above $4/3$ can replace these $\chi_{T,j}$ by taking $d_j^*=\chi_{T,j}/[4(\chi_{T,j}-1)]$. This does not imply a critical point on a single branch.
+
+\newpage
+\section{An upper bound without monotonicity}\label{upper}
+Put $N=qf/b^3=gn$, $X=U+Q^2b^4K/2$ and let $\delta=Q\partial_Q|_h$, $\chi=\delta\phi$, $\ell=\delta\log q$. Use the regular scalar operator of G15, divided by $g$,
+\[
+ \mathcal L v=-(bnv_b)_b+
+ \left[\frac{X_{\phi\phi}}{gqb^4}-(ne^2/2)_b\right]v .
+\]
+The canonical field $v/b$ has Neumann condition at zero. Use its half-line form in optical distance $\D b/(qf)$, with overall factor $1/g$. For regular source-free static trials write $\mathcal B(v,w)=\int_0^h v\mathcal L w\,\D b$. Integration by parts in canonical variables gives the symmetric form, also for trials bounded at the horizon. Indeed tapers of length $R_o$ far down the optical end cost $O(1/R_o)$ in derivative energy. The regular derivatives and potential decay exponentially there. Thus form nonnegativity extends to these trials.
+
+\subsection{Two variations of the same operator}
+The background equations give $2N_b=X/(qb^4)$ and $(Ne)_b=X_\phi/(qb^4)$. Vary the first, use $\ell_b=e\chi_b/2$ and integrate from $h$ to get
+\[
+ \delta N=N(e\chi/2-\ell)-g(C-1)/2 .
+\]
+For a general tangent the additive term instead reads $g\,\delta h/h-g(C-1)\delta Q/(2Q)$, since $N_b(h)=-g/h$. At zero the constant term of $\delta N$ is $-\delta E/2$ and $e\chi/2-\ell$ has no cubic term by the source condition. Thus $\delta E=\mu\,\delta Q-2g\,\delta h/h$ even without uniqueness under rescaling. Return to $\delta h=0$, $\delta Q=Q$. Substitution in the variation of the second equation gives
+\begin{align*}
+ \mathcal L\chi&=F=-[(C-1)e/2]_b-Q^2K_\phi/(gq),\\
+ e\mathcal L e&=-P_b,\qquad P=2[(1+u)C+A],\qquad eF=-P_b/2+u_b .
+\end{align*}
+For the second line use the dilation tangent $\delta\phi=e$, $\delta Q=2Q$, $\delta h=-h$. It gives $\mathcal L e=-(Ce)_b-2Q^2K_\phi/(gq)$, hence $2F=\mathcal L e+e_b$. Multiplying by $e$ and using $C_b=-Q^2 K/(gq)$ gives the identities without dividing by $e$. Finally vary $\mu=\int_0^h QK/q\,\D b$ and integrate the $\ell$ term by parts using $\ell(0)=0$, $C(h)=1$. This yields
+\[
+ t-D_Q=\int_0^h\chi F\,\D b=\mathcal B(\chi,\chi).
+\]
+The shortfall from the upper endpoint measures the energy of the scalar adjustment required by a charge change at fixed area.
+
+\newpage
+\section{Strictness and a local horizon test}\label{strict}
+Put $A_h=A(h)$, $u_h=u(h)$ and $B_h=t-A_h$. Integrating the preceding identities with $P(0)=2c$ gives the matrix of $\mathcal B$ on $e,\chi$,
+\[
+ \begin{pmatrix}2(B_h-u_h)&B_h\\ B_h&t-D_Q\end{pmatrix}\succeq0 .
+\]
+If the first entry vanishes then $B_h=u_h=0$. Polarising against interior tests gives $\mathcal L e=0$ with $e(h)=0$. At a simple horizon $bn\asymp h-b$ while the potential coefficient is bounded. Integration from $h$ bounds $|e_b(b)|$ by a constant times $\sup_{[b,h]}|e|$. Integrating again gives $e=0$ near $h$, hence everywhere by ordinary uniqueness. The constant scalar has $q=K=1$ and $\mu=Qh$. It attains $D_Q=t$ along the constant branch. When it exists, its area is fixed by $h=\mu/Q$ and it also requires $gh^3(4+t)=12$.
+
+\subsection{For a nonconstant scalar}
+Now $B_h>u_h$. In fact the determinant is strictly positive. Otherwise polarising the null combination gives $\mathcal L\chi=B_h\mathcal L e/[2(B_h-u_h)]$. Near zero $\alpha\ne0$ by uniqueness in the regular source-free chart of G15, Section 7. There $P=2c+c\alpha^2 b^2/2+O(b^3)$, so $\mathcal L e\to-c\alpha$ and $e_b\to\alpha$. But $2\mathcal L\chi=\mathcal L e+e_b$ there would require $e_b=u_h\mathcal L e/(B_h-u_h)$, impossible. Thus
+\begin{equation}\label{cost}
+ t-D_Q>\frac{B_h^2}{2(B_h-u_h)}\ge 2u_h .
+\end{equation}
+The last difference is $(B_h-2u_h)^2/[2(B_h-u_h)]$. With the thermodynamic inequality this implies the horizon-only test
+\[
+ u_h<B_h-\frac{c B_h^2}{t(2+t)}
+ \le\frac{t(2+t)}{4c}.
+\]
+At unit inputs it requires $u_h<3/8$. This is a necessary test. We make no sharpness claim for the horizon slope.
+
+\subsection{Route to sufficiency}
+We build a smooth exterior with a tunable charge response, prove the wave estimate, then correct finitely many matching conditions after each analytic approximation. Section~\ref{long} also recovers the lower endpoint directly from the coupled energy on arbitrary monotone exteriors.
