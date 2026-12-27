@@ -71,3 +71,34 @@ restricted to GitHub, Zenodo and INSPIRE returned no matching follow-up
 proof. The source was only days old. Indexing delays and the lack of a
 complete citation list limit this check. We found no earlier resolution
 of the three targets in this search. This is no claim of priority.
+
+## Follow-up search after the calculation
+
+On 27 December 2026 we repeated the searches with the actual results,
+including nonperturbative corrections, all orders in inverse rank,
+orthogonal and symplectic indices, deformed grids, one-loop exactness,
+Weyl denominators, quiver path counts and Laufer's determinant. We
+checked recent arXiv results, full-text matches and indexed web, GitHub
+and Zenodo results. Some useful distinctions emerged.
+
+- [Mamroud](https://arxiv.org/abs/2212.11925) already gives the finite
+  term and absence of further inverse powers for unitary contributions.
+  Here the displacement for B, C and D is essential. We have no
+  independent argument about loops on the gravity side.
+- [Choi et al.](https://arxiv.org/abs/2309.07614) treat a leading
+  large-rank saddle including tensor matter. That comparison alone
+  does not establish the finite term of the displaced Bethe orbit.
+- The adjacency matrices and Hilbert series in the
+  [quiver extension](quivers.md) are known. The extra step is relating
+  invertibility of these blocks to a uniform bound for the derivative
+  on different finite grids.
+- For the finite-rank question, §3.1.4 and Figure 4 of
+  [the source](https://arxiv.org/abs/2612.35637) discuss numerical
+  agreement. Appendix D.2.3 discusses the rank-two dual pair. We
+  searched for S-duality of individual B and C contributions, including
+  the low-rank works above. Equality of full indices would leave open
+  equality of a designated term on a specified branch.
+
+We found no earlier example of the displaced B, C and D calculation
+with this error estimate in the sources checked. The source and its
+authors deserve credit for the proposed form and the numerical evidence.

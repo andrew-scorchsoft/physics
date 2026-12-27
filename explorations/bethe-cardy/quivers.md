@@ -14,7 +14,7 @@ Use the anomaly conditions (B.3), either black hole sheet and fixed
 potentials strictly inside (B.16). Take finitely many nodes $SU(n_i)$
 with $N=\min_i n_i\to\infty$ and bounded $\max_i n_i/N$. Fix the arrows,
 charges and flavour potentials as the ranks grow. Allow only adjoints
-(loops) and bifundamentals. Orient an arrow $e:i\to j$ so its weights
+(loops) and bifundamentals. Each bifundamental must be defining at one end and dual at the other in a consistent choice of coordinates. Orient an arrow $e:i\to j$ so its weights
 are differences of coordinates at $i$ and $j$, in that order. Adjoint
 zero weights have no effect.
 
@@ -108,6 +108,9 @@ finitely many lengths.
 Tensor the exact complex on the left over $A$ with the vertex algebra
 (all arrows act by zero). Exactness survives because the complex,
 ending at the free left module $A$, splits successively as left modules.
+In detail, each bimodule term $A\otimes_S T_k\otimes_S A$ is projective
+on the left because the vertex algebra $S$ is semisimple. A constant
+relation is excluded by $|Q/z_e|<1$, so the vertex augmentation exists.
 The maps preserve the weight grading. Taking alternating dimensions
 in each grade and summing gives
 

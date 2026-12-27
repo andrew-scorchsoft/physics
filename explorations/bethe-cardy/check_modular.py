@@ -42,7 +42,7 @@ def predicted_norm(eps, eta, points=1024):
     return 1 + abs(kernel).sum(axis=1).max() / (2 * points)
 
 
-def remainder(group, n, eps, eta, count=96):
+def remainder(group, n, eps, eta, count=192):
     k, scale = grid(group, n)
     t = k / (2 * scale)
     eye = np.eye(n)
@@ -54,8 +54,15 @@ def remainder(group, n, eps, eta, count=96):
     # Follow the zero logarithm branch, without wrapping the Newton residual.
     for e in np.linspace(1, eps, 9) if eps > 1 else [eps]:
         m, c, uv = modes(e, eta, count)
+        omega, delta = potentials(e, eta)
+        q = np.exp(-TAU / omega)
+        y = np.exp(-TAU * (delta + (1 + eta) / 2) / omega)
+        radius = max(abs(y).max(), abs(q/y).max(), abs(q))
         for _ in range(30):
             phase = 2 * np.pi * np.outer(alpha @ (t + d), m)
+            # Check both signs of every root throughout continuation.
+            ratio = radius * np.exp(abs(phase[:, 0].imag).max())
+            assert ratio**count < 1e-16, (group, n, e, eta, ratio)
             cos = np.cos(phase)
             residual = d + alpha.T @ (np.sin(phase) @ (c / (np.pi*m))) / scale
             jac = eye + alpha.T @ ((cos @ (2*c))[:, None] * alpha) / scale
@@ -110,7 +117,7 @@ def main():
                       *(f"{v:.3g}" for v in errors))
                 assert errors[-1] < 1e-7
     print("Largest direct/modular difference over 48 cases:", worst)
-    assert worst < 2e-8
+    assert worst < 1e-9
 
 
 if __name__ == "__main__":

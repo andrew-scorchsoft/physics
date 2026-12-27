@@ -173,10 +173,11 @@ $X_A=X_B=0$, $X_{\rm ad}=-2$ for both signs of every frequency, and
 subtract $2\sum_m\log d_m$ for the two signs of the determinant in
 [inverse.md](inverse.md#3-laufers-two-different-ranks).
 
-## What this leaves open
+## How fast the limit is reached
 
 The limit does not imply exact equality at finite rank. In particular
 the [two numerical evaluations](README.md) separate D from B and C
-at small ranks. The convergence appears much faster than the separate
-bounds for the determinant and sine product. Is there cancellation to
-all algebraic orders in the complete remainder?
+at small ranks. The separate determinant and sine estimates allow inverse powers of
+rank. A [second derivation](exponential.md) treats them together and
+gives an exponentially small error for B, C and D. It leaves the
+leading exponential and its coefficient open.

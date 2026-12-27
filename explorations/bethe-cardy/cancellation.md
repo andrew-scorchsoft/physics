@@ -316,6 +316,5 @@ as used in (1). This finishes the estimate for (B.43).
 
 This argument does not compare the orbit with the rest of the index.
 For other matter the inverse hypothesis needs a separate check. A
-constant term in rank can still depend on the parameters. An explicit
-limit for the **whole** remainder in (1), including its finite-rank
-corrections, would be stronger than the bound proved here.
+constant term in rank can still depend on the parameters. For the two examples we can go further and compute the
+[large-rank limit of the whole remainder](limit.md).

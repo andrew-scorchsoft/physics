@@ -31,7 +31,7 @@ $$
      {1-Q^m}.
 $$
 
-Project unitary outputs to zero mean. All coefficients decay geometrically.
+Project unitary inputs and outputs to zero mean in this correction. All coefficients decay geometrically.
 All tails beyond $M$ cost $O(e^{-b M})$ in maximum row sum for some $b>0$,
 since only $O(P_a)$ weights touch each coordinate. The same holds in
 maximum column sum by bounded rank ratios and the projection bounds.
