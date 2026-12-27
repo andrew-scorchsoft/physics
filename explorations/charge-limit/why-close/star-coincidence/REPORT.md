@@ -1,5 +1,15 @@
 # Charged AdS stars: is the 32/3 "numerical coincidence" exact? (27 December 2026)
 
+> **Corrected after refereeing, 27 December 2026.** [The referee](referee/REPORT.md) got the same numbers with its own code, and the same heavy-limit equations. Four things below were wrong or unfair:
+>
+> 1. **1112.3979 does have the comparison.** It defines the balance charge and gives the merger charge beside it (1.259 against 1 at Δ = 2, squared). So in AdS4 the two were known to differ in 2011. It doesn't discuss the gap.
+> 2. **What the balance charge is.** At 32/3, the lightest mode has the same energy per unit of charge as a small extremal black hole. It isn't where two particles in the lightest mode stop pulling on each other. That is 64/9.
+> 3. **The 2011 authors left the question open.** They say themselves that the two numbers might only be very close. So this answers their question and doesn't correct them.
+> 4. **Two charges were mixed up in the side findings.** Near the merger, the charge at the far end of the branch stays near 0.31, and the largest charge on it reaches 0.438. Neither runs away.
+>
+> 2007.15017 already described the merger as a "vanishing saddle point", so the saddle picture is theirs.
+
+
 ## Answer
 Near miss, not exact. NUMERICAL: in global AdS5 with a massless scalar the two star branches merge at e_c^2 = 10.5313088627(1), not 32/3 = 10.6666667 (1.27% low in e^2, 0.64% low in e).
 32/3 is exactly the balance charge, e_b^2 = Delta^2 (d-2)/(d-1) with d=4, Delta=4. KNOWN (1003.3232; general d in 2402.04552 eq. 14).
@@ -12,7 +22,7 @@ The value itself was already in print to 4-5 figures (1301.2452, 2013), in other
 | Paper | Has | Lacks |
 |---|---|---|
 | 1301.2452 Brihaye, Hartmann, Tojiev | AdS5 e_cr^2 = 1.3575, 2.3696, 2.6529 for m^2=-3,0,1; fit 2.4+m^2/3 | any comparison with 32/3 or the balance charge |
-| 1112.3979 Gentle, Rangamani, Withers | AdS4 q_c^2 = 1.259 (Delta=2), 0.57 (Delta=1); merger picture | same |
+| 1112.3979 Gentle, Rangamani, Withers | AdS4 q_c^2 = 1.259 (Delta=2), 0.57 (Delta=1); merger picture; the balance charge | any remark on the gap, or other masses |
 | 2007.15017 Liu, Lu, Pang | AdS4 Delta=2, q_c^2 = 1.2609, "vanishing saddle point" | same; 0.15% above mine and 1112.3979 |
 | 1606.00830 Arias, Mas, Serantes | States for AdS4 massless that the bounds merge "in the upper limit e -> e_sr" and that for e >= e_sr the branches "fuse". e_sr^2 = 9/2 (AdS4), 32/3 (AdS5). Plots only e=2 and e=5 | a measured merger. Mine: 5.0213484, so FALSE as stated by 5.6% in charge |
 | 2101.01203 Dias, Masachs | Box in flat space: e_c = 1.8545(5), e_S = 2.221, so no coincidence there | AdS |
