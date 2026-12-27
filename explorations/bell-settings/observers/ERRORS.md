@@ -1,10 +1,12 @@
 # How good must each pair be when one side only counts?
 
-Working proof · 27 December 2026 · AI-assisted, no specialist review. Nobody has refereed this file.
+Working proof · 27 December 2026 · AI-assisted, no specialist review. A second agent [refereed](REVIEW-ERRORS.md) the first version and rederived Theorems 1 to 4. Its corrections are applied here. The rewritten steps have not been refereed again.
 
-**Short answer.** Take $n$ Bell pairs. Alice reads one total count, Bob may do anything. If each pair is independently lost to depolarising noise with probability $p$, all Bell evidence vanishes once $p\sqrt n\to\infty$, *even if Alice's counter is perfect*. A CHSH violation survives if $p\sqrt n$ is small enough. So she can afford about $\sqrt n$ bad pairs in total. Noise with one clean axis is different. There a perfect counter sees a violation at **every** dephasing rate below total. The rule covering both is a product rule for the noise on the two best axes.
+**Short answer.** Take $n$ independent Bell pairs. Alice reads one total count, Bob may do anything. If each pair independently suffers depolarising noise with probability $p$, the evidence in one run of $n$ pairs tends to zero once $p\sqrt n\to\infty$, *even if Alice's counter is perfect*. A CHSH violation survives for large $n$ if $p\sqrt n$ is small enough. So for noise that hits every axis, the number of bad pairs a single run can absorb grows only like $\sqrt n$. That is a rate of growth. It is not a working number: see [the million-pair table](#what-it-means-for-a-million-pairs).
 
-This is a statement about one restricted experiment. The pairs are still entangled at these error rates. [Foundations 04](../../../papers/foundations/foundations-04/) keeps evidence growing in proportion to $n$ below a fixed error rate of about 11%, because there Alice also makes a collective Pauli measurement instead of reading one count.
+Noise with one clean, known axis is different. There a perfect counter sees a violation at **every** dephasing rate below total. If Alice uses two fixed perpendicular Pauli axes, one product rule for the noise on those two axes covers both cases.
+
+**What this does not say.** It is a limit for independent Bell pairs, not for counting in general. [Gallego and Dakić](https://arxiv.org/pdf/2104.03988) ("Robustness" section and Appendix C, (C5)–(C9)) study a different source, where all the particles on each side share one collective entangled state. There loss or independent depolarising noise at a *fixed* rate only widens the readout, and they expect a violation to survive with both sides counting to order $\sqrt N$, if the widening is small enough. Evidence per run tending to zero also does not make the state classical. The pairs are still entangled at these error rates, and evidence from repeated runs adds up. [Foundations 04](../../../papers/foundations/foundations-04/) keeps evidence growing in proportion to $n$ below a fixed error rate of about 11%, because there Alice also makes a collective Pauli measurement instead of reading one count.
 
 **What would have killed it.** A counter with $s=0$ reads whole numbers, so parity might have survived the errors. It does survive on an axis the noise leaves alone (Theorem 3). It does not when both axes are noisy (Theorems 1 and 2).
 
@@ -26,8 +28,9 @@ Put $V_a=s^2+np_a/2$, the effective variance of the count on axis $a$.
 | Result | Status |
 |---|---|
 | **1.** Depolarising, all axes at once: $K\le\sqrt3/(p\sqrt n)$ at every $s\ge0$, and $K\le 2\sqrt3\,\sqrt n/(s^2+pn)$ | PROVED here |
-| **2.** Two perpendicular Pauli axes: $K\to0$ if $V_xV_z/n\to\infty$. With $s=0$ and $np_xp_z\ge1$, $K=O(1/(np_xp_z))$ | PROVED here |
-| **3.** Converse: if $V_xV_z\le cn$ with $c$ small and both $p_a\le1-\delta$, CHSH stays above 2 by a fixed amount | PROVED here |
+| **1a.** The same bounds for any unital noise that shrinks every axis by at least $1-p$ | PROVED here, checked by a second reader only |
+| **2.** Alice has just two fixed, perpendicular Pauli axes: $K\to0$ if $V_xV_z/n\to\infty$. With $s=0$ and $np_xp_z\ge1$, $K=O(1/(np_xp_z))$ | PROVED here |
+| **3.** Converse for the same two axes: if $V_xV_z\le cn$ with $c$ small and both $p_a\le1-\delta$, CHSH stays above 2 by a fixed amount | PROVED here |
 | **4.** Dephasing along $z$, all axes at once: $K=O((s^2\eta)^{-1/2})$ | PROVED, using one inequality from a recent preprint |
 | **5.** Alice's loss: harmless at any fixed rate below one if Bob knows which are missing. Otherwise the $n^{-1/2}$ scale returns | PROVED here |
 | **6.** Bob's gate errors: $O(n^{-1/2})$ per input qubit is necessary, $O(1/(n\log n))$ per gate is enough | PROVED here |
@@ -41,7 +44,7 @@ The powers these give, for the largest tolerable error at fixed small violation:
 | Depolarising, noisy counter | $p\sim n^{-1/2}$ and $s\sim n^{1/4}$ together |
 | Dephasing along $z$, perfect counter | every fixed $\eta<1$ |
 | Dephasing along $z$, noisy counter | $s\sim\min(n^{1/4},\eta^{-1/2})$ |
-| Two Pauli rates, perfect counter | $p_xp_z\sim1/n$ |
+| Two fixed perpendicular Pauli axes, perfect counter | $p_xp_z\sim1/n$ |
 | Alice's loss, Bob told | every fixed rate below one |
 | Alice's loss, Bob not told | $n^{-1/2}$ |
 | Bob's loss, even though he sees which are missing | $n^{-1/2}$ |
@@ -56,7 +59,7 @@ We use $\mathbb E[1/(M+1)]\le1/((n+1)p)$ for $M\sim\mathrm{Bin}(n,p)$.
 
 ## 1. Depolarising noise
 
-**Information lemma.** Let Alice's report be any fixed random function of the true count, $Y\sim W(\cdot\mid J_a)$, with the same $W$ on every axis. Then
+**Information lemma.** Let Alice's report be any fixed random function of the true count, $Y\sim W(\cdot\mid J_a)$, which may depend on her question. Then, averaging over the questions too,
 $$
  K\le \mathbb E_{j,z}\, I(X;Y\mid j,z),\qquad X=m+j\sim\mathrm{Bin}(2j,(1+z)/2),\quad z\ \text{uniform on }[-1,1].
 $$
@@ -82,9 +85,15 @@ Since $\mathbb Ej\le(\sqrt{1+3n}-1)/2\le\sqrt{3n}/2$, averaging over $M$ gives $
 
 SPIN also gives $K\le\sqrt{3n}/(12s^2\ln2)$, since fewer perfect pairs only lower its right side. The smaller of two numbers $A,B$ is at most $2/(1/A+1/B)$, and $12\ln2/\sqrt3>1/\sqrt3$. ∎
 
+**Theorem 1a (any unital noise on every axis).** Let independent one-qubit unital channels act on either half of each pair, all the same. Suppose the channel shrinks every Bloch vector by at least the factor $1-p$: $|Tr|\le(1-p)|r|$ for its real $3\times3$ matrix $T$. Then both bounds of Theorem 1 hold. *Suggested by the referee. The proof below is our own and shorter. Checked by a second reader only: the referee and this file's author each derived it, and nobody independent of both has looked at it.*
+
+*Proof.* Move the noise to Alice by the transpose identity, which preserves unitality and the shrinking factor. In the Heisenberg picture her one-qubit observable $a\cdot\boldsymbol\sigma$ becomes $\lambda_a\,a'\cdot\boldsymbol\sigma$ for some unit vector $a'$ and $0\le\lambda_a\le1-p$, since $T$ and its transpose have the same largest singular value. Write $\lambda_a=(1-p)\mu_a$ with $0\le\mu_a\le1$. Her count on question $a$ therefore has the law of a sharp count along $a'$ in which each answer flips independently, first with probability $p/2$, then with probability $(1-\mu_a)/2$. The first stage is depolarising noise of rate $p$, the same for every axis. The effect of the second on the total depends only on the total: $k$ pluses become $\mathrm{Bin}(k,(1+\mu_a)/2)+\mathrm{Bin}(n-k,(1-\mu_a)/2)$. So Alice can play the depolarised experiment with $a'$ in place of $a$ and randomise her total herself. That is local processing, which cannot raise $K$, and Theorem 1 covers any list of axes. Gaussian counter error is added last as before. ∎
+
+This uses only the smallest amount of noise on any axis, so it is not a product rule. It says nothing when one axis is clean ($p=0$). Nonunital noise such as energy relaxation is not covered.
+
 ## 2. Two axes with different noise
 
-**Theorem 2.** Alice has two perpendicular axes $c,d$ (either may be the cleaner). Let $\pi_d$ be the probability of the question $d$. In nats, given the lists,
+**Theorem 2.** Alice has just two questions, fixed perpendicular Pauli axes $c,d$ (either may be the cleaner). Let $\pi_d$ be the probability of the question $d$. In nats, given the lists,
 $$
  K_{\mid M}\le\pi_d\left[\frac{0.6}{M_d}+\frac{n}{M_d(M_c+1)}\right]\quad(M_d\ge1),
  \qquad
@@ -129,11 +138,11 @@ $$
 $$
 If $k+h$ or $l+q$ is not zero, both terms are at most $1-c'\theta^2$ for one of the two angles, and the $n$th power vanishes. If both are zero it is $(1-p_x)\big(1-2\sin^2\tfrac{k\theta_x}2\sin^2\tfrac{l\theta_z}2\big)+p_x\cos^2\tfrac{k\theta_x}2$. Its $n$th power is asymptotic to $\exp(-2k^2l^2-np_xk^2\theta_x^2/4)$. The Gaussian counter gives $\exp(-s^2k^2\theta_x^2/2)$. Together the noise factor is $\exp(-k^2d_x^2/2)$ with $d_x^2=\theta_x^2V_x\le0.01$. The rest of SPIN's proof is unchanged. Its polynomial approximation still works because the channel does not increase the normalised Hilbert–Schmidt norm. The two halves of the CHSH expression now have their own $d_x,d_z\le0.1$ and each obeys the old bound. ∎
 
-(b) **One axis nearly clean, the other badly blurred.** Say $z$ is clean. Alice rounds her $z$ count to the nearest possible value and returns its parity $\Pi$. On $x$ she returns the sign of the count. For odd $n$, $\Pi J_x\Pi=-J_x$, so the two noiseless observables anticommute. Noise turns them into $\kappa\Pi$ with $\kappa\ge(1-p_z)^n(1-2\Pr(|N|>\tfrac12))$, and $g_n(J_x)$ with $g_n$ odd. Bob's best measurement gives
+(b) **One axis nearly clean, the other badly blurred.** Say $z$ is clean. Alice rounds her $z$ count to the nearest point of the *unbounded* lattice $\mathbb Z+n/2$, even when that lies outside the possible range, and returns the parity of the rounded value. Without noise this is the observable $\Pi=\sigma_z^{\otimes n}$ up to sign. On $x$ she returns the sign of the count, and a fair coin if it is zero. Since $\Pi J_x\Pi=-J_x$, the two noiseless observables anticommute. Noise turns them into exactly $\kappa\Pi$, with a constant $\kappa=(1-p_z)^n\sum_k(-1)^k\Pr(|N-k|<\tfrac12)\ge(1-p_z)^n(1-2\Pr(|N|>\tfrac12))$, and $g_n(J_x)$ with $g_n$ odd. Bob's best measurement gives
 $$
  S=\tau|\kappa\Pi+g_n|+\tau|\kappa\Pi-g_n|=2\,\tau\sqrt{\kappa^2+g_n(J_x)^2}.
 $$
-For even $n$ the tie at zero costs only $O(n^{-1/2})$. For $s$ bounded the limit replaces $g_n(J_x)$ by $g(\xi)=2\Phi\big(\xi(1-p_x)/\sqrt{1-(1-p_x)^2}\big)-1$ with $\xi$ standard normal. For $p_x\le1-\delta$ this exceeds 2 by a fixed amount when $\kappa$ is close enough to one.
+Rounding on the unbounded lattice matters here. Clipping at the ends would make $\kappa$ depend on the count, and the square would no longer split. For $s$ bounded the limit replaces $g_n(J_x)$ by $g(\xi)=2\Phi\big(\xi(1-p_x)/\sqrt{1-(1-p_x)^2}\big)-1$ with $\xi$ standard normal. For $p_x\le1-\delta$ this exceeds 2 by a fixed amount when $\kappa$ is close enough to one.
 
 *Joining (a) and (b).* Let $V_z\le V_x$ and $c\le\delta_0^2/16$. There must be a $v_1>0$ such that every large enough $n$ with $V_x\le v_1n$ gives $S>2.05$. If not, a diagonal sequence with $V_x/n\to0$ would contradict (a). For $V_x>v_1n$ we have $V_z\le c/v_1$. Take $c$ small enough to use (b). ∎
 
@@ -143,7 +152,7 @@ For even $n$ the tie at zero costs only $O(n^{-1/2})$. For $s$ bounded the limit
 |---|---|---|---|---|---|
 | limiting CHSH value, parity on $z$, sign on $x$ | 2.828 | 2.498 | 2.290 | 2.097 | 2.006 |
 
-This matches the single pair: a dephased Bell pair also violates CHSH at every $\eta<1$. The clean axis must be known, and resolved to one count. A noisy counter of any width growing with $n$ loses this advantage at fixed $\eta$.
+This matches the single pair: a dephased Bell pair also violates CHSH at every $\eta<1$. The clean axis must be known, and resolved to one count. A counter whose error grows with $n$ loses this advantage at fixed $\eta$.
 
 **Evidence.** A CHSH value $S$ with uniform questions gives $K\ge d_2(\tfrac12+S/8\,\Vert\,\tfrac34)$, as in SPIN. This is a fixed total, never a rate per pair.
 
@@ -171,7 +180,7 @@ On the undephased halves measure $J_z$ with Gaussian Kraus operators of width $\
 $$
  \varepsilon_\perp^2=\mathbb E\Big[\frac j3+\frac{2j^2}3(1-\cos\phi)\Big]\le\frac{\sqrt{3n}}6+\frac n{16\Delta^2}.
 $$
-Since $v_a=\cos^2\theta\,s^2+\sin^2\theta\,(s^2+M/4)$, the lemma's second term is at most the larger of $\Delta^2/(2s^2)$ and $\varepsilon_\perp^2/(2(s^2+M/4))$. Take $\Delta^2=s^2/\sqrt{2L}$ and suppose $M\ge\eta n/2$. The first is $0.354/\sqrt L$. In the second, the $n/(16\Delta^2)$ part gives at most $0.354/\sqrt L$, and the $\sqrt{3n}/6$ part at most $0.205/\sqrt L$, because $s^2+\eta n/8\ge s\sqrt{\eta n/2}$. The event $M<\eta n/2$ has probability at most $e^{-\eta n/8}$. There use SPIN's bound $\sqrt{3n}/(12s^2)$, which costs at most $0.43/L$ in total. Finally $2/s^2\le2/L$. ∎
+Since $v_a=\cos^2\theta\,s^2+\sin^2\theta\,(s^2+M/4)$, the lemma's second term is at most the larger of $\Delta^2/(2s^2)$ and $\varepsilon_\perp^2/(2(s^2+M/4))$. Take $\Delta^2=s^2/\sqrt{2L}$ and suppose $M\ge\eta n/2$. The first is $0.354/\sqrt L$. In the second, the $n/(16\Delta^2)$ part gives at most $0.354/\sqrt L$, and the $\sqrt{3n}/6$ part at most $0.205/\sqrt L$, because $s^2+\eta n/8\ge s\sqrt{\eta n/2}$. The event $M<\eta n/2$ has probability at most $e^{-\eta n/8}$. There use SPIN's bound $\sqrt{3n}/(12s^2)$. It covers this case because Bob can dephase his own half, so the dephased experiment is local processing of the perfect one. This costs at most $0.43/L$ in total. Finally $2/s^2\le2/L$. ∎
 
 ## 5. Loss, and which errors it helps to know about
 
@@ -183,7 +192,7 @@ $$
 $$
 *Proof.* Her report is a random function of the true count: thin the pluses and the minuses. Use the information lemma. In sector $j$ the $h=n/2-j$ plus and $h$ minus particles of the paired part give independent noise $T=\tfrac12(\mathrm{Bin}(h,1-\ell)-\mathrm{Bin}'(h,1-\ell))$. Each of the other $2j$ particles gives $\pm\tfrac12$ if present. A particle survives with probability $1-\ell$, so its contribution to the information is at most $(1-\ell)$ times that of a sign seen through $T$. That is largest for a fair sign, since $T$ is symmetric and the information is concave in the bias. There $1-h(x)\le(1-2x)^2$ bounds this by half of $\sum(P-Q)^2/(P+Q)$, where $P,Q$ are the laws of $T$ shifted by one. For $\mathrm{Bin}(h,1-\ell)$ shifted by one step this sum is at most $1/((h+1)\ell(1-\ell))$: write both laws as multiples of the $\mathrm{Bin}(h+1,1-\ell)$ probability, which is a weighted mean of the two. Its square root is a metric, and two half steps are needed, so the sum is at most four times larger. Thus $K_j\le4j/((h+1)\ell)$. For $j\le n/4$ use $h\ge n/4$ and $\mathbb Ej\le\sqrt{3n}/2$. Larger $j$ has probability at most $(n+1)e^{-n/8}$ and costs at most $\log_2(2n+1)$. ∎
 
-The converse is as in Theorem 3(a) with $V=s^2+n\ell/4$. Other counting conventions for lost particles change the constant only.
+The converse is as in Theorem 3(a) with $V=s^2+n\ell/4$. We expect other counting conventions for lost particles to change the constant only. We have not proved that.
 
 **Bob's qubits lost.** He sees which are missing, but Alice's orphaned partners still enter her total as fair coins. This is exactly the heralded case behind Theorem 1, so $K\le\sqrt3/(\ell\sqrt n)$. Loss on the two sides is therefore not equivalent.
 
@@ -197,7 +206,7 @@ The converse is as in Theorem 3(a) with $V=s^2+n\ell/4$. Other counting conventi
 
 **Necessary.** Suppose each of Bob's input qubits suffers depolarising noise of rate $\epsilon$ before it first interacts. Then $K\le\sqrt3/(\epsilon\sqrt n)$ *whatever perfect circuit follows*. Error correction or distillation by Bob alone cannot help. Theorem 1 already allows any measurement. This does not cover pairs distributed in a code that Alice also uses.
 
-**Sufficient.** The circuit in [CIRCUIT](../counts/CIRCUIT.md) has $G=O(n\log n)$ gates. If each fails with probability at most $\epsilon$, independently of whether others do, a run is flawless with probability at least $1-G\epsilon$. Each correlator moves by at most $2G\epsilon$ and $S$ by at most $8G\epsilon$. So $\epsilon\le c/(n\log n)$ is enough.
+**Sufficient.** The circuit in [CIRCUIT](../counts/CIRCUIT.md) has $G=O(n\log n)$ gates. If each fails with probability at most $\epsilon$, independently of whether others do, a run is flawless with probability at least $1-G\epsilon$. Each correlator moves by at most $2G\epsilon$ and $S$ by at most $8G\epsilon$. So $\epsilon\le c/(n\log n)$ is enough. This is for faults that happen with a given probability. It does not cover small coherent errors in every gate.
 
 **Between the two (CONJECTURE).** Most single faults are mild. A faulty adder at level $r$ of the counting tree shifts the count by up to $2^r$, and there are about $n/2^r$ adders there. Only shifts comparable with the period, about $n^{1/4}$, do full damage. The added variance is of order
 $$
@@ -209,35 +218,55 @@ Asking for less than $\sqrt n$ gives $\epsilon\lesssim n^{-3/4}$. A simulation o
 
 [`check_errors.py`](check_errors.py) runs in under ten seconds. It checks the noisy CHSH value by two routes: full $2^n$ matrices for $n\le6$, and spin sectors for larger $n$. They agree to $10^{-14}$. The noisy trace factor is checked by exact product, Monte Carlo and the limit formula. The script also tests the simulator costs in Theorems 1, 2 and 4 directly.
 
-Best Bob, perfect counter, depolarising noise, Alice's square wave with the best of three periods:
+Best Bob, perfect counter, depolarising noise. Alice returns the sign of $\cos(\alpha n^{-1/4}J_a+\varphi)$ on both axes:
 
 | $p\sqrt n$ | $n=51$ | $n=101$ | $n=201$ |
 |---|---|---|---|
-| 0 | 2.472 | 2.518 | 2.500 |
-| 0.05 | 2.278 | 2.253 | 2.227 |
-| 0.1 | 2.119 | 2.099 | 2.087 |
-| 0.2 | 1.958 | 1.922 | 1.919 |
+| 0 | 2.597 | 2.597 | 2.597 |
+| 0.05 | 2.322 | 2.286 | 2.254 |
+| 0.1 | 2.161 | 2.125 | 2.098 |
+| 0.15 | 2.057 | 2.033 | 2.021 |
+| 0.2 | 2.011 | 2.00002 | 1.997 |
 
-So this family of tests fails somewhere between $p\sqrt n=0.1$ and $0.2$. For a million pairs that is 100 to 200 bad ones, an error rate near one or two in ten thousand. This is NUMERICAL, extrapolated from a few hundred pairs, and another test might do better. The proved bounds are looser. Theorem 1 forces $K$ below $0.01$ bits only when $p\sqrt n$ exceeds 173, though the exact cost of the same simulator is several times smaller than its bound in the cases checked.
+*How these were found.* The first version fixed the phase at zero and tried three periods, which understated the tests. The referee pointed out that a quarter-period phase, so that the sign changes at zero count, does better for odd $n$. We then scanned $\alpha$ in steps of $0.05$ to $0.1$ at phases $0$, $\pi/2$ and $\pi$. The phase $\pi/2$ won every time. We refined the period at that phase, including very long periods at $p\sqrt n=0.2$. Bob's best response is computed exactly for each choice. The table holds the best values found. They agree with the referee's separate search, which gave the same or slightly smaller numbers. At $p\sqrt n=0.2$ the best period is so long that the rule is just the sign of the count. The two scans differ there at $n=101$: the referee found nothing above 2, and we find an excess of $1.8\times10^{-5}$. This has no practical meaning.
+
+So this family stops working near $p\sqrt n=0.15$ to $0.2$. The referee also improved Alice's rule step by step over all sign rules, for $n=21$, $51$ and $101$, and found nothing above 2 at $p\sqrt n\ge0.25$. That search can miss the best rule. All of this is NUMERICAL.
+
+## What it means for a million pairs
+
+Depolarising noise, perfect counter, one run of $n=10^6$ pairs. The growth law $\sqrt n=1000$ is **not** the number of bad pairs that can be tolerated.
+
+| Statement | Mean number of bad pairs | Status |
+|---|---|---|
+| The proof of Theorem 3(a) gives CHSH above 2.10 | up to about 5 ($0.005\sqrt n$) | PROVED as $n\to\infty$. We have no explicit size from which it holds |
+| The best tests we found still violate CHSH | up to about 150 to 200 | NUMERICAL, extrapolated from at most 201 pairs |
+| Two perpendicular axes, equally likely: evidence below 0.01 bits per run | above about 12,000 | PROVED at this $n$, Theorem 2 |
+| Any axes: evidence below 0.01 bits per run | above about 173,000 ($173\sqrt n$) | PROVED at this $n$, Theorem 1 |
+
+Between about 200 and these last figures we know neither a working test nor a proof that none exists. The last two are how far our bounds reach, not where evidence stops. The exact cost of the same simulator was several times smaller than its bound in the cases checked.
 
 ## What others have
 
-* [Bancal et al., §II C and Fig. 2(b)](https://arxiv.org/pdf/0810.0942) study many Werner pairs with **both** sides reading a total and voting. Numerically their tolerable noise falls as $1/n$, about one bad pair in total. Letting one side measure jointly raises that to $n^{-1/2}$, about $\sqrt n$ bad pairs. The $1/n$ law is their numerical finding for the strategies they tried.
-* [Poh et al., §II C and Appendix A](https://arxiv.org/pdf/1704.00969) find the same $1/n$ law for parity binning, from the factor $V^n$. They also remark that coloured noise with a cleaner basis is less harmful.
+* [Bancal et al., §II C and Fig. 2(b)](https://arxiv.org/pdf/0810.0942) study many Werner pairs with **both** sides reading a total and voting. Numerically their tolerable noise falls as $1/n$, at most about one bad pair in total. Letting one side measure jointly raises that to $n^{-1/2}$, so the number of bad pairs can grow like $\sqrt n$. The $1/n$ law is their numerical finding for the strategies they tried.
+* [Poh et al., §II C and Appendix A](https://arxiv.org/pdf/1704.00969) find the same $1/n$ law for parity binning, from the factor $V^n$: visibility at least $1-0.14/n$, so a fraction of one bad pair. They also remark that coloured noise with a cleaner basis is less harmful.
+* [Patrick and Cabello, §II B](https://arxiv.org/pdf/2004.13443) let both sides read only intensities. They compute the best violation of their inequality at visibilities 0.95, 0.97 and 0.99. More noise removes it at large $N$, and at about 0.99 they find it significant for up to 15 particles. They give no scaling law.
+* [Gallego and Dakić](https://arxiv.org/pdf/2104.03988) show why the source matters, as described at the top.
 * [Scala and Lupo, abstract](https://arxiv.org/pdf/2608.26407) contrast flagged and unflagged loss for encoded states, with protocols surviving $O(\sqrt n)$ deletions. Their states, measurements and question differ. The shared power is not evidence of a common cause.
 
-We found no earlier example of the $n^{-1/2}$ or product rule for this one-sided experiment. That rests on two web searches and the papers above, on 27 December 2026. It is not a full search.
+We found no earlier example of the $n^{-1/2}$ or product rule for this one-sided experiment. That rests on our two web searches, the referee's eight and the papers above, all on 27 December 2026. It is not a full citation search. The step from SPIN is short when the counter is noisy. What is not automatic is the perfect counter, where parity had to be excluded, and the two-axis rule.
 
 ## Weakest points
 
 * Theorem 4 relies on a constant from a recent preprint. Any absolute constant in its place would leave the power unchanged.
 * Theorem 3 joins its two regimes by a compactness argument, so its constants are not explicit.
-* Theorem 2 covers two axes. For general Pauli noise with *all* axes and $s=0$ we expect the same rule for the two cleanest axes, but tilted axes close to the cleanest one are not covered.
+* The product rule is proved only when Alice's two questions are fixed perpendicular Pauli axes. With more axes and $s=0$ we expect it for the two cleanest ones. That is a CONJECTURE. Tilted axes close to the cleanest one are not covered.
+* Theorem 1a, the change to Theorem 3(b) and the added sentence in Theorem 4 were written after the referee finished.
 * Errors are independent between pairs. Correlated errors could be much milder or much worse.
 
 ## What remains open
 
-1. At $p=\lambda/\sqrt n$, is there a finite $\lambda$ beyond which *no* test shows evidence, or does a small violation always survive?
+1. At $p=\lambda/\sqrt n$, is there a finite $\lambda$ beyond which *no* test shows evidence, or does a small violation always survive? For CHSH the searches above suggest a cut-off near $0.2$.
 2. Does the product rule $V_1V_2\sim n$ for the two cleanest axes hold for every one-qubit noise channel and all axes together? Energy relaxation ($T_1$) on Bob's side is the natural first case. If Bob knows which qubits decayed, those pairs act like $z$ dephasing. If he does not, we have no upper bound that uses his ignorance.
 3. Is $n^{-3/4}$ really the gate error Bob's circuit needs once phase errors and uncomputation are included, and can a better circuit approach $n^{-1/2}$?
-4. How much must Alice learn beyond one total to regain a constant tolerable error rate? Foundations 04 shows a collective Pauli measurement is enough.
+4. If both sides only count, is the $1/n$ law of Bancal et al. a real limit for independent Bell pairs, or can they reach $n^{-1/2}$ too?
+5. How much must Alice learn beyond one total to regain a constant tolerable error rate? Foundations 04 shows a collective Pauli measurement is enough.

@@ -99,14 +99,17 @@ check("2b S_limit(0.01)>2.10", S_limit(0.01) > 2.10)
 
 # ---------- 3. best Bob, exact finite n: scaling variable is p sqrt(n) ----------
 print("   exact CHSH, best Bob, square-wave Alice, s=0; rows p*sqrt(n)=lam")
-def best(n, lam):
-    W = flip_channel(n, lam / np.sqrt(n) / 2)
-    return max(chsh_best_bob(n, W @ wave(n, a * n ** -0.25), W @ wave(n, a * n ** -0.25)) for a in (1.6, 2.0, 2.4))
+# phase pi/2 and the periods below came from a scan of alpha (steps 0.05 to 0.1) and of phases 0, pi/2, pi
+BEST = {0: (2.8, 3.3, 3.9), .05: (1.9, 2.25, 2.0), .1: (1.9, 1.6, 1.6), .15: (1.3, 1.2, 1.2), .2: (.2, .2, .05), .5: (.2, .2, .05)}
+def tuned(n, lam, al):
+    f = np.where(np.cos(al * n ** -.25 * (np.arange(n + 1) - n / 2) + np.pi / 2 + 1e-9) >= 0, 1., -1.)
+    g = flip_channel(n, lam / np.sqrt(n) / 2) @ f
+    return chsh_best_bob(n, g, g)
 tab = {}
-for lam in (0, .02, .05, .1, .2, .5):
-    tab[lam] = [best(n, lam) for n in (51, 101, 201)]
-    print(f"   lam={lam:<5}", " ".join(f"{x:.4f}" for x in tab[lam]))
-check("3 violation survives at small lam and dies at lam=0.5", min(tab[.02]) > 2.05 and max(tab[.5]) < 2)
+for lam, als in BEST.items():
+    tab[lam] = [tuned(n, lam, al) for n, al in zip((51, 101, 201), als)]
+    print(f"   lam={lam:<5}", " ".join(f"{x:.5f}" for x in tab[lam]))
+check("3 violation survives at lam<=0.15, gone for these rules at lam=0.5", min(tab[.15]) > 2.02 and max(tab[.5]) < 2)
 fixed = [chsh_best_bob(n, W @ wave(n, 2 * n ** -.25), W @ wave(n, 2 * n ** -.25))
          for n in (51, 101, 201, 401) for W in [flip_channel(n, .01)]]
 print("   fixed p=0.02, n=51..401:", np.round(fixed, 4))
@@ -180,6 +183,28 @@ for eta in (0, .11, .3, .6, .9):
     print(f"   eta={eta:<4} {out[0]:.4f} {out[1]:.4f} limit {L:.4f}")
 check("6 z-dephasing violation at every eta<1", good)
 
+def kappa(s, m, n=None):
+    """mean parity of count m + noise after rounding; clipped to [-n/2,n/2] if n is given."""
+    k = np.arange(-60, 61); pr = norm.cdf((k + .5) / s) - norm.cdf((k - .5) / s)
+    out = m + k if n is None else np.clip(m + k, -n / 2, n / 2)
+    return np.sum(pr * (-1.) ** np.rint(out - m))
+u = [kappa(.3, m) for m in np.arange(6) - 2.5]; cl = [kappa(.3, m, 5) for m in np.arange(6) - 2.5]
+check("6b unbounded rounding gives a constant factor, clipping does not", np.ptp(u) < 1e-12 and np.ptp(cl) > .05, f"{u[0]:.3f}; clipped {cl[0]:.3f} at ends, {cl[2]:.3f} inside")
+
+# ---------- 6c. any unital noise: the count is a flipped count along a' (Theorem 1a) ----------
+n = 4; PA = [SX.astype(complex), np.array([[0, -1j], [1j, 0]]), SZ.astype(complex)]
+T = np.linalg.qr(rng.normal(size=(3, 3)))[0] @ np.diag([.6, .4, .3]) @ np.linalg.qr(rng.normal(size=(3, 3)))[0]
+pp = 1 - .6; a = rng.normal(size=3); a /= np.linalg.norm(a); b = T.T @ a; la = np.linalg.norm(b); b = b / la
+O = lambda v: sum(x * P for x, P in zip(v, PA))
+ef = [(I2 - la * O(b)) / 2, (I2 + la * O(b)) / 2]; sh = [(I2 - O(b)) / 2, (I2 + O(b)) / 2]
+def counts(e):
+    E = [0] * (n + 1)
+    for w in range(2 ** n):
+        bits = [(w >> i) & 1 for i in range(n)]; E[sum(bits)] = E[sum(bits)] + reduce(np.kron, [e[x] for x in bits])
+    return np.array(E)
+W = flip_channel(n, pp / 2) @ flip_channel(n, (1 - la / (1 - pp)) / 2)
+check("6c general unital noise = depolarising then a flip of the total", abs(counts(ef) - np.einsum("ky,kab->yab", W, counts(sh))).max() < 1e-12)
+
 # ---------- 7. loss ----------
 def loss_channel(n, l):
     """true plus count k -> (surviving plus) - (surviving minus), index shifted by n."""
@@ -205,6 +230,11 @@ for h in (5, 20, 80):
         q = binom.pmf(np.arange(h + 1), h, 1 - l); T = np.convolve(q, q[::-1]); T = T / T.sum()
         a = np.r_[T, 0, 0]; b = np.r_[0, 0, T]; mm = (a + b) / 2; good &= H(mm) - H(T) <= 2 / ((h + 1) * l * (1 - l)) + 1e-12
 check("7b loss information step", good)
+# ---------- 7c. the million-pair table ----------
+n = 1e6
+two = brentq(lambda p: .5 / np.log(2) * (1.2 / n / p + 2 / n / p ** 2 + np.exp(n * np.log1p(-p)) * np.log(n + 1)) - .01, 1e-3, .9)
+print(f"   n=10^6 bad pairs: Theorem 3(a) {.005*np.sqrt(n):.0f}; K<0.01 bit above {two*n:.0f} (two axes), {np.sqrt(3)/.01*np.sqrt(n):.0f} (all axes)")
+
 # ---------- 8. operator-Jensen lemma with the z-then-coherent parent (dephasing theorem, all axes) ----------
 def parent_test(tj, delta, v, th):
     m, Jx = spin(tj); Jz = np.diag(m); j = tj / 2; d = tj + 1
