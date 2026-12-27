@@ -1910,3 +1910,17 @@ spark = "The agent breaking D125 found that the field's average square rises wit
 closest = "Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time."
 searched = "27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. The stronger version needs its own search."
 
+
+[[direction]]
+id = "D130"
+title = "Do negative-energy bubbles of nothing always bounce?"
+status = "idea"
+question = "Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity?"
+why = "It can't become a black string, so if one did collapse, nothing would hide the singularity. That would be a clean failure of cosmic censorship in smooth empty space. A proof that they bounce would close off a place people have looked for one."
+first = "Look for a quantity that stops the bubble's radius reaching zero while the energy is negative. Or push the search towards zero energy, where the shrinking was still getting deeper."
+kill = "An earlier proof, or a run with negative energy that reaches zero radius and holds up on finer grids and in a second code."
+from = ["R305", "R306", "R307"]
+notes = "explorations/shrinking-bubbles/NOTE.md"
+spark = "All 2,670 or so of our negative-energy runs bounced, even the ones chosen to shrink furthest, and we have a proof only that they can't form a black string."
+closest = "Sarbach and Lehner (hep-th/0308116) saw charged ones bounce in simulations. Copsey and Mann (0803.3801) argue that collapse seems unlikely in a related setting, without a proof."
+searched = "27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, as part of the bubble search. We found no proof and no counterexample."

@@ -174,6 +174,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N171](#n171) | A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N172](#n172) | Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round. | 📊 Possible fault in published work | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -2189,6 +2191,34 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep as a note until the smearing class or a matter model supplies a direct application.
 - **The full record:** [R263](RESULTS.md#r263)
 - **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
+
+<a id="n171"></a>
+### N171 · A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** The few people who study these bubbles can stop looking for a proof that they all grow at first, and look instead at whether they always bounce.
+- **Closest earlier work:** Sarbach and Lehner (hep-th/0308116) showed negative-energy bubbles that start by shrinking and bounce, held by a gauge field. Corley and Jacobson (gr-qc/9403017) raised the empty-space question in 1994, and Horowitz and Lu (2507.22120) called it open in 2025.
+- **What we add:** We found no earlier example in empty space, and no written proof of the horizon bound. Its tools are standard.
+- **What we searched:** 27 December 2026. INSPIRE citation lists of the five closest papers, arXiv, Zenodo, GitHub and the web. Four older papers couldn't be opened: Witten 1982, Brill and Pfister 1989, Brill and Horowitz 1991, and Gibbons, Hawking, Horowitz and Perry 1983.
+- **Paper:** A short note at most. A proof that they always bounce would make it worth writing.
+- **Who might want to know:** Horowitz and Lu, who asked. No email for now: it doesn't touch their results, and what they care about, naked singularities, is still open.
+- **The full record:** [R305](RESULTS.md#r305), [R306](RESULTS.md#r306), [R307](RESULTS.md#r307)
+- **Working notes:** [explorations/shrinking-bubbles/NOTE.md](explorations/shrinking-bubbles/NOTE.md)
+
+<a id="n172"></a>
+### N172 · Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round.
+
+📊 Possible fault in published work · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone building on these solutions can keep to the smooth ones, which all have positive energy and no horizon round the bubble.
+- **Closest earlier work:** Yoshino (2501.11642), the paper itself.
+- **What we add:** We found no earlier mention. INSPIRE lists no papers citing it.
+- **What we searched:** 27 December 2026. INSPIRE citations and the arXiv listing, which shows one version. The journal version hasn't been opened.
+- **Paper:** A note on one paper. It's in our bubble notes.
+- **Who might want to know:** Hirotaka Yoshino. No email for now. We'd need to read the journal version first, and few results rest on it.
+- **The full record:** [C25](CLAIMS.md#c25)
+- **Working notes:** [explorations/shrinking-bubbles/PRIOR-WORK.md](explorations/shrinking-bubbles/PRIOR-WORK.md)
 
 ## What we left out, and why
 

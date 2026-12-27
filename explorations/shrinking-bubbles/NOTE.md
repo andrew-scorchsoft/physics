@@ -10,9 +10,9 @@
 
   α(ρ) = [3 − 1/ρ² − 2e^{−49(ρ−1)}]/3, with β from the constraint.
 
-This is smooth, empty-space data. A short estimate by hand gives E ≤ −0.49 (the value is −1.145), and the bubble starts by shrinking. The reason is simple. The first push depends on the shape right at the bubble, and the energy hardly notices a thin dent there. So the same works for every bubble size, every circle size and energies as low as you like.
+This is smooth, empty-space data. A short estimate by hand gives E ≤ −0.49 (the value is −1.145), and the bubble starts by shrinking. The reason is simple. The first push depends on the shape right at the bubble, and the energy hardly notices a thin dent there. So the same works for every bubble size, every circle size and energies as low as you like. It says nothing about naked singularities, which is why Horowitz and Lu asked: every bubble we ran bounced (answer 3).
 
-**2. But a negative-energy bubble can't hide inside a black string. PROVED for round bubbles.** Seen in four dimensions, the outside is ordinary gravity with a scalar field, and its mass function only grows outwards. At a trapped surface it's positive. So E ≥ S_h/2 > 0, with S_h the horizon's radius in the four-dimensional metric. If E ≤ 0, no slice that keeps the round symmetry ever holds a trapped surface, round or not, at rest or moving. With only the circle symmetry it follows from published theorems by Bray and by Galloway and Lee, apart from marginal cases. With no symmetry it's a CONJECTURE: spinors outside a black string may be periodic round the circle, but we found no theorem that covers it. The tools are KNOWN, and Horowitz and Lu already state the conclusion in passing.
+**2. But a negative-energy bubble can't hide inside a black string. PROVED for round bubbles that are the same all along the circle.** Seen in four dimensions, the outside is ordinary gravity with a scalar field, and its mass function only grows outwards. At a trapped surface it's positive. So E ≥ S_h/2 > 0, with S_h the horizon's radius in the four-dimensional metric. If E ≤ 0, no slice with that symmetry ever holds a trapped surface, at rest or moving. With only the circle symmetry, no trapped surface encloses all the bubbles. That follows from published theorems by Bray and by Galloway and Lee, apart from marginal cases. A black string sitting beside a bubble isn't ruled out. With no symmetry it's a CONJECTURE: spinors outside a black string may be periodic round the circle, but we found no theorem that covers it. The tools are KNOWN, and Horowitz and Lu already state the conclusion in passing.
 
 **3. Every one we ran bounced. NUMERICAL.** We searched for failures by climbing towards deeper shrinking, not just at random.
 
@@ -36,7 +36,7 @@ So the earlier "never below 86%" was a limit of random sampling. The depth was s
 ## How it was checked
 
 - **Answer 1:** found blind, and the same as the repo's. Three separate routes agree on the energy. The proof (`PROOF.md`) was written by the agent that refereed the argument.
-- **Answer 2:** the key identities are confirmed exactly by computer algebra. **Nobody but its author has checked the proof.** The nine bubbles we rechecked obey it to within grid error.
+- **Answer 2:** the key identities are confirmed exactly by computer algebra. A fresh referee rederived it and found no counterexample. It asked for the narrower wording used here. The nine bubbles we rechecked obey it to within grid error.
 - **Answer 3:** the judge's evolution code, tested again on Witten's exact bubble and the static one. The runs in each climb are close cousins, not independent samples. All are round, with no gauge field.
 - **Prior work:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026. We found no earlier empty-space example. Sarbach and Lehner ([hep-th/0308116](https://arxiv.org/abs/hep-th/0308116)) had negative-energy bubbles that shrink first and bounce, with a gauge field. See `PRIOR-WORK.md`, which also flags what look like two slips in [2501.11642](https://arxiv.org/abs/2501.11642).
 

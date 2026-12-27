@@ -2404,3 +2404,29 @@ checked = "read"
 claim = "For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained."
 why = "Minimise over log slopes segment by segment with a Pinney test function. The nodal multiplier gives the ground-state identity. Enlarge the collars and smooth while fixing all increments."
 weak = "Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied."
+
+[[result]]
+id = "R305"
+exploration = "explorations/shrinking-bubbles"
+status = "proved"
+checked = "blind"
+claim = "A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like."
+why = "An explicit formula. The first push depends on the shape right at the bubble, and the energy hardly notices a thin dent there. By hand its energy is at most −0.49, and the first push on the area is −8π/25."
+weak = "It answers the question as Horowitz and Lu wrote it, but not their reason for asking, which was naked singularities. Every bubble we ran bounced."
+
+[[result]]
+id = "R306"
+exploration = "explorations/shrinking-bubbles"
+status = "proved"
+checked = "again"
+claim = "If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string."
+why = "Seen in four dimensions, the usual mass function only grows outwards, and at a horizon it equals half the radius. A plain black string gives equality."
+weak = "The tools are standard, and Horowitz and Lu state the conclusion in passing. Round bubbles that vary along the circle aren't covered. A naked singularity with no trapped surface isn't ruled out."
+
+[[result]]
+id = "R307"
+exploration = "explorations/shrinking-bubbles"
+status = "numerical"
+claim = "In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards."
+why = "Climbing towards deeper shrinking, not just random draws. The deepest nine were rerun on grids up to four times finer, and moved by 0.007 at most."
+weak = "Many runs are close cousins. The depth was still creeping down as the energy came up to zero. One evolution code, and the referee didn't rerun it."

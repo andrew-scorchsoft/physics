@@ -42,7 +42,7 @@ On [0,δ], r_δ′=O(δ), r_δ″=O(1), f_δ′=O(1) and f_δ=O(ℓ), so (1) giv
 For ℓ≥δ both solve the *same* linear equation. So f_δ−f = O(δ²)·(bounded solution), uniformly up to infinity. (Bounded, because (r²f′)′=(1−r′²−2rr″)f with a coefficient that is O(ℓ⁻²).) So f_∞ and lim r²f′ change by O(δ²), and so do R, μ and E.
 Positivity: on (0,δ], f_δ ≥ ℓ/2. On [δ,∞), f ≥ c·min(ℓ,1) while |f_δ−f| ≤ Cδ², so f_δ>0 for small δ. ∎
 
-**Corollary.** Pick 0 < q < 1/(2r₀): any negative-energy bubble with r″(0)>0 can be made to start out shrinking, with its energy as little changed as you like. The bubble is still a smallest sphere. If r′>0 before, then r′>0 after.
+**Corollary.** Pick 0 < q < 1/(2r₀): any negative-energy bubble with r″(0)>0 can be made to start out shrinking, with its energy as little changed as you like. The bubble is still a smallest sphere. If r′>0 before, then r′>0 after, provided φ is chosen with φ′(x) ≤ x for x ≥ 0. Such φ exist.
 
 **Fixing the circle exactly.** The dent moves R by O(δ²). If you want both r₀ and R exact, use the version in `blind.md`, where the starting value of Y doesn't depend on the dent. It needs H>0, which Horowitz and Lu's data satisfy. With their result, this gives: **for every r₀, every R and every E₀ there are data with E<E₀ that start out shrinking.**
 
@@ -61,7 +61,9 @@ Positivity: on (0,δ], f_δ ≥ ℓ/2. On [δ,∞), f ≥ c·min(ℓ,1) while |f
 
 So the hand argument holds. The gaps were small and are filled.
 
-## 3. No trapped surface can surround it — PROVED (round case)
+## 3. No trapped surface can surround it — PROVED (round, and the same all along the circle)
+
+*In this section "round" means SO(3)×U(1) symmetry: spheres, with nothing changing along the circle. Round data that vary along the circle aren't covered, and there it's only a CONJECTURE. The fresh referee asked for this wording and the two assumptions below.*
 
 Spherical symmetry makes spinors unnecessary. Look at the outside in four dimensions, in Einstein frame. The bubble becomes a negative-mass point singularity in ordinary gravity with a scalar field, ln f, and the usual mass function can only grow outwards.
 
@@ -73,7 +75,9 @@ Let the 5D vacuum metric be −W²du dv + r²dΩ² + f²dφ² (v outwards), with
 
   M_v = −(3/2) S²S_u (f_v/f)²/(fW²), M_u = −(3/2) S²S_v (f_u/f)²/(fW²).  (3)
 
-At infinity M → m+μ = E. (S = r+μ+…, and K falls as r⁻², so K drops out.)
+**Assumed:** K falls as r⁻² at infinity. Then M → m+μ = E, as S = r+μ+… and K drops out.
+
+**Why there's no mixed term.** The symmetry alone allows K_ℓφ. The momentum constraint then gives K_ℓφ̂ = Q/(r²f²), which blows up at the bubble unless Q=0. A magnetic twist would change the S²×S¹ at infinity. So both vanish here.
 
 **Theorem 3.** Take a round, asymptotically flat × circle vacuum slice, at rest or not. If it holds a symmetric S²×S¹ that is trapped or marginally trapped, then **E ≥ S_h/2 > 0**, where S_h belongs to the outermost marginal one. So if **E ≤ 0**, every symmetric S²×S¹ outside the bubble has outgoing light growing and ingoing light shrinking.
 
@@ -89,12 +93,12 @@ At rest, (3) becomes dM/dℓ = (3/8)S²S′f′²/f³, and Theorem 3 is a Penros
 
 **The edge of collapse.** If a sequence of data all form trapped surfaces, they all have E>0. So any limit in which E is continuous has **E ≥ 0**. Data with E<0 therefore never sit on the edge between bouncing and forming a black string. That matters, because fine-tuning to such an edge is the usual way to look for a naked singularity.
 
-**A clash we resolved.** [Yoshino, 2501.11642](https://arxiv.org/abs/2501.11642), Fig. 5 (right) and Sec. III B, reports vacuum bubble data with horizon volume above 16πE², which Theorem 3 forbids. Putting their own formulas (F, Ω and M_ADM, eqs. in Sec. III) into a separate calculation gives at most 0.955, and no horizon with E ≤ 0. Their plotted contours match those formulas with the sign of a₂ flipped, to about 0.005 in r_B, at all eleven crossings we could read off. So it looks like a sign slip in that one plot (NUMERICAL, `yoshino_check.py`). The formulas and the rest of the paper aren't affected. We'd change our mind if their code shows a different definition of the area.
+**A clash we resolved.** [Yoshino, 2501.11642](https://arxiv.org/abs/2501.11642), Fig. 5 (right) and Sec. III B, reports vacuum bubble data with horizon volume above 16πE², which Theorem 3 forbids. Putting their own formulas (F, Ω and M_ADM, eqs. in Sec. III) into a separate calculation gives at most 0.956, and no horizon with E ≤ 0. Their plotted contours match those formulas with the sign of a₂ flipped, to about 0.005 in r_B, at all eleven crossings we could read off. So it looks like a sign slip in that one plot (NUMERICAL, `yoshino_check.py`). The formulas aren't affected, but the text and the summary repeat the claim, so those are. The referee reached the same answer separately, having been told what to look for. We'd change our mind if their code shows a different definition of the area.
 
 ## 4. Without round symmetry
 
-- **Only the circle symmetry, at rest — PROVED, given a published theorem.** Outside a U(1)-invariant surface that encloses every bubble, the circle never shrinks, so we can divide it out. The 3-metric ĥ = f·h₃ is asymptotically flat with mass E and scalar curvature f⁻¹[(3/2)|∇ln f|² + f²|F|²/4] ≥ 0, F being the twist of the circle. If the surface is an outer-minimising minimal one, it is also one in ĥ. Bray's Theorem 1 ([math/9911173](https://arxiv.org/abs/math/9911173)) then gives E ≥ √(A/16π) > 0.
-- **Only the circle symmetry, moving — PROVED, given a published theorem.** The same reduction gives 4D gravity with a scalar and a Maxwell field, which obeys the dominant energy condition. The null expansions keep their signs. Galloway and Lee's Theorem 4 ([2105.11430](https://arxiv.org/abs/2105.11430)) says an outer-trapped inner boundary (θ₊<0) forces E ≥ |P|. So E<0 means no U(1)-invariant outer-trapped surface encloses all the bubbles. The marginal case θ₊=0 needs their extra conditions.
+- **Only the circle symmetry, at rest — PROVED, given a published theorem.** Outside a U(1)-invariant surface that encloses every bubble, and every other point where the circle action isn't free, we can divide the circle out. ("The circle never shrinks" isn't enough: circles that close up early would leave cone points.) The 3-metric ĥ = f·h₃ is asymptotically flat with mass E and scalar curvature f⁻¹[(3/2)|∇ln f|² + f²|F|²/4] ≥ 0, F being the twist of the circle. If the surface is an outer-minimising minimal one, it is also one in ĥ. Bray's Theorem 19, the version with a boundary ([math/9911173](https://arxiv.org/abs/math/9911173)) then gives E ≥ √(A/16π) > 0.
+- **Only the circle symmetry, moving — PROVED, given a published theorem.** The same reduction gives 4D gravity with a scalar and a Maxwell field, which obeys the dominant energy condition. The null expansions keep their signs. Galloway and Lee's Theorem 4 ([2105.11430](https://arxiv.org/abs/2105.11430)) says an outer-trapped inner boundary (θ₊<0) forces E ≥ |P|. So E<0 means no U(1)-invariant outer-trapped surface encloses all the bubbles. Their Corollary 6 also allows θ₊≤0 if each piece of the boundary has a point with θ₊<0. So only fully marginal boundaries are left out.
 - **No symmetry — CONJECTURE.** The region outside a black string can carry spinors that are periodic round the circle, though the full bubble space can't, because there the circle bounds a disc. [Dai, math/0308249](https://arxiv.org/abs/math/0308249), Sec. 5, says exactly this: the end "has the wrong spin structure!". Witten's argument with a horizon boundary should then give E ≥ 0. We found no published theorem with both a circle at infinity and an inner horizon. Dai's Theorem 0.2 and its Lorentzian version ([math-ph/0406006](https://arxiv.org/abs/math-ph/0406006)) have no inner boundary and are stated for simply connected internal spaces, and Galloway–Lee need ordinary asymptotic flatness. The outside must also really allow the periodic spin structure: a second bubble left outside the surface would spoil it.
 
 ## 5. What isn't proved

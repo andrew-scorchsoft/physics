@@ -37,7 +37,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [look-sideways](look-sideways) | Whether our small results add up to something bigger | Finished. Five ideas judged, three taken on |
 | [no-shared-vacuum](no-shared-vacuum) | Whether a relativistic web of points can have a finite quantum vacuum of its own | In progress |
 | [points-glow](points-glow) | Whether empty space lights up on a spacetime made of random points | In progress |
-| [shrinking-bubbles](shrinking-bubbles) | Whether negative-energy bubbles of nothing always start by growing | In progress. It looks like no, but they all bounce |
+| [shrinking-bubbles](shrinking-bubbles) | Whether negative-energy bubbles of nothing always start by growing | Done. No (R305), but every one we ran bounced |
 | [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | In progress |
 | [joining-up](joining-up) | Whether our own results say more together than apart | Finished. Two linked theorems on what gravity gives up if it isn't quantum. Worth a specialist paper; nothing meets the bar |
 

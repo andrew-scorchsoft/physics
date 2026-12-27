@@ -31,6 +31,7 @@ Science moves when people check each other's work. This page records published c
 | [C21](#c21) | Squeezed gravitational waves can seem to restore quantum behaviour | Sharifian, Zarei, Abdi, Bartolo and Matarrese, Phys. Rev. D 109, 043510 (2024) | ⚠️ Disputed |
 | [C22](#c22) | Does the finite correction already agree across ranks and series? | Eghrari, Fazzi and Krawczyk (2026) | 🔍 Explained differently |
 | [C23](#c23) | Does strict stability exclude a larger homologous marginal surface? | Sherif and Dunsby (2023) | 🔍 Explained differently |
+| [C25](#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
 
 ## Details
 
@@ -321,3 +322,16 @@ Science moves when people check each other's work. This page records published c
 - **Evidence:** [R173](RESULTS.md#r173)
 - **Check it yourself:** See the explicit smooth data in Section 3 of [the nesting note](explorations/horizon-information/nesting.md) and the graph check in [the comparison](explorations/horizon-information/PRIOR.md).
 - **What would change our mind:** A requirement excluding local dust horizon segments, or an explicit restriction to a sufficiently small exterior neighbourhood, would remove the disagreement.
+
+<a id="c25"></a>
+### C25 · Can a black string hide a bubble and have more area than a plain one?
+
+⚠️ Disputed, based on algebra you can check by hand
+
+- **Source:** [Yoshino, Phys. Rev. D 111, 084048 (2025)](https://arxiv.org/abs/2501.11642), Section III.B, Fig. 5 (right), Section V and the summary
+- **What they say:** Black strings with a bubble hidden inside can have a larger horizon area than the plain Schwarzschild string of the same mass, and some bubbles have negative mass.
+- **What we found:** The paper's own formulas give an area at most 0.956 of the plain string's. Flipping the sign of a₂ in the area reproduces the plot. Separately, the bubbles in Section III.B are singular at the bubble unless r_B = r_min. The smooth ones have positive energy and no horizon round the bubble. Those in Section V look singular too.
+- **In fairness:** The formulas themselves are right, and the strings with no bubble (Section III.A) and the multi-string data (Section IV) aren't affected. The paper asks only for no conical point at the bubble, so the author may accept a weaker singularity. We read the arXiv version, not the journal's.
+- **Evidence:** [R306](RESULTS.md#r306)
+- **Check it yourself:** Put r_min = 12M into F, Ω and M_ADM and compare with Fig. 5 (right), or run `yoshino_check.py` and `yoshino_smooth.py` in [the bubble notes](explorations/shrinking-bubbles/PRIOR-WORK.md). For smoothness, the slope of the sphere's radius at the bubble is (r_B² − r_min²)/(r_B² + Mr_B + r_min²), and it must be zero.
+- **What would change our mind:** A different definition of the area behind the plot, a corrected journal version, or a statement that the bubbles are meant to be singular.

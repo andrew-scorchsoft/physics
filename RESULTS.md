@@ -294,6 +294,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R261](#r261) | In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/detproof.md) |
 | [R262](#r262) | Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | ✅ Proved | 👀 Read only | [G31](PAPERS.md#g31) |
 | [R263](#r263) | For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/signed.md) |
+| [R305](#r305) | A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like. | ✅ Proved | 👥 Found twice | [notes](explorations/shrinking-bubbles) |
+| [R306](#r306) | If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shrinking-bubbles) |
+| [R307](#r307) | In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards. | 🔢 Numerical |  | [notes](explorations/shrinking-bubbles) |
 
 ## Details
 
@@ -3068,3 +3071,35 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied.
 - **Used in:** [D109](DIRECTIONS.md#d109)
 - **Source:** [notes](explorations/horizon-information/observers/signed.md)
+
+<a id="r305"></a>
+### R305 · ✅ Proved
+
+**A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like.**
+
+- **Why:** An explicit formula. The first push depends on the shape right at the bubble, and the energy hardly notices a thin dent there. By hand its energy is at most −0.49, and the first push on the area is −8π/25.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It answers the question as Horowitz and Lu wrote it, but not their reason for asking, which was naked singularities. Every bubble we ran bounced.
+- **Used in:** [D130](DIRECTIONS.md#d130)
+- **Source:** [notes](explorations/shrinking-bubbles)
+
+<a id="r306"></a>
+### R306 · ✅ Proved
+
+**If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string.**
+
+- **Why:** Seen in four dimensions, the usual mass function only grows outwards, and at a horizon it equals half the radius. A plain black string gives equality.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The tools are standard, and Horowitz and Lu state the conclusion in passing. Round bubbles that vary along the circle aren't covered. A naked singularity with no trapped surface isn't ruled out.
+- **Used in:** [C25](CLAIMS.md#c25), [D130](DIRECTIONS.md#d130)
+- **Source:** [notes](explorations/shrinking-bubbles)
+
+<a id="r307"></a>
+### R307 · 🔢 Numerical
+
+**In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards.**
+
+- **Why:** Climbing towards deeper shrinking, not just random draws. The deepest nine were rerun on grids up to four times finer, and moved by 0.007 at most.
+- **Weak point:** Many runs are close cousins. The depth was still creeping down as the energy came up to zero. One evolution code, and the referee didn't rerun it.
+- **Used in:** [D130](DIRECTIONS.md#d130)
+- **Source:** [notes](explorations/shrinking-bubbles)

@@ -203,6 +203,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D125 · Does empty space light up on a spacetime made of random points?](DIRECTIONS.md#d125) 🌱 Ours | Not linked to one yet |
 | [D126 · Can a relativistic web of points have a quantum vacuum of its own?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
+| [D130 · Do negative-energy bubbles of nothing always bounce?](DIRECTIONS.md#d130) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
