@@ -1,10 +1,12 @@
 # Can a relativistic web of points have a vacuum of its own?
 
-**[D126](../../DIRECTIONS.md#d126) · Started 27 December 2026 · In progress. Nobody has checked the argument yet.**
+**[D126](../../DIRECTIONS.md#d126) · Started 27 December 2026 · In progress. One referee has checked and strengthened the proof. The new version needs a fresh referee.**
 
 Some physicists think spacetime is a random web of points, linked by cause and effect. A big attraction is that it needn't break relativity: the web doesn't pick a preferred frame. People have also built a "vacuum" for quantum fields that uses nothing but the web.
 
-**The claim: in three or more dimensions, no such vacuum can be finite.** If the web alone fixes the vacuum, the field at every point has an infinite spread. To make it finite you have to bring in something else, like a preferred frame. So you can't have all three: relativity, a web of points, and a quantum field with a vacuum of its own.
+**The claim: in three or more dimensions, no such vacuum can be finite.** If the web alone fixes the vacuum, the field at a point has no finite spread. In fact it stops being a proper quantity at all. To get a finite one you have to bring in something else, like a preferred frame.
+
+**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. A real state depends on what's in the universe, and can pick a frame even if the laws don't. It also says nothing about a quantum sum over webs, or about curved space.
 
 **What it feeds:** whether space can be grainy and still obey relativity. That's one of the main hopes for joining gravity and quantum theory.
 
@@ -24,6 +26,7 @@ Written down on 27 December 2026, before any check.
 
 | Job | Told our answer? |
 | --- | --- |
-| Referee: break the proof, line by line | Yes |
+| [Referee: break the proof, line by line](referee/REPORT.md) | Yes. **It holds**, after three repairs to step 3. [The new proof](referee/PROOF.md) says more, and has a much shorter version for the usual rules |
 | Answer the question from scratch | No |
 | Full search | Yes |
+| [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |

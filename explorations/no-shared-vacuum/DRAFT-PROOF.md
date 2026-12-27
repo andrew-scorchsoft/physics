@@ -2,6 +2,8 @@
 
 **27 December 2026. DRAFT, written by the session's main agent. Nobody has checked it. Treat it as a CONJECTURE until a fresh referee has.**
 
+> **Replaced by [the referee's version](referee/PROOF.md).** The claim held, but step 3 below needed three repairs. Two sentences here went too far: that smearing can't rescue the field isn't proved, and the result does hold in two dimensions for the usual rules. Kept as it was, for the record.
+
 ## Setting
 
 - Spacetime is flat, with D >= 3 dimensions. ω is a Poisson sprinkling of density ρ. Everything below uses only that its law is invariant and mixing under boosts.
