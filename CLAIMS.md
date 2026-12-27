@@ -236,7 +236,7 @@ Science moves when people check each other's work. This page records published c
 - **What they say:** "All Q8 representations are anomaly-free in 4d." The reason given is that an invariant vanishes on every generator, citing Botvinnik and Gilkey.
 - **What we found:** A single Weyl fermion in the doublet has a mod 2 anomaly. The condition they give for SL(2,3) then also needs an even number of doublets.
 - **In fairness:** It's one line in a paper about something wider. Their example with 12 doublets has an even number, so it isn't affected.
-- **Earlier work:** We found no earlier correction on 27 December 2026, after scanning the titles of 33 citing papers and searching the text of 17. Frampton and Kephart (hep-ph/9409330) already asked for an even number of doublets, for a different reason.
+- **Earlier work:** We found no earlier correction on 27 December 2026, after searching the text of 30 of the 33 citing papers. Frampton and Kephart (hep-ph/9409330) and Luhn (0807.1749) already asked for an even number of doublets, for a different reason.
 - **Evidence:** [R104](RESULTS.md#r104)
 - **What would change our mind:** A wrong sign or spin structure in our five-dimensional space, or an argument in Botvinnik and Gilkey, which we couldn't open, that covers dimension five.
 

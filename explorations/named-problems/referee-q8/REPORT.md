@@ -17,6 +17,8 @@ How it was checked: written arguments below plus two scripts. No specialist has 
 Notation: rho is the doublet, R means periodic spin structure, xi = (eta + dim ker)/2.
 "Mod 2 index" means dim_C ker D_rho mod 2 on a closed 5-manifold. The spinor and rho are both pseudoreal, so S x rho has a real structure. D anticommutes with it. Non-zero eigenvalues therefore come in pairs +-lambda, xi = (dim ker)/2 mod 1, and the parity is a Spin x Q8 bordism invariant (KNOWN, Atiyah-Singer).
 
+**Checked again, 27 December 2026.** `rebuild_check.py` rebuilds Argument 1 from the four maps, solves for the spin lifts and tries all 16 sign choices. The eight that are periodic round theta give one zero mode, and the other eight give none. A separate agent, asked to prove the result wrong, reached the same answer from its own derivation. These are AI working notes, and no specialist has checked them.
+
 ## (a) Three arguments that the anomaly is there
 
 ### Argument 1: a closed flat 5-manifold with exactly one zero mode. PROVED

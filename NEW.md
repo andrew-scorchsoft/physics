@@ -188,9 +188,9 @@ The strongest case comes first. None of these is ready yet.
 ✅ Proved · 🔎 Full search · Worth a paper
 
 - **Who could use it:** People who build particle models with this symmetry, or with the larger SL(2,3), need an even number of these particles.
-- **Closest earlier work:** Davighi, Gripaios and Lohitsiri (https://arxiv.org/abs/2207.10700, section 4.2) say all Q8 representations are free of anomalies in four dimensions. Frampton and Kephart (https://arxiv.org/abs/hep-ph/9409330) already asked for an even number, for a different reason. The mathematics is mostly in the topology literature (Bayen and Bruner, Trans. AMS 348, 1996, 2201).
+- **Closest earlier work:** Davighi, Gripaios and Lohitsiri (https://arxiv.org/abs/2207.10700, section 4.2) say all Q8 representations are free of anomalies in four dimensions. Frampton and Kephart (https://arxiv.org/abs/hep-ph/9409330) and Luhn (https://arxiv.org/abs/0807.1749) already asked for an even number, for a different reason. The mathematics is mostly in the topology literature (Bayen and Bruner, Trans. AMS 348, 1996, 2201).
 - **What we add:** The statement as physics, what it means for SL(2,3), and an explicit flat five-dimensional space that shows it. A blind agent proved it three ways.
-- **What we searched:** 27 December 2026: titles of the 33 papers citing 2207.10700, the text of 17 papers, arXiv and the web. We couldn't open the 1990s source that the published statement cites.
+- **What we searched:** 27 December 2026: the text of 30 of the 33 papers citing 2207.10700, Crossref, arXiv, Zenodo and the web, with no correction found. We couldn't open the 1990s source that the published statement cites.
 - **Weak point:** The mathematics behind it is mostly known, and an even number was already an old rule of thumb. We couldn't open the 1990s source that the published opposite statement cites.
 - **Paper:** It disputes a line in a published paper. The authors should hear about it, once someone has opened the source they cite.
 - **Who we should tell:** Davighi, Gripaios and Lohitsiri. A draft is ready for Andrew to send.
