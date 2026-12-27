@@ -1232,6 +1232,7 @@ checked = "read"
 claim = "Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1)."
 why = "The limiting electric cost equals the scalar stiffness at the thermodynamic threshold. Retaining the electric derivative square and redistributing the scalar energy gives strict estimates above it. A variation preserving the mass integral supplies a fifth independent matching condition."
 weak = "The temperature still distinguishes areas. Equal isothermal susceptibility and equal heat capacity per entropy follow from the same derivative. The numerical check replaces the boundary segment by a jump. Earlier draft dependencies and no outside specialist review."
+
 [[result]]
 id = "R182"
 paper = "G22"
@@ -1766,6 +1767,78 @@ checked = "read"
 claim = "For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged."
 why = "The zero-frequency parts of the diamond and vertex changes cancel exactly. A weighted sum over orders and a shared Poisson coupling control the complete signed reading."
 weak = "Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X."
+
+[[result]]
+id = "R208"
+exploration = "explorations/horizon-information/precision.md"
+status = "proved"
+checked = "read"
+claim = "In the static receiver problem a lower drift envelope and a last frequency bound give a sharp lower limit on the optical slope at an earlier distance."
+why = "Integrate the lapse derivative and use concavity on each side of the cut. Smooth nearly broken lines realise the infimum. An independent distance-grid linear programme checks it."
+weak = "Requires an envelope from the vertex, ordered cuts, radial null convergence and freely receding emitters. This is not a pointwise curvature estimate from isolated drift samples."
+
+[[result]]
+id = "R209"
+paper = "G25"
+status = "proved"
+checked = "read"
+claim = "For 0 ≤ λ < 1 the supremum of the separation factor over the specified magnetic laws is (3−λ)/(1−λ). At λ = 1 varying laws allow unbounded growth though each fixed law has a finite limit."
+why = "Tangential pressure bounds the radius. Moving the exact join towards that radius gives a sequence of smooth Maxwell completions. Direct integration checks the pressure."
+weak = "The law may vary. The fixed-clock and background restrictions of R185 apply."
+
+[[result]]
+id = "R210"
+paper = "G26"
+status = "proved"
+checked = "read"
+claim = "With x = 1−ΛR_b² and A = √Λ Jp, the sharp future peak rate in R174 is A²/(4x) + Ax/10 + O(x²) as x tends to zero with the starting cut fixed."
+why = "A comparison equation bounds the square root integral uniformly. Rescaled numerical integration checks the coefficient without subtracting large rates."
+weak = "A is evaluated at the moving endpoint. The formula is for the infimum over smooth completions of the specified exact records."
+
+[[result]]
+id = "R211"
+paper = "G27"
+status = "proved"
+checked = "read"
+claim = "In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ)."
+why = "Redshift control and a weighted strip integral bound the return flux by outer marginal mass plus cutoff terms. A radial constraint bounds the travel time in exterior advanced coordinates."
+weak = "An initially undisturbed cone, smooth development and small incident energy are assumed. It does not bound gradients at a retimed meeting or time spent above the entry sphere."
+
+[[result]]
+id = "R212"
+paper = "G27"
+status = "proved"
+checked = "read"
+claim = "For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling."
+why = "Integrate a radial flux inequality at fixed radius and estimate the exterior tail. A linear inverse construction and a finite-time small-amplitude limit give the matching power. Two-resolution evolution checks examples."
+weak = "Smooth characteristic data and normalisation at infinity. The sharp power concerns an infimum allowing arbitrarily small energies, not a fixed energy or the eventual absorbed fraction."
+
+[[result]]
+id = "R213"
+paper = "G28"
+status = "proved"
+checked = "read"
+claim = "For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients."
+why = "Transport three trial columns and solve the wave equation. Flat radial pairs with the dominant energy condition, identical null records and the same reduced potential give matching error orders."
+weak = "δ bounds each amplitude error, η the supplied Hessian error and h₀ the minimum side of a square ending at the target. Exact query control and marked spheres are assumed. The result is local."
+
+[[result]]
+id = "R214"
+paper = "G28"
+status = "proved"
+checked = "read"
+claim = "Bounding each trace derivative in L^q changes the middle term of R213 to δ^(1/(2+σ)) η^((1+σ)/(2+σ)) with σ = 1−1/q."
+why = "Rescale the two ramps. The exact corner formula and Hölder inequality bound the information in every allowed input for a compact perturbation."
+weak = "A coordinate derivative constraint on test fields. The construction does not charge for gravitational backreaction or the cost of synchronising a sphere."
+
+[[result]]
+id = "R215"
+paper = "G27"
+status = "proved"
+checked = "read"
+claim = "In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units."
+why = "A positive comparison and small-amplitude limit give the operator identity. For compact support, transfer the endpoint constraint to a mean constraint and solve the resulting Rayleigh problem. A separate linear solver tests both constants."
+weak = "The energy has a fixed finite positive ceiling with no positive lower limit. The compact condition concerns the incident field itself. Both energies refer to the same advanced-time window."
 
 [[result]]
 id = "R217"

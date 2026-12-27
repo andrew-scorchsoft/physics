@@ -85,7 +85,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D61 · How accurate is the paired comparison before the limiting regime?](#d61) | Done | At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit? |
 | Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
-| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
+| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Done | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D67 · How low can the common charge response be with the coupled mode test?](#d67) | Done | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
 | Not yet | [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](#d68) | Idea | Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur? |
 | Not yet | [D69 · Can a marginal charged brane pass the full longitudinal energy test?](#d69) | Idea | At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum? |
@@ -95,10 +95,17 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Done | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
 | Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Done | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
 | Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Done | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
-| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Idea | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
+| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Done | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
 | Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
+| Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Done | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
 | Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Done | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
+| Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
+| Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
+| Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
+| Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
+| Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
 | Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 
 ## How scoring works
@@ -1091,13 +1098,14 @@ Can a fixed matter model with a well-posed evolution and controlled perturbation
 <a id="d64"></a>
 ### D64 · Do imperfect clock data still constrain a black hole's radial geometry?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?
 
 - **Why it matters:** This would tell simulation users when differentiating an observed clock record is worthwhile and when an apparent distinction is just noise.
 - **First step:** Replace each distance and drift by an interval, propagate the error in the integrated deficit in rigidity.md, and test sharpness against positive concave distance functions.
 - **What would kill it:** Two smooth null-convergent examples with arbitrarily close data but a fixed large difference in focusing would rule out uniform recovery in that regime.
+- **How it ended:** R208. Integrated drift inequalities and a final frequency bound give a sharp lower envelope on the earlier optical slope in the static model.
 - **Grows from:** [R171](RESULTS.md#r171), [R172](RESULTS.md#r172)
 - **What we saw:** The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies.
 - **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
@@ -1248,13 +1256,14 @@ What limits the size of a radial laboratory that agrees with exponential expansi
 <a id="d76"></a>
 ### D76 · How much mass remains between two pulses sent from one exterior?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ?
 
 - **Why it matters:** This decides whether large interior gradients in R195 can actually be prepared from the outside or whether the geometry changes too soon.
 - **First step:** Propagate one pulse first. Fix the exterior time normalisation, measure both directional fluxes on the entry sphere, and use their signed balance to estimate the weighted mass on the long collar before scheduling a second pulse.
 - **What would kill it:** A uniform positive lower bound proportional to ε² on the weighted mass for every admissible preparation with that scattered flux would exclude this route. A bound on unsigned incident energy alone is insufficient.
+- **How it ended:** R211. An earlier reflected flux of order ε² with ε much larger than λ excludes the proposed delay for the specified one-exterior preparation. R212 and R215 give separate finite-time absorption limits.
 - **Grows from:** [R189](RESULTS.md#r189), [R195](RESULTS.md#r195), [R196](RESULTS.md#r196)
 - **What we saw:** The collision calculation needs an undisturbed gap. The delay bound with ongoing flux gives a quantitative way to test that assumption.
 - **Closest published work:** The linear scattering in R189 and the crossing-shell and Cauchy-horizon calculations compared in collision.md each leave out one part of the test. Searched: 27 December 2026. See D70 in PRIOR.md on smooth scalar crossflow, interior scattering and mass changes. We found no answer for this angular theory in the sources checked.
@@ -1292,6 +1301,22 @@ For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a gr
 - **Closest published work:** G21 v4 controls sublogarithmic score energy. General Poisson perturbation and affine composition estimates by themselves do not give the response scale. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on changing intensity and growing scores.
 - **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
+<a id="d79"></a>
+### D79 · Can noisy physical wave readings certify that a sphere is trapped?
+
+**Not scored yet · Done**
+
+Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate?
+
+- **Why it matters:** Matching reduced operators in R199 omits the radius that relates a measured field to its reduced variable. This could leave a practical way to detect a difference.
+- **First step:** Consider two characteristic input profiles on a finite diamond. Compare the radius information in the two output amplitudes with indistinguishable pairs satisfying the same energy condition.
+- **What would kill it:** A protocol using the unknown radius in its source calibration is circular. Equal output for one pair of probes does not rule out every protocol.
+- **How it ended:** R213 and R214. Two calibrated readings suffice with the specified supporting data. Explicit pairs give matching worst-case error orders for bounded signals and for derivative constraints.
+- **Grows from:** [R199](RESULTS.md#r199), [R174](RESULTS.md#r174)
+- **What we saw:** The proposed synthesis needs one common observation model. Matching a single horizon and matching radial waves were different experiments.
+- **Closest published work:** Dafermos equation (16) gives the physical scalar equation. See the measurement notes for the distinction from boundary inverse problems. Searched: 27 December 2026. Searched spherical scalar waves, trapped surface reconstruction, null expansions, characteristic inverse problems and optical distances.
+- **Working notes:** [explorations/horizon-information/manuscripts/signals/search.md](explorations/horizon-information/manuscripts/signals/search.md)
+
 <a id="d80"></a>
 ### D80 · When does a transverse quadrupole move the wave threshold?
 
@@ -1307,6 +1332,96 @@ For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading c
 - **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
 - **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
 - **Working notes:** [explorations/detector-threshold/RESPONSE.md](explorations/detector-threshold/RESPONSE.md)
+
+<a id="d81"></a>
+### D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?
+
+**Not scored yet · Idea**
+
+Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows?
+
+- **Why it matters:** The lower estimates apply but the matching sequences can have vanishing energy. A fixed load would test whether the self-gravity of the scalar adds an unavoidable cost.
+- **First step:** Rescale the linear trial profiles to the required incident energy. Bound the change of the exterior lapse uniformly through the far region and compare the marginal flux with the linear one.
+- **What would kill it:** A bound that needs the energy to vanish with duration cannot settle the question. A sequence of finite-amplitude solutions attaining the constants would exclude an extra leading cost.
+- **Grows from:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
+- **What we saw:** Both matching limits in Gravity 27 use arbitrarily small input at each duration.
+- **Closest published work:** Guzmán and Lora-Clavijo 1201.3598 compare nonlinear profiles. Das, Gibbons and Mathur hep-th/9609052 treat low-energy absorption. Searched: 27 December 2026. See the finite-time and nonlinear absorption comparisons in the pulse search notes.
+- **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
+
+<a id="d82"></a>
+### D82 · Can one exterior supply the two independent probes for a trapping test?
+
+**Not scored yet · Idea**
+
+In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value?
+
+- **Why it matters:** Gravity 28 assumes control of both past edges. Real sources might be unable to excite the second independent profile before the geometry changes.
+- **First step:** In a fixed background compute the direct and reflected profiles of two timed signals at the local diamond. Test rank and conditioning under an energy budget before adding mass evolution.
+- **What would kill it:** Identical or nearly proportional responses across all admissible inputs rule out uniform control. Using freely prescribed interior data evades the question.
+- **Grows from:** [R189](RESULTS.md#r189), [R211](RESULTS.md#r211), [R213](RESULTS.md#r213)
+- **What we saw:** A reflected pulse supplies a second direction in the earlier model, while its effect on the long delay constrains the experiment.
+- **Closest published work:** Kehle and Shlapentokh-Rothman 1804.05438 consider linear interior scattering. Stefanov and Yang 1607.08690 use boundary data. Searched: 27 December 2026. See the comparisons on characteristic inverse measurements and interior scattering in the signals and pulses notes.
+- **Working notes:** [explorations/horizon-information/manuscripts/signals/search.md](explorations/horizon-information/manuscripts/signals/search.md)
+
+<a id="d83"></a>
+### D83 · Can a retimed pulse still produce a large interior gradient?
+
+**Not scored yet · Idea**
+
+In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass?
+
+- **Why it matters:** The original meeting delay fails. A shorter delay could still allow large gradients from a single exterior.
+- **First step:** Track a reflected ray using the corrected mass after the first pulse. Put a second bounded profile on the corresponding interval of advanced time and estimate both null derivatives where they meet.
+- **What would kill it:** A uniform bound on the product of the derivatives in the perturbed geometry would exclude the route. The linear profile on the unperturbed geometry does not settle it.
+- **Grows from:** [R195](RESULTS.md#r195), [R196](RESULTS.md#r196), [R211](RESULTS.md#r211)
+- **What we saw:** The delay obstruction only excludes the original timing. The location and curvature of a new encounter remain unknown.
+- **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift on Kerr. The gravity and boundary preparation here differ. Searched: 27 December 2026. See the inner scattering and mass feedback discussion in the pulse manuscript search.
+- **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
+
+<a id="d84"></a>
+### D84 · Can one fixed matter theory hide the sign of trapping?
+
+**Not scored yet · Idea**
+
+Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign?
+
+- **Why it matters:** If a field equation fixes the missing derivative, a known matter law would supply information absent from the measurement protocol.
+- **First step:** Fix the Einstein massless scalar equations and characteristic gauge. Compare their constraint and mixed equations for the two radii before trying to construct a pair. Track which matter data are actually measured.
+- **What would kill it:** A uniqueness identity fixes the sign in that theory. A pair obtained by separately defining two stress tensors from the Einstein tensor alone does not answer the question.
+- **Grows from:** [G24](PAPERS.md#g24), [G25](PAPERS.md#g25), [G28](PAPERS.md#g28), [R213](RESULTS.md#r213)
+- **What we saw:** Gravity 28 permits different matter sources. Gravity 25 shows how restricting a law changes what a clock can imitate.
+- **Closest published work:** Dafermos on the spherical scalar equations and Stefanov and Yang on boundary data. The allowed observations here are local and restricted. Searched: 27 December 2026. See manuscripts/signals/search.md. Follow-up search on spherical inverse waves, trapping, matter equations and characteristic data did not locate this exact comparison.
+- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+
+<a id="d85"></a>
+### D85 · What do a few uncertain horizon areas tell us about future accretion?
+
+**Not scored yet · Idea**
+
+Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26?
+
+- **Why it matters:** An exact continuous record can force a divergent rate. Finite measurements could leave even the existence of a useful lower bound in doubt.
+- **First step:** Fix the cosmological family, affine normalisation and positive cosmological constant. Use two radius intervals and their affine separation. Optimise the endpoint data over compatible histories, then allow uncertainty between cuts.
+- **What would kill it:** Exhibit compatible histories driving the inferred extra cost to zero, or show a positive lower bound with examples approaching it. Fixing the unmeasured endpoint derivative would evade the problem.
+- **Grows from:** [G26](PAPERS.md#g26), [R174](RESULTS.md#r174), [R210](RESULTS.md#r210)
+- **What we saw:** The exact reconstruction in Gravity 26 uses continuous data. Its final section asks what remains when only a few cuts are known.
+- **Closest published work:** Faraoni on cosmological horizons and Ashtekar, Bonga and Kesavan on Vaidya influx with positive vacuum energy. Neither comparison supplies this finite-data optimisation. Searched: 27 December 2026. See manuscripts/records/search.md and the follow-up search for affine horizon reconstruction and bounded Vaidya accretion.
+- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+
+<a id="d86"></a>
+### D86 · How fast must accretion be able to change to copy a horizon?
+
+**Not scored yet · Idea**
+
+For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut?
+
+- **Why it matters:** The current optimum allows very short transitions. A source that takes time to respond might fail before the geometric radius threshold.
+- **First step:** Use the same time normalisation and terminal conditions as Gravity 26. Starting from the measured endpoint flux, bound its fastest ramp and taper. Compare the available radius gap with the gap consumed during those transitions.
+- **What would kill it:** An admissible sequence with bounded ramp rate approaching the old infimum would remove the proposed extra cost. A discontinuous switch cannot demonstrate feasibility.
+- **Grows from:** [G26](PAPERS.md#g26), [R210](RESULTS.md#r210)
+- **What we saw:** The smoothing argument in Gravity 26 leaves the derivative of the influx uncontrolled even when the influx itself is capped.
+- **Closest published work:** The positive-vacuum Vaidya construction compared in manuscripts/records/search.md allows a freely chosen influx. Gravity 26 bounds its height. Searched: 27 December 2026. Checked the same Vaidya and horizon continuation literature as D85 for a rate-of-change constraint. A wider optimal-control search is needed before pursuing a priority claim.
+- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
 
 <a id="d87"></a>
 ### D87 · When can the mirrored sign test work on a finite sprinkling?

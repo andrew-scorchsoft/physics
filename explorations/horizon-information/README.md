@@ -1,6 +1,6 @@
 # Can falling into a black hole look like cosmic expansion?
 
-**D60, D63, D70, D74 and D75 · 27 December 2026 · Classical gravity and an ideal quantum probe**
+**D60, D63, D64, D70, D74–D76 and D79 · 27 December 2026 · Classical gravity and an ideal quantum probe**
 
 Suppose two people falling through a black hole exchange light signals. Could their clocks, the redshift and even how large they appear to each other tell exactly the same story as two people moving apart in an expanding universe?
 
@@ -8,7 +8,9 @@ Suppose two people falling through a black hole exchange light signals. Could th
 
 [Read the construction](radial.md) · [Check the converse](rigidity.md) · [Follow the fading clock](redshift.md)
 
-[Proposed paper structure and next experiments](PAPER-PLAN.md)
+[Andrew’s original thought experiments and the six follow-up questions](ORIGINS.md)
+
+**[Read the five papers, Gravity 24–28](manuscripts/README.md)** · [Original publication plan](PAPER-PLAN.md)
 
 > [!IMPORTANT]
 > The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. The work includes explicit matter models, linear estimates and a nonlinear interior collision. Formation by collapse and nonlinear stability remain open. No specialist has checked this work.
@@ -53,7 +55,7 @@ The distinction matters. A large change in which static observers are possible c
 | [Nonlinear magnetic field](matter.md) | With $\Lambda/H^2>1$, one can choose a single causal law admitting arbitrarily long finite radial experiments. [Two radiative sectors](perturbations.md) pass a static mode test and an interior decay test for one such law. | At zero vacuum energy, expansion by a factor of three is the sharp supremum for the chosen clocks in the original quadratic geometry. The positive-vacuum example has different asymptotics. The mode tests use [a separate dipole derivation](dipole.md). |
 | [Angular fields and one more scalar](hedgehog.md) | One fixed action works for arbitrarily long radial experiments with a flat asymptotic end and one simple horizon. Its radial patch uses a different integration constant. | [Two incoming pulses](incoming.md) can produce an arbitrarily large invariant gradient across the family in linear theory. Incoming energy stays bounded but the delay grows. The action degenerates in the limit of zero angular gradient. |
 
-For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The [nonlinear experiment](collision.md) starts with both pulses already inside. It gives a range in which the peak curvature becomes arbitrarily large across the family while the mass change and accumulated relative speed both tend to zero. Increasing the amplitude reaches a second regime with a finite kick. Even a [small change to the intervening mass](timing.md) can stop the original signals meeting. Whether one exterior can prepare the required conditions is open.
+For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The [nonlinear experiment](collision.md) starts with both pulses already inside. It gives a range in which the peak curvature becomes arbitrarily large across the family while the mass change and accumulated relative speed both tend to zero. Increasing the amplitude reaches a second regime with a finite kick. Even a [small change to the intervening mass](timing.md) can stop the original signals meeting. The [one-exterior estimate](manuscripts/pulses/black-hole-pulse-absorption.pdf) now rules out the original long delay for sufficiently strong early reflection in this model. A retimed meeting remains open.
 
 ## What changes when information enters?
 
@@ -78,12 +80,13 @@ A **global event horizon** is a causal boundary defined using the future. An out
 
 ## Reproduction and review
 
-From the repository root, with Python 3, NumPy, SciPy, mpmath and SymPy installed, run
+From the repository root, with Python 3, NumPy, SciPy 1.12 or later, mpmath and SymPy installed, run
 
 ```bash
-for check in explorations/horizon-information/*_check.py
+export OPENBLAS_NUM_THREADS=1
+for check in explorations/horizon-information/*_check.py explorations/horizon-information/manuscripts/*/*_check.py
 do
-    python "$check" || exit 1
+    (cd "$(dirname "$check")" && python "$(basename "$check")") || exit 1
 done
 ```
 
@@ -91,6 +94,7 @@ done
 
 ## What remains open
 
-* **D76.** Send only the first pulse from outside. Does it leave enough mass between the signals to cut off the long delay needed for the collision? The [timing test](timing.md) gives a weighted flux criterion for that calculation.
-* **D64.** The [finite-error inequality](equivalence.md) allows imperfect optical and wave measurements but assumes an exact radial metric. Can noisy clock data supply that metric accurately enough?
+* [D81](../../DIRECTIONS.md#d81) asks whether the two sharp [absorption constants](manuscripts/pulses/black-hole-pulse-absorption.pdf) persist at fixed positive energy.
+* [D82](../../DIRECTIONS.md#d82) asks whether one exterior can supply both [calibrated wave probes](manuscripts/signals/measuring-trapping.pdf). The [noisy clock estimate](precision.md) controls accumulated focusing in a static model. Recovering the entire radial metric from uncertain clocks remains open.
+* [D83](../../DIRECTIONS.md#d83) asks if a retimed pulse can still produce a large gradient after the early signal changes the mass.
 * Can a detector with spatial extent and finite bandwidth retain the [phase distinction](quantum.md)? In the magnetic model, can we control tidal forces reconstructed from the radiative variables?

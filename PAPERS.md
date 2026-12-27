@@ -477,3 +477,78 @@ For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averag
 - **Questions it raised:** [D87](DIRECTIONS.md#d87)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
 - **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison.
+
+<a id="g24"></a>
+## G24 · Can radial clocks and waves distinguish trapping from cosmic expansion?
+
+🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/clocks/radial-clocks-and-waves.pdf) · [Source and files](explorations/horizon-information/manuscripts/clocks)
+
+How much of an expanding universe can a radial laboratory reproduce inside a black hole?
+
+**Verdict:** Matching both optical coefficients and the reduced wave equation forces constant reference curvature. The sharp final width in flat exponential slicing is below 2c/H. Physical wave amplitudes can differ.
+
+- **What it leaves open:** Can a collapse in a fixed matter theory produce the required trapped patch? How much of the metric can be recovered from finitely many noisy readings?
+- **Questions it raised:** [D84](DIRECTIONS.md#d84)
+- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
+- **Checks so far:** Independent AI reading, integration of clock and beam trajectories and symbolic checks of the Hessian and error estimates. The static inverse companion makes different assumptions.
+
+<a id="g25"></a>
+## G25 · How long can a magnetic black hole imitate expansion?
+
+🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/magnetic/magnetic-expansion-limits.pdf) · [Source and files](explorations/horizon-information/manuscripts/magnetic)
+
+Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum support?
+
+**Verdict:** The separation supremum over laws is (3−λ)/(1−λ) for λ below one, where λ is the nonnegative scaled vacuum term. At one, varying the law matters. Above one a single law suffices. There is a separate sharp bound on proper time lost under infall.
+
+- **Builds on:** [G24](PAPERS.md#g24)
+- **Results:** [R209](RESULTS.md#r209)
+- **What it leaves open:** Do the long examples survive general disturbances or formation by collapse? The separate conditional master-equation calculation is excluded.
+- **Questions it raised:** [D84](DIRECTIONS.md#d84)
+- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
+- **Checks so far:** AI rereading of the law extension and infall proof. Three scripts check the threshold, pressure, characteristics and proper time numerically.
+
+<a id="g26"></a>
+## G26 · When can a growing black hole copy a cosmological event horizon?
+
+🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/records/matching-horizon-histories.pdf) · [Source and files](explorations/horizon-information/manuscripts/records)
+
+Can the round metric, affine history and pulled-back stress agree on two different event horizons?
+
+**Verdict:** A sharp radius threshold and an exact least upper rate requirement govern the match in the dust and Vaidya models. The other null expansion distinguishes the histories.
+
+- **Results:** [R210](RESULTS.md#r210)
+- **What it leaves open:** Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?
+- **Questions it raised:** [D85](DIRECTIONS.md#d85), [D86](DIRECTIONS.md#d86)
+- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
+- **Checks so far:** AI checks of the affine reconstruction, comparison and smoothing argument. Two directions of numerical shooting, a rescaled calculation of the next term and a check of the null generator.
+
+<a id="g27"></a>
+## G27 · How much must a black hole absorb from a pulse of fixed duration?
+
+🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/pulses/black-hole-pulse-absorption.pdf) · [Source and files](explorations/horizon-information/manuscripts/pulses)
+
+How much energy reaches a spherical black hole by a specified advanced time, and can a reflected pulse still wait inside for a second signal?
+
+**Verdict:** Under a fixed energy ceiling the least fraction absorbed by a long-time cutoff in the initially Schwarzschild problem has leading constant π² or 80.7629 depending on whether the incident field must return to zero. In a different geometry mass gain limits the interior delay.
+
+- **Results:** [R211](RESULTS.md#r211), [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
+- **What it leaves open:** What changes at fixed positive incident energy? In the interior example how large a gradient can a retimed encounter produce?
+- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
+- **Checks so far:** Independent AI checks of the mass equations, delay, integrated exterior estimate and small-amplitude construction. A characteristic simulation checks example fractions at two resolutions against the tube flux. A separate linear solver tests both constants and the endpoint constraint.
+
+<a id="g28"></a>
+## G28 · Which measurements determine trapping in spherical spacetime?
+
+🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/signals/measuring-trapping.pdf) · [Source and files](explorations/horizon-information/manuscripts/signals)
+
+Can two calibrated physical fields recover the two null expansions of a marked sphere?
+
+**Verdict:** Two controlled characteristic experiments suffice with exact supporting data. In a bounded local class, matching upper and lower error orders account for noise, uncertain focusing and the minimum experiment size.
+
+- **Builds on:** [G24](PAPERS.md#g24), [G25](PAPERS.md#g25), [G26](PAPERS.md#g26), [G27](PAPERS.md#g27)
+- **Results:** [R213](RESULTS.md#r213), [R214](RESULTS.md#r214)
+- **What it leaves open:** Can one exterior supply the needed probes? Do the lower examples survive with a single fixed matter theory, an energy budget and uncertain radial geometry?
+- **Questions it raised:** [D84](DIRECTIONS.md#d84)
+- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
+- **Checks so far:** A second AI derivation recovered the principal noise balance by edge transport. A separate reading covered the lower examples and derivative budgets. Two numerical wave solvers test the inversion.
