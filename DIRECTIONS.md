@@ -59,6 +59,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Active | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
+| Not yet | [D71 · What has to change for a shrinking sphere to start expanding again?](#d71) | Active | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
+| Not yet | [D72 · How much expanding space can be copied inside a trapped region if we also match waves?](#d72) | Active | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
 
 ## How scoring works
 
@@ -819,6 +821,36 @@ In R189, what incident amplitude as a function of λ separates perturbative tran
 - **What we saw:** The invariant gradient grows at least as 1/λ, and the background metric coefficient at the meeting point has magnitude λ². The linear calculation freezes the geometry.
 - **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon. Searched: 27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family.
 - **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
+
+<a id="d71"></a>
+### D71 · What has to change for a shrinking sphere to start expanding again?
+
+**Not scored yet · Active**
+
+Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray?
+
+- **Why it matters:** Switching the sign of the radial metric coefficient across a horizon can look like a change of time direction. An observable should decide which reversals really happened.
+- **First step:** Test ratios on a positive-radius segment, allow arbitrary endpoint slopes and compare with integrated null focusing.
+- **What would kill it:** An affine rescaling that changes the bound, a smooth cheaper profile, or a hidden use of a centre crossing would defeat the proposed test.
+- **Grows from:** [R173](RESULTS.md#r173), [R174](RESULTS.md#r174)
+- **What we saw:** Andrew asked whether successive black holes alternate space and time, and whether a past horizon can resemble the beginning of a universe.
+- **Closest published work:** Bronnikov and Zaslavskii 0710.5618 on a null beginning. Borissova et al. 2606.22404 on defocusing. Searched: 27 December 2026. See the horizon notes on repeated horizons, finite samples and integrated null convergence.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d72"></a>
+### D72 · How much expanding space can be copied inside a trapped region if we also match waves?
+
+**Not scored yet · Active**
+
+What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation?
+
+- **Why it matters:** A single signal can be reproduced by changing a clock. Adding independent probes tests whether there is an intrinsic limit on the imitation.
+- **First step:** Let the sphere radius vary freely on the two-dimensional de Sitter metric. Impose the optical and wave conditions and check trapping and an exterior completion.
+- **What would kill it:** A coordinate-dependent width, missing null direction, or failure of a smooth black-hole completion invalidates a proposed sharp limit.
+- **Grows from:** [R171](RESULTS.md#r171), [R185](RESULTS.md#r185)
+- **What we saw:** Andrew asked which changes to clocks and rulers are equivalent to expansion and whether there is a maximum observable rate. R171 distinguishes its own two geometries with a wave.
+- **Closest published work:** The de Sitter geometry, conformal frame changes and regular black holes with de Sitter cores are established. See the horizon notes. Searched: 27 December 2026. Checked clock units, static and time-dependent spherical models, optical degeneracy and de Sitter cores. No claim of priority.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
 
 ## Add a direction
 
