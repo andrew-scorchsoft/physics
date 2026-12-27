@@ -18,7 +18,7 @@ It finds the smallest charge that keeps everything smooth, for each strength of 
 | 9.0 | 0.975 | 0.977 | 0.980 |
 | 9.5 | 0.981 | 0.991 | 0.991 |
 | 10.0 | 0.982 | 0.995 | 0.994 |
-| 11.0 | 0.974 | stops at 10 | stops at 10 |
+| 11.0 | 0.974 | stops at 10 (2008.02513 has 0.998) | stops at 10 |
 | 12.0 | 0.960 | | |
 | 14.0 | 0.929 (least certain) | | |
 
@@ -37,11 +37,15 @@ We read the last points straight from the figure files.
 | 9.9 | 0.9949 | 0.9933 |
 | 10.0 | 0.9950 | 0.9935 |
 
-In the 2017 paper's curve, the last step up is about 0.0001, eight times smaller than the one before it. A curve on its way to 1 can slow down like this, but so can one that's about to turn over. The figures can't tell the two apart, because both stop at 10.
+In the 2017 paper's curve, the last step up is about 0.0001, eight times smaller than the one before it. A curve on its way to 1 can slow down like this, but so can one that's about to turn over. These two figures can't tell which, because both stop at 10.
+
+**Correction, 27 December 2026: another published curve goes further, and it contradicts ours.** We first said that the published curves stop at 10. [A full search](PRIOR-WORK.md) found that [2008.02513](https://arxiv.org/abs/2008.02513) goes on to 11 for the same case, and it's still rising there: 0.992 at 10 and 0.998 at 11, against our 0.982 and 0.974. Those are read from a figure. So there are now three published curves against one code of ours. The search found nobody who describes a curve that turns over.
+
+**The deciding test:** strength 11 with a charge of 0.985 times the weak gravity charge. We say a smooth solution exists. That paper says it doesn't.
 
 ## What's wrong, or might be
 
-- **We disagree with two published curves above strength 9.** They're 1.0% to 1.3% higher than ours, and close to each other. We agree up to 9. We don't know why, and it could be us.
+- **We disagree with three published curves above strength 9.** At strength 10 they're 1.0% to 1.3% higher than ours, and close to each other. They come from two separate groups. We agree up to 9. We don't know why, and it could be us.
 - **Our peak curvature is about 1.8 times the published one** at strength 8.5. A second code of ours gives about the same as our first. That's also unexplained.
 - **Our first idea for the cause fails.** They find the limit by extending a straight line to where the curvature would become infinite. Doing that with our numbers gives an answer that's too low, not too high.
 - **A static solution isn't the whole story.** Turning the field up slowly at 0.97 still runs into the gap between 8.83 and 11.30. So the paper's main worry, that something goes wrong below the limit, would still hold there. What changes is the size of the limit, and whether it's *exactly* the weak gravity charge.
