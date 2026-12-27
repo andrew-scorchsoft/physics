@@ -211,3 +211,5 @@ Closest papers, opened in TeX and searched for these statements, not read line b
 | [2609.20631](https://arxiv.org/abs/2609.20631), [2612.21856](https://arxiv.org/abs/2612.21856), [2612.06412](https://arxiv.org/abs/2612.06412), [2604.27066](https://arxiv.org/abs/2604.27066), [1501.05074](https://arxiv.org/abs/1501.05074) | Neighbouring topics. | All three. |
 
 Not opened: Kac--Peterson 1984, Kac's book, and the other papers citing 2612.11902 (abstracts only). The source is six days old and its authors are active, so check for a new version before claiming anything.
+
+**Added later the same day.** A referee [searched again](REFEREE-REPAIRS.md) on the final results and found three things we'd missed. [2007.12604](https://arxiv.org/abs/2007.12604) already has the cancellation of the $N\log N$ and $N$ terms for quivers of equal SU$(N)$ nodes. The three-dimensional version of the uniqueness count is known ([2501.11665](https://arxiv.org/abs/2501.11665)). The small-$\varepsilon$ formula at finite rank is in [2103.15853](https://arxiv.org/abs/2103.15853) and [2104.01464](https://arxiv.org/abs/2104.01464). It found no earlier example of the rest.
