@@ -81,7 +81,6 @@ if __name__ == "__main__":
         assert trial(k) == 0
     # Removing the cutoff allows a bypass. A competitor at the same time
     # with a better null projection can also see a mark.
-    assert trial(0, cutoff=3000) > 0
-    assert trial(0, competitor=True) > 0
+    assert trial(0, cutoff=3000) == 7
+    assert trial(0, competitor=True) == 7
     print("32 exact cases passed. Both deliberate failures detected.")
-
