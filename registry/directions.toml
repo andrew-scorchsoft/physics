@@ -727,3 +727,55 @@ notes = "explorations/named-problems/final-checks/typical-values"
 spark = "Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks."
 closest = "Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question."
 searched = "See the 27 December 2026 search on growth rates in typical-values/PRIOR.md."
+
+[[direction]]
+id = "D43"
+title = "Can a finite detector average away the growth of a causal-set wave?"
+status = "active"
+question = "At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay?"
+why = "A point reading could grow while every useful finite recording stays quiet."
+first = "Use the earliest emitter and latest receiver in retarded time. Try to isolate their contribution in the presence of every other sampled endpoint."
+kill = "A bypass through another endpoint, a conditioning error, or cancellation leaving a tight signal with positive probability despite a strictly timelike pair."
+from = ["G02", "G12", "G13", "R124"]
+spark = "G13 Appendix F.9 treats a sampled source but a single receiver. The boost no longer tends to the identity for an outgoing signal."
+closest = "Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson and Sorkin (1009.3058) use direct links."
+searched = "27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web."
+
+[[direction]]
+id = "D44"
+title = "When does a direct signal run out of links?"
+status = "active"
+question = "For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration?"
+why = "A quiet direct rule may give no signal at all. The probability of missing a pulse matters alongside its mean."
+first = "Test factorial moments with shared endpoints and overlapping causal intervals."
+kill = "A surviving correlation term at the critical scale, or the same law already derived for these windows."
+from = ["G13", "R101"]
+spark = "G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone."
+closest = "Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source."
+searched = "27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web."
+
+[[direction]]
+id = "D45"
+title = "How much randomness do the two Bell settings need?"
+status = "active"
+question = "For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other?"
+why = "The two extremes in F01 and F02 leave the cost of partially correlated questions unclear."
+first = "Combine a fixed mixture of the F02 models with a shared table of outcomes. Try perfectly matched, skew and independent questions first."
+kill = "A local simulation that secretly depends on the settings, a distribution violating the proposed entropy cost, or an existing bound that subsumes it."
+from = ["F01", "F02", "R76"]
+spark = "F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step."
+closest = "Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games."
+searched = "27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web."
+
+[[direction]]
+id = "D46"
+title = "Can a horizon change state before shear reveals its area?"
+status = "next"
+question = "On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state?"
+why = "Priority for the next horizon project. A mode test alone cannot show that an observer has time to measure a metastable state."
+first = "Find a model with two preparable branches, a common ensemble and a computable decay channel. Compare 95% discrimination at equal priors with 5% decay under the same finite drive and noise budget. Withhold independent temperature measurements."
+kill = "No shared accessible sector, a competing thermometer allowed by the protocol, or a lower bound on the lifetime much longer than a feasible distinguishing measurement."
+from = ["G12", "G14", "G15", "R121"]
+spark = "G12 separates a pair by a longer ramp. G15 explicitly leaves global thermodynamic preference open. At fixed energy and charge, different entropies cannot both maximise entropy in one sector."
+closest = "Hoyos et al. (2601.09787) compute critical bubbles in a different holographic model. Their lifetimes cannot be assigned to G15."
+searched = "27 December 2026. Holographic nucleation, work thermometry, shear and metastability on arXiv and the web."

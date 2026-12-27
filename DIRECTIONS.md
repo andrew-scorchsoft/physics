@@ -50,6 +50,10 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Active | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
+| Not yet | [D44 · When does a direct signal run out of links?](#d44) | Active | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
+| Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Active | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
+| Not yet | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
 
 ## How scoring works
 
@@ -668,6 +672,62 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d43"></a>
+### D43 · Can a finite detector average away the growth of a causal-set wave?
+
+**Not scored yet · Active**
+
+At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay?
+
+- **Why it matters:** A point reading could grow while every useful finite recording stays quiet.
+- **First step:** Use the earliest emitter and latest receiver in retarded time. Try to isolate their contribution in the presence of every other sampled endpoint.
+- **What would kill it:** A bypass through another endpoint, a conditioning error, or cancellation leaving a tight signal with positive probability despite a strictly timelike pair.
+- **Grows from:** [G02](PAPERS.md#g02), [G12](PAPERS.md#g12), [G13](PAPERS.md#g13), [R124](RESULTS.md#r124)
+- **What we saw:** G13 Appendix F.9 treats a sampled source but a single receiver. The boost no longer tends to the identity for an outgoing signal.
+- **Closest published work:** Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson and Sorkin (1009.3058) use direct links. Searched: 27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web.
+
+<a id="d44"></a>
+### D44 · When does a direct signal run out of links?
+
+**Not scored yet · Active**
+
+For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration?
+
+- **Why it matters:** A quiet direct rule may give no signal at all. The probability of missing a pulse matters alongside its mean.
+- **First step:** Test factorial moments with shared endpoints and overlapping causal intervals.
+- **What would kill it:** A surviving correlation term at the critical scale, or the same law already derived for these windows.
+- **Grows from:** [G13](PAPERS.md#g13), [R101](RESULTS.md#r101)
+- **What we saw:** G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone.
+- **Closest published work:** Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source. Searched: 27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web.
+
+<a id="d45"></a>
+### D45 · How much randomness do the two Bell settings need?
+
+**Not scored yet · Active**
+
+For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other?
+
+- **Why it matters:** The two extremes in F01 and F02 leave the cost of partially correlated questions unclear.
+- **First step:** Combine a fixed mixture of the F02 models with a shared table of outcomes. Try perfectly matched, skew and independent questions first.
+- **What would kill it:** A local simulation that secretly depends on the settings, a distribution violating the proposed entropy cost, or an existing bound that subsumes it.
+- **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R76](RESULTS.md#r76)
+- **What we saw:** F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step.
+- **Closest published work:** Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games. Searched: 27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web.
+
+<a id="d46"></a>
+### D46 · Can a horizon change state before shear reveals its area?
+
+**Not scored yet · Next**
+
+On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state?
+
+- **Why it matters:** Priority for the next horizon project. A mode test alone cannot show that an observer has time to measure a metastable state.
+- **First step:** Find a model with two preparable branches, a common ensemble and a computable decay channel. Compare 95% discrimination at equal priors with 5% decay under the same finite drive and noise budget. Withhold independent temperature measurements.
+- **What would kill it:** No shared accessible sector, a competing thermometer allowed by the protocol, or a lower bound on the lifetime much longer than a feasible distinguishing measurement.
+- **Grows from:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
+- **What we saw:** G12 separates a pair by a longer ramp. G15 explicitly leaves global thermodynamic preference open. At fixed energy and charge, different entropies cannot both maximise entropy in one sector.
+- **Closest published work:** Hoyos et al. (2601.09787) compute critical bubbles in a different holographic model. Their lifetimes cannot be assigned to G15. Searched: 27 December 2026. Holographic nucleation, work thermometry, shear and metastability on arXiv and the web.
 
 ## Add a direction
 

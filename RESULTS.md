@@ -883,7 +883,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two simple local models can't both do badly. Correlated settings can reach the full entropy for many copies of a pure state (R60), so independence costs at least half. It answers T11-105 with a no.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The proof leans on a published recovery theorem that we didn't re-prove. The true limit may be lower than half.
-- **Used in:** [D23](DIRECTIONS.md#d23)
+- **Used in:** [D23](DIRECTIONS.md#d23), [D45](DIRECTIONS.md#d45)
 - **Source:** [notes](explorations/price-of-conspiracy)
 
 <a id="r77"></a>
@@ -1140,7 +1140,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
-- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31)
+- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
 <a id="r102"></a>
@@ -1247,7 +1247,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Prescribe a new charged tail after crossing the earlier field range. Correct all finite shooting equations after analytic approximation. A sum of small corrections preserves every match and both local tests in one limiting action.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The construction requires an unbounded field range, a potential unbounded below and temperature growing without bound. It leaves nonzero momenta open. A higher-entropy competitor at fixed mass and charge has a different chemical potential. No outside specialist review.
-- **Used in:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Used in:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
 - **Source:** [G15](PAPERS.md#g15)
 
 <a id="r122"></a>
@@ -1279,5 +1279,5 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
-- **Used in:** [D40](DIRECTIONS.md#d40)
+- **Used in:** [D40](DIRECTIONS.md#d40), [D43](DIRECTIONS.md#d43)
 - **Source:** [G13](PAPERS.md#g13)
