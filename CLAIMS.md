@@ -30,6 +30,7 @@ Science moves when people check each other's work. This page records published c
 | [C20](#c20) | The two-layer sum grows at every coupling in its window when each causal set counts once | Anonymous (2026), not peer reviewed | ✅ Proved for some models |
 | [C21](#c21) | Squeezed gravitational waves can seem to restore quantum behaviour | Sharifian, Zarei, Abdi, Bartolo and Matarrese, Phys. Rev. D 109, 043510 (2024) | ⚠️ Disputed |
 | [C22](#c22) | Does the finite correction already agree across ranks and series? | Eghrari, Fazzi and Krawczyk (2026) | 🔍 Explained differently |
+| [C23](#c23) | Does strict stability exclude a larger homologous marginal surface? | Sherif and Dunsby (2023) | 🔍 Explained differently |
 
 ## Details
 
@@ -306,3 +307,17 @@ Science moves when people check each other's work. This page records published c
 - **Evidence:** [R135](RESULTS.md#r135), [R136](RESULTS.md#r136)
 - **Check it yourself:** Run the direct and modular calculations in [the K02 notes](explorations/bethe-cardy/README.md). Compare real parts, which are insensitive to logarithm branches.
 - **What would change our mind:** A mismatch in the tracked physical solution, chemical potentials, multiplicity or conventions, or evidence that only the asymptotic statement was intended.
+
+<a id="c23"></a>
+### C23 · Does strict stability exclude a larger homologous marginal surface?
+
+🔍 Explained differently, based on a written proof
+
+- **Source:** [Sherif and Dunsby (2023)](https://arxiv.org/abs/2209.11358), Abstract compared with the spectral definition in Section III.A and Corollary III.3
+- **What they say:** The abstract explains strict stable outermostness as excluding any further homologous MOTS outside the given one.
+- **What we found:** R173 gives nested strictly stable dust spheres with positive density on local smooth time graphs. A global reading of the explanation fails. The spectral statement is local.
+- **In fairness:** Corollary III.3 uses spectral terminology. We do not dispute it for smooth graphs. A fold tangent to the time slice need not be a smooth graph in time.
+- **Earlier work:** Andersson, Mars and Simon 0704.2889, Theorem 7.1, gives local outermostness. Booth et al. gr-qc/0506119 already illustrate multiple intersections.
+- **Evidence:** [R173](RESULTS.md#r173)
+- **Check it yourself:** See the explicit smooth data in Section 3 of [the nesting note](explorations/horizon-information/nesting.md) and the graph check in [the comparison](explorations/horizon-information/PRIOR.md).
+- **What would change our mind:** A requirement excluding local dust horizon segments, or an explicit restriction to a sufficiently small exterior neighbourhood, would remove the disagreement.

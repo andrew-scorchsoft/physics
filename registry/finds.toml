@@ -1008,6 +1008,48 @@ paper_note = "A conditional result about planar AdS horizons. Its physical scope
 notes = "papers/gravity/gravity-16"
 
 [[find]]
+id = "N69"
+title = "A potential floor still permits infinitely many charged horizon areas above zero."
+use = "Researchers studying horizon reconstruction can distinguish bounds on the range of areas from bounds on their number."
+size = "useful"
+results = ["R128"]
+closest = "Mohsenvand (2612.01537v2, Sections XXII–XXV) gives a neutral inference bound and a single smooth two-field example with positive limiting area and radial growth. Blázquez-Salcedo (1710.10011, Figure 1) discusses equal-charge and equal-mass pairs with masses varying between branch points."
+ours = "We found no earlier example prescribing a positive-limit sequence in one analytic law with a bounded negative potential, one neutral scalar, the same three fixed inputs, a positive local Hessian and the stated mode exclusion."
+search = "full"
+searched = "27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references, recent preprints and a repeat search for the stronger prescribed sequence. See G17."
+paper = "G17"
+paper_note = "The earlier mode and existence arguments need specialist review. No calibrated astrophysical prediction."
+notes = "papers/gravity/gravity-17"
+
+[[find]]
+id = "N70"
+title = "One perturbation restores finiteness outside a countable set of parameters."
+use = "Analysts can test whether multiplicity of charged horizons persists under a change in the scalar potential."
+size = "useful"
+results = ["R129"]
+closest = "Faulkner, Horowitz and Roberts (1006.2387, Section 4) compare superpotentials at a fixed bulk potential. Bea and Mateos (1805.01806, Figure 16) study tuning of neutral flows."
+ours = "We found no earlier countability theorem connecting fixed-input charged horizon areas to ordered limiting neutral flows along this specified variation of the bulk potential."
+search = "full"
+searched = "27 December 2026. G17 search plus targeted checks for critical superpotentials, ordered perturbations, tuned source-free flows and countability, including recent arXiv, GitHub and Zenodo."
+paper = "G17"
+paper_note = "A restriction on one direction of perturbation. It does not assign a probability to the set of theories."
+notes = "papers/gravity/gravity-17"
+
+[[find]]
+id = "N71"
+title = "A noisy shear tone can estimate area accurately while infinitely many labels remain possible."
+use = "Inverse-problem researchers can test the distinction between identifying a state and estimating a continuous observable."
+size = "useful"
+results = ["R130"]
+closest = "Iqbal and Liu (0809.3808) derive the horizon transport law. Yan et al. (2004.12112) invert finite bands of complex viscosity numerically. G14 gives different uniform rates over wider classes."
+ours = "We found no earlier construction with positive limiting area, uniform ambiguity in a bounded band, and a matching linear worst-case rate from almost any one tone on a known geometric list."
+search = "full"
+searched = "27 December 2026. G17 search plus full-text arXiv, web, references, indexed GitHub and Zenodo checks for noisy spectral inversion, finite measurements and deterministic optimal recovery."
+paper = "G17"
+paper_note = "The two integration methods test the limiting profile. The rate relies on the written transfer and separation arguments."
+notes = "papers/gravity/gravity-17"
+
+[[find]]
 id = "N72"
 title = "Only one physical solution reaches the origin in the interior Cardy regime at each rank."
 use = "People following branches of Bethe equations can rule out extra contributions splitting away from the root walls near this saddle."
@@ -1068,6 +1110,76 @@ notes = "explorations/bethe-cardy"
 [[skip]]
 result = "R136"
 why = "A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result."
+
+[[find]]
+id = "N100"
+title = "Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas."
+use = "Researchers modelling charged horizons can distinguish pointwise control of the action and its first derivatives from control of the number of admissible states."
+size = "useful"
+results = ["R178"]
+closest = "G17 needs a divergent force and reciprocal coupling. Mohsenvand (2612.01537v2, Section XXIII) gives a neutral two-field family with radial instability. Promsiri et al. (2302.04654, Section III) study charged planar scalarisation with a bounded reciprocal coefficient."
+ours = "We found no earlier fixed-action example with a prescribed positive-limit list, these global bounds and the same three inputs passing both local tests and the stated mode exclusion."
+search = "full"
+searched = "27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, recent preprints and references. Repeated for the prescribed sequence, analytic law and gauge derivative. See G19."
+paper = "G19"
+paper_note = "Conditional on the earlier construction and mode reduction. No calibrated observational prediction or outside specialist review."
+notes = "papers/gravity/gravity-19"
+
+[[find]]
+id = "N83"
+title = "The limiting couplings constrain the only possible area on an escaping ray."
+use = "A mismatch rules out this way of obtaining an infinite list without solving every charged boundary problem."
+size = "useful"
+results = ["R151"]
+closest = "Goldstein et al. (0911.3586, Section 2.2) consider an extremal horizon with a running scalar. Blázquez-Salcedo et al. (2011.01326, Figure 2) find a limiting electrovacuum exterior with a double zero."
+ours = "We found no prior result imposing this relation for a fixed-input nonextremal sequence with an escaping neutral limit, including the case of turning charged profiles under the full scalar test."
+search = "full"
+searched = "27 December 2026. G19 prior work and separate searches for limiting electrovacuum exteriors, radial identities, running scalars, attractors and finite-area limits."
+paper = "G19"
+paper_note = "The endpoint restriction is conditional on the G17 neutral limit. The proof does not treat a finite stationary endpoint."
+notes = "papers/gravity/gravity-19"
+
+[[find]]
+id = "N86"
+title = "An infinite charged area list survives even when three derivatives of the couplings vanish at infinity."
+use = "Researchers testing gravity inverse problems can exclude divergent second derivatives in the linearised equations as a necessary source of the ambiguity."
+size = "useful"
+results = ["R179"]
+closest = "G19 loses second-derivative control. Cadoni and Pani (1102.3820, Section 5) consider quadratic couplings outside the global bounds. Mohsenvand (2612.01537v2, Section XXIII) has a neutral two-field family with radial instability."
+ours = "We found no earlier single-action example prescribing such a list with a potential floor, bounded positive gauge coefficient and reciprocal, decay through third order, the local tests and the stated mode exclusion."
+search = "full"
+searched = "27 December 2026. Web and full-text arXiv searches, recent papers, references, indexed GitHub and Zenodo. Repeated for derivative decay through third order, bounded fourth derivatives and all-orders conditions. See G20."
+paper = "G20"
+paper_note = "A mathematical construction relying on earlier research drafts. The theory may depend on the prescribed sequence."
+notes = "papers/gravity/gravity-20"
+
+[[find]]
+id = "N101"
+title = "Even a shared local charge response and integrable coupling derivatives of all orders leave infinitely many charged areas."
+use = "Researchers inferring horizon areas can distinguish information supplied by static electric response from the temperature and absolute entropy. A proposed finiteness theorem can be tested against a single analytic action with bounded total variation at every fixed derivative order."
+size = "useful"
+results = ["R180", "R181"]
+closest = "G20 has an unbounded fourth derivative. Mohsenvand (2612.01537v2, Sections XXIII and XXV) has a neutral two-scalar family with radial instability. Promsiri et al. (2302.04654, Section III) read off mass and chemical potential from the planar solutions."
+ours = "We found no earlier example combining the prescribed positive-limit areas, one analytic action with these global bounds, the local tests and the same adjustable charge response. The all-momentum conclusion relies on G16."
+search = "full"
+searched = "27 December 2026. Web and arXiv, related references and citations, recent material and indexed GitHub and Zenodo. Repeated for integrability, fixed-entropy permittivity and identical thermodynamic responses. See G22."
+paper = "G22"
+paper_note = "G22 v2 Sections 13–22 treat the static limit, the coupled energy and the fifth matching direction. Sections 23–27 pass to one action. No specialist review."
+notes = "papers/gravity/gravity-22"
+
+[[find]]
+id = "N102"
+title = "The exact charge response interval and the limits of a spatially uniform test"
+use = "Researchers testing charged brane stability can compare a fixed-area derivative and the horizon slope with necessary inequalities, and test proposed converses on examples with opposing long-wavelength signs."
+size = "useful"
+results = ["R182", "R183"]
+closest = "G15 already gives the thermodynamic determinant and the monotone charge variation. Gladden et al. (2507.21346, 2.41) predict the leading diffusion sign. Maeda et al. (0809.4074, IV.15) have a critical point in another model."
+ours = "We found no earlier example with the full independent signed list under one analytic law, or the same strict two-trial bound including scalar turns. For monotone profiles a bulk trial recovers the thermodynamic threshold directly."
+search = "full"
+searched = "27 December 2026. Isentropic response, scalar turns, correlated stability, canonical energy, charge diffusion, finite momentum and signed susceptibility. Web, arXiv, citations, recent material, indexed GitHub and Zenodo. See G22."
+paper = "G22"
+paper_note = "Sections 3–5, 17 and 28–29 of v2. Physical interpretation depends on the master system and endpoint assumptions. No observational prediction."
+notes = "papers/gravity/gravity-22"
 
 [[find]]
 id = "N68"
@@ -1252,3 +1364,477 @@ searched = "27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE,
 paper = "G23"
 paper_note = "It's section 6 of the paper."
 tell = "Fadel and Vinante (2611.06893) propose measuring a delay in gravity at megahertz rates. No email suggested: the limit depends on what kind of delay it is, and we haven't read their paper in full."
+
+[[find]]
+id = "N96"
+title = "Inside a black hole, radial clocks can agree exactly with exponential cosmic expansion for any chosen finite experiment."
+use = "Relativists testing what redshift, drift, radar and optical distance actually identify can try the explicit example and the static converse."
+size = "useful"
+results = ["R171", "R172"]
+closest = "Generalised Kiselev lapses, the Nariai radial geometry, affine null optics and cosmological drift reconstruction are known. See the D60 comparisons."
+ours = "We found no earlier example in the sources checked combining this asymptotically flat completion, finite interior matching, static converse and wave obstruction."
+search = "light"
+searched = "27 December 2026. D60 PRIOR.md covers arXiv, recent web results and indexed GitHub and Zenodo material. No exhaustive citation census."
+paper = "G24"
+paper_note = "Gravity 24 develops the finite experiments and static converse. R172 remains a separate illustrative note."
+notes = "explorations/horizon-information"
+
+[[find]]
+id = "N97"
+title = "Stability and duration limit how much nested marginal area can accumulate."
+use = "Numerical relativists can use the explicit examples to test horizon finders close to a degenerate root."
+size = "useful"
+results = ["R173"]
+closest = "Booth et al. already have multiple simultaneous marginal spheres. Hsu and Reeb give nested bridges at fixed exterior mass in time-symmetric data."
+ours = "We found no earlier example in the sources checked combining smooth accumulation with these sharp spacing and integrated duration bounds."
+search = "light"
+searched = "27 December 2026. See D60 PRIOR.md on stability, duration, area estimates and dust."
+paper = "maybe"
+paper_note = "Potential short note on sharp bounds, separate from R171. Check generalisations and priority."
+notes = "explorations/horizon-information/nesting.md"
+
+[[find]]
+id = "N98"
+title = "A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole."
+use = "Researchers testing characteristic reconstruction can compare exact affine data with a controlled completion cost."
+size = "small"
+results = ["R174", "R210"]
+closest = "The positive-Λ area bound and the Vaidya metric are established. A single null metric is generally insufficient."
+ours = "We found no earlier example in the sources checked with the same prescribed record and exact mass-rate infimum."
+search = "light"
+searched = "27 December 2026. See D60 events.md on Vaidya, area bounds and flux."
+paper = "G26"
+paper_note = "Gravity 26 includes the exact rate criterion, finite bracket and next term."
+notes = "explorations/horizon-information/events_optimum.md"
+
+[[skip]]
+result = "R175"
+why = "Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases."
+
+[[find]]
+id = "N103"
+title = "A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry."
+use = "Researchers reconstructing matter from spherical geometries can test a proposed scalar and Maxwell source without assuming that either field inherits rotations."
+size = "small"
+results = ["R184"]
+closest = "Smolić studies a single scalar and Barjašić et al. study electromagnetic symmetry inheritance. See scalar.md."
+ours = "We found no earlier example in the sources checked of this mixed pointwise inequality with a saturating solution."
+search = "light"
+searched = "27 December 2026. See scalar.md and PRIOR.md on symmetry inheritance and mixed sources."
+paper = "maybe"
+paper_note = "Could be a lemma in a paper on the clock geometry. Check related Rainich criteria first."
+notes = "explorations/horizon-information/scalar.md"
+
+[[find]]
+id = "N104"
+title = "Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small."
+use = "Relativists can distinguish a local clock match from a match supported by one magnetic theory, then test which observations change under infall."
+size = "useful"
+results = ["R185", "R186", "R187", "R209"]
+closest = "Halilsoy et al. have the lapse. Russo and Townsend supply the causal completion machinery. Wang and Wu give the generalised Vaidya class. See PRIOR.md for the wave results."
+ours = "We found no earlier example in the sources checked combining the sharp clock and vacuum thresholds, the fixed-law realisation and a sharp proper-time loss under infall."
+search = "light"
+searched = "27 December 2026. See D63 in PRIOR.md and the individual notes on magnetic models, Nariai and null pulses."
+paper = "G25"
+paper_note = "Gravity 25 uses the magnetic duration and infall calculations. The conditional radiative result R186 stays separate."
+notes = "explorations/horizon-information/matter.md"
+
+[[find]]
+id = "N105"
+title = "Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family."
+use = "Researchers testing uniform black-hole stability can separate linear amplification at regular points from singular behaviour at a Cauchy horizon."
+size = "useful"
+results = ["R188", "R189"]
+closest = "Bahamonde supplies background equations for angular maps. Dafermos and Shlapentokh-Rothman use translated radiation in Kerr. Kehle and Shlapentokh-Rothman study interior scattering."
+ours = "We found no earlier example in the sources checked of this fixed action, long radial experiment and one-sided compact input yielding this invariant bound without an inner horizon."
+search = "light"
+searched = "27 December 2026. See PRIOR.md, hedgehog.md and incoming.md on angular fields, scattering and blueshift."
+paper = "maybe"
+paper_note = "Gravity 27 tests backreaction for the original long delay. It leaves the retimed gradient open."
+notes = "explorations/horizon-information/incoming.md"
+
+[[find]]
+id = "N109"
+title = "Smooth scalar pulses in a trapped region separate the scales for a large gradient, a mass jump and a measurable tidal kick."
+use = "Researchers testing backreaction can compare a local curvature diagnostic with spherical mass, timing and the response of a falling clock in the same nonlinear solution."
+size = "useful"
+results = ["R195", "R196", "R197"]
+closest = "Crossing null shells have the mass product. Bonanno et al. studied approximate scalar crossflow near a Cauchy horizon. Marolf and Ori analysed short interior shocks. See the comparison in collision.md."
+ours = "We found no earlier example in the sources checked that controls the two smooth pulse scales, dependence on gap mass and opposite radial kicks at fixed limiting mass in this single-horizon background family."
+search = "light"
+searched = "27 December 2026. See PRIOR.md and the D70 notes on crossflow, mass inflation, geodesic deviation and shock heating."
+paper = "maybe"
+paper_note = "Gravity 27 controls the long delay from one exterior. These interior pulse data remain a separate comparison."
+notes = "explorations/horizon-information/collision.md"
+
+[[find]]
+id = "N110"
+title = "Finite radius measurements on one ray give a sharp cost for repeated defocusing."
+use = "Researchers studying repeated bounces can test proposed radius records without inferring endpoint slopes or counting coordinate horizons."
+size = "small"
+results = ["R198"]
+closest = "Dmitruk and Samylovskiy solve the capped one-sided problem for a rocket under quadratic drag. The focusing equation and the need for negative null convergence are known."
+ours = "We found no earlier example in the sources checked of the sharp repeated radius-ratio estimate with arbitrary slopes, unequal intervals and a smooth geometric limit."
+search = "light"
+searched = "27 December 2026. See reversal.md for the searches in geometry, integral inequalities and optimal control."
+paper = "maybe"
+paper_note = "A geometric application of known control theory. Check the literature on signed potentials before treating the application as distinct."
+notes = "explorations/horizon-information/reversal.md"
+
+[[find]]
+id = "N111"
+title = "Even matching both light directions and a spherical wave equation can hide trapping below a sharp width."
+use = "Researchers inferring spacetime from clocks can check whether adding local optics and a radial wave potential makes the sign of the sphere expansion identifiable."
+size = "useful"
+results = ["R199"]
+closest = "Aldrovandi et al. and the Killing field identity of He et al. imply the exact compatibility restriction. De Sitter cores and angular deficits are established."
+ours = "We found no earlier example in the sources checked combining this restricted experiment with a sharp final laboratory width, a finite-error obstruction and an exterior completion."
+search = "light"
+searched = "27 December 2026. See PRIOR.md and equivalence.md on conformal frames, warps, de Sitter regions, optical degeneracy and wave propagation."
+paper = "G24"
+paper_note = "Gravity 24 treats the width test together with R171. Gravity 28 examines calibrated physical signals."
+notes = "explorations/horizon-information/equivalence.md"
+
+[[skip]]
+result = "R200"
+why = "The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find."
+
+[[find]]
+id = "N78"
+title = "A growing number of samples in a fixed smooth detector need not suppress the noise in a recursive causal-set wave."
+size = "useful"
+results = ["R142", "R143"]
+use = "People designing discrete wave operators can test a sampled inverse before relying on its average."
+closest = "Sorkin (gr-qc/0703099, p. 10) raises averaging. G13 v4 covers a point receiver. The mean limits in Johnston (0806.3083) and X, Dowker and Surya (1701.07212) involve different rules."
+ours = "Two signed sampled windows, including fixed smooth pulses as density increases, using tilted projections and a transverse bend. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. See explorations/finite-detectors/PRIOR.md and CONTINUUM-PRIOR.md, including gaps in Zenodo coverage."
+paper = "worth writing"
+paper_note = "Lead with the fixed experiment and give the direct link control."
+tell = "Relevant to authors testing smeared causal-set inverses. Check R124 and the one-bend transfer with a specialist before suggesting outreach."
+
+[[find]]
+id = "N79"
+title = "A finite source and detector give a critical Poisson law for direct links."
+size = "useful"
+results = ["R145"]
+use = "People testing massless scalar propagation can distinguish a reliable signal from a mean carried by rare links."
+closest = "Dowker, Henson and Sorkin (1009.3058) anticipate signal loss. Tsilioukas et al. (2612.35925, eq. 25) have the shell factor at one observer. General Palm approximation is known."
+ours = "An error bound for two sampled spacetime volumes, including shared endpoints, the marked limit and the exact recovery criterion for nonzero signals. We found no earlier example of the combination."
+search = "full"
+searched = "27 December 2026. Direct propagation, pair processes, Poisson approximation and empty intervals, with sources and access limits in finite-detectors/PRIOR.md."
+paper = "worth writing"
+paper_note = "A control for the recursive result. The qualitative cut-out is already known."
+
+[[find]]
+id = "N80"
+title = "A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable."
+size = "useful"
+results = ["R146"]
+use = "Bell-game designers can reject proposals that need too little entropy in either setting."
+closest = "F02 covers independence. Massar and Pironio (quant-ph/0210103) guess a setting with missed detections. Sutter et al. (1604.03023) give the recovery inequality."
+ours = "An explicit cost in mutual information and in both conditional entropies at a prescribed evidence level, including mixed states. We found no earlier example of these joint requirements."
+search = "full"
+searched = "27 December 2026. Statistical strength, input dependence, compression and relative entropy on arXiv, the web, indexed GitHub and Zenodo results. See bell-settings/PRIOR.md."
+paper = "worth writing"
+paper_note = "A short companion to F02. Include the finite-size ceiling from the published white-noise model."
+
+[[skip]]
+result = "R144"
+why = "Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed."
+
+[[write]]
+title = "How do fixed weights and direct links compare with the G21 detector?"
+finds = ["N78", "N79"]
+why = "G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus."
+needs = "Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional."
+
+[[write]]
+title = "How much randomness does a Bell test need?"
+finds = ["N80"]
+why = "The two complementary lower bounds quantify the setting cost between the F01 and F02 cases."
+needs = "Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions."
+
+[[find]]
+id = "N81"
+title = "One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases."
+size = "useful"
+results = ["R147", "R148", "R149"]
+use = "Causal-set researchers can choose a density-dependent smoothing rule with a convergence guarantee and separate a mean-square test from a typical measurement."
+closest = "Sorkin (gr-qc/0703099) asks about the noise. Aslanbeigi et al. (1403.1622) give smearing. Canli studies a single application, the action and the mean inverse. G13 treats point growth at fixed weights."
+ours = "One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed."
+paper = "G21"
+paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
+tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach."
+
+[[find]]
+id = "N84"
+title = "A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors."
+size = "useful"
+results = ["R152", "R153", "R154"]
+use = "Researchers testing scalar propagation on a causal set can distinguish a harmless rare-event explanation from a failure on almost all samples. They can choose a smoothing schedule with a guarantee for a fixed smooth detector."
+closest = "N81 gives the mean-square transition and one sufficient escape range. G13 treats fixed weights. Work by Canli on single-application fluctuations and earlier estimates for direct links use different observables."
+ours = "A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material."
+paper = "G21"
+paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
+tell = "Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact."
+
+[[find]]
+id = "N87"
+title = "One smooth detector has a sharp threshold with a Gaussian transition on a random spacetime."
+size = "useful"
+results = ["R158", "R159"]
+use = "Researchers can distinguish typical propagation failure from rare samples and compare smoothing schedules in a model where the mean wave stays correct throughout."
+closest = "G13 identifies growth for point sources in a different order of limits. Pitchford's two-dimensional action has its own Gaussian threshold. Bai's public metadata describes response thinning and finite detectors."
+ours = "A relative variance asymptotic with a signed endpoint integral, an additive o(1) crossing and a Gaussian limit for the whole sampled inverse in one joint limit. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR.md for the comparison, final search and access limits."
+paper = "G21"
+paper_note = "One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band."
+tell = "Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material."
+
+[[find]]
+id = "N88"
+title = "How often interval counts and exact volume give different verdicts on the same wave"
+size = "useful"
+results = ["R160"]
+use = "Researchers can isolate the extra noise of intrinsic interval weights on a fixed sample. Four coupled solves give a cancellation test without fitting the absolute noise scale."
+closest = "Kaneko compares weight rules numerically in a different initial-layer experiment. G13 concerns point growth. Bai's public description covers thinning and response information."
+ours = "We found no earlier example of this joint Gaussian quadratic for the two sampled windows. It predicts which samples pass and sets a variance floor in this family of linear combinations."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for the comparison and access limits."
+paper = "G21"
+paper_note = "Version 2, Section 9. The reference implementation is for supplied small configurations only."
+tell = "Relevant to Kaneko's numerical comparison. M04 already concerns G13. Hold any follow-up pending review."
+
+[[find]]
+id = "N89"
+title = "Two detector shapes can fall on opposite sides of the same smearing schedule"
+size = "useful"
+results = ["R161"]
+use = "A simulation can hold the centre separation and coordinate widths fixed while testing whether the longest available proper time predicts recovery."
+closest = "Flat windows in G21 v1, known random-flight limits and known curvature dependence of ordinary convex overlap."
+ours = "We found no earlier example for this inverse of the positive-curvature law and relative overlap factor. It changes the leading proper time and the size of the correction."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md."
+paper = "G21"
+paper_note = "Version 2, Section 8. The pulses have distinct continuum targets."
+tell = "Useful to designers of finite-source simulations. No additional contact proposed."
+
+[[find]]
+id = "N90"
+title = "A finite test for one propagation error and a warning about the asymptotic crossing"
+size = "useful"
+results = ["R162", "R163"]
+use = "A researcher can check radial truncation without a full sprinkling and rule out misleading simulation targets before committing compute."
+closest = "Random-flight conditioning, renewal limits and scalar saddle estimates are established. G21 v1 gives the limiting curve without finite error control."
+ours = "We found no earlier example for this observable of a bound for the radial loss with its leading coefficient or an interval test of the inversion error. The full finite detector remains open."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for the conditional calculation and prior comparisons."
+paper = "G21"
+paper_note = "Version 2, Section 10. The resource lower bound applies only to the stated direct test."
+tell = "For researchers planning simulations. No outreach proposed."
+
+[[find]]
+id = "N106"
+title = "An interval-count penalty is visible even on small samples of the full wave detector"
+size = "useful"
+results = ["R190", "R191", "R192"]
+use = "Simulation authors can test the actual signed recursion at feasible point counts, reproduce a bounded comparison and exclude an interval of smearing scales for a unit crossing."
+closest = "Kaneko already compared count and volume rules in a different experiment. Overlapping intervals, shared endpoints, Riesz convolutions and diamond antichains have established uses."
+ours = "We found no earlier example for this inverse of a finite variance ratio bound, a certified interval with no crossing and a reproducible matched test using both sampled windows."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md and the linked earlier comparisons."
+paper = "G21"
+paper_note = "Version 3, Section 12. The finite trials do not test the transition law."
+tell = "Useful for researchers comparing causal-set propagators. M04 concerns G13. Hold further outreach pending review."
+
+[[find]]
+id = "N107"
+title = "A quarter turn can reverse detector recovery at fixed longest proper time"
+size = "useful"
+results = ["R193"]
+use = "One can isolate the role of geometric overlap from the exponential rate by turning the receiver without moving the centres."
+closest = "Known finite-type cap estimates and Gaussian beam overlaps have related angular scalings. N89 changes the longest proper time as well as the overlap."
+ours = "We found no earlier example of this relative overlap calculation for the full inverse or its paired recovery and escape example. The crossover is uniform down to angles of order X^(−1/4)."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md on quartic tips and rotation."
+paper = "G21"
+paper_note = "Version 3, Section 9. Turning both windows together instead motivates N108."
+tell = "For researchers choosing finite pulse shapes. No further outreach proposed."
+
+[[find]]
+id = "N108"
+title = "Many orientations on one sprinkling recover the same signal when a single orientation fails"
+size = "useful"
+results = ["R194"]
+use = "A simulation can keep the same vertices, interval counts and target, average paired orientations, and use the covariance law to choose a grid near the point of diminishing returns."
+closest = "Group averaging is classical. Symmetry-related lattice estimators include correlation sums, and thin-tube angular overlaps have logarithmic costs. None of these alone fixes the covariance of the signed inverse."
+ours = "We found no earlier example of this angular covariance coefficient, grid law and resulting recovery schedule for the specified two-window detector."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and angular comparison and limits of the search."
+paper = "G21"
+paper_note = "Version 3, Sections 9 and 10. The co-rotation result is the main practical extension. Its finite-density performance remains open."
+tell = "Of possible use to researchers testing fluctuations on individual causal sets. Seek independent assessment before considering a separate follow-up to M04."
+
+[[skip]]
+result = "R201"
+why = "Finite benchmark of R194. The bounded coherence statistic is established and the empirical variance ratio has no bound on unseen tails."
+
+[[find]]
+id = "N112"
+title = "A finite scale where the full cube noise must cross one"
+size = "small"
+results = ["R202"]
+use = "Separates an explicit existence statement from extrapolation of the limiting curve. Run ratios allow many insertions without accumulating a prohibitive absolute cancellation error."
+closest = "D49 used alternating paths asymptotically. Polymer partition estimates already control signed runs by ratios."
+ours = "We found no earlier example of this explicit sufficient T and bound in X for the complete count inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on near-null paths and signed runs."
+paper = "G21"
+paper_note = "Version 4, Section 15. The interval is much too wide to calibrate a simulation."
+tell = "For work on finite causal-set fluctuations. No separate contact planned."
+
+[[find]]
+id = "N113"
+title = "A directional component stays measurable after the ordinary angular mean fails"
+size = "useful"
+results = ["R203"]
+use = "Recover a specified lab response without discarding directional information. A second receiver weighting uses already computed fields and avoids the leading variance penalty of scalar demodulation."
+closest = "Fourier demodulation, group averages and constrained linear estimators are established. The unweighted co-rotation in R194 incurs a logarithmic cost."
+ours = "We found no earlier example of this noise coefficient, removal of the logarithm and later crossing for a co-rotating quadrupole of the same inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on directional response and angular localisation."
+paper = "G21"
+paper_note = "Version 4, Section 16. The delayed loss concerns the quadrupole itself."
+tell = "For researchers choosing detector responses. Include in a review of the combined paper."
+
+[[find]]
+id = "N114"
+title = "A change visible in the points can leave wave thresholds unchanged"
+size = "useful"
+results = ["R204"]
+use = "Distinguishes a change in the measurement from weak inhomogeneity of the point process. Identifies a range where the whole geometry and a scalar wave threshold have different detection power."
+closest = "Poisson perturbation, affine composition bounds and tests losing power under alternatives are known. The nominal detector result alone gives no moment transfer."
+ours = "We found no earlier example for the full inverse of the variance, normal and absolute mean bounds for these growing scores."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on local alternatives, composition norms and growing scores."
+paper = "G21"
+paper_note = "Version 4, Section 17. The statement concerns threshold tests on the standardised scalar."
+tell = "For researchers modelling inhomogeneous sprinklings. No separate contact planned."
+
+[[find]]
+id = "N115"
+title = "How much all the angles can save on a finite sample"
+size = "useful"
+results = ["R205", "R206"]
+use = "For one feasible detector setting, evaluate two perpendicular pairs before spending time on finer grids. The signed covariance sampler controls rare paths and can be compared with ordinary sampling."
+closest = "Poisson insertion, shared-vertex decompositions of two polymer paths, group projection and bounded product tests all have precedents. R201 only estimated the variance ratio."
+ours = "We found no earlier example of this bounded path-pair estimator for the complete count inverse or the all-count angular residual bound. Together they exclude the proposed 10% saving in this class at 99% confidence."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for signed path and sampling comparisons."
+paper = "G21"
+paper_note = "Version 5, Section 14. The computer-assisted residual bound is separate from the confidence calculation."
+tell = "For researchers simulating fluctuations of signed inverses on one point set. Retain for specialist review."
+
+[[find]]
+id = "N116"
+title = "A stability range for smooth changes in sprinkling density"
+size = "useful"
+results = ["R207"]
+use = "Separate the power of a point-pattern test from the robustness of the wave threshold, even when the full sample readily distinguishes the two intensities."
+closest = "Thinning couplings and perturbations of Poisson expectations are established. R204 controls sublogarithmic score energy without fixed smoothness."
+ours = "We found no earlier example of the polynomial stability range for this full causal-set inverse at fixed nominal calibration. The homogeneous rescaling is a direct control calculation."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for intensity and common-noise comparisons."
+paper = "G21"
+paper_note = "Version 5, Section 17. The sharp scale of a spatially varying response remains open."
+tell = "For work on inhomogeneous sprinklings. No separate contact planned."
+
+[[find]]
+id = "N121"
+title = "A wider stability range for a directional density change"
+size = "useful"
+results = ["R216"]
+use = "Check how much spatial nonuniformity a cube wave detector can tolerate near its noise transition while keeping its nominal calibration."
+closest = "R207 gives a smaller range for general smooth profiles. Quadratic diamond moments and Poisson perturbation formulae are established."
+ours = "We found no earlier example of this inverse-logarithmic stability range for a transverse quadrupole in the sampled full inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR80.md."
+paper = "G21"
+paper_note = "Candidate extension after version 5. The first nonzero quadrupole response remains open."
+tell = "Potential use in nonuniform sprinkling simulations. Await the response calculation and specialist review."
+
+[[find]]
+id = "N117"
+title = "A sharp static bound survives uncertainty in drift and frequency."
+use = "Optical reconstruction researchers can bound accumulated focusing without differentiating the distance data."
+size = "small"
+results = ["R208"]
+closest = "Uzan et al. and Araújo and Stoeger study drift reconstruction in cosmology. The affine optical identity is standard."
+ours = "We found no earlier example in the sources checked of this sharp static lower envelope with unknown affine cut positions."
+search = "light"
+searched = "27 December 2026. See manuscripts/signals/search.md and precision.md in the horizon exploration for comparisons and limits."
+paper = "no"
+paper_note = "A companion to Gravity 24. It assumes continuous control of the drift envelope."
+notes = "explorations/horizon-information/precision.md"
+
+[[find]]
+id = "N118"
+title = "The mass generated by an earlier signal limits how long a later one can wait in a trapped region."
+use = "Researchers studying the breakdown of linear blueshift predictions can test whether the assumed meeting time is dynamically accessible."
+size = "useful"
+results = ["R211"]
+closest = "Dafermos and Rodnianski give redshift and flux estimates. Related linear reflection and scalar crossflow calculations are compared in the paper."
+ours = "We found no earlier example in the sources checked of the return-flux estimate and the resulting advanced-time bound in the single-horizon angular family."
+search = "light"
+searched = "27 December 2026. See manuscripts/pulses/search.md in the horizon exploration for comparisons and limits."
+paper = "G27"
+paper_note = "The timing obstruction is conditional on the preparation and region. Retimed encounters remain open."
+notes = "explorations/horizon-information/manuscripts/pulses/search.md"
+
+[[find]]
+id = "N119"
+title = "The minimum scalar fraction absorbed by a Schwarzschild hole has two different long-window constants."
+use = "Researchers comparing dynamical accretion with scattering can test an energy fraction at a common advanced-time cutoff and distinguish two incident endpoint conditions."
+size = "useful"
+results = ["R212","R215"]
+closest = "Das et al. study low-frequency absorption and Boonserm and Visser bound frequency transmission. Guzmán and Lora-Clavijo simulate spherical accretion."
+ours = "We found no earlier example in the sources checked of the nonlinear same-cutoff comparison with a linear inverse operator and the two sharp constants under an incident energy ceiling."
+search = "light"
+searched = "27 December 2026. See manuscripts/pulses/search.md in the horizon exploration for comparisons and limits."
+paper = "G27"
+paper_note = "The infima allow arbitrarily small inputs. The two endpoint conventions and the fixed-energy question must remain separate."
+notes = "explorations/horizon-information/manuscripts/pulses/search.md"
+
+[[find]]
+id = "N120"
+title = "Two calibrated readings recover both null expansions with matching worst-case noise orders."
+use = "Inverse-problem researchers can test exactly what physical wave values add to optical and reduced wave coefficients at a marked sphere."
+size = "useful"
+results = ["R213","R214"]
+closest = "Dafermos gives the radial scalar equation. Stefanov and Yang treat boundary maps. Seeber and Haimovich study optimal differentiation."
+ours = "We found no earlier example in the sources checked of the two-input recovery estimates together with adaptive lower examples obeying dominant energy and a common null record."
+search = "light"
+searched = "27 December 2026. See manuscripts/signals/search.md in the horizon exploration for comparisons and limits."
+paper = "G28"
+paper_note = "The synthesis supplies its own result for a common local class. Source preparation from a single exterior remains open."
+notes = "explorations/horizon-information/manuscripts/signals/search.md"
+
+[[find]]
+id = "N122"
+title = "Wave fluctuations reveal which transverse axis is denser"
+size = "useful"
+results = ["R217", "R218"]
+use = "Researchers simulating propagation on nonuniform causal sets can predict the scale at which a transverse density change alters noise, and compare weighted readings from one evolution."
+closest = "Renewal perturbations, Gaussian classification by variance and isometry for disjoint gains have established precedents. R207 gives an exact control for constant density."
+ours = "We found no earlier example of the joint transverse response law for this sampled inverse or the associated sharp sign comparison for exchange-invariant receiver spans."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and PRIOR80.md."
+paper = "G21"
+paper_note = "Version 6, Section 18. The Gaussian design is an application of the joint law."
+tell = "Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation."

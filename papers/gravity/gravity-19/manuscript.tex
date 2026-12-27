@@ -1,0 +1,60 @@
+\input{style}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 19\quad / \quad RESEARCH DRAFT}
+\vspace{9mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Bounded forces and\\charged horizons\par}
+\vspace{3mm}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}Infinitely many areas at fixed thermodynamic inputs\\and a constraint on their limiting value\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\subsection*{Abstract}
+Can the same mass density, charge density and chemical potential belong to infinitely many charged planar horizons when the scalar force is bounded and the Maxwell coefficient stays between two positive constants? We give a construction in four-dimensional Einstein--Maxwell gravity with one neutral scalar and a scalar potential bounded below.
+
+One analytic action realises a prescribed sequence of different area densities approaching a positive value. The potential, Maxwell coefficient and reciprocal coefficient all approach finite limits at large field magnitude. Their first derivatives tend to zero. Each exterior passes a homogeneous scalar energy test and has a positive local energy Hessian. Under the mode hypotheses of Gravity 16, a modified energy estimate excludes exponentially growing Fourier modes at every real wave number.
+
+There is a restriction on how this can happen. If the limiting neutral scalar runs to infinity and the reciprocal coefficient settles to a constant on that ray, the field equations fix the limiting horizon area and require a precise relation between the two limiting couplings. We prove this even when the individual charged profiles can turn, subject to the full homogeneous test.
+
+\take{\textbf{An example in boundary units.}\quad Choose $L=\sqrt{12/5}$ and $L_j=L-(L-1)2^{-j}$ for $j\ge1$. Then the Maxwell coefficient tends back to its vacuum value of one. The areas decrease towards $5/12$ and the potential tends to $-72/5$. The temperatures differ. The construction does not require any member exactly at the limiting area.}
+
+\subsection*{Scope}
+The action is specially chosen for the list. We use the shooting and stability arguments of earlier research drafts. This is a conditional mathematical result pending outside specialist review. We make no claim about nonlinear stability or global thermodynamic preference.
+
+\newpage
+\section{The question at fixed thermodynamic data}\label{setup}
+Take unit AdS radius, $A_G=16\pi G_4$, two planar spatial coordinates and action
+\[
+ I=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}\,
+ \left[R_{\rm sc}-\tfrac12(\partial\phi)^2-U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\D^4x .
+\]
+Use $\D s^2=b^{-2}[-f\D t^2+\D b^2/(q^2f)+\D\mathbf x^2]$ and $A_t=(C-g)/Q$. Set $K=1/Z$, $p=\phi_b$, $e=bp$, $u=e^2/4$, $v=qf$, $R=b^3/q$ and $\dot X=b\,\D X/\D b$ on background functions. For electric flux $Q$ the equations are
+\begin{align*}
+ \dot q&=uq,\quad \dot f=-RC,\quad C_b=-Q^2 K/q,\\
+ X&=U+Q^2 b^4 K/2=2q^2 f(u-3)-2qb^3C,\\
+ b^2q^2 f p_b&=X_\phi-b(q^2 f+X/2)p .
+\end{align*}
+Assume real analytic $U,Z$, with $Z>0$, $U=-6-\phi^2+O(\phi^4)$ and $Z=1+O(\phi^2)$. At zero take $q=f=1$, $C=C_0$ and $\phi=\alpha b+O(b^3)$, with fixed flat boundary and electric sources. This is dimension-one quantisation without cubic deformation. Take a smooth exterior with $q>0$, $f>0$ up to its first simple zero $h$ and $g=C(h)>0$.
+
+\take{\textbf{Construction theorem.}\quad Prescribe $1<L_1<L_2<\cdots\to L<\infty$. Set $h_\infty=(12L/5)^{1/3}$ and $\kappa=L/h_\infty$. One pair of even entire $U,Z$ admits a sequence with $p>0$,
+\[
+ C_0=2,\quad Q=g=1,\qquad h_j^3=12L_j/5,\qquad H_j=h_j^{-2}\downarrow h_\infty^{-2}>0 .
+\]
+On the whole real field line $-6L^2\le U\le-2$ and $Z,K$ are bounded above and away from zero. As $|\phi|\to\infty$,
+\[
+ U\to-6L^2,\qquad K\to\kappa,\qquad U_\phi,K_\phi,Z_\phi\to0 .
+\]
+Each member has nonnegative homogeneous scalar form and positive definite local energy Hessian in entropy and charge density. Subject to the mode assumptions of Gravity 16, no source-free ingoing Fourier mode grows exponentially at any real wave number.}
+
+Here $A_G\varepsilon_{\rm mass}=2C_0/3$, $A_G\rho_{\rm charge}=Q$, $\mu=(C_0-g)/Q$, $4\pi T_{\rm H}=gh^2$ and $A_G s_{\rm entropy}=4\pi H$. Additional solutions are allowed. Temperature would identify the area directly.
+
+The example in Gravity 17 has unbounded $U_\phi,K$. Sections~\ref{joins}--\ref{ray} change the electric profile and the stability proof to remove both divergences. Sections~\ref{necessary}--\ref{limit} give a separate necessary condition.
+\input{profile}
+\input{barrier}
+\input{modes}
+\input{law}
+\input{plateau}
+\input{context}
+\end{document}

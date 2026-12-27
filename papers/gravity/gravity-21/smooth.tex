@@ -1,0 +1,47 @@
+\subsection{How much further does stability extend for smooth profiles?}
+For fixed $g_0$ smooth near the hull, take $g=a g_0$. We may allow
+$|a|\le L^{1-\delta}$ for any fixed $0<\delta<1$.
+
+\defn{Smooth comparison.}
+Put $U=|a|/(LT^2)$. For the nominal and changed readings $S,S'$ in
+the logarithmic band with means $\mu,\mu'$, there is a coupling with
+\begin{align*}
+ |\mu'-\mu| &\le C U T,\\
+ \|(S'-\mu')-(S-\mu)\|_2
+    &\le L^{-1+o(1)} e^{\gamma X}(U L^2+\sqrt U).
+\end{align*}
+With the appropriate boost and rate for each geometry, both errors are small compared with the nominal standard deviation $L^{-1+o(1)}e^{\gamma X}$. Hence the nominally standardised Gaussian limit and its first two moments persist.
+
+\paragraph{Proof outline.}
+Share points by thinning one marked Poisson process at levels one
+and $1+u(x)$. The indicator difference costs $O(\sqrt U)$ in the
+mark norm. In smearing coordinates the ordinary step operator $K$
+changes to $K_u$, replacing the argument $V$ of $k$ by the integral
+of $1+u$ over the same diamond. An ordinary vertex now contributes a
+factor $m=1+u$. For $P=(I-K)^{-1}$ the perturbed inverse is
+\[
+ (I-K_um)^{-1}=[I-P(K_um-K)]^{-1}P .
+\]
+The linear diamond change is a one-mark count operator integrated
+against $u$. Fourier expansion of the smooth profile and the
+single-mark envelope bound its propagated norm by
+$O(UL^2\log(2L))$. The quadratic remainder costs $O(U^2L^4)$.
+These errors stay below the inverse logarithmic gap in the damped
+visit norm. Telescoping the operator products therefore compares all
+orders with at most logarithmic losses. For the mean, freeze the profile
+at the output. The two vanishing radial moments cancel the first two
+terms of the displacement expansion. The
+\src{DENSITY}{smooth perturbation proof} gives the remainder and
+terminal estimates, including changes to both sampled endpoints.
+
+\subsection{A calibration change that shifts the transition}
+For a spatially constant multiplier $m$ there is an exact comparison.
+Use $\rho'=m\rho$, $h'=m^{-1/4}h$. Then $\eps$ is unchanged, so all
+count weights agree on the same points. Only the prefactor differs,
+giving $S'=m^{3/2}S_{\rm hom}(m^{1/4}T,L)$. For $m=1+b/X$ with fixed
+real $b$ it follows that
+\[
+ \frac{\sd S'}{\sd S}\longrightarrow e^{\gamma b/4},\qquad
+ \mu'-\mu=\frac{3b S_0}{2X}+O(X^{-2}+T^{-2}).
+\]
+The effective $X$ is $X+b/4+O(1/X)$. At bounded offsets the face integrals have ratios tending to one. Thus the cube variance at $X=X_*(T)+s$ tends to $e^{2\gamma(s+b/4)}$.

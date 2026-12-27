@@ -182,14 +182,23 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
 | [D31 · Does noise break up a bound state on a typical random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
-| [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
-| [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
+| [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](DIRECTIONS.md#d68) 🌱 Ours | Not linked to one yet |
+| [D69 · Can a marginal charged brane pass the full longitudinal energy test?](DIRECTIONS.md#d69) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
 | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](DIRECTIONS.md#d89) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
+| [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
+| [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
+| [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](DIRECTIONS.md#d81) 🌱 Ours | Not linked to one yet |
+| [D82 · Can one exterior supply the two independent probes for a trapping test?](DIRECTIONS.md#d82) 🌱 Ours | Not linked to one yet |
+| [D83 · Can a retimed pulse still produce a large interior gradient?](DIRECTIONS.md#d83) 🌱 Ours | Not linked to one yet |
+| [D84 · Can one fixed matter theory hide the sign of trapping?](DIRECTIONS.md#d84) 🌱 Ours | Not linked to one yet |
+| [D85 · What do a few uncertain horizon areas tell us about future accretion?](DIRECTIONS.md#d85) 🌱 Ours | Not linked to one yet |
+| [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
+| [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

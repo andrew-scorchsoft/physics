@@ -1,0 +1,164 @@
+\section{When the shape changes the answer}\label{sec:shape}
+
+Keep the same centres and unit coordinate widths. Replace each cube by a
+Euclidean four-ball of radius $1/2$ in the laboratory. Take
+$J(x)=\exp[-\log^2(1/4-|x|_E^2)]$ inside the ball, extend by zero and translate by
+$c=(R,R,0,0)$ for $W$. The light cone still meets both interiors, so the
+continuum reading is positive.
+
+\paragraph{A test on the same sample.}
+At $R=4$ and $X=0.22\log T$, the ball reading converges in probability to
+its own continuum value while the cube reading escapes every bounded
+interval. Both conclusions hold together on one sprinkling by the union
+bound. The two pulses measure different averages. Even dividing each by
+its own continuum signal leaves this distinction intact.
+
+\subsection{Geometry of the longest path}
+Boost along axis one at speed $\beta$ given by
+\[
+ R(1-\beta)=\frac{2\beta}{\sqrt{1+\beta^2}},\qquad
+ \Gamma=(1-\beta^2)^{-1/2},\qquad H=\Gamma\sqrt{1+\beta^2}.
+\]
+The two sides move strictly in opposite directions and meet in $(0,1)$.
+Boosted time is the Euclidean product with $n=\Gamma(1,-\beta,0,0)$.
+The earliest source and latest receiver are $-n/(2H)$ and $c+n/(2H)$.
+Their boosted spatial separation vanishes by the equation for $\beta$.
+Thus their time span $D=\Gamma R(1-\beta)+H$ is the maximum proper time.
+At $R=4$ it is about $3.388826$. Even the time span in a trial boost
+of speed $0.7$ gives $D\le(1.2+\sqrt{1.49})/\sqrt{0.51}<3.4$.
+Hence $0.22\lambda_*D<1<0.22\lambda_*\cdot4$, proving the comparison
+once the following result is established.
+
+\subsection{A formula for curved boundaries}
+Take smooth compact pulses separated by a positive time gap in the laboratory.
+In the rest frame of a longest future timelike separation $D$, suppose its
+ends are the unique earliest source and latest receiver. Use local window
+coordinates $(t,\mathbf z)$ from each tip, reversing all axes at the receiver.
+For $i=J,W$ suppose the interior near the tip has smooth boundary and the form
+\[
+ t>g_i(\mathbf z)=\tfrac12\mathbf z^{\mathsf T}P_i\mathbf z+O(|\mathbf z|^3),
+ \qquad P_i>0 .
+\]
+There let the pulse be $A_i\exp[-\log^2\Psi_i]$, with smooth real amplitude
+$A_i$ nonzero at the tip and smooth $\Psi_i$ positive inside, zero on the
+boundary and $b_i=\partial_t\Psi_i(0)>0$. Put $\gamma=\lambda_*D$ and
+\[
+ \begin{aligned}
+ a_i&=\lambda_*/b_i,&
+ Q_i&=\frac{|A_i(0)|^2}{b_i}\frac{(\pi/\lambda_*)^{3/2}}{\sqrt{\det P_i}},
+ &\Sigma_i&=(2\lambda_*P_i)^{-1},\\
+ V_D&=\tfrac{D}{2\lambda_*}I_3+\Sigma_J+\Sigma_W,&
+ B_D&=\frac{\lambda_*}{(2\pi)^{3/2}\sqrt{\det V_D}},
+ &K_c&=\kappa C_0^2m\sqrt{Q_JQ_W B_D}.
+ \end{aligned}
+\]
+For the balls, the defining function in either local frame is
+$t/H-|(\Gamma(t+\beta z_1),\Gamma(z_1+\beta t),z_2,z_3)|_E^2$.
+Thus $b_i=1/H$, $P_i=2H\,\operatorname{diag}(H^2,1,1)$ and $A_i=1$.
+
+\defn{Theorem 3 (positive curvature).}
+Set $C(X)=K_c\sqrt{I(a_J,X)I(a_W,X)}$. Throughout the logarithmic band,
+\begin{equation}\label{eq:curved}
+ \sigma_T(X)\sim\frac{e^{\gamma X} C(X)}{T X^{13/4}},
+ \qquad (S-\E S)/\sigma_T(X)\Rightarrow\mathcal N(0,1).
+\end{equation}
+For large $T$ the unique unit crossing satisfies, with $x=(\log T)/\gamma$
+and $u=\log\log T$,
+\begin{equation}\label{eq:curvedcentre}
+ X_*=x+\frac{\tfrac{13}4\log x-\log C(x)}{\gamma}+o(1),
+ \qquad \gamma X_*=\log T+2(u-\log u)^2+O(u).
+\end{equation}
+The probability conclusions of Theorem~2 hold within this band.
+
+\subsection{Why three Gaussian densities enter}
+The squared tilted pulse now spreads over the same spatial scale as the
+middle of the chain in \emph{all three} directions. We give the argument
+here, with additional bounds in the \src{ROUNDED}{curved-window supplement}.
+
+\paragraph{The two tips.}
+Equation \eqref{eq:reduction} still holds. The boosted time projections
+can overlap, but all contributing marks lie between the tips in time.
+Disjointness removes contacts and only causally related vertices need be
+ordered. The tilted inputs on full space retain the polynomial derivative
+bounds in Section~\ref{sec:reduction} since both local times are nonnegative
+on their respective supports.
+
+Write $N_i$ for the tilted $L^2$ norm in smearing units. Under the normalised
+squared pulse, in local window coordinates,
+\[
+ N_i^2\sim T^4 X^{-3/2}Q_i I(a_i,X),\qquad
+ \sqrt X\,\mathbf z\Rightarrow\mathcal N(0,\Sigma_i),\qquad
+ t=O_{\Pr}(\log X/X).
+\]
+Indeed with $d=\Psi_i$ we have $t=g_i+d/b_i+O(d|\mathbf z|+d^2)$ and
+$\partial_dt\to1/b_i$. Since $t\gtrsim d+|\mathbf z|^2$ near the tip and
+is bounded below away from it, we can restrict to $Xd\le\log^3 X$ and
+$\sqrt X|\mathbf z|\le\log^2 X$ at exponentially small cost in $\log^3 X$.
+On this set the exponent from the squared tilt is
+$-\lambda_* X\mathbf z^{\mathsf T}P_i\mathbf z-2a_iXd+o(1)$.
+Replacing $\log^2 d$ by $\log^2(d(1-d))$ costs $o(1)$ in the exponent.
+Gaussian integration and \eqref{eq:saddle} prove the assertions.
+
+For the frequency bound write the local tilted pulse as $f e^{-U}$,
+with $f$ the smoothly cut off amplitude and
+$U=\log^2 d+\lambda_LXt$. Integration by parts in window units gives
+\[
+ 2\int|\nabla(f e^{-U})|^2=
+ \int (|\nabla f|^2-f\Delta f+f^2\Delta U)e^{-2U}.
+\]
+The linear tilt drops out. The weighted saddle estimate of
+Section~\ref{sec:profile} bounds the average of
+$|\Delta U|\lesssim(1+|\log d|)d^{-2}$ by $O(X^2/\log X)$.
+The cutoff errors away from the tip decay exponentially in $X$.
+Thus in smearing units $L\|\nabla J_*\|_2\lesssim N_J/\sqrt{\log X}$,
+and likewise at the receiver. The multiplier argument proves
+\eqref{eq:profile} for $\alpha=0$, which suffices here.
+
+\paragraph{The middle.}
+In $v$ retain the terms with $n\ge12$ and call their sum $v_{\ge12}$.
+Uniformly on $DT/2\le d^0\le DT$ we have $L^2X^{3/2}v_{\ge12}(d)=O(1)$.
+If $d^0/T\to D$ and $\mathbf d/(L\sqrt X)\to\eta$, then
+\[
+ L^2X^{3/2}v_{\ge12}(d)\longrightarrow
+ G_D(\eta)=\lambda_*\left(\frac{\lambda_*}{\pi D}\right)^{3/2}
+                         e^{-\lambda_*|\eta|^2/D}.
+\]
+Indeed $L^2v_{\ge12}(d)=\sum_{n\ge12}(1-\Lambda^{-2})^n f_L^{*n}(d/L)$,
+now with the full step density $f_L$ in four dimensions. Its limiting
+mean and covariance are $(\mu,\mathbf0)$ and $\nu I_4$, by the projected
+calculation and rotation symmetry. The \pt{POINT}{Fourier bound in \S2}
+gives $|\widehat f_L(\xi)|\le C/(1+|\xi|)$. Thus the sixth powers are
+uniformly integrable, and the local limit proof in
+Section~\ref{sec:renewal} gives $\|f_L^{*n}\|_\infty\lesssim n^{-2}$
+for $n\ge6$. Splitting into halves as there gives the same exponential
+tail factor for $n\ge12$. Summing the central Gaussian densities over
+$n=d^0/(L\mu_L)+O(\sqrt X)$ integrates out time with factor $1/\mu$,
+leaving spatial covariance $(D\nu/\mu) I_3$ as claimed.
+
+\paragraph{Putting them together.}
+In \eqref{eq:VF} write $d=q-z-y-y'$ as before.
+The short-time region and the finitely many omitted orders contribute
+$\lesssim_* L^2 e^{-cX}$. For the former halve the damping at both ends,
+extracting $e^{-\lambda_L(DT-d^0)/L}$ from their squares. For the latter
+halve it throughout. Each squared end integrated at fixed visit costs
+$\lesssim_* L^2$ by \eqref{eq:env}. The middle mass is $\lesssim_* L^2$
+at full rate or for finitely many half-rate orders, including
+$\eps^{-1}\delta_0$ for a common visit. One visit has volume $O(T^4)$,
+giving the bound after multiplication by $\eps^4$.
+
+On the retained region the uniform density bound allows both replacements
+in \eqref{eq:profile} by the weighted triangle inequality. Normalise the
+squared pulses and steps separately. Step times divided by $L$ are tight
+by \eqref{eq:env}, so $d^0/T\to D$ in probability and
+$\mathbf d/(L\sqrt X)\Rightarrow Z\sim\mathcal N(0,\Sigma_J+\Sigma_W)$.
+The rescaled kernel therefore averages to $\E G_D(Z)=B_D$. Hence
+\[
+ V_F\sim\eps^4 C_0^4(mL^2)^2N_J^2N_W^2 L^{-2}X^{-3/2} B_D=L^{2+o(1)}.
+\]
+Restoring the prefactor and applying Section~\ref{sec:gauss} and
+\eqref{eq:reduction} proves \eqref{eq:curved}. The monotonicity and
+inversion proof of Theorem~2 applies with $C(X)$, giving
+\eqref{eq:curvedcentre}. Each tip contributes one scalar integral under
+the square root. This halves the coefficient of $(u-\log u)^2$.
+The comparison at $R=4$ is driven by the larger change in the leading
+term through $D$.

@@ -1,0 +1,181 @@
+\subsection{The optimal power for an initially Schwarzschild exterior}
+
+For fixed backgrounds the low-frequency scalar cross section is well
+studied \cite{dgm}, as are bounds on the backscattering of initially
+outgoing scalar waves \cite{malec}. Numerical work on the coupled
+problem finds partial absorption for some broad incident packets
+\cite{guzman}. We compare the mass gained and the incident energy
+at the \emph{same} advanced time, allowing the profile and amplitude
+to vary with the duration.
+
+\begin{proposition}\label{prop:optimal}
+In the initially Schwarzschild problem, fix any incident energy ceiling
+$E>0$. For $d=T-v_i\ge r_h$, take the infimum of $M(T)/I(T)$ over
+smooth solutions as above with $0<I(T)\le E$ and
+$\mathcal I\in C^\infty_c((v_i,T))$. There are absolute constants
+$k_1,k_2>0$ such that
+\[
+ k_1(r_h/d)^2\ \le\ \inf \frac{M(T)}{I(T)}
+          \ \le\ k_2(r_h/d)^2.
+\]
+In particular the power in Proposition~\ref{prop:poly} cannot be improved
+uniformly down to arbitrarily small amplitudes.
+\end{proposition}
+
+\begin{proof}
+The lower bound is \eqref{eq:poly}. Translate the initial time to zero
+and use $r_h$ as length and time unit, so $r_h=1$ and $T=d\ge1$.
+Both mass increments scale by the same factor. We first construct
+linear pulses, then take the small-amplitude limit at each fixed $d$.
+
+\paragraph{Prescribing a linear horizon trace.}
+On fixed Schwarzschild put $x=1/r$, $\psi=r\phi$ and
+$w_0=-x^2(1-x)/2$. The spherical wave equation is
+\[
+ \partial_x(\psi_v+w_0\psi_x)=-x\psi/2 .
+\]
+For the moment prescribe $\psi(v,1)=g(v/d)$ with
+$0\le g\le1$ a nonzero smooth bump in $(0,1)$ and impose
+$\psi(0,x)=0$. Integration from $x=1$ gives
+\begin{equation}\label{eq:inverse}
+ \psi_v+w_0\psi_x=\frac{g'(v/d)}{d}
+                 +\frac12\int_x^1 y\psi(v,y)\,dy .
+\end{equation}
+Both endpoints are fixed by the characteristic flow. Along a backward
+characteristic $X(s)$ ending at $(v,x)$ the integral equation has
+free term $g(v/d)$ and integral term
+$\tfrac12\int_0^v\int_{X(s)}^1 y\psi(s,y)\,dy\,ds$.
+Iteration converges on every finite interval by the exponential series.
+The flow is smooth and differentiation in $x$ of the inner integral
+only requires the preceding order of regularity. Thus the solution is
+smooth, also at $x=0,1$. Positivity of the integral operator gives
+\[
+                     g(v/d)\le \psi(v,x)\le 1/x\qquad(0<x\le1).
+\]
+Indeed for $x>0$ the integral operator applied to $1/y$ gives
+$1/x-1/X(0)$, since $(1/X)'=(1-X)/2$. Adding the free term
+keeps the result below $1/x$. This comparison applies to every iterate.
+
+Let $P_g(v)=\psi(v,0)$ be the required incoming radiation. At $x=0$
+equation~\eqref{eq:inverse} yields
+\[
+ \frac14 g(v/d)\ \le\ P_g'(v)-g'(v/d)/d\ \le\ \frac12 .
+\]
+Choose two fixed such bumps $g_1,g_2$, the first supported in
+$(0,1/2)$ and the second in $(1/2,1)$. Write $P_j=P_{g_j}$.
+Each $P_j(d)$ lies between $d\int_0^1 g_j/4$ and $d/2$.
+Hence $b_d=P_1(d)/P_2(d)$ is bounded independently of $d$.
+The combination $P=P_1-b_dP_2$ vanishes at both endpoints.
+On a fixed subinterval in the scaled variable where $g_1$ is positive
+and increasing, the second solution still vanishes. Consequently
+\[
+ \int_0^d |P'|^2\,dv\ \gtrsim\ d,\qquad
+ \int_0^d |\partial_v\psi(v,1)|^2\,dv\ \lesssim\ d^{-1}
+\]
+for the combined solution, whose horizon trace is
+$(g_1-b_d g_2)(v/d)$.
+
+We can take smooth compactly supported incident radiation inside $(0,d)$.
+Indeed, for a given smooth input $P$ vanishing near zero, integrating
+the wave equation from $x=0$ instead gives the same transport problem
+with right side $P'(v)-\tfrac12\int_0^x y\psi(v,y)\,dy$.
+The same iteration gives existence and uniqueness. The linear map from
+$P'$ to $\partial_v\psi(\cdot,1)$ has $L^2(0,d)$ norm at most one.
+To see this, use $c=(1-1/r)/2$, $\theta=r(\partial_v+c\partial_r)\phi$
+and $\tau=r\phi_r$. The linear equations give
+\[
+ \partial_v\!\left(\frac{c\tau^2}{2}\right)
+     =\partial_r\!\left(\frac{\theta^2-c^2\tau^2}{2}\right).
+\]
+Integration from the horizon to infinity and from zero to $d$ proves
+the claim, since the initial field vanishes and the final integral is
+nonnegative. Approximate $P$ in $H^1_0(0,d)$ by a smooth compactly
+supported $P_d$, with derivative error at most a sufficiently small
+constant times $d^{-1/2}$. Both preceding orders are preserved.
+
+\paragraph{Realising the small-amplitude limit.}
+For completeness we construct the coupled solutions on the finite
+interval in question. Prescribe $\mathcal I=\epsilon P_d$ and
+$I(v)=\tfrac12\int_0^v(\mathcal I')^2\,ds$. In the compact variable
+$x=1/r$ put $U=\tau/x$, $c=-B$. Equations~\eqref{eq:constraints}--\eqref{eq:trans}
+in the massless problem give
+\begin{equation}\label{eq:compact}
+ \begin{aligned}
+ D_x&=-xDU^2/2,& (D\mu)_x&=-(1-x)DU^2/4,& \theta_x&=cU,\\
+ c&=(1-x)D/2-xD\mu,& c_x&=-D/2-D\mu,\\
+ U_v-cx^2 U_x&=(x^2c_x+xc)U-\theta .
+ \end{aligned}
+\end{equation}
+Start the radial integrals at $x=0$ with $D=1$, $\mu=I$,
+$\theta=\mathcal I'$ and put $U(0,x)=0$. All data are quiet near
+$v=0$, so the corner conditions agree to every order. Use $0\le x\le2$
+to avoid prescribing data on the moving tube. At $x=0$ the speed
+vanishes. At $x=2$ it points strictly out of the interval for small
+$U,\epsilon$.
+
+Here are details of the finite-time existence argument. Starting with
+$U_0=0$, compute the radial integrals from $U_n$ and solve the last
+line of \eqref{eq:compact} for $U_{n+1}$, freezing $c,c_x,\theta$ at
+that iterate. On a fixed small sup-norm ball these coefficients are
+bounded and Lipschitz as functions of $U_n$ in the sup norm.
+With $N_n(v)=\sup_x|U_n(v,x)|$, integration along characteristics gives
+\[
+ N_{n+1}(v)\le K_d\int_0^v
+  \bigl(N_{n+1}(s)+N_n(s)+|\epsilon|\bigr)\,ds .
+\]
+Here and below constants may depend on $P_d$. Comparison with
+$y'=K_d(2y+|\epsilon|)$, $y(0)=0$, keeps all iterates inside
+the ball for sufficiently small $|\epsilon|$ at fixed $d$.
+The first spatial derivatives of the coefficients are uniformly
+bounded by the quadratures, including the displayed identity for $c_x$.
+Differentiating the transport equation and applying Gronwall therefore
+bounds $\partial_x U_n$ uniformly in $n$. Successive sup-norm differences
+then satisfy $e_{n+1}(v)\le C_d\int_0^v e_n(s)\,ds$ by subtracting the
+transport equations and applying Gronwall once more. This proves uniform
+convergence. At order $j\ge1$ the spatial derivatives of the frozen
+coefficients involve at most $j-1$ derivatives of $U_n$. Induction gives
+uniform bounds at every spatial order, hence convergence of spatial
+derivatives by interpolation. The equation gives smoothness in time.
+
+To check that the reduced system suffices, recover
+$\phi(v,x)=-\int_0^x U(v,y)\,dy$.
+At $x=0$, $U_v=-\mathcal I'$, so $\phi=x\mathcal I+O(x^2)$ with
+differentiated asymptotics. Direct differentiation gives
+$(L\phi)_x=(x\theta)_x$ with zero values of $L\phi$ and $x\theta$ at
+$x=0$. Thus the scalar equation holds. The remaining mass equation
+propagates from infinity. Indeed, putting
+$J=(\theta^2-c^2\tau^2)/(2D)$ and differentiating the radial
+mass constraint yields
+\[
+          (\mu_v-J)_r=-\frac{\tau^2}{2r}(\mu_v-J).
+\]
+The difference vanishes at infinity by the prescribed $I'$, so it
+vanishes everywhere. These equations give both radial null Ricci
+components and the angular Ricci component. The remaining Einstein
+equation follows from the contracted Bianchi identity. In detail,
+the Einstein equation residual can now only be a scalar multiple of
+the spherical metric block. Its radial divergence is $-2/r$ times
+that scalar, which must vanish by the wave equation.
+
+Finally $U=O_d(\epsilon)$, $D=1+O_d(\epsilon^2)$,
+$\mu=O_d(\epsilon^2)$ and $c=(1-x)/2+O_d(\epsilon^2)$, also for
+the first spatial derivative of $c$. Subtract the fixed Schwarzschild
+system with input $\epsilon P_d$. The change of transport speed
+multiplies a linear solution derivative of order $O_d(\epsilon)$.
+The remaining errors are bounded by $O_d(\epsilon^3)$ plus a constant
+times the sup norm of the solution difference, by the quadratures.
+Gronwall gives $U=\epsilon U_{\rm lin}+O_d(\epsilon^3)$ and
+$\theta=\epsilon\theta_{\rm lin}+O_d(\epsilon^3)$, where the linear
+solution has input $P_d$. Since $R=1+O_d(\epsilon^2)$, the flux formula
+for $M'$ now gives
+\[
+ \lim_{\epsilon\to0}\frac{M(d)}{I(d)}
+   =\frac{\int_0^d|\partial_v\psi_{\rm lin}(v,1)|^2\,dv}
+          {\int_0^d|P_d'(v)|^2\,dv}
+   \lesssim d^{-2}.
+\]
+This proves the upper bound under any positive energy ceiling.
+\end{proof}
+
+The amplitude threshold in the construction can depend on $d$.
+We next determine the leading constants for two conditions on the incident waveform.
