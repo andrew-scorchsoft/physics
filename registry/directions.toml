@@ -433,7 +433,7 @@ was = "T11-107"   # its number on the retired list
 [[direction]]
 id = "D24"
 title = "Does a redshift fault hide part of gravity's pull on light in galaxy clusters?"
-status = "idea"
+status = "active"
 importance = 3
 tractable = 3
 checkable = 4
@@ -1881,3 +1881,17 @@ outcome = "Three agents agree: what the two share is one known line, that nothin
 verdict = "Killed. All three kill conditions were met, in whole or in part. It gave us a wording fix and a missing credit for Gravity 13, and a missing credit for Gravity 23."
 notes = "explorations/one-cause/README.md"
 spark = "G13's proof says 'There's always room': the steps of a given length fill a surface of infinite volume, one point for each boost. G23's says that a relativistic average sets the same least noise at every boost, and there's no top boost. Neither paper mentions the other."
+
+[[direction]]
+id = "D125"
+title = "Does empty space light up on a spacetime made of random points?"
+status = "active"
+question = "On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice?"
+why = "Random points are the best-known way to make spacetime grainy without breaking relativity. If empty space on them glows, people building interacting fields there must change the rules. If it stays dark, we'd learn which ingredient keeps it dark."
+first = "A full search, a calculation by an agent who isn't told our answer, and an agent whose job is to show the particles aren't real."
+kill = "Someone has the rate already. Or it comes from switching on and off, is only a change of description, or happens on a regular lattice too. Thresholds are frozen in the notes."
+from = ["R100", "R101", "R166"]
+notes = "explorations/points-glow/README.md"
+spark = "Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run."
+closest = "Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings."
+searched = "27 December 2026, by the judge: citation lists of four papers and text searches of about ten. The full search is under way."

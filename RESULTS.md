@@ -1285,7 +1285,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121)
+- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121), [D125](DIRECTIONS.md#d125)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
@@ -1296,7 +1296,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
-- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44)
+- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44), [D125](DIRECTIONS.md#d125)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
 <a id="r102"></a>
@@ -1861,6 +1861,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two agents' separate codes agree, and a blind solver got 0.35 to 1 MeV.
 - **Weak point:** It takes two leaps: from the tested pull between masses to the pull on light, and from static fields to changing ones.
+- **Used in:** [D125](DIRECTIONS.md#d125)
 - **Source:** [notes](explorations/joining-up/glow)
 
 <a id="r167"></a>
