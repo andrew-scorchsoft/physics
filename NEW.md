@@ -110,6 +110,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N142](#n142) | Eight active pixels can carry a directional signal from the gap | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N143](#n143) | Which features of an interior change can a second view recover? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N155](#n155) | The ambiguity survives joint readings of the same spacetime | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N156](#n156) | A duration measurement at one separation and its sampling cost | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N157](#n157) | A change of duration that can preserve every order reading | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1968,6 +1971,47 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes.
 - **Who might want to know:** The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open.
 - **The full record:** [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258)
+
+<a id="n155"></a>
+### N155 · The ambiguity survives joint readings of the same spacetime
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers choosing paired wave measurements can exclude the first mixed covariance correction as a way to distinguish the matched histories.
+- **Closest earlier work:** Poisson covariance identities, overlaps of tilted measures and angular correlations are known. R258 treated each view separately.
+- **What we add:** We found no earlier example of the uniform cancellation for two poses of this count inverse on one sample, including axes that approach one another.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR104.md for retarded propagation, shared marks, transmission correlations and the follow-up search.
+- **Weak point:** Conditional on the G21 estimates. Fixed separations and smooth transverse gains, poses in a compact set, common interior margin and uncut polynomial near the hulls. No conclusion about higher orders, the complete law or unbounded amplification.
+- **Paper:** Version 10, Section 22, Theorem 12. Separate check in REF104.
+- **Who might want to know:** The bound uses earlier estimates for this inverse. A higher correction may separate the histories.
+- **The full record:** [R277](RESULTS.md#r277)
+
+<a id="n156"></a>
+### N156 · A duration measurement at one separation and its sampling cost
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulator with access to transverse shifts can estimate the squared duration using ordinary variances and budget for reference samples.
+- **Closest earlier work:** Moment recovery, aperture scans and Gaussian covariance errors are known. R257 recovers more quantities at two separations without propagating sample errors.
+- **What we add:** We found no earlier example of the translated five-setting measurement or a transfer of its sampling law to this inverse with a noisy reference.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR105.md for wave measurements, quadratic statistics, fourth moments and displaced apertures.
+- **Paper:** Version 10, Section 22, Theorems 13 and 14 and Figure 8. Pointwise estimates only.
+- **Who might want to know:** The numerical costs are conditional on the model and normalisation. No physical sensitivity forecast follows.
+- **The full record:** [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280)
+
+<a id="n157"></a>
+### N157 · A change of duration that can preserve every order reading
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** The coupling specifies why a simulation needs to limit temporal variation before it can promise uniform precision.
+- **Closest earlier work:** Failure of uniform quadratic estimation without smoothness control is known. Statistical Lorentzian geometry uses distributions of finite orders.
+- **What we add:** We found no earlier example of this explicit coupling of two specified smooth histories with the same peak and energy, separated squared durations and arbitrarily close laws for the whole count receiver.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR105.md and LIMIT105.md for statistical geometry, mixture lower bounds and order probabilities.
+- **Weak point:** The profiles depend on the budget. The gap must contain the four intervals. There is no common derivative bound. The two specified alternatives concern the order and window readings. With all coordinates the worst case argument uses mixtures.
+- **Paper:** Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105.
+- **Who might want to know:** The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent.
+- **The full record:** [R281](RESULTS.md#r281)
 
 ## What we left out, and why
 

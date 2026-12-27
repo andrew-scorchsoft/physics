@@ -1669,7 +1669,7 @@ verdict = "PROVED subject to the G21 estimates. Fixed spatial polynomial and smo
 [[direction]]
 id = "D104"
 title = "Can two views of the same random spacetime separate the matched histories?"
-status = "active"
+status = "done"
 question = "For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?"
 why = "First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement."
 first = "Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap."
@@ -1677,13 +1677,15 @@ kill = "An overlap bound of smaller order than 1/X for the changed kernels rules
 from = ["G21", "R258"]
 spark = "The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap."
 closest = "The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md for covariance identities, angular bounds and tilted transmission correlations. Refresh the search before proof."
-notes = "explorations/detector-threshold/ALLVIEWS103.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR104.md for the new search on mixed views and tilted transmission correlations."
+notes = "explorations/detector-threshold/JOINT104.md"
+outcome = "R277. The normalised mixed covariance difference is O(X^(-3/2)) for the matched pair even as the axes converge. At fixed different directions or different fixed separations each normalised overlap decays exponentially."
+verdict = "RULED OUT through the first correction, conditional on G21. This leaves higher orders and other statistics open. Separate AI check."
 
 [[direction]]
 id = "D105"
 title = "How many independent samples would resolve the duration of an interior change?"
-status = "active"
+status = "done"
 question = "For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?"
 why = "First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply."
 first = "Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything."
@@ -1691,5 +1693,35 @@ kill = "Do not infer sampling precision from a Gaussian weak limit or a better m
 from = ["G21", "R255", "R256", "R257"]
 spark = "A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors."
 closest = "Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md for stability, dependent errors and finite covariance estimation. Refresh on robust estimation before testing."
-notes = "explorations/detector-threshold/TWO103.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md for the search on covariance estimation, finite bounds and detection."
+notes = "explorations/detector-threshold/DESIGN105.md"
+outcome = "R278 to R281. A translated pair of windows at one separation gives five variances. For fixed profiles the scaled bias is O(X^(-1/2)) and independent groups proportional to X squared give fixed limiting precision. At any finite budget smooth histories with the same peak and energy can defeat the measurement."
+verdict = "PARTIAL. The asymptotic sampling law and the obstruction to uniform accuracy have separate AI checks. No certified finite onset for a restricted profile class. D115 takes up that question."
+
+[[direction]]
+id = "D114"
+title = "Can a higher covariance correction distinguish the Figure 7 pair?"
+status = "next"
+question = "For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?"
+why = "The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts."
+first = "Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision."
+kill = "Reject a formal coefficient if the finite endpoint depths, omitted kernels or conditional moment remainders can be as large. If all tensors reduce to matched powers again, record the cancellation."
+from = ["G21", "R277"]
+spark = "The first correction only needs a matrix of integrals of gradient primitives. Products of three or four visits could raise the degree in the offsets."
+closest = "Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR104.md and PRIOR105.md for angle and higher covariance searches. Refresh on higher conditional expansions before proof."
+notes = "explorations/detector-threshold/JOINT104.md"
+
+[[direction]]
+id = "D115"
+title = "How fine must the sampling be for a bounded family of time profiles?"
+status = "next"
+question = "For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?"
+why = "The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset."
+first = "Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference."
+kill = "Reject bounds that hide dependence on the chosen profile, use a known population divisor, assume a fourth moment for the full inverse without proof or permit denominator errors as large as the energy floor."
+from = ["G21", "R278", "R279", "R281"]
+spark = "The unknown bias constant in the offset calculation and the finite time transport example leave a gap between pointwise recovery and an implementable guarantee."
+closest = "Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md for finite covariance estimation, time regularity and quadratic functionals. Refresh on quantitative Poisson approximation before proof."
+notes = "explorations/detector-threshold/LIMIT105.md"
