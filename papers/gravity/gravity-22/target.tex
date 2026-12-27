@@ -1,6 +1,6 @@
 \newpage
 \section{An auxiliary exterior specified by an integral equation}\label{target}
-Work in $x=b/h\in(0,1]$ and use $\dot{\ }=x\partial_x$. At a smooth step take $0<k\ll1$, $\delta=k^{2/3}$ and $\eta=k^{1/6}$. We want a segment with an exponential potential and a slowly varying electric slope. Its lower end will be joined to the old solution. The following integral construction defines the segment all the way down to $x=0$ for calculation only.
+Work in $x=b/h\in(0,1]$ and use $\dot{\ }=x\partial_x$. At a smooth step take $0<k\ll1$, $\delta=k^\gamma$ and $\eta=\delta/\sqrt k$, with $1/2<\gamma<1$ fixed. We want a segment with an exponential potential and a slowly varying electric slope. Its lower end will be joined to the old solution. The following integral construction defines the segment all the way down to $x=0$ for calculation only.
 
 \subsection{Electric law}
 For a continuous trial $1\le G\le2$ on $[0,1]$, let
@@ -58,7 +58,7 @@ So the new slope belongs to $[1,11/8]$. We have
 For the last two estimates integrate over the full interval when $x\le1/2$. For $x\ge1/2$ bound each integrand in supremum norm. Since $m/(1-x)\ge1/3$, the map $1+r[I/(1-x)]/[m/(1-x)]$ contracts for small $k$. This proves existence and uniqueness in this trial class.
 
 \subsection{Endpoint control}
-Near one the integrands defining $m,I$ gain one derivative from continuous $G$, as $r,C_p,S,J$ do. Dividing by $1-x$ amounts to averaging. Iteration gives smoothness with bounds for every fixed order on $[1/2,1]$, uniformly as $k\to0$. Near zero, $G-1=O(r)$, and each fixed positive log derivative of $G$ is $O_j(r)$. To see this differentiate $rI/m$, using $m$ bounded below and the equations for the other factors. The log derivatives of $L_x$ of positive order are bounded, those of $A_p$ are $O_j(A_p)$, and $\dot r=(3-u)r$. These bounds propagate inductively even though the phase itself can grow without bound.
+Near one, continuous $G$ gives $C^1$ functions $r,C_p,S,J$ and hence $C^1$ integrands for $m,I$. Dividing by $1-x$ amounts to averaging. Iteration gives smoothness with bounds for every fixed order on $[1/2,1]$, uniformly as $k\to0$. Near zero, $G-1=O(r)$, and each fixed positive log derivative of $G$ is $O_j(r)$. To see this differentiate $rI/m$, using $m$ bounded below and the equations for the other factors. The log derivatives of $L_x$ of positive order are bounded, those of $A_p$ are $O_j(A_p)$, and $\dot r=(3-u)r$. These bounds propagate inductively even though the phase itself can grow without bound.
 
 \newpage
 \section{The exact exponential reference}\label{reference}
@@ -91,4 +91,4 @@ By dominated convergence $J\to1$ in $L^1$, $C_p\to2-x$, $r\to x^3$ and $m(0)\to5
 \[
  G_0(x)=1+\frac{4x^3}{5+5x+5x^2-3x^3}.
 \]
-The formula at one follows by continuity of the endpoint averages. Retaining the full integral equation at positive $k$ avoids differentiating a truncated small-$k$ expansion with respect to the field. Each such derivative could otherwise lose a power of $1/\sqrt k$.
+This convergence holds in $C^1$ on each $[\epsilon,1]$ by the endpoint bounds and compactness. The endpoint averages give $G_0(1)=4/3$ and $c=O(\sqrt k)$ follows from $|\sin L_x|\le 2\sqrt k|\log x|$. Retaining the full integral equation at positive $k$ avoids differentiating a truncated small-$k$ expansion with respect to the field. Each such derivative could otherwise lose a power of $1/\sqrt k$.

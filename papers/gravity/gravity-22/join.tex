@@ -1,0 +1,88 @@
+\newpage
+\section{Reaching the target from the boundary}\label{join}
+Use even functions $a_f,\mathcal K$ with $\mathcal K(0)=0$ and set
+\[
+ W(0)=1,\quad w=W_\phi=\tfrac14\phi e^{\phi^2 a_f},\qquad
+ U=8w^2-6W^2,\qquad K=e^{\mathcal K}.
+\]
+Initially take $\mathcal K=0$ and $a_f$ a sufficiently negative constant that $\sup W<L_1$ and $\sup U<-2$. On each finite step $w$ and $\mathcal K'$ and all their derivatives have rapidly decreasing tails. We explain how to preserve this in Section~\ref{limit}.
+
+At step $j$ fix $h^3=12L_j/5$ and suppose $\ell_j=\sup W_{\rm old}<L_j$. Protect a field interval through $S_j$ containing the previous matches. Use $\alpha=\exp(\tau/k)$, with $\tau$ in a fixed compact subinterval of $(0,\infty)$ at this step. A quantity called negligible below is $O_M(k^M)$ for every fixed $M$ at a fixed step, uniformly over these $\tau$.
+
+\subsection{Two transitions}
+As in G20~\cite[Sections 3--4]{g20}, keep the boundary shot for the old action to $b_0=\xi_0/\alpha$. At fixed $\xi=\alpha b$ the shot converges smoothly on compact intervals to the neutral wall $q=W_{\rm old}$, $e=4w_{\rm old}/W_{\rm old}$, $\phi\sim\xi$ at zero. This follows by rescaling the regular boundary chart of G15~\cite[Section 7]{g15}, suppressing the mass and electric terms. The wall reaches every finite positive field. Take $\xi_0$ large enough to pass $S_j$, then $k$ small.
+
+Use a fixed smooth switch $\chi$ from zero to one on $[0,1]$, constant near both ends. For $s=\phi-\phi(b_0)\in[0,1]$ prescribe
+\[
+ e=(1-\chi(s))e_{\rm old}(\phi)+2\sqrt k\,\chi(s),\quad
+ \D\log b=\D\phi/e,\quad \D\log q=e\,\D\phi/4 .
+\]
+Here $e_{\rm old}$ uses the continued old shot, whose slope is positive on this fixed field interval by convergence to the wall. Hence $2\sqrt k\le e\le 2$ there for our choices. Over one further unit of log radius of local coordinate $s'$, set $e=2\sqrt k[1+\chi(s')(G-1)]$. Call the end $b_1$ and use $e=2\sqrt k G$ thereafter.
+
+We have $\log(b_1/b_0)=O(k^{-1/2})$ and $q(b_1)\to\bar q\le\ell_j$, independently of $\tau$. Indeed the limiting increase in $\log q$ is bounded by the wall integral on the same field interval. Also $\bar q$ is at least the wall value at $\xi_0$.
+
+\newpage
+\section{Imposing both radial constraints}\label{mass}
+Set $b_2=b_1 e^{1/\sqrt k}$ and $x_i=b_i/h$. Both $x_1,x_2$ are negligible. Continue $C_e$ from the old shot with $C_{e,b}=-K_{\rm old}(\phi)/q$ through $b_2$. Mix it into $C_p$ over $[b_1,b_2]$ with weight $\omega=\chi(\sqrt k\log(b/b_1))$ on $C_p$, then keep $C_p$ to the horizon. Let $j_i=(2-C_i)/b$ for $i=e,p$. The actual reconstructed coefficient is
+\begin{equation}\label{mix}
+ K=(1-\omega)K_{\rm old}+\omega K_p+q\dot\omega(j_p-j_e),
+ \qquad K_p=qJ/h .
+\end{equation}
+Here $q,J$ are bounded above and away from zero for fixed step, since $k|\log x_1|$ stays bounded. Also $j_e$ averages $K_{\rm old}/q$ and $j_p\le J(x)/(h(1-6k))$. The last term is $O(\sqrt k)$, so $K>0$, $C$ decreases and $C(h)=1$.
+
+\subsection{Exact horizon position}
+With $F=1-f$, the remaining condition is $F(h)=\int_0^h RC\,\D\log b=1$. We have
+\[
+ q_h=q(b_1)\exp\!\left(k\int_{x_1}^1G^2\,\D\log x\right)
+ \longrightarrow\bar q e^\tau,\qquad
+ F(h)\longrightarrow\frac{5h^3}{12\bar q e^\tau}.
+\]
+Indeed $G^2-1=O(r)$ is uniformly log integrable. Before $b_2$ the mass integral is $O(b_2^3)$ and afterwards $R=(h^3/q_h)r$ with $r\le x^{3-4k}$. Use $m(0)\to5/12$. The limits are uniform. Bracket $\tau_*=\log(L_j/\bar q)>0$ strictly by the two endpoints of the $\tau$ interval. Continuous dependence gives an exact root. Any such choice satisfies $\tau\to\tau_*$, $q_h\to L_j$. We have $f>0$ before its simple zero and $f=(h^3/q_h)m$ from $x_2$ onwards.
+
+\subsection{How much field distance does this cost?}
+At the horizon $\psi=\phi(h)=2\tau/\sqrt k+O_j(1)$, since $\phi(b_1)$ remains bounded at this step. The target after $b_2$ has field length at most $2\tau/\sqrt k+O_j(1)$. The two transitions have bounded field length. We will need the product of the long length and the small slope, of order $\tau$, to be summable in $j$.
+
+\newpage
+\section{Matching the incoming superpotential}\label{incoming}
+The reconstructed $U$ fixes the square of $W_\phi$. We must keep its positive root all the way from the original boundary. Put
+\[
+ y=W/q,\quad D_0=(3-u)f+R(C+A/4),\quad
+ d=3y^2-D_0=u+V,\quad \dot y=\sqrt{ud}-uy .
+\]
+Then $w=q\sqrt d/2$. Use the cancellation in G19~\cite[Section 4]{g19},
+\begin{align*}
+ B&=\frac{y-1+F/2}{R}-\frac C6-\frac{2-C}{24},\qquad B(0)=0,\\
+ \dot B&=\frac{3(y-1)^2/2+\sqrt{u(u+V)}-u-V/2}{R}.
+\end{align*}
+The boundary value uses the absent cubic term in $y$ and $F/R\to2/3$. Up to $b_2$, while $|B|\le k$, $F/R\le 2q_h/3$ gives $|y-1|+|V|\lesssim R$. Both the supremum and log integral of $R/u$ are negligible there. Use $u\asymp(\alpha b)^2$ through $b_0$ with fixed-step constants and $u\ge k$ on both joins. Hence $|V|<u/2$ and $|\dot B|\lesssim R/u$ by Taylor's formula. This closes the estimate and gives negligible $B(x_2)$.
+
+\subsection{The term that could survive}
+An absolute error of size $R(x_2)$ could become order one at the horizon. Use $G-1=IR/f$ at entry to write the reference exactly as
+\[
+ y_*^2=f+\frac{R}{3-k}\left(C+A/4-2kI-k I^2 R/f\right).
+\]
+At $x_2$, $C=2+O(x_2^{1-6k})$, $A=O(x_2^{1-6k})$, $I=1/3+O(x_2^{1-6k})$. Thus
+\[
+ \frac{y_*-1+F/2}{R}
+ =\frac{2-2k/3}{2(3-k)}+O(x_2^{1-6k}+R)=\frac13+O(x_2^{1-6k}+R).
+\]
+The actual $y$ has the same leading coefficient by $B(x_2)$. Consequently $z=(y-y_*)/R$ is negligible at entry.
+\take{Centring in~\eqref{centering} makes this coefficient exactly $1/3$ for every small $k$. Agreement only at $k=0$ would leave a polynomial error before field differentiation.}
+
+\newpage
+\section{Propagation and extension through the horizon}\label{transport}
+On $[x_2,1]$, $y_*$ is bounded above and away from zero by~\eqref{ystar} and the mass normalisation. Subtract the two positive-root equations and use $d_*=k y_*^2$. The exact transport equation is
+\[
+ \dot z=\left[3\sqrt u\,\frac{y+y_*}{\sqrt d+\sqrt k\,y_*}-3\right]z .
+\]
+While $|z|\le k^2$, $d=k y_*^2+3Rz(y+y_*)$ stays comparable to $k$. The bracket is $3(G-1)+O(R|z|/k)$, with bounded absolute log integral since $\int_0^1 r\,\D\log x=O(1)$. Gronwall's inequality propagates negligibility to $1$, excluding a first exit.
+
+For each fixed order the log derivatives of the coefficients cost at most powers of $1/k$. Indeed the target variables have bounded log derivatives by Section~\ref{contraction}, and differentiating $d$ and the equation for $y$ uses only powers of $1/\sqrt d$ as possible singular factors. Induction in the transport equation therefore keeps every log derivative of $z$ negligible. With $\partial_\phi=(2\sqrt k G)^{-1}\partial_{\log x}$, the difference $w-w_*$, $w_*=\sqrt k W_*/2$, remains negligible through every fixed field derivative. The reference itself has derivatives $O_m(\sqrt k)$ including order zero.
+
+\subsection{A smooth extension in field distance}
+Write $v=\phi-\psi\ge0$. Continue $W_*$ exponentially and $\mathcal K_\phi$ by~\eqref{ell} with $L_x=-v/2$ to $v=2$. To continue the true root a short distance put $Y=W/W_*$ and $s=v/\sqrt k$. For the continued exponential potential,
+\[
+ \frac{\D Y}{\D s}=
+ \frac{(3-k)(Y^2-1)}{2(\sqrt{1+3(Y^2-1)/k}+Y)} .
+\]
+On $0\le s\le1$, the initially negligible $Y-1$ stays negligible by the same first-exit argument with $|Y-1|\le k^2$. Differentiation costs at most polynomial factors. Set the extended slope to $w_*+(1-\chi(s))(W_\phi-w_*)$ on this interval and to $w_*$ afterwards. This agrees smoothly through the horizon, remains positive and preserves all the bounds. From $v=1$ to $2$ blend this slope into $w_{\rm old}$ and $\mathcal K$ into the constant $d_j=\log(L_j/h_j)$ with a fixed smooth switch. Recover $W$ by integrating the resulting slope.
