@@ -41,7 +41,7 @@ $$
  |L_2\widehat d-rL_0\widehat d|
  \le (h/2)L_0d+(K_2+A^2K_0)\eta < h L_0\widehat d .
 $$
-Return the ratio clipped to $[0,A^2]$, with value zero on a nonpositive denominator. This proves the promised error bound using $10n$ independent realisations. One may reserve half the coordinate error for numerical evaluation by replacing $\eta$ by $\eta/2$ in the sample count. The rows and their application can likewise be enclosed to arbitrary precision using strict slack.
+Return $L_2\widehat d/\max(m/4,L_0\widehat d)$ clipped to $[0,A^2]$. The [review](REFCERT115.md) gives this continuous convention and the tolerance for rounding. This proves the promised error bound using $10n$ independent realisations. One may reserve half the coordinate error for numerical evaluation by replacing $\eta$ by $\eta/2$ in the sample count. The rows and their application can likewise be enclosed to arbitrary precision using strict slack.
 
 ## A finite test of a proposed triple
 
