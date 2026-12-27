@@ -52,7 +52,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
-| Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Active | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
+| Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
+| Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 
 ## How scoring works
 
@@ -709,17 +710,33 @@ For the six-layer count rule at ε = 0.03, can finite calculations give upper an
 <a id="d55"></a>
 ### D55 · What is the leading weak-noise point rate with signed count weights?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero?
 
 - **Why it matters:** A matching bound would identify the scale of the instability for researchers varying smearing in point-source simulations.
 - **First step:** Combine the weighted point recursion in D51 with Appendix I.4 of G13. Check normalisations, summation over every order, and the order of limits.
 - **What would kill it:** A restriction to finite windows, a missing term from a skipped vertex, or a different resolvent normalisation could invalidate the comparison.
+- **How it ended:** Yes for both exact lists in Section 5. R155 and R156 identify s*/2 for the typical rate as well as both RMS exponents. G13 Theorem 15 gives certified intervals.
 - **Grows from:** [G13](PAPERS.md#g13), [R150](RESULTS.md#r150)
 - **What we saw:** The mass of the visited term in D51 equals the transform of the kernel in Proposition B4. D51 studies a different detector limit.
 - **Closest published work:** See G13 Theorem 4 and Proposition B4 and the D51 point estimates at ffd790a. Searched: See the G13 and D51 searches on weak noise, count corrections and retarded point responses.
-- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+- **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
+<a id="d56"></a>
+### D56 · Does the root mean square have a limiting rate at fixed weak noise?
+
+**Not scored yet · Idea**
+
+For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε?
+
+- **Why it matters:** R155 controls only the leading term of both. Existence at fixed noise would allow a sharp comparison with the typical rate in R140.
+- **First step:** Pair the ordered expansions and split at their first common visited mark. Try to bound the signed remainder with no common visit using D51's expansion in blocks of one or two changed edges. Check whether the resulting renewal kernel has a unique leading singularity.
+- **What would kill it:** The remainder needs an integrable bound after damping, uniformly in the order. If that works, test for other singularities at the same real part. A pair of distinct subsequential log rates would refute the claim.
+- **Grows from:** [G13](PAPERS.md#g13), [R155](RESULTS.md#r155), [R156](RESULTS.md#r156)
+- **What we saw:** In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions.
+- **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
 
 ## Add a direction
 

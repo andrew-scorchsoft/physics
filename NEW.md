@@ -59,6 +59,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N68](#n68) | Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N82](#n82) | Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N85](#n85) | Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 
 ## Small, but we found nobody who'd done it
 
@@ -118,7 +119,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
 - **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It isolates a mechanism for mean-square growth in a different source model. See N65 and N66 for typical values.
 - **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations.
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. We have no simulation testing the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Paper:** It's the paper's main theorem.
 - **Who might want to know:** Kaneko received version 2. See M04 in OUTBOX.md.
 - **The full record:** [R100](RESULTS.md#r100)
@@ -1022,6 +1023,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 7, Theorem 14 and Appendix I. The companion calculation includes both rounding directions and the limits of the sufficient test.
 - **Who might want to know:** Relevant to users of the six- and eight-layer rules. This does not settle the initial-layer signal question.
 - **The full record:** [R150](RESULTS.md#r150)
+
+<a id="n85"></a>
+### N85 · Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers testing the two rules can compare the log magnitude at a single receiver with an explicit coefficient. At sufficiently weak noise the six-layer rule grows faster than the eight-layer rule.
+- **Closest earlier work:** Theorem 4 gives a lower bound on the second moment. Proposition B4 gives the true-volume rate. D51 provides a weighted point estimate and a Gaussian limit with a random displacement. Stochastic waves and complex polymers have related moment or typical rates with different independence assumptions.
+- **What we add:** We found no earlier example in the sources checked of matching leading typical and RMS rates with these shared count changes. We pass to prescribed points, control all later deterministic times and enclose both coefficients using integer arithmetic.
+- **What we searched:** 27 December 2026. See typical-values/weak/wprior.md for full text and web searches including arXiv, GitHub and indexed Zenodo records, the nearest proofs and an embargoed item we could not check.
+- **Paper:** Version 8, Theorem 15 and Appendix J. The linked D49 and D51 working proofs are dependencies. No specialist review.
+- **Who might want to know:** Relevant to Kaneko and others simulating the two kernels. This concerns the magnitude of a point response, with no conclusion on the onset in a finite tube.
+- **The full record:** [R155](RESULTS.md#r155), [R156](RESULTS.md#r156)
 
 ## What we left out, and why
 
