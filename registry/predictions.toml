@@ -217,3 +217,29 @@ rivals = "Anyone who takes the decay at weak noise as a real threshold expects i
 status = "ready"
 date = "2026-12-27"
 by = "Session's main agent, from the Kaneko test"
+
+[[prediction]]
+id = "P16"
+title = "DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters"
+expect = "Take GMBCG cluster centres and other galaxies within 6 Mpc and 1,500 km/s of them (positions and speeds from release 7), where both have a DESI main-survey redshift. For (other minus centre) in DESI less the same in Sloan, over 1+z, averaged over pairs, we expect -6 km/s for Sloan release 7 and -3.3 km/s for release 18. The sky patches used for P05 are left out."
+because = "A03, and explorations/old-redshifts/REPORT.md. Old Sloan redshifts read low for galaxies with old stars, and cluster centres have more of those than the other galaxies do. The sizes come from the galaxies' ages alone. If it holds, the 2011 measurement of -7.7 +/- 3.0 km/s (1109.6571) would become about -14."
+from = ["A03", "P05"]
+where = "DESI Data Release 1, zpix-main-bright.fits, matched to Sloan releases 7 and 18. The main claim is the release 7 one. Pass: between -3 and -9 km/s, and at least 3 of its own errors below zero. For release 18, pass is between -1.8 and -5.0. No result if there are fewer than 300 centres, or an error above 1.5 for release 7 or 1.0 for release 18."
+fails_if = "Release 7 comes out above -3 or below -9 km/s with an error under 1.5. Above -3, the 2011 claim is dropped."
+rivals = "Any fault that follows star age gives the same answer, including one in DESI. It tests the redshifts, not gravity. P05 already saw the fault in other DESI data, so this mainly tests its size inside clusters."
+status = "ready"
+date = "2026-12-27"
+by = "Session's main agent, from two other agents' forecasts. Already seen: P05's result, release 7 against MaNGA and early DESI data by star age, and the published cluster values. Nobody has looked at DESI redshifts of these cluster galaxies."
+
+[[prediction]]
+id = "P17"
+title = "The first claimed gravity signal in galaxy clustering isn't a redshift fault"
+expect = "For BOSS CMASS galaxies that DESI has also measured, (BOSS minus DESI) over 1+z, bright half minus faint half, is -1 +/- 1.5 km/s. The halves are split at the median i-band brightness in redshift steps of 0.01, as in 1709.07855. Differences above 0.001(1+z) are dropped."
+because = "A03 shows that a redshift fault can follow galaxy type. A rough model says 3.3 km/s between the halves would fake the whole 2017 signal (0.44 +/- 0.16). Both halves are mostly old galaxies, so we expect the difference to be small and, if anything, to hide signal."
+from = ["A03"]
+where = "The BOSS DR12 CMASS catalogue and DESI Data Release 1, zpix-main-dark.fits. No result if the error is above 0.5 km/s. The other four brightness bands are reported too, but only i decides."
+fails_if = "The difference is above +2 or below -4 km/s, with an error under 0.5. Above +2, more than half of the 2017 signal could be a fault. Between -1.2 and +1.2, that paper is cleared of this fault."
+rivals = "If BOSS and DESI disagree, this can't say which is wrong. The December 2026 DESI paper (2612.09545) makes the same kind of check for its own signal, against the GAMA survey."
+status = "ready"
+date = "2026-12-27"
+by = "Session's main agent, from another agent's forecast. Already seen: the 2017 paper's values, and DESI's overall mean difference from BOSS, which isn't split by brightness."

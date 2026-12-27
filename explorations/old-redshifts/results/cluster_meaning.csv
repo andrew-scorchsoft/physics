@@ -1,0 +1,11 @@
+correction,change_km_s,published_minus_7.7_becomes
+"MaNGA, release 18",-4.8,-12.5
+"MaNGA, release 7",-6.4,-14.1
+"DESI, release 18",-3.2,-10.9
+"DESI, release 7",-5.9,-13.6
+"MaNGA, release 7, also by redshift",-7.6,-15.3
+"DESI, release 7, also by redshift",-6.0,-13.7
+"release 7, 0-1.1 Mpc (MaNGA; DESI)",-5.3; -4.3,
+"release 7, 1.1-2.1 Mpc (MaNGA; DESI)",-6.1; -5.4,
+"release 7, 2.1-4.4 Mpc (MaNGA; DESI)",-6.6; -6.1,
+"release 7, 4.4-6 Mpc (MaNGA; DESI)",-7.0; -6.6,
