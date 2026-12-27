@@ -49,7 +49,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
-| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Active | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Idea | Under R125 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 
 ## How scoring works
 
@@ -632,7 +633,7 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **Why it matters:** A model with a good mean and growing variance could still work for most observers if a few exceptional samples carried all the noise.
 - **First step:** Audit the law after adding points and the independence after conditioning. Try to bound the probability in any fixed interval.
 - **What would kill it:** A nonzero smeared kernel leaving positive probability in a fixed bounded range along an unbounded sequence of times, or a failure of the conditioning argument.
-- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. The typical exponential rate remains open.
+- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. R125 later gave a positive exponential lower bound.
 - **Grows from:** [R100](RESULTS.md#r100), [G13](PAPERS.md#g13)
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
@@ -657,16 +658,32 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?
 
 - **Why it matters:** This separates growth on the exponential scale of the variance from slower amplification in most samples.
 - **First step:** Try a recursion that controls jumps over a fixed-size block without discarding all long edges globally. Test a finite signed layer rule before general smearing.
 - **What would kill it:** An admissible nonzero weight with log magnitude divided by T tending to zero in probability.
+- **How it ended:** Yes, in the precise lower-bound sense asked here. R125 gives a uniform bound O(T^−1/8) on interval probabilities at an exponential scale. R126 obtains a deterministic limiting log rate for bounded nonnegative weights.
 - **Grows from:** [R124](RESULTS.md#r124), [G13](PAPERS.md#g13)
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d41"></a>
+### D41 · Does the signed point response have a deterministic limiting log rate?
+
+**Not scored yet · Idea**
+
+Under R125 does the logarithm of the magnitude divided by proper time converge in probability to a constant?
+
+- **Why it matters:** A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth.
+- **First step:** Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel.
+- **What would kill it:** Two subsequences with separated typical log rates at the same density and weight.
+- **Grows from:** [R125](RESULTS.md#r125), [R126](RESULTS.md#r126), [G13](PAPERS.md#g13)
+- **What we saw:** R126 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
+- **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D40 search in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction

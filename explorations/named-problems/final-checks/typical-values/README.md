@@ -4,6 +4,16 @@ Gravity 13 follow-up · D38 · 27 December 2026 · AI-assisted mathematical work
 
 [Original question and proposed Theorem C](../double-check/does-weak-noise-grow.md) · [Audit of Section 7](AUDIT.md) · [Literature check](PRIOR.md) · [Gravity 13](../../../../papers/gravity/gravity-13/README.md)
 
+## Exponential lower bound in version 5
+
+[Theorem 12 and Appendix G](../../../../papers/gravity/gravity-13/rate.tex) answer D40. For the weights below, some $\sigma>0$ satisfies
+
+$$
+\sup_a\Pr(|F_T-a|\le e^{\sigma T})=O(T^{-1/8}).
+$$
+
+The proof uses the four-edge estimate, keeps the two boundary differences when splitting, and controls the shortfall of a capped logarithm. [Review and controls](../../../../papers/gravity/gravity-13/reviews/referee-6.md) · [Exact split test](check_split.py) · [Limiting rate for nonnegative weights](NONNEGATIVE.md).
+
 ## Stronger bound in Gravity 13 version 4
 
 [Theorem 10 and Corollary 11](../../../../papers/gravity/gravity-13/noise.tex) and [Appendix F](../../../../papers/gravity/gravity-13/typical.tex) now include this argument. Parts F.6–F.9 use it to show that the magnitude of the point response exceeds every fixed power of time in probability (D39, R124). See the [review](../../../../papers/gravity/gravity-13/reviews/referee-5.md) and the [additional literature search](PRIOR.md). The original polynomial estimate below remains sharper for a fixed interval.
@@ -146,7 +156,7 @@ An AI agent given only the problem independently found a thinning construction. 
 ## Scope and open questions
 
 - The divergence is in probability at late observation times. It makes no assertion of eventual growth at every time on a given realisation. For a point source or conditional on a nonempty active sample, along geometric sequences on a common process, inserting only the observation being evaluated each time, summability in (1) does imply almost sure escape of every fixed bounded interval by Borel–Cantelli.
-- Does the typical magnitude have a positive exponential rate? The four-edge estimate alone allows polynomial growth. R124 rules that out for typical magnitudes. It gives no useful onset time, especially as smearing changes.
+- Does the normalised logarithm converge to a deterministic rate for signed weights? The four-edge estimate alone allows polynomial growth. R125 gives exponential growth in probability. It gives no useful onset time, especially as smearing changes.
 - Can the proof handle slowly decaying count weights, changing density, or a measured field averaged over a tube? Which parts survive on curved backgrounds?
 - There is no direct observational prediction here. A finite simulation with declining amplitudes cannot refute this asymptotic claim. A fixed admissible kernel retaining a positive bounded-interval probability along an unbounded sequence of times would refute it.
 

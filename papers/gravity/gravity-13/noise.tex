@@ -10,7 +10,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Discrete spacetime}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 13}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 4\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 5\quad\textperiodcentered\quad AI-assisted manuscript}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
 \setlength{\emergencystretch}{1.6em}
@@ -36,7 +36,7 @@
 \newcommand{\re}{\operatorname{Re}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V4 / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V5 / \quad DECEMBER 2026}
 
 \vspace{8mm}
 {\sffamily\bfseries\fontsize{27}{32}\selectfont\color{ink}Why noise blows up on a\\random spacetime, and how to stop it\par}
@@ -45,9 +45,9 @@
 \vspace{4mm}
 {\large Andrew Ward\par}
 \vspace{4mm}
-\textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Each step jostles the wave a little. Could a handful of extreme cases account for all the growth in the mean square? In four dimensions, for the smeared rules we study, even the median size of the response to a point source eventually beats every fixed power of time.
+\textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Each step jostles the wave a little. Could a handful of extreme cases account for all the growth in the mean square? In four dimensions, for the smeared rules we study, the magnitude of a point response exceeds $e^{\sigma T}$ with probability tending to one, for some $\sigma>0$. Here $T$ is the proper time since the source acted.
 
-\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions we also bound the probability of a small response for non-zero, exponentially decaying count weights. See Section~8. \lab{PROVED} The typical exponential rate remains open.
+\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions the typical lower bound above holds for any non-zero, exponentially decaying sequence of count weights, even with changing signs (Theorem~12). \lab{PROVED} The exact rate for signed weights remains open.
 
 \textbf{2. The average doesn't tell you.} In $1+1$ dimensions we give two fields of mass $m$ with exactly the same average. In one, the mass is built into a bounded kernel, and the mean square dies away. In the other it's added by repeated insertion, and the mean square grows. Its rate is close to $m^3/4\rho$ when $m^2$ is much smaller than the density of points, $\rho$. \lab{PROVED}
 
@@ -82,7 +82,7 @@ The method isn't ours either. For the wave equation in $1+1$ dimensions with noi
 \item A proof of growth for every $D\ge2$ and a wide class of weights that depend on order alone (Theorem~2). The main step is that noise in the \emph{counts} of elements can't cancel noise in their \emph{positions}, because the steps on either side of an element can be boosted apart.
 \item A lower bound on how fast it grows for smeared operators in $D=4$, in the limit of weak noise (Theorem~4), and the exact rate, in mean square, when true volumes replace counts (Proposition~B4).
 \item An exact pair of fields with the same average and opposite behaviour (Theorem~1), and a test for which functions of a weight are safe (Theorems 6 to 8).
-\item A bound on the chance of a small field in four dimensions, even for weights of changing sign (Theorem~10). It applies to every fixed smearing in (4).
+\item An exponential lower bound in probability in four dimensions (Theorem~12) and quantitative bounds on smaller scales (Theorem~10). Both apply to every fixed non-trivial smearing in~(\ref{smeared}).
 \end{enumerate}
 We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
 
@@ -289,7 +289,7 @@ In fact there's evidence the other way. A bound state never leaves the well, so 
 So with a force that binds, even a mass that's built in doesn't seem to keep the noise bounded.
 
 \section{Can rare samples explain the growth?}
-A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. The next result rules out even polynomially bounded typical magnitudes for a class of four-dimensional rules. Rare samples could still explain the exponential \emph{rate} of the mean square.
+A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. Theorem~10 gives quantitative bounds on small values. Theorem~12 then rules out this explanation for the four-dimensional rules below. Rare samples might still make the mean square grow faster than the square of a typical magnitude.
 
 \thm{Theorem 10 (a point source).} \lab{PROVED} \emph{Fix $D=4$, a Poisson density $\rho>0$ and units of time and field. Use rule~(\ref{rule}) with real weights depending only on the interval count, $U\not\equiv0$ and $|U(j)|\le Bq^j$ for $B\ge1$, $0<q<1$. Insert a unit source at 0 and observe at $x=(T,\mathbf0)$. Write $F_T=\phi(x)$. For all sufficiently large $T$ and all $L\ge0$,}
 \begin{align}
@@ -312,6 +312,20 @@ One large path tells us little. Other paths can cancel it, and adding one point 
 
 This concerns one late observation on a random sprinkling. It gives neither eventual growth at every time on one sample nor a bound for Kaneko's median over a tube with early-layer data.
 
+\sub{How much of the growth is typical?}
+\thm{Theorem 12 (exponential lower bound).} \lab{PROVED} \emph{Under the hypotheses of Theorem~10, for some $\sigma>0$,}
+\[
+ \sup_{a\in\mathbb R}
+ \Pr\{|F_T-a|\le e^{\sigma T}\}=O(T^{-1/8}).
+\]
+\emph{For the sampled source in Corollary~11 we can take $L(t)=e^{\sigma't}$ for some $\sigma'>0$, retaining exactly the same empty-source probability in the limit.}
+
+For a point source take $a=0$ or $a=\E F_T$. Both the magnitude and the absolute deviation from the mean exceed an exponential with probability tending to one. Every fixed positive percentile of the magnitude eventually exceeds that threshold. In the other direction F.1, bounding every weight by $B$, gives $\E|F_T|\le C e^{CT}$, so a sufficiently large exponential is an upper bound with probability tending to one.
+
+\textbf{Why a different proof helps.} In Appendix~F each bend costs a little probability. With a number of bends proportional to time the errors overwhelm that estimate. Appendix~G instead splits the interval in two, then repeats the comparison at shorter durations. Paths can jump over a proposed split. We keep their contributions at the two edges of each smaller problem. This lets us compare the logarithm of the response with the sum of two independent logarithms for fixed split geometry. Halving the duration keeps the total error under control.
+
+\textbf{What remains unknown.} The proof supplies no useful numerical value for $\sigma$ or the time when growth becomes visible. For signed weights we do not know whether $T^{-1}\log|F_T|$ converges to a constant. For bounded non-negative count weights a separate working note in the repository proves convergence in probability using actual sprinkled points to join paths. Signs prevent that argument here.
+
 \section{Limits, checks and open questions}
 \sub{What this doesn't cover}
 \begin{itemize}\setlength{\itemsep}{1pt}
@@ -324,11 +338,10 @@ This concerns one late observation on a random sprinkling. It gives neither even
 
 \sub{How it was checked}
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item \textbf{Proofs.} AI agents that hadn't seen our reasoning tried to break earlier versions. They found that the first proof of Theorem~4 had a gap, and that a side claim about escape was false. The proof here is a new one. Two more agents then read this paper cold, half each. They found no error in a theorem. They found one constant with too wide a range, in the proof of Theorem~6(b), and one false remark, about potentials that bind. They also asked for missing conditions and more careful wording. A further agent checked the changes made after that, including Proposition~B3, and found no error in the mathematics. Proposition~B4 was added later. Another fresh agent found no error in it, and its own simulation matched the formula for $\E\,\phi^2$ within about 1\%. One more agent was given only the question, for smeared operators in $D=4$. It reached the conclusions of Theorem~2 and Corollary~3 with its own proof. A later review found a false inequality in the proof of Theorem~4, for obtuse angles, that all of these had missed. The theorem stands. A further agent checked that correction, and the others made with it, and found no error in the mathematics.
-\item \textbf{Typical values.} Separate AI checks examined the angular packing, conditioning, possible jumps over several bends and the accumulation of errors in Appendix~F. Two ways of evaluating the four-edge identity agree in 512 finite cases. That calculation checks the algebra only.
-\item \textbf{Exact formulas.} We compared Theorem~1 with direct simulation at five times, from $\tau=6$ to 60. All ten numbers agree within their errors.
-\item \textbf{Simulations.} AI agents wrote separate programs for Table~1 and for the binding well. For Table~1 they agree on the pattern. For the well they agree on the numbers within their errors, where both were run.
-\item \textbf{Earlier work.} Two AI agents searched, one for each half of the paper. A third opened every source then in the list, except the one marked, and asked for 17 corrections. Sources added after that were checked by other agents, some of them from the abstract only.
+\item \textbf{Proofs.} AI reviewers found a gap and later an incorrect angle bound in the proof of Theorem~4. Both were fixed. Other corrections concerned Theorem~6(b), a false side claim about escape and a remark on binding potentials. A separate argument recovered Theorem~2 and Corollary~3 for four-dimensional smeared operators.
+\item \textbf{Typical values.} Independent AI readers checked the conditioning and jumps over marks in Appendices~F and G. Exact finite calculations checked the four-edge identity in 512 cases and the product in (G5) in 24. These test local algebra only.
+\item \textbf{Simulations.} Theorem~1 agrees with simulations at five times. Separate programs for Table~1 and the binding well agree within the precision reported. A separate simulation matched Proposition~B4 within about $1\%$.
+\item \textbf{Earlier work.} The source checks led to 17 requested corrections. Some later sources could be checked only from the abstract. Details are in the review records.
 \item \textbf{Nobody outside this project, and no specialist, has checked anything here.}
 \end{itemize}
 
@@ -337,7 +350,7 @@ This concerns one late observation on a random sprinkling. It gives neither even
 \item \textbf{Is there a quiet rule for a mass that changes from place to place?} That's what a Higgs field would need. We have one only for a mass that never changes.
 \item \textbf{Does noise break up every bound state on a fixed sprinkling?} One simulated well suggests so, very slowly. A proof would use the averaged response with the well included, in place of $h$.
 \item \textbf{Does a sum over causal sets cancel the growth?}
-\item \textbf{Does $|\phi|$ exceed $e^{cT}$ with probability tending to one for some $c>0$ in Theorem~10? What survives averaging over a detector?}
+\item \textbf{Does $T^{-1}\log|F_T|$ converge in probability for signed weights? What survives averaging over a detector?}
 \item \textbf{Is $\frac12s_*\sqrt\eps$ the true rate at weak noise when the weights use counts?} It is when they use volumes.
 \end{enumerate}
 
@@ -345,7 +358,7 @@ This concerns one late observation on a random sprinkling. It gives neither even
 A rule in the class of Section~2, with an average that isn't identically zero, whose mean square can be shown to stay bounded would refute Theorem~2. (A long run that stays quiet isn't enough, as Table~1 shows.) Either half of Theorem~1 can be tested in an afternoon: at $m=\rho=1$ and $\tau=24$, it predicts mean squares of 0.00395 and 3.91 for two fields with the same average. An earlier paper with any of these results would change what we claim as ours.
 
 \sub{Code and records}
-The code, referee reports, search records and failed attempts are in the public repository, in \texttt{explorations/named-problems/}. The final checks are in \texttt{final-checks/} there.
+See the \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-13}{paper and review records} and the \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/named-problems/final-checks/typical-values}{typical-value checks and non-negative case}.
 
 \newpage
 \appendix
@@ -567,6 +580,8 @@ This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|
 
 \newpage
 \input{typical.tex}
+\newpage
+\input{rate.tex}
 \newpage
 \begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
 \bibitem{kaneko} S. Kaneko, \emph{Renewal structure and critical dimension of causal set d'Alembertians} (2 October 2026, not peer reviewed), Sections 6 and 7. \zen{23091783}.

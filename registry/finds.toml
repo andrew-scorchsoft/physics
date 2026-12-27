@@ -902,3 +902,17 @@ searched = "27 December 2026. See typical-values/PRIOR.md for searches of causal
 paper = "G13"
 paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
 tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
+
+[[find]]
+id = "N67"
+title = "Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one."
+use = "Researchers studying stability can test a single late point response against a positive lower rate. A tube median with initial data requires a separate analysis."
+size = "useful"
+results = ["R125", "R126"]
+closest = "N66 gave a stretched exponential scale. Positive propagators admit path concatenation, and complex path sums on trees have known growth laws. Neither argument transfers directly to these signed interval counts."
+ours = "A uniform bound over interval centres for signed, exponentially decaying count weights. The companion note obtains a deterministic log rate for bounded nonnegative weights without requiring decay. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. The G13 searches and the D40 update in typical-values/PRIOR.md cover arXiv, the web, indexed Zenodo records and GitHub, including signed random paths, quenched growth and stochastic wave equations."
+paper = "G13"
+paper_note = "Version 5, Theorem 12 and Appendix G. The nonnegative limit proof is in the separate NONNEGATIVE.md note."
+tell = "Relevant to Kaneko's open problem 4. See M04 for the scope of the original message."
