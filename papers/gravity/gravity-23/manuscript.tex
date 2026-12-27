@@ -13,7 +13,7 @@
 \vspace{3mm}
 {\color{teal}\hrule height 1pt}
 \subsection*{Abstract}
-If gravity isn't quantum, it must add noise to matter, and relativistic noise creates particles from empty space without limit. A natural repair is to give the noise a slightly preferred rest frame and keep the average pull relativistic. We show that this isn't enough, in two classes of theory that are linear in the quantum state. (1) If an agent can't entangle two kinds of matter, and what one kind changes in the other's particles is the same at every boost, then the vacuum makes at least of order $T^3$ particles per unit volume in a run of length $T$, at any coupling and for any kind of random kick. If modes fill steadily the rate is infinite. For weak forces that kick one species at a time, a causal, relativistic average pull and drag are enough. (2) If gravity is a classical record with otherwise independent noise, a causal, relativistic average response makes light at an infinite rate at order $G$. A finite rate therefore needs a rest frame in the average law, or a failure of another assumption. We give explicit examples of the ways out, including a causal model whose cost is hidden in heat. One way out meets data: a pull that is filtered on a cosmic clock, and never stronger than Einstein's, needs an average delay millions of times longer than the double pulsar allows.
+If gravity isn't quantum, it must add noise to matter, and relativistic noise creates particles from empty space without limit. A natural repair is to give the noise a slightly preferred rest frame and keep the average pull relativistic. We show that this isn't enough, in two classes of theory that are linear in the quantum state. (1) If an agent can't entangle two kinds of matter, and what one kind changes in the other's particles is the same at every boost, then the vacuum makes at least of order $T^3$ particles per unit volume in a run of length $T$, at any coupling and for any kind of random kick. That counts particles made by switching the interaction on and off. For single bosons that respond throughout the run, switching isn't to blame, and no finite long-run rate exists. For weak forces that kick one species at a time, a causal, relativistic average pull and drag are enough. (2) If gravity is a classical record with otherwise independent noise, a causal, relativistic average response makes light at an infinite rate at order $G$. A finite rate therefore needs a rest frame in the average law, or a failure of another assumption. We give explicit examples of the ways out, including a causal model whose cost is hidden in heat. One way out meets data: a pull that is filtered on a cosmic clock, and never stronger than Einstein's, needs an average delay millions of times longer than the double pulsar allows.
 
 \take{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. No specialist has reviewed them. ``Infinite'' always means that no finite rate exists under the stated assumptions. Everything here is in flat space. None of it shows that gravity is quantum.}
 
@@ -31,7 +31,7 @@ Gravity\dots & can't entangle, helper included & can't entangle & is a classical
 Strength & any & first order & first order in $G$\\
 Kicks & any & one species at a time & independent of the record\\
 What must be relativistic & the whole change in the receiver's particles, heat included & pull and drag, both causal & pull, causal\\
-Then & at least of order $T^3$ particles; no finite steady rate & rate not both finite and first order & infinite rate of light\\\bottomrule
+Then & at least of order $T^3$ particles in a run of length $T$, switching included & rate not both finite and first order & infinite rate of light\\\bottomrule
 \end{tabularx}
 \end{center}
 {\small\marker{Table 1.} The three theorems. They overlap but none contains another. In particular, a classical record \emph{can} entangle matter if it feeds correlated noise to both sides~\cite{trillo,ac}, so Theorem~3 isn't a special case of Theorem~1.\par}
@@ -54,15 +54,15 @@ Species~1 ends as a free field of mass $m\ge0$. A normalised packet $h$ has $\in
 \begin{equation}
  \big|\tr\!\big[a_ga_h\,L(|\psi\rangle\langle \vac|)\big]\big|^2\;\le\;n_h\,\big(1+n_g(\psi)\big),\label{eq:ineq}
 \end{equation}
-\emph{where $n_g(\psi)$ is the number in $g$ when species~2 starts in $\psi$. For a single $a_h$, or for fermion pairs, the right side is just $n_h$.}
+\emph{where $n_g(\psi)$ is the number in $g$ when species~2 starts in $\psi$. For a single boson $a_h$, or for fermion pairs, the right side is just $n_h$.}
 
 \emph{Proof.} Feed in $\vac\otimes|0\rangle+\psi\otimes|1\rangle$. Let $P=L(|\vac\rangle\langle \vac|)$, $Q=L(|\psi\rangle\langle\psi|)$ and $R=L(|\psi\rangle\langle \vac|)$. PPT says that
 \[
  \begin{pmatrix}P&R\\R^\dagger&Q\end{pmatrix}\ge0,\qquad\text{so}\quad R=P^{1/2}WQ^{1/2}\ \text{ with }\ \norm W\le1 .
 \]
-Then $\tr(a_ga_hR)=\tr\big[(a_hP^{1/2})\,W\,(Q^{1/2}a_g)\big]$, because the two modes commute. Cauchy and Schwarz bound its square by $\tr(P\,a_h^\dagger a_h)\,\tr(Q\,a_ga_g^\dagger)$. For fermions $a_ga_g^\dagger\le1$.\done
+Then $\tr(a_ga_hR)=\tr\big[(a_hP^{1/2})\,W\,(Q^{1/2}a_g)\big]$, because the two modes commute. Cauchy and Schwarz bound its square by $\tr(P\,a_h^\dagger a_h)\,\tr(Q\,a_ga_g^\dagger)$. For fermions $a_ga_g^\dagger\le1$. (A single fermion operator links states of opposite parity, which no qubit can be entangled with, so only pairs count.)\done
 
-The inequality is a two-term case of the PPT condition that Verch and Werner wrote down for quantum fields~\cite{vw}. Its use here is what we add. Two features matter.
+The inequality is a two-term case of the PPT condition that Verch and Werner wrote down for quantum fields~\cite{vw}. That a detector's response has to be paid for with false alarms in the vacuum is known too, for \emph{local} detectors~\cite{peresterno,falcone}. There the cause is locality. Here it's the failure to entangle, and the agent may be as non-local as it likes. What we add is the sum over boosts for such an agent. Two features matter.
 
 \textbf{Not entangling is what puts the vacuum on the right.} Without the partial transpose the corners swap. The bound then involves $n_h(\psi)$, which says nothing about the vacuum. That's why an ordinary quantum interaction, which can entangle, keeps its vacuum quiet.
 
@@ -71,33 +71,51 @@ The inequality is a two-term case of the PPT condition that Verch and Werner wro
 \subsection{The theorem}
 A \emph{cell} is a state $\psi$ and packets $g,h$. Its response $r$ is the left side of \eqref{eq:ineq} before squaring. Its excess heat $q$ is the larger of zero and $n_g(\psi)-n_g$, the part of the heat that matter causes. Boosting a cell means boosting $\psi$, $g$ and $h$ together.
 
-\textbf{(iii) The change looks the same to every observer.} There are a cell with $r>0$ and finite $q$, and a time $t_0$, such that every boosted, turned copy with $\gamma t_0\le T$ has, for some shift in time, response at least $r$ and excess heat at most $q$.
+\textbf{(iii) The change looks the same to every observer.} There are one cell with $r>0$ and finite $q$, and a time $t_0$, such that for every $T$ each boosted, turned copy with $\gamma t_0\le T$ has, for some shift in time, response at least $r$ and excess heat at most $q$. Its packets are continuous and have compact support. (If $m=0$, both must also keep clear of a cone about some axis, or in one dimension move the same way.)
 
 This speaks only of what species~2 \emph{changes}. The glow itself, and its noise, may have any frame.
 
-\thm{Theorem 1.} \emph{Assume (i) to (iii). Then the number of species~1 particles made from the joint vacuum, per unit volume, is at least a constant times $T^d$. Suppose also that each mode fills steadily, $n_T(k)\le R(k)T+e(k)$, with $e$ at most $\mu/4$ on average over each packet, where}
+\thm{Theorem 1(a). The number made in a run.} \emph{Assume (i) to (iii). Then a run of length $T\ge t_0$ makes at least}
 \begin{equation}
- \mu=\tfrac12\Big[\sqrt{(1+q)^2+4r^2}-(1+q)\Big].\label{eq:mu}
+ N\;\ge\;C\,(T^2-t_0^2)^{d/2}\label{eq:number}
 \end{equation}
-\emph{Then the total steady rate $\int\!\D^dk\,R(k)$ is infinite for every $d\ge1$.}
+\emph{particles of species~1 per unit volume from the joint vacuum, with $C>0$ set by $r$, $q$, $t_0$ and the packets.}
 
-\emph{Proof.} Let $n_*$ be the larger of $n_g,n_h$. By \eqref{eq:ineq}, $n_*(1+n_*+q)\ge r^2$, so $n_g+n_h\ge\mu$ for every boosted copy that fits. Now count. Packets boosted to factors up to $\Gamma$ sweep out a volume of momentum space of order $\Gamma^d$. Lemma~2 in Appendix~\ref{app:count} makes this exact and gives
+\emph{Proof.} Let $n_*$ be the larger of $n_g,n_h$. By \eqref{eq:ineq}, $n_*(1+n_*+q)\ge r^2$. So for every boosted copy that fits,
+\begin{equation}
+ n_g+n_h\;\ge\;\mu=\tfrac12\Big[\sqrt{(1+q)^2+4r^2}-(1+q)\Big].\label{eq:mu}
+\end{equation}
+Now count. Packets boosted to factors up to $\Gamma$ sweep out a volume of momentum space of order $\Gamma^d$. Lemma~2 in Appendix~\ref{app:count} makes this exact and gives
 \begin{equation}
  N\;\ge\;\frac{\mu\,V_d\,(\Gamma^2-1)^{d/2}}{(2\pi)^d\big(\av{E^{-d}}_g+\av{E^{-d}}_h\big)}\label{eq:floor}
 \end{equation}
-particles per unit volume, with $V_d$ the volume of the unit ball ($V_1=1$). Put $\Gamma=T/t_0$. For the rate, a copy with boost $\gamma$ needs only a run of length $\gamma t_0$. In that time its modes must reach $\mu$, of which steady filling supplies at least $\mu/2$. So its share of the rate is at least $\mu/(2\gamma t_0)$. The factor $1/\gamma$ turns the count in Lemma~2 into the plain volume of velocity space, which is infinite.\done
+particles per unit volume, with $V_d$ the volume of the unit ball ($V_1=1$). Put $\Gamma=T/t_0$.\done
 
-\thm{Corollary (how badly relativity must fail).} \emph{Let $r$ and $q$ depend on the boost, with $r$ bounded, and let the modes fill steadily with $e=0$. A finite steady rate needs}
+In two or more dimensions this rules out a finite rate plus a finite cost of switching: $N\le RT+S$ fails for every $R$ and $S$. It holds however the modes fill, empty, saturate or remember. \textbf{But $N$ includes the particles made by turning the interaction on and off,} and for local laws that number is usually infinite by itself, however smooth the switch. So part (a) can't say which of the two is to blame. For single bosons we can.
+
+\thm{Theorem 1(b). The long-run rate, for single bosons.} \emph{Assume (i) and (ii). Let the change in $\av{a_h}$ between $\vac$ and $\psi$ be $\int\!\D\mu\,h^*(k)\,c(k)$ with $c\ne0$, the same (boosted along) for every boost and turn that fits, and for copies of $\psi$ placed at every time in half of the run. Let $\psi$ have a bounded density in energy and momentum. Then at every fixed momentum, once $T$ is large enough,}
+\begin{equation}
+ n_T(k)\;\ge\;\text{const}\times T/E_k .\label{eq:rate}
+\end{equation}
+\emph{So the long-run rate, summed over momenta, is infinite in every dimension $d\ge1$.}
+
+\emph{Proof.} By Lemma~1, $n_h\ge|\av{\psi_b|J_h}|^2$ for a fixed vector $J_h$ and for a copy $\psi_b$ of $\psi$ shifted by any $b$ in space and time. Copies far apart are nearly at right angles, so their shares add up instead of overlapping. In detail, $\int\!\D^{d+1}b\,|\av{\chi|\psi_b}|^2\le(2\pi)^{d+1}w\norm{\chi}^2$ for any $\chi$, with $w$ the largest density of $\psi$ in energy and momentum. Take $\chi=J_h$, keep the shifts inside half of the run, and use Parseval's theorem in space at each time. That gives $n_T(k)\ge(T/2)\,|c(\Lambda^{-1}k)|^2/[2E_k(2\pi)^{d+1}w]$. For each $k$ choose the boost that brings a momentum where $c\ne0$ to $k$. Then sum: $\int\!\D^dk/E_k$ diverges for every $d\ge1$.\done
+
+Switching can't fake \eqref{eq:rate}, because the number at each fixed momentum keeps growing for as long as the run lasts. \textbf{We don't claim the same for pairs,} nor for a response that is only seen near the end of the run. Then modes can fill up and stop. Fermion modes always do, since each holds at most one particle.
+
+\thm{Corollary (how badly relativity must fail).} \emph{Assume (i) and (ii), and let $r$ (bounded) and $q$ depend on the boost. Suppose that no mode fills faster than $n_T(k)\le R(k)\,T$. A finite total $\int\!\D^dk\,R(k)$ needs}
 \begin{equation}
  \int\!\D u\,\frac{r(u)^2}{1+q(u)}\;<\;\infty,\label{eq:sum}
 \end{equation}
-\emph{where $\D u$ is the volume of velocity space.} In three dimensions, if the integrand is a power of $\gamma$, it must fall faster than $\gamma^{-2}$. So fast matter must lose its grip on what it pulls, or heat it, by more than its boost squared.
+\emph{where $\D u$ is the volume of velocity space.} \emph{Proof.} A copy with boost $\gamma$ needs a run of length only $\gamma t_0$, in which its modes must reach about $r^2/(1+q)$. So its share of $R$ is at least of order $r^2/[(1+q)\gamma t_0]$. The factor $1/\gamma$ turns the count in Lemma~2 into the volume of velocity space.\done
 
-\paragraph{What the assumptions do.} Swapping the two species entirely is a legal map that never entangles product states and leaves the vacuum dark. It's caught only because of the qubit. An ordinary quantum force fails (i). Pushing by the average, as semiclassical gravity does, isn't linear. A drag on species~2 with a rest frame spoils (iii), because $r$ runs from the \emph{initial} state $\psi$: a packet needs a lab time $\gamma t_0$ to act, and is worn away before it does.
+In three dimensions, if the integrand is a power of $\gamma$, it must fall faster than $\gamma^{-2}$. So fast matter must lose its grip on what it pulls, or heat it, by more than its boost squared. Here $R$ is a ceiling on how fast modes fill. It's the long-run rate only if they never fill up.
 
-\paragraph{The response must reach real particles.} It isn't enough that species~2 changes some local observable of species~1. If species~2 is a free field with one mass, different from $m$, its waves never match a real particle of species~1. The local response is relativistic and non-zero, yet the steady glow is zero. The $T^3$ is still there, but all of it comes from switching on and off. So the growth in the first half of Theorem~1 doesn't by itself prove a steady glow, and we keep the two halves apart.
+\paragraph{What the assumptions do.} Swapping the two species entirely is a legal map that never entangles product states and leaves the vacuum dark. It's caught only because of the qubit. An ordinary quantum force fails (i). Pushing by the average, as semiclassical gravity does, isn't linear. \textbf{Nor is ``classical'' enough for (i).} A classical field that responds to the total $T_1+T_2$ watches both species at once, and with the least noise it can entangle them, much as the Di\'osi--Penrose model can entangle two masses~\cite{trillo}. A drag on species~2 with a rest frame spoils (iii), because $r$ runs from the \emph{initial} state $\psi$: a packet needs a lab time $\gamma t_0$ to act, and is worn away before it does.
 
-\paragraph{The assumptions can hold together.} Let species~2 be a generalised free field with a smooth spread of masses, and add to it an independent mirror copy with the opposite commutator. The sum commutes with itself, so it's a classical record. Let that record drive species~1 linearly. This is ``measure, then push by a plain number'', so it can't entangle. The glow per mode tends to a constant times $T/E$, and the rate is infinite, as claimed. We have no example with ordinary interacting particles on both sides.
+\paragraph{Why the two parts differ.} Suppose that species~2 is a free field with one mass, different from $m$. Its waves never match a real particle of species~1. The law still obeys (i) to (iii), through copies near the edges of the run, and so $N$ grows as \eqref{eq:number}. Yet nothing at all is made steadily. It's all switching. In (b) this law drops out, because $c=0$ on real particles.
+
+\paragraph{The assumptions can hold together.} Let species~2 be a generalised free field with a smooth spread of masses, and add to it an independent mirror copy with the opposite commutator. The sum commutes with itself, so it's a classical record. Let that record drive species~1 linearly. This is ``measure, then push by a plain number'', so it can't entangle. The glow per mode tends to a constant times $T/E$, as in \eqref{eq:rate}. We have no example with ordinary interacting particles on both sides.
 
 \paragraph{How this differs from ``nothing or infinitely much''.} The known argument~\cite{pearle99,myrvold,piccione} assumes that the noise is relativistic, and then the glow is either zero or infinite. Here the glow may have any frame, and ``nothing'' is ruled out by the response.
 
@@ -212,7 +230,7 @@ where $\omega$ is the frequency in the cosmic frame, $g$ is causal, and $T_{\rm 
 \begin{equation}
  \mathbf a=-\frac{4\pi G}{3}\,\bar\rho\;T_{\rm d}\,\mathbf v,\label{eq:brake}
 \end{equation}
-with $\bar\rho$ its mass-weighted density. Yang and co-authors~\cite{yang} have this for a uniform sphere, for a delay kernel proposed by Di\'osi~\cite{diosidelay}, and used binary pulsars to limit the delay. We use their test with an estimate of our own, which is weaker than the limits in their Table~I.
+with $\bar\rho$ its mass-weighted density. Yang and co-authors~\cite{yang} have this for a uniform sphere, for a delay kernel proposed by Di\'osi~\cite{diosidelay}, and used binary pulsars to limit the delay. They also tied delay to noise. We use their test with an estimate of our own, which is weaker than the limits in their Table~I. What we add is the \emph{least} delay.
 
 The braking would shrink a binary at the rate $\dot P=-3\,(4\pi G/3)\bar\rho\,T_{\rm d}\,P$. The orbital decay of the double pulsar agrees with general relativity to $1.3\times10^{-4}$ (95\%)~\cite{kramer}. The choice kindest to the theory is a large, uniform star. With a radius of 14\,km, $\bar\rho=2.3\times10^{17}$\,kg\,m$^{-3}$, and
 \begin{equation}
@@ -239,7 +257,7 @@ The braking would shrink a binary at the rate $\dot P=-3\,(4\pi G/3)\bar\rho\,T_
 
 If the filter only delays, meaning that its kernel in time is never negative, the gap is wider. An agent given only the question found by convex optimisation that $T_{\rm d}$ must then be at least $3.9\times10^{-21}$\,s, about $4\times10^7$ times too long. Planets, the Sun and white dwarfs would barely notice either delay. Only neutron stars are dense enough.
 
-\paragraph{What this rests on.} (a) The class: a classical record, one filter for both spin parts, and a clock that dense matter doesn't drag along. If spin 0 were delayed four times as long as spin 2, the braking would cancel for weak-field stars. (b) Two leaps: Einstein's response is tested between masses, not on light, and for static fields, not changing ones. If either fails, there is a fallback for filters that only delay (a positive kernel): pion pairs made at order $G^2$ by static-type kicks still demand $T_{\rm d}\ge6\times10^{-25}$\,s, about 6,000 times too long. If the pull on light is trusted only above 1\,m, the gap for such filters is about 270. (c) A weak-field formula for a strong-field star. We'd expect corrections of a factor of two or less, not of thousands, but no non-linear version of the law exists to check.
+\paragraph{What this rests on.} (a) The class: a classical record, one filter for both spin parts, and a clock that dense matter doesn't drag along. In Di\'osi's later proposal~\cite{diosi14} the delay is counted in a frame that falls with the source. A star in free fall then doesn't brake, and our argument doesn't touch it. If spin 0 were delayed four times as long as spin 2, the braking would cancel for weak-field stars. (b) Two leaps: Einstein's response is tested between masses, not on light, and for static fields, not changing ones. If either fails, there is a fallback for filters that only delay (a positive kernel): pion pairs made at order $G^2$ by static-type kicks still demand $T_{\rm d}\ge6\times10^{-25}$\,s, about 6,000 times too long. If the pull on light is trusted only above 1\,m, the gap for such filters is about 270. (c) A weak-field formula for a strong-field star. We'd expect corrections of a factor of two or less, not of thousands, but no non-linear version of the law exists to check.
 
 \paragraph{What survives.} A filter with exactly zero average delay. By the sum rule it must overshoot: \emph{at some frequency the pull is stronger than Einstein's.} An example is
 \begin{equation}
@@ -300,7 +318,7 @@ We found several exits that no published model seems to take together with a pul
 \]
 Because $q_z\ge0$, we have $|k|\ge k_z\ge E_q\sinh\eta$ and $E_k\ge E_q\cosh\eta$. So for $d\ge2$ the fraction is at most $\cosh\eta/E_q^{d-1}\le E_k/E_q^d$. For $d=1$, change variable from $\eta$ to $q$ and get the same bound.\done
 
-The total weight up to $\gamma=\Gamma$ is $V_d(\Gamma^2-1)^{d/2}$. A fixed extra boost moves any compact support into $k_z\ge0$, at the cost of a constant in $t_0$. Occupations don't notice shifts. So integrating $n_g+n_h\ge\mu$ over the family gives \eqref{eq:floor}. For massless particles in $d\ge2$, cut the packets into small pieces first: the response is linear in $g$ and $h$, so some pair of pieces still responds. A numerical check for $d=1,2,3$ and $m=0,1$ reaches 0.998 of the bound.
+The total weight up to $\gamma=\Gamma$ is $V_d(\Gamma^2-1)^{d/2}$. A fixed extra boost moves any compact support into $k_z\ge0$, at the cost of a constant in $t_0$. Occupations don't notice shifts. So integrating $n_g+n_h\ge\mu$ over the family gives \eqref{eq:floor}. For massless particles this needs both supports to keep clear of a cone about $-z$, as (iii) asks. For fields with spin, $n(k)$ is the sum over spins. A numerical check for $d=1,2,3$ and $m=0,1$ reaches 0.998 of the bound.
 
 \section{The strength with which gravity makes light}\label{app:light}
 In the pair's rest frame let the photons travel along $\pm z$ with energy $\sqrt s/2$. Conservation gives $T_{0a}=0$. Polarisation pairs $xx$ and $yy$ give $T_{ij}=\mp\frac s2(\hat x\hat x-\hat y\hat y)$, and $xy$ and $yx$ each give $-\frac s2(\hat x\hat y+\hat y\hat x)$. Each has squared size $s^2/2$, so the sum is $2s^2$. Two-body phase space gives $1/8\pi$ and identical photons a further $1/2$, for a total of $s^2/8\pi$. Averaging over directions shares it equally among the five spin-2 components. The trace vanishes. The same kind of formula for scalar pairs is in Mart\'in and Verdaguer~\cite{mv}. With $|F_2|=8\pi G/s$ and $\im F_2=0$, \eqref{eq:light} is $Gs$.
@@ -321,7 +339,7 @@ where $\chi$ is a plain function that vanishes outside the past and future of $g
 \textbf{Causality.} Products of exponentials of $\phi_2$, and observables of $\phi_1$, in a region $\mathcal N$ change only if $\mathcal N$ meets the future of $g$ or of $g_1$. Then the past of $\mathcal N$ contains the whole of $e$, and of $g$ too in the second case. So whatever is done in a region spacelike to $\mathcal N$ commutes with the operators that matter. Someone may also act after the look and before the push. Because of $H$, $\phi_2(e)$ enters only as an earlier reading, and this case is covered as well. \repo{explorations/joining-up/causal-flashes/PROOF.md}{Full proof.}
 
 \section{How this was checked}
-AI agents that hadn't seen the reasoning refereed each proof. Others were given only the question. Theorem~2 and the exact inequality were each found twice in this way, and so was the answer about joint kicks. Random and worst-case searches with explicit matrices test Lemmas 1 and 3. Several earlier versions were wrong and were corrected: that a relativistic pull alone is enough in Theorem~2, that an exact inequality for the \emph{square} of the number settles joint kicks, and that $T^3$ growth proves a steady rate. The \repo{explorations/joining-up}{notes, failed attempts, referees' reports and code} are public. \textbf{None of this replaces a specialist.}
+AI agents that hadn't seen the reasoning refereed each proof. Others were given only the question. Theorem~2 and the exact inequality were each found twice in this way, and so was the answer about joint kicks. Random and worst-case searches with explicit matrices test Lemmas 1 and 3. Several earlier versions were wrong and were corrected: that a relativistic pull alone is enough in Theorem~2, that an exact inequality for the \emph{square} of the number settles joint kicks, that $T^3$ growth proves a steady rate, and that the exact theorem makes every steady rate infinite. The \repo{explorations/joining-up}{notes, failed attempts, referees' reports and code} are public. \textbf{None of this replaces a specialist.}
 
 Prior work was searched on 27 December 2026 on INSPIRE, arXiv, Zenodo, GitHub and the web. We found no earlier example of Theorems 1 to 3 as stated, of the flash model, or of a least delay set by the vacuum. Lemmas 1 and 4 and the infinite sum over boosts are known, as are the ingredients of Lemma~3.
 
@@ -339,6 +357,8 @@ Prior work was searched on 27 December 2026 on INSPIRE, arXiv, Zenodo, GitHub an
 \bibitem{trillo} D. Trillo and M. Navascu\'es, ``The Di\'osi-Penrose model of classical gravity predicts gravitationally induced entanglement'', Phys. Rev. D 111, L121101 (2025), \arx{2411.02287}.
 \bibitem{ac} O. Angeli and M. Carlesso, ``Entanglement in Markovian hybrid classical-quantum theories of gravity'', Phys. Rev. D 112, 024047 (2025), \arx{2501.16253}.
 \bibitem{vw} R. Verch and R. F. Werner, ``Distillability and positivity of partial transposes in general quantum field systems'', Rev. Math. Phys. 17, 545 (2005), \arx{quant-ph/0403089}, Definition 3.1.
+\bibitem{peresterno} A. Peres and D. R. Terno, ``Quantum Information and Relativity Theory'', Rev. Mod. Phys. 76, 93 (2004), \arx{quant-ph/0212023}.
+\bibitem{falcone} R. Falcone and C. Conti, ``Inequality for relativistic local quantum measurements'', Phys. Rev. D 113, L061702 (2026), \arx{2509.11599}.
 \bibitem{piccione} N. Piccione, ``A Flash-Based Relativistic Collapse Model for Quantum Fields'', \arx{2610.10980}.
 \bibitem{bgp} F. Benatti, F. Gebbia and S. Pisoni, ``Entanglement generation through Markovian feed-back in open two-qubit systems'', J. Phys. A 56, 225304 (2023), \arx{2305.05008}, equation 31.
 \bibitem{mari} A. Mari, S. Zippilli and D. Vitali, ``Can gravity mediate the transmission of quantum information?'', Phys. Rev. D 113, L021905 (2026), \arx{2504.05998}.
@@ -354,6 +374,7 @@ Prior work was searched on 27 December 2026 on INSPIRE, arXiv, Zenodo, GitHub an
 \bibitem{pearle05} P. Pearle, ``Quasirelativistic quasilocal finite wave-function collapse model'', Phys. Rev. A 71, 032101 (2005), \arx{quant-ph/0502069}.
 \bibitem{yang} H. Yang, L. R. Price, N. D. Smith, R. X. Adhikari, H. Miao and Y. Chen, ``Towards the Laboratory Search for Space-Time Dissipation'', \arx{1504.02545}.
 \bibitem{diosidelay} L. Di\'osi, ``Note on Possible Emergence Time of Newtonian Gravity'', Phys. Lett. A 377, 1782 (2013), \arx{1209.2110}.
+\bibitem{diosi14} L. Di\'osi, ``Equation and test of possible delay time of Newton force'', EPJ Web Conf. 78, 02001 (2014), \arx{1406.1338}.
 \bibitem{kramer} M. Kramer and others, ``Strong-field Gravity Tests with the Double Pulsar'', Phys. Rev. X 11, 041050 (2021), \arx{2112.06795}.
 \bibitem{ct} D. Carney and J. M. Taylor, ``Strongly incoherent gravity'', \arx{2301.08378}.
 \bibitem{tilloyflash} A. Tilloy, ``Ghirardi-Rimini-Weber model with massive flashes'', Phys. Rev. D 97, 021502 (2018), \arx{1709.03809}.

@@ -131,7 +131,7 @@ Then the vacuum ends up with at least
 
   **(r²/(S + h)) K(Gamma)/C particles of species 1 per unit volume** (bosons), or (r²/S) K(Gamma)/C (fermions).  (4)
 
-That grows as Gamma³. The energy per unit volume grows at least as Gamma⁴. **If 2 and 3 hold at every boost, there's no steady, finite rate:** the density after time T grows at least as T³.
+That grows as Gamma³. The energy per unit volume grows at least as Gamma⁴. If 2 and 3 hold at every boost that fits in the run, the density after time T grows at least as T³. **So a finite rate plus a finite cost of switching is ruled out.** *(Corrected 27 December 2026. We first wrote "there's no steady, finite rate". That's FALSE as worded: the T³ includes particles made by switching on and off. See [the exact theorem](../../exact/PROOF.md), section 4.)*
 
 *Proof.* By (2), each packet has nu_k >= r²/(S + h). By Lemma 2, C N >= Σ dGamma(|phi_k|), so C <N> >= Σ nu_k. Count with (3). For the energy, each mode in packet k has at least gamma_k m e^{-rho}, and the sum of gamma² over the packets' velocities goes as Gamma⁴. Finally, take Gamma = T/t_0. A finite rate R would give at most RT. ∎
 
@@ -151,7 +151,7 @@ and C is large enough for both partners' weights in Lemma 2. For weak r, mu is a
 
 *Proof.* By (2), nu_k (S + h + nu'_k) >= r². Let m_k be the larger of nu_k and nu'_k. Then m_k (S + h + m_k) >= r², because the left side only went up. So m_k >= mu. Lemma 2 works for either partner, so C(<N_a> + <N_b>) >= Σ (nu_k + nu'_k) >= Σ m_k. Count with (3). If a and b are the same field, nu = nu' and the count is of N itself. ∎
 
-The energy bound and "no steady, finite rate" follow as before. The flashes in section 3 meet (5) exactly: there nu = nu' = d²n, S = 1 and h = n(1 - d²). They break 3', because h grows with the boost. So 3' is the right condition.
+The energy bound and the T³ growth follow as before. The flashes in section 3 meet (5) exactly: there nu = nu' = d²n, S = 1 and h = n(1 - d²). They break 3', because h grows with the boost. So 3' is the right condition.
 
 ### What each assumption means
 
