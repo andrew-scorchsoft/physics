@@ -1,0 +1,87 @@
+\section{What interval counts cost}\label{sec:paired}
+The same mean pulse can hide very different fluctuations. Following the comparison in Kaneko \cite[\S6]{kaneko}, keep every sampled vertex and replace interval counts by exact volume in the weights. The latter requires knowledge of the embedding. We compare the readings on one sprinkling and allow a real parameter $a$ on each edge, fixed throughout the inverse,
+\[
+ U^{[a]}(n,V)=(1-a)\eps k(V)+a U_\eps(n).
+\]
+Write $S^{[a]}$ for \eqref{eq:det} with this weight, and $\sigma_V=\sd S^{[0]}$. The two original rules are at zero (volume) and one (count). Every $a$ gives exactly the same mean at finite density. Once the vertices of a chain have been inserted by Poisson integration, its consecutive open intervals are disjoint and contain none of those vertices. Each weight averages to $\eps k(V)$, and the products therefore agree in expectation.
+
+\subsection{A paired prediction}
+In the inner product of \eqref{eq:mass}, put $v_0=e^{-\lambda_*u}r(\sqrt s)$, $v_1=\chi_\infty$ and $v_a=v_0+a(v_1-v_0)$. The definition of $\lambda_*$ gives $\|v_0\|^2=1$. Write
+\[
+ c_1=\langle v_0,v_1\rangle,\quad g=m-2c_1+1,\quad
+ M_{ab}=\langle v_a,v_b\rangle=1+(a+b)(c_1-1)+abg .
+\]
+The computer-assisted bounds proved below give $5.23<m<5.46$ and $1.12<c_1<1.23$. In particular the two directions are linearly independent.
+
+\defn{Theorem 4 (one random quadratic).}
+For either geometry, in the logarithmic band, the standard deviation formula holds for $S^{[a]}$ with $m$ replaced by $M_{aa}$. The centred readings divided by $\sigma_V$ converge jointly to a Gaussian process of covariance $M_{ab}^2$, with convergence of covariances. More explicitly, put
+\[
+ a_*=-\frac{c_1-1}{g},\qquad \eta=1-\frac{(c_1-1)^2}{g}.
+\]
+For independent standard normals $Z_0,Z_1,Z_2$ the limit, in $C^k$ on every fixed compact parameter interval for each fixed $k$, is
+\begin{equation}\label{eq:quadratic}
+ \frac{S^{[a]}-\E S^{[a]}}{\sigma_V}\ \Longrightarrow\
+ \eta Z_0+\sqrt{2\eta g}\,(a-a_*)Z_1+g(a-a_*)^2 Z_2 .
+\end{equation}
+The relative spread, paired correlation and displacement of the unit crossings therefore satisfy
+\[
+ \frac{\sd S^{[1]}}{\sigma_V}\to m,\qquad
+ \operatorname{Corr}(S^{[1]},S^{[0]})\to c_1^2/m,\qquad
+ X_{*,V}-X_{*,{\rm count}}\to\frac{\log m}{D\lambda_*}.
+\]
+The correlation lies between $0.229$ and $0.290$ in the limit. For cubes at $R=4$ the limiting displacement lies between $0.328$ and $0.338$.
+
+\take{\textbf{A test with the same tolerance.} Choose $X$ where the volume rule has standard deviation $b$, for any fixed tolerance $b>0$. The limiting probability of an error within $b$ is $2\Phi(1)-1$, about 68.3\%, for that rule. The count rule gives $2\Phi(1/m)-1$, between 14.5\% and 15.2\%. Both rules still give the same mean.}
+
+\paragraph{Which samples change verdict?}
+Put $p(t)=2\Phi(t)-1$, $r_c=c_1^2/m$. Given standardised count $y$, the limiting standardised volume is normal with mean $r_c y$ and variance $1-r_c^2$. The chance of falling in $[-1,1]$ decreases with $|y|$. Conditioning on $|y|\le1/m$ therefore raises it from $p(1)$ to at most $p(1/\sqrt{1-r_c^2})$, its value at zero. Multiplication by $p(1/m)$ encloses the probability that both rules succeed. The other cells follow by subtraction.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{One sprinkling} & \textbf{Count passes} & \textbf{Count fails}\\
+\midrule
+Volume passes & $9.9$--$10.7\%$ & \textcolor{teal}{\textbf{57.5--58.4\%}}\\
+Volume fails & $4.3$--$4.9\%$ & $26.9$--$27.5\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\color{ink}\sffamily\textbf{Table 1.} Limiting outcomes at the volume tolerance crossing. Each \prooflink{detector-threshold/certify_paired.py}{interval} rounds outwards separately. Passing means lying within $b$ of the continuum reading. The intervals express numerical bounds on probabilities, not sampling uncertainty.\par}
+
+\subsection{Why only three random coefficients survive}
+In \eqref{eq:chaos} a group of $j\ge1$ marks inside a changed edge contributes $a k^{(j)}$ after normalisation. There is one factor $a$ per changed edge, regardless of $j$. The interior visit operator is unchanged. For bounded $|a|$ the exceptional part of the geometric ratio in Section~\ref{sec:reduction} remains $O(\Lambda^2/L)=o(\Lambda^{-2})$. The same proof gives
+\[
+ \big\| S^{[a]}-\E S^{[a]}-\kappa T^{-6}L^4e^{\lambda_L DX}F_a\big\|_2
+ \lesssim_* L^{-1}+L^{-2}e^{\lambda_L DX}=o(\sigma_V),
+\]
+where the last comparison uses the visit variance derived next. The retained integral $F_a$ is linear in each of its two ends $A_a,B_a$, each affine in $a$. Its degree is at most two even though there is no fixed upper bound on the length of a chain.
+
+For the covariance, the ordered isometry replaces $A^2,B^2$ by $A_aA_b,B_aB_b$. Polarise separately at each end. The profile approximation holds for both summands, so each end contributes $M_{ab}$ by the same central integration. Vanishing profiles give negligible terms by the error estimate itself. In particular the volume rule has the positive leading term with $m=1$, and the normalised covariance tends to $M_{ab}^2$. The variance series and the crossing inversion still apply since the normalised difference kernels remain independent of $\eps$.
+
+For the joint Gaussian assertion take a fixed linear combination of the final integrands $Z_a$. The proof of \eqref{eq:weightedsquares} applies term by term to this finite sum with the same fourth moment bounds. The integrated predictable squares now involve
+\[
+ \int w_{ab}(p)H_a(p)H_b(p)\,dp,\qquad
+ w_{ab}(p)=\eps\int B_a(q,p)B_b(q,p)\,dq .
+\]
+The weights have supremum at most $L^{o(1)}$. Polarise the fields, since $H_a\pm H_b$ solve the same recursion with $A_a\pm A_b$. The centred weighted-square argument then bounds each displayed variance by $L^{6+o(1)}$. The final bracket variance is at most $L^{2+o(1)}$ as before. A nondegenerate combination thus satisfies the same martingale limit. A combination with zero limiting variance tends to zero in mean square after scaling. This proves the finite-dimensional result by Cramér--Wold.
+
+Three values determine the retained quadratic. Interpolating them gives \eqref{eq:quadratic}, since $M_{ab}=\eta+g(a-a_*)(b-a_*)$. The residual is a polynomial on each finite configuration and its norm bound holds on any fixed complex circle by using absolute values for the edge multipliers. On a strictly smaller interval Cauchy's formula and Minkowski's inequality give the same order for the $L^2$ norm of the supremum of each fixed derivative. This proves the function-space assertion. See the \src{PAIRED}{paired proof} for details.
+
+\subsection{A check that cancels the signal, and a bound that preserves it}
+The third difference
+\[
+ S^{[1]}-3S^{[2/3]}+3S^{[1/3]}-S^{[0]}
+\]
+has root mean square $o(\sigma_V)$. The means cancel exactly, as does the entire retained quadratic. This test requires all four runs to use the same points.
+
+In contrast, for any fixed linear combination with coefficients summing to one, the limiting standard deviation in units of $\sigma_V$ is at least $\eta>0.985$. The independent first term of \eqref{eq:quadratic} survives and using just $a_*$ attains the bound. For nonnegative weights on $[0,1]$, $M_{ab}\ge1$ gives a minimum of one at pure volume. These bounds apply within this family. They leave room for other estimators.
+
+\subsection{Enclosing the two inner products}
+The \src{SPECTRAL}{spectral calculation} uses null coordinate $u$ and squared proper time $s$. Before the exterior tilt, the full profile is $r+Q+r*Q$ with $Q$ the direct change of count. Transform against $e^{-\alpha u-ps/u}\,du\,ds$ for $\Re\alpha,\Re p>0$. Integration in the transverse directions makes convolution multiplication with factor $\pi/(2p)$. Let $F(z)$ be the spacetime Laplace transform of the mean edge at invariant argument $z=4p\alpha$. On the Plancherel boundary $\alpha=\lambda_*+i\omega$, $p=ik$, take $k>0$, $t=-4k\omega$, $y=4\lambda_*k$, $z=t+iy$. The visit and full profile are represented respectively by
+\[
+ R_f=\frac{F(z)}{1-F(z)},\qquad A_f=\frac{F(z)-\mathcal H}{1-F(z)},\qquad
+ \mathcal H=6\int_{\xi,\zeta\ge0,\ \xi+\zeta\le1}\zeta F(\xi z+i\zeta y)\,d\xi\,d\zeta .
+\]
+Their measure is $y\,dt\,dy/(16\pi^3\lambda_*^2)$ including the conjugate half. The supplement derives the transform, controls the logarithmic cut and bounds the quadrature error by analytic continuation on each panel.
+
+The tails matter. On the integrated region $\int|A_f|^2$ is only about $4.853$. Use $\|R_f\|^2=1$ and the \src{DIRECT_BOUND}{independent integral} $3.891443349<\|\mathcal H\|^2<3.891443362$ to recover both omitted norms by subtraction. On the complement one bounds $A_f+\mathcal H=R_f(1-\mathcal H)$ and uses the reverse triangle inequality and Cauchy--Schwarz. This gives the enclosures above. A separate \src{DIRECT}{real-space quadrature} estimates $m\simeq5.325$ and $c_1\simeq1.171$. Its last digits have no certified error bound.

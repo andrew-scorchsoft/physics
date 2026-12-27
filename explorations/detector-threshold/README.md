@@ -1,6 +1,6 @@
 # What a detector sees at the transition
 
-D52 and D54 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58 and D59 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
@@ -77,19 +77,33 @@ $$
 
 All constants and integrals are defined in [LOCATION](LOCATION.md). Substituting this predicted centre for the implicit one leaves the fixed-shift law unchanged. No fit to a detector simulation is involved.
 
+## How much difference do the weights and shape make?
+
+* [Paired readings](PAIRED.md) use the same vertices and change the edge weights. There is an exact common mean. The [spectral proof](SPECTRAL.md) with an [independent direct term](DIRECT_BOUND.md) encloses the limiting count-to-volume standard deviation ratio between 5.23 and 5.46. At the volume rule's tolerance crossing, the volume rule passes while the count rule fails on 57.5–58.4% of shared samples in the limit. The [real-space calculation](DIRECT.md) is an independent numerical estimate.
+* [Rounded supports](ROUNDED.md) give a different proper-time maximum and a curvature-dependent overlap. At $R=4$ and $X=0.22\log T$ the balls recover their continuum signal and cubes escape all bounded intervals. This compares two different pulse averages.
+* [Finite sizes](FINITE.md) show why the explicit centre can mislead a simulation. [Conditioning the propagation on two null sums](BRIDGE.md) gives a rigorous finite correction for one part of the calculation. The full finite crossing is unknown.
+
 ## Checks and limits
 
-Run the following from the repository root. The spectral calculation uses python-flint 0.9.0. The other checks use the Python standard library.
+Run the following from the repository root. Use Python 3.10 or later with assertions enabled, python-flint 0.9.0 for the certificates, and NumPy and SciPy for the separate numerical quadratures.
 
 ~~~sh
 python explorations/smearing-limit/check_mean.py
 python explorations/smearing-limit/check_contacts.py
 python explorations/typical-smearing/check_switch.py
 python explorations/detector-threshold/check_patterns.py
+python explorations/detector-threshold/check_rounded.py
+python explorations/detector-threshold/paired_reading.py
+python explorations/detector-threshold/certify_direct.py --check
+python explorations/detector-threshold/certify_mass.py
+python explorations/detector-threshold/certify_paired.py
+python explorations/detector-threshold/certify_bridge.py
+python explorations/detector-threshold/check_feasibility.py
+python explorations/detector-threshold/direct_mass.py
 ~~~
 
-The [last check](check_patterns.py) enumerates 177,138 patterns through order 11 and tests the projected coefficient for the limiting step distribution by two methods. It does not test finite-density accuracy. Separate AI readers examined the reduction, noncancellation, fourth moments, centre, two-dimensional projection and the endpoint approximation. The review caught a factor of two in an intermediate limiting density, corrected before using it here. No outside specialist has checked the combined argument. The [search record](PRIOR.md) includes inaccessible work.
+The [pattern check](check_patterns.py) enumerates 177,138 patterns through order 11 and tests the projected coefficient for the limiting step distribution by two methods. It does not test finite-density accuracy. Separate AI readers examined the reduction, noncancellation, fourth moments, centre, two-dimensional projection and the endpoint approximation. The review caught a factor of two in an intermediate limiting density, corrected before using it here. No outside specialist has checked the combined argument. The [search record](PRIOR.md) and [follow-up](PRIOR2.md) include inaccessible work. Additional readers checked the two integrations, paired law, geometric cutoff, finite-size inequalities and conditional propagation estimate.
 
 ## What remains open
 
-How do rounded pulse supports change the four-face correction and the limiting width? Can the endpoint integral $m$ and the finite-density remainder be bounded tightly enough to choose a feasible numerical test? The leading constant alone cannot answer that question.
+The next step is to bound the relative error after inserting both finite signed endpoints into the conditional propagation integral. A second question concerns a rounded support with zero curvature in one direction at a tip. Neither the existing error bound nor the positive-curvature formula decides these cases.

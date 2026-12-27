@@ -27,13 +27,16 @@ At $X=a\log T$ this puts equality $a=1/\gamma$ on the recovery side. At $h=\ell^
 
 The second distinction concerns the noise itself. Even on the side where a typical reading misses every bounded target, the expected pulse remains correct. Within the transition band the Gaussian law explains how this happens. The spread of the signed readings grows, while their centre continues to approach the continuum value. Improving the mean alone would not fix this loss of precision.
 
+\input{shape}
+\input{paired}
+\input{finite}
 \section{Checks, limits and open questions}
 The spectral and coefficient calculations use \sm{MEAN}{ball arithmetic for the mean} and the independent interval calculation \cite{cert}. The finite algebra checks cover 360 contact configurations and 512 four- or six-point configurations. A \prooflink{detector-threshold/check_patterns.py}{separate enumeration} classifies all 177,138 operation patterns at orders 3 through 11. It also evaluates the limiting projected density by a gamma series and angular quadrature. These tests do not establish the infinite-order estimates or the density needed to see the transition.
 
-This work uses OpenAI Codex for derivations, implementation, drafting and separate AI reviews. The reviewers examined the count reduction, endpoint cancellation, projected law, fourth moments and transfer to the full detector. A factor of two in an intermediate projected density was corrected. No independent specialist has validated this paper. The \src{PRIOR}{literature comparison} records prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
+This work uses OpenAI Codex for derivations, implementation, drafting and separate AI reviews. The reviewers examined the count reduction, endpoint cancellation, projected law, fourth moments and transfer to the full detector. The checks caught a factor of two in an intermediate projected density and a missing cross term in a rounded-window cutoff estimate. Both are corrected here. No independent specialist has validated this paper. The \src{PRIOR}{literature comparison} with its \src{PRIOR2}{follow-up} records prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
 
 \defn{What remains open.}
-The coefficient $m$ in \eqref{eq:mass} is a positive, convergent integral. A reliable numerical enclosure for it, together with finite-$T$ remainder bounds, would tell a simulation where to look. A second question is whether rounding the windows changes the logarithmic correction or the limiting distribution. For a rounded support the two independent longitudinal face factors need no longer describe the dominant contribution. Neither the present threshold nor the earlier point estimate directly addresses curved space, a nonlinear equation or a sum over geometries.
+At finite density the outstanding error is $\log\sigma_T-\log P_T$ for the full inverse. The \prooflink{detector-threshold/paired_reading.py}{small-configuration implementation} gives a reproducible check of the two weights against direct enumeration. It does not validate the asymptotic law. Another open case is a strictly convex window with vanishing curvature in one direction at its tip. The present results do not address curved spacetime, nonlinear evolution or a sum over geometries.
 
 \begingroup\small
 \begin{thebibliography}{10}

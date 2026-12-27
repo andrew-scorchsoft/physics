@@ -7,19 +7,21 @@
 {\sffamily\fontsize{14}{18}\selectfont\color{teal}A sharp smearing threshold for a sampled causal-set inverse\par}
 \vspace{4mm}
 {\large Andrew Ward\par}
-{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
+{\small Version 2, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
 \vspace{4mm}
 {\color{teal}\hrule height 1pt}
 
 \subsection*{Abstract}
 Does averaging a wave over a smooth detector recover the continuum signal on one Poisson sprinkling? We answer this for a six-layer retarded inverse in four-dimensional Minkowski space. The two windows, every intervening vertex and every interval count use the same points. The mean tends to the continuum pulse for every allowed smearing schedule. The reading on a single sample has a sharp transition.
 
-In window units let $\ell$ be the spacing, $h$ the smearing length, $T=1/h$ and $X=\ell^2/h^3$. For a fixed pair of smooth pulses centred a null separation $(R,R,0,0)$ apart, the unit standard deviation crossing is asymptotic to $\log T/(2\sqrt R\,\lambda_*)$, with $\lambda_*\simeq1.259324$. We locate it to additive $o(1)$ by a formula involving the signed endpoint response. Across bounded offsets from this crossing the reading has a Gaussian limit. Recovery in probability and in mean square are equivalent. For $h=\ell^\alpha$ the boundary is $\alpha=2/3$, with recovery at equality.
+In window units let $\ell$ be the spacing, $h$ the smearing length, $T=1/h$ and $X=\ell^2/h^3$. For cubical supports and fixed smooth pulses centred a null separation $(R,R,0,0)$ apart, the unit standard deviation crossing is asymptotic to $\log T/(2\sqrt R\,\lambda_*)$, with $\lambda_*\simeq1.259324$. We locate it to additive $o(1)$ by a formula involving the signed endpoint response. Across bounded offsets from this crossing the reading has a Gaussian limit. Recovery in probability and in mean square are equivalent. For $h=\ell^\alpha$ the boundary is $\alpha=2/3$, with recovery at equality.
 
-\take{\textbf{What fixes the transition?} The centres are lightlike separated. The noise grows over the longest \emph{timelike} separation available inside the two windows. The pulse vanishes at the faces which realise that separation. Its rate of vanishing is measurable in the asymptotic location of the transition.}
+Two comparisons explain what drives the transition. The longest timelike separation across the windows sets the growth rate. At the same spacing and smearing, a ball can recover its own continuum average while the cubical reading escapes every bounded interval. In the logarithmic transition band, using exact interval volumes in place of counts preserves the mean and reduces the asymptotic standard deviation by a factor between $5.23$ and $5.46$. The entire family interpolating between the two weights converges after centring and scaling to one random quadratic.
+
+\take{\textbf{What a single sample shows.} Where the volume rule recovers a pulse within a fixed tolerance about 68\% of the time, the count rule succeeds about 15\% of the time. These are limiting probabilities for the same detector on the same random geometry. On about 58\% of samples the volume rule succeeds and the count rule fails.}
 
 \subsection*{Scope}
-The result concerns a fixed linear inverse, a specified family of windows and a joint limit in spacing and smearing. It gives neither a finite-density accuracy guarantee nor a constraint on observations. The proof uses a computer-assisted spectral estimate. Linked technical supplements contain that certificate, the long operator estimates and the argument for densities far beyond the transition. The coefficient of the exponential is enclosed numerically. The full endpoint prefactor is given as an integral.
+We study one linear inverse in flat spacetime. The proof uses computer-assisted bounds and linked technical supplements. We quantify a large finite-size error in inverting the limiting formula. The density needed to observe the transition with a specified accuracy remains open.
 
 \newpage
 \section{A wave measured on one sample}
@@ -72,7 +74,7 @@ All logarithms are natural. The mean and spectral estimates used below are
  |r(s)|\le C(1+s)^{-5},\quad
  4\pi\kappa\int_0^\infty s\,r(s)\,ds=1 .
 \end{equation}
-For the mean, the intervals on a fixed chain are disjoint. Poisson integration gives $\langle W,\kappa h^2(I+r_h*)J\rangle$ with $r_h(x)=h^{-4}r(x/h)$. In the radial integral at time $t$, the replacement of $\sqrt{(t^2-h^2s^2)_+}$ by $t$ costs at most $h^2s^2/t$. Here $t\ge R-1$ and the third absolute moment is finite. The \sm{MEAN}{spectral supplement, \S\S2--4} proves the decay and moment in \eqref{eq:mean}, including the cut and zero exclusion for these rational coefficients. We use the enclosure $1.259323971<\lambda_*<1.259323973$ from \cite{cert} only for examples.
+For the mean, the intervals on a fixed chain are disjoint. Poisson integration gives $\langle W,\kappa h^2(I+r_h*)J\rangle$ with $r_h(x)=h^{-4}r(x/h)$. In the radial integral at time $t$, the replacement of $\sqrt{(t^2-h^2s^2)_+}$ by $t$ costs at most $h^2s^2/t$. Here $t\ge R-1$ and the third absolute moment is finite. The \sm{MEAN}{spectral supplement, \S\S2--4} proves the decay and moment in \eqref{eq:mean}, including the cut and zero exclusion for these rational coefficients. We use the enclosure $1.259323971<\lambda_*<1.259323973$ from \cite{cert} for the numerical bounds and examples.
 
 \defn{Theorem 1 (whole-detector limit).}
 Let $T\to\infty$ with $X/\log T$ in an arbitrary fixed compact subinterval of $(0,\infty)$. Write $\sigma_T(X)=\sd S$. There is a positive constant $K$, given in \eqref{eq:K}, such that
