@@ -58,6 +58,13 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **What the paper tested.** It checked particles up to about Δ = 7 at one strength only, the point where solutions without the particle run out. It showed solutions beyond that point for Δ = 2, and says other cases gave similar conclusions. So the prediction doesn't contradict anything it shows, as far as we can tell.
 
+**Corrections after a second search, 27 December 2026.** The prediction above stays as we wrote it. [The search](PRIOR-WORK-HEAVY.md) found that we'd overstated what's ours, and got one detail wrong.
+
+- **Most of the pieces are KNOWN.** The large black hole condition is in 0901.1160. That it's stricter for heavy particles is in [1509.01647](https://arxiv.org/abs/1509.01647), section IV.C. The crossing at 3 + √6 and the factor of √2 are in [2503.05862](https://arxiv.org/abs/2503.05862).
+- **What we found nobody saying:** that this larger condition is the one that decides whether singularities stay hidden.
+- **It isn't a strike against weak gravity as such.** In a universe with an edge, physicists haven't agreed on one version of the conjecture, and the large black hole condition is one of the published versions. So the prediction is about *which version* protects against exposed singularities.
+- **The paper's test of heavier particles stops at Δ = 6,** not 7.
+
 **What would kill it**
 - Smooth solutions at Δ = 8 and the weak gravity charge that keep going to very high strength.
 - The throat isn't the end: a black hole forms there, hidden as usual, and solutions carry on with it inside. Then nothing is exposed, and the rule survives in a weaker form.
