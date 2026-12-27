@@ -136,11 +136,13 @@ the same for every kind of kick. So (3) and Lemma 4 apply to X'. It isn't zero, 
 
 and d1 changes with n. (d1 is linear in n·k1, and k1 can't be zero for a spacelike kick.) So X' vanishes only on a thin set of n. F is analytic for p² > 0, so it's non-zero for almost every p². The lower bound on (3) at fixed P is positive, and depends on s alone. The integral over boosts is infinite. ∎
 
-*This also covers weak self-interaction.* In a trace-only theory, gravity's corrections at order G² act through a single scalar kick at the pair's total momentum, which again makes spin 0 only. (The power counting is in section 5, step 1.)
+*The two kinds of noise overlap.* The quanta of the record's noise and of decoherence aren't independent, so their chances can't simply be added. But the two-quanta state is X(n) B1 B2 + 2m² x1 x2, and its second part doesn't depend on n. Taking out the average over n leaves X'(n) B1 B2, whose squared length is N(p1) N(p2) X'². ([Derivation](REFEREE-CHANGES.md#3-theorem-2-does-taking-out-the-average-survive-both-kinds-of-noise))
+
+*This also covers weak self-interaction.* In a trace-only theory, gravity's corrections at order G² act through a single scalar kick at the pair's total momentum, which again makes spin 0 only. (The power counting is in section 5, step 1.) If the theory stops being trace-only at second order, keep pair spin 4 and above instead. X' has such a part, because 1/d1 + 1/d2 isn't a polynomial in n.
 
 `repairs.py` evolves the field's modes with two moving kicks. It finds X for the record's noise and X + 2m² for the other, at three directions, to better than 0.0005 m².
 
-**What lowest order leaves out.** The mean of phi² is at least the integral of |F| over all boosts, so it's infinite as well. It has to be absorbed into the particle's mass. That doesn't touch (3). And gravity acts on itself at this same order G², which it doesn't in section 3. Leaving out pairs of low spin deals with that, if the self-interaction is weak.
+**What lowest order leaves out.** The mean square of the whole noise, phi + xi, is at least the integral of |F| over all boosts, so it's infinite. Any mass shift that this causes has to be absorbed into the particle's mass. It can't touch the pairs we keep: at order G², every term but the two-quanta one has a single kick on one side, and that makes pair spin 0 only. (An earlier version said this of phi alone, which is FALSE.) And gravity acts on itself at this same order G², which it doesn't in section 3. Leaving out pairs of low spin deals with that, if the self-interaction is weak.
 
 <a id="5-any-mix-of-spin-2-and-spin-0-at-second-order-not-yet-refereed"></a>
 
@@ -266,16 +268,10 @@ A pair can't take longer to form than its photons survive, so the last row is th
 
 "Infinite" means that the lowest order has no finite rate in unlimited time. None of this excludes classical gravity whose average response has a rest frame, gravity that follows an average of the quantum state, a pull that the record doesn't carry, a vacuum subtracted by hand, or curved space.
 
-It also doesn't exclude noise tied to the record so that it cancels the record's own (section 1, item 6). Then the pull is a direct force, and the record has nothing to do with it.
+It also doesn't exclude noise tied to the record so that it cancels the record's own (section 1, item 6). Then the pull is a direct force, and the record has nothing to do with it. **So if other noise may be tied to the record, the total average pull can stay relativistic. Only the share that the record carries has to break relativity.** We're asking whether "gravity can't entangle" would close this gap ([no-entangling](../no-entangling/README.md)).
 
 ## What changed after its referee
 
-A fresh referee can go straight to these. The final referee proposed items 1 to 5, and we checked each one before using it. Nobody else has read them.
+The final referee's repairs went in, and then [another fresh referee](REFEREE-CHANGES.md) read all of them on 27 December 2026. They stand, with five short changes. One sentence was FALSE, and no proof used it.
 
-1. **Section 1, item 6:** other noise is independent of the record. Does that exclude every disguised direct force? The floor for noise that is partly tied to the record, in [DEAD-ENDS.md](DEAD-ENDS.md), is ours and is new.
-2. **Section 4:** the narrower Lemma 3, the condition on f in (3), and the whole proof of Theorem 2. **This matters most.** Check that every contact term, and all weak self-interaction, has pair spin 0.
-3. **Section 5, step 5:** the one-line version. The longer one, which was refereed, is step 6 in section 3 of [REFEREE-GAP.md](REFEREE-GAP.md).
-4. **Section 5, step 1:** the new wording on states with one quantum left.
-5. **Corollary 1:** "not zero", and the growth condition as z goes to 0.
-6. **Section 3:** the paragraph on a trace-only pull at order G. The statement is the final referee's.
-7. **Section 6:** the figures without pair spin 0. Two codes agree.
+Those five changes are now in: three in section 4, one in section 8, and one in [DEAD-ENDS.md](DEAD-ENDS.md). That referee supplied the arguments for four of them. We've read them and agree, but no second referee has. The one that matters most is the paragraph in section 4 on overlapping noise.

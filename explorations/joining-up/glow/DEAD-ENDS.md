@@ -19,6 +19,8 @@ What failed on the way, kept so that nobody repeats it. The two older lists stil
 - **"A trace-only pull closes the tens-of-metres way out by 25 powers of ten."** Mixed up. 25 is for any mix with Newton's pull. A trace-only pull gives 26, but it has no pull on light, so there's nothing for it to close.
 - **"Einstein's law on light is tested at 52 micrometres."** FALSE. Those tests are of the pull between masses. That's a mix of spin 2 and spin 0, and light feels only spin 2.
 
+- **"The mean of phi² is at least the integral of |F|."** FALSE. That holds for the whole noise, phi + xi. No proof used it.
+
 ## The counterexample: noise tied to the record
 
 The final referee found this ([section 2](REFEREE-FINAL.md#2-the-counterexample-hunt), `referee-final-code/correlated.py`). It's why the setting now says that other noise is independent of the record.
@@ -33,11 +35,11 @@ The average pull is still F, and the vacuum is nearly dark.
 
 **Why it's a direct force in disguise.** With c = -M, the hidden noise is minus the record's own noise, plus an independent part. So matter feels phi + chi = F T + (a little noise). The record's noise has gone, and the pull arrives as a plain force that never needed the record. Nothing here says that such a force is impossible. It's just not a pull carried by a classical record, and it's the kind that could entangle two masses.
 
-**In between (our own remark, not refereed).** Given the record, the average of chi is (c/M)(phi - F T). So the record carries a share (1 + c/M) of the pull, and the rest is direct. Then
+**In between.** Given the record, the average of chi is (c/M)(phi - F T). So the record carries a share (1 + c/M) of the pull, and the rest is direct. Then
 
   N = (M + c)²/M + (D - c²/M) >= (M + c)²/M + F²/(4M) >= |1 + c/M| |F|.
 
-So the least noise is set by the share that the record carries. `repairs.py` checks it at 200,000 random settings. We've shown it only for one direction and a real F.
+So the least noise is set by the share that the record carries. `repairs.py` checks it at 200,000 random settings. [A referee](REFEREE-CHANGES.md#5-independent-noise-and-the-share) derived it for any number of directions and complex F.
 
 ## Ideas that don't help
 
