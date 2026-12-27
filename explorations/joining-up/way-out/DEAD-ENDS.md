@@ -4,7 +4,7 @@
 
 | Tried | What happened | What it rules out |
 | --- | --- | --- |
-| **A plain delay on the cosmic clock** | Moving neutron stars brake. The delay needed to keep space dark is millions of times what pulsars allow ([section 5](PROOF.md#5-a-plain-delay-is-dead)) | Every causal filter that never makes gravity stronger than Einstein's, positive kernel or not. This is for classical records, one fixed cosmic frame, and one filter for both spins |
+| **A plain delay on the cosmic clock** | Moving neutron stars brake. The delay needed to keep space dark is millions of times what pulsars allow ([section 5](PROOF.md#5-a-plain-delay-is-dead)) | Every causal filter *of frequency alone* that never makes gravity stronger than Einstein's, positive kernel or not. With wavelength too, only filters that are smooth out to about a centimetre. This is for classical records, one fixed cosmic frame, and one filter for both spins |
 | **A damped heavy partner,** g = kap²/(p² + kap² - i gam w) | Causal and stable, and it looks natural. But it has a delay T = gam/kap² at long range, so pulsars kill it. It also has a resonance at s = kap² that makes slow pairs very bright | The simplest "field with friction" |
 | **g = kap/(kap + sqrt(p²)) alone** | Changes Newton's law by 1/(kap r), far beyond 52 micrometres | Softening that isn't flat at long range |
 | **Smearing in space at one instant** | Leaks outside the light cone (0.18 against 0.23 inside, `law.py`) | A Gaussian cut-off in k as a causal way out |
@@ -15,16 +15,18 @@
 
 ## Wordings to avoid
 
+- **"Every law that's never stronger than Einstein's is closed by pulsars"** and **"what's left must be finely tuned".** FALSE. A medium with its own speed of sound is late for light and has no lag at all for stars ([section 5](PROOF.md#5-a-plain-delay-is-dead), unrefereed).
+- **"The overshoot is a real price."** Too strong. One part in 10¹⁴ is enough.
 - **"Data close the way out."** FALSE. They close filters that never overshoot. A pull with almost exactly zero average delay is open, and so is drag through derivatives of the stress.
 - **"Pulsar limits on alpha_1 and alpha_2 test this."** Hardly. The effect falls with size, and theirs doesn't.
 - **"Ordinary friction can't help"** and **"a medium that never hands energy back can't help".** FALSE. A sound medium of free fields, driven through space derivatives of the stress, never hands energy back and does help.
 - **"Passive in total isn't enough, it must be passive in every region."** FALSE as the dividing line. What matters is whether the medium feels the stress or its derivatives.
-- **"The delay must vanish to one part in a few million."** FALSE. That compared it with the wrong time. Against the filter's own time it's 2 parts in 10⁹ at the top of the window and 7 in 10¹⁸ at 10⁻⁴ eV.
+- **"The delay must vanish to one part in a few million."** FALSE. That compared it with the wrong time. Against the filter's own time it's about 4 parts in 10⁹ at the top of the window and 1.5 in 10¹⁷ at 10⁻⁴ eV (half that for a denser star).
 - **"The cubic term brakes a star by 10⁻³⁶ m/s² or less."** FALSE. It grows as tau³. At 10⁻⁴ eV it's 4 to 15 x 10⁻¹⁵ m/s², which the double pulsar would see.
 - **"alpha_3 limits a push along the velocity."** FALSE. It pushes at right angles to the velocity and the spin. The measured drift of the eccentricity limits a push in any direction in the orbit's plane.
 - **"Every filter that only delays is closed."** Too wide without its setting. If spin 0 lags four times as long as spin 2, slow masses don't brake.
 - **"Any drag that hides the glow would empty air showers."** Too strong. It's an order-of-magnitude reason for doubt.
-- **"The last way out."** At least three are open: the tuned filter, drag through derivatives, and a frame that matter carries along.
+- **"The last way out."** At least four are open: a sound cone, the tuned filter, drag through derivatives, and a frame that matter carries along.
 - **"We found the drag on moving stars."** It's KNOWN: Yang and others, 2015.
 - **"The prediction was blind."** It wasn't. Everyone knows that old pulsars move.
 

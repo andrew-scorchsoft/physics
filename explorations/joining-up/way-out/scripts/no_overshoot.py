@@ -8,7 +8,7 @@ import numpy as np
 from scipy.optimize import minimize
 import glow_limit as gl
 from law import step, g2
-hb = 6.582119569e-16; G = 6.6743e-11; c = 299792458.; Tpsr = 4.4e-29
+hb = 6.582119569e-16; G = 6.6743e-11; c = 299792458.; Tpsr = 1e-28
 print("CHECK of the algebra on known filters: max of (Re g)^2 - 2f where |g| <= 1, and the sum rule against the true delay")
 w = np.geomspace(1e-5, 1e5, 400001)
 def filt(name):
@@ -48,7 +48,7 @@ def bound(L, nW=700, nE=45):
 print("\n1. LEAST DELAY FOR ANY CAUSAL FILTER WITH |g2| <= 1")
 for L in (40e-6, 10e-6, 1.):
     for nW, nE in ((700, 45), (1500, 80)):
-        lo, hi, wst = bound(L, nW, nE); print(f"   {L:.0e} m, grid {nW}x{nE}: T >= {lo:.3e} s (dual, safe), optimum below {hi:.3e} s;  over the pulsar's 4.4e-29 s: {lo/Tpsr:.1e}")
+        lo, hi, wst = bound(L, nW, nE); print(f"   {L:.0e} m, grid {nW}x{nE}: T >= {lo:.3e} s (dual, safe), optimum below {hi:.3e} s;  over the pulsar's 1e-28 s: {lo/Tpsr:.1e}")
 print("\n2. TUNING, T_pulsar/tau: " + ", ".join(f"1/tau = {e:.1e} eV: {Tpsr*e/hb:.1e}" for e in (2.76e4, 2e-4, 1e-4)))
 print("\n3. CUBIC DRAG.  a = (4 pi G/5) 40 tau^3 v^3 int|grad rho|^2/M;  double pulsar orbit, no drift through the frame (the weakest case)")
 r = np.linspace(0, 1, 200001); M = 1.3*1.989e30; R = 12e3

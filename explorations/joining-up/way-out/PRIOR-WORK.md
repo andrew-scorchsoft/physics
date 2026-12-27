@@ -30,3 +30,5 @@ All on 27 December 2026.
 - **Web:** six searches, four of them deeper.
 
 **Gaps.** We didn't search for the shower argument under its likely names (missing energy into hidden sectors, unparticles, extra dimensions), where a similar trade-off may exist. We didn't open Vladimirov on passive systems, whose theory of the light cone contains steps 1 and 2 of Theorem 4, or Weinberg's soft-graviton paper. INSPIRE's full-text search misses papers.
+
+**The sound-cone law and Proposition 4** have had two quick web searches only, which found no earlier example. That isn't a full search. Friction that vanishes below the speed of sound is KNOWN: see [Dynamical Friction in Superfluids](https://arxiv.org/abs/1905.09297) (seen in search results, not opened).

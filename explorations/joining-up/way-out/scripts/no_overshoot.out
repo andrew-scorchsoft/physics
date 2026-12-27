@@ -4,20 +4,20 @@ CHECK of the algebra on known filters: max of (Re g)^2 - 2f where |g| <= 1, and 
    4 stages x sign-changing   max|g| = 1.0000  max(Re^2-2f) = -2.0e-20  T = 3.5: sum rule 3.4999, bound 0.5133
 
 1. LEAST DELAY FOR ANY CAUSAL FILTER WITH |g2| <= 1
-   4e-05 m, grid 700x45: T >= 5.913e-22 s (dual, safe), optimum below 5.915e-22 s;  over the pulsar's 4.4e-29 s: 1.3e+07
-   4e-05 m, grid 1500x80: T >= 5.937e-22 s (dual, safe), optimum below 5.939e-22 s;  over the pulsar's 4.4e-29 s: 1.3e+07
-   1e-05 m, grid 700x45: T >= 2.838e-21 s (dual, safe), optimum below 2.839e-21 s;  over the pulsar's 4.4e-29 s: 6.4e+07
-   1e-05 m, grid 1500x80: T >= 2.846e-21 s (dual, safe), optimum below 2.847e-21 s;  over the pulsar's 4.4e-29 s: 6.5e+07
-   1e+00 m, grid 700x45: T >= 3.977e-27 s (dual, safe), optimum below 5.167e-25 s;  over the pulsar's 4.4e-29 s: 9.0e+01
-   1e+00 m, grid 1500x80: T >= 3.979e-27 s (dual, safe), optimum below 1.043e-24 s;  over the pulsar's 4.4e-29 s: 9.0e+01
+   4e-05 m, grid 700x45: T >= 5.913e-22 s (dual, safe), optimum below 5.915e-22 s;  over the pulsar's 1e-28 s: 5.9e+06
+   4e-05 m, grid 1500x80: T >= 5.937e-22 s (dual, safe), optimum below 5.939e-22 s;  over the pulsar's 1e-28 s: 5.9e+06
+   1e-05 m, grid 700x45: T >= 2.838e-21 s (dual, safe), optimum below 2.839e-21 s;  over the pulsar's 1e-28 s: 2.8e+07
+   1e-05 m, grid 1500x80: T >= 2.846e-21 s (dual, safe), optimum below 2.847e-21 s;  over the pulsar's 1e-28 s: 2.8e+07
+   1e+00 m, grid 700x45: T >= 3.977e-27 s (dual, safe), optimum below 5.167e-25 s;  over the pulsar's 1e-28 s: 4.0e+01
+   1e+00 m, grid 1500x80: T >= 3.979e-27 s (dual, safe), optimum below 1.043e-24 s;  over the pulsar's 1e-28 s: 4.0e+01
 
-2. TUNING, T_pulsar/tau: 1/tau = 2.8e+04 eV: 1.8e-09, 1/tau = 2.0e-04 eV: 1.3e-17, 1/tau = 1.0e-04 eV: 6.7e-18
+2. TUNING, T_pulsar/tau: 1/tau = 2.8e+04 eV: 4.2e-09, 1/tau = 2.0e-04 eV: 3.0e-17, 1/tau = 1.0e-04 eV: 1.5e-17
 
 3. CUBIC DRAG.  a = (4 pi G/5) 40 tau^3 v^3 int|grad rho|^2/M;  double pulsar orbit, no drift through the frame (the weakest case)
    1-(r/R)^2     : a = 1.7e-40 at 28 keV, 3.6e-15 m/s^2 at 1e-4 eV;  1/tau > 1.0e-04 eV (no drift), 1.6e-04 eV (370 km/s drift in the plane)
    sin(x)/x      : a = 1.9e-40 at 28 keV, 3.9e-15 m/s^2 at 1e-4 eV;  1/tau > 1.1e-04 eV (no drift), 1.7e-04 eV (370 km/s drift in the plane)
    (1-(r/R)^2)^2 : a = 2.7e-40 at 28 keV, 5.6e-15 m/s^2 at 1e-4 eV;  1/tau > 1.2e-04 eV (no drift), 1.9e-04 eV (370 km/s drift in the plane)
 
-4. WITHOUT LIGHT.  Pions at order G^2, kicks keep 3/4 each if w T <= 1/4, w <= 0.272 GeV: T >= 6.0e-25 s, over the pulsar's: 13749
-   1 metre, 95 GeV: T >= 1.7e-27 s, ratio 39
+4. WITHOUT LIGHT.  Pions at order G^2, kicks keep 3/4 each if w T <= 1/4, w <= 0.272 GeV: T >= 6.0e-25 s, over the pulsar's: 6050
+   1 metre, 95 GeV: T >= 1.7e-27 s, ratio 17
    unseen glow, critical density 4.8e3 eV/cm^3 since z = 1: T >= 3e-25 s
