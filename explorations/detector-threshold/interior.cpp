@@ -82,7 +82,7 @@ struct Trial {
         }
         sort(sites.begin(),sites.end(),[](auto a,auto b){return a.p.t<b.p.t;});
     }
-    void solve(bool check) {
+    void solve(bool check, unsigned selected=255) {
         size_t n=sites.size(),stride=(n+63)/64;
         before.assign(n*stride,0);after.assign(n*stride,0);active.assign(8*stride,0);
         field.resize(n);
@@ -94,7 +94,7 @@ struct Trial {
                 if(!past(sites[i].p,p))continue;
                 auto left=&after[i*stride],right=&before[j*stride];
                 // Intersect the open interval in the union order with each mask.
-                unsigned joint=sites[i].mask&m;
+                unsigned joint=sites[i].mask&m&selected;
                 while(joint){
                     int k=__builtin_ctz(joint);joint&=joint-1;
                     int z=0;
@@ -106,7 +106,7 @@ struct Trial {
                 right[i/64]|=uint64_t(1)<<(i%64);
             }
         }
-        if(check)for(int k=0;k<8;k++){
+        if(check)for(int k=0;k<8;k++)if(selected&(1u<<k)){
             vector<Point> p;
             for(auto s:sites)if(s.mask&(1u<<k))p.push_back(s.p);
             Solve old(1); old(p);
@@ -168,6 +168,7 @@ struct Trial {
         }
     }
 };
+#ifndef INTERIOR_NO_DRIVER
 int main(int argc,char**argv){
     if(argc!=4)return 1;
     int r=stoi(argv[1]),seed=stoi(argv[2]),n=stoi(argv[3]);
@@ -184,3 +185,4 @@ int main(int argc,char**argv){
     }
     return 0;
 }
+#endif

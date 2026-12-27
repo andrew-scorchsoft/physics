@@ -41,12 +41,12 @@ def aggregate(data):
     return grouped
 
 
-def interval(moments,n):
+def interval(moments,n,family=128):
     total, squares = moments
     m = total/n
     v = (squares-total*m)/(n-1)
     assert -1e-12 <= v <= .25*n/(n-1)+1e-12 and 0 <= m <= 1
-    c = math.log(51200)
+    c = math.log(4*family/.01)
     half = math.sqrt(2*max(0,v)*c/n)+7*c/(3*(n-1))
     return f"{100*m:.3f} [{math.floor(max(0,m-half)*100000)/1000:.3f}, " \
            f"{math.ceil(min(1,m+half)*100000)/1000:.3f}]"

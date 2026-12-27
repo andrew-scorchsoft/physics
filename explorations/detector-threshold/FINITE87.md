@@ -4,6 +4,8 @@ D87 · 27 December 2026 · NUMERICAL · [Plan committed before sampling](https:/
 
 **The predeclared five percentage point advantage fails at all tested settings.** The primary noiseless statistic beats chance by only $0.0969\pm0.0159$ percentage points. When the two endpoint windows have identical laws under both signs, none of the 20 comparisons separates from chance. We cannot attribute the full-model advantage to propagation alone. The [smooth interior result](BULK.md) addresses this distinction in the limit.
 
+All displayed means and half-widths here are rounded summaries. Apply the confidence guarantee to the unrounded expressions below. For instance, the broad outside-only cell without added error at the primary setting has outward limits of 49.9755% and 50.0636%. [The v7 audit](REVIEW7.md) identified the difference. Version 8 of the paper widens the displayed half-widths by 0.0001 percentage points to allow for both roundings.
+
 ## Why use a different contrast?
 
 Use the original cubes at $R=4$, $Q=4(z^2-y^2)$ in lab window coordinates. The largest $|Q|$ on their closed causal hull is **25**. Indeed any path visiting $|z|>1/2$ between the cubes has total variation in $z$ at least $2(|z|-1/2)$, longitudinal displacement at least three and available time at most five. The triangle inequality applied to $(\Delta x,|\Delta z|)$ along the two legs gives
