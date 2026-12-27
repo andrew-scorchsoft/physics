@@ -18,6 +18,7 @@
 
 - **Three of the seven were in print already,** in whole or in large part. A full search first saved most of the effort.
 - **Referees changed every report they checked.** All six had at least one false statement, and at least four were missing credit to earlier work. No domino's main answer fell. (K14 wasn't refereed.)
+- **Published theorems can fall.** On K08 we credited a 2020 theorem that a November 2026 paper had refuted. We and the referee both missed it.
 - **A referee who works out the answer first catches more.** That's how we found that the bundle's shape had been measured against the wrong variable.
 
 ## What to try next

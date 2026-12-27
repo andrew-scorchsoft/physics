@@ -21,9 +21,11 @@ That's for any real χ^C. The source takes whole numbers, so there it means χ^C
 
 So the star graph's condition in PRIOR-WORK.md is not only needed, it's enough. U3 sits exactly on the line. U0 and U2 have room to spare: their lines are at 3/2 and 4/3.
 
-**What it means for the family.** At the line, the inequality is a sum of inequalities that were already known: toric, cyclic, MMI and mutual information. Below the line you only add more mutual information. So this part of the family has no new facets. **For χ^C below (α+1)/2 this was already known.** He, Hubeny and Rangamani ([2002.04558](https://arxiv.org/abs/2002.04558), their corollary) proved that every non-redundant holographic inequality except subadditivity is superbalanced, and these members aren't. So the balanced (3,1;3) of 2408.04741 could never have been a facet. What we add is which members are true, and an explicit sum. At α = 1 or β = 1 a member can be a known facet itself. This settles a corner of a specialist question. It doesn't meet the bar.
+**What it means for the family.** At the line, the inequality is a sum of inequalities that were already known: toric, cyclic, MMI and mutual information. Below the line you only add more mutual information. So this part of the family has no new facets. That follows from the sum below, for α and β of 3 or more. At α = 1 or β = 1 a member can be a known facet itself. This settles a corner of a specialist question. It doesn't meet the bar.
 
-**Has someone done it already?** We found no earlier example of the rule, the (3,3,1;1) failure or these sums (INSPIRE, arXiv, Hexagon, Zenodo and the web, 27 December 2026). Three GitHub files that cite 2408.04741, and Naskar's 2026 thesis "Multipartite correlations in holography", weren't read, so don't call it new yet. The files are two task pages in `OpenRSI-Foundation/openrsi-physics` and a paper in `arhancanli/quantavane-bulk-entropy-inequalities`.
+**A credit we got wrong. FALSE:** an earlier version said most of this was already known, because [2002.04558](https://arxiv.org/abs/2002.04558) proved that every independent holographic inequality except subadditivity is superbalanced. That theorem has been refuted by Ju and Czech ([2611.21726](https://arxiv.org/abs/2611.21726), 16 November 2026). Our referee and our search both missed that paper. We checked its counterexample ourselves ([superbalance_check.py](superbalance_check.py)): the inequality is true, isn't superbalanced, and is tight on a graph where A and B share mutual information 2. So "not superbalanced" no longer means "not a facet". Our result doesn't use the old theorem, so the proofs stand. The referee checked the sum, but nobody else has read this new wording.
+
+**Has someone done it already?** We found no earlier example of the rule, the (3,3,1;1) failure or these sums (INSPIRE, arXiv, Hexagon, Zenodo and the web, 27 December 2026). We've now also read the two task pages in `OpenRSI-Foundation/openrsi-physics` that cite 2408.04741, and searched the rest of that repository's text. They're about other questions (facets for even numbers of parties, and Klein bottles) and say nothing on which members of this family are true. Still unread: a paper in `arhancanli/quantavane-bulk-entropy-inequalities`, and Naskar's 2026 thesis "Multipartite correlations in holography". So don't call it new yet.
 
 ## Proof of the rule
 
@@ -133,6 +135,6 @@ All written from scratch. Nobody else's solver was downloaded, opened or run.
 
 ## Still open
 
-- Balanced three-group members (α₁,α₂;β) where neither α is 1.
+- Balanced three-group members (α₁,α₂;β) where neither α is 1. These matter more than we thought. Since the old theorem fell, a true one could be a new facet.
 - Members with four or more groups, apart from the family of U1.
 - The averaging trick in the proof turns a big inequality into about 15 numbers. It may work on those too. We didn't try.

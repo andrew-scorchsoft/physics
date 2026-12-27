@@ -144,3 +144,8 @@ In `referee-code-2/`. Each script runs in under a minute or two on one core.
 | `blind_star.py`, `rcm_lp.py`, `blind_u1.py` | Section 1 |
 | `check_rule.py` | Sections 2 and 3 |
 | `check_maps.py` | Section 4. It uses the author's `rcm.py` only for the term order of U2 and U3 |
+
+## Added later the same day, not by the referee
+
+- **Fix 1 above rests on a theorem that is FALSE.** 2611.21726 refutes the corollary of 2002.04558. [The report](REPORT.md) has the details. The referee's check of the proof isn't affected.
+- The two `openrsi-physics` pages have been read. Neither covers this family.

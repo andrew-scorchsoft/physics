@@ -863,10 +863,10 @@ The strongest case comes first. None of these is ready yet.
 ✅ Proved · 🔍 Light search · Maybe a paper
 
 - **Who could use it:** People mapping which entanglement patterns a universe with a gravity twin allows can drop these members, or test a new tool on them.
-- **Closest earlier work:** https://arxiv.org/abs/2408.04741 conjectures the family and proves some members. https://arxiv.org/abs/2002.04558 already implies that most of the balanced ones can't be independent rules.
+- **Closest earlier work:** https://arxiv.org/abs/2408.04741 conjectures the family and proves some members. https://arxiv.org/abs/2002.04558 seemed to imply that most of the balanced ones can't be independent rules, but https://arxiv.org/abs/2611.21726 has refuted its theorem.
 - **What we add:** The exact conditions, a breaking network for each false member, and a written sum of known rules for each true one.
-- **What we searched:** INSPIRE, arXiv, Hexagon, Zenodo and the web on 27 December 2026. Three GitHub files that cite the source and a 2026 thesis (Naskar, Northeastern) weren't read.
-- **Paper:** A short note, once the unread files are checked and the remaining three-group members are tried.
+- **What we searched:** INSPIRE, arXiv, Hexagon, Zenodo and the web on 27 December 2026. Two OpenRSI pages that cite the source were read later and don't cover it. A paper in a third GitHub repository and a 2026 thesis (Naskar, Northeastern) weren't read.
+- **Paper:** A short note, once the unread paper and thesis are checked and the remaining three-group members are tried.
 - **Who might want to know:** The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner.
 - **The full record:** [R113](RESULTS.md#r113), [R114](RESULTS.md#r114)
 

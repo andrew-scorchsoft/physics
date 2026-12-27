@@ -1363,7 +1363,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Where they're true, they are sums of rules already proved. Where they're false, a simple star-shaped network breaks them.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** None gives a new independent rule, and for most balanced members that was already known. Balanced members with no group of one, and most with four or more groups, are still undecided.
+- **Weak point:** None gives a new independent rule. We first said a 2020 theorem already implied that for most of them, but 2611.21726 has refuted that theorem. Balanced members with no group of one, and most with four or more groups, are still undecided.
 - **Source:** [notes](explorations/dominoes/k08)
 
 <a id="r114"></a>
