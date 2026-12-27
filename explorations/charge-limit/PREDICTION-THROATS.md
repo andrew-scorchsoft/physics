@@ -158,3 +158,15 @@ NUMERICAL. The agent who ran it wasn't told what we expected. [Its report, under
 - **The bigger claim survived its best chance to fail.** Nothing folded, ended or blew up at 1.16 or 1.20, out to more than three times the strength where the ending at 1.10 is. That's strong support, not a proof. No calculation like this can show that solutions never end.
 - **The miss at 1.12 needs explaining.** Our radius is for a perfectly round throat. This one is still 15% too wide at its equator, and big throats need enormous length to become round. The same thing may be behind the 0.6% miss at 1.10. That explanation came after the result, so it doesn't count until it's tested. If the throat got round and stayed at 2.30, point 4 would be wrong for large throats.
 - **Where exactly the switch happens is still a CONJECTURE.** Nothing was run between 1.12 and 1.16. The line is 1.139.
+
+## A different edge field, and closer to the line, 27 December 2026
+
+Committed before running any of it. CONJECTURE. Everything so far used one shape of edge field, which fades as 1/r⁸. If our explanation is right, the shape doesn't matter. Δ = 8 throughout.
+
+**With a field that fades as 1/r³ instead:**
+- At 1.02 and 1.05 times the weak gravity charge, the solutions end in throats of the **same sizes** as before, 0.707 and 0.862, though at different strengths.
+- At 1.20, they carry on with no ending, well past the strength where the one at 1.05 stops. The star at the bottom settles to the same state as before: scalar 0.173 and curvature 47.5 at its centre.
+
+**With the old field, at 1.15 times the charge:** they carry on, like 1.16. The redshift falls more and more steeply with strength, heading for the power −17.2.
+
+**What would kill it:** a throat that has clearly settled at another size, or an ending at 1.15 or 1.20.
