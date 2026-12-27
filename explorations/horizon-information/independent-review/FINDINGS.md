@@ -4,7 +4,7 @@ This is the lead reviewer's judgement after reading all five manuscripts and eve
 
 **Severity.** FATAL: a headline claim is false or meaningless. MAJOR: a claim misleads as worded, a needed hypothesis is missing, or the result already follows from published work and the paper doesn't say so. MINOR and EDITORIAL as usual. **Status.** CONFIRMED means someone here can show it. UNRESOLVED means a concern nobody settled.
 
-**Count:** 0 FATAL, 10 MAJOR (all CONFIRMED), 15 MINOR, 3 EDITORIAL, 5 UNRESOLVED concerns.
+**Count:** 0 FATAL, 10 MAJOR (all CONFIRMED), 16 MINOR, 3 EDITORIAL, 5 UNRESOLVED concerns.
 
 **No theorem in the five papers was found to be false as stated.** Each was rederived by a specialist referee and attacked by a hostile one. Most headline results were also derived blind by an agent that never saw the papers. The problems are about what was already known, what the sharp numbers mean, and who could use them.
 
@@ -98,7 +98,7 @@ This is the lead reviewer's judgement after reading all five manuscripts and eve
 
 ---
 
-## Gravity 25: How far can magnetic matter stretch a trapped region?
+## Gravity 25: How long can a magnetic black hole imitate expansion?
 
 **In plain English.** The matter in this trapped region is a magnetic field obeying unusual but causal laws. How far apart can two falling clocks get? Without a cosmological constant, less than a factor of three. Above a threshold, a single law allows any factor.
 
