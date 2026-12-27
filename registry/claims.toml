@@ -326,3 +326,19 @@ evidence = ["R135", "R136"]
 fair = "This concerns a literal finite-rank reading of a numerical observation. The paper's bounded remainder in (B.75) allows these differences. We did not inspect the authors' raw data and have no disagreement about the leading entropy."
 check = "Run the direct and modular calculations in [the K02 notes](explorations/bethe-cardy/README.md). Compare real parts, which are insensitive to logarithm branches."
 change = "A mismatch in the tracked physical solution, chemical potentials, multiplicity or conventions, or evidence that only the asymptotic statement was intended."
+
+[[claim]]
+id = "C23"
+title = "Does strict stability exclude a larger homologous marginal surface?"
+who = "Sherif and Dunsby (2023)"
+url = "https://arxiv.org/abs/2209.11358"
+where = "Abstract compared with the spectral definition in Section III.A and Corollary III.3"
+says = "The abstract explains strict stable outermostness as excluding any further homologous MOTS outside the given one."
+verdict = "reinterpreted"
+strength = "proof"
+finding = "R173 gives nested strictly stable dust spheres with positive density on local smooth time graphs. A global reading of the explanation fails. The spectral statement is local."
+evidence = ["R173"]
+fair = "Corollary III.3 uses spectral terminology. We do not dispute it for smooth graphs. A fold tangent to the time slice need not be a smooth graph in time."
+prior = "Andersson, Mars and Simon 0704.2889, Theorem 7.1, gives local outermostness. Booth et al. gr-qc/0506119 already illustrate multiple intersections."
+check = "See the explicit smooth data in Section 3 of [the nesting note](explorations/horizon-information/nesting.md) and the graph check in [the comparison](explorations/horizon-information/PRIOR.md)."
+change = "A requirement excluding local dust horizon segments, or an explicit restriction to a sufficiently small exterior neighbourhood, would remove the disagreement."

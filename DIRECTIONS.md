@@ -55,7 +55,9 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
-| Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Active | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? |
+| Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
+| Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Idea | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
+| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 
 ## How scoring works
 
@@ -758,16 +760,47 @@ For the two lists in G13 Theorem 15, does the liminf equal the limsup for every 
 <a id="d60"></a>
 ### D60 · How much can a growing horizon tell us about the inside?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
-Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance?
+Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift?
 
 - **Why it matters:** A numerical horizon finder can report several surfaces. We need a test of what their areas, lifetimes and angular response can actually measure.
 - **First step:** Check collapse models against prior work on multiple marginal tubes. Test finite time resolution and distinguish an event horizon from a marginal surface on a slice.
 - **What would kill it:** Reject examples with shell crossings, changes visible in the common exterior, a wrong stability sign, or an identification of marginal surfaces with separate event horizons. Check global endpoints for event horizon matches.
+- **How it ended:** R171–R175. Any finite experiment with freely falling radial clocks in exponential expansion can be copied inside a specially constructed black hole. Transverse tides and wave equations differ. Separate bounds cover nested surfaces, angular growth and matching horizon histories.
 - **Grows from:** [G12](PAPERS.md#g12)
 - **What we saw:** Andrew asked what happens when a black hole grows around another one. G12 asks what a finite measurement can recover. Here the measurement and spacetime are different.
-- **Closest published work:** Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons. Searched: 27 December 2026. Literature and model checks in progress.
+- **Closest published work:** Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons. Searched: 27 December 2026. See the D60 search record and individual proofs.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d63"></a>
+### D63 · Can a stable matter theory reproduce the radial clock construction?
+
+**Not scored yet · Idea**
+
+Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?
+
+- **Why it matters:** The example specifies stress from geometry. A matter theory would tell us if a real instability prevents the imitation.
+- **First step:** Test magnetic nonlinear electrodynamics on the radial interval. Check the characteristic speeds and the transition to the exterior before studying collapse.
+- **What would kill it:** A forced loss of hyperbolicity or an exponentially growing physical mode would rule out that realisation.
+- **Grows from:** [R171](RESULTS.md#r171)
+- **What we saw:** The radial pressure equals minus the density throughout the example. This saturates one energy inequality and does not imply stability.
+- **Closest published work:** Boonserm et al. 1910.08008 discuss matter decompositions of Kiselev metrics. Searched: 27 December 2026. See PRIOR.md for the geometry and limitations of the search. No claim that all candidate matter theories are unstudied.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d64"></a>
+### D64 · Do imperfect clock data still constrain a black hole's radial geometry?
+
+**Not scored yet · Idea**
+
+With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?
+
+- **Why it matters:** This would tell simulation users when differentiating an observed clock record is worthwhile and when an apparent distinction is just noise.
+- **First step:** Replace each distance and drift by an interval, propagate the error in the integrated deficit in rigidity.md, and test sharpness against positive concave distance functions.
+- **What would kill it:** Two smooth null-convergent examples with arbitrarily close data but a fixed large difference in focusing would rule out uniform recovery in that regime.
+- **Grows from:** [R171](RESULTS.md#r171), [R172](RESULTS.md#r172)
+- **What we saw:** The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies.
+- **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
 
 ## Add a direction

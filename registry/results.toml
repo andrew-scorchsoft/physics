@@ -1239,3 +1239,48 @@ checked = "again"
 claim = "For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε."
 why = "120 sprinklings at each noise level, with errors from resampling them. A second program that shares no code gives the same RMS at two settings within the errors, and the mean follows the exact averaged response."
 weak = "Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates."
+
+[[result]]
+id = "R171"
+exploration = "explorations/horizon-information/radial.md"
+status = "proved"
+checked = "read"
+claim = "Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ."
+why = "The two radial metrics agree in freely falling coordinates. Radial pencils have zero tidal focusing. The separate static converse in rigidity.md shows what exact de Sitter distance and drift force under null convergence."
+weak = "Only direct radial signals, clock times and infinitesimal beam distances match. The stress is engineered, the lifetime is finite and the hole does not evaporate. No specialist review."
+
+[[result]]
+id = "R172"
+exploration = "explorations/horizon-information/redshift.md"
+status = "proved"
+checked = "read"
+claim = "The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive."
+why = "Exact light travel derivatives give opposite curvature signs despite possible agreement of the leading exponential. The note gives a three-epoch error test."
+weak = "Requires known types of motion and geometry. R171 defeats a general inference. It does not measure Hawking radiation."
+
+[[result]]
+id = "R173"
+exploration = "explorations/horizon-information/nesting.md"
+status = "proved"
+checked = "read"
+claim = "Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units."
+why = "The spacing and time constants are sharp in their separate classes. The first follows by comparing shell density to its mean. The second counts downward crossings of the horizon time curve."
+weak = "Uses the specified spherical slicing and dust proper time. Stability concerns variations on a slice. These spheres are not independent black holes or additive entropy reservoirs."
+
+[[result]]
+id = "R174"
+exploration = "explorations/horizon-information/events.md"
+status = "proved"
+checked = "read"
+claim = "A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum."
+why = "The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test."
+weak = "Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes."
+
+[[result]]
+id = "R175"
+exploration = "explorations/horizon-information/angular.md"
+status = "proved"
+checked = "read"
+claim = "In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%."
+why = "The screened spherical Green function has positive Taylor coefficients. Two projected moments give an error-tolerant test."
+weak = "The outgoing lapse matters. Even uniform infall gives uneven growth under changed slicing. These are local variations, not finite-time evolution."

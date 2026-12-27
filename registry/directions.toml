@@ -811,8 +811,8 @@ searched = "27 December 2026. See weak/wprior.md and the earlier D48 search on s
 [[direction]]
 id = "D60"
 title = "How much can a growing horizon tell us about the inside?"
-status = "active"
-question = "Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance?"
+status = "done"
+question = "Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift?"
 why = "A numerical horizon finder can report several surfaces. We need a test of what their areas, lifetimes and angular response can actually measure."
 first = "Check collapse models against prior work on multiple marginal tubes. Test finite time resolution and distinguish an event horizon from a marginal surface on a slice."
 kill = "Reject examples with shell crossings, changes visible in the common exterior, a wrong stability sign, or an identification of marginal surfaces with separate event horizons. Check global endpoints for event horizon matches."
@@ -820,4 +820,34 @@ from = ["G12"]
 notes = "explorations/horizon-information"
 spark = "Andrew asked what happens when a black hole grows around another one. G12 asks what a finite measurement can recover. Here the measurement and spacetime are different."
 closest = "Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons."
-searched = "27 December 2026. Literature and model checks in progress."
+searched = "27 December 2026. See the D60 search record and individual proofs."
+outcome = "R171–R175. Any finite experiment with freely falling radial clocks in exponential expansion can be copied inside a specially constructed black hole. Transverse tides and wave equations differ. Separate bounds cover nested surfaces, angular growth and matching horizon histories."
+verdict = "A classical inverse problem with sharp model limits. It does not establish an expanding universe inside an astrophysical hole, a microscopic area law or information destruction."
+
+[[direction]]
+id = "D63"
+title = "Can a stable matter theory reproduce the radial clock construction?"
+status = "idea"
+question = "Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?"
+why = "The example specifies stress from geometry. A matter theory would tell us if a real instability prevents the imitation."
+first = "Test magnetic nonlinear electrodynamics on the radial interval. Check the characteristic speeds and the transition to the exterior before studying collapse."
+kill = "A forced loss of hyperbolicity or an exponentially growing physical mode would rule out that realisation."
+from = ["R171"]
+notes = "explorations/horizon-information"
+spark = "The radial pressure equals minus the density throughout the example. This saturates one energy inequality and does not imply stability."
+closest = "Boonserm et al. 1910.08008 discuss matter decompositions of Kiselev metrics."
+searched = "27 December 2026. See PRIOR.md for the geometry and limitations of the search. No claim that all candidate matter theories are unstudied."
+
+[[direction]]
+id = "D64"
+title = "Do imperfect clock data still constrain a black hole's radial geometry?"
+status = "idea"
+question = "With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?"
+why = "This would tell simulation users when differentiating an observed clock record is worthwhile and when an apparent distinction is just noise."
+first = "Replace each distance and drift by an interval, propagate the error in the integrated deficit in rigidity.md, and test sharpness against positive concave distance functions."
+kill = "Two smooth null-convergent examples with arbitrarily close data but a fixed large difference in focusing would rule out uniform recovery in that regime."
+from = ["R171", "R172"]
+notes = "explorations/horizon-information"
+spark = "The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies."
+closest = "Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison."
+searched = "27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md."

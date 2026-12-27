@@ -1132,3 +1132,55 @@ tell = "Relevant to Kaneko and others simulating the two kernels. This concerns 
 [[skip]]
 result = "R157"
 why = "A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own."
+
+[[find]]
+id = "N96"
+title = "Inside a black hole, radial clocks can agree exactly with exponential cosmic expansion for any chosen finite experiment."
+use = "Relativists testing what redshift, drift, radar and optical distance actually identify can try the explicit example and the static converse."
+size = "useful"
+results = ["R171", "R172"]
+closest = "Generalised Kiselev lapses, the Nariai radial geometry, affine null optics and cosmological drift reconstruction are known. See the D60 comparisons."
+ours = "We found no earlier example in the sources checked combining this asymptotically flat completion, finite interior matching, static converse and wave obstruction."
+search = "light"
+searched = "27 December 2026. D60 PRIOR.md covers arXiv, recent web results and indexed GitHub and Zenodo material. No exhaustive citation census."
+paper = "worth writing"
+paper_note = "A short classical inverse-problem paper could lead with the exact imitation and its limits. The claims concern one radial line and an engineered stress. No claim of a cosmological model or evaporation."
+notes = "explorations/horizon-information"
+
+[[write]]
+title = "What radial clocks can and cannot tell us about a horizon"
+finds = ["N96"]
+why = "A construction, a partial converse and a failure test through transverse tides and scalar waves address one question."
+needs = "A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Test the dependence on the matter model."
+
+[[find]]
+id = "N97"
+title = "Stability and duration limit how much nested marginal area can accumulate."
+use = "Numerical relativists can use the explicit examples to test horizon finders close to a degenerate root."
+size = "useful"
+results = ["R173"]
+closest = "Booth et al. already have multiple simultaneous marginal spheres. Hsu and Reeb give nested bridges at fixed exterior mass in time-symmetric data."
+ours = "We found no earlier example in the sources checked combining smooth accumulation with these sharp spacing and integrated duration bounds."
+search = "light"
+searched = "27 December 2026. See D60 PRIOR.md on stability, duration, area estimates and dust."
+paper = "maybe"
+paper_note = "Potential short note on sharp bounds, separate from R171. Check generalisations and priority."
+notes = "explorations/horizon-information/nesting.md"
+
+[[find]]
+id = "N98"
+title = "A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole."
+use = "Researchers testing characteristic reconstruction can compare exact affine data with a controlled completion cost."
+size = "small"
+results = ["R174"]
+closest = "The positive-Λ area bound and the Vaidya metric are established. A single null metric is generally insufficient."
+ours = "We found no earlier example in the sources checked with the same prescribed record and exact mass-rate infimum."
+search = "light"
+searched = "27 December 2026. See D60 events.md on Vaidya, area bounds and flux."
+paper = "maybe"
+paper_note = "An idealised classical reconstruction with an exact threshold. No observational claim."
+notes = "explorations/horizon-information/events_optimum.md"
+
+[[skip]]
+result = "R175"
+why = "Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases."
