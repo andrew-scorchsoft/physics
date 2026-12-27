@@ -144,7 +144,7 @@ These are preprints on hexagonmath.org, and we found no sign of refereeing. The 
 
 ## 5. Which members are still undecided
 
-**Our own hand arguments, not refereed.** Superbalanced three-group members, taking α₁ ≥ α₂. The mirror cases (α;β₁,β₂) follow by swapping the two sides.
+**Our own hand arguments. [An AI referee](REFEREE.md) has since proved them for all odd sizes.** Superbalanced three-group members, taking α₁ ≥ α₂. The mirror cases (α;β₁,β₂) follow by swapping the two sides.
 
 | Member | Status | Why |
 | --- | --- | --- |
@@ -157,10 +157,10 @@ We checked both star formulas exactly on 27 members. If they're right, the super
 
 Example: (3,1;3) with weights a = (0,0,2), b = 1, c = (1,1,1) gives 20 on the left (18 + S_A) and 22 on the right.
 
-**More groups.** Give every region in one group zero weight. What's left is a multiple of the member without that group. So a superbalanced member can only be true if all its three-group parts are. That kills (3,1,1;3) and (3,1;3,1) for every choice of χ.
+**More groups.** Give every region in one group zero weight. What's left is a multiple of the member without that group. So a superbalanced member can only be true if all its three-group parts are. That kills (3,1,1;3) and (3,1;3,1) for every superbalanced choice of χ, but not for choices that are only balanced.
 
 **Balanced three-group members of type (α,1;β).** Write the extra terms as the superbalanced ones plus t copies of a subadditivity.
-- Purifier in A: true exactly when t ≥ (α−1)/2. At that value it's toric plus strong subadditivities.
+- Purifier in A, β ≥ 3: true exactly when t ≥ (α−1)/2. At that value it's toric plus strong subadditivities. For β = 1 the rule is t ≥ 0. (An earlier version of this page left out β ≥ 3. That was FALSE: (3,1;1) at t = 0 breaks it. [The referee](REFEREE.md) found it.)
 - Purifier in C, with α, β ≥ 3: false for every t, by the same star.
 - Purifier in B: the star needs t ≥ (α−1)(β−1)/(2(β+1)). This is where the gaps are.
 
