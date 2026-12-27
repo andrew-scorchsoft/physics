@@ -1,0 +1,66 @@
+\newpage
+\section{The cancellation before the pivot}\label{pivot}
+Choose $x_*=k^{1/5}$ and $b_*=h x_*$. The coarse estimate in G17 is insufficient. Here $R/u$ at the pivot grows as $k^{-2/5}$. Instead keep the cancellation between the affine part of $C$ and the integral for $F$.
+
+\subsection{An exact remainder}
+Let
+\[
+ B_0=\frac{y-1+F/2}{R}-\frac C6,\qquad
+ B=B_0-\frac{2-C}{24},\qquad
+ N=\sqrt{u(u+V)}-u-V/2 .
+\]
+As in G15, Section 5, the absent cubic terms give $B(0)=0$. From~\eqref{yode}, $\dot R=(3-u)R$ and $\dot F=RC$,
+\[
+ \dot B=\frac{3(y-1)^2/2+N}{R},\qquad
+ N=-\frac{V^2}{4(\sqrt{u(u+V)}+u+V/2)} .
+\]
+On the prefix through $b_2$, while $|B|\le k$, we have $y-1,V=O(R)$, since $F/R\le 2q_h/3$ and $u,C,A$ are bounded. On $[0,b_0]$ use $u\asymp(\alpha b)^2$ and on the joins $u\ge k$. Thus both $\sup R/u$ and $\int R/u\,\D\log b$ through $b_2$ are smaller than every power of $k$. This protects the positive root and the bound for $B$ there.
+
+\subsection{On the polynomial segment}
+For $x_2\le x\le x_*$ the exact identities are
+\begin{align}
+ \frac{y-1}{R}&=B-\frac{k}{3d}+\frac{k(1+\varepsilon)x}{8(d+1)}
+       +\frac{(d-2)\varepsilon x^2}{8(d+2)}-\frac{E_0}{2R},\label{entry}\\
+ T&=R\left[\frac{k(1+\varepsilon)x}{4(d+1)}
+       +\frac{(d-2)\varepsilon x^2}{2(d+2)}\right]+dE_0 .\label{surplus}
+\end{align}
+While $|B|\le k$, $|y-1|+|V|\lesssim R k^{19/20}+|E_0|$, because $\varepsilon x_*^2=k^{19/20}$. Since $R_*=O(k^{3/5})$, $|V|/k=O(k^{11/20})$. The integral of $|\dot B|$ here is at most a constant times
+\[
+ k^{9/10}R_*+\frac{E_0^2}{k R(b_2)}=O(k^{3/2})=o(k).
+\]
+This excludes a first exit or a vanishing root. At $x_*$ equation~\eqref{entry} now gives $(y-1)/R\sim k^{19/20}/40>0$. The positive quadratic term dominates the negative contribution of order $k$.
+
+\newpage
+\section{A small force through the horizon}\label{force}
+Continue the polynomial past the horizon to $x_c=\exp(1/4)$, using the signed $f$ there. This collar supplies a smooth continuation as functions of the field. By~\eqref{surplus}, $T>0$ for $x_*\le x\le x_c$. At $y=1$ the right side of~\eqref{yode} is positive. Thus $y$ stays above one on this interval. The root is strictly positive and grows at most linearly in $y$.
+
+\subsection{How small is the change in $W$?}
+Let $z=(y-1)/R$. The inequality $\sqrt{k(k+V)}\le k+V/2$ gives
+\[
+ \dot z\le \tfrac32 R z^2+\frac{T}{2R} .
+\]
+Here $z(x_*)=O(k^{19/20})$, $\int R\,\D\log x=O(1)$ and by~\eqref{surplus}
+\[
+ \int_{x_*}^{x_c}|T/R|\,\D\log x
+    =O(k+\varepsilon+|E_0|/R_*)=O(\varepsilon).
+\]
+Comparison up to a first crossing of $z=M\varepsilon$ for a sufficiently large fixed $M$ gives $0<z=O(\varepsilon)$. In fact the integrated quadratic contribution before such a crossing is $O(M^2\varepsilon^2)$. In particular
+\[
+ W(\psi)=q_h y(h)\longrightarrow L_n,\qquad \psi=\phi(h),
+ \qquad W_\phi^2=O(\varepsilon)\quad(x_*\le x\le x_c).
+\]
+Earlier on the polynomial segment $W_\phi^2=O(k)$ by Section~\ref{pivot}.
+
+\subsection{Differentiate the reconstructed potential}
+On $[x_2,x_c]$ we have $U=-2q^2(d-T)$ and
+\[
+ \dot T=R(kA+2\varepsilon x^2)/4,\qquad
+ U_\phi=-\frac{q^2}{\sqrt k}\,[2k(d-T)-\dot T]=O(k^{1/20}) .
+\]
+Thus $(W_\phi^2)_\phi=(U_\phi+12WW_\phi)/8$ also tends to zero uniformly on this segment. Had the curvature been of order one near the horizon, dividing by $\sqrt k$ would have been costly.
+
+Through the two earlier joins differentiate the inverse formula directly. Using $\dot u=e\dot e/2$ and $e\ge2\sqrt k$ there gives
+\[
+ |U_\phi|\lesssim e+|\dot e|+R(1+|A|+|\dot A|)/\sqrt k .
+\]
+The last term is negligible at each step. The first two can be made arbitrarily small by starting far out on the old wall and then making $k$ small. Indeed $e_{\rm wall}=4(W_{\rm old})_\phi/W_{\rm old}$ and its log derivative in the sense $\dot e_{\rm wall}$ tend to zero. The fixed smooth switch acts directly on $e$.
