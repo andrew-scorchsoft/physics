@@ -1,25 +1,32 @@
 # Can our results say more together than apart?
 
-**27 December 2026. Finished. AI work, checked by other AI agents. No specialist has checked any of it. Nothing here meets the project's bar for a breakthrough.**
+**27 December 2026. AI work, checked by other AI agents. No specialist has checked any of it. Nothing here meets the project's bar for a breakthrough.**
 
-We looked for places where our own results, put together, answer a question that none of them answers alone. One pairing led somewhere. It's about what gravity has to give up if it isn't quantum.
+We looked for places where our own results, put together, answer a question that none of them answers alone. One pairing led somewhere. It's about what gravity has to give up if it isn't quantum, and it's now a paper: **[Gravity 23, "A quiet vacuum or a relativistic average"](../../papers/gravity/gravity-23/README.md).**
 
 ## The main result
 
-**If gravity isn't quantum, a preferred state of rest can't hide in random noise. It has to show in gravity's average effects, or empty space can't stay quiet.** There are two theorems, for two kinds of theory. Both are for flat space and weak gravity, at lowest order.
+**If gravity isn't quantum, a preferred state of rest can't hide in random noise. It has to show in gravity's average effects, or empty space can't stay quiet.** There are three theorems, all in flat space.
 
-| If gravity... | ...and its average law obeys relativity | Then |
+| If gravity... | ...and this looks the same at every speed | Then |
 | --- | --- | --- |
-| is a classical field that matter feels directly ([glow](glow/README.md), R164 to R166) | pull | empty space makes light, or pairs of particles, at an infinite rate |
-| can't entangle two kinds of matter ([no-entangling](no-entangling/README.md), R176) | pull *and* drag | empty space can't make particles at a rate that's both finite and first order |
+| can't entangle, at any strength ([exact](exact/README.md)) | its response to matter in superposition with nothing, and the extra heat | the particles made in a run of length T number at least of order T³, switching included |
+| can't entangle, is weak, with no joint kicks ([no-entangling](no-entangling/README.md), R176) | pull and drag | empty space can't make particles at a rate that's both finite and first order |
+| is a classical field with otherwise independent noise ([glow](glow/README.md), R164 to R166) | pull | empty space makes light at an infinite rate |
 
-**What gets round it:** a preferred frame in the average law, gravity that isn't exactly causal over tiny distances, or a law that isn't linear in the quantum state. The second theorem also assumes that each random kick acts on one kind of matter at a time. [Rare, violent flashes](no-entangling/joint-kicks/README.md) that hit both can beat it, though nobody has shown that they can be causal (R177).
+**Who it's for:** people who build theories of gravity that isn't quantum. It closes one repair that was sketched in print this year. It doesn't show that gravity is quantum.
 
-**Who it's for:** people who build theories of gravity that isn't quantum. It closes one repair that was sketched in print this year. It doesn't change any experiment, and a lab test that sees no entanglement wouldn't prove its assumptions.
+## The ways out we explored
 
-**Is it worth a paper?** Yes, one specialist paper on both theorems together. It isn't written yet.
+| Way out | What we found |
+| --- | --- |
+| [Rare, violent flashes](causal-flashes/README.md) that hit both kinds of matter | They *can* respect cause and effect, and keep the average glow finite. The price is heat that grows without limit in fast matter's surroundings. A first-order toy model, not gravity |
+| [A pull that arrives late](way-out/README.md), on a cosmic clock | A dark sky needs a delay about six million times longer than the double pulsar allows, if Einstein's pull on light holds down to 40 micrometres |
+| A finely tuned filter with no average delay | Survives, but has to be tuned to about four parts in a billion or better |
+| [A medium with slow sound](way-out/README.md) | Survives without tuning. It's a response written by hand, not a theory |
+| [Must something still brake?](way-out/slow-branch/REPORT.md) | Yes, if the pull is never stronger than Einstein's. But it can hide at speeds so near light's that nothing we know of would show it |
 
-## The other three
+## The other three pairings
 
 | Folder | What came out | Worth |
 | --- | --- | --- |
@@ -32,17 +39,15 @@ We looked for places where our own results, put together, answer a question that
 Each folder has a `DEAD-ENDS.md`. The ones worth knowing:
 
 - **"No entangling plus a relativistic pull means an infinite glow."** FALSE without the drag.
-- **"An exact inequality covers any kind of kick."** FALSE for bosons. It limits the average square of the number of particles, not the number.
+- **"The exact theorem makes the steady rate infinite."** FALSE as worded. Its count includes switching, and modes can fill up and stop.
+- **"Everything matter changes must look the same."** FALSE as the condition. An agent that first asks whether anything is there escapes. A reader who saw only the PDF caught it.
+- **"A classical field can't entangle two kinds of matter."** FALSE. One that watches only their total can.
+- **"Pulsars rule out every repaired theory."** FALSE. The slow-sound medium escapes.
+- **"Some telescope must see the braking."** FALSE. It can hide.
 - **"Noise is otherwise free" in the glow result.** FALSE. Noise tied to the record gets round it.
 - **"3,584 is the smallest number of families"** in [an earlier folder](../wave-2/t17-101/README.md). FALSE. An exact set has 512.
 - **"Today's stars are nowhere near" the 0.3126 limit.** FALSE. We'd missed a new radius.
 
-## What it leaves open
-
-- **D65:** can causal flashes keep empty space quiet if gravity can't entangle? This is the largest gap.
-- **D66:** does the evidence for a negative trace anomaly survive a change of prior?
-- How much drag with a preferred frame do pulsars and particle beams allow? We haven't searched for an answer.
-
 ## How it was done
 
-Other sessions were joining up results on random-point spacetimes, Bell tests, horizons and black hole counting, so this folder stayed out of those. Separate agents looked for combinations in what was left. Different agents then searched for earlier work ([SEARCH.md](SEARCH.md)), refereed the proofs, and in four cases solved the problem again from the question alone. The first two attempts at the glow proof are in [rest-frame](rest-frame/README.md) and [boosts](boosts/README.md).
+Other sessions were joining up results on random-point spacetimes, Bell tests, horizons and black hole counting, so this folder stayed out of those. Separate agents looked for combinations in what was left. Different agents then searched for earlier work ([first search](SEARCH.md), [paper search](paper/SEARCH.md)), refereed the proofs, and in several cases solved the problem again from the question alone. The paper had [a referee](paper/REFEREE.md) and [a cold reader](paper/COLD-READ.md), who found six and three false sentences in its draft. The first two attempts at the glow proof are in [rest-frame](rest-frame/README.md) and [boosts](boosts/README.md).
