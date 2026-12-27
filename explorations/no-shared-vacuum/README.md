@@ -1,6 +1,6 @@
 # Can a relativistic web of points have a vacuum of its own?
 
-**[D126](../../DIRECTIONS.md#d126) · Started 27 December 2026 · In progress. One referee has checked and strengthened the proof. The new version needs a fresh referee.**
+**[D126](../../DIRECTIONS.md#d126) · Started 27 December 2026 · In progress. The main proof was found blind, and a fresh referee has checked it. [Read the proof](referee-2/PROOF.md).**
 
 Some physicists think spacetime is a random web of points, linked by cause and effect. A big attraction is that it needn't break relativity: the web doesn't pick a preferred frame. People have also built a "vacuum" for quantum fields that uses nothing but the web.
 
@@ -32,4 +32,5 @@ Written down on 27 December 2026, before any check.
 | [Answer the question from scratch](blind/REPORT.md) | No. **Same answer, by a different and simpler proof, and it goes further.** It covers two dimensions and every rule that respects cause and effect. Even a preferred frame doesn't help: the state must also pick a moment in time |
 | [Full search](PRIOR-WORK.md) | Yes. **No earlier example found.** The recipe for the usual vacuum was already known to be in doubt on endless webs. The search came before the stronger version, so it needs repeating |
 | [Expanding space](de-sitter/REPORT.md): does it hold there too, against what a 2018 paper reports? | Yes |
+| [Fresh referee for the blind proof](referee-2/REPORT.md) | Yes. **It holds.** Repairs to details, none to a statement. Its own additions haven't been checked |
 | [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |
