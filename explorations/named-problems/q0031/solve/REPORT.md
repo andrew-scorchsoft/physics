@@ -4,7 +4,7 @@
 Five layers of neighbours beyond the nearest are enough to make the averaged equation stable, and four are not.
 But the noise from a single random causal set makes the field grow anyway. The growth can be made slow. We found no way to switch it off.
 
-Nobody outside this project has checked this, and no referee has seen it yet.
+[A second AI agent refereed this](../../referee-waves/REPORT.md) with its own code. Nothing was broken, and we've made the changes it asked for. No specialist has checked it.
 
 | # | Claim | Label | How checked |
 | --- | --- | --- | --- |
@@ -12,10 +12,10 @@ Nobody outside this project has checked this, and no referee has seen it yet.
 | 2 | Its averaged evolution has no growing mode beyond the straight-line growth □ already has | PROVED (section 2) | Argument below. Time stepping at k=0 agrees to 0.05% |
 | 3 | No L=3 or L=4 operator is stable, so L=5 is the smallest possible | PROVED, computer-assisted | `certify.py`, `l4cert.py` |
 | 4 | Averaging the field over sprinklings gives exactly the solution of the averaged equation | PROVED (section 4) | Simulations agree within errors |
-| 5 | On single sprinklings the field grows exponentially at strong noise (ε ≥ 0.03), for the L=5 operator too | NUMERICAL | 6 sprinklings each at 20,000 elements, larger runs below |
+| 5 | On single sprinklings the field grows exponentially at strong noise (ε ≥ 0.1), for the L=5 operator too. At ε = 0.03 it's suggestive: a point start grows only about 2-fold, and a uniform start is better evidence | NUMERICAL | 6 sprinklings each at 20,000 elements, larger runs below. The referee's own code agrees |
 | 6 | If only the density noise is kept, the mean square always grows exponentially, however small ε is | PROVED for that simplified model | Simulation matches with no free parameters |
 | 7 | The full operator also grows for every ε > 0 | CONJECTURE | Trend in the data |
-| 8 | Every member of the family has Im g of both signs, so its standard quantisation has no lower bound on energy | PROVED; the substance is KNOWN from 1502.01655 | Section 5 |
+| 8 | Every member of the family has Im g of both signs, so its standard quantisation has no lower bound on energy | KNOWN: 1502.01655, Appendix A | Section 5 |
 
 ## 1. The family, re-derived (`family.py`)
 
@@ -109,7 +109,7 @@ So L=5 does make the average over causal sets well behaved, even for the sharp o
 
 - φ(x) = average + a ∫ G_reg(x−z) φ(z) dÑ(z), where Ñ is the point noise and φ(z) depends only on earlier points.
 - So S = ⟨φ²⟩ obeys S(x) = (average)² + εa² ∫ G_reg(x−z)² S(z) d⁴z, exactly.
-- The growth rate σ of S solves 1 = εa² (4π/σ) ∫₀^∞ τ² G_reg(τ)² K₁(στ) dτ. The right side falls from ∞ to 0 as σ rises. **So there is always one positive root, for every member and every ε > 0.**
+- The growth rate σ of S solves 1 = εa² (4π/σ) ∫₀^∞ τ² G_reg(τ)² K₁(στ) dτ. The right side falls from ∞ to 0 as σ rises. **So for a member that's stable on average, there is always one positive root, for every ε > 0.** (Corrected: we first said every member. For the L=3 operator there's no root below ε ≈ 0.047, though its field still grows, because its average does.)
 - The reason is geometry: a point has infinitely many places on its past light cone from which it can pick up noise.
 - For small ε a stable member has rms rate ½|a|(4πε ∫τG_reg² dτ)^{1/2}. For our L=5 operator this is **1.29 √ε per ℓ_k**.
 - **Blurring the field over a region does not remove it.** The blurred variance is ε∫(blurred aG_reg)² S, so it has the same σ with a smaller prefactor.
@@ -139,14 +139,18 @@ So **"stable, but sick when quantised" is a theorem for the whole family, given 
 
 1. The open question in the review [1903.11544](https://arxiv.org/abs/1903.11544) has a yes answer for the averaged operator, starting at L=5.
 2. It matters less than hoped. Sorkin asked in [gr-qc/0703099](https://arxiv.org/abs/gr-qc/0703099) whether noise in the operator would stay small in the evolved field, and said "it remains to be demonstrated". For the sharp operator, on the sizes tested, the field blows up within a few ℓ.
-3. **It turns stability into a bound on ℓ_k.** If the √ε law holds, the rms noise e-folds in a time ℓ_k³/(1.29 ℓ²c).
-   - With ℓ the Planck length, slower than the age of the universe needs **ℓ_k ≳ 3.5×10⁻¹⁵ m**. Sorkin's crude estimate for small errors in □φ has the same form, ℓ²R ≪ λ³, and gave 10⁻¹⁴ m. So the scale is not a surprise. The mechanism, runaway growth of the field, is what we add.
-   - [1512.02083](https://arxiv.org/abs/1512.02083) quotes ℓ_k ≤ 10⁻¹⁹ m from LHC data. At that value the noise would e-fold about every 3 hours.
-   - Taken together these would exclude this route to matter on a single Planck-density sprinkling. **That is conditional:** the LHC number is for other nonlocal theories, ours is a free massless scalar, and a quantum sum over causal sets could cancel the noise.
+3. **It suggests a condition on ℓ_k, if the √ε law holds for the full operator (CONJECTURE).** Corrected after the referee's report.
+   - For a field blurred over anything from 1 fm to 1 km, noise that stays below the signal for the age of the universe needs **ℓ_k ≳ 1×10⁻¹⁵ m**, with ℓ the Planck length. For the field at a single point it's 3.5×10⁻¹⁵ m, from an rms e-folding time of ℓ_k³/(1.29 ℓ²c).
+   - **The big caveat.** At that length the growth relies on boosts of about 10⁴⁰, in flat space that doesn't expand. A sum over causal sets could also cancel it, since the average over them is perfectly quiet.
+   - Sorkin's 2007 estimate for errors in □φ already has this scaling, and gave 10⁻¹⁴ m. So the length isn't a surprise. The runaway growth is what we add.
+   - **This rules nothing out.** We first said LHC data might. That was wrong: [1512.02083](https://arxiv.org/abs/1512.02083) quotes 10⁻¹⁹ m for other nonlocal theories and sets no limit for this class. [1605.03973](https://arxiv.org/abs/1605.03973) does treat this class, and estimates that a future gamma-ray test could reach about 10⁻¹⁹ m. That would pull the other way by four powers of ten.
+   - For smooth waves the full operator's variance is about 4.5 times the simplified model's.
 
 ## Prior work
 
-Opened: 1403.1622, 1502.01655, 1903.11544 (the open-question line), 2612.35925, 1512.02083, 1605.03973, gr-qc/0703099 (the fluctuation sections). Two web searches on 26 December 2026 for growth or noise in fields evolved on single sprinklings, on top of the screener's citation search. We found no earlier stable member, no earlier L=4 result, and no earlier derivation of the noise growth rate. This is a light search on the noise result and should be repeated.
+Opened: 1403.1622, 1502.01655, 1903.11544 (the open-question line), 2612.35925, 1512.02083, 1605.03973, gr-qc/0703099 (the fluctuation sections). **Closest: 2612.35925.** It also saw growing noise in 4D on single sprinklings with smeared operators, and blamed the instability of the average. The L=5 operator separates the two causes: noise alone is enough. In mathematics, growth of moments under multiplicative noise in a wave equation is called the hyperbolic Anderson problem (Dalang and Mueller, 2009, named by the referee).
+
+Two web searches on 26 December 2026 for growth or noise in fields evolved on single sprinklings, on top of the screener's citation search. We found no earlier stable member, no earlier L=4 result, and no earlier derivation of the noise growth rate. This is a light search on the noise result and should be repeated.
 
 ## Weakest steps, for a referee
 
