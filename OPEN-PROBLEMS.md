@@ -11,7 +11,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 7 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 8 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
@@ -22,7 +22,6 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs |
 | 0.1 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. | Up for grabs |
 | 0.1 | [Hunt for a two-person Bell inequality that quantum theory cannot break](explorations/open-problems/DOMINOES.md#k13) | 3 | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. | Up for grabs |
-| 0.1 | [An exact computer judge for holographic entropy rules](explorations/open-problems/DOMINOES.md#k08) | 3 | 4 | It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain. | We're on it |
 
 ## Top 100
 
@@ -110,7 +109,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 78 | 68 | [Q0552 · Are the odd large patterns in the Big Bang's afterglow real?](explorations/open-problems/areas/early-universe.md#q0552) | [1106.2476](https://arxiv.org/abs/1106.2476) (2011) | Not started |
 | 79 | 68 | [Q0423 · Can any theory reach the proven speed limit on how collisions grow?](explorations/open-problems/areas/amplitudes.md#q0423) | [2506.22546](https://arxiv.org/abs/2506.22546) (2025) | Not started |
 | 80 | 68 | [Q0511 · Do all building blocks of two-dimensional theories hide the same pattern?](explorations/open-problems/areas/mathematical-physics.md#q0511) | [2302.12851](https://arxiv.org/abs/2302.12851) (2023) | Not started |
-| 81 | 68 | [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](explorations/open-problems/areas/quantum-information.md#q0109) 🏁 | [2408.04741](https://arxiv.org/abs/2408.04741) (2024) | Active |
+| 81 | 68 | [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](explorations/open-problems/areas/quantum-information.md#q0109) 🏁 | [2408.04741](https://arxiv.org/abs/2408.04741) (2024) | Done |
 | 82 | 68 | [Q0772 · Are there limits on cause and effect that even order-free quantum theory obeys?](explorations/open-problems/areas/quantum-foundations.md#q0772) 🏁 | [2403.02749](https://arxiv.org/abs/2403.02749) (2024) | Not started |
 | 83 | 68 | [Q0740 · Does quantum theory break every essential two-person Bell inequality?](explorations/open-problems/areas/quantum-foundations.md#q0740) 🏁 | [1303.2849](https://arxiv.org/abs/1303.2849) (2013) | Not started |
 | 84 | 68 | [Q0438 · How do determinants built from squared factorials grow?](explorations/open-problems/areas/mathematical-physics.md#q0438) 🏁 | [2211.12488](https://arxiv.org/abs/2211.12488) (2022) | Not started |

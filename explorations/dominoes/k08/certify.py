@@ -9,6 +9,8 @@ from fractions import Fraction as F
 from rcm import balanced, U1, graph_gap
 import unit_map
 
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
 CASES = {"U0, balanced (3,1;3), chi=1": lambda: balanced(3, 3, 1),
          "balanced (3,1;3), chi=3/2": lambda: balanced(3, 3, F(3, 2)),
          "superbalanced (3,3,1;1), t=0": lambda: U1(0)}

@@ -20,15 +20,16 @@
 <a id="q0109"></a>
 ### Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?
 
-**68 out of 100 · rank 81 · Still open · Active · Others may be racing for it**
+**68 out of 100 · rank 81 · Partly solved · Done · Others may be racing for it**
 
 - **The question:** Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?
 - **In the authors' words:** "We conjecture a multi-parameter generalization of the toric inequalities of" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Abstract or front matter.
 - **What would settle it:** A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest.
-- **Is it still open?** Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family. Looked on 2026-12-26.
-- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08) (we're on it)
+- **Is it still open?** The source proves some parameter ranges. We decided all the superbalanced three-group members, and the balanced ones with a group of one, checked only by AI. The rest is open. Looked on 2026-12-26.
+- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08) (done)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 1.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: test the conjecture by contraction maps and random graph geometries across parameters. Finite but narrow.
 - **Later papers opened:** [2408.04741](https://arxiv.org/abs/2408.04741)
+- **What happened:** Answered in part by us (R113 and R114). We have the exact condition for much of the three-group case and a breaking example for each false member. Balanced members with no group of one, and most with four or more groups, are still open. [Our notes](../../dominoes/k08/REPORT.md)
 
 <a id="q0098"></a>
 ### Q0098 · Can entanglement across time be defined and measured in a chain of spins?
@@ -63,7 +64,7 @@
 - **In the authors' words:** "A complete characterization of the HEC for six(and higher)-regions remains an open problem" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Introduction.
 - **What would settle it:** A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them.
 - **Is it still open?** 2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list. Looked on 2026-12-26.
-- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08) (we're on it)
+- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08) (done)
 - **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 2, clear finish line 5, do physicists want it? 3.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4.5. First calculation: realise the remaining doubtful rays. Proving completeness is a huge computation.
 - **Later papers opened:** [2409.17317](https://arxiv.org/abs/2409.17317), [2612.19239](https://arxiv.org/abs/2612.19239), [2601.19979](https://arxiv.org/abs/2601.19979), [2601.02472](https://arxiv.org/abs/2601.02472)
@@ -206,16 +207,17 @@
 <a id="q0100"></a>
 ### Q0100 · Can one class of checks be dropped when testing holographic entropy rules?
 
-**57 out of 100 · rank 595 · Partly solved · Active · Others may be racing for it**
+**57 out of 100 · rank 595 · Partly solved · Done · Others may be racing for it**
 
 - **The question:** A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?
 - **In the authors' words:** "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant" ... "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
 - **What would settle it:** A proof that the unphysical strings never add a condition, or an inequality where they do.
-- **Is it still open?** 2612.19239 proves that a check on physical strings always extends to all strings if maps may take fractional values. For the usual zero-or-one maps it says the answer is unknown. It also gives a counterexample to 2506.18086, which claimed more. Looked on 2026-12-26.
-- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08) (we're on it)
+- **Is it still open?** Answered both ways by an unrefereed December 2026 record (zenodo.24752793). Leaving out the strings makes no difference when the distinct terms on the larger side have equal weights, but it can matter in general. We checked its two examples. Whether it ever matters for an independent rule is open. [Our notes](../../dominoes/k08/PRIOR-WORK.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08) (done)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 5, worth it even if we fall short 2. First calculation: search small inequalities for one where unphysical strings block the zero-one map.
 - **Later papers opened:** [2612.19239](https://arxiv.org/abs/2612.19239), [2506.18086](https://arxiv.org/abs/2506.18086), [2403.13283](https://arxiv.org/abs/2403.13283)
 - **Note from the check:** December 2026 preprint, not independently checked.
+- **What happened:** Answered by someone else before we got there. Dropping the strings is safe in one large class but not always. Only the case of independent rules is open.
 
 <a id="q0786"></a>
 ### Q0786 · What are the rules for converting one many-party entangled state into another?

@@ -47,6 +47,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N57](#n57) | Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N60](#n60) | For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -849,6 +850,19 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory.
 - **Paper:** A clear dead end in one toy model. It leaves the source's question open.
 - **The full record:** [R112](RESULTS.md#r112)
+
+<a id="n60"></a>
+### N60 · For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People mapping which entanglement patterns a universe with a gravity twin allows can drop these members, or test a new tool on them.
+- **Closest earlier work:** https://arxiv.org/abs/2408.04741 conjectures the family and proves some members. https://arxiv.org/abs/2002.04558 already implies that most of the balanced ones can't be independent rules.
+- **What we add:** The exact conditions, a breaking network for each false member, and a written sum of known rules for each true one.
+- **What we searched:** INSPIRE, arXiv, Hexagon, Zenodo and the web on 27 December 2026. Three GitHub files that cite the source and a 2026 thesis (Naskar, Northeastern) weren't read.
+- **Paper:** A short note, once the unread files are checked and the remaining three-group members are tried.
+- **Who might want to know:** The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner.
+- **The full record:** [R113](RESULTS.md#r113), [R114](RESULTS.md#r114)
 
 ## What we left out, and why
 

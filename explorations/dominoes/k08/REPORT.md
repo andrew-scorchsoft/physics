@@ -1,6 +1,6 @@
 # K08 / Q0109: the undecided members, and a general rule
 
-27 December 2026, by one AI agent. No specialist has checked it, and the general proof below hasn't had a referee yet. The words and symbols are those of [PRIOR-WORK.md](PRIOR-WORK.md).
+27 December 2026, by one AI agent. One AI referee [worked out the test cases first, then checked the general proof line by line](REFEREE-2.md). It holds. No specialist has checked it. The words and symbols are those of [PRIOR-WORK.md](PRIOR-WORK.md).
 
 ## Answers
 
@@ -11,15 +11,19 @@
 | U2: balanced (3,1;5), χ^C = 1 | TRUE. PROVED | Exact map on all 524,288 cube edges, and the identity below |
 | U3: balanced (5,1;3), χ^C = 2 | TRUE. PROVED | Exact map on all 524,288 cube edges, and the identity below |
 
+"Exact map" means a real contraction map whose levels are whole numbers, which the theorem in 2612.19239 allows.
+
 **The general rule. PROVED.** For all odd α and β, the balanced (α,1;β) inequality with the purifier in B is true exactly when
 
 χ^C ≤ (α+β)/(β+1), which is the same as t ≥ (α−1)(β−1)/(2(β+1)).
 
+That's for any real χ^C. The source takes whole numbers, so there it means χ^C ≤ the whole part. When α or β is 1, some of the rows below have weight zero.
+
 So the star graph's condition in PRIOR-WORK.md is not only needed, it's enough. U3 sits exactly on the line. U0 and U2 have room to spare: their lines are at 3/2 and 4/3.
 
-**What it means for the family.** At the line, the inequality is a sum of inequalities that were already known: toric, cyclic, MMI and mutual information. Below the line you only add more mutual information. So this part of the family has no new facets, and that includes the balanced (3,1;3) that arXiv:2408.04741 reports as valid. This settles a corner of a specialist question. It doesn't meet the bar.
+**What it means for the family.** At the line, the inequality is a sum of inequalities that were already known: toric, cyclic, MMI and mutual information. Below the line you only add more mutual information. So this part of the family has no new facets. **For χ^C below (α+1)/2 this was already known.** He, Hubeny and Rangamani ([2002.04558](https://arxiv.org/abs/2002.04558), their corollary) proved that every non-redundant holographic inequality except subadditivity is superbalanced, and these members aren't. So the balanced (3,1;3) of 2408.04741 could never have been a facet. What we add is which members are true, and an explicit sum. At α = 1 or β = 1 a member can be a known facet itself. This settles a corner of a specialist question. It doesn't meet the bar.
 
-**A prior check of this rule in the literature hasn't been done.** Do a search before calling it new.
+**Has someone done it already?** We found no earlier example of the rule, the (3,3,1;1) failure or these sums (INSPIRE, arXiv, Hexagon, Zenodo and the web, 27 December 2026). Three GitHub files that cite 2408.04741, and Naskar's 2026 thesis "Multipartite correlations in holography", weren't read, so don't call it new yet. The files are two task pages in `OpenRSI-Foundation/openrsi-physics` and a paper in `arhancanli/quantavane-bulk-entropy-inequalities`.
 
 ## Proof of the rule
 
@@ -75,7 +79,7 @@ The last three use 1 + m/(n+1) = (α+β)/(β+1) and α − χ* = 2m − r = βr.
 
 That's negative exactly when χ > (α+β)/(β+1). ∎
 
-**How it was checked.** `general_rule.py` builds rows 1 to 8 from explicit regions, adds them in exact fractions, and compares with the target set by set, for every odd α and β up to 9. It also works out the star's minimum cuts exactly at the line and just above it. Everything agrees. The toric and cyclic inequalities are used as published (arXiv:2309.15145), not proved again here.
+**How it was checked.** `general_rule.py` builds rows 1 to 8 from explicit regions, adds them in exact fractions, and compares with the target set by set, for every odd α and β up to 9. That only confirms the sizes it runs: the proof for all sizes is the table above. It also works out the star's minimum cuts exactly at the line and just above it. Everything agrees. The toric and cyclic inequalities are used as published (arXiv:2309.15145), not proved again here.
 
 **It fits what we had.**
 - At α = 1 the rule gives χ ≤ 1, which is the cyclic inequality on C. At β = 1 it gives χ ≤ (α+1)/2, which is t ≥ 0. [REFEREE.md](REFEREE.md) found the same.
@@ -94,7 +98,7 @@ That's negative exactly when χ > (α+β)/(β+1). ∎
 
 At t = 0 the same star gives 27 against 27, and each unit of t costs 2. So t > 0 always fails.
 
-**t ≤ 0 is true.** There's an exact map at t = 0, and lowering t only adds MMI. So this family is true exactly when t ≤ 0. PROVED.
+**t ≤ 0 is true.** The referee found a short proof at t = 0. For each shift s, merge a_i with b_(i+s). The superbalanced (3,1;1) on these three merged regions, with c as the single region, is true ([REFEREE.md](REFEREE.md)). Adding s = 0, 1, 2 gives the t = 0 member exactly. We also have an exact map. Lowering t only adds MMI. So this family is true exactly when t ≤ 0. PROVED.
 
 **Why it was missed.** The earlier search only tried weights 0, 1 and 2. This star needs a 3.
 
@@ -123,7 +127,7 @@ All written from scratch. Nobody else's solver was downloaded, opened or run.
 - The square: the programme gives ½, as it should. The two-MMI example is fractional as written and 0/1 once split.
 - 12 + 13 ≥ 1 + 2 and the superbalanced (3,1;3): breaking graphs found by the programme, with cuts checked exactly.
 - The superbalanced (5,3;1): the page's star gives 32 against 34.
-- Not run: U6 of 2611.00252. It has 23 left-hand terms, which is too many for this code.
+- Not run: U6 of Hexagon 2611.00252. It has 23 left-hand terms, which is too many for this code.
 
 **U2 and U3.** The full linear programme was too slow: ten minutes of HiGHS on U2 didn't finish, so we stopped it. A greedy search for 0/1 maps on the split form did work, looking only for maps symmetric under rotating one group. It took a few restarts, each under half a minute. The saved U3 map came from an earlier version of `unit_map.py` with other random choices, so a fresh run may find a different map. We checked both maps twice, the second time with separate plain code that rebuilds the inequalities from the text of PRIOR-WORK.md. That second script isn't in the repo.
 

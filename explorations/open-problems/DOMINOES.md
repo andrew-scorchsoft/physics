@@ -17,7 +17,6 @@ What single piece of research would move the most problems at once? [How we work
 | [K12 · Open code to follow round charged black holes from outside to inner edge](#k12) | Up for grabs | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. |
 | [K15 · Test deformed string formulas with more than four colliding particles](#k15) | Up for grabs | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. |
 | [K13 · Hunt for a two-person Bell inequality that quantum theory cannot break](#k13) | Up for grabs | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. |
-| [K08 · An exact computer judge for holographic entropy rules](#k08) | We're on it | 4 | It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain. |
 
 **Ruled out or finished**
 
@@ -30,6 +29,7 @@ What single piece of research would move the most problems at once? [How we work
 | [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | Ruled out | Exact energy statistics can't stop the growth at the crunch, and they make it faster (R112). They only change how likely each size of universe is, and the growth happens at any size. Q0064 stays open, because paths that thread through handles weren't covered. [Our notes](../dominoes/k10/REPORT.md). |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Ruled out | Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md). |
 | [K07 · One solver for how curved spaces with a single special direction vibrate](#k07) | Ruled out | Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count. |
+| [K08 · An exact computer judge for holographic entropy rules](#k08) | Done | The tool had already been published ([zenodo.24752793](https://zenodo.org/records/24752793)), so we wrote our own and used it on the doubtful family. We now know exactly when many three-group members are true (R113, R114). None is a new independent rule. [Our report](../dominoes/k08/REPORT.md). |
 
 <a id="k11"></a>
 ## K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars
@@ -151,25 +151,6 @@ The limits of ordinary cause and effect form many-sided shapes, and each face is
 | [Q0740 · Does quantum theory break every essential two-person Bell inequality?](../../explorations/open-problems/areas/quantum-foundations.md#q0740) | Narrow it | Every face in the listed cases is either shown to be crossed or becomes a candidate with a proven limit. One proven uncrossed face would settle the question; crossing them all only adds cases. |
 | [Q0734 · How much quantum nonlocality does the simplest Bell test miss?](../../explorations/open-problems/areas/quantum-foundations.md#q0734) | Narrow it | Running the same faces on random two-qubit states that pass the simplest test would find nonlocal ones it misses, which gives a positive lower bound on their share. |
 | [Q0772 · Are there limits on cause and effect that even order-free quantum theory obeys?](../../explorations/open-problems/areas/quantum-foundations.md#q0772) | Give a tool | The search loop can be reused on causal-order faces, but the shapes, the quantum objects and the upper limits are all different calculations. |
-
-<a id="k08"></a>
-## K08 · An exact computer judge for holographic entropy rules
-
-**Value 0.1 · reach 0.1 · our chance 4 out of 5 · we're on it**
-
-Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
-
-Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families.
-
-- **What would change if it worked:** It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain.
-- **First step:** Reproduce the known five-region proofs as linear programs, then run the smallest unproved members of the family in 2408.04741.
-- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Stronger if a linear programme replaces the zero-or-one solver, because failure then disproves the rule. Good, reachable, specialist. The group behind the theorem may run it first. Already out there: Opened 2612.19239 (fractional tables exist for every true rule, the search is a convex programme, zero-or-one tables are not always possible), 2403.13283 (asks the dropped-strings question) and 2408.04741 (proves some parameter ranges). A web search found no public solver; the 2612.19239 group used its own code.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](../../explorations/open-problems/areas/quantum-information.md#q0109) | Narrow it | For each set of small parameter values the tool gives a certified yes or a breaking geometry. That gives a reliable map of which values hold, from which a general rule can be guessed and proved. |
-| [Q0100 · Can one class of checks be dropped when testing holographic entropy rules?](../../explorations/open-problems/areas/quantum-information.md#q0100) | Narrow it | A puzzle solver can compare zero-or-one tables with and without the impossible strings. One rule where they differ settles it, and only rules with a repeated region on the larger side need checking. |
-| [Q0108 · What are all the entropy rules for six regions in a holographic universe?](../../explorations/open-problems/areas/quantum-information.md#q0108) | Give a tool | It judges candidate six-region rules quickly, but does not show that the list is complete. |
 
 <a id="k01"></a>
 ## K01 · One formula for how graviton noise blurs any quantum object
@@ -305,3 +286,22 @@ Some important curved spaces are symmetric in every direction but one. Their vib
 | [Q0070 · Does the Page geometry have exactly one unstable direction?](../../explorations/open-problems/areas/mathematical-physics.md#q0070) | Settle it | Running every symmetry sector up to a proved cut-off counts all unstable directions of the Page space, which is exactly the stated test. |
 | [Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?](../../explorations/open-problems/areas/strings.md#q0903) | Give a tool | That problem is also three linked equations on an interval, so the solver carries over. The ends are singular and the answer depends on which end conditions are allowed, which the solver cannot decide. |
 | [Q0864 · What are the full vibration patterns of string theory's less symmetric hidden shapes?](../../explorations/open-problems/areas/holography.md#q0864) | Narrow it | It gives the pure shape vibrations of one Y(p,q) space. The full table also needs the vibrations mixed with other fields, which is a much larger job. |
+
+<a id="k08"></a>
+## K08 · An exact computer judge for holographic entropy rules
+
+**Value 0.1 · reach 0.1 · our chance 4 out of 5 · done**
+
+The tool had already been published ([zenodo.24752793](https://zenodo.org/records/24752793)), so we wrote our own and used it on the doubtful family. We now know exactly when many three-group members are true (R113, R114). None is a new independent rule. [Our report](../dominoes/k08/REPORT.md).
+
+Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families.
+
+- **What would change if it worked:** It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain.
+- **First step:** Reproduce the known five-region proofs as linear programs, then run the smallest unproved members of the family in 2408.04741.
+- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Stronger if a linear programme replaces the zero-or-one solver, because failure then disproves the rule. Good, reachable, specialist. The group behind the theorem may run it first. Already out there: Opened 2612.19239 (fractional tables exist for every true rule, the search is a convex programme, zero-or-one tables are not always possible), 2403.13283 (asks the dropped-strings question) and 2408.04741 (proves some parameter ranges). A web search found no public solver; the 2612.19239 group used its own code.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](../../explorations/open-problems/areas/quantum-information.md#q0109) | Narrow it | For each set of small parameter values the tool gives a certified yes or a breaking geometry. That gives a reliable map of which values hold, from which a general rule can be guessed and proved. |
+| [Q0100 · Can one class of checks be dropped when testing holographic entropy rules?](../../explorations/open-problems/areas/quantum-information.md#q0100) | Narrow it | A puzzle solver can compare zero-or-one tables with and without the impossible strings. One rule where they differ settles it, and only rules with a repeated region on the larger side need checking. |
+| [Q0108 · What are all the entropy rules for six regions in a holographic universe?](../../explorations/open-problems/areas/quantum-information.md#q0108) | Give a tool | It judges candidate six-region rules quickly, but does not show that the list is complete. |

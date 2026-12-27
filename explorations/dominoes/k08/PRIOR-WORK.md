@@ -214,4 +214,4 @@ Five-group members such as (3,1,1,1;1) have only 6 parties, but five free χ. Th
 2. Get a fresh referee for section 5. It's short, and it covers most of Q0109 without any solver.
 3. Update Q0100. What's left there is the facet question, which is narrower.
 
-**Not done:** trying the public solver on small members was blocked by this session's permission settings, so we left it. No linear programme has been run.
+**Not done:** we read the public solver but didn't run it, because this session's permission settings blocked that. The answers in [REPORT.md](REPORT.md) come from our own code.

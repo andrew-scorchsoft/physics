@@ -118,8 +118,8 @@ helps = [
 
 [[domino]]
 id = "K08"
-standing = "active"
-standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
+standing = "done"
+standing_note = "The tool had already been published ([zenodo.24752793](https://zenodo.org/records/24752793)), so we wrote our own and used it on the doubtful family. We now know exactly when many three-group members are true (R113, R114). None is a new independent rule. [Our report](../dominoes/k08/REPORT.md)."
 title = "An exact computer judge for holographic entropy rules"
 work = "Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families."
 chance = 4

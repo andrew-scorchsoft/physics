@@ -136,6 +136,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R110](#r110) | Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k01) |
 | [R111](#r111) | With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k01) |
 | [R112](#r112) | In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k10) |
+| [R113](#r113) | We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k08) |
+| [R114](#r114) | The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k08) |
 
 ## Details
 
@@ -1237,3 +1239,23 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory.
 - **Source:** [notes](explorations/dominoes/k10)
+
+<a id="r113"></a>
+### R113 · ✅ Proved
+
+**We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B.**
+
+- **Why:** Where they're true, they are sums of rules already proved. Where they're false, a simple star-shaped network breaks them.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** None gives a new independent rule, and for most balanced members that was already known. Balanced members with no group of one, and most with four or more groups, are still undecided.
+- **Source:** [notes](explorations/dominoes/k08)
+
+<a id="r114"></a>
+### R114 · ✅ Proved
+
+**The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise.**
+
+- **Why:** A star-shaped network with one region of weight 3 gives 31 on the side that should be larger, against 33. At t = 0 the rule is a sum of three known ones.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It's one small member with four groups. An earlier search missed the counterexample because it only tried weights up to 2.
+- **Source:** [notes](explorations/dominoes/k08)

@@ -827,6 +827,20 @@ searched = "All 102 papers citing the source by title and abstract, the text of 
 paper = "no"
 paper_note = "A clear dead end in one toy model. It leaves the source's question open."
 
+[[find]]
+id = "N60"
+title = "For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule."
+use = "People mapping which entanglement patterns a universe with a gravity twin allows can drop these members, or test a new tool on them."
+size = "useful"
+results = ["R113", "R114"]
+closest = "https://arxiv.org/abs/2408.04741 conjectures the family and proves some members. https://arxiv.org/abs/2002.04558 already implies that most of the balanced ones can't be independent rules."
+ours = "The exact conditions, a breaking network for each false member, and a written sum of known rules for each true one."
+search = "light"
+searched = "INSPIRE, arXiv, Hexagon, Zenodo and the web on 27 December 2026. Three GitHub files that cite the source and a 2026 thesis (Naskar, Northeastern) weren't read."
+paper = "maybe"
+paper_note = "A short note, once the unread files are checked and the remaining three-group members are tried."
+tell = "The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."
