@@ -1,398 +1,431 @@
 \begin{abstract}
-Consider an initially Schwarzschild black hole of radius $r_h$ and a self-gravitating spherical massless scalar. We compare the mass gained by the outer marginal sphere with energy incident by the same advanced time $d$, starting from a quiet initial cone. Under any fixed finite positive energy ceiling, the infimum of this fraction is asymptotic to $C(r_h/d)^2$. If the incident radiation can continue beyond the cutoff, $C=\pi^2$, and a linear inverse operator determines the nonlinear infimum at every duration. If the radiation field is smooth and supported strictly within the interval, $C=4k^2$, where $k$ is the first positive root of $\tan k=k$. The matching examples allow arbitrarily small amplitudes.
-
-In a different family with a quadratic minimum $\lambda^2$ of the lapse magnitude inside, a subsequent delay of order $1/\lambda$ above the minimum requires reflected flux $O(\lambda^2)$ through a fixed interior slice during preparation of order at most $1/\lambda$. We assume small incoming energy for the interior estimate but allow continuing flux and large scalar displacement near the minimum.
+Send a spherical pulse of a massless scalar field at a Schwarzschild black hole of radius $r_h$ that was undisturbed before. Long waves mostly bounce off, so how little can the hole absorb? With full self-gravity, the fraction $M/I$ of the incident energy that has entered the outer marginal sphere after an advanced time $d$ is at least $\cos^2\beta$, where $\beta\tan\beta=d/(2r_h)$ and $0<\beta<\pi/2$. This holds at every duration and strength, for solutions that stay smooth in our chart. The best possible bound at each duration is the one given by the linear wave equation, so at this reading self-gravity never lowers the \emph{least} absorbed fraction. For a long pulse that has finished, weighed any fixed time after it ends, the least fraction under a fixed energy ceiling is asymptotic to $4\pi^2(r_h/d)^2$, or $16\pi^2(r_h/d)^2$ if the field itself must return to zero. Weighed at the instant the pulse stops, the constants are smaller, $\pi^2$ and about $80.76$. All four numbers follow formally from the known low-frequency absorption law. What we add is a proof that they survive self-gravity, and a bound at every duration.
 \end{abstract}
 
-\newcommand{\Fcal}{\mathcal F}
-\newcommand{\Rcal}{\mathcal R}
+\section{The question and the known answer for weak, slow waves}
 
-\section{Why timing matters}
+A black hole is a poor absorber of waves much longer than itself. For a weak wave of frequency $\omega$ in the spherical mode, the absorbed fraction is $4\omega^2r_h^2$ as $\omega\to0$. This follows from \cite[eq.~(13)]{dgm}. Equivalently the absorption cross section equals the horizon area \cite[eq.~(16)]{dgm}. We use $G=c=1$ throughout.
 
-In a trapped region both future radial light fronts move towards smaller spheres. We keep the word \emph{outgoing} for the family that points outwards in the original exterior. In the static example below an outgoing ray takes advanced time
-\[
-  2\int_b^{r_+}\frac{dr}{(r-b)^2+\lambda^2 C(r)}
-     \sim\frac{\pi}{\lambda}
-\]
-to reach $b$ from $r_+>b$. Here $C$ is smooth and positive with $C(b)=1$. A late ingoing pulse could therefore meet a signal scattered from a much earlier pulse. The small metric coefficient at the encounter can produce a large invariant gradient in linear theory. The issue is whether the early pulse changes the travel time.
-
-\take{At a fixed interior entry sphere, let $\Rcal$ measure the outgoing part generated before some advanced time. For small incident energy, a subsequent delay of order $1/\lambda$ forces $\Rcal=O(\lambda^2)$ for preparation times of the same order. Thus an outgoing packet with flux of order $\varepsilon^2$, $\varepsilon\gg\lambda$, cannot keep the original delay.}
-
-The reflected flux is measured inside. Redshift damping controls the transverse derivative near the outer horizon. A spacetime integral then bounds the reflected flux in terms of the growth of the outer marginal tube. Finally a radial constraint bounds the travel time.
-
-For the separate exterior absorption problem, read the field equations and Lemma~\ref{lem:mass}, then Section~\ref{sec:incident}. Proposition~\ref{prop:positive} and Theorem~\ref{th:compact} give the sharp long-duration constants. The word absorption throughout refers to increase in the marginal mass by the stated cutoff. No late-time settling of the geometry is assumed.
-\newpage
-\section{Model and measurement}
-
-\subsection{A spherical sector}
-
-Work in units $G_{\rm N}=c=1$ with the curvature scale of the background set to one. Write $r$ for areal radius. Consider the spherical sector of the action
-\[
-  \frac1{16\pi}\int \bigl(\mathrm{Scal}-(\nabla\chi)^2-2F(X,\chi)\bigr)
-      \sqrt{-g}\,d^4x,\qquad
-  X=\tfrac12 g^{ab}\partial_a n\cdot\partial_b n ,
-\]
-where $n$ maps to the unit two-sphere. The identity map on each symmetry sphere gives $X=r^{-2}$ and solves the map equation, since $F_X$ is constant on each sphere. Terms quadratic in the trace-free angular strain have zero first variation here and can be omitted. We use
-\[
- F=F_0(X)+W(\chi)G(X),\qquad W(\chi)=e^{-\chi}(3-\cos 2\chi+\sin 2\chi).
-\]
-For a positive integer $j$ put $\phi=\chi-j\pi$, $\lambda^2=2e^{-j\pi}$ and
-\[
- W(j\pi+\phi)=\lambda^2 h(\phi),\qquad
- h(z)=\tfrac12 e^{-z}(3-\cos 2z+\sin 2z).
-\]
-Then $h(0)=h''(0)=1$ and $h'(0)=0$. One theory admits all these backgrounds, with different asymptotic scalar values.
-
-Define $b=1/2$ and $r_s>b$ fixed with $\log(r_s/b)<1/16$. For $r\le r_s$ set
-\[
- q_0(r)=r^2F_0(r^{-2})=1+(r-b)(3r-b).
-\]
-Let $p(r)=r^2G(r^{-2})$ be smooth, equal to one up to $b$, between zero and one thereafter and zero for $r\ge r_s$. Write
-\[
- q=r^2F=q_0+\lambda^2p h(\phi),\qquad
- q_{\rm bg}=q_0+\lambda^2p,\qquad \delta q=q-q_{\rm bg}.
-\]
-The static solution $\phi=0$ has line element $-f\,dv^2+2\,dv\,dr+r^2d\omega^2$ with $(rf)'=1-q_{\rm bg}$ and $f(b)=-\lambda^2$. Thus on $[b,r_s]$
-\begin{equation}\label{eq:collar}
-  a^2(r):=-f(r)=(r-b)^2+\lambda^2C(r),\qquad
-  C(r)=\frac{b+\int_b^r p(z)\,dz}{r}.
+De Cesare and Oliveri \cite{dco} turned this into a formula for pulses. Let $\mathcal I(v)$ be the incident radiation field at advanced time $v$. To second order in a weak, slowly varying wave, their eqs.~(3.12) and (4.2) give the mass gained by the hole. In our notation the absorbed fraction is
+\begin{equation}\label{eq:slow}
+   \frac{M}{I}\simeq 4r_h^2\,\frac{\int|\mathcal I''|^2\,dv}{\int|\mathcal I'|^2\,dv}.
 \end{equation}
-The notation $a^2=-f$ will be used as a signed function even in the exterior.
-
-Continue $q_0$ smoothly and positively beyond $r_s$ so it stays above one up to a single crossing, then decreases to zero with a finite integral at infinity. For instance one may continue the polynomial a little further, smoothly interpolate its logarithmic slope to $-2$ over a sufficiently short interval with $q_0>1$, then hold that slope. The function $rf$ decreases and then increases to infinity. It has one simple zero $r_h>r_s$, with $q_0(r_h)<1$. This also holds at $\lambda=0$ on the region $r\ge r_s$. The zero varies smoothly and its surface gravity stays bounded below as $\lambda\to0$. The proof uses these properties and does not require stability against nonspherical perturbations.
-
-\subsection{One exterior and advanced time}
-
-Use ingoing coordinates on a smooth solution,
-\[
- ds^2=D^2\Fcal\,dv^2+2D\,dv\,dr+r^2d\omega^2,\qquad
- \Fcal=\frac{2m}{r}-1=a^2+\frac{2\mu}{r}.
-\]
-Here $D>0$, $m$ is the Misner--Sharp mass and $\mu=m-r(1-f)/2$ is the excess at equal radius. On each ingoing cone impose $D\to1$ and $\phi\to0$ at infinity. This fixes the scale of $v$. Set
-\[
- B=D\Fcal/2,\qquad L=\partial_v-B\partial_r,\qquad \tau=r\partial_r\phi.
-\]
-The outgoing rays satisfy $dr/dv=-B$. Positive $\Fcal$ means future trapped in this chart.
-
-Fix $b<r_+\le r_s$ independently of $j$. On $v=v_i$ let the data coincide with the background for $r\ge b$. All subsequent input is from the same exterior. Assume a smooth solution in this chart on $r\ge r_+$ for $v_i\le v\le v_f$ with
-\[
-  0\le \lim_{r\to\infty}\mu(v,r)\le E .
-\]
-For smooth radiation fall-off $\phi=\mathcal I(v)/r+O(r^{-2})$ with differentiated asymptotics, the limiting mass derivative is $(\mathcal I')^2/2$ by the equation below. Thus $E$ can be taken to be total incident energy in this normalisation. Inside $r_+$ we only require the smooth segments swept out from $r_+$ down to the ray under consideration. The estimates are a priori bounds, with no assumption of global existence or formation from a regular centre.
-
-\subsection{Directional flux and the delay}
-
-At the fixed entry radius $r_+$ define
-\begin{equation}\label{eq:return}
- \Rcal(T)=\frac18\int_{v_i}^T (D\Fcal^2 \tau^2)(v,r_+)\,dv .
-\end{equation}
-The slice is spacelike in our regime. The integral gives the outgoing term in the signed mass balance along the slice. It is nonnegative and invariant under relabelling $v$, since $D\,dv$ is invariant. It measures one component of the field, without separating individual scattering paths.
-
-Let $R(v)$ denote the outer marginal radius and $M(v)=\mu(v,R(v))$. Define
-\[
- \mathcal B_m=\int_b^{r_+}\frac{dr}{a^2(r)+2m/r}\qquad(m\ge0).
-\]
-
-\begin{theorem}\label{th:main}
-For $0\le E\le E_0$ and $0<\lambda\le\lambda_0$, with $E_0,\lambda_0$ sufficiently small, the outer tube exists, $0\le M(v)\le E$, and $M$ is nondecreasing. There is a constant $K$ independent of $E$, $j$, the input profile and the time interval such that
-\begin{align}
-  \Rcal(T)&\le K\bigl(M(T)+\lambda^2 E+\lambda^4 E(T-v_i)\bigr),\label{eq:fluxtheorem}\\
-  \Delta v &\le (1+KE)\,2\mathcal B_{M(T)}. \label{eq:delaytheorem}
-\end{align}
-Here $\Delta v$ is the length of any interval in $[T,v_f]$ on which an outgoing ray stays in $b\le r\le r_+$. When $p=0$ for $r\ge r_+$, the last two terms inside the parentheses in \eqref{eq:fluxtheorem} can be dropped. In all cases
-\begin{equation}\label{eq:asymptotic}
-  2\mathcal B_m\sim \frac{\pi}{\sqrt{\lambda^2+2m/b}}
-  \quad\text{as }\lambda,m\to0 .
-\end{equation}
-\end{theorem}
-
-\begin{corollary}
-For $T-v_i\le K_0/\lambda$ and $\Delta v\ge c_0/\lambda$ with fixed positive constants, $M(T)$ and $\Rcal(T)$ are $O(\lambda^2)$. Conversely, $\Rcal(T)\ge c_1\varepsilon^2$ with $\varepsilon/\lambda\to\infty$ in that preparation window forces $\Delta v=O(1/\varepsilon)$. With the potential switched off above the entry sphere there is no restriction on the preparation window.
-\end{corollary}
-
-Indeed $2\mathcal B_m\le K/\sqrt{\lambda^2+m}$ by \eqref{eq:collar}. The ray may already be below the entry sphere at $T$, so one can take $T$ at the end of a packet of reflected flux.
-
-\section{Mass and redshift in the exterior}
-
-The following identities use the normalisation of the scalar in our action:
-\begin{align}
- (\log D)_r&=\frac{\tau^2}{2r},
- & (r B)_r&=\tfrac12D(q-1), \label{eq:constraints}\\
- \mu_r&=\tfrac12\delta q-\tfrac14\Fcal\tau^2,
- & L\mu&=\frac{r^2}{2D}(L\phi)^2-\tfrac12 B\delta q ,\label{eq:mass}\\
- \mu_v&=\frac{r^2}{2D}(L\phi)^2-\frac{D\Fcal^2}{8}\tau^2,
- & L\tau&= B_r\tau-L\phi+\tfrac12 Dr F_\chi .\label{eq:trans}
-\end{align}
-Subscripts denote coordinate partials. In particular $\mu_v$ holds at \emph{fixed} $r$. To verify the equations, use the radial-null Ricci components $\mathrm{Ric}_{rr}=\phi_r^2$, $\mathrm{Ric}_{LL}=(L\phi)^2$ and $\mathrm{Ric}_{\theta\theta}=q$. For the two-dimensional metric on $(v,r)$, $\nabla_{\partial_r}\partial_r=(\log D)_r\partial_r$, $\nabla_L L=(L\log D-B_r)L$. Thus the null components of the four-dimensional Ricci tensor give the first constraint and
-\[
- L B - B (L\log D-B_r)=\tfrac12 r(L\phi)^2.
-\]
-The angular component is $1+\Fcal+2rB_r/D$. Substitution of $2B=D\Fcal$ gives the mass formulas. Finally the scalar equation $\Box\phi=F_\chi$ in divergence form reads
-\[
- \partial_v(r^2\phi_r)+\partial_r(r^2\phi_v-2Br^2\phi_r)=D r^2F_\chi ,
-\]
-which gives the transport equation for $\tau$.
-
-In estimates, $K$ may change from line to line and depends on the fixed continuation and entry sphere. The notation $U\lesssim V$ means $U\le K V$.
-
-\begin{lemma}\label{lem:mass}
-On $r\ge r_s$ one has $\mu\ge0$. There is a unique marginal radius $R\ge r_h$ there, with $0\le M\le E$ and
-\[
-   M'(v)=\left.\frac{r^2}{2D}(L\phi)^2\right|_{r=R(v)},\qquad
-   0\le R(v)-r_h\lesssim M(v).
-\]
-\end{lemma}
-\begin{proof}
-On this region $\delta q=0$. While $B(v,r_s)>0$, outgoing rays ending in $r\ge r_s$ stay there to the past and reach $v_i$. Indeed the inner edge points out of the domain in forward time. Choose $r_2>r_h$. For $r\ge r_2$, $(r B)_r<0$, so $B(v,r)\le r_2\max(B(v,r_2),0)/r$. This suffices to preclude escape to infinity to the past on any compact time interval. Now $L\mu\ge0$ from zero data gives $\mu\ge0$. In particular $\Fcal(r_s)\ge a^2(r_s)>0$, closing the argument by continuity.
-
-We have $\Fcal>0$ up to $r_h$ from below. Beyond it $(rB)_r<0$, and $B\to-1/2$. Thus the unique zero $R\ge r_h$ is smooth. Outside $R$, $\mu_r\ge0$, giving $M\le E$. At $R$ one has $\mu_r=0$ and $\mu_v=r^2(L\phi)^2/(2D)$. The remaining statements follow by differentiating $2M=Rf(R)$ and using $(rf)'=1-q_0$ bounded below by a positive constant on $r\ge r_h$.
-\end{proof}
-
-\begin{lemma}\label{lem:red}
-On $r_s\le r\le R(v)$ one has
-\[
-    M(v)\le\mu(v,r)\lesssim M(v),\qquad \tau^2(v,r)\lesssim\mu(v,r).
-\]
-Moreover $1-D(r_s)\lesssim E$ and $|\phi(r_s)|\lesssim\sqrt E$ uniformly in $v$.
-\end{lemma}
-\begin{proof}
-Fix $r_s<r_1<r_h<r_2$ with $[r_1,r_2]$ sufficiently narrow about the limiting outer root. For all small $E,\lambda$, $R<r_2$. In this band
-\[
-    B_r=\frac{D}{2r}(q_0-1-\Fcal)\le-\gamma D
-\]
-for a fixed $\gamma>0$, since $\Fcal\ge-f$ and $q_0(r_h)<1$. The two edges both point outwards from the band in forward time, so every past outgoing ray in it runs back to the initial cone. By \eqref{eq:trans} and Cauchy--Schwarz along such a ray ending at $v$,
-\[
- |\tau(v)|^2\le
- \left(\int_{v_i}^{v}D(s)e^{-2\gamma\int_s^v D(z)\,dz}ds\right)
- \left(\int_{v_i}^{v}\frac{(L\phi)^2}{D}\,ds\right)
- \lesssim\mu(v).
-\]
-The first factor is at most $1/(2\gamma)$ and the second uses \eqref{eq:mass}. Between $r_s$ and $r_1$, $\Fcal\ge a^2\ge c>0$. Each outgoing segment there has
-\[
- \int D\,dv=\int\frac{2\,|dr|}{\Fcal}\lesssim1,\qquad
- \int|B_r|\,dv\le\int\frac{|q_0-1|+\Fcal}{r\Fcal}\,|dr|\lesssim1 .
-\]
-The same integrating factor estimate now starts at $r_1$ or $v_i$. Since $\mu$ is nondecreasing along the ray, $\tau^2\lesssim\mu$ throughout.
-
-Integrate $\mu_r=-\Fcal\tau^2/4$ inwards from $R$. While $\mu\le1$, $\Fcal$ is bounded there, hence $0\le-\mu_r\lesssim\mu$. Gronwall gives $\mu\lesssim M\le E$ and excludes a first value one for sufficiently small $E$. On $r\ge r_2$, $-\Fcal=f-2\mu/r$ is bounded below by a positive constant since $\mu\le E$. Hence $\int_{r_2}^\infty\tau^2\,dr\lesssim E$. Between $R$ and $r_2$ the band estimate gives $\tau^2\lesssim E$ as well. Integrating $(\log D)_r=\tau^2/(2r)$ and $\phi_r=\tau/r$ from infinity proves the last bounds.
-\end{proof}
-
-\subsection{Through the cutoff}
-
-For $r_+<r_s$ we record the needed extension. Uniformly on $r_+\le r\le r_s$,
-\begin{equation}\label{eq:cut}
- \begin{split}
- M(v)-K\lambda^2 E &\le \mu(v,r)\le K(M(v)+\lambda^2 E),\\
- \tau^2(v,r)&\le K(M(v)+\lambda^2 E),\\
- 1-D(v,r)&\le K E,\qquad |\phi(v,r)|\le K\sqrt E .
- \end{split}
-\end{equation}
-To see this, work by continuity while $|\mu|$ and $|\phi|$ are below small fixed constants so that $0<c\le\Fcal\le K$. Put $P(v)=\sup_{v_i\le z\le v,\,r_+\le r\le r_s}|\phi(z,r)|$. Then $|\delta q|\lesssim\lambda^2 P(v)^2$, $|F_\chi|\lesssim\lambda^2 P(v)$. On an outgoing segment ending at $(v,r)$ the two integrals $\int D\,dv$ and $\int|B_r|\,dv$ are bounded as before. Integrating \eqref{eq:mass} gives
-\[
-  \int \frac{(L\phi)^2}{D}\,dv
-    \lesssim \mu(v,r)+K\lambda^2 P(v)^2 ,
-\]
-since the mass at entry is nonnegative and $\int B\,dv\le r_s-r_+$. Integrating \eqref{eq:trans} along the same segment, with initial $\tau^2\lesssim M(v)$ by Lemmas \ref{lem:mass} and \ref{lem:red}, gives
-\[
-  \tau^2(v,r)\lesssim M(v)+\mu(v,r)+K\lambda^2P(v)^2.
-\]
-Here and above the constant inside the right side can be chosen large enough for nonnegativity. Gronwall applied radially to \eqref{eq:mass} now gives $|\mu|+\tau^2\lesssim M(v)+\lambda^2P(v)^2$. Integrating $\phi_r$ from $r_s$ and taking suprema gives $P(v)\le K\sqrt E+K\lambda P(v)$. Absorb the last term. These bounds improve the continuity assumptions and extend to the entire time interval. Integrating $\mu_r\le|\delta q|/2$ inwards gives the lower bound, and the lapse estimate follows from \eqref{eq:constraints}. If the potential is off above $r_+$, use Lemma \ref{lem:red} with $r_s$ replaced by $r_+$ instead.
-
-\section{How much return flux can a given mass produce?}
-
-A pointwise estimate on $\tau$ alone would cost a factor of the preparation time. To avoid it, integrate on the moving strip $r_+\le r\le R(v)$. Take $w=e^{k(r-r_+)}$ with $k>0$ to be chosen. From \eqref{eq:trans},
-\begin{equation}\label{eq:weight}
- \partial_v(w\tau^2)-\partial_r(Bw\tau^2)
- =w\big[(B_r-kB)\tau^2-2\tau L\phi+DrF_\chi\tau\big].
-\end{equation}
-Young's inequality gives, for $\rho>0$,
-\begin{align*}
- -2\tau L\phi &\le \rho D\tau^2+\frac{(L\phi)^2}{\rho D}
- =\rho D\tau^2+\frac{2\mu_v}{\rho r^2}+\frac{D\Fcal^2\tau^2}{4\rho r^2},\\
- Dr F_\chi\tau &\le \rho D\tau^2+\frac{Dr^2F_\chi^2}{4\rho}.
-\end{align*}
-Choose $\rho$ small and then $k$ large so that
-\[
-  \frac{B_r}{D}-\frac{k\Fcal}{2}+2\rho+\frac{\Fcal^2}{4\rho r^2}\le0.
-\]
-Indeed on the redshift band $B_r/D\le-\gamma$ and $\Fcal\ge0$ on the strip. Elsewhere $\Fcal$ is bounded away from zero. All coefficients on the strip are bounded and the term quadratic in $\Fcal$ can be absorbed by $k\Fcal/2$.
-
-Integrate \eqref{eq:weight} from $v_i$ to $T$. On the left the final slice is nonnegative, $B(R)=0$, and the lower boundary contributes $\int_{v_i}^T(B\tau^2)(v,r_+)\,dv$. The cost of moving the upper endpoint is bounded by
-\[
-   \int_{v_i}^T R' w(R)\tau^2(v,R)\,dv\lesssim E\,M(T)
-\]
-by the two lemmas. The term containing the mass derivative satisfies
-\[
- \int_{v_i}^T\!\int_{r_+}^{R(v)}\frac{w}{r^2}\mu_v\,dr\,dv
- =\int_{r_+}^{R(T)}\frac{w}{r^2}\mu(T,r)\,dr
-   -\int_{v_i}^T\frac{w(R)}{R^2} R'M(v)\,dv
- \lesssim M(T)+\lambda^2 E.
-\]
-Finally $F_\chi^2\lesssim \lambda^4 E$ on the strip. Since $\Fcal$ is bounded at $r_+$, the lower boundary controls \eqref{eq:return}, proving \eqref{eq:fluxtheorem}. If $p$ vanishes above the entry sphere, the last source vanishes and the final mass is bounded by a constant times $M(T)$ alone.
-
-\section{Travel time without a bound on the inner scalar}
-
-The term $\delta q$ need not be uniformly small closer to $b$. In particular $h(z)$ grows exponentially as $z\to-\infty$. The constraint for $D$ controls the \emph{weighted} quantity that actually enters the ray equation. Denote values at $r_+$ by a subscript $+$. At fixed $v$ and $b\le r<r_+$ put $x=\log(D_+/D)$. Then
-\[
-   |\phi-\phi_+|^2
-     \le 2\log(r_+/r)\,x\le x/8 .
-\]
-For all real $z$, $\log h(z)\le2z^2$. Indeed the value and first derivative of $\log h$ vanish at zero and its second derivative is bounded above by $4\sqrt{2}/(3-\sqrt{2})<4$. Thus
-\[
-  \log h(\phi)\le4(\phi-\phi_+)^2+4\phi_+^2\le x/2+K E,\qquad
-  D h(\phi)\le D_+(1+K E).
-\]
-Because $q_0-1\ge0$ throughout this collar, $D\le D_+$ yields
-\[
- D(q-1)\le D_+\bigl(q_{\rm bg}-1+K\lambda^2 E p\bigr).
-\]
-Integrate $(rB)_r=D(q-1)/2$ inwards from $r_+$. Since $(ra^2)'=q_{\rm bg}-1$ and $r_+ B_+=D_+(r_+a^2(r_+)/2+\mu_+)$, this gives
-\[
- rB\ge D_+\bigl(ra^2/2+ M(v)-K\lambda^2 E\bigr).
-\]
-Now $ra^2\ge b\lambda^2$, $D_+\ge 1-KE$ and $M(v)\ge M(T)$ for $v\ge T$. Increasing $K$ gives the bound along \emph{every} such ray,
-\begin{equation}\label{eq:speed}
- -\frac{dr}{dv}=B\ge (1-KE)\left(\frac{a^2(r)}2+\frac{M(T)}r\right).
-\end{equation}
-This proves \eqref{eq:delaytheorem} by integration. To prove \eqref{eq:asymptotic} set $\ell^2=\lambda^2+2m/b$ and $r=b+\ell y$. In $\ell\mathcal B_m$ the integrand tends to $(1+y^2)^{-1}$ and is dominated by $(y^2+b/r_+)^{-1}$ after extension by zero. This completes the proof of Theorem \ref{th:main}.
-
-The same argument allows continuing absorption. Put $z=(1-KE)(r-b)/2$ along the ray and take $E$ small enough that $1-KE>0$. Then
-\[
- z'+z^2\le -(1-KE)^2\left(\frac{b\lambda^2}{4r_+}+\frac{M(v)}{2r_+}\right).
-\]
-For any real smooth $g$ vanishing at the beginning of the interval, integration by parts and $2gg'z-g^2z^2\le(g')^2$ show that
-\[
- (1-KE)^2\int\left(\frac{b\lambda^2}{4r_+}+\frac{M(v)}{2r_+}\right)g^2\,dv
- \le\int(g')^2\,dv .
-\]
-The endpoint contribution $-zg^2$ is nonpositive. This version constrains the whole history of the absorbed mass.
-
-\section{Bounds directly from the incident pulse}\label{sec:incident}
-
-We can dispense with the reflected-flux assumption when the first part of the incident signal has fixed duration. Assume the radiation fall-off above and write $I(v)=\lim_{r\to\infty}\mu(v,r)$, so $I'=(\mathcal I')^2/2$. Use the background constant
-\[
-  \Gamma=\int_{r_h}^{\infty}\frac{f(r)}{r^2}\,dr\le 1/r_h .
-\]
-Here $f\le1$ outside the horizon, since the background mass is positive at $r_h$ and has radial derivative $q_{\rm bg}/2>0$.
-
-\begin{proposition}\label{prop:incident}
-For every $v_i\le T\le v_f$,
-\[
-  e^{-\Gamma(T-v_i)/2}I(T)\ \le\ M(T)\ \le\ I(T).
-\]
-Consequently a pulse with $I(T)\ge c_2\varepsilon^2$ within a fixed time from onset limits the subsequent delay in the collar to $O((\lambda^2+\varepsilon^2)^{-1/2})$.
-\end{proposition}
-
-\begin{proof}
-Put $\theta=rL\phi$. The wave equation gives $\theta_r=B\phi_r$ outside the marginal tube, where $F_\chi=0$. At infinity $\theta\to\mathcal I'$. By Cauchy--Schwarz,
-\[
- |\mathcal I'-\theta(v,R)|^2
- \le \left(\int_R^\infty\frac{-\Fcal}{4}\tau^2\,dr\right)
-     \left(\int_R^\infty\frac{D^2(-\Fcal)}{r^2}\,dr\right)
- \le (I-M)\Gamma .
-\]
-The first integral equals $I-M$ by \eqref{eq:mass}, and $0\le-\Fcal\le f$ in this region. Since $\theta(v,R)^2=2D(v,R)M'(v)\le 2M'(v)$, the nonnegative function $Z=I-M$ satisfies, with $\alpha=\Gamma/2$,
-\[
-   \sqrt{I'}\le\sqrt{M'}+\sqrt{\alpha Z},\qquad
-   Z'\le 2\sqrt{\alpha M' Z}+\alpha Z.
-\]
-Apply the integrating factor to $\sqrt{Z+\delta}$ for $\delta>0$, then send $\delta$ to zero. As $I(v_i)=M(v_i)=0$,
-\[
-   \sqrt{Z(T)}
-      \le\int_{v_i}^T e^{\alpha(T-s)/2}\sqrt{\alpha M'(s)}\,ds
-      \le\sqrt{(e^{\alpha(T-v_i)}-1)M(T)} .
-\]
-Rearrangement proves the assertion.
-\end{proof}
-
-This is a causal budget for a signal starting with an empty exterior perturbation. It does not give a positive uniform fraction over arbitrary preparation times. In particular, a very long, low-frequency incident profile may make the estimate weak. The return-flux bound \eqref{eq:fluxtheorem} treats a different measurement and avoids that exponential loss.
-
-\input{polynomial}
-
-\subsection{An initially Schwarzschild exterior}
-
-Propositions \ref{prop:incident} and \ref{prop:poly} only need the exterior equations with $F_\chi=\delta q=0$ and the outer tube of Lemma \ref{lem:mass}. In particular, consider the spherical Einstein equations with the same massless scalar normalisation, starting from an unperturbed Schwarzschild exterior of radius $r_h$. Assume the same smooth chart, radiation fall-off and initial cone conditions on $r\ge r_h$. Here $q_0=0$ and $f=1-r_h/r$. To justify $\mu\ge0$ without using trapped data below $r_h$, note that for $r\ge r_h$ the radial equation
-\[
-  \mu_r+\frac{\tau^2}{2r}\mu=\frac{f\tau^2}{4}
-\]
-gives $(D\mu)_r\ge0$. At $r_h$ the fixed-radius mass balance is
-$\mu_v=r_h^2(L\phi)^2/(2D)-D\tau^2\mu^2/(2r_h^2)$.
-With zero initial value, scalar ODE comparison gives $\mu(v,r_h)\ge0$. Thus $\mu\ge0$ in the full exterior chart. The remainder of Lemma \ref{lem:mass} holds with $R=r_h+2M$ and $\Gamma=1/(2r_h)$. We obtain \eqref{eq:poly} together with
-\begin{equation}\label{eq:schwarzschild}
-  \frac{R(T)-r_h}{2}\ \ge\
-  \exp\!\left(-\frac{T-v_i}{4r_h}\right)I(T).
-\end{equation}
-The two exterior lower bounds only require the stated smoothness and asymptotic conditions on this exterior, without any smallness condition on $E$. For one initial radius of advanced time this guarantees at least $77.88\%$ of the incident mass in the increase of the marginal mass. The bound concerns a pulse starting from a quiet exterior. It is distinct from a frequency-resolved transmission coefficient on a fixed metric, such as the greybody bounds in \cite{visser}. Schwarzschild has no quadratic interior minimum of the kind required by the delay estimate.
-
-\input{sharpness}
-\input{positive}
-\input{compact}
-
-\subsection{An independent mass balance check}
-
-We tested \eqref{eq:schwarzschild} by evolving an initially Schwarzschild exterior with $r_h=1$, $v_i=0$ and $\mathcal I'=0.04\sin^6(\pi v/T)\cos(\pi v/T)$ during $0\le v\le T$. For a longer comparison at $T=60$ we use $\mathcal I'=0.01\sin^6(\pi v/T)$, which can be compensated after $T$. The code evolves \eqref{eq:compact} on $x=1/r\in[0,1]$ by finite differences and radial quadrature. It finds $R$ by root location and separately integrates $\theta^2/(2D)$ on the tube. Both the mass increase and the difference of these two mass readings are normalised by $I(T)$.
+Minimising this ratio over pulses of duration $d$ is a textbook exercise, and it already suggests the constants proved below. A pulse that starts from nothing has $\mathcal I'=0$ at the start. Four natural conditions then remain at the end.
 
 \begin{center}
 \small
-\begin{tabular}{rrrrrr}
+\begin{tabular}{@{}lll@{}}
 \toprule
-$T$ & \eqref{eq:schwarzschild} & \eqref{eq:poly} at $r=2T$ & Fraction & Grid change & Flux residual\\
+ & Weighed as the pulse stops & Any fixed time later\\
 \midrule
-1 & 0.778801 & 0.160000 & 0.9999036 & $6.8\times10^{-9}$ & $2.2\times10^{-8}$\\
-4 & 0.367879 & 0.015148 & 0.9949708 & $7.5\times10^{-8}$ & $3.0\times10^{-7}$\\
-12 & 0.049787 & 0.001730 & 0.9337218 & $1.7\times10^{-7}$ & $1.9\times10^{-6}$\\
-60 & $3.06\times10^{-7}$ & $6.94\times10^{-5}$ & 0.0618711 & $2.3\times10^{-5}$ & $3.6\times10^{-6}$\\
+Flux stops, field may stay constant & $\pi^2\simeq9.87$ & $\mathbf{4\pi^2\simeq39.5}$\\
+Field also returns to zero & $4k^2\simeq80.8$ & $\mathbf{16\pi^2\simeq157.9}$\\
 \bottomrule
 \end{tabular}
 \end{center}
-The first three runs compare 128 and 256 uniform cells with trapezoidal quadrature. The long run compares 256 and 512 cells concentrated towards $x=0$ with Simpson quadrature. Fractions and residuals use the finer grid. At $T=60$ the polynomial guarantee exceeds the exponential one by a factor above 200.
-The profiles are far from saturating the bound. The residual measures numerical consistency, with no rigorous error enclosure.
+Entries are the limits of $(d/r_h)^2$ times the least absorbed fraction, and $k\simeq4.4934$ is the smallest positive root of $\tan k=k$. The right-hand column answers the question in the title. In the left-hand column the hole is weighed before it has finished swallowing the end of the pulse.
 
-\input{numerics}
-\section{What the obstruction rules out}
+\take{Formula \eqref{eq:slow} is a weak-field statement about slowly varying waves. Can a strong pulse use its own gravity to lower the \emph{least} fraction? Weighed as the window closes, no, at any length. For finished pulses, not to leading order as $d$ grows. Can abrupt features beat the long-pulse constants? Again not to leading order. At moderate lengths \eqref{eq:slow} isn't a lower bound. Theorem~\ref{th:operator} replaces it.}
 
-\subsection{An example and the order of limits}
+\subsection{What is proved, and what is not}
 
-Take a fixed preparation time $T-v_i$, a smooth incident profile scaled to have $I(T)=\varepsilon^2$, and a later packet that respects the same small total energy bound. The time available after $T$ for an outgoing ray already in the collar satisfies
+Theorem~\ref{th:all} gives an explicit lower bound at every duration and every incident energy. Theorem~\ref{th:operator} identifies the exact infimum at each duration with a linear quantity. Theorem~\ref{th:finished} gives the constants for finished pulses and Theorem~\ref{th:cutoff} those at the cutoff.
+
+These theorems compare the best pulses. They don't say that self-gravity raises the absorbed fraction of each \emph{individual} pulse. At the instant a pulse stops, numerical evidence says that is false, and Section~\ref{sec:num} gives an example. The infima are approached here by weak pulses. We also assume spherical symmetry, and don't prove that strong pulses stay smooth in our chart.
+
+\section{Set-up}
+
+Work with the spherical Einstein equations with $\mathrm{Ric}_{ab}=\partial_a\phi\,\partial_b\phi$. Use ingoing coordinates
 \[
- \frac{\Delta v}{2\mathcal B_0}\le
-  (1+K E)\frac{\mathcal B_{\varepsilon^2\exp(-\Gamma(T-v_i)/2)}}{\mathcal B_0}.
+ ds^2=-D^2\Bigl(1-\frac{2m}{r}\Bigr)dv^2+2D\,dv\,dr+r^2d\Omega^2,\qquad D>0,
 \]
-The right side vanishes for $\lambda\ll\varepsilon\ll1$, even though incident energy can tend to zero. This is a nonuniformity of the linear calculation across the family. It does not say that infinitesimal perturbations at fixed $\lambda$ cause a singularity.
-
-In a related calculation on the fixed metric \cite{notes}, two horizon profiles translated by $2\mathcal B_0$ can be supplied from one exterior. A reflected component of the first profile meets the second at $b$. At amplitude $\varepsilon$, the squared gradient there can reach order $\varepsilon^2/\lambda^2$. The incident energy upstream of the second pulse has a uniform lower bound for that construction. Indeed, fix the common onset $v_i$ and a window ending at $T$ after the first nonzero horizon profile and before the second. In the unperturbed exterior $G=0$. The linear identity used in Proposition~\ref{prop:optimal}, with $c=f/2$, holds for this $f$ as well. Integrating as there gives
+where $r$ is the areal radius and $m$ the Misner--Sharp mass \cite{hayward}. On each ingoing cone take $D\to1$ and $\phi\to0$ at infinity, which fixes $v$. Set
 \[
- I(T)\ge\frac{r_h^2}{2}\int_{v_i}^T |\partial_v\phi(v,r_h)|^2\,dv
- \gtrsim\varepsilon^2
+ c=\frac D2\Bigl(1-\frac{2m}r\Bigr),\quad L=\partial_v+c\,\partial_r,\quad
+ \tau=r\,\partial_r\phi,\quad \theta=rL\phi,\quad \mu=m-\tfrac12r_h .
 \]
-for the prescribed linear horizon profile $\varepsilon U_0$ of fixed nonzero derivative norm. A later cutoff of the incident data leaves this interval unchanged. Supplying those \emph{same incident data} to the coupled system gives the same $I(T)$ by the mass balance at infinity. No assertion about reproducing the linear trace on the moving tube is needed.
+Outgoing radial light obeys $dr/dv=c$. The initial cone $v=0$ is quiet: there $\phi=0$ and $m=r_h/2$ for $r\ge r_h$. We consider solutions that are smooth in this chart on $r\ge r_h$, $0\le v\le\ell$, with $\phi=\mathcal I(v)/r+O(r^{-2})$ and differentiated asymptotics. The equations are
+\begin{align}
+ (\log D)_r&=\frac{\tau^2}{2r}, & \theta_r&=-\frac{c\,\tau}{r}, &
+ c_r&=\frac{D\,m}{r^2}, \label{eq:constraints}\\
+ \mu_r&=\Bigl(1-\frac{2m}{r}\Bigr)\frac{\tau^2}{4}, &
+ L\mu&=\frac{\theta^2}{2D}, &
+ L\tau&=-c_r\tau-\frac{\theta}{r}, \label{eq:mass}\\
+ \mu_v&=\frac{\theta^2-c^2\tau^2}{2D}. &&&& \label{eq:trans}
+\end{align}
+Here $\mu_v$ is taken at fixed $r$. In particular $0<D\le1$. By \eqref{eq:trans} the incident energy $I(v)=\lim_{r\to\infty}\mu(v,r)$ satisfies $I'=\tfrac12(\mathcal I')^2$.
 
-The result here rules out preserving \emph{both} an early signal of the specified size and the long transit above $b$ in the coupled problem. For example a ray entering at a bounded time and required to remain in the collar until $v_i+2\mathcal B_0$ is ruled out by Proposition \ref{prop:incident} if $I(T)\gtrsim\varepsilon^2$ in a fixed initial window and $\varepsilon\gg\lambda$. The statement concerns the portion of the signal already in the collar. It places no bound of this order on time spent near the outer horizon \emph{before} crossing $r_+$.
+\begin{lemma}\label{lem:tube}
+One has $\mu\ge0$ on $r\ge r_h$. At each $v$ there is a unique marginal sphere, $c=0$, at a radius $R(v)\ge r_h$. With $M(v)=\mu(v,R(v))$,
+\[
+ R=r_h+2M,\qquad M'=\left.\frac{\theta^2}{2D}\right|_{r=R}\ge0,\qquad 0\le M\le I .
+\]
+\end{lemma}
+\begin{proof}
+From \eqref{eq:constraints} and \eqref{eq:mass}, $(D\mu)_r=\tfrac14D(1-r_h/r)\tau^2\ge0$. At $r=r_h$ equation \eqref{eq:trans} reads $\mu_v=\theta^2/(2D)-D\tau^2\mu^2/(2r_h^2)$, with zero initial value, so $\mu(v,r_h)\ge0$ by comparison. Hence $\mu\ge0$ everywhere. Since $(rc)_r=D/2>0$, $c(v,r_h)\le0$ and $c\to\frac12$, there is one zero $R$, and it depends smoothly on $v$. There $2m=R$ and $\mu_r=0$, so $M'=\mu_v$. Outside $R$ one has $\mu_r\ge0$, so $M\le I$.
+\end{proof}
 
-A different initial value problem \cite{notes} places both pulses on a trapped spacelike slice with an exactly unperturbed region between their leading edges. Its nonlinear mass change on overlap can scale as $\varepsilon^2+\varepsilon^4/\lambda^2$. There is no contradiction. Those data need not have the past history assumed in Lemma \ref{lem:red}. In particular, setting $M=0$ while prescribing a nonzero returning pulse above the potential support violates \eqref{eq:fluxtheorem} for a solution with our initial cone.
+We call $M$ the absorbed energy and $M/I$ the absorbed fraction. In spherical symmetry the marginal sphere is unambiguous, and $v$ is fixed at infinity. The fraction therefore depends on the solution and the reading time alone.
 
-\subsection{Relation to earlier work}
+\section{A bound at every duration and strength}
 
-The mass and redshift arguments have established precedents. Hayward \cite{hayward} relates spherical energy to trapping and its evolution. Dafermos \cite{daf} discusses nonlinear changes to linear blueshift and the monotonicity of a renormalised mass near a Cauchy horizon. The estimates of Dafermos and Rodnianski \cite{dr} combine redshift damping and flux bounds for a self-gravitating scalar field. Costa \cite{costa} uses a renormalised mass and weak monotonicity for a positive cosmological constant. The angular backgrounds use the fixed-norm map mechanism of \cite{bah}.
+\begin{theorem}\label{th:all}
+For every solution as above and every $d\in(0,\ell]$,
+\begin{equation}\label{eq:cos}
+   M(d)\ \ge\ \cos^2\!\beta\;I(d),\qquad \beta\tan\beta=\frac{d}{2r_h},\quad 0<\beta<\tfrac\pi2 .
+\end{equation}
+In particular $M(d)\ge\bigl(1+d/(\pi r_h)\bigr)^{-2}I(d)$.
+\end{theorem}
 
-For linear waves, Kehle and Shlapentokh-Rothman \cite{ksr} study reflection in a charged interior. Dafermos and Shlapentokh-Rothman \cite{dsr} use translated inputs at past null infinity in Kerr. Here there is no inner horizon of the background at $b$ for $\lambda>0$. We relate the accumulated return flux on a spacelike slice to the mass gained by the outer tube and use that mass to bound an advanced-time delay at a regular radius. The radial focusing estimate controlling $D h(\phi)$ allows a strongly perturbed inner scalar. No claim of priority is made for the mass identities, the redshift method or the general effect of backreaction on blueshift.
+\begin{proof}
+Set $r_h=1$ by scaling. For $\psi=r\phi$ the equations give $\partial_r(L\psi)=c_r\psi/r$ and $L\psi=\theta$ at $R(v)$. Put
+\[
+ a(v)=|\theta(v,R(v))|,\qquad h(v)=\int_0^v\frac{a(s)}{R(s)}\,ds .
+\]
+As $c_r\ge0$ outside $R$ and $c(v,R)=0$, for $r\ge R(v)$ we have
+\[
+ L(rh)=ch+rh'\ \ge\ a(v)+\int_{R(v)}^r c_\xi(v,\xi)\,h(v)\,d\xi .
+\]
+This makes $rh$ a supersolution, and we claim $|\psi|\le rh$. A backward outgoing ray that starts outside the marginal sphere stays outside, since $R'\ge0$ and $c(v,R)=0$, and its radius does not increase towards the past. Integrate along such rays up to any fixed maximum radius. The positive part of $\pm\psi-rh$, maximised over the exterior up to that radius, is bounded by the time integral of itself times $\sup\int_R^r c_\xi\,d\xi/\xi\le\frac12$. It vanishes initially, so Gronwall's inequality gives the claim.
 
-\subsection{Checks, limitations and open questions}
+Let $r\to\infty$ in the integrated equation for $L\psi$. Since $c\to\frac12$,
+\begin{equation}\label{eq:infinity}
+ \mathcal I'=\theta(v,R)+\int_R^\infty c_r\phi\,dr,\qquad
+ |\mathcal I'|\le a+\tfrac12h\le H'+\tfrac12H,\quad H=\int_0^va\,ds .
+\end{equation}
+By Lemma~\ref{lem:tube} and $D\le1$, $\int_0^d(H')^2\,dv\le2M(d)$. It remains to maximise
+\[
+ \frac{\int_0^d(H'+\frac12H)^2}{\int_0^d(H')^2}
+   =1+\frac{\frac12H(d)^2+\frac14\int_0^dH^2}{\int_0^d(H')^2}
+\]
+over $H\in H^1(0,d)$ with $H(0)=0$. The numerator of the last fraction is compact relative to its denominator, so a maximum $1+\nu$ with $\nu>0$ is attained. The Euler equation and end condition are $-\nu H''=\frac14H$ and $\nu H'(d)=\frac12H(d)$. Hence $H=\sin\kappa v$ with $4\nu\kappa^2=1$ and $\kappa d\,\tan\kappa d=d/2$. The largest $\nu$ has the smallest $\kappa$, for which $\beta=\kappa d$ lies in $(0,\pi/2)$. Then $1+\nu=1+(d/2\beta)^2=1/\cos^2\beta$, which proves \eqref{eq:cos}. This maximum is the known norm of the identity plus a multiple of the Volterra operator \cite[Theorem~2.1]{volterra}. For the explicit version use the triangle inequality and $\|H\|_2\le(2d/\pi)\|H'\|_2$ instead.
+\end{proof}
 
-The accompanying script \cite{notes} checks local identities, the radial comparison with test profiles, the integral estimate for incident energy and the travel-time scaling. The numerical examples test individual inequalities and the separate Schwarzschild exterior. They do not solve the full angular-theory scattering problem or certify the proof.
+The theorem needs no restriction on the energy. For short windows a second bound is better.
 
-Our conclusions concern the spherical sector and smooth charts of the stated form. The analysis does not supply a global existence theorem for prescribed radiation data, account for independent past interior disturbances or bound the gradient at a retimed encounter. It would be useful to find the finite-duration optimum for compact input, to test the scaling at fixed positive incident energy, to determine how much reflected energy can be produced within a shrinking radial interval below $r_+$, and to estimate the largest invariant scalar contraction possible at $b$ after optimising the second arrival time. These questions require information beyond the travel time alone.
+\begin{proposition}\label{prop:exp}
+For every solution as above, $M(d)\ge e^{-d/(4r_h)}I(d)$.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:constraints}, \eqref{eq:mass}, \eqref{eq:infinity} and Cauchy--Schwarz,
+\[
+ |\mathcal I'-\theta(v,R)|^2=\Bigl|\int_R^\infty\frac{c\,\tau}{r}\,dr\Bigr|^2
+ \le\Bigl(\int_R^\infty\mu_r\,dr\Bigr)\Bigl(\int_R^\infty\frac{D^2(1-2m/r)}{r^2}\,dr\Bigr)
+ \le\frac{I-M}{2r_h},
+\]
+as $0\le1-2m/r\le1-r_h/r$ there. With $Z=I-M$ and $\alpha=1/(4r_h)$ this gives $\sqrt{I'}\le\sqrt{M'}+\sqrt{\alpha Z}$, so $Z'\le2\sqrt{\alpha M'Z}+\alpha Z$. Apply the integrating factor to $\sqrt{Z+\delta}$, let $\delta\downarrow0$ and use Cauchy--Schwarz to get $Z(d)\le(e^{\alpha d}-1)M(d)$.
+\end{proof}
+
+The bound \eqref{eq:cos} overtakes this one near $d=12.3\,r_h$. Within one horizon radius of advanced time, the hole must absorb at least $77.88\%$ of what has arrived.
+
+\section{The best bound is the linear one}
+
+On fixed Schwarzschild with $r_h=1$, let $\mathcal K_d$ take the horizon derivative $a=\partial_v\psi(\cdot,1)$ of a linear solution that starts from zero to the incident derivative $\mathcal I'$ on $[0,d]$. Lemma~\ref{lem:linear} below shows that this is well defined for smooth $a$ vanishing near zero. Its pointwise bound gives
+\[
+ |\mathcal K_da-a|\le\tfrac12\sup_{[0,d]}\Bigl|\int_0^va\Bigr|\le\tfrac12\sqrt d\,\|a\|_2 ,
+\]
+so $\mathcal K_d$ extends to a bounded operator on $L^2(0,d)$.
+
+\begin{theorem}\label{th:operator}
+Let $\rho(d)$ be the infimum of $M(d)/I(d)$ over all solutions as above with $I(d)>0$. The incident radiation may continue past $d$. Then for every $d>0$
+\begin{equation}\label{eq:operator}
+   \rho(d)=\|\mathcal K_{d/r_h}\|_{L^2\to L^2}^{-2}.
+\end{equation}
+Imposing any fixed positive ceiling on the energy does not change the infimum.
+\end{theorem}
+
+We first record what is needed about the linear problem.
+
+\begin{lemma}\label{lem:linear}
+Let $c_0=(1-1/r)/2$ and $L_0=\partial_v+c_0\partial_r$. For smooth $G$ on $[0,\ell]$ vanishing near zero there is a unique smooth linear solution $\psi=r\phi$, zero initially, with $\psi(v,1)=G(v)$. It obeys
+\begin{equation}\label{eq:inverse}
+ L_0\psi=G'(v)+\int_1^r\frac{\psi(v,\xi)}{2\xi^3}\,d\xi,\qquad |\psi|\le r\sup|G| .
+\end{equation}
+Conversely, each smooth $\mathcal I$ vanishing near zero is the incident field of a unique such solution, and
+$\|\partial_v\psi(\cdot,1)\|_{L^2(0,\ell)}\le\|\mathcal I'\|_{L^2(0,\ell)}$.
+\end{lemma}
+\begin{proof}
+Integrating the wave equation $\partial_r(L_0\psi)=c_0'\psi/r$ from $r=1$ gives the equation. In $x=1/r$ both $x=0$ and $x=1$ are fixed by the characteristic flow. Along characteristics it becomes a linear Volterra equation in $v$, whose iteration converges on finite intervals, with all derivatives. The integral operator is positive. Applied to the function $r$ it gives $r-r(0)$, where $r(0)\ge1$ is the starting radius of the characteristic, since $dr/dv=c_0=\int_1^rc_0'\,d\xi$. Every iterate therefore stays within $\pm r\sup|G|$. Integrating from $x=0$ instead gives the converse. For the last bound, put $\tau=r\phi_r$ and $\theta=rL_0\phi$. The linear equations give $\partial_v(c_0\tau^2/2)=\partial_r\bigl((\theta^2-c_0^2\tau^2)/2\bigr)$. Integrate from the horizon to infinity and over $[0,\ell]$.
+\end{proof}
+
+\begin{lemma}\label{lem:small}
+Fix $\ell$ and a smooth $P$ on $[0,\ell]$ vanishing near zero, not identically zero, with linear solution $\psi$ of incident field $P$. For small $\epsilon>0$ the coupled equations have a smooth solution on $0\le v\le\ell$ with incident field $\epsilon P$, and
+\[
+ \lim_{\epsilon\to0}\frac{M(\ell)}{I(\ell)}
+   =\frac{\int_0^\ell|\partial_v\psi(v,1)|^2\,dv}{\int_0^\ell|P'|^2\,dv}.
+\]
+\end{lemma}
+
+The proof is a standard iteration and is given in the appendix. Nothing in it is uniform in $\ell$.
+
+\begin{proof}[Proof of Theorem~\ref{th:operator}]
+Set $r_h=1$ and let $a\ge0$ be as in the proof of Theorem~\ref{th:all}. Let $\psi_0=r\phi_0$ be the linear solution with horizon derivative $a$. Continuity of $a$ suffices, or approximate it by smooth nonnegative functions. Then $\psi_0\ge0$. We also need $\sigma:=-r\partial_r\phi_0\ge0$. It satisfies
+\[
+ L_0\sigma+c_0'\sigma=\frac1r\Bigl(a+\int_1^rc_0(\xi)\,\sigma(v,\xi)\,\frac{d\xi}\xi\Bigr)
+\]
+with zero initial data, and iteration along characteristics preserves the sign.
+
+Extend $c$ by zero below $R(v)$. Then $0\le c\le c_0$, since $D\le1$ and $\mu\ge0$. Integration by parts at fixed $v$ gives
+\[
+ L\psi_0-a-\int_{R}^rc_\xi\phi_0\,d\xi
+  =(c_0-c)(\phi_0-\partial_r\psi_0)+\int_1^r(c-c_0)\,\partial_\xi\phi_0\,d\xi\ \ge\ 0 ,
+\]
+because $\phi_0-\partial_r\psi_0=\sigma$. So $\psi_0$ is a supersolution, and the comparison in Theorem~\ref{th:all} gives $|\psi|\le\psi_0$. Another integration by parts gives $\int_R^\infty c_r\phi_0\,dr\le\int_1^\infty c_0'\phi_0\,dr$. With \eqref{eq:infinity} we get $|\mathcal I'|\le\mathcal K_da$, and therefore $\sqrt{2I(d)}\le\|\mathcal K_d\|\sqrt{2M(d)}$.
+
+Conversely, take a smooth nonzero horizon derivative supported inside $(0,d)$ and apply Lemma~\ref{lem:small} to its incident field. The fractions tend to $\|a\|^2/\|\mathcal K_da\|^2$ as the amplitude, and hence the energy, tends to zero. Such $a$ are dense in $L^2(0,d)$. If a finite total energy is wanted, continue the solution a little past $d$ while switching off the input smoothly.
+\end{proof}
+
+\section{Long pulses}\label{sec:long}
+
+\subsection{Statements}
+
+Fix $r_h$, an energy ceiling $E>0$, which may be as large as we like, and a delay $s>0$. Consider solutions that exist up to $v=d+s$, whose incident derivative $\mathcal I'$ is smooth with compact support in $(0,d)$ and $0<I(d)\le E$. After $d$ no more energy arrives.
+
+\begin{theorem}[Finished pulses]\label{th:finished}
+Let $\rho_s(d)$ be the infimum of $M(d+s)/I(d)$ over this class, and $\bar\rho_s(d)$ the infimum when also $\mathcal I(d)=0$. For every fixed $s>0$ and $E>0$,
+\[
+ \lim_{d/r_h\to\infty}(d/r_h)^2\rho_s(d)=4\pi^2,\qquad
+ \lim_{d/r_h\to\infty}(d/r_h)^2\bar\rho_s(d)=16\pi^2 .
+\]
+\end{theorem}
+
+\begin{theorem}[Readings at the cutoff]\label{th:cutoff}
+With $\rho(d)$ as in Theorem~\ref{th:operator}, and $\bar\rho_0(d)$ the infimum of $M(d)/I(d)$ over the class above with $\mathcal I(d)=0$,
+\[
+ \lim_{d/r_h\to\infty}(d/r_h)^2\rho(d)=\pi^2,\qquad
+ \lim_{d/r_h\to\infty}(d/r_h)^2\bar\rho_0(d)=4k^2=80.7629\ldots .
+\]
+\end{theorem}
+
+The limit $\pi^2$ also holds for pulses that stop. Cutting the input off smoothly just before $d$ changes it as little as we like in $L^2$, and by Lemma~\ref{lem:linear} the horizon derivative changes no more. Since $M$ never decreases, the lower limits in Theorem~\ref{th:finished} hold for every later reading as well. The two theorems don't conflict. A pulse that is best at the cutoff leaves a field of finite size near the hole, which falls in within a few $r_h$. Its fraction then grows from order $(r_h/d)^2$ to order $r_h/d$. In our linear calculations the change sets in after a delay of order $r_h^2/d$.
+
+\subsection{The field near the hole follows the pulse}
+
+Set $r_h=1$. The lower bounds rest on one estimate, which says that near the hole the coupled field is spatially constant and equal to twice $\mathcal I'$, up to small errors.
+
+\begin{lemma}\label{lem:transfer}
+Consider a sequence of solutions on $[0,\ell]$ with $\ell\to\infty$, $I(\ell)\le E$ and $m_*:=M(\ell)=O(\ell^{-2})$, $m_*>0$. Put $w(v)=\int_0^v\theta(s,R(s))\,ds$ and $N=\sqrt{2\ell m_*}$. Then $\int_0^\ell(w')^2\le2m_*$, $|w|\le N$, and uniformly on $[0,\ell]$
+\begin{equation}\label{eq:transfer}
+  \mathcal I'(v)=w'(v)+\tfrac12w(v)+o(N).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The first two claims are Lemma~\ref{lem:tube}, $D\le1$ and Cauchy--Schwarz. Fix $r_*>2$. For large $\ell$, $R\le1+2m_*<r_*$.
+
+\emph{The excess mass at bounded radius is small.} At fixed $u\le\ell$ extend $\theta$ and $D$ below $R(v)$ by their values at $R(v)$, and $c\tau$ by zero. With norms on $[0,u]$ let
+\[
+ A(r)=\|\theta/\sqrt D\|_2,\qquad C(r)=\|c\tau/\sqrt D\|_2 .
+\]
+By \eqref{eq:trans} and Lemma~\ref{lem:tube}, $A(r)^2-C(r)^2=2\mu\bigl(u,\max(r,R(u))\bigr)\ge2M(u)=:a^2$, and $A(1)=a$. Since $\theta_r=-c\tau/r$ and $D_r\ge0$, $(A^2)'\le2AC/r\le2A\sqrt{A^2-a^2}/r$ almost everywhere. Integrating, $A(r)\le a\cosh(\log r)$, or $A=0$ if $a=0$ by the same inequality. So for $R(u)\le r\le r_*$
+\[
+  0\le\mu(u,r)\le M(u)\cosh^2(\log r)\le C_{r_*}m_* .
+\]
+
+\emph{The field there is nearly constant.} Along a backward outgoing ray from $(v,r)$ with $R\le r\le r_*$ the radius stays between the marginal sphere and $r_*$, so $c_r\ge D/(2r_*^2)$. From $L\tau=-c_r\tau-L\phi$ and $L\mu=r^2(L\phi)^2/(2D)$,
+\[
+ |\tau(v,r)|^2\le\Bigl(\int_0^vD\,e^{-r_*^{-2}\int_{v'}^vD}\,dv'\Bigr)\Bigl(\int_0^v\frac{(L\phi)^2}{D}\,dv'\Bigr)\le2r_*^2\,\mu(v,r).
+\]
+On the marginal sphere $\frac{d}{dv}\phi(v,R)=(\theta+R'\tau)/R$. This differs from $w'$ by at most $2m_*|\theta|+R'|\tau|$, whose integral is at most $2m_*N+C_{r_*}m_*^{3/2}$. Integrating $\phi_r=\tau/r$ outwards adds at most $C_{r_*}\sqrt{m_*}$. As $\sqrt{m_*}=N/\sqrt{2\ell}$,
+\[
+ \sup_{0\le v\le\ell,\ R\le r\le r_*}|\phi(v,r)-w(v)|=o(N).
+\]
+
+\emph{Passing to infinity.} By Theorem~\ref{th:all}'s comparison $|\phi|\le h\le N$. Also $\int_R^\infty c_r\,dr=\frac12$, and $c_r\le(\frac12+E)/r^2$ gives $\int_{r_*}^\infty c_r\,dr\le(\frac12+E)/r_*$. Insert these in \eqref{eq:infinity}. The error is at most $o(N)+2N(\frac12+E)/r_*$. Let $\ell\to\infty$, then $r_*\to\infty$.
+\end{proof}
+
+\subsection{Lower bounds}
+
+Only sequences with $d\to\infty$ and $\ell^2M(\ell)/I(\ell)$ bounded matter, where $\ell=d+s$ or $\ell=d$. Then $m_*=O(\ell^{-2})$, and $m_*>0$ by Theorem~\ref{th:all}. Put $g_\ell(t)=w(\ell t)/N$ on $[0,1]$. Then $g_\ell(0)=0$ and $\|g_\ell'\|_2\le1$. Pass to a subsequence with $g_\ell\to g$ uniformly and weakly in $H^1$, so $\|g'\|_2\le1$. In \eqref{eq:transfer} the term $w'/N$ has $L^2(0,1)$ norm at most $1/\ell$ in the variable $t$, so $\mathcal I'(\ell t)/N\to g/2$ in $L^2(0,1)$ and
+\begin{equation}\label{eq:ratio}
+  \frac{I(\ell)}{\ell^2m_*}\longrightarrow\frac14\int_0^1g^2\,dt .
+\end{equation}
+
+\emph{Reading at the cutoff.} If $\mathcal I(d)=0$ then $\int_0^1g=0$. The least value of $\|g'\|^2/\|g\|^2$ with $g(0)=0$ and zero mean is $k^2$. A minimiser exists by compactness and solves $-g''=k^2g+\text{constant}$ with $g'(1)=0$. So it is a multiple of $\cos(k(1-t))-\cos k$, and zero mean gives $\tan k=k$. This gives the lower limit $4k^2$. For $\rho(d)$ the lower limit $\pi^2$ is Theorem~\ref{th:all}, with no energy ceiling.
+
+\emph{Finished pulses.} Let $\ell=d+s$. On $[d,\ell]$ no radiation arrives, so \eqref{eq:transfer} reads $w'=-\frac12w+o(N)$ uniformly. Hence
+\[
+  w'(v)=-\tfrac12e^{-(v-d)/2}\,w(d)+o(N),\qquad d\le v\le d+s .
+\]
+But $\int_d^\ell(w')^2\le2m_*=N^2/\ell=o(N^2)$. Since $s$ is fixed, $w(d)=o(N)$. Also $|w(\ell)-w(d)|\le\sqrt{2sm_*}=o(N)$, so $g(1)=0$. The field left behind at the hole must be negligible, or the hole would swallow too much of it. Now $g\in H^1_0(0,1)$ gives $\|g'\|^2\ge\pi^2\|g\|^2$, and \eqref{eq:ratio} yields the lower limit $4\pi^2$. If also $\mathcal I(d)=0$, then $\int_0^1g=0$. The periodic Poincar\'e inequality gives $\|g'\|^2\ge4\pi^2\|g\|^2$, and the lower limit is $16\pi^2$. \hfill$\square$
+
+\subsection{Pulses that reach the constants}
+
+\begin{lemma}\label{lem:slow}
+Let $g$ be smooth on $[0,\infty)$, vanishing near $0$ and outside a bounded set, and let $s\ge0$ be fixed. The linear solution with incident derivative $\mathcal I'(v)=\frac12g(v/d)$ has horizon derivative
+\[
+  \partial_v\psi(v,1)=\frac{g'(v/d)}d+e_d(v),\qquad
+  \|e_d\|_{L^2(0,d+s)}=O_g\bigl(d^{-3/2}(1+\log d)^2\bigr).
+\]
+\end{lemma}
+\begin{proof}
+First prescribe the horizon trace $G(v)=g(v/d)$ on $[0,2d]$, which contains $[0,d+s]$ for large $d$. Let $b_*(r)=r(r-1+\log r)$. Direct differentiation shows $c_0b_*'-\int_1^rc_0'b_*\,d\xi/\xi=r-1$. The transport equation for $\psi-rG$ has forcing $-(r-1)G'$, so comparison gives $|\psi-rG|\le\|g'\|_\infty b_*(r)/d$. Together with $|\psi|\le r\|g\|_\infty$ and $c_0'=1/(2r^2)$, splitting the integral at $r=d$ gives
+\begin{equation}\label{eq:forward}
+ (\mathcal K G')(v)=G'(v)+\int_1^\infty c_0'\,\psi\,\frac{d\xi}\xi=\tfrac12G(v)+\epsilon(v),\quad
+ |\epsilon|\le \frac Cd\bigl((1+\log d)\|g'\|_\infty+\|g\|_\infty\bigr).
+\end{equation}
+Write $\epsilon(v)=\eta(v/d)$. The problem is invariant under time translation, so $\eta'$ is the error made with $g'$ in place of $g$. Hence $\|\eta\|_\infty+\|\eta'\|_\infty=O_g((1+\log d)/d)$. Now apply \eqref{eq:forward} to the trace $2\eta(v/d)$. This gives $\mathcal K(2\epsilon')=\epsilon+O_g((1+\log d)^2/d^2)$. By linearity
+\[
+ \mathcal K(G'-2\epsilon')=\tfrac12G+O_g\bigl((1+\log d)^2/d^2\bigr).
+\]
+By Lemma~\ref{lem:linear} the inverse of $\mathcal K$ is a contraction in $L^2$. The remainder costs $O_g((1+\log d)^2d^{-3/2})$ there, and $\|2\epsilon'\|_2=O_g((1+\log d)d^{-3/2})$.
+\end{proof}
+
+\begin{proof}[Upper bounds]
+For finished pulses take $g\in C_c^\infty(0,1)$. By Lemma~\ref{lem:slow} the linear fraction at $d+s$, times $d^2$, tends to $4\|g'\|^2/\|g\|^2$. Lemma~\ref{lem:small} gives coupled solutions with fractions as close to it as we like, separately for each $d$, and with energy below $E$. Approximate $\sin\pi t$ in $H^1_0(0,1)$. If the field must return to zero, take $\int_0^1g=0$ as well, since $\mathcal I(d)=\frac d2\int_0^1g$. Approximate $\sin2\pi t$, correcting the mean with a small multiple of a fixed bump.
+
+At the cutoff, take $g$ smooth and vanishing near zero and read the linear solution at $v=d$. For $\rho(d)$ approximate $\sin(\pi t/2)$, which gives $\pi^2$. For $\bar\rho_0(d)$ take $g$ of zero mean on $[0,1]$ approximating $\cos(k(1-t))-\cos k$. The input $\frac12g(v/d)$ must then be cut off smoothly inside $(0,d)$ with zero total. This changes it by an arbitrarily small amount in $L^2(0,d)$, and by the contraction in Lemma~\ref{lem:linear} the horizon derivative changes no more.
+\end{proof}
+
+This completes the proofs of Theorems~\ref{th:finished} and \ref{th:cutoff}. The energies of these near-optimal solutions may tend to zero as $d$ grows. What happens at a prescribed positive energy is a separate question.
+
+\section{Numerical checks}\label{sec:num}
+
+These checks support the theorems and don't replace the proofs. The scripts are listed in \cite{notes}. A separate code written for the review of this version reproduced the strong-pulse table and the entries for finished pulses at $d=400r_h$. The first table shows how close the explicit bound is to the exact infimum \eqref{eq:operator}, computed from a discretised $\mathcal K_d$. All entries are multiplied by $(d/r_h)^2$.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+$d/r_h$ & 1 & 3 & 10 & 30 & 100 & 1\,000 & 10\,000\\
+\midrule
+Bound \eqref{eq:cos} & 0.631 & 2.724 & 6.459 & 8.595 & 9.477 & 9.830 & 9.866\\
+Exact infimum $\rho(d)$ & 0.779 & 4.302 & 11.357 & 11.848 & 10.715 & 9.996 & 9.887\\
+\bottomrule
+\end{tabular}
+\end{center}
+At the cutoff with the field returned to zero, the linear infimum is $94.9$, $82.4$ and $80.96$ at $d/r_h=10^2,10^3,10^4$, against the limit $80.76$. For finished pulses the linear infimum for a reading at $d+s$ is:
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Flux stops ($4\pi^2\simeq39.48$)} & \multicolumn{2}{c}{Field returns to zero ($16\pi^2\simeq157.91$)}\\
+$d/r_h$ & $s=r_h$ & $s=40r_h$ & $s=r_h$ & $s=40r_h$\\
+\midrule
+100 & 43.6 & 46.0 & 188.5 & 200.8\\
+400 & 41.05 & 41.57 & 167.5 & 169.6\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+To test strong pulses we evolved the coupled equations with $\mathcal I'=A\sin(\pi v/2d)$ on $0\le v\le d$ and read the hole at $d$. At $A=0.6$ and $d=60r_h$ the pulse carries about eleven times the initial mass of the hole.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$d/r_h$ & Bound \eqref{eq:cos} & $\rho(d)$ & $A=0.01$ & $0.1$ & $0.3$ & $0.6$\\
+\midrule
+4 & 0.2248 & 0.3781 & 0.4361 & 0.4394 & 0.4664 & 0.5558\\
+12 & 0.0482 & 0.0823 & 0.0976 & 0.0992 & 0.1139 & 0.2046\\
+60 & 0.0026 & 0.0031 & 0.0032 & 0.0033 & 0.0035 & 0.0052\\
+\bottomrule
+\end{tabular}
+\end{center}
+In this family stronger pulses are absorbed more. That isn't a theorem for each pulse. Take $d=3r_h$ and
+\[
+ \mathcal I'\propto -0.01\sin\frac{\pi v}{d}-0.49\sin\frac{2\pi v}{d}+0.03\sin\frac{3\pi v}{d}+\sin\frac{4\pi v}{d}.
+\]
+The reflected fraction, read at the instant this pulse stops, \emph{rises} from $5.41\times10^{-7}$ for a weak pulse to $5.88\times10^{-7}$ at $I=0.05r_h$ and $6.33\times10^{-7}$ at $I=0.1r_h$. Two resolutions of a spectral code agree to nine digits, and two other codes find the same effect in different pulses. Read later, a search over random pulses found no such case.
+
+\section{Relation to earlier work, and what is left open}
+
+Low-frequency absorption by black holes is classical, and the universal result is in \cite{dgm}. Formula \eqref{eq:slow} is due to De Cesare and Oliveri \cite{dco}, for slowly varying waves at second order. Marsa and Choptuik sent self-gravitating scalar pulses at a black hole numerically and found that wider pulses are absorbed less \cite{marsa}. Boonserm and Visser bound transmission at fixed frequency on a fixed background \cite{visser}. Malec, \'O Murchadha and Chmaj bound the backscattering of initially outgoing waves, including self-gravity \cite{malec}. Those are upper bounds on what the hole receives, so they don't imply ours. Guzm\'an and Lora-Clavijo evolve ingoing pulses with self-gravity and find partial absorption for broad packets \cite{guzman}. Luk, Oh and Yang construct solutions with prescribed initial and final Bondi masses \cite{luk}, for data with a regular centre and no hole present at the start. In Christodoulou's line of work, enough mass in a thin shell must form a trapped surface \cite[Theorem~1.1]{anlim}. That is a threshold for strong, short pulses. We searched arXiv, INSPIRE and the web on 27 December 2026 and found no earlier example of a lower bound on the absorbed fraction that holds at every amplitude, or of its comparison with the linear problem. The comparison method and the mass identities are standard.
+
+Three questions are open.
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item For each finished pulse, is the fraction finally absorbed at least that of the same pulse without self-gravity? Even the least fraction at a given finite $d$ is open for finished pulses. We compared only the leading long-pulse limits.
+\item What are the least fractions when the incident energy is prescribed, not just bounded above?
+\item How do charge and a cosmological constant change the constants? With a cosmological constant the transmission no longer vanishes at zero frequency, so the inverse-square law should stop at the cosmological scale.
+\end{enumerate}
+
+\appendix
+\section{Proof of Lemma~\ref{lem:small}}
+
+Set $r_h=1$ and prescribe $\mathcal I=\epsilon P$ and
+$I(v)=\tfrac12\int_0^v(\mathcal I')^2\,ds$. In the compact variable
+$x=1/r$ put $U=\tau/x$, with $c$ as in the text. Equations~\eqref{eq:constraints}--\eqref{eq:trans} give
+\begin{equation}\label{eq:compact}
+ \begin{aligned}
+ D_x&=-xDU^2/2,& (D\mu)_x&=-(1-x)DU^2/4,& \theta_x&=cU,\\
+ c&=(1-x)D/2-xD\mu,& c_x&=-D/2-D\mu,\\
+ U_v-cx^2 U_x&=(x^2c_x+xc)U-\theta .
+ \end{aligned}
+\end{equation}
+Start the radial integrals at $x=0$ with $D=1$, $\mu=I$,
+$\theta=\mathcal I'$ and put $U(0,x)=0$. All data are quiet near
+$v=0$, so the corner conditions agree to every order. Use $0\le x\le2$
+to avoid prescribing data on the moving tube. At $x=0$ the speed
+vanishes. At $x=2$ it points strictly out of the interval for small
+$U,\epsilon$.
+
+Here are details of the finite-time existence argument. Starting with
+$U_0=0$, compute the radial integrals from $U_n$ and solve the last
+line of \eqref{eq:compact} for $U_{n+1}$, freezing $c,c_x,\theta$ at
+that iterate. On a fixed small sup-norm ball these coefficients are
+bounded and Lipschitz as functions of $U_n$ in the sup norm.
+With $N_n(v)=\sup_x|U_n(v,x)|$, integration along characteristics gives
+\[
+ N_{n+1}(v)\le K\int_0^v
+  \bigl(N_{n+1}(s)+N_n(s)+|\epsilon|\bigr)\,ds .
+\]
+Here and below constants may depend on $P$. Comparison with
+$y'=K(2y+|\epsilon|)$, $y(0)=0$, keeps all iterates inside
+the ball for sufficiently small $|\epsilon|$ at fixed $\ell$.
+The first spatial derivatives of the coefficients are uniformly
+bounded by the quadratures, including the displayed identity for $c_x$.
+Differentiating the transport equation and applying Gronwall therefore
+bounds $\partial_x U_n$ uniformly in $n$. Successive sup-norm differences
+then satisfy $e_{n+1}(v)\le C\int_0^v e_n(s)\,ds$ by subtracting the
+transport equations and applying Gronwall once more. This proves uniform
+convergence. At order $j\ge1$ the spatial derivatives of the frozen
+coefficients involve at most $j-1$ derivatives of $U_n$. Induction gives
+uniform bounds at every spatial order, hence convergence of spatial
+derivatives by interpolation. The equation gives smoothness in time.
+
+To check that the reduced system suffices, recover
+$\phi(v,x)=-\int_0^x U(v,y)\,dy$.
+At $x=0$, $U_v=-\mathcal I'$, so $\phi=x\mathcal I+O(x^2)$ with
+differentiated asymptotics. Direct differentiation gives
+$(L\phi)_x=(x\theta)_x$ with zero values of $L\phi$ and $x\theta$ at
+$x=0$. Thus the scalar equation holds. The remaining mass equation
+propagates from infinity. Indeed, putting
+$J=(\theta^2-c^2\tau^2)/(2D)$ and differentiating the radial
+mass constraint yields
+\[
+          (\mu_v-J)_r=-\frac{\tau^2}{2r}(\mu_v-J).
+\]
+The difference vanishes at infinity by the prescribed $I'$, so it
+vanishes everywhere. These equations give both radial null Ricci
+components and the angular Ricci component. The remaining Einstein
+equation follows from the contracted Bianchi identity. In detail,
+the Einstein equation residual can now only be a scalar multiple of
+the spherical metric block. Its radial divergence is $-2/r$ times
+that scalar, which must vanish by the wave equation.
+
+Finally $U=O(\epsilon)$, $D=1+O(\epsilon^2)$,
+$\mu=O(\epsilon^2)$ and $c=(1-x)/2+O(\epsilon^2)$, also for
+the first spatial derivative of $c$. Subtract the fixed Schwarzschild
+system with input $\epsilon P$. The change of transport speed
+multiplies a linear solution derivative of order $O(\epsilon)$.
+The remaining errors are bounded by $O(\epsilon^3)$ plus a constant
+times the sup norm of the solution difference, by the quadratures.
+Gronwall gives $U=\epsilon U_{\rm lin}+O(\epsilon^3)$ and
+$\theta=\epsilon\theta_{\rm lin}+O(\epsilon^3)$, where the linear
+solution has input $P$. Since $R=1+O(\epsilon^2)$, the flux formula
+for $M'$ now gives
+the stated limit.\hfill$\square$
+
 
 \begin{thebibliography}{99}
 \raggedright
+\bibitem{dgm} S.~R. Das, G. Gibbons and S.~D. Mathur, \emph{Universality of Low Energy Absorption Cross Sections for Black Holes}, \arx{hep-th/9609052}.
+\bibitem{dco} M. de Cesare and R. Oliveri, \emph{Backreaction of scalar waves on black holes at low frequencies}, \arx{2305.04970}.
 \bibitem{hayward} S.~A. Hayward, \emph{Gravitational Energy in Spherical Symmetry}, \arx{gr-qc/9408002}.
-\bibitem{daf} M. Dafermos, \emph{Stability and Instability of the Reissner--Nordstr\"om Cauchy Horizon and the Problem of Uniqueness in General Relativity}, \arx{gr-qc/0209052}, especially pp.~14--15.
-\bibitem{dr} M. Dafermos and I. Rodnianski, \emph{A proof of Price's law for the collapse of a self-gravitating scalar field}, \arx{gr-qc/0309115}, Sections 4--6.
-\bibitem{costa} J.~L. Costa, \emph{The formation of trapped surfaces in the gravitational collapse of spherically symmetric scalar fields with a positive cosmological constant}, \arx{2005.03434}.
-\bibitem{bah} S. Bahamonde, \emph{Geometrically Regular Black Holes with Hedgehog Scalar Hair}, \arx{2604.15758}, Section III.
-\bibitem{ksr} C. Kehle and Y. Shlapentokh-Rothman, \emph{A scattering theory for linear waves on the interior of Reissner--Nordstr\"om black holes}, \arx{1804.05438}, Section 3.4.
-\bibitem{dsr} M. Dafermos and Y. Shlapentokh-Rothman, \emph{Time-Translation Invariance of Scattering Maps and Blue-Shift Instabilities on Kerr Black Hole Spacetimes}, \arx{1512.08260}, Theorem 2.
 \bibitem{visser} P. Boonserm and M. Visser, \emph{Bounding the greybody factors for Schwarzschild black holes}, \arx{0806.2209}.
-\input{polyrefs}
-\bibitem{notes} A. Ward, \emph{Horizon information}, accompanying research notes and numerical checks. See \texttt{incoming.md}, \texttt{collision.md}, \texttt{timing.md} and \texttt{exterior\_check.py} in \href{https://github.com/andrew-scorchsoft/physics/tree/research/horizon-observables/explorations/horizon-information}{the research repository}.
+\bibitem{malec} E. Malec, N. \'O Murchadha and T. Chmaj, \emph{Spherical scalar waves and gravity---redshift and backscattering}, \arx{gr-qc/9712022}.
+\bibitem{guzman} F.~S. Guzm\'an and F.~D. Lora-Clavijo, \emph{Spherical non-linear absorption of cosmological scalar fields onto a black hole}, \arx{1201.3598}.
+\bibitem{luk} J. Luk, S.-J. Oh and S. Yang, \emph{Dynamical black holes with prescribed masses in spherical symmetry}, \arx{1702.05717}.
+\bibitem{volterra} T. Ransford and N. Walsh, \emph{Norms of polynomials of the Volterra operator}, \arx{2206.09947}.
+\bibitem{marsa} R.~L. Marsa and M.~W. Choptuik, \emph{Black Hole--Scalar Field Interactions in Spherical Symmetry}, \arx{gr-qc/9607034}.
+\bibitem{anlim} X. An and Z.~F. Lim, \emph{Trapped surface formation for spherically symmetric Einstein--Maxwell-charged scalar field system with double null foliation}, \arx{2005.04090}.
+\bibitem{notes} A. Ward, \emph{Independent AI review of Gravity 24--28}, reports and scripts in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/horizon-information/independent-review}{the research repository}. The tables use \texttt{numerics/g27\_linear\_norm.py}, \texttt{blind/B4\_check.py}, \texttt{referees/G27\_checks.py} and \texttt{editorial/senior\_monotone.py}. The example pulse uses \texttt{individual\_pulse.py} beside this manuscript.
 \end{thebibliography}

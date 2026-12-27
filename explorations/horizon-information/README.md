@@ -10,7 +10,7 @@ Suppose two people falling through a black hole exchange light signals. Could th
 
 [Andrew’s original thought experiments and the six follow-up questions](ORIGINS.md)
 
-**[Read the five papers, Gravity 24–28](manuscripts/README.md)** · [Original publication plan](PAPER-PLAN.md)
+**[Read the papers](manuscripts/README.md)** · [Independent AI review](independent-review/README.md) · [What the review changed](independent-review/REPAIRS.md) · [Original publication plan](PAPER-PLAN.md)
 
 > [!IMPORTANT]
 > The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. The work includes explicit matter models, linear estimates and a nonlinear interior collision. Formation by collapse and nonlinear stability remain open. No specialist has checked this work.
@@ -25,7 +25,7 @@ There are two ways to get the same readings. We can describe expansion in differ
 | [Two scalar pulses with their own gravity](collision.md) | Change the sign of one pulse. The limiting spherical mass increase and sideways focusing stay the same. | Measure [radial relative velocity](tides.md). One choice stretches the laboratory and the other squeezes it. |
 | [A quantum detector in those two pulse histories](quantum.md) | Every joint probability for the three bare oscillator energies agrees in the impulse limit. | Measure a mixture of radial position and momentum across repeated preparations. At one setting the variance is 0.5 or 2.5 in the same dimensionless units. |
 
-The stronger radial experiment puts a sharp condition on the **final width** of a laboratory with fixed comoving ends. It must be less than $2c/H$ for exponential expansion at rate $H$. We can extend the duration by starting with a smaller laboratory. Neither this width nor the factor of three below limits how fast the Universe can expand. [Expansion and binding](expansion.md) compares galaxies, atoms and black-hole horizons.
+The stronger radial experiment puts a sharp condition on the **final width** of a laboratory with fixed comoving ends. It must be less than $2c/H$ for exponential expansion at rate $H$. That is the width of the region one observer can ever hear from in such a universe. We can extend the duration by starting with a smaller laboratory. Neither this width nor the factor of three below limits how fast the Universe can expand. [Expansion and binding](expansion.md) compares galaxies, atoms and black-hole horizons.
 
 A second horizon can change the causal role of the radius again in some exact solutions. This leaves one local time direction throughout. A regular horizon can also mark the beginning of a cosmological clock. The [reversal test](reversal.md) asks for something more demanding. If the spheres encountered by one ray repeatedly shrink and grow, how much defocusing did that require?
 
@@ -55,7 +55,7 @@ The distinction matters. A large change in which static observers are possible c
 | [Nonlinear magnetic field](matter.md) | With $\Lambda/H^2>1$, one can choose a single causal law admitting arbitrarily long finite radial experiments. [Two radiative sectors](perturbations.md) pass a static mode test and an interior decay test for one such law. | At zero vacuum energy, expansion by a factor of three is the sharp supremum for the chosen clocks in the original quadratic geometry. The positive-vacuum example has different asymptotics. The mode tests use [a separate dipole derivation](dipole.md). |
 | [Angular fields and one more scalar](hedgehog.md) | One fixed action works for arbitrarily long radial experiments with a flat asymptotic end and one simple horizon. Its radial patch uses a different integration constant. | [Two incoming pulses](incoming.md) can produce an arbitrarily large invariant gradient across the family in linear theory. Incoming energy stays bounded but the delay grows. The action degenerates in the limit of zero angular gradient. |
 
-For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The [nonlinear experiment](collision.md) starts with both pulses already inside. It gives a range in which the peak curvature becomes arbitrarily large across the family while the mass change and accumulated relative speed both tend to zero. Increasing the amplitude reaches a second regime with a finite kick. Even a [small change to the intervening mass](timing.md) can stop the original signals meeting. The [one-exterior estimate](manuscripts/pulses/black-hole-pulse-absorption.pdf) now rules out the original long delay for sufficiently strong early reflection in this model. A retimed meeting remains open.
+For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The [nonlinear experiment](collision.md) starts with both pulses already inside. It gives a range in which the peak curvature becomes arbitrarily large across the family while the mass change and accumulated relative speed both tend to zero. Increasing the amplitude reaches a second regime with a finite kick. Even a [small change to the intervening mass](timing.md) can stop the original signals meeting. The [one-exterior estimate](manuscripts/delay/early-pulse-and-delay.pdf) now rules out the original long delay for sufficiently strong early reflection in this model. A retimed meeting remains open.
 
 ## What changes when information enters?
 
@@ -94,7 +94,7 @@ done
 
 ## What remains open
 
-* [D81](../../DIRECTIONS.md#d81) asks whether the two sharp [absorption constants](manuscripts/pulses/black-hole-pulse-absorption.pdf) persist at fixed positive energy.
+* [D81](../../DIRECTIONS.md#d81) asks whether the sharp [absorption constants](manuscripts/pulses/black-hole-pulse-absorption.pdf) persist at fixed positive energy.
 * [D82](../../DIRECTIONS.md#d82) asks whether one exterior can supply both [calibrated wave probes](manuscripts/signals/measuring-trapping.pdf). The [noisy clock estimate](precision.md) controls accumulated focusing in a static model. Recovering the entire radial metric from uncertain clocks remains open.
 * [D83](../../DIRECTIONS.md#d83) asks if a retimed pulse can still produce a large gradient after the early signal changes the mass.
 * Can a detector with spatial extent and finite bandwidth retain the [phase distinction](quantum.md)? In the magnetic model, can we control tidal forces reconstructed from the radiative variables?
