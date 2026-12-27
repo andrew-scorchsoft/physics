@@ -1,0 +1,32 @@
+ok    item 1: E >= (1/27) e^{3r/2} mu(arc) at every r, not only large r   [smallest ratio 24.20]
+ok    item 2: solution built on a free arc is invariant (order-2 torsion, one cusp, infinite area)   [6846 words, relative error 2.3e-04]
+ok    item 2: ... eigenvalue 3/4   [[0.74993, 0.74995]]
+ok    item 2: ... and two arcs give two different solutions   [['43.7', '0.0229', '1.15']]
+ok    item 4: growth exponent out of the flaring end, inside the arc, at most 1/2 up to the edge effect of the arc   [0.501]
+ok    item 4: growth exponent out of the flaring end, outside it, at most 1/2 up to the edge effect of the arc   [-1.499]
+ok    item 3: Eisenstein series, Fourier form against direct sum   [9.5441 9.5421]
+ok    item 3: Fourier form is unchanged under z -> -1/z
+ok    item 3: at the other cusp of Gamma_0(2) it is positive and falls as y^{-1/2}   [[19.7476, 19.7392, 19.7392]]
+ok    item 3: rates 1/sqrt8 and 1/sqrt72
+ok    item 5: residues of the closed string tree are C(T,n)^2/T^2, all of one sign
+ok    item 5: at T = 1, 2, 7, 40 the whole amplitude is zero (1/Gamma(1-T) = 0), so nothing above T is left over
+ok    item 5: ... and the pole sum with the graviton included vanishes term by term
+ok    item 5: other T: (T, states up to T, states up to the next whole number), over the graviton pole   [[('0.5', 0.0, -0.75), ('2.5', -0.8594, -0.9961), ('10.5', -0.969, -0.9999), ('40.5', -0.9921, -1.0), ('80.5', -0.996, -1.0), ('40.1', -1.0, -1.0), ('40.9', -0.5822, -1.0)]]
+ok    item 5: '99% in general' is wrong for states up to T alone: just below a whole number it fails   [('40.9', -0.5822, -1.0)]
+ok    item 6: sigma exponents allowed by the second equation are -9/14 and 6/7
+ok    item 6: first equation gives eigenvalue 3/4 on the F term and 0 on the C term
+ok    item 6: the two reductions plus 3/4 fix the five numbers uniquely
+ok    item 6: circle and torus reduction give V^{-9/14} F and V^{6/7}, so sigma = log(torus area in 11-d Planck units)
+ok    item 6: circle reduction (standard Kaluza-Klein) gives |slope of log E| = 3/(2 sqrt7) for the F term
+ok    item 6: 1009.0743 (2.5)-(2.7): torus area exp(-(sqrt7/3) v2), E = exp(-(2/sqrt7) v2); so dl = (3/sqrt7) dsigma
+ok    item 6: true Laplacian gives 15/14 on F and 4/7 on C; the drift (1/3) d_sigma makes both 6/7
+ok    item 7(c): slope of log Lambda at most 1/sqrt7 = 0.37796   [largest found 0.37796]
+ok    item 7(d): bound with pi^{1/6} and sqrt(2/63) holds   [smallest margin 1.165]
+ok    item 7(d): cosines 3/4 and sqrt7/4, growth 2/sqrt7
+ok    item 7(d),(e): rates sqrt(2/63) and 1/sqrt56
+ok    item 7: 'only the one equation' rate 1/(3 sqrt7) = sqrt(2/7) x sqrt2/6
+ok    item 7: planted failure, C < 0 breaks the slope bound
+ok    item 9: eigenvalue 3(11-D)(D-8)/(D-2) is negative and matches the group theory in D = 7, 6, 5, 4, 3   [{7: -12/5, 6: -15/2, 5: -18, 4: -42, 3: -120}]
+ok    item 8: both eigenvalues vanish in D = 8, and (slope x residue) gives 4 pi + 2 pi = 6 pi   [(4*pi, 2*pi)]
+
+ALL OK
