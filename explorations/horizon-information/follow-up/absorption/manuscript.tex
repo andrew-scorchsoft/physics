@@ -1,0 +1,193 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,titlesec,tikz}
+\usepackage[margin=25mm,top=24mm,bottom=25mm,headheight=15pt,headsep=7mm]{geometry}
+\definecolor{ink}{HTML}{133049}
+\definecolor{teal}{HTML}{006A69}
+\definecolor{rust}{HTML}{A04321}
+\definecolor{mist}{HTML}{E8F4F2}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Black-hole absorption at fixed incident energy},pdfauthor={Andrew Ward},pdfsubject={Mathematical physics / Research draft}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Fixed-energy absorption}
+\fancyhead[R]{\small\sffamily\bfseries\color{teal}GRAVITY\enspace / \enspace 29}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Research draft\enspace $\cdot$\enspace 27 December 2026\quad / \quad No external peer review}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.16}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{\thesubsection}{.65em}{}
+\titleformat{\paragraph}[runin]{\color{ink}\sffamily\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{5pt}{5pt}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\take}[1]{\par\medskip\noindent\begingroup\setlength{\fboxsep}{8pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-16pt\relax}{\sffamily\color{ink}#1}}\par\endgroup\medskip}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+\newenvironment{proof}[1][Proof]{\par\textit{#1.}\quad}{\unskip\nobreak\hfill\ensuremath{\square}\par}
+\renewenvironment{abstract}{\subsection*{Abstract}}{\par\smallskip}
+\widowpenalty=9000 \clubpenalty=9000
+\linespread{1.025}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 29\quad / \quad RESEARCH DRAFT}
+\vspace{6mm}
+
+{\raggedright\sffamily\bfseries\fontsize{26}{29}\selectfont\color{ink}Black-hole absorption at fixed incident energy\par}
+\vspace{2mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$ \enspace AI-assisted research draft for independent review\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\begin{abstract}
+Send a spherical massless scalar pulse into an initially Schwarzschild
+exterior. How little can the outer marginal mass have grown when the
+pulse ends? We prescribe the incident energy exactly and evolve the
+coupled Einstein--scalar equations. At long duration $d$ the least
+fraction is asymptotic to a constant times $(r_h/d)^2$. The constant
+depends on whether the radiation field must return to zero and on
+when the mass is read. A bounded delay $s$ gives a terminal penalty
+with parameter $ds/r_h^2$. We derive the full transition, including
+the different limits at zero delay and at any fixed positive delay.
+An inverse construction on a fixed sphere, followed by a short forward
+evolution, realises the upper bounds at the prescribed energy.
+\end{abstract}
+
+\section{What the clock changes}
+
+A pulse can be over at infinity while the hole is still gaining mass.
+We use advanced time normalised at infinity, in units $G=c_{\rm light}=1$.
+The initial horizon radius is $r_h$. The observable is the extra mass of
+the outer marginal sphere at the readout, divided by the total incident
+energy up to the end of the pulse. Both limits below use the same
+initial hole and the same fixed positive energy. The pulse shape can
+change with the duration and the chosen delay.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Condition on incoming radiation $J$ & At the end & Fixed positive delay\\
+\midrule
+$J'$ stops, final $J$ free & $\pi^2\simeq9.870$ & $4\pi^2\simeq39.478$\\
+$J$ itself returns to zero & $4k^2\simeq80.763$ & $16\pi^2\simeq157.914$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $k$ is the least positive root of $\tan k=k$. Entries are limiting
+infima after multiplication by $(d/r_h)^2$. In the free case a
+constant final $J$ is allowed. It carries no further incoming flux.
+An eventual reset after the measurement would require additional energy.
+The table does not compare the same optimising sequence at different times.
+
+\paragraph{Precedents.}
+The low-energy absorption law for a minimally coupled scalar has a long
+history \cite{dgm}. In particular de Cesare and Oliveri
+\cite[eqs.~(3.12), (3.14), (4.1)--(4.2)]{co} give, to perturbative order
+and at low frequencies, the functional
+$4r_h^2\int |J''|^2/\int |J'|^2$ for the fraction.
+This explains the derivative cost. It does not control optimisation
+over sharp switching layers. Coupled computations with finite-radius
+initial packets \cite[Sections IV--V]{gl} also address a different
+question. A local law for horizon growth \cite{local} still requires the
+field on the horizon.
+
+Gravity 27 v1 \cite{v1} gives the simultaneous-cutoff infima under
+an energy ceiling using arbitrarily small inputs. The separate AI
+review \cite{review} identified the delayed linear constants and the
+transition scale, and questioned the interpretation of the original
+deadline. We take these as antecedents. The question here is whether
+one can obtain a uniform nonlinear lower bound and actually approach
+it without reducing the energy. In particular, we do not assume every
+pulse gains absorption from self-gravity.
+
+\paragraph{Conventions for the theorem.}
+From now on measure lengths, times and energies in units of $r_h$.
+The variables $d,s$ are the resulting dimensionless times. We start
+with a quiet initial cone, and all radiation enters from one exterior.
+The measured mass increment $M$ is half the increase of the marginal
+radius. Section 2 specifies the smooth exterior class.
+\input{claim}
+\input{proof}
+
+
+\section{Size of the transition and scope}
+
+For a numerical scale, the following entries give the limiting
+coefficient as a function of $\gamma$, rounded to three decimals.
+The last column applies at any positive fixed lag in units of the initial radius.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+$\gamma$ & 0 & 1 & 4 & 16 & 100 & $\infty$\\
+\midrule
+Free & 9.870 & 11.772 & 16.463 & 26.428 & 36.514 & 39.478\\
+Return & 80.763 & 83.785 & 91.875 & 113.588 & 146.206 & 157.914\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For finite $\gamma$ put $b=\gamma/4$. The free endpoint equation is
+$k\cos k+b\sin k=0$. For the returning case take
+$g=A\sin(kt)+B(1-\cos(kt))$ in the mean and Robin conditions.
+The determinant vanishes when
+\[
+ k^2\cos k-k\sin k+b[k\sin k-2(1-\cos k)]=0 .
+\]
+Use the lowest positive mode. Monotonicity of the Rayleigh infimum
+brackets the wavenumbers by the respective two endpoint values.
+The script \texttt{spectrum\_check.py} compares scalar root finding with
+a piecewise linear variational calculation at 100 and 200 subdivisions.
+The latter uses a mass matrix for the integral and projects out the
+mean when required. On the finer grid relative discrepancies are
+below $10^{-4}$ for these twelve tests. These are checks on the
+limiting problem only.
+
+\paragraph{Why a short lag matters.}
+A nonzero limiting value $G(1)$ must be balanced by an outgoing
+derivative at the marginal sphere when $f=0$. The resulting mass
+rate is of order $1/d$, while the entire target cost is of order
+$1/d^2$. A delay of order $1/d$ is therefore already visible in the
+coefficient. The conclusion concerns infima at prescribed readouts.
+There is no claim that every input exhibits the tabulated ratios.
+
+\paragraph{Checks and limitations.}
+An independent AI derivation used moving marginal coordinates and
+recovered the same penalty. Another AI reader checked the fixed-sphere
+transport argument, the tuning and the limiting estimates. Neither
+constitutes external specialist review. Searches and qualifications
+are recorded with the source. The construction uses a very short
+terminal transition and assumes spherical symmetry, classical gravity,
+a quiet initial cone and the stated smooth chart.
+
+\paragraph{Open questions.}
+Does the upper bound persist when the lag grows without bound,
+including the final settled mass? Monotonicity transfers a lower
+bound to larger lags whenever the solution exists. Our forward
+estimates depend on the lag ceiling. What changes under a quantitative
+bandwidth or incident derivative constraint? Does self-gravity always
+increase the final fraction for a \emph{given} profile? The optimisation
+does not settle this separate question.
+
+\begin{thebibliography}{9}\small\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\bibitem{dgm} S. R. Das, G. Gibbons and S. D. Mathur,
+\arx{hep-th/9609052}, eq.~(16).
+\bibitem{co} M. de Cesare and R. Oliveri,
+\emph{Backreaction of scalar waves on black holes at low frequencies},
+\arx{2305.04970}.
+\bibitem{gl} F. S. Guzm\'an and F. D. Lora-Clavijo,
+\emph{Spherical non-linear absorption of cosmological scalar fields onto a black hole},
+\arx{1201.3598}.
+\bibitem{local} M. de Cesare and R. Oliveri,
+\emph{Evolving black hole with scalar field accretion}, \arx{2205.01712}.
+\bibitem{v1} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/8bd36e0bfee858949c279d3076d26aa6f3859f31/explorations/horizon-information/manuscripts/pulses}{Gravity 27, v1}, Section 6, AI-assisted research draft (2026).
+\bibitem{review} \href{https://github.com/andrew-scorchsoft/physics/blob/f85eb4b4735f17dc700acdcb3735d3554a93bb11/explorations/horizon-information/independent-review/blind/B4-eventual-absorption.md}{Independent AI assessment, B4}, linear eventual absorption and terminal timing, internal research note (2026).
+\end{thebibliography}
+\end{document}
