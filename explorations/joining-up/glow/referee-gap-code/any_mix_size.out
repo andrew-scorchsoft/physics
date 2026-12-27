@@ -1,0 +1,15 @@
+M=2.1m: spin>=4 share of trace-only rate 2.4e-06
+M=2.4m: spin>=4 share of trace-only rate 7.4e-04
+M=4m: spin>=4 share of trace-only rate 7.8e-02
+M=10m: spin>=4 share of trace-only rate 3.5e-02
+pion     kicks 52 um-1 m, budget 6.2e-05: K = 2.82e+08 eV, boost at 52 um 3.7e+10
+electron kicks 52 um-1 m, budget 6.2e-05: K = 1.89e+09 eV, boost at 52 um 2.5e+11
+pion     kicks 52 um-1 m, budget 5.8e-07: K = 2.76e+08 eV, boost at 52 um 3.6e+10
+electron kicks 52 um-1 m, budget 5.8e-07: K = 4.14e+08 eV, boost at 52 um 5.5e+10
+pion     kicks 52 um-0.1 mm, budget 6.2e-05: K = 2.97e+08 eV, boost at 52 um 3.9e+10
+electron kicks 52 um-0.1 mm, budget 6.2e-05: K = 1.15e+10 eV, boost at 52 um 1.5e+12
+pion     kicks 52 um-0.1 mm, budget 5.8e-07: K = 2.83e+08 eV, boost at 52 um 3.7e+10
+electron kicks 52 um-0.1 mm, budget 5.8e-07: K = 2.42e+09 eV, boost at 52 um 3.2e+11
+age log10 overshoot, M<4m, kicks to 1 m: {'pion': 41.9, 'electron': 27.4}
+100 Mpc log10 overshoot, M<4m, kicks to 1 m: {'pion': 37.1, 'electron': 22.5}
+10 kpc log10 overshoot, M<4m, kicks to 1 m: {'pion': 25.1, 'electron': 10.5}
