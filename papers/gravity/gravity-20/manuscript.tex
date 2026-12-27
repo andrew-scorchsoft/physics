@@ -1,0 +1,59 @@
+\input{style}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 20\quad / \quad RESEARCH DRAFT}
+\vspace{9mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Charged horizons with\\vanishing derivatives\par}
+\vspace{3mm}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}Infinitely many areas in one action whose couplings\\flatten through third order at large scalar field\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\subsection*{Abstract}
+In a four-dimensional model of gravity with an electric field and one neutral scalar, can the same mass density, charge density and chemical potential occur at infinitely many different horizon areas? Earlier examples left open whether this required unbounded second derivatives of the scalar potential or Maxwell coefficient. Those derivatives matter because they enter the equations for small disturbances.
+
+We construct a single analytic action realising a prescribed sequence of charged planar horizon areas with a positive accumulation point. The potential, Maxwell coefficient and reciprocal all approach finite limits. Their first, second and third derivatives tend to zero at both ends of the real field line. Each state passes the homogeneous scalar energy test and has a positive definite local energy Hessian. Under the master equation and endpoint assumptions of Gravity 16 the same states exclude exponentially growing Fourier modes at every real wave number.
+
+The scalar slope varies with radius in a specific way. This removes the leading variation of the force and simultaneously reduces the leading scalar wave energy to a square. A smaller electric correction restores strict positivity. We give quantitative estimates for the reconstruction and retain the exact constraints during analytic approximation.
+
+\take{\textbf{What this rules out.}\quad Large second derivatives of the couplings are unnecessary for an infinite area list in this model. A particularly simple choice makes the Maxwell coefficient return to its vacuum value of one as the scalar escapes, while the area densities decrease to $5/12$ in boundary units.}
+
+\subsection*{Scope}
+The action is tailored to the list. Temperatures vary. The result depends on earlier research drafts and has no outside specialist review. We make no claim of nonlinear stability, global thermodynamic preference or direct observational applicability.
+
+\newpage
+\section{Model and result}\label{setup}
+Use unit AdS radius, $A_G=16\pi G_4$, two planar spatial coordinates and
+\[
+ I=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}\left[R_{\rm sc}-\tfrac12(\partial\phi)^2
+ -U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\D^4x .
+\]
+Set $\D s^2=b^{-2}[-f\D t^2+\D b^2/(q^2 f)+\D\mathbf x^2]$ and $A_t=C-1$. We fix electric flux $Q=1$, $C(0)=2$ and $C(h)=1$ at the first simple zero $h$ of $f$. Write $p=\phi_b$, $e=bp$, $u=e^2/4$, $R=b^3/q$, $K=1/Z$, $A=-\dot C$ and $\dot{\ }=b\partial_b$. The equations used in the inverse construction are
+\[
+ \dot q=uq,\qquad \dot f=-RC,\qquad C_b=-K/q,\qquad
+ U=-2q^2[(3-u)f+R(C+A/4)] .
+\]
+For $p>0$ these imply the scalar equation by differentiation (G15~\cite{g15}, Section 3). At zero use $q=f=1$ and $\phi=\alpha b+O(b^3)$ with fixed flat boundary sources. Take $U=-6-\phi^2+O(\phi^4)$, $Z=1+O(\phi^2)$ and dimension-one quantisation without cubic deformation.
+
+\take{\textbf{Construction theorem.}\quad Prescribe $1<L_1<L_2<\cdots\to L<\infty$. Put $h_\infty=(12L/5)^{1/3}$ and $\kappa=L/h_\infty$. One pair of even entire $U,Z$ gives regular exteriors with $p>0$ and
+\[
+ h_j^3=12L_j/5,\qquad H_j=h_j^{-2}\downarrow h_\infty^{-2}>0 .
+\]
+On $\R$, $-6L^2\le U\le-2$ and $Z,K$ are bounded above and away from zero. As $|\phi|\to\infty$,
+\[
+ U\to-6L^2,\qquad K\to\kappa,\qquad
+ U^{(r)},K^{(r)},Z^{(r)}\to0\quad(1\le r\le3).
+\]
+Every listed member has nonnegative constrained homogeneous scalar form and a positive definite energy Hessian in entropy and charge density. Assuming the physical mode reduction and endpoint hypotheses of G16~\cite{g16}, no ingoing source-free Fourier mode grows exponentially at any real spatial momentum.}
+
+In these units $A_G\varepsilon_{\rm mass}=4/3$, $A_G\rho_{\rm charge}=\mu=1$, $4\pi T_{\rm H}=h^2$ and $A_G s=4\pi H_j$ on the $j$th member. Additional solutions are allowed. For the example on the cover take $L=\sqrt{12/5}$ and $L_j=L-(L-1)2^{-j}$. Then $h_\infty=L$.
+
+G17~\cite{g17} bounds the potential and G19~\cite{g19} controls first derivatives. The latter shows why the two limiting constants must be related on an escaping ray. We keep that relation and change the scalar and electric profiles together.
+\input{profile}
+\input{root}
+\input{modes}
+\input{match}
+\input{context}
+\end{document}

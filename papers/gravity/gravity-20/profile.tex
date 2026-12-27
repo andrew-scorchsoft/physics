@@ -12,9 +12,9 @@ The second expression removes the singularity at $1$. For $0<k\ll1$ set $\delta=
  H=G^2+(2/3+\delta x)G,\label{target}\\
  J(x)&=N_k\exp\!\left(k\int_x^1 H(s)\,\D\log s\right),\qquad
  \int_0^1 J\,\D x=1,\nonumber\\
- C&=2-\int_0^x J\,\D s,\quad A=-\dot C=xJ,\quad K=qJ/h .\label{charge}
+ C&=2-\int_0^x J(s)\,\D s,\quad A=-\dot C=xJ,\quad K=qJ/h .\label{charge}
 \end{align}
-Here and below integrals of $J$ use the dummy argument of integration. The integral from zero defines a target. The actual profiles near zero use the old law. On $[0,1]$, $1\le G\le4/3$, $0<H\le4$, so $N_k=1+O(k)$ and $J\le x^{-4k}$. On the target,
+The integral from zero defines a target. The actual profiles near zero use the old law. On $[0,1]$, $1\le G\le4/3$, $0<H\le4$, so $N_k=1+O(k)$ and $J\le x^{-4k}$. On the target,
 \begin{equation}\label{logK}
  \dot A=(1-kH)A,\qquad (\log K)_\phi=-\tfrac12\sqrt k(2/3+\delta x),
  \qquad (\log K)_{\phi\phi}=-\delta x/(4G).
@@ -62,7 +62,7 @@ During the switch $J$ lies between positive constants since $k|\log x_1|$ is bou
 Use $F=1-f$ and $\lambda=h^3/q_h$. On the target
 \[
  q_h=q_1\exp\!\left(k\int_{x_1}^1G^2\,\D\log x\right)\to\bar q e^\tau,\qquad
- R=\lambda x^3\exp\!\left(k\int_x^1G^2\,\D\log s\right).
+ R=\lambda x^3\exp\!\left(k\int_x^1G(s)^2\,\D\log s\right).
 \]
 Indeed $G^2-1=O(x^3)$ at zero and $k\log(b_1/b_0)=o(1)$. Then $F(h)=\int_0^h RC\,\D\log b$ tends to $5h^3/(12\bar q e^\tau)$. The prefix costs $O(b_2^3)$ and the rest admits the integrable majorant $O(x^{3-2k})$. Choose $\tau$ endpoints strictly bracketing $\log(L_j/\bar q)$ inside $(0,\infty)$. Continuity gives an exact root $F(h)=1$, with $C(h)=1$, $f>0$ before $h$ and a simple zero there.
 
