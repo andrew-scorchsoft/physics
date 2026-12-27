@@ -187,7 +187,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
 | [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
-| [D54 · What is the leading weak-noise point rate with signed count weights?](DIRECTIONS.md#d54) 🌱 Ours | Not linked to one yet |
+| [D55 · What is the leading weak-noise point rate with signed count weights?](DIRECTIONS.md#d55) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

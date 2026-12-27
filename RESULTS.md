@@ -1490,5 +1490,5 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Separate ordinary vertices, visited marks and skipped marks in the Poisson differences. Keep the mean convolution signed and integrate the volume common to two causal intervals. Poisson mass comparison and Mecke convert the integrated estimate to point and ray bounds. Separate readers audited the argument and the integer certificates. Independent numerical quadrature checked the sums.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review.
-- **Used in:** [D48](DIRECTIONS.md#d48), [D54](DIRECTIONS.md#d54)
+- **Used in:** [D48](DIRECTIONS.md#d48), [D55](DIRECTIONS.md#d55)
 - **Source:** [G13](PAPERS.md#g13)
