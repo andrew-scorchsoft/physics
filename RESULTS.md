@@ -193,6 +193,36 @@ None of this says whether a result matters, or whether specialists already know 
 | [R198](#r198) | On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/reversal.md) |
 | [R199](#r199) | With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/equivalence.md) |
 | [R200](#r200) | For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/quantum.md) |
+| [R142](#r142) | In flat 3+1 dimensional spacetime one fixed pair of smooth compact pulses defeats every fixed nonzero exponentially count-decaying recursive rule. As Poisson density increases, the signed reading escapes intervals of every polynomial radius in probability, uniformly for null translations of at least four box widths. A direct massless link kernel recovers the continuum reading at fixed separation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/FIXED.md) |
+| [R143](#r143) | At fixed Poisson density the signed response of two bounded sampled windows under the R142 recursion beats every power of distance in probability on the event of a positive retarded gap. With no positive gap the response vanishes almost surely. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/RECURSIVE.md) |
+| [R144](#r144) | Assuming the signed point-rate limit in Gravity 13 v6, the log of one plus the absolute fixed-density detector reading divided by the square root of distance approaches the point rate times the square root of twice the largest positive sampled retarded gap, with zero for no gap. | 🔗 Conditional | 👀 Read only | [notes](explorations/finite-detectors/RATE.md) |
+| [R145](#r145) | For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/DIRECT.md) |
+| [R146](#r146) | With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/BOUNDS.md) |
+| [R147](#r147) | The G13 six-layer sampled inverse with the stated exact rational coefficients recovers the retarded wave in mean square on fixed smooth windows in flat 3+1 dimensions. With spacing ℓ, smearing h tending to zero and fixed duration D it suffices that Dℓ²/h³ ≤ c log(D/h) for a sufficiently small positive c. This includes h = (Dℓ²)^(1/3). | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/PROOF.md) |
+| [R148](#r148) | For the two D43 pulses the variance diverges if x = Dℓ²/h³ ≥ C log(D/h) eventually for sufficiently large C. At fixed h the transition between any two positive fixed variance levels has width of order one in x. For pure powers of ℓ in window units the mean-square boundary is exactly 2/3. | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/LOWER.md) |
+| [R149](#r149) | With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave. | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/ESCAPE.md) |
+| [R152](#r152) | For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/POINT.md) |
+| [R153](#r153) | For the fixed D43 pulses and G13 six-layer rule with h = ℓ^α in window units, every 2/3 < α < 1 gives escape in probability from intervals of any polynomial radius in density, uniformly in their centre. In particular a typical reading fails at α = 3/4 even though its mean tends to the correct wave. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/GEOMETRY.md) |
+| [R154](#r154) | The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/README.md) |
+| [R158](#r158) | For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R159](#r159) | In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R160](#r160) | Interpolate the six-layer weights between volume and count on one sample. The mean stays fixed. In the logarithmic band the centred readings scaled by the volume standard deviation converge as a curve to one Gaussian quadratic. The limiting count-to-volume standard deviation ratio lies between 5.23 and 5.46. At the volume tolerance crossing, 57.5–58.4% of samples pass only with volume in the limit. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R161](#r161) | The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R162](#r162) | At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R163](#r163) | Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R190](#r190) | On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R191](#r191) | At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R192](#r192) | In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R193](#r193) | For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R194](#r194) | Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R201](#r201) | For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R202](#r202) | For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R203](#r203) | A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R204](#r204) | Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R205](#r205) | At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R206](#r206) | At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R207](#r207) | For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R216](#r216) | For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/QUADRUPOLE.md) |
 
 ## Details
 
@@ -938,7 +968,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two simple local models can't both do badly. Correlated settings can reach the full entropy for many copies of a pure state (R60), so independence costs at least half. It answers T11-105 with a no.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The proof leans on a published recovery theorem that we didn't re-prove. The true limit may be lower than half.
-- **Used in:** [D23](DIRECTIONS.md#d23)
+- **Used in:** [D23](DIRECTIONS.md#d23), [D45](DIRECTIONS.md#d45)
 - **Source:** [notes](explorations/price-of-conspiracy)
 
 <a id="r77"></a>
@@ -1195,7 +1225,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
-- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31)
+- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
 <a id="r102"></a>
@@ -1302,7 +1332,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Prescribe a new charged tail after crossing the earlier field range. Correct all finite shooting equations after analytic approximation. A sum of small corrections preserves every match and both local tests in one limiting action.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The construction requires an unbounded field range, a potential unbounded below and temperature growing without bound. It leaves nonzero momenta open. A higher-entropy competitor at fixed mass and charge has a different chemical potential. No outside specialist review.
-- **Used in:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Used in:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
 - **Source:** [G15](PAPERS.md#g15)
 
 <a id="r122"></a>
@@ -1334,7 +1364,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
-- **Used in:** [D40](DIRECTIONS.md#d40)
+- **Used in:** [D40](DIRECTIONS.md#d40), [D43](DIRECTIONS.md#d43)
 - **Source:** [G13](PAPERS.md#g13)
 
 <a id="r107"></a>
@@ -1910,3 +1940,322 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics.
 - **Source:** [notes](explorations/horizon-information/quantum.md)
+
+<a id="r142"></a>
+### R142 · ✅ Proved
+
+**In flat 3+1 dimensional spacetime one fixed pair of smooth compact pulses defeats every fixed nonzero exponentially count-decaying recursive rule. As Poisson density increases, the signed reading escapes intervals of every polynomial radius in probability, uniformly for null translations of at least four box widths. A direct massless link kernel recovers the continuum reading at fixed separation.**
+
+- **Why:** Rank the two samples using different null directions. Only the two extreme points can see a switch near a transverse bend. The G13 point estimate makes many switch slopes large, even allowing the pulse to vanish smoothly at the boundary. See FIXED and UNIFORM.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses R124 and fixed coefficients in spacing units. The amplitude may be rescaled by factors with at most polynomial reciprocal. This result gives no useful onset density and no exclusion of changing smearing or quantum sums. AI review only.
+- **Used in:** [D49](DIRECTIONS.md#d49)
+- **Source:** [notes](explorations/finite-detectors/FIXED.md)
+
+<a id="r143"></a>
+### R143 · ✅ Proved
+
+**At fixed Poisson density the signed response of two bounded sampled windows under the R142 recursion beats every power of distance in probability on the event of a positive retarded gap. With no positive gap the response vanishes almost surely.**
+
+- **Why:** A transverse chain in the extreme pair's rest frame isolates its highest mixed coefficient. Every other endpoint is excluded at one of the two ends. The two-point insertion integral keeps the conditioning cost finite.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The delay and profiles are fixed. The probability of a connection can be less than one. This is a linear reading, not a median over an initial layer.
+- **Source:** [notes](explorations/finite-detectors/RECURSIVE.md)
+
+<a id="r144"></a>
+### R144 · 🔗 Conditional
+
+**Assuming the signed point-rate limit in Gravity 13 v6, the log of one plus the absolute fixed-density detector reading divided by the square root of distance approaches the point rate times the square root of twice the largest positive sampled retarded gap, with zero for no gap.**
+
+- **Why:** The insertion formula controls errors simultaneously for all pairs since the expected pair count stays bounded. The unique largest positive gap then dominates the signed sum.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on Theorem 13 at the commit pinned in RATE.md. The proxy is random. This argument does not give the rate in an increasing-density experiment.
+- **Source:** [notes](explorations/finite-detectors/RATE.md)
+
+<a id="r145"></a>
+### R145 · ✅ Proved
+
+**For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum.**
+
+- **Why:** Forcing a link changes few other links. Bound the effects of common endpoints, blocking and overlapping empty intervals separately. Thinning interpolation gives a total variation estimate against the current mean measure.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A single flat Poisson spacetime with the full intervening intervals. A worldline source changes the problem. Two quadratures test the mean only. Earlier authors predicted signal loss and obtained the shell factor for a single observer.
+- **Used in:** [D49](DIRECTIONS.md#d49)
+- **Source:** [notes](explorations/finite-detectors/DIRECT.md)
+
+<a id="r146"></a>
+### R146 · ✅ Proved
+
+**With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive.**
+
+- **Why:** The relative entropy comparison pays for changing the distribution of an advance setting on the target side. A separate local table that always returns answers gives the conditional bound. Joint convexity extends both inequalities to mixed states.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The state is independent of the settings, measurements are local and all trials count. The bounds are necessary and need not be sharp. The synthetic tests do not compute entanglement of formation.
+- **Used in:** [D50](DIRECTIONS.md#d50)
+- **Source:** [notes](explorations/bell-settings/BOUNDS.md)
+
+<a id="r147"></a>
+### R147 · ✅ Proved
+
+**The G13 six-layer sampled inverse with the stated exact rational coefficients recovers the retarded wave in mean square on fixed smooth windows in flat 3+1 dimensions. With spacing ℓ, smearing h tending to zero and fixed duration D it suffices that Dℓ²/h³ ≤ c log(D/h) for a sufficiently small positive c. This includes h = (Dℓ²)^(1/3).**
+
+- **Why:** MEAN certifies the mean and its tail. PROOF sums the Poisson differences over all orders, with a signed angular integral inside the inverse and an overlap bound at the detector. KERNEL gives simultaneous convergence for bounded smooth test classes and an almost sure version on geometric sequences.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only AI readers checked the analytic estimates. The interval certificate and the finite contact tests are rerunnable. This is weak convergence on smooth probes, with no estimate of practical onset or pointwise recovery.
+- **Used in:** [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52)
+- **Source:** [notes](explorations/smearing-limit/PROOF.md)
+
+<a id="r148"></a>
+### R148 · ✅ Proved
+
+**For the two D43 pulses the variance diverges if x = Dℓ²/h³ ≥ C log(D/h) eventually for sufficiently large C. At fixed h the transition between any two positive fixed variance levels has width of order one in x. For pure powers of ℓ in window units the mean-square boundary is exactly 2/3.**
+
+- **Why:** Use about log(D/h) inserted points with alternating directions. Placing the first and last near time faces controls paths that bypass either one. The signed contribution survives all subdivisions. TRANSITION uses log convexity of the exact variance series and R147 to control the width.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No leading constant for the transition location. A divergent second moment can be carried by rare samples. AI review only.
+- **Used in:** [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
+- **Source:** [notes](explorations/smearing-limit/LOWER.md)
+
+<a id="r149"></a>
+### R149 · ✅ Proved
+
+**With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave.**
+
+- **Why:** Track the loss of ε⁴ in the G13 v4 four-edge argument, then use a sequence of alternating bends directly between two extreme sampled endpoints. The full mixed coefficient forces both endpoints despite summing over both windows.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only a sufficient range for typical escape. R153 covers the remaining probability interval 2/3 < α < 79/80. The construction is asymptotic and depends on G13 Appendix F. AI review only.
+- **Used in:** [D51](DIRECTIONS.md#d51)
+- **Source:** [notes](explorations/smearing-limit/ESCAPE.md)
+
+<a id="r152"></a>
+### R152 · ✅ Proved
+
+**For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works.**
+
+- **Why:** COUNTS compares all orders of the actual inverse with a predictable stochastic integral on the same Poisson process. POINT shows that its conditional variance concentrates. The comparison and the variance estimates are integrated over spacetime.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The law is averaged over a stated range of displacements. The conclusion does not establish a Gaussian detector or a pointwise limit for every fixed displacement. The mathematical arguments have only AI review.
+- **Used in:** [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
+- **Source:** [notes](explorations/typical-smearing/POINT.md)
+
+<a id="r153"></a>
+### R153 · ✅ Proved
+
+**For the fixed D43 pulses and G13 six-layer rule with h = ℓ^α in window units, every 2/3 < α < 1 gives escape in probability from intervals of any polynomial radius in density, uniformly in their centre. In particular a typical reading fails at α = 3/4 even though its mean tends to the correct wave.**
+
+- **Why:** Expose positions before hidden presence bits. The random point pair in R152 supplies a large contribution between two pairs of near-null empty links. Estimate every path that skips either central mark before selecting a group. Control the signed detector by anti-concentration.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The growth bound is asymptotic for a fixed separation and specific smooth pulses. It does not give a practical onset density. AI review only.
+- **Source:** [notes](explorations/typical-smearing/GEOMETRY.md)
+
+<a id="r154"></a>
+### R154 · ✅ Proved
+
+**The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T.**
+
+- **Why:** Use six switches near the logarithmic scale, including two inside the windows. A short evolution controls the fields arriving at the outside switches. The degree-six coefficient survives count changes and interference from other groups. Combine with the four-switch estimates and R149.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The constants in the sufficient conditions differ. The proof does not decide whether the variance and probability thresholds coincide to leading constant, or imply a physical observation. AI review only.
+- **Used in:** [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
+- **Source:** [notes](explorations/typical-smearing/README.md)
+
+<a id="r158"></a>
+### R158 · ✅ Proved
+
+**For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*).**
+
+- **Why:** Retain the signed changes of counts on both ends. Low frequencies of the tilted pulses determine their norms, and a projected renewal density determines their transverse overlap.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One linear inverse on one pulse family. R160 now encloses the integral in K. The remainder is asymptotic. The spectral estimate is computer-assisted. AI review only.
+- **Used in:** [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r159"></a>
+### R159 · ✅ Proved
+
+**In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery.**
+
+- **Why:** Estimate weighted squares of the causal integrals on one Poisson process to prove concentration of the conditional variance. Transfer to the full reading by the all-order estimate. R154 supplies escape far above the band.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The Gaussian assertion is local to the stated band. This is convergence in probability over sprinklings, with no assertion about almost sure convergence along a coupled refinement or a real-world observation. AI review only.
+- **Used in:** [D58](DIRECTIONS.md#d58)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r160"></a>
+### R160 · ✅ Proved
+
+**Interpolate the six-layer weights between volume and count on one sample. The mean stays fixed. In the logarithmic band the centred readings scaled by the volume standard deviation converge as a curve to one Gaussian quadratic. The limiting count-to-volume standard deviation ratio lies between 5.23 and 5.46. At the volume tolerance crossing, 57.5–58.4% of samples pass only with volume in the limit.**
+
+- **Why:** A changed edge contributes the interpolation factor once. The two ends give the square of a mixed inner product in the covariance. A spectral calculation encloses both inner products. Real-space integration checks the result independently.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Computer-assisted. True volume requires the embedding. The variance floor covers mean-preserving linear combinations in this family. No finite-density accuracy claim or observation. AI review only.
+- **Used in:** [D61](DIRECTIONS.md#d61)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r161"></a>
+### R161 · ✅ Proved
+
+**The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample.**
+
+- **Why:** Boost to the longest proper separation. A quadratic tip localises on the same spatial scale as propagation. The two curvature matrices enter through a Gaussian overlap in three dimensions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pulse averages differ. This result covers the logarithmic band and positive curvature at the tips. Strict convexity alone is insufficient for the proof. AI review only.
+- **Used in:** [D62](DIRECTIONS.md#d62)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r162"></a>
+### R162 · ✅ Proved
+
+**At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points.**
+
+- **Why:** Concavity of the face cost bounds the error of the first inversion step over whole ranges. Validated integration and a lower volume sum give the resource bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** These are constraints on two approximations, with no lower bound for alternative algorithms or location of the actual finite crossing. Computer-assisted. AI review only.
+- **Used in:** [D61](DIRECTIONS.md#d61), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r163"></a>
+### R163 · ✅ Proved
+
+**Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient.**
+
+- **Why:** Two independent simplex laws condition the steps. A Bessel sum mixes their number. A Hankel norm controls the mean radial cost and monotonicity bounds simultaneous success.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Computer-assisted. The estimate is for the projected central kernel. The original signed ends and the error of the reduction must still be included for a finite-density guarantee. AI review only.
+- **Used in:** [D61](DIRECTIONS.md#d61), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r190"></a>
+### R190 · ✅ Proved
+
+**On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean.**
+
+- **Why:** For the volume inverse bound the exact ordered variance by radial convolutions. For counts retain disjoint realisations with two endpoints and an antichain in their diamond. Enclose both integrals by interval arithmetic.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A small finite square outside the transition. The bound is one-sided and does not estimate the ratio closely. AI review only.
+- **Used in:** [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r191"></a>
+### R191 · ✅ Proved
+
+**At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here.**
+
+- **Why:** Monotonicity in the variance series reduces the problem to ε = 1. Weighted chain sums bound the second moment including both window occupancies and the point counts on each edge.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Absolute normalisation only. It need not be small relative to the signal. The location of the crossing at larger T remains open. Computer-assisted, with AI review only.
+- **Used in:** [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r192"></a>
+### R192 · 🔢 Numerical
+
+**In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274.**
+
+- **Why:** The predeclared test used one Poisson process per pair of readings, with full chain recursion. The 9,060,352 configurations include repeats and an initially outlying check. A new run reproduced all saved blocks.
+- **Weak point:** Magnitude is not an accuracy score. The ratio estimates are sensitive to rare configurations. This is a simulation outside the logarithmic band, with no observation of a physical signal or of the angular effect.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r193"></a>
+### R193 · ✅ Proved
+
+**For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4).**
+
+- **Why:** When the tilted pulse is broader than the central displacement, select three independent spatial columns to control endpoint errors relative to the small overlap. The remaining integral gives the crossover.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** These two relative angles generally have different continuum signals. The example concerns asymptotic schedules and finite-order tips. AI review only.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r194"></a>
+### R194 · ✅ Proved
+
+**Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval.**
+
+- **Why:** Distinct fixed orientations decorrelate. The mixed signed covariance at intermediate separation is asymptotic in correlation units to Cₐ/(rθ). Summing it gives the logarithm, the finite-grid correction and the crossing shift. Group projection gives exact minimum variance in the linear class at every density.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only.
+- **Used in:** [D71](DIRECTIONS.md#d71), [D73](DIRECTIONS.md#d73), [D77](DIRECTIONS.md#d77)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r201"></a>
+### R201 · 🔢 Numerical
+
+**For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run.**
+
+- **Why:** Matched draws reuse the full inverse. A nested comparison attributes 98% of the measured sixteen-angle gain to the perpendicular pair. A box repeat, 576 reference readings and block replays check the 6,864,896 draws including repeats.
+- **Weak point:** Unseen tails could affect variance. The bounded score weights nonzero draws equally. At equal cost against fresh draws two changed sides of break-even across runs and eight lost. These densities are far from the transition.
+- **Used in:** [D77](DIRECTIONS.md#d77)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r202"></a>
+### R202 · ✅ Proved
+
+**For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015.**
+
+- **Why:** An alternating sequence of long near-null steps gives a lower bound on one ordered variance term. Factoring runs between visits controls cancellation for arbitrary length. Norm bounds for all orders give the other side.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Wide interval. Neither the first T admitting a crossing nor the crossing at T = 100 is known. Uses the earlier ordered expansion and rate enclosure. AI review only.
+- **Used in:** [D77](DIRECTIONS.md#d77)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r203"></a>
+### R203 · ✅ Proved
+
+**A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm.**
+
+- **Why:** The gain vanishes to second order after subtracting the baseline. The two weighted receiver factors change the long-angle decay of the correlation from inverse first power to inverse fifth power. A ball calculation excludes zero response.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only.
+- **Used in:** [D78](DIRECTIONS.md#d78), [D80](DIRECTIONS.md#d80)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r204"></a>
+### R204 · ✅ Proved
+
+**Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing.**
+
+- **Why:** Recompensate the last integral, control its mixed drift and use a change of intensity on the ordered remainder. An auxiliary density comparison gives an absolute mean shift Oη(L^(−1+η)) for every η > 0.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only.
+- **Used in:** [D78](DIRECTIONS.md#d78), [D80](DIRECTIONS.md#d80)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r205"></a>
+### R205 · 🔢 Numerical
+
+**At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving.**
+
+- **Why:** A bounded estimator inserts one or two endpoint pairs and sometimes two positive paths. The signed solver still counts all paths. An analytic cutoff allowance and product tests applied to 32 million fresh draws include rare amplitudes. Recompilation reproduced all blocks.
+- **Weak point:** Sampling inference under independent draws and exact arithmetic. Computational checks do not enclose floating-point error or protect against generator defects. This is one finite geometry away from the logarithmic band.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r206"></a>
+### R206 · ✅ Proved
+
+**At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts.**
+
+- **Why:** A polynomial bounds the surviving Fourier modes. Conditional last-vertex moments and a tail bound control the signed response, and a restricted event bounds the single variance below. Together with R205 even the best deterministic unit-mass angular average misses 10% at 99% confidence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The incremental bound is deterministic and computer assisted. The absolute percentage saving still uses R205. The result concerns deterministic linear weights and a specific density. AI review only.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r207"></a>
+### R207 · ✅ Proved
+
+**For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4).**
+
+- **Why:** Couple the two point sets, compare their damped resolvents and sum the differences of all ordered operations. The first two radial cancellations control the mean. The constant-density comparison follows by exact rescaling.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only.
+- **Used in:** [D80](DIRECTIONS.md#d80)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r216"></a>
+### R216 · ✅ Proved
+
+**For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged.**
+
+- **Why:** The zero-frequency parts of the diamond and vertex changes cancel exactly. A weighted sum over orders and a shared Poisson coupling control the complete signed reading.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X.
+- **Source:** [notes](explorations/detector-threshold/QUADRUPOLE.md)

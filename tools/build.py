@@ -100,6 +100,10 @@ def page_directions():
     o = [NOTE.format("directions") + "# Questions our own work raised\n", "Good papers end by saying what they leave open. These are the questions that came up while we did our own work. Anyone is welcome to take one.\n",
          f"> [!NOTE]\n> {problems.OURS} **means the question came from us, not from a published paper.** So there's less reason to think anyone else is waiting for the answer. The problems that physicists name themselves are in [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md).\n",
          "Scores are judgement calls, so argue with them. **Not yet** means no separate agent has scored it.\n",
+         "## Next to explore\n",
+         "These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.\n",
+         "\n".join(f'- [{d["id"]} · {d["title"]}](#{d["id"].lower()})' for d in rank if d["status"] == "next") + "\n",
+         "## All candidates\n",
          direction_rows(), "\n## How scoring works\n", "Each question gets 1 to 5. Importance counts twice, so the maximum is 35.\n",
          "| Question | 1 | 3 | 5 |", "| --- | --- | --- | --- |",
          "| **Importance:** if it works, who cares? | A footnote | Specialists | People across physics |",
@@ -126,7 +130,7 @@ def page_directions():
 
 def page_map():
     short = {"ORIGINAL": "2024 experiment", "DS09": "v9 entanglement field", "DS10": "v10 audit", "DS11": "v11 sky tests", "DS12": "v12 quantum model", "G01": "Spheres and gravity", "G02": "Energy of a signal",
-             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "G09": "Finite shear readings", "G10": "Every sound limit", "G11": "Gas clouds", "G12": "Horizon entropy from shear", "G13": "Noise on causal sets", "G14": "Noisy shear", "G15": "Infinite area list", "G16": "All wavelengths", "G17": "Bounded potential", "G18": "Finite Bethe correction", "G19": "Bounded forces", "G20": "Vanishing derivatives", "G22": "Identical response", "F01": "Price of a conspiracy", "F02": "Independent settings"}
+             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "G09": "Finite shear readings", "G10": "Every sound limit", "G11": "Gas clouds", "G12": "Horizon entropy from shear", "G13": "Noise on causal sets", "G14": "Noisy shear", "G15": "Infinite area list", "G16": "All wavelengths", "G17": "Bounded potential", "G18": "Finite Bethe correction", "G19": "Bounded forces", "G20": "Vanishing derivatives", "G21": "Wave detection threshold", "G22": "Identical response", "F01": "Price of a conspiracy", "F02": "Independent settings"}
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity"), ("foundations", "Quantum foundations")):

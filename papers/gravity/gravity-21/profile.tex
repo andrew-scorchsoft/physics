@@ -1,0 +1,148 @@
+\section{The two smooth windows}\label{sec:profile}
+
+The tilt concentrates the source near two intersecting faces. We show that
+the field still varies slowly over one step and that the count changes leave
+a nonzero response. With $C_0=1/(\kappa\lambda_*^2)$, for every transverse
+multi-index $|\alpha|\le2$ we shall prove
+\begin{equation}\label{eq:profile}
+ \big\|(T\partial_{z_\perp})^\alpha
+ [A(z,z+y)-C_0J_*(z)\chi_L(y)]\big\|_{L^2(d^4z\,d^4y)}
+ =o(L\|J_*\|_2).
+\end{equation}
+The derivative holds $y$ fixed. Reflection about the midpoint gives the same
+estimate for $B(q,q-y)$ with $W_*(q)$. All norms here use the full space.
+
+\subsection{The signed response to a constant field}
+
+Fix $s=y^2>0$, $u=y^0/L>0$ and the spatial direction of $y$. For $Lu>\sqrt s$
+let $U_L$ take $Y=(\sqrt s,\mathbf0)$ to $y$ by a boost along axis one
+followed by a rotation. Write $a^\pm=a^0\pm a^1$. For $a\succ0$,
+\[
+ h_L(a)=\frac{(U_La)^0}{L}
+ =\frac{ua^0+\sqrt{u^2-s/L^2}\,a^1}{\sqrt s}
+ \longrightarrow h(a)=\frac{u}{\sqrt s}a^+,\qquad h_L(a)\ge h(a)/2 .
+\]
+Split the changed edge at the mark into displacements $U_La$ and $U_Lb$.
+Its later portion and the propagation through $U_L(Y-b)$ contribute a
+combined damping factor $e^{-\lambda_L u}$. As $U_L$ preserves volume, the
+\pt{COUNTS}{two count terms in \S2 of the operator estimates} give
+\begin{equation}\label{eq:restprofile}
+ \begin{aligned}
+ Q_{L,\xi}(b)&=\int_{a\succ0}e^{-\lambda_Lh_L(a)-i\xi\cdot U_La}
+                        k'(V(a+b))\,d^4a,\\
+ \chi_{L,\xi}(y)&=e^{-\lambda_Lu}\left[r(\sqrt s)+Q_{L,\xi}(Y)
+ +\int_{0\prec b\prec Y} r\big(\sqrt{(Y-b)^2}\big)Q_{L,\xi}(b)\,d^4b\right].
+ \end{aligned}
+\end{equation}
+Define $\chi_\infty(u,s)$ by using $\lambda_*,h,0$ for $\lambda_L,h_L,\xi$
+in \eqref{eq:restprofile}. The phase uses the Euclidean product, so it
+vanishes in the limit $L|\xi|\to0$ since $\|U_L\|\le2Lu/\sqrt s$.
+
+Write $\langle\cdot,\cdot\rangle$ for the Minkowski product.
+Since $|k'(V(a+b))|\lesssim e^{-c(a+b)^2}$ for future $a,b$, the absolute
+integrand in $Q_{L,\xi}$ is bounded by $C\exp(-ca^2-\langle P_b,a\rangle)$,
+where $P_b=2cb+c'(u/\sqrt s)(1,-1,0,0)$ for some $c,c'>0$.
+In the rest frame of $P_b$ the radial measure at time $t$ is at most
+$2\pi t\,d(a^2)$. Integration thus costs at most
+\[
+ C\int_0^\infty t e^{-t\sqrt{P_b^2}}\,dt
+ \lesssim \frac{1}{b^2+(u/\sqrt s)b^+}\le\frac{\sqrt s}{u b^+}.
+\]
+This integrates over the diamond since $0<b^\pm<\sqrt s$ and the transverse
+area is at most $\pi b^+b^-$. As $r$ is bounded, dominated convergence gives
+$\chi_{L,\xi}(y)\to\chi_\infty(u,s)$ for $L|\xi|\to0$.
+Both count terms inside the brackets are $O(1/u)$ on compact
+positive $s$-intervals. By continuity and the moment in \eqref{eq:mean},
+$|r(\sqrt s)|$ stays above a positive constant on some such interval.
+Hence $\chi_\infty$ is nonzero there for all sufficiently large $u$.
+
+Now $L^{-2}d^4y=\tfrac12\sqrt{(u^2-s/L^2)_+}\,du\,ds\,d\omega$ on extending
+by zero, with $d\omega$ solid angle. The square of the bound in
+\eqref{eq:env} is integrable against $u\,du\,ds$
+since $\int_0^\infty\min(u^{-2},s^{-2})\,ds=2/u$. Thus
+\begin{equation}\label{eq:mass}
+ m=\lim_{L\to\infty}L^{-2}\|\chi_L\|_2^2
+ =2\pi\int_0^\infty\!\int_0^\infty u\,\chi_\infty(u,s)^2\,ds\,du
+ \in(0,\infty).
+\end{equation}
+The same bound gives exponential tails in $u$ for this mass,
+$\sup_\xi\|\chi_{L,\xi}\|_2=O(L)$ and, by dominated convergence,
+$\|\chi_{L,\xi}-\chi_L\|_2=o(L)$ whenever $L|\xi|\to0$.
+
+\subsection{The two longitudinal faces}
+
+Let $d_0,d_1$ be inward distances in laboratory window units from the early
+time face and the right spatial face. Then
+$z_\parallel=TG(d_0+V_b d_1,-d_1-V_b d_0)$, with absolute Jacobian $T^2$.
+Set $(a_{0,L},a_{1,L})=\lambda_L G(1,V_b)$,
+$f_a(d)=\phi(d)e^{-aXd}$ and $p(\zeta)=\prod_{j=2,3}\phi(\zeta_j+1/2)$.
+The pulse separates as
+\[
+ J_*(z)=j_L(z_\parallel)p(z_\perp/T),\qquad
+ j_L=f_{a_{0,L}}(d_0)f_{a_{1,L}}(d_1),\qquad I(a,X)=\int_0^1 f_a^2\,dd .
+\]
+The longitudinal squared mass and the full norm therefore satisfy
+\begin{equation}\label{eq:faces}
+ M_L=\int j_L^2\,d^2z_\parallel=T^2I(a_{0,L},X)I(a_{1,L},X),
+ \qquad \|J_*\|_2^2=T^2 M_L\int_{\mathbb R^2}p^2 .
+\end{equation}
+Using $a_i$ for $a_{i,L}$ in \eqref{eq:faces} costs a relative $o(1)$ since
+$X|\lambda_L-\lambda_*|=o(1)$. The saddle is the one for the lognormal
+Laplace transform \cite{saddle}. Keeping the second face factor $1-d$ in
+the calculation, we obtain uniformly for $a$ in compact positive intervals
+\begin{equation}\label{eq:saddle}
+ I(a,X)\sim\sqrt{\frac{\pi}{2(1+w)}}\,e^{-2w^2-5w},
+ \qquad w e^w=aX/2,\quad w>0 .
+\end{equation}
+Indeed, substitute $d=e^{-x}$, $x=w+y$. After extracting $e^{-2w^2-5w}$
+the integrand for $y>-w$, including the Jacobian, is
+\[
+ e^{-y-2y^2-4w(e^{-y}-1+y)-\Delta(w+y)},\qquad
+ \Delta(x)=2[(x-\log(1-e^{-x}))^2-x^2]\ge0 .
+\]
+At fixed $\eta=2\sqrt{1+w}\,y$ it tends to $e^{-\eta^2/2}$ as
+$\Delta(x)\to0$ at infinity. Since
+$e^{-y}-1+y\gtrsim\min(y^2,|y|)$, it is bounded by
+$C e^{-c\min(\eta^2,|\eta|)}$ even after multiplication by $(1+|y|)e^{2|y|}$,
+using $e^{-2y^2}$ to absorb the extra factors. Integration proves
+\eqref{eq:saddle}. Under $f_a^2\,dd/I(a,X)$ we have $d/e^{-w}\to1$ in probability.
+Since $Te^{-w}=2Lw/a$ and $w=\log X-\log\log X+O(1)$, we get
+$|z_\parallel|=O(L\log X)$ with probability tending to one under
+$j_L^2\,d^2z_\parallel/M_L$. Beyond $LX^\delta$ for fixed $\delta>0$ the tilt
+costs $e^{-cX^\delta}$, so the mass fraction decays faster than any power of
+$X^{-1}$. The receiver obeys the reflected bounds relative to $(DT,0)$.
+
+\subsection{Frequencies of the tilted pulse}
+
+Write $f_a=e^{-H}$ inside the interval. Flatness gives
+$\int |f_a'|^2=\tfrac12\int H''f_a^2$ by parts. For $d\le1/2$,
+$|H''|\lesssim(1+x)e^{2x}$ with $x=-\log d$. The other half contributes
+$O(e^{-aX})$ since the untilted product is integrable. The weighted bound
+above gives $\|f_a'\|_2^2/I(a,X)\lesssim(1+w)e^{2w}=O(X^2/\log X)$.
+For $G_\alpha=(T\partial_{z_\perp})^\alpha J_*$ the fixed boost and smooth
+$p$ now give
+\[
+ \|G_\alpha\|_2\lesssim\|J_*\|_2,\qquad
+ L\|\nabla G_\alpha\|_2\lesssim[(\log X)^{-1/2}+X^{-1}]\|J_*\|_2 .
+\]
+The gradient includes time. By Plancherel the squared Fourier mass outside
+$L|\xi|\le(\log X)^{-1/4}$ is $o(\|J_*\|_2^2)$.
+
+The multiplier $b_L(\xi)=L^{-2}(1+\widehat{\RR}(\xi))$ taking $J_*$ to $h_J$
+satisfies
+\[
+ b_L(0)\longrightarrow \frac{4\pi}{\lambda_*^2}\int_0^\infty \tau r(\tau)\,d\tau=C_0,
+ \qquad |b_L(\xi)-b_L(0)|\lesssim\min(1,L|\xi|).
+\]
+Indeed, use the radial measure $4\pi\tau\sqrt{t^2-\tau^2}\,d\tau\,dt$ for
+$t>\tau$, set $t=Lu$ and apply the \sm{MEAN}{absolute moment and normalisation
+in \S3 of the spectral supplement}. On the cone,
+$|e^{-i\xi\cdot y}-1|\lesssim\min(1,t|\xi|)$ and an extra factor $t/L$
+is integrable by the same exponential damping.
+
+By \eqref{eq:mult}, $\widehat A_y(\xi)=\widehat J_*(\xi)b_L(\xi)\chi_{L,\xi}(y)$.
+The norm
+$\|b_L(\xi)\chi_{L,\xi}-C_0\chi_L\|_2$ is $O(L)$ everywhere and $o(L)$
+uniformly inside the indicated band by the sequential limit after
+\eqref{eq:mass}. Multiplying by $\widehat G_\alpha$ and applying Plancherel
+proves \eqref{eq:profile}.
