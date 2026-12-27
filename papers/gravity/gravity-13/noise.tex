@@ -10,7 +10,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Discrete spacetime}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 13}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 3\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 4\quad\textperiodcentered\quad AI-assisted manuscript}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
 \setlength{\emergencystretch}{1.6em}
@@ -36,7 +36,7 @@
 \newcommand{\re}{\operatorname{Re}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V4 / \quad DECEMBER 2026}
 
 \vspace{8mm}
 {\sffamily\bfseries\fontsize{27}{32}\selectfont\color{ink}Why noise blows up on a\\random spacetime, and how to stop it\par}
@@ -45,15 +45,15 @@
 \vspace{4mm}
 {\large Andrew Ward\par}
 \vspace{4mm}
-\textbf{In plain words.} Some physicists suspect that space and time are made of separate points, scattered at random, like raindrops on a pavement. A wave crossing such a spacetime is jostled a little by the scatter. We ask whether the jostling stays small. For a wide class of rules it doesn't: averaged over all the ways the points could fall, it grows exponentially, however gentle it is at first. The cause is relativity itself. A random scatter that looks the same to every observer gives the noise unlimited places to get in. There is a way out, at least for a free wave with mass: build the mass into the rule from the start, instead of adding it one collision at a time. In one space dimension that gives exactly the right average. In three it's only approximate.
+\textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Each step jostles the wave a little. Could a handful of extreme cases account for all the growth in the mean square? In four dimensions, for the smeared rules we study, even the median size of the response to a point source eventually beats every fixed power of time.
 
-\textbf{1. For a wide class of rules, noise always wins if the field steps forward.} Take a linear field on a Poisson sprinkling of flat spacetime, in any dimension $D\ge2$, with each value computed from earlier ones. Let the weights depend only on the causal order in between, and be bounded functions of the number of elements in between, or die off exponentially with the longest chain in between, or be a sum of the two. If their average isn't identically zero, the variance of the response to a unit point source grows at least exponentially in proper time. Corollary~3 extends this to compact sources. \lab{PROVED}
+\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions we also bound the probability of a small response for non-zero, exponentially decaying count weights. See Section~8. \lab{PROVED} The typical exponential rate remains open.
 
 \textbf{2. The average doesn't tell you.} In $1+1$ dimensions we give two fields of mass $m$ with exactly the same average. In one, the mass is built into a bounded kernel, and the mean square dies away. In the other it's added by repeated insertion, and the mean square grows. Its rate is close to $m^3/4\rho$ when $m^2$ is much smaller than the density of points, $\rho$. \lab{PROVED}
 
 \textbf{3. Escape is rare, and we can say when.} Suppose the response is a power series in one such weight, the weight isn't zero when nothing lies between, and the series has a non-zero radius of convergence. If that radius is infinite, the noise stays below every exponential. If it's finite, the noise outgrows some exponential, again and again. So for a wide class of quiet kernels, adding a uniform mass by insertion spoils them at every value of the mass, with at most one exception. \lab{PROVED}
 
-\tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. \textbf{No specialist has checked any of it.} The growth isn't our discovery: Gupta~\cite{gupta} and Kaneko~\cite{kaneko} saw fields grow in simulations in September and October 2026, and Kaneko asked for the reason. Everything here is for flat spacetime, a classical field, and moments over sprinklings. Typical behaviour remains open. It's a specialist result about which field rules to avoid, not evidence for or against discrete spacetime.}
+\tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. \textbf{No specialist has checked any of it.} The growth isn't our discovery: Gupta~\cite{gupta} and Kaneko~\cite{kaneko} saw fields grow in simulations in September and October 2026, and Kaneko asked for the reason. The results concern classical fields in flat spacetime. The typical bound concerns a single observation point. Kaneko measured a different signal.}
 
 \newpage
 \section{Who asked, and what we add}
@@ -82,6 +82,7 @@ The method isn't ours either. For the wave equation in $1+1$ dimensions with noi
 \item A proof of growth for every $D\ge2$ and a wide class of weights that depend on order alone (Theorem~2). The main step is that noise in the \emph{counts} of elements can't cancel noise in their \emph{positions}, because the steps on either side of an element can be boosted apart.
 \item A lower bound on how fast it grows for smeared operators in $D=4$, in the limit of weak noise (Theorem~4), and the exact rate, in mean square, when true volumes replace counts (Proposition~B4).
 \item An exact pair of fields with the same average and opposite behaviour (Theorem~1), and a test for which functions of a weight are safe (Theorems 6 to 8).
+\item A bound on the chance of a small field in four dimensions, even for weights of changing sign (Theorem~10). It applies to every fixed smearing in (4).
 \end{enumerate}
 We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
 
@@ -158,11 +159,11 @@ Step 3 is the only place where the strength of the noise could matter, and it do
 \sub{Smooth sources}
 A point source is an idealisation. The result doesn't depend on it.
 
-\thm{Corollary 3.} \lab{PROVED} \emph{Let $U$ be as in Theorem~2. Let $J$ be bounded, with compact support, and non-zero on a set of positive volume, and let $J$ act on every element in its support. Then for each point $y_0$ and each future-pointing timelike unit vector $\hat n$, $\operatorname{Var}\phi(y_0+\tau\hat n)\ge Ce^{\sigma\tau}$ for large $\tau$. Here $\sigma$ doesn't depend on $J$, and also works in Theorem~2.}
+\thm{Corollary 3.} \lab{PROVED} \emph{Let $U$ be as in Theorem~2. Let $J$ be bounded and measurable, with compact support, and non-zero on a set of positive volume, and let $J$ act on every element in its support. Then for each point $y_0$ and each future-pointing timelike unit vector $\hat n$, $\operatorname{Var}\phi(y_0+\tau\hat n)\ge Ce^{\sigma\tau}$ for large $\tau$. Here $\sigma$ doesn't depend on $J$, and also works in Theorem~2.}
 
 \sub{What it doesn't say}
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item \textbf{Variance and mean square describe an ensemble.} In our runs typical values grow too, but more slowly. In the 2D pair at $\tau=40$, the root mean square of $G$ is 12.6 and the median size is 5.0. That typical values must grow is not proved.
+\item \textbf{Variance and mean square describe an ensemble.} In our runs typical values grow too, but more slowly. In the 2D pair at $\tau=40$, the root mean square of $G$ is 12.6 and the median size is 5.0. Section~8 treats typical values for a narrower class in four dimensions. The question for this 2D example remains open.
 \item \textbf{It gives no useful size for $\sigma$.} The constants in the proof are far from the truth.
 \item \textbf{Rules outside the class aren't covered.} These include weights that depend on more than the interval between $y$ and $x$, or that fall slowly without being functions of the count.
 \end{itemize}
@@ -287,12 +288,36 @@ In fact there's evidence the other way. A bound state never leaves the well, so 
 \end{itemize}
 So with a force that binds, even a mass that's built in doesn't seem to keep the noise bounded.
 
+\section{Can rare samples explain the growth?}
+A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. The next result rules out even polynomially bounded typical magnitudes for a class of four-dimensional rules. Rare samples could still explain the exponential \emph{rate} of the mean square.
+
+\thm{Theorem 10 (a point source).} \lab{PROVED} \emph{Fix $D=4$, a Poisson density $\rho>0$ and units of time and field. Use rule~(\ref{rule}) with real weights depending only on the interval count, $U\not\equiv0$ and $|U(j)|\le Bq^j$ for $B\ge1$, $0<q<1$. Insert a unit source at 0 and observe at $x=(T,\mathbf0)$. Write $F_T=\phi(x)$. For all sufficiently large $T$ and all $L\ge0$,}
+\begin{align}
+ \sup_{a\in\mathbb R}\Pr\{|F_T-a|\le L\}&\le C(1+L)T^{-2/3},\label{small}\\
+ \sup_{a\in\mathbb R}\Pr\{|F_T-a|\le \exp(0.1\,T^{1/100}\log T)\}
+ &\le C T^{-1/200}.\label{serial}
+\end{align}
+The constants can depend on the rule and density. The first estimate is better for a fixed interval. The second allows the interval to grow faster than any power. Its exponents come from one choice of geometry and give no practical onset time. The centre can even be the ensemble mean.
+
+For (4) with fixed $0<\eps<1$ the weight is a polynomial times $(1-\eps)^j$, so take $q=1-\eps/2$ and increase $B$. At the first non-zero layer $k$, $U_\eps(k)=\eps^{k+1} b_k$. The finite sequence at $\eps=1$ qualifies too. We take the late-time limit at fixed parameters.
+
+\thm{Corollary 11 (a sampled source).} \lab{PROVED} \emph{Use the weights of Theorem~10 and the source and ray of Corollary~3. Write $A=\{J\ne0\}$ and measure proper time $t$ along the ray. For any $0\le L(t)\le\exp(0.09\,t^{1/100}\log t)$ at large times,}
+\[
+ \lim_{t\to\infty}\Pr\{|\phi(y_0+t\hat n)|\le L(t)\}=e^{-\rho|A|}.
+\]
+This is precisely the probability of missing the source altogether. Conditional on at least one active point, the limit is zero.
+
+\sub{Why the signs matter}
+One large path tells us little. Other paths can cancel it, and adding one point changes the weights of paths that jump over it. Appendix~F first finds many groups of three points where the joint effect survives every such cancellation. Then it arranges many changes of direction in succession. At each bend we can vary which points are present. The joint effect across all bends factors into a product of shorter responses. A counting argument turns that product into a bound on the probability of a small field.
+
+This concerns one late observation on a random sprinkling. It gives neither eventual growth at every time on one sample nor a bound for Kaneko's median over a tube with early-layer data.
+
 \section{Limits, checks and open questions}
 \sub{What this doesn't cover}
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Flat spacetime only.} The growth uses steps with enormous boosts. Curvature, a finite age, or any failure of Lorentz symmetry at extreme boosts could cut it off.
 \item \textbf{A classical field on a fixed sprinkling.} In a quantum theory of causal sets one sums over orders, and the noise might cancel. At any finite order in a mass or coupling, nothing here grows exponentially. The growth belongs to the full sum.
-\item \textbf{The mean square.} See Section~4.
+\item \textbf{Typical growth.} Section~8 needs a decaying count weight in four dimensions. The variance result has wider scope.
 \item \textbf{A uniform background.} Most known elementary masses come from a uniform Higgs field. Our cure needs that mass inside the kernel, and we know no rule for changing the kernel when the background changes.
 \item \textbf{Other kernels.} That \emph{every} quiet kernel that depends on order alone is spoiled by some uniform mass is a \lab{CONJECTURE}. We cover bounded functions of the count and entire functions of one weight.
 \end{itemize}
@@ -300,6 +325,7 @@ So with a force that binds, even a mass that's built in doesn't seem to keep the
 \sub{How it was checked}
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Proofs.} AI agents that hadn't seen our reasoning tried to break earlier versions. They found that the first proof of Theorem~4 had a gap, and that a side claim about escape was false. The proof here is a new one. Two more agents then read this paper cold, half each. They found no error in a theorem. They found one constant with too wide a range, in the proof of Theorem~6(b), and one false remark, about potentials that bind. They also asked for missing conditions and more careful wording. A further agent checked the changes made after that, including Proposition~B3, and found no error in the mathematics. Proposition~B4 was added later. Another fresh agent found no error in it, and its own simulation matched the formula for $\E\,\phi^2$ within about 1\%. One more agent was given only the question, for smeared operators in $D=4$. It reached the conclusions of Theorem~2 and Corollary~3 with its own proof. A later review found a false inequality in the proof of Theorem~4, for obtuse angles, that all of these had missed. The theorem stands. A further agent checked that correction, and the others made with it, and found no error in the mathematics.
+\item \textbf{Typical values.} Separate AI checks examined the angular packing, conditioning, possible jumps over several bends and the accumulation of errors in Appendix~F. Two ways of evaluating the four-edge identity agree in 512 finite cases. That calculation checks the algebra only.
 \item \textbf{Exact formulas.} We compared Theorem~1 with direct simulation at five times, from $\tau=6$ to 60. All ten numbers agree within their errors.
 \item \textbf{Simulations.} AI agents wrote separate programs for Table~1 and for the binding well. For Table~1 they agree on the pattern. For the well they agree on the numbers within their errors, where both were run.
 \item \textbf{Earlier work.} Two AI agents searched, one for each half of the paper. A third opened every source then in the list, except the one marked, and asked for 17 corrections. Sources added after that were checked by other agents, some of them from the abstract only.
@@ -311,7 +337,7 @@ So with a force that binds, even a mass that's built in doesn't seem to keep the
 \item \textbf{Is there a quiet rule for a mass that changes from place to place?} That's what a Higgs field would need. We have one only for a mass that never changes.
 \item \textbf{Does noise break up every bound state on a fixed sprinkling?} One simulated well suggests so, very slowly. A proof would use the averaged response with the well included, in place of $h$.
 \item \textbf{Does a sum over causal sets cancel the growth?}
-\item \textbf{Do typical values have to grow, or only the mean square?}
+\item \textbf{Does $|\phi|$ exceed $e^{cT}$ with probability tending to one for some $c>0$ in Theorem~10? What survives averaging over a detector?}
 \item \textbf{Is $\frac12s_*\sqrt\eps$ the true rate at weak noise when the weights use counts?} It is when they use volumes.
 \end{enumerate}
 
@@ -540,6 +566,8 @@ From its series, $\sup H\le\sup h/(1-S)$. By Minkowski's inequality, \[ \sup_x\B
 This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|\le p_0$, the part of $\int\frac{|P|}{4\pi r}d^3y$ from $r<2\ell$ is at most $2p_0\ell^2$. So $S\ge1.1635\,(1-2p_0\ell^2)$, which exceeds 1 if $p_0\le0.07/\ell^2$. A very narrow, very deep well can bind with $S<1$.
 
 \newpage
+\input{typical.tex}
+\newpage
 \begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
 \bibitem{kaneko} S. Kaneko, \emph{Renewal structure and critical dimension of causal set d'Alembertians} (2 October 2026, not peer reviewed), Sections 6 and 7. \zen{23091783}.
 \bibitem{gupta} S. Gupta, \emph{Discrete d'Alembertian and wave propagation on a causal set: a first numerical study} (25 September 2026, not peer reviewed), Section 2.4. \href{https://github.com/pikaism/Causal-set-wave}{GitHub}.
@@ -569,5 +597,6 @@ This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|
 \bibitem{asl} S. Aslanbeigi, M. Saravani and R. D. Sorkin, \emph{Generalized causal set d'Alembertians}, JHEP 06 (2014) 024. \arx{1403.1622}.
 \bibitem{lp} G. Last and M. D. Penrose, \emph{Poisson process Fock space representation, chaos expansion and covariance inequalities}, Probab. Theory Relat. Fields \textbf{150}, 663 (2011). \arx{0909.3205}, Theorem 1.1.
 \bibitem{dlmf} \emph{NIST Digital Library of Mathematical Functions}, \href{https://dlmf.nist.gov/18.14.E8}{eq. 18.14.8}.
+\bibitem{mecke} G. Last and M. Penrose, \emph{Lectures on the Poisson Process}, \href{https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf}{Theorem 4.4 and Corollary 5.9}.
 \end{thebibliography}
 \end{document}

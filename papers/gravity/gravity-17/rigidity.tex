@@ -1,0 +1,85 @@
+\newpage
+\section{What any infinite list requires}\label{escape}
+We turn to a converse. On the whole real field line take one real analytic potential $V\ge-M$ with the same vacuum expansion as $U$, any real analytic positive $Z$ with the same boundary normalisation and fixed $C_0>g>0,Q>0$. Allow nonmonotone scalar profiles. We assume nonnegativity of the \emph{full} homogeneous scalar form with the source-free domain of G15, Section 2. For monotone profiles the converse needs no form assumption.
+
+\subsection{Escape must occur at the boundary}
+The horizon constraint and the integral for $f$ give
+\[
+ h^3\ge3/C_0,\qquad \frac{gh^3}{3}\le q_h\le\frac{M}{2gh^3},
+ \qquad 1\le q\le q_h .
+\]
+These bounds also cap $h$. A sequence of distinct areas has no subsequence with bounded $\alpha$. Otherwise the regular G14 boundary chart gives uniform control near zero. For $b\ge b_0>0$ Cauchy--Schwarz gives
+\[
+ |\phi(b)-\phi(b_0)|\le2\sqrt{\log(q_h)\log(b/b_0)} .
+\]
+This bounds the field through the horizon. On each compact interior slab below the limiting $h$, $q^2 f$ stays away from zero by the integral for $f$, and the constraint bounds $bp$. The compact continuation, horizon chart and analytic matching argument of G14~\cite[Sections 4--5]{g14} now apply. Accumulation forces a local analytic arc on which the fixed-charge variation gives $\D h=0$, contradicting distinct areas. These steps use the bounds just obtained in place of G14's sufficient radial inequality.
+
+\subsection{The limiting neutral solution}
+Pass to one sign of $\alpha$ and reflect both couplings with the field if needed. Write $\xi=|\alpha|b$ and use the positive initial slope in this variable. The rescaled quantities are $\widehat C=C/|\alpha|^3$ and $\widehat Q=Q/|\alpha|^2$. The same boundary chart gives a uniform start. On each fixed compact interval away from $\xi=0$, the field bound above in scaled coordinates and $f\to1$ give the same interior control. Thus the shots converge to the unique neutral solution on every finite $\xi$ interval. It satisfies
+\[
+ f=1,\quad 1\le q\le\mathrm{const},\quad
+ e=\dot\phi,\quad \dot q=qe^2/4,\quad
+ V=q^2(e^2/2-6),\qquad q^2\dot e=V_\phi-Ve/2 ,
+\]
+with dot now $\D/\D\log\xi$. We prove next that $e>0$. Then $W(\phi)=q$ on the limiting ray obeys
+\begin{equation}\label{neutral}
+ W_\phi=We/4>0,\quad 8W_\phi^2=V+6W^2,\qquad
+ W=1+\phi^2/8+O(\phi^4).
+\end{equation}
+In particular $W$ stays bounded. The absence of its cubic term follows from the boundary condition. The limiting shot is analytic at zero with unit scalar slope, so $W$ as a function of the field is analytic there.
+
+\newpage
+\section{The limiting scalar cannot turn around}\label{node}
+For monotone shots $e\ge0$ in the limit and an interior zero would be stationary. The neutral equation and uniqueness would force a constant solution. For general shots we need to rule out a crossing.
+
+\subsection{A zero would make a negative direction possible}
+Suppose the first zero occurs at $\xi_0>0$. It is simple, since $e=\dot e=0$ would imply $V_\phi=0$ and the same uniqueness contradiction. Write $n_j=q_j f_j/\xi^3$, $e_j=\xi\phi_{j,\xi}$, $u_j=e_j^2/4$ and $P_j=2[(1+u_j)\widehat C_j-\dot{\widehat C}_j]$. The G15 product identity for the rescaled real form gives
+\[
+ \mathcal E_j[e_jY]=
+ \int\big[\xi n_j e_j^2 (Y_\xi)^2-(P_j)_\xi Y^2\big]\D\xi .
+\]
+This identity only multiplies by $e_j$. It never divides by it. Indeed for $X=V+\widehat Q_j^2\xi^4/(2Z)$ the scalar operator is
+\[
+ \mathcal L_j\chi=-(\xi n_j\chi_\xi)_\xi+
+ \left[\frac{X_{\phi\phi}}{q_j\xi^4}-(n_j e_j^2/2)_\xi\right]\chi ,
+ \qquad e_j\mathcal L_je_j=-(P_j)_\xi .
+\]
+The product rule in the canonical field $\chi/\xi$ has no boundary cost since $(e_j/\xi)_\xi(0)=0$. Radial rescaling multiplies the unscaled energy by $|\alpha|^{-3}$ and preserves the source condition.
+
+Choose a smooth $Y_\epsilon$ equal to one up to $\xi_0-\epsilon$ and zero past $\xi_0+\epsilon$, with values in $[0,1]$ and derivative bounded by $c/\epsilon$. For fixed $\epsilon$ the potential term in the product identity tends to zero since $\widehat C_j\to0$ with derivatives on the support. The limiting derivative contribution is $O(\epsilon)$ because $e$ vanishes linearly.
+
+Take a fixed smooth test $w$ supported strictly inside the radial interval around $\xi_0$ with $w(\xi_0)=1$. Its energies remain bounded. Nonnegativity gives
+\[
+ |\mathcal E_j[e_jY_\epsilon,w]|^2\le
+ \mathcal E_j[e_jY_\epsilon]\,\mathcal E_j[w].
+\]
+But the left pairing, first as $j\to\infty$ and then $\epsilon\downarrow0$, tends to
+\[
+ \xi_0 n(\xi_0)e_\xi(\xi_0)\ne0,\qquad n=q/\xi^3 .
+\]
+Indeed on the support of $w$ use the ordinary interior form, where $eY_\epsilon$ tends in $H^1$ to $e$ truncated at its zero. The neutral equation $\mathcal L e=0$ up to the zero leaves exactly this endpoint term after integration by parts. This contradicts the upper bound. The use of $w$ explains the need for more than a test restricted to multiples of the scalar tangent when profiles can turn.
+
+\newpage
+\section{A perturbation that restores finiteness}\label{rigid}
+Let $P\in(0,\infty]$ be the endpoint of the neutral field range and $\ell=\lim_{\phi\uparrow P}W(\phi)>1$. If $P<\infty$, $e$ tends to zero by the constraint and convergence of $\phi$. Thus $V(P)=-6\ell^2$ and $V_\phi(P)=0$ by the equation for $\dot e$. Just to the left of $P$, $V_\phi<0$. Otherwise analyticity makes $V_\phi$ nonnegative there, forcing $\dot e>0$ near the endpoint. If $P=\infty$ then
+\[
+ \liminf_{\phi\to\infty}V(\phi)=-6\ell^2 .
+\]
+Indeed $W_\phi$ is positive and integrable, so it tends to zero along a sequence. Equation~\eqref{neutral} gives the other inequality everywhere.
+
+\take{\textbf{Finiteness along a specified perturbation.}\quad Fix an analytic $U$ bounded below, with the stated vacuum expansion. Put
+\[
+ V_\theta=U+\theta D,\qquad D(\phi)=1-e^{-\phi^4}.
+\]
+Except for at most countably many real $\theta$, the area set is finite at fixed inputs under the assumptions of Section~\ref{escape}. For the even potential constructed here, every $\theta>0$ gives finiteness.}
+
+\subsection{Ordering the endpoints}
+On either reflected ray consider two escaping parameters $\theta_2>\theta_1$. Write $v_{4,i}$ for the quartic Taylor coefficient of $V_{\theta_i}$. Substitution in~\eqref{neutral} gives
+\[
+ W_i=1+\phi^2/8+(v_{4,i}+3/32)\phi^4/4+O(\phi^5).
+\]
+Thus $W_2>W_1$ initially. The difference is strictly increasing wherever both exist, since $8(W_2'^2-W_1'^2)=(\theta_2-\theta_1)D+6(W_2^2-W_1^2)>0$ and both derivatives are positive. If $P_2\le P_1$ is finite, $V_{\theta_2}+6W_2^2$ cannot vanish there as the smaller expression is nonnegative. Two infinite endpoints contradict the liminf identity. Hence $P_2>P_1$.
+
+Every finite $P_i$ has an interval immediately to its left containing no other endpoint. Indeed $V_{\theta_i}'<0$ there, whereas at an earlier endpoint $P_j$ it would equal $(\theta_i-\theta_j)D'(P_j)>0$. These open left intervals are disjoint, so they inject into the rationals. Add at most one infinite endpoint per ray. Taking the union for the two signs proves the assertion.
+
+For our even law the branch at zero parameter already extends to infinite field on both rays by~\eqref{law} and the global bound. It can serve as the lower comparator for every positive $\theta$, excluding any escaping upper branch. Thus a perturbation arbitrarily small in uniform norm can change the answer. This counts exceptions on the indicated line in potential space only.
