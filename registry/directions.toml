@@ -1000,7 +1000,7 @@ verdict = "G21 v4 distinguishes anisotropic response from a perturbation of poin
 [[direction]]
 id = "D77"
 title = "Can the finite angular saving be bounded including unseen tails?"
-status = "next"
+status = "active"
 question = "For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two?"
 why = "First priority after G21 v4. This would turn a reproducible empirical comparison into a reliable design rule."
 first = "Bound the signed difference of the dispersion and 0.1 times the second moment on the same configurations. Use the positive phase increments to isolate the extra cost of higher harmonics, keeping the mean correction."
@@ -1013,7 +1013,7 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on f
 [[direction]]
 id = "D78"
 title = "Which intensity changes move the wave transition?"
-status = "idea"
+status = "active"
 question = "For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band?"
 why = "Second priority after G21 v4. Locate the boundary between a geometry detectable only by a richer observation and a change that matters to the scalar wave threshold itself."
 first = "Test a proportional to √log L. Retain explicit constants in the two remainder exponents and compare with a direct calculation using the perturbed compensator."
