@@ -1,0 +1,13 @@
+order 0 size 5 eps 4/5 phi_eps = -40956/15625 = eps*E[phi_1|thinning]: exact
+order 1 size 4 eps 3/5 phi_eps = -1137/625 = eps*E[phi_1|thinning]: exact
+order 2 size 6 eps 9/10 phi_eps = -311381649/10000000 = eps*E[phi_1|thinning]: exact
+order 3 size 5 eps 1/10 phi_eps = -31509/250000 = eps*E[phi_1|thinning]: exact
+order 4 size 4 eps 3/10 phi_eps = -48327/100000 = eps*E[phi_1|thinning]: exact
+order 5 size 6 eps 3/5 phi_eps = 7428/78125 = eps*E[phi_1|thinning]: exact
+order 6 size 6 eps 4/5 phi_eps = 74548/15625 = eps*E[phi_1|thinning]: exact
+order 7 size 7 eps 2/5 phi_eps = 277262/78125 = eps*E[phi_1|thinning]: exact
+order 8 size 6 eps 1/10 phi_eps = -278711/2000000 = eps*E[phi_1|thinning]: exact
+order 9 size 7 eps 3/5 phi_eps = 1026408/78125 = eps*E[phi_1|thinning]: exact
+order 10 size 7 eps 3/10 phi_eps = 3160893/10000000 = eps*E[phi_1|thinning]: exact
+order 11 size 6 eps 3/5 phi_eps = 71583/15625 = eps*E[phi_1|thinning]: exact
+thinning identity exact on 12 orders

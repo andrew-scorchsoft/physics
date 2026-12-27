@@ -31,6 +31,9 @@ flowchart TD
     G10["G10<br/>Every sound limit"]
     G11["G11<br/>Gas clouds"]
     G12["G12<br/>Horizon entropy from shear"]
+    G13["G13<br/>Noise on causal sets"]
+    G14["G14<br/>Noisy shear"]
+    G15["G15<br/>Infinite area list"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -59,6 +62,11 @@ flowchart TD
   G08 --> G11
   G04 --> G12
   G09 --> G12
+  G05 --> G14
+  G12 --> G14
+  G05 --> G15
+  G12 --> G15
+  G14 --> G15
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -104,17 +112,26 @@ Red outline: failed. Dashed outline: superseded.
 | [R73](RESULTS.md#r73) Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta. | None | [D28](DIRECTIONS.md#d28) |
 | [R76](RESULTS.md#r76) If the two sides of a Bell test choose their settings independently of each other, the evidence per run is at most half the entanglement entropy of the pair, for every state and every test. | None | [D23](DIRECTIONS.md#d23) |
 | [R77](RESULTS.md#r77) A magic square over the number system with 2^k elements has independent settings, and quantum players with n = 2k entangled pairs always win. Classical players win with chance about 1.26 x 2^(-n/6) at most, and for even k at least 2^(-n/4). | None | [D23](DIRECTIONS.md#d23) |
-| [R78](RESULTS.md#r78) Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions. | None | [D28](DIRECTIONS.md#d28) |
+| [R78](RESULTS.md#r78) Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions. | None | [D28](DIRECTIONS.md#d28), [D32](DIRECTIONS.md#d32), [D34](DIRECTIONS.md#d34) |
+| [R79](RESULTS.md#r79) The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale. | None | [D32](DIRECTIONS.md#d32) |
+| [R80](RESULTS.md#r80) One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | None | [D32](DIRECTIONS.md#d32), [D33](DIRECTIONS.md#d33) |
 | [R82](RESULTS.md#r82) Suppose gravity is classical, acts causally around flat space, and every pair of sources keeps some coherence, set by one finite, relativistic, quadratic rule. Then no record it makes can depend on anything but the trace of matter's stress, however noisy it is. So on average it can't drag space around a spinning planet. | None | [D21](DIRECTIONS.md#d21) |
 | [R90](RESULTS.md#r90) Three quarters of the maximum supersymmetry is still enough to force the first string-like relation in how gluons scatter, given the rule on six-particle collisions used in published work. | None | [D27](DIRECTIONS.md#d27) |
 | [R98](RESULTS.md#r98) At one loop, averaging a preferred-frame cut-off over regions with different frames multiplies the split in particles' top speeds by 1 + (4/3) times the average of sinh squared of the frames' rapidity. That's never below 1, so averaging can't hide the frame. | None | [D29](DIRECTIONS.md#d29) |
 | [R99](RESULTS.md#r99) Quantum uncertainty about its links lets a network with finitely many states per region obey relativity exactly. | None | [D29](DIRECTIONS.md#d29) |
-| [R100](RESULTS.md#r100) Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. | [C19](CLAIMS.md#c19) | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18) |
-| [R101](RESULTS.md#r101) On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most. | None | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18) |
+| [R100](RESULTS.md#r100) Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength. | [C19](CLAIMS.md#c19) | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38) |
+| [R101](RESULTS.md#r101) On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most. | None | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31) |
 | [R102](RESULTS.md#r102) There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even. | [C18](CLAIMS.md#c18) | [D19](DIRECTIONS.md#d19) |
 | [R103](RESULTS.md#r103) If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | [C18](CLAIMS.md#c18) | [D19](DIRECTIONS.md#d19) |
 | [R104](RESULTS.md#r104) One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | [C17](CLAIMS.md#c17) | [D20](DIRECTIONS.md#d20) |
 | [R105](RESULTS.md#r105) Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | [C20](CLAIMS.md#c20) | None |
+| [R117](RESULTS.md#r117) In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | None | [D33](DIRECTIONS.md#d33), [D34](DIRECTIONS.md#d34) |
+| [R118](RESULTS.md#r118) Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | None | [D35](DIRECTIONS.md#d35) |
+| [R119](RESULTS.md#r119) A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | None | [D33](DIRECTIONS.md#d33) |
+| [R120](RESULTS.md#r120) In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | None | [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35), [D37](DIRECTIONS.md#d37) |
+| [R121](RESULTS.md#r121) One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member. | None | [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37) |
+| [R123](RESULTS.md#r123) In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | None | [D39](DIRECTIONS.md#d39) |
+| [R124](RESULTS.md#r124) Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | None | [D40](DIRECTIONS.md#d40) |
 
 ## The thread running through it
 

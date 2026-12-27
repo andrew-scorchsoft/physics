@@ -22,6 +22,8 @@ Searched 27 December 2026 by one AI agent. "Opened" means we read the relevant s
 
 ## G. Noise makes linear fields on a sprinkling grow
 
+> **Two later, fuller searches replace this section:** [for the growth theorem](final-checks/search-r100/REPORT.md) and [for the mass result](final-checks/search-r101/REPORT.md), both on 27 December 2026. They add Lifschitz and Pittel (1981), Bhatt, Kastrati and Canli. They also found a mistake here, now removed: we listed 2506.18745 as noise that grows, but it says its values get tighter as the density rises.
+
 **Our claim.** Take φ(x) = Σ_{y≺x} U([y,x]) φ(y) + source on one Poisson sprinkling of D ≥ 2 Minkowski space. U depends only on the order in the interval, and dies off exponentially in proper time or is constant. Then the mean square grows exponentially, however weak the noise. The reason is that boosts give the noise infinitely many places to enter.
 
 ### Causal set papers
@@ -33,7 +35,7 @@ Searched 27 December 2026 by one AI agent. "Opened" means we read the relevant s
 | Sorkin, [gr-qc/0703099](https://arxiv.org/abs/gr-qc/0703099) | Poses the question. Noise in the evolved field "might" stay small, but "it remains to be demonstrated" |
 | Johnston, [0806.3083](https://arxiv.org/abs/0806.3083) section 3.3 and thesis [1010.5514](https://arxiv.org/abs/1010.5514) | Small runs suggest noise falls with density. "Further work is needed" for large volumes. The thesis lists the variance of the propagators as future work |
 | [1411.2614](https://arxiv.org/abs/1411.2614), [1701.07212](https://arxiv.org/abs/1701.07212), [2604.24812](https://arxiv.org/abs/2604.24812) | Averages, or averages over many sprinklings. 1701.07212: "we have not analysed the fluctuations" |
-| [2506.18745](https://arxiv.org/abs/2506.18745); Khedayr, [zenodo.25056533](https://doi.org/10.5281/zenodo.25056533); Agnese, [zenodo.25634202](https://doi.org/10.5281/zenodo.25634202) | The noise from applying an operator **once**. It grows as a power of the depth, not exponentially. Khedayr lists "stable discrete evolution on sprinklings" as open |
+| Khedayr, [zenodo.25056533](https://doi.org/10.5281/zenodo.25056533); Agnese, [zenodo.25634202](https://doi.org/10.5281/zenodo.25634202) | The noise from applying an operator **once**. It grows as a power of the depth, not exponentially. Khedayr lists "stable discrete evolution on sprinklings" as open |
 | pikaism, GitHub Causal-set-wave (updated Sept 2026; we read a summary of its page) | An exact 1+1D solve grew from order 1 to 10²⁵. Blamed on the numerics, and damped away |
 | [1909.06070](https://arxiv.org/abs/1909.06070) | Zero-one laws for sprinklings. Nothing about fields |
 | Boguñá and Krioukov, [2610.03247](https://arxiv.org/abs/2610.03247), Oct 2026 | Our geometric ingredient: the possible links of an element fill an infinite hyperbolic space of boosts, which is non-amenable for d ≥ 2. No fields or dynamics |

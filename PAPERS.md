@@ -291,8 +291,56 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
+- **Questions it raised:** [D36](DIRECTIONS.md#d36)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
+
+<a id="g13"></a>
+## G13 · Why noise blows up on a random spacetime, and how to stop it
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-13/why-noise-blows-up.pdf) · [Source and files](papers/gravity/gravity-13)
+
+On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves gets noisier without limit. Building the mass in from the start, instead of adding it bit by bit, stops it for a free wave.
+
+**Verdict:** A useful specialist result, not a breakthrough. It answers part of a question that Kaneko asked in print, after Kaneko and Gupta had seen fields grow in simulations. Version 4 also shows that typical point responses beat every fixed power of time for exponentially decaying count weights in four dimensions. It doesn't show that real forces are safe. No specialist has checked it.
+
+- **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124)
+- **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical growth is exponential (D40), what survives detector averaging, and whether the weak-noise rate is exact when the weights use counts.
+- **Questions it raised:** [D40](DIRECTIONS.md#d40)
+- **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
+- **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F.
+
+<a id="g14"></a>
+## G14 · What noise hides about a horizon
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-14/noisy-shear-and-horizon-area.pdf) · [Source and files](papers/gravity/gravity-14)
+
+Real oscillations and Laplace probes have different precision limits for recovering horizon entropy. In one fixed theory satisfying extra conditions, a single precise reading can identify the area from a known finite list.
+
+**Verdict:** Matching error orders in a class of charged models. Each hard pair shares an analytic action, which can change with the noise. Finiteness in a fixed action needs a radial inequality and analyticity through the field range. No specialist review.
+
+- **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
+- **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
+- **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
+- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37)
+- **AI used:** OpenAI Codex with parallel research and review agents
+- **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
+
+<a id="g15"></a>
+## G15 · Infinitely many horizon areas
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-15/infinitely-many-horizon-areas.pdf) · [Source and files](papers/gravity/gravity-15)
+
+Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian.
+
+**Verdict:** A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review.
+
+- **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
+- **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
+- **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
+- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **AI used:** OpenAI Codex with parallel derivation, literature and review agents
+- **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

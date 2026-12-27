@@ -253,7 +253,7 @@ scores = [3, 3, 4, 4, 3, 2, 4, 2]
 scorer_notes = ["One certified stable coefficient set kills it. Proving no-go over all eight-layer coefficients is harder; Aslanbeigi-Saravani-Sorkin covers only the minimal case."]
 status = "done"
 verdict = "false"
-outcome = "Six layers are enough for an operator that's stable on average, and five aren't. Kaneko, Khedayr and Umemoto published that on Zenodo between October and December 2026, so it's KNOWN. We proved it separately. But a stable average isn't enough: on a sprinkling the mean square still grows (R100). See explorations/named-problems."
+outcome = "Six layers are enough for an operator that's stable on average, and five aren't. Kaneko, Khedayr and Umemoto published that on Zenodo between October and December 2026, so it's KNOWN. We proved it separately. But a stable average isn't enough: on a sprinkling the mean square still grows (R100), unless the mass is built in and the field isn't stepped forward (R101). Both are written up in Gravity 13. See explorations/named-problems."
 prior_check = "INSPIRE, arXiv, Zenodo, GitHub and the web, 27 December 2026, by a separate agent. It found the answer in zenodo.23091783, 24459340 and 24782221. See explorations/named-problems/PRIOR-WORK.md."
 
 [[idea]]

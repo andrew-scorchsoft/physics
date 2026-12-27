@@ -1,0 +1,42 @@
+\newpage
+\section{What the example rules out}\label{context}
+At a fixed mass, charge and chemical potential the possible entropy densities in a single analytic law need not form a finite list, even after imposing the two local tests above. The escape occurs through unbounded radial and field data. Indeed
+\[
+ 1=\int_0^h b^2 C/q\,\D b\ge h^3/(3q_h),\qquad
+ U(\psi)=-2 q_h h^3-h^4 K(\psi)/2<-2h^6/3 .
+\]
+The scalar range therefore cannot stay compact. The pointwise inequality~\eqref{point} would imply $\alpha^2\le6/(3/C_0)^{2/3}$ by G14. Our chosen boundary slopes violate it. Neither the analytic matching argument of G14 nor the first law fails. The sequence simply has no accumulation point within a compact set of regular shooting data.
+
+\subsection{Local versus global equilibrium}
+There is a further check on interpretation. Since $U_\phi(0)=K_\phi(0)=0$, this same theory contains the scalar-free solution with $C=2-b$, $q=1$ and $f=1-2b^3/3+b^4/4$. The first zero $h_{\rm RN}$ lies in $(1,2)$ by monotonicity there and $f(2)=-1/3$. Thus at equal mass and charge there is a competing state with $H_{\rm RN}>1/4$, larger than all sufficiently late members of our sequence. Its chemical potential is $h_{\rm RN}\ne1$. This is an entropy comparison at two fixed inputs. It does not add this state to the catalogue at all three.
+
+\subsection{Relation to earlier examples}
+Mohsenvand~\cite[Section XXIII]{moh} already puts a countable family in one smooth potential using distinct rays of two fields. His neutral examples have a growing radial mode. Kleihaus et al.~\cite{shell} find nonuniqueness at fixed mass and charge in asymptotically flat charged boson shells. Herdeiro et al.~\cite{hot} find a hot vanishing-area limit as the charge-to-mass ratio varies. Promsiri et al.~\cite{planar} study charged scalarised planar branches by shooting. Here one analytic, one-scalar law keeps the same three thermodynamic inputs along the sequence and passes the stated form and Hessian tests.
+
+The neutral first-order flow uses standard superpotential methods~\cite{wallref}. Fan and L\"u~\cite{fan} explain how naive reconstruction can turn integration constants into couplings. Entire approximation with derivative control is classical~\cite{approx}. Our matching correction addresses the additional requirement of preserving nonlinear constraints exactly while the analytic law changes at each finite stage.
+
+\subsection{What remains open}
+Does stability at every spatial momentum restore finiteness? Would a scalar potential bounded below suffice? It would bound $h$ here, but controlling the boundary slope would still require an argument. Our example uses designed couplings, gives no microscopic realisation and makes no direct observational prediction.
+
+\newpage
+\section*{How the argument was checked}
+The source files contain the construction, its assumptions and the proof. The accompanying \texttt{check\_extension.py} checks identities for the neutral solution, the inverse reconstruction, the scalar operator, the cancellation in Section~\ref{barrier} and the form estimate. It uses exact symbolic arithmetic. The script does not construct the limiting theory, prove convergence or test a finite-momentum mode spectrum.
+
+Parallel AI agents contributed to the search, derivation, counterexample and mathematical checks. These internal checks leave independent specialist review outstanding. A useful test would be to examine the preservation of the regular shooting conditions under the successive analytic corrections.
+
+\begingroup
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{7pt}
+\bibitem{g05} A. Ward, \repo{papers/gravity/gravity-05}{\emph{Stability and the butterfly velocity of black branes}}, Gravity 05, research draft (2026). See the constrained scalar equation and domain hypothesis.
+\bibitem{g12} A. Ward, \repo{papers/gravity/gravity-12}{\emph{How much horizon entropy can shear measurements reveal?}} Gravity 12, version 2, research draft (2026). See the homogeneous form and charge variation in Section 3.
+\bibitem{g14} A. Ward, \repo{papers/gravity/gravity-14}{\emph{What noise hides about a horizon}}, Gravity 14, version 1, research draft (2026), Sections 1--9.
+\bibitem{moh} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XXII--XXIII and XXV, especially Eqs.~(188)--(195).
+\bibitem{shell} B. Kleihaus, J. Kunz, C. L\"ammerzahl and M. List, \emph{Boson Shells Harbouring Charged Black Holes}, \arx{1007.1630}, Fig.~7(b).
+\bibitem{hot} C. A. R. Herdeiro, E. Radu, N. Sanchis-Gual and J. A. Font, \emph{Spontaneous scalarisation of charged black holes}, \arx{1806.05190}, p.~3.
+\bibitem{planar} C. Promsiri, T. Tangphati, E. Hirunsirisawat and S. Ponglertsakul, \emph{Scalarization of planar anti de Sitter charged black holes in Einstein-Maxwell-Scalar theory}, \arx{2302.04654}, Section III.
+\bibitem{wallref} T. Faulkner, G. T. Horowitz and M. M. Roberts, \emph{New stability results for Einstein scalar gravity}, \arx{1006.2387}, Section 5.
+\bibitem{fan} Z.-Y. Fan and H. L\"u, \emph{Static and Dynamic Hairy Planar Black Holes}, \arx{1505.03557}, Section 3.
+\bibitem{approx} P. M. Gauthier and J. Kienzle, \emph{Approximation of a function and its derivatives by entire functions}, \arx{1408.6287}, Corollary 4 and Lemmas 5--7.
+\end{thebibliography}
+\endgroup

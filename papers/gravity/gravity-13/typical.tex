@@ -1,0 +1,167 @@
+\section{Proof of Theorem 10 and Corollary 11}
+Use signature $(+---)$ and write $s(p,q)=(q-p)^2$ and $I(p,q)$ for the open causal interval. Iterating~(\ref{rule}) gives a finite sum over chains from 0 to $x$, with the product of the weights of successive edges on each chain. Count \emph{all} points in each open edge interval. Constants $c,C$ may change from line to line.
+
+\sub{F.1. Cut off edges of large proper time}
+
+For the first bound set $h=T^{1/3}$. Keep only chains whose edges all have proper time less than $h/10$, with the same counts as before. Call the resulting sum $H$. Then
+
+\[
+\mathbb E|F_T-H|\le C\exp(C T-c h^4).
+\tag{F1}
+\]
+
+Indeed, integrate chains with $n$ sprinkled vertices by the multivariate Mecke formula~\cite{mecke}. Other vertices of the same chain are outside each open edge interval. At a discarded edge the expected absolute weight is at most $B\exp[-\rho(1-q)\pi(h/10)^4/24]$ by the Poisson generating function. Choose the first such edge from the chain geometry. Bound every other weight by $B$. In the remaining integral insert $\exp(-\lambda\Delta t)$ on every edge at total cost $\exp(\lambda T)$. Drop the factor on the last edge and extend each of the first $n$ increments to the whole future cone. Each costs $8\pi\rho/\lambda^4$ including intensity, by integrating spatial balls of radius $t$. Choose $\lambda$ with $8\pi\rho B/\lambda^4<1$ and sum the geometric series. As $h^4=T^{4/3}$ the error exceeds 1 with probability smaller than any inverse power, by Markov's inequality. More generally for a cutoff $R$ in place of $h/10$ the same estimate is $C\exp(CT-cR^4)$.
+
+\sub{F.2. Many separated groups of three points}
+
+Inside any fixed open angular patch choose $m\asymp(T/h)^2=h^4$ directions $\mathbf n_i$ separated by at least $100h/T$ in chordal distance. Such a packing follows from the area of spherical caps, using a smaller patch with closure inside the given one. Constants below are independent of $i,T$.
+
+We look for ordered triples $y,z,w$ with all four consecutive squared proper times along $0,y,z,w,x$ in $[1,2]$. For group $i$ require
+\begin{itemize}
+\item $t_y,T-t_w\in[T/2-1.01h,T/2-h]$.
+\item The spatial directions of $y,w$ are within $0.01h/T$ of $\mathbf n_i$.
+\item In the rest frame of $w-y$ obtained by a pure boost, the spatial direction of $z-y$ has absolute scalar product at most $1/4$ with the unit axis $\mathbf n_i$ (use the original coordinate axes for the standard boost).
+\end{itemize}
+Call this region of triples $\Gamma_i$. Here are the estimates used below.
+
+\textbf{Volume.} Each of the outer windows for $y,w$ has four-volume comparable with $Th(h/T)^2=1$, using $d^4y=(|\mathbf y|/2)\,dt_y\,ds(0,y)\,d\Omega$ and the time-reversed formula for $w$. The spatial displacement of $w-y$ is at most $0.04h$ for large $T$, while its duration is between $2h$ and $2.02h$. Thus $D=\tau(y,w)\asymp h$ and the boost speed is below $0.03$. For fixed $y,w$, write $s=s(y,z),s'=s(z,w)$ and $r$ for the rest-frame radius of $z-y$. Then
+
+\[
+ t_*=(D^2+s-s')/(2D),\qquad r=\sqrt{t_*^2-s},\qquad
+ d^4z=\frac{r}{4D}\,ds\,ds'\,d\Omega_* .
+\]
+
+The last identity follows by taking the determinant with respect to $t_*,r$. Since $r/D\to1/2$ uniformly, the allowed volume for $z$ is bounded above and below by positive constants. Hence $|\Gamma_i|\asymp1$. Fixing any subset of the three coordinates leaves a uniformly bounded volume of completions. If $z$ is fixed just use the outer windows. Otherwise integrate $z$ first.
+
+\textbf{Separation.} All three points have times within $2h$ of $T/2$ and spatial positions within $5h$ of $(T/2)\mathbf n_i$. Thus any two points from distinct groups have spacelike distance $\sqrt{-(p-p')^2}>10h$. A causal diamond of proper time $d$ has spatial diameter at most $d$ in its rest frame, so no retained edge can contain such a pair, even counting endpoints.
+
+\textbf{Bends.} Write $d_1,\ldots,d_4$ for the four increments. The middle two sum to $w-y$, whose proper time exceeds $1.9h$. Each has time component at least $0.8h$ and spatial projection on the axis of absolute value at most $0.4h$ for large $T$, by the transverse band and the boost speed above. The outer two have time components asymptotic to $T/2$ and spatial directions tending uniformly to $\mathbf n_i,-\mathbf n_i$. Thus $(d_1+d_2)^2,(d_3+d_4)^2\ge cTh$. In particular every adjacent sum has proper time greater than $h$ for large $T$.
+
+\sub{F.3. Choose points before the coin tosses}
+
+Use two independent Poisson processes. Keep a background of density $\rho/2$ and thin a candidate process of density $\rho$ by independent fair coins. Their retained union has precisely the original law. Work first with both processes before thinning.
+
+Put $k=\min\{j:U(j)\ne0\}$. Call a candidate triple in $\Gamma_i$ good if each of its four open edge intervals $I(p,p+d)$ contains exactly $k$ background points, all in $I(p+d/3,p+2d/3)$, and no candidate points. Given the three inserted vertices in the Mecke integral, these conditions have joint probability bounded below by a positive constant. Indeed the four intervals are disjoint, each has volume $v$ between $\pi/24$ and $\pi/6$, and its individual probability is
+
+\[
+ e^{-3\rho v/2}\frac{(\rho v/162)^k}{k!}.
+\]
+
+Let $N_i$ count good triples. By Mecke and subsection F.2, $\mathbb E N_i\ge c>0$ and $\mathbb E N_i^2\le C$. For the latter drop the goodness conditions and expand in pairs of triples. For each possible matching of shared vertices integrate the first triple and then the remaining free vertices of the second. The bounded sections above cover every matching, including identical triples.
+
+For $i\ne j$ we claim $|\operatorname{Cov}(N_i,N_j)|\le C h^{-4}$. In the two-triple Mecke integral no vertices can coincide or lie in the other triple's edge intervals, by separation. Only the two initial diamonds and the two final diamonds can overlap. Any other intersection would order vertices of distinct groups or violate the time ordering of the windows.
+
+For two initial diamonds, take $(t,\mathbf v)\in I(0,y)$ and let $\mathbf u$ be the spatial direction of $y$. Causality gives
+
+\[
+ 0\le t-\mathbf v\cdot\mathbf u\le t_y-|\mathbf y|\le C/T,\qquad
+ |\mathbf v-t\mathbf u|^2\le 2Ct/T.
+\]
+
+For an intersection the directions differ by at least $99h/T$, hence $t\le C T/h^2$. At time $t$ the longitudinal thickness is at most $C/T$ and the transverse area is at most $Ct/T$. Integrating gives volume $O(h^{-4})$. Reverse time for the terminal diamonds. Replacing both processes in the overlap for the second event with independent copies makes the two events independent. The probability that this changes either test is at most the probability of any old or copied point in the overlap, $O(h^{-4})$. Integration over the two bounded triple volumes proves the covariance estimate.
+
+Let $N=\sum N_i$, $S=\sum N_i^2$ and $M$ be the number of occupied groups ($N_i>0$). Then
+
+\[
+ \mathbb E N\ge cm,\quad \operatorname{Var}N=O(m+m^2h^{-4})=O(m),\quad \mathbb E S=O(m).
+\]
+
+Chebyshev bounds $\Pr(N<cm/2)$ by $O(1/m)$. On the complement $N^2\le MS$, so
+
+\[
+ \mathbb E(1+M)^{-1/2}\le O(1/m)+2\mathbb E\sqrt S/(cm)=O(m^{-1/2}).
+\tag{F2}
+\]
+
+This counts groups, even if some have many triples. No independence of the group counts was assumed.
+
+\sub{F.4. A contribution that cannot cancel}
+
+In each occupied group choose one good triple deterministically, for instance the lexicographically first. Reveal all thinning coins except the three per selected triple. The unexposed coins remain independent and fair because selection used only positions and process labels.
+
+The truncated field $H$ is a constant plus a sum of functions of the three coins within each group. To see this, expand over potential chains in the unthinned cloud, including vertex presence indicators. A term can depend on a selected point only as a vertex or through an edge containing it. Distinct edges would order two such points. A single retained edge cannot contain points from distinct groups by separation.
+
+For a selected group let $f$ be its table of eight possible contributions. Its full mixed difference (alternating sum over all eight states, positive sign at $111$) equals
+
+\[
+ \Delta_1\Delta_2\Delta_3 f= U(k)^4 .
+\tag{F3}
+\]
+
+Indeed, each contributing chain must account for all three selected points. Its vertices must therefore be comparable to each of them, and all intermediate vertices other than the selected ones lie in the four local diamonds. If a selected point is bypassed, an edge must span at least the last third of the preceding step and the first third of the following one, in causal order. This follows from the central subdiamond restriction on the only available interior points, and also holds when several points are bypassed together. By the reverse triangle inequality its proper time is at least $\sqrt{(d_j+d_{j+1})^2}/3>h/10$, so that edge was discarded. If all three are vertices, subdividing any local edge uses a weight with fewer than $k$ points, hence zero. For $k=0$ there are no interior points. The remaining four-edge path gives (F3).
+
+\sub{F.5. From independent coins to a bound on intervals}
+
+By (F3) the largest and smallest entries of each table differ by at least $b=|U(k)|^4/4$, because four terms have each sign. Generate an independent uniform state in each group by choosing the two extreme states with combined probability $1/4$ and otherwise one of the other six. Use a fair coin inside the extreme pair. Conditional on $M$, the number $r$ of such pairs is binomial $(M,1/4)$.
+
+After the other choices, the sum is a constant plus independent fair bits with positive coefficients at least $b$. In any interval shorter than $b$, the subsets producing a sum in the interval form an antichain. A uniformly permuted maximal chain meets it at most once and visits a given size-$j$ subset with probability $1/\binom rj$. Hence the probability is at most $\binom r{\lfloor r/2\rfloor}/2^r\le C/\sqrt{1+r}$. This is the classical Erd\H{o}s--Littlewood--Offord argument. Cover an interval of radius $L+1$ by $O_b(1+L)$ such intervals. Averaging over $r$ costs at most $C/\sqrt{1+M}$ by Chebyshev on $r<M/8$ for $M>0$. Now use (F2) and (F1), since $|F_T-H|\le1$ suffices to transfer the estimate. This proves (\ref{small}).
+
+\sub{F.6. Many bends in succession}
+For (\ref{serial}) start afresh with cutoff $R=T^{0.26}$ and call the truncated field $P$. By F.1, $\Pr(|F_T-P|>1)\le C\exp(CT-cT^{1.04})$. Put
+\[
+ n=2\lfloor T^{0.01}/2\rfloor,\qquad D_0=T/n,\qquad H_0=T^{0.34},
+ \qquad m=\lceil T^{0.03}\rceil .
+\]
+Take $n$ steps of duration $D_0$, with spatial displacements alternately $+\sqrt{D_0^2-H_0^2}\,\mathbf e_1$ and its negative. The last endpoint is $x$. At each internal bend centre a box with time and longitudinal half-widths $bH_0^2/D_0$ and two transverse half-widths $bH_0$, where $b=10^{-3}$. Each box has volume
+\[
+ V=(2b)^4 H_0^6/D_0^2\asymp T^{0.06}.
+\]
+Choose one mark in each box. For any such choices the consecutive displacements $d$, including the two end steps, have $H_0^2/2\le d^2\le 2H_0^2$. Indeed the time and longitudinal errors are at most $2bH_0^2/D_0$ each and the transverse squared error is at most $8b^2 H_0^2$. Write $u^\pm=u^0\pm u^1$. A positive step has $d^+\asymp D_0$ and $d^-\le C H_0^2/D_0$. Exchange the signs for a negative step.
+
+In a positive step call the two tips the parts of its open interval where the displacement $u$ from the start or to the end has $u^+<4R$. For a negative step use $u^-$. Together these tips have volume at most
+\[
+ C R^2 (H_0^2/D_0)^2=O(T^{-0.10}).
+\]
+For a positive step integrate $0\le u^+\le 4R$, $0\le u^-\le C H_0^2/D_0$ with transverse area at most $\pi u^+u^-$. A whole step always exceeds the tip threshold in its large coordinate.
+
+Suppose the tips contain no retained points. A chain term depending on every mark has all its vertices comparable with every mark. If it jumps over a mark, the jumping edge spans at least the final piece $u$ of the preceding step and the initial piece $v$ of the next one. Either piece can be a whole step if the edge skips further marks. At a positive-to-negative bend $u^+,v^-\ge4R$, whereas $u^-,v^+\le C H_0^2/D_0$. Causality bounds $|u_\perp|^2\le u^+u^-$ and likewise for $v$, giving
+\[
+ (u+v)^2\ge2u\cdot v
+ \ge(\sqrt{u^+v^-}-\sqrt{u^-v^+})^2
+ \ge(4R-C H_0^2/D_0)^2>R^2 .
+\]
+The other bend reverses signs. Extending by a future causal displacement can only increase proper time. Such an edge was discarded.
+
+\sub{F.7. Controlling all adjacent pairs}
+Use an independent background of density $\rho-\lambda/2$ and candidates of density $\lambda=2m/V=o(1)$, thinned by fair coins. The retained process has density $\rho$. Reveal all positions and process labels. Reveal the coins outside the boxes only. Except with probability $O(n/m)=O(T^{-0.02})$, each box has at least $m$ candidates by Chebyshev. The expected number of same-box pairs of candidates at transverse distance below $2R$ is at most
+\[
+ Cnm^2(R/H_0)^2=O(T^{-0.09}).
+\]
+Outside this exceptional event, all same-box pairs of candidates have spacelike distance above $R$ since the time width is $o(R)$. Choose $m$ candidates in each box by position alone and reveal all other coins.
+
+On this separation event every interval between candidates in consecutive boxes excludes all other candidates inside the boxes. In the endpoint boxes this follows by spacelike separation, and the other boxes are outside the time range. This also holds for the initial and final steps. Thus tip occupancy and the truncated response between each such pair, with both endpoints present, are already determined.
+
+We require empty tips and truncated response of magnitude at least $T^{0.12}$ for \emph{all} adjacent candidate pairs, including the end steps. Bound failure on the separation event by counting bad pairs before selection. In this upper bound we can give all other candidates independent coins and drop the separation requirement. On the event in question their hidden coins could not affect the test. By Mecke, inserting the two tested candidates (one at an end step) leaves the other retained points an ordinary Poisson process. We do not condition that process on separation or on the number of candidates.
+
+For each pair the probability of a point in a tip is $O(T^{-0.10})$. Its untruncated response has the law in (\ref{small}) with proper time comparable to $H_0$, by Lorentz invariance. The probability of magnitude below $T^{0.12}+1$ is $O(T^{0.12}H_0^{-2/3})$. The local truncation error exceeds 1 with probability at most $C\exp(C H_0-cR^4)$. The expected number of failed tests on separation is therefore at most
+\[
+ Cnm^2\big(T^{-0.10}+T^{0.12}H_0^{-2/3}+\exp(C H_0-cR^4)\big)
+ =O(T^{-0.03}).
+\]
+Here the pair integrals cost $(\lambda V)^2$ each, or $\lambda V$ at the ends. This bound needs no independence between tests.
+
+\sub{F.8. The product and the accumulated error}
+Fix the exposed information on success. The remaining bits are independent and fair. The sum $P-a$ is a multilinear polynomial of degree at most one in each box collectively. Indeed a single retained diamond cannot contain two same-box candidates even at its endpoints, and distinct edges in a chain would order them.
+
+Choose one hidden bit per box. The coefficient of their product equals the full mixed difference in these bits. Any contributing chain must account for all the marks. By F.6 it visits every mark, and the weights between successive marks are unaffected by all other marks. Summing those chains gives exactly the product of the $n$ truncated responses between successive marks. This holds simultaneously for every choice of one bit per box, so every such coefficient has magnitude at least $K_0=T^{0.12 n}$.
+
+Reveal one box at a time. After $j$ boxes form the array of coefficients selecting one bit from each remaining box. Put $K_j=K_0/4^j$ and let $f_j$ be the fraction of entries of magnitude below $K_j$. We have $f_0=0$. Each entry of the next array is a constant plus a linear combination of the $m$ fresh bits. Its slopes are the corresponding row of the current array. If $r$ slopes have magnitude at least $K_j$, the chance that the entry has magnitude below $K_{j+1}$ is at most
+\[
+ 1-r/m+C/\sqrt m .
+\]
+For $r=0$ this is immediate. For $1\le r<m/2$ condition on all but one large bit, giving probability at most $1/2$. For $r\ge m/2$ condition on the small bits, complement negative large bits and apply the antichain argument of F.5 to an interval of length $K_j/2$.
+
+Averaging over rows gives $\E[f_{j+1}\mid\text{information so far}]\le f_j+C/\sqrt m$, even though the rows use the same bits. The last array has one entry, $P-a$. Thus the probability of magnitude below $K_{n-1}$ on success is at most $Cn/\sqrt m=O(T^{-1/200})$. Finally
+\[
+ \log K_{n-1}=0.12n\log T-(n-1)\log 4 .
+\]
+For large $T$, $K_{n-1}>\exp(0.1T^{1/100}\log T)+1$. Adding the exceptional probabilities and the global truncation error proves (\ref{serial}) uniformly in $a$. \qed
+
+\sub{F.9. Several sources and the empty sample}
+Insert finitely many distinct fixed points $p_j$ with non-zero strengths $J_j$. Count them as possible vertices and in interval counts. Each chain carries the strength of its starting source. In the ray's rest frame choose a direction $\mathbf n$ with a unique minimiser $p$ of $p_j^0-\mathbf n\cdot\mathbf p_j$, since each tie set has zero area. The gap persists on a small closed angular patch with interior.
+
+Translate by $p$ and boost to put the observation at $(T,\mathbf0)$, where $T=t+O(1)$. The boost tends to the identity. Throughout a smaller patch, every other source $u$ now has $u^0-\mathbf n'\cdot\mathbf u$ bounded below by a positive constant. Use this patch in F.2 and its central axis for the positive step in F.6. The first mark $y$ has $y^2=o(y^0)$ in either construction, since $H_0^2=o(D_0)$. Thus $(y-u)^2=y^2+u^2-2y\cdot u<0$ for large $T$. No other source can occur in the first interval or in a chain accounting for $y$. The later intervals avoid the sources by time ordering. The mixed difference in F.4 and the product in F.8 gain precisely the factor $J_p$.
+
+The tail estimate in F.1 survives. For each ordered sublist of fixed vertices split the chain into segments between fixed endpoints. Apply the exponential integral bound to each segment. Durations sum to $t+O(1)$, extra fixed points only decrease the absolute upper bound $Bq^j$, and a discarded edge supplies the tail factor. There are finitely many sublists. The fixed factor $|J_p|$ in the thresholds and the change from $T$ to $t$ leave room for the coefficient $0.09$ in Corollary~11.
+
+For compact $J$, condition on the sample in $A$. Almost surely it is finite and distinct. For any nonempty configuration use the inserted-source result with an independent Poisson process conditioned to have no further points in $A$. The exterior process is unchanged and this conditioning costs at most $e^{\rho|A|}$ in a probability upper bound. Dominated convergence gives the claim, since the empty sample gives zero outside the source. We assert no uniform rate after averaging over arbitrarily small strengths. \qed
