@@ -72,3 +72,4 @@ if __name__ == "__main__":
     transport()
     thermodynamics()
     run_path(str(here/"check_energy.py"), run_name="__main__")
+    run_path(str(here/"check_sharp.py"), run_name="__main__")
