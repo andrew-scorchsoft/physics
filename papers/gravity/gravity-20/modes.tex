@@ -1,0 +1,92 @@
+\newpage
+\section{The common energy estimate}\label{margin}
+Use the notation of G19, Sections 7--9. Set
+\[
+ V_c=f/R,\quad V_0=f_0/R_0,\qquad P=2[(1+u)C+A],\quad
+ a_0=4V_0 G\dot G=\frac{20(1-x)(x^2+2x+3)G}{3(5+5x+5x^2-3x^3)} .
+\]
+Here $0\le a_0\le4$ on $[0,1]$. For instance the numerator of $-a_0'$ after multiplication by the cubed denominator polynomial has positive coefficients. We have $a_0(0)=4$ and a simple zero at $1$.
+
+\subsection{A second exact cancellation}
+On the target $-\dot P=2k[(G^2+H)A-C\dot{(G^2)}]$. Substitution gives
+\begin{equation}\label{cancel}
+ 2[(G^2+H)x-(2-x)\dot{(G^2)}]+\dot a_0
+ -\frac{a_0^2}{4V_0 G^2}=2\delta x^2G .
+\end{equation}
+Thus the same $G$ which protected the root also cancels the leading wave cost. The remaining term is positive but small near zero. We must also pay for switching from the inner energy estimate.
+
+Take $\sigma=\delta/100$, $t=\sigma/100$, $x_+=kt$, $x_-=e^{-100}x_+$. For $x\in[x_-,1]$ let $\zeta=1$ through $1/4$, taper linearly in $\log x$ to zero at $1/2$, then stay zero. Use
+\[
+ \theta=\sigma+k^{5/6}\log x,\qquad a=k(a_0+\zeta\theta),\qquad
+ \sigma/2\le\theta\le\sigma
+\]
+for small $k$. This $a$ is a trial coefficient, separate from the field law of Section~\ref{ramp}. Define the margin of G19 by
+\begin{equation}\label{M}
+ \mathcal M=-\dot P+\dot a-\frac{a^2}{4V_c u}
+ -4u^2 C-\frac{a^2}{4C}-\frac{2[\dot A+(u-1)A]^2}{A}.
+\end{equation}
+The first fraction extends by zero at $1$. In both the homogeneous and longitudinal forms, adding the derivative of $aY^2$ produces a lower bound $\mathcal M Y^2$ for the scalar part after square completion. We will prove
+\[
+ \mathcal M\ge \delta k x^2\qquad(x_-\le x\le1)
+\]
+including both one-sided values at corners. The same lower bound, with a smaller constant, survives on each fixed solution after matching.
+
+\newpage
+\section{Paying for the switch at every wavelength}\label{waves}
+On $[x_-,1]$ the relative errors of $J,R/R_0,f/f_0$ from one are $O(k|\log k|)$. For the last ratio integrate $\dot f=-RC$ back from the simple zero and compare the integrands. Since $a_0^2/V_0$ stays bounded,~\eqref{cancel} gives the first three terms in~\eqref{M} with $a=ka_0$ as $2\delta k x^2G+O(k^2|\log k|)$. The final three losses in~\eqref{M} are $O(k^2)$ even with the correction, since $\dot A+(u-1)A=-kAG(2/3+\delta x)$.
+
+On $x\le1/2$ we have $1/V_c\le6x^3$ in this range. Replacing $ka_0$ in the square cost by $a$ therefore costs at most $14\sigma kx^3$. The taper costs at most $\sigma k/\log 2\le24\sigma kx^2$ where active. On $[x_-,1/4]$ the added derivative $k^{11/6}$ dominates $O(k^2|\log k|)$. Above $1/4$ the latter error is $o(\delta kx^2)$. This proves the margin.
+
+\subsection{Use of the coupled equations}
+For each nonzero real wave number take the longitudinal densities $\mathcal Q_i,\mathcal Q_o$, variables $Y,Z_m$ and primitive $F_1$ of G19, Section 8, inherited from G16. They obey
+\[
+ \mathcal Q_i=\mathcal Q_o+\dot F_1,\qquad
+ F_1\le (2Cu+3A)Y^2+AZ_m^2 .
+\]
+The latter follows by completing the mixed term and dropping a nonpositive gravitational square. Through $x_+$ we have $A<C$ and
+\[
+ \max\{C^2u/(AV_c), A/(uV_c), C/V_c\}<1/64 .
+\]
+Indeed through $b_0$ use $A\asymp b$, $u\asymp(\alpha b)^2$ and $1/V_c=O(b^3)$. On the joins $A\asymp b$, $k\le u\le1$. Beyond them to $x_+$, $A\asymp x$, $u\asymp k$, $1/V_c=O(x^3)$, with fixed-stage constants. The respective ratios there are $O(kx^2),O(x^4/k),O(x^3)$. Thus $\mathcal Q_i\ge AZ_m^2/12$.
+
+G19's completion gives $\mathcal Q_m=\mathcal Q_o+\dot{(aY^2)}\ge\mathcal M Y^2+AZ_m^2/2$. On $[x_-,x_+]$, $2Cu+3A\le4k+O(kx^3)+6x<a$ by $a_0=4+O(x)$. Take $\rho$ equal to one up to $x_-$, zero after $x_+$, linear in log radius between. The combined density
+\[
+ \rho\mathcal Q_i+(1-\rho)\mathcal Q_m+\dot\rho(F_1-aY^2)
+\]
+is nonnegative since the last term costs at most $AZ_m^2/100$. It differs from $\mathcal Q_o$ by a total derivative. The primitive vanishes at zero and at the horizon, where $a$ vanishes linearly. Under the G16 endpoint and reconstruction hypotheses this excludes growing modes by its integrated identity. G16 covers the transverse and remaining constraint sectors.
+
+\newpage
+\section{Uniform disturbances and charge variation}\label{scalar}
+For the homogeneous scalar write $\delta\phi=eY$, $L_s=qf\phi_b^2$. The G15 quadratic form is
+\[
+ \mathcal E=\int_0^h (L_s|Y_b|^2-P_b|Y|^2)\,\D b,\qquad
+ L_s |Y_b|^2\,\D b=4V_cu|\dot Y|^2\,\D\log x .
+\]
+On $[t,1]$ add $\dot{(a|Y|^2)}$ and complete the scalar square. The original outer integral is at least
+\[
+ a(t)|Y_t|^2+\delta k\int_t^1 x^2|Y|^2\,\D\log x,\qquad Y_t=Y(ht).
+\]
+Here $a(t)$ evaluates the log-radius coefficient at $x=t$. The endpoint term at the pivot is essential. The estimates apply to regular trials including static solutions, and extend to the wave form by closure.
+
+\subsection{Boundary part of the form}
+Set $N^2=\int_0^{ht} L_s|Y_b|^2\D b$ and let $I,J_s,I_u$ integrate $1,(4-P)^2,u^2$ respectively against $\D b/L_s$ up to $ht$. The prefix through $b_2$ is negligible to every order by Section~\ref{entry}. On the rest $f\ge1/2$, $R\le3x^{3-2k}$, $k\le u\le2k$ and
+\[
+ 4-P=-2uC+2k\int_0^x HJ\,\D s,\qquad |4-P|\le16k.
+\]
+Since $\D b/L_s=R\D\log x/(4uf)$ and $t^{-2k}\to1$,
+\[
+ I\le2t^3/k,\quad J_s\le512kt^3,\quad I_u\le8kt^3 .
+\]
+Integrating against $4-P$ as in G19 costs at most $2\sqrt{J_s}N(|Y_t|+\sqrt I N)$. Thus the coefficients of $N^2$ and $|Y_t|^2$ in the combined lower bound are at least
+\[
+ \tfrac12-2\sqrt{I J_s}>0.49,\qquad
+ 4-P(ht)+a(t)-2J_s>k\sigma/4 .
+\]
+For the latter use $a_0(t)\ge4-12t$, $4(G(t)^2-1)\le8t^3$ and $\theta(t)\ge\sigma/2$. The positive outer integral remains. This excludes any nonzero regular static kernel at fixed area and charge.
+
+\subsection{The energy Hessian}
+For the G15 static problem $\mathcal T Y=-(L_sY_b)_b-P_bY$, the squared dual bound for $\langle u_b,Y\rangle$ is
+\[
+ \frac{16k}{\sigma}+\frac{8kt^3}{0.49}+\frac{169k}{4\delta}=o(1).
+\]
+Indeed use $u(ht)Y_t-\int_0^{ht}uY_b\D b$ on the first interval and $|\dot u|\le13kx^3$ on the rest, then weighted Cauchy--Schwarz. Applying this to the regular solution $\mathcal T^{-1}u_b$ gives $\langle u_b,\mathcal T^{-1}u_b\rangle=o(1)$. Since $4-P(h),u(h)=O(k)$, G15, Sections 10--11 give $(\partial_Q\mu)_h\to1$ and positive Hessian at each sufficiently small step.
