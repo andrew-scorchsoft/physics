@@ -85,6 +85,8 @@ Our reading of the raw file reproduces their table and their figure values for b
 
 Our own runs gave 0.12 and 0.09 with counts, and 0.09 and 0.07 with volumes. The typical size of φ also rises, by 0.06 to 0.18 with count weights. So the decay in their table belongs to the tube median. Their record holds raw data for this one case only.
 
+**Corrected on 27 December 2026.** Over the last four windows Kaneko's median signal rises too, with count weights. So the contrast drawn here compares different windows. See [kaneko-definitions](../kaneko-definitions/README.md).
+
 **Next step:** rerun `kaneko-test` with their exact definitions. Until then, say the comparison used guessed definitions.
 
 ## Closest sources

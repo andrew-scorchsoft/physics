@@ -13,10 +13,15 @@ One raw run is published: ε = 0.03, n_k = 3000, three sprinklings. `their_data.
 | | 6 layers | 8 layers |
 | --- | --- | --- |
 | Signal, all windows (matches the paper) | −0.08 | −0.12 |
+| Signal, last four windows | +0.22 | +0.16 |
+| Signal, windows 4 to 6 (without the last) | +0.10 | −0.00 |
+| Signal with true volumes, last four windows | −0.36 | −0.09 |
 | Single elements, last four windows, each sprinkling | +0.11, +0.15, +0.11 | +0.06, +0.10, +0.08 |
 | The same with true volumes for counts | +0.09, +0.07, +0.07 | +0.05, +0.05, +0.04 |
 
-The rise is smaller without the last window, and over all seven windows it's about zero for 8 layers. So this is a hint from three sprinklings, not a proof. The proof is in the paper.
+**A correction.** We first set the signal over all seven windows against single elements over the last four, and said one falls while the other rises. That wasn't fair: over the same four windows both rise. Andrew's review caught it on 27 December 2026. Kaneko's caption had already said the signal's last window is noisier because the region narrows, and `signal_windows.py` agrees: for 8 layers the signal's whole late rise comes from that window. Single elements still rise without it. With true volumes the signal does fall over the last four windows while single elements rise.
+
+The rise in single elements is smaller without the last window, and over all seven windows it's about zero for 8 layers. So this is a hint from three sprinklings, not a proof. The proof is in the paper.
 
 ## In our own runs
 

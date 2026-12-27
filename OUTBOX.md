@@ -7,6 +7,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 | [M01](#m01) | 26 Dec 2026 | Particle Data Group | An entry that looks 100 times too big | Waiting |
 | [M02](#m02) | 26 Dec 2026 | Cullan Howlett | Galaxy distances that look reversed | Waiting |
 | [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Waiting |
+| [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Waiting |
 
 **This page is public.** Don't put email addresses or the text of anyone's reply here. Say in our own words what we learned. Ask Andrew before naming someone as agreeing or disagreeing with us.
 
@@ -59,6 +60,25 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 - **The details:** [the argument](explorations/named-problems/referee-q8/REPORT.md), [who else has said what](explorations/named-problems/PRIOR-WORK.md) and [R104](RESULTS.md#r104)
 - **If they agree:** ask whether they plan a correction, and credit them if we write it up. Then update R104, N08 in [NEW.md](NEW.md) and the claim about their paper in [CLAIMS.md](CLAIMS.md).
 - **If they don't:** find out which step fails. If it's ours, mark R104 FALSE, and recheck R103, which uses the same anomaly.
+
+## M04
+
+**Part of an answer to an open question about noise on causal sets**
+
+- **To:** Shigeo Kaneko, who wrote [the 2026 paper on causal set d'Alembertians](https://doi.org/10.5281/zenodo.23091783). We used the address printed on it.
+- **Subject line:** Open problem 4 and the late rise in your ε = 0.03 run
+- **What we sent:** a short message with the [Gravity 13](papers/gravity/gravity-13/README.md) PDF attached, in the version with the variance bounds (PR 29).
+- **What we said**
+    1. We get their published rates, −0.08 and −0.12, from their raw run at a smearing of 0.03. Fitting only the last four time windows gives +0.22 and +0.16. The rms of single field values rises over those windows too, in all three sprinklings.
+    2. That could be a transient, so the run doesn't settle whether the noise must grow.
+    3. We have an argument that, for a point or compact source in flat spacetime, the variance across sprinklings grows at least exponentially at every fixed smearing, even when the averaged operator is stable.
+- **What we said we don't explain:** the onset they saw. Their starting layer and median signal are different from what the proof covers.
+- **What we asked:** is there a reason the argument might fail for their kernels?
+- **How sure we were:** very sure of the numbers. Fairly sure of the proof: several AI referees read it, and an agent given only the question proved the same thing. No specialist has checked it.
+- **What we didn't say:** the late rise in their signal leans on the last window. Without it, +0.22 drops to +0.10, and +0.16 drops to zero. The caption of their Figure 1 already says that window is noisier because the region narrows. If they raise it, they're right, and the proof doesn't depend on it.
+- **The details:** [their data](explorations/named-problems/final-checks/kaneko-definitions/README.md), [the double check](explorations/named-problems/final-checks/README.md) and [C19](CLAIMS.md)
+- **If they agree:** ask whether they'd like to run a point source or a larger region, and credit them for the question. Then update C19.
+- **If they don't:** find out which step of Appendix B fails. If it's ours, mark R100 FALSE and correct the paper with a new version.
 
 ## Before we email anyone
 
