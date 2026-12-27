@@ -133,7 +133,8 @@ def page_map():
              "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "G09": "Finite shear readings", "G10": "Every sound limit", "G11": "Gas clouds", "G12": "Horizon entropy from shear", "G13": "Noise on causal sets", "G14": "Noisy shear", "G15": "Infinite area list", "G16": "All wavelengths", "G17": "Bounded potential", "G18": "Finite Bethe correction", "G19": "Bounded forces", "G20": "Vanishing derivatives", "G21": "Wave detection threshold", "G22": "Identical response", "G23": "Quiet vacuum", "F01": "Price of a conspiracy", "F02": "Independent settings"}
     short.update({"G24": "Radial clocks and waves", "G25": "Magnetic expansion limits",
                   "G26": "Matching horizon histories", "G27": "Finite-time absorption",
-                  "G28": "Measuring trapping"})
+                  "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
+                  "G30": "Retimed pulses"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity"), ("foundations", "Quantum foundations")):

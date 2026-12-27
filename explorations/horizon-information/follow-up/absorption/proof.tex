@@ -1,0 +1,258 @@
+\section{Exterior equations and a fixed inner sphere}
+
+Use the initial radius as unit and set the initial advanced time to zero.
+Let $d$ and $s$ denote the dimensionless duration and lag and $E$ the
+energy in the same length unit. Use the spherical Einstein equations
+$\mathrm{Ric}=d\phi\otimes d\phi$, $\Box\phi=0$, with
+\[
+ ds^2=-2Dc\,dv^2+2D\,dv\,dr+r^2d\omega^2,\quad
+ c=D(1-1/r-2\mu/r)/2,\quad L=\partial_v+c\partial_r .
+\]
+Here $\mu$ is the increase over the initial mass $1/2$.
+We require a smooth solution on $1\le r<\infty$ through the readout,
+initially Schwarzschild with zero field on $v=0$, with $D\to1$ and
+$\phi=J(v)/r+O(r^{-2})$ with differentiated asymptotics. Put
+$\tau=r\phi_r$, $\theta=rL\phi$, $f=J'$. The scalar and radial Einstein
+equations give (see also Gravity 27 v1, Sections 3 and 6)
+\begin{align}
+ (\log D)_r&=\tau^2/(2r), & (rc)_r&=D/2, &
+ \mu_r&=c\tau^2/(2D), \nonumber\\
+ \theta_r&=-c\tau/r,& L\tau+c_r\tau&=-\theta/r,&
+ \mu_v&=(\theta^2-c^2\tau^2)/(2D)=:Q. \label{system}
+\end{align}
+In particular $L\mu=\theta^2/(2D)$ and $c_r=D(1/2+\mu)/r^2$.
+The incident energy is $I(v)=\mu(v,\infty)=\frac12\int_0^v f^2$.
+At $r=1$, $m=\mu(v,1)$ satisfies $m'=Q(v,1)$ with $c(v,1)=-D(v,1)m$,
+so $m\ge0$ by scalar comparison. Since $(D\mu)_r=(1-1/r)D\tau^2/4$,
+$\mu\ge0$. There is a unique zero $R$ of $c$ and
+\[
+ M(v)=\mu(v,R)=(R-1)/2,\qquad M'=\theta(v,R)^2/(2D(v,R)).
+\]
+Thus $0\le M\le I$. This is a marginal sphere, not an event horizon.
+
+\paragraph{Two ways to evolve.}
+In the forward problem prescribe $f$ and integrate from infinity.
+In the inverse problem prescribe $a(v)=\theta(v,1)$ on the \emph{fixed}
+sphere, integrate $\theta$ and $D\mu$ from 1, and evolve $m'=Q(v,1)$.
+In both cases integrate $\log D$ from infinity. No field value is imposed
+on an outgoing characteristic that enters the domain. In particular the
+sphere $r=1$ is an outflow or tangency for the transport of $\tau$.
+
+Here are details justifying both evolutions. Put $x=1/r$ and
+$U=\tau/x$. On $0\le x\le1$ the equations become
+\begin{align*}
+ D_x&=-xDU^2/2,& (D\mu)_x&=-(1-x)DU^2/4,& \theta_x&=cU,\\
+ c_x&=-D(1/2+\mu),&&&
+ U_v-cx^2 U_x&=(x^2c_x+xc)U-\theta .
+\end{align*}
+Start the inverse construction from quiet data at zero. Forward evolution here starts only from compatible switch data with $m>0$. On bounded balls of continuous $U,m$
+the quadratures and $c_x$ are bounded and locally Lipschitz in the
+supremum norm, with $D$ bounded away from zero. In forward evolution
+replace $m$ by the prescribed $I$ as integration datum, keeping the inverse solution as the switch data.
+For the inverse iteration freeze $U$ in the scalar ODE for $m$ (solve it
+with its own $m$), then form the coefficients and solve the linear
+transport for the next $U$. This preserves $m\ge0$. We only switch to forward evolution when $m>0$. Its radial
+quadratures then give $c(v,1)<0$ on a small neighbourhood of
+the starting state, so all iterates on a sufficiently short slab
+again have outflow at 1. At $x=0$ the speed is always zero.
+
+For clarity, on a short slab the time integral along characteristics
+keeps the iterates bounded. Spatial derivatives of order $j\ge1$ of
+$c,c_x,\theta$ require at most order $j-1$ of the old $U$. Differentiation
+along the flow and induction give uniform bounds at each order. With
+the first derivative bounded, subtracting consecutive transports gives
+$e_{n+1}(t)\le C\int_0^t e_n(w)\,dw$ for the supremum differences, by
+the ODE estimate and Gronwall. The series converges and interpolation
+gives smoothness in space, then the equations give smoothness in time.
+The same estimates give continuous dependence on smooth parameters.
+In either system $\phi=-\int_0^x U\,dy$ recovers the field:
+$(L\phi)_x=(x\theta)_x$ with zero boundary value at $x=0$.
+Also $(\mu_v-Q)_r=-\tau^2(\mu_v-Q)/(2r)$ by the quadratures and transport,
+so the remaining flux law propagates from the integration end.
+The two null and angular Ricci equations then imply the remaining
+Einstein equation by the contracted Bianchi identity (the Einstein
+residual can only be angular and its radial divergence is $-2/r$
+times its angular scalar). This proves the claimed signs also for
+forward evolution. Bounded $U,m$ on a finite interval suffice for
+continuation by the same derivative estimates. In our forward switches
+$m$ is strictly positive, and stays positive while the bounds hold since
+$m'\ge-D(1)m^2\tau(1)^2/2$.
+
+\section{An inverse construction at finite load}
+
+Fix a smooth $g$ on $[0,1]$ vanishing near zero and prescribe
+$a(v)=d^{-3/2}g'(v/d)$. All estimates below are uniform for the compact
+smooth parameter families used later. Write $A=C_g d^{-3/2}\ge |a|$
+with a fixed positive coefficient. We claim existence up to $d$ and
+\begin{equation}\label{apriori}
+ |\tau|\le C A\min(r,d^2/r),\quad 1-D=O(d^{-1}),\quad
+ 0\le m=O(d^{-2}),\quad 0\le\mu=O(1).
+\end{equation}
+
+Bootstrap $D\ge1/2$ and $m\le 1/16$. The ODE gives $m\le d A^2$.
+Where $c<0$, $(rc)_r=D/2$ implies $|c|\le m/r$. Where $c\ge0$,
+$c\le D(r)/2$ by monotonicity of $D$. Therefore on $1\le r\le d$,
+\[
+ (L+c_r)r-\frac1r\int_1^r|c(\xi)|\,d\xi
+ \ge \frac{D(r)}{2r}-\frac{4m^2}r \ge \frac1{8r}.
+\]
+Here $R-1\le4m$. On $r\ge d$, write $w=\min(r,d^2/r)$.
+The negative part of $(L+c_r)w$ is at most $d^2/(2r^2)$ and
+$r^{-1}\int_1^r |c|w(\xi)/\xi\,d\xi\le d/r$.
+It follows that $8A e^{4v/d}w$ dominates $|\tau|$ by the transport
+equation with $|\theta|\le A+\int_1^r|c\tau|/\xi\,d\xi$.
+Indeed the comparison holds along characteristics on both sides of
+the continuous corner at $d$, and the supremum of the positive excess
+is bounded by a constant times its time integral since
+$\sup_{r\ge1}(\log r)/r<\infty$.
+Integration gives $\int_1^\infty\tau^2/r\,dr=O(A^2d^2)$ and
+$\int_1^\infty\tau^2\,dr=O(A^2d^3)$. These close the bootstrap,
+bound $\mu$ by its quadrature and keep $U$ finite for each $d$.
+
+Since $R-1=O(d^{-2})$, $\theta(R)=a+O(A d^{-2})$.
+At 1, $\phi_v=a-c(1)\tau(1)$, so integration and \eqref{apriori} give
+\[
+ \phi(v,1)=d^{-1/2}g(v/d)+O(A/d),\qquad
+ |\phi(v,r)-\phi(v,1)|\le C A\min(r,d).
+\]
+Integration by parts gives $f=a+c(1)\phi(1)+\int_1^\infty c_r\phi\,dr$.
+As $0\le c_r\le C/r^2$ and $c(\infty)=1/2$, we have uniformly
+\begin{equation}\label{transfer}
+ f(v)=g(v/d)/(2\sqrt d)+O(A\log d),\quad
+ I(d)=\tfrac18\int_0^1 g^2+o(1),\quad
+ d^2 M(d)=\tfrac12\int_0^1 |g'|^2+o(1).
+\end{equation}
+
+\section{Stopping a smooth input and weighing later}
+
+Take $0\le s=s_d\le S$ for a fixed $S$. Require $f\in C_c^\infty(0,d)$,
+continued by zero. In the returning class also require $J(d)=0$.
+In the other class $J$ may be constant after $d$. All that is needed
+is the solution through $d+s$.
+
+\paragraph{Exact tuning.}
+Start with a smooth $g_0$ vanishing near zero, $\int g_0^2=8E$,
+and of mean zero in the returning class. If $ds\to\infty$ require
+$g_0(1)=0$ too. Consider $g=t(g_0+z b)$ where $b$ is a fixed smooth
+interior bump of integral one. Use $z=0$ unless return is required.
+Compute the inverse radiation derivative, then multiply it by a smooth
+cutoff equal to one through $v_0=d-d^{-3}$ and zero from $d-d^{-3}/2$.
+Solve forward from $v_0$ with this input. The two scalar outputs
+$(I(d),J(d)/\sqrt d)$ converge uniformly to
+$(\int g^2/8,t z/2)$ in the returning case by \eqref{transfer}.
+Choose $1/2\le t\le 2$ and $|z|\le\epsilon$ small enough that the
+energy error has opposite strict signs at the two $t$ faces. The
+return error has opposite signs on the $z$ faces. The rectangle
+intermediate value theorem gives exact energy and return. Equivalently
+apply Brouwer to the map subtracting the two errors from $(t,z)$
+and projecting onto the rectangle. The signs exclude a fixed point
+on its boundary. In the free class use ordinary continuity for energy
+alone. In both cases the chosen parameters tend to $t=1,z=0$.
+The derivative cutoff can be extremely rapid. No fixed bandwidth is
+imposed.
+
+\paragraph{Uniform continuation through the lag.}
+Here we justify the switch and bound its cost. At $v_0$ we have
+$m>0$ since the inverse forcing has already been nonzero, by its ODE.
+On the forward slab $0\le\mu\le C$ uniformly: $m'\le\theta(1)^2/(2D(1))$
+and $\mu\le\max(m,I)$ by radial monotonicity on either side of $R$.
+In making the following estimates bootstrap $m\le1$ and $D\ge1/2$.
+Then $|c|\le C$, $0\le c_r\le C/r^2$, and
+\begin{equation}\label{forward}
+ rL\phi=\theta=f-\int_r^\infty c_\xi\phi\,d\xi-c\phi .
+\end{equation}
+For each fixed $0\le\alpha<1$ the norm $N_\alpha=\sup r^{-\alpha}|\phi|$
+obeys, by transport and Gronwall,
+\[
+ N_\alpha(v)\le C_{S,\alpha}
+ \left(N_\alpha(v_0)+\int_{v_0}^v|f(w)|\,dw\right).
+\]
+Indeed the integral in \eqref{forward} costs at most
+$C N_\alpha r^{\alpha-1}/(1-\alpha)$ and $|L\log r|$ is bounded.
+Thus $N_0=O(d^{-1/2})$ and $\theta=O(d^{-1/2})$ everywhere.
+The ODE gives $m=O(d^{-1})$. On each fixed compact radial interval,
+$|\tau|=O(d^{-1/2})$ by \eqref{system} and bounded travel in time
+$S+1$. The tail $\int_L^\infty\tau^2/r\,dr\le C/L$ for large
+$L$ follows from $\mu_r$ and the mass bound, since $c/D\ge1/4$
+there. Hence $D=1-o(1)$ uniformly, closing both bootstraps.
+Transport of $r\tau$ gives a finite sup norm for each $d$ since
+$L(r\tau)=(c/r-c_r)r\tau-\theta$. This proves continuation.
+The switch costs $O(d^{-4})$ in $M$ by the tube formula.
+
+If $ds\to\infty$, the entire parameter family has $g(1)=0$.
+The estimates at $v_0$ give
+$N_\alpha(v_0)=O(A d^{1-\alpha})$.
+For $1/2<\alpha<1$, \eqref{forward} therefore gives
+$\theta(R)=o(d^{-1})$ after the cutoff. The lag costs $o(d^{-2})$.
+If $ds\to\gamma<\infty$, over the lag
+$\phi(v,r)=g(1)/\sqrt d+o(d^{-1/2})$ uniformly on each compact
+radial interval, by transport over $O(d^{-1})$ and the inverse estimates.
+Use the $N_0$ bound for the tail in \eqref{forward} and
+$\int_R^\infty c_r=1/2$. Then $\theta(R)=-g(1)/(2\sqrt d)+o(d^{-1/2})$
+throughout the lag. Thus the upper cost is
+\[
+ d^2 M(d+s)=\tfrac12\int_0^1 |g_0'|^2+
+             \tfrac{\gamma}{8}g_0(1)^2+o(1),
+\]
+where the second term is omitted for $\gamma=\infty$ under the
+zero endpoint condition. Smooth profiles of the specified kind are
+dense in the corresponding $H^1$ class with zero initial value.
+Use interior approximation at each Dirichlet end, correct the mean by
+$b$ when necessary, and then normalise. This proves the upper bound.
+
+\section{Why a better profile cannot exist}
+
+We include the lower argument to specify the uniformity needed here.
+Consider any sequence with $d^2M(d+s)$ bounded, since other sequences
+cannot improve the infimum. Write $T=d+s$, $a_R(v)=\theta(v,R(v))$,
+$w(v)=\int_0^v a_R$ and $G_d(t)=\sqrt d\,w(dt)$ for $0\le t\le1$.
+The tube formula gives $\int_0^T a_R^2\le 2M(T)$ and
+$\int_0^1 |G_d'|^2\le2d^2 M(d)$. Pass to a subsequence converging weakly
+in $H^1$ and uniformly to $G$ with $G(0)=0$.
+
+For completeness we establish the uniform transfer
+\begin{equation}\label{uniform}
+ f(v)=a_R(v)+w(v)/2+o(d^{-1/2})\qquad (0\le v\le T).
+\end{equation}
+On $r\ge R$, $|\phi|\le\int_0^T|a_R|=O(d^{-1/2})$.
+Indeed $L(r\phi)=a_R+\int_R^r c_\xi\phi\,d\xi$, and
+$r\int_0^v |a_R|$ is a supersolution for either sign, since $r\ge1$.
+Backward rays stay outside the nondecreasing tube. Gronwall on each
+bounded exterior strip proves the comparison.
+
+To obtain closeness on bounded radii, use the radial energy argument
+of Gravity 27 v1, Section 6. Extend $\theta,D$ by their tube values
+and $c\tau$ by zero below $R$. At any time $u\le T$ set
+$A(r)=\|\theta/\sqrt D\|_{L^2(0,u)}$,
+$B(r)=\|c\tau/\sqrt D\|_{L^2(0,u)}$. Integration of \eqref{system} at
+fixed radius until the tube passes, then along the tube, gives
+$A^2-B^2=2\mu(u,\max(r,R(u)))\ge2M(u)$.
+The continuous extensions obey $(A^2)'\le2AB/r$ a.e.\ by
+$\theta_r$ and $D_r\ge0$. Hence $A^2\le 2M(u) r^2$ by Gronwall.
+In particular $\mu=O_L(d^{-2})$ on $R\le r\le L$ for fixed $L>2$.
+On each backward ray there $c_r\ge D/(2L^2)$. The integrating factor
+for $\tau$ and Cauchy--Schwarz give
+\[
+ |\tau|^2\le
+ \left(\int_0^u D(z)e^{-\int_z^u D/L^2}\,dz\right)
+ \int_0^u (L_{\rm out}\phi)^2/D\,dz
+ \le 2 L^2 \mu(u,r),
+\]
+where $L_{\rm out}$ denotes the outgoing derivative $L$ of
+\eqref{system}, distinguished here from the fixed radial cutoff.
+On the tube $d\phi(v,R)/dv=(a_R+R'\tau)/R$ and $R(T)-1=O(d^{-2})$.
+Integrating in time and then radius gives $\phi=w+O_L(d^{-1})$ on
+this compact strip. Now use $f=a_R+\int_R^\infty c_r\phi$,
+$\mu\le E$ outside the tube and the global field bound. The tail
+error is $O_E(d^{-1/2}/L)$, proving \eqref{uniform} by taking $L$
+large after the limit.
+
+Thus $\sqrt d f(d\,\cdot)\to G/2$ in $L^2(0,1)$.
+In particular $\int G^2=8E$ and $\int G=0$ if return is required.
+After $d$, $f=0$ and
+$\sqrt d\,|w(v)-w(d)|\le\sqrt{2d S M(T)}=o(1)$.
+So $\sqrt d\,a_R(v)=-G(1)/2+o(1)$ uniformly on the lag.
+For finite $\gamma$ this costs at least $\gamma G(1)^2/8$ in
+$d^2 M$ in the limit. For $ds\to\infty$ it forces $G(1)=0$.
+Weak lower semicontinuity on $[0,d]$ supplies the other term.
+This proves the matching lower bound.

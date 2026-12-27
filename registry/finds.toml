@@ -1826,6 +1826,90 @@ paper_note = "Now a paragraph in Gravity 24 version 2. The full proof stays in t
 notes = "explorations/horizon-information/manuscripts/signals/search.md"
 
 [[find]]
+id = "N129"
+title = "The least fraction absorbed at exact energy depends on when the hole is weighed."
+use = "Researchers testing nonlinear black-hole scattering can separate the endpoint convention, the delay and the energy budget."
+size = "useful"
+results = ["R233"]
+closest = "De Cesare and Oliveri 2305.04970 give the low-frequency functional. The independent B4 analysis found the linear transition. G27 v2 §5 gives the nonlinear endpoints under an energy ceiling."
+ours = "We found no earlier example of the exact positive energy construction throughout the bounded-delay transition in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final searches in follow-up/prior81.md and final81.md, including arXiv, web and indexed repositories. Coverage is incomplete."
+paper = "G29"
+paper_note = "The uniform upper construction is the main contribution. The four values alone already follow formally in perturbation theory."
+notes = "explorations/horizon-information/follow-up/absorption/manuscript.tex"
+
+[[find]]
+id = "N130"
+title = "One exterior can excite both local probe directions, with a sharp loss at small scales."
+use = "Inverse-problem researchers can separate access to independent modes from stable measurement of a shrinking region."
+size = "small"
+results = ["R234"]
+closest = "Baskin and Wang 1305.5273 treat radiation energy. Fournodavlos and Sbierski 1804.01941 give the interior positivity mechanism."
+ours = "We found no earlier example of the optimal two-row response with one-sided illumination under this energy budget in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final searches in follow-up/prior84.md and refpair.md, including arXiv, web and indexed repositories. Coverage is incomplete."
+paper = "no"
+paper_note = "Keep as a qualification to the calibrated local experiment until a transfer problem with unknown geometry is solved."
+notes = "explorations/horizon-information/follow-up/probes.md"
+
+[[find]]
+id = "N131"
+title = "Retiming can restore large interior gradients after the first pulse shortens the wait."
+use = "Researchers studying nonlinear interior amplification can test what a mass-based time bound actually excludes."
+size = "useful"
+results = ["R235"]
+closest = "G27 v1 and the separate delay note bound the waiting time. Gelles and Pretorius 2602.11256 give numerical evidence for growth in a different charged system."
+ours = "We found no earlier example of this regular fixed-radius crossing with two separated vanishing inputs in the specified family in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final searches in follow-up/prior81.md and final81.md, including arXiv, web and indexed repositories. Coverage is incomplete."
+paper = "G30"
+paper_note = "Separate from the Schwarzschild absorption problem. The other inverse construction permits tails and does not reproduce the complete theorem."
+notes = "explorations/horizon-information/follow-up/collision-paper/manuscript.tex"
+
+[[find]]
+id = "N132"
+title = "Knowing the matter action can settle the trapping sign or leave it ambiguous."
+use = "Relativists can check which matter measurements break a radial observational degeneracy."
+size = "useful"
+results = ["R236"]
+closest = "Hamadé and Stewart gr-qc/9506044 give the scalar constraint. Gibbons 1109.3538 and Canfora and Maeda 1302.3232 cover relevant monopole geometries."
+ours = "We found no earlier example of the simultaneous matching protocol and opposite signs in a single ordinary action with the same degree in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final searches in follow-up/prior84.md and refpair.md, including arXiv, web and indexed repositories. Coverage is incomplete."
+paper = "maybe"
+paper_note = "Use in the radial matching note. The known metrics alone do not warrant another paper."
+notes = "explorations/horizon-information/follow-up/matter.md"
+
+[[find]]
+id = "N133"
+title = "Even exact finite dust samples can allow zero future accretion."
+use = "Researchers inferring horizon histories can identify whether a positive lower bound comes from the observations or the interpolation model."
+size = "useful"
+results = ["R237"]
+closest = "Delbourgo and Gregory give slope restrictions. Taylor et al. 1502.05666 give the supporting-plane envelope. G26 treats a continuous history."
+ours = "We found no earlier example of the finite-cut sharp Vaidya barrier with this chord test in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final searches in follow-up/prior85.md and final85.md, including arXiv, web and indexed repositories. Coverage is incomplete."
+paper = "maybe"
+paper_note = "Pair with the bounded-rate result in an extension of G26. The sharper sign proof is in recordref.md."
+notes = "explorations/horizon-information/follow-up/records.md"
+
+[[find]]
+id = "N134"
+title = "A finite rate of change forces horizon imitation to fail earlier."
+use = "Researchers comparing accretion histories can quantify the error made by allowing instantaneous switching."
+size = "useful"
+results = ["R238"]
+closest = "Booth and Martin 1007.1642 describe null rays. Acceleration-limited control theory supplies the ramp shapes. G26 allows unrestricted switching."
+ours = "We found no earlier example of this joint smooth feasibility test with a two-term last-radius deficit in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final searches in follow-up/prior85.md and final85.md, including arXiv, web and indexed repositories. Coverage is incomplete."
+paper = "maybe"
+paper_note = "Keep with G26 until the significance beyond this completion model is clearer."
+notes = "explorations/horizon-information/follow-up/records.md"
+
+[[find]]
 id = "N122"
 title = "Wave fluctuations reveal which transverse axis is denser"
 size = "useful"
@@ -1914,3 +1998,45 @@ searched = "27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both sea
 paper = "no"
 paper_note = "A diagnostic for N136. The numerical coefficient depends on the chosen paths."
 notes = "explorations/joining-up/d94"
+
+[[find]]
+id = "N126"
+title = "A wave can reveal a density change between two unchanged windows"
+size = "useful"
+results = ["R224", "R225", "R226"]
+use = "Causal-set simulations can separate a bulk response from information carried by the sampling of the source and receiver. The segment law gives a positive example and a null control with identical endpoint statistics."
+closest = "Line integrals in transport, angular Gaussian error integrals and weighted partition duals have precedents. The earlier cube result R217 allowed only transverse quadratics."
+ours = "We found no earlier example of this timelike covariance rule for the sampled inverse, the associated bounded-gain comparison or these finite endpoint controls."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md and PRIOR_RESPONSE.md."
+paper = "G21"
+paper_note = "Version 7, Section 19. Theorem 7 gives the interior response. The readout bounds and finite test state separate regimes."
+tell = "Useful to researchers comparing simulated propagation and point data. The low-density tests in version 7 did not resolve a propagation-only signal. See R244 for a different contrast and higher density."
+
+[[find]]
+id = "N138"
+title = "Reading a change strictly inside the gap from one finite wave sample"
+size = "useful"
+results = ["R244"]
+use = "Simulators can distinguish information carried through the gap from information already present in endpoint samples and test when output noise makes that impossible."
+closest = "Gaussian coupling bounds, logarithmic compression and product combining are known. Earlier sampled wave work studies phase correlations and endpoint noise."
+ours = "We found no earlier example of this finite interior axis comparison, independent replication and receiver-wide numerical ceiling for the specified inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR90.md, including the follow-up search on the final designs."
+paper = "G21"
+paper_note = "Version 8, Section 20. Fixed finite contrasts, distinct from the limiting theorem."
+tell = "Applicable to causal-set simulations. The read-noise scales and contrast are illustrative, with no astronomical prediction."
+
+[[find]]
+id = "N139"
+title = "Which time information survives when the average density change vanishes?"
+size = "useful"
+results = ["R245", "R246", "R247"]
+use = "Researchers can choose receiver gains for a time moment and separate changes that this class of covariance measurements cannot locate."
+closest = "Gradient moments in propagation and squared primitives in diffusion are known. R224 gives only a segment average in the leading law."
+ours = "We found no earlier example of the two first covariance corrections, with signed end counts retained, or the resulting three-statistic equivalence for this inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md and the comparisons with background-field propagation and renewal theory."
+paper = "G21"
+paper_note = "Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91."
+tell = "A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny."
