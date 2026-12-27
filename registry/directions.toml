@@ -962,19 +962,21 @@ helps = [
 [[direction]]
 id = "D89"
 title = "How much entangling must gravity be capable of if empty space is to stay dark?"
-status = "idea"
+status = "done"
 question = "Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?"
 why = "Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one."
 first = "Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts."
 kill = "An arbitrarily small amount of entangling already allows a perfectly dark vacuum with the full pull."
 from = ["R219", "R176"]
-notes = "explorations/joining-up/exact"
+notes = "explorations/joining-up/d89"
 spark = "Lemma 1 of Gravity 23 uses the test for no entangling as a yes or no. The one-oscillator example meets its bound exactly, so any slack must come from entangling."
-closest = "Fabiano and others (2603.26075) and Panwar and Chaturvedi (2611.21546) trade entangling against noise for slow masses. Namiki (1511.03321) bounds how good a channel can be if it carries only a few levels of coherence."
-searched = "27 December 2026, in joining-up/paper/SEARCH.md, claim J. Partly answered for slow masses. We found nobody who asks it for relativistic fields and the vacuum."
+closest = "Hillery and collaborators (2311.00142) give quantitative negativity witnesses. Pal and Bandyopadhyay (1712.08423) imply the finite-dimensional Kraus bound."
+searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for both searches, close precedents and limits."
 helps = [
   { id = "Q0285", how = "narrows", why = "It would say how close to classical gravity can be, not only whether it's classical." },
 ]
+outcome = "R227–R231. For orthogonal modes at exact darkness the minimum Bell negativity is r²/2. A uniform linear correction at positive glow fails. Sharp worst-case corrections depend on the occupation tail. With a large reference, exact darkness forces ordinary negativity to grow at least as volume times the boost count. Both densities can vanish if total glow grows sublinearly. Slow masses alone give no bound."
+verdict = "Worth a specialist paper on the limits of vacuum-noise tests. Neither a steady entanglement rate nor a breakthrough in gravity. The open physical steps are D93 and D94. AI checks only."
 
 [[direction]]
 id = "D60"
@@ -1134,7 +1136,7 @@ closest = "Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) d
 searched = "27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web."
 notes = "explorations/bell-settings"
 outcome = "R146 bounds the mutual information and both conditional entropies, also for mixed states."
-verdict = "A short companion to F02. Attainability with short questions remains open in D50."
+verdict = "A short companion to F02. D50 later ruled out a linear question budget at rate one."
 
 [[direction]]
 id = "D46"
@@ -1180,7 +1182,7 @@ verdict = "A positive continuum limit and a two-sided mean-square scale. G21 com
 [[direction]]
 id = "D50"
 title = "Can short Bell questions extract nearly one bit per pair?"
-status = "next"
+status = "done"
 importance = 3
 tractable = 2
 checkable = 4
@@ -1188,14 +1190,16 @@ data = 2
 novel = 4
 fit = 4
 question = "Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?"
-why = "Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target."
+why = "Second priority from this review. The explicit F01 questions use exponentially many bits. D45 gave only a linear necessary cost. A logarithmic loss in evidence is the sharper target."
 first = "Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly."
 kill = "A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively."
 from = ["F01", "F02", "R146"]
-notes = "explorations/bell-settings"
+notes = "explorations/bell-settings/short"
 spark = "BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction."
 closest = "Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings."
-searched = "27 December 2026. See bell-settings/PRIOR.md."
+searched = "27 December 2026. See bell-settings/short/FINAL-SEARCH.md and the two independent pre-proof searches."
+outcome = "No. F03 and R248–R254. The mutual information between the questions must grow faster than n. Yet the uncertainty in either question given the other can stay at most n. The necessity extends to entanglement of formation."
+verdict = "A theoretical limit on designing collective Bell tests. D99 asks how close one can get with near-quadratic shared information."
 
 [[direction]]
 id = "D51"
@@ -1520,59 +1524,67 @@ verdict = "PROVED in the stated model. Same positive-C chart, advanced-time norm
 [[direction]]
 id = "D95"
 title = "Does the sharp absorption bound survive until the hole settles?"
-status = "idea"
+status = "done"
 question = "At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget?"
 why = "Settled mass removes an arbitrary measurement deadline. D92 instead compares the same waveform at different strengths."
 first = "Choose a smooth near-minimising profile vanishing on both end intervals. Bound the residual energy that can still return from the far region after switch-off, uniformly as duration grows."
 kill = "An unavoidable extra mass of order E/d² in the tail would change the answer. A compact pulse cannot also have a strict frequency cutoff, so use a derivative budget."
 from = ["R233", "G29"]
-notes = "explorations/horizon-information/follow-up/final81.md"
+notes = "explorations/horizon-information/observers/settled.md"
 spark = "The terminal penalty becomes a Dirichlet condition, but the forward estimates use a fixed lag ceiling."
 closest = "The linear calculation in review B4 and low-frequency formula in 2305.04970 predict the constants. G27 v2 proves them at fixed lag with an energy ceiling."
-searched = "27 December 2026. Nonlinear collapse, low-frequency absorption, final Bondi mass and backscatter searches in prior81.md and final81.md."
+searched = "27 December 2026. Nonlinear collapse, low-frequency absorption, final Bondi mass and backscatter searches in prior81.md and final81.md. See also observers/tailprior.md, tailproof.md and lastprior.md."
+outcome = "R259 and R260. The fixed-load absorption coefficients survive to the limiting marginal mass. A derivative budget adds a quartic endpoint cost and forces an exponential switch."
+verdict = "PROVED within the stated class. Spherical massless scalar and smooth G29 exterior. No per-waveform comparison or global settlement theorem."
 
 [[direction]]
 id = "D96"
 title = "Does the large interior curvature survive averaging by a freely falling detector?"
-status = "idea"
+status = "done"
 question = "For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations?"
 why = "A diverging pointwise curvature may leave a finite or vanishing kick. Distinguishing these outcomes would determine which stability norms matter."
 first = "Construct a common geodesic segment with a fixed entry frame and estimate the proper-time duration of the large signal. Compare the contraction with its time integral before optimising the amplitudes."
 kill = "No claim about a fixed detector if the controlled domain shrinks before a common response window fits. Rule out divergent response if the height times the effective width stays bounded and the tails are controlled."
 from = ["R235", "G30"]
-notes = "explorations/horizon-information/follow-up/final81.md"
+notes = "explorations/horizon-information/observers/detproof.md"
 spark = "The crossing is regular for every parameter and the proof uses an interior extension of possibly shrinking width. It only gives a lower example for the optimum at fixed profile widths."
 closest = "Eilon 1612.06931 studies shock sharpening in charged accretion. Gelles and Pretorius 2602.11256 see large curvature in a different charged collapse model."
-searched = "27 December 2026. Interior scattering, transient growth, charged shocks, shell encounters and angular perturbations in prior81.md and final81.md. Check the weak singularity literature before starting."
+searched = "27 December 2026. Interior scattering, transient growth, charged shocks, shell encounters and angular perturbations in prior81.md and final81.md. Check the weak singularity literature before starting. See also observers/detprior.md and lastprior.md."
+outcome = "R261. Two identical incident pulses can give finite transverse focusing at vanishing energy."
+verdict = "PROVED within the stated class. The background and timing vary. No convergence of the coefficient, finite-body estimate, singularity or nonspherical stability is established."
 
 [[direction]]
 id = "D97"
 title = "Can one extra causal order relation reveal the other expansion of a horizon?"
-status = "idea"
+status = "done"
 question = "For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample?"
 why = "This tests whether additional discrete information can distinguish two different continuations of a common intrinsic null record."
 first = "Evaluate the chain response on the direction (−13,8,6) in the normalisation of the cited candidate. Check the observer calibration before computing covariances."
 kill = "If that derivative vanishes the proposed first-order statistic fails. If it survives, a mean alone cannot establish one-sample recovery."
 from = ["G13", "G21", "G26", "R236"]
-notes = "explorations/horizon-information/follow-up/connections.md"
+notes = "explorations/horizon-information/observers/geometry.md"
 spark = "An ordinary horizon count discards the order of two successors. A candidate derivation reports that all unsplit counts miss one direction."
 closest = "Barton et al. 1909.08620 and the unrefereed candidate 10.5281/zenodo.24759406 treat the unsplit counts."
-searched = "27 December 2026. Initial search for horizon molecule moments, chains, link bias, thinning and geometric estimators. See connections.md."
+searched = "27 December 2026. Initial search for horizon molecule moments, chains, link bias, thinning and geometric estimators. See connections.md. See also observers/orderprior.md, orderfinal.md, nodensity.md and massprior.md."
 helps = [{ id = "Q0963", how = "tool", why = "Would compare discrete estimators of a signed extrinsic curvature on a marked cut." }]
+outcome = "R262. Order among successors measures a missing null expansion."
+verdict = "PROVED within the stated class. Regular four-dimensional slab, complete caps and marked sides. The sign of an integral does not fix every local sign. No finite-density calibration."
 
 [[direction]]
 id = "D98"
 title = "Can finite radius readings exclude repeated reversals under a signed energy bound?"
-status = "idea"
+status = "done"
 question = "On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels?"
 why = "A constraint on negative energy alone can miss compensation by positive focusing. A bound with the actual smearing class would allow a precise rejection test."
 first = "Use Rkk = −2r″/r and the test class in connections.md. Bound the best signed quadratic form on one valley with fixed collars, then compare multiple valleys."
 kill = "Try narrow positive compensating pulses or disturbances near the endpoints. Do not infer a quantum state from a geometric interpolant."
 from = ["G26", "R237"]
-notes = "explorations/horizon-information/follow-up/connections.md"
+notes = "explorations/horizon-information/observers/signed.md"
 spark = "The earlier reversal calculation uses the negative part. The finite-cut calculation shows that freedom between observations can erase an obstruction."
 closest = "Freivogel et al. 2012.11569 apply smeared bounds to wormholes and evaporation. Check the Jacobi formulation in 2610.38713 before attempting the sharp interpolation."
-searched = "27 December 2026. Preliminary search on smeared energy, Harnack inequalities and null-ray geometry. Coverage limits in connections.md."
+searched = "27 December 2026. Preliminary search on smeared energy, Harnack inequalities and null-ray geometry. Coverage limits in connections.md. See also observers/signprior.md and lastprior.md."
+outcome = "R263. A finite convex test gives the sharp signed focusing threshold."
+verdict = "PROVED within the stated class. Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied."
 
 [[direction]]
 id = "D87"
@@ -1637,6 +1649,70 @@ closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses a
 searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."
 
 [[direction]]
+id = "D93"
+title = "When do separate field tests work simultaneously?"
+status = "done"
+question = "For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation?"
+why = "That would force an extensive log-negativity even with correlated errors. The ordinary negativity count alone permits a channel that can send only logarithmically many qubits."
+first = "In a massive lattice field with finite propagation speed, approximate the preparations and readouts by operators in separated regions. Bound the sum of the effects of all remote preparations on one witness uniformly in the box size, then examine the continuum limit."
+kill = "A genuinely local family meeting the one-pair hypotheses while defeating all such simultaneous tests, or a published locality theorem implying the needed uniform bound."
+from = ["D89"]
+notes = "explorations/joining-up/d93"
+spark = "The pair projection in JOINT discards simultaneous preparations. The product witness in PHYSICS only needs good marginals of one state, regardless of their correlations."
+closest = "Lami (2610.12454) covers the product-witness method. Yin and Lucas (2106.09726) bound propagation for certain lattice bosons."
+searched = "27 December 2026. See d93/SEARCH.md and FINAL-SEARCH.md for the locality, witness and graph precedents."
+outcome = "R239–R240. Yes at fixed time under the specified local control and propagation assumptions. For bounds on one remote change at a time, summability over sites is sharp as a universal guarantee. A random exclusion channel can pass every isolated test while defeating even arbitrary joint codes."
+verdict = "Worth including with D89. The general field implementation at bounded energy remains open. No steady rate or gravity claim. AI checks only."
+
+[[direction]]
+id = "D94"
+title = "Does the vacuum–pair interference signal survive gravitational radiation?"
+status = "parked"
+question = "For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit?"
+why = "An ordinary scattering probability cannot guarantee the nonzero amplitude required by D89. Soft radiation may distinguish the vacuum and pair branches."
+first = "Include a source and reference to balance four-momentum between branches. Compute the soft-state overlap for a narrow spin-two packet, first at fixed resolution, then with the infrared cutoff tied to the run time."
+kill = "A detector-independent superselection rule eliminates this coherence, or a dressed finite-time calculation already gives the uniform bound or its failure."
+from = ["D89"]
+notes = "explorations/joining-up/d94"
+spark = "The tree-level amplitude Gs/5 uses a common environment state, while the same cross section would survive orthogonal environment records."
+closest = "Carney and collaborators (1706.03782, 1803.02370) address soft decoherence and interference with dressed scattering states."
+searched = "27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md, including prior work on filtered interference and soft dressing."
+outcome = "R241–R243. A balanced reference can preserve the full joint fringe even while ordinary negativity tends to zero. A fixed packet, incomplete dressing or a delay can lose the signal. The estimates are uniform in boost for the specified band models. The interference observable and the unassisted channel test differ."
+verdict = "Park the full finite-time Maxwell question. The leading-soft calculation and conserved examples identify what must be specified, but do not build a source or detector. No standalone paper or experimental claim yet. AI checks only."
+
+[[direction]]
+id = "D100"
+title = "How large must a coherent vacuum and pair detector be?"
+status = "done"
+question = "For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device?"
+why = "The simultaneous test needs errors of order t² for amplitude t. A growing detector radius can make the guaranteed density very small."
+first = "Fix a packet, an energy budget and a causal control window scaling with the radius. Compare a complementary-region false-click bound with a smooth probe construction. Test transfer on an entangled input and require bounds uniform as a short-distance cutoff is removed."
+kill = "A known detector theorem gives this cost, or the energy and control budget excludes arbitrarily accurate transfer at any radius."
+from = ["D93", "R239"]
+notes = "explorations/joining-up/d100"
+spark = "LOCAL uses pointwise unitary approximation with no radius estimate. At fixed radius, taking false clicks to zero can erase the response."
+closest = "Falcone and Conti 2509.11599 and 2601.10354 bound clicks at fixed region. Fewster and collaborators 2203.09529 analyse asymptotic measurements. Neither gives this deterministic qubit cost."
+searched = "27 December 2026. See d100/SEARCH.md and FINAL-SEARCH.md and the focused searches linked from its README."
+outcome = "R282–R285. Buffered bounds for general smooth pairs, with sharp error under the shell conditions. A compact field smear costs logarithmic radius. A causal field-copy pulse fails the three-dimensional free-energy budget during switching. A separate law gives the optimal detection curve in wedges and conformal diamonds."
+verdict = "Done for algebraic access and the specified pulse. Two specialist paper candidates, especially the spectral law. A collected memory with causal bounded-energy controls remains open. AI checks only."
+
+[[direction]]
+id = "D101"
+title = "How far can access to gravitational radiation reduce the number of angular modes needed?"
+status = "done"
+question = "If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows?"
+why = "This distinguishes genuine recovery of a phase from keeping a tiny, unusually coherent subset of events."
+first = "In the matched cloud model trace the inaccessible modes. Let each measurement outcome on the accessible modes choose a different rank-r comparison and phase. Optimise the weighted sum with all outcomes counted, then restrict the aperture and duration."
+kill = "An existing recovery theorem gives the joint trade, or a bounded number of accessible modes already suffices for fixed r without discarding runs."
+from = ["D94", "R241"]
+notes = "explorations/joining-up/d101"
+spark = "PACKET needs order a ln a comparison modes when all radiation is lost. The radiation records the angle even when it cannot distinguish the two species at that angle."
+closest = "Åberg quant-ph/0612146 treats filtered interference. Miatto and collaborators 1410.2313 optimise visibility with partial environment access. The two constraints act together here."
+searched = "27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md and the focused searches linked from its README."
+outcome = "R286–R287. One complex mode lowers the comparison rank from order a ln a to ln a at full bandwidth. Fixed rank requires polynomially many accessible radiation modes. With two open caps their incident probability sets the threshold for bounded rank."
+verdict = "Done for the ideal matched cloud, with a subband and a directional restriction. A candidate with D94 for quantum information research. No unassisted or finite-apparatus gravity conclusion. AI checks only."
+
+[[direction]]
 id = "D102"
 title = "What contrast can a pixelated receiver detect at a calibrated noise level?"
 status = "next"
@@ -1665,6 +1741,163 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md for
 notes = "explorations/detector-threshold/MOMENTS91.md"
 
 [[direction]]
+id = "D99"
+title = "How much shared randomness is enough for near-maximal Bell evidence?"
+status = "idea"
+question = "Is there a test on n Bell pairs with n minus O(log n) bits of statistical strength and only O(n²/log n) bits of mutual information between questions?"
+why = "This would match the necessary shared cost up to constants and decide whether near-optimal evidence can be obtained with vastly less coordination than in F01."
+first = "First try to reach the logarithmic evidence deficit even with unrestricted questions. Then track the entropy of the questions themselves. Use the positive score bound in the D50 proof to reject proposed games early."
+kill = "A larger unavoidable deficit, or a shared information lower bound growing faster than n²/log n for every logarithmic deficit, rules out this target. Merely shortening the list of partners per question leaves the shared cost untouched."
+from = ["F01", "F03"]
+notes = "explorations/bell-settings/short/SHARED.md"
+spark = "D50 forces a shared cost of order at least n²/log n at this deficit, while edge sampling already lets each question given the other use at most n bits at a weaker deficit."
+closest = "Kotowski and Oszmaniec 2501.09339 give a logarithmic obstruction via a noisy local model. F01 reaches a sublinear deficit with much larger question budgets. Junge, Oikhberg and Palazuelos 1603.02581 preserve a bias ratio."
+searched = "27 December 2026. See bell-settings/short/FINAL-SEARCH.md, including game compression, classical success exponents, Pauli games, positive functionals and degree reduction."
+
+[[direction]]
+id = "D106"
+title = "When does increasing the size of a Bell experiment wash out the evidence?"
+status = "done"
+question = "How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows?"
+why = "Andrew asked whether the cost in F03 implies a maximum size for quantum computers. Separate an obstruction to this test from decoherence and from a limit on useful computation."
+first = "Search noise and parallel repetition results. Compare fixed local noise with noise growing with register size and with correlated phase errors at identical single-pair visibility."
+kill = "A scalable family with positive evidence per pair rules out universal dilution. Equal local noise with different collective evidence rules out a threshold from that noise alone."
+from = ["F01", "F02", "F03"]
+notes = "explorations/bell-settings/scale"
+spark = "D50 limits optimal evidence at fixed shared bits per pair. Does any realistic constraint force the rate to zero?"
+closest = "Bankston 2212.09933 gives the perfect game. Hayashi and Tan 1504.02536 give a transition against uniform output. Rao gives exponential concentration for repeated games."
+searched = "27 December 2026. See bell-settings/scale/PRIOR-PHASE.md, PRIOR-CONTROL.md and FINAL-SEARCH.md, including Clifford games, noise, repetition, statistical strength and random maps."
+outcome = "R264–R267. The same noisy pairs give exponentially vanishing total evidence in one test and linear evidence in another. No universal size threshold follows. F04 treats the measurements, and CONTROL.md gives a separate restriction on circuit depth."
+verdict = "Worth a specialist check for designing Bell experiments. This does not bound the size of a fault-tolerant computer."
+
+[[direction]]
+id = "D110"
+title = "Can an efficient referee keep the evidence in a noisy Pauli test?"
+status = "idea"
+question = "For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?"
+why = "It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract."
+first = "Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law."
+kill = "A proof in an explicit referee model that all efficient scores lose a positive fraction of the evidence. Slow evaluation of one proposed score alone does not settle it."
+from = ["F04", "R264"]
+notes = "explorations/bell-settings/scale/SCORE.md"
+spark = "The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms."
+closest = "Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate."
+searched = "27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review."
+
+[[direction]]
+id = "D116"
+title = "What energy distribution does a large bounded detector see in a massive field?"
+status = "idea"
+question = "For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)?"
+why = "A wedge gives an upper bound. The bounded conformal diamond has a different scale. An answer for massive matter would price a finite region directly."
+first = "In one space dimension test the rescaled vacuum modular flow on central packets using the interval kernel. Control frequencies of order mR before passing to the limit. Compare the two endpoints and the conformal scale."
+kill = "Existing work already supplies the strong rescaled flow limit, or different central packets exclude a single multiple of physical time translation."
+from = ["D100", "R285"]
+notes = "explorations/joining-up/d100/MODULAR-SEARCH.md"
+spark = "WEDGE converts a scaled modular flow limit into a detection law. The wedge and conformal diamond exponents differ by a factor of two."
+closest = "Arias and Fondevila 2611.21739 give the massive interval spectral representation. Their endpoint limit does not establish the required central scaling."
+searched = "27 December 2026. See d100/MODULAR-SEARCH.md on recent interval, modular energy and hypothesis testing results."
+
+[[direction]]
+id = "D117"
+title = "Can a causal three-dimensional receiver keep energy bounded while collecting a pair?"
+status = "idea"
+question = "Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?"
+why = "An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices."
+first = "Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff."
+kill = "A known finite-energy implementation or a general lower bound preventing every coupling in the specified class."
+from = ["D100", "R283", "R284"]
+notes = "explorations/joining-up/d100/FINAL-SEARCH.md"
+spark = "The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced."
+closest = "Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved."
+searched = "27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector collection and alternative couplings."
+
+[[direction]]
+id = "D118"
+title = "How much fringe can one angular mode recover with a fractional power of the radiation modes?"
+status = "idea"
+question = "In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover?"
+why = "The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent."
+first = "Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality."
+kill = "The existing ensemble optimisation yields the limiting fraction explicitly, or sequences with the same exponent give different limiting fractions for the same packet."
+from = ["D101", "R286", "R287"]
+notes = "explorations/joining-up/d101/FINAL-SEARCH.md"
+spark = "BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target."
+closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open."
+searched = "27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures."
+
+[[direction]]
+id = "D107"
+title = "Can the impulse strength be predicted from the early radiation?"
+status = "idea"
+question = "For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge?"
+why = "A velocity change could then be compared directly with an exterior preparation."
+first = "Express the jump through the lapse and pass to a scaled limit along the reflected labels."
+kill = "Two sequences with the same scaled data and different jumps disprove a universal coefficient."
+from = ["R261"]
+notes = "explorations/horizon-information/observers/detproof.md"
+spark = "The first moment fixes the timing but leaves a bounded positive strength interval."
+closest = "Eilon 1612.06931 treats shock narrowing in a charged model."
+searched = "27 December 2026. See observers/detprior.md and lastprior.md."
+
+[[direction]]
+id = "D108"
+title = "How many events resolve the second expansion?"
+status = "idea"
+question = "Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?"
+why = "The counts exist in simulation code. Large weights could make sign recovery impractical."
+first = "Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale."
+kill = "Check for sign-indistinguishable laws or an irreducible bias before extrapolating."
+from = ["R262"]
+notes = "explorations/horizon-information/observers/geometry.md"
+spark = "The mixed response is nonzero but one coefficient exceeds 270."
+closest = "The single-sprinkling candidate treats ordinary counts. Eichhorn et al. 2605.06813 study a two-dimensional ladder model."
+searched = "27 December 2026. See observers/orderprior.md and orderfinal.md."
+
+[[direction]]
+id = "D109"
+title = "What survives a minimum averaging length?"
+status = "idea"
+question = "Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L?"
+why = "Short negative pulses might evade the full-class obstruction in a restricted experiment."
+first = "Restrict the spectral dual with a second multiplier and examine a symmetric valley."
+kill = "Require L below the Poincaré length. A valley passing only with the restriction would refute unchanged thresholds."
+from = ["R263"]
+notes = "explorations/horizon-information/observers/signed.md"
+spark = "The optimiser in the full test probes slopes on the scale of the readings."
+closest = "Fliss and Rolph 2610.38713 discuss smearing and spectral comparisons."
+searched = "27 December 2026. See observers/signprior.md and lastprior.md."
+
+[[direction]]
+id = "D119"
+title = "When do macroscopic counters hide every Bell signal?"
+status = "done"
+question = "Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?"
+why = "Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this."
+first = "Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence."
+kill = "A positive limiting witness under growing count uncertainty disproves uniform washing out. Exact counts retaining parity would disprove dilution by aggregation alone."
+from = ["F04"]
+notes = "explorations/bell-settings/counts"
+spark = "F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector."
+closest = "Roditi 2611.07776 uses periodic spin bins and a different source. Barchielli and Gregoratti 1912.09758 compare marginal spin measurements. Poh et al. 1704.00969 use parity."
+searched = "27 December 2026. Independent searches of macroscopic locality, spin measurements, periodic bins, covariant comparisons and Gaussian approximation. See bell-settings/counts/FINAL-SEARCH.md."
+outcome = "R288–291 and F05. The fourth root of the pair count is the resolution scale when one arm has a Gaussian-blurred counter and the other is unrestricted. Independent bounded blocks on the other arm lose the signal at any diverging blur."
+verdict = "A limit on observing nonlocality under a measurement restriction. No universal quantum computer size ceiling."
+
+[[direction]]
+id = "D120"
+title = "How many qubits must the other laboratory measure together?"
+status = "idea"
+question = "In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?"
+why = "It would turn an observer limit into a resource estimate for collective readout."
+first = "Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds."
+kill = "A uniform divergence bound tending to zero for all sublinear blocks, or one explicit sublinear construction with a fixed positive gap."
+from = ["F05", "R290"]
+notes = "explorations/bell-settings/counts/BLOCKS.md"
+spark = "A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n."
+closest = "Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts."
+searched = "27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality."
+
 id = "D113"
 title = "Is there a sharp limit on the charge that any edge field can demand?"
 status = "idea"

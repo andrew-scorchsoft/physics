@@ -2036,6 +2036,50 @@ why = "Disjoint gains become independent in the Gaussian limit. The gain pairs s
 weak = "The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only."
 
 [[result]]
+id = "R227"
+exploration = "explorations/joining-up/d89/ONE.md"
+status = "proved"
+checked = "again"
+claim = "With a pure vacuum output and normalised interference amplitude t, the minimum balanced Bell negativity is t²/2. The minimum after optimising the input and reference is t²/(1+2t−t²). Loss attains both."
+why = "The partial transpose contains a two-dimensional test. Complete positivity limits the matter population left in vacuum. Dropping positive terms proves the matching upper bound for arbitrary reference vectors."
+weak = "One use on a vacuum and matter code. For pairs t includes the norm of the two-particle target. The damping spectrum was known. A blind solver corrected its optimisation after checking explicit numbers."
+
+[[result]]
+id = "R228"
+exploration = "explorations/joining-up/d89/cell.md"
+status = "false"
+claim = "A fixed constant times ordinary negativity added to the vacuum occupation preserves the exact PPT response inequality for bosons."
+why = "Changing a coherence high in a geometric occupation tail defeats every coefficient, even at a fixed positive response and uniformly bounded moments of every order. The same construction defeats a linear penalty for optimised negativity, log-negativity or diamond distance to PPT."
+weak = "These channels approach a nonzero glow at the PPT threshold. They do not evade the dark bound."
+
+[[result]]
+id = "R229"
+exploration = "explorations/joining-up/d89/RATES.md"
+status = "proved"
+checked = "read"
+claim = "For ordinary Bell negativity B the worst excess of squared response divided by the PPT heat factor over vacuum occupation has sharp order √B under the stated first-moment bounds. A uniform exponential vacuum tail improves the sharp order to B log(1/B)."
+why = "Interpolate sector by sector between positivity of the channel output and a repaired transpose. Broad rare components and one modified geometric link give matching lower examples. A separate check covered both proofs and the number cutoffs."
+weak = "Worst-case orders for sufficiently generous fixed bounds. Singles need no matter occupation bound. The pair examples for the square root allow unequal occupations. No exact frontier at every heat."
+
+[[result]]
+id = "R230"
+exploration = "explorations/joining-up/d89/FIELD.md"
+status = "proved"
+checked = "read"
+claim = "At exact darkness one joint reference can witness ordinary negativity at least proportional to volume times the boost count. For boson pairs with glow the bound instead controls a product of total count plus two and twice the optimised negativity plus one, with a correction for the density."
+why = "Spatial translations and the boost count bound the packet projections. A joint number-weighted witness has bounded transpose on every sector. The blind derivation recovered the dark count and the single-boson product. A fresh check covered pairs and the box limit."
+weak = "Fixed run before the volume limit. Requires the specified response and heat in regulated channels. Switching is included. The known finite-code inequality alone does not give this field count."
+
+[[result]]
+id = "R231"
+exploration = "explorations/joining-up/d89/THERMAL.md"
+status = "proved"
+checked = "read"
+claim = "Even with fixed response in every boosted cell, vacuum particle density and optimised ordinary negativity per volume can both tend to zero. At exact darkness the log-negativity density can still vanish."
+why = "On a restricted input code, adding a geometric background gives a transpose repair uniform in the number of modes. Two components give the pair example. A separate dark pair projection needs only logarithmically many qubits. A blind calculation also found a fixed-number background."
+weak = "The examples discard sectors globally. Total glow grows in the first example. They need not be local, consistent between run lengths or able to transmit simultaneous separate preparations."
+
+[[result]]
 id = "R224"
 paper = "G21"
 exploration = "explorations/detector-threshold/BULK.md"
@@ -2071,6 +2115,51 @@ checked = "read"
 claim = "Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero."
 why = "Near the hole the field follows twice the incident derivative, uniformly in time. Once the input stops, any field left behind would be swallowed too fast, so it must vanish in the limit. Slowly varying linear pulses attain the values. A linear solver gives 41 and 167 at d = 400 r_h."
 weak = "Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970."
+
+[[result]]
+id = "R239"
+exploration = "explorations/joining-up/d93/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "At fixed time a normal translation-covariant channel with a pure vacuum output and pair amplitude t>0 permits a positive spatial density of simultaneous entangled tests under the stated local control and propagation hypotheses. For m admitted tests the log-negativity is at least m t²/(80 ln 2) bits."
+why = "Localise the two unitaries on the isolated state. Pull back bounded readouts and cancel all distant operations on one local approximant. The empty diagonal gives a small second moment for a tilted witness, retaining the quadratic order even for correlated errors."
+weak = "The spacing can depend on t, time and apparatus. No bounded-energy controls or uniform implementation in gravity established. A blind derivation also obtained the packing argument and checked passive bosons. A separate review covered the quadratic refinement."
+
+[[result]]
+id = "R240"
+exploration = "explorations/joining-up/d93/THRESHOLD.md"
+status = "proved"
+checked = "read"
+claim = "Given compatible local ports with a uniform isolated gap, a decreasing radial bound on the effect of changing one remote input guarantees a positive density of simultaneous uniform gaps for every lattice channel family exactly when that bound is summable over sites."
+why = "Telescope over a sparse grid on arbitrary backgrounds. Conversely, measure random occupied edges and reset both ends. The channel preserves the full one-excitation code. Counting independent strings and testing sparse superpositions bound its best log-negativity above and below by constants times N ln²(e+W)/(1+W), for N sites and row sum W of the edge weights."
+weak = "The growth law is for this example. A bound on the whole distant region is stronger. No threshold for a force law follows. The power-law boundary was obtained independently. A fresh check covered general weights and both growth bounds."
+
+[[result]]
+id = "R241"
+exploration = "explorations/joining-up/d94/PACKET.md"
+status = "conditional"
+checked = "read"
+claim = "In a matched two-path leading-soft model the joint interference can retain the full conversion amplitude while ordinary negativity vanishes. A fixed fraction of the signal requires and admits order a ln a coherent angular modes at large outgoing cloud parameter a."
+why = "The trace of the angular block stays fixed. Its purity falls as C_f/(2a ln a) from the two collinear endpoints. A rank bound and a matching angular partition give the mode count. Intersecting a lab band with the rest-frame soft ceiling preserves the leading constants uniformly in boost."
+weak = "Assumes ideal reference transmission, common outgoing clouds at equal momenta and no other path record. The equivalents concern a fixed total momentum. Only an upper bound on negativity extends to momentum spread under a common environment assumption. This is joint interference, not an unassisted transfer test."
+
+[[result]]
+id = "R242"
+exploration = "explorations/joining-up/d94/BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "With incomplete radial incoming dressing the matched joint readout for a spin-two Maxwell pair acquires the factor 5 times the integral of (1−x)⁴ exp[−b h(x)] from zero to one, asymptotic to 5/(b ln b) for large residual parameter b."
+why = "The spin-two projector and angular graviton overlap commute with rotations in the stated construction. The trace on the five-dimensional subspace fixes the multiplier. A row bound gives the same upper order for shrinking packets."
+weak = "The leading displacement ansatz specifies the unmatched incoming bandwidth. A real apparatus might keep b bounded. The selected harmonic alone does not fix a density matrix. Independent calculation checked against quadrature and a fresh review."
+
+[[result]]
+id = "R243"
+exploration = "explorations/joining-up/d94/HISTORIES.md"
+status = "conditional"
+checked = "read"
+claim = "Matching zero-frequency records does not protect all growing histories. In a conserved source model with lab band [1/T, Ω] and rest ceiling Λ, the exponent for a compact stress difference of scale L is 18 A ln₊[L min(Λ, Ω/γ)] + O(1) uniformly for boosts that fit. It vanishes if ΩL/γ tends to zero."
+why = "Four directional differences close the null rays. The 16 translated vertices have one double coincidence, giving squared weight 18. Angular integration controls the oscillatory terms. A delayed single event instead has coefficient 2. Two numerical integrations and a separate count check the result."
+weak = "A is the known single-event overlap coefficient at fixed distinct axes. These are prescribed linear sources. Only the stress difference has compact support. The cut does not model all switching or radiation in a finite Maxwell experiment."
 
 [[result]]
 id = "R244"
@@ -2112,6 +2201,246 @@ why = "Axis exchange separates a first time moment. Two remaining gain products 
 weak = "A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information."
 
 [[result]]
+id = "R248"
+paper = "F03"
+status = "proved"
+checked = "again"
+claim = "To get n minus o(n) bits of mean Bell evidence from n Bell pairs, the mutual information between the settings divided by n must diverge. A deficit of order log n requires at least order n²/log n shared bits."
+why = "A complex walk operator bounds a moment of a positive Bell score. A local strategy pays for reweighting the whole path. Reversal lets the proof charge the information of the first question pair against a product law. See PROOF and SHARED in the D50 notes."
+weak = "Finite local measurements, the setting law independent of the devices and all trials counted. The coefficient in the lower bound need not be sharp."
+
+[[result]]
+id = "R249"
+paper = "F03"
+status = "proved"
+checked = "read"
+claim = "If classical players win with probability O(2^(-n)) and players using n Bell pairs win at least as often as an inverse polynomial in n, each side needs at least 2^Ω(n²/log n) possible questions."
+why = "Equation (10) of F03 bounds the full win probability. These hypotheses include the Khot–Vishnoi guarantees at noise 1/2 minus 1/n. They apply to nonnegative games and concern both probabilities."
+weak = "A ratio of biases alone is different. The entropy of very rare questions can be small even when their number is large. See the counterexample in the D50 review."
+
+[[result]]
+id = "R250"
+paper = "F03"
+status = "proved"
+checked = "read"
+claim = "Bell tests on n pairs can give n minus o(n) bits of evidence with at most n bits of entropy in either question given the other. Both conditional entropies must be at least the evidence."
+why = "Sample a public list of edges in the F01 game. A union bound controls all deterministic strategies and the degree at every question, while a fixed quantum strategy retains high success. The local guessing table gives the converse."
+weak = "This existence proof uses F01 Theorem 10 and enormous marginal question alphabets. It gives no efficient generator."
+
+[[result]]
+id = "R251"
+paper = "F03"
+status = "proved"
+checked = "read"
+claim = "For arbitrary finite-dimensional states, approaching one bit of evidence per bit of entanglement of formation S as S grows requires the settings to share superlinear information in S."
+why = "Bound a fractional moment on each Schmidt block. Compare the coherent state to a mixture whose weights are inversely proportional to those moments. The normalisation cancels, leaving an entropy cost. Convexity then covers mixed inputs."
+weak = "This is a necessary bound. Many mixed states cannot approach this evidence even with unrestricted settings. It does not assert that every entangled state breaks a Bell inequality."
+
+[[result]]
+id = "R252"
+exploration = "explorations/bell-settings/short/FLAT.md"
+status = "proved"
+checked = "read"
+claim = "For flat transitions between orthonormal bases on n Bell pairs and evidence E above one bit, each question has entropy at least (E−1)² divided by 2(n−E)."
+why = "The number of nonzero entries per row multiplies at most along a path of basis changes. A shared reference basis and correlated sampling turn this into a local comparison."
+weak = "Each supported transition must have all its nonzero squared overlaps equal. This includes joint eigenbases of maximal commuting Pauli groups."
+
+[[result]]
+id = "R253"
+exploration = "explorations/bell-settings/short/REVIEW.md"
+status = "false"
+claim = "The exponential suppression of quantum wins in R249 would still follow if only the Shannon entropy of the questions were bounded by a linear function of n."
+why = "A rare branch plays k copies of a noisy coset game on k² pairs. With branch probability 2^(−k), each entropy is at most k+1 and the local chance at most 2^(−k²), yet the quantum chance is at least 2^(−k)(2k−1)^(−2k)."
+weak = "The win probability still vanishes. This does not challenge the mean evidence bound."
+
+[[result]]
+id = "R254"
+exploration = "explorations/bell-settings/short/REVIEW-STATES.md"
+status = "proved"
+checked = "read"
+claim = "If the deficit Δ between entanglement of formation S and average Bell evidence is sublinear in S, the questions must share at least order S²/(Δ+1) bits."
+why = "An integrated tail estimate compares the coherent transcript with the ordered Schmidt amplitudes. It replaces the logarithmic Schmidt cost in F03 with a constant. Grouping setting information in wider classes keeps their entropy cost bounded too."
+weak = "Section 9 received a separate AI check. It is a necessary cost, with no matching construction."
+
+[[result]]
+id = "R264"
+paper = "F04"
+status = "proved"
+checked = "read"
+claim = "In the exact half-overlap game with any independent-of-settings Pauli error law, full statistical strength is within log₂ 6 bits of divergence from independent uniform answers. A fixed score reaches within log₂ 7 bits of optimum for known noise."
+why = "The answers are uniform within each disagreement pattern. A fixed shift on Bob’s side preserves the classical game bound. Mixing shifts controls the mean score against every local strategy."
+weak = "Uses F01 Corollary 7. Computing the score by direct summation can be expensive. D110."
+
+[[result]]
+id = "R265"
+paper = "F04"
+status = "proved"
+checked = "read"
+claim = "With independent phase flips at rate p up to 1/2 the half-overlap evidence per pair tends to max(0,1/2−h₂(p)). The total grows as the square root of size at the transition and vanishes exponentially above it. Just above the transition the proof matches even the inverse square-root prefactor in order."
+why = "Random overlaps rarely confuse two errors. Collision averaging gives the upper bound. A list of heavy errors gives the matching lower order even against optimised local players."
+weak = "Matching decay order only for roughly 0.110028 < p < 0.222604 with endpoints defined by the paper. Perfect measurement and noise independent of the questions."
+
+[[result]]
+id = "R266"
+paper = "F04"
+status = "proved"
+checked = "read"
+claim = "On the same state with 12% independent phase flips, parallel CHSH retains more than 0.000184 bits per pair at every size. At 10,000 pairs this beats the entire half-overlap transcript by a factor over 100."
+why = "A random sample of won coordinates leaves a bounded entropy deficit on the rest. A threshold bound and independent repetition of local competitors transfer the rate to every size."
+weak = "The rate is a conservative lower bound. The finite comparison uses the numerically evaluated upper bound of R264. This compares tests, not algorithm speeds."
+
+[[result]]
+id = "R267"
+exploration = "explorations/bell-settings/scale/CONTROL.md"
+status = "proved"
+checked = "read"
+claim = "With at most cn program bits per noisy layer per arm, fixed final readout and all-site depolarisation of strength ε, the deficit from one bit of Bell evidence per pair is at least order √(ε log(1/ε)) uniformly over common depths as ε tends to zero, for fixed c and n at least four."
+why = "F03 limits shallow programs. Applying the Beigi–Mehrabi entropy bound backwards on one arm and forwards on the other limits deep circuits."
+weak = "Assumes the cited entropy theorem, unitaries between layers and no fresh ancillas, resets or error correction. No matching construction."
+
+[[result]]
+id = "R268"
+exploration = "explorations/bell-settings/scale/BLIND.md"
+status = "false"
+claim = "The positive part of half the number of pairs minus total Pauli error entropy always gives full half-overlap evidence up to a bounded error."
+why = "Give half the mass to no error and spread the rest over all other Paulis. Evidence is then a quarter bit per pair to leading order although the formula gives zero."
+weak = "The independent identically distributed leading rate survives. The counterexample mixes sources."
+
+[[result]]
+id = "R282"
+exploration = "explorations/joining-up/d100/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "For a vacuum and same-mode pair made from a fixed nonnegative compact field smear in a massive free scalar theory, the minimum algebraic radius for trace error ε is of order ln(1/ε)/m. For the smooth stretched packet in BLIND the radius is instead asymptotic to ln³(1/ε)/(8m)."
+why = "An exterior Weyl observable bounds every receiver. A smooth local oscillator gives centred displacement noise, quadratic in the omitted amplitude after tracing out the field. In the slow-tail example a matching exterior count and one-survivor decoder give half the single-particle tail. The energy form and reference were checked separately."
+weak = "Arbitrary controls in the local algebra with sufficiently large fixed mean free energy on the code. The compact-smear coefficient lies between 1/4 and 1/2 in units of 1/m. A distributed probe is different from a memory at one point."
+
+[[result]]
+id = "R283"
+exploration = "explorations/joining-up/d100/GENERAL.md"
+status = "proved"
+checked = "read"
+claim = "For a fixed symmetric Schwartz pair in the three-dimensional massive free field let q and b be the annihilation-wavefunction probabilities of either and both particles outside the radius. If these tails are stable across the specified buffer, the optimal reference-assisted trace error is D(q,b)+o(q). It ranges from q/4+o(q) when b=o(q) to q+o(q) when b/q tends to one."
+why = "Use many approximately local oscillators on each side, with exact canonical relations. Exterior projections bound both coherence and population for any decoder. The matching receiver recognises one survivor. The proof gives buffered bounds for arbitrary Schwartz pairs. A separate review covered growing mode counts and the energy estimate."
+weak = "Mean free energy during the algebraic gate stays bounded. The number of controls may grow. The sharp equivalent needs the shell and exponential conditions of GENERAL. The distance formula for the ideal reduced channel follows from earlier work."
+
+[[result]]
+id = "R284"
+exploration = "explorations/joining-up/d100/CAUSAL.md"
+status = "proved"
+checked = "read"
+claim = "A smooth compact field-copy rotation transfers a ball of radius R with arbitrarily small fixed fractional enlargement. Mean free energy stays uniformly bounded throughout in one and two spatial dimensions, and after switch-off in three. During this pulse the three-dimensional vacuum free energy diverges logarithmically with the output momentum cutoff."
+why = "Two integrations by parts separate a switching term from an energy-controlled remainder. Independent phase-space integration checked the known scalar electric logarithm and the factor 1/(48π²). The estimate is uniform in R for bounded-energy inputs."
+weak = "Fewster's distributed probe. Canonical vacuum-subtracted free energy, not a renormalised interacting energy. This particular coupling fails a throughout budget in three dimensions. No general prohibition or collection at a point follows."
+
+[[result]]
+id = "R285"
+exploration = "explorations/joining-up/d100/WEDGE.md"
+status = "proved"
+checked = "read"
+claim = "For a wedge whose edge recedes by R, allow a vacuum click probability at most exp(−2πRE). At a continuity energy E>0 the optimal signal click probability tends to p=Pr(H>E) in the fixed signal state. The limiting best qubit coherence is √p. In conformal diamonds with geometric flow the budget giving the same law is exp(−πRE)."
+why = "The scaled vacuum modular flow tends to physical time translation. Filtering operators on either side of the energy cut gives a uniform converse and attaining effects. A blind derivation recovers the wedge law and constructs amplitude damping on the code. Two separate reviews cover the spectral and coherent claims."
+weak = "Requires the stated vacuum representation and modular flow. The coherent construction assumes irreducible access and a signal orthogonal to vacuum. Arbitrary algebraic operations, with no energy or convergence rate guarantee. A bounded massive diamond inherits the wedge upper bound only."
+
+[[result]]
+id = "R286"
+exploration = "explorations/joining-up/d101/TRADE.md"
+status = "conditional"
+checked = "read"
+claim = "Let a be the full soft logarithmic parameter and b the accessible part. For m≥1 optimally chosen complex radiation modes the least hard comparison rank retaining a fixed joint fringe fraction has order a ln a divided by 1+b ln(2+min(m,b)). With b=a a single mode reduces the order to ln a."
+why = "A gradient estimate compresses the accessible coherent states into a finite-dimensional span to fixed error, bounding arbitrary measurements. A noisy estimate of the axis followed by an adaptive comparison matches it. A blind derivation recovers the full-band orders and proves rank one sufficient at sufficiently high polynomial access."
+weak = "Matched leading-soft model. Counts all outcomes and charges the maximum rank per outcome. Assumes arbitrary measurements of selected global radiation modes and a phase reference. No rate of quantum transfer or achievable collection efficiency follows."
+
+[[result]]
+id = "R287"
+exploration = "explorations/joining-up/d101/APERTURE.md"
+status = "conditional"
+checked = "read"
+claim = "For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside."
+why = "Away from the caps the observed displacement is smooth, limiting the gain from any measurement. Inside, angular harmonics restricted to the caps retain the finer estimation scale. A separate check reproduced the increment estimates and numerical limits."
+weak = "Fixed opposite caps, full polarisations and the matched model of R286. The case of reaching w exactly at each finite a is open. A momentum-space aperture is an idealisation."
+
+[[result]]
+id = "R259"
+exploration = "explorations/horizon-information/observers/settled.md"
+status = "proved"
+checked = "read"
+claim = "At each exact positive energy the long-pulse minimum fraction times d² in unit initial radius tends to 4π² or 16π² with return, at every delay with ds tending to infinity and at final marginal mass. A fixed positive derivative ceiling permits the same minima. A strict scaled quotient ceiling above the Dirichlet threshold forces the same asymptote even at switch-off."
+why = "Transfer the flux to a large fixed sphere. Subtract a slowly varying term in the energy identity. The remaining feedback has coefficient approaching one half uniformly in time."
+weak = "Spherical massless scalar and smooth G29 exterior. No per-waveform comparison or global settlement theorem."
+
+[[result]]
+id = "R260"
+exploration = "explorations/horizon-information/observers/budgetcheck.md"
+status = "proved"
+checked = "read"
+claim = "At fixed energy E and unscaled ceiling B on the squared derivative integral, ds approaching finite γ gives the minimum of 4∫u′² + γu(1)² + E u(1)⁴/(2B) at unit norm, with u(0)=0 and zero mean for return. Every optimal sequence after sign choice has the same rescaled exponential terminal deficit."
+why = "Separate the slow and terminal intervals. Apply the half-line trace inequality and tune smooth approximate deficits with slack. Complete the square against a Robin eigenproblem."
+weak = "G29 stopped inputs, unit radius. The waveform statement is asymptotic."
+
+[[result]]
+id = "R261"
+exploration = "explorations/horizon-information/observers/detproof.md"
+status = "proved"
+checked = "read"
+claim = "In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral."
+why = "Extend the collar estimates, follow a nonzero interval of outgoing labels, shoot for a fixed entry frame and bound the first moment. The rotation Jacobi field gives the velocity law."
+weak = "The background and timing vary. No convergence of the coefficient, finite-body estimate, singularity or nonspherical stability is established."
+
+[[result]]
+id = "R262"
+paper = "G31"
+status = "proved"
+checked = "read"
+claim = "Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable."
+why = "Vary the cap pair and interval volumes. A primitive of fixed sign gives the all-n result. Use conditional colouring at two scales."
+weak = "Regular four-dimensional slab, complete caps and marked sides. The sign of an integral does not fix every local sign. No finite-density calibration."
+
+[[result]]
+id = "R263"
+exploration = "explorations/horizon-information/observers/signed.md"
+status = "proved"
+checked = "read"
+claim = "For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained."
+why = "Minimise over log slopes segment by segment with a Pinney test function. The nodal multiplier gives the ground-state identity. Enlarge the collars and smooth while fixing all increments."
+weak = "Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied."
+
+[[result]]
+id = "R288"
+paper = "F05"
+status = "proved"
+checked = "again"
+claim = "On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob."
+why = "One spin-coherent measurement supplies a common classical variable. Its simulated component differs from the sharp component by mean square j/3 in sector j, and the mean total spin is at most √(3n)/2."
+weak = "Noise is added once to the count. This does not model faulty gates or a noisy source."
+
+[[result]]
+id = "R289"
+paper = "F05"
+status = "proved"
+checked = "again"
+claim = "If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit."
+why = "Unbalanced rotations wash out under the normalised trace. Balanced rotations retain a fourth-order term. A cubic response uses three controlled selections of the band reflections."
+weak = "A sufficient constant only. Assumes ideal gates, clean workspace and joint control on Bob’s side."
+
+[[result]]
+id = "R290"
+paper = "F05"
+status = "proved"
+checked = "read"
+claim = "If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n."
+why = "Condition on block spins, couple conditional spin means and residual fluctuations to a common Gaussian vector, then compare shifted detector laws."
+weak = "Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient."
+
+[[result]]
+id = "R291"
+exploration = "explorations/bell-settings/counts/BLIND.md"
+status = "proved"
+checked = "read"
+claim = "At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats."
+why = "Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution."
+weak = "Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c."
+
 id = "R270"
 paper = "G32"
 exploration = "explorations/charge-limit/light/README.md"

@@ -26,7 +26,7 @@
 - **What would settle it:** A classification theorem that lists every allowed rule linking quantum matter to classical gravity, or a proof that only the known ones survive.
 - **Is it still open?** 2203.01332 classifies every memoryless rule linking classical and quantum systems into two types. 2301.10261 shows consistent classical gravity must be irreversible. Neither lists the rules that also keep full general relativity. Looked on 2026-12-26.
 - **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (already published)
-- **Our own questions that would move it:** [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](../../../DIRECTIONS.md#d88) 🌱 Ours, [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](../../../DIRECTIONS.md#d89) 🌱 Ours
+- **Our own questions that would move it:** [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](../../../DIRECTIONS.md#d88) 🌱 Ours
 - **Also named in:** [1804.01394](https://arxiv.org/abs/1804.01394), [2512.18617](https://arxiv.org/abs/2512.18617)
 - **Scores:** step towards unification 4.5, chance of real progress by ai agents 2, clear finish line 3.5, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 4. A complete classification with full relativity is hard. Applying the known two types to the constraint algebra is a possible start.
 - **Later papers opened:** [2203.01332](https://arxiv.org/abs/2203.01332), [2301.10261](https://arxiv.org/abs/2301.10261)

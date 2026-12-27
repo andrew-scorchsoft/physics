@@ -168,6 +168,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D08 · Get direction from entanglement alone](DIRECTIONS.md#d08) 🌱 Ours | Not linked to one yet |
 | [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
 | [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](DIRECTIONS.md#d14) 🌱 Ours | [Q0885 · Can spinning charged particles stop naked singularities from forming?](explorations/open-problems/areas/black-holes.md#q0885), [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D15 · Which charge rule keeps space smooth: small black holes or large ones?](DIRECTIONS.md#d15) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976), [Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?](explorations/open-problems/areas/holography.md#q0882) |
 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](DIRECTIONS.md#d16) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](DIRECTIONS.md#d17) 🌱 Ours | Not linked to one yet |
 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](DIRECTIONS.md#d19) 🌱 Ours | [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) |
@@ -188,17 +189,19 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
 | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
-| [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](DIRECTIONS.md#d89) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
-| [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D95 · Does the sharp absorption bound survive until the hole settles?](DIRECTIONS.md#d95) 🌱 Ours | Not linked to one yet |
-| [D96 · Does the large interior curvature survive averaging by a freely falling detector?](DIRECTIONS.md#d96) 🌱 Ours | Not linked to one yet |
-| [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](DIRECTIONS.md#d97) 🌱 Ours | [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) |
-| [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](DIRECTIONS.md#d98) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
 | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
 | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
-| [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
+| [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](DIRECTIONS.md#d110) 🌱 Ours | Not linked to one yet |
+| [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
+| [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](DIRECTIONS.md#d117) 🌱 Ours | Not linked to one yet |
+| [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](DIRECTIONS.md#d118) 🌱 Ours | Not linked to one yet |
+| [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
+| [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
+| [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
+| [D120 · How many qubits must the other laboratory measure together?](DIRECTIONS.md#d120) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

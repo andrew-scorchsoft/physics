@@ -1,5 +1,7 @@
 # What can a short gravitational experiment actually decide?
 
+**Later developments.** The [observer notes and supplements](../observers/README.md) extend the two papers to final marginal mass and a fixed-time free-fall experiment. The original versions below retain their original scope.
+
 27 December 2026 · [Origins](../ORIGINS.md) · [Handover](HANDOVER.md) · [Proposed revisions](revisions.md) · [Open directions](../../../DIRECTIONS.md)
 
 These are mathematical results in specified spherical models. Each has a written argument and AI checks. No external specialist has reviewed them. The search records document antecedents and gaps in coverage. They do not establish publication priority. We used no observational data and make no astrophysical or quantum-gravity prediction.
