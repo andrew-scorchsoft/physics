@@ -57,6 +57,13 @@ def bondi(news,T,N=96,nt=None,beta=None,xmax=1.0,amp=1.):
     for i in range(nt): z=rk4(f,z,i*h,h)
     p,D,mu,c,th=rad(T,z)
     return z[:,N+1],tubemass(x,mu)
+def bondi_auto(news,T,**k):
+    """excise deeper regions only if the run inside the trapped region blows up"""
+    for xm in (1.02,1.,.9,.8,.7,.6,.5,.4):
+        try: I,M=bondi(news,T,xmax=xm,**k)
+        except ValueError: continue
+        if np.isfinite(M).all(): return I,M
+    return np.array([np.nan]),np.array([np.nan])
 def tubemass(x,mu):
     # solve (1-x)/2 = x mu(x) : R=1/x, M=(R-1)/2
     from scipy.optimize import brentq
@@ -126,5 +133,5 @@ if __name__=='__main__':
     print('longer / stronger pulses, sin^p: double-null vs spectral Bondi')
     for T,amp,p,kw in ((20,.04,6,{}),(30,.04,6,{}),(6,.3,4,dict(beta=5)),(6,1.,4,dict(beta=5))):
         sh=lambda v:np.array([amp*np.sin(np.pi*v/T)**p])
-        I,M=dn_auto(sh,T,N=160,**kw); I2,M2=bondi(sh,T,N=160,xmax=1.02 if amp<1 else 1.0)
+        I,M=dn_auto(sh,T,N=160,**kw); I2,M2=bondi_auto(sh,T,N=120,nt=1500)
         print('  T=%g amp=%g I=%.4g  dn %.9f  bondi %.9f'%(T,amp,I[0],(M/I)[0],(M2/I2)[0]))

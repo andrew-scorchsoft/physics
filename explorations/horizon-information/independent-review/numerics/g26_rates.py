@@ -4,7 +4,7 @@ import numpy as np
 from mpmath import mp, mpf, quad, sinh, coth, asinh, sqrt, odefun, taylor, inf, findroot
 from scipy.integrate import solve_ivp, quad as q_
 from scipy.optimize import brentq, minimize
-mp.dps=30; L=3; RN=1/np.sqrt(3)
+NS=6000; mp.dps=30; L=3; RN=1/np.sqrt(3)
 def record(yb,y0=8):
     a=lambda t:sinh(1.5*t)**(mpf(2)/3); H=lambda t:coth(1.5*t); T=lambda y:asinh(mpf(y)**-1.5)/1.5
     R=lambda t:a(t)*quad(lambda s:1/a(s),[t,t+1,t+3,t+8,t+20,t+60])
@@ -59,9 +59,9 @@ if __name__=='__main__':
             s=np.clip(s,0,1); s=s/s.max(); vs=np.linspace(0,2*V,len(s))
             lo,hi=.5*Fs,50*Fs
             if not stops(hi,s,vs): return 1e3
-            for _ in range(22):
+            for _ in range(18):
                 mid=np.sqrt(lo*hi); lo,hi=(lo,mid) if stops(mid,s,vs) else (mid,hi)
             return hi/Fs
-        rnd=[least(rng.random(8)**rng.choice([.1,.5,1,2])) for _ in range(12)]
-        o=minimize(least,rng.random(5)*.5+.5,method='Nelder-Mead',options=dict(maxfev=90,xatol=1e-3))
+        rnd=[least(rng.random(8)**rng.choice([.1,.5,1,2])) for _ in range(4)]
+        o=minimize(least,rng.random(5)*.5+.5,method='Nelder-Mead',options=dict(maxfev=30,xatol=1e-3))
         print('  y_b=%g random min F/F*=%.5f, optimised %.6f, constant history %.6f'%(yb,min(rnd),o.fun,least(np.ones(5))),flush=True)

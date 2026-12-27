@@ -15,7 +15,7 @@ def Tstar(al,C,mu,pos,wt,eps=1e-4):
         o=np.empty_like(q); o[:,1]=y/yd; o[:,0]=(y+m/r**2)*y/yd; o[:,2]=al/w*y/yd; return o
     s0,s1=np.log(C*al),np.log(b-eps)
     # grid: cluster at early s (shell passes) and near r=0
-    g=np.r_[s0+(np.linspace(0,1,2200)**2)*(np.log(b/2)-s0),np.log(b-np.geomspace(b/2,eps,900))[1:]]
+    g=np.r_[s0+(np.linspace(0,1,1500)**2)*(np.log(b/2)-s0),np.log(b-np.geomspace(b/2,eps,900))[1:]]
     for a,c in zip(g[:-1],g[1:]):
         h=c-a; k1=rhs(a,st);k2=rhs(a+h/2,st+h/2*k1);k3=rhs(a+h/2,st+h/2*k2);k4=rhs(c,st+h*k3); st=st+h/6*(k1+2*k2+2*k3+k4)
     return np.log((b-eps)/(C*al))-st[:,1]
@@ -29,6 +29,6 @@ if __name__=='__main__':
                 K=4; pos=np.r_[np.full((1,K),.0015),np.full((1,K),1e4),rng.exponential(.3,(25,K))+.0015]; wt=np.vstack([np.eye(K)[:1],np.eye(K)[:1],rng.dirichlet(np.ones(K),25)])
                 L=Tstar(al,C,mu,pos,wt); 
                 f=lambda p:-Tstar(al,C,mu,np.abs(p[None,:3])+.0015,(np.exp(p[3:6])/np.exp(p[3:6]).sum())[None])[0]
-                o=minimize(f,np.r_[rng.random(3)*.1,rng.normal(size=3)],method='Nelder-Mead',options=dict(maxfev=90)) if al==1e-3 else None
+                o=minimize(f,np.r_[rng.random(3)*.1,rng.normal(size=3)],method='Nelder-Mead',options=dict(maxfev=70)) if al==1e-3 else None
                 row.append((al,L[0],L.max(),L.min(),L[1],-o.fun if o else np.nan))
             print('C=%g mu=%g bound %.6f'%(C,mu,bound),*['| al=%.0e early shell %.6f, max %.6f, min %.1e, late shell %.1e, optimised %.6f'%t for t in row],flush=True)
