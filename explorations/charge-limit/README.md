@@ -35,12 +35,33 @@ We wrote these down before running any of them.
 | Test | Result |
 | --- | --- |
 | 1. Already published? | **Mostly no.** We found nobody who had put a charged particle in a 1/r field with gravity included. A 2019 thesis says this gap exists. [Full search](PRIOR-WORK.md) |
-| 2. A blind second solution | Running |
+| 2. A blind second solution | **Agrees, with a different method.** For 1/r fields the weak gravity charge isn't special: too much for light particles, too little for heavy ones. [Report](blind/REPORT.md) |
 | 3. The full calculation with a smooth centre | Running |
-| 4. Is it stable, and is the horizon really smooth? | **The main worry.** Similar solutions without the particle can look fine but tear a falling observer apart at the horizon ([1504.03723](https://arxiv.org/abs/1504.03723)). Ours may do the same. Both running agents are checking |
+| 4. Is it stable, and is the horizon really smooth? | **Not smooth in the strict sense.** With the particle present, tidal forces grow without limit at the horizon at zero temperature, whatever the charge. The usual curvature measures stay finite, and a small temperature should cap the forces. That needs saying plainly, but it treats every charge alike. Stability hasn't been tested |
 | 5. Is it surprising? | **Partly.** The 2017 paper calls the limit "both necessary and sufficient", but only "for this class of examples", which means fields that fade faster than 1/r. Two later reviews quote the match as exact. A mismatch for light particles would bear on those, but most papers only use the other half: that enough charge fixes the problem. Our result leaves that half alone |
 
 **Dropped:** the idea that a small correction to electromagnetism makes things worse (Q0891). That's KNOWN in a closely related form, for fields that fade faster ([1906.00235](https://arxiv.org/abs/1906.00235), Table 1).
+
+## A prediction, written down before testing it
+
+**27 December 2026, committed before anyone ran the test.** The blind solver gave a reason for the mismatch. When the field is strong, each patch of the edge acts like a large, flat black hole. A large one with charge has its own condition for shedding it, which is known ([0901.1160](https://arxiv.org/abs/0901.1160), eq. 15). In our units it is
+
+> q² ≥ 2Δ(Δ − 3) + 3
+
+The weak gravity charge, q = Δ, comes from *small* black holes instead. The two cross at Δ = 3 + √6, about 5.45. Below that, small black holes ask for more. Above it, large ones do, by up to √2 times more.
+
+Nothing in that argument needs the field to fade as 1/r. Any smooth edge field has a nearly flat patch in the middle, and turning the field up makes that patch act more like a large black hole. So:
+
+**Prediction.** For fields that fade *faster* than 1/r, the 2017 paper's own case, a particle with Δ above 5.45 and exactly the weak gravity charge will *not* remove the problem at every strength. The smooth solutions will end at some finite strength, with an endlessly long throat opening in the middle. With charge above √(2Δ(Δ − 3) + 3), they won't end. For Δ = 8 that's 1.14 times the weak gravity charge.
+
+**Why it would matter.** Most papers rely on "enough charge fixes the problem", with the weak gravity charge as enough. This says it isn't enough for heavy particles. The condition that really protects against exposed singularities would be the larger of the two.
+
+**What the paper tested.** It checked particles up to about Δ = 7 at one strength only, the point where solutions without the particle run out. It showed solutions beyond that point for Δ = 2, and says other cases gave similar conclusions. So the prediction doesn't contradict anything it shows, as far as we can tell.
+
+**What would kill it**
+- Smooth solutions at Δ = 8 and the weak gravity charge that keep going to very high strength.
+- The throat isn't the end: a black hole forms there, hidden as usual, and solutions carry on with it inside. Then nothing is exposed, and the rule survives in a weaker form.
+- Someone has already pointed this out.
 
 ## What each outcome would mean
 
