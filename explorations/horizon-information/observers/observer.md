@@ -1,6 +1,6 @@
 # D97 · Which side of a horizon is shrinking?
 
-Use the regular four-dimensional slab, labels and [normalisation](orderprior.md) of the [pair calculation](orderproof.md). Require bounded $C^3$ geometry in enlarged charts, a positive normal tube radius, complete future caps below the slice for all near anchors able to reach the far side, and a finite observation volume. Include every such anchor at small normal depth, with cap volume bounded below away from this collar. Only causal order, side labels for both surfaces and Poisson density $\rho$ are supplied.
+Use the regular four-dimensional slab, labels and [normalisation](geometry.md) of the [pair calculation](orderproof.md). Require bounded $C^3$ geometry in enlarged charts, a positive normal tube radius, complete future caps below the slice for all near anchors able to reach the far side, and a finite observation volume. Include every such anchor at small normal depth, with cap volume bounded below away from this collar. Only causal order, side labels for both surfaces and Poisson density $\rho$ are supplied.
 
 The proposed extra bit inside $H_2$ **fails** at first order. Comparable pair counts work within every $H_n$ for $n\ge3$. Alternatively count mixed chains $M_2$ with exactly two successors below the slice, the earlier near and the later far. Mixed sides without ordering fail.
 

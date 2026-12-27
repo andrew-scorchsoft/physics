@@ -1,6 +1,6 @@
 # D97 · independent calculation
 
-Work in the regular controlled slab described in the search note. Write $K=K_{11},P=K_\parallel,T=\Theta$, $a=\alpha$, $f=f_0$. Define $C_n$ to be the sum, over ordinary n-molecules, of their numbers of comparable unordered successor pairs. Each pair has one earlier and one later point. For $n=2$ this is the proposed chain subset. The incomparable subset is $H_2-C_2$.
+Use the [definitions and ordinary cancellation](geometry.md). Write $K=K_{11},P=K_\parallel,T=\Theta$, $a=\alpha$, $f=f_0$. Define $C_n$ to be the sum, over ordinary n-molecules, of their numbers of comparable unordered successor pairs. Each pair has one earlier and one later point. For $n=2$ this is the proposed chain subset. The incomparable subset is $H_2-C_2$.
 
 ## Pair volume
 

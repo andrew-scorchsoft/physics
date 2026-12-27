@@ -122,9 +122,9 @@ Without a late pulse let $v_c$ denote the first crossing of $b$ by the selected 
 
 The constants for $\mu$, $D$, weighted energy and the $L^2$ bounds in §1 can be taken independent of $w$ since those estimates require only the incident energy. The pointwise bound on $\theta$ used in the middle interval can be replaced in the Gronwall step by
 $$
- \sup_{J_m}|\theta|\le |\theta(v,r_u)|+O_K(\epsilon^{5/2}\sqrt N+\epsilon^3).
+ \sup_{J_m}|\theta|\le |\theta(v,r_K)|+O_K(\epsilon^{5/2}\sqrt N+\epsilon^3).
 $$
-In $2\int S\tau$ use Young's inequality with $C_K\epsilon N+C_K|\theta(v,r_u)|^2$ and the already established $L^2_v$ bound. Thus $\theta=\mathcal I'+O(\epsilon)$ at $b$ by the exterior estimate and integration of $\theta_r$ with $|B|\lesssim y^2+\epsilon^2$. Choose $w$ small for $q_*$ to dominate this error.
+In $2\int S\tau$ use Young's inequality with $C_K\epsilon N+C_K|\theta(v,r_K)|^2$ and the already established $L^2_v$ bound. Thus $\theta=\mathcal I'+O(\epsilon)$ at $b$ by the exterior estimate and integration of $\theta_r$ with $|B|\lesssim y^2+\epsilon^2$. Choose $w$ small for $q_*$ to dominate this error.
 
 All labels in $[-h,0]$ stay within $|y|\lesssim\epsilon$ from $V_0$ to $V+w$. Before onset, the same comparison gives $B>0$ above $b$ and the selected ray stays above $b$. The neighbouring radii are ordered and start $O(\epsilon)$ above $b$. The fixed-width displacement estimate applies also to these labels. Thus $|B_r|\lesssim\epsilon$ and $\rho_v=-B_r\rho$ implies $\rho\asymp\epsilon^2$. The equation $\zeta_v=\rho(\theta/r-DrF_\chi/2)$ changes $\zeta$ by $O(\epsilon^2)$ at most over $H/\epsilon$. Therefore $-\tau\asymp\epsilon^{-1}$ on this strip of labels and $2\zeta\theta/(D\rho r^2)\asymp1$ at the encounter. With equal scales but the *unchanged* delay $V_0$ the ray never reaches $b$ during that pulse. Retiming is essential.
 
