@@ -1,0 +1,92 @@
+\input{style}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 22\quad / \quad RESEARCH DRAFT}
+\vspace{8mm}
+
+{\sffamily\bfseries\fontsize{27}{31}\selectfont\color{ink}Charged horizons with\\identical response\par}
+\vspace{3mm}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}Infinitely many areas in one analytic theory with\\integrable coupling derivatives of every positive order\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\subsection*{Abstract}
+Could an electrical response measurement distinguish charged black branes with the same mass density, electric flux and chemical potential? We construct a family in four-dimensional Einstein gravity with a Maxwell field and one neutral scalar. One analytic action realises a prescribed infinite sequence of planar horizon area densities approaching a positive limit. The derivative of chemical potential with respect to electric flux at fixed area can take exactly the same value on every member. More generally, its value can be prescribed separately at each label in an open interval.
+
+The scalar potential, Maxwell coefficient and reciprocal have finite limits on both real rays. Each derivative of positive order tends to zero and has finite absolute integral. A centred electric profile gives an exact exponential reference for the scalar equation. A term retained in the gravitational wave energy permits the small electric curvature needed to tune the response. A variation preserving the mass integral then supplies the extra freedom needed to keep that response exact during analytic approximation.
+
+\take{\textbf{Example.}\quad In the units below the areas can decrease to $5/12$ while the inverse charge susceptibility at fixed area is always $3/4$. Then the isothermal charge susceptibility is $3/2$ and the heat capacity at fixed charge divided by entropy is $4/3$ throughout the list. The last two equalities follow from the same response condition.}
+
+\subsection*{Scope}
+Every listed state has positive local thermodynamic Hessian and passes the homogeneous scalar form test. Exclusion of exponentially growing modes at all real wave numbers is conditional on the reduction and boundary assumptions of Gravity 16. The theory is tailored to the data. Temperature distinguishes the areas. Earlier research drafts supply parts of the argument, and no external specialist has reviewed this work.
+
+\newpage
+\large
+\setlength{\parskip}{6pt plus .5pt minus .5pt}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 1pt}
+\section{The model and the result}\label{setup}
+Set the AdS radius to one and let $A_G=16\pi G_4$. Use
+\begin{align*}
+ I_{\rm act}&=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}\left[R_{\rm sc}-\tfrac12(\partial\phi)^2
+ -U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\D^4x,\\
+ \D s^2&=b^{-2}[-f\D t^2+\D b^2/(q^2 f)+\D\mathbf x^2],\quad A_t=C-1 .
+\end{align*}
+Set $Q=1$, $C(0)=2$, $C(h)=1$ at the first simple zero $h$ of $f$. Write $p=\phi_b$, $e=bp$, $u=e^2/4$, $R=b^3/q$, $K=1/Z$, $A=-\dot C$ and $\dot{\ }=b\partial_b$. The inverse equations of G15~\cite[Sections 1--3]{g15} are
+\[
+ \dot q=uq,\quad \dot f=-RC,\quad C_b=-K/q,\quad
+ U=-2q^2[(3-u)f+R(C+A/4)] .
+\]
+For $p>0$ the scalar equation follows by differentiation. At zero use $q=f=1$, $\phi=\alpha b+O(b^3)$, $U=-6-\phi^2+O(\phi^4)$, $Z=1+O(\phi^2)$ and the undeformed dimension-one boundary condition.
+
+\take{\textbf{Construction theorem.}\quad Choose $1<L_1<L_2<\dots\to L<\infty$ and any $d_j^*\in(67/92,1)$, independently for each $j$. Set $h_j^3=12L_j/5$, $h_\infty^3=12L/5$, $\kappa=L/h_\infty$. One pair of even entire $U,Z$ admits regular exteriors with $p>0$,
+\[
+ H_{A,j}=h_j^{-2}\downarrow h_\infty^{-2}>0,\qquad
+ D_{Q,j}=(\partial_Q\mu)_{h_j}=d_j^* .
+\]
+On $\R$, $-6L^2\le U\le-2$, and $Z,K$ are bounded above and away from zero. As $|\phi|\to\infty$, $U\to-6L^2$ and $K\to\kappa$. For $B=U,Z,K$ and every integer $m\ge1$,
+\[
+ B^{(m)}\in L^1(\R),\qquad B^{(m)}(\phi)\to0\quad (|\phi|\to\infty).
+\]
+The listed solutions satisfy the local and conditional mode tests stated on the cover.}
+
+At each label $A_G\varepsilon=4/3$, $A_G\rho_{\rm charge}=\mu=1$, $4\pi T=h_j^2$, $A_G s=4\pi H_{A,j}$. The derivative varies $Q$ within a branch at fixed action. Other branches are allowed. Derivative bounds can depend on $m$.
+
+\subsection{Which part depends on which input?}
+The background construction uses the inverse equations and regular shooting charts of G15. The static response uses its constrained scalar form and fixed-area variation. Only the all-wavelength conclusion needs the physical mode assumptions of G16. With just the homogeneous scalar and local thermodynamic tests, the argument covers the full interval $1/4<d_j^*<1$ by Section~\ref{conclusion}.
+
+\newpage
+\section{What the same data can hide}\label{example}
+Take $L=\sqrt{12/5}$ and $L_j=L-(L-1)2^{-j}$. Then $h_\infty=L$, so $K\to1$. Choose $d_j^*=3/4$ throughout. The table uses the exact area formula with displayed values rounded. The last row describes the numerical limit of the sequence. Existence of a further regular solution there is not required.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Label & Area density & $4\pi T$ & $(\partial_Q\mu)_h$ & $(\partial_\mu Q)_T$\\
+\midrule
+1 & 0.47454 & 2.10728 & $3/4$ & $3/2$ \\
+2 & 0.44326 & 2.25602 & $3/4$ & $3/2$ \\
+3 & 0.42945 & 2.32857 & $3/4$ & $3/2$ \\
+4 & 0.42294 & 2.36442 & $3/4$ & $3/2$ \\
+8 & 0.41705 & 2.39778 & $3/4$ & $3/2$ \\
+\midrule
+Limit & $5/12$ & $12/5$ & $3/4$ & $3/2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The rows refer to distinct states. One cannot differentiate down the table to obtain a susceptibility. Measuring the temperature would give the area immediately, since $4\pi T H_A=1$. The ambiguity concerns a particular set of inputs to the inverse problem. The charge derivative is an additional piece of information about the neighbourhood of each state. It can be chosen even to alternate between two values as the area converges.
+
+\subsection{Why smoothness looked relevant}
+Gravity 20~\cite{g20} gave a single theory in which derivatives through order three vanish at large field, but the fourth derivative of the logarithm of the reciprocal Maxwell coefficient diverges on a subsequence. D57 asked whether bounding fourth derivatives restores finiteness. Here the couplings and every derivative have finite total variation on the real line. This follows by integrating the absolute value of the next derivative. Bounds may grow with order.
+
+\subsection{How to read the proof}
+Sections~\ref{target}--\ref{transport} build one smooth extension and control the superpotential that permits another extension later. Sections~\ref{scalar}--\ref{response} compute a static response by matching upper and lower variational bounds. Sections~\ref{wave}--\ref{switch} address nonzero spatial momentum separately. Sections~\ref{value}--\ref{fifth} impose the response exactly and exhibit an independent way to change it. Sections~\ref{variation}--\ref{conclusion} control total variation and the analytic limit.
+\input{target}
+\input{join}
+\input{static}
+\input{modes}
+\input{match}
+\input{bounds}
+\input{context}
+\end{document}

@@ -1,0 +1,55 @@
+\newpage
+\section{What the construction leaves open}
+\subsection{Relation to other examples}
+Mohsenvand~\cite[Sections XXIII and XXV]{moh} presents a countable neutral family with two scalar fields and discusses the stability question for charged profiles. Promsiri et al.~\cite[Section III]{pr} study scalarised charged planar solutions, with mass and chemical potential read from the shot. Mahapatra et al.~\cite[p.~7]{mah} explain how changing the reconstruction functions generally changes the action. The common action is an essential restriction here.
+
+For the present sequence even fixing a local static response still leaves an infinite choice of areas. The underlying theorem is an existence result in a deliberately chosen class of actions. It relies on a scalar amplitude and field range escaping compact sets. The coefficients approaching constants does not force solutions to stay within a bounded field range. Nor does the alternating-response example contradict smooth local thermodynamics. The different branches need not approach a common regular state.
+
+\subsection{Checks and limitations}
+The symbolic checks cover local algebra, the two energy completions and the independent response weight. Parallel AI-assisted derivations examined the incoming solution, the static limit, wave terms and the analytic correction. These checks do not certify the infinite induction or validate the physical master reduction. The earlier G15 and G16 drafts are substantive dependencies. The accompanying search note records the comparisons and gaps in literature coverage. We found no earlier example satisfying the joint conditions in that search.
+
+Neither the homogeneous test nor the conditional mode estimate establishes nonlinear stability or global preference. This is a model of planar asymptotically AdS horizons. We make no prediction for astronomical black holes.
+
+\subsection{Two questions}
+\textbf{How far can the response be moved?} Positivity of the Hessian requires $D_Q>1/4$. Our lower endpoint $67/92$ comes from a sufficient wave estimate. Can the same construction cover every prescribed value in $(1/4,1)$, or does a genuine instability intervene? One can test the remaining mixed square in Section~\ref{mixed} before estimating its terms separately.
+
+\textbf{Can the action be controlled off the real axis?} The Gaussian approximations are small on successive protected discs, with no common norm on a strip. Would a bound for $U,Z,1/Z$ on a fixed strip $|\operatorname{Im}\phi|<a$ restore finiteness? This would constrain growth across derivative orders in a way that real-line estimates at each fixed order do not.
+\newpage
+\normalsize
+\section*{A numerical check of the static calculation}
+An independent calculation uses $s=-\log x$ on the auxiliary profile. It replaces the exponentially short boundary segment in $x$ by the jumps $\Delta P=4k$ and $\Delta u=k$. It solves for $y=kZ_s$ using the original static flux $F_{\rm num}=4nG^2\dot y$, enforcing a zero flux at the horizon and $F_{\rm num}+4y=-k$ at the truncated far end. A separate quadrature evaluates the original form on the trial $Y=1/G$, including the jump term. Neither calculation uses the completed square as an input.
+
+\begin{center}
+\begin{tabular}{@{}rllrr@{}}
+\toprule
+$\Lambda$ & $k$ & Intervals & $D_Q$ & $\mathcal E[1/G]/k^2$\\
+\midrule
+16 & $10^{-5}$ & 20,000 & 0.72825822 & 10.22213199\\
+16 & $10^{-6}$ & 10,000 & 0.72826059 & 10.22221258\\
+16 & $10^{-6}$ & 20,000 & 0.72826061 & 10.22221318\\
+16 & Limit & Equations~\eqref{norm}, \eqref{law} & 0.72826087 & 10.22222222\\
+\midrule
+20 & $10^{-5}$ & 20,000 & 0.77272490 & 12.22210943\\
+20 & $10^{-6}$ & 10,000 & 0.77272703 & 12.22221031\\
+20 & $10^{-6}$ & 20,000 & 0.77272704 & 12.22221096\\
+20 & Limit & Equations~\eqref{norm}, \eqref{law} & 0.77272727 & 12.22222222\\
+\bottomrule
+\end{tabular}
+\end{center}
+The companion script \texttt{check\_static.py} truncates the profile at $s=50$ and the static integration at $s=38$. The numbers test the asymptotic coefficients. They have no certified error bounds and do not simulate the final matched action.
+
+\section*{References}
+\begingroup
+\renewcommand{\refname}{}
+\vspace*{-6mm}
+\small\begin{thebibliography}{99}
+\setlength{\itemsep}{4pt}
+\bibitem{g15} A. Ward, \repo{papers/gravity/gravity-15}{\emph{Infinitely many horizon areas}}, Gravity 15, research draft (2026). Sections 2--3, 7--11 give the scalar form, inverse equations, shooting charts, analytic matching and charge derivative.
+\bibitem{g16} A. Ward, \repo{papers/gravity/gravity-16}{\emph{Mode stability at every wavelength}}, Gravity 16, research draft (2026). Sections 2--4 and 8--9 give the master system, energy identities and domain assumptions. See the \repo{explorations/stable-shear/jrr}{Gravity 12 field-equation supplement}.
+\bibitem{g19} A. Ward, \repo{papers/gravity/gravity-19}{\emph{Bounded forces and charged horizons}}, Gravity 19, research draft (2026). Sections 2--12 give the earlier construction. Sections 13--16 treat the limiting area and second derivatives.
+\bibitem{moh} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}. Sections XXIII and XXV, especially (188)--(190) and Figure 58.
+\bibitem{pr} C. Promsiri, T. Tangphati, E. Hirunsirisawat and S. Ponglertsakul, \emph{Scalarization of planar anti de Sitter charged black holes in Einstein-Maxwell-Scalar theory}, \arx{2302.04654}. Equations (23), (28), (32) and Section III.
+\bibitem{g20} A. Ward, \repo{papers/gravity/gravity-20}{\emph{Charged horizons with vanishing derivatives}}, Gravity 20, research draft (2026). Sections 3--5 and 8--14 give the earlier joins, wave estimate and fourth-derivative obstruction.
+\bibitem{mah} S. Mahapatra, S. Priyadarshinee, G. N. Reddy and B. Shukla, \emph{Exact topological charged hairy black holes in AdS Space in $D$-dimensions}, \arx{2004.00921}, p.~7, discussion following (2.21).
+\end{thebibliography}
+\endgroup
