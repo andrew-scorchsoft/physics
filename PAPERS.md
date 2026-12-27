@@ -443,7 +443,7 @@ How many bits hidden variables must know about the settings to fake quantum enta
 **Verdict:** For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs.
 
 - **What it leaves open:** The paper doesn't know whether its game is as strong as it could be, or whether a perfect game can give close to one bit of evidence per pair at a size someone could build. The price of a conspiracy that works only through ordinary common causes is unknown. So is the limit for impure, noisy entangled states.
-- **Questions it raised:** [D50](DIRECTIONS.md#d50)
+- **Questions it raised:** [D99](DIRECTIONS.md#d99)
 - **AI used:** Claude
 - **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.
 
@@ -458,7 +458,7 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 - **Builds on:** [F01](PAPERS.md#f01)
 - **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
-- **Questions it raised:** [D23](DIRECTIONS.md#d23), [D50](DIRECTIONS.md#d50)
+- **Questions it raised:** [D23](DIRECTIONS.md#d23)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
 
@@ -592,6 +592,38 @@ Can a second pulse reach a reflected ray after the first one changes the mass an
 - **What it leaves open:** [Supplement](explorations/horizon-information/observers/tidal-impulse.pdf) R261 gives finite focusing even for identical waveforms on an extended quiet cone. Is the growth rate optimal for fixed widths? What survives nonspherical perturbations?
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** A separate AI construction with tails found the growth mechanism. Adversarial readers checked the separated-packet proof, including long-time estimates and the crossing. Symbolic curvature and transport checks only. No simulation of the full encounter.
+
+<a id="f03"></a>
+## F03 · How much information must Bell settings share?
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-03/shared-settings.pdf) · [Source and files](papers/foundations/foundations-03)
+
+Can a Bell test approach a bit of evidence per entangled pair with only a fixed number of question bits per pair?
+
+**Verdict:** No. The two settings must share a growing number of bits per pair. The uncertainty left in either setting given the other can stay at one bit per pair to leading order. The lower bound extends to entanglement of formation. No specialist has reviewed it.
+
+- **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
+- **Results:** [R248](RESULTS.md#r248), [R249](RESULTS.md#r249), [R250](RESULTS.md#r250), [R251](RESULTS.md#r251)
+- **What it leaves open:** Can the deficit be logarithmic, and can the shared cost then match the necessary order n²/log n? D99.
+- **Questions it raised:** [D99](DIRECTIONS.md#d99)
+- **AI used:** OpenAI Codex with independent AI literature searches, derivations and critical reviews
+- **Checks so far:** Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review.
+
+<a id="f04"></a>
+## F04 · When a larger Bell experiment tells us less
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-04/noisy-pauli.pdf) · [Source and files](papers/foundations/foundations-04)
+
+Can adding noisy pairs destroy all the statistical evidence in a Bell experiment while the same state still supports a growing signal?
+
+**Verdict:** Yes. At 12% independent phase flips one collective test loses evidence exponentially while parallel CHSH retains a linear amount. Keeping individual error rates fixed and correlating the errors can reverse the first conclusion too. Ideal measurements, no specialist review.
+
+- **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
+- **Results:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **What it leaves open:** Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?
+- **Questions it raised:** [D110](DIRECTIONS.md#d110)
+- **AI used:** OpenAI Codex with independent AI search, derivation, numerical tests and critical review
+- **Checks so far:** Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist.
 
 <a id="g31"></a>
 ## G31 · Measuring the second null expansion from causal order

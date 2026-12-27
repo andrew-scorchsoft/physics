@@ -1,0 +1,14 @@
+# D50 manuscript check, 27 December 2026
+
+I read `shared-settings.tex` (SHA-256 beginning `23a2034211e4bead`) independently, checked the displayed arguments and opened sources [1]–[8] and F01. I found no gap in the stated bounds for the specified finite experiments. This is an AI check. I checked the input taken from F01 Theorem 10, without independently certifying that theorem.
+
+- **§§2–5.** Summing the complex endpoint factors before taking moduli gives the required conjugate overlap. The projected reference law in (6) retains the starting answer law even on edge zero. The final vertex in (7) can coincide with the current vertex. The two divergence charges and the forward setting costs give exactly the coefficient $2+2/t$ in (8). Averaging the conditional $M_j$ before using $M\ge E$ avoids multiplying the class entropy.
+- **§6.** The tilted inverse-square bound gives the exponent $3(t+1)$ in (10). The stated even $t$ makes the bracket at least $3n/4-o(n)$ under the two hypotheses. In [4, Theorems 4.1–4.2], substitute local dimension $2^n$ and noise $1/2-1/n$ for $n\ge2$. Then $d\omega\le2^{4n/(n+2)}<16$ and $w\ge4/n^2$. The question lower bound applies to each side.
+- **§7.** Even-length reversal preserves the full tilted path. Omitting the first edge leaves a setting cost at most $r+2D_0-D_1$ before doubling the last term, including for $t=2$. The information-density classes therefore give (S). F01 has uniform cosets and $d$ answers. The degree bound and the union bound over $d^{2m}$ strategies work simultaneously since $N\tau\ge8mn$. Keeping the conditional acceptance law preserves the binary data-processing argument.
+- **§8.** The squared increments sum to at most $(4/3)d^{1/3}$. The comparison weights $p_j/(m_j Z)$ give moment $1/Z$, cancelling the logarithm of the normaliser even for tiny positive Schmidt weights. Since $1/r=3(t+2)/(t+3)$, the coefficients of $B$ and $S+1$ are $1/(t+3)$ and $(t+2)/(t+3)$. The mixed-state step uses concavity at fixed setting law. [6, Proposition 4(i)] supports the §9 loss for direct Bell measurements.
+
+## Wording and references
+
+- In §6, replace “It need not preserve either of these two win probabilities” with “It cannot retain the small classical win probability.” In [5, Theorem 0.1 and the definition before Proposition 1.2], the biases are absolute deviations from $1/2$. The quantum bias is at most $1/2$, so the classical bias is $O((\log d)^2/d)$. Every classical strategy then wins with probability $1/2+o(1)$, which also allows the quantum lower guarantee via a classical strategy.
+- In §8 the shared version of (9) comes from §7, and “Using §1” should point to the preceding rank moment bound. Define $T'$ as $T$ with $F'$ in place of $F$.
+- The front-page example gives $1{,}100+1/6$ bits for $m\le2^{2400}$. Say “a fixed-width $2n$-bit message” to exclude variable-length strings with an externally supplied length.

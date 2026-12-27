@@ -584,6 +584,36 @@ ai = "OpenAI Codex with parallel AI derivation, searches and critical review"
 checks = "A separate AI construction with tails found the growth mechanism. Adversarial readers checked the separated-packet proof, including long-time estimates and the crossing. Symbolic curvature and transport checks only. No simulation of the full encounter."
 
 [[paper]]
+id = "F03"
+title = "How much information must Bell settings share?"
+date = "2026-12-27"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-03"
+pdf = "shared-settings.pdf"
+summary = "Can a Bell test approach a bit of evidence per entangled pair with only a fixed number of question bits per pair?"
+verdict = "No. The two settings must share a growing number of bits per pair. The uncertainty left in either setting given the other can stay at one bit per pair to leading order. The lower bound extends to entanglement of formation. No specialist has reviewed it."
+leaves_open = "Can the deficit be logarithmic, and can the shared cost then match the necessary order n²/log n? D99."
+builds_on = ["F01", "F02"]
+ai = "OpenAI Codex with independent AI literature searches, derivations and critical reviews"
+checks = "Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review."
+
+[[paper]]
+id = "F04"
+title = "When a larger Bell experiment tells us less"
+date = "2026-12-27"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-04"
+pdf = "noisy-pauli.pdf"
+summary = "Can adding noisy pairs destroy all the statistical evidence in a Bell experiment while the same state still supports a growing signal?"
+verdict = "Yes. At 12% independent phase flips one collective test loses evidence exponentially while parallel CHSH retains a linear amount. Keeping individual error rates fixed and correlating the errors can reverse the first conclusion too. Ideal measurements, no specialist review."
+leaves_open = "Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?"
+builds_on = ["F01", "F02"]
+ai = "OpenAI Codex with independent AI search, derivation, numerical tests and critical review"
+checks = "Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist."
+
+[[paper]]
 id = "G31"
 title = "Measuring the second null expansion from causal order"
 date = "2026-12-27"
