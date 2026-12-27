@@ -24,6 +24,10 @@ The paper also lists the ways out, with an example of each that we know. One mee
 
 We found no earlier example of the three theorems as stated, of the causal flash model, or of a least delay set by the night sky. We searched on 27 December 2026.
 
+## How it was checked
+
+**No specialist has checked it.** AI agents that hadn't written the proofs refereed them. Then [one refereed the whole paper](../../../explorations/joining-up/paper/REFEREE.md), [one read only the PDF](../../../explorations/joining-up/paper/COLD-READ.md), and [one checked the corrections](../../../explorations/joining-up/paper/FINAL-CHECK.md). They found false sentences in earlier drafts, and we fixed them. No other agent has read the last changes of wording, or the credits and shorter proof of Lemma 5 that we added after the final search.
+
 ## What it doesn't show
 
 - **It doesn't show that gravity is quantum.** It says what a non-quantum theory of these kinds has to give up.
