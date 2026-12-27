@@ -344,6 +344,21 @@ checks = "Exact algebra against the original perturbation matrices. Separate rea
 leaves_open = "With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?"
 
 [[paper]]
+id = "G17"
+title = "Infinitely many areas with a bounded potential"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-17"
+pdf = "infinitely-many-areas-with-a-bounded-potential.pdf"
+summary = "A bounded scalar potential permits infinitely many charged horizon areas approaching a positive limit at the same mass, charge and chemical potential. A specified small perturbation restores finiteness. We also quantify what a single noisy shear tone can measure."
+verdict = "Conditional answer to D37. The potential derivative and inverse gauge coupling are unbounded. The mode statement assumes G16. No nonlinear stability claim or outside specialist review."
+builds_on = ["G14", "G15", "G16"]
+ai = "OpenAI Codex with parallel construction, obstruction, search and review agents"
+checks = "Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments."
+leaves_open = "Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?"
+
+[[paper]]
 id = "F01"
 title = "The price of a conspiracy"
 date = "2026-12-26"

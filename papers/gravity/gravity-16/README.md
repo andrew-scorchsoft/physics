@@ -33,3 +33,5 @@ The first command runs the original tensor checks and verifies the identities ag
 ## What remains open
 
 D37 asks whether a potential bounded below forces finitely many areas. That restriction excludes the escape to zero area used here. It might still allow accumulation at a positive area.
+
+**Follow-up.** [Gravity 17](../gravity-17/) gives a conditional counterexample to finiteness at positive limiting area, and a perturbation that restores finiteness in the stated class.
