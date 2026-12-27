@@ -11,14 +11,13 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 4 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 5 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
 | 1.3 | [One formula for how graviton noise blurs any quantum object](explorations/open-problems/DOMINOES.md#k01) | 6 | 5 | Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence. | We're on it |
 | 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs |
 | 0.4 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
-| 0.4 | [Prove the missing steps in a black hole count, for every gauge group](explorations/open-problems/DOMINOES.md#k02) | 3 | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. | We're on it |
 | 0.3 | [How longest chains through random spacetime points vary and spread](explorations/open-problems/DOMINOES.md#k03) | 2 | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. | We're on it |
 | 0.3 | [One number for both runaway inflation and rare black holes in the early universe](explorations/open-problems/DOMINOES.md#k06) | 3 | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. | We're on it |
 | 0.2 | [Exact numbers for closed two-dimensional universes with an observer](explorations/open-problems/DOMINOES.md#k10) | 2 | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. | We're on it |

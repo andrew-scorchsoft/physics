@@ -13,7 +13,6 @@ What single piece of research would move the most problems at once? [How we work
 | [K01 · One formula for how graviton noise blurs any quantum object](#k01) | We're on it | 5 | Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence. |
 | [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
 | [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
-| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | We're on it | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
 | [K03 · How longest chains through random spacetime points vary and spread](#k03) | We're on it | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
 | [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | We're on it | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
 | [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | We're on it | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. |
@@ -28,6 +27,7 @@ What single piece of research would move the most problems at once? [How we work
 | --- | --- | --- |
 | [K05 · Finite limits on light's self-interaction with gravity in four dimensions](#k05) | Ruled out | The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space. |
 | [K04 · Prove memoryless noise can't obey relativity in any local quantum field theory](#k04) | Ruled out | A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV). |
+| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Done | All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md). |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Ruled out | Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md). |
 | [K07 · One solver for how curved spaces with a single special direction vibrate](#k07) | Ruled out | Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count. |
 
@@ -87,25 +87,6 @@ In a box-like universe, a strong enough electric field at the edge makes a singu
 | --- | --- | --- |
 | [Q0885 · Can spinning charged particles stop naked singularities from forming?](../../explorations/open-problems/areas/black-holes.md#q0885) | Settle it | A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question. |
 | [Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?](../../explorations/open-problems/areas/black-holes.md#q0891) | Settle it | Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first. |
-
-<a id="k02"></a>
-## K02 · Prove the missing steps in a black hole count, for every gauge group
-
-**Value 0.4 · reach 0.4 · our chance 5 out of 5 · we're on it**
-
-Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
-
-A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them.
-
-- **What would change if it worked:** It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed.
-- **First step:** Write out the level-zero counting proof of uniqueness, then the Fredholm-limit proof of the bound, and check both against Table 7 and the paper's numerics.
-- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Strongest entry in this batch: I would do it first. Risks are being scooped by the authors, a gap in the small-parameter limits, and modest importance because it is rigour, not new physics. Already out there: Opened 2612.35637 (source: Assumption A, the cancellation and uniqueness are all listed as unproved or conjectured). INSPIRE shows 2608.18209 and 2612.11902 nearby by title only; no proof found.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0243 · Can a numerical bound behind a black hole entropy formula be proved?](../../explorations/open-problems/areas/mathematical-physics.md#q0243) | Settle it | In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol. |
-| [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
-| [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
 
 <a id="k03"></a>
 ## K03 · How longest chains through random spacetime points vary and spread
@@ -268,6 +249,25 @@ Some theories add random noise to quantum physics, to explain why big objects ar
 | [Q0308 · Can a collapse theory obey relativity without giving infinite answers?](../../explorations/open-problems/areas/quantum-foundations.md#q0308) | Settle it | Any memoryless, relativistic and local limit of the grid model would either heat empty space infinitely or do nothing, for interacting fields too. This is the proof the problem asks for, provided the limit is assumed local and memoryless. |
 | [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0286) | Narrow it | A relativistic collapse law must then have memory, be non-local or pick a preferred frame, which leaves a short list to test against Einstein's equations. |
 | [Q0285 · Which theories with classical gravity and quantum matter make sense?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0285) | Narrow it | It removes memoryless rules for quantum matter driving classical gravity whose matter part is local and relativistic around flat space. Curved space needs a separate argument. |
+
+<a id="k02"></a>
+## K02 · Prove the missing steps in a black hole count, for every gauge group
+
+**Value 0.4 · reach 0.4 · our chance 5 out of 5 · done**
+
+All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md).
+
+A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them.
+
+- **What would change if it worked:** It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed.
+- **First step:** Write out the level-zero counting proof of uniqueness, then the Fredholm-limit proof of the bound, and check both against Table 7 and the paper's numerics.
+- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Strongest entry in this batch: I would do it first. Risks are being scooped by the authors, a gap in the small-parameter limits, and modest importance because it is rigour, not new physics. Already out there: Opened 2612.35637 (source: Assumption A, the cancellation and uniqueness are all listed as unproved or conjectured). INSPIRE shows 2608.18209 and 2612.11902 nearby by title only; no proof found.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0243 · Can a numerical bound behind a black hole entropy formula be proved?](../../explorations/open-problems/areas/mathematical-physics.md#q0243) | Settle it | In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol. |
+| [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
+| [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
 
 <a id="k14"></a>
 ## K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?

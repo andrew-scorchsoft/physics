@@ -46,6 +46,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N26](#n26) | A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N57](#n57) | Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition. | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -91,6 +92,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
+| **Three unproved steps in a black hole count** | [N57](#n57) | It answers three questions that a December 2026 paper lists as unproved, with short proofs. | Check for a new version of that paper first, since its authors may be proving the same steps. |
 
 ## Details
 
@@ -805,6 +807,19 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
 - **Paper:** It's one short example, and the author no longer needs the condition.
 - **The full record:** [R106](RESULTS.md#r106)
+
+<a id="n57"></a>
+### N57 · Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Anyone counting the states of supersymmetric black holes for gauge groups other than SU(N) can rely on the steps, and can test when the assumed bound holds.
+- **Closest earlier work:** Eghrari, Fazzi and Krawczyk (https://arxiv.org/abs/2612.35637) state all three as unproved and check them numerically. For chains of equal SU(N) groups, https://arxiv.org/abs/2007.12604 already has the cancellation, and https://arxiv.org/abs/2212.11925 has the SU(N) case exactly.
+- **What we add:** Uniqueness near the origin for every group, a simple test for the bound with an example where it fails, and an exact formula with a bounded remainder for the other groups, unequal sizes and more kinds of matter.
+- **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the proofs. Some citing papers were checked by title only.
+- **Paper:** A short technical note. It tidies up a derivation and doesn't change the entropy.
+- **Who might want to know:** The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees.
+- **The full record:** [R107](RESULTS.md#r107), [R108](RESULTS.md#r108), [R109](RESULTS.md#r109)
 
 ## What we left out, and why
 

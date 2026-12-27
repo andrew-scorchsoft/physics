@@ -22,8 +22,8 @@ helps = [
 
 [[domino]]
 id = "K02"
-standing = "active"
-standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
+standing = "done"
+standing_note = "All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md)."
 title = "Prove the missing steps in a black hole count, for every gauge group"
 work = "A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them."
 chance = 5

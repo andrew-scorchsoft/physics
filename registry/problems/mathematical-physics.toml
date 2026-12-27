@@ -535,7 +535,7 @@ score_note = "Needs new analytic number-theory style estimates. A counterexample
 
 [[problem]]
 id = "Q0242"
-status = "active"
+status = "done"
 title = "Do the equations behind a black hole's count have only one relevant solution?"
 question = "A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?"
 quote = "We conjecture that the solution over the origin is unique, up to"
@@ -545,18 +545,19 @@ year = 2026
 cites = 0
 settled_by = "A proof of uniqueness for every rank, or a second solution found at some higher rank."
 also = []
-state = "open"
-state_note = "The source follows solutions at low rank and conjectures uniqueness at every rank. 2612.11902 finds complete solution sets at low rank only. No proof or second solution was found."
+state = "partly"
+state_note = "Proved by us for every gauge group near the high-temperature limit, checked only by AI. The limit needed depends on the group's size. We found no earlier proof."
 looked = "2026-12-26"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
 scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
 scorers = 2
 score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
+outcome = "Answered by us (R107). There is exactly one relevant solution near the origin for every group, once you're close enough to the limit. Whether it dominates the count is still open. [Full account](../../dominoes/k02/PROOFS.md)"
 
 [[problem]]
 id = "Q0243"
-status = "active"
+status = "done"
 title = "Can a numerical bound behind a black hole entropy formula be proved?"
 question = "The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?"
 quote = "but we have not proved it"
@@ -566,8 +567,8 @@ year = 2026
 cites = 0
 settled_by = "A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not."
 also = []
-state = "open"
-state_note = "The source states this bound as an unproved assumption that was checked numerically. No later proof was found; the source is from December 2026."
+state = "partly"
+state_note = "We proved when the bound holds, checked only by AI: at large size, everywhere except a fixed set of isolated points, which is empty for the theory the source tested."
 looked = "2026-12-26"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 latest = ["2612.35637", "2612.11902"]
@@ -576,10 +577,11 @@ scores = [1, 3, 5, 1, 5, 4, 2]
 scorers = 1
 score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
 race = true
+outcome = "Answered by us (R108). The bound holds at large size outside a fixed set of isolated points. That set is empty for the theory the source tested, but one theory in its class has such points. [Full account](../../dominoes/k02/PROOFS.md)"
 
 [[problem]]
 id = "Q0244"
-status = "active"
+status = "done"
 title = "Does the large-size black hole formula hold for every gauge group?"
 question = "A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?"
 quote = "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order"
@@ -589,14 +591,15 @@ year = 2026
 cites = 0
 settled_by = "A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not."
 also = []
-state = "open"
-state_note = "The source leaves an error of order N log N in general, and its numerical fits for three other families of groups show no such term. 2608.18209 studies those groups too. No general proof was found."
+state = "partly"
+state_note = "2007.12604 already showed the cancellation for chains of equal SU(N) groups. We proved it for the other groups in the source's class, checked only by AI."
 looked = "2026-12-26"
 context = "in general for the part that comes from the matter"
-latest = ["2612.35637", "2608.18209"]
+latest = ["2612.35637", "2608.18209", "2007.12604"]
 scores = [2, 3, 5, 1, 4, 5, 4]
 scorers = 1
 score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
+outcome = "Answered by us (R109). No term grows like N log N or N, and what's left has an exact formula. It needs small coupling, or large N wherever R108's bound holds. [Full account](../../dominoes/k02/PROOFS.md)"
 
 [[problem]]
 id = "Q0246"

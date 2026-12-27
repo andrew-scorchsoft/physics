@@ -40,6 +40,12 @@ finds = ["N12"]
 why = "The published number could wrongly rule out signals. A short comment is drafted."
 needs = "Ask the authors first."
 
+[[write]]
+title = "Three unproved steps in a black hole count"
+finds = ["N57"]
+why = "It answers three questions that a December 2026 paper lists as unproved, with short proofs."
+needs = "Check for a new version of that paper first, since its authors may be proving the same steps."
+
 [[find]]
 id = "N01"
 title = "On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts."
@@ -778,6 +784,20 @@ search = "light"
 searched = "INSPIRE, arXiv, the web and GitHub on 26 December 2026. Zenodo wasn't searched."
 paper = "no"
 paper_note = "It's one short example, and the author no longer needs the condition."
+
+[[find]]
+id = "N57"
+title = "Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition."
+use = "Anyone counting the states of supersymmetric black holes for gauge groups other than SU(N) can rely on the steps, and can test when the assumed bound holds."
+size = "useful"
+results = ["R107", "R108", "R109"]
+closest = "Eghrari, Fazzi and Krawczyk (https://arxiv.org/abs/2612.35637) state all three as unproved and check them numerically. For chains of equal SU(N) groups, https://arxiv.org/abs/2007.12604 already has the cancellation, and https://arxiv.org/abs/2212.11925 has the SU(N) case exactly."
+ours = "Uniqueness near the origin for every group, a simple test for the bound with an example where it fails, and an exact formula with a bounded remainder for the other groups, unequal sizes and more kinds of matter."
+search = "full"
+searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the proofs. Some citing papers were checked by title only."
+paper = "worth writing"
+paper_note = "A short technical note. It tidies up a derivation and doesn't change the entropy."
+tell = "The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees."
 
 [[skip]]
 result = "R03"
