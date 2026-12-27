@@ -58,7 +58,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
-| Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Idea | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
+| Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Active | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
 
 ## How scoring works
 
@@ -808,7 +808,7 @@ With finite errors in angular diameter distance and redshift drift over a finite
 <a id="d70"></a>
 ### D70 · Does the geometry react before the two pulses meet?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point?
 

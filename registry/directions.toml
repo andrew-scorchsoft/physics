@@ -857,7 +857,7 @@ searched = "27 December 2026. Searches on optical distance, drift and static sph
 [[direction]]
 id = "D70"
 title = "Does the geometry react before the two pulses meet?"
-status = "idea"
+status = "active"
 question = "In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point?"
 why = "Large linear gradients from bounded energy could be cut off by the very change of geometry they generate. This decides what an interior observer could see."
 first = "Use spherical symmetry and evolve the scalar and area radius on intersecting null surfaces. Compare the change of the spherical mass and the location of the collision with the unperturbed minimum of −f."
