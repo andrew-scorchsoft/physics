@@ -1,0 +1,267 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}\ifPDFTeX\usepackage[T1]{fontenc}\fi
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={When a larger Bell experiment tells us less},pdfauthor={Andrew Ward},pdfsubject={Full statistical strength in a noisy Pauli agreement test}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Quantum foundations}
+\fancyhead[R]{\small\sffamily\color{teal}FOUNDATIONS\enspace / \enspace 04}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\ifXeTeX
+\DeclareFontFamily{TU}{dtext}{}
+\DeclareFontShape{TU}{dtext}{m}{n}{<->"[lmroman10-regular]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{b}{n}{<->"[lmroman10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{bx}{n}{<->"[lmroman10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{m}{it}{<->"[lmroman10-italic]:mapping=tex-text;"}{}
+\DeclareFontFamily{TU}{dhead}{}
+\DeclareFontShape{TU}{dhead}{m}{n}{<->"[lmsans10-regular]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dhead}{b}{n}{<->"[lmsans10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dhead}{bx}{n}{<->"[lmsans10-bold]:mapping=tex-text;"}{}
+\renewcommand\rmdefault{dtext}\renewcommand\sfdefault{dhead}
+\fi
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newcommand{\pre}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\setcounter{secnumdepth}{0}
+\begin{document}
+\raggedbottom
+{\sffamily\small\bfseries\color{teal}RESEARCH DRAFT\enspace / \enspace QUANTUM FOUNDATIONS 04}
+\par\vspace{6mm}
+{\sffamily\fontsize{26}{30}\selectfont\bfseries\color{ink}When a larger Bell experiment\\ tells us less\par}
+\vspace{3mm}
+{\sffamily\large Andrew Ward\hfill 27 December 2026\par}
+\tagline{STATISTICAL STRENGTH OF A NOISY PAULI AGREEMENT TEST}
+\textbf{Can adding entangled pairs make a Bell test less informative?}
+At a 12\% independent phase-flip probability per pair, a collective Pauli test on a thousand pairs yields more than 1.8 bits of expected evidence against local models. At ten thousand pairs the entire record yields less than 0.019 bits. On exactly the same inputs, parallel two-setting tests retain evidence proportional to the number of pairs. The change of measurement reverses the conclusion about scale.
+
+\textbf{Where the loss enters.} The two laboratories compare $n/2$ shared signs on $n$ Bell pairs. Random phase errors change those signs. Once the entropy per error exceeds half a bit, the shared signs become so thoroughly randomised that even independent uniform answers fit well. Below that point we bound how closely \emph{any} local explanation can fit. A referee who keeps the pattern of disagreements can retain a linear amount of evidence even as perfect agreement becomes exponentially rare.
+
+\begin{center}\includegraphics[width=.94\linewidth]{rates.pdf}\end{center}
+\figcap{1}{Two sources give exactly the same state on each individual pair. Independent phase flips give limiting evidence $[1/2-h_2(p)]_+$ bits per pair. One common decision to flip all or none leaves the limiting half bit intact. The curves are mathematical limits for these measurements.}
+
+\tagline{\textbf{Scope.} AI-assisted research draft. We assume ideal local measurements and noise before the questions, with no dependence on them. The bounds use the classical game estimates in Foundations 01. No specialist has reviewed the argument. The crossover places no upper limit on the size of a quantum computer.}
+\newpage
+\section{What we compare}
+A run uses $n$ entangled pairs ($2n$ qubits). The two players may act jointly on all their own qubits. They cannot communicate. A local alternative shares arbitrary randomness independent of the questions and answers each side using its own question and this randomness. Every trial counts. We compare the full joint law with the best such alternative by relative entropy $D(P\Vert L)=\sum P\log(P/L)$. Logs are in bits unless marked $\ln$. Call this minimum $K$. Write $E$ for the unobserved Pauli error.
+
+We use Bankston's game $Z_{n/2}$ [1] with the classical estimate from [2]. Throughout, F01 denotes [2] and F02 denotes [3]. The starting point is the statistical strength of van Dam, Gill and Gr\"unwald [4]. Here $h_2$ denotes binary entropy. The entropy transition against \emph{uniform} output is known in classical information theory [5]. Our question is how much the best local strategy can improve on that comparator.
+\subsection{Full answers and the local comparison}\label{full-answers-and-the-local-comparison}
+
+Take \(n=2m\ge2\) Bell pairs. The referee draws an ordered pair of maximal commuting Pauli spaces \(x,y\) uniformly subject to \(\dim(x\cap y)=m\). Write \(M=x\cap y\). Alice measures \(x\), Bob measures the transposes of \(y\), and they report the two eigenstate labels \(a,b\). Before measurement Bob suffers a Pauli \(E\) with law \(p_e\), independent of the questions. Ignore global phases. The recorded transcript is \((x,y,a,b)\), with no error label.
+
+Write \(V=\mathbb F_2^{2n}\) for Pauli labels, \([e,P]\) for the commutation form and \(h_M(e)(P)=[e,P]\) for the resulting element of \(M^*\). The product of the two reported signs on \(M\) defines \(z\in M^*\) by \((-1)^{z(P)}=s_a(P)s_b(P)\). Products of the signs cancel the common Pauli multiplication phases.
+
+For \(d=2^n\), a rank-one stabiliser projector is \(A_a=d^{-1}\sum_{P\in x}s_a(P)P\), with \(B_b\) defined likewise on \(y\). The identity \(\langle\Phi|A\otimes B|\Phi\rangle=d^{-1}\operatorname{tr}(A B^T)\) and Pauli orthogonality give \[
+ \Pr(a,b\mid x,y,e)
+   =d^{-2}\sum_{P\in M}s_a(P)s_b(P)(-1)^{[e,P]}
+   =2^{m-2n}\mathbf 1\{z=h_M(e)\}.
+\] Each fibre has \(2^{2n-m}\) pairs of answers. Put \(q_M(u)=\Pr(h_M(E)=u)\). For the full law \(P\) and the local law \(U\) of independent uniform answers with the same questions, \[
+ \frac{P}{U}=2^m q_M(z),\qquad
+ F:=D(P\Vert U)=m-H(h_M(E)\mid M).
+\]
+
+Let \(K=\min_L D(P\Vert L)\) over local laws with the prescribed questions. Write \(\omega\) for the actual classical value of the noiseless game and \(C=2^m\omega\), so \(1\le C\le6\) by uniform guessing and F01. For any fixed \(e\), Bob can relabel his answer by multiplying the signs on all of \(y\) by \((-1)^{[e,P]}\). This is a legal permutation of his basis labels, independent of Alice's question. Thus every local law satisfies \(L\{z=h_M(e)\}\le\omega\). For any such \(L\), \[
+ \mathbb E_P[L/U]=2^m\sum_e p_e L\{z=h_M(e)\}\le C.
+\] Jensen's inequality applied to \(\log(L/U)\) now gives \[
+ \boxed{\max(0,F-\log C)\le K\le F.}
+\] The same result holds for every error law, including a law conditioned on a subset of error labels fixed independently of the questions.
+
+One can even restrict the local minimisation to the syndrome. Give both parties a common uniform Pauli \(v\) and let them shift their answers by its commutation signs. For fixed questions the shift map \(v\mapsto(h_x(v),h_y(v))\) has kernel \((x+y)^\perp=x\cap y\) of dimension \(m\). Its image therefore has \(2^{2n-m}\) elements, exactly all shifts preserving \(z\). This local random operation preserves \(P\) and makes \(L\) uniform within each fibre without changing its law of \((x,y,z)\). Data processing in both directions yields \(K=\min_L\mathbb E_{x,y}D(q_M\Vert L(z\mid x,y))\). The admissible syndrome laws here must come from local answers.
+
+\subsection{Bounds directly from the error law}\label{bounds-directly-from-the-error-law}
+
+Define \[
+ J=\sum_{p_e>0}p_e[m+\log p_e]_+,\qquad
+ B=\sum_e p_e\log(1+(2^m-1)p_e).
+\] Call an error heavy if \(p_e>2^{-m}\). Let \(w\) be their total probability and \(t=1-w\). Then \[
+ \boxed{\max\{0,J-w\log C+t\log t\}\le K\le F\le B\le J+1.}
+\] Use \(0\log0=0\). In particular \(K\ge J-\log 6-1/(6\mathrm e\ln 2)\) by maximising \(-t\log(6t)\), with \(\mathrm e\) Euler's number.
+
+For the lower bound, condition on the heavy flag \(A\). Write \(P_H,P_T\) for the heavy and light conditional transcript laws. The chain rule gives \[
+ D(P\Vert L)=wD(P_H\Vert L)+tD(P_T\Vert L)-I(A;X,Y,a,b).
+\] Bound the mutual information by \(h_2(w)\) and drop the light divergence. The heavy divergence is at least \(m-H(E\mid A=1)-\log C\), since the syndrome is a function of the error and the questions. Multiplication by \(w\) gives \(J-w\log w-w\log C\). Subtracting \(h_2(w)\) proves the bound, with empty branches omitted. Dropping the \(t\log t\) term without further argument would be unsafe.
+
+For the upper bound, \(M\) is uniform on isotropic \(m\)-spaces. Indeed the question law is symplectically invariant, and any isotropic basis extends to a symplectic basis, so these spaces form one orbit. The same argument makes all nonzero vectors equivalent. For \(e'\ne e\) the chance of a collision is therefore \[
+ \Pr_M(h_M(e')=h_M(e))
+    =\Pr_M(e'-e\in M^\perp)
+    =\frac{2^{2n-m}-1}{2^{2n}-1}<2^{-m}.
+\] This counts the nonzero elements of \(M^\perp\) and divides by the number in \(V\). Condition on the true error and use concavity of the logarithm, \[
+ F=\sum_e p_e\mathbb E_M\log(2^m q_M(h_M(e)))
+ \le \sum_e p_e\log(2^m p_e+1-p_e)=B.
+\] Finally \(\log(1+u)\le1+[\log u]_+\) for \(u>0\).
+
+\textbf{FALSE for arbitrary noise.} The expression \([m-H(E)]_+\) can miss a linear contribution. Give half the probability to the identity and divide the rest equally among all nonidentity Paulis. Then \(H(E)=1+\tfrac12\log(4^n-1)>m\), yet \(J=(m-1)/2\) and \(K=n/4+O(1)\). The positive part belongs inside the expectation.
+
+\subsection{Independent phase flips}\label{independent-phase-flips}
+
+Let each pair have a \(Z\) error with probability \(p\). A fixed Pauli on all qubits interchanges \(p\) and \(1-p\) by a local relabelling, so take \(0\le p\le1/2\). For \(0<p<1/2\) put \[
+ b=\log((1-p)/p),\qquad a(q)=-\log(1-p)+bq,\qquad
+ W\sim\mathrm{Binomial}(n,p).
+\] An individual string of weight \(k\) has probability \(2^{-na(k/n)}\). Thus \(J=\mathbb E[n(1/2-h_2(p))-b(W-np)]_+\), where \(a(p)=h_2(p)\). The bounded additive errors above and the law of large numbers give \[
+ \boxed{\lim_{n\to\infty,\ n\ \mathrm{even}}K/n=[1/2-h_2(p)]_+.}
+\] Write \(p_c\) for the lower root of \(h_2(p)=1/2\) (about \(0.110028\)).
+
+\begin{itemize}
+\tightlist
+\item
+  Below \(p_c\), \(K=n(1/2-h_2(p))+O(1)\). The positive-part correction to the mean is exponentially small because clipping requires a fixed upward deviation of \(W/n\) from \(p\). This follows by applying Markov's inequality to \(2^{s(W-np)}\) with small fixed \(s>0\). For \(p=0\) the earlier full-law bound gives \(m-\log C\le K\le m\) directly.
+\item
+  At \(p_c\) the total evidence still grows. The central limit theorem gives \(K=b\sqrt{np(1-p)/(2\pi)}+o(\sqrt n)\), since the standardised binomial has bounded second moment and its negative part is uniformly integrable.
+\item
+  Above \(p_c\), the \textbf{total} evidence vanishes exponentially. For \(0<s\le1\), \(\ln(1+u)\le u^s/s\) by integrating \((1+v)^{-1}\le v^{s-1}\). Therefore \[
+    K\le B\le \frac{1}{s\ln2}
+    \left[2^{s/2}\big(p^{1+s}+(1-p)^{1+s}\big)\right]^n.
+  \] The log of the bracket has derivative \(1/2-h_2(p)<0\) at \(s=0\). At \(p=1/2\) complete dephasing produces the separable mixture \(2^{-n}\sum_j |jj\rangle\langle jj|\), so \(K=0\) exactly.
+\end{itemize}
+
+Thus even a small fixed error probability can spoil the perfect-win statistic while leaving linear evidence in the full transcript. The probability of exact agreement is \((1-p)^n+(1-(1-p)^n)(2^{2n-m}-1)/(2^{2n}-1)\) by the collision count.
+
+\subsection{Exact decay just above the threshold}\label{exact-decay-just-above-the-threshold}
+
+Suppose \(p_c<p<1-2^{-1/2}\) so \(a(q_*)=1/2\) has a root \(0<q_*<p\). Put \(q_2=p^2/(p^2+(1-p)^2)\) and let \(d_2(q\Vert p)\) denote the binary relative entropy in bits. Whenever \(q_2<q_*\), \[
+ \boxed{K=\Theta_p\!\left(n^{-1/2}2^{-n d_2(q_*\Vert p)}\right).}
+\] This covers \(p_c<p<p_2\simeq0.22260436\), where \(p_2\) solves \(a(q_2)=1/2\). The root is unique. As \(p\) increases towards \(1/2\), \(q_2\) increases and the partial derivative of \(a(q)\) in \(p\) at fixed \(q=q_2\) is \((p-q_2)/(p(1-p)\ln2)>0\). At \(p_c\), \(q_2<p_c\) gives \(a(q_2)<1/2\), while at \(1-2^{-1/2}\) already \(a(0)=1/2\).
+
+\textbf{Lower bound.} Write \(k_0=\lfloor nq_*\rfloor\). Choose a fixed integer \(c\) so \(2^{bc}\ge12\). Accept a transcript if its syndrome matches some phase error of weight at most \(k_0-c\). For large enough \(n\) the mass \(r=\Pr(W\le k_0-c)\) of these errors is positive. Each such error has mass at least \(12\cdot2^{-m}\). Hence the quantum acceptance chance is at least \(r\), whereas the local chance is at most \(r/2\) by the union bound over the fixed shifts. Binary data processing gives \[
+ K\ge d_2(r\Vert r/2)\ge(1-\tfrac12\log\mathrm e)r.
+\] The second inequality follows from \(x\ln(x/y)\ge x-y\). By Stirling's formula, for any fixed integer \(j\), \[
+ \Pr(W=k_0+j)=\Theta_p\!\left(n^{-1/2}2^{-n d_2(q_*\Vert p)}\right),
+\] since \(d_2(\cdot\Vert p)\) has bounded derivative near \(q_*\). Taking \(j=-c\) suffices. This lower bound works up to \(p<1-2^{-1/2}\).
+
+\textbf{Upper bound.} Write \(u_k=\Pr(W=k)\) and \(v_k=2^{b(nq_*-k)}\). Then \(B\le\sum_k u_k\log(1+v_k)\). For \(k\le k_0\) the logarithm is at most \(1+b(1+k_0-k)\), and \[
+ \frac{u_{k-1}}{u_k}=\frac{k(1-p)}{(n-k+1)p}
+ \le\frac{q_*(1-p)}{(1-q_*)p}<1.
+\] So this sum is \(O_p(u_{k_0})\), where the constant depends only on \(p\). For \(k>k_0\) bound the logarithm by \(v_k\log\mathrm e\). Successive terms of \(u_kv_k\) have ratio \[
+ \frac{u_{k+1}v_{k+1}}{u_kv_k}
+ =\frac{n-k}{k+1}\frac{p^2}{(1-p)^2}
+ \le\frac{1-q_*}{q_*}\frac{q_2}{1-q_2}<1.
+\] Thus the second sum is \(O_p(u_{k_0+1})\) as well, since \(v_{k_0+1}\le1\). This proves the estimate.
+
+At \(p=p_2\) the lower bound still applies. The upper bound with \(s=1\) has the same exponential rate because \(d_2(q_2\Vert p)=-\log(p^2+(1-p)^2)-a(q_2)\). This leaves a factor of order \(\sqrt n\) between the two bounds there.
+\section{A score with a uniform guarantee}\label{a-score-with-a-uniform-guarantee}
+
+For any prior \(r\) on error strings, chosen before the trial, form the score \[
+ T_r=\frac{1+2^m\sum_e r_e\,\mathbf 1\{z=h_M(e)\}}{7}.
+\] Every local law \(L\) has \(\mathbb E_L T_r\le1\). Indeed each fixed shift costs at most \(6\cdot 2^{-m}\) in the exact half-overlap game by F01 Corollary 7 and a local relabelling on Bob's side. Jensen applied to \(T_r L/P\) on the support of the quantum distribution gives \(K\ge\mathbb E_P\log_2 T_r\). If the error law is \(p\), the actual error always contributes its own prior mass. Thus with \(r=p\), \[
+ B_m(p)-\log_2 7\le K\le B_m(p),\qquad
+ B_m(p)=\sum_e p_e\log_2(1+2^m p_e).
+\] The upper bound follows from the collision calculation above (its \(B\) is slightly smaller). This locates the optimum within 2.808 bits for the entire experiment. The local guarantee holds even if the proposed error model is wrong.
+
+\textbf{Unknown independent phase-flip rate.} Choose the weight uniformly from \(0,\ldots,n\), then a uniform phase pattern of that weight. For any common flip probability, the assigned probability to each string is at least its true probability divided by \(n+1\), since each binomial weight class has mass at most one. Thus a single score guarantees expected log gain at least \(B_m-\log_2 7-\log_2(n+1)\) simultaneously for every rate. It needs no fitting. This preserves the linear and critical square-root terms. Direct evaluation can require an exponential sum.
+
+\textbf{Contrast with keeping only one bit.} Under independent uniform answers perfect agreement has chance \(2^{-m}\). If the quantum agreement probability is \(w\), the divergence on that flag is at most \(mw-\log_2(1-2^{-m})\). It vanishes exponentially at every fixed independent phase-flip rate in \((0,1/2]\) by the collision formula above. Meanwhile the full evidence grows linearly below the threshold.
+
+\subsection{Independent extensions as in F02}\label{independent-extensions-as-in-f02}
+
+Choose \(M\) uniformly and extend to \(X,Y\) independently. Keep $M$ hidden from the players and the error independent of the entire draw. Include $M$ in the referee's transcript. This does not alter KL since given the questions its conditional law is the same for both models and independent of answers. Use \(M\) for the score, with denominator eight by F01 Theorem 3. For the upper proof use the actual intersection of dimension \(m+J\). Conditional on \(J\) it is uniform by symmetry. Since \(B_{m+J}\le B_m+J\), the excess is at most \(\mathbb E J<1\). Indeed modulo \(M\) in \(M^\perp\) the two extensions are independent uniform Lagrangians of dimension \(m\) in dimension \(2m\). Counting common nonzero vectors gives \(\mathbb E(2^J-1)=(2^m-1)^2/(2^{2m}-1)<1\) and \(J\le 2^J-1\). This preserves both the linear rate and the square-root law. For exponential decay above the critical entropy, the fractional power estimate above acquires a multiplier \(\mathbb E 2^{sJ}<2\) for \(0<s\le1\). Faults depending on the measurement circuit fall outside both noise models.
+
+\subsection{Same individual pairs, opposite collective limits}\label{same-individual-pairs-opposite-collective-limits}
+
+A single common phase flip affecting all pairs with probability \(p\) gives the same reduced state on every individual pair as independent flips at rate \(p\). There are only two possible error strings. Then \(B_m\ge m-h_2(p)\) and \(K/n\to1/2\) even at \(p=1/2\). At that endpoint independent flips give a separable mixture of equal computational basis strings and zero evidence in every Bell test. Correlations in errors can preserve information here.
+
+\newpage\subsection{Same full state, opposite measurement limits}\label{same-full-state-opposite-measurement-limits}
+
+Use independent flips with \(p=0.12\). In the half-overlap test even total KL tends to zero. On the very same input state use independent uniform CHSH questions per pair. With \(v=1-2p\), Alice measures \(Z\) or \(X\) and Bob \((Z\pm v X)/\sqrt{1+v^2}\). Since the \(ZZ,XX\) correlations are \(1,v\) and the crossed ones vanish, the mean win fraction is \(w=1/2+\sqrt{1+v^2}/4\).
+
+For any one coordinate, averaging over the unused independent inputs preserves locality. Projecting to that win flag alone gives \(K_{\rm CHSH}\ge d_2(w\Vert 3/4)>0.0168\) bits for the \textbf{whole} experiment at every size, since local players can win at most three of four question pairs. This already exceeds the collective upper bound at 100,000 pairs.
+\section{A direct rate bound for parallel CHSH}\label{a-direct-rate-bound-for-parallel-chsh}
+
+This proof adapts the random subset method of \href{https://homes.cs.washington.edu/~anuprao/pubs/parrep.pdf\#page=20}{Rao, \S{}8, Lemma 31 and the proof of Theorem 7} to independent uniform CHSH questions. See also \href{https://arxiv.org/pdf/2005.13418\#page=8}{Araújo, Hirsch and Quintino, \S{}4} for Bell tests based on a threshold. I make no priority claim. Logarithms are base two except for \(\ln\).
+
+\textbf{Claim.} Give each player all \(n\) of their independent uniform input bits at once. Each may use its entire string and any shared randomness independent of the inputs. They cannot communicate. They win position \(i\) if \(A_i\oplus B_i=X_iY_i\). For any fixed one-pair behaviour \(P_1\) with win probability \(w>0.813\), let \(P_n=P_1^{\otimes n}\) include the inputs. For local laws \(L_n\) with the prescribed inputs, \[
+ K_n=\inf_{L_n} D(P_n\Vert L_n)
+ \ \ge\ n\cdot0.006\log(0.807/0.79)>0.000184\,n.
+\] This covers the phase-flip example \(p=0.12\), where \(w=1/2+\sqrt{1+0.76^2}/4=0.814006369\ldots\). The proof uses no estimate of the probability of winning all \(n\) games.
+
+\subsection{What could break the proof?}\label{what-could-break-the-proof}
+
+Winning some games can bias the inputs and correlate the players' remaining strings. Even the chance of winning a fresh coordinate conditional on those wins can exceed \(3/4\). The following record restores independence \textbf{between} the laboratories under each deterministic strategy and bounds the price of the induced bias. No independence \textbf{within} a laboratory is required.
+
+\subsection{How likely is another win?}\label{how-likely-is-another-win}
+
+Fix deterministic local rules \(A=f(X)\) and \(B=g(Y)\). Draw \(S\) uniformly among \(j\)-subsets independently of the inputs. Let \(E_j\) mean that all positions in \(S\) win, and let \(R_j=\Pr(E_j)\), averaging over both the inputs and \(S\). Thus \(R_0=1\). For \(j<n\), adding a uniform position outside \(S\) gives a uniform \((j+1)\)-subset. In particular \(R_{j+1}\le R_j\). Below assume \(R_j>0\).
+
+Conditional on \(E_j\), record \(C=(S,X_S,Y_S,A_S)\). This fixes \(B_S=A_S\oplus(X_SY_S)\), with products taken coordinatewise. For each possible record, the remaining constraints on \(X\) involve only \(X_S\) and \(f(X)_S\), and likewise for \(Y\) and \(g(Y)_S\). The allowed inputs form a Cartesian product. The conditional distribution is uniform on it, so the two strings are independent given the record and \(E_j\).
+
+The triple \((S,X,Y)\) given \(E_j\) is uniform on \(\binom nj 2^{2n}R_j\) possibilities. The record has at most \(\binom nj 2^{3j}\) values and is determined by that triple. Subtracting its entropy yields \[
+ H(X_{\bar S},Y_{\bar S}\mid C,E_j)\ \ge\ 2n-3j+\log R_j .
+\] Here and below the conditioning \(E_j\) denotes the event occurring. Draw \(i\) uniformly outside \(S\) using fresh randomness. For each record and index write \(d_X=|\Pr(X_i=1\mid C,i,E_j)-1/2|\) and similarly \(d_Y\). Subadditivity of entropy within each record, followed by averaging, gives \[
+ \mathbb E\big[2-h_2(1/2+d_X)-h_2(1/2+d_Y)\,\big|\,E_j\big]
+ \le \frac{j-\log R_j}{n-j}.
+\] The binary bound \(1-h_2(1/2+d)\ge 2d^2/\ln 2\) follows by comparing second derivatives at and away from \(d=0\) and taking limits at the endpoints.
+
+For a fixed record and index the two sides have independent inputs. Each can use its other bits as private randomness conditional on its own input bit. Hence this is a local one-copy behaviour for the conditional product input law. Each deterministic response pair loses at least one of four input pairs, so the loss probability is at least \((1/2-d_X)(1/2-d_Y)\). This also covers input bits of zero probability. Thus by Cauchy--Schwarz, \[
+ \frac{R_{j+1}}{R_j}
+ \le \frac34+\frac12\,\mathbb E[d_X+d_Y\mid E_j]
+ \le \frac34+\frac12\sqrt{\frac{(\ln 2)(j-\log R_j)}{n-j}}.
+\] The first equality implicit in this estimate uses the random extension of \(S\). One must average over the records conditional on success, which reweights the subsets.
+
+\subsection{From a subset to a threshold}\label{from-a-subset-to-a-threshold}
+
+Put \(k=\lfloor0.006n\rfloor\) and \(a=0.79\). For \(0\le j\le k\) we have \(R_j\le a^j\). Induct from zero. If \(R_j\le a^{j+1}\), monotonicity suffices. Otherwise for \(j+1\le k\) we have \[
+ (\ln2)(j-\log R_j)\le k\ln(2/a)<k,\qquad
+ \frac12\sqrt{\frac{k}{n-j}}\le \frac12\sqrt{0.006/0.994}<0.04.
+\] Consequently \(R_{j+1}\le aR_j\le a^{j+1}\). This finishes the induction.
+
+Let \(F_n\) mean at least \(0.813n\) wins. Given a transcript with \(z\ge0.813n\) wins, the chance that a uniform \(k\)-subset lies inside them is \[
+ \frac{\binom zk}{\binom nk}
+ =\prod_{r=0}^{k-1}\frac{z-r}{n-r}\ge (0.813-0.006)^k .
+\] It follows that \(L_n(F_n)\le(0.79/0.807)^k\). This bound is linear in the law on its left and uniform in the deterministic rules, so it survives arbitrary shared and private randomisation.
+
+\subsection{Why the result holds at every size}\label{why-the-result-holds-at-every-size}
+
+By data processing on \(F_n\) and the one-bit entropy bound, \[
+ K_n\ge P_n(F_n)\,k\log(0.807/0.79)-1.
+\] Under \(P_n\) the wins are independent and \(w>0.813\), hence \(P_n(F_n)\to1\). This proves \(\liminf_{N\to\infty} K_N/N\ge 0.006\log(0.807/0.79)=0.000184296121\ldots\).
+
+For any fixed \(n\) and positive integer \(r\), repeating a candidate local law independently on \(r\) blocks produces an allowed local law on \(rn\) questions per player. Additivity of KL for those products and the product assumption on \(P_n\) give \(K_{rn}\le rK_n\). Therefore \(K_n/n\ge\liminf_{r\to\infty}K_{rn}/(rn)\), proving the claim. This step bounds the full divergence at small sizes. The single threshold flag can have a much weaker finite-size guarantee.
+\newpage\section{A finite comparison}
+Here $p=0.12$ throughout. The interval comes from the heavy-error lower bound and the collision upper bound, rounded outwards. The last column uses the random subset proof. These are expected bits per run of the whole experiment, calculated from a distribution, with no hardware data.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Pairs & Half-overlap interval & Parallel CHSH, at least\\
+\midrule
+100 & $[1.12,2.54]$ & 0.0184\\
+1,000 & $[1.80,2.43]$ & 0.184\\
+10,000 & $[0.0153,0.0183]$ & 1.84\\
+100,000 & $[9.48,11.11]\times 10^{-23}$ & 18.4\\
+\bottomrule
+\end{tabular}
+\end{center}
+At 10,000 pairs the simple measurements yield over a hundred times the evidence obtainable from the other record. At 5\% flips the comparison with the one-bit flag is particularly stark. On 1,000 pairs the perfect agreement probability is about $5.29\times10^{-23}$. The flag alone provides less than $2.25\times10^{-20}$ bits against independent uniform answers. Yet the full record carries over 211 bits against every local explanation.
+
+These bounds imply neither monotonicity nor an exact crossover size. They compare two protocols under ideal readout. They do not measure the speed of a computation or the cost of compiling the measurements.
+
+\section{What remains open}
+Can a polynomial-time referee attain the collective evidence rate without summing over exponentially many errors? What is the sharp asymptotic order beyond $p_2$? Can one replace the pre-existing Pauli errors by realistic faults during the measurement circuit, where the error law can depend on the questions?
+
+\section{Sources and checks}
+{\small
+[1] L. Bankston, \emph{Hidden Variables for Pauli Measurements}, Definition 15 and Corollary 2. \arx{2212.09933}.
+
+[2] A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/foundations/foundations-01}{Foundations 01}, Theorem 3, Corollaries 7 and 8. AI-assisted working draft.
+
+[3] A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/foundations/foundations-02}{Foundations 02}, simulation and hardware assumptions. AI-assisted working draft.
+
+[4] W. van Dam, R. D. Gill and P. Gr\"unwald, \emph{The statistical strength of nonlocality proofs}. \arx{quant-ph/0307125}.
+
+[5] M. Hayashi and V. Y. F. Tan, Theorems 1--3. \arx{1504.02536}. For a related exponential order including a polynomial prefactor in another ensemble, see M. H. Yassaee, Theorem 2, \arx{1902.07956}.
+
+\textbf{Provenance.} The game, the classical random-map transition and the random subset method have precedents. We found no earlier example of this noisy comparison with the entire local set in the searches logged on 27 December 2026. The repository includes independent AI calculations, literature searches, numerical checks and their limitations. This is a draft for external scrutiny.
+}
+\end{document}

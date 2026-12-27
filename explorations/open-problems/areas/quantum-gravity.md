@@ -188,7 +188,6 @@
 - **In the authors' words:** "approaches to deriving quantum dynamics, etc.), there remain many details still to be clarified" ... "it would be extremely interesting to conduct far more systematic numerical stability and convergence comparisons" [2011.12174](https://arxiv.org/abs/2011.12174) (2020), Concluding Remarks.
 - **What would settle it:** A common set of test webs, with known answers where possible, on which all the published recipes are run and compared.
 - **Is it still open?** 2612.06899 compares distance estimators on a suite of test spacetimes, 2610.36695 proves convergence for one curvature recipe, and 2610.03247 shows link-based measures can stay biased. No common benchmark of all recipes found. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](../../../DIRECTIONS.md#d97) 🌱 Ours
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 5, worth it even if we fall short 5. First calculation: run published recipes for dimension, distance and curvature on common test webs. Useful to one community.
 - **Later papers opened:** [2612.06899](https://arxiv.org/abs/2612.06899), [2610.36695](https://arxiv.org/abs/2610.36695), [2610.03247](https://arxiv.org/abs/2610.03247)
 

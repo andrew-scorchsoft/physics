@@ -1923,6 +1923,82 @@ paper = "G21"
 paper_note = "Version 6, Section 18. The Gaussian design is an application of the joint law."
 tell = "Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation."
 
+[[write]]
+title = "How much entanglement does a quiet vacuum require?"
+finds = ["N127", "N128", "N135"]
+why = "The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails."
+needs = "Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses."
+
+[[find]]
+id = "N127"
+title = "How a vacuum-noise inequality changes when the channel transmits a little entanglement"
+size = "useful"
+results = ["R227", "R229"]
+use = "Quantum optics and channel researchers can bound an interference response with ordinary Bell negativity and decide which occupation tails must be controlled."
+closest = "Hillery and collaborators use projected and weighted witnesses. Pal and collaborators give the amplitude-damping spectrum."
+ours = "We found no earlier example of these matching square-root and logarithmically corrected orders for unbounded annihilation probes. The minimum over all dark maps supplies the other endpoint."
+search = "full"
+searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md, including prior witness methods and loss formulas."
+paper = "worth writing"
+paper_note = "Combine with N128. The sharp orders concern classes of channels. The loss formula alone would not justify a paper."
+notes = "explorations/joining-up/d89"
+
+[[find]]
+id = "N128"
+title = "A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound"
+size = "useful"
+results = ["R230", "R231"]
+use = "People modelling relativistic transfer can test which resource claims actually follow from one vacuum–pair response before assuming independent channels at different boosts."
+closest = "Pal and Bandyopadhyay imply the finite-dimensional Kraus bound. Multirail amplification and the unrestricted Gaussian threshold are known. Gravity 23 counts boosted packets."
+ours = "We found no earlier example of this joint packet bound with a positive-glow extension and a matching distinction between exact darkness and vanishing glow density."
+search = "full"
+searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for earlier work and search gaps."
+paper = "worth writing"
+paper_note = "With N127. The examples are deliberately nonlocal. A steady rate of Bell pairs does not follow."
+notes = "explorations/joining-up/d89"
+
+[[find]]
+id = "N135"
+title = "How much locality makes many isolated entanglement tests work at once?"
+size = "useful"
+results = ["R239", "R240"]
+use = "Channel and field theorists can separate a causal guarantee from the much weaker statement that each distant input has a small effect. This identifies an additional hypothesis that excludes the D89 counterexamples."
+closest = "Van Luijk and collaborators localise operations. Bostelmann and collaborators remove distant probes. Lami gives the product witness method. Kronenberg and Spinka count graph exclusions. Buys and collaborators obtain a related counting scale."
+ours = "We found no earlier example of the sharp summability criterion with an all-input quantum obstruction and matching growth for the random exclusion channel. A second-moment refinement keeps the log-negativity quadratic per admitted dark test."
+search = "full"
+searched = "27 December 2026. See d93/SEARCH.md and FINAL-SEARCH.md for the two searches and gaps."
+paper = "worth writing"
+paper_note = "Include the sharp obstruction and local repair with N127 and N128. Keep spatial density at fixed time separate from steady rates."
+notes = "explorations/joining-up/d93"
+
+[[find]]
+id = "N136"
+title = "How many angular modes preserve a joint Maxwell-pair fringe after losing soft gravitons?"
+size = "useful"
+results = ["R241", "R242"]
+use = "Anyone translating a scattering amplitude into an entanglement test needs to distinguish the full joint comparison, a fixed packet projection and transfer without access to the reference."
+closest = "Addazi and collaborators and Matsui supply the soft exponent. Carney and collaborators separate incoming and outgoing coherence. Åberg gives rank-filtered interference. Caruso and collaborators give the one-excitation negativity."
+ours = "We found no earlier example deriving the spin-two residual dressing factor and matching angular mode count for this kernel with the stated uniform control of the intersected radiation band."
+search = "full"
+searched = "27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches and inaccessible recent sources."
+paper = "maybe"
+paper_note = "A model calculation. Establish what a finite quantum source and readout can actually implement before proposing a physics paper."
+notes = "explorations/joining-up/d94"
+
+[[find]]
+id = "N137"
+title = "A reference delay can change the soft record even for a compact difference of stresses"
+size = "small"
+results = ["R243"]
+use = "Tests of finite-time visibility can use these conserved examples to check switching, choice of frame and the order of limits."
+closest = "Matsui treats closed histories. Bondarenco and Shul’ga obtain a related formation scale. Directional differences cancelling line sums are known in discrete tomography."
+ours = "We found no earlier example with these uniform two-cutoff estimates for null-pair histories and the coefficient 18 from the compact construction."
+search = "full"
+searched = "27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches."
+paper = "no"
+paper_note = "A diagnostic for N136. The numerical coefficient depends on the chosen paths."
+notes = "explorations/joining-up/d94"
+
 [[find]]
 id = "N126"
 title = "A wave can reveal a density change between two unchanged windows"
@@ -1964,6 +2040,186 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md and
 paper = "G21"
 paper_note = "Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91."
 tell = "A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny."
+
+[[find]]
+id = "N140"
+title = "For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other."
+size = "main"
+results = ["R248", "R250", "R251", "R252", "R254"]
+use = "People designing collective Bell tests can separate what the two setting generators must coordinate from how much local randomness they need."
+closest = "R146 requires linear shared information. Kotowski and Oszmaniec (2501.09339) imply a logarithmic evidence deficit without pricing the questions. Dinitz, Kortsarz and Raz (1203.0224) already sample edges in constraint systems."
+ours = "A superlinear mutual information requirement, a matching leading conditional cost using F01, and a bound for entanglement of formation without a rank restriction. We found no earlier example of these bounds."
+search = "full"
+searched = "27 December 2026. Separate pre-proof and final searches of arXiv, the web, indexed GitHub and Zenodo, including input compression, relative entropy, game rounding and Schmidt decompositions. See bell-settings/short/FINAL-SEARCH.md."
+paper = "F03"
+paper_note = "The necessity proof stands independently of the earlier F01 construction. Only the conditional cost example needs its game."
+notes = "explorations/bell-settings/short"
+
+[[find]]
+id = "N141"
+title = "Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension."
+size = "useful"
+results = ["R249"]
+use = "Bell inequality designers can rule out reductions to polynomial question counts that aim to retain both win guarantees."
+closest = "Buhrman et al. (1012.5043) give the win guarantees. Junge, Oikhberg and Palazuelos (1603.02581) compress a ratio of biases."
+ours = "A lower bound on each question count given the classical and quantum win probabilities. We found no earlier example at this scale."
+search = "full"
+searched = "27 December 2026. Searches of positive games, bias versus value, dimension bounds, short codes and low soundness on arXiv, the web, GitHub and Zenodo. See bell-settings/short/FINAL-SEARCH.md."
+paper = "F03"
+paper_note = "Section 6 gives the trade-off and its application. The bound is consistent with the published bias result."
+notes = "explorations/bell-settings/short/PROOF.md"
+
+[[find]]
+id = "N149"
+title = "A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount"
+size = "useful"
+results = ["R264", "R265", "R266"]
+use = "Bell experiment designers can estimate when the full disagreement pattern is informative and when changing measurements matters more than increasing size."
+closest = "Bankston 2212.09933 defines the game. Hayashi and Tan 1504.02536 give the transition against uniform output. Rao gives concentration for repeated games."
+ours = "We found no earlier example of the full noisy comparison against all local strategies for this game, including the matching decay order above the threshold."
+search = "full"
+searched = "27 December 2026. See bell-settings/scale/FINAL-SEARCH.md and the pre-proof reviews of games, random maps and measurement controls."
+paper = "F04"
+paper_note = "AI-reviewed research draft. No experimental data or universal size limit."
+notes = "explorations/bell-settings/scale"
+
+[[find]]
+id = "N150"
+title = "A necessary loss from finite control and noise in uncorrected Bell measurements"
+size = "small"
+results = ["R267"]
+use = "A restriction on programmable measurement circuits without resets."
+closest = "Beigi and Mehrabi 2610.28902 give the entropy inequality. F03 gives the cost of measurement choices."
+ours = "Combining both gives a deficit uniform over circuit depth. We found no earlier example in this restricted Bell model."
+search = "full"
+searched = "27 December 2026. See bell-settings/scale/PRIOR-CONTROL.md and FINAL-SEARCH.md."
+paper = "no"
+paper_note = "Short corollary under a different hardware model. Keep separate from F04."
+notes = "explorations/bell-settings/scale/CONTROL.md"
+
+[[write]]
+title = "The best vacuum test in a growing region"
+finds = ["N159"]
+why = "A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code."
+needs = "Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct."
+
+[[write]]
+title = "Recovering a pair from a local part of a quantum field"
+finds = ["N158"]
+why = "The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation."
+needs = "Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories."
+
+[[find]]
+id = "N158"
+title = "How much of a pair must a detector reach to recover its phase?"
+size = "useful"
+results = ["R282", "R283", "R284"]
+use = "Field measurement researchers can estimate the radius and error needed to transfer vacuum and pair coherences and check a coupling against an energy budget."
+closest = "Jordan, Lee and Preskill crop field kernels. Ryen and collaborators use exterior probes. Manna gives the ideal distance optimisation after rescaling. Fewster rotates a region into a probe. The scalar electric energy logarithm is known."
+ours = "We found no earlier example matching a general two-particle receiver lower bound with a local construction under the stated shell conditions, or giving these radius-dependent inhomogeneous energy estimates for the transfer pulse."
+search = "full"
+searched = "27 December 2026. See d100/SEARCH.md, FINAL-SEARCH.md and GENERAL-SEARCH.md for opened sources and retrieval gaps."
+paper = "worth writing"
+paper_note = "A specialist result on locality and transfer. A causal device satisfying a throughout energy budget in three dimensions remains open."
+notes = "explorations/joining-up/d100"
+
+[[find]]
+id = "N159"
+title = "The energy distribution sets the best detection curve in a receding wedge"
+size = "useful"
+results = ["R285"]
+use = "Relativistic measurement and quantum information researchers can translate a false-click exponent into an optimal probability of registering a fixed signal and an attainable coherent transfer amplitude."
+closest = "Pautrat and Wang and Jakšić and collaborators give relative modular testing bounds. Bisognano–Wichmann and conformal geometry give the vacuum flows. Bekenstein bounds imply weaker exponential restrictions."
+ours = "We found no earlier example deriving the limiting single-copy test from the physical energy distribution, including a common strong cut and a signal-specific qubit decoder."
+search = "full"
+searched = "27 December 2026. See d100/MODULAR-SEARCH.md and SEARCH.md, including the follow-up on bounded diamonds."
+paper = "worth writing"
+paper_note = "The law for growing wedges and conformal diamonds is the strongest candidate. Do not assume the same constant for a massive bounded diamond."
+notes = "explorations/joining-up/d100"
+
+[[find]]
+id = "N160"
+title = "Trading access to low-frequency radiation for fewer angular comparison modes"
+size = "useful"
+results = ["R286", "R287"]
+use = "Researchers testing models of interference can distinguish the cost of a joint measurement from the entanglement left after discarding all the radiation."
+closest = "Åberg gives filtered interference. Buscemi and Datta, Theurer and collaborators and Gao and Adesso cover ensemble optimisation. Kalyanapuram gives the multipoles. Angular localisation and restricted sky coverage have precedents."
+ours = "We found no earlier example giving the matching rank law for this kernel with arbitrary soft measurements, the subband penalty or the incident-mass threshold for two caps."
+search = "full"
+searched = "27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md for two searches, references and gaps."
+paper = "maybe"
+paper_note = "With N136 as an information-recovery problem. Assess the phase reference, mode access and duration before proposing an experimental gravity paper."
+notes = "explorations/joining-up/d101"
+
+[[find]]
+id = "N144"
+title = "The fixed-load absorption coefficients survive to the limiting marginal mass."
+use = "Scattering analysts can remove the arbitrary deadline in a minimum-absorption problem."
+size = "useful"
+results = ["R259"]
+closest = "De Cesare and Oliveri §IV (2305.04970) predict the functional. Malec (gr-qc/9712022) treats backscatter. G29 stops at bounded delay."
+ours = "We found no earlier example of an exact-energy upper construction for the full nonlinear tail at this order in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/tailprior.md, tailproof.md and lastprior.md. Coverage is incomplete."
+paper = "G29"
+paper_note = "Supplement on final absorption."
+notes = "explorations/horizon-information/observers/settled.md"
+
+[[find]]
+id = "N145"
+title = "A derivative budget adds a quartic endpoint cost and forces an exponential switch."
+use = "Pulse optimisation can distinguish the cost of stopping from absorption during the delay."
+size = "useful"
+results = ["R260"]
+closest = "Boni and Carlone (2211.12062), (9), and Holmer and Liu (1510.03491), Proposition 1.3, give the trace mechanism. G29 gives the transfer."
+ours = "We found no earlier example of the terminal law and necessary switch in this gravitational problem in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/budgetcheck.md, tailprior.md and lastprior.md. Coverage is incomplete."
+paper = "G29"
+paper_note = "Included with final absorption to separate the two derivative budgets."
+notes = "explorations/horizon-information/observers/budgetcheck.md"
+
+[[find]]
+id = "N146"
+title = "Two identical incident pulses can give finite transverse focusing at vanishing energy."
+use = "Interior-stability researchers can separate invariant curvature, peak frame components and relative motion."
+size = "useful"
+results = ["R261"]
+closest = "Eilon (1612.06931) studies shock widths. Bhattacharjee et al. (1905.12905) study prescribed impulses. G30 gives a pointwise example."
+ours = "We found no earlier example of the combined equal-waveform preparation, uniform extension and fixed-window response in this theory in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/detprior.md and lastprior.md. Coverage is incomplete."
+paper = "G30"
+paper_note = "Supplement to G30. Retain the quiet extension and distinction between time averaging and spatial extent."
+notes = "explorations/horizon-information/observers/detproof.md"
+
+[[find]]
+id = "N147"
+title = "Order among successors measures a missing null expansion."
+use = "Causal-set researchers can use existing counts to test for trapping and distinguish matched spherical records."
+size = "useful"
+results = ["R262"]
+closest = "Barton et al. 1909.08620 give ordinary counts. Candidate 10.5281/zenodo.24759406 gives the defect and thinning. Homšak and Veroni code 72eebab counts both HRV types."
+ours = "We found no earlier example of this curvature response, all-n rank test or complementary expansion estimator in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/orderprior.md, orderfinal.md, nodensity.md and massprior.md. Coverage is incomplete."
+paper = "G31"
+paper_note = "Separate draft because the rank and sampling calculations apply beyond the original matched horizons."
+notes = "explorations/horizon-information/observers/geometry.md"
+
+[[find]]
+id = "N148"
+title = "A finite convex test gives the sharp signed focusing threshold."
+use = "Researchers testing energy assumptions can exclude whole classes of interpolation even with compensation."
+size = "useful"
+results = ["R263"]
+closest = "Fliss and Rolph §4.1 (2610.38713) give spectral positivity. Damanik and Remling use paired log derivatives. The inverse-cube segment solution is classical."
+ours = "We found no earlier example of this finite necessary and sufficient test with arbitrary radius boxes and collar lengths in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/signprior.md and lastprior.md. Coverage is incomplete."
+paper = "maybe"
+paper_note = "Keep as a note until the smearing class or a matter model supplies a direct application."
+notes = "explorations/horizon-information/observers/signed.md"
 
 [[find]]
 id = "N142"

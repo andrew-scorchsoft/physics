@@ -1,0 +1,34 @@
+# D95 · Adversarial check of the short-delay derivative law
+
+I checked the 82-line version of [budgetcheck.md](budgetcheck.md), including the necessary switch shape, against the [G29 claim](../follow-up/absorption/claim.tex) and [proof](../follow-up/absorption/proof.tex). I found no counterexample or missing estimate in the extension for the stated class. This is an internal mathematical check. I have not checked priority, measured a physical signal or independently reviewed the infinite-time argument here.
+
+## Attempts to evade the lower bound
+
+* The smooth spherical exterior only has to exist through the reading. G29's time coordinate, initial radius one, fixed $E=I(d)$, $M=(R-1)/2$ on the marginal tube and $f=J'$ are essential. The return condition is $J(d)=0$. Finite $ds\to\gamma$ puts the sequence in the bounded-lag class eventually. The continued-input option in the last paragraph of the G29 claim does **not** apply. At zero delay that option would fail the step $h_d(0)=0$.
+* On a sequence approaching the lower limit with bounded scaled gain, G29 gives uniform transfer even for rapidly changing inputs. On $0\le x\le L$ the argument of $G_d$ is $1-x/d^2$. The error made by freezing $G_d$ at 1 is at most $\sqrt L\,\|G_d'\|_2/d$. Meanwhile $h_d'=-f'(d-x/d)/\sqrt d$, so the derivative norm squared is exactly the incident cost. The bound $|h_d(x)-h_d(y)|\le\sqrt{B|x-y|}$ and the zero trace suffice for local compactness. There is no derivative estimate on the G29 transfer remainder in this reasoning.
+* An intermediate concentration might put part of the terminal cost into the weak limit of the slow derivative. Restricting the slow lower bound to $[0,1-\epsilon]$ excludes such double counting. In the switch variable $d^2 a_R^2 |dv|=|\sqrt d\,a_R|^2 dx$. The tube factor is $1/(2D)\ge1/2$, so dropping the gap only weakens the estimate. The same argument works for $s=0$ and $s=o(1/d)$. Take both cutoffs to their limits **after** taking the sequence limit. The resulting $z=h-c$ is square integrable and $c^2=-2\int zz'$. This yields the extra cost $c^4/(8B)$ in scaled mass. Since $c=\sqrt{2E}\,u(1)$, division by $E$ gives $E u(1)^4/(2B)$, while the lag contributes $\gamma u(1)^2$.
+
+## Inverse derivative and forward switch
+
+Write $C$ for G29's speed in the next formula. An independent integration by parts using $(rC)_r=D/2$ gives
+$$
+ (\log D)_v=-\frac{C(r)\tau(r)^2}{2r}
+ +\int_r^\infty \frac{D\tau^2/4+\theta\tau}{y^2}\,dy .
+$$
+The upper boundary vanishes by the inverse radial bound. The inverse estimate and $\theta_r=-C\tau/r$ give $|\tau|+|\theta|\lesssim A\min(r,d)$. The displayed terms are $O(A^2d)$ since $\int_1^\infty \min(r,d)^2/r^2\,dr=2d-1$. The same integral controls the $\mu_v$ part of $\int|(C_r)_v|$. Thus the differentiated coefficient terms in $f_i'$ cost at most $O(A^3d^2)=O(A/d)$. The differentiated field terms are $O(A)$ and $a'=O(A/d)$. No vanishing final value of the inverse profile is needed.
+
+For fixed $L$ the forward switch starts at $d-L/d$ with $m>0$. A fixed nonconstant profile vanishing near zero has already had nonzero forcing by then, uniformly on the small tuning rectangle by compactness. The prescribed input agrees on a neighbourhood of the switch, so the forward solution has compatible data. G29's finite-slab proof controls $N_0$ and then $\theta$, uses compact-radius transport for $\tau$ and a radial energy tail for $D$, and continues by bounding $r\tau$ on the slab. It requires no uniform bound on high time derivatives of $f$. Its old negligible mass estimate for a switch of length $d^{-3}$ cannot be used at length $L/d$. The replacement calculation correctly retains this mass. Indeed transport moves the compact-radius field by $O_L(d^{-3/2})$, and the scaled integral of $C_r\phi$ beyond a fixed radius $H$ is $O(1/H)$. Since $\int_R^\infty C_r=1/2$, the scaled tube field is $-cp$ during the switch and $-c$ in the lag. Truncating the inverse mass integral at the switch omits $O_L(d^2A^2/d)=O_L(d^{-2})$ in scaled mass.
+
+The changes in $I$ and $J/\sqrt d$ are both $O_L(d^{-2})$. The opposite face signs and the limit of the tuning parameters follow exactly as in G29. Only the roots must respect the derivative ceiling. The cutoff derivative contributes $c^2\int|p'|^2+o(1)$ and the remaining derivative has norm $O(d^{-1})$, so the strict slack suffices. At $c=0$ the cutoff term vanishes in the limit for each fixed smooth cutoff. For $c\ne0$ take the limit in $d$ with the cutoff and slack fixed, approximate the exponential, then let the slack tend to zero. This avoids any assumption of uniform estimates over increasingly steep smooth approximants.
+
+## Scalar and waveform checks
+
+For the returning mode in the draft the endpoint value is $k\sin k+2(\cos k-1)$ and the derivative is $k(k\cos k-\sin k)$. Since $k-\sin k>0$ for $k>0$, the mode cannot be identically zero. Conversely testing the Euler equation by this mode uses its zero mean and yields the quotient $4k^2$ at every positive root. The root at zero is spurious by Poincaré. The smallest positive root is therefore the required one. In each class the Dirichlet ground mode has nonzero terminal derivative, excluding equality at finite penalty. The continuity and monotonicity of $y$ give a single crossing with $B(q-\gamma)/E$. For $Y=u(1)^2$ the difference between the full functional and the proposed value is exactly
+$$
+ 4\int|u'|^2+qY-\lambda(q)+\frac E{2B}(Y-y(q))^2 .
+$$
+Both terms are nonnegative. This proves global optimality and the sign ambiguity is the only one.
+
+As an arithmetic check I compared the root evaluation to direct constrained minimisation of the quartic functional in the span of the integrals from zero of the first 15 orthonormal shifted Legendre polynomials. I eliminated the mean constraint by a null-space basis, used 23-point Gauss quadrature for the norm and minimised subject to unit norm by SLSQP. In both classes at $(\gamma,E/B)=(0,1),(3,0.25),(0.2,10),(40,100)$ the values differed by less than $2\times10^{-11}$. For example at $(0,1)$ the values were $11.54919777$ and $84.89493258$ respectively. This tests the scalar formula, with no simulation of the PDE.
+
+For clarity choose signs sequence member by sequence member so $G_d(1)\ge0$. Equality is needed after both cutoffs have been removed. It forces $z'=-2Bz/c^2$ and saturation of the full derivative norm. Hence the locally uniform limit of **$h_d$** is $c(1-e^{-2Bx/c^2})$, while the negative exponential alone is the limit of **$h_d-c$**. Extending the derivatives by zero gives global weak convergence by density and strong convergence by saturation. This verifies the fraction $1-e^{-4BL/c^2}$ and excludes missing derivative energy far from the switch. It describes incident near-minimisers in this model. It makes no claim about an independently observed astrophysical population.

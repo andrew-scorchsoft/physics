@@ -1,5 +1,7 @@
 # Can falling into a black hole look like cosmic expansion?
 
+**[Plain-language guide](observers/START-HERE.md)** · [Final absorption, falling particles and causal order](observers/README.md) · [Fixed-energy and fixed-matter results](follow-up/README.md)
+
 **D60, D63, D64, D70, D74–D76 and D79 · 27 December 2026 · Classical gravity and an ideal quantum probe**
 
 Suppose two people falling through a black hole exchange light signals. Could their clocks, the redshift and even how large they appear to each other tell exactly the same story as two people moving apart in an expanding universe?
