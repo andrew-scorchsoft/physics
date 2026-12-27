@@ -84,7 +84,7 @@ checked against direct integration to 0.1%. So changing gravity at short distanc
 
 *Proof.* If F_2 isn't zero, then either Theorem 1 gives infinity, or F_2 is a sum of odd powers of Q and the 1/r part is in the trace channel. If F_0 isn't zero, Theorem 2 gives infinity. ∎
 
-*Note added later: a repaired proof is in [glow, section 5](../glow/PROOF.md), not yet refereed.*
+*Note added later: a repaired proof is in [glow, section 5](../glow/PROOF.md), refereed twice on 27 December 2026. Its shorter last step came later and is being checked.*
 
 **A gap.** If both parts are present, with F_2 a sum of odd powers of Q, Theorem 2 needs the full Tr(F1 X F2 X^+), including its spin-2 pieces, to be non-zero somewhere. The example shows that only for a pure trace force. An exact cancellation at every momentum looks very unlikely, but we haven't excluded it. Einstein's own response (Theorem 1) and trace-only forces (the example) don't have this gap.
 
