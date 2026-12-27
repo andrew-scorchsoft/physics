@@ -1962,6 +1962,60 @@ why = "A positive comparison and small-amplitude limit give the operator identit
 weak = "These readings stop before the hole has swallowed the end of the pulse. R232 gives the values for finished pulses. The infima are approached by weak pulses."
 
 [[result]]
+id = "R233"
+paper = "G29"
+status = "proved"
+checked = "blind"
+claim = "At any prescribed positive energy the long-duration infimum of the marginal mass fraction times (d/r_h)² tends to the lowest Rayleigh quotient with derivative cost 4, zero initial value and terminal penalty ds/r_h² in the limit. Returning radiation adds zero mean. At zero delay the values are π² and 4k² with tan k = k. At fixed positive delay they are 4π² and 16π²."
+why = "Transfer the flux to the rescaled horizon primitive. Invert on a fixed sphere, restart forward near the end and tune the actual energy and return constraint. A separate derivation used the moving sphere."
+weak = "Initially Schwarzschild spherical massless scalar, smooth exterior and bounded delays. The minimising sequence may vary. Neither the final fraction nor a per-waveform comparison follows."
+
+[[result]]
+id = "R234"
+exploration = "explorations/horizon-information/follow-up/probes.md"
+status = "proved"
+checked = "again"
+claim = "In a fixed Schwarzschild interior two compact spherical probes entering from one past infinity give uniformly independent gradients on compact target radius ranges. For squares of side h the optimal smallest singular value of the calibrated two-row response is of order h² under a unit incident energy budget."
+why = "Prepare traces on finite slabs and control the reflected derivative uniformly even for arbitrarily early starts. Two fixed illuminations give the lower bound."
+weak = "Known geometry, fixed test fields and induced edge traces supplied. No uncalibrated exterior reconstruction or return signal from a trapped region."
+
+[[result]]
+id = "R235"
+paper = "G30"
+status = "proved"
+checked = "read"
+claim = "In one angular Einstein matter theory two separated fixed-width inputs of sizes ε and A√ε from one past infinity, spaced by order 1/ε, give −(∇χ)² of order ε⁻¹ᐟ² at r=b and Ricci scalar tending to minus infinity. Incident energy is of order ε and mass excess is O(ε)."
+why = "Prepare a reflected seed, control the tail using a square-integral bound, and drive the ray through b within a plateau of the late pulse. The early mass gain sets the shorter delay."
+weak = "A family of pre-existing spherical interiors with discrete background parameter 0<λ≤ε. Each crossing is regular. No fixed-spacetime singularity, optimal exponent or detector effect follows."
+
+[[result]]
+id = "R236"
+exploration = "explorations/horizon-information/follow-up/matter.md"
+status = "proved"
+checked = "again"
+claim = "In one positive-target Einstein wave-map action the same angular degree and identical radial metric, optical coefficients, reduced potential and intrinsic sheet record allow opposite transverse signs. For a radial massless scalar with zero cosmological constant the exact neighbourhood data fix the sign, even at stationarity."
+why = "Two critical latitudes support distinct affine radii. The scalar instead obeys a mixed constraint and its differentiated form. A separate sigma model with positive cosmological constant also pairs an expanding de Sitter patch with a trapped one in different sectors."
+weak = "Local data omit the matter fields, angular sectional curvature and mixed stress. No common exterior. The optional full noise examples use a different constrained theory."
+
+[[result]]
+id = "R237"
+exploration = "explorations/horizon-information/follow-up/records.md"
+status = "proved"
+checked = "read"
+claim = "For feasible closed affine-radius boxes below the limiting radius, a positive infimum of peak Vaidya influx after the last cut requires and suffices that an earlier upper endpoint touch a positive-slope chord between two lower endpoints ending at the final cut. Otherwise zero is attainable. An envelope optimisation gives the value."
+why = "Optimise radii and slopes together, round the upper tangent envelope and apply the G26 barrier. Tilting the terminal straight run gives the three-cut test in recordref.md."
+weak = "One regular positive-C chart, smooth subextreme static completion, free unobserved pre-cut rates. A compulsory continuous dust history has a different optimisation."
+
+[[result]]
+id = "R238"
+exploration = "explorations/horizon-information/follow-up/records.md"
+status = "proved"
+checked = "again"
+claim = "For G26 dust imitation, a bound A on the absolute derivative of future influx moves the last feasible radius below N by B₀^(3/2)/(N√A) plus a strictly positive term of order 1/A as A grows. Two strict backward ray tests and smooth matching decide joint peak and derivative feasibility."
+why = "Compare cumulative masses for fastest braking and fastest allowed early delivery. Smooth within the controls, interpolate and expand the ray at the double root. Two shooting schemes check the expansion."
+weak = "Same positive-C chart, advanced-time normalisation, exact dust segment and smooth subextreme static future. The gap concerns a supremum. No astrophysical rate cap inferred."
+
+[[result]]
 id = "R217"
 paper = "G21"
 exploration = "explorations/detector-threshold/RESPONSE.md"
@@ -1982,6 +2036,34 @@ why = "Disjoint gains become independent in the Gaussian limit. The gain pairs s
 weak = "The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only."
 
 [[result]]
+id = "R224"
+paper = "G21"
+exploration = "explorations/detector-threshold/BULK.md"
+status = "proved"
+checked = "blind"
+claim = "For the G21 cube wave law, a fixed smooth space-time density change bG/X enters the leading covariance through the average of G on each timelike segment joining the extreme tips at fixed transverse position. A change strictly between the two windows can reproduce the full limiting quadrupole signal with identical endpoint point processes in law."
+why = "A Fourier representation extends the diamond average smoothly through null gaps. Centring four coordinates in the two-list estimate makes the ordered insertion times into a Riemann sum on each segment. A separate derivation recovered the same formula."
+weak = "Conditional on the original estimates for this inverse, in the logarithmic band with fixed smooth gains. No localisation along one segment from leading covariances or usable finite rate. AI checks only."
+
+[[result]]
+id = "R225"
+paper = "G21"
+exploration = "explorations/detector-threshold/NOISE87.md"
+status = "numerical"
+claim = "At the limiting unit crossing for R=4 and |b|=1, the largest independent Gaussian output noise SD allowing 95% success with eight peak-one disjoint odd mirrored pairs is estimated between 0.00963 and 0.00970. Unequal bands tolerate about 27 times the SD of the original discs."
+why = "Weight squared outputs by the likelihood ratio. Smooth cutoffs approach a band partition. A pointwise maximum bounds the angular error integral for every fixed admissible design. Independent integrations agree."
+weak = "The inequalities are analytic but the decimals are not interval certified. Take the wave limit before optimising. No finite spatial resolution, correlated noise, overlapping gains or errors before weighting."
+
+[[result]]
+id = "R226"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE87.md"
+status = "numerical"
+claim = "At R=4, density 4, L=1 and contrast ±0.04Q the finite disc test scored 50.0969 ± 0.0159% and its outside-only control 50.0007 ± 0.0073%. The 20 full-readout tests missed 55% and all outside-only intervals included chance, at simultaneous 99% confidence."
+why = "A predeclared paired experiment used 1,589,248 draws, matched endpoint controls and half credit for ties. Block moments replayed exactly. A second solver checked selected traces and a log-domain receiver tested underflow."
+weak = "Sampling uncertainty only. The finite contrast differs from the |b|=1 limit, which needs at least 390,625 expected points per unit window just for positivity with the original profile. The abrupt control differs from the smooth profile in R224."
+
+[[result]]
 id = "R232"
 paper = "G27"
 status = "proved"
@@ -1989,6 +2071,45 @@ checked = "read"
 claim = "Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero."
 why = "Near the hole the field follows twice the incident derivative, uniformly in time. Once the input stops, any field left behind would be swallowed too fast, so it must vanish in the limit. Slowly varying linear pulses attain the values. A linear solver gives 41 and 167 at d = 400 r_h."
 weak = "Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970."
+
+[[result]]
+id = "R244"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE90.md"
+status = "numerical"
+claim = "A smooth interior intensity contrast can be detected at finite density from a single G21 evolution with unchanged windows. At density 64 and noise SD 1e-10 the equal-band log comparison scored 57.48% and 57.03% on a separate implementation. At noise SD 0.0096 the upper confidence limit for all disjoint peak-one designs was 50.28%."
+why = "The two simulations use different sampling boxes, seeds and solvers. The secondary log comparison cleared 55% in both families of simultaneous 99% intervals. A coupling of the pre-gain receiver contributions bounds all Gaussian-noise decisions."
+weak = "Specific large directional contrast, ideal smooth weights and labelled axes. The primary broad energy intervals include 55%. The numerical bounds cover sampling error only, with separate coverage per experiment. No minimum density or physical noise calibration."
+
+[[result]]
+id = "R245"
+paper = "G21"
+exploration = "explorations/detector-threshold/ODD91.md"
+status = "proved"
+checked = "again"
+claim = "For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units."
+why = "Transposition moves the receiver gain to the source. The difference of the two gain placements and cancellation of the line integral supply two small factors. Only a common transverse increment survives. A separate derivation reproduced the factor for separable profiles and a referee checked the generalisation."
+weak = "Depends on the earlier G21 operator and density estimates. Fixed smooth gains and logarithmic band. Population covariance, without a finite error bound. AI review only."
+
+[[result]]
+id = "R246"
+paper = "G21"
+exploration = "explorations/detector-threshold/EVEN91.md"
+status = "proved"
+checked = "read"
+claim = "For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order."
+why = "After transverse integration the frozen square contributes the square root of the intensity multiplier. The linear freezing error cancels to sufficient precision on averaging. Projected and free displacements have different partial-sum covariances. A separate check uses conditional simplex spacings."
+weak = "Uses the earlier G21 estimates and the exact homogeneous covariance at the same parameters. The average over signs differs from the covariance of a mixture. No finite convergence rate. AI review only."
+
+[[result]]
+id = "R247"
+paper = "G21"
+exploration = "explorations/detector-threshold/MOMENTS91.md"
+status = "proved"
+checked = "read"
+claim = "For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair."
+why = "Axis exchange separates a first time moment. Two remaining gain products form a positive definite Gram matrix for the two quadratic statistics. Moving disjoint symmetric bumps preserves all three numbers."
+weak = "A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information."
 
 [[result]]
 id = "R248"

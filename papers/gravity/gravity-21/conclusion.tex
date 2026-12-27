@@ -37,6 +37,8 @@ The second distinction concerns the noise itself. Even on the side where a typic
 \input{direction}
 \input{smooth}
 \input{response}
+\input{finite-sign}
+\input{interior}
 \clearpage
 \section{Checks, limits and open questions}
 \subsection{What the comparison establishes}
@@ -52,17 +54,17 @@ extra weighted sum at the receiver restores that response. The
 directional component can even remain measurable after noise overwhelms
 the ordinary average. Conversely, a pattern detectable in the points
 can leave every threshold on the standardised wave reading asymptotically
-unchanged. For cubes, when the density change reaches the scale
-$1/X$, its direction can appear in the spatial distribution of the
-noise even when the ordinary reading is exactly blind to its sign.}
+unchanged. For cubes a change between unchanged windows can appear in the noise. The first correction can retain time ordering even where the leading covariance is blind. It still leaves physically distinct profiles indistinguishable at that order.}
 
 \subsection{How to check the result}
 The spectral and coefficient calculations use \sm{MEAN}{ball arithmetic for the mean} and the independent interval calculation \cite{cert}. The finite algebra checks cover 360 contact configurations and 512 four- or six-point configurations. A \prooflink{detector-threshold/check_patterns.py}{separate enumeration} classifies all 177,138 operation patterns at orders 3 through 11. It also evaluates the limiting projected density by a gamma series and angular quadrature. These tests do not establish the infinite-order estimates or the density needed to see the transition.
 
-This work uses OpenAI Codex for derivations, implementation, drafting and separate AI reviews. Checks of the reduction, endpoint cancellation and probability limit caught a factor of two in a projected density and a missing cutoff cross term. Both are corrected. Further checks included the path sampler, the angular moment bounds, the full coupling and independent summation of all 32 million log factors for each confidence endpoint. Separate readers checked the density response, including its mixed moment, and the \src{PRIOR_RESPONSE}{comparison with existing work} covers Gaussian testing and propagation in a varying density. No independent specialist has validated this paper. The \src{PRIOR}{literature comparison}, \src{PRIOR2}{shape and weight review}, \src{PRIOR3}{finite and angular review}, \src{PRIOR4}{comparison of directional and density tests} and \src{PRIOR5}{path sampling and smooth perturbation review} record prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
+OpenAI Codex assisted the derivations, implementation, writing and separate AI reviews. Checks caught a factor of two in a projected density and a missing cutoff cross term. Both are corrected. Further checks covered the angular proofs, full coupling, the 32 million log factors per confidence endpoint and the mixed moments. A separate derivation recovered the segment rule. The \src{REVIEW7}{v7 review} led to a symmetry qualification and outward rounding. The \src{REF91}{covariance review} checked both signs and the projected moments. No independent specialist has validated this paper.
+
+The \src{PRIOR}{literature comparison}, \src{PRIOR2}{shape and weight review}, \src{PRIOR3}{finite and angular review}, \src{PRIOR4}{comparison of directional and density tests} and \src{PRIOR5}{path sampling and smooth perturbation review} record prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
 
 \defn{What remains open.}
-We still lack the full error $\log\sigma_T-\log P_T$ near the cube crossing. The transverse response raises two questions. How quickly does the sign test approach its limiting accuracy at finite density? How much of the advantage survives finite spatial resolution and independent detector noise? The model assumes linear evolution on a fixed flat background.
+We still lack the full error $\log\sigma_T-\log P_T$ near the cube crossing. Can a second window geometry distinguish the profiles in Figure~6? What contrast can a pixelated receiver detect under a calibrated noise model? The model assumes linear evolution on a fixed flat background.
 
 \clearpage
 \begingroup\small
