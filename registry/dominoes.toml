@@ -1,3 +1,4 @@
+# standing: open (the default) | active | done | out. Anything but open needs a standing_note saying why.
 # One piece of work that would move several open problems. Agents proposed these; a different agent tried to cut every link.
 
 [[domino]]
@@ -46,6 +47,8 @@ helps = [
 
 [[domino]]
 id = "K04"
+standing = "out"
+standing_note = "A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV)."
 title = "Prove memoryless noise can't obey relativity in any local quantum field theory"
 work = "Some theories add random noise to quantum physics, to explain why big objects are never blurred or to keep gravity classical. If the noise has no memory and treats all observers alike, it seems to pour endless energy into empty space. Prove this for quantum fields that interact, not just free ones. Then list exactly which assumption each surviving theory gives up."
 chance = 4
@@ -60,6 +63,8 @@ helps = [
 
 [[domino]]
 id = "K05"
+standing = "out"
+standing_note = "The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space."
 title = "Finite limits on light's self-interaction with gravity in four dimensions"
 work = "Basic rules, such as cause coming before effect, limit how light can scatter off light. In four dimensions gravity's endless reach makes the usual calculation infinite. A recent paper gets a finite answer for spinless particles by putting the collision between two reflecting walls. Do the same for photons with every polarisation, then gravitons, and compute the numbers."
 chance = 3
@@ -89,6 +94,8 @@ helps = [
 
 [[domino]]
 id = "K07"
+standing = "out"
+standing_note = "Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count."
 title = "One solver for how curved spaces with a single special direction vibrate"
 work = "Some important curved spaces are symmetric in every direction but one. Their vibrations reduce to a few linked equations along that direction, with awkward end points. The simplest patterns are known, but the ones that spin around the space are not. Build one tested solver, finish the Page space from quantum gravity first, then reuse it on two problems from string theory."
 chance = 4
@@ -117,6 +124,8 @@ helps = [
 
 [[domino]]
 id = "K09"
+standing = "active"
+standing_note = "We're testing the fermion half now. The other half, tiny corrections, is mostly published already ([1906.00235](https://arxiv.org/abs/1906.00235))."
 title = "Can charged fermions or tiny corrections hide an exposed singularity?"
 work = "In a box-like universe, a strong enough electric field at the edge makes a singularity that no black hole hides. A light charged particle without spin is known to prevent it. Build one solver for this static set-up and try two other cures: a cloud of charged spin-half particles, and only the small corrections that a heavy particle leaves behind."
 chance = 2

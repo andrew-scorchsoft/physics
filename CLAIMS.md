@@ -24,6 +24,10 @@ Science moves when people check each other's work. This page records published c
 | [C14](#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | ✅ Proved for some models |
 | [C15](#c15) | The mismatch between entanglement and Bell tests might vanish when many pairs are measured together | Van Dam, Gill and Grunwald (2003) | 👍 Supported |
 | [C16](#c16) | Classical players agree on hidden Pauli measurements exponentially rarely | Leon Bankston (2022) | 👍 Supported |
+| [C17](#c17) | Every representation of the quaternion group Q8 is free of anomalies in four dimensions | Davighi, Gripaios and Lohitsiri (2022) | ⚠️ Disputed |
+| [C18](#c18) | Five-dimensional string theories without hypermultiplets always have an even number of vector multiplets | Baykara, Hamada, Tarazi and Vafa (2023) | ❌ Counterexample found |
+| [C19](#c19) | What makes waves grow on a single causal set? | Kaneko (2026), not peer reviewed | 🧩 Partly answered |
+| [C20](#c20) | The two-layer sum grows at every coupling in its window when each causal set counts once | Anonymous (2026), not peer reviewed | ✅ Proved for some models |
 
 ## Details
 
@@ -222,3 +226,55 @@ Science moves when people check each other's work. This page records published c
 - **Earlier work:** We found no earlier explicit rate in a search on 26 December 2026.
 - **Evidence:** [R69](RESULTS.md#r69)
 - **What would change our mind:** A classical strategy that beats the bound, or a mistake in Lemma F1 or H1 of our proof.
+
+<a id="c17"></a>
+### C17 · Every representation of the quaternion group Q8 is free of anomalies in four dimensions
+
+⚠️ Disputed, based on a written proof
+
+- **Source:** [Davighi, Gripaios and Lohitsiri (2022)](https://arxiv.org/abs/2207.10700), Section 4.2, Eq. (4.12)
+- **What they say:** "All Q8 representations are anomaly-free in 4d." The reason given is that an invariant vanishes on every generator, citing Botvinnik and Gilkey.
+- **What we found:** A single Weyl fermion in the doublet has a mod 2 anomaly. The condition they give for SL(2,3) then also needs an even number of doublets.
+- **In fairness:** It's one line in a paper about something wider. Their example with 12 doublets has an even number, so it isn't affected.
+- **Earlier work:** We found no earlier correction on 27 December 2026, after scanning the titles of 33 citing papers and searching the text of 17. Frampton and Kephart (hep-ph/9409330) already asked for an even number of doublets, for a different reason.
+- **Evidence:** [R104](RESULTS.md#r104)
+- **What would change our mind:** A wrong sign or spin structure in our five-dimensional space, or an argument in Botvinnik and Gilkey, which we couldn't open, that covers dimension five.
+
+<a id="c18"></a>
+### C18 · Five-dimensional string theories without hypermultiplets always have an even number of vector multiplets
+
+❌ Counterexample found, based on computer calculations
+
+- **Source:** [Baykara, Hamada, Tarazi and Vafa (2023)](https://arxiv.org/abs/2309.15152), Section 3 and Table 3
+- **What they say:** "We only find even ranks in 5d and odd ones in 4d." They ask whether a symmetry explains it and know of none.
+- **What we found:** An orbifold by the quaternion group has 7. An even count is forced only at vacua where a certain quaternion R-symmetry is gauged, and there it counts hypermultiplets too.
+- **In fairness:** They reported a pattern in the models they had, all built from cyclic groups. They didn't claim a law.
+- **Earlier work:** Another paper (2406.00129) had already suggested trying non-cyclic groups. We found no earlier odd string example on 27 December 2026.
+- **Evidence:** [R102](RESULTS.md#r102), [R103](RESULTS.md#r103)
+- **What would change our mind:** An inconsistency in the model beyond what we tested, such as a non-perturbative one.
+
+<a id="c19"></a>
+### C19 · What makes waves grow on a single causal set?
+
+🧩 Partly answered, based on a written proof
+
+- **Source:** [Kaneko (2026), not peer reviewed](https://doi.org/10.5281/zenodo.23091783), Section 6 and open problem 4
+- **What they say:** Waves grow on single sprinklings at strong noise even when the averaged equation is stable, and decay at weak noise in the sizes simulated. The paper asks for the mechanism and the rate.
+- **What we found:** Noise is enough on its own, and in mean square the growth has no threshold. The apparent threshold comes from the size of the region and from taking a median. Our prediction, made before opening the table, matched 8 of the 10 rates within its errors.
+- **In fairness:** Kaneko saw the growth first, said the mechanism wasn't identified, and limited the decay to the sizes simulated. The rates do rise faster than our weak-noise formula at the strengths simulated, as ours do.
+- **Earlier work:** We found no earlier answer on 27 December 2026.
+- **Evidence:** [R100](RESULTS.md#r100)
+- **What would change our mind:** Single-element rms at a smearing of 0.03 falling again in larger regions.
+
+<a id="c20"></a>
+### C20 · The two-layer sum grows at every coupling in its window when each causal set counts once
+
+✅ Proved for some models, based on a written proof
+
+- **Source:** [Anonymous (2026), not peer reviewed](https://doi.org/10.5281/zenodo.24751936), Conjecture 7
+- **What they say:** Conjectures growth at every coupling, after proving the rate at one coupling and growth on a set of others.
+- **What we found:** It holds with an exact rate, except at two couplings where our proof has a gap.
+- **In fairness:** The question, the method and the first rate are theirs.
+- **Earlier work:** We found no earlier proof on 27 December 2026. This corner moves fast, with six records in ten weeks.
+- **Evidence:** [R105](RESULTS.md#r105)
+- **What would change our mind:** A mistake in Theorem 1 of explorations/named-problems/q0059/solve.

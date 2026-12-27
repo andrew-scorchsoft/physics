@@ -28,6 +28,8 @@ PULL = {"settles": 1, "narrows": 0.5, "tool": 0.25}
 BY = {p["id"]: p for p in ALL}
 # A linked problem counts by how big a step it would be (payoff, turned from 1-5 into 0-1), not by how easy it is.
 reach = lambda d: sum(PULL[h["how"]] * (BY[h["id"]]["scores"][0] - 1) / 4 for h in d["helps"] if "scores" in BY[h["id"]] and BY[h["id"]]["state"] != "solved")
+STAND = {"open": "Up for grabs", "active": "We're on it", "done": "Done", "out": "Ruled out"}
+stand = lambda d: d.get("standing", "open")
 value = lambda d: reach(d) * d["chance"] / 5
 link = lambda p, up="": f'[{p["id"]} · {p["title"]}]({up}{HOME}/areas/{p["area"]}.md#{p["id"].lower()})'
 arx = lambda a: f"[{a}](https://arxiv.org/abs/{a})"
@@ -43,6 +45,8 @@ def problems():
         if "scores" in p and (len(p["scores"]) != len(CRIT) or any(not 1 <= x <= 5 for x in p["scores"])): bad.append(f'{p["id"]}: needs {len(CRIT)} scores from 1 to 5')
         if p.get("status") in ("done", "dropped") and not p.get("outcome"): bad.append(f'{p["id"]}: say what happened')
     for d in DOM:
+        if stand(d) not in STAND: bad.append(f'{d["id"]}: standing must be one of {", ".join(STAND)}')
+        if stand(d) != "open" and not d.get("standing_note"): bad.append(f'{d["id"]}: say why it is {stand(d)}')
         bad += [f'{d["id"]}: missing {k}' for k in ("title", "work", "helps", "chance", "first_step", "checked") if not d.get(k)]
         bad += [f'{d["id"]}: {h["id"]} needs a known problem, how ({", ".join(PULL)}) and why' for h in d.get("helps", []) if h["id"] not in BY or h.get("how") not in PULL or not h.get("why")]
         if len({h["id"] for h in d["helps"]}) != len(d["helps"]): bad.append(f'{d["id"]}: the same problem is linked twice')
@@ -56,9 +60,10 @@ def pages():
          "> [!NOTE]\n> **\"Still open\" means we looked and found no answer.** It isn't a guarantee. Do a full search before you start on one. The scores are AI judgement calls, so small gaps mean nothing.\n",
          f"[How we built this]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Raw data](registry/problems) · [The 1,000 ideas we retired](IDEAS.md)\n",
          "## Top 100\n", "🏁 means other AI teams may already be on it.\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
-    doms = sorted(DOM, key=lambda d: (-value(d), d["id"]))
+    doms = sorted(DOM, key=lambda d: (-value(d), d["id"])); live = [d for d in doms if stand(d) in ("open", "active")]; shut = [d for d in doms if d not in live]
+    nshut = f" {len(shut)} more turned out to be published or not to work, and they're listed there too." if shut else ""
     if doms:
-        o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[All {len(doms)}, with every link explained]({HOME}/DOMINOES.md). **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.\n", "| Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked |", "| ---: | --- | ---: | ---: | --- |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} | {d["matters"]} |' for d in doms[:8]] + [""]
+        o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[Where each opportunity lies, with every link explained]({HOME}/DOMINOES.md).{nshut} **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.\n", "| Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |", "| ---: | --- | ---: | ---: | --- | --- |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} | {d["matters"]} | {STAND[stand(d)]} |' for d in live] + [""]
     row = lambda k, p: f'| {k} | {total(p)} | {link(p)}{" 🏁" if p.get("race") else ""} | {arx(p["paper"])} ({p["year"]}) | {WORK[p.get("status", "unexplored")]} |'
     o += [row(k, p) for k, p in enumerate(RANK[:100], 1)]
     moon = sorted((p for p in RANK if s(p, "chance") < 1.5 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
@@ -75,7 +80,7 @@ def pages():
                   f'- **The question:** {p["question"]}', f'- **In the authors\' words:** {chr(34) + p["context"] + chr(34) + " ... " if p.get("context") else ""}"{p["quote"]}"{" ... " + chr(34) + p["context_after"] + chr(34) if p.get("context_after") else ""} {arx(p["paper"])} ({p["year"]}), {p["where"]}.', f'- **What would settle it:** {p["settled_by"]}',
                   f'- **Is it still open?** {p["state_note"]} {"" if p["looked"] == "not yet" else "Looked on " + p["looked"] + "."}']
             hit = [d for d in DOM if any(h["id"] == p["id"] for h in d["helps"])]
-            if hit: q.append("- **Dominoes that would move it:** " + ", ".join(f'[{d["title"]}](../DOMINOES.md#{d["id"].lower()})' for d in hit))
+            if hit: q.append("- **Dominoes that would move it:** " + ", ".join(f'[{d["title"]}](../DOMINOES.md#{d["id"].lower()})' + ("" if stand(d) == "open" else f" ({STAND[stand(d)].lower()})") for d in hit))
             if p.get("also"): q.append("- **Also named in:** " + ", ".join(map(arx, p["also"])))
             if "scores" in p: q.append("- **Scores:** " + ", ".join(f'{c["name"].lower()} {x}' for c, x in zip(CRIT, p["scores"])) + (f'. {p["score_note"]}' if p.get("score_note") else ""))
             if p.get("latest"): q.append("- **Later papers opened:** " + ", ".join(map(arx, p["latest"])))
@@ -85,8 +90,10 @@ def pages():
         out[f"{HOME}/areas/{a}.md"] = "\n".join(q)
     if doms:
         w = [NOTE.replace("registry/problems/ and problem_rubric.toml", "registry/dominoes.toml") + "# Dominoes: one piece of work, many problems\n", f"What single piece of research would move the most problems at once? [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)\n"]
-        for d in doms:
-            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5**\n', d["work"] + "\n", f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
+        w += ["## At a glance\n", "**Before you start on one, search again.** Many of our best-looking ideas have turned out to be published already. What would change matters more than the value.\n", "| The work | Status | Our chance (1 to 5) | What would change if it worked |", "| --- | --- | ---: | --- |"] + [f'| [{d["id"]} · {d["title"]}](#{d["id"].lower()}) | {STAND[stand(d)]} | {d["chance"]} | {d["matters"]} |' for d in live] + [""]
+        if shut: w += ["**Ruled out or finished**\n", "| The work | Status | Why |", "| --- | --- | --- |"] + [f'| [{d["id"]} · {d["title"]}](#{d["id"].lower()}) | {STAND[stand(d)]} | {d["standing_note"]} |' for d in shut] + [""]
+        for d in live + shut:
+            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5 · {STAND[stand(d)].lower()}**\n', *([d["standing_note"] + "\n"] if d.get("standing_note") else []), d["work"] + "\n", f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
             w += [f'| {link(BY[h["id"]], "../../")} | {dict(settles="Settle it", narrows="Narrow it", tool="Give a tool")[h["how"]]} | {h["why"]} |' for h in d["helps"]] + [""]
         out[f"{HOME}/DOMINOES.md"] = "\n".join(w)
     out["OPEN-PROBLEMS.md"] = "\n".join(o + [""])

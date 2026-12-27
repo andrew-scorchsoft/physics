@@ -1,0 +1,22 @@
+Z2 lift 0 k 2 n_V5 14 {'untw': 14} n_H 0 | direct n_H-n_V5-2 = -16 | modular prediction -16
+Z2 lift 20 k 1 n_V5 22 {'untw': 14, 'm': 8} n_H 0 | direct n_H-n_V5-2 = -24 | modular prediction -24
+Z4 0 no P found 16 Counter({(2, '3/2'): 6, (2, '1'): 4, (2, '0'): 3, (2, '1/2'): 2, (1, '0'): 1})
+Z4 lift 0 k 2 n_V5 12 {'untw': 8, 'i': 4} n_H 2 | direct n_H-n_V5-2 = -12 | modular prediction -12
+Z4 21 no P found 64 Counter({(4, '0'): 12, (4, '3/2'): 12, (4, '1'): 12, (4, '1/2'): 12, (2, '3/2'): 8, (2, '1'): 4, (2, '0'): 3, (1, '0'): 1})
+Z4 lift 21 k 4 n_V5 12 {'untw': 8, 'm': 4} n_H 0 | direct n_H-n_V5-2 = -14 | modular prediction -14
+Q8 lift 0 k 2 n_V5 11 {'untw': 5, 'i': 2, 'j': 2, 'k': 2} n_H 3 | direct n_H-n_V5-2 = -10 | modular prediction -10
+Q8 lift 2 k 2 n_V5 11 {'untw': 5, 'i': 2, 'j': 2, 'k': 2} n_H 3 | direct n_H-n_V5-2 = -10 | modular prediction -10
+Q8 lift 8 k 2 n_V5 11 {'untw': 5, 'i': 2, 'j': 2, 'k': 2} n_H 3 | direct n_H-n_V5-2 = -10 | modular prediction -10
+Q8 lift 10 k 2 n_V5 11 {'untw': 5, 'i': 2, 'j': 2, 'k': 2} n_H 3 | direct n_H-n_V5-2 = -10 | modular prediction -10
+Q8 lift 17 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 19 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 20 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 21 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 22 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 23 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 25 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 27 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 28 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 29 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 30 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9
+Q8 lift 31 k 8 n_V5 7 {'untw': 5, 'm': 2} n_H 0 | direct n_H-n_V5-2 = -9 | modular prediction -9

@@ -1,0 +1,12 @@
+claimed: 1 rms e-fold -> 3.5273199700889014e-15 m;  Sorkin form (l^2 R)^(1/3) -> 3.2429568722901897e-15 ; with his l=1e-32 cm, R=1e28 cm: 1.0000000000000016e-14 m
+point value, noise=signal, volume model cosh(QT)=2: 4.054440133042875e-15
+volume point value: 4.054440133042875e-15
+  blurred over 1e-15 m: lk > 9.758490247773636e-16  = 47 rms e-folds
+  blurred over 5e-07 m: lk > 9.154226202323985e-16  = 57 rms e-folds
+  blurred over 1000.0 m: lk > 8.646577670900298e-16  = 68 rms e-folds
+count, x4.5 variance prefactor point value: 5.117562152103929e-15
+  blurred over 1e-15 m: lk > 9.810657690471144e-16  = 46 rms e-folds
+  blurred over 5e-07 m: lk > 9.19457367380425e-16  = 56 rms e-folds
+  blurred over 1000.0 m: lk > 8.67866294246931e-16  = 67 rms e-folds
+steps of length 1/Q = 6.377395079187564e+25 m: boost 1.8221128797678754e+40
+e-fold at lk=1e-19 m: 2.7563543946423468 h

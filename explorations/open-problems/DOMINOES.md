@@ -4,10 +4,37 @@
 
 What single piece of research would move the most problems at once? [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)
 
+## At a glance
+
+**Before you start on one, search again.** Many of our best-looking ideas have turned out to be published already. What would change matters more than the value.
+
+| The work | Status | Our chance (1 to 5) | What would change if it worked |
+| --- | --- | ---: | --- |
+| [K01 · One formula for how graviton noise blurs any quantum object](#k01) | Up for grabs | 5 | Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence. |
+| [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
+| [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
+| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Up for grabs | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
+| [K03 · How longest chains through random spacetime points vary and spread](#k03) | Up for grabs | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
+| [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | Up for grabs | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
+| [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | Up for grabs | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. |
+| [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Up for grabs | 2 | If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice. |
+| [K12 · Open code to follow round charged black holes from outside to inner edge](#k12) | Up for grabs | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. |
+| [K15 · Test deformed string formulas with more than four colliding particles](#k15) | Up for grabs | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. |
+| [K13 · Hunt for a two-person Bell inequality that quantum theory cannot break](#k13) | Up for grabs | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. |
+| [K08 · An exact computer judge for holographic entropy rules](#k08) | Up for grabs | 4 | It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain. |
+
+**Ruled out or finished**
+
+| The work | Status | Why |
+| --- | --- | --- |
+| [K05 · Finite limits on light's self-interaction with gravity in four dimensions](#k05) | Ruled out | The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space. |
+| [K04 · Prove memoryless noise can't obey relativity in any local quantum field theory](#k04) | Ruled out | A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV). |
+| [K07 · One solver for how curved spaces with a single special direction vibrate](#k07) | Ruled out | Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count. |
+
 <a id="k01"></a>
 ## K01 · One formula for how graviton noise blurs any quantum object
 
-**Value 1.3 · reach 1.3 · our chance 5 out of 5**
+**Value 1.3 · reach 1.3 · our chance 5 out of 5 · up for grabs**
 
 Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases.
 
@@ -24,10 +51,195 @@ Random gravitational waves should slowly blur a quantum object that is in two pl
 | [Q0292 · Can certain gravitational waves make a quantum system less fuzzy for a while?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0292) | Narrow it | The total blur for squeezed waves can't be negative, so a negative rate can only mean temporary recovery. The source's spinning particle still needs its own calculation. |
 | [Q0311 · How does gravity's quantum noise act on electrons and other matter particles?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0311) | Narrow it | A spin-half current can be put in as the source for electrons, which gives a number for fixed histories but not the general equation asked for. |
 
+<a id="k11"></a>
+## K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars
+
+**Value 0.4 · reach 1.1 · our chance 2 out of 5 · up for grabs**
+
+Gravity's sum over histories should never give a negative probability. A recent argument shows that wormholes break this rule unless some particle feels its electric force more than gravity. Repeat the argument for theories with several forces, scalar fields, many axions and terms that tangle forces together. See what single inequality comes out and which assumptions it leans on.
+
+- **What would change if it worked:** It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence.
+- **First step:** Redo the two-boundary wormhole for one force plus one scalar, and check that the critical potential becomes the known no-force condition.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 2 links cut, the rest kept. Its view: Real shared calculation but a crowded race, with several papers a month from the authors of the method. Assumption-heavy result. I would not start here. Already out there: Opened 2611.33415: electric, magnetic and many-force versions under four listed assumptions, and it admits positivity is not shown to be restored. Opened 2612.06443 (axion version tested in Calabi-Yau examples, in every model tried) and 2609.16165 (abstract: repulsive-force axion version). The axion part is moving fast.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0183 · Must gravity always be the weakest force?](../../explorations/open-problems/areas/quantum-gravity.md#q0183) | Narrow it | It extends the argument from plain electromagnetism to the forces and scalar fields that real string models contain. Four assumptions remain, so it is not a proof. |
+| [Q0886 · How does 'gravity is weakest' work when forces are tangled together?](../../explorations/open-problems/areas/quantum-gravity.md#q0886) | Narrow it | With the tangling terms switched on, the same argument picks out one mixed inequality to compare with known string cases. This only works for wormholes that carry both electric and magnetic flux, since the terms vanish for simple round electric ones. |
+| [Q0357 · What does the rule 'gravity is weakest' say when there are many axions?](../../explorations/open-problems/areas/strings.md#q0357) | Narrow it | Many axions give a definite region that the tunnelling effects must cover, which can then be checked against the string model list. |
+
+<a id="k09"></a>
+## K09 · Can charged fermions or tiny corrections hide an exposed singularity?
+
+**Value 0.4 · reach 1.0 · our chance 2 out of 5 · we're on it**
+
+We're testing the fermion half now. The other half, tiny corrections, is mostly published already ([1906.00235](https://arxiv.org/abs/1906.00235)).
+
+In a box-like universe, a strong enough electric field at the edge makes a singularity that no black hole hides. A light charged particle without spin is known to prevent it. Build one solver for this static set-up and try two other cures: a cloud of charged spin-half particles, and only the small corrections that a heavy particle leaves behind.
+
+- **What would change if it worked:** It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state.
+- **First step:** Reproduce the published maximum field strength of 0.678 (1702.05490) with a static solver, then add the leading four-field term.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Two real gaps with one solver, and a result either way says something. Hard two-dimensional numerics near a singularity. I would do this second. Already out there: Searched the text of 1702.05490. Abstracts opened: 1709.07880 (spinless cure, matching the weak gravity charge), 2207.11703 (spin-one cure), 2401.07866, 1912.11161, 2612.08194. INSPIRE searches found no fermion or correction version.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0885 · Can spinning charged particles stop naked singularities from forming?](../../explorations/open-problems/areas/black-holes.md#q0885) | Settle it | A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question. |
+| [Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?](../../explorations/open-problems/areas/black-holes.md#q0891) | Settle it | Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first. |
+
+<a id="k02"></a>
+## K02 · Prove the missing steps in a black hole count, for every gauge group
+
+**Value 0.4 · reach 0.4 · our chance 5 out of 5 · up for grabs**
+
+A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them.
+
+- **What would change if it worked:** It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed.
+- **First step:** Write out the level-zero counting proof of uniqueness, then the Fredholm-limit proof of the bound, and check both against Table 7 and the paper's numerics.
+- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Strongest entry in this batch: I would do it first. Risks are being scooped by the authors, a gap in the small-parameter limits, and modest importance because it is rigour, not new physics. Already out there: Opened 2612.35637 (source: Assumption A, the cancellation and uniqueness are all listed as unproved or conjectured). INSPIRE shows 2608.18209 and 2612.11902 nearby by title only; no proof found.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0243 · Can a numerical bound behind a black hole entropy formula be proved?](../../explorations/open-problems/areas/mathematical-physics.md#q0243) | Settle it | In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol. |
+| [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
+| [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
+
+<a id="k03"></a>
+## K03 · How longest chains through random spacetime points vary and spread
+
+**Value 0.3 · reach 0.4 · our chance 4 out of 5 · up for grabs**
+
+Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows.
+
+- **What would change if it worked:** People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice.
+- **First step:** Write the front-only program for two space dimensions and beat our quick runs by a factor of 1,000 in points.
+- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: One clean job that finishes two listed problems on this machine. The likely answer, the known surface-growth powers, is unsurprising. I would do this first. Already out there: Opened 2611.09056 (states the surface-growth link, first widths, up to about a million points) and 2607.05840. Abstracts opened: 1603.09199, 2401.17376, gr-qc/0702140. INSPIRE and web searches found no measured length exponent above one space dimension.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0058 · How much does the longest chain through random spacetime points vary?](../../explorations/open-problems/areas/mathematical-physics.md#q0058) | Settle it | The spread of chain length against point density is the exponent asked for, and precise simulation is an accepted answer. |
+| [Q0061 · What shape do the straightest paths trace out in discrete spacetime?](../../explorations/open-problems/areas/quantum-gravity.md#q0061) | Settle it | The same runs give the bundle's shape and width at far longer times, and surface-growth theory predicts the width power independently. |
+
+<a id="k06"></a>
+## K06 · One number for both runaway inflation and rare black holes in the early universe
+
+**Value 0.3 · reach 0.4 · our chance 4 out of 5 · up for grabs**
+
+In a flat spot during inflation, random kicks decide how long each patch keeps expanding. The slowest-fading pattern in that motion has a single decay rate. It sets how common very large ripples are, and so black holes, and also whether some patches inflate for ever. Map both across many shapes of flat spot.
+
+- **What would change if it worked:** It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested.
+- **First step:** Build one smooth potential with a flat spot of rate about 30, follow the fast-roll entry, and check both the ripple size on the sky and the black hole count.
+- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Cheap, well posed and tied to a live debate: do it second. Weakness: the flat-spot answer looks easy, so the value lies in realistic potentials with fast entry, where two variables matter. Already out there: Opened 2507.15522 (endless inflation if and only if the full-range rate is 3 or less; asks the question; tests example models), 2606.00176 and 2606.09690 (rates and tails for flat, drifting and hilltop spots, no joint map), 2512.04986 (relics from a plateau). None of 13 citing titles is this scan.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0629 · Can inflation make many black holes without going on forever somewhere?](../../explorations/open-problems/areas/early-universe.md#q0629) | Settle it | Endless inflation needs a rate of 3 or less, while plenty of black holes only needs a rate below about 36 in the simplest flat spot. A scan of realistic shapes would give an explicit example in the gap or show why none exists. |
+| [Q0630 · How many black holes from inflation hide a baby universe inside?](../../explorations/open-problems/areas/early-universe.md#q0630) | Narrow it | The same decay rate gives the share of patches still inflating long after their neighbours stop, which are the candidates for hidden baby universes. Joining them to Einstein's equations is still needed. |
+| [Q0349 · How many black holes would a bump during inflation really make?](../../explorations/open-problems/areas/early-universe.md#q0349) | Narrow it | With the noise changed for unusual motion energy, the solver gives the true spread of ripples for a bump. The collapse step would still use a standard threshold. |
+
+<a id="k10"></a>
+## K10 · Exact numbers for closed two-dimensional universes with an observer
+
+**Value 0.2 · reach 0.6 · our chance 2 out of 5 · up for grabs**
+
+Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach.
+
+- **What would change if it worked:** It would show in one solvable model whether quantum gravity softens the end of a universe.
+- **First step:** Write the observer's two-point function (2501.02632, eq. 6.12) in the energy basis, and test whether the winding paths can be written with two energies only.
+- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: Best physics question here, but the divergences come partly from very short distances, which random-matrix effects may not touch. Crowded. Worth a two-day feasibility test. Already out there: Searched the text of 2501.02632 (sections 6.1 and 7) and 2612.37835 (no result near the crunch). Abstracts opened: 2505.20390, 2611.03789, 2511.09624, 2608.26253, 2412.14014, 2511.01400.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0064 · Do tiny quantum gravity effects tame the end of a closed universe?](../../explorations/open-problems/areas/quantum-gravity.md#q0064) | Settle it | Replacing the step-by-step sum with the exact two-energy statistics gives the observer's two-point function near the crunch, which is what the source asks for. The long winding paths may need extra care. |
+| [Q0066 · How many quantum states can an observer in an expanding universe access?](../../explorations/open-problems/areas/quantum-gravity.md#q0066) | Narrow it | The same method gives the size of the state space once a rule for the expanding case and an energy window are chosen. The answer depends on that choice. |
+
+<a id="k14"></a>
+## K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?
+
+**Value 0.2 · reach 0.6 · our chance 2 out of 5 · up for grabs**
+
+At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other.
+
+- **What would change if it worked:** If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice.
+- **First step:** Apply the tree-level double-residue test of 2211.09151 to mixed-spin graviton amplitudes, since a failure there ends the project before any loops.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Links are weaker than claimed. Because graviton collinear limits get no loop corrections, the answer may be trivial or depend on the order of limits. I would not start here. Already out there: Opened 2310.16687 (one loop: graviton splitting functions are loop exact, wedge algebra survives), 2604.12854 (closed mixed algebra with one spin restricted), 2211.09151 (tree-level criterion; blames non-commuting limits), 2403.10443 (one-loop soft currents in gauge theory), 2403.13053 (source).
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0409 · Does gravity's infinite symmetry survive quantum corrections?](../../explorations/open-problems/areas/quantum-gravity.md#q0409) | Narrow it | The order check at one loop shows whether the hard-graviton product rules stay consistent. It does not give the commutators of the logarithm-corrected low-energy operators, which is what the problem asks for, because the two limits do not commute. |
+| [Q0114 · Can one celestial theory handle both spins of graviton at once?](../../explorations/open-problems/areas/holography.md#q0114) | Narrow it | Including both handednesses tests directly whether one set of product rules for both spins can survive beyond lowest order. A failure would rule out the simplest version. |
+
+<a id="k12"></a>
+## K12 · Open code to follow round charged black holes from outside to inner edge
+
+**Value 0.2 · reach 0.4 · our chance 3 out of 5 · up for grabs**
+
+Whether physics stays predictable inside a charged black hole depends on how fast waves outside it fade. Write an open program that follows both the outside and the inside of a round black hole, with gravity reacting. Use it to measure the fading rate for many starting waves, with and without mass, and with and without cosmic expansion.
+
+- **What would change if it worked:** It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed.
+- **First step:** Reproduce the bounded-mass run of 1810.00886 near maximum charge, then extract a fading rate and compare with the known linear one.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Keeps two links but weak. Expected answer, a known group did the main run in 2018, and massive tails take very long runs. I would not do it early. Already out there: Opened 1810.00886: full nonlinear runs with light and massive waves, no mass inflation near maximum charge, results agree with linear predictions, but precise rates were hard to extract. Opened 2501.13180, which states both questions. Of 71 citing papers (titles only) none is an open two-sided rate survey.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0268 · Do waves fade fast enough to break predictability in an expanding universe?](../../explorations/open-problems/areas/black-holes.md#q0268) | Narrow it | It measures the fading rate in the full equations for many starting waves and shows on which side of the threshold each one falls. The problem accepts a precise enough simulation, but a few runs cannot cover all typical data. |
+| [Q0264 · Does a massive field always destroy the inner horizon of a charged black hole?](../../explorations/open-problems/areas/black-holes.md#q0264) | Narrow it | With no cosmological constant and a massive field it tests whether the expected slow fading survives when gravity reacts. The problem asks for a proof, so this is evidence only. |
+
+<a id="k15"></a>
+## K15 · Test deformed string formulas with more than four colliding particles
+
+**Value 0.1 · reach 0.4 · our chance 2 out of 5 · up for grabs**
+
+String theory's formula for four colliding particles can be bent into other shapes that pass every four-particle test. The harder test is whether five- and six-particle collisions can split correctly into smaller ones. Build a solver that searches for such partners while allowing a few particles at each mass, and feed it the surviving deformed formulas.
+
+- **What would change if it worked:** It would strengthen or weaken the case that string theory is the only consistent formula of its kind.
+- **First step:** Reproduce the published failure of the simplest bespoke formula, then allow two particles at each mass and spin.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 3 links cut, the rest kept. Its view: Crowded, and two of five links assumed the wrong theory. Allow enough particles per mass and the test may rule out nothing. Low priority. Already out there: Abstracts opened: 2312.07652 (excludes the simplest bespoke formulas), 2610.10712, 2609.29919, 2610.02124, 2601.11705, 2311.04130. Text searched: 2603.04485, which has bounds that allow any number of particles at each mass but need a known six-particle formula, and 2612.39162.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](../../explorations/open-problems/areas/amplitudes.md#q0148) | Narrow it | It would show which wider bespoke formulas still fail when several particles share a mass. An empty list would leave higher numbers and wider families. |
+| [Q0440 · What does it mean when a tower of particles piles up at one mass?](../../explorations/open-problems/areas/strings.md#q0440) | Narrow it | The formula whose masses pile up can be given the same test. Its known many-particle version breaks at five particles in that range (2311.04130), so the question is whether another version works. |
+
+<a id="k13"></a>
+## K13 · Hunt for a two-person Bell inequality that quantum theory cannot break
+
+**Value 0.1 · reach 0.2 · our chance 2 out of 5 · up for grabs**
+
+The limits of ordinary cause and effect form many-sided shapes, and each face is a basic inequality. In every two-person case tried, quantum theory crosses every face, but nobody has proved it must. List faces for the next few cases, search each for a quantum violation, and compute firm upper limits for the stubborn ones.
+
+- **What would change if it worked:** An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same.
+- **First step:** Take a published list of faces that no one-setting-pair test reduces, and rank them by how small the best two-qubit and two-qutrit violation is.
+- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Search is easy, a surprise is unlikely. The standard first upper limits can never certify an uncrossed face, because almost-quantum correlations already violate them all. Many small faces are already done. Low priority. Already out there: Opened 2612.25647 (one infinite class always crossed), 2612.28059 (random two-qubit survey; no state found beyond CHSH) and 2403.02749 (asks the causal question). By search summary only: 2004.07673 shows all two-party faces are violated by 'almost quantum' correlations.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0740 · Does quantum theory break every essential two-person Bell inequality?](../../explorations/open-problems/areas/quantum-foundations.md#q0740) | Narrow it | Every face in the listed cases is either shown to be crossed or becomes a candidate with a proven limit. One proven uncrossed face would settle the question; crossing them all only adds cases. |
+| [Q0734 · How much quantum nonlocality does the simplest Bell test miss?](../../explorations/open-problems/areas/quantum-foundations.md#q0734) | Narrow it | Running the same faces on random two-qubit states that pass the simplest test would find nonlocal ones it misses, which gives a positive lower bound on their share. |
+| [Q0772 · Are there limits on cause and effect that even order-free quantum theory obeys?](../../explorations/open-problems/areas/quantum-foundations.md#q0772) | Give a tool | The search loop can be reused on causal-order faces, but the shapes, the quantum objects and the upper limits are all different calculations. |
+
+<a id="k08"></a>
+## K08 · An exact computer judge for holographic entropy rules
+
+**Value 0.1 · reach 0.1 · our chance 4 out of 5 · up for grabs**
+
+Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families.
+
+- **What would change if it worked:** It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain.
+- **First step:** Reproduce the known five-region proofs as linear programs, then run the smallest unproved members of the family in 2408.04741.
+- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Stronger if a linear programme replaces the zero-or-one solver, because failure then disproves the rule. Good, reachable, specialist. The group behind the theorem may run it first. Already out there: Opened 2612.19239 (fractional tables exist for every true rule, the search is a convex programme, zero-or-one tables are not always possible), 2403.13283 (asks the dropped-strings question) and 2408.04741 (proves some parameter ranges). A web search found no public solver; the 2612.19239 group used its own code.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](../../explorations/open-problems/areas/quantum-information.md#q0109) | Narrow it | For each set of small parameter values the tool gives a certified yes or a breaking geometry. That gives a reliable map of which values hold, from which a general rule can be guessed and proved. |
+| [Q0100 · Can one class of checks be dropped when testing holographic entropy rules?](../../explorations/open-problems/areas/quantum-information.md#q0100) | Narrow it | A puzzle solver can compare zero-or-one tables with and without the impossible strings. One rule where they differ settles it, and only rules with a repeated region on the larger side need checking. |
+| [Q0108 · What are all the entropy rules for six regions in a holographic universe?](../../explorations/open-problems/areas/quantum-information.md#q0108) | Give a tool | It judges candidate six-region rules quickly, but does not show that the list is complete. |
+
 <a id="k05"></a>
 ## K05 · Finite limits on light's self-interaction with gravity in four dimensions
 
-**Value 0.9 · reach 1.5 · our chance 3 out of 5**
+**Value 0.9 · reach 1.5 · our chance 3 out of 5 · ruled out**
+
+The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space.
 
 Basic rules, such as cause coming before effect, limit how light can scatter off light. In four dimensions gravity's endless reach makes the usual calculation infinite. A recent paper gets a finite answer for spinless particles by putting the collision between two reflecting walls. Do the same for photons with every polarisation, then gravitons, and compute the numbers.
 
@@ -45,7 +257,9 @@ Basic rules, such as cause coming before effect, limit how light can scatter off
 <a id="k04"></a>
 ## K04 · Prove memoryless noise can't obey relativity in any local quantum field theory
 
-**Value 0.8 · reach 1.1 · our chance 4 out of 5**
+**Value 0.8 · reach 1.1 · our chance 4 out of 5 · ruled out**
+
+A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV).
 
 Some theories add random noise to quantum physics, to explain why big objects are never blurred or to keep gravity classical. If the noise has no memory and treats all observers alike, it seems to pour endless energy into empty space. Prove this for quantum fields that interact, not just free ones. Then list exactly which assumption each surviving theory gives up.
 
@@ -59,157 +273,12 @@ Some theories add random noise to quantum physics, to explain why big objects ar
 | [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0286) | Narrow it | A relativistic collapse law must then have memory, be non-local or pick a preferred frame, which leaves a short list to test against Einstein's equations. |
 | [Q0285 · Which theories with classical gravity and quantum matter make sense?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0285) | Narrow it | It removes memoryless rules for quantum matter driving classical gravity whose matter part is local and relativistic around flat space. Curved space needs a separate argument. |
 
-<a id="k11"></a>
-## K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars
-
-**Value 0.4 · reach 1.1 · our chance 2 out of 5**
-
-Gravity's sum over histories should never give a negative probability. A recent argument shows that wormholes break this rule unless some particle feels its electric force more than gravity. Repeat the argument for theories with several forces, scalar fields, many axions and terms that tangle forces together. See what single inequality comes out and which assumptions it leans on.
-
-- **What would change if it worked:** It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence.
-- **First step:** Redo the two-boundary wormhole for one force plus one scalar, and check that the critical potential becomes the known no-force condition.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 2 links cut, the rest kept. Its view: Real shared calculation but a crowded race, with several papers a month from the authors of the method. Assumption-heavy result. I would not start here. Already out there: Opened 2611.33415: electric, magnetic and many-force versions under four listed assumptions, and it admits positivity is not shown to be restored. Opened 2612.06443 (axion version tested in Calabi-Yau examples, in every model tried) and 2609.16165 (abstract: repulsive-force axion version). The axion part is moving fast.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0183 · Must gravity always be the weakest force?](../../explorations/open-problems/areas/quantum-gravity.md#q0183) | Narrow it | It extends the argument from plain electromagnetism to the forces and scalar fields that real string models contain. Four assumptions remain, so it is not a proof. |
-| [Q0886 · How does 'gravity is weakest' work when forces are tangled together?](../../explorations/open-problems/areas/quantum-gravity.md#q0886) | Narrow it | With the tangling terms switched on, the same argument picks out one mixed inequality to compare with known string cases. This only works for wormholes that carry both electric and magnetic flux, since the terms vanish for simple round electric ones. |
-| [Q0357 · What does the rule 'gravity is weakest' say when there are many axions?](../../explorations/open-problems/areas/strings.md#q0357) | Narrow it | Many axions give a definite region that the tunnelling effects must cover, which can then be checked against the string model list. |
-
-<a id="k09"></a>
-## K09 · Can charged fermions or tiny corrections hide an exposed singularity?
-
-**Value 0.4 · reach 1.0 · our chance 2 out of 5**
-
-In a box-like universe, a strong enough electric field at the edge makes a singularity that no black hole hides. A light charged particle without spin is known to prevent it. Build one solver for this static set-up and try two other cures: a cloud of charged spin-half particles, and only the small corrections that a heavy particle leaves behind.
-
-- **What would change if it worked:** It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state.
-- **First step:** Reproduce the published maximum field strength of 0.678 (1702.05490) with a static solver, then add the leading four-field term.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Two real gaps with one solver, and a result either way says something. Hard two-dimensional numerics near a singularity. I would do this second. Already out there: Searched the text of 1702.05490. Abstracts opened: 1709.07880 (spinless cure, matching the weak gravity charge), 2207.11703 (spin-one cure), 2401.07866, 1912.11161, 2612.08194. INSPIRE searches found no fermion or correction version.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0885 · Can spinning charged particles stop naked singularities from forming?](../../explorations/open-problems/areas/black-holes.md#q0885) | Settle it | A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question. |
-| [Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?](../../explorations/open-problems/areas/black-holes.md#q0891) | Settle it | Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first. |
-
-<a id="k02"></a>
-## K02 · Prove the missing steps in a black hole count, for every gauge group
-
-**Value 0.4 · reach 0.4 · our chance 5 out of 5**
-
-A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them.
-
-- **What would change if it worked:** It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed.
-- **First step:** Write out the level-zero counting proof of uniqueness, then the Fredholm-limit proof of the bound, and check both against Table 7 and the paper's numerics.
-- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Strongest entry in this batch: I would do it first. Risks are being scooped by the authors, a gap in the small-parameter limits, and modest importance because it is rigour, not new physics. Already out there: Opened 2612.35637 (source: Assumption A, the cancellation and uniqueness are all listed as unproved or conjectured). INSPIRE shows 2608.18209 and 2612.11902 nearby by title only; no proof found.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0243 · Can a numerical bound behind a black hole entropy formula be proved?](../../explorations/open-problems/areas/mathematical-physics.md#q0243) | Settle it | In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol. |
-| [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
-| [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
-
-<a id="k03"></a>
-## K03 · How longest chains through random spacetime points vary and spread
-
-**Value 0.3 · reach 0.4 · our chance 4 out of 5**
-
-Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows.
-
-- **What would change if it worked:** People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice.
-- **First step:** Write the front-only program for two space dimensions and beat our quick runs by a factor of 1,000 in points.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: One clean job that finishes two listed problems on this machine. The likely answer, the known surface-growth powers, is unsurprising. I would do this first. Already out there: Opened 2611.09056 (states the surface-growth link, first widths, up to about a million points) and 2607.05840. Abstracts opened: 1603.09199, 2401.17376, gr-qc/0702140. INSPIRE and web searches found no measured length exponent above one space dimension.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0058 · How much does the longest chain through random spacetime points vary?](../../explorations/open-problems/areas/mathematical-physics.md#q0058) | Settle it | The spread of chain length against point density is the exponent asked for, and precise simulation is an accepted answer. |
-| [Q0061 · What shape do the straightest paths trace out in discrete spacetime?](../../explorations/open-problems/areas/quantum-gravity.md#q0061) | Settle it | The same runs give the bundle's shape and width at far longer times, and surface-growth theory predicts the width power independently. |
-
-<a id="k06"></a>
-## K06 · One number for both runaway inflation and rare black holes in the early universe
-
-**Value 0.3 · reach 0.4 · our chance 4 out of 5**
-
-In a flat spot during inflation, random kicks decide how long each patch keeps expanding. The slowest-fading pattern in that motion has a single decay rate. It sets how common very large ripples are, and so black holes, and also whether some patches inflate for ever. Map both across many shapes of flat spot.
-
-- **What would change if it worked:** It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested.
-- **First step:** Build one smooth potential with a flat spot of rate about 30, follow the fast-roll entry, and check both the ripple size on the sky and the black hole count.
-- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Cheap, well posed and tied to a live debate: do it second. Weakness: the flat-spot answer looks easy, so the value lies in realistic potentials with fast entry, where two variables matter. Already out there: Opened 2507.15522 (endless inflation if and only if the full-range rate is 3 or less; asks the question; tests example models), 2606.00176 and 2606.09690 (rates and tails for flat, drifting and hilltop spots, no joint map), 2512.04986 (relics from a plateau). None of 13 citing titles is this scan.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0629 · Can inflation make many black holes without going on forever somewhere?](../../explorations/open-problems/areas/early-universe.md#q0629) | Settle it | Endless inflation needs a rate of 3 or less, while plenty of black holes only needs a rate below about 36 in the simplest flat spot. A scan of realistic shapes would give an explicit example in the gap or show why none exists. |
-| [Q0630 · How many black holes from inflation hide a baby universe inside?](../../explorations/open-problems/areas/early-universe.md#q0630) | Narrow it | The same decay rate gives the share of patches still inflating long after their neighbours stop, which are the candidates for hidden baby universes. Joining them to Einstein's equations is still needed. |
-| [Q0349 · How many black holes would a bump during inflation really make?](../../explorations/open-problems/areas/early-universe.md#q0349) | Narrow it | With the noise changed for unusual motion energy, the solver gives the true spread of ripples for a bump. The collapse step would still use a standard threshold. |
-
-<a id="k10"></a>
-## K10 · Exact numbers for closed two-dimensional universes with an observer
-
-**Value 0.2 · reach 0.6 · our chance 2 out of 5**
-
-Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach.
-
-- **What would change if it worked:** It would show in one solvable model whether quantum gravity softens the end of a universe.
-- **First step:** Write the observer's two-point function (2501.02632, eq. 6.12) in the energy basis, and test whether the winding paths can be written with two energies only.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: Best physics question here, but the divergences come partly from very short distances, which random-matrix effects may not touch. Crowded. Worth a two-day feasibility test. Already out there: Searched the text of 2501.02632 (sections 6.1 and 7) and 2612.37835 (no result near the crunch). Abstracts opened: 2505.20390, 2611.03789, 2511.09624, 2608.26253, 2412.14014, 2511.01400.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0064 · Do tiny quantum gravity effects tame the end of a closed universe?](../../explorations/open-problems/areas/quantum-gravity.md#q0064) | Settle it | Replacing the step-by-step sum with the exact two-energy statistics gives the observer's two-point function near the crunch, which is what the source asks for. The long winding paths may need extra care. |
-| [Q0066 · How many quantum states can an observer in an expanding universe access?](../../explorations/open-problems/areas/quantum-gravity.md#q0066) | Narrow it | The same method gives the size of the state space once a rule for the expanding case and an energy window are chosen. The answer depends on that choice. |
-
-<a id="k14"></a>
-## K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?
-
-**Value 0.2 · reach 0.6 · our chance 2 out of 5**
-
-At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other.
-
-- **What would change if it worked:** If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice.
-- **First step:** Apply the tree-level double-residue test of 2211.09151 to mixed-spin graviton amplitudes, since a failure there ends the project before any loops.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Links are weaker than claimed. Because graviton collinear limits get no loop corrections, the answer may be trivial or depend on the order of limits. I would not start here. Already out there: Opened 2310.16687 (one loop: graviton splitting functions are loop exact, wedge algebra survives), 2604.12854 (closed mixed algebra with one spin restricted), 2211.09151 (tree-level criterion; blames non-commuting limits), 2403.10443 (one-loop soft currents in gauge theory), 2403.13053 (source).
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0409 · Does gravity's infinite symmetry survive quantum corrections?](../../explorations/open-problems/areas/quantum-gravity.md#q0409) | Narrow it | The order check at one loop shows whether the hard-graviton product rules stay consistent. It does not give the commutators of the logarithm-corrected low-energy operators, which is what the problem asks for, because the two limits do not commute. |
-| [Q0114 · Can one celestial theory handle both spins of graviton at once?](../../explorations/open-problems/areas/holography.md#q0114) | Narrow it | Including both handednesses tests directly whether one set of product rules for both spins can survive beyond lowest order. A failure would rule out the simplest version. |
-
-<a id="k12"></a>
-## K12 · Open code to follow round charged black holes from outside to inner edge
-
-**Value 0.2 · reach 0.4 · our chance 3 out of 5**
-
-Whether physics stays predictable inside a charged black hole depends on how fast waves outside it fade. Write an open program that follows both the outside and the inside of a round black hole, with gravity reacting. Use it to measure the fading rate for many starting waves, with and without mass, and with and without cosmic expansion.
-
-- **What would change if it worked:** It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed.
-- **First step:** Reproduce the bounded-mass run of 1810.00886 near maximum charge, then extract a fading rate and compare with the known linear one.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Keeps two links but weak. Expected answer, a known group did the main run in 2018, and massive tails take very long runs. I would not do it early. Already out there: Opened 1810.00886: full nonlinear runs with light and massive waves, no mass inflation near maximum charge, results agree with linear predictions, but precise rates were hard to extract. Opened 2501.13180, which states both questions. Of 71 citing papers (titles only) none is an open two-sided rate survey.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0268 · Do waves fade fast enough to break predictability in an expanding universe?](../../explorations/open-problems/areas/black-holes.md#q0268) | Narrow it | It measures the fading rate in the full equations for many starting waves and shows on which side of the threshold each one falls. The problem accepts a precise enough simulation, but a few runs cannot cover all typical data. |
-| [Q0264 · Does a massive field always destroy the inner horizon of a charged black hole?](../../explorations/open-problems/areas/black-holes.md#q0264) | Narrow it | With no cosmological constant and a massive field it tests whether the expected slow fading survives when gravity reacts. The problem asks for a proof, so this is evidence only. |
-
-<a id="k15"></a>
-## K15 · Test deformed string formulas with more than four colliding particles
-
-**Value 0.1 · reach 0.4 · our chance 2 out of 5**
-
-String theory's formula for four colliding particles can be bent into other shapes that pass every four-particle test. The harder test is whether five- and six-particle collisions can split correctly into smaller ones. Build a solver that searches for such partners while allowing a few particles at each mass, and feed it the surviving deformed formulas.
-
-- **What would change if it worked:** It would strengthen or weaken the case that string theory is the only consistent formula of its kind.
-- **First step:** Reproduce the published failure of the simplest bespoke formula, then allow two particles at each mass and spin.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 3 links cut, the rest kept. Its view: Crowded, and two of five links assumed the wrong theory. Allow enough particles per mass and the test may rule out nothing. Low priority. Already out there: Abstracts opened: 2312.07652 (excludes the simplest bespoke formulas), 2610.10712, 2609.29919, 2610.02124, 2601.11705, 2311.04130. Text searched: 2603.04485, which has bounds that allow any number of particles at each mass but need a known six-particle formula, and 2612.39162.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](../../explorations/open-problems/areas/amplitudes.md#q0148) | Narrow it | It would show which wider bespoke formulas still fail when several particles share a mass. An empty list would leave higher numbers and wider families. |
-| [Q0440 · What does it mean when a tower of particles piles up at one mass?](../../explorations/open-problems/areas/strings.md#q0440) | Narrow it | The formula whose masses pile up can be given the same test. Its known many-particle version breaks at five particles in that range (2311.04130), so the question is whether another version works. |
-
 <a id="k07"></a>
 ## K07 · One solver for how curved spaces with a single special direction vibrate
 
-**Value 0.1 · reach 0.1 · our chance 4 out of 5**
+**Value 0.1 · reach 0.1 · our chance 4 out of 5 · ruled out**
+
+Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count.
 
 Some important curved spaces are symmetric in every direction but one. Their vibrations reduce to a few linked equations along that direction, with awkward end points. The simplest patterns are known, but the ones that spin around the space are not. Build one tested solver, finish the Page space from quantum gravity first, then reuse it on two problems from string theory.
 
@@ -222,37 +291,3 @@ Some important curved spaces are symmetric in every direction but one. Their vib
 | [Q0070 · Does the Page geometry have exactly one unstable direction?](../../explorations/open-problems/areas/mathematical-physics.md#q0070) | Settle it | Running every symmetry sector up to a proved cut-off counts all unstable directions of the Page space, which is exactly the stated test. |
 | [Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?](../../explorations/open-problems/areas/strings.md#q0903) | Give a tool | That problem is also three linked equations on an interval, so the solver carries over. The ends are singular and the answer depends on which end conditions are allowed, which the solver cannot decide. |
 | [Q0864 · What are the full vibration patterns of string theory's less symmetric hidden shapes?](../../explorations/open-problems/areas/holography.md#q0864) | Narrow it | It gives the pure shape vibrations of one Y(p,q) space. The full table also needs the vibrations mixed with other fields, which is a much larger job. |
-
-<a id="k13"></a>
-## K13 · Hunt for a two-person Bell inequality that quantum theory cannot break
-
-**Value 0.1 · reach 0.2 · our chance 2 out of 5**
-
-The limits of ordinary cause and effect form many-sided shapes, and each face is a basic inequality. In every two-person case tried, quantum theory crosses every face, but nobody has proved it must. List faces for the next few cases, search each for a quantum violation, and compute firm upper limits for the stubborn ones.
-
-- **What would change if it worked:** An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same.
-- **First step:** Take a published list of faces that no one-setting-pair test reduces, and rank them by how small the best two-qubit and two-qutrit violation is.
-- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Search is easy, a surprise is unlikely. The standard first upper limits can never certify an uncrossed face, because almost-quantum correlations already violate them all. Many small faces are already done. Low priority. Already out there: Opened 2612.25647 (one infinite class always crossed), 2612.28059 (random two-qubit survey; no state found beyond CHSH) and 2403.02749 (asks the causal question). By search summary only: 2004.07673 shows all two-party faces are violated by 'almost quantum' correlations.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0740 · Does quantum theory break every essential two-person Bell inequality?](../../explorations/open-problems/areas/quantum-foundations.md#q0740) | Narrow it | Every face in the listed cases is either shown to be crossed or becomes a candidate with a proven limit. One proven uncrossed face would settle the question; crossing them all only adds cases. |
-| [Q0734 · How much quantum nonlocality does the simplest Bell test miss?](../../explorations/open-problems/areas/quantum-foundations.md#q0734) | Narrow it | Running the same faces on random two-qubit states that pass the simplest test would find nonlocal ones it misses, which gives a positive lower bound on their share. |
-| [Q0772 · Are there limits on cause and effect that even order-free quantum theory obeys?](../../explorations/open-problems/areas/quantum-foundations.md#q0772) | Give a tool | The search loop can be reused on causal-order faces, but the shapes, the quantum objects and the upper limits are all different calculations. |
-
-<a id="k08"></a>
-## K08 · An exact computer judge for holographic entropy rules
-
-**Value 0.1 · reach 0.1 · our chance 4 out of 5**
-
-Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families.
-
-- **What would change if it worked:** It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain.
-- **First step:** Reproduce the known five-region proofs as linear programs, then run the smallest unproved members of the family in 2408.04741.
-- **Checked:** One agent proposed it. A different agent then tried to break it: every link kept. Its view: Stronger if a linear programme replaces the zero-or-one solver, because failure then disproves the rule. Good, reachable, specialist. The group behind the theorem may run it first. Already out there: Opened 2612.19239 (fractional tables exist for every true rule, the search is a convex programme, zero-or-one tables are not always possible), 2403.13283 (asks the dropped-strings question) and 2408.04741 (proves some parameter ranges). A web search found no public solver; the 2612.19239 group used its own code.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](../../explorations/open-problems/areas/quantum-information.md#q0109) | Narrow it | For each set of small parameter values the tool gives a certified yes or a breaking geometry. That gives a reliable map of which values hold, from which a general rule can be guessed and proved. |
-| [Q0100 · Can one class of checks be dropped when testing holographic entropy rules?](../../explorations/open-problems/areas/quantum-information.md#q0100) | Narrow it | A puzzle solver can compare zero-or-one tables with and without the impossible strings. One rule where they differ settles it, and only rules with a repeated region on the larger side need checking. |
-| [Q0108 · What are all the entropy rules for six regions in a holographic universe?](../../explorations/open-problems/areas/quantum-information.md#q0108) | Give a tool | It judges candidate six-region rules quickly, but does not show that the list is complete. |

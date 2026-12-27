@@ -101,6 +101,11 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **Next:** the repeat of the Δ = 8 ending with the other code is running, by an agent that hasn't been told the answer. If the ending holds, the next step is a calculation that follows the field through time as it's slowly turned up.
 
+**Also running, 27 December 2026:**
+- **Time:** has anyone followed this through time already, and could we?
+- **Why:** which condition really decides whether things stay smooth, worked out by argument. That agent writes its prediction down before it sees our numbers.
+- **Fermions:** do charged particles like electrons, which can't pile into one state, protect as well as the ones tested so far?
+
 ## What each outcome would mean
 
 - **The match fails for 1/r fields.** The agreement isn't a general law, and it's weaker evidence for the weak gravity conjecture than people say. That wouldn't show the conjecture is false.

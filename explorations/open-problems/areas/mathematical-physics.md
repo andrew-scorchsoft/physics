@@ -1201,7 +1201,7 @@
 - **In the authors' words:** "It would be interesting to show either analytically or numerically that there is a single unstable tensor mode in the geometry" [2504.00900](https://arxiv.org/abs/2504.00900) (2025), Rotating black holes and the Page metric.
 - **What would settle it:** A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof.
 - **Is it still open?** Exactly one. 2504.00900 asked for it, and a computer-assisted proof was posted on GitHub and Zenodo in November 2026 (10.5281/zenodo.24638248), after a numerical answer in October. No outside referee. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 2. First calculation: separate the Lichnerowicz operator by symmetry sector and solve the radial eigenvalue problems. Finite, but only one saddle.
 
 <a id="q0174"></a>

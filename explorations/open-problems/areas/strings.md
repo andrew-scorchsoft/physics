@@ -125,7 +125,7 @@
 - **In the authors' words:** "the potential cannot be put in a symmetric form with the techniques used in the other cases" ... "together with a final statement on the stability region allowed by this sector" [2511.04367](https://arxiv.org/abs/2511.04367) (2025), Comments on Low--Lying Modes and the Issue of Stability.
 - **What would settle it:** A numerical solution of the three linked vibration equations with the correct boundary conditions, showing whether any mode grows.
 - **Is it still open?** Searched for a numerical solution of the three linked equations. 2309.04026 covers most of the other vibrations, and we found nothing later than the source. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 2.5. First calculation: solve the three linked radial equations as an eigenvalue problem. Small, clear and checkable, but concerns one special vacuum.
 - **Later papers opened:** [2309.04026](https://arxiv.org/abs/2309.04026), [2511.04367](https://arxiv.org/abs/2511.04367)
 - **Note from the check:** Small numerical job.
@@ -368,7 +368,7 @@
 <a id="q0214"></a>
 ### Q0214 · Why do these five-dimensional string theories always have an even number of forces?
 
-**66 out of 100 · rank 124 · Partly solved · Active**
+**66 out of 100 · rank 124 · Partly solved · Done**
 
 - **The question:** In known five-dimensional string models with no neutral matter fields of one type, called hypermultiplets, the number of photon-like fields is always even and never above 22. No reason is known. Is this a law of quantum gravity or an accident of the examples?
 - **In the authors' words:** "explain why the evenness of rank as well as the bound on the rank of the vector multiplet is a universal feature of theories with no hypers in 5d" [2309.15152](https://arxiv.org/abs/2309.15152) (2023), 5d freely acting  Z.
@@ -376,6 +376,7 @@
 - **Is it still open?** The even pattern isn't a law: one model has 7 vector fields, and it survived an independent rebuild. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
 - **Also named in:** [2406.00129](https://arxiv.org/abs/2406.00129)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: enumerate asymmetric orbifolds without hypermultiplets and look for an odd rank. Tests whether string patterns are gravity laws.
+- **What happened:** Answered by another session (R102 to R104), NUMERICAL. The even pattern isn't a law: one model has seven, and it survived an independent rebuild. [Full account](../../named-problems/README.md)
 
 <a id="q0918"></a>
 ### Q0918 · Can string axions solve the strong force puzzle when the string force is strong?

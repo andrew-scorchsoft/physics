@@ -1,0 +1,100 @@
+L3 eps 1.0
+  tau   0.5 | mean phi: theory  4.986e-01, V  6.652e-01+-8e-03, n  6.852e-01+-7e-02 | rms: theory 5.999e-01, V 7.519e-01+-9e-03, n 2.045e+00+-1e-01
+  tau   3.5 | mean phi: theory -6.283e-02, V  3.226e-02+-5e-02, n  2.882e+00+-2e+00 | rms: theory 2.551e+00, V 2.554e+00+-2e-01, n 2.086e+02+-2e+01
+  tau   6.5 | mean phi: theory -2.515e-02, V -1.477e-01+-1e-01, n  2.817e+02+-4e+01 | rms: theory 2.257e+01, V 2.236e+01+-1e+00, n 3.664e+04+-4e+03
+  tau   9.5 | mean phi: theory  1.709e-01, V  2.536e-01+-1e+00, n  1.120e+05+-1e+05 | rms: theory 2.375e+02, V 2.347e+02+-2e+01, n 8.084e+06+-1e+06
+  tau  12.5 | mean phi: theory -4.771e-01, V -5.746e+01+-3e+01, n  3.014e+07+-1e+07 | rms: theory 2.700e+03, V 2.621e+03+-2e+02, n 1.951e+09+-4e+08
+  tau  15.5 | mean phi: theory  1.007e+00, V  4.809e+02+-1e+02, n -3.055e+09+-5e+09 | rms: theory 3.209e+04, V 3.029e+04+-2e+03, n 4.923e+11+-1e+11
+  tau  18.5 | mean phi: theory -1.509e+00, V -1.437e+03+-5e+03, n  1.930e+12+-1e+12 | rms: theory 3.924e+05, V 3.591e+05+-3e+04, n 1.120e+14+-3e+13
+  tau  21.5 | mean phi: theory  4.600e-01, V  7.567e+04+-2e+04, n -3.551e+14+-6e+14 | rms: theory 4.894e+06, V 4.465e+06+-3e+05, n 2.536e+16+-7e+15
+  tau  24.5 | mean phi: theory  7.375e+00, V -2.712e+06+-2e+06, n  3.755e+17+-2e+17 | rms: theory 6.194e+07, V 5.546e+07+-2e+06, n 5.375e+18+-7e+17
+L5 eps 1.0
+  tau   0.5 | mean phi: theory  3.942e-01, V  6.084e-01+-1e-02, n  6.801e-01+-1e-01 | rms: theory 5.664e-01, V 7.427e-01+-9e-03, n 3.493e+00+-4e-01
+  tau   3.5 | mean phi: theory  6.182e-03, V  4.545e-02+-4e-02, n  2.544e+01+-2e+01 | rms: theory 2.203e+00, V 2.257e+00+-2e-01, n 1.976e+03+-4e+02
+  tau   6.5 | mean phi: theory -1.754e-03, V -1.798e-01+-1e-01, n -3.129e+02+-1e+04 | rms: theory 1.727e+01, V 1.778e+01+-2e+00, n 1.317e+06+-2e+05
+  tau   9.5 | mean phi: theory -4.018e-05, V  1.190e+00+-1e+00, n  4.033e+06+-7e+06 | rms: theory 1.609e+02, V 1.619e+02+-1e+01, n 1.618e+09+-3e+08
+  tau  12.5 | mean phi: theory  1.117e-04, V  5.996e+00+-1e+01, n  1.664e+10+-1e+10 | rms: theory 1.619e+03, V 1.617e+03+-2e+02, n 2.809e+12+-1e+12
+  tau  15.5 | mean phi: theory -1.644e-05, V  2.399e+01+-2e+02, n -8.834e+13+-9e+13 | rms: theory 1.702e+04, V 1.683e+04+-2e+03, n 8.378e+15+-4e+15
+  tau  18.5 | mean phi: theory -9.897e-06, V -6.657e+02+-2e+03, n -1.171e+16+-3e+16 | rms: theory 1.841e+05, V 1.757e+05+-2e+04, n 4.087e+18+-2e+18
+  tau  21.5 | mean phi: theory  3.518e-06, V -8.849e+03+-9e+03, n  7.248e+19+-6e+19 | rms: theory 2.031e+06, V 1.922e+06+-2e+05, n 2.707e+21+-9e+20
+  tau  24.5 | mean phi: theory  7.799e-07, V -1.376e+06+-8e+05, n  4.702e+22+-8e+22 | rms: theory 2.274e+07, V 2.127e+07+-3e+06, n 2.142e+24+-8e+23
+L3 eps 0.3
+  tau   0.5 | mean phi: theory  2.496e-01, V  2.667e-01+-8e-04, n  2.664e-01+-5e-03 | rms: theory 2.493e-01, V 2.690e-01+-8e-04, n 3.115e-01+-2e-03
+  tau   3.5 | mean phi: theory -7.759e-02, V -7.900e-02+-5e-03, n -7.008e-02+-5e-03 | rms: theory 2.114e-01, V 2.073e-01+-4e-03, n 6.697e-01+-1e-02
+  tau   6.5 | mean phi: theory -2.869e-02, V -1.035e-02+-9e-03, n  4.788e-02+-4e-02 | rms: theory 5.486e-01, V 5.393e-01+-1e-02, n 3.426e+00+-9e-02
+  tau   9.5 | mean phi: theory  7.703e-02, V  7.866e-02+-2e-02, n  2.458e-01+-2e-01 | rms: theory 1.594e+00, V 1.548e+00+-3e-02, n 1.934e+01+-7e-01
+  tau  12.5 | mean phi: theory  1.014e-01, V  1.326e-01+-4e-02, n -1.564e+00+-2e+00 | rms: theory 5.007e+00, V 4.831e+00+-1e-01, n 1.190e+02+-5e+00
+  tau  15.5 | mean phi: theory -1.260e-01, V -1.460e-01+-2e-01, n -9.966e+00+-6e+00 | rms: theory 1.640e+01, V 1.598e+01+-4e-01, n 7.650e+02+-5e+01
+  tau  18.5 | mean phi: theory -3.909e-01, V -1.089e+00+-6e-01, n -4.835e+01+-7e+01 | rms: theory 5.520e+01, V 5.303e+01+-2e+00, n 4.973e+03+-3e+02
+  tau  21.5 | mean phi: theory  1.031e-01, V  2.387e+00+-6e+00, n  5.673e+02+-1e+03 | rms: theory 1.895e+02, V 1.791e+02+-4e+00, n 3.179e+04+-2e+03
+  tau  24.5 | mean phi: theory  1.441e+00, V -6.018e+00+-6e+00, n  1.041e+03+-1e+04 | rms: theory 6.598e+02, V 5.825e+02+-2e+01, n 2.133e+05+-9e+03
+L5 eps 0.3
+  tau   0.5 | mean phi: theory  2.460e-01, V  2.693e-01+-1e-03, n  2.696e-01+-7e-03 | rms: theory 2.465e-01, V 2.731e-01+-1e-03, n 3.491e-01+-6e-03
+  tau   3.5 | mean phi: theory -7.496e-03, V -1.045e-02+-4e-03, n  8.014e-03+-6e-03 | rms: theory 1.677e-01, V 1.655e-01+-5e-03, n 9.994e-01+-2e-02
+  tau   6.5 | mean phi: theory  2.023e-03, V  5.996e-03+-7e-03, n  1.534e-01+-5e-02 | rms: theory 3.769e-01, V 3.701e-01+-1e-02, n 5.941e+00+-2e-01
+  tau   9.5 | mean phi: theory  8.005e-04, V -3.053e-03+-3e-03, n  2.304e-01+-6e-01 | rms: theory 9.483e-01, V 9.322e-01+-3e-02, n 4.024e+01+-1e+00
+  tau  12.5 | mean phi: theory -2.634e-04, V  1.789e-02+-2e-02, n -3.389e+00+-2e+00 | rms: theory 2.564e+00, V 2.504e+00+-8e-02, n 2.967e+02+-1e+01
+  tau  15.5 | mean phi: theory -4.234e-05, V -2.292e-02+-4e-02, n  1.395e+01+-3e+01 | rms: theory 7.229e+00, V 7.086e+00+-2e-01, n 2.296e+03+-9e+01
+  tau  18.5 | mean phi: theory  3.512e-05, V -1.759e-01+-2e-01, n  1.943e+02+-4e+02 | rms: theory 2.095e+01, V 2.039e+01+-6e-01, n 1.837e+04+-6e+02
+  tau  21.5 | mean phi: theory -1.094e-05, V  1.342e+00+-3e+00, n  4.120e+03+-5e+03 | rms: theory 6.189e+01, V 5.920e+01+-2e+00, n 1.441e+05+-3e+03
+  tau  24.5 | mean phi: theory -3.552e-06, V -3.369e+00+-1e+01, n  8.748e+03+-8e+04 | rms: theory 1.855e+02, V 1.864e+02+-5e+00, n 1.156e+06+-4e+04
+L3 eps 0.1
+  tau   0.5 | mean phi: theory  9.431e-02, V  9.619e-02+-9e-05, n  9.604e-02+-6e-04 | rms: theory 9.393e-02, V 9.628e-02+-9e-05, n 9.794e-02+-3e-04
+  tau   3.5 | mean phi: theory  4.499e-02, V  4.287e-02+-1e-03, n  4.199e-02+-5e-03 | rms: theory 5.435e-02, V 5.280e-02+-1e-03, n 7.674e-02+-4e-03
+  tau   6.5 | mean phi: theory -2.194e-02, V -1.905e-02+-4e-04, n -1.832e-02+-4e-03 | rms: theory 6.228e-02, V 6.074e-02+-1e-03, n 1.024e-01+-3e-03
+  tau   9.5 | mean phi: theory -5.463e-03, V -9.063e-03+-2e-03, n -9.993e-03+-5e-03 | rms: theory 1.003e-01, V 9.850e-02+-2e-03, n 1.922e-01+-7e-03
+  tau  12.5 | mean phi: theory  3.554e-02, V  3.879e-02+-6e-03, n  4.135e-02+-1e-02 | rms: theory 1.739e-01, V 1.704e-01+-7e-03, n 3.780e-01+-2e-02
+  tau  15.5 | mean phi: theory -5.290e-02, V -4.950e-02+-8e-03, n -6.020e-02+-3e-03 | rms: theory 3.124e-01, V 3.081e-01+-1e-02, n 7.996e-01+-4e-02
+  tau  18.5 | mean phi: theory  1.943e-02, V  2.389e-02+-3e-02, n  9.476e-02+-3e-02 | rms: theory 5.711e-01, V 5.684e-01+-3e-02, n 1.679e+00+-1e-01
+  tau  21.5 | mean phi: theory  7.273e-02, V  1.335e-01+-6e-02, n  4.566e-01+-2e-01 | rms: theory 1.072e+00, V 1.066e+00+-6e-02, n 3.728e+00+-3e-01
+  tau  24.5 | mean phi: theory -1.925e-01, V -1.567e-01+-1e-01, n  4.007e-02+-3e-01 | rms: theory 2.040e+00, V 2.024e+00+-1e-01, n 7.957e+00+-6e-01
+L5 eps 0.1
+  tau   0.5 | mean phi: theory  9.713e-02, V  9.974e-02+-1e-04, n  9.957e-02+-9e-04 | rms: theory 9.662e-02, V 9.988e-02+-1e-04, n 1.030e-01+-3e-04
+  tau   3.5 | mean phi: theory  7.863e-03, V  1.119e-02+-6e-04, n  1.062e-02+-5e-03 | rms: theory 3.638e-02, V 3.664e-02+-5e-04, n 6.405e-02+-2e-03
+  tau   6.5 | mean phi: theory -1.093e-04, V -1.777e-05+-6e-04, n  1.586e-03+-2e-03 | rms: theory 3.951e-02, V 3.896e-02+-5e-04, n 8.968e-02+-2e-03
+  tau   9.5 | mean phi: theory -1.029e-03, V -1.389e-03+-6e-04, n  1.305e-03+-4e-03 | rms: theory 5.588e-02, V 5.472e-02+-5e-04, n 1.541e-01+-4e-03
+  tau  12.5 | mean phi: theory  3.275e-04, V -2.707e-05+-4e-04, n -2.817e-03+-1e-02 | rms: theory 8.306e-02, V 8.115e-02+-1e-03, n 2.855e-01+-9e-03
+  tau  15.5 | mean phi: theory  8.523e-05, V  1.931e-03+-2e-03, n  1.018e-02+-2e-02 | rms: theory 1.281e-01, V 1.245e-01+-2e-03, n 5.586e-01+-2e-02
+  tau  18.5 | mean phi: theory -9.446e-05, V  6.294e-04+-2e-03, n  2.608e-02+-3e-02 | rms: theory 2.021e-01, V 1.955e-01+-3e-03, n 1.112e+00+-4e-02
+  tau  21.5 | mean phi: theory  8.529e-06, V  7.652e-03+-3e-03, n  3.509e-02+-1e-01 | rms: theory 3.257e-01, V 3.143e-01+-5e-03, n 2.195e+00+-7e-02
+  tau  24.5 | mean phi: theory  1.707e-05, V  1.383e-03+-2e-02, n  1.892e-01+-3e-01 | rms: theory 5.318e-01, V 5.018e-01+-1e-02, n 4.504e+00+-2e-01
+L3 eps 0.03
+  tau   0.5 | mean phi: theory  2.945e-02, V  2.965e-02+-8e-06, n  2.963e-02+-6e-05 | rms: theory 2.939e-02, V 2.966e-02+-8e-06, n 2.969e-02+-5e-05
+  tau   3.5 | mean phi: theory -1.610e-02, V -1.684e-02+-3e-04, n -1.698e-02+-4e-04 | rms: theory 1.678e-02, V 1.771e-02+-3e-04, n 1.869e-02+-3e-04
+  tau   6.5 | mean phi: theory -9.148e-03, V -1.021e-02+-5e-04, n -1.070e-02+-9e-04 | rms: theory 1.209e-02, V 1.295e-02+-4e-04, n 1.459e-02+-5e-04
+  tau   9.5 | mean phi: theory -9.058e-03, V -9.247e-03+-6e-04, n -9.664e-03+-1e-03 | rms: theory 1.346e-02, V 1.365e-02+-4e-04, n 1.586e-02+-5e-04
+  tau  12.5 | mean phi: theory -8.870e-03, V -9.511e-03+-5e-04, n -9.529e-03+-1e-03 | rms: theory 1.649e-02, V 1.662e-02+-3e-04, n 1.944e-02+-5e-04
+  tau  15.5 | mean phi: theory -1.057e-02, V -1.063e-02+-6e-04, n -1.040e-02+-1e-03 | rms: theory 2.143e-02, V 2.101e-02+-4e-04, n 2.526e-02+-6e-04
+  tau  18.5 | mean phi: theory -1.292e-02, V -1.326e-02+-5e-04, n -1.361e-02+-1e-03 | rms: theory 2.840e-02, V 2.747e-02+-5e-04, n 3.396e-02+-7e-04
+  tau  21.5 | mean phi: theory -1.574e-02, V -1.852e-02+-1e-03, n -1.802e-02+-9e-04 | rms: theory 3.836e-02, V 3.780e-02+-7e-04, n 4.691e-02+-6e-04
+  tau  24.5 | mean phi: theory -2.102e-02, V -2.815e-02+-4e-03, n -2.795e-02+-6e-03 | rms: theory 5.279e-02, V 5.333e-02+-3e-03, n 6.670e-02+-3e-03
+L5 eps 0.03
+  tau   0.5 | mean phi: theory  3.076e-02, V  3.103e-02+-1e-05, n  3.100e-02+-8e-05 | rms: theory 3.068e-02, V 3.103e-02+-1e-05, n 3.111e-02+-7e-05
+  tau   3.5 | mean phi: theory -7.053e-03, V -8.555e-03+-4e-04, n -8.783e-03+-8e-04 | rms: theory 1.177e-02, V 1.289e-02+-2e-04, n 1.482e-02+-3e-04
+  tau   6.5 | mean phi: theory  8.401e-05, V -1.069e-04+-4e-04, n -1.751e-04+-6e-04 | rms: theory 5.050e-03, V 5.045e-03+-5e-05, n 6.815e-03+-1e-04
+  tau   9.5 | mean phi: theory -8.962e-05, V -2.878e-04+-4e-04, n -2.652e-04+-5e-04 | rms: theory 6.307e-03, V 6.320e-03+-6e-05, n 8.436e-03+-1e-04
+  tau  12.5 | mean phi: theory -4.232e-04, V -7.262e-04+-3e-04, n -6.773e-04+-7e-04 | rms: theory 7.194e-03, V 7.142e-03+-9e-05, n 9.813e-03+-2e-04
+  tau  15.5 | mean phi: theory -2.522e-04, V -5.469e-04+-3e-04, n -4.554e-04+-8e-04 | rms: theory 8.181e-03, V 8.160e-03+-7e-05, n 1.149e-02+-1e-04
+  tau  18.5 | mean phi: theory -6.126e-05, V -2.793e-04+-2e-04, n -3.371e-04+-7e-04 | rms: theory 9.447e-03, V 9.468e-03+-7e-05, n 1.397e-02+-3e-04
+  tau  21.5 | mean phi: theory -4.364e-06, V -3.581e-04+-2e-04, n -5.487e-04+-1e-03 | rms: theory 1.105e-02, V 1.091e-02+-9e-05, n 1.681e-02+-4e-04
+  tau  24.5 | mean phi: theory -5.603e-06, V  6.631e-05+-9e-04, n -1.600e-03+-1e-03 | rms: theory 1.306e-02, V 1.336e-02+-2e-04, n 2.058e-02+-7e-04
+L3 eps 0.01
+  tau   0.5 | mean phi: theory  9.939e-03, V  9.961e-03+-9e-07, n  9.959e-03+-7e-06 | rms: theory 9.929e-03, V 9.962e-03+-9e-07, n 9.961e-03+-6e-06
+  tau   3.5 | mean phi: theory -2.548e-03, V -2.276e-03+-3e-05, n -2.225e-03+-3e-04 | rms: theory 3.679e-03, V 3.335e-03+-2e-05, n 3.692e-03+-1e-04
+  tau   6.5 | mean phi: theory  5.320e-03, V  5.545e-03+-4e-05, n  5.601e-03+-2e-04 | rms: theory 5.467e-03, V 5.761e-03+-3e-05, n 5.948e-03+-2e-04
+  tau   9.5 | mean phi: theory  2.203e-03, V  1.980e-03+-6e-05, n  1.729e-03+-3e-04 | rms: theory 3.065e-03, V 2.801e-03+-3e-05, n 2.840e-03+-1e-04
+  tau  12.5 | mean phi: theory -3.234e-03, V -3.487e-03+-6e-05, n -3.682e-03+-2e-04 | rms: theory 3.771e-03, V 4.019e-03+-6e-05, n 4.317e-03+-2e-04
+  tau  15.5 | mean phi: theory -2.642e-03, V -2.366e-03+-2e-04, n -2.076e-03+-5e-04 | rms: theory 3.910e-03, V 3.664e-03+-2e-04, n 3.806e-03+-3e-04
+  tau  18.5 | mean phi: theory  3.310e-03, V  3.715e-03+-2e-04, n  4.250e-03+-4e-04 | rms: theory 4.465e-03, V 4.838e-03+-1e-04, n 5.474e-03+-3e-04
+  tau  21.5 | mean phi: theory  3.877e-03, V  3.632e-03+-1e-04, n  3.529e-03+-2e-04 | rms: theory 5.578e-03, V 5.317e-03+-1e-04, n 5.614e-03+-1e-04
+  tau  24.5 | mean phi: theory -3.826e-03, V -4.097e-03+-9e-04, n -4.680e-03+-1e-03 | rms: theory 6.004e-03, V 6.411e-03+-6e-04, n 7.392e-03+-1e-03
+L5 eps 0.01
+  tau   0.5 | mean phi: theory  1.042e-02, V  1.045e-02+-1e-06, n  1.045e-02+-1e-05 | rms: theory 1.041e-02, V 1.045e-02+-1e-06, n 1.045e-02+-9e-06
+  tau   3.5 | mean phi: theory -4.106e-03, V -3.878e-03+-4e-05, n -3.838e-03+-2e-04 | rms: theory 4.748e-03, V 4.420e-03+-3e-05, n 4.663e-03+-1e-04
+  tau   6.5 | mean phi: theory -5.140e-04, V -2.299e-04+-5e-05, n -1.623e-04+-2e-04 | rms: theory 2.038e-03, V 2.047e-03+-1e-05, n 2.359e-03+-6e-05
+  tau   9.5 | mean phi: theory  1.582e-04, V  1.269e-04+-1e-05, n  7.960e-05+-2e-04 | rms: theory 1.060e-03, V 1.037e-03+-9e-06, n 1.204e-03+-4e-05
+  tau  12.5 | mean phi: theory -1.882e-05, V  6.950e-06+-1e-05, n -8.444e-06+-1e-04 | rms: theory 1.187e-03, V 1.184e-03+-5e-06, n 1.345e-03+-2e-05
+  tau  15.5 | mean phi: theory  2.189e-05, V  6.828e-05+-2e-05, n  1.046e-04+-1e-04 | rms: theory 1.268e-03, V 1.268e-03+-1e-05, n 1.429e-03+-3e-05
+  tau  18.5 | mean phi: theory  1.364e-04, V  1.652e-04+-3e-05, n  2.562e-04+-7e-05 | rms: theory 1.336e-03, V 1.320e-03+-8e-06, n 1.498e-03+-4e-05
+  tau  21.5 | mean phi: theory  2.835e-05, V  5.024e-06+-5e-05, n  8.756e-05+-9e-05 | rms: theory 1.395e-03, V 1.398e-03+-1e-05, n 1.576e-03+-3e-05
+  tau  24.5 | mean phi: theory -2.102e-05, V  4.789e-05+-6e-05, n  5.685e-05+-1e-04 | rms: theory 1.466e-03, V 1.476e-03+-3e-05, n 1.686e-03+-3e-05

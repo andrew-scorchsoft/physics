@@ -1,0 +1,26 @@
+const a= -1.0  predicted rate per proper time 0.687121
+  V 5 mean 0.326875 E G^2 1.1784342 local rate (t^-1/2 removed) 
+  V 20 mean 0.0764869 E G^2 6.8116698 local rate (t^-1/2 removed) 0.664402
+  V 50 mean -0.150556 E G^2 66.936418 local rate (t^-1/2 removed) 0.684047
+  V 100 mean -0.167025 E G^2 963.30091 local rate (t^-1/2 removed) 0.685615
+  V 200 mean 0.10666 E G^2 45160.754 local rate (t^-1/2 removed) 0.686411
+  V 300 mean 0.103197 E G^2 893914.43 local rate (t^-1/2 removed) 0.686723
+const a= -0.5  predicted rate per proper time 0.248098
+  V 5 mean 0.155022 E G^2 0.070073149 local rate (t^-1/2 removed) 
+  V 20 mean -0.114422 E G^2 0.10112195 local rate (t^-1/2 removed) 0.225585
+  V 50 mean 0.122968 E G^2 0.19892322 local rate (t^-1/2 removed) 0.246409
+  V 100 mean -0.0752779 E G^2 0.45168511 local rate (t^-1/2 removed) 0.239817
+  V 200 mean -0.0835123 E G^2 1.5982605 local rate (t^-1/2 removed) 0.245307
+  V 300 mean -0.0114429 E G^2 4.3726275 local rate (t^-1/2 removed) 0.24646
+const a= 0.299999999999999988897769753748434595763683319091796875  predicted rate per proper time 1.55352
+  V 5 mean 0.949677 E G^2 1.0756209 local rate (t^-1/2 removed) 
+  V 20 mean 7.46764 E G^2 74.076084 local rate (t^-1/2 removed) 1.44793
+  V 50 mean 101.173 E G^2 14822.301 local rate (t^-1/2 removed) 1.504
+  V 100 mean 2093.63 E G^2 6874638.4 local rate (t^-1/2 removed) 1.52403
+  V 200 mean 163933.0 E G^2 4.6401443e+10 local rate (t^-1/2 removed) 1.53478
+  V 300 mean 4.809e+6 E G^2 4.2631588e+13 local rate (t^-1/2 removed) 1.5405
+sork2 1 mean G: [(2, '1.0782'), (5, '1.0319'), (10, '1.0134'), (20, '1.0048')]
+sork2 .3 mean G: [(2, '0.39353'), (5, '0.32962'), (10, '0.31778'), (20, '0.30758')]
+sork2 .1 mean G: [(2, '0.1671'), (5, '0.13749'), (10, '0.11637'), (20, '0.10782')]
+link -1 mean G: [(2, '0.23462'), (5, '-0.063036'), (10, '0.014141'), (20, '-0.013446')]
+expo -1 mean G: [(2, '0.29341'), (5, '0.0077995'), (10, '-0.10113'), (20, '0.044144')]

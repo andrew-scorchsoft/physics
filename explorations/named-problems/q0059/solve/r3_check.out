@@ -1,0 +1,55 @@
+beta/pi 0.360 R=3 n=50 ratio 1.3974 arg -0.1177   log|V|/n^2=0.0399 (limit 0.0551)
+beta/pi 0.360 R=3 n=51 ratio 0.8971 arg -1.1867   log|V|/n^2=0.0399 (limit 0.0551)
+beta/pi 0.360 R=3 n=52 ratio 0.4130 arg 0.9082   log|V|/n^2=0.0398 (limit 0.0551)
+beta/pi 0.360 R=3 n=53 ratio 1.4101 arg -0.1001   log|V|/n^2=0.0404 (limit 0.0551)
+beta/pi 0.360 R=3 n=200 ratio 1.4448 arg 0.1776   log|V|/n^2=0.0491 (limit 0.0551)
+beta/pi 0.360 R=3 n=201 ratio 0.7564 arg -0.8474   log|V|/n^2=0.0491 (limit 0.0551)
+beta/pi 0.360 R=3 n=1000 ratio 1.0254 arg 0.3015   log|V|/n^2=0.0534 (limit 0.0551)
+beta/pi 0.360 R=3 n=1001 ratio 1.2849 arg 0.0890   log|V|/n^2=0.0534 (limit 0.0551)
+beta/pi 0.360 R=3 n=1002 ratio 0.8159 arg -0.3165   log|V|/n^2=0.0534 (limit 0.0551)
+beta/pi 0.345 R=3 n=50 ratio 1.5572 arg -0.0602   log|V|/n^2=0.0421 (limit 0.0573)
+beta/pi 0.345 R=3 n=51 ratio 1.0807 arg -1.4149   log|V|/n^2=0.0421 (limit 0.0573)
+beta/pi 0.345 R=3 n=52 ratio 0.4847 arg 1.5078   log|V|/n^2=0.0420 (limit 0.0573)
+beta/pi 0.345 R=3 n=53 ratio 1.5677 arg -0.0425   log|V|/n^2=0.0426 (limit 0.0573)
+beta/pi 0.345 R=3 n=200 ratio 1.7464 arg 0.2467   log|V|/n^2=0.0512 (limit 0.0573)
+beta/pi 0.345 R=3 n=201 ratio 0.8840 arg -1.3298   log|V|/n^2=0.0512 (limit 0.0573)
+beta/pi 0.345 R=3 n=1000 ratio 1.2734 arg 0.5461   log|V|/n^2=0.0555 (limit 0.0573)
+beta/pi 0.345 R=3 n=1001 ratio 1.5392 arg 0.1325   log|V|/n^2=0.0555 (limit 0.0573)
+beta/pi 0.345 R=3 n=1002 ratio 0.8469 arg -0.9328   log|V|/n^2=0.0555 (limit 0.0573)
+beta/pi 0.630 R=3 n=50 ratio 1.3231 arg 0.1452   log|V|/n^2=0.0375 (limit 0.0527)
+beta/pi 0.630 R=3 n=51 ratio 0.8232 arg 1.0235   log|V|/n^2=0.0375 (limit 0.0527)
+beta/pi 0.630 R=3 n=52 ratio 0.4552 arg -0.5712   log|V|/n^2=0.0374 (limit 0.0527)
+beta/pi 0.630 R=3 n=53 ratio 1.3443 arg 0.1325   log|V|/n^2=0.0380 (limit 0.0527)
+beta/pi 0.630 R=3 n=200 ratio 1.3099 arg -0.1312   log|V|/n^2=0.0467 (limit 0.0527)
+beta/pi 0.630 R=3 n=201 ratio 0.7674 arg 0.6295   log|V|/n^2=0.0467 (limit 0.0527)
+beta/pi 0.630 R=3 n=1000 ratio 0.9661 arg -0.1909   log|V|/n^2=0.0509 (limit 0.0527)
+beta/pi 0.630 R=3 n=1001 ratio 1.1797 arg -0.0793   log|V|/n^2=0.0509 (limit 0.0527)
+beta/pi 0.630 R=3 n=1002 ratio 0.8782 arg 0.1586   log|V|/n^2=0.0509 (limit 0.0527)
+beta/pi 0.400 R=2 n=50 ratio 1.0828 arg 0.0375   log|V|/n^2=0.0383 (limit 0.0602)
+beta/pi 0.400 R=2 n=51 ratio 0.8008 arg 0.0010   log|V|/n^2=0.0384 (limit 0.0602)
+beta/pi 0.400 R=2 n=52 ratio 1.0752 arg 0.0393   log|V|/n^2=0.0388 (limit 0.0602)
+beta/pi 0.400 R=2 n=53 ratio 0.8050 arg -0.0033   log|V|/n^2=0.0389 (limit 0.0602)
+beta/pi 0.400 R=2 n=200 ratio 1.0163 arg 0.0019   log|V|/n^2=0.0512 (limit 0.0602)
+beta/pi 0.400 R=2 n=201 ratio 0.9844 arg -0.0001   log|V|/n^2=0.0513 (limit 0.0602)
+beta/pi 0.400 R=2 n=1000 ratio 1.0000 arg -0.0000   log|V|/n^2=0.0576 (limit 0.0602)
+beta/pi 0.400 R=2 n=1001 ratio 1.0000 arg -0.0000   log|V|/n^2=0.0576 (limit 0.0602)
+beta/pi 0.400 R=2 n=1002 ratio 1.0000 arg -0.0000   log|V|/n^2=0.0576 (limit 0.0602)
+large n
+beta/pi 0.360 n=1001 ratio-1 = 3.02e-01
+beta/pi 0.360 n=20000 ratio-1 = 2.27e-03
+beta/pi 0.360 n=20001 ratio-1 = 2.57e-03
+beta/pi 0.360 n=20002 ratio-1 = 2.20e-03
+beta/pi 0.360 n=100000 ratio-1 = 2.02e-06
+beta/pi 0.360 n=100001 ratio-1 = 1.92e-06
+beta/pi 0.345 n=1001 ratio-1 = 5.64e-01
+beta/pi 0.345 n=20000 ratio-1 = 1.56e-02
+beta/pi 0.345 n=20001 ratio-1 = 1.79e-02
+beta/pi 0.345 n=20002 ratio-1 = 1.46e-02
+beta/pi 0.345 n=100000 ratio-1 = 5.02e-05
+beta/pi 0.345 n=100001 ratio-1 = 4.96e-05
+beta/pi 0.630 n=1001 ratio-1 = 1.99e-01
+beta/pi 0.630 n=20000 ratio-1 = 6.88e-04
+beta/pi 0.630 n=20001 ratio-1 = 7.74e-04
+beta/pi 0.630 n=20002 ratio-1 = 6.84e-04
+beta/pi 0.630 n=100000 ratio-1 = 2.51e-07
+beta/pi 0.630 n=100001 ratio-1 = 5.49e-07

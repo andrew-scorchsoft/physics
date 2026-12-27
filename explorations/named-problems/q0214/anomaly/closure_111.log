@@ -1,0 +1,32 @@
+5d-111 0 {'-1': 'V2 H3', 'i': 'V4 H0', 'j': 'V4 H0', 'k': 'V4 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 3 {'-1': 'V2 H3', 'i': 'V4 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 4 {'-1': 'V2 H3', 'i': 'V0 H0', 'j': 'V4 H0', 'k': 'V0 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 7 {'-1': 'V2 H2', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest False | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 8 {'-1': 'V2 H3', 'i': 'V4 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 11 {'-1': 'V2 H1', 'i': 'V4 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 12 {'-1': 'V2 H3', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V4 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 15 {'-1': 'V2 H2', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest False | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 16 {'-1': 'V2 H3', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V4 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 19 {'-1': 'V2 H3', 'i': 'V0 H0', 'j': 'V4 H0', 'k': 'V0 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 20 {'-1': 'V2 H2', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest False | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 23 {'-1': 'V2 H1', 'i': 'V0 H0', 'j': 'V4 H0', 'k': 'V0 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 24 {'-1': 'V2 H2', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest False | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 27 {'-1': 'V2 H2', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest False | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 28 {'-1': 'V2 H1', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V4 H0'} -1 sector honest True | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}
+5d-111 31 {'-1': 'V2 H2', 'i': 'V0 H0', 'j': 'V0 H0', 'k': 'V0 H0'} -1 sector honest False | Q8_R closes: True torsion [2, 2, 2, 2, 2, 2, 2, 2] conn 0 c*(-1)_L translation ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+    R spin class {'i': ['0'], 'j': ['0'], 'k': ['0']} LR {'ii': ['0'], 'ij': ['0'], 'ik': ['0'], 'ji': ['0'], 'jj': ['0'], 'jk': ['0'], 'ki': ['0'], 'kj': ['0'], 'kk': ['0']}

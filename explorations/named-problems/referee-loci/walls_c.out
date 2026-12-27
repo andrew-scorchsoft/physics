@@ -1,0 +1,2 @@
+a order {64} pass 8 of 16 c on scalars (all choices) Counter({'{(1+0j): 2}': 16}) strict c for passing: {'M=1: True, translation [], l=-1 r=-1 S=-1'}
+b order {64} pass 8 of 16 c on scalars (all choices) Counter({'{(1-0j): 2}': 16}) strict c for passing: {'M=1: True, translation [], l=-1 r=-1 S=-1'}

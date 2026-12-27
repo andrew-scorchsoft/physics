@@ -1,0 +1,8 @@
+file lift 0 sign (1+0j)
+file lift 1 sign (1+0j)
+22 (-1-0j)
+28 (1+0j)
+29 (-1-0j)
+30 (-1-0j)
+31 (1+0j)
+from operators.py: +1 for lifts 0,2,8,10 (n_V=11) and 17,19,20,21; -1 for 22,23,25,27

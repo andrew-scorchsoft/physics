@@ -1,0 +1,10 @@
+m=1 gap 0 V=12  E D^m phi = -0.05448 +- 0.00733
+m=1 gap 1 V=15  E D^m phi = -0.04209 +- 0.00720
+m=1 gap 2 V=29  E D^m phi = 0.03474 +- 0.00677
+m=1 gap 3 V=66  E D^m phi = 0.14350 +- 0.00655
+m=1 gap 4 V=170  E D^m phi = 0.21948 +- 0.00636
+m=1 gap 5 V=451  E D^m phi = 0.25232 +- 0.01238
+
+real	3m20.001s
+user	3m19.718s
+sys	0m0.016s

@@ -8,6 +8,7 @@ What we'd expect to see if our results are right. We write these down before loo
 
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
+| [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -215,3 +216,15 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Any machine above 98 qubits with two-qubit errors near 1 in 1,000 and its parts measured alongside. The separate errors must be known to about 5%, as on H2.
 - **We'd be wrong if:** An unexplained loss above 0.0004 per qubit per layer, by more than 3 standard errors, that grows with the number of entangled qubits and isn't there when the same moves are made without entangling gates. That would be a reason to look hard for new faults first, then for a limit on quantum mechanics.
 - **Who else would predict it:** Ordinary quantum mechanics expects a pass, so a pass favours nobody new. Wolfram's group gives no number. Palmer (2510.02877) expects trouble only at 200 to 400 qubits.
+
+<a id="p15"></a>
+### P15 · In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01
+
+**🎯 Can be tested now** · written down 2026-12-27
+
+- **What we'd expect:** For Kaneko's six-layer kernel at a smearing of 0.01, the rms of single elements stops falling by a time of about 9.4 nonlocality lengths, and is rising by the edge of a region of about 25,000 nonlocal elements. The published run had 1,000 and saw only decay.
+- **Why:** Theorem A (R100) says the mean square must grow in the end, for a point start. The numbers are NUMERICAL, from the simplified theory that keeps only position noise. Noise in the counts should bring the growth earlier. It assumes the start on a thin layer behaves like a point start.
+- **Follows from:** [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](explorations/thousand-directions/territories/T04.md#t04-24)
+- **Where to look:** A simulation, not nature: about 2.5 million elements at a smearing of 0.01, averaged over several sprinklings. Use single-element rms, not a median over a tube, which hides the noise. In the real world we'd see nothing: the effect depends on the unknown nonlocality length, and on boosts far beyond any test.
+- **We'd be wrong if:** The single-element rms is still falling at the edge of a region of 50,000 nonlocal elements.
+- **Who else would predict it:** Anyone who takes the decay at weak noise as a real threshold expects it to keep falling.

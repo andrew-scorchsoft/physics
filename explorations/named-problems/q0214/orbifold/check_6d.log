@@ -1,0 +1,2 @@
+(0, 0, 0, 0) rel.anomaly order 1 (T,V,H,H-V+29T): {'Z2': (np.float64(9.0), np.float64(12.0), np.float64(24.0), np.float64(273.0)), 'Z4': (np.float64(9.0), np.float64(10.0), np.float64(22.0), np.float64(273.0)), 'Q8': (np.float64(9.0), np.float64(9.0), np.float64(21.0), np.float64(273.0))}
+(0, 0, 0, 0) rel.anomaly order 4 (T,V,H,H-V+29T): None

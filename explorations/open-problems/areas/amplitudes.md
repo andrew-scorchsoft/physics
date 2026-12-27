@@ -13,7 +13,7 @@
 - **In the authors' words:** "flat space, the most interesting case, is an important open question" [2612.37743](https://arxiv.org/abs/2612.37743) (2026), Introduction.
 - **What would settle it:** A finite, well-defined four-dimensional quantity obeying the same rules, with a numerical bound derived from it.
 - **Is it still open?** 2610.19149 gives a finite four-dimensional positivity bound for scalars with gravity by adding reflecting walls. It is a recent preprint, and it is not the nonperturbative graviton bound asked for. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05)
+- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05) (ruled out)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4.5, how sure are we that it's open? 3.5, suits ai agents 4, worth it even if we fall short 4.5. Our own four dimensions are where bounds matter most. The right finite quantity is unknown, though recent mirror tricks give partial routes.
 - **Later papers opened:** [2610.19149](https://arxiv.org/abs/2610.19149), [2612.37743](https://arxiv.org/abs/2612.37743)
 - **Note from the check:** Overlaps with Q0041.
@@ -178,7 +178,7 @@
 - **In the authors' words:** "the situation is not settled yet" ... "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the" [2405.08860](https://arxiv.org/abs/2405.08860) (2024), Positivity bounds.
 - **What would settle it:** A rigorous derivation of four-dimensional bounds that handles the graviton pole and the infrared logarithms.
 - **Is it still open?** 2610.19149 derives an infrared-finite positivity bound in 4D gravity for scalars by adding reflecting walls. 2501.17949 shows how graviton loops weaken bounds. We found no rigorous wall-free bounds for photons and gravitons in four dimensions. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05)
+- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05) (ruled out)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 4. Infrared divergences in four dimensions are the known obstacle, and strong groups are advancing. Affects most gravity bounds.
 - **Later papers opened:** [2610.19149](https://arxiv.org/abs/2610.19149), [2501.17949](https://arxiv.org/abs/2501.17949)
 - **Note from the check:** Overlaps with Q0151.

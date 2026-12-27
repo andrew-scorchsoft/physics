@@ -1143,6 +1143,8 @@ latest = []
 scores = [3, 3, 4, 3, 3, 3, 2]
 scorers = 1
 score_note = "First calculation: list states of the free Carrollian theory by symmetry labels and look for ones no local operator makes."
+status = "dropped"
+outcome = "Screened by another session. As worded the answer looks like no, and most of that was published in autumn 2026. A small question is left over. [Full account](../../named-problems/README.md)"
 
 [[problem]]
 id = "Q0390"

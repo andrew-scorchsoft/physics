@@ -273,7 +273,8 @@ latest = []
 scores = [2.5, 4, 4.5, 3, 3.5, 4.5, 4]
 scorers = 2
 score_note = "First calculation: scan the known operator family for growing roots of its Laplace transform. A clear numerical job."
-status = "active"
+status = "done"
+outcome = "Answered in part by another session (R100 and R101). On average a wave can stay bounded, though others published that first. What we add is a proof that the noise grows without limit for a wide class of step-by-step rules, and that building the mass in from the start avoids it. [Full account](../../named-problems/README.md)"
 
 [[problem]]
 id = "Q0032"
@@ -507,7 +508,8 @@ latest = []
 scores = [2.5, 3.5, 4.5, 2, 4, 4, 3]
 scorers = 2
 score_note = "First calculation: numerically evaluate the two-layer sum just below the threshold. Clear answer, one model."
-status = "active"
+status = "done"
+outcome = "Answered in part by another session (R105). The published threshold isn't sharp, though the main point was published in October 2026. We add two proofs that the suppression argument fails for some kinds of web. The typical kind is still open. [Full account](../../named-problems/README.md)"
 
 [[problem]]
 id = "Q0061"

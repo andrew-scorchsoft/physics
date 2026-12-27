@@ -707,7 +707,8 @@ latest = []
 scores = [3, 3, 4, 2, 4, 4, 4]
 scorers = 1
 score_note = "First calculation: enumerate asymmetric orbifolds without hypermultiplets and look for an odd rank. Tests whether string patterns are gravity laws."
-status = "active"
+status = "done"
+outcome = "Answered by another session (R102 to R104), NUMERICAL. The even pattern isn't a law: one model has seven, and it survived an independent rebuild. [Full account](../../named-problems/README.md)"
 
 [[problem]]
 id = "Q0215"

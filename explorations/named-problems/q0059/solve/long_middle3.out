@@ -1,0 +1,3 @@
+m=3 beta/pi 0.36 full b=6,12,24: 25.7 53.2 95.3 | link action 18.0 28.3 52.8 | link slope 2.040 predicted 2.093 published -1.391
+m=3 beta/pi 0.40 full b=6,12,24: 24.0 44.7 85.3 | link action 14.0 22.7 44.2 | link slope 1.791 predicted 1.662 published -4.165
+m=3 beta/pi 0.45 full b=6,12,24: 26.5 51.1 93.1 | link action 10.1 17.0 42.3 | link slope 2.106 predicted 1.198 published -10.058

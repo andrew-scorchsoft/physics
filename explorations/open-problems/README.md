@@ -49,6 +49,6 @@ Andrew suggested this one. Some problems share a root, so one result could settl
 - **Checks.** One agent proposes the links. A different one tries to cut each link, and only what survives is listed. Links are easy to imagine, so expect many to go.
 - **It's kept apart from the main score,** so a problem can't rise just because someone imagined links to it.
 
-Two agents proposed 34 between them, which came to 29 after merging. Two others tried to break them, and 15 survived.
+Two agents proposed 34 between them, which came to 29 after merging. Two others tried to break them, and 15 survived. When we opened more papers before choosing work, three of those 15 fell too. They stay on [the page](DOMINOES.md), marked as ruled out. Links that hold up don't show that the work is new, so every domino needs its own search.
 
 We wrote these rules on 26 December 2026, before any problem was scored, and changed one afterwards. Reach first used each problem's whole score, which includes how easy it is to work on. That put easy but minor work at the top, so it now uses payoff alone.

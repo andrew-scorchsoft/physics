@@ -1,0 +1,9 @@
+order 12 untwisted (n_V,n_H)= (2, 0) published n_V 2
+order 12 untwisted (n_V,n_H)= (4, 0) published n_V 4
+order 6 untwisted (n_V,n_H)= (6, 0) published n_V 6
+order 4 untwisted (n_V,n_H)= (8, 0) published n_V 8
+order 2 untwisted (n_V,n_H)= (14, 0) published n_V 14
+Z2 shift 0 twisted n_H=6.000 n_V=8.000
+Z4 shift 0 twisted n_H=4.000 n_V=12.000
+Z2 shift 1 twisted n_H=0.000 n_V=0.000
+Z4 shift 1 twisted n_H=0.000 n_V=0.000

@@ -50,7 +50,7 @@
 - **In the authors' words:** "give a positive semidefinite kernel on the joint space of modes and polarizations on both physical cuts" ... "We leave this construction to future work" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Conclusion.
 - **What would settle it:** A finite inequality for the photon self-interaction strengths with gravity, using positive test functions for all polarisations.
 - **Is it still open?** 2203.08164 bounds photon strengths with gravity, but in four dimensions the limit depends on an infrared cut-off. No finite version with all polarisations was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05)
+- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05) (ruled out)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 2.5, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: solve a linear programme for photon polarisation sum rules with gravity included. Finite and well posed.
 - **Later papers opened:** [2203.08164](https://arxiv.org/abs/2203.08164), [2603.15755](https://arxiv.org/abs/2603.15755), [2611.17408](https://arxiv.org/abs/2611.17408), [2404.07254](https://arxiv.org/abs/2404.07254), [2610.19149](https://arxiv.org/abs/2610.19149)
 - **Note from the check:** Same source as Q0436, which needs a similar tool..
@@ -107,13 +107,14 @@
 <a id="q0031"></a>
 ### Q0031 · Can waves on a discrete spacetime evolve without blowing up?
 
-**72 out of 100 · rank 24 · Partly solved · Active**
+**72 out of 100 · rank 24 · Partly solved · Done**
 
 - **The question:** In causal set theory spacetime is a random web of points linked by cause and effect. Known wave equations on it give the right smooth limit, but in four dimensions there are signs that waves grow out of control. Does any version have both the right limit and stable waves?
 - **In the authors' words:** "An infinite family of non-local d'Alembertians has been constructed by and shown to give the right continuum limit" ... "It is still an open question whether there is a subfamily of these operators that lead to a stable evolution" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), The d'Alembertian  for a scalar field.
 - **What would settle it:** Finding a causal set wave operator in four dimensions with no growing modes, or proving that every one in the known family has them.
 - **Is it still open?** On average yes: there is a stable example. On single random sets of points the waves still grow in every case tested, because of the randomness. One AI referee checked both. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4. First calculation: scan the known operator family for growing roots of its Laplace transform. A clear numerical job.
+- **What happened:** Answered in part by another session (R100 and R101). On average a wave can stay bounded, though others published that first. What we add is a proof that the noise grows without limit for a wide class of step-by-step rules, and that building the mass in from the start avoids it. [Full account](../../named-problems/README.md)
 
 <a id="q0919"></a>
 ### Q0919 · Can quantum gravity exist without making the Higgs particle enormously heavy?
@@ -238,7 +239,7 @@
 - **In the authors' words:** "Whether they can isolate a finite set of Wilson coefficients as in flat-space CSDRs remains open" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Low-energy amplitude and EFT bounds.
 - **What would settle it:** A choice of test functions that keeps positivity and isolates a few strengths, or a proof that no such choice exists.
 - **Is it still open?** Searched the papers citing the source and other finite-gravity bounds. 2611.14595 and 2611.03510 use or extend the area but do not isolate single strengths. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05)
+- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05) (ruled out)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4.5, worth it even if we fall short 3.5. First calculation: a linear programme over test functions for the wall sum rules. Would sharpen four-dimensional gravity bounds.
 - **Later papers opened:** [2610.19149](https://arxiv.org/abs/2610.19149), [2611.14595](https://arxiv.org/abs/2611.14595), [2611.03510](https://arxiv.org/abs/2611.03510)
 - **Note from the check:** Same source as Q0437, which needs a similar tool..
@@ -387,7 +388,7 @@
 <a id="q0059"></a>
 ### Q0059 · How coarse must discrete spacetime be to suppress non-spacetime webs?
 
-**66 out of 100 · rank 146 · Partly solved · Active**
+**66 out of 100 · rank 146 · Partly solved · Done**
 
 - **The question:** Most webs of cause and effect look nothing like spacetime. In causal set theory, quantum interference has been shown to suppress a large class of them, if the basic length is above about 1.1 times the Planck length. Is that the true threshold, or does the suppression also work below it?
 - **In the authors' words:** "We do not know whether these limits are sharp" ... "so two-layer causal sets are suppressed by a factor of order" [2405.14059](https://arxiv.org/abs/2405.14059) (2024), Suppression of ``bad'' causal sets.
@@ -395,6 +396,7 @@
 - **Is it still open?** The published threshold isn't sharp, and rare webs can carry the sum (10.5281/zenodo.23128024, October 2026). The typical case is open. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
 - **Also named in:** [1902.00391](https://arxiv.org/abs/1902.00391)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 3.5, clear finish line 4.5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: numerically evaluate the two-layer sum just below the threshold. Clear answer, one model.
+- **What happened:** Answered in part by another session (R105). The published threshold isn't sharp, though the main point was published in October 2026. We add two proofs that the suppression argument fails for some kinds of web. The typical kind is still open. [Full account](../../named-problems/README.md)
 
 <a id="q0960"></a>
 ### Q0960 · Can counting triples of points at a horizon give black hole entropy?

@@ -165,7 +165,7 @@
 - **In the authors' words:** "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), Discussion.
 - **What would settle it:** A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities.
 - **Is it still open?** 1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4550 the protected list. We found no complete table including unprotected vibrations. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 4.5, worth it even if we fall short 4. First calculation: numerically solve the coupled vibration equations on one Y(p,q) space. Useful, but stays inside one model family.
 - **Later papers opened:** [1201.5394](https://arxiv.org/abs/1201.5394), [1311.4550](https://arxiv.org/abs/1311.4550)
 - **Note from the check:** Both partial answers are older than the source.
@@ -413,13 +413,14 @@
 <a id="q0389"></a>
 ### Q0389 · Can every particle state be made by acting at one point on spacetime's edge?
 
-**61 out of 100 · rank 347 · Partly solved · Not started**
+**61 out of 100 · rank 347 · Partly solved · Dropped**
 
 - **The question:** In ordinary conformal theories every quantum state corresponds to an operator placed at a point, which makes them very solvable. A proposed theory living at the light-like edge of flat space lacks a proof of this. Does the correspondence hold there?
 - **In the authors' words:** "Here we do not claim that any state can be represented by a local operator insertion on" ... "Proving or disproving this constitutes an open problem of prime importance" [2311.09869](https://arxiv.org/abs/2311.09869) (2023), Carrollian conformal Ward identities.
 - **What would settle it:** A proof for the theory of massless particles at the edge of flat space, or a state that no local operator can create.
 - **Is it still open?** The answer looks like no: single points on the edge of flat space can't make two particles flying apart. Most of this was published in autumn 2026. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 2. First calculation: list states of the free Carrollian theory by symmetry labels and look for ones no local operator makes.
+- **What happened:** Screened by another session. As worded the answer looks like no, and most of that was published in autumn 2026. A small question is left over. [Full account](../../named-problems/README.md)
 
 <a id="q0492"></a>
 ### Q0492 · Is gravity still the square of gluon physics in a curved box?

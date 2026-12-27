@@ -1,0 +1,15 @@
+mode 0 beta/pi 0.36 c=2 s=6  max|H|/|h|^c=1.0000  |h(s)|=30.66  W/theorem at a=5,20,60: 2.401 1.194 0.9988
+mode 0 beta/pi 0.36 c=2 s=12  max|H|/|h|^c=1.0000  |h(s)|=239.42  W/theorem at a=5,20,60: 0.413 2.558 1.5170
+mode 0 beta/pi 0.36 c=2 s=18  max|H|/|h|^c=1.0000  |h(s)|=787.59  W/theorem at a=5,20,60: 0.003 3.620 overflow
+mode 0 beta/pi 0.36 c=3 s=6  max|H|/|h|^c=1.0000  |h(s)|=30.66  W/theorem at a=5,20,60: 47.575 1.611 0.9964
+mode 0 beta/pi 0.40 c=2 s=6  max|H|/|h|^c=1.0113  |h(s)|=19.76  W/theorem at a=5,20,60: 2.773 1.878 1.2127
+mode 0 beta/pi 0.40 c=2 s=12  max|H|/|h|^c=1.0000  |h(s)|=193.43  W/theorem at a=5,20,60: 0.749 2.265 1.3655
+mode 0 beta/pi 0.40 c=2 s=18  max|H|/|h|^c=1.0000  |h(s)|=776.13  W/theorem at a=5,20,60: 0.019 2.871 overflow
+mode 0 beta/pi 0.40 c=3 s=6  max|H|/|h|^c=1.3630  |h(s)|=19.76  W/theorem at a=5,20,60: 36.364 4.527 878024.6294
+mode 0 beta/pi 0.44 c=2 s=6  max|H|/|h|^c=1.0000  |h(s)|=38.47  W/theorem at a=5,20,60: 1.965 1.102 1.0003
+mode 0 beta/pi 0.44 c=2 s=12  max|H|/|h|^c=1.0000  |h(s)|=432.17  W/theorem at a=5,20,60: 0.651 2.292 overflow
+mode 0 beta/pi 0.44 c=2 s=18  max|H|/|h|^c=1.0000  |h(s)|=1611.46  W/theorem at a=5,20,60: 0.006 2.833 overflow
+mode 0 beta/pi 0.44 c=3 s=6  max|H|/|h|^c=1.0000  |h(s)|=38.47  W/theorem at a=5,20,60: 25.425 1.311 1.0010
+mode 0 beta/pi 0.48 c=2 s=6  max|H|/|h|^c=1.0000  |h(s)|=26.24  W/theorem at a=5,20,60: 2.126 1.116 1.0001
+mode 0 beta/pi 0.48 c=2 s=12  max|H|/|h|^c=1.0000  |h(s)|=244.02  W/theorem at a=5,20,60: 0.381 2.401 1.4685
+mode 0 beta/pi 0.48 c=2 s=18  max|H|/|h|^c=1.0000  |h(s)|=855.35  W/theorem at a=5,20,60: 0.001 2.801 overflow

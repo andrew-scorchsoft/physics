@@ -1,0 +1,8 @@
+closure, lattice Z^4 x 2Z, phi and chi are homomorphisms: OK (all 64 products)
+every element with non-trivial holonomy acts without fixed points; orientable: OK
+S=(phi, chi phi) covers the holonomy: spin structure OK
+dim of parallel sections of S x rho = 1.0
+eps=0: dim(invariant space)=243, #|ev|<1e-9: 1, next |ev| 3.1416 3.1416, spectrum symmetric: True
+eps=0.05: dim(invariant space)=243, #|ev|<1e-9: 1, next |ev| 3.1220 3.1220, spectrum symmetric: True
+eps=0.3: dim(invariant space)=243, #|ev|<1e-9: 1, next |ev| 2.6667 2.6667, spectrum symmetric: True
+eps=1.0: dim(invariant space)=243, #|ev|<1e-9: 1, next |ev| 0.6306 0.6306, spectrum symmetric: True
