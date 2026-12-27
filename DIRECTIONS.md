@@ -16,7 +16,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D80 · When does a transverse quadrupole move the wave threshold?](#d80)
 
 ## All candidates
 
@@ -79,7 +78,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Done | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
 | Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
-| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Next | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Active | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
 
 ## How scoring works
 
@@ -990,7 +989,7 @@ For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a gr
 <a id="d80"></a>
 ### D80 · When does a transverse quadrupole move the wave threshold?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
 
