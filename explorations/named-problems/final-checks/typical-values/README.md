@@ -133,9 +133,15 @@ $$
 
 The empty sample gives zero once the endpoint leaves the source. Conditional on a nonempty sample the limit is zero. We claim no uniform rate after averaging over arbitrarily small source strengths.
 
+## Checks
+
+An AI agent given only the problem independently found a thinning construction. A second agent tested the geometry and the possibility of cancellations with several sources. A fresh reader checked the written proof, including the covariance and conditioning steps. The only subsequent clarification to the conclusion concerns the empty-source exception along geometric sequences.
+
+[check_switches.py](check_switches.py) tests the deterministic identity (4) with exact rational arithmetic. Run it with Python 3. It checks all 64 states of two separated triples for each of four first nonzero layers and two signed source strengths. Forward substitution and direct enumeration agree in all 512 cases. This is a check on the local algebra. It does not simulate the asymptotic probability or establish the theorem.
+
 ## Scope and open questions
 
-- The divergence is in probability at late observation times. It makes no assertion of eventual growth at every time on a given realisation. Along geometric sequences, summability in (1) does imply almost sure escape of every fixed bounded interval by Borel–Cantelli.
+- The divergence is in probability at late observation times. It makes no assertion of eventual growth at every time on a given realisation. For a point source or conditional on a nonempty active sample, along geometric sequences summability in (1) does imply almost sure escape of every fixed bounded interval by Borel–Cantelli.
 - Does the typical magnitude have a positive exponential rate? The argument allows polynomial growth. It gives no useful onset time, especially as smearing changes.
 - Can the proof handle slowly decaying count weights, changing density, or a measured field averaged over a tube? Which parts survive on curved backgrounds?
 - There is no direct observational prediction here. A finite simulation with declining amplitudes cannot refute this asymptotic claim. A fixed admissible kernel retaining a positive bounded-interval probability along an unbounded sequence of times would refute it.

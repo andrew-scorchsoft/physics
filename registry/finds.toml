@@ -828,3 +828,23 @@ why = "The deciding step was published in 2010 (arXiv:1009.0743), and the rest i
 [[skip]]
 result = "R50"
 why = "Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best."
+
+[[write]]
+title = "How often can a field on a random spacetime stay small?"
+finds = ["N65"]
+why = "This answers the typical-value question left open by Gravity 13 for a class that includes the smeared operators in four dimensions."
+needs = "Ask for specialist review of the four-edge argument and make the scope of the count-weight hypothesis clear before incorporating it into a versioned paper."
+
+[[find]]
+id = "N65"
+title = "With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3."
+use = "Researchers simulating causal-set waves can distinguish a typical instability from rare events that inflate a variance."
+size = "useful"
+results = ["R123"]
+closest = "Gravity 13 established a variance bound. Section 7 of its independent check proposed divergence in probability. Kaneko (Zenodo 23091783, open problem 4) studied finite windows with a different signal and initial layer."
+ours = "An independent proof with an interval-probability bound and an exact limiting probability for compact sources. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. Separate searches of arXiv, GitHub, indexed Zenodo records and the web for typical growth, random waves and concentration bounds. The closest articles and limitations are listed in the working note. No exhaustive priority claim."
+paper = "worth writing"
+paper_note = "Separate follow-up to G13 pending specialist review."
+tell = "Relevant to Kaneko’s open problem 4, with different observables. No additional outreach."

@@ -46,6 +46,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N26](#n26) | A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -90,6 +91,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
+| **How often can a field on a random spacetime stay small?** | [N65](#n65) | This answers the typical-value question left open by Gravity 13 for a class that includes the smeared operators in four dimensions. | Ask for specialist review of the four-edge argument and make the scope of the count-weight hypothesis clear before incorporating it into a versioned paper. |
 
 ## Details
 
@@ -102,7 +104,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
 - **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value.
 - **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations.
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 addresses typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Paper:** It's the paper's main theorem.
 - **Who might want to know:** Kaneko, who asked for the reason behind the growth. A short email is drafted for Andrew to decide on.
 - **The full record:** [R100](RESULTS.md#r100)
@@ -804,6 +806,20 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
 - **Paper:** It's one short example, and the author no longer needs the condition.
 - **The full record:** [R106](RESULTS.md#r106)
+
+<a id="n65"></a>
+### N65 · With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers simulating causal-set waves can distinguish a typical instability from rare events that inflate a variance.
+- **Closest earlier work:** Gravity 13 established a variance bound. Section 7 of its independent check proposed divergence in probability. Kaneko (Zenodo 23091783, open problem 4) studied finite windows with a different signal and initial layer.
+- **What we add:** An independent proof with an interval-probability bound and an exact limiting probability for compact sources. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. Separate searches of arXiv, GitHub, indexed Zenodo records and the web for typical growth, random waves and concentration bounds. The closest articles and limitations are listed in the working note. No exhaustive priority claim.
+- **Weak point:** The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration.
+- **Paper:** Separate follow-up to G13 pending specialist review.
+- **Who might want to know:** Relevant to Kaneko’s open problem 4, with different observables. No additional outreach.
+- **The full record:** [R123](RESULTS.md#r123)
 
 ## What we left out, and why
 

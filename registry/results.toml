@@ -855,7 +855,7 @@ status = "proved"
 checked = "read"
 claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength."
 why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way."
-weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
+weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 addresses typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
 
 [[result]]
 id = "R101"
@@ -909,3 +909,12 @@ checked = "author"
 claim = "In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density."
 why = "Add evenly spaced points along one straight path to a random sprinkling. Few enough land in any region to pass the counting rule, but the longest chain follows them. A referee repaired the first version."
 weak = "Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly."
+
+[[result]]
+id = "R123"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point."
+why = "Thin independent groups of points with fair coins. With many separated groups the effect of changing three points together survives any signs of the weights. A fresh reader checked the proof. Two exact calculations also agree on 512 finite configurations."
+weak = "The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration."

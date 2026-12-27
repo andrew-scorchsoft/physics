@@ -41,6 +41,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
+| Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 
 ## How scoring works
 
@@ -520,6 +521,22 @@ If spacetime is one fixed random web of points, does a wave held in a well alway
 - **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density.
 - **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d38"></a>
+### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
+
+**Not scored yet · Done**
+
+Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation.
+
+- **Why it matters:** A model with a good mean and growing variance could still work for most observers if a few exceptional samples carried all the noise.
+- **First step:** Audit the law after adding points and the independence after conditioning. Try to bound the probability in any fixed interval.
+- **What would kill it:** A nonzero smeared kernel leaving positive probability in a fixed bounded range along an unbounded sequence of times, or a failure of the conditioning argument.
+- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. The typical exponential rate remains open.
+- **Grows from:** [R100](RESULTS.md#r100), [G13](PAPERS.md#g13)
+- **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
+- **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction
 
