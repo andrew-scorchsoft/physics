@@ -1,17 +1,31 @@
 # Can falling into a black hole look like cosmic expansion?
 
-**D60 and D63 · Research notes, 27 December 2026 · Classical gravity, with a separate discussion of evaporation**
+**D60, D63, D70, D74 and D75 · 27 December 2026 · Classical gravity and an ideal quantum probe**
 
 Suppose two people falling through a black hole exchange light signals. Could their clocks, the redshift and even how large they appear to each other tell exactly the same story as two people moving apart in an expanding universe?
 
-**Yes, with one important restriction.** In a model built for this question we can reproduce any chosen finite experiment along a single radial line in a universe expanding at a constant fractional rate. Both observers can already be inside the hole. A third clock placed just to one side reveals the difference. In the expanding universe the sideways separation grows too. In our black hole it shrinks.
+**Yes, with one important restriction.** In a model built for this question we can reproduce any chosen finite experiment along a single radial line in a universe expanding at a constant fractional rate. Both observers can already be inside the hole. In that first construction a third clock placed just to one side reveals the difference. In the expanding universe the sideways separation grows too. In our black hole it shrinks.
 
 [Read the construction](radial.md) · [Check the converse](rigidity.md) · [Follow the fading clock](redshift.md)
 
 > [!IMPORTANT]
-> The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. We now have explicit matter models and some linear estimates. Formation by collapse and nonlinear stability remain open. No specialist has checked this work.
+> The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. The work includes explicit matter models, linear estimates and a nonlinear interior collision. Formation by collapse and nonlinear stability remain open. No specialist has checked this work.
 
-## The two experiments
+## Which observations can distinguish the two stories?
+
+There are two ways to get the same readings. We can describe expansion in different units, with shorter atomic rulers and shorter clock periods in a static description. If every physical law transforms consistently, **all dimensionless measurements agree**. Alternatively, two physically different geometries can fool a particular set of instruments. In that case we can ask which extra measurement breaks the tie.
+
+| Experiment | What can agree | A test that can separate the cases |
+| --- | --- | --- |
+| [A trapped laboratory and an expanding universe](equivalence.md) | Radial clocks, light focusing in both directions, the reduced spherical wave equation and all tides measured by radial observers | Give the observer a sideways velocity. In the examples with different angular curvature, the observer measures a different transverse tide. |
+| [Two scalar pulses with their own gravity](collision.md) | Change the sign of one pulse. The limiting spherical mass increase and sideways focusing stay the same. | Measure [radial relative velocity](tides.md). One choice stretches the laboratory and the other squeezes it. |
+| [A quantum detector in those two pulse histories](quantum.md) | Every joint probability for the three bare oscillator energies agrees in the impulse limit. | Measure a mixture of radial position and momentum across repeated preparations. At one setting the variance is 0.5 or 2.5 in the same dimensionless units. |
+
+The stronger radial experiment puts a sharp condition on the **final width** of a laboratory with fixed comoving ends. It must be less than $2c/H$ for exponential expansion at rate $H$. We can extend the duration by starting with a smaller laboratory. Neither this width nor the factor of three below limits how fast the Universe can expand. [Expansion and binding](expansion.md) compares galaxies, atoms and black-hole horizons.
+
+A second horizon can change the causal role of the radius again in some exact solutions. This leaves one local time direction throughout. A regular horizon can also mark the beginning of a cosmological clock. The [reversal test](reversal.md) asks for something more demanding. If the spheres encountered by one ray repeatedly shrink and grow, how much defocusing did that require?
+
+## The original radial experiment
 
 Set the expansion rate to one in the chosen time units. The receiver and emitter have fixed radial labels 1.2 and 1.8. The emitter sends light at time zero. In both geometries it arrives at about 0.9163. The receiver measures 40% of the emitted frequency and an angular diameter distance of 0.6. The [numerical check](radial_check.py) obtains these by intersecting worldlines in a separate coordinate system.
 
@@ -37,7 +51,7 @@ The distinction matters. A large change in which static observers are possible c
 | [Nonlinear magnetic field](matter.md) | With $\Lambda/H^2>1$, one can choose a single causal law admitting arbitrarily long finite radial experiments. [Two radiative sectors](perturbations.md) pass a static mode test and an interior decay test for one such law. | At zero vacuum energy, expansion by a factor of three is the sharp supremum for the chosen clocks in the original quadratic geometry. The positive-vacuum example has different asymptotics. The mode tests use [a separate dipole derivation](dipole.md). |
 | [Angular fields and one more scalar](hedgehog.md) | One fixed action works for arbitrarily long radial experiments with a flat asymptotic end and one simple horizon. Its radial patch uses a different integration constant. | [Two incoming pulses](incoming.md) can produce an arbitrarily large invariant gradient across the family in linear theory. Incoming energy stays bounded but the delay grows. The action degenerates in the limit of zero angular gradient. |
 
-For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The nonlinear change of the geometry could intervene before the predicted amplification occurs.
+For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The [nonlinear experiment](collision.md) starts with both pulses already inside. It gives a range in which the peak curvature becomes arbitrarily large across the family while the mass change and accumulated relative speed both tend to zero. Increasing the amplitude reaches a second regime with a finite kick. Even a [small change to the intervening mass](timing.md) can stop the original signals meeting. Whether one exterior can prepare the required conditions is open.
 
 ## What changes when information enters?
 
@@ -73,8 +87,8 @@ done
 
 [Prior work](PRIOR.md) · [Failed interpretations](DEAD-ENDS.md) · [What was checked](LOG.md) · [D60 in the register](../../DIRECTIONS.md#d60) · [D63 in the register](../../DIRECTIONS.md#d63)
 
-The most useful next tests are to realise the geometry in a physical matter theory and to bound what survives finite precision in the optical data. The central contribution, if it withstands scrutiny, is a limit on what one direction of observation can establish about spacetime.
-
 ## What remains open
 
-The most direct next test is to let the pulses change the mass and the geometry while they travel. Can the pulses still meet with large invariant gradients before that change cuts off the amplification? Separately, the magnetic calculation needs control of the tidal forces reconstructed from the radiative variables. Neither question follows from a clock match alone.
+* **D76.** Send only the first pulse from outside. Does it leave enough mass between the signals to cut off the long delay needed for the collision? The [timing test](timing.md) gives a weighted flux criterion for that calculation.
+* **D64.** The [finite-error inequality](equivalence.md) allows imperfect optical and wave measurements but assumes an exact radial metric. Can noisy clock data supply that metric accurately enough?
+* Can a detector with spatial extent and finite bandwidth retain the [phase distinction](quantum.md)? In the magnetic model, can we control tidal forces reconstructed from the radiative variables?
