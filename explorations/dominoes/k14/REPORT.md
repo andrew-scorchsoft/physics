@@ -44,7 +44,7 @@ Opened in TeX unless marked.
 **From the splitting functions (PROVED, short; the result is KNOWN).** With λ_i = (1, z_i), every non-zero holomorphic splitting is [12]/⟨12⟩ up to one constant, and λ̃ just adds. It is the same for ++→+ and +−→−. There is no holomorphic −−→anything, and no holomorphic +−→+. So:
 
 - **+++ and every ordering of ++−:** each ordered double residue is a product of brackets times the same amplitude A(1+2+3, …). The sum is
-  `[12]([13]+[23]) − [23]([12]+[13]) + [13](−[12]+[23]) = 0`.
+  `[12]·([13]+[23]) − [23]·([12]+[13]) + [13]·(−[12]+[23]) = 0`.
 - **+−− and −−−:** each term is zero on its own.
 
 **From the theorem.** A pure-gravity tree has momentum weight 2, so its angle weight is W = 1 − (sum of helicities)/2. For ++−− that is +1. Weight −1 would need +++−, and that amplitude vanishes. So gravity passes because A(+++−) = 0. Changing helicities can't break it.
