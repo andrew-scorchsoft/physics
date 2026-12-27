@@ -4,9 +4,11 @@
 
 Some physicists think spacetime is a random web of points, linked by cause and effect. A big attraction is that it needn't break relativity: the web doesn't pick a preferred frame. People have also built a "vacuum" for quantum fields that uses nothing but the web.
 
-**The claim: in three or more dimensions, no such vacuum can be finite.** If the web alone fixes the vacuum, the field at a point has no finite spread. In fact it stops being a proper quantity at all. To get a finite one you have to bring in something else, like a preferred frame.
+**The claim: no such vacuum can be finite.** It holds in two or more dimensions, for every rule that respects relativity and cause and effect. In fact no finite state can look the same everywhere and at all times, even one that picks a preferred frame. As the region grows, the least possible average spread grows without limit, whatever state you choose.
 
-**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. A real state depends on what's in the universe, and can pick a frame even if the laws don't. It also says nothing about a quantum sum over webs, or about curved space.
+**The ways out.** Pick a special moment, such as a beginning of time. Let the rules themselves pick a frame. Or add up over many webs, which this doesn't cover.
+
+**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. It also says nothing about curved space, and we don't yet know if everyday low-energy physics would notice.
 
 **What it feeds:** whether space can be grainy and still obey relativity. That's one of the main hopes for joining gravity and quantum theory.
 
@@ -27,6 +29,6 @@ Written down on 27 December 2026, before any check.
 | Job | Told our answer? |
 | --- | --- |
 | [Referee: break the proof, line by line](referee/REPORT.md) | Yes. **It holds**, after three repairs to step 3. [The new proof](referee/PROOF.md) says more, and has a much shorter version for the usual rules |
-| Answer the question from scratch | No |
+| [Answer the question from scratch](blind/REPORT.md) | No. **Same answer, by a different and simpler proof, and it goes further.** It covers two dimensions and every rule that respects cause and effect. Even a preferred frame doesn't help: the state must also pick a moment in time |
 | Full search | Yes |
 | [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |
