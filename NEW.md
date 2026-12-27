@@ -52,6 +52,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N68](#n68) | Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 
 ## Small, but we found nobody who'd done it
 
@@ -892,6 +893,20 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Relevant to Kaneko's open problem 4. See M04 for the scope of the original message.
 - **The full record:** [R126](RESULTS.md#r126), [R127](RESULTS.md#r127)
 
+<a id="n77"></a>
+### N77 · The log magnitude of a signed point response grows at a deterministic rate in probability.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Causal-set researchers can compare repeated fixed-endpoint simulations with a common exponent and test upper bounds at fixed smearing.
+- **Closest earlier work:** N68 gave a positive lower bound. Medina-Espinosa and Moreno Flores study complex path sums on trees, with independent subtrees and assumptions excluding atoms.
+- **What we add:** The limit holds in four-dimensional Minkowski space for any nonzero exponentially decaying real count weights, allowing cancellations, discrete laws and intersecting paths. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. The G13 searches, typical-values/PRIOR.md and bounds.md cover arXiv, indexed Zenodo material, GitHub and the web, including quenched growth, random signs, complex weights and causal-set propagators.
+- **Weak point:** Theorem 13 gives a limit of finite integrals without a usable estimate of the error. The upper bounds discard cancellations. No almost sure limit, initial-layer or detector result, observational prediction or specialist review.
+- **Paper:** Version 6, Theorem 13 and Appendix H. R141 illustrates why Kaneko’s statistic requires a separate analysis.
+- **Who might want to know:** Relevant to Kaneko’s open problem 4. The existing correspondence in M04 predates this result.
+- **The full record:** [R140](RESULTS.md#r140)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -908,6 +923,7 @@ Every result that still stands is either above or here.
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
+| [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |

@@ -1,8 +1,20 @@
 # How often can the field stay small?
 
-Gravity 13 follow-up · D38 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
+Gravity 13 follow-up · D38–D41 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
 
 [Original question and proposed Theorem C](../double-check/does-weak-noise-grow.md) · [Audit of Section 7](AUDIT.md) · [Literature check](PRIOR.md) · [Gravity 13](../../../../papers/gravity/gravity-13/README.md)
+
+## Limiting rate in version 6
+
+[Theorem 13 and Appendix H](../../../../papers/gravity/gravity-13/limit.tex) answer D41 for the point response defined below. At fixed density and fixed nonzero exponentially decaying real count weights there is a deterministic $0<g<\infty$ with
+
+$$
+T^{-1}\log |F_T|\longrightarrow g\quad\text{in probability}.
+$$
+
+The rate using $\log(1+|F_T|)$ converges in every finite $L^p$ for $p\ge1$. The proof transfers a large interior response to the boundary differences used in Appendix G, then compares long intervals with averages of independent shorter ones. [Review record](../../../../papers/gravity/gravity-13/reviews/referee-7.md).
+
+Equation (H10) gives a limit of finite integrals. At fixed weights $g$ scales as $\rho^{1/4}$. At $\varepsilon=0.03$ the [certified upper bounds](bounds.md) on $g\ell_k$ are 2.04 for six layers and 1.91 for eight. Finding a tight bracket remains open. The [matched fits](comparison.md) isolate the effect of changing the order of taking magnitudes and medians in a finite run. The archive contains initial-layer fields and cannot identify $g$.
 
 ## Exponential lower bound in version 5
 

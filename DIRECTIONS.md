@@ -50,7 +50,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
-| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Active | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 
 ## How scoring works
 
@@ -674,16 +675,32 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?
 
 - **Why it matters:** A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth.
 - **First step:** Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel.
 - **What would kill it:** Two subsequences with separated typical log rates at the same density and weight.
+- **How it ended:** Yes. Theorem 13 in G13 version 6 gives a deterministic, strictly positive and finite rate in probability. R140 also gives a formula and upper bounds. R141 checks which quantity Kaneko measured.
 - **Grows from:** [R126](RESULTS.md#r126), [R127](RESULTS.md#r127), [G13](PAPERS.md#g13)
 - **What we saw:** R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
-- **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D40 search in typical-values/PRIOR.md.
+- **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d48"></a>
+### D48 · Can we bound the signed point growth rate tightly at fixed smearing?
+
+**Not scored yet · Next**
+
+For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?
+
+- **Why it matters:** A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions.
+- **First step:** Make the errors in (H9) explicit to turn finite log averages into lower bounds. For an upper bound keep cancellations within time slabs before applying absolute values across slabs.
+- **What would kill it:** A lower error bound exceeding the entire bracket for every feasible slab size would rule out that approach.
+- **Grows from:** [R140](RESULTS.md#r140), [G13](PAPERS.md#g13)
+- **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
+- **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md and bounds.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction

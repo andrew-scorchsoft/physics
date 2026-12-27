@@ -81,4 +81,4 @@ Standard background for the ergodic step includes [Lalley, Theorem 1](https://ga
 
 ## What remains open
 
-Does a deterministic log rate still exist for signed weights? The inequality (1) already fails with one intervening point and $U(0)=1$, $U(1)=-1$. The total response vanishes while the path through that point has weight one. The method of Appendix G gives a lower bound and leaves convergence unresolved. There is no direct observational prediction here.
+For signed weights with exponential decay, [Appendix H](../../../../papers/gravity/gravity-13/limit.tex) now proves existence. General bounded signed weights remain open. The inequality (1) already fails with one intervening point and $U(0)=1$, $U(1)=-1$. The total response vanishes while the path through that point has weight one. Appendix H uses a probabilistic comparison in place of (1). There is no direct observational prediction here.
