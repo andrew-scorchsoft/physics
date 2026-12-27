@@ -2,7 +2,7 @@
 
 **27 December 2026. AI work. No specialist has checked it.** It joins two earlier pages: [joint-kicks](../no-entangling/joint-kicks/PROOF.md) and a [blind solver's report](../causal-flashes/blind/REPORT.md). The proofs are written out here, so they don't lean on either.
 
-**How it was checked.** [One AI referee](REFEREE.md) read the page before this version. They passed the core and found two headlines false as worded. Section 14 lists what changed since. *The referee's own arguments, and everything that changed, were checked by the author, not by a second referee.*
+**How it was checked.** [One AI referee](REFEREE.md) read the page and passed the core. [A second AI referee](REFEREE-2.md) read the parts that changed after that. Section 14 lists what each changed. *Where we took a referee's wording or argument, the author checked it, and no other referee has.*
 
 | Part | Label |
 | --- | --- |
@@ -10,16 +10,17 @@
 | Lemma 2: the count | PROVED for m > 0, for m = 0 in 2 or more dimensions, and for m = 0 in 1 if both packets move the same way. **FALSE** if they fly apart there |
 | Theorem 1: a floor after one run of length T | PROVED. Refereed by one AI |
 | **Theorem 2(a): the number made in a run of length T is at least C(T² - t_0²)^{d/2}** | PROVED. Refereed by one AI. Switching on and off is counted |
-| **Proposition 5: one-point responses of bosons that hold deep inside the run. No finite long-run rate, in any dimension** | PROVED. Refereed by one AI, except for its corollary. Switching can't fake it |
+| **Proposition 5 and its corollary: one-point responses of bosons that hold deep inside the run. N/T has no limit at the end of ever longer runs, in any dimension** | PROVED. Both referees checked the proof. This wording is the second referee's, checked by the author. A switching effect that stays bounded at each momentum can't fake it. *Stored particles released at the end can* |
 | Theorem 2(b): there's no finite *ceiling* on how fast the modes fill | PROVED. Refereed by one AI |
 | "The steady rate is infinite in every dimension" | **FALSE as worded.** Modes can fill up and stop |
 | "The T³ alone proves that a steady glow is infinite" | **FALSE.** Switching can make it |
-| "A pair response that holds deep inside the run gives the same long-run rate" | **FALSE** in a model of separate modes (section 9) |
-| Proposition 6: such a pair response makes modes fill at least as the square root of T | PROVED, with one more assumption. Unrefereed |
+| "A pair response in every cell, with no extra heat, forces a steady long-run rate" | **FALSE** for separate modes (section 9). **OPEN** for fields |
+| Proposition 6: such a pair response makes the fuller of the two packets fill at least as the square root of T | PROVED, if the law can't entangle a helper of *any* size and extra heat has a finite reach. Refereed by one AI |
 | Theorem 3: how badly relativity must fail | PROVED. Refereed by one AI |
 | Lemma 4: a local effect of any kind shows up in empty space | PROVED, for a field theory. It isn't enough on its own |
 | Fermion pairs: response² at most n(1 - n) | PROVED. The referee's argument |
-| Section 12: which memoryless classical laws can't entangle two species | PROVED as a sufficient condition. The referee's argument |
+| Section 12: which memoryless classical laws can't entangle two species | PROVED as a sufficient condition, for bounded rates and finite systems. Formal for fields. Partly KNOWN. The second referee's proof |
+| "No shared loss of coherence in total is enough" | **FALSE** (section 12) |
 
 Units hbar = c = 1. Space has d dimensions. Species 2 pushes and species 1 receives.
 
@@ -158,19 +159,33 @@ So N/T grows without limit in 2 or more dimensions, at least as T^{d-1}. In 1 di
 
 *What it rules out, and what it doesn't.* For d >= 2 it rules out N <= R T + S with finite R and S: a finite rate plus a finite cost of switching. But for local laws the cost of switching is usually infinite by itself (section 7). So (a) can't say which of the two is to blame.
 
-### A long-run rate that switching can't fake
+### The number at the end of ever longer runs
 
-**Proposition 5 (PROVED). One-point responses of bosons.** Let psi's distribution in energy and momentum have a density at most w_max. Write <O|D(a_h)|psi> = ∫dmu h* c(k). Suppose that this holds, moved along, for *every* packet h and for copies of psi *placed at every time in half of the run*, for every boost and turn with gamma t_0 <= T. Then for each such Λ
+**Proposition 5 (PROVED). One-point responses of bosons.** Assume (i) and (ii), and let psi's distribution in energy and momentum have a density at most w_max. Move psi by Λ, and put it at time t and place x. Write its response as
 
-  **n_T(k) >= (T/2) |c(Λ⁻¹k)|² / [2E_k (2 pi)^{d+1} w_max].**  (8)
+  <O|D_T(a_h)|psi moved> = ∫dmu h* c_T(k; t, Λ) e^{-ik·x}.
 
-*Proof.* By (1) with B = 1, n_h >= ‖J_h‖², where J_h is the part of L*(a_h)⁺O at right angles to O. Let psi_b be Λpsi shifted by b. For any chi, <chi|psi_b> is the Fourier transform of a function f with |f|² <= w_max w_chi, so ∫db |<chi|psi_b>|² <= (2 pi)^{d+1} w_max ‖chi‖². Put chi = J_h and keep only shifts in the slab. By Parseval in space at each time, the left side is (T/2) ∫dmu |h c(Λ⁻¹k)|²/(2E). It holds for all h. ∎
+Then for almost every k
 
-**Corollary (PROVED).** Pick q with c(q) ≠ 0, and for each k a Λ with Λq = k (for d = 1 and m = 0, k on q's side). Then at *every fixed momentum* k, n_T(k)/T stays above a constant over E_k as T grows. So the long-run rate of particles with |k| < K is at least of order K^{d-1}, or log K for d = 1. **It has no finite total in any dimension.** Turning the law on and off at fixed K can't explain a number that keeps growing with T at every momentum. The one-mass law of section 6 has c = 0 on real particles, so it drops out, as it should.
+  **n_T(k) >= ∫dt |c_T(k; t, Λ)|² / [2E_k (2 pi)^{d+1} w_max].**  (8)
 
-In section 7's example (8) is an equality, with the full T in place of T/2, for the best shape of psi. In one dimension N/T rises by 0.0759 and 0.0762 per tenfold increase in T, against 0.0762 predicted.
+In particular, if |c_T(k; t, Λ)| >= |c(Λ⁻¹k)|/2 for all t in half of the run, for some function c, then n_T(k) >= (T/8) |c(Λ⁻¹k)|²/[2E_k (2 pi)^{d+1} w_max].
 
-*For pairs of bosons this is FALSE in general.* Section 9 has a model of separate modes where the response holds throughout, and each mode's long-run rate is zero.
+*The writing is always possible.* By (ii) a shift in space only adds the phase. And by (1) with B = 1 the response to h is at most sqrt(n_h), so c_T exists wherever n_T is finite. Where it's infinite there's nothing to prove. So nothing is assumed about how the response depends on Λ or t.
+
+*Proof.* By (1) with B = 1, n_h >= ‖J_h‖², where J_h is the part of L*(a_h)⁺O at right angles to O. Let psi_b be Λpsi shifted by b = (t, x). For any chi, <chi|psi_b> is the Fourier transform of a function f with |f|² <= w_max w_chi, so ∫db |<chi|psi_b>|² <= (2 pi)^{d+1} w_max ‖chi‖². A boost doesn't change w_max. Put chi = J_h. By Parseval in space at each time, the left side is ∫dt ∫dmu |h c_T(k; t, Λ)|²/(2E). It holds for all h. ∎
+
+*psi needs a spread of masses, or several particles.* One particle of a single mass has no such density, so w_max is infinite and (8) says nothing. That's how the one-mass law of section 6 drops out.
+
+**Corollary (PROVED).** Suppose also that c is continuous, c(q) ≠ 0, and the lower bound on c_T holds for every Λ with gamma t_0 <= T. Then there's a constant C > 0 such that, for almost every k (on q's side if d = 1 and m = 0), n_T(k) >= C T/E_k once T >= gamma(k) t_0. **So N_T/T grows without limit, in every dimension.**
+
+*Proof.* Pick a Λ with Λq near k. As c is continuous, one Λ serves a whole neighbourhood of k, for every T that's long enough, and countably many of these cover momentum space. Since c(Λ⁻¹k) is near c(q), C is the same for all k. The particles with |k| < K then number at least of order K^{d-1} T, or T log K for d = 1, and K is as large as we like. ∎
+
+**What this can and can't say about switching.** *An edge effect whose size at each momentum stays bounded as T grows can't explain this. A law with memory could: it could store everything and release it at the end. Our assumptions are about the map from start to finish, so they can't tell when the particles were made. N_T/T grows without limit either way.* For example, let nature store section 7's record J, leave species 1 alone, and apply the whole push at the last instant. L_T is the same map. *(The second referee's wording and example, checked by the author.)*
+
+**Section 7's example.** A finite run never gives the ideal response exactly, which is why (8) uses c_T. At rest, `8_after_the_second_referee.py` gives 0.790, 1.168, 1.418, 1.569 and 1.578 for a cell 0, 5, 10, 20 and 40 from the end, against 1.578 deep inside. For the slow part of the glow, the term with E - E_s, (8) is an equality when psi's density is flat wherever rho isn't zero. In one dimension N/T rises by 0.0759 and 0.0762 per tenfold increase in T, against 0.0762 predicted. If species 1 also leaks, c_T falls as e^{-κ(T-t)/2E}, the integral stops growing, and so may n.
+
+*For pairs of bosons this proof doesn't carry over.* What we can prove is Proposition 6. The step from "every cell responds, with no extra heat" to "each mode fills in proportion to T" is FALSE in a model of separate modes (section 9). In that model a quantum in one cell switches off the bursts in all the others, and the law depends on the length of the run. For a law of fields the question is open.
 
 ### A ceiling, and why it isn't the rate
 
@@ -180,10 +195,10 @@ In section 7's example (8) is an equality, with the full T in place of T/2, for 
 
 *Proof.* Take one Λ, and a run of length T = gamma t_0, just long enough for it. Let ρ_h = ∫dmu |h(Λ⁻¹k)|² R(k). By (4), mu <= n_{Λg} + n_{Λh} <= gamma t_0 (ρ_g + ρ_h) + mu/2. So ρ_g + ρ_h >= mu/(2 gamma t_0). Integrate over dM and use Lemma 2 for R(k) in place of n(k). The factor 1/gamma turns dM into the plain volume of velocity space, which is endless in every dimension. ∎
 
-***R bounds how fast a mode fills. It equals the long-run rate, lim n_T(k)/T, only if modes never fill up.*** Three cases show the difference. All are the referee's.
+***R bounds how fast a mode fills. It equals the long-run rate, lim n_T(k)/T, only if modes never fill up.*** Three cases show the difference. All are the first referee's.
 
 - *Fermions.* n <= 1, so every fermion mode has long-run rate zero, for every law.
-- *Leaky bosons, 1 dimension: a finite N/T.* Take section 7's example, and let species 1 leak into an empty bath, so that amplitudes fall as exp(-κt/2E). The leak acts on species 1 alone, and κt/E is proper time, so (i) and (ii) hold. Put cells near the end of the run and (iii) holds too. Modes fill and stop. We checked it with our own code, working in time and not in energy (`7_after_the_referee.py`): with κ = 0.5, **N/T = 0.0261, 0.0262 and 0.0262 for T = 30, 300 and 3,000**, against 0.099, 0.175 and 0.251 without the leak. A cell near the end responds with 0.313, 0.309, 0.309 and 0.309 at boosts 1, 3, 30 and 300. *Deep inside the run it responds with 0.001,* so Proposition 5 doesn't apply. With section 7's coin the same works for boson pairs. We haven't shown that this leak is strictly local, and (i) to (iii) don't ask for it.
+- *Leaky bosons, 1 dimension: a finite N/T.* Take section 7's example, and let species 1 leak into an empty bath, so that amplitudes fall as exp(-κt/2E). The leak acts on species 1 alone, and κt/E is proper time, so (i) and (ii) hold. Put cells near the end of the run and (iii) holds too. Modes fill and stop. We checked it with our own code, working in time and not in energy (`7_after_the_referee.py`): with κ = 0.5, **N/T = 0.0261, 0.0262 and 0.0262 for T = 30, 300 and 3,000**, against 0.099, 0.175 and 0.251 without the leak. The second referee's closed form gives a limit of 0.02622 as T grows, and our own sum of it agrees. A cell near the end responds with 0.313, 0.309, 0.309 and 0.309 at boosts 1, 3, 30 and 300. *Deep inside the run it responds with 0.001,* so the Corollary doesn't apply. With section 7's coin the same works for boson pairs. We haven't shown that this leak is strictly local, and (i) to (iii) don't ask for it.
 - *The one-mass law of section 6.* It obeys (i) to (iii), through cells near the edges. Its steady rate is zero at every momentum, in every dimension.
 
 So "the steady rate is infinite in every dimension", our earlier headline, is **FALSE as worded.**
@@ -239,7 +254,7 @@ That B exists is the Reeh-Schlieder theorem ([Fewster and Rejzner](https://arxiv
 
 **And it obeys (i) to (iii), so its total still grows as T³.** Cells near the start respond: the referee finds 0.1198, 0.1168, 0.1165 and 0.1165 at boosts 3, 10, 100 and 1,000, in one dimension. `6_edges.py` finds that the density with |k| < T, over T³, is 6.59, 6.60 and 6.60 × 10⁻⁴ for T = 40, 160 and 640. It all comes from switching on and off, in modes too fast to notice the mismatch, E - E_2 being about 1/E. This is Theorem 2(a) at work. It shows that **(a) can't tell a steady glow from a switching effect.** Theorem 2(b) doesn't apply, since here e is as large as mu.
 
-So for a steady glow the response has to reach *real particles*: it must hold when the cell sits deep inside a long run. That's the extra assumption in Proposition 5. For pairs at lowest order a response at timelike momentum is automatic, since a causal relativistic pull can't vanish there (parent, section 4). Beyond lowest order we have to assume it.
+So for a steady glow the response has to reach *real particles*: it must hold when the cell sits deep inside a long run. That's the extra assumption in Proposition 5's corollary. For pairs at lowest order a response at timelike momentum is automatic, since a causal relativistic pull can't vanish there (parent, section 4). Beyond lowest order we have to assume it.
 
 *This also limits the parent pages.* The growth as T³ in joint-kicks, section 4, is right as a count that includes switching. "No steady, finite rate" doesn't follow from it.
 
@@ -250,9 +265,9 @@ So for a steady glow the response has to reach *real particles*: it must hold wh
 - *(i)* It's "read J, then push species 1 by a plain number". That can't entangle anything, helpers of any size included.
 - *(ii), and causal and local:* as written.
 - *(iii)* a_h changes by c ∫ J against h's wave, so D(a_h) = c T_2(h's wave), which is relativistic up to the edges.
-- *The glow, exactly:* n(k) = (c²/4E) ∫ds rho(s)/E_s {|χ(E - E_s)|² + |χ(E + E_s)|²}, with E_s² = k² + s and χ(w) = 2 sin(wT/2)/w. For E much less than T this tends to **pi c² rho(m²) T/E.** So the density with |k| < T grows as T³. The long-run rate at each k is real, and its total, ∫d³k/E, is infinite.
+- *The glow, exactly:* n(k) = (c²/4E) ∫ds rho(s)/E_s {|χ(E - E_s)|² + |χ(E + E_s)|²}, with E_s² = k² + s and χ(w) = 2 sin(wT/2)/w. For E much less than T this tends to **pi c² rho(m²) T/E.** So the density with |k| < T grows as T³. At each k, n(k)/T settles to a constant, and the total of those, ∫d³k/E, is infinite.
 
-**With no cut on k, the density is infinite after a run of any length, however smooth the switching** (the referee's remark). For E far above T the mismatch E - E_s is about 1/E, so a window f(t) in place of the sharp slab gives n(k) → (c²/4E²) (∫f dt)² ∫rho ds. That falls only as 1/E², and ∫d³k/E² has no limit. So even here the infinite *number* isn't proof of a steady glow. The growth at fixed k is.
+**With no cut on k, the density is infinite after a run of any length, however smooth the switching** (the referee's remark). For E far above T the mismatch E - E_s is about 1/E, so a window f(t) in place of the sharp slab gives n(k) → (c²/4E²) (∫f dt)² ∫rho ds. That falls only as 1/E², and ∫d³k/E² has no limit. So even here the infinite *number* isn't proof of a steady glow. The growth with T at every fixed k rules out any switching effect that stays bounded there.
 
 `3_all_assumptions_hold.py`: the density with |k| < T, over T³, is 8.39, 8.45, 8.47, 8.47 and 8.48 × 10⁻⁴ for T = 32 to 512. Against T/gamma, the response of one boosted cell is the same at gamma = 10, 30 and 100 to 0.3%. In one dimension the density is 8 to 14 times the floor (5).
 
@@ -281,35 +296,43 @@ For a_h⁺ and a_g⁺a_h⁺ quantum mechanics alone gives the bound. An ordinary
 
 ## 9. Pairs that respond throughout the run
 
-Proposition 5 needs one-point responses. Do pairs give the same if the cell can sit anywhere in the slab, deep inside it included? **For fermions it can't happen for ever, and for bosons the answer is no,** unless something more is assumed.
+Proposition 5 needs one-point responses. Do pairs give the same if the cell can sit anywhere in the slab, deep inside it included? **For fermions it can't happen for ever. For bosons we can prove a square root, and a model of separate modes shows that the inequality alone can't do better.** For fields it's open.
 
-**Fermion pairs (PROVED).** With a helper of many levels, (8) holds for <O|D(a_g a_h)|psi> = ∫dmu h* c too, when g moves with psi. *Proof.* Take shifts b on a fine grid and numbers z_b. Use Lemma 1 for lists (the matrix of L*(A_j⁺A_i) is positive), with O and a_h first, then z_b psi_b and a⁺_{g_b}. This gives
+**Fermion pairs (PROVED).** Assume that L_T can't entangle a helper of any size. Then (8) holds for the response of a_g a_h too, written in the same way with c_T(k; t, Λ), when g moves with psi. *Proof.* Take shifts b on a fine grid and numbers z_b. Use Lemma 1 for lists (the matrix of L*(A_j⁺A_i) is positive), with O and a_h first, then z_b psi_b and a⁺_{g_b}. This gives
 
   |Σ z_b <O|L*(a_{g_b} a_h)|psi_b>|² <= n_h Q, Q = Σ z_b* z_b' <psi_b|L*(a_{g_b'} a⁺_{g_b})|psi_b'>.  (9)
 
 Now a_{g_b'} a⁺_{g_b} = <g_b', g_b> - a⁺_{g_b} a_{g_b'}, and the last part is a positive matrix that L* keeps positive. So Q is at most Σ z_b* z_b' <psi_b|psi_b'> <g_b', g_b>. An entrywise product with a positive matrix whose diagonal is 1 doesn't raise the norm. So the bound is the one for psi_b alone. ∎
 
-**But n(k) <= 1.** So (8) can hold only up to T of about 4E (2 pi)^{d+1} w_max/|c|². *A law that can't entangle can't have the same non-zero pair response of a fermion at every place in the slab for ever.* The modes fill up. Theorem 2(a) needs just one good cell per boost, so it isn't touched.
+**But n(k) <= 1.** So |c_T| can stay above |c|/2 in half of the run only up to T of about 16E (2 pi)^{d+1} w_max/|c|². *A law that can't entangle can't have the same non-zero pair response of a fermion at every place in the slab for ever.* The modes fill up. Theorem 2(a) needs just one good cell per boost, so it isn't touched.
 
-**Proposition 6 (PROVED; unrefereed). Boson pairs fill at least as the square root of T.** Make Proposition 5's assumptions for <O|D(a_g a_h)|psi> = ∫dmu h* c, with g moving with psi. Assume also that extra heat has a finite reach: for shifts b' on some lattice in the cell's own frame, of volume v_0 per point, Σ_b' |<psi_b|D(a⁺_{g_b} a_{g_b'})|psi_b'>| <= S, for every boost that fits. Let G be the norm of the lattice's matrix <psi_b|psi_b'>. Then
+**Proposition 6 (PROVED; refereed by one AI). Boson pairs fill at least as the square root of T.** Assume (ii), and that L_T can't entangle a helper of any size. Let g move with psi, and write the response of a_g a_h with c_T(k; t, Λ) as in Proposition 5. Assume also that extra heat has a finite reach: for shifts b, b' on some lattice in the cell's own frame, of volume v_0 per point, Σ_b' |<psi_b|D(a⁺_{g_b} a_{g_b'})|psi_b'>| <= S, for every boost that fits and *with the same S for every T*. Let G be the norm of the lattice's matrix <psi_b|psi_b'>. Then
 
-  **n_T(k) [G (1 + n_{Λg}) + S] >= (T/2v_0) |c(Λ⁻¹k)|²/(2E_k).**  (10)
+  **n_T(k) [G (1 + n_{Λg}) + S] >= ∫dt |c_T(k; t, Λ)|²/(2E_k v_0),**  (10)
+
+with t over the times where S applies. If |c_T| >= |c(Λ⁻¹k)|/2 there for half of the run, the right side is at least (T/8v_0) |c(Λ⁻¹k)|²/(2E_k).
 
 *Proof.* Use (9), with a_{g_b'} a⁺_{g_b} = <g_b', g_b> + a⁺_{g_b} a_{g_b'} for bosons. The vacuum's own part of Q is an entrywise product of <psi_b|psi_b'> with positive matrices whose diagonals are 1 and n_{Λg}, so it's at most G(1 + n_{Λg}). The change is at most S. Choosing z well, n_h [G(1 + n_{Λg}) + S] >= Σ_b |<O|D(a_{g_b} a_h)|psi_b>|². Average over where the lattice starts, and use Parseval as for (8). ∎
 
-So where c isn't small, the larger of the two occupations grows at least as sqrt(T/E). A saturating law, like the leaky one, can't do this. Without the assumption on S the modes can stay bounded: the referee has an example, in which far-apart cells share one coherent burst.
+(10) bounds a product. So where c isn't small, it's the fuller of the two packets, g or h, that grows at least as sqrt(T/E). Without the assumption on S the modes can stay bounded: the first referee has an example, in which far-apart cells share one coherent burst.
 
-**The square root can't be improved: a counterexample to a steady rate (PROVED, for separate modes; unrefereed).** Take M packets h_i and M packets g_j. Each pair meets once, in a cell with its own psi_ij. So M stands for T/(gamma t_0). Let v_ij = sqrt(q) O + e^{iu} sqrt(p) psi_ij, with u one of three evenly spaced angles, p = Mq and M²q <= 1. A kick |0><v_ij| on species 2 comes with squeezing of g_j and h_i, with mean number n in each and <a_g a_h> = e^{-iu} sqrt(n(n+1)). Otherwise nothing happens. Averaged over u, the chances add up to M²q |O><O| + p Σ |psi_ij><psi_ij|, which is at most 1. So it's a legal map. Every Kraus operator is a product, so it can't entangle anything. Then, exactly:
+**A counterexample for separate modes (PROVED).** *This is a model of separate modes, not of fields.* Take M packets h_i and M packets g_j. Each pair meets once, in a cell with its own psi_ij. So M stands for T/(gamma t_0). Let v_ij = sqrt(q) O + e^{iu} sqrt(p) psi_ij, with u one of three evenly spaced angles, p = Mq and M²q <= 1. A kick |0><v_ij| on species 2 comes with squeezing of g_j and h_i, with mean number n in each and **<a_g a_h> = e^{+iu} sqrt(n(n+1))**. Otherwise nothing happens. Averaged over u, the chances add up to M²q |O><O| + p Σ |psi_ij><psi_ij|, which is at most 1. So it's a legal map. Every Kraus operator is a product, so it can't entangle anything. Then, exactly:
 
-- every cell responds with the same r = sqrt(pq n(n+1))
+- every cell responds with the same r = sqrt(pq n(n+1)). *The phase matters:* <O|v><v|psi> goes as e^{-iu}, so it has to be cancelled. An earlier version of this page had e^{-iu} in the squeezing too, which makes every response zero. The second referee found it
 - *the excess heat is zero*, in g_j and in h_i: psi_ij gives p n, and the vacuum gives M q n = p n. The terms between different cells vanish too, because their angles are independent
-- **the occupation is only r sqrt(M n/(n+1)), about r sqrt(M).** `7_after_the_referee.py`: with r = 0.3 it's 0.54, 1.18, 2.40, 4.80 and 9.60 for M = 4, 16, 64, 256 and 1,024.
+- the occupation is only r sqrt(M n/(n+1)), **about r sqrt(M).** With r = 0.3 it's 0.54, 1.18, 2.40, 4.80 and 9.60 for M = 4, 16, 64, 256 and 1,024.
 
-So n/M tends to zero: a response throughout the run, with no extra heat at all, leaves each mode with **no long-run rate.** The bursts are rare and violent, and their strength depends on how long the run will be. *It's a model of separate modes, not of fields.* If kicks come at a fixed rate with a fixed strength, n grows as M here. **Whether a law that runs the same way at all times, with memory allowed, must fill boson pair modes in proportion to T is OPEN.** We looked for a short proof and didn't find one.
+`8_after_the_second_referee.py` builds the channel in Fock space for M = 2, phases included. The four responses are 0.0587, as the formula says. With the old sign they're 0.0000.
 
-**In summary.** For d >= 2, N/T is unbounded by Theorem 2(a), for bosons and fermions, but switching may be the reason. A long-run rate that excludes switching is proved for one-point responses of bosons, in every dimension, and not for pairs. If modes of boson pairs filled as sqrt(T/E), N/T would stay bounded for d = 1.
+**One quantum in a cell switches off every other cell's bursts.** In the state psi_ij no other v fires, so the modes that cell ij doesn't touch lose their whole glow, M q n each. That's how the heat comes out as zero. However far apart the cells are, putting one quantum in one place turns off the vacuum's bursts everywhere. No law built from separate places does that. The strength of the bursts also depends on how long the run will be.
 
-**The blind solver's assumption H5.** They assumed a bound, uniform in the boost, on the response matrices of many cells. Theorem 2(a) doesn't need it. For one-point and fermion responses it follows, as above. For boson pairs it can't be derived from (iii), since it includes the glow itself: that's the G n_{Λg} in (10). The counterexample shows that their bound on each mode, n(k) >= const × T/E, really does need it.
+**With independent cells the growth is linear (PROVED; the second referee's argument, checked by the author).** Let each cell be its own system, let the vacuum be a product over cells, and let the pushes from different cells add up independently, with no average push in the vacuum. Then n_h is the sum of what each cell puts in, and psi_ij changes only its own cell. So d is that cell's own excess heat, and (4) holds cell by cell: n_h(cell) + n_g(cell) >= mu(r, d). Adding up over M² cells and 2M modes, the average mode has n >= M mu/2, in proportion to M.
+
+So the square root needs distant cells that know about each other, or memory, or heat that grows. **Whether a law of fields can do it is OPEN.** So is whether a law that runs the same way at all times must fill boson pair modes in proportion to T. We looked for a short proof and didn't find one.
+
+**In summary.** For d >= 2, N/T is unbounded by Theorem 2(a), for bosons and fermions, but switching may be the reason. For one-point responses of bosons that hold deep inside the run, N_T/T has no limit in any dimension, and no switching effect that stays bounded at each momentum can explain it. For pairs that's open. If modes of boson pairs filled as sqrt(T/E), N/T would stay bounded for d = 1.
+
+**The blind solver's assumption H5.** They assumed a bound, uniform in the boost, on the response matrices of many cells. Theorem 2(a) doesn't need it. For one-point and fermion responses it follows, as above. For boson pairs it can't be derived from (iii), since it includes the glow itself: that's the G n_{Λg} in (10). The model of separate modes shows that the inequality alone can't give their bound on each mode, n(k) >= const × T/E.
 
 ## 10. How this differs from "nothing or infinitely much"
 
@@ -336,23 +359,35 @@ If you assume that the whole two-point function is relativistic, not just the ch
 
 ## 12. Which classical laws of gravity obey (i)?
 
-**"Classical" doesn't imply (i).** *The arguments here are the referee's, checked by the author, not by a second referee.*
+**"Classical" doesn't imply (i).** *The arguments here are the two referees', checked by the author.*
 
-**A field that watches the total can entangle (counterexample).** If a classical field responds to T_1 + T_2, it can watch the sum without watching either part. That's one joint measurement on both species, even at a single point. Take two oscillators, each coupled to one classical oscillator and never to each other, with the least noise allowed. Our own code (section D of `7_after_the_referee.py`) gives a least symplectic value of 0.4728 after the partial transpose, where anything below 0.5 means entangled. *That's with the classical oscillator forgotten.* If each species loses coherence on its own, it's 0.8722. The referee finds that the map from species 2 to species 1 can also entangle a helper, so (i) itself fails.
+**A field that watches the total can entangle (counterexample).** If a classical field responds to T_1 + T_2, it can watch the sum without watching either part. That's one joint measurement on both species, even at a single point. Take two oscillators, each coupled to one classical oscillator and never to each other, with the least noise allowed. Our own code (section D of `7_after_the_referee.py`) gives a least symplectic value of 0.4728 after the partial transpose, where anything below 0.5 means entangled. *That's with the classical oscillator forgotten.* If each species loses coherence on its own, it's 0.8722. At most settings the map from species 2 to species 1 passes the helper test, but **at some settings (i) itself fails**, with species 1 starting in its vacuum: 0.1% of 19,507 random settings in our own search, and none when each species loses coherence on its own. One qubit is enough to see it. Put u = |0>, v = |1> of species 2's oscillator, B = 1, and A linear in species 1's q and p in (1). That gives exactly the Gaussian test.
 
 **For separate masses this is KNOWN.** Trillo and Navascués: the Diósi-Penrose model "can entangle" two of them ([2411.02287](https://arxiv.org/abs/2411.02287)). Angeli and Carlesso put it down to "some underlying non-locality" ([2501.16253](https://arxiv.org/abs/2501.16253)). Layton and Panella: with a non-local kernel and the least noise, the measurement is "generically of the form" Z_A + Z_B, while "a local classical theory does not generate entanglement" ([2612.39828](https://arxiv.org/abs/2612.39828)). Oppenheim and Weller-Davies prove that none is made between two *regions* if the action splits into a part for each ([2302.07283](https://arxiv.org/abs/2302.07283), equations 28 to 30). **Two species share the same space,** so a kernel that's perfectly local still has a cross term T_1(x) T_2(x). "Local" isn't enough here.
 
-**Which memoryless laws do obey (i) (PROVED, as a sufficient condition).** Take the general memoryless classical-quantum law ([2203.01332](https://arxiv.org/abs/2203.01332), equation 6), with rates W^{μν}(z|z') for the field to go from z' to z. Let the operators be 1, L_a (species 1 only) and M_b (species 2 only). Suppose that
+**Which memoryless laws do obey (i) (PROVED, as a sufficient condition, for bounded rates and finite systems).** Take the general memoryless classical-quantum law ([2203.01332](https://arxiv.org/abs/2203.01332), equation 6), with rates W^{μν}(z|z') for the field to go from z' to z. Let the operators be 1, L_a (species 1 only) and M_b (species 2 only). Suppose that
 
-1. W has no entries between the L's and the M's: **no shared loss of coherence**
-2. the Hamiltonian is H_1(z) + H_2(z): no direct link
-3. the species and the field start uncorrelated.
+1. for **every pair** z', z, W^{μν}(z|z') has no entries between the L's and the M's, and no operator acts on both species
+2. the Hamiltonian is H_1(z) + H_2(z)
+3. for each value of the field, species 1 starts separable from species 2 and the helper.
 
 Then the law never entangles species 1 with species 2 plus any helper, even if you know the field's whole history.
 
-*Proof.* For one step, W has a number w in the corner, rows u and v beside it, and blocks A and B with nothing between them. W >= 0 means that w >= uA⁻¹u⁺ + vB⁻¹v⁺ (with pseudo-inverses). So w = w_1 + w_2, with w_1 >= uA⁻¹u⁺ and w_2 >= vB⁻¹v⁺, and W is a sum of two positive matrices. One has only 1 and the L's, the other only 1 and the M's. So every jump acts on one species. Between jumps the state changes by a species-1 term plus a species-2 term, since W has no L⁺M entries. So each history acts by a product operator. The final state is a mixture of products over histories. ∎ (For continuous noise, take the limit, or split the field's noise in two in the same way.)
+*Proof (the second referee's).* W splits into W_1 + W_2, each legal by itself.
 
-- *Random pushes shared by both species are harmless.* For each value of the push the species evolve separately.
+- *For a jump, z ≠ z',* W has a number w in the corner, rows u and v beside it, and blocks A and B with nothing between them. W >= 0 means that w >= uA⁻¹u⁺ + vB⁻¹v⁺ (with pseudo-inverses). So w = w_1 + w_2, with w_1 >= uA⁻¹u⁺ and w_2 >= vB⁻¹v⁺. One part has only 1 and the L's, the other only 1 and the M's.
+- *For z = z',* positivity doesn't tie u to A. What's left over there is a Hamiltonian for one species, and goes with it.
+- *For continuous noise,* D_0 is block-diagonal, so D_2 >= Σ_i D_1^i (D_0^i)⁻¹ (D_1^i)⁺, and D_2 splits the same way. Anything left over is classical noise, and goes in either part.
+
+So the generator is G = G_1 + G_2, where G_i is a legal classical-quantum law for the field and species i alone, with H_i in it. By Trotter's formula, the law is the limit of many short steps, e^{sG_1} and e^{sG_2} in turn. Each step turns ρ(z') into a sum of completely positive maps on *one* species, applied to ρ(z'). So if ρ(z') is separable for every z', then ρ(z) is too. Separable states form a closed set, so the limit is separable. Reading z along the way changes nothing. ∎
+
+*For quantum fields this is a formal argument.* Trotter's formula needs a well-behaved generator, and field theories have divergences.
+
+**"No shared loss of coherence in total" isn't enough (FALSE; the second referee's counterexample, checked by the author).** The loss of coherence adds up over z, and shared parts can cancel. Two qubits start in |00>. With equal rates the field jumps to z = 1 with a_1⁺ + a_2⁺, or to z = 2 with a_1⁺ - a_2⁺. Forget the field, and that's exactly separate a_1⁺ and a_2⁺, with nothing shared. Yet each outcome leaves a Bell state. Now let H_1(z) turn qubit 1 when z = 2, after the jumps. The two Bell states become the same one. Our check gives a least partial-transpose eigenvalue of -0.5000, *with the field forgotten*.
+
+**Credit.** The argument is close to known ones. Oppenheim and Weller-Davies have the step from product operators to no entangling, for two regions ([2302.07283](https://arxiv.org/abs/2302.07283), equations 28 to 30). Layton and Panella have the continuous case for two qubits ([2612.39828](https://arxiv.org/abs/2612.39828), equation 16: with the field known, the rate of entangling is at most 2|(D_0)_AB|). They also have a weaker condition that's still enough (their equation D12), which allows shared classical noise. What we add is the general memoryless law, with jumps, any helper, and two species in the same place. *That comes from a few searches, not a full one.*
+
+- *Random pushes shared by both species,* made at a rate that doesn't depend on their state, can be added. They aren't covered by condition 1, but for each value of the push the species evolve separately. So the condition isn't necessary.
 - *With memory,* assume directly that each history acts by a product operator.
 - *In gravity* a constraint ties the field to matter at the start, so 3 isn't automatic.
 - For a law that fails this, like a field that watches the total stress with the least noise, **our theorem says nothing.** And a law that passes still needs (ii) and (iii).
@@ -361,26 +396,38 @@ Then the law never entangles species 1 with species 2 plus any helper, even if y
 
 1. **(iii) is about the exact, end-to-end response, at every boost and for every T.** We can't derive it from "the pull is Einstein's". Drag with a frame shows that it can fail. A finite glow is itself a medium with a rest frame, so in a real theory it would tend to spoil (iii).
 2. **For boson pairs (iii) includes the heat.** Without that the result is false in a model of separate modes. Whether a local, causal law with an exact response can escape that way is open.
-3. **From a run to a rate.** Theorem 2(a) counts switching. Only Proposition 5 gives a long-run rate, and only for one-point responses of bosons. Pairs are open.
+3. **From a run to a rate.** Theorem 2(a) counts switching. Only Proposition 5's corollary gives a long-run rate, N_T/T at the end of ever longer runs, and only for one-point responses of bosons. It can't tell when the particles were made. Pairs are open for fields.
 4. The helper. And whether a given classical theory obeys (i) at all (section 12).
 5. "Reaches real particles" is an assumption beyond lowest order.
 6. Domains of unbounded operators are handled by assuming finite occupations on a common domain. A specialist should check that.
 
-## 14. What changed after the referee
+## 14. What changed
 
-| Change | Whose, and how it was checked |
+**After the first referee ([REFEREE.md](REFEREE.md)).** The changes below are theirs, checked by the author, unless it says otherwise.
+
+- "The steady rate is infinite in every dimension" was marked FALSE as worded. Theorem 2(b) now says what it proves, a ceiling. We checked the leaky-boson law with our own code, by another method.
+- The page leads with Theorem 2(a), and says that switching counts.
+- (iii) includes the packets' supports. Lemma 2's failure for m = 0, d = 1 is stated, and spin.
+- The row for single fermions is gone. For fermion pairs r² <= n(1 - n) is PROVED.
+- Lemma 4 asks for local algebras and positive energy.
+- Any switching makes an infinite density after any run, in 2 or more dimensions.
+- Section 12 was added.
+- *The author's own:* Proposition 6 and the pair model.
+
+**After the second referee ([REFEREE-2.md](REFEREE-2.md)).** All of it is the referee's wording or argument, checked by the author.
+
+| Change | How we checked it |
 | --- | --- |
-| "The steady rate is infinite in every dimension" is marked FALSE as worded. Theorem 2(b) now says what it proves, a ceiling | The referee's finding. The leaky-boson law was checked with our own code, by another method |
-| The page leads with Theorem 2(a), and says that switching counts | The referee's |
-| (iii) now includes the packets' supports. The argument "cut both into small pieces" is gone: which piece responds could depend on the boost | The referee's |
-| Lemma 2's failure for m = 0, d = 1. Spin. The bins | The referee's |
-| The row for single fermions is gone. Fermion pairs: r² <= n(1 - n), now PROVED | The referee's proof. Checked by the author, not by a second referee |
-| Definition for unbounded operators, parity, Lemma 3.5 of Verch and Werner | The referee's |
-| Lemma 4 asks for local algebras and positive energy. The line about a planet's shadow is cut | The referee's |
-| Infinite density after any run, with any switching | The referee's. Checked by the author |
-| Proposition 5 moved forward, with a corollary at fixed momentum | The proposition was refereed. *The corollary wasn't* |
-| **Proposition 6, and the square-root counterexample for boson pairs** | The author's. **Nobody has refereed them** |
-| Section 12 | The referee's. Checked by the author, not by a second referee |
-| 1999 in place of 1990 for the known argument | The referee's. We opened the 1999 paper |
+| **The pair model's phase had the wrong sign,** which made every response zero. Fixed | Built in Fock space with phases, both signs. Our earlier "direct check" multiplied sizes and never used the phase |
+| It's called a model of separate modes, and the page says that one quantum switches off all the other cells | The same script: an untouched mode's glow goes from 0.03 to 0 |
+| "FALSE in general for boson pairs" became "open for fields". Linear growth for independent cells added | By hand |
+| Proposition 5 now uses c_T(k; t, Λ), with no covariance assumed | By hand. The response's shortfall near the edges, by script |
+| The Corollary asks for a continuous c | By hand |
+| **"Switching can't fake it" is FALSE as worded,** and is gone. A law with memory can release everything at the end | By hand: it's the same map |
+| Proposition 6 says that the helper can have any size, S is the same for every T, and it's the fuller packet that fills | By hand |
+| **"No shared loss of coherence" is FALSE as the condition.** It must hold for each jump | The Bell-state example, by script |
+| The proof in section 12 is replaced, and called formal for fields | By hand |
+| Credit to Layton and Panella, and to Oppenheim and Weller-Davies | Equations opened and read |
+| "(i) itself fails" holds at some settings only | Our own search, from the vacuum |
 
-We agree with every repair. One small addition: the referee leaves open whether boson pair modes can stay bounded when the response holds throughout. Proposition 6 says no if the extra heat has a finite reach.
+We agree with every repair.

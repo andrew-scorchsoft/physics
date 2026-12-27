@@ -13,7 +13,7 @@
 \vspace{3mm}
 {\color{teal}\hrule height 1pt}
 \subsection*{Abstract}
-If gravity isn't quantum, it must add noise to matter, and relativistic noise creates particles from empty space without limit. A natural repair is to give the noise a slightly preferred rest frame and keep the average pull relativistic. We show that this isn't enough, in two classes of theory that are linear in the quantum state. (1) If an agent can't entangle two kinds of matter, and what one kind changes in the other's particles is the same at every boost, then the vacuum makes at least of order $T^3$ particles per unit volume in a run of length $T$, at any coupling and for any kind of random kick. That counts particles made by switching the interaction on and off. For single bosons that respond throughout the run, the number at each momentum also grows in proportion to $T$, so no finite long-run rate exists. For weak forces that kick one species at a time, a causal, relativistic average pull and drag are enough. (2) If gravity is a classical record with otherwise independent noise, a causal, relativistic average response makes light at an infinite rate at order $G$. A finite rate therefore needs a rest frame in the average law, or a failure of another assumption. We give explicit examples of the ways out, including a causal model whose cost is hidden in heat. One way out meets data: a pull that is filtered on a cosmic clock, and never stronger than Einstein's, needs an average delay millions of times longer than the double pulsar allows.
+If gravity isn't quantum, it must add noise to matter, and relativistic noise creates particles from empty space without limit. A natural repair is to give the noise a slightly preferred rest frame and keep the average pull relativistic. We show that this isn't enough, in two classes of theory that are linear in the quantum state. (1) If an agent can't entangle two kinds of matter, and what one kind changes in the other's particles is the same at every boost, then the vacuum makes at least of order $T^3$ particles per unit volume in a run of length $T$, at any coupling and for any kind of random kick. That counts particles made by switching the interaction on and off. For single bosons that respond throughout the run, the number at each momentum also grows in proportion to $T$, so no finite long-run rate exists. For weak forces that kick one species at a time, a causal, relativistic average pull and drag are enough. (2) If gravity is a classical record with otherwise independent noise, a causal, relativistic average response makes light at an infinite rate at order $G$. A finite rate therefore needs a rest frame in the average law, or a failure of another assumption. We give explicit examples of the ways out, including a causal model whose cost is hidden in heat. One way out meets data: a pull that is filtered on a cosmic clock, and never stronger than Einstein's, needs an average delay millions of times longer than the double pulsar allows. What survives is either finely tuned or acts through a medium with slow sound.
 
 \take{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. No specialist has reviewed them. ``Infinite'' always means that no finite rate exists under the stated assumptions. Everything here is in flat space. None of it shows that gravity is quantum.}
 
@@ -216,6 +216,8 @@ Suppose that a classical-record theory accepts the lesson of Theorem~3 and gives
 \end{equation}
 where $\omega$ is the frequency in the cosmic frame, $g$ is causal, and $T_{\rm d}$ is the \emph{average delay}. The glow is then finite if $|g|$ falls fast enough. How large must $T_{\rm d}$ be?
 
+\paragraph{What was known.} Yang and co-authors~\cite{yang} showed that a delay on a fixed clock brakes a moving star, and used binary pulsars to limit it. Caponi~\cite{caponi} noted that a record that sources gravity therefore needs an average delay of zero, because of the double pulsar. Caponi also showed, with an identity like the one below, that a causal filter of frequency with no average delay must amplify some frequency. \emph{What we add is a least delay in seconds,} set by the night sky, for filters that never amplify.
+
 \thm{Proposition 3.} \emph{Let $g$ be causal, with $g(0)=1$, $g\to0$ at high frequency and a finite average delay, and let $|g(\omega)|\le1$ at every frequency, so that the pull is never stronger than Einstein's. Let $f=|g|+\im g$, the factor by which the filter multiplies the least glow. Then}
 \begin{equation}
  T_{\rm d}\;\ge\;\frac2\pi\int_{2f<1}\frac{1-\sqrt{2f(\omega)}}{\omega^2}\,\D\omega .\label{eq:delay}
@@ -232,7 +234,7 @@ where $\omega$ is the frequency in the cosmic frame, $g$ is causal, and $T_{\rm 
 \begin{equation}
  \mathbf a=-\frac{4\pi G}{3}\,\bar\rho\;T_{\rm d}\,\mathbf v,\label{eq:brake}
 \end{equation}
-with $\bar\rho$ its mass-weighted density. Yang and co-authors~\cite{yang} have this for a uniform sphere, for a delay kernel proposed by Di\'osi~\cite{diosidelay}, and used binary pulsars to limit the delay. They also tied delay to noise. We use their test with an estimate of our own, which is weaker than the limits in their Table~I. What we add is the \emph{least} delay.
+with $\bar\rho$ its mass-weighted density. Yang and co-authors~\cite{yang} have this for a uniform sphere, for a delay kernel proposed by Di\'osi~\cite{diosidelay}. We use their test with an estimate of our own, which is weaker than the limits in their Table~I.
 
 The braking would shrink a binary at the rate $\dot P=-3\,(4\pi G/3)\bar\rho\,T_{\rm d}\,P$. The orbital decay of the double pulsar agrees with general relativity to $1.3\times10^{-4}$ (95\%)~\cite{kramer}. The choice kindest to the theory is a large, uniform star. With a radius of 14\,km, $\bar\rho=2.3\times10^{17}$\,kg\,m$^{-3}$, and
 \begin{equation}
@@ -261,11 +263,19 @@ If the filter only delays, meaning that its kernel in time is never negative, th
 
 \paragraph{What this rests on.} (a) The class: a classical record, one filter for both spin parts, and a clock that dense matter doesn't drag along. In Di\'osi's later proposal~\cite{diosi14} the delay is counted in a frame that falls with the source. A star in free fall then doesn't brake, and our argument doesn't touch it. If spin 0 were delayed four times as long as spin 2, the braking would cancel for weak-field stars. (b) Two leaps: Einstein's response is tested between masses, not on light, and for static fields, not changing ones. If either fails, there is a fallback for filters that only delay (a positive kernel): pion pairs made at order $G^2$ by static-type kicks still demand $T_{\rm d}\ge6\times10^{-25}$\,s, about 6,000 times too long. If the pull on light is trusted only above 1\,m, the gap for such filters is about 270. (c) A weak-field formula for a strong-field star. We'd expect corrections of a factor of two or less, not of thousands, but no non-linear version of the law exists to check.
 
-\paragraph{What survives.} A filter with exactly zero average delay. By the sum rule it must overshoot: \emph{at some frequency the pull is stronger than Einstein's.} An example is
+\paragraph{Filters that depend on wavelength.} Pulsars test the pull at the size of a star, and the sky tests it at pairs of high energy. So a filter $g(\omega,k)$ might act late only at short wavelengths. For smooth filters that doesn't help. If $g$ is causal, never above 1 at timelike momenta and differentiable at the origin, the sum rule holds along every ray $k=v\omega$ with $v<1$, with the \emph{same} $T_{\rm d}$. The sky then demands $T_{\rm d}\ge1.8\times10^{-22}$\,s. A star feels that delay if the filter is smooth down to wavelengths of about half a centimetre.
+
+\paragraph{What survives.} \textbf{(1) A tuned filter of frequency.} It has exactly zero average delay, so at some frequency the pull is stronger than Einstein's. An example is $g=(1-5x)/(1-x)^5$ with $x=\ii\omega\tau$, with Einstein's response also softened, relativistically, below about $10\,\mu$m. With the least noise its glow is finite at order $G$ and passes the X-ray sky for $\hbar/\tau$ between about $10^{-4}$\,eV and $3\times10^4$\,eV. The price is tuning: the average delay must vanish to about two parts in $10^9$ of $\tau$ at the top of that window, and far more closely at the bottom. We know no symmetry that would do it.
+
+\textbf{(2) A medium with slow sound.} Drop smoothness at the origin and no tuning is needed. Take
 \begin{equation}
- g(\omega)=\frac{1-5x}{(1-x)^5},\qquad x=\ii\omega\tau,
+ g=\big[(1+aZ_{c_s})(1+aZ_1)\big]^{-8},\qquad Z_c=\sqrt{k^2-\omega^2/c^2},\quad \re Z_c\ge0,\label{eq:sound}
 \end{equation}
-with Einstein's response also softened, relativistically, below about $10\,\mu$m. It's causal and has no growing modes in any frame, as a response to a given source. Gravitational waves travel at the speed of light. With the least noise its glow is finite at order $G$, and it passes the X-ray sky for $\hbar/\tau$ up to about $3\times10^4$\,eV. The lab and the double pulsar push from below, at about 1 to $2\times10^{-4}$\,eV. In between it's untested. The price is tuning. The average delay must vanish to about two parts in $10^9$ of $\tau$ at the top of that window, and to a few parts in $10^{18}$ at the bottom. We know no symmetry that would do it.
+with $c_s<1$ and a tiny length $a$. It's causal, and $|g|\le1$ everywhere. For $\omega<c_sk$ it's real. So a body moving steadily slower than $c_s$ feels \emph{no drag at all}, as in Landau's argument for a superfluid. Pairs of light always have $\omega>k$, where $g$ falls fast. With $c_s=0.1$ and $a=0.65$\,nm the glow is finite and passes the measured sky.
+
+It has costs. Newton's potential falls short by a fraction $32a/\pi r$ at long range, which is $7\times10^{-6}$ at 1\,mm for that choice. The laboratory limit there is $4.5\times10^{-4}$ (68\%)~\cite{adelberger}. A neutron star moving faster than $c_s$ would stop within a few years, so $c_s$ is above about 0.003. Neutron-star mergers would lose energy to the medium if $c_s$ were below about 0.03, and GW170817 already limits part of that range~\cite{vijay}. Ordinary limits from cosmic rays on slow gravity~\cite{moore} don't bite, because the pull stops at wavelengths near $a$. \textbf{This is a response written by hand, not a theory.} It needs a preferred frame, and we don't know if it's stable once matter reacts back on it.
+
+So the lesson isn't that pulsars rule out every repaired theory. \emph{A repair has to be tuned, or it has to give gravity a medium that something can outrun.} That's what the examples show. We haven't proved that there's no third kind.
 
 \section{Which published models does this touch?}\label{sec:models}
 We compared 18 models and proposals with the assumptions, paper by paper. Table~3 is a summary, and the \repo{explorations/joining-up/paper/MODELS.md}{full notes} quote the passages. The readings are ours, and we haven't checked them with the authors.
@@ -286,7 +296,7 @@ Relativistic collapse without gravity~\cite{bedingham,piccione,gdc} & No & There
 \end{center}
 {\small\marker{Table 3.} Where the assumptions hold.\par}
 
-We looked for a counterexample among these and found none. Caponi's note~\cite{caponi} is the closest earlier work on the logic. It argues tentatively that a causal response forces a glow that isn't zero, and leaves the relativistic case as an open question. A 2022 community paper~\cite{snowmass} asks for theorems on gravity that doesn't entangle. This is one.
+We looked for a counterexample among these and found none. Caponi's note~\cite{caponi} is the closest earlier work on the logic. Besides the points credited in \S\ref{sec:pulsar}, it argues tentatively that a causal response forces a glow that isn't zero, and leaves the relativistic case as an open question. A 2022 community paper~\cite{snowmass} asks for theorems on gravity that doesn't entangle. This is one.
 
 We found several exits that no published model seems to take together with a pull: a rest frame only in the drag, relativistic flashes, and noise tied to the record for quantum fields.
 
@@ -302,7 +312,7 @@ We found several exits that no published model seems to take together with a pul
 \item Is there a theory, not just a first-order model, whose pull is Einstein's and whose drag has a rest frame?
 \item Can flashes whose source is energy keep both the vacuum and slow matter quiet?
 \item Does the price in \eqref{eq:sum} hold for an exact, causal theory with a relativistic pull, or can the cost be hidden elsewhere?
-\item Is there a symmetry that makes the average delay vanish? Without one, the last filtered theory rests on a coincidence.
+\item Is there a real medium, with its own energy, that gives \eqref{eq:sound} or something like it? Or a symmetry that makes the average delay of a smooth filter vanish?
 \item Does a pair response throughout the run force a glow in proportion to $T$, for a law of fields? In a model of separate modes it doesn't.
 \item How much entangling must an agent be capable of, for a given response, if the vacuum is to stay dark?
 \end{enumerate}
@@ -344,7 +354,7 @@ where $\chi$ is a plain function that vanishes outside the past and future of $g
 \section{How this was checked}
 AI agents that hadn't seen the reasoning refereed each proof. Others were given only the question. Theorem~2 and the exact inequality were each found twice in this way, and so was the answer about joint kicks. Random and worst-case searches with explicit matrices test Lemmas 1 and 3. Several earlier versions were wrong and were corrected: that a relativistic pull alone is enough in Theorem~2, that an exact inequality for the \emph{square} of the number settles joint kicks, that $T^3$ growth proves a steady rate, that the exact theorem makes every steady rate infinite, and that growth in proportion to $T$ rules out a burst at the end. The \repo{explorations/joining-up}{notes, failed attempts, referees' reports and code} are public. \textbf{None of this replaces a specialist.}
 
-Prior work was searched on 27 December 2026 on INSPIRE, arXiv, Zenodo, GitHub and the web. We found no earlier example of Theorems 1 to 3 as stated, of the flash model, or of a least delay set by the vacuum. Lemmas 1 and 4 and the infinite sum over boosts are known, as are the ingredients of Lemma~3.
+Prior work was searched on 27 December 2026 on INSPIRE, arXiv, Zenodo, GitHub and the web. We found no earlier example of Theorems 1 to 3 as stated, of the flash model, of a least delay set by the vacuum, or of the filter \eqref{eq:sound} used in this way. Lemmas 1 and 4 and the infinite sum over boosts are known, as are the ingredients of Lemma~3.
 
 {\small
 \begin{thebibliography}{99}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
@@ -378,6 +388,9 @@ Prior work was searched on 27 December 2026 on INSPIRE, arXiv, Zenodo, GitHub an
 \bibitem{yang} H. Yang, L. R. Price, N. D. Smith, R. X. Adhikari, H. Miao and Y. Chen, ``Towards the Laboratory Search for Space-Time Dissipation'', \arx{1504.02545}.
 \bibitem{diosidelay} L. Di\'osi, ``Note on Possible Emergence Time of Newtonian Gravity'', Phys. Lett. A 377, 1782 (2013), \arx{1209.2110}.
 \bibitem{diosi14} L. Di\'osi, ``Equation and test of possible delay time of Newton force'', EPJ Web Conf. 78, 02001 (2014), \arx{1406.1338}.
+\bibitem{adelberger} E. G. Adelberger, B. R. Heckel, S. Hoedl, C. D. Hoyle, D. J. Kapner and A. Upadhye, ``Particle Physics Implications of a Recent Test of the Gravitational Inverse Square Law'', Phys. Rev. Lett. 98, 131104 (2007), \arx{hep-ph/0611223}, Table I.
+\bibitem{vijay} A. Vijaykumar, A. Tiwari, S. J. Kapadia, K. G. Arun and P. Ajith, ``Waltzing binaries: Probing line-of-sight acceleration of merging compact objects with gravitational waves'', \arx{2302.09651}. They limit a steady pull along the line of sight, which mimics such a drag.
+\bibitem{moore} G. D. Moore and A. E. Nelson, ``Lower Bound on the Propagation Speed of Gravity from Gravitational Cherenkov Radiation'', JHEP 09, 023 (2001), \arx{hep-ph/0106220}.
 \bibitem{kramer} M. Kramer and others, ``Strong-field Gravity Tests with the Double Pulsar'', Phys. Rev. X 11, 041050 (2021), \arx{2112.06795}.
 \bibitem{ct} D. Carney and J. M. Taylor, ``Strongly incoherent gravity'', \arx{2301.08378}.
 \bibitem{tilloyflash} A. Tilloy, ``Ghirardi-Rimini-Weber model with massive flashes'', Phys. Rev. D 97, 021502 (2018), \arx{1709.03809}.

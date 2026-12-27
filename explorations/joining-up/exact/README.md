@@ -1,6 +1,6 @@
 # If it can't entangle, and its effect looks the same to everyone, there's no limit to what empty space makes
 
-**27 December 2026. AI work. No specialist has checked it.** [One AI referee](REFEREE.md) passed the core and found two headlines false as worded. This version repairs them. Proof: [PROOF.md](PROOF.md).
+**27 December 2026. AI work. No specialist has checked it.** Two AI referees ([one](REFEREE.md), [two](REFEREE-2.md)) passed the core and found several lines false as worded. Nobody has refereed the repairs. Proof: [PROOF.md](PROOF.md).
 
 ## The answer
 
@@ -10,24 +10,25 @@
 > 2. it's unchanged by shifts in space, and so is species 2's vacuum
 > 3. for one state of species 2 and one or two packets of species 1 with bounded momenta, the response is at least r > 0 and the extra heat at most d, at every boost and turn that fits in the run.
 >
-> Then the particles of species 1 made from empty space, per unit volume, number at least **C(T² - t₀²)^{d/2}**, with C > 0. For d >= 2 the number per unit time has no limit as T grows. *The count includes particles made by switching the interaction on and off.*
+> Then the particles of species 1 made from empty space, per unit volume, number at least **C(T² - t₀²)^{d/2}**, with C > 0. For d >= 2 the number per unit time has no limit as T grows. *That counts particles made by switching.*
 
-That's T³ in three dimensions. Assumption 3 needn't mention heat for fermion pairs or single bosons.
+That's T³ in three dimensions.
 
-> **Proposition (PROVED).** For bosons, suppose that a one-point response isn't zero, and is the same at every boost and turn that fits and every time in half of the run. Let species 2's state have a bounded density in energy and momentum. Then each mode of energy E holds at least a constant times T/E particles. So **no finite steady rate is possible in any dimension.** Switching can't fake this.
+> **Proposition (PROVED).** For bosons, take a one-point response, continuous in momentum, that stays above a fixed size at every time in half of the run, at every boost and turn that fits. Let species 2's state have a bounded density in energy and momentum. Then each mode of energy E ends with at least a constant times T/E particles. So **the number per unit time has no limit at the end of ever longer runs, in any dimension.** *A switching effect that stays bounded at each momentum can't explain this. A law that stores everything and releases it at the end could.*
 
-The vacuum's own noise can have a rest frame, and nothing is assumed about the kicks or the strength.
+The vacuum's own noise can have a rest frame.
 
 ## Why it's true
 
 - If the law can't entangle, a response costs particles in empty space: **response² <= n₁(1 + n₂ + extra heat)**. n₁ and n₂ count what the vacuum makes in two packets. *This is KNOWN: a case of [Verch and Werner's](https://arxiv.org/abs/quant-ph/0403089) condition.*
-- The same response at every speed means the same price, and there's no end to the speeds.
+- The same response at every speed costs the same, and speeds never run out.
 
 ## What was wrong
 
-- **"The steady rate is infinite in every dimension" was FALSE as worded.** Modes can fill up and stop. If the bosons leak away, the number per unit time stays at 0.026 in one dimension, with all three assumptions true.
-- **T³ doesn't prove a steady glow.** Switching alone can make it.
-- **For pairs, a steady rate isn't proved.** Even if the pair response holds throughout the run, a model of separate modes fills only as the square root of T. *Unrefereed.*
+- **"The steady rate is infinite in every dimension" was FALSE as worded.** Modes can fill up and stop. With leaky bosons in one dimension, the number per unit time stays at 0.026, and all three assumptions hold.
+- **T³ doesn't prove a steady glow.** Switching can make it.
+- **For boson pairs a steady rate is open.** In a model of separate modes, they fill only as the square root of T.
+- **"Switching can't fake it" was FALSE as worded.** Stored particles can.
 
 ## What sits just outside
 
@@ -36,25 +37,25 @@ The vacuum's own noise can have a rest frame, and nothing is assumed about the k
 
 ## It isn't the known "nothing or infinitely much"
 
-That argument, known since at least 1999, assumes that the glow itself looks the same to everyone, and allows "nothing". Ours lets the glow have any frame, and the response rules out "nothing".
+That argument, known since at least 1999, assumes that the glow looks the same to everyone. Ours lets it have any frame, and the response rules out "nothing".
 
 ## What it says about gravity
 
-If gravity obeys the three assumptions, then in three dimensions the number made per unit time has no limit, switching included. To avoid that, a law that keeps 1 and 2 needs a rest frame in the response or in the extra heat, or no such response at all.
+If gravity obeys all three, the number made per unit time has no limit, switching included. To avoid that, a law that keeps 1 and 2 needs a rest frame in the response or the extra heat, or no such response.
 
-**"Classical" doesn't mean "can't entangle".** A classical field that watches the *total* stress of two species can entangle them. Memoryless classical laws obey assumption 1 if the species share no loss of coherence, have no direct link and start uncorrelated with the field. If a law breaks assumption 1, this theorem says nothing about it. This is flat space with free outgoing particles.
+**"Classical" doesn't mean "can't entangle".** A classical field that watches the *total* stress can entangle them. A memoryless classical law obeys assumption 1 if no single jump of the field acts on both species, they have no direct link, and they start unentangled for each value of the field. For fields that's a formal argument, and [partly known](PROOF.md#12-which-classical-laws-of-gravity-obey-i). If a law breaks assumption 1, the theorem doesn't apply.
 
 ## Who could use it
 
-People who build relativistic models of classical gravity. **It doesn't meet the project's bar.** We found no earlier example of joining the known pieces this way, after [a full search](../paper/SEARCH.md) of the older wording and only eight arXiv searches of this one.
+Builders of relativistic models of classical gravity. **It doesn't meet the project's bar.** We found no earlier example of this join, after [a full search](../paper/SEARCH.md) of the older wording and eight arXiv searches of this one.
 
 ## Weakest steps
 
 1. Assumption 3 is about the exact response, at every speed. It doesn't follow from "the pull is Einstein's".
-2. We have no example with ordinary interacting particles.
+2. We have no example with ordinary interacting particles. This is flat space.
 
 ## What it leaves open
 
-If a law runs the same way at all times, must boson pair modes fill in proportion to T?
+For a law of fields that runs the same way at all times, must boson pair modes fill in proportion to T?
 
 Failed ideas: [DEAD-ENDS.md](DEAD-ENDS.md).

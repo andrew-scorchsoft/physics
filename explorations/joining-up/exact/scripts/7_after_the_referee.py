@@ -4,6 +4,7 @@ A. The leaky-boson law (the referee's counterexample to 'the steady rate is infi
    K(tau) = int ds rho(s)/E_s 2cos(E_s tau),  W = int_0^{T-|tau|} e^{-g|tau|-2gu} du,  g = kap/(2E).
 B. Cells of the same law, near the end of the run and deep inside it, by direct integration over time.
 C. Many cells share a packet h: rare bursts let the glow grow only as the square root of the number of cells.
+   (Section C multiplies sizes only. It leaves the phase out, so it missed a wrong sign. Script 8 checks the phase.)
 D. Two oscillators watched through their SUM by a classical one: does it entangle them?"""
 import numpy as np
 from math import pi
