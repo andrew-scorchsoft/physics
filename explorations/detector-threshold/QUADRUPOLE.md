@@ -8,7 +8,7 @@ $$
 $$
 in transverse window coordinates. Write $S_s,\mu_s,\sigma_s$ for the reading, mean and standard deviation. Let $U=|s|$. All limits below take $T$ to infinity. Constants may depend on the fixed separation and band.
 
-**Claim under review.** If $U=o(X^{-11/4})$ then
+**Stability estimate.** If $U=o(X^{-11/4})$ then
 $$
  |\mu_s-\mu_0|\le C U,\qquad
  |\sigma_s/\sigma_0-1|\le C U X^{11/4},\qquad
@@ -87,7 +87,7 @@ Factors $\sqrt m$ preserve these bounds since their products on $j$ marks differ
 
 ## 3. Keep track of the powers of $X$
 
-Put $A_*=\sqrt{I(a_0,X)I(a_1,X)}$ from [LOCATION](LOCATION.md). The tilted inputs have $L^2$ norm $O(T^2 A_*)$, also with derivatives through order five scaled by $L$ in the two longitudinal coordinates and $T$ transversely. To see this use [PROFILE §2](PROFILE.md#2-the-longitudinal-pulse) for a face factor $f(d)=\exp[-\log^2(d(1-d))-a_iXd]$. On $d\le1/2$ the ratio $|f^{(j)}|/f$ is at most $C_j[X+(1+|\log d|)/d]^j$. In the saddle variable $d=e^{-v-y}$, $e^v=a_i X/(2v)$, division by $X^j$ leaves at most $C_j(1+|y|)^j e^{j|y|}$ for large $X$. Its square has bounded expectation by the domination in PROFILE. The other half contributes exponentially little by flatness and the tilt. The boost is fixed and the transverse factors are fixed smooth functions. Changing $\lambda_*$ by $O(1/X)$ changes the undifferentiated weight by a bounded factor.
+Put $A_*=\sqrt{I(a_0,X)I(a_1,X)}$ from [LOCATION](LOCATION.md). The tilted inputs have $L^2$ norm $O(T^2 A_*)$, also with derivatives through order five scaled by $L$ in the two longitudinal coordinates and $T$ transversely. To see this use [PROFILE §2](PROFILE.md#2-the-two-longitudinal-faces) for a face factor $f(d)=\exp[-\log^2(d(1-d))-a_iXd]$. On $d\le1/2$ the ratio $|f^{(j)}|/f$ is at most $C_j[X+(1+|\log d|)/d]^j$. In the saddle variable $d=e^{-v-y}$, $e^v=a_i X/(2v)$, division by $X^j$ leaves at most $C_j(1+|y|)^j e^{j|y|}$ for large $X$. Its square has bounded expectation by the domination in PROFILE. The other half contributes exponentially little by flatness and the tilt. The boost is fixed and the transverse factors are fixed smooth functions. Changing $\lambda_*$ by $O(1/X)$ changes the undifferentiated weight by a bounded factor.
 
 The initial propagated norm is therefore $O(L^2 T^2 A_*)$ and its difference gains $U$. The backward field $\psi_s$ has the same bounds in the scaled derivative norm by §1. In particular
 $$
@@ -132,6 +132,10 @@ $$
 $$
 For $n\le X^2$ apply this bound to the nominal kernels, whose total squared norm is $\sigma_0^2$. The cost divided by $\sigma_0$ tends to zero since $X^2U\to0$. For larger orders either nominal embedding costs at most $C X^{7/4}e^{-c_0 X}\sigma_0$ by (5). The change of kernels themselves is $o(\sigma_0)$ by (5). Thus the two centred readings differ by $o(\sigma_0)$ in coupled mean square norm. The [homogeneous normal limit](GAUSSIAN.md) proves (1).
 
+## Checks and scope
+
+A separate AI review checked the two transform lips and scaling, count and terminal bounds, powers in (5), order weights and coupling against the cited proofs. A second calculation without this note recovered the exponent $11/4$ from the operator bounds. These checks rely on the homogeneous results in the repository. No external specialist has verified the argument. This is a proposed extension to G21 v5.
+
 ## Where this stops
 
 Interchanging $y,z$ preserves both cube pulses and the causal order and sends $Q$ to $-Q$. The law is therefore even in $s$ at every finite density. A scalar first derivative cannot settle the question. The symmetry also explains why the following **conjecture** has a quadratic leading response.
@@ -146,3 +150,13 @@ $$
 The transverse pulse $p$ is from LOCATION. The formula would match the [constant control](DENSITY.md#4-a-control-that-really-moves-the-transition) for $Q=1$. At $b=0$ its quadratic coefficient is $\gamma^2\int p^4 Q^2/(8\int p^4)>0$. It assumes that the leading paths effectively sample one transverse position, weighted by the fourth power of the pulse. The homogeneous endpoint calculation alone does not imply this for the perturbed inverse.
 
 A decisive test is to freeze the density in each damped visit column, prove that the error in its squared step measure is $O(U/X+U^2)$ in total variation and propagate those errors **relative to** the small endpoint overlap. One must also keep the exceptional two-operation products small uniformly in the changed density. A plain norm sum loses that overlap in (5). Until those estimates hold, neither the proposed limit nor the visibility of a quadrupole at $1/X$ follows. This question concerns a mathematical detector in a prescribed Poisson model. It supplies no observational prediction for a physical gravitational wave.
+
+### Tests for the next calculation
+
+These are possible proof steps, all unverified at the proposed response scale.
+
+1. For a column starting at $z$, try commuting the slow multipliers past the damped inverse to freeze $Q$ at $z/T$. Bound the commutator with the logarithmic derivative of the multiplier. Use half the damping to control displacement moments. Check the signed first variation of the step mass against the homogeneous derivative $1/2$.
+2. Work in the weighted spatial frequency norm of [COUNTS §5](../typical-smearing/COUNTS.md) to retain the saving on $\bar B_1\bar V$ and $\bar B_1^2$. The $O(U)$ bound in (4) for their differences could otherwise accumulate an order-one error.
+3. Expand the squared path into stretches of homogeneous steps separated by changed steps. Condition on a fixed number of changes. Keep a long homogeneous stretch for the [local density bound](CENTRE.md) and integrate the other stretches from the two ends. Control the sum over the number of changes before passing to a limit. A bound only on total mass can miss the small longitudinal overlap.
+4. Independently check the final one-count and two-count edges by reversing them with the preceding visit, as in [REDUCTION](REDUCTION.md). This might improve (5) even if the proposed limit fails.
+5. As an independent check, optimise the damping separately for each order $n$. Near $n=\\gamma X$ try $\\lambda-\\lambda_*=c(n-\\gamma X)/X$, capped on a compact interval. Verify Gaussian suppression away from that order after accounting for the changing face weights. This would reduce the number of orders that matter in (5).

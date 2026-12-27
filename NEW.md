@@ -67,6 +67,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N114](#n114) | A change visible in the points can leave wave thresholds unchanged | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N115](#n115) | How much all the angles can save on a finite sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N116](#n116) | A stability range for smooth changes in sprinkling density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N121](#n121) | A wider stability range for a directional density change | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1125,6 +1126,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 5, Section 17. The sharp scale of a spatially varying response remains open.
 - **Who might want to know:** For work on inhomogeneous sprinklings. No separate contact planned.
 - **The full record:** [R207](RESULTS.md#r207)
+
+<a id="n121"></a>
+### N121 · A wider stability range for a directional density change
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Check how much spatial nonuniformity a cube wave detector can tolerate near its noise transition while keeping its nominal calibration.
+- **Closest earlier work:** R207 gives a smaller range for general smooth profiles. Quadratic diamond moments and Poisson perturbation formulae are established.
+- **What we add:** We found no earlier example of this inverse-logarithmic stability range for a transverse quadrupole in the sampled full inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR80.md.
+- **Weak point:** Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X.
+- **Paper:** Candidate extension after version 5. The first nonzero quadrupole response remains open.
+- **Who might want to know:** Potential use in nonuniform sprinkling simulations. Await the response calculation and specialist review.
+- **The full record:** [R216](RESULTS.md#r216)
 
 ## What we left out, and why
 

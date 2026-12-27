@@ -16,6 +16,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
+- [D80 · When does a transverse quadrupole move the wave threshold?](#d80)
 
 ## All candidates
 
@@ -78,7 +79,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Done | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
 | Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
-| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Active | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Next | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
 
 ## How scoring works
 
@@ -989,16 +990,18 @@ For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a gr
 <a id="d80"></a>
 ### D80 · When does a transverse quadrupole move the wave threshold?
 
-**Not scored yet · Active**
+**Not scored yet · Next**
 
 For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
 
 - **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
-- **First step:** Differentiate the resolvent and the ordered isometry in the profile and project onto the angular harmonic before estimating. For the continuous mean the rotation by π/2 also exchanges the two signs of the profile, so start with the second variation there.
-- **What would kill it:** A diverging upper bound is insufficient. Require a nonzero coefficient with a controlled remainder or a wider rigorous stability interval.
+- **First step:** At s = b/X test the proposed cube variance ratio in QUADRUPOLE.md. Freeze the density along visits and keep a long homogeneous stretch to bound the endpoint overlap.
+- **What would kill it:** Require an error small relative to the overlap. A step estimate in total variation alone cannot establish the proposed response.
+- **How it ended:** R216 gives stability for cube density amplitudes o(X^(-11/4)). The scale 1/X and the proposed transverse average of the local variance factor remain open.
 - **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
 - **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
-- **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR5.md for Poisson perturbations and common-noise comparisons.
+- **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
+- **Working notes:** [explorations/detector-threshold/QUADRUPOLE.md](explorations/detector-threshold/QUADRUPOLE.md)
 
 ## Add a direction
 
