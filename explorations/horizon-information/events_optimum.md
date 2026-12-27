@@ -71,4 +71,4 @@ J_i\ge\sum_{k=1}^i(\lambda_k-\lambda_{k-1})(1-\Lambda U_k^2),\qquad
 p_i\ge\max(0,L_j-U_i)/(\lambda_j-\lambda_i).
 $$
 
-The first bound uses upper radii at right endpoints. The second uses a forward secant. Substitute these lower estimates and $L_i$ for $R_i$ in Proposition 2 of the [main note](events.md). This bounds the peak **after cut $i$**, which might still be before the final observation. No derivative has been estimated from adjacent noisy samples. This check need not give the optimal bound over all compatible records.
+The first bound uses upper radii at right endpoints. The second uses a forward secant. Substitute these lower estimates and $L_i$ for $R_i$ in Proposition 2 of the [main note](events.md). This bounds the peak **after cut $i$**, which might still be before the final observation. The secant gives a rigorous lower bound on the slope without assuming a point estimate. This check need not give the optimal bound over all compatible records.
