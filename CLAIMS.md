@@ -29,6 +29,7 @@ Science moves when people check each other's work. This page records published c
 | [C19](#c19) | What makes waves grow on a single causal set? | Kaneko (2026), not peer reviewed | 🧩 Partly answered |
 | [C20](#c20) | The two-layer sum grows at every coupling in its window when each causal set counts once | Anonymous (2026), not peer reviewed | ✅ Proved for some models |
 | [C21](#c21) | Squeezed gravitational waves can seem to restore quantum behaviour | Sharifian, Zarei, Abdi, Bartolo and Matarrese, Phys. Rev. D 109, 043510 (2024) | ⚠️ Disputed |
+| [C22](#c22) | Does the finite correction already agree across ranks and series? | Eghrari, Fazzi and Krawczyk (2026) | 🔍 Explained differently |
 
 ## Details
 
@@ -292,3 +293,16 @@ Science moves when people check each other's work. This page records published c
 - **Earlier work:** INSPIRE and Crossref list no erratum. We read the titles of the papers citing it on 27 December 2026, and none looked like a correction.
 - **Evidence:** [R110](RESULTS.md#r110)
 - **What would change our mind:** A journal version with a different formula, or a definition of the rate that isn't the total over the loop.
+
+<a id="c22"></a>
+### C22 · Does the finite correction already agree across ranks and series?
+
+🔍 Explained differently, based on computer calculations
+
+- **Source:** [Eghrari, Fazzi and Krawczyk (2026)](https://arxiv.org/abs/2612.35637), Section 3.1.4, numerical discussion of (3.12) and Figure 4b
+- **What they say:** Their numerical comparison describes the residual after removing the entropy term and log multiplicity as independent of rank and series.
+- **What we found:** We recover a common limit. On the branch tracked from small angular potential, B and D give different real parts at rank four using (3.15), ε = 1 and the positive sheet. The difference is about 0.166, falling below 0.00000001 by rank 16. At the same inputs we obtain magnitudes of 1.13790486 for B3 and 1.16179937 for B200, C200 and D200 using the ranks in Figure 4b. R135 explains why differences become hard to resolve.
+- **In fairness:** This concerns a literal finite-rank reading of a numerical observation. The paper's bounded remainder in (B.75) allows these differences. We did not inspect the authors' raw data and have no disagreement about the leading entropy.
+- **Evidence:** [R135](RESULTS.md#r135), [R136](RESULTS.md#r136)
+- **Check it yourself:** Run the direct and modular calculations in [the K02 notes](explorations/bethe-cardy/README.md). Compare real parts, which are insensitive to logarithm branches.
+- **What would change our mind:** A mismatch in the tracked physical solution, chemical potentials, multiplicity or conventions, or evidence that only the asymptotic statement was intended.

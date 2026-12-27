@@ -153,11 +153,11 @@
 - **The question:** A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?
 - **In the authors' words:** "in general for the part that comes from the matter" ... "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not.
-- **Is it still open?** 2007.12604 already showed the cancellation for chains of equal SU(N) groups. We proved it for the other groups in the source's class, checked only by AI. Looked on 2026-12-26.
+- **Is it still open?** R109 and R134 give a bounded remainder on the displaced orbit under the inverse condition. The cancellation for chains of equal SU(N) groups was already known from 2007.12604. Looked on 2026-12-27.
 - **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (done)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2608.18209](https://arxiv.org/abs/2608.18209), [2007.12604](https://arxiv.org/abs/2007.12604)
-- **What happened:** Answered by us (R109). No term grows like N log N or N, and what's left has an exact formula. It needs small coupling, or large N wherever R108's bound holds. [Full account](../../dominoes/k02/PROOFS.md)
+- **What happened:** The [general argument](../../dominoes/k02/PROOFS.md) controls the large terms at small angular parameter or where the large-rank inverse stays bounded. R135 and [Gravity 18](../../../papers/gravity/gravity-18/) give the common B, C and D limit with exponentially small errors in rank. [Independent calculations](../../bethe-cardy/README.md)
 
 <a id="q0011"></a>
 ### Q0011 · Does every region of space have a state whose natural clock is geometric?
@@ -227,11 +227,11 @@
 - **The question:** A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?
 - **In the authors' words:** "so that uniqueness holds among those that could" ... "We conjecture that the solution over the origin is unique, up to" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Numerical evidence.
 - **What would settle it:** A proof of uniqueness for every rank, or a second solution found at some higher rank.
-- **Is it still open?** Proved by us for every gauge group near the high-temperature limit, checked only by AI. The limit needed depends on the group's size. We found no earlier proof. Looked on 2026-12-26.
+- **Is it still open?** R107 and R131 give one physical orbit at each fixed rank in the interior Cardy limit. The chiral arguments must stay away from the chamber walls. Only AI readers have checked the proofs. Looked on 2026-12-27.
 - **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (done)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4.5, suits ai agents 4.5, worth it even if we fall short 3. First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
-- **What happened:** Answered by us (R107). There is exactly one relevant solution near the origin for every group, once you're close enough to the limit. Whether it dominates the count is still open. [Full account](../../dominoes/k02/PROOFS.md)
+- **What happened:** All logarithm branches near the origin reduce to one regular affine orbit. See the [group argument](../../dominoes/k02/PROOFS.md) and an [independent proof including a uniform version](../../bethe-cardy/origin.md).
 
 <a id="q0514"></a>
 ### Q0514 · Is a pattern in a famous random-matrix integral always true?
@@ -574,12 +574,12 @@
 - **The question:** The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?
 - **In the authors' words:** "That a solution of the BAEs lies next to the basic one is proved for" ... "but we have not proved it" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not.
-- **Is it still open?** We proved when the bound holds, checked only by AI: at large size, everywhere except a fixed set of isolated points, which is empty for the theory the source tested. Looked on 2026-12-26.
+- **Is it still open?** R108 gives a test for the specified mixed matter, with possible exceptions. R132 verifies the uniform large-rank bound in both source examples and R133 gives a criterion for oriented unitary quivers. Looked on 2026-12-27.
 - **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (done)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 2. First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
 - **Note from the check:** Source is only days or weeks old.
-- **What happened:** Answered by us (R108). The bound holds at large size outside a fixed set of isolated points. That set is empty for the theory the source tested, but one theory in its class has such points. [Full account](../../dominoes/k02/PROOFS.md)
+- **What happened:** Small matrices control the inverse. The example in R108 exhibits failure at exceptional points for other matter. See the [general test](../../dominoes/k02/PROOFS.md), [example proofs](../../bethe-cardy/inverse.md) and [unitary quivers](../../bethe-cardy/quivers.md).
 
 <a id="q0709"></a>
 ### Q0709 · Can an exactly solvable four-dimensional model be built in any dimension?
