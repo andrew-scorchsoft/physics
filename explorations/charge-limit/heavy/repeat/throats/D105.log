@@ -1,0 +1,22 @@
+  grid z0 0.889363 shift -2.5e-02 Rc 0.13737 eps 0.06868 nR 69 nc 44
+carried True
+D105 start a=7.503659 q=1.05000 K=1148.81 (R=0.0254) K0=1025.1 xi2=1.6e-05 F2=7.1377 phi=0.33466 phi0=0.32678 lapse=0.1436 lap0=0.1636 minat W=-0.0161
+D105 #0 ds=0.4 T=-3.52e-01 c=0.994 det=+1 kr=6,10 tl=2e-04 W0=-1.9e-02 Rc=0.16532 a=7.361450 q=1.05000 K=1031.43 (R=0.0302) K0=896.29 xi2=1.6e-05 F2=6.71 phi=0.31993 phi0=0.31122 lapse=0.1712 lap0=0.1949 minat W=-0.0207
+  ref lag 0.63
+D105 #1 ds=0.6 T=-3.56e-01 c=0.986 det=+1 kr=3,6 tl=2e-04 W0=-1.7e-02 Rc=0.22704 a=7.149071 q=1.05000 K=666.505 (R=0.0399) K0=578.56 xi2=1.6e-05 F2=5.85 phi=0.27892 phi0=0.27177 lapse=0.2283 lap0=0.2579 minat W=-0.0161
+  grid z0 0.858919 shift -1.7e-02 Rc 0.22704 eps 0.11352 nR 60 nc 44
+  ref lag 1.13
+D105 #2 ds=0.9 T=-4.28e-01 c=0.965 det=+1 kr=5,8 tl=5e-04 W0=9.7e-02 Rc=0.40874 a=6.778196 q=1.05000 K=128.55 (R=0.0260) K0=126.61 xi2=2.4e-05 F2=4.4202 phi=0.14068 phi0=0.14044 lapse=0.3711 lap0=0.4453 minat W=0.0980
+  grid z0 1.043582 shift 9.7e-02 Rc 0.40874 eps 0.20437 nR 50 nc 44
+  ref lag 1.56
+Traceback (most recent call last):
+  File "../throats/dt.py", line 88, in <module>
+    dtrack(P,p,c,q2,tag,**opt)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "../throats/dt.py", line 56, in dtrack
+    c=(om*r[4][0])@T[0]/P.nrm()+r[4][1]*T[1]; u0,a0=u,a; u=r[0]; a=r[1] if which=='a' else r[2]; T=r[4]; aa,qq=par(a); W0,Rc,lm=geom(P,u,qq); tl=dtails(P,u)
+                                                                                                                                ~~~~^^^^^^^^
+  File "../throats/dt.py", line 9, in geom
+    av=np.log(N@wt); i=np.nonzero(av>np.log(4*m))[0]; i=i[i>0][0]; Rc=np.exp(np.interp(np.log(4*m),av[i-1:i+1],np.log(P.R[i-1:i+1]))); return W0,Rc,np.sqrt(m)
+                                                        ~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0

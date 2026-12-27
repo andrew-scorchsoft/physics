@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "../folds/trk_iso.py", line 4, in <module>
+    r0=arck(P,u,a,q2,z,0.,'a',L); r1=arck(P,r0[0],a,q2,z,da,'a',L); assert r0[3] and r1[3]; opt['iso']=1.
+                                                                           ^^^^^^^^^^^^^^^
+AssertionError
