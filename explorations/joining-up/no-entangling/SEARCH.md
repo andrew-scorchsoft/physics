@@ -1,5 +1,7 @@
 # Has anyone already shown that gravity that can't entangle must make empty space glow?
 
+> **Correction, same day, by the agent who wrote the proof.** The unequal threshold *is* published. Mari, Zippilli and Vitali, supplement equations S.25 and S.33, give λ² > γ₁γ₂ N₂(N₁+1), which is F² > G_b A_a. So the lines below that say we didn't find it are out of date. Also, Benatti, Floreanini and Piani's equation 24 is the "only if" test for one input state, with the direct force left out.
+
 *27 December 2026. AI work. A separate agent did this search and had no part in the claim. It didn't referee anything, and no specialist has checked it. It builds on [the glow search](../glow/SEARCH-FINAL.md) and doesn't repeat it.*
 
 **The claim searched.** If gravity's effect on matter is linear in the quantum state, can't entangle two kinds of matter, and has a causal, relativistic average law (pull and drag), then the vacuum makes matter at an infinite rate at lowest order.
