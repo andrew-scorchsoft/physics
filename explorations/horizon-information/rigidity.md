@@ -58,4 +58,3 @@ The right boundary term vanishes and the left one is $-b$. Consequently $U$ cann
 ## Context
 
 [Uzan, Clarkson and Ellis](https://arxiv.org/abs/0801.0068) combine distance and redshift drift in cosmological reconstruction. [Serbenta and Korzyński](https://arxiv.org/abs/2111.02880) treat relativistic optics in static spherical geometries. Here the static data are one-directional and idealised, and the converse uses null convergence. One sightline cannot establish full spatial homogeneity.
-

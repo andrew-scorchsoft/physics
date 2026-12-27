@@ -77,4 +77,3 @@ if __name__ == "__main__":
                   "chord gap", schwarzschild(energy, receiver))
     print("de Sitter chord gap", cosmology(False))
     print("Dust and vacuum chord gap", cosmology(True))
-

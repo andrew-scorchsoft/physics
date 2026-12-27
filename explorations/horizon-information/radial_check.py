@@ -81,4 +81,3 @@ if __name__ == "__main__":
     for a in (1/32,1/128,1/1024):
         interior(a,1.8,1.2,0.)
         interior(a,1.6,1.4,.6)
-

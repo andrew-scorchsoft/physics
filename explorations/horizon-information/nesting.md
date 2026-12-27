@@ -151,4 +151,3 @@ The last equality follows by integrating the density with the proper volume elem
 ## What remains open
 
 For nonzero shell energy, can the ratio to the rest-mass bound approach one? Every individual contributing downward crossing gives strict inequality since $R_x>0$. A nonspherical version of the spacing test would need a replacement for the ordered mass coordinate. No direct observable at infinity is claimed.
-

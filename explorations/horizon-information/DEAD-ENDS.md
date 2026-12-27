@@ -6,4 +6,3 @@
 * **A local area peak identifies a source. FALSE without slicing information.** Uniform Vaidya infall and an angle-dependent advance of the neighbouring surface already give such a peak.
 * **The sign of the frequency curve identifies any black hole. FALSE.** It separates two restricted families. A specially chosen matter distribution reproduces the cosmological curve exactly.
 * **A radial match implies a full cosmology, or complete evaporation destroys the global state. UNSUPPORTED.** Transverse free clocks separate the models. The classical signal experiment has no calculation of microscopic unitarity.
-

@@ -129,4 +129,3 @@ where prime here means $d/dx$. For de Sitter $r=x$ gives $V/B=-2H^2$. For the bl
 ## What remains open
 
 Can a specified, dynamically stable matter theory realise a long radial imitation in a collapse spacetime? For clocks that also measure scalar propagation, what is the sharp trade-off under a bounded departure of the radial geometry from de Sitter? The inequalities above only handle an exact radial metric. See also the [converse and integrated wave obstruction](rigidity.md).
-

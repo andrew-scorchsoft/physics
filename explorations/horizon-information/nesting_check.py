@@ -92,4 +92,3 @@ if __name__ == "__main__":
     roots()
     results = [time_limit(n) for n in (10, 100, 1000, 10000)]
     assert results == sorted(results) and Q(2, 9)-results[-1] < Q(1, 5000)
-

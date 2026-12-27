@@ -95,4 +95,3 @@ The Schwarzschild model gives $D=\alpha^2(w_2-w_1)(w_3-w_2)/(2\sqrt{M\alpha})>0$
 ## Scope and checks
 
 The derivation is a comparison of known kinematics. [Barbado, Barceló and Garay, §4.2.1](https://arxiv.org/pdf/1101.4382) already compute the drift for infall from rest at infinity with a static receiver. [Cardoso, Duque and Foschi](https://arxiv.org/pdf/2102.07784) analyse the redshift of radial rays and the importance of other images. Searches on 27 December 2026 covered Schwarzschild infall, exponential fading, FLRW redshift drift and null peeling. No priority claim. [redshift_check.py](redshift_check.py) tests the ideal clock relations using independent light-travel integrations. The immediate research question is how large a controlled deviation from stationarity can reverse the sign before a finite signal disappears below the noise.
-
