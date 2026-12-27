@@ -917,12 +917,6 @@ paper = "G16"
 paper_note = "A conditional result about planar AdS horizons. Its physical scope depends on the earlier perturbation reduction. The analytic matching and mode domain need outside review."
 notes = "papers/gravity/gravity-16"
 
-[[write]]
-title = "The finite term in the Bethe–Cardy count beyond the unitary series"
-finds = ["N72", "N73", "N74", "N75"]
-why = "The explicit common correction and exponential error explain why a numerical fit can look exact. The same work removes two technical assumptions for the examples in a recent preprint."
-needs = "Check the latest source and the conventions of its finite-rank plots. Give the full proof of the orbit normalisation and the exponential error an independent specialist reading."
-
 [[find]]
 id = "N72"
 title = "Only one physical solution reaches the origin in the interior Cardy regime at each rank."
@@ -933,8 +927,8 @@ closest = "Eghrari, Fazzi and Krawczyk (2612.35637), §§3.1.4 and D.3.3, report
 ours = "The exact correction preserves every affine root wall on an entire strip. This controls all logarithm branches together."
 search = "full"
 searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md and origin.md for the closest sources, searches and limits."
-paper = "worth writing"
-paper_note = "A lemma to include with the finite-term calculation."
+paper = "G18"
+paper_note = "Proposition 2 gives the fixed-rank result. The companion origin note supplies the uniform version."
 notes = "explorations/bethe-cardy"
 tell = "Directly relevant to the authors of 2612.35637. No contact."
 
@@ -948,8 +942,8 @@ closest = "Assumption (A) after (B.39) in 2612.35637. Mamroud (2212.11925) alrea
 ours = "A maximum-norm proof on the reflected grids, a two-node factorisation for Laufer and a criterion for oriented unitary quivers, including a sufficient path-count test."
 search = "full"
 searched = "27 December 2026. Independent searches of arXiv, the web, GitHub and indexed Zenodo records. See prior-work.md and quivers.md in the notes."
-paper = "worth writing"
-paper_note = "Supplies the inverse estimate for the finite term."
+paper = "G18"
+paper_note = "Section 3 covers B, C and D. The wider unitary and Laufer results are in the companion notes."
 notes = "explorations/bethe-cardy"
 
 [[find]]
@@ -962,8 +956,8 @@ closest = "The authors of 2612.35637 found numerical agreement. Mamroud (2212.11
 ours = "Equation (2) of limit.md and an exponential estimate for the displaced orbit. A diagonal term in the determinant cancels a term needed to evaluate the sine product. We found no earlier example in the sources checked."
 search = "full"
 searched = "27 December 2026. Searches for finite corrections, all orders in rank, orthogonal and symplectic indices, the displaced orbit and the source by name and identifier. See prior-work.md for the limits."
-paper = "worth writing"
-paper_note = "The main reason to write a short technical paper. A statement about one orbit, with no proof that it dominates."
+paper = "G18"
+paper_note = "Theorem 1 and its proof in sections 3 to 9. Dominance remains open."
 notes = "explorations/bethe-cardy"
 tell = "Relevant to the authors and users of 2612.35637. No contact."
 
@@ -977,8 +971,8 @@ closest = "Appendix B.2 of 2612.35637 leaves an error of order rank times log ra
 ours = "On the specified logarithmic branch the Bethe equation removes the potentially linear displacement. Smooth spacing bounds and the coroot normalisation give a bounded correction."
 search = "full"
 searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md, including the follow-up search on the actual cancellation."
-paper = "worth writing"
-paper_note = "A conditional extension of the example calculations."
+paper = "G18"
+paper_note = "Section 5 proves the exact identity for three adjoints. The companion cancellation note gives the wider conditional result."
 notes = "explorations/bethe-cardy"
 
 [[skip]]

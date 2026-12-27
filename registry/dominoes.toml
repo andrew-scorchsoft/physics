@@ -26,7 +26,7 @@ helps = [
 [[domino]]
 id = "K02"
 standing = "small"
-standing_note = "The [first round](../bethe-cardy/README.md) covers both examples in the source. The main gap left is the inverse bound for more general matter. These AI-written proofs still need specialist scrutiny."
+standing_note = "The [first round](../bethe-cardy/README.md) covers both examples in the source. [Gravity 18](../../PAPERS.md#g18) gives the common correction for B, C and D. The main gap left is the inverse bound for more general matter. These AI-written proofs still need specialist scrutiny."
 opportunity = "For more general theories, can one test the bound with small matrices instead of solving larger and larger systems?"
 who = "Mathematical physicists computing the contributions of individual solutions to a supersymmetric black hole index."
 title = "Prove the missing steps in a black hole count, for every gauge group"

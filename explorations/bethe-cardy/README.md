@@ -1,6 +1,6 @@
 # A finite correction to the black hole count
 
-[K02](../open-problems/DOMINOES.md#k02) · [What the source already did](prior-work.md) · [Results](../../RESULTS.md#r131) · 27 December 2026
+[Gravity 18 paper and checks](../../papers/gravity/gravity-18/) · [K02](../open-problems/DOMINOES.md#k02) · [What the source already did](prior-work.md) · [Results](../../RESULTS.md#r131) · 27 December 2026
 
 One contribution to a black hole state count appears almost identical in
 three different families of theories. **How close is the agreement?**
@@ -65,7 +65,10 @@ Section 3.1.4 describes agreement across ranks and series in a numerical
 comparison. Our calculation supports a common limit. A literal reading
 as exact equality at finite rank does not fit these values. This is
 consistent with the bound proposed in (B.75). We have not compared the
-authors' raw numerical files. See [C22](../../CLAIMS.md#c22).
+authors' raw numerical files. At the ranks used in their Figure 4b, our
+[direct check](../../papers/gravity/gravity-18/check_figure.py) gives a
+magnitude of 1.13790486 for B3 and 1.16179937 for B200, C200 and D200
+at the same inputs. See [C22](../../CLAIMS.md#c22).
 
 ## Reproduce the checks
 
@@ -113,6 +116,13 @@ sums or establish uniqueness. The proofs give those arguments separately.
   at rank four. The arbitrary-precision check also caught and corrected
   a factor of ten in its initial transcription of the flavour inputs.
   It now checks them against the published decimals.
+
+A [separate continuation](../../papers/gravity/gravity-18/check_wall.py)
+also explains a failure at a nearby test point. For D6 the original
+theta products continue past a chiral chamber boundary near
+$\varepsilon=1.7741043$ on the positive sheet. The original Fourier
+expansion then loses its convergence guarantee. Increasing the mode
+cutoff alone cannot fix that problem.
 
 ## What remains open
 

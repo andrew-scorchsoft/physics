@@ -287,7 +287,7 @@ Science moves when people check each other's work. This page records published c
 
 - **Source:** [Eghrari, Fazzi and Krawczyk (2026)](https://arxiv.org/abs/2612.35637), Section 3.1.4, numerical discussion of (3.12) and Figure 4b
 - **What they say:** Their numerical comparison describes the residual after removing the entropy term and log multiplicity as independent of rank and series.
-- **What we found:** We recover a common limit. On the branch tracked from small angular potential, B and D give different real parts at rank four using (3.15), ε = 1 and the positive sheet. The difference is about 0.166, falling below 0.00000001 by rank 16. R135 explains why differences become hard to resolve.
+- **What we found:** We recover a common limit. On the branch tracked from small angular potential, B and D give different real parts at rank four using (3.15), ε = 1 and the positive sheet. The difference is about 0.166, falling below 0.00000001 by rank 16. At the same inputs we obtain magnitudes of 1.13790486 for B3 and 1.16179937 for B200, C200 and D200 using the ranks in Figure 4b. R135 explains why differences become hard to resolve.
 - **In fairness:** This concerns a literal finite-rank reading of a numerical observation. The paper's bounded remainder in (B.75) allows these differences. We did not inspect the authors' raw data and have no disagreement about the leading entropy.
 - **Evidence:** [R135](RESULTS.md#r135), [R136](RESULTS.md#r136)
 - **Check it yourself:** Run the direct and modular calculations in [the K02 notes](explorations/bethe-cardy/README.md). Compare real parts, which are insensitive to logarithm branches.

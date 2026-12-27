@@ -35,6 +35,7 @@ flowchart TD
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
     G16["G16<br/>All wavelengths"]
+    G18["G18<br/>Finite Bethe correction"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]

@@ -1,0 +1,407 @@
+\input{style}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\ad}{\mathrm{ad}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\E}{\mathcal E}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\NN}{n_{\mathfrak g}}
+\newcommand{\efk}{\href{https://arxiv.org/abs/2612.35637v1}{EFK}}
+\newcommand{\marker}[1]{\textcolor{teal}{\sffamily\bfseries#1}}
+\newcommand{\done}{\hfill$\square$}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 18\quad / \quad RESEARCH DRAFT}
+\vspace{8mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}The finite Bethe--Cardy correction for\\orthogonal and symplectic groups\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Eghrari, Fazzi and Krawczyk observed that three families of Bethe solutions give almost indistinguishable remainders in the four-dimensional $\mathcal N=4$ superconformal index. We calculate their common large-rank limit at equal angular fugacities. After the exact dimension term and the centre multiplicity are removed, a single absolutely convergent series describes the contribution of the orbit over the origin for $B_N,C_N,D_N$. At fixed interior parameters the error is exponentially small in $N$ on either sheet.
+
+The Bethe roots move by order $1/N$, comparable to the mesh spacing. We prove an inverse bound, express the moved points as the image of a periodic grid and retain the endpoint multiplicities. The diagonal factor of the Bethe Jacobian then cancels the diagonal subtraction in the root product exactly. This leaves analytic grid sums with exponentially small errors. A separate argument counts all regular branches near the origin in the Cardy limit.
+
+\medskip
+{\sffamily\bfseries\color{ink}How quickly does the remainder approach its limit?}\par
+\begin{center}
+\begin{tikzpicture}[x=0.82cm,y=.38cm,font=\sffamily\footnotesize]
+\foreach \v in {0,-3,-6,-9,-12}{
+ \draw[ink!17] (4,\v)--(18,\v);
+ \node[anchor=east,ink] at (3.85,\v) {$10^{\v}$};}
+\foreach \n in {4,6,...,18}{\node[ink,anchor=north] at (\n,-12.15) {\n};}
+\node[ink,anchor=north] at (11,-13.45) {Rank $N$};
+\draw[teal,thick] plot[mark=*,mark size=1.8pt] coordinates
+{(4,-.30047)(6,-1.37570)(8,-2.78876)(10,-4.35486)(12,-6.03331)(14,-7.79453)(16,-9.61886)(18,-11.49229)};
+\draw[rust,thick] plot[mark=*,mark size=1.8pt] coordinates
+{(4,.09410)(6,-.01079)(8,-.68244)(10,-1.46605)(12,-2.30624)(14,-3.19197)(16,-4.10705)(18,-5.03569)};
+\node[rust,anchor=south east] at (18,-4.5) {$D_N$};
+\node[teal,anchor=west] at (6,-6.9) {$B_N$ and $C_N$};
+\draw[teal!65] (9.1,-6.9)--(11.6,-5.7);
+\end{tikzpicture}
+\end{center}
+{\small\marker{Figure 1.} Distance of the complex remainder from its limit modulo $2\pi\ii$, on a logarithmic scale. Points use the parameters of \S\ref{sec:tests} at $\eps=1.5$, $\eta=+1$. Lines guide the eye. The two lower traces overlap at this resolution. No slope has been fitted.\par}
+\medskip
+\take{The estimate concerns a single orbit. Other isolated solutions and continuous families can affect the full index. No dominance or black hole entropy claim follows.}
+
+\clearpage
+\section{One series for three families}
+A Bethe Ansatz representation organises contributions to a supersymmetric index by solutions of coupled equations for gauge holonomies. We follow the solution near the basic grid together with its symmetry images. The question is how much of this contribution survives after subtracting the black hole entropy function and the logarithm of the number of centre images.
+
+We use Eghrari, Fazzi and Krawczyk's conventions (\efk, \S3.1 and Appendix B). In four-dimensional $\mathcal N=4$ super Yang--Mills theory choose both angular fugacities equal to $e^{2\pi\ii\omega}$ with $\im\omega>0$. The lifted angular potentials sum to $2\omega-\eta$ on sheet $\eta=\pm1$. Fix three adjoint chemical potentials with real $a_I,b_I$ satisfying
+\begin{equation}
+ \Delta_I=a_I+b_I\omega,\quad 0<-\eta a_I<1,\quad
+ \sum_I\Delta_I=2D,\qquad D=\omega-\eta/2. \label{eq:chamber}
+\end{equation}
+Write $\NN=\dim\mathfrak g$. In orthogonal coordinates $K=h^\vee\kappa=P\,\mathrm{Id}$, where long roots have squared length two for the dual metric. The basic grid is $t=K^{-1}\rho$ with Weyl vector $\rho$. The simply connected centre has order $\Gamma_Z$.
+\begin{center}
+\begin{tabular}{@{}cccccccc@{}}\toprule
+Type & $P$ & $Pt_j$ for $1\le j\le N$ & $\NN$ & $\Gamma_Z$ & $\sigma$ & $\beta$ & $\nu$\\\midrule
+$B_N$ & $2N-1$ & $N-j+1/2$ & $2N^2+N$ & 2 & $+1$ & 1 & $1/2$\\
+$C_N$ & $2N+2$ & $N-j+1$ & $2N^2+N$ & 2 & $-1$ & 0 & 0\\
+$D_N$ & $2N-2$ & $N-j$ & $2N^2-N$ & 4 & $+1$ & 0 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+Use the modular nome $Q$ and two sets of variables. For every $m\ge1$ put
+\begin{align}
+ Q&=e^{-2\pi\ii/\omega},\quad y_I=e^{-2\pi\ii(\Delta_I+(1+\eta)/2)/\omega},
+ & z_I&=e^{2\pi\ii\eta\Delta_I/\omega},\nonumber\\
+ c_m&=\eta\sum_I\frac{(Q/y_I)^m-y_I^m}{1-Q^m},
+ &\lambda_m&=1-c_m=\frac{\prod_I(1-z_I^m)}{1-Q^m}. \label{eq:lambda}
+\end{align}
+Indeed $z_I=y_I$ for $\eta=-1$ and $z_I=Q/y_I$ for $\eta=+1$, with $\prod_I z_I=Q$. All $|y_I|,|Q/y_I|<1$. Thus $\inf_m|\lambda_m|>0$. With $\chi_I=\Delta_I-D$ define
+\begin{align*}
+ a_m^*&=\frac{\ii}{2\pi m}-\frac{Q^m}{\omega(1-Q^m)},\quad
+ A_{Im}=a_m^*-\frac{\chi_I+1/2}{\omega},\quad
+ A'_{Im}=a_m^*+\frac{\chi_I-1/2}{\omega},\\
+ U_m&=\frac{\sum_I\big[A_{Im}y_I^m-A'_{Im}(Q/y_I)^m\big]-2Q^m}{m(1-Q^m)},\\
+ b_m^*&=1+(-1)^m,\quad x_{2k}=\frac{2\lambda_k}{\lambda_{2k}},\quad
+ x_{2k-1}=0,\quad h_m=\frac{b_m^*-x_m}{\pi m}.
+\end{align*}
+\marker{Theorem 1.} For fixed parameters satisfying \eqref{eq:chamber} and sufficiently large rank the branch $F(p)=t$ of \S\ref{sec:origin} has a unique solution in a fixed ball about $t$ in maximum norm. Its orbit contribution satisfies, for some $\delta>0$,
+\begin{equation}
+ \log\cI_{\rm orb}\equiv-\frac{\pi\ii\NN}{\omega^2}\Delta_1\Delta_2\Delta_3+
+ \log\Gamma_Z+R_\infty+O(e^{-\delta P})\pmod{2\pi\ii},\label{eq:main}
+\end{equation}
+\begin{equation}
+ \boxed{R_\infty=\sum_{m=1}^\infty\left[
+ U_m\frac{x_m^2-x_{2m}}2-\log\lambda_m+
+ \frac{\pi\ii\eta}4h_m^2+\frac{\pi b_m^*}2h_m-\frac{\pi^2m}2h_m^2\right].}\label{eq:result}
+\end{equation}
+All squares are bilinear. Take $\log\lambda_m\to0$ in the tail. The bounds above give absolute convergence. Congruence with an error means that some lift has that error. Constants can depend on the fixed parameters.
+
+\clearpage
+\section{Which solution lies over the origin?}\label{sec:origin}
+We first isolate the branch in the small-$|\omega|$ regime. This argument also applies to products of compact simple factors in the chamber $0<-\eta a_I<1$ of \efk\ (B.3), (B.14)--(B.18), with $C_a=\eta h^\vee_a$ on each factor, assuming their matter, anomaly and lattice hypotheses. Let $L$ be a compatible cocharacter lattice, $Q^\vee$ the coroot lattice, $L^*$ the integral dual of $L$, and $K=\bigoplus_a h_a^\vee\kappa_a$. For $p=\widehat u/\omega$ define
+\begin{align}
+ R_I(v)&=\sum_{m\ge1}\frac{y_I^m e^{-2\pi\ii mv}+(Q/y_I)^m e^{2\pi\ii mv}}{m(1-Q^m)},\qquad
+ \RR(p)=\sum_{I,w}w R_I(w(p)),\nonumber\\
+ F(p)&=p+\frac{\eta}{2\pi\ii}K^{-1}\RR(p),\qquad
+ F(p)\in K^{-1}(\rho+L^*). \label{eq:F}
+\end{align}
+Here $w$ runs over matter weights with multiplicity. The last condition is the exact equation near the origin from (B.10), (B.14). Indeed $\rho+\eta KF(p)\in L^*$ gives this set on both sheets since $2\rho$ is a sum of roots. In particular $t$ is an allowed target for every $L$.
+
+\marker{Proposition 2.} Fix the theory and put $\omega=\eps\varpi$ with $|\varpi|=1$ and $s=\im\varpi$ bounded below by a positive constant. Suppose $\operatorname{dist}(a_I,\Z)\ge d_0>0$ in the prescribed chamber. For sufficiently small $\eps$, precisely one physical orbit meets a fixed neighbourhood of the origin in the transverse coordinate $a$ of $\widehat u=a+\omega b$ with $a,b$ real. We count solutions with nonzero integrand modulo the identifications (A.11). The Jacobian is nonsingular.
+
+\paragraph{All branches.} In a Weyl-invariant norm bound all weight and root dual norms by $B\ge1$. On the closed strip $\|\im p\|\le s d_0/(2B\eps)$, or $\|a\|\le d_0/(2B)$, each numerator exponential in $R_I$ has modulus at most $e^{-\pi m s d_0/\eps}$. The series and its first derivatives therefore give $\|F-\mathrm{Id}\|,\|DF-\mathrm{Id}\|=O(e^{-\pi s d_0/\eps})$ at fixed rank. For every real target $v$, $p\mapsto v-(F(p)-p)$ contracts this strip into itself. Thus $F$ is injective there with invertible derivative and has a preimage for every target.
+
+\paragraph{Walls.} The correction is periodic under $Q^\vee$ and Weyl equivariant. Applying an affine reflection and injectivity yields $\alpha(p)=n$ if and only if $\alpha(F(p))=n$ for every root and integer $n$. In the strip $|\alpha(a)|<1$, so the paired vector factors vanish exactly on these walls. The chiral factors are finite and nonzero. This uses a root zero, avoiding any assumption about Weyl stabilisers on a quotient torus.
+
+\paragraph{Count.} The affine Weyl group preserves the target set since $w_{\!W}\rho-\rho$ and $KQ^\vee$ lie in the root lattice for $w_{\!W}$ in the Weyl group. Move a regular target $v$ into the product of open fundamental alcoves. On one factor $Kv=\rho+\mu$ for a dominant integral weight $\mu$, by the positive integer simple coroot pairings. For highest root $\theta$,
+\[
+ h^\vee-1+\mu(\theta^\vee)=h^\vee\theta(v)<h^\vee .
+\]
+The coroot of $\theta$ has positive integral simple coroot coefficients. Hence $\mu=0$ on every factor. Conversely $t$ is interior. The inverse respects the same identifications, proving the count.\done
+
+\paragraph{Two different limits.} Here the rank is fixed and $\eps$ tends to zero. The next section holds $\omega$ fixed and takes the rank large. Only a local inverse at the chosen target is needed in that argument. Choose the local ball inside the strip. Where both constructions apply, strip uniqueness then identifies the solutions.
+
+\clearpage
+\section{A uniform inverse at fixed potentials}\label{sec:inv}
+Return to the three rows of the table and fix \eqref{eq:chamber}. We use positive roots $e_j\pm e_k$ for $j<k$, with $e_j$ added in $B$ and $2e_j$ in $C$. Put $J(p)=DF(p)$, and set
+\[
+ X_m(p)=\beta+2\sum_j\cos(2\pi mp_j),\qquad
+ X_{\ad,m}(p)=\tfrac12(X_m(p)^2-\sigma X_{2m}(p)).
+\]
+The second identity follows from the exterior square for $B,D$ and the symmetric square for $C$. Differentiation gives
+\[
+ \sum_{\alpha>0}\alpha_j\sin(2\pi m\alpha(p))
+ =X_m(p)\sin(2\pi mp_j)-\sigma\sin(4\pi mp_j).
+\]
+Pair opposite roots in \eqref{eq:F}. With the $X_m(p)$ held fixed as coefficients, define
+\begin{equation}
+ g(y)=-\sum_{m\ge1}\frac{c_m}{\pi m}
+ \big[X_m(p)\sin(2\pi my)-\sigma\sin(4\pi my)\big].\label{eq:g}
+\end{equation}
+Then $F_j(p)=p_j-g(p_j)/P$. Differentiating in $p$ must also vary the coefficients. With $s_{m,j}=\sin(2\pi mp_j)$ and transpose without conjugation, we get
+\begin{equation}
+ J(p)=L_p-\frac4P\sum_{m\ge1} c_m s_ms_m^T,\qquad
+ L_p=\operatorname{diag}(1-g'(p_j)/P). \label{eq:J}
+\end{equation}
+
+\paragraph{At the basic grid.} Let $G$ consist of $(k+\nu)/P$ modulo one for $0\le k<P$. As counting measures the doubled list $\mathcal D$ of $t_j,-t_j$ obeys
+\begin{equation}
+ \mathcal D=G+(\sigma-\beta)\delta_0+\sigma\delta_{1/2}.\label{eq:counts}
+\end{equation}
+In $B$ this adds a copy of $1/2$, in $C$ it removes both endpoints and in $D$ it doubles both. Thus $X_m(t)=\sigma b_m^*$ for $1\le m<P$, and $|X_m(t)|\le 2+P\mathbf1_{P\mid m}$. The coefficients $c_m,U_m$ decay geometrically, so $g,g'$ are bounded at the grid and $L_t=I+O(P^{-1})$.
+
+With $M=\lfloor P/16\rfloor$, the matrices $\Pi_m=4s_ms_m^T/P$ at $t$ for $1\le m\le M$ are mutually orthogonal projections by the full-grid sine sums. Endpoint terms vanish. Each has maximum row sum norm at most $4N/P$. In that norm
+\[
+ J(t)=I-\sum_{m\le M}c_m\Pi_m+O(P^{-1}),\qquad
+ \left(I-\sum_{m\le M}c_m\Pi_m\right)^{-1}=I+\sum_{m\le M}\frac{c_m}{\lambda_m}\Pi_m .
+\]
+The sum on the right is uniformly bounded by \eqref{eq:lambda}. A Neumann series now proves the inverse bound of EFK assumption (A) for all sufficiently large $N$.
+
+\paragraph{Nearby zero.} The derivative $J$ is uniformly Lipschitz on a sufficiently small fixed maximum-norm ball about $t$. In \eqref{eq:F} only $O(P)$ roots involve a given coordinate, their $\ell^1$ norms are at most two and the twice differentiated series converges uniformly there. The factor $P^{-1}$ offsets the count. Hence $p\mapsto p-J(t)^{-1}(F(p)-t)$ has Lipschitz constant below $1/2$ on a smaller fixed ball. It moves $t$ by $O(P^{-1})$ and thus contracts that ball into itself. Write $p=t+d$ for the unique zero there. We have $\|d\|_\infty\le C_0/P$ and $J(p)$ is invertible.
+
+\clearpage
+\section{The moved grid and its multiplicity}\label{sec:regular}
+A bound on the size of $d$ alone would allow neighbouring points to collide. We need a bound on their relative motion. From now on fix the exact zero in \S\ref{sec:inv} and evaluate $X_m$, $g$ and $J$ there unless otherwise indicated. Choose $a_*>0$ with $|c_m|+|U_m|\le C e^{-a_*m}$. The basic grid estimate and the change of each exponential give
+\begin{equation}
+ |X_m|\le C(1+m)e^{2\pi m C_0/P}. \label{eq:character}
+\end{equation}
+Take $0<w_*<\min(1,a_*/(256\pi))$. Once $C_0/P<w_*$, the series \eqref{eq:g} and any fixed number of its derivatives are uniformly bounded on $|\im y|\le4w_*$.
+
+\paragraph{Invert one analytic function.} Write $\psi(y)=y-g(y)/P$. For $|\im x|\le2w_*$ solve $v=g(x+v)/P$ on $|v|\le w_*$ by contraction, uniformly for large $P$. Iteration from zero gives a holomorphic inverse $\phi(x)=x+v(x)$ with
+\begin{equation}
+ p_j=\phi(t_j),\qquad \phi(x)-x=O(P^{-1}),\qquad
+ \phi'(x)=1/\psi'(\phi(x))=1+O(P^{-1}).\label{eq:phi}
+\end{equation}
+Uniqueness gives oddness, $\phi(x+1)=\phi(x)+1$, and $\phi(0)=0,\ \phi(1/2)=1/2$. For differences compare $t_j$ to the closest integer translate of $t_k$. For sums compare with $-t_k$, for $2e_j$ use $-t_j$, and for $e_j$ use zero. Integrating $\phi'-1$ then gives
+\[
+ |\alpha(d)|\le(C/P)\operatorname{dist}(\alpha(t),\Z).
+\]
+In particular $\Re p$ remains inside the open alcove. All paired vector factors stay nonzero, and the chiral arguments stay inside their chambers by \eqref{eq:chamber}.
+
+\paragraph{Count the images.} Work on the simply connected cover. The periods of $\widehat u$ are $Q^\vee+\omega Q^\vee$. If $w_{\!W}p-p=\ell/\omega+q'$ with $\ell,q'\in Q^\vee$, imaginary parts on every root force $\ell=0$ for large $N$. Indeed $|\im\alpha(p)|=O(P^{-1})$ while $\alpha(\ell)$ is integral. An affine Weyl stabiliser of $\Re p$ in the alcove is trivial. Hence the Weyl orbit has size $|W|$.
+
+For any coweight $\lambda$, $K\lambda$ is integral on simple coroots since it pairs to $h^\vee(2/|\alpha|^2)\alpha(\lambda)$. Thus $t+\lambda$ is another regular target for $L=Q^\vee$. The alcove count in \S\ref{sec:origin} brings it back to $t$ by a Weyl action and coroot translation. The correction in \eqref{eq:F} is coweight periodic for adjoint matter. Applying this same transformation to $p+\lambda$ gives a zero near $t$ with displacement a signed permutation of $d$. Uniqueness in \S\ref{sec:inv} identifies it with $p$. The $\omega$-centre shifts therefore add no copies.
+
+Real centre shifts are distinct modulo coroots by the preceding imaginary-part argument, now allowing $\ell$ to include a difference of coweights. They give equal summands by the centre symmetry of EFK (A.11)--(A.12). The reduced equations also hold since $\rho+\eta KF(p)=(1+\eta)\rho$ lies in the root lattice. The total size is $|W|\Gamma_Z$.
+
+\take{The Weyl factor will cancel the denominator in the Bethe sum. The remaining centre factor is two in types $B,C$ and four in type $D$. This distinction persists at arbitrarily large rank.}
+
+\clearpage
+\section{An exact expression at the displaced solution}\label{sec:exact}
+Set $q=e^{2\pi\ii\omega}$, $(q;q)_\infty=\prod_{n\ge1}(1-q^n)$ and $S(p)=\prod_{\alpha>0}4\sin^2(\pi\alpha(p))$. In the additive equal-period gamma convention of EFK (A.4), the contribution in (A.12) is
+\[
+ \cI_{\rm orb}=\frac{\Gamma_Z(q;q)_\infty^{2N}}{H}
+ \frac{\prod_{I,w\in\ad}\widetilde\Gamma(\Delta_I+\omega w(p))}
+ {\prod_{\alpha\ {\rm root}}\widetilde\Gamma(\omega\alpha(p))},\quad
+ H=(\eta/\omega)^N\det K_{Q^\vee}\det J .
+\]
+The numerator includes $N$ zero weights for each chiral. The formula for $H$ is \eqref{eq:F} differentiated in coroot coordinates as in (B.67). Let $R_N$ denote the logarithm after subtracting the dimension and centre terms in \eqref{eq:main}. We claim
+\begin{equation}
+ R_N\equiv\pi\ii\eta K(d,d)+\sum_{m\ge1} U_m X_{\ad,m}+
+ T-\log\det J,\quad T=\log\frac{S(p)}{S(t)} \quad\bmod 2\pi\ii .\label{eq:exact}
+\end{equation}
+
+\paragraph{Chiral factors.} Let $M_0=-\frac{\pi\ii\NN}{3\omega^2}\sum_I[\chi_I^3-(1+2\omega^2)\chi_I/4]$ as in EFK (B.73). Applying (B.48)--(B.50) and footnote 37 gives the chiral logarithm
+\[
+ M_0+2\pi\ii D K(p,p)-\RR(p)[p]
+ +\sum_{I,m}\frac{A_{Im} y_I^m-A'_{Im}(Q/y_I)^m}{m(1-Q^m)}X_{\ad,m}.
+\]
+Indeed the odd polynomial terms cancel between opposite roots. The quadratic identity is $\sum_{I,w}\chi_I w\otimes w=-2DK$ since $\sum_I\chi_I=-D$. The pieces linear in $w(p)$ multiplying exponentials give the pairing with $\RR$. Absolute convergence in a strip extends the real-argument formula to our positions by holomorphy.
+
+\paragraph{Vector factors.} Pair opposite roots using EFK (D.2). The odd theta and Dedekind eta transformations (DLMF \href{https://dlmf.nist.gov/20.7.E30}{20.7.30}, \href{https://dlmf.nist.gov/23.18.E5}{23.18.5}) yield
+\begin{align*}
+ \theta_0(\omega x)\theta_0(-\omega x)
+ &=-e^{-2\pi\ii\omega x^2-\pi\ii(\omega+1/\omega)/3}\,4\sin^2(\pi x)
+ \prod_{n\ge1}\big[(1-Q^ne^{2\pi\ii x})(1-Q^ne^{-2\pi\ii x})\big]^2,\\
+ (q;q)_\infty^2&=(\ii/\omega)e^{-\pi\ii(\omega+1/\omega)/6}(Q;Q)_\infty^2 .
+\end{align*}
+The first left-hand side is $\theta_1(\pi\omega x\mid\omega)^2/[q^{1/4}(q;q)_\infty^2]$ in DLMF notation. The products supply the $-2Q^m$ in $U_m$. The roots give $-2\pi\ii\omega K(p,p)$ since $\sum_{\alpha>0}\alpha\otimes\alpha=K$. Using $\RR(p)=-2\pi\ii\eta Kd$ from the exact equation, the position polynomial becomes
+\[
+ -\pi\ii\eta K(p,p)+2\pi\ii\eta K(d,p)=-\pi\ii\eta K(t,t)+\pi\ii\eta K(d,d).
+\]
+
+\paragraph{Constants.} We check $S(t)=\det K_{Q^\vee}$ below. Direct summation gives $K(t,t)=\NN/12$. Each positive root contributes a sign and each Cartan factor leaves $\ii/\eta$. Altogether the constant besides $M_0$ is $-\pi\ii\NN(\omega+1/\omega)/6+5\pi\ii\eta\NN/12$. Adding $M_0$ gives $-\pi\ii\NN\Delta_1\Delta_2\Delta_3/\omega^2$ since $\sum_I\chi_I^3+D^3=3\Delta_1\Delta_2\Delta_3$ by \eqref{eq:chamber}, proving \eqref{eq:exact}.
+
+\clearpage
+\section{Normalisation and the quadrature error}\label{sec:grid}
+\subsection{The sine product at the basic grid}
+The identity used in \S\ref{sec:exact} is the level-zero Weyl denominator formula. Here is a direct verification that keeps the lattice factors visible. Write $r_j=2\cos(2\pi t_j)$ and $A(x)=\prod_j(x-r_j)$. The sum and difference roots together contribute $\prod_{j<k}(r_j-r_k)^2=\prod_j|A'(r_j)|$. With $x=2\cos\theta$, elementary trigonometry gives the monic polynomials below. The interior column excludes $x=\pm2$.
+\begin{center}
+\begin{tabular}{@{}clcc@{}}\toprule
+& $A(2\cos\theta)$ & $|A'(r_j)|$ interior & At endpoint roots\\\midrule
+$B$ & $4\cos(\theta/2)\cos(P\theta/2)$ & $P/\sqrt{2-r_j}$ & $P$ at $-2$\\
+$C$ & $\sin((N+1)\theta)/\sin\theta$ & $P/(4-r_j^2)$ & none\\
+$D$ & $(x^2-4)\sin((N-1)\theta)/\sin\theta$ & $P$ & $2P$ at both\\\bottomrule
+\end{tabular}
+\end{center}
+For $B$, $\prod_j(2-r_j)=A(2)=4$, so the product over interior roots alone is one. The short roots supply that same product of four. For $C$ the long roots supply $\prod_j(4-r_j^2)$. This gives
+\[
+ S(t)=\begin{cases}4P^N & B,D,\\ P^N & C.\end{cases}
+\]
+The coroot lattices in these coordinates are the even-sum integer lattice for $B,D$ and $\Z^N$ for $C$. Their squared covolumes are four for $B,D$ and one for $C$, proving the equality with $\det K_{Q^\vee}$.
+
+\subsection{A common error bound}
+For a periodic holomorphic function bounded by $L_0$ on a neighbourhood of $|\im x|\le w_*$, shifting its Fourier integrals to the two edges bounds frequency $k$ by $L_0e^{-2\pi w_*|k|}$. Only multiples of $P$ survive the sum over $G$, with phases of modulus one. Thus
+\begin{equation}
+ \left|\sum_{x\in G} f(x)-P\int_0^1 f(x)\,\D x\right|
+ \le \frac{2PL_0 e^{-2\pi w_*P}}{1-e^{-2\pi w_*P}} .\label{eq:quad}
+\end{equation}
+In two variables the cost is $O(P^2L_0e^{-2\pi w_*P})$ by iteration. On this strip $|\im\phi|\le2w_*$. A mode of frequency at most $2M$, or two sine factors with frequencies at most $M$, cost at most $e^{8\pi w_* M}$ in $L_0$ besides bounded factors. Here $M=\lfloor P/16\rfloor$.
+
+We write $\E$ for errors bounded by $C e^{-\delta P}$, allowing $\delta$ to decrease after polynomial losses. The quadrature estimate has this size uniformly in these modes. By \eqref{eq:character} the tails beyond $M$ weighted by $c_m$ or $U_m$, even with $X_m^2$ or $X_{2m}$, cost at most a polynomial times $e^{-a_* M/2}$. The same applies to the sine coefficients of $g$ beyond $2M$, since the second sine in \eqref{eq:g} doubles its frequency. These margins suffice throughout the proof. No uniform estimate at a chamber wall is intended.
+
+\clearpage
+\section{The displacement contributes at order one}
+We now compute the two terms of \eqref{eq:exact} that depend directly on the displacement and the characters. The useful fact is that the density in the new variable is \emph{exactly} $1-g'/P$. Expanding $\phi$ itself in powers of $1/P$ would obscure this fact.
+
+\paragraph{Complex changes of variable.} For real $g$ on the real circle, $\psi$ is an increasing change of variable at large $P$. To handle complex $g$, let $g^\#(z)=\overline{g(\bar z)}$, $g_1=(g+g^\#)/2$ and $g_2=(g-g^\#)/(2\ii)$. Both $g_1,g_2$ are real on the real line. Repeat \eqref{eq:phi} with $g_1+\tau g_2$ for $|\tau|<2$, keeping the coefficients fixed. The same bounds hold uniformly after enlarging constants, and the iteration gives holomorphic dependence on $\tau$.
+
+For real $\tau$ the substitutions below are ordinary real changes of variable $y=\phi(x)$, $\D x=(1-g'(y)/P)\D y$, with the deformed functions. Both sides are holomorphic in $\tau$ and hence agree at $\tau=\ii$. Only integral identities require this continuation. The auxiliary maps need not solve the Bethe equations. Section~\ref{sec:sine} checks holomorphy separately for the logarithms.
+
+\paragraph{Extract the coefficients.} Expand $g(y)=\sum_{m\ge1}g_m\sin(2\pi my)$. The endpoints are fixed. Equations \eqref{eq:counts} and \eqref{eq:quad} for $1\le m\le2M$ therefore imply
+\begin{align*}
+ X_m&=\sigma b_m^*+\sum_{x\in G} e^{2\pi\ii m\phi(x)}\\
+    &=\sigma b_m^*+P\int_0^1 e^{2\pi\ii my}(1-g'(y)/P)\,\D y+\E\\
+    &=\sigma b_m^*-\pi m g_m+\E .
+\end{align*}
+The coefficient of the second sine in \eqref{eq:g} comes from index $m/2$ when $m$ is even. Substituting gives
+\begin{equation}
+ \lambda_m X_m=\sigma(b_m^*-2\mathbf1_{2\mid m}c_{m/2})+\E,\qquad
+ X_m=\sigma x_m+\E,\quad g_m=\sigma h_m+\E. \label{eq:modes}
+\end{equation}
+The half-index term is absent for odd $m$. Here we used the uniform lower bound on $|\lambda_m|$. Splitting the character sum at $M$ and using the tails of \S\ref{sec:grid} gives
+\[
+ \sum_{m\ge1}U_m X_{\ad,m}
+ =\sum_{m\ge1}U_m(x_m^2-x_{2m})/2+\E.
+\]
+Both signs of $\sigma$ give the same expression. In general $x_{2k}\ne2$, even though every individual displacement tends to zero.
+
+\paragraph{Quadratic term.} Since $P d_j=g(p_j)$ and $g$ vanishes at the endpoints, we have
+\begin{align*}
+ K(d,d)&=\frac1{2P}\sum_{x\in G}g(\phi(x))^2\\
+ &=\frac12\int_0^1g(y)^2(1-g'(y)/P)\,\D y+\E
+ =\frac14\sum_{m\ge1}h_m^2+\E .
+\end{align*}
+The apparent correction integrates to zero because $g^2g'=(g^3)'/3$ is a periodic derivative. Sine orthogonality and \eqref{eq:modes} give the last equality.
+
+\clearpage
+\section{What remains of the Jacobian}\label{sec:det}
+The two parts of \eqref{eq:J} play quite different roles. One gives the infinite product of $\lambda_m$. The other cancels a term in the vector multiplet. It is important to keep both until that cancellation has taken place.
+
+Write $L_p=\operatorname{diag}(\psi'(p_j))$ as in \eqref{eq:J}. Let $W_M$ have columns $2s_m/\sqrt P$ for $1\le m\le M$, and set $C_M=\operatorname{diag}(c_1,\ldots,c_M)$. In Euclidean operator norm we have
+\begin{equation}
+ J=J_M+\E,\qquad J_M=L_p-W_M C_M W_M^T .\label{eq:trunc}
+\end{equation}
+Indeed $\|s_m\|_2^2\le N e^{4\pi m C_0/P}$, which is absorbed in the geometric tail. The diagonal $L_p$ and its inverse are bounded by \eqref{eq:phi}.
+
+\subsection{Weighted orthogonality on the moved grid}
+Set $B_M=W_M^T L_p^{-1}W_M$. The factor $1/\psi'(p_j)$ is $\phi'(t_j)$, precisely the weight for changing variables in the integral. The product of the two sines is even under reflection, $\phi'$ is even and both endpoints give zero. Hence
+\begin{align*}
+ (B_M)_{mn}
+ &=\frac2P\sum_{x\in G}\phi'(x)
+   \sin(2\pi m\phi(x))\sin(2\pi n\phi(x))\\
+ &=2\int_0^1\sin(2\pi my)\sin(2\pi ny)\,\D y+\E
+ =\delta_{mn}+\E .
+\end{align*}
+The quadrature estimate holds uniformly in $m,n\le M$. Passing from the largest entry of $B_M-I$ to its operator norm costs at most $M$, so the error stays exponential. No Hermitian orthogonality on the complex grid has been assumed.
+
+\subsection{From an operator bound to a relative determinant error}
+Sylvester's determinant identity gives
+\[
+ \frac{\det J_M}{\det L_p}=\det(I-C_M B_M)
+ =\left(\prod_{m=1}^M\lambda_m\right)(1+\E).
+\]
+To see the last step, factor $I-C_M$ on the left. Its inverse is bounded by \eqref{eq:lambda}. The remaining matrix differs from the identity by an operator of norm $\E$. For any $k$ by $k$ matrix $V$ with $\|V\|_2<1/2$, the convergent trace logarithm has magnitude at most $2k\|V\|_2$.
+
+We must also control the inverse before restoring the tail of \eqref{eq:trunc}. Multiplying out gives
+\[
+ J_M^{-1}=L_p^{-1}+L_p^{-1}W_M(I-C_M B_M)^{-1} C_M W_M^T L_p^{-1}.
+\]
+The middle inverse is bounded by the same factorisation. Since $\|W_M\|_2$ is bounded by its Frobenius norm $O(\sqrt P)$, this costs at most $O(P)$. Apply the trace bound to $J_M^{-1}(J-J_M)$ and extend the product to infinity using $\lambda_m=1+O(e^{-a_*m})$. We obtain
+\begin{equation}
+ \log\det J\equiv\log\det L_p+\sum_{m\ge1}\log\lambda_m+\E
+ \pmod{2\pi\ii}. \label{eq:det}
+\end{equation}
+
+\clearpage
+\section{The endpoint cancellation}\label{sec:sine}
+On the periodic square define the symmetric kernel
+\[
+ \Psi(x,y)=2\log\frac{\sin\pi(\phi(x)-\phi(y))}{\sin\pi(x-y)} .
+\]
+The ratio extends across $x-y\in\Z$ by taking the derivative. Translate one argument by an integer so $|\Re(x-y)|\le1/2$. On the product of strips of width $w_*$ we have $|\sin\pi(x-y)|\ge c|x-y|$. Integrating $\phi'-1$ along the segment bounds the change of the sine argument by $O(|x-y|/P)$. Thus the ratio is uniformly $1+O(P^{-1})$, also under the $\tau$ deformation. Use the holomorphic logarithms near one, summing the individual logs for $T$ and $\log\det L_p$. The double-angle formula gives
+\[
+ \Psi(x,x)=2\log\phi'(x),\quad \Psi(x,0)+\Psi(x,1/2)=\Psi(x,-x),\quad
+ \Psi(0,1/2)=0 .
+\]
+Count ordered pairs in the doubled list, keeping separate labels even at coincident endpoints. Each sum and difference root occurs four times. Remove the diagonal pairs, adjust the reflected pairs for the $C$ long roots, and add the $B$ short roots. Then
+\begin{align*}
+ T={}&\tfrac14\sum_{x,y\in\mathcal D}\Psi(x,y)-\tfrac14\sum_{x\in\mathcal D}\Psi(x,x)
+ -\tfrac{\sigma}4\sum_{x\in\mathcal D}\Psi(x,-x)
+ +\tfrac{\beta}2\sum_{x\in\mathcal D}\Psi(x,0).
+\end{align*}
+The negative diagonal sum equals $\log\det L_p$ by \eqref{eq:phi}. On substituting \eqref{eq:counts}, the mixed endpoint and short-root terms combine to $\sigma/2$ times the grid sum of $\Psi(x,-x)$. The pure endpoint coefficients at $1/2$ and $0$ are respectively zero and $\beta(\sigma-\beta)/4=0$. This proves the exact identity
+\begin{equation}
+ \boxed{T-\log\det L_p=\tfrac14\sum_{x,y\in G}\Psi(x,y)
+ +\tfrac{\sigma}4\sum_{x\in G}\Psi(x,-x).} \label{eq:key}
+\end{equation}
+
+\paragraph{Evaluate the integrals.} Write $\ell(y)=\log(4\sin^2\pi y)$ on the real circle. For a real increasing map the kernel is the difference of two such logarithms. With all integrals over unit periods, substitution and the zero mean of $\ell$ give
+\begin{align*}
+ P^2\iint\Psi(x,y)\,\D x\,\D y&=\iint\ell(x-y)g'(x)g'(y)\,\D x\,\D y,\\
+ P\int\Psi(x,-x)\,\D x&=-\int\ell(2x)g'(x)\,\D x .
+\end{align*}
+Both sides continue to $\tau=\ii$ as above. The right sides are polynomials in $\tau$. The expansion $\ell(y)=-2\sum_{m\ge1}\cos(2\pi my)/m$ is valid in these integrals by Abel damping and dominated convergence, using $|1-r e^{2\pi\ii y}|^2=(1-r)^2+4r\sin^2\pi y$ for $1/2\le r<1$. Substitution into \eqref{eq:key} using \eqref{eq:quad} yields
+\[
+ T-\log\det L_p=-\tfrac{\pi^2}2\sum_{m\ge1}m g_m^2+\sigma\pi\sum_{m\ {\rm even}}g_m+\E
+ =\sum_{m\ge1}\left(-\tfrac{\pi^2m}2h_m^2+\tfrac{\pi b_m^*}2h_m\right)+\E .
+\]
+Combining this with \eqref{eq:det} and the two evaluations in \S7 gives \eqref{eq:result} in the exact identity \eqref{eq:exact}. This proves Theorem~1.\done
+
+\clearpage
+\section{Numerical checks and a finite-rank distinction}\label{sec:tests}
+Use the rays and data of EFK (3.15), with componentwise $\Delta=r(\omega-\eta/2)+\xi$,
+\begin{align*}
+ \omega&=\tfrac{\eps}2(\eta+\ii\sqrt3),\qquad r=(0.62,0.65,0.73),\\
+ \xi&=10^{-3}(21+13\ii,-17+19\ii,-4-32\ii).
+\end{align*}
+Subtract the exact dimension and centre terms before wrapping the imaginary part to $(-\pi,\pi]$. Distances between logarithms minimise over shifts by $2\pi\ii$. The following are numerical tests, with no rigorous rounding enclosures.
+
+\subsection{Recomputing a point of EFK Figure 4(b)}
+At $\eta=+1,\ \eps=1$, the first four rows below use the original theta and elliptic gamma products. The last row uses \eqref{eq:result}. We solved for $B_3$ along the ray from $\eps=0.2$, starting the rank-200 calculations at their basic grids. All four solutions satisfy the unwrapped modular equation to within $10^{-14}$ in maximum norm.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}\toprule
+ & $\Re R$ & $\im R$ & $|R|$ \\\midrule
+$B_3$ & $-1.0313127735$ & $-0.4808548892$ & $1.1379048559$\\
+$B_{200}$ & $-1.0548097072$ & $-0.4869848615$ & $1.1617993690$\\
+$C_{200}$ & $-1.0548097072$ & $-0.4869848615$ & $1.1617993690$\\
+$D_{200}$ & $-1.0548097072$ & $-0.4869848615$ & $1.1617993690$\\\midrule
+Limit & $-1.0548097072$ & $-0.4869848615$ & $1.1617993690$\\\bottomrule
+\end{tabular}
+\end{center}
+The magnitude differs by about $2.06\%$ relative to rank 200, only $0.0090$ on a base-ten log scale. At the same parameters an independent high-precision computation at equal ranks gives
+\[
+ R_{B_4}-R_{D_4}\simeq 0.16573981942109638+0.07307883784384067\ii .
+\]
+The real part rules out a logarithm-branch explanation for this numerical gap. The comparison qualifies a literal finite-rank reading of EFK's observation. It is consistent with their bounded-remainder conjecture (B.75).
+
+\subsection{Independent routes and a convergence boundary}
+The original products and the rearranged expression \eqref{eq:exact} agreed to within $1.8\times10^{-12}$ across 48 tests at ranks $4,8,16,32$, both signs and $\eps=1,1.82$. At 54 and 70 decimal digits the independent product calculation reproduced the rank-four difference to over 40 decimal places. A separate test prescribed four complex sine coefficients without using the Bethe equations. The two sides of \eqref{eq:key} agreed to within $1.2\times10^{-77}$ across 12 grids at 78-digit precision.
+
+There is a practical danger in continuing the Fourier formula to small ranks. On the positive $D_6$ branch the original products give $\Delta_1+\widehat u_4-\widehat u_3=a+b\omega$ with $a$ crossing zero near $\eps=1.7741043$ and $b\simeq0.2738252$. This boundary of the original Fourier chamber occurs away from an elliptic zero or pole. Doubling the continuation steps and increasing the product depth reproduced the crossing. Theorem~1 only asserts a sufficiently large rank at each fixed interior input.
+
+\clearpage
+\section{Context and open questions}
+\subsection{What the calculation adds}
+Eghrari, Fazzi and Krawczyk, \emph{Black hole entropy from the Bethe--Cardy map}, \arx{2612.35637v1}, derive the branch equations, the matter asymptotics and the proposed form of the answer. Their \S3.1.4 gives the numerical comparison. Appendix B and \S4 identify the role of the inverse, the vector factors and the Jacobian. The term $\log\Gamma_Z$ counts centre images and stays separate from $R_\infty$. The present calculation supplies an explicit expression for the latter and a rank error bound for the displaced $B,C,D$ orbit.
+
+The unitary problem has important precedents. Mamroud, \emph{The SUSY Index Beyond the Cardy Limit}, \arx{2212.11925v4}, \S3 and Appendix B.2, derives the order-one term and exponential accuracy for unitary solutions. See also Colombo and Turetta, \arx{2612.21856}, \S2.3 and Appendix B. Gonz\'alez Lezcano et al., \arx{2007.12604v5}, \S4.2, treat unitary quivers. Amariti, Fazzi and Segati, \arx{2012.15208}, \S\S3--4, and \arx{2103.15853}, \S3, derive Cardy asymptotics by matrix integrals. A fixed-$\omega$ estimate on a particular orbit requires control of the actual moved roots.
+
+Counting functions and periodic sums also appear in Bethe systems outside index theory, for example Izergin et al., \arx{solv-int/9812021}, Proposition 3.1 and Appendix B. Here the extra issue is the multiplicity of $0$ and $1/2$ after reflection. Equation \eqref{eq:key} shows why these endpoints leave a finite term but no further inverse powers.
+
+\subsection{Scope and reproducibility}
+A \href{https://github.com/andrew-scorchsoft/physics/blob/b3d46e2d85d2b75467dcefb2b12923e0cf985f1a/explorations/dominoes/k02/PROOFS.md}{parallel repository investigation} obtained overlapping results on origin uniqueness, the inverse test and the bounded remainder. Its results on mixed matter have a wider scope. The \repo{explorations/bethe-cardy}{companion derivations} give another route to the limiting series. The \href{https://github.com/andrew-scorchsoft/physics/tree/e14f1b6031c182ea0a4c458b8a23c54aaa7f1da2/papers/gravity/gravity-18}{numerical scripts} and \href{https://github.com/andrew-scorchsoft/physics/blob/e14f1b6031c182ea0a4c458b8a23c54aaa7f1da2/explorations/bethe-cardy/prior-work.md}{literature notes} document the checks. Searches through 27 December 2026 found no earlier derivation of \eqref{eq:result} with this rank bound for the displaced orbit. The source appeared only days before this search, so priority remains uncertain.
+
+OpenAI Codex and parallel AI agents developed and checked the arguments, code and draft. Separate calculations tested the inverse, the root product and the two ways of evaluating the orbit. No independent specialist has reviewed this paper.
+
+\subsection{What remains open}
+\paragraph{Finite rank.} Do $B_N$ and $C_N$ agree exactly on this branch? Eghrari, Fazzi and Krawczyk, \arx{2612.11902}, \S4.2, report low-rank matches, some involving sums of contributions. Theorem~1 allows exponentially small differences. Finding the first surviving Fourier modes could also determine the leading $D_N$ discrepancy.
+
+\paragraph{The full index.} Can another orbit or continuous family cancel or outgrow this contribution? A comparison needs bounds on the other sectors. The present calculation gives no direct observational prediction and does not determine the entropy of a black hole.
+\end{document}

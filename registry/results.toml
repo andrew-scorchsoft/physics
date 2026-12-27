@@ -1030,6 +1030,7 @@ weak = "The inverse condition remains open for unrestricted matter. The result c
 
 [[result]]
 id = "R135"
+paper = "G18"
 exploration = "explorations/bethe-cardy/exponential.md"
 status = "proved"
 checked = "read"
@@ -1039,9 +1040,10 @@ weak = "This is a statement about a single contribution at equal angular fugacit
 
 [[result]]
 id = "R136"
+paper = "G18"
 exploration = "explorations/bethe-cardy"
 status = "numerical"
 checked = "again"
 claim = "Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit."
-why = "Direct elliptic products and a modular calculation agree across 48 cases. The difference in the real parts cannot come from the choice of logarithm. At rank 32 the same two cases agree to ten decimal places."
+why = "Direct elliptic products and a modular calculation agree across 48 cases. The difference in the real parts cannot come from the choice of logarithm. At rank 32 the same two cases agree to ten decimal places. Recomputing the ranks in Figure 4b gives a magnitude about 2.06% lower at B3 than at B200, C200 and D200."
 weak = "Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder."

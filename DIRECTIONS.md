@@ -681,9 +681,9 @@ For the orbit reaching the origin, do the B and C series give the same contribut
 - **Why it matters:** This would distinguish a duality acting on one individual contribution from one requiring a sum over many solutions.
 - **First step:** Compare the rank-three and rank-four series expansions through the first terms that depend on grid length, following the branch from small angular potential.
 - **What would kill it:** A verified nonzero coefficient in their difference, or a pole on one side with no counterpart on the other.
-- **Grows from:** [R135](RESULTS.md#r135), [R136](RESULTS.md#r136), [C22](CLAIMS.md#c22)
+- **Grows from:** [G18](PAPERS.md#g18), [R135](RESULTS.md#r135), [R136](RESULTS.md#r136), [C22](CLAIMS.md#c22)
 - **What we saw:** The B and C values agree in the 48-case comparison even where D separates. The common limit leaves exponentially small differences undecided.
-- **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. A statement about the whole index cannot by itself identify one orbit at higher ranks. Searched: 27 December 2026. See the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
+- **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
 - **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
 
 ## Add a direction

@@ -143,8 +143,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R132](#r132) | At fixed interior chemical potentials, Assumption (A) of arXiv:2612.35637 holds at sufficiently large rank in all four classical series of maximally supersymmetric Yang–Mills theory and in Laufer’s unequal-rank example. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/inverse.md) |
 | [R133](#r133) | For fixed special-unitary quivers with adjoints, oriented bifundamentals and comparable node sizes, Assumption (A) is equivalent to nonsingularity of one node-sized matrix per positive Fourier frequency. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/quivers.md) |
 | [R134](#r134) | For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source. | 🔗 Conditional | 👀 Read only | [notes](explorations/bethe-cardy/cancellation.md) |
-| [R135](#r135) | For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/exponential.md) |
-| [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/bethe-cardy) |
+| [R135](#r135) | For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | ✅ Proved | 👀 Read only | [G18](PAPERS.md#g18) |
+| [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [G18](PAPERS.md#g18) |
 
 ## Details
 
@@ -1349,15 +1349,15 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** This is a statement about a single contribution at equal angular fugacities. It leaves the leading exponential rate and the full index open. No outside specialist has checked the proofs.
 - **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
-- **Source:** [notes](explorations/bethe-cardy/exponential.md)
+- **Source:** [G18](PAPERS.md#g18)
 
 <a id="r136"></a>
 ### R136 · 🔢 Numerical
 
 **Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit.**
 
-- **Why:** Direct elliptic products and a modular calculation agree across 48 cases. The difference in the real parts cannot come from the choice of logarithm. At rank 32 the same two cases agree to ten decimal places.
+- **Why:** Direct elliptic products and a modular calculation agree across 48 cases. The difference in the real parts cannot come from the choice of logarithm. At rank 32 the same two cases agree to ten decimal places. Recomputing the ranks in Figure 4b gives a magnitude about 2.06% lower at B3 than at B200, C200 and D200.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder.
 - **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
-- **Source:** [notes](explorations/bethe-cardy)
+- **Source:** [G18](PAPERS.md#g18)

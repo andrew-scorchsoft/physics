@@ -113,7 +113,7 @@ In a box-like universe, a strong enough electric field at the edge makes a singu
 
 **Value 0.2 · reach 0.2 · our chance 5 out of 5 · up for grabs, small gain**
 
-The [first round](../bethe-cardy/README.md) covers both examples in the source. The main gap left is the inverse bound for more general matter. These AI-written proofs still need specialist scrutiny.
+The [first round](../bethe-cardy/README.md) covers both examples in the source. [Gravity 18](../../PAPERS.md#g18) gives the common correction for B, C and D. The main gap left is the inverse bound for more general matter. These AI-written proofs still need specialist scrutiny.
 
 We found one physical solution near the origin in the interior limit. For both examples of arXiv:2612.35637 we obtained the inverse estimate and the cancellation on the nearby solution. For B, C and D we also derived a common finite correction with exponentially small errors in rank. This does not show which solution dominates the sum.
 
