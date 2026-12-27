@@ -2,7 +2,21 @@
 
 D123 · 27 December 2026 · AI-assisted, no specialist review. Supports [HEAT.md](HEAT.md).
 
-**Verdict.** The area argument is KNOWN for irreversible computers and for classical fault-tolerant arrays. The entropy inequalities behind our theorem are KNOWN. We found no earlier statement of a minimum entropy export proportional to the number of *logical* qubits, for any code and with free classical control. It is a short combination of known steps.
+**Verdict.** The area argument is KNOWN for irreversible computers and for classical fault-tolerant arrays. The minimum entropy export per *logical* qubit, for any code and with a free classical record, is also **KNOWN**: Tripodo, 23 December 2026.
+
+**Correction.** The first version of this page said we had found no earlier statement of that floor. That was wrong. Our search did not cover Hexagon or follow citation lists. The [referee](REVIEW.md) found the paper. We then opened it and checked the statements quoted below.
+
+## The closest paper
+
+John Tripodo, "The entropy budget of a quantum machine: a sharp heat and purification frontier", [Hexagon 2612.06790](https://hexagonmath.org/2612.06790), version 1, 23 December 2026. PDF opened.
+
+- **Lemma 9.** Depolarisation at replacement rate $\gamma$ raises $S(QR)$ at a rate of at least $\gamma I(R{:}Q)\ge2\gamma I_c$. Dephasing raises it at a rate of at least $I_c/T_\varphi$. The proof uses strong subadditivity and the chain rule, as ours does.
+- **Theorem 10, "Price of storage".** Holding $k$ logical qubits for a long time with small error needs removal of at least $2\gamma+1/T_\varphi$ bits per second for each one. This is for every adaptive protocol. The text adds "Any code, any decoder", perfect operations and a noiseless record. It also states the heat floor.
+- **Theorem 11, "Sealed memories".** With nothing removing entropy, part 3 gives the logarithmic lifetime under depolarisation. Part 4 gives storage for a time of order $n/k$ under dephasing.
+- **Scope.** Entropy leaves through efficient measurements, resets and Markovian thermal jumps. Thermal jumps may help by a bounded amount. On the damage they do to the stored data, it says "We do not charge" for it.
+- **Status.** The page says the text is mainly AI-generated and that no part was checked by a human. The paper says its Lean verification does not cover Lemma 9 or Theorems 10 and 11.
+
+**What HEAT.md adds.** The damage from thermal replacement noise with its bath entropy counted, general product coolant instead of only measurements and resets, the clean-qubit limit, the area corollary with a constant, and the equilibrium remarks. None of this is large.
 
 ## The area law itself
 
@@ -18,8 +32,9 @@ So nobody should present "heat makes active error correction two-dimensional" as
 
 ## The entropy steps
 
-| Source, opened | What it has | What we add |
+| Source, opened | What it has | How the floor differs |
 |---|---|---|
+| Nayak, Chitambar and Varshney, "Reliable quantum memories with unreliable components", [2406.05599](https://arxiv.org/abs/2406.05599), Lemma 4 | A complete entropy dissipator for a memory with $k$ logical qubits must remove, in every cycle, at least the smallest entropy the noise leaves over states with coherent information at least $k$. Any code. | It assumes full restoration each cycle. It gives no explicit rate in $k$ and $\gamma$. |
 | Aharonov, Ben-Or, Impagliazzo, Nisan, [quant-ph/9611028](https://arxiv.org/abs/quant-ph/9611028), Lemma 8 and Theorem 3 | $N-S(\rho)$ shrinks by at least $1-p$ per noise layer. Without fresh qubits, size must be exponential in depth. | Conditioning on a reference and controller, and a floor in $k$ when fresh qubits are allowed. |
 | Müller-Hermes, Stilck França, Wolf, [1508.07021](https://arxiv.org/abs/1508.07021), Theorem 6.1 and Lemma 6.1 | The same decay for tensor products, using a quantum Shearer inequality, for any fixed state. | We use it with a bystander system. |
 | Ben-Or, Gottesman, Hassidim, "Quantum refrigerator", [1301.1995](https://arxiv.org/abs/1301.1995), Theorem 5.2 | Closest method. It uses half an entangled pair as reference and conditional entropy, and bounds storage time under dephasing without fresh qubits. Non-unital noise can act as the coolant. | A rate rather than a lifetime, proportional to $k$, with free classical control. |
@@ -36,6 +51,7 @@ So nobody should present "heat makes active error correction two-dimensional" as
 - Garcia-Nila, Melo and Johns, [2609.39597](https://arxiv.org/abs/2609.39597). Power for one continuous correction protocol. Abstract and introduction read.
 - Fellous-Asiani et al., [2209.05469](https://arxiv.org/abs/2209.05469). Full-stack power optimisation. Searched for geometric or entropy bounds, and none found.
 - Boykin and Roychowdhury, [cs/0504010](https://arxiv.org/abs/cs/0504010), §4. Entropy per gate for one family of reversible fault-tolerant circuits.
+- Seen by the referee only, as abstracts: Bossard, Whitney, Ng and Auffèves (2025 conference abstract), Cerny ([Zenodo 18356345](https://zenodo.org/records/18356345), file restricted) and Hong Enriquez ([Zenodo 18921524](https://zenodo.org/records/18921524)). Details are in REVIEW.md, section 9. Cerny's abstract claims a heat floor for any code, and the text could not be checked.
 - Dennis, Kitaev, Landahl and Preskill, [quant-ph/0110143](https://arxiv.org/abs/quant-ph/0110143). Entropy from errors "must be flushed out", so fresh ancillas must be continually available.
 
 ## Escapes through self-correction
@@ -63,9 +79,9 @@ These preprints change the picture. Before 2026 one could have argued that stora
 
 ## What was searched
 
-27 December 2026, by web search and direct arXiv access. Topics: minimum entropy removal per logical qubit; ancilla or reset rate for $k$ logical qubits; minimum power for a logical qubit; heat death and surface area; three-dimensional quantum computers and cooling; reversible computing and entropy flux; fault-tolerant cellular automata and heat; self-correction in three dimensions; relative entropy decay with a reference. Zenodo and GitHub were not searched separately. Citation lists of the closest papers were not followed in full.
+27 December 2026, by web search and direct arXiv access. Topics: minimum entropy removal per logical qubit; ancilla or reset rate for $k$ logical qubits; minimum power for a logical qubit; heat death and surface area; three-dimensional quantum computers and cooling; reversible computing and entropy flux; fault-tolerant cellular automata and heat; self-correction in three dimensions; relative entropy decay with a reference. This search did not cover Zenodo, GitHub, Hexagon or citation lists. The referee then searched those the same day, and that is how Tripodo's paper was found. Citation lists were read by title only.
 
 ## What remains open
 
-- Whether an older source states the export floor in terms of $k$. The natural places to look are papers citing "Quantum refrigerator" and 2202.00119.
+- Whether the floor was stated before December 2026. Tripodo's own priority audit "remains outstanding", by the paper's own words. Cerny's restricted file is one place we could not check.
 - Whether the two 2026 three-dimensional self-correction proofs survive expert checking. The strongest counterexample in HEAT.md rests on them.
