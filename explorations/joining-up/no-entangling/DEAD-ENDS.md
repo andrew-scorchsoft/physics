@@ -12,6 +12,19 @@ What failed or had to change, kept so that nobody repeats it. 27 December 2026.
 - **"Light must glow."** Not shown. Only the two species together have a floor. Light can be quiet if the other is loud.
 - **"The unequal threshold isn't written out anywhere."** FALSE. Mari, Zippilli and Vitali have it in their supplement, equations S.25 and S.33.
 
+- **"Choose one: a rest frame in the average law, a breach of causality, or a glow without limit."** FALSE as worded. It left out kicks on both species at once, and gravity that isn't linear in the state.
+- **"Gravity on existing particles only is relativistic, noise included."** Too strong. It's shown at first order only, and only if a one-species energy shift is chosen to suit. Diósi's objection to a similar model may bite beyond that ([section 5.1](PROOF.md#51-the-best-counterexample-gravity-that-acts-only-on-particles-already-there)).
+- **"Drag lowers the noise."** FALSE in general. It lowers the least rate of kicks that add energy, at timelike momentum. The total noise goes up, as Angeli's thesis found for masses on springs.
+- **"The receiver alone must glow without limit."** Not shown. A loud source can leave it with a finite total at first order.
+
+## Steps in the first proof that needed repair
+
+- **Expanding in ε in endless space.** Any steady glow makes that expansion fail. Use a box, and let ε go to zero first.
+- **"A smooth packet fades fast, in any field theory."** FALSE at thresholds and stable particles. Ask for smooth pair strengths on one range of s.
+- **The F. and M. Riesz theorem on part of a line.** Its usual form needs the whole line. The patch argument doesn't need it.
+- **The first bound (5), with |F|²/4.** True, but 2 to 4 times too weak when drag is positive.
+- **Drag as w⁵ as if it were a theory.** It has runaway solutions once it's kept exactly.
+
 ## Ways out that don't work
 
 | Tried | What happens |

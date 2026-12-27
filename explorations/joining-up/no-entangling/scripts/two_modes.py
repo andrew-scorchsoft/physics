@@ -33,13 +33,14 @@ def worst_state(W, D, dt=1e-4, n=4000):
         worst = min(worst, np.linalg.eigvalsh(S + 0.5j * T @ Om @ T).min() / dt)
     return worst
 
-bad = 0
-for _ in range(20000):
-    F, Ga, Aa, Gb, Ab = rng.uniform(0, 2, 5)
-    want = Ga * Ab >= F*F and Gb * Aa >= F*F
-    bad += want != (ok_pt(*gen(F, Ga, Aa, Gb, Ab)) >= 0)
-print("random settings where the formula and the exact condition disagree:", bad, "of 20000")
-for A in (1., 4., 16.):
-    for f in (0.8, 1.3):
-        G = f / A
-        print(f"F=1 damping A={A:4} heating G={G:.4f} G*A={f}: generator min {ok_pt(*gen(1,G,A,G,A)):+.4f}, worst squeezed input {worst_state(*gen(1,G,A,G,A)):+.4f}")
+if __name__ == "__main__":
+    bad = 0
+    for _ in range(20000):
+        F, Ga, Aa, Gb, Ab = rng.uniform(0, 2, 5)
+        want = Ga * Ab >= F*F and Gb * Aa >= F*F
+        bad += want != (ok_pt(*gen(F, Ga, Aa, Gb, Ab)) >= 0)
+    print("random settings where the formula and the exact condition disagree:", bad, "of 20000")
+    for A in (1., 4., 16.):
+        for f in (0.8, 1.3):
+            G = f / A
+            print(f"F=1 damping A={A:4} heating G={G:.4f} G*A={f}: generator min {ok_pt(*gen(1,G,A,G,A)):+.4f}, worst squeezed input {worst_state(*gen(1,G,A,G,A)):+.4f}")
