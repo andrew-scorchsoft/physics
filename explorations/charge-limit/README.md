@@ -18,7 +18,7 @@ Agents checking [our front-runners](../open-problems/SCREEN.md) ran a quick test
 - A light charged particle (Δ = 2) kept everything smooth at only 0.65 to 0.8 of the weak gravity charge.
 - A heavy one (Δ above about 5) at exactly the weak gravity charge didn't upset the bare solution before that solution stopped existing, though smooth solutions with the particle present do exist beyond that point.
 
-**This is NUMERICAL: one agent, one method, no referee.** The scripts are in [first-test](first-test).
+**This was NUMERICAL: one agent, one method, no referee.** The scripts are in [first-test](first-test). Later tests, below, back the mismatch but not the first number: 0.65 to 0.8 was too low, because the easy equations miss a blow-up. The figure is about 0.89.
 
 ## What would kill it
 
@@ -36,11 +36,13 @@ We wrote these down before running any of them.
 | --- | --- |
 | 1. Already published? | **Mostly no.** We found nobody who had put a charged particle in a 1/r field with gravity included. A 2019 thesis says this gap exists. [Full search](PRIOR-WORK.md) |
 | 2. A blind second solution | **Agrees, with a different method.** For 1/r fields the weak gravity charge isn't special: too much for light particles, too little for heavy ones. [Report](blind/REPORT.md) |
-| 3. The full calculation with a smooth centre | Running |
+| 3. The full calculation with a smooth centre | **The mismatch survives, but it's smaller.** With a light particle (Δ = 2), the charge that matters peaks at about 0.89 of the weak gravity charge, not 0.65 to 0.8. At lower charge the curvature blows up far from the centre, which the easy equations can't see. For heavy particles it agrees with the first test: at Δ = 6 the bare solution is only just stable, by 1.4%. [Report](full/REPORT.md) |
 | 4. Is it stable, and is the horizon really smooth? | **Not smooth in the strict sense.** With the particle present, tidal forces grow without limit at the horizon at zero temperature, whatever the charge. The usual curvature measures stay finite, and a small temperature should cap the forces. That needs saying plainly, but it treats every charge alike. Stability hasn't been tested |
 | 5. Is it surprising? | **Partly.** The 2017 paper calls the limit "both necessary and sufficient", but only "for this class of examples", which means fields that fade faster than 1/r. Two later reviews quote the match as exact. A mismatch for light particles would bear on those, but most papers only use the other half: that enough charge fixes the problem. Our result leaves that half alone |
 
 **Dropped:** the idea that a small correction to electromagnetism makes things worse (Q0891). That's KNOWN in a closely related form, for fields that fade faster ([1906.00235](https://arxiv.org/abs/1906.00235), Table 1).
+
+**Two loose ends in test 3.** Its solver ran past a published maximum for one faster-fading field (2.76 against 2.64), and its peak curvature for another was 1.6 to 1.8 times the published figure's. The agent didn't find out why. Until someone does, the 0.89 is provisional.
 
 ## A prediction, written down before testing it
 
