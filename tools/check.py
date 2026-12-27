@@ -18,6 +18,7 @@ for n in ("papers", "results", "claims", "directions"):
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
+import finds; bad += finds.problems()
 for f in files:
     rel = f.relative_to(ROOT)
     if f.stat().st_size > LIMIT: bad.append(f"{rel}: over {LIMIT:,} bytes")

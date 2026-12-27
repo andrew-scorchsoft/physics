@@ -6,6 +6,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 | --- | --- | --- | --- | --- |
 | [M01](#m01) | 26 Dec 2026 | Particle Data Group | An entry that looks 100 times too big | Waiting |
 | [M02](#m02) | 26 Dec 2026 | Cullan Howlett | Galaxy distances that look reversed | Waiting |
+| [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Waiting |
 
 **This page is public.** Don't put email addresses or the text of anyone's reply here. Say in our own words what we learned. Ask Andrew before naming someone as agreeing or disagreeing with us.
 
@@ -40,6 +41,24 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 - **The details:** [DESI.md](explorations/data-anomalies/matches/reversed-sloan-distances/DESI.md) and [A02](ANOMALIES.md)
 - **If they agree:** ask whether a corrected table is public, and whether an erratum is planned. Then correct the sign, then redo one cosmic flow measurement to see whether any conclusion changes. Check first whether someone is already doing it.
 - **If they don't:** find out which step we got wrong, and mark A02 FALSE.
+
+## M03
+
+**A possible error about the group Q8 in "Anomalies of non-Abelian finite groups via cobordism"**
+
+- **To:** Joe Davighi, Ben Gripaios and Nakarin Lohitsiri, who wrote [the 2022 paper](https://arxiv.org/abs/2207.10700). We used the addresses printed on it, so one may be out of date.
+- **Subject line:** Possible small error in "Anomalies of non-Abelian finite groups via cobordism"?
+- **What we said**
+    1. Section 4.2, equation (4.12), says all Q8 representations are free of anomalies in four dimensions. We think a single Weyl fermion in the doublet may have a mod 2 anomaly, so you'd need an even number of them.
+    2. The reason is a flat five-dimensional space where the doublet has exactly one zero mode. We think it's the second generator, the one Appendix B says it doesn't calculate.
+    3. If that's right, the total number of doublets (2, 2' and 2'') must also be even for SL(2,3) in Section 4.3. Their example with 12 doublets isn't affected.
+- **What we said we didn't know:** we couldn't open the Botvinnik and Gilkey paper they cite for this step. Its title suggests dimensions 3, 7, 11 and so on, and the step needs dimension 5.
+- **What we asked:** if we've misunderstood something, what is it?
+- **How sure we were:** very sure. There are three separate arguments, and two later rechecks agreed, one of them by an agent told to prove us wrong. No specialist has checked it.
+- **What we didn't say:** papers from [1994](https://arxiv.org/abs/hep-ph/9409330) and [2008](https://arxiv.org/abs/0807.1749) already asked for an even number, for a different reason.
+- **The details:** [the argument](explorations/named-problems/referee-q8/REPORT.md), [who else has said what](explorations/named-problems/PRIOR-WORK.md) and [R104](RESULTS.md#r104)
+- **If they agree:** ask whether they plan a correction, and credit them if we write it up. Then update R104, N08 in [NEW.md](NEW.md) and the claim about their paper in [CLAIMS.md](CLAIMS.md).
+- **If they don't:** find out which step fails. If it's ours, mark R104 FALSE, and recheck R103, which uses the same anomaly.
 
 ## When you add a message
 
