@@ -247,7 +247,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R215](#r215) | At every duration the infimum in R212 equals the linear value, the reciprocal squared norm of an inverse operator. If the hole is weighed at the instant the window ends, (d/r_h)² times the least fraction tends to π² if the radiation may continue and to 4k² ≈ 80.76 if the field has returned to zero, where tan k = k. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
 | [R217](#r217) | For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R218](#r218) | The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R224](#r224) | For the G21 cube wave law, a fixed smooth space-time density change bG/X enters the leading covariance through the average of G on each timelike segment joining the extreme tips at fixed transverse position. A change strictly between the two windows can reproduce the full limiting quadrupole signal with identical endpoint point processes in law. | ✅ Proved | 👥 Found twice | [G21](PAPERS.md#g21) |
+| [R225](#r225) | At the limiting unit crossing for R=4 and |b|=1, the largest independent Gaussian output noise SD allowing 95% success with eight peak-one disjoint odd mirrored pairs is estimated between 0.00963 and 0.00970. Unequal bands tolerate about 27 times the SD of the original discs. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R226](#r226) | At R=4, density 4, L=1 and contrast ±0.04Q the finite disc test scored 50.0969 ± 0.0159% and its outside-only control 50.0007 ± 0.0073%. The 20 full-readout tests missed 55% and all outside-only intervals included chance, at simultaneous 99% confidence. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R232](#r232) | Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R244](#r244) | A smooth interior intensity contrast can be detected at finite density from a single G21 evolution with unchanged windows. At density 64 and noise SD 1e-10 the equal-band log comparison scored 57.48% and 57.03% on a separate implementation. At noise SD 0.0096 the upper confidence limit for all disjoint peak-one designs was 50.28%. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R245](#r245) | For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | ✅ Proved | ✍️ Worked out again | [G21](PAPERS.md#g21) |
+| [R246](#r246) | For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R247](#r247) | For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -2535,6 +2542,37 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [D87](DIRECTIONS.md#d87)
 - **Source:** [G21](PAPERS.md#g21)
 
+<a id="r224"></a>
+### R224 · ✅ Proved
+
+**For the G21 cube wave law, a fixed smooth space-time density change bG/X enters the leading covariance through the average of G on each timelike segment joining the extreme tips at fixed transverse position. A change strictly between the two windows can reproduce the full limiting quadrupole signal with identical endpoint point processes in law.**
+
+- **Why:** A Fourier representation extends the diamond average smoothly through null gaps. Centring four coordinates in the two-list estimate makes the ordered insertion times into a Riemann sum on each segment. A separate derivation recovered the same formula.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Conditional on the original estimates for this inverse, in the logarithmic band with fixed smooth gains. No localisation along one segment from leading covariances or usable finite rate. AI checks only.
+- **Used in:** [D90](DIRECTIONS.md#d90), [D91](DIRECTIONS.md#d91)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r225"></a>
+### R225 · 🔢 Numerical
+
+**At the limiting unit crossing for R=4 and |b|=1, the largest independent Gaussian output noise SD allowing 95% success with eight peak-one disjoint odd mirrored pairs is estimated between 0.00963 and 0.00970. Unequal bands tolerate about 27 times the SD of the original discs.**
+
+- **Why:** Weight squared outputs by the likelihood ratio. Smooth cutoffs approach a band partition. A pointwise maximum bounds the angular error integral for every fixed admissible design. Independent integrations agree.
+- **Weak point:** The inequalities are analytic but the decimals are not interval certified. Take the wave limit before optimising. No finite spatial resolution, correlated noise, overlapping gains or errors before weighting.
+- **Used in:** [D90](DIRECTIONS.md#d90)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r226"></a>
+### R226 · 🔢 Numerical
+
+**At R=4, density 4, L=1 and contrast ±0.04Q the finite disc test scored 50.0969 ± 0.0159% and its outside-only control 50.0007 ± 0.0073%. The 20 full-readout tests missed 55% and all outside-only intervals included chance, at simultaneous 99% confidence.**
+
+- **Why:** A predeclared paired experiment used 1,589,248 draws, matched endpoint controls and half credit for ties. Block moments replayed exactly. A second solver checked selected traces and a log-domain receiver tested underflow.
+- **Weak point:** Sampling uncertainty only. The finite contrast differs from the |b|=1 limit, which needs at least 390,625 expected points per unit window just for positivity with the original profile. The abrupt control differs from the smooth profile in R224.
+- **Used in:** [D90](DIRECTIONS.md#d90)
+- **Source:** [G21](PAPERS.md#g21)
+
 <a id="r232"></a>
 ### R232 · ✅ Proved
 
@@ -2544,3 +2582,46 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970.
 - **Source:** [G27](PAPERS.md#g27)
+
+<a id="r244"></a>
+### R244 · 🔢 Numerical
+
+**A smooth interior intensity contrast can be detected at finite density from a single G21 evolution with unchanged windows. At density 64 and noise SD 1e-10 the equal-band log comparison scored 57.48% and 57.03% on a separate implementation. At noise SD 0.0096 the upper confidence limit for all disjoint peak-one designs was 50.28%.**
+
+- **Why:** The two simulations use different sampling boxes, seeds and solvers. The secondary log comparison cleared 55% in both families of simultaneous 99% intervals. A coupling of the pre-gain receiver contributions bounds all Gaussian-noise decisions.
+- **Weak point:** Specific large directional contrast, ideal smooth weights and labelled axes. The primary broad energy intervals include 55%. The numerical bounds cover sampling error only, with separate coverage per experiment. No minimum density or physical noise calibration.
+- **Used in:** [D102](DIRECTIONS.md#d102)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r245"></a>
+### R245 · ✅ Proved
+
+**For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units.**
+
+- **Why:** Transposition moves the receiver gain to the source. The difference of the two gain placements and cancellation of the line integral supply two small factors. Only a common transverse increment survives. A separate derivation reproduced the factor for separable profiles and a referee checked the generalisation.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Depends on the earlier G21 operator and density estimates. Fixed smooth gains and logarithmic band. Population covariance, without a finite error bound. AI review only.
+- **Used in:** [D103](DIRECTIONS.md#d103)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r246"></a>
+### R246 · ✅ Proved
+
+**For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order.**
+
+- **Why:** After transverse integration the frozen square contributes the square root of the intensity multiplier. The linear freezing error cancels to sufficient precision on averaging. Projected and free displacements have different partial-sum covariances. A separate check uses conditional simplex spacings.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the earlier G21 estimates and the exact homogeneous covariance at the same parameters. The average over signs differs from the covariance of a mixture. No finite convergence rate. AI review only.
+- **Used in:** [D103](DIRECTIONS.md#d103)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r247"></a>
+### R247 · ✅ Proved
+
+**For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair.**
+
+- **Why:** Axis exchange separates a first time moment. Two remaining gain products form a positive definite Gram matrix for the two quadratic statistics. Moving disjoint symmetric bumps preserves all three numbers.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information.
+- **Used in:** [D103](DIRECTIONS.md#d103)
+- **Source:** [G21](PAPERS.md#g21)

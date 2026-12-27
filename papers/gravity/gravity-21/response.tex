@@ -17,7 +17,7 @@ In the band of Theorem~1, $\E S_b(f)-\E S_{b=0}(f)=O(|b|/X)$. For any fixed fini
 \begin{equation}\label{eq:response}
  \Sigma_b(f,g)=\int f(\zeta)g(\zeta)\exp\{\gamma b Q(\zeta)/2\}\,d\nu(\zeta).
 \end{equation}
-The covariances also converge. The same holds along $b_T\to b$, with $b_T$ in the mean bound. In particular a relative perturbation $o(1/X)$ preserves the limiting noise. The constant $Q=1$ gives the previous calibration check.
+The covariances also converge. The same holds along $b_T\to b$, with $b_T$ in the mean bound. For a fixed profile, a relative perturbation $o(1/X)$ preserves the centred limit. The constant $Q=1$ gives the previous calibration check.
 
 \subsection{The scale of the change}
 Put $Q=4(z^2-y^2)$. Swapping $y,z$ reverses $b$ and preserves both original pulses. Thus $\Sigma_b(1,1)=\int\cosh(\gamma bQ/2)\,d\nu>1$ for $b\ne0$. At $X=X_*(T)+u+o(1)$ the limiting variance is $e^{2\gamma u}\Sigma_b(1,1)$, with the same limiting mean as before. Unit limiting variance occurs at offset $-\log\Sigma_b(1,1)/(2\gamma)$. We do not assume a unique crossing for the perturbed experiment.
@@ -67,7 +67,7 @@ The \src{RESPONSE}{path calculation} gives the same equivalent for the true squa
 
 \clearpage
 \subsection{A sign test on one sample}
-Fix $0<q<1$. Choose $n$ smooth gains in $Q>q$ with disjoint supports, each odd under $(y,z)\mapsto(-y,-z)$ and normalised to $\int f_i^2\,d\nu=1$. Use their reflected partners $g_i(y,z)=f_i(z,y)$ in $Q<-q$. All $2n$ readings have exactly zero mean by transverse inversion for every admissible density. Keep the same source and all the same points. Choose the sign of
+Return to $Q=4(z^2-y^2)$. Fix $0<q<1$. Choose $n$ smooth gains in $Q>q$ with disjoint supports, each odd under $(y,z)\mapsto(-y,-z)$ and normalised to $\int f_i^2\,d\nu=1$. Use their reflected partners $g_i(y,z)=f_i(z,y)$ in $Q<-q$. All $2n$ readings have exactly zero mean by transverse inversion for every admissible $b$ in this family. Keep the same source and all the same points. Choose the sign of
 \[
  \sum_{i=1}^n S_b(f_i)^2-\sum_{i=1}^n S_b(g_i)^2.
 \]

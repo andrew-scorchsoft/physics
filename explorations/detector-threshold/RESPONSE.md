@@ -189,4 +189,4 @@ Separate AI readers checked the frozen column and the reversed terminal operatio
 
 ## What remains open
 
-No rate in the projected local limit here gives a usable error bar for a finite sprinkling. The proof does not treat the different transverse localisation of a quartic pulse, stability of inversion from a finite number of noisy repetitions, or a general time-dependent density. It describes a prescribed Poisson model and is not an observational prediction for gravitational waves.
+No rate in the projected local limit here gives a usable error bar for a finite sprinkling. The proof does not treat the different transverse localisation of a quartic pulse, stability of inversion from a finite number of noisy repetitions, or a general time-dependent density. The [smooth space-time extension](BULK.md) now treats the last question in the same cube band. It describes a prescribed Poisson model and is not an observational prediction for gravitational waves.
