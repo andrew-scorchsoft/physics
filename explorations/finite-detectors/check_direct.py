@@ -67,6 +67,6 @@ if __name__ == "__main__":
         a = mean_over_scale(R, rho, 40, True)
         b = mean_over_scale(R, rho, 46, False)
         print(f"{R:4d} {a:16.8f} {b:20.8f}")
-        assert abs(a - b) < 4e-5
+        assert abs(a - b) < 2e-7
         assert abs(a - limit) < 0.6 / R ** 2
     print("Geometry and mean checks passed. No distributional test.")
