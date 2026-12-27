@@ -122,7 +122,7 @@ def solve_patch(r0, h, k, lam2, dx, dv, bottom, left_deriv, triangle=False):
     raise ArithmeticError("Characteristic iteration failed to converge")
 
 
-def run(j, eps, n):
+def strip(j, eps, n):
     assert n % 2 == 0
     lam2 = 2*math.exp(-j*math.pi)
     lam = math.sqrt(lam2)
@@ -145,12 +145,29 @@ def run(j, eps, n):
     k = d0**2 + lam2
     y, a, b = solve_patch(r0, h, k, lam2, 2*d/n, dv, (zeros, zeros), b[:, -1, :])
 
-    # Two identical strip outputs give the lower traces on the square.
-    trace, tangent = y[:, -1, :], b[:, -1, :]
-    r0, h = background(0, z[:, None]+z[None, :], lam)
-    y, a, b = solve_patch(r0, h, 1, lam2, dv, dv, (trace, tangent), tangent)
+    return y[:, -1, :], b[:, -1, :]
+
+
+def square(j, eps, n, sign=1):
+    """Integrate the common overlap with either relative sign."""
+    trace, tangent = strip(j, eps, n)
+    if sign == 1:
+        incoming = tangent
+    else:
+        _, incoming = strip(j, -eps, n)
+    lam2 = 2*math.exp(-j*math.pi)
+    z = np.linspace(0, 1, n+1)
+    r0, h = background(0, z[:, None]+z[None, :], math.sqrt(lam2))
+    y, a, b = solve_patch(r0, h, 1, lam2, 1/n, 1/n, (trace, tangent), incoming)
     r, om = r0 + y[0], h*np.exp(y[1])
     ru, rv = a[0]-h/2, b[0]-h/2
+    return r, om, ru, rv, y, a, b
+
+
+def run(j, eps, n):
+    dv = 1/n
+    lam2 = 2*math.exp(-j*math.pi)
+    r, om, ru, rv, y, a, b = square(j, eps, n)
     assert np.max(np.abs(y-y.transpose(0,2,1))) < 1.e-12
     assert np.all(r > 0) and np.all(ru < 0) and np.all(rv < 0)
     m = 0.5*r*(4*ru*rv/om - lam2 - (r-BASE)**2)
