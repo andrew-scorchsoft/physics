@@ -1,0 +1,22 @@
+### 5. Following a up at 0.99 q_W
+
+**No fold.** From the onset at a = 6.3202 the branch goes smoothly to a = 15.6, with a rising all the way. Peak K climbs to about 5210 near a = 10.3 and then falls.
+
+| a | peak K, coarse | peak K, finer |
+|---|---|---|
+| 6.89 | 124 | |
+| 8.30 | 708 | 706 |
+| 9.85 | 4750 | |
+| 10.00 | 5046 | 5035 |
+| about 10.3 | 5210 | 5212 |
+| 12.27 | 2694 | |
+| 13.83 | 1605 | 1611 |
+| 15.6 | 1048 | 1056 |
+
+- The two runs land on slightly different a, by up to 0.05 at the end. That explains most of the difference in the last two rows.
+- Grids go up to 31 x 87 (coarse) and 41 x 113 (finer). I made both runs in full.
+- At a = 10 this is the same solution I reached by lowering the charge from q_W (5044 middle, 5036 fine in part 1). So the two routes meet on one branch.
+- This fits part 2, where the highest fold charge I found was 0.9818 q_W, below 0.99. I expected no fold for that reason, so this is not a blind result.
+- The run from q_W started at a = 6.39. I also followed it down: a falls to 6.32, where the scalar vanishes, and then rises again with the scalar's sign reversed. So the branch does start at the onset and heads to larger a from there.
+- The checks in part 4 hold here too: squared DeTurck vector 1.3e-6 or less, trace test 1.2e-3 or less (2.4e-4 on the finer grid), no node.
+

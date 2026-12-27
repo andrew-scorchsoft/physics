@@ -22,7 +22,7 @@ It finds the smallest charge that keeps everything smooth, for each strength of 
 | 12.0 | 0.9601 | 0.9601 | | stops at 11 | |
 | 14.0 | 0.929 (least certain) | | | | |
 
-The second agent wrote its own code and wasn't told either answer. It had already seen some published curvature values at strength 8.5, but nothing about where solutions stop. In both codes the solutions turn back smoothly at a finite curvature, instead of blowing up. The published values are read from figures.
+The second agent wrote its own code and wasn't told either answer. It had already seen some published curvature values at strength 8.5, but nothing about where solutions stop. In both codes the solutions turn back smoothly at a finite curvature, instead of blowing up. The published values are read from figures. The second code also followed 0.99 times the weak gravity charge from strength 6.32 up to 15.6 with no break, right through the region that 2008.02513 calls singular.
 
 - **The peak is 0.982, near strength 9.8.** At 0.97 times the weak gravity charge, smooth solutions stop at strength 8.83 and come back at 11.30.
 - **We'd predicted that they come back.** On this page's parent, before any of these runs: "Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't."

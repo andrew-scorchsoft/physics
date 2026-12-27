@@ -30,12 +30,14 @@ Date: 27 December 2026. Everything here is NUMERICAL unless marked otherwise. On
 | 1.02 | no fold. Passes 8. Throat ending at **a = 9.677**, on three grids |
 | 1.05 | no fold. Passes 8. Throat ending at a = 10.739 |
 | 1.10 | no fold. Followed to a = 15.174, where the throat's redshift is 7e-16. a was still rising. It extrapolates to about 15.22 (see Throat sizes) |
-| 1.12 | no fold. Followed to a = 22.17, redshift 5e-16. Growing a large round throat, a still rising slowly. Estimated end 22.5 +- 0.3 (see Higher charges) |
+| 1.12 | no fold. Followed to a = 22.17, redshift 5e-16. Growing a large round throat, a still rising slowly. Estimated end 22.8 +- 0.5 (see Another edge field) |
+| 1.15 | no fold and no throat of fixed size. Carries on to a = 35.08 (see Another edge field) |
 | 1.16 | no fold and no throat of fixed size. Carries on to a = 48.4 (see Higher charges) |
 | 1.20 | the same. Carries on to a = 49.8 (see Higher charges) |
 
 - So yes, there is a charge where stopping early changes to carrying on. It lies **between 1.003 and 1.005 q_W**. Below it the branch from the onset and the large-amplitude family are separate. Above it they are joined.
 - Yes, a branch that gets past amplitude 8 does stop later, at least from 1.005 to 1.05 q_W, and by all signs up to 1.12. At 1.16 and 1.20 it had not stopped by a = 48. It stops by growing an infinitely long throat, not at a fold and not in a curvature blow-up.
+- A slower fall-off at the edge (n = 3) changes the strength at which the branch ends, but not the throat's radius or the star. See Another edge field.
 - After the follow-up runs, the four folds at q_W (Delta = 7, 8, 10 and the one at 7.366) and the Delta = 8 throat solutions at 1.00 to 1.05 q_W have all been solved on three grids. The end points themselves are always extrapolated, because an infinite throat cannot be computed. The gap to the last solution is 0.001 to 0.01 in a for these. It is much larger at 1.10 q_W and for Delta = 6, so I give those as estimates, not as endings I have reached.
 
 ## What the throat ending is
@@ -120,7 +122,7 @@ a = 6.8625 + 0.2213 r + 7.3438 r^2 - 3.2958 r^3 + 0.6136 r^4.
 | 6 | 1.00 | 1.2845 | 1.284 | 0.000 |
 
 - Every ending is at or above the smallest allowed r. The margin shrinks as the charge rises or Delta falls.
-- At 1.10 the throat started below the limit and passed it, at r = 1.4344, in the last stage. That is why I call it nearly settled.
+- At 1.10 the throat started below the limit and passed it, at r = 1.4344, in the last stage. That is why I call it nearly settled. **Corrected later:** allowing for its shape it has not passed the limit yet. See "Another edge field".
 - **At Delta = 6 and q_W, r has not settled.** It creeps up as one over the square of the throat's length in e-folds, as expected if it ends exactly at the limit. A fit made on throats down to 5e-13 predicted r = 1.2570 at 4e-16, and I then measured 1.2572. The fitted limit, 1.284, was free and came out at the smallest allowed value. That it ends exactly there is a CONJECTURE.
 - I cannot push Delta = 6 further. At a redshift of 7e-17 the star is too small for double precision and the solution was spoiled (squared DeTurck vector 0.09), so I dropped it.
 
@@ -222,8 +224,8 @@ In part. There are three regions.
 - Here r does settle, and a grows ever more slowly for each factor of redshift. The local power runs away: between the solutions I measured it goes -13, -31, -63, -112, -247. This is the same ending as at 1.02 to 1.10, not the behaviour at 1.16.
 - At the last solution r changes by 0.00005 of itself per e-fold at its flattest place. The surface field strength gives r = 2.264, against 2.262 from the area.
 - The throat is not yet round. Its equator is about 15% longer than a round sphere's and its pole-to-pole length 7% shorter, and it has only just started to get rounder with length. Big throats need enormous length to get round, as noted above.
-- **Where it ends is an estimate, not an ending I reached:** a = 22.5 +- 0.3 and r = 2.30 +- 0.04. Simple fits keep drifting inwards as I add longer throats, so I have kept the errors wide.
-- The smallest radius the stability condition allows is 2.137. The throat passed it at a of about 21.1 and kept lengthening, as at 1.10.
+- **Where it ends is an estimate, not an ending I reached:** a = 22.5 +- 0.3 and r = 2.30 +- 0.04. (Later widened to 22.8 +- 0.5 and 2.32 +- 0.06.) Simple fits keep drifting inwards as I add longer throats, so I have kept the errors wide.
+- The smallest radius the stability condition allows is 2.137. The throat passed it at a of about 21.1 and kept lengthening, as at 1.10. **Corrected later:** allowing for its shape it has not passed yet. See "Another edge field".
 - The shared curve of r and a above was fitted only up to r = 1.44. Carried on to r = 2.262 it gives 22.9, not 22.17. I would not use it out here.
 - I could not go further. The star is then too small on the grid for double precision, and Newton's method stopped converging below a redshift of 5e-16.
 - Newton's method can jump onto solutions whose scalar has a node. It did so once here, at a = 14.2 to 15.2. I spotted it from the drop in a and the sign change, set those three solutions aside, and added a check that rejects them. I then checked that representative throat solutions from the earlier sections have no node.
@@ -286,30 +288,134 @@ I reached these charges at a = 7.7 to 8.9 by raising the charge from the 1.10 so
 
 ## Another edge field
 
-**Unfinished.** I paused this for the light scalar check. What follows is what I have so far. All NUMERICAL unless marked.
+Finished in a fourth follow-up. Delta = 8 and zero temperature unless marked. All NUMERICAL unless marked. The same agent did everything here, and nobody has refereed it.
 
-**n = 3, onset.** A separate linear calculation on scalar-free solutions, on two grids, gives onsets at a = 3.5435 (1.02 q_W), 3.4618 (1.05) and 3.0869 (1.20). Putting those amplitudes into the finer grid returns the charges to 3e-6. The slower fall-off needed a larger box but no other change: at n = 3 the weak-field potential is known exactly and is smooth at infinity, and the code matches it to 9e-4.
+### Short answer
 
-**n = 3 at 1.02 q_W: ends in a throat.** No fold. Last solution a = 5.0592 at redshift 3e-8, with r = 0.7063. Extrapolated end: a = 5.0606 +- 0.0005 and **r = 0.7067 +- 0.0001**, the same r as for n = 8. The star at the bottom also matches n = 8 (scalar 0.2837, K 314.0, q^2 A^2/h 44.93 in both). At n = 8 the end is at a = 9.677. This is the coarse grid; a middle-grid check at the last solution gives a = 5.05925 against 5.05922.
+| n | q/q_W | what happens | followed to | on three grids to |
+|---|---|---|---|---|
+| 3 | 1.02 | no fold. Round throat, ends at a = 5.0606 +- 0.0005 with **r = 0.7067 +- 0.0001** | a = 5.0592, redshift 3e-8 | the same |
+| 3 | 1.05 | no fold. Round throat, ends at a = 5.6305 +- 0.0008 with **r = 0.8621 +- 0.0003** | a = 5.6271, redshift 5e-10 | a = 5.6225, redshift 1.4e-8 |
+| 3 | 1.20 | carries on. No fold and no throat of fixed size | a = 17.58, which is 3.1 times the 1.05 ending | a = 16.02 (2.8 times) |
+| 8 | 1.15 | carries on, the same way as 1.16 and 1.20 | a = 35.08 | the same |
 
-**n = 3 at 1.05 q_W:** no fold so far, throat growing at a = 5.533. Not settled.
+**The edge field changes the strength at which the branch ends, but not the throat or the star.** I see this at all three charges I ran for n = 3.
 
-**n = 3 at 1.20 q_W:** followed from onset to a = 6.06 with no fold. Not finished.
+The end strengths and end radii are extrapolated, because an infinite throat cannot be computed. The gap from the last solution is 0.001 to 0.004 in a. The errors are my judgement.
 
-**n = 8 at 1.15 q_W: carries on**, to a = 35.05 on three grids. No fold and no throat of fixed size. The redshift there is 2.0e-8 and its local power of a is -17.35. The flat Lifshitz state gives -17.24.
+### n = 3: onset
 
-**Is the area radius fair in the 1.12 throat? No.** I wrote the method down before looking at the number. I solve for the scalar's lowest mode on the actual out-of-round surface, using the local field strength, the local AdS2 radius and the surface's own shape. That gives nu^2, which I turn into the radius a round throat would need to have the same nu^2.
+A separate linear calculation on scalar-free solutions, on two grids, gives onsets at a = 3.5435 (1.02 q_W), 3.4618 (1.05) and 3.0869 (1.20). Putting those amplitudes into the finer grid returns the charges to 3e-6. The slower fall-off needed a larger box but no other change. At n = 3 the weak-field potential is known exactly and is smooth at infinity, and the code matches it to 9e-4.
 
-| solution | area radius | nu^2 from the area radius | nu^2 on the true shape | nu^2 read off the scalar's own fall-off | radius the test sees |
-|---|---|---|---|---|---|
-| 1.12, a = 21.72 | 2.211 | +0.014 | -0.031 | -0.030 | 1.99 |
-| 1.12, a = 22.17 | 2.262 | +0.023 | -0.018 | -0.018 | 2.05 |
-| 1.10, a = 15.17 | 1.436 | +0.001 | -0.010 | -0.010 | 1.417 |
-| 1.02, a = 9.675 | 0.706 | +0.046 | +0.042 | +0.043 | 0.704 |
+### n = 3 at 1.02 and 1.05 q_W: throat endings
 
-- The first row agrees on three grids to 0.003 in the radius. The scalar gathers round the equator, where the test is least favourable, and that accounts for nearly all of the change.
-- **This corrects two statements above.** By this measure neither the 1.10 throat nor the 1.12 throat has yet passed the smallest allowed radius (1.4344 and 2.1365). I had said both had, using the area radius.
-- It also means the 1.12 end is less certain than I wrote. A better statement is a = 22.8 +- 0.5 and r = 2.32 +- 0.06. That is an estimate, not an ending I reached.
+Three grids at the same central lapse (40, 50, 60 angular points):
+
+| q/q_W | redshift | a | r |
+|---|---|---|---|
+| 1.02 | 3e-8 | 5.05922 / 5.05925 / 5.05926 | 0.7063 / 0.7063 / 0.7063 |
+| 1.05 | 1.4e-8 | 5.62250 / 5.62253 / 5.62254 | 0.8601 / 0.8601 / 0.8601 |
+
+At 1.05 I took the coarse grid further: a = 5.6253 and 5.6271, r = 0.8608 and 0.8613, at redshifts 2e-9 and 5e-10. Fits of three kinds to the last four to seven solutions give r from 0.8618 to 0.8622 and a from 5.629 to 5.631. A fourth kind, one over the length squared, gives 0.8628 to 0.8636 but fits worse, and I set it aside.
+
+Side by side with n = 8:
+
+| | 1.02, n = 3 | 1.02, n = 8 | 1.05, n = 3 | 1.05, n = 8 |
+|---|---|---|---|---|
+| end strength a | 5.0606 | 9.677 | 5.6305 | 10.739 |
+| throat radius r | 0.7067 | 0.7067 | 0.8621 | 0.8621 |
+| scalar at the centre | 0.2837 | 0.2837 | 0.2460 | 0.2460 |
+| q^2 A^2/h at the centre | 44.93 | 44.93 | 43.26 | 43.26 |
+| K at the centre | 314.1 | 314.0 | 166.0 | 166.1 |
+| pole to pole, equator | 1.0004, 0.9991 | 0.9990, 1.0019 | 0.9994, 1.0012 | 0.9958, 1.0085 |
+
+- The throat at n = 3 is rounder than at n = 8 at the same length, and at 1.02 it is out of round the other way.
+- So the shared curve of a against r in "Throat sizes" belongs to n = 8 only. At n = 3 it is a different curve. The radius for each charge is the same.
+
+### n = 3 at 1.20 q_W: carries on
+
+Columns as in the 1.20 table under "Higher charges". Coarse grid.
+
+| a | redshift | power | scalar at the centre | q^2 A^2/h at the centre | K at the centre | peak K | star's area radius | its equator / pole |
+|---|---|---|---|---|---|---|---|---|
+| 5.24 | 7.61e-2 | | 0.1874 | 46.20 | 80.7 | 127 | 1.178 | 0.80 |
+| 6.21 | 4.23e-2 | -3.7 | 0.1875 | 43.18 | 64.4 | 153 | 1.052 | 0.95 |
+| 7.64 | 1.77e-2 | -4.4 | 0.1780 | 41.82 | 50.8 | 176 | 1.065 | 1.03 |
+| 9.19 | 7.07e-3 | -5.0 | 0.1732 | 41.80 | 47.0 | 185 | 1.069 | 1.05 |
+| 11.31 | 2.24e-3 | -5.6 | 0.1725 | 41.98 | 46.7 | 184 | 1.062 | 1.04 |
+| 14.15 | 5.89e-4 | -6.0 | 0.1727 | 42.04 | 47.0 | 176 | 1.051 | 1.04 |
+| 16.01 | 2.75e-4 | -6.2 | 0.1727 | 42.05 | 47.1 | 170 | 1.050 | 1.04 |
+| 17.58 | 1.53e-4 | -6.3 | 0.1728 | 42.05 | 47.1 | 165 | 1.048 | 1.04 |
+
+- The star settles to the same one as at n = 8. At redshift 5.9e-4 the scalar is 0.1727 in both, q^2 A^2/h is 42.04 in both, K is 47.0 against 47.4, and the star's radius is 1.051 against 1.047. n = 3 gets there at a = 14.15 and n = 8 at a = 30.95.
+- The power is heading the same way as at n = 8, where it was -6.3 at that redshift and -6.6 at the end. The flat state gives -6.58. At n = 3 it has not got there yet.
+
+Three grids at the same central lapse:
+
+| quantity | near a = 11.31: coarse / middle / fine | near a = 16.02: coarse / middle / fine |
+|---|---|---|
+| a | 11.3090 / 11.3102 / 11.3103 | 16.0064 / 16.0228 / 16.0222 |
+| redshift | 2.243e-3 / 2.241e-3 / 2.241e-3 | 2.750e-4 / 2.730e-4 / 2.730e-4 |
+| scalar, K at the centre | the same to 4 figures (0.1725, 46.74) | the same to 4 figures (0.1727, 47.10) |
+| peak K | 184.0 / 188.4 / 189.5 | 170.5 / 182.0 / 185.6 |
+| largest squared DeTurck vector | 1e-3 / 3e-4 / 1e-4 | 8e-3 / 2e-3 / 7e-4 |
+
+- **Do not trust the coarse peak K at large a.** It is 3% low at 11.3 and 8% low at 16. On the fine grid peak K is still 186 at a = 16, so most of the fall in the table is grid error. The peak is on or near the far-side axis, out near z = 6 to 7.5.
+- I ran from the onset to a = 6.06 in the old coordinates, and from a = 5.24 up in the new ones. At a = 5.50 and 6.06 the two agree to 0.8% and 0.6% in peak K, and to 0.3% or better in F^2 and the scalar peak. The new-coordinate values are interpolated to those strengths. No fold anywhere.
+- The coarse run stopped at 17.58 because the gauge check failed on the next step. That is a limit of the grid, not an ending.
+
+### n = 8 at 1.15 q_W: carries on
+
+| a | redshift | power | scalar at the centre | q^2 A^2/h at the centre | K at the centre | peak K | star's area radius | its equator / pole |
+|---|---|---|---|---|---|---|---|---|
+| 10.06 | 0.100 | -4.4 | 0.2102 | 43.66 | 94.9 | 162 | 0.879 | 0.97 |
+| 12.48 | 2.78e-2 | -6.6 | 0.1929 | 41.80 | 65.1 | 185 | 0.924 | 1.08 |
+| 15.58 | 3.71e-3 | -9.9 | 0.1879 | 42.22 | 61.0 | 186 | 0.953 | 1.09 |
+| 19.58 | 2.18e-4 | -13.1 | 0.1891 | 42.34 | 62.6 | 180 | 0.940 | 1.06 |
+| 24.61 | 7.38e-6 | -15.3 | 0.1891 | 42.31 | 62.4 | 175 | 0.934 | 1.05 |
+| 31.08 | 1.57e-7 | -16.8 | 0.1890 | 42.32 | 62.3 | 171 | 0.932 | 1.04 |
+| 35.05 | 1.96e-8 | -17.35 | 0.1890 | 42.32 | 62.3 | 171 | 0.932 | 1.04 |
+
+- The flat Lifshitz state gives a power of -17.24.
+- Coarse grid. Middle and fine checks near a = 21.97, 31.11 and 35.08 give the same star to 4 figures, and redshifts within 0.1% of each other. Peak K at the last is 173.1 and 173.7.
+- With the 1.12 run this puts the switch between 1.12 and 1.15. That fits the CONJECTURE that it happens at 1.139, but does not test it closely.
+
+### The radius the stability test sees
+
+I wrote the method down before looking at any of these numbers. The area radius assumes the throat is round. Here I solve for the scalar's lowest mode on the actual out-of-round surface, using the local field strength, the local AdS2 radius and the surface's own shape. That gives nu^2, and I quote the radius a round throat would need to have the same nu^2. As a separate check I read nu^2 off the scalar's own fall-off along the throat.
+
+Longest solution at each charge, n = 8:
+
+| q/q_W | a | redshift | area radius | **radius the test sees** | the same, from the fall-off | nu^2: area, true shape | smallest allowed r | passed it? |
+|---|---|---|---|---|---|---|---|---|
+| 1.02 | 9.676 | 8e-9 | 0.7066 | **0.7056** | 0.7058 | +0.047, +0.045 | 0.6842 | yes |
+| 1.05 | 10.731 | 4e-9 | 0.8610 | **0.8601** | 0.8602 | +0.011, +0.010 | 0.8540 | yes |
+| 1.10 | 15.174 | 8e-16 | 1.4361 | **1.4168** | 1.4167 | +0.001, -0.010 | 1.4344 | **not yet** |
+| 1.12 | 22.17 | 5e-16 | 2.262 | **2.05** | 2.05 | +0.023, -0.018 | 2.1365 | **not yet** |
+
+Three grids, at throats slightly shorter than those:
+
+| q/q_W | a | radius the test sees: coarse / middle / fine |
+|---|---|---|
+| 1.02 | 9.671 | 0.7017 / 0.7017 / 0.7015 |
+| 1.05 | 10.728 | 0.8595 / 0.8593 / 0.8593 |
+| 1.10 | 15.119 | 1.4030 / 1.4028 / 1.4027 |
+| 1.12 | 21.72 | 1.9951 / 1.9946 / 1.9936 |
+
+- **At 1.02 and 1.05 the two radii are nearly the same, and both have passed the smallest allowed value.** The small gap closes as the throat lengthens: at 1.02 it is 0.0040, 0.0020 and 0.0010 at redshifts of about 4e-7, 6e-8 and 8e-9. So the quoted endings stand. The gap there comes from the throat's finite length, not from its shape.
+- The n = 3 throats behave the same way: 0.7042 against an area radius of 0.7063 at 1.02, and 0.8608 against 0.8613 at 1.05.
+- **At 1.10 and 1.12 the area radius is not fair.** The scalar gathers round the equator, where the test is least favourable. That accounts for nearly all of the change.
+- **This corrects two statements above.** In "Throat sizes" and "Higher charges" I said the 1.10 and 1.12 throats had passed the smallest allowed radius. By this measure neither has yet.
+- At 1.10 the radius the test sees is still rising, by 0.004 over the last step. Simple fits carry it past the limit, but they spread from 1.436 to 1.487, so I would not quote an end value from them. Whether 1.10 settles above the limit or right at it is open.
+- The 1.12 ending is less certain than I first wrote. A better statement is a = 22.8 +- 0.5 and r = 2.32 +- 0.06. That is an estimate, not an ending I reached.
+
+### What this leaves open
+
+- Why does the edge field not matter for r? A long throat should forget its edge, so the scalar's mass and charge alone may fix the radius (ARGUED, not shown). A calculation of the star and its throat with no edge at all would test this and give r directly.
+- Does the throat at 1.10 q_W end above the stability limit or exactly on it?
+- Does the switch happen at 1.139 q_W for n = 3 too?
+
+**Process note.** One core, one job at a time, with the running job paused while I measured, apart from a few short scripts.
 
 ## Light scalar check
 
@@ -378,6 +484,28 @@ Added in a third follow-up. Delta = 2, n = 8, zero temperature, charge lowered a
 | other coordinates | I re-solved 0.985 q_W, a = 10 in the polar coordinates centred on the star: K = 9275 against 9252 |
 
 The second coordinate system shares the routine for the field equations with the first, so it tests the coordinates and grids but not the equations. The trace test and the exact-metric test cover part of that gap.
+
+### 5. Following a up at 0.99 q_W
+
+**No fold.** From the onset at a = 6.3202 the branch goes smoothly to a = 15.6, with a rising all the way. Peak K climbs to about 5210 near a = 10.3 and then falls.
+
+| a | peak K, coarse | peak K, finer |
+|---|---|---|
+| 6.89 | 124 | |
+| 8.30 | 708 | 706 |
+| 9.85 | 4750 | |
+| 10.00 | 5046 | 5035 |
+| about 10.3 | 5210 | 5212 |
+| 12.27 | 2694 | |
+| 13.83 | 1605 | 1611 |
+| 15.6 | 1048 | 1056 |
+
+- The two runs land on slightly different a, by up to 0.05 at the end. That explains most of the difference in the last two rows.
+- Grids go up to 31 x 87 (coarse) and 41 x 113 (finer). I made both runs in full.
+- At a = 10 this is the same solution I reached by lowering the charge from q_W (5044 middle, 5036 fine in part 1). So the two routes meet on one branch.
+- This fits part 2, where the highest fold charge I found was 0.9818 q_W, below 0.99. I expected no fold for that reason, so this is not a blind result.
+- The run from q_W started at a = 6.39. I also followed it down: a falls to 6.32, where the scalar vanishes, and then rises again with the scalar's sign reversed. So the branch does start at the onset and heads to larger a from there.
+- The checks in part 4 hold here too: squared DeTurck vector 1.3e-6 or less, trace test 1.2e-3 or less (2.4e-4 on the finer grid), no node.
 
 ## Grids
 

@@ -171,15 +171,17 @@ Committed before running any of it. CONJECTURE. Everything so far used one shape
 
 **What would kill it:** a throat that has clearly settled at another size, or an ending at 1.15 or 1.20.
 
-### First results, 27 December 2026
+### How it did, 27 December 2026
 
-NUMERICAL. The agent wasn't told what we expected. [Its report](heavy/repeat/REPORT.md#another-edge-field). Two runs aren't finished.
+NUMERICAL. The agent wasn't told what we expected. Nobody has refereed this part. [Its report](heavy/repeat/REPORT.md#another-edge-field).
 
 | Test | We predicted | Result |
 | --- | --- | --- |
-| 1/r³ field, 1.02 | Throat radius 0.707, at a different strength | **Right.** Radius 0.7067, ending at strength 5.06 instead of 9.68. Mostly one grid so far |
-| 1/r³ field, 1.05 | Throat radius 0.862 | Not finished |
-| 1/r³ field, 1.20 | Carries on | Not finished |
-| 1/r⁸ field, 1.15 | Carries on, power heading for −17.2 | **Right.** Carried on to strength 35 on three grids, with a power of −17.35 |
+| 1/r³ field, 1.02 | Throat radius 0.707, at a different strength | **Right.** 0.7067 ± 0.0001, ending at strength 5.061 instead of 9.677 |
+| 1/r³ field, 1.05 | Throat radius 0.862, at a different strength | **Right.** 0.8621 ± 0.0003, ending at 5.631 instead of 10.739 |
+| 1/r³ field, 1.20 | Carries on, with the same star at the bottom | **Right.** Carried on to 17.6, over three times the ending at 1.05, and settled to the same star |
+| 1/r⁸ field, 1.15 | Carries on, power heading for −17.2 | **Right.** Carried on to 35, with a power of −17.35 |
+
+All but the last stretch of the 1.20 run were done on three grids.
 
 **The miss at 1.12 is now undecided, not explained away.** The agent worked out which radius the stability test really sees in a throat that isn't round, and wrote its method down before it looked. In the longest throat that's 2.05 and still growing, below our 2.137. The average radius, 2.26, isn't the right thing to compare. By the same measure the throat at 1.10 is at 1.417, just short of our 1.434. So neither has reached its predicted size yet, and neither has passed it.
