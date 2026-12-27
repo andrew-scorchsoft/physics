@@ -18,7 +18,7 @@ Some physicists suspect that space and time are made of separate points, scatter
 
 - Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.
 - It's about the mean square, not a typical value.
-- The square-root law for weak noise is proved only as a lower bound, in the limit. No simulation has tested it.
+- The square-root law for weak noise is proved only as a lower bound, in the limit, when the weights use counts. With true volumes it's exact. No simulation has tested it.
 - **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. A force that binds seems to make the noise grow, very slowly.
 
 ## Check it
