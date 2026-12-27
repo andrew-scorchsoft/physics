@@ -358,6 +358,21 @@ Can waves that redistribute charge eliminate the infinite choice of horizon area
 - **AI used:** OpenAI Codex with parallel derivation, numerical, literature and review agents
 - **Checks so far:** Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment.
 
+<a id="g18"></a>
+## G18 · The finite Bethe–Cardy correction for orthogonal and symplectic groups
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-18/finite-bethe-cardy-correction.pdf) · [Source and files](papers/gravity/gravity-18)
+
+Why do three different families of black hole index calculations look identical? After removing the dimension and centre terms, one contribution approaches an explicit common series exponentially quickly with rank.
+
+**Verdict:** A proposed proof for one orbit at equal angular fugacities. A finite-rank calculation separates B and D. The leading entropy formula stays unchanged. No outside specialist review.
+
+- **Results:** [R135](RESULTS.md#r135), [R136](RESULTS.md#r136)
+- **What it leaves open:** Do B and C agree on this orbit at every finite rank? What sets the leading exponentially small discrepancy with D? Can another sector cancel or dominate this contribution?
+- **Questions it raised:** [D47](DIRECTIONS.md#d47)
+- **AI used:** OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review
+- **Checks so far:** Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation.
+
 <a id="f01"></a>
 ## F01 · The price of a conspiracy
 

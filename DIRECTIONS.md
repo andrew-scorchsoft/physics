@@ -51,6 +51,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 
 ## How scoring works
@@ -688,6 +689,21 @@ Under R126 does the logarithm of the magnitude divided by proper time converge i
 - **What we saw:** R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
 - **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d47"></a>
+### D47 · Do the B and C contributions agree exactly at finite rank?
+
+**Not scored yet · Idea**
+
+For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch?
+
+- **Why it matters:** This would distinguish a duality acting on one individual contribution from one requiring a sum over many solutions.
+- **First step:** Compare the rank-three and rank-four series expansions through the first terms that depend on grid length, following the branch from small angular potential.
+- **What would kill it:** A verified nonzero coefficient in their difference, or a pole on one side with no counterpart on the other.
+- **Grows from:** [G18](PAPERS.md#g18), [R135](RESULTS.md#r135), [R136](RESULTS.md#r136), [C22](CLAIMS.md#c22)
+- **What we saw:** The B and C values agree in the 48-case comparison even where D separates. The common limit leaves exponentially small differences undecided.
+- **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?
