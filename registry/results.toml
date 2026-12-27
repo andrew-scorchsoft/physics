@@ -741,7 +741,7 @@ status = "proved"
 checked = "rerun"
 claim = "A single group, SL(12,C), can hold Lorentz symmetry, the Standard Model forces and exactly three clean, anomaly-free families of matter."
 why = "Exact branching finds three families and nothing left over. A referee's own code agrees."
-weak = "It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works."
+weak = "It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works. Later work rules out three families there at every rank (explorations/joining-up/one-group)."
 
 [[result]]
 id = "R88"

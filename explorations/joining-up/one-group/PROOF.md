@@ -1,29 +1,43 @@
-# Proof: with whole-number-spin force carriers, SL groups hold only an even number of families
+# Proof: with whole-number-spin force carriers, an odd number of families needs an odd cubic index
 
-27 December 2026. Written by one AI agent. **Nobody else has checked it, human or AI.** The key lemma and the examples were tested by computer (`scripts/`), which isn't a check of the proof.
+27 December 2026. AI work. **No specialist has checked it.**
+
+- Sections 2 to 6: written by one agent, then read line by line by another ([REFEREE.md](REFEREE.md)), who tried to break it with separate code. The proof stood. The wording repairs it asked for are made here.
+- Sections 7 and 8: new since the referee. They come from a third agent who was given only the question ([blind/REPORT.md](blind/REPORT.md)). The first agent worked through them again and checked them with its own code. **Not yet refereed.**
+- Section 9 lists everything the referee hasn't seen.
 
 "Wave 1" is [T17-01](../../wave-1/t17-01/PROOF.md) (R29). "Wave 2" is [T17-101](../../wave-2/t17-101/PROOF.md) (R87, R88). The setting and notation are wave 2's.
 
 ## 1. Statement
 
-G is a simple real Lie group containing the image of SL(2,C) x K. SL(2,C) is the double cover of the Lorentz group. K is compact and contains the Standard Model algebra. z is the image of a 2π rotation.
+G is a simple real Lie group containing the image of SL(2,C) x K. SL(2,C) is the double cover of the Lorentz group. K is compact and contains the Standard Model algebra. z is the image of a 2π rotation. M is the matter: fermions only, in finite-dimensional multiplets, each field counted together with its conjugate.
 
 Assumptions:
 
-1. **Four dimensions, finite-dimensional multiplets,** Lorentz x K unbroken inside G.
-2. **Clean:** the unpaired matter is N families and nothing else. Fields are counted together with their conjugates, so N is the physical number of left-handed families.
-3. **Whole-number-spin force carriers:** z acts trivially on the adjoint of G.
-4. **Anomaly-free:** the cubic trace over all fermions vanishes on G. (Only SL types have one.)
+1. **Four dimensions,** with Lorentz x K unbroken inside G.
+2. **Clean:** the unpaired matter is N families and nothing else. N is the physical number of left-handed families. ("Unpaired" means it doesn't cancel in M - M*. This is slightly wider than "can't be made heavy", which makes the theorem cover more.)
+3. **Whole-number-spin force carriers:** z acts trivially on the adjoint of G. This is the same as z being central.
 
-> **Theorem A.** For SL(n,C), SL(n,R) and SL(n/2,H), with multiplets of any rank and any number of them, N is even.
+A₁ is the cubic index of M: the trace of X³ over M, in units of its value on the vector V. For SL(n,C) it's taken on the first of the two factors of the complexified group. By reality it's the same on the second.
 
-> **Corollary B.** If N is odd, G is locally Spin(3,11) or Spin(7,7).
+> **Theorem A.** Let G be SL(n,C) or SL(n,R), with multiplets of any rank and any number of them. Then N ≡ c·A₁ mod 2, where c depends only on how Lorentz x K sits in G. So an odd number of families needs an odd cubic index. For SL(n/2,H), N is always even.
 
-Assumption 3 makes z central, so each irreducible multiplet has only whole-number spin or only half-integer spin. We *don't* assume that fermions sit only in the second kind. If they do, the theorem still holds.
+The even result needs one more condition:
 
-**Assumption 4 can't be dropped.** Three copies of the vector of SL(32,C), with V = (2,1) x 16, are clean with N = 3. Their cubic index is 3.
+4. **Cubic index zero:** the cubic trace over all fermions vanishes on G. This is a formal condition. It isn't derived from a loop calculation, and it isn't needed for the unbroken forces, whose anomalies already cancel family by family.
 
-**Assumption 3 can't be dropped.** Wave 2's SL(12,C) set has N = 3 and is anomaly-free, but its force carriers include spin 1/2.
+> **Corollary A'.** With assumption 4, N is even for every SL type.
+
+> **Corollary B.** With assumption 4, if N is odd then G is locally Spin(3,11) or Spin(7,7).
+
+**What assumption 4 isn't.** The usual gauge anomaly weights fermions by their handedness. Here handedness is part of G, so the rule treats every component as a separate left-handed fermion. For example, 4V + Λ²V + (V⊗W)* in SL(32,C) obeys the rule with N = 4. But its spin-1/2 particles are four 16s of the SU(16) that commutes with Lorentz, whose ordinary cubic anomaly is 4. A group that's broken from the start needn't obey the rule. An extra Goldstone-type term could absorb the index, and Theorem A says it would have to absorb an odd one.
+
+**Which assumptions matter.**
+
+- *Assumption 4* is needed for SL(n,C) and SL(n,R). Three copies of the vector of SL(32,C), with V = (2,1) x 16, are clean with N = 3 and index 3. The real vector of SL(64,R) with V = (2,1) x 16 + (1,2) x 16bar does the same. It isn't needed for SL(n/2,H).
+- *Assumption 3* is needed for SL(n,C). In SL(7,C) with V = (2,1) + 5, the set V + Λ²V* + Λ³V has index 1 - 3 + 2 = 0 and N = 1, so three copies give three (wave 2, section 6). Some of its force carriers have spin 1/2.
+
+We don't assume that fermions sit only in half-integer-spin multiplets. Ordinary spin and statistics ask for that too. The theorem holds either way.
 
 ## 2. Setting up
 
@@ -67,9 +81,9 @@ The same holds for W, with C* and B*. An odd monomial has an odd number of odd e
 
 - *One odd e.* Only the term where that e gives its index can be odd. This is Σ G_k(1) or Σ H_k(1), since g² ≡ g mod 2.
 - *Three or more.* Every term is even, matching G = H = 0.
-- *None, or two or more even in number.* Every term is even. So the index of any even product is even. A single hermitian copy of λ ⊠ λ-bar has index A(λ) dim λ. If λ has even degree, A(λ) is even. If λ has odd degree, dim λ is even. So that's even too. ∎
+- *None, or an even number of two or more.* Every term is even. M is a whole-number combination of monomials, so A1(M_even) and A2(M_even) are even. ∎
 
-So by assumption 4, **Σ G_k(1) ≡ Σ H_k(1) ≡ 0 mod 2.** (For SL(n,C), A1 = A2 on real matter.)
+For real matter of SL(n,C), A1(M) = A2(M) = A₁. So, mod 2, **Σ G_k(1) ≡ Σ H_k(1) ≡ A₁(M).** For SL(n,R) there are no H_k, and Σ G_k(1) ≡ A₁(M).
 
 ## 4. Lemma 2: a way to read off N
 
@@ -103,19 +117,86 @@ Check the three properties.
 
 ## 5. Proof of Theorem A
 
-Apply φ to (1), reduced mod 2, and use Lemma 1:
+*SL(n,C) and SL(n,R).* Apply φ to (1), reduced mod 2, and use Lemma 1:
 
-    N = φ(½ M_odd(ℓ)) = c(A) Σ G_k(1) + c(B*) Σ H_k(1) = 0   mod 2.  ∎
+    N = φ(½ M_odd(ℓ)) = c(A) Σ G_k(1) + c(B*) Σ H_k(1) ≡ c·A₁(M)   mod 2,
+
+with c = c(A) + c(B*), or c = c(A) for SL(n,R). Assumption 4 gives Corollary A'.
+
+*SL(n/2,H).* Half-integer-spin multiplets have odd degree. Odd-degree irreducibles of SL(n/2,H) are quaternionic, so each appears an even number of times in real matter. So M_odd = 2M', and N(χ_L - χ_R)(F - F*) is twice a whole-number combination. F - F* has a coefficient 1, so N is even. (This argument is the referee's.) ∎
 
 Any K containing the Standard Model is covered, because only its Standard Model torus was used.
 
 ## 6. Proof of Corollary B
 
-- Waves 1 and 2 (R29, R88 and wave 2 Theorem 4) leave Spin(p,q) with p + q = 14 and p, q odd, SO(14,C), and the SL types.
-- SO(14,C) with assumption 3: N is even (wave 2, corollary to Theorem 2).
-- Spin(1,13) and Spin(5,9): N is even for any matter (wave 1, Corollary 2). For SO(1,13), Nesti and Percacci already say so (0909.4537).
-- SL types: Theorem A. ∎
+This leans on waves 1 and 2 for every group that isn't an SL type.
 
-**What the matter must be.** By wave 1's Corollary 3, if K contains the Pati-Salam group then the unpaired part is exactly N copies of the real 64-component spinor, each with one right-handed neutrino. If K is only the Standard Model or SU(5), that still holds when no multiplet has more than 10^32 components.
+- *Self-dual groups.* Types B, C, D with even rank, G2, F4, E7 and E8, real or complex, have N = 0. So do real forms with a compact Cartan subgroup, such as SU(p,q) (waves 1 and 2).
+- *E6, real or complex.* z is central with z² = 1. The centre of E6 has order 3, or 9 for complex E6 once complexified. So z = 1, there's no half-integer spin, and N = 0. (This short proof is the referee's. The blind solver found the same one for complex E6. It replaces wave 2's long argument when assumption 3 holds.)
+- *SO(p,q).* Only p + q = 14 with p and q odd is left (R29). In Spin(1,13) and Spin(5,9), N is even for any matter (wave 1, Corollary 2). Nesti and Percacci already say so for SO(1,13) (0909.4537).
+- *SO(n,C).* Only SO(14,C) is left (R88), and with assumption 3 its N is even (wave 2, corollary to Theorem 2).
+- *SL types.* Corollary A'. ∎
 
-**Ghosts.** The generators that commute with Lorentz form so(10) for Spin(3,11) and so(4,6) for Spin(7,7). The invariant form is definite on so(10). On so(4,6) it has 24 generators of the wrong sign, in the Pati-Salam (6,2,2). So with an ordinary two-derivative kinetic term built from the invariant form, only Spin(3,11) has healthy internal forces. Nesti and Percacci give this reason for setting aside SO(5,9) and SO(7,7). Even in Spin(3,11), force carriers that mix Lorentz and internal directions have an indefinite form, and we don't solve that.
+**What the matter must be.** By wave 1's Corollary 3, if K contains the Pati-Salam group then the unpaired part is exactly N net copies of the real 64-component spinor, each with one right-handed neutrino. If K is only the Standard Model or SU(5), that's proved only when no multiplet has more than 10^32 components.
+
+**Ghosts (KNOWN).** The generators that commute with Lorentz form so(10) for Spin(3,11) and so(4,6) for Spin(7,7). The invariant form is definite on so(10). On so(4,6) it has 24 generators of the wrong sign. Nesti and Percacci set aside SO(5,9) and SO(7,7) because "a standard Yang-Mills action would lead to ghosts". They add that the groups they keep "would seem naively to have ghosts with Planck mass". Maiezza and Nesti (2111.11076) reply for SO(7,7) that it breaks in one step at the Planck scale, so those generators "have mass at or above the Planck scale". That puts its ghosts on the same footing as those of SO(3,11), whose carriers that mix Lorentz and internal directions also have an indefinite form.
+
+## 7. A second proof, and sharper numbers (not yet refereed)
+
+This proof is the blind solver's. It shares no step with sections 2 to 5. It needs no charge lattice and no split into odd and even multiplets, and it gives more.
+
+**The ring.** Switch off hypercharge and the right-handed Lorentz factor. Map characters of SU(2)_L-Lorentz x SU(3) x SU(2)_weak to Z[u,v,s]/(u², v², s²) by
+
+    (2,1) → 2 + u,    3 → 3 + v,  3bar → 3 - v,    weak doublet → 2 + s.
+
+This is a ring map, and ψ^m multiplies u, v, s by m², m³, m². (It's what you get from bundles over spheres of dimension 4, 6 and 4.) Duality changes the sign of v. The family has v-coefficient 0 and vs-coefficient 1. Self-dual characters have no terms in v. So for clean matter
+
+    N = the coefficient of uvs in M.                                        (2)
+
+**Reading it from V.** Write V → n + αu + βv + γs + δuv + εus + ζvs + θuvs, and the same with primes for W. M is a whole-number polynomial in the Λ^jV and Λ^jW. Expand it about V = n. For a symmetric function let ∂_k be the derivative with respect to the power sum p_k. k∂_k takes whole-number symmetric functions to whole-number ones. So
+
+    N = A₇θ + A₇'θ' + (whole numbers) x {αζ, βε, γδ, αβγ, and the same with some factors primed}.   (3)
+
+Here A_w = Σ_k k^w ∂_k M at the identity. A₃ is the cubic index. Since 60 divides k⁶ - k², **A₇ ≡ A₃ mod 60.**
+
+**SL(n,C).** With assumption 3, every Lorentz piece of V has even dimension. β, γ and ζ are traces over whole Lorentz pieces, so they're even, and so are β', γ' and ζ'. Every product in (3) is even. So N ≡ (θ + θ')A₁ mod 2. This proves Theorem A again, with c = θ + θ'. ∎
+
+**SL(n,R) and SL(n/2,H): multiples of four.** Now V is its own conjugate. Pieces (j,k)Z and (k,j)Z* come in pairs, and assumption 3 rules out j = k. So β = ζ = 0 and 4 divides γ. That leaves N = A₇θ + (whole number)·γδ, so **N ≡ θA₁ mod 4.** With assumption 4, *4 divides N, at every rank.* Wave 2's Theorem 5 had this at rank two. For SL(n/2,H) with only half-integer-spin fermions, M = 2R, and the same argument for R gives 8 divides N. ∎
+
+**SL(n,R) without the spin rule.** Drop assumption 3. Now pieces (j,j)Z are allowed, with Z real. A real representation of the weak SU(2) has an even s-coefficient. So γ is still even and β = ζ = 0. With assumption 4, *N is even whatever the spins of the force carriers.* ∎
+
+**Multiples of sixty.** *If G is SL(n,R) or SL(n/2,H), V has only spin-1/2 pieces, and assumption 4 holds, then 60 divides N.* So V = (2,1)Y + (1,2)Y* for some Y. Let a be the v-coefficient of Y, d its dimension, t_j = tr_Y k^j for k in the colour and weak algebra, and l, r the Lorentz parameters.
+
+- *If a = 0,* then δ = ±a = 0, and N = A₇θ with A₇ ≡ 0 mod 60. Done.
+- *If a isn't 0,* then t₃ = a·c₃ isn't zero, where c₃ is the cubic form of SU(3). Also t₁ = 0, tr_V X³ = 0, and tr_V X⁵ = 20(l² - r²)t₃.
+  - D = M - M* starts at order 7, so its order-5 part vanishes. That gives A₅ = 0. At order 7 only tr X⁷ and tr X⁵ tr X² are left. Cancelling the l⁴ terms leaves (l² - r²)·N·F₅ proportional to (l² - r²)·(t₅ - (10/3d) t₂t₃), where F₅ is the family's fifth-order trace.
+  - Now expand about z_L, which is -1 on the left spinors only. There D starts at order 5, as a multiple of N·F₅. The two halves of V have separate power sums. Cancelling the l² and r² terms leaves a multiple of t₅ - (10/d) t₂t₃.
+  - If N isn't 0, both combinations are non-zero multiples of F₅, so t₂t₃ is a multiple of F₅. Without hypercharge F₅ is c₃ times the weak quadratic form. So t₂ would have no colour part. But Y carries colour, so it does. So N = 0. ∎
+
+We don't know whether 60 is right when V also has pieces such as (3,2) or (4,1). Only 4 is proved there.
+
+## 8. Examples (exact, `scripts/index_proof.py`; not yet refereed unless stated)
+
+(V⊗W) is one hermitian copy. "Mixed" means that some fermions sit in whole-number-spin multiplets.
+
+| Group | V | Matter | Cubic index | N | Fermion spins |
+| --- | --- | --- | --- | ---: | --- |
+| SL(142,C) | (2,1)[16 + 2(16bar) + 11(1)] + (1,2)[12(1)] | 2V* + 12 S²V + 24(Λ²V)* + 11(V⊗W) | -2 + 1752 - 3312 + 1562 = 0 | 2 | mixed |
+| SL(32,C) | (2,1)16 | 4V + Λ²V + (V⊗W)* | 4 + 28 - 32 = 0 | 4 | mixed |
+| SL(38,C) | (2,1)16 + (1,2)(weak triplet) | 34V + Λ²V* | 34 - 34 = 0 | 34 | mixed |
+| SL(64,R) | (2,1)16 + (1,2)16bar | 60V + Λ²V* | 60 - 60 = 0 | 60 | mixed |
+| SL(7,C) | (2,1) + 5 | V + Λ²V* + Λ³V | 1 - 3 + 2 = 0 | 1 | mixed, and breaks assumption 3 |
+
+- SL(142,C) shows that "even" can't be improved for SL(n,C). It's the blind solver's. The referee had looked for N = 2 and not found it.
+- SL(32,C) with N = 4 is from wave 2's referee. SL(38,C) is from this folder's referee.
+- 60 can't be improved for spin-1/2 V.
+- *One caution.* A mass term for anticommuting whole-number-spin fields has to be antisymmetric. An odd number of copies of a real piece such as (2,2) can then leave one unpaired. This touches the mixed examples with N = 2 and 4. They break spin and statistics anyway.
+
+**With half-integer-spin fermions only** (NUMERICAL, rank up to 5, chosen V): the smallest found are 192 in SL(36,C) with V = (2,1)(16+1) + (1,2)1, 512 in SL(32,C) with V = (2,1)16, and 7,680 in SL(64,R). Two separate codes agree on all three. The true minimum is open.
+
+## 9. Not yet refereed
+
+- Section 7, all of it. Two agents have worked through it: the solver and the author of sections 2 to 5.
+- The SL(142,C), SL(64,R) and half-integer-spin-only entries in section 8. Exact or numerical checks by two codes, but no referee.
+- The wording of section 1 and the layout of section 6, changed to follow the referee's report.
+- The argument that part of this follows from a 1987 rule ([PRIOR-WORK.md](PRIOR-WORK.md)).

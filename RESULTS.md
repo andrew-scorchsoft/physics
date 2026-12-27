@@ -1012,7 +1012,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Exact branching finds three families and nothing left over. A referee's own code agrees.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works.
+- **Weak point:** It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works. Later work rules out three families there at every rank (explorations/joining-up/one-group).
 - **Source:** [notes](explorations/wave-2/t17-101)
 
 <a id="r88"></a>

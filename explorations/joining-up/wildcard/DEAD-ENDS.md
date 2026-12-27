@@ -22,6 +22,9 @@ Rows 2 to 14 were killed or parked by argument and by reading our notes, not by 
 ## Failures inside link 1
 
 - **Assumption 5, "at low enough energy the graviton pole beats everything else, uniformly over vacua".** FALSE in string theory, found by the referee. At weak coupling, string states below any fixed energy cancel the graviton pole. So the claim that E always has a floor above zero is withdrawn. Restricting the assumption to small E makes it say the same as the conclusion. *What it points to:* any argument for a floor must allow the string scale to fall below every fixed energy.
+- **"In general they nearly do: 99% at T = 40.5."** FALSE, found by the second referee. We said string states below |t| = T nearly cancel the graviton pole at any T. They cancel it completely at whole T, but only 58% at T = 40.9, because the state just above T is missed. Counting up to the next whole number gives better than 99.9%. Assumption 5 is still FALSE.
+- **"(5.40) settles the matter for 6/7."** Circular, and removed. The numbers in (5.40) and the 6/7 were read from the same string function. The two nine-dimensional equations are true of different operators.
+- **"No positivity rule for E alone can hold below eight dimensions."** Too broad. It holds in any theory with this equation and a space of vacua of finite volume.
 - **"The two facts together show the space of vacua is not compact."** FALSE as a description. The equation alone does it, for any non-zero E.
 - **"Several string conjectures become theorems."** Overclaimed, and removed. The results are about the scale defined by E, and the main bound was already known in far limits.
 - **R40 and R89 as the source of the two facts.** Wrong. They concern eleven dimensions and weakly coupled theories. They only prompted the idea.
