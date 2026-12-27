@@ -52,7 +52,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
-| Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Idea | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Active | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
 
 ## How scoring works
 
@@ -708,7 +708,7 @@ For the orbit reaching the origin, do the B and C series give the same contribut
 <a id="d53"></a>
 ### D53 · Bound the second derivatives in the charged horizon problem
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas?
 

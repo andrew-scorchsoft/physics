@@ -765,7 +765,7 @@ searched = "27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-dua
 [[direction]]
 id = "D53"
 title = "Bound the second derivatives in the charged horizon problem"
-status = "idea"
+status = "active"
 question = "Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas?"
 why = "The scalar force and gauge slope can both vanish at infinity in G19. The rapid change in slope, which affects the linearised equations, remains uncontrolled."
 first = "Try a fixed small pivot with electric curvature proportional to k and a longer logarithmic ramp for the scalar slope. Control two field derivatives on both joins and collars before analytic matching."
