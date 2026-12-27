@@ -13,7 +13,7 @@ Normalise instead to unit ingoing amplitude at the horizon. Put $x=b/h$, $a=z_x=
  M=\begin{pmatrix}0&x^2\\x^{-2}&0\end{pmatrix},\qquad
  e^{-i\omega z}Y\to\binom11 .
 \]
-For real $\omega$ the conserved flux is $\operatorname{Re}(\overline F P)=1$. At zero this equals $|F(0)|^2 h^2(3\operatorname{Im} B_\omega)/\omega$ for nonzero frequency, using the unit-source coefficient. Thus for $F(0)\ne0$, taking zero frequency by continuity,
+For real $\omega$ the conserved flux is $\operatorname{Re}(\overline F P)=1$. At $x=0$ it equals $|F(0)|^2 h^2(3\operatorname{Im} B_\omega)/\omega$ for nonzero frequency, using the unit-source coefficient. Thus for $F(0)\ne0$, taking zero frequency by continuity,
 \begin{equation}\label{flux}
  y(\omega)=\frac{\omega H}{|F(0,\omega)|^2},\qquad H=h^{-2}.
 \end{equation}
@@ -57,6 +57,20 @@ Let $d_n=\inf_{j\ne n}|H_j-H_n|>0$. In the smooth construction take $k$ sufficie
  \sup_{0\le\omega\le n}|y_n(\omega)-Y_0(\omega,H_n)|<2^{-n}d_n .
 \end{equation}
 This condition is open at the match by the same continuity argument for nearby profiles at fixed $h_n$. Preserve it in Section~\ref{analytic}. Only one bounded band is imposed per label.
+
+\subsection{A numerical check of the limiting profile}
+For $s=\omega H$, integrate the linear system and, separately, its Riccati equation for $P/F$ with $a=21/(8f_0)$. At the boundary these give $1/|F|^2$ and $\operatorname{Re}(P/F)$, respectively. With cuts at $10^{-8}$ and $1-10^{-8}$ the code gives the following rounded values.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+$s$ & 0 & 0.1 & 0.5 & 1 & 2\\
+\midrule
+Linear & 1.00000 & 1.04732 & 2.30525 & 7.03151 & 27.59446\\
+Riccati & 1.00000 & 1.04732 & 2.30525 & 7.03151 & 27.59446\\
+\bottomrule
+\end{tabular}
+\end{center}
+This tests the normalisation. It provides no error enclosure for the limiting argument.
 
 \newpage
 \section{Infinite ambiguity with a linear error bound}\label{rate}
