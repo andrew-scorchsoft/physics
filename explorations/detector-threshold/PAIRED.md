@@ -85,3 +85,20 @@ $$
 Indeed $f_{a_*}$ is orthogonal to $f-v$. The projection of every tensor onto the line of $f_{a_*}\otimes f_{a_*}$ is exactly this tensor. Taking just $a_*$ attains the bound. For nonnegative weights on $[0,1]$ the smallest factor is one, attained at zero, since $M_{ab}\ge1$ throughout that square. The real-space estimate gives $a_*\simeq-0.043$ and a minimum near $0.993$.
 
 The first test cancels the signal too. The second limits what can be gained **while preserving the common mean** in this class. The uniform estimate even gives the same lower bound on the limit inferior for a growing list of deterministic coefficients of uniformly bounded total absolute weight on a fixed compact parameter interval. Indeed their first two weighted moments are bounded, so on every subsequence one can pass to convergent moments, apply the projection argument to the quadratic and discard the uniform residual. There is no optimality statement about other estimators or data-dependent weights. The results do not specify the density at which a simulation will exhibit the limits.
+
+## 5. What a matched tolerance test would see
+
+Fix $b>0$ and take $X$ where $\sigma_V=b$. Both mean biases vanish, and the boundary of the tolerance rectangle has zero Gaussian mass. For $p(t)=2\Phi(t)-1$, the limiting probabilities of being within $b$ of the continuum value are $p(1)$ and $p(1/m)$ for volume and count. The joint limit adds a comparison of **which samples** succeed.
+
+Conditional on standardised count $y$, the limiting standardised volume is normal of mean $r y$ and variance $1-r^2$, with $r=c_1^2/m$. Its probability of falling in $[-1,1]$ decreases with $|y|$ by symmetry and unimodality. Conditioning on $|y|\le1/m$ raises this probability from $p(1)$ to at most its value at zero, $p(1/\sqrt{1-r^2})$. Multiply these two bounds by $p(1/m)$ to enclose the chance both pass. The remaining cells follow by subtraction or by using the bounds on the complementary conditional probability.
+
+| Limiting outcome on one sample | Lower | Upper |
+| --- | ---: | ---: |
+| Both within tolerance | 9.9% | 10.7% |
+| Only volume within tolerance | 57.5% | 58.4% |
+| Only count within tolerance | 4.3% | 4.9% |
+| Neither within tolerance | 26.9% | 27.5% |
+
+[Interval calculations](certify_paired.py) round the bounds outwards separately. The columns need not sum to 100%. These are mathematical limits, with no finite-density observations or real-world implications asserted.
+
+The [small reference solver](paired_reading.py) takes supplied laboratory four-coordinates, uses exact comparisons of their binary64 values for the causal order and sums chains by forward substitution. Run it without arguments to compare the four weights and an extrapolation against exhaustive enumeration on deterministic fixtures. Underflow and cancellation in the floating-point weights can limit accuracy. No tested finite configuration establishes the density needed to see the paired law.
