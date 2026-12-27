@@ -1,5 +1,6 @@
 # Possible research directions, scored 1 (poor) to 5 (excellent). See DIRECTIONS.md for what each score means.
 # status: active | next | parked | idea | done | dropped.  Scores are judgement calls: record why when you change one.
+# These are questions our own work raised. New ones leave the six scores out, and a separate agent adds them.
 
 [[direction]]
 id = "D01"
@@ -201,6 +202,381 @@ first = "Done in explorations/all-caps. Yes, for every cap up to light speed, if
 kill = "A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof."
 from = ["G08", "D11"]
 notes = "explorations/all-caps"
+
+[[direction]]
+id = "D14"
+title = "Can heavy electron-like particles hide a singularity when the edge field fades fast?"
+status = "idea"
+importance = 2
+tractable = 3
+checkable = 3
+data = 1
+novel = 4
+fit = 5
+question = "In a box-like universe with a strong electric field at its edge, do particles with spin one half need a minimum total weight, as well as enough charge, when the edge field fades quickly with distance? This is the case where the published match with 'gravity is the weakest force' was found."
+why = "People quote that match as evidence that some particle must feel its charge more than its gravity. It was only shown for spinless particles. If fermions also need weight, the usual condition on charge wouldn't be enough to keep solutions smooth, and those who quote the link would have to say which particles it covers."
+first = "Solve the same fluid of charged fermions with an edge field that fades as 1/r^8, at a charge just above the weak gravity value, and see whether the smooth solutions still end, or need a jump, below some weight."
+kill = "The weight threshold disappears for the fast-fading field, or a black hole hovering above the edge takes over below the threshold and hides everything."
+from = []
+notes = "explorations/charge-limit"
+spark = "In explorations/charge-limit/fermions/REPORT.md, sections 4 and 6: with a 1/r field, enough charge gives a smooth solution at every strength, but you can only reach it without a jump if the weight of the cloud passes 8.8 to 35, depending on the particle's charge and mass. An independent repeat agrees. The report says faster-fading fields, 'where the published match lives', are untested."
+closest = "arXiv 1709.07880 (opened) finds the match for a spinless particle and says that a fermion would need 'a more complicated analysis'. It has no fermion result."
+searched = "27 December 2026, a light search. arXiv abstracts for weak gravity with cosmic censorship, and a web search for the Einstein-Maxwell-Dirac version. No fermion calculation found. The folder also has a fuller citation search from the same day."
+helps = [
+  { id = "Q0885", how = "narrows", why = "It is the matter-particle half of that question, in the setting the published result used. Static solutions alone can't settle what happens over time." },
+  { id = "Q0976", how = "narrows", why = "If spin changes the condition, the link can't be a simple rule about charge and mass alone." },
+]
+
+[[direction]]
+id = "D15"
+title = "Which charge rule keeps space smooth: small black holes or large ones?"
+status = "active"
+importance = 3
+tractable = 4
+checkable = 4
+data = 1
+novel = 4
+fit = 5
+question = "Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two?"
+why = "Physicists haven't agreed what 'gravity is the weakest force' means in a universe with an edge. If the larger condition is the one that keeps solutions smooth, that favours one version of the rule over another and shows that the famous match was tested only where the two can't be told apart."
+first = "Two runs that the two rules predict differently. A light particle (lowest energy 2) with 0.97 of the weak gravity charge should fail at moderate strength and then come back at high strength. A heavy one (lowest energy 8) with 1.05 and 1.10 times the charge should end, but later than 7.245. Check first which of these runs are already under way."
+kill = "A heavy particle between the two charges carries on to very high strength, or the light particle never comes back."
+from = []
+notes = "explorations/charge-limit"
+spark = "explorations/charge-limit/why/REPORT.md, questions 2 and 3: the smallest charge that works has two bumps, one near the weak gravity value and, for heavy particles only, a later climb towards the large black hole value. Smooth solutions for the heavy particle ended at strength 7.245 (explorations/charge-limit/README.md, 'How the prediction did')."
+closest = "arXiv 1709.07880 (opened) tests a light particle (2) in full and a heavier one (4) at one strength, and says other values 'have similar conclusions'. It doesn't test the range above about 5.45, where the two rules swap order."
+searched = "27 December 2026, a light search. arXiv abstracts for weak gravity with cosmic censorship, and holographic versions. 2612.08194 (abstract only) ties one version of the rule to the stability of charged stars in the same kind of universe, without the edge field. 2607.16216 was seen by title only. The two conditions themselves are already published, as the folder says. Nobody was found asking which one decides smoothness."
+helps = [
+  { id = "Q0976", how = "narrows", why = "It would replace 'exactly the same limit' with a statement of where the two limits agree and where they come apart." },
+  { id = "Q0882", how = "narrows", why = "It gives one physical reason to prefer one of the competing versions of the rule in a universe with an edge." },
+]
+
+[[direction]]
+id = "D16"
+title = "What does a strongly driven charged star turn into when smooth solutions run out?"
+status = "idea"
+importance = 4
+tractable = 2
+checkable = 3
+data = 1
+novel = 4
+fit = 3
+question = "As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point?"
+why = "The project can say that the weak gravity charge doesn't guarantee a smooth solution, but not whether anything is exposed. Whether singularities stay hidden is the actual question, so the static results can't be used by anyone until this is known."
+first = "Look for the first growing wobble of the static star as the strength nears 7.245. It's cheap, and it's the first half of the code needed to follow the star through time."
+kill = "The star turns unstable well below 7.245, so the end point never matters. Or a published evolution with a charged field and an edge field turns up."
+from = []
+notes = "explorations/charge-limit"
+spark = "explorations/charge-limit/README.md, 'Can a hidden black hole take over?': black holes hovering above the edge exist just past the end of the smooth solutions, but whether one forms isn't known. explorations/charge-limit/time/REPORT.md puts the chance of a convincing full answer at only 10 to 15 per cent."
+closest = "arXiv 1709.07880 (opened) has static solutions with the charged field but no evolution. arXiv 2510.18947 (abstract only) evolves a flat extremal black hole and finds growing curvature, with no localised edge field."
+searched = "27 December 2026, a light search. arXiv abstracts for hovering black holes, cosmic censorship and charged scalars in AdS4, plus a web search. No evolution with both a charged field and an edge field found."
+helps = [
+  { id = "Q0976", how = "narrows", why = "It tests whether the end of the smooth solutions has anything to do with exposing a singularity." },
+]
+
+[[direction]]
+id = "D17"
+title = "Can matter on a discrete spacetime cope when the field that gives it mass changes?"
+status = "idea"
+importance = 2
+tractable = 3
+checkable = 4
+data = 1
+novel = 4
+fit = 5
+question = "If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time?"
+why = "Real particles get their mass from the Higgs field, which has changed since the Big Bang. The only stable rule we have fixes the mass once and for all. Without a rule that lets it change, causal set theory can't carry ordinary matter through the early universe. A no-go would steer people to other kernels or to a quantum sum."
+first = "In two dimensions, build the mass into the step rule on each side of a boundary, with a different mass on each side. Work out the average exactly, then measure whether the noise grows near the join."
+kill = "A proof that every order-only rule that handles two masses grows exponentially at the join. That would be a result in itself."
+from = ["R101", "R100"]
+notes = "explorations/named-problems"
+spark = "explorations/named-problems/q0031/escape/REPORT.md, section 5: a uniform background is the worst case for noise, it must be absorbed into the rule, and 'nobody has a rule for changing the kernel when a background changes'. The referee added that it's also the case nature uses."
+closest = "arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this."
+searched = "27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found."
+was = "T04-107"   # its number on the retired list
+
+[[direction]]
+id = "D18"
+title = "Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?"
+status = "dropped"
+importance = 3
+tractable = 1
+checkable = 2
+data = 1
+novel = 4
+fit = 3
+question = "On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared?"
+why = "Theorem R100 is bad news for fields on one fixed web. If the sum rescues them, the theorem says that single-web simulations are misleading. If it doesn't, exact relativity on a random web is in real trouble. Either way, people running simulations would need to change what they compute."
+first = "Take a tiny solvable case: a field on two-dimensional webs with a handful of points. Write the quantum rule for pairs of histories on two different webs, sum over webs, and see whether the growing term survives."
+kill = "A short argument that any sum with positive probabilities gives at least the average growth already proved."
+from = ["R100", "R101"]
+notes = "explorations/named-problems"
+spark = "R100's own weak point says 'a sum over causal sets might avoid it'. explorations/named-problems/q0031/escape/REPORT.md, section 5, notes that ordinary averaging fixes the average field but not its square, and that a quantum sum 'is untouched here'."
+closest = "arXiv 2306.04800 (parts read) says that a full sum over causal sets and fields 'is beyond our current understanding'. arXiv 2407.03395 (parts read) works out ordinary averages and variances over webs, not a quantum sum."
+searched = "27 December 2026, a light search. The web, arXiv and Zenodo for causal sets with noise, sums over histories and averages over sprinklings. No calculation of this found."
+outcome = "Dropped on 27 December 2026 by a separate scorer. Nobody has agreed a quantum rule for summing over webs, so whichever toy rule we picked would decide the answer."
+
+[[direction]]
+id = "D19"
+title = "Can less familiar symmetry groups give an even smaller string theory?"
+status = "idea"
+importance = 3
+tractable = 3
+checkable = 4
+data = 1
+novel = 3
+fit = 5
+question = "The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer?"
+why = "People use the smallest known example to guess what quantum gravity forbids. Our quaternion example already broke one pattern drawn from cyclic models. A smaller model would break another, and a careful scan that finds none would make the known minimum worth trying to prove."
+first = "Reuse the code that built the quaternion model. List the finite non-cyclic groups that act on the right lattices and keep eight supersymmetries, and compute the particle count for the smallest few. Include the untwisted part first, because it alone may already rule a group out."
+kill = "The part of the count that every such group leaves behind already matches the known minimum, for a reason that covers all groups."
+from = ["R102", "R103", "C18"]
+notes = "explorations/named-problems"
+spark = "explorations/named-problems/q0214/orbifold/REPORT.md: dividing by the quaternion group gives 7 vector multiplets and no hypermultiplets, which cyclic groups never gave. The report says its list of set-ups isn't shown to be complete."
+closest = "arXiv 2309.15152 (Table 3 and sections 4 and 5 read) finds a five-dimensional model with two vector multiplets and no hypermultiplets, and a minimum of three in four dimensions, using cyclic groups. It couldn't build smaller ones or rule them out. arXiv 2602.22354 (section 4.3.3) has a five-dimensional model with two as well. arXiv 2607.15349 (parts read) classifies non-cyclic groups, including the quaternion group, but for models with no supersymmetry."
+searched = "27 December 2026, a light search. arXiv abstracts and the web for non-abelian asymmetric orbifolds in five dimensions with eight supercharges, plus Zenodo. None with a smaller total found. An earlier version of this entry wrongly gave three as the five-dimensional minimum."
+helps = [
+  { id = "Q0215", how = "narrows", why = "A smaller model settles it. A scan with no hit only narrows it, because other constructions exist." },
+]
+
+[[direction]]
+id = "D20"
+title = "Which published models of particle families break the quaternion counting rule?"
+status = "idea"
+importance = 2
+tractable = 4
+checkable = 4
+data = 1
+novel = 3
+fit = 4
+question = "If a family symmetry based on the quaternion group, or the larger group that contains it, is a true gauge symmetry, the number of left-handed particle doublets must be even. Which published models of quark and neutrino masses have an odd number, and do extra right-handed neutrinos repair them?"
+why = "Symmetries that aren't gauged are expected to be broken by quantum gravity, so model builders often want them gauged. A 2022 paper told them that every quaternion choice is safe. If some models count to an odd number, their authors would need to add particles, which can change the neutrino predictions."
+first = "Collect the papers that use the quaternion group or its larger cousin, count doublets for each (colour counts three times), and list what the cheapest repair does to the neutrino masses. A quick hand count of three gave odd totals, but nobody has checked it, so we aren't naming them yet."
+kill = "Our counts are wrong, or every odd model treats the symmetry as only approximate, or the mismatch can always be hidden by heavy particles that change nothing."
+from = ["R104", "C17"]
+notes = "explorations/named-problems"
+spark = "R104: a single quaternion doublet has a yes-or-no quantum inconsistency, against the statement 'All Q8 representations are anomaly-free in 4d' in arXiv 2207.10700, section 4.2 (explorations/named-problems/referee-q8/REPORT.md)."
+closest = "arXiv hep-ph/0207110 (abstract and introduction) makes the same argument for a continuous family symmetry and finds that it forces two extra right-handed neutrinos. arXiv 0807.1749 (opened by our scorer) argues that the even-number rule puts no limit on light particles, because a heavy partner can be hidden away. That needs answering before anything else. We found nobody applying it to the quaternion group, where the published advice is that no condition exists."
+searched = "27 December 2026, a light search. arXiv abstracts and the web for quaternion and double tetrahedral family symmetries, their anomalies, right-handed neutrinos and dark matter. We checked the particle lists in three papers, not every model."
+
+[[direction]]
+id = "D21"
+title = "How badly must non-quantum gravity break relativity to drag space around a planet?"
+status = "idea"
+importance = 3
+tractable = 2
+checkable = 3
+data = 3
+novel = 3
+fit = 4
+question = "A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter?"
+why = "A preferred state of rest is the main escape left for theories where gravity isn't quantum. Atomic clocks and cosmic rays limit such a preference very tightly. If the needed amount is above those limits, the escape closes. If it's far below, supporters have a number to aim for."
+first = "Take the proof behind R82 and let the noise rule depend weakly on a chosen rest frame. Find the smallest dependence that gives Einstein's frame dragging with finite noise. Only then estimate the leak into matter."
+kill = "The needed dependence can be made as small as you like by turning up some harmless noise. Or the leak depends on unknown short-distance physics, so no number follows."
+from = ["R31", "R82"]
+notes = "explorations/wave-2"
+spark = "explorations/wave-1/t05-34 and explorations/wave-2/break-t05-34: the proof uses only that one quantity vanishes exactly, and that's a continuous condition, so a nearly relativistic theory should have a nearly zero response. R82 lists a preferred frame and noise that depends on matter as the ways out."
+closest = "arXiv 2605.12172 (introduction read) builds a slow-motion model of classical gravity that couples to moving mass, without asking what it costs relativity. arXiv 2605.05375 (abstract read here) studies the relativistic theory's wave noise."
+searched = "27 December 2026, a light search. The web and arXiv for classical gravity with frame dragging, magnetic-type gravity and broken Lorentz symmetry, plus Zenodo. No lower limit on the breaking found."
+was = "T05-105"   # its number on the retired list
+helps = [
+  { id = "Q0285", how = "narrows", why = "It would put a price on the largest family of classical theories still allowed." },
+  { id = "Q0286", how = "narrows", why = "It says how far a rule has to drift from exact relativity before it can match Einstein's equations for spinning bodies." },
+]
+
+[[direction]]
+id = "D22"
+title = "Does the limit on how compact a star can be survive if its matter changes slowly?"
+status = "idea"
+importance = 2
+tractable = 4
+checkable = 5
+data = 3
+novel = 3
+fit = 5
+question = "For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble?"
+why = "Whether matter changes quickly or slowly inside a neutron star isn't known. Slow change allows a new class of small, dense stars that some astronomers use to explain odd measurements. If the limit holds for them too, a star's size and mass would give a minimum speed of sound without that assumption."
+first = "Search by computer for a slow-changing star that beats the limit at caps of 0.2, 1/3 and 0.5, using several jumps and the published stability rule. Do this before trying to prove anything."
+kill = "One stable star with slow changes that is more compact than the limit at the same cap. Finding it would also be worth publishing."
+from = ["R72", "R48", "R49", "P11"]
+notes = "explorations/all-caps"
+spark = "explorations/all-caps/PROOF.md, section 5: the proof's method for quick changes fails for slow ones, because the leading terms cancel at the star's centre and what's left has the wrong sign at every cap. R48 shows that slow changes lower another limit from about 470 to about 40, so it can't be assumed harmless."
+closest = "Our G10 credits a December 2026 proof that covers slow changes when sound can reach light speed (Zenodo 25660854, record description read, not the proof). arXiv 2606.30264 and 2606.17231 (abstracts read) map stars with slow changes, and arXiv 2510.12870 (abstract read) argues for a limit of 1/3 from nuclear theory. We saw no compactness limit in them for each cap with slow changes."
+searched = "27 December 2026, a light search. The web, arXiv and Zenodo for maximum compactness with slow phase change. None found for caps below light speed. Later the same day a quick computer check with one slow jump, at the three caps above, found no star that beats the limit (NUMERICAL, one method)."
+was = "T15-108"   # its number on the retired list
+
+[[direction]]
+id = "D23"
+title = "How much of the entanglement can a fair Bell test turn into evidence?"
+status = "idea"
+importance = 2
+tractable = 2
+checkable = 4
+data = 2
+novel = 3
+fit = 4
+question = "In a Bell test where the two sides choose their settings independently, how much evidence against ordinary local causes can each entangled pair give at best? We know the answer lies between a sixth and a half of the entanglement."
+why = "Independent settings are what real, careful experiments use. The true rate says how many pairs are needed for a given confidence, and whether designers should look for better games or stop. If it's a sixth, today's simple tests are closer to the best than they look."
+first = "Compute the best classical score of our game over small number systems for the odd sizes, where we have no matching strategy. The few sizes known hint at an exponent nearer a quarter than a sixth."
+kill = "A published theorem on many repeated tests with independent settings that already fixes the rate."
+from = ["R76", "R77", "F02"]
+notes = "explorations/price-of-conspiracy"
+spark = "Foundations 02, 'Open questions', item 1, and explorations/price-of-conspiracy/README.md: our upper limit (half) and our best game (a sixth) don't meet. A referee's classical strategy caps this particular game at a quarter for every second size, so either side could be the weak one."
+closest = "arXiv 1407.6999 (abstract and introduction) bounds the evidence from many copies when the two sides may choose settings in any linked way. It doesn't treat independent settings separately."
+searched = "27 December 2026, a light search. The web and arXiv for evidence per copy, independent settings and relative entropy of nonlocality, plus Zenodo. No exact rate found."
+was = "T11-107"   # its number on the retired list
+
+[[direction]]
+id = "D24"
+title = "Does a redshift fault hide part of gravity's pull on light in galaxy clusters?"
+status = "idea"
+importance = 3
+tractable = 3
+checkable = 4
+data = 5
+novel = 3
+fit = 4
+question = "Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars?"
+why = "The signal is about 10 km/s, and the error is 10 to 20 km/s for exactly the kind of galaxy that sits at a cluster's centre. These measurements are used to test Einstein's gravity against rivals. If the correction is large, the published agreement was partly luck and the tests need redoing."
+first = "Build a correction from star age and star speed using galaxies that have both old Sloan and newer MaNGA or DESI redshifts. Freeze it, then repeat one published stacking with and without it."
+kill = "The published samples mostly use newer redshifts without the error, or the correction moves the result by less than 3 km/s."
+from = ["A03", "P05"]
+notes = "explorations/data-anomalies"
+spark = "explorations/data-anomalies/galaxies/README.md, section 2: old Sloan redshifts read about 15 km/s low for galaxies with old stars and 21 km/s low for those with the fastest stars. Central galaxies are that kind. A rough estimate says the correction would make the published shift bigger, not smaller."
+closest = "arXiv 1410.5262 (read) measures -11 km/s and suspects the spectrum-fitting step of a bias of a few km/s between data releases, but doesn't tie it to star age. arXiv 2206.05313 (parts read) tests cluster choices, not this. arXiv 2505.01710 (parts read) finds redshift offsets between two surveys that come from the reference spectra."
+searched = "27 December 2026, a light search. The web and arXiv for cluster gravitational redshift with Sloan, DESI, template and star-population errors, including 2603.25339 and 2612.15641 (parts read). No correction for star age found."
+was = "T13-103"   # its number on the retired list
+
+[[direction]]
+id = "D25"
+title = "Which claims about galaxy flows change if 34,000 Sloan distances are reversed?"
+status = "parked"
+importance = 3
+tractable = 3
+checkable = 4
+data = 5
+novel = 3
+fit = 4
+question = "About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much?"
+why = "The list is the standard source for how galaxies stream through space, and some papers use it to claim motion too fast for the standard model of cosmology. If the sign is wrong in the copy they used, those claims need redoing. If the answers barely move, that's useful reassurance."
+first = "Wait for the reply to our message about this (see [OUTBOX.md](OUTBOX.md)). Ask which copy each paper used. Then redo the simplest published measurement, the average flow in shells, with the public list as it is and with the Sloan rows reversed, and compare each with the southern survey and with supernovae."
+kill = "The catalogue's authors confirm the sign is right, or the Sloan rows carry so little weight that no published number moves by more than its error."
+from = ["A02", "P04"]
+notes = "explorations/data-anomalies"
+spark = "A02 and explorations/data-anomalies/galaxies/README.md, section 1: listed Sloan distances follow the source's ratio with slope +4.98, where the source's own formula gives -5. The southern rows give -5.03. In fairness, a test with galaxy motions (P04) failed to confirm it. It isn't confirmed."
+closest = "arXiv 2608.14265 (parts read) splits the list by source and finds that the Sloan and supernova parts give smaller flows than the others, and that the significance depends on the sample. It doesn't mention a sign problem. arXiv 2302.02028 (parts read) reports a flow in tension with the standard model and uses the Sloan rows."
+searched = "27 December 2026, a light search. The web, arXiv and Zenodo for a correction notice, a sign error or a comparison of Sloan rows. None found."
+
+[[direction]]
+id = "D26"
+title = "Can 'nothing beats light' limit new gravity without a hand-picked setting?"
+status = "idea"
+importance = 2
+tractable = 3
+checkable = 3
+data = 3
+novel = 3
+fit = 3
+question = "One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number?"
+why = "Papers compare gravitational-wave limits with this one to decide whether a future detection could ever be real. With the arbitrary setting, no verdict on any event survives. A well-defined limit would let observers say which couplings are worth hunting for."
+first = "Send a wave packet narrow enough to stay below the barrier, and find the largest coupling for which it never arrives earlier than its own length allows, for every packet shape. See whether the answer settles as the packet nears the top."
+kill = "The limit still drifts by more than about three times with reasonable choices of packet, or staying below the barrier turns out to be just another convention, as our scorer warned, or the limit lands where the theory itself can't be trusted."
+from = ["R47"]
+notes = "explorations/ligo"
+spark = "explorations/ligo/corrections/README.md and registry/ideas/T15.toml (T15-102): moving the setting from 0.5 to 0.99 changes the limit by a factor of 17,000. It moves by only about 7 once the packet has to fit under the barrier."
+closest = "arXiv 2410.10973 (parts read) sets the setting to 0.9 'such that we can get relatively tight constraints'. arXiv 2205.08551 (parts read) has the key mixing effect and a different way to bound it, by impact parameter, but not a packet test without a chosen setting."
+searched = "27 December 2026, a light search. arXiv abstracts and Zenodo for scalar Gauss-Bonnet gravity with causality and time delay. No setting-free limit found."
+was = "T15-102"   # its number on the retired list
+
+[[direction]]
+id = "D27"
+title = "With less supersymmetry, do six-particle rules still leave only string theory?"
+status = "idea"
+importance = 3
+tractable = 2
+checkable = 4
+data = 1
+novel = 2
+fit = 5
+question = "With full supersymmetry, rules for six colliding particles are claimed to single out string theory's formula. With half or three quarters of that symmetry, does anything else survive, such as the average of two strings with different tensions, once sensible high-energy behaviour is also required?"
+why = "Claims that string theory is the only option lean on the most symmetric case, which isn't our world. Finding a survivor would show how much the symmetry was doing. Finding none would make the claim much stronger."
+first = "The low-energy half is done: our own [R36](RESULTS.md#r36) shows that the average of two strings survives at half supersymmetry, given a published parity rule, and [R90](RESULTS.md#r90) excludes it at three quarters with an extra symmetry. What's left is the massive particles. Check whether the average survives at the first massive pole of a six-particle collision."
+kill = "The average fails at once for a trivial reason that needs no supersymmetry, or a paper has already done the lower-symmetry cases."
+from = ["R36", "R90"]
+notes = "explorations/wave-2"
+spark = "explorations/wave-1/t02-05/README.md and explorations/wave-2/t02-103/README.md: half the symmetry fixes nothing at first order, three quarters fixes the first relation exactly, and then a new freedom appears higher up. The referee noticed that all the four-particle rules are linear, so averages of strings slip through."
+closest = "arXiv 2609.29919 and 2601.11705 (parts read) work with full supersymmetry for gluons. The second says that lesser supersymmetry is much weaker and gives one example, but doesn't work out what survives."
+searched = "27 December 2026, a light search. The web, arXiv and Zenodo for string uniqueness with fewer supersymmetries and six-point factorisation. Nothing for half or three quarters found."
+was = "T02-107, T02-105, T02-104"   # its number on the retired list
+helps = [
+  { id = "Q0148", how = "narrows", why = "Averaged strings are one simple family of altered formulas, and this tests them with more particles." },
+]
+
+[[direction]]
+id = "D28"
+title = "Can a horizon in real string theory hide its size from a finite set of flow tests?"
+status = "dropped"
+importance = 2
+tractable = 3
+checkable = 4
+data = 1
+novel = 3
+fit = 4
+question = "We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance?"
+why = "Several groups train computers to work out a black hole's shape from flow data. If the ambiguity only lives in made-to-order laws, they can trust fits that assume a string-derived one. If it occurs in a derived theory, they need extra data such as temperature however good the fit looks."
+first = "Take a well-known charged model derived from string theory with a few scalar fields, list its stable flat black holes at one mass and charge, and check whether any two have different sizes. Without two such states there's no pair to test."
+kill = "In every known derived model, mass, charge and stability leave one horizon only."
+from = ["G12", "R73", "R78", "G06B"]
+notes = "explorations/stable-shear"
+spark = "Gravity 12, conclusion: 'Whether a fixed microscopic theory admits a comparable pair remains open.' Its shared law can depend on the list of tests. Gravity 06b says the same of its example, whose laws 'were chosen to fit'."
+closest = "arXiv 2612.01537 (section XXV read) asks what limits remain in a charged theory with stable varying states, without choosing a string-derived one. arXiv 2004.12112 (abstract only) trains a neural network to rebuild a black hole from frequency-dependent shear data."
+searched = "27 December 2026, a light search. The web for rebuilding black holes from shear data in string-derived theories. No study of this ambiguity in a derived theory found."
+outcome = "Dropped on 27 December 2026 by a separate scorer. It mostly repairs our own example, and in known models stability usually leaves only one horizon, so it would probably end at its own kill condition."
+
+[[direction]]
+id = "D29"
+title = "Can a hidden state of rest hide by jittering at the network's own spacing?"
+status = "idea"
+importance = 3
+tractable = 2
+checkable = 3
+data = 4
+novel = 3
+fit = 3
+question = "Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay?"
+why = "Many discrete models of spacetime hope that such effects average away. We showed that averaging over large regions makes it worse, but the most natural case, jitter at the smallest scale, isn't covered. A clear 'no' would tell model builders to stop relying on it. A 'yes' would reopen a whole class of models."
+first = "Put two kinds of particle that interact on a lattice whose rest frame is random at each point, and compute the difference in their top speeds to first order. Compare with the uniform-frame value and vary only the jitter length."
+kill = "At this scale the frame can't be told apart from an ordinary random medium with a known answer, or the result depends entirely on how the lattice is drawn."
+from = ["R98", "R99"]
+notes = "explorations/blurry-network"
+spark = "explorations/blurry-network/README.md, 'What next', item 1, and R98's weak point: the proof covers only regions much bigger than the cut-off. The README calls jitter at the network's own spacing 'the natural blurry network' and says it isn't settled."
+closest = "arXiv gr-qc/0403053 (abstract only) finds that a hidden frame leaks at the per cent level unless the theory is finely tuned. arXiv 1106.1417 (abstract) argues that some discrete models may escape, and 1106.6346 (parts read) replies. None takes a frame that varies at random from point to point."
+searched = "27 December 2026, a light search. The web and arXiv for random or fluctuating preferred frames, foam averaging and top-speed differences. No calculation of this case found."
+was = "T04-106"   # its number on the retired list
+helps = [
+  { id = "Q0027", how = "tool", why = "Lattice models of spacetime with a preferred time need to know whether it leaks into matter. This gives a test calculation, not an answer for those models." },
+]
+
+[[direction]]
+id = "D30"
+title = "Is there a simple push-and-watch test that no clockwork machine can pass?"
+status = "idea"
+importance = 2
+tractable = 3
+checkable = 4
+data = 2
+novel = 3
+fit = 4
+question = "Any set of one-, two- and three-reading averages from a quantum system, with small pushes included, can be copied by a made-to-order classical machine. If the machine must obey ordinary mechanics, with what you push being what you read, is there a fourth-order test it can't copy?"
+why = "Experiments often claim quantum behaviour from how a system responds to small pushes. Our result says that such claims prove nothing up to third order. A specific fourth-order recipe would tell experimenters the least they have to measure."
+first = "Take two quantum levels, write out all fourth-order averages and responses, and ask a computer whether any classical system with matching mechanics fits them. Start with data where the averages alone do have a classical model."
+kill = "The third-order construction extends to fourth order, so responses never add anything beyond the averages."
+from = ["R35"]
+notes = "explorations/wave-1"
+spark = "explorations/wave-1/t18-01/README.md: pushes add no evidence at any order against a rival driven by noise (Theorem 4), but the free term that makes this work gets tied down once responses must follow mechanics. The proof breaks exactly there."
+closest = "arXiv 1808.04427 (abstract and introduction) links response experiments with light to a test of quantum behaviour, using the idea of undisturbed measurement. arXiv 1901.03410 and 2101.12266 (abstracts only) extend tests of everyday realism to higher-order averages. They rule out undisturbed classical behaviour, not a classical machine that reacts to being pushed."
+searched = "27 December 2026, a light search. The web and arXiv for nonlinear response as a test of quantum behaviour, and quantum against classical noise. No fourth-order test against classical mechanics found."
+was = "T18-101"   # its number on the retired list
 
 [[direction]]
 id = "D31"

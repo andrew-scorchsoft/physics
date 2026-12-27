@@ -105,10 +105,10 @@ We now pick work from [problems that physicists say are open](explorations/open-
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
+| 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](DIRECTIONS.md#d24) | Idea | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
+| 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](DIRECTIONS.md#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
-| 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
-| 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
-| 22 | [D10 · Redo the galaxy warp test with full surroundings](DIRECTIONS.md#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
+| 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](DIRECTIONS.md#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 <!-- directions:end -->
 
 [See them all, what sparked each one, and how scoring works](DIRECTIONS.md).

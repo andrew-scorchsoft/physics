@@ -1,0 +1,54 @@
+conv True 7.023242238693802 2.3351563270460076
+conv True 7.106313173959727 2.3549125116883545
+  grid z0 1.284919 shift -6.4e-02 Rc 0.28422 eps 0.14211 nR 56 nc 44
+settle True
+H102 start a=7.106313 q=1.02000 K=710.384 (R=0.0799) K0=401.08 xi2=6.5e-06 F2=6.1574 phi=0.27260 phi0=0.23567 lapse=0.2828 lap0=0.2272 minat W=-0.0509
+H102 #0 ds=0.26 T=+2.67e-01 c=0.984 det=+1 kr=3,4 tl=6e-05 W0=-5.2e-02 Rc=0.20222 a=7.180066 q=1.02000 K=1166.84 (R=0.0701) K0=591.41 xi2=5.8e-06 F2=6.7931 phi=0.31155 phi0=0.26516 lapse=0.242 lap0=0.2004 minat W=-0.0509
+  grid z0 1.158252 shift -5.2e-02 Rc 0.20222 eps 0.10111 nR 62 nc 44
+  T before 0.2672
+  T after 0.2410
+H102 #1 ds=0.39 T=+2.12e-01 c=0.965 det=+1 kr=8,10 tl=6e-05 W0=-3.2e-02 Rc=0.14105 a=7.268758 q=1.02000 K=1940.49 (R=0.0438) K0=1191.5 xi2=7.5e-06 F2=7.6458 phi=0.35390 phi0=0.31962 lapse=0.1812 lap0=0.1658 minat W=-0.0301
+  grid z0 1.085953 shift -3.2e-02 Rc 0.14105 eps 0.07053 nR 69 nc 44
+  T before 0.2123
+  T after 0.1975
+H102 #2 ds=0.58 T=+1.80e-01 c=0.902 det=+1 kr=6,7 tl=6e-05 W0=-2.1e-02 Rc=0.09394 a=7.382167 q=1.02000 K=3015.28 (R=0.0259) K0=2042.1 xi2=8.7e-06 F2=8.6487 phi=0.39360 phi0=0.36432 lapse=0.1285 lap0=0.126 minat W=-0.0211
+  grid z0 1.042121 shift -2.1e-02 Rc 0.09394 eps 0.04697 nR 76 nc 44
+  T before 0.1799
+  T after 0.1774
+H102 #3 ds=0.66 T=+1.65e-01 c=0.859 det=+1 kr=5,7 tl=5e-05 W0=-1.6e-02 Rc=0.07108 a=7.503659 q=1.02000 K=3504.71 (R=0.0175) K0=2450 xi2=1.0e-05 F2=9.3224 phi=0.41314 phi0=0.38437 lapse=0.09537 lap0=0.0982 minat W=-0.0175
+  grid z0 1.009535 shift -1.6e-02 Rc 0.07108 eps 0.03554 nR 81 nc 44
+  T before 0.1647
+  T after 0.1851
+H102 #4 ds=0.76 T=+1.48e-01 c=0.825 det=+1 kr=5,7 tl=5e-05 W0=-1.3e-02 Rc=0.05880 a=7.642393 q=1.02000 K=3185.06 (R=0.0134) K0=2356.5 xi2=1.1e-05 F2=9.6415 phi=0.41450 phi0=0.38880 lapse=0.07398 lap0=0.07875 minat W=-0.0134
+  grid z0 0.983695 shift -1.3e-02 Rc 0.05880 eps 0.02940 nR 85 nc 44
+  T before 0.1483
+  T after 0.1879
+H102 #5 ds=0.89 T=+1.24e-01 c=0.798 det=+1 kr=5,7 tl=5e-05 W0=-1.1e-02 Rc=0.05180 a=7.793542 q=1.02000 K=2534.83 (R=0.0110) K0=2004.2 xi2=1.3e-05 F2=9.7318 phi=0.40521 phi0=0.38378 lapse=0.05904 lap0=0.06423 minat W=-0.0110
+  grid z0 0.962174 shift -1.1e-02 Rc 0.05180 eps 0.02590 nR 87 nc 44
+  homotopy in reference
+  own ref True
+  T before 0.1242
+  T after 0.1792
+H102 #6 ds=0.74 T=+1.19e-01 c=0.903 det=+1 kr=4,6 tl=5e-05 W0=-1.2e-02 Rc=0.04895 a=7.907459 q=1.02000 K=2081.97 (R=0.0116) K0=1633.9 xi2=1.4e-05 F2=9.732 phi=0.39547 phi0=0.37219 lapse=0.04991 lap0=0.05629 minat W=-0.0116
+  grid z0 0.939723 shift -1.2e-02 Rc 0.04895 eps 0.02447 nR 88 nc 44
+  homotopy in reference
+  own ref True
+  T before 0.1192
+  T after 0.1650
+H102 #7 ds=1.1 T=+8.83e-02 c=0.844 det=+1 kr=5,7 tl=5e-05 W0=-9.5e-03 Rc=0.04425 a=8.052264 q=1.02000 K=1618.37 (R=0.0093) K0=1378.7 xi2=1.6e-05 F2=9.7051 phi=0.38206 phi0=0.36517 lapse=0.04063 lap0=0.04622 minat W=-0.0093
+  grid z0 0.922087 shift -9.5e-03 Rc 0.04425 eps 0.02212 nR 90 nc 44
+  homotopy in reference
+  own ref True
+  T before 0.0883
+  T after 0.1381
+H102 #8 ds=1.7 T=+5.91e-02 c=0.787 det=+1 kr=7,9 tl=4e-05 W0=-7.8e-03 Rc=0.03938 a=8.218425 q=1.02000 K=1229.22 (R=0.0068) K0=1104.4 xi2=1.8e-05 F2=9.6663 phi=0.36654 phi0=0.35386 lapse=0.03183 lap0=0.03661 minat W=-0.0084
+  reject ds=1.54 False 0.34
+  reject ds=0.769 False 0.17
+  reject ds=0.384 False 0.08
+  reject ds=0.192 False 0.04
+  reject ds=0.0961 False 0.02
+  reject ds=0.048 False 0.01
+  reject ds=0.024 False 0.01
+  reject ds=0.012 False 0.00
+  reject ds=0.006 False 0.00
+  reject ds=0.003 False 0.00

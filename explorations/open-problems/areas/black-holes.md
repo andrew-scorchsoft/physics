@@ -13,6 +13,8 @@
 - **In the authors' words:** "understand why there is such a close connection between cosmic censorship and weak gravity, two conjectures that appear totally unrelated" [1901.11096](https://arxiv.org/abs/1901.11096) (2019), Introduction and Summary.
 - **What would settle it:** A proof that links the two conditions for any such field, or an example where the limits come apart.
 - **Is it still open?** 2612.08194 and 2607.16216 explore holographic links between the two conditions, and 2401.07866 tests excited scalar fields. None proves why the limits agree for a general field profile. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Which charge rule keeps a strongly driven universe smooth?](../DOMINOES.md#k18) (we're on it)
+- **Our own questions that would move it:** [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](../../../DIRECTIONS.md#d14) 🌱 Ours, [D15 · Which charge rule keeps space smooth: small black holes or large ones?](../../../DIRECTIONS.md#d15) 🌱 Ours, [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](../../../DIRECTIONS.md#d16) 🌱 Ours
 - **Scores:** step towards unification 4, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 4. First calculation: vary the field profile and matter content numerically, looking for a case where the two limits separate.
 - **Later papers opened:** [2612.08194](https://arxiv.org/abs/2612.08194), [2607.16216](https://arxiv.org/abs/2607.16216), [2401.07866](https://arxiv.org/abs/2401.07866)
 
@@ -139,6 +141,7 @@
 - **What would settle it:** Numerical solutions with a charged spinning field in place of the spinless one, showing whether singularities still appear.
 - **Is it still open?** 2207.11703 finds that a charged spin-one field, like the W boson, removes the known counterexamples above a minimum charge. We found no version with charged matter particles of spin one half. Looked on 2026-12-26.
 - **Dominoes that would move it:** [Can charged fermions or tiny corrections hide an exposed singularity?](../DOMINOES.md#k09) (we're on it)
+- **Our own questions that would move it:** [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](../../../DIRECTIONS.md#d14) 🌱 Ours
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: add a charged fermion to the known static counterexample. Links hidden singularities to weak gravity, though quantum fermions complicate it.
 - **Later papers opened:** [2207.11703](https://arxiv.org/abs/2207.11703), [2401.07866](https://arxiv.org/abs/2401.07866)
 
