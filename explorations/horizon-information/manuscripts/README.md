@@ -14,6 +14,8 @@ Start with **Gravity 28** for the measurement question, **Gravity 24** for the f
 | [Gravity 27 · Black-hole pulse absorption](pulses/black-hole-pulse-absorption.pdf) · 17 pages | How much incident energy must an initially Schwarzschild hole absorb by a deadline? Two endpoint conditions give different sharp long-window constants. A separate interior model shows how early reflection limits a later signal's delay. | [Notes](pulses/search.md) · [Exterior evolution](../exterior_check.py) · [Inverse problem](pulses/inverse_check.py) |
 | [Gravity 28 · Measuring trapping](signals/measuring-trapping.pdf) · 8 pages | For a marked sphere in the stated local class, two controlled physical field readings suffice given the radial metric and exact supporting coefficients. One real reading can fail. The paper gives matching worst-case error orders with noise. | [Notes](signals/search.md) · [Inversion](signals/probe_check.py) |
 
+[Original thought experiments and research handover](../ORIGINS.md)
+
 ## What connects the papers?
 
 A sphere is future trapped when both future radial families of light initially encounter decreasing area. A record along one family can miss the sign in the other direction. The wave equation for a field multiplied by the unknown radius can also hide exactly the quantity an observer needs. Gravity 28 constructs a **single pair** that defeats both kinds of evidence together. Then it gives a test using the physical field.

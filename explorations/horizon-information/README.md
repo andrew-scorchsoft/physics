@@ -8,6 +8,8 @@ Suppose two people falling through a black hole exchange light signals. Could th
 
 [Read the construction](radial.md) · [Check the converse](rigidity.md) · [Follow the fading clock](redshift.md)
 
+[Andrew’s original thought experiments and the six follow-up questions](ORIGINS.md)
+
 **[Read the five papers, Gravity 24–28](manuscripts/README.md)** · [Original publication plan](PAPER-PLAN.md)
 
 > [!IMPORTANT]

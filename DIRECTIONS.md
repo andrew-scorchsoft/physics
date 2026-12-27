@@ -66,6 +66,9 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
 | Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
 | Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
+| Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
+| Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
+| Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
 
 ## How scoring works
 
@@ -937,6 +940,51 @@ In the angular model of R211, what growth of the invariant scalar gradient can t
 - **What we saw:** The delay obstruction only excludes the original timing. The location and curvature of a new encounter remain unknown.
 - **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift on Kerr. The gravity and boundary preparation here differ. Searched: 27 December 2026. See the inner scattering and mass feedback discussion in the pulse manuscript search.
 - **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
+
+<a id="d84"></a>
+### D84 · Can one fixed matter theory hide the sign of trapping?
+
+**Not scored yet · Idea**
+
+Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign?
+
+- **Why it matters:** If a field equation fixes the missing derivative, a known matter law would supply information absent from the measurement protocol.
+- **First step:** Fix the Einstein massless scalar equations and characteristic gauge. Compare their constraint and mixed equations for the two radii before trying to construct a pair. Track which matter data are actually measured.
+- **What would kill it:** A uniqueness identity fixes the sign in that theory. A pair obtained by separately defining two stress tensors from the Einstein tensor alone does not answer the question.
+- **Grows from:** [G24](PAPERS.md#g24), [G25](PAPERS.md#g25), [G28](PAPERS.md#g28), [R213](RESULTS.md#r213)
+- **What we saw:** Gravity 28 permits different matter sources. Gravity 25 shows how restricting a law changes what a clock can imitate.
+- **Closest published work:** Dafermos on the spherical scalar equations and Stefanov and Yang on boundary data. The allowed observations here are local and restricted. Searched: 27 December 2026. See manuscripts/signals/search.md. Follow-up search on spherical inverse waves, trapping, matter equations and characteristic data did not locate this exact comparison.
+- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+
+<a id="d85"></a>
+### D85 · What do a few uncertain horizon areas tell us about future accretion?
+
+**Not scored yet · Idea**
+
+Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26?
+
+- **Why it matters:** An exact continuous record can force a divergent rate. Finite measurements could leave even the existence of a useful lower bound in doubt.
+- **First step:** Fix the cosmological family, affine normalisation and positive cosmological constant. Use two radius intervals and their affine separation. Optimise the endpoint data over compatible histories, then allow uncertainty between cuts.
+- **What would kill it:** Exhibit compatible histories driving the inferred extra cost to zero, or show a positive lower bound with examples approaching it. Fixing the unmeasured endpoint derivative would evade the problem.
+- **Grows from:** [G26](PAPERS.md#g26), [R174](RESULTS.md#r174), [R210](RESULTS.md#r210)
+- **What we saw:** The exact reconstruction in Gravity 26 uses continuous data. Its final section asks what remains when only a few cuts are known.
+- **Closest published work:** Faraoni on cosmological horizons and Ashtekar, Bonga and Kesavan on Vaidya influx with positive vacuum energy. Neither comparison supplies this finite-data optimisation. Searched: 27 December 2026. See manuscripts/records/search.md and the follow-up search for affine horizon reconstruction and bounded Vaidya accretion.
+- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+
+<a id="d86"></a>
+### D86 · How fast must accretion be able to change to copy a horizon?
+
+**Not scored yet · Idea**
+
+For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut?
+
+- **Why it matters:** The current optimum allows very short transitions. A source that takes time to respond might fail before the geometric radius threshold.
+- **First step:** Use the same time normalisation and terminal conditions as Gravity 26. Starting from the measured endpoint flux, bound its fastest ramp and taper. Compare the available radius gap with the gap consumed during those transitions.
+- **What would kill it:** An admissible sequence with bounded ramp rate approaching the old infimum would remove the proposed extra cost. A discontinuous switch cannot demonstrate feasibility.
+- **Grows from:** [G26](PAPERS.md#g26), [R210](RESULTS.md#r210)
+- **What we saw:** The smoothing argument in Gravity 26 leaves the derivative of the influx uncontrolled even when the influx itself is capped.
+- **Closest published work:** The positive-vacuum Vaidya construction compared in manuscripts/records/search.md allows a freely chosen influx. Gravity 26 bounds its height. Searched: 27 December 2026. Checked the same Vaidya and horizon continuation literature as D85 for a rate-of-change constraint. A wider optimal-control search is needed before pursuing a priority claim.
+- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
 
 ## Add a direction
 

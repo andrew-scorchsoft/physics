@@ -977,3 +977,45 @@ notes = "explorations/horizon-information/manuscripts/pulses/search.md"
 spark = "The delay obstruction only excludes the original timing. The location and curvature of a new encounter remain unknown."
 closest = "Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift on Kerr. The gravity and boundary preparation here differ."
 searched = "27 December 2026. See the inner scattering and mass feedback discussion in the pulse manuscript search."
+
+[[direction]]
+id = "D84"
+title = "Can one fixed matter theory hide the sign of trapping?"
+status = "idea"
+question = "Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign?"
+why = "If a field equation fixes the missing derivative, a known matter law would supply information absent from the measurement protocol."
+first = "Fix the Einstein massless scalar equations and characteristic gauge. Compare their constraint and mixed equations for the two radii before trying to construct a pair. Track which matter data are actually measured."
+kill = "A uniqueness identity fixes the sign in that theory. A pair obtained by separately defining two stress tensors from the Einstein tensor alone does not answer the question."
+from = ["G24", "G25", "G28", "R213"]
+notes = "explorations/horizon-information/ORIGINS.md"
+spark = "Gravity 28 permits different matter sources. Gravity 25 shows how restricting a law changes what a clock can imitate."
+closest = "Dafermos on the spherical scalar equations and Stefanov and Yang on boundary data. The allowed observations here are local and restricted."
+searched = "27 December 2026. See manuscripts/signals/search.md. Follow-up search on spherical inverse waves, trapping, matter equations and characteristic data did not locate this exact comparison."
+
+[[direction]]
+id = "D85"
+title = "What do a few uncertain horizon areas tell us about future accretion?"
+status = "idea"
+question = "Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26?"
+why = "An exact continuous record can force a divergent rate. Finite measurements could leave even the existence of a useful lower bound in doubt."
+first = "Fix the cosmological family, affine normalisation and positive cosmological constant. Use two radius intervals and their affine separation. Optimise the endpoint data over compatible histories, then allow uncertainty between cuts."
+kill = "Exhibit compatible histories driving the inferred extra cost to zero, or show a positive lower bound with examples approaching it. Fixing the unmeasured endpoint derivative would evade the problem."
+from = ["G26", "R174", "R210"]
+notes = "explorations/horizon-information/ORIGINS.md"
+spark = "The exact reconstruction in Gravity 26 uses continuous data. Its final section asks what remains when only a few cuts are known."
+closest = "Faraoni on cosmological horizons and Ashtekar, Bonga and Kesavan on Vaidya influx with positive vacuum energy. Neither comparison supplies this finite-data optimisation."
+searched = "27 December 2026. See manuscripts/records/search.md and the follow-up search for affine horizon reconstruction and bounded Vaidya accretion."
+
+[[direction]]
+id = "D86"
+title = "How fast must accretion be able to change to copy a horizon?"
+status = "idea"
+question = "For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut?"
+why = "The current optimum allows very short transitions. A source that takes time to respond might fail before the geometric radius threshold."
+first = "Use the same time normalisation and terminal conditions as Gravity 26. Starting from the measured endpoint flux, bound its fastest ramp and taper. Compare the available radius gap with the gap consumed during those transitions."
+kill = "An admissible sequence with bounded ramp rate approaching the old infimum would remove the proposed extra cost. A discontinuous switch cannot demonstrate feasibility."
+from = ["G26", "R210"]
+notes = "explorations/horizon-information/ORIGINS.md"
+spark = "The smoothing argument in Gravity 26 leaves the derivative of the influx uncontrolled even when the influx itself is capped."
+closest = "The positive-vacuum Vaidya construction compared in manuscripts/records/search.md allows a freely chosen influx. Gravity 26 bounds its height."
+searched = "27 December 2026. Checked the same Vaidya and horizon continuation literature as D85 for a rate-of-change constraint. A wider optimal-control search is needed before pursuing a priority claim."

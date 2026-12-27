@@ -1662,7 +1662,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
-- **Used in:** [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79)
+- **Used in:** [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79), [D85](DIRECTIONS.md#d85)
 - **Source:** [notes](explorations/horizon-information/events.md)
 
 <a id="r175"></a>
@@ -1829,6 +1829,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A comparison equation bounds the square root integral uniformly. Rescaled numerical integration checks the coefficient without subtracting large rates.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A is evaluated at the moving endpoint. The formula is for the infimum over smooth completions of the specified exact records.
+- **Used in:** [D85](DIRECTIONS.md#d85), [D86](DIRECTIONS.md#d86)
 - **Source:** [G26](PAPERS.md#g26)
 
 <a id="r211"></a>
@@ -1861,7 +1862,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Transport three trial columns and solve the wave equation. Flat radial pairs with the dominant energy condition, identical null records and the same reduced potential give matching error orders.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** δ bounds each amplitude error, η the supplied Hessian error and h₀ the minimum side of a square ending at the target. Exact query control and marked spheres are assumed. The result is local.
-- **Used in:** [D82](DIRECTIONS.md#d82)
+- **Used in:** [D82](DIRECTIONS.md#d82), [D84](DIRECTIONS.md#d84)
 - **Source:** [G28](PAPERS.md#g28)
 
 <a id="r214"></a>

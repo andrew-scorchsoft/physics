@@ -411,6 +411,7 @@ How much of an expanding universe can a radial laboratory reproduce inside a bla
 **Verdict:** Matching both optical coefficients and the reduced wave equation forces constant reference curvature. The sharp final width in flat exponential slicing is below 2c/H. Physical wave amplitudes can differ.
 
 - **What it leaves open:** Can a collapse in a fixed matter theory produce the required trapped patch? How much of the metric can be recovered from finitely many noisy readings?
+- **Questions it raised:** [D84](DIRECTIONS.md#d84)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** Independent AI reading, integration of clock and beam trajectories and symbolic checks of the Hessian and error estimates. The static inverse companion makes different assumptions.
 
@@ -426,6 +427,7 @@ Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum s
 - **Builds on:** [G24](PAPERS.md#g24)
 - **Results:** [R209](RESULTS.md#r209)
 - **What it leaves open:** Do the long examples survive general disturbances or formation by collapse? The separate conditional master-equation calculation is excluded.
+- **Questions it raised:** [D84](DIRECTIONS.md#d84)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** AI rereading of the law extension and infall proof. Three scripts check the threshold, pressure, characteristics and proper time numerically.
 
@@ -440,6 +442,7 @@ Can the round metric, affine history and pulled-back stress agree on two differe
 
 - **Results:** [R210](RESULTS.md#r210)
 - **What it leaves open:** Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?
+- **Questions it raised:** [D85](DIRECTIONS.md#d85), [D86](DIRECTIONS.md#d86)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** AI checks of the affine reconstruction, comparison and smoothing argument. Two directions of numerical shooting, a rescaled calculation of the next term and a check of the null generator.
 
@@ -469,5 +472,6 @@ Can two calibrated physical fields recover the two null expansions of a marked s
 - **Builds on:** [G24](PAPERS.md#g24), [G25](PAPERS.md#g25), [G26](PAPERS.md#g26), [G27](PAPERS.md#g27)
 - **Results:** [R213](RESULTS.md#r213), [R214](RESULTS.md#r214)
 - **What it leaves open:** Can one exterior supply the needed probes? Do the lower examples survive with a single fixed matter theory, an energy budget and uncertain radial geometry?
+- **Questions it raised:** [D84](DIRECTIONS.md#d84)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** A second AI derivation recovered the principal noise balance by edge transport. A separate reading covered the lower examples and derivative budgets. Two numerical wave solvers test the inversion.

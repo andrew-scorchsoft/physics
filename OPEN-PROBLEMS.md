@@ -192,6 +192,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](DIRECTIONS.md#d81) 🌱 Ours | Not linked to one yet |
 | [D82 · Can one exterior supply the two independent probes for a trapping test?](DIRECTIONS.md#d82) 🌱 Ours | Not linked to one yet |
 | [D83 · Can a retimed pulse still produce a large interior gradient?](DIRECTIONS.md#d83) 🌱 Ours | Not linked to one yet |
+| [D84 · Can one fixed matter theory hide the sign of trapping?](DIRECTIONS.md#d84) 🌱 Ours | Not linked to one yet |
+| [D85 · What do a few uncertain horizon areas tell us about future accretion?](DIRECTIONS.md#d85) 🌱 Ours | Not linked to one yet |
+| [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
