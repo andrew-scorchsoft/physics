@@ -1,6 +1,6 @@
 # How accurately can noisy shear measurements reveal a horizon?
 
-**D32 · Research notes for review · 27 December 2026**
+**D32 and D34 · Supporting work for [Gravity 14](../../papers/gravity/gravity-14/noisy-shear-and-horizon-area.pdf) · 27 December 2026**
 
 In [Gravity 12](../../papers/gravity/gravity-12/), a horizon's area density is the slope of a response curve at zero frequency. That slope fixes the entropy density in the models we study. Measuring the slope directly would answer the question. Instead imagine you can measure points on the curve, each with a small unknown error.
 
@@ -18,7 +18,11 @@ These are **conditional mathematical results** in the fixed units below. The con
 - Use the zero-momentum massless shear equation of G12. The target is $H=h^{-2}$, the area per unit transverse coordinate area. Use $3B$ in G12's subtraction convention with absolute error at most $\delta$ per reading. A real tone needs only $3\,\mathrm{Im}\, B(\omega)$. A Laplace probe measures $-3B(i\kappa)$ for $\kappa>0$.
 - Errors may be correlated and adversarial. Keep frequencies exact and freely selectable arbitrarily close to zero. Neither the response derivative nor the temperature is given. A thermometer would settle the example immediately. The noise bound applies **before** dividing by frequency. Use a fixed reference unit inside the logarithms.
 - Take the class of G12 exteriors with the example's common $C_0$ (about 14.955531), $Q^2=18$, $g=0.12$ and $q_h\le1.002$, allowing the analytic action to vary. One can restrict to the strict mode and thermodynamic tests of G12. The same orders hold if the radial cap is dropped but the [specified scalar stability and trial conditions](STABILITY.md) are kept. The upper bounds apply more broadly than the lower examples.
-- For each $\delta$, minimise over measurement strategies the largest absolute error over allowed states and data errors. Each lower-bound pair shares one analytic two-scalar action, even if that law is given to the estimator. The law may change with $\delta$. We do not establish these obstructions for one particular microscopic theory held fixed as precision improves.
+- For each $\delta$, minimise over measurement strategies the largest absolute error over allowed states and data errors. Each lower-bound pair shares one analytic two-scalar action, even if that law is given to the estimator. The law may change with $\delta$. For a single fixed analytic theory satisfying the additional hypotheses below we can rule out that behaviour.
+
+## What changes if you keep the theory fixed?
+
+[Theorem 2 and its corollary](../../papers/gravity/gravity-14/fixed.tex) give finitely many possible areas at fixed mass, charge and chemical potential. This holds for the stated scalar expansion, a radial inequality on the total squared field gradient, and a fixed analytic action extending through the closed field range with positive gauge coupling. The proof allows several fields to vary together. Given the finite catalogue, a [single sufficiently precise reading](../../papers/gravity/gravity-14/tests.tex) can identify the area. The threshold depends on the smallest gap, which the proof does not compute.
 
 ## How the two sides meet
 
@@ -59,4 +63,4 @@ OPENBLAS_NUM_THREADS=1 python explorations/noisy-shear/causal.py
 
 ## What remains open
 
-How do the rates change under a fixed total observation time, bandwidth and error in raw dissipated work? Can one fixed gravitational action exhibit the same obstruction at successively smaller error levels? Does a known microscopic model give a substantially stronger bound? The present work concerns a class of idealised gravity models. It makes no new observational prediction.
+How do the rates change under a fixed total observation time, bandwidth and error in raw dissipated work? Can the fixed-action proof replace its pointwise radial inequality with nonnegativity of the scalar form? Does a known microscopic model give a substantially stronger bound? The present work concerns a class of idealised gravity models. It makes no new observational prediction.

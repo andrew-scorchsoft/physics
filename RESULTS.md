@@ -130,9 +130,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
 | [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
 | [R106](#r106) | In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density. | ✅ Proved | ⚪ No separate check | [notes](explorations/open-problems) |
-| [R117](#r117) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear) |
-| [R118](#r118) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear/STABILITY.md) |
-| [R119](#r119) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [notes](explorations/noisy-shear/PULSES.md) |
+| [R117](#r117) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
+| [R118](#r118) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
+| [R119](#r119) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [G14](PAPERS.md#g14) |
+| [R120](#r120) | In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
 
 ## Details
 
@@ -1198,9 +1199,9 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A common disc free of poles controls interpolation. Two horizon constructions match the error rates even with the entire noisy response on the allowed frequencies. A separate agent given the question alone recovered both orders.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The bound counts readings and places no limit on time. It assumes the G12 wave and stability framework.
+- **Weak point:** The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The sampling design counts readings and places no limit on time. It assumes the G12 wave and stability framework.
 - **Used in:** [D33](DIRECTIONS.md#d33), [D34](DIRECTIONS.md#d34)
-- **Source:** [notes](explorations/noisy-shear)
+- **Source:** [G14](PAPERS.md#g14)
 
 <a id="r118"></a>
 ### R118 · 🔗 Conditional
@@ -1210,7 +1211,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A scalar trial starting at any depth bounds the optical distance to an exponential tail. A weighted radial flow estimate controls the response there. This also gives finite-pulse error bounds.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates.
-- **Source:** [notes](explorations/noisy-shear/STABILITY.md)
+- **Used in:** [D35](DIRECTIONS.md#d35)
+- **Source:** [G14](PAPERS.md#g14)
 
 <a id="r119"></a>
 ### R119 · 🔢 Numerical
@@ -1220,4 +1222,15 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Time-domain propagation on three grids and a separate frequency integration agree on both sides of the decision threshold.
 - **Weak point:** Two input splines before analytic transfer. The harmonic was selected on these examples. No rigorous global minimum duration or laboratory test.
 - **Used in:** [D33](DIRECTIONS.md#d33)
-- **Source:** [notes](explorations/noisy-shear/PULSES.md)
+- **Source:** [G14](PAPERS.md#g14)
+
+<a id="r120"></a>
+### R120 · 🔗 Conditional
+
+**In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area.**
+
+- **Why:** One radial inequality bounds the endpoint data. Analytic matching near any proposed accumulation gives a family along which a fixed-charge variation forces constant area. A finite local partition of the matching set extends this to several active fields.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap.
+- **Used in:** [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35)
+- **Source:** [G14](PAPERS.md#g14)

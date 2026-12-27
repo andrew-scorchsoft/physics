@@ -912,16 +912,16 @@ weak = "Low importance. Nobody but the referee who made the repairs has checked 
 
 [[result]]
 id = "R117"
-exploration = "explorations/noisy-shear"
+paper = "G14"
 status = "conditional"
 checked = "read"
 claim = "In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units."
 why = "A common disc free of poles controls interpolation. Two horizon constructions match the error rates even with the entire noisy response on the allowed frequencies. A separate agent given the question alone recovered both orders."
-weak = "The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The bound counts readings and places no limit on time. It assumes the G12 wave and stability framework."
+weak = "The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The sampling design counts readings and places no limit on time. It assumes the G12 wave and stability framework."
 
 [[result]]
 id = "R118"
-exploration = "explorations/noisy-shear/STABILITY.md"
+paper = "G14"
 status = "conditional"
 checked = "read"
 claim = "Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed."
@@ -930,8 +930,17 @@ weak = "Requires the G05 dilation trial in the scalar form domain, positive g an
 
 [[result]]
 id = "R119"
-exploration = "explorations/noisy-shear/PULSES.md"
+paper = "G14"
 status = "numerical"
 claim = "A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast."
 why = "Time-domain propagation on three grids and a separate frequency integration agree on both sides of the decision threshold."
 weak = "Two input splines before analytic transfer. The harmonic was selected on these examples. No rigorous global minimum duration or laboratory test."
+
+[[result]]
+id = "R120"
+paper = "G14"
+status = "conditional"
+checked = "read"
+claim = "In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area."
+why = "One radial inequality bounds the endpoint data. Analytic matching near any proposed accumulation gives a family along which a fixed-charge variation forces constant area. A finite local partition of the matching set extends this to several active fields."
+weak = "Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap."

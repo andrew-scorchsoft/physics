@@ -40,9 +40,10 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
-| Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Active | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
+| Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
-| Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Active | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
+| Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
+| Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Idea | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 
 ## How scoring works
 
@@ -511,7 +512,7 @@ On a single random web of points, waves that obey relativity exactly grow withou
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair?
 
@@ -534,23 +535,40 @@ How accurately can a finite set of strain ramps recover the area with a fixed to
 - **Why it matters:** A precise low-frequency value can require a long observation, while a longer ramp can amplify raw errors after normalisation.
 - **First step:** Bound the difference in raw work over all admissible rates for the two long-tail constructions in D32. Compare with a multi-duration cosine design.
 - **What would kill it:** An existing sharp result for these data, or an experiment with unbounded gain under the chosen resource constraints.
-- **Grows from:** [R80](RESULTS.md#r80), [R117](RESULTS.md#r117), [R119](RESULTS.md#r119)
+- **Grows from:** [G14](PAPERS.md#g14), [R80](RESULTS.md#r80), [R117](RESULTS.md#r117), [R119](RESULTS.md#r119)
 - **What we saw:** The third harmonic improves the normalised gap but shrinks the raw one at the same duration and net strain.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about trial counts and precision for optimised work in a finite band. These would be prescribed ramps. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo. See the D32 search record.
 
 <a id="d34"></a>
 ### D34 · Keep the gravity law fixed as precision improves
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential?
 
 - **Why it matters:** It would separate the intrinsic difficulty of measuring a horizon in a single theory from the freedom to choose a theory.
-- **First step:** Check whether the strict shooting tests force a finite set of branches on compact horizon data. Identify where accumulation could occur.
+- **First step:** G14 bounds endpoint data, matches analytic solution families and uses a fixed-charge variation on their intersections.
 - **What would kill it:** Compactness and isolation at all admissible solutions, or a single action with an accumulating family meeting the spectral bounds.
-- **Grows from:** [R78](RESULTS.md#r78), [R117](RESULTS.md#r117)
+- **How it ended:** Ruled out under the analytic closure, source and radial hypotheses in R120. There are finitely many areas even with several active scalars, so the lower-bound actions cannot stay fixed throughout the construction.
+- **Grows from:** [R78](RESULTS.md#r78), [R117](RESULTS.md#r117), [R120](RESULTS.md#r120)
 - **What we saw:** The paired solutions in D32 share couplings at each error level, but the construction changes those couplings when the error decreases.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXIII) uses a common smooth theory for work data. G12 fixes a common analytic theory within each pair. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo for fixed-action ambiguity, noisy shear and inverse scattering.
+- **Working notes:** [papers/gravity/gravity-14](papers/gravity/gravity-14)
+
+<a id="d35"></a>
+### D35 · Can scalar stability alone force finitely many areas?
+
+**Not scored yet · Idea**
+
+In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality?
+
+- **Why it matters:** This would extend exact identification with a known list to a class defined by stability rather than a sufficient test for it.
+- **First step:** Use the translated trials to bound the shooting data. Try first to exclude a sequence with unbounded scalar slope at the boundary while the field stays in a bounded range.
+- **What would kill it:** A stable fixed-action sequence of distinct areas accumulating at the same thermodynamic data, or an existing compactness theorem settling the problem.
+- **Grows from:** [G14](PAPERS.md#g14), [R118](RESULTS.md#r118), [R120](RESULTS.md#r120)
+- **What we saw:** The scalar form controls optical distance in G14, Section 8. The matching proof uses a stronger local bound to keep the shooting data compact.
+- **Closest published work:** Promsiri et al. (2302.04654) find several branches by numerical shooting. The analytic matching result in G14 still needs the radial inequality. Searched: 27 December 2026. Searches for fixed-action finiteness, scalar stability, analytic shooting and scalarised branches in the G14 prior work record.
+- **Working notes:** [papers/gravity/gravity-14](papers/gravity/gravity-14)
 
 ## Add a direction
 

@@ -31,6 +31,7 @@ flowchart TD
     G10["G10<br/>Every sound limit"]
     G11["G11<br/>Gas clouds"]
     G12["G12<br/>Horizon entropy from shear"]
+    G14["G14<br/>Noisy shear"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -59,6 +60,8 @@ flowchart TD
   G08 --> G11
   G04 --> G12
   G09 --> G12
+  G05 --> G14
+  G12 --> G14
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -118,7 +121,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R104](RESULTS.md#r104) One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | [C17](CLAIMS.md#c17) | [D20](DIRECTIONS.md#d20) |
 | [R105](RESULTS.md#r105) Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | [C20](CLAIMS.md#c20) | None |
 | [R117](RESULTS.md#r117) In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | None | [D33](DIRECTIONS.md#d33), [D34](DIRECTIONS.md#d34) |
+| [R118](RESULTS.md#r118) Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | None | [D35](DIRECTIONS.md#d35) |
 | [R119](RESULTS.md#r119) A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | None | [D33](DIRECTIONS.md#d33) |
+| [R120](RESULTS.md#r120) In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | None | [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35) |
 
 ## The thread running through it
 

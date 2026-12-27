@@ -46,7 +46,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N26](#n26) | A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
-| [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
+| [N63](#n63) | A fixed gravity law can turn noisy area recovery into a choice from a finite list. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
 
 ## Small, but we found nobody who'd done it
 
@@ -92,7 +93,6 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
-| **How accurately can noisy shear measurements reveal a horizon? (Gravity 14 in preparation)** | [N62](#n62) | A measurement strategy and a matching limit in the same gravity class. Real and Laplace readings lose different amounts of precision. | Check the analytic transfer and stability assumptions independently, distinguish fixed laws from laws varying with the noise, and keep finite-time costs separate. |
 
 ## Details
 
@@ -811,14 +811,28 @@ The strongest case comes first. None of these is ready yet.
 <a id="n62"></a>
 ### N62 · The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use.
 
-🔗 Conditional · 🔎 Full search · Worth a paper
+🔗 Conditional · 🔎 Full search · In [G14](PAPERS.md#g14)
 
 - **Who could use it:** Researchers extracting viscosity or entropy from gravity models can choose a set of frequencies and calculate the worst error before collecting data.
-- **Closest earlier work:** Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz interpolation and Chebyshev differentiation already give the sampling weights.
+- **Closest earlier work:** Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz and Chebyshev give the weights. Osipenko and Stesin (1993) and Osipenko (1994) give analytic precedents for both noise orders.
 - **What we add:** We found no earlier example matching both error rates with charged horizon pairs in one analytic action per pair. A scalar stability test can replace a supplied radial cap. The action can vary with the noise level.
 - **What we searched:** 27 December 2026. Web, arXiv including full-text search, indexed GitHub and Zenodo, citing papers and references on spectral inversion, viscosity, pole exclusion and optimal differentiation. Scope and limitations in the working notes.
-- **Paper:** A potential follow-up to G12. The question of time and trial costs in Mohsenvand remains open. No outside specialist review.
+- **Paper:** The time and trial costs in Mohsenvand remain open. No outside specialist review.
 - **The full record:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118)
+- **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
+<a id="n63"></a>
+### N63 · A fixed gravity law can turn noisy area recovery into a choice from a finite list.
+
+🔗 Conditional · 🔎 Full search · In [G14](PAPERS.md#g14)
+
+- **Who could use it:** Researchers comparing branches of charged scalar black branes can separate ambiguity in a single model from bounds that vary the action.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) has finite-time ambiguity in one smooth theory. Promsiri et al. (2302.04654, Section III) find coexisting branches by shooting. Bierstone and Milman (1988, Proposition 2.10) supply local stratification.
+- **What we add:** We found no earlier example proving finiteness of the possible areas under the stated hypotheses. The proof controls accumulation even at limits that lose a strict inequality. It allows several fields to vary simultaneously.
+- **What we searched:** 27 December 2026. Web, arXiv including full text, indexed GitHub and Zenodo for fixed-action ambiguity, shooting, analytic dependence, scalar hair, coupled fields, first laws and area finiteness. See the paper and prior work notes.
+- **Weak point:** Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap.
+- **Paper:** Theorem 2 and the several-field corollary require a radial inequality and analytic extension through the closed field range. No outside specialist review.
+- **The full record:** [R120](RESULTS.md#r120)
 - **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
 
 ## What we left out, and why

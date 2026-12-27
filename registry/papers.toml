@@ -284,6 +284,21 @@ ai = "OpenAI Codex with parallel research and review agents"
 checks = "Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument."
 
 [[paper]]
+id = "G14"
+title = "What noise hides about a horizon"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-14"
+pdf = "noisy-shear-and-horizon-area.pdf"
+summary = "Real oscillations and Laplace probes have different precision limits for recovering horizon entropy. In one fixed theory satisfying extra conditions, a single precise reading can identify the area from a known finite list."
+verdict = "Matching error orders in a class of charged models. Each hard pair shares an analytic action, which can change with the noise. Finiteness in a fixed action needs a radial inequality and analyticity through the field range. No specialist review."
+builds_on = ["G05", "G12"]
+ai = "OpenAI Codex with parallel research and review agents"
+checks = "An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation."
+leaves_open = "Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?"
+
+[[paper]]
 id = "F01"
 title = "The price of a conspiracy"
 date = "2026-12-26"
