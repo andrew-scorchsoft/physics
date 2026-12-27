@@ -96,3 +96,32 @@ On this arc use a dot for parameter variation at fixed $b$ and put $n=v/b^3$, $e
 At zero, $n=b^{-3}+\alpha^2/(8b)-C_0/3+O(b)$ and $e\chi/2-\dot{\log q}=\alpha\dot\alpha b^2/4+O(b^4)$. The constant is $-\dot C_0/3=0$. At the horizon $\dot n(h)=-n_b(h)\dot h=g\dot h/h$. Hence $\dot h=0$. Here $g$ may vary along the arc but stays positive locally. The arc need not meet any stability test. This contradicts the distinct areas and proves finiteness on each of the finitely many axes.
 
 For a known finite set of areas, let $\Delta_H$ be the smallest positive gap. A singleton needs no data. Otherwise Section~\ref{design} with cap $K_*$ brings uniform error below $\Delta_H/2$ for sufficiently small $\delta$. Rounding then gives the exact area. Section~\ref{numbers} gives a one-reading version. Neither the gap nor a catalogue enumeration algorithm is supplied.
+\newpage
+\section{Several fields can vary together}\label{multi}
+\take{\textbf{Corollary to Theorem 2.}\enspace Take any fixed finite number $m$ of canonical neutral scalars in one theory. Allow them to move together. Assume the same regular geometry, $C_0,Q,g>0$ fixed, and~\eqref{first} with $S=\phi_b\cdot\phi_b$. Assume joint real analyticity of the couplings, with $Z>0$ through the closed field range, and
+\[
+ U=-6-|\phi|^2+O(|\phi|^4),\qquad Z=1+O(|\phi|^2),\qquad
+ \phi=\alpha b+O(b^3)
+\]
+with the boundary expansion imposed on every component. The area set is again finite.}
+
+This statement allows curved paths in field space. Inequality~\eqref{first} is an explicit geometric assumption here. We make no inference from a coupled perturbation spectrum to that inequality.
+
+\subsection{Vector shooting data}
+The bound on $S$ and hence~\eqref{compact} are unchanged, using $|\phi(b)|\le\int_0^b|p|\,\D b$. In~\eqref{radial} replace $p^2$ by $p\cdot p$ and $X_\phi$ by $\nabla_\phi X$. These equations follow component by component from the scalar equations, with the sum of kinetic energies in the Einstein equations. For the boundary chart take $A,r,w$ as before with $D=1+|\phi|^2/4+b^3w$. Direct substitution gives
+\begin{align*}
+ w_b&=|r|^2/4+|p|^2|A|^2/16+b|p|^2w/4+V_0/2,\\
+ D r_b&=\nabla_A V_0+(|A|^2/4-bw-b^2V_0/2)p-(b|A|^2/2+2b^2w)r .
+\end{align*}
+The dot products in analytic continuation are bilinear. At the horizon $p_0=2\nabla_\phi X/(hX)$, the first $m$ rows of $N$ vanish and its bottom right block is $-I_{m+1}$. Hence $N^2=-N$. The preceding contraction and compact continuation still give analytic maps $\mathcal U(\alpha)$ and $\mathcal T(h,\psi)$ with values in $\R^{1+2m}$.
+
+\subsection{Even a singular set of matches suffices}
+Reconstruct $q$ by integration from $q(0)=1$. Shrink the neighbourhood so that $g=-X(h,\psi)/(2q(h)h^3)>0$ on matches. Near any proposed accumulation point in $(\alpha,h,\psi)$, apply the local stratification theorem of Bierstone and Milman~\cite[Proposition 2.10]{bm} to the components of $\mathcal U-\mathcal T$. It partitions a neighbourhood into finitely many connected analytic submanifolds on each of which all the component signs are constant, including zero. Use the full zero set, without imposing strict tests or fixing $g$ on nearby matches.
+
+On every matching submanifold, vary in any tangent direction. The same calculation gives
+\[
+ (ne)_b=\nabla_\phi X/(qb^4),\qquad
+ (\dot{\log q})_b=e\cdot\chi_b/2,\qquad
+ [\dot n-n(e\cdot\chi/2-\dot{\log q})]_b=0 .
+\]
+The constant vanishes at the boundary because $C_0$ is fixed and the quadratic sources vanish. It is $g\dot h/h$ at the horizon with $g>0$ locally. Thus $h$ is constant on each connected matching submanifold. Only finitely many values occur in this neighbourhood, contradicting any sequence of distinct areas accumulating there. Section~\ref{numbers} applies unchanged.

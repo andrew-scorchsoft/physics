@@ -1,0 +1,47 @@
+\newpage
+\section{Prior work and implications}\label{prior}
+Iqbal and Liu~\cite{il} identify the horizon transport coefficient and derive the radial flow at finite frequency. The extra step here is to control the flow on a common complex disc as the geometry varies. The disc excludes low-frequency poles in one shear channel. It gives no lower bound on the damping of modes outside it. The impedance bounds of McLoughlin and Solon~\cite{ms} exclude quasinormal modes for lossless bodies. Our horizons absorb energy.
+
+Mohsenvand~\cite{moh} combines thermal shear coefficients to cancel contact terms and studies the accuracy of optimised work measurements. His fixed smooth scalar theory already exhibits finite-precision ambiguity at finite observing times. Those examples have a growing radial mode. Our experiments count frequency values. Obtaining each value to the stated tolerance may require a long record or many trials.
+
+\subsection{Why the second logarithm is familiar}
+The weights use Riesz interpolation~\cite{riesz,chu} and endpoint Chebyshev differentiation~\cite{rivlin,reddy}. Even the logarithmic orders have analytic precedents. Osipenko and Stesin~\cite[Theorem 2]{ost} give the optimal error for recovering a derivative from uniformly inaccurate values along a diameter of the unit disc. At its centre the error is asymptotic to $(4/\pi)\delta\log(2/\delta)$ for functions bounded by one.
+
+For an endpoint, take a holomorphic $u$ bounded by one in the disc, real on its real diameter, with $|u|\le\delta$ on $[0,1)$. Set
+\[
+ G(t)=u(\tanh^2 t),\qquad |\im t|<\pi/4,\qquad G''(0)=2u'(0).
+\]
+The strip maps into the disc and $|G|\le\delta$ on the real line. Osipenko's strip inequality~\cite[Theorem 2, $r=0$]{osip} gives $|u'(0)|=O(\delta\log^2(1/\delta))$. To see sharpness even with $u(0)=0$, take $G(t)=\delta(1-\cos(\nu t))/2$ with $\nu=(4/\pi)\log(1/\delta)$. This is bounded by one on the strip. Evenness makes $u(z)=G(\operatorname{arctanh}\sqrt z)$ holomorphic in the disc, and $u'(0)=\delta\nu^2/4$.
+
+\subsection{What the gravitational examples add}
+An extremal analytic function need not describe a horizon. We use the two-potential Wronskian familiar from local inverse spectral theory~\cite{gs}. Agreement to a given depth suppresses the difference at high imaginary frequency. The additional estimates control the response down to zero and keep both exteriors in a common charged theory. The signed displacements achieve the endpoint loss despite nonlinear scattering.
+
+Yan et al.~\cite{yan} reconstruct metrics from frequency-dependent viscosity, and Fan and Yang~\cite{fan} test inversion with random noise. Our error bound applies before division by frequency. For a fixed law, numerical shooting can reveal coexisting branches~\cite{promsiri}. Theorem~2 and its corollary allow such coexistence and prove finiteness of the area set under~\eqref{first}.
+
+\subsection{What changes for an observer}
+The two results are compatible because the area gaps can shrink as the theory changes. Across theories, reflection makes real tones more accurate in asymptotic order. Within one qualifying theory a known list of areas changes the task to distinguishing alternatives, and one precise reading suffices. This proof gives no practical lower bound on the gap between alternatives. Can scalar stability alone replace~\eqref{first} in the finiteness argument? What accuracy survives a fixed time budget with noise in the measured work?
+
+\newpage
+\begingroup
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{7pt plus 1pt minus 1pt}
+\setlength{\parskip}{0pt}
+\bibitem{g12} A. Ward, \repo{papers/gravity/gravity-12}{\emph{How much horizon entropy can shear measurements reveal?}} Gravity 12, research draft, version 2 (26 December 2026).
+\bibitem{g05} A. Ward, \repo{papers/gravity/gravity-05}{\emph{Stability and the butterfly velocity of black branes}}. Gravity 05, research draft (25 December 2026).
+\bibitem{il} N. Iqbal and H. Liu, \emph{Universality of the hydrodynamic limit in AdS/CFT and the membrane paradigm}, \href{https://doi.org/10.1103/PhysRevD.79.025023}{Phys. Rev. D \textbf{79} (2009), 025023}, \arx{0809.3808}, Eqs.~(36)--(41) and (60)--(62).
+\bibitem{moh} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2} (2026), Sections XX, XXII, XXIII and XXV.
+\bibitem{ms} D. McLoughlin and M. P. Solon, \emph{Bounds on Love Numbers and Quasinormal Modes from the Surface Impedance}, \arx{2611.33285} (2026), Section V.
+\bibitem{yan} Y.-K. Yan, S.-F. Wu, X.-H. Ge and Y. Tian, \emph{Deep learning black hole metrics from shear viscosity}, \href{https://doi.org/10.1103/PhysRevD.102.101902}{Phys. Rev. D \textbf{102} (2020), 101902(R)}, \arx{2004.12112}, Fig.~3.
+\bibitem{fan} B.-W. Fan and R.-Q. Yang, \emph{Application of Solving Inverse Scattering Problem in Holographic Bulk Reconstruction}, \arx{2511.12886v2} (2025), Section 4.
+\bibitem{promsiri} C. Promsiri, T. Tangphati, E. Hirunsirisawat and S. Ponglertsakul, \emph{Scalarization of planar anti--de Sitter charged black holes in Einstein-Maxwell-scalar theory}, \href{https://doi.org/10.1103/PhysRevD.108.024015}{Phys. Rev. D \textbf{108} (2023), 024015}, \arx{2302.04654}, Section III.
+\bibitem{gs} F. Gesztesy and B. Simon, \emph{On local Borg--Marchenko uniqueness results}, \href{https://doi.org/10.1007/s002200050812}{Commun. Math. Phys. \textbf{211} (2000), 273--287}, \arx{math/9910089}, Theorem 2.3, Lemma 2.4 and Eqs.~(2.27)--(2.28).
+\bibitem{bm} E. Bierstone and P. D. Milman, \emph{Semianalytic and subanalytic sets}, \href{https://doi.org/10.1007/BF02699126}{Publ. Math. IH\'ES \textbf{67} (1988), 5--42}, Proposition 2.10.
+\bibitem{riesz} M. Riesz, \emph{Eine trigonometrische Interpolationsformel und einige Ungleichungen f\"ur Polynome}, Jahresber. Dtsch. Math.-Ver. \textbf{23} (1914), 354--368.
+\bibitem{chu} W. Chu, \emph{Shorter proof of the Riesz interpolation formula for trigonometric polynomials}, \href{https://doi.org/10.59277/mrar.2023.25.75.2.231}{Math. Rep. \textbf{25}(75) (2023), 231--234}, Eq.~(1).
+\bibitem{rivlin} T. J. Rivlin, \emph{Optimally stable Lagrangian numerical differentiation}, \href{https://doi.org/10.1137/0712053}{SIAM J. Numer. Anal. \textbf{12} (1975), 712--725}.
+\bibitem{reddy} S. C. Reddy and J. A. C. Weideman, \emph{The accuracy of the Chebyshev differencing method for analytic functions}, \href{https://doi.org/10.1137/040603280}{SIAM J. Numer. Anal. \textbf{42} (2005), 2176--2187}.
+\bibitem{ost} K. Yu. Osipenko and M. I. Stesin, \emph{Optimal recovery of derivatives of bounded analytic and harmonic functions from inaccurate data}, \href{https://doi.org/10.1007/BF01208547}{Math. Notes \textbf{53} (1993), 513--520}.
+\bibitem{osip} K. Yu. Osipenko, \emph{Inequalities for derivatives of functions analytical in a strip}, \href{https://doi.org/10.1007/BF02362376}{Math. Notes \textbf{56} (1994), 1069--1074}.
+\end{thebibliography}
+\endgroup
