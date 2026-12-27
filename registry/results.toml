@@ -855,7 +855,7 @@ status = "proved"
 checked = "read"
 claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength."
 why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way."
-weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 to R125 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
+weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
 
 [[result]]
 id = "R101"
@@ -981,10 +981,10 @@ status = "proved"
 checked = "read"
 claim = "Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent."
 why = "Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F."
-weak = "The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R125 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review."
+weak = "The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review."
 
 [[result]]
-id = "R125"
+id = "R126"
 paper = "G13"
 exploration = "explorations/named-problems/final-checks/typical-values"
 status = "proved"
@@ -994,7 +994,7 @@ why = "Take mixed differences at a guarded midpoint. Preserve jumps over boundar
 weak = "An exponential lower bound in probability. No exact limiting log rate for signed weights, practical onset time, conclusion about a median over a tube, or uniform estimate as smearing varies. No specialist review."
 
 [[result]]
-id = "R126"
+id = "R127"
 exploration = "explorations/named-problems/final-checks/typical-values"
 status = "proved"
 checked = "read"

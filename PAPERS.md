@@ -304,7 +304,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 **Verdict:** A useful specialist result, not a breakthrough. It answers part of a question that Kaneko asked in print, after Kaneko and Gupta had seen fields grow in simulations. Version 5 proves an exponential lower bound in probability on the magnitude of the point response for exponentially decaying count weights in four dimensions. It doesn't show that real forces are safe. No specialist has checked it.
 
-- **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124), [R125](RESULTS.md#r125)
+- **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124), [R126](RESULTS.md#r126)
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether the normalised log magnitude converges for signed weights (D41), what survives detector averaging, and whether the weak-noise rate is exact when the weights use counts.
 - **Questions it raised:** [D41](DIRECTIONS.md#d41)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing

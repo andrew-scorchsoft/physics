@@ -695,7 +695,7 @@ notes = "explorations/named-problems/final-checks/typical-values"
 spark = "Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks."
 closest = "Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time."
 searched = "See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits."
-outcome = "R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. R125 later gave a positive exponential lower bound."
+outcome = "R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. R126 later gave a positive exponential lower bound."
 verdict = "A specialist follow-up to G13. No specialist has checked the proof."
 
 [[direction]]
@@ -727,19 +727,19 @@ notes = "explorations/named-problems/final-checks/typical-values"
 spark = "Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks."
 closest = "Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question."
 searched = "See the 27 December 2026 search on growth rates in typical-values/PRIOR.md."
-outcome = "Yes, in the precise lower-bound sense asked here. R125 gives a uniform bound O(T^−1/8) on interval probabilities at an exponential scale. R126 obtains a deterministic limiting log rate for bounded nonnegative weights."
+outcome = "Yes, in the precise lower-bound sense asked here. R126 gives a uniform bound O(T^−1/8) on interval probabilities at an exponential scale. R127 obtains a deterministic limiting log rate for bounded nonnegative weights."
 verdict = "A specialist advance for the point-source model. No exact signed rate or finite-time prediction. No specialist has checked it."
 
 [[direction]]
 id = "D41"
 title = "Does the signed point response have a deterministic limiting log rate?"
 status = "idea"
-question = "Under R125 does the logarithm of the magnitude divided by proper time converge in probability to a constant?"
+question = "Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?"
 why = "A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth."
 first = "Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel."
 kill = "Two subsequences with separated typical log rates at the same density and weight."
-from = ["R125", "R126", "G13"]
+from = ["R126", "R127", "G13"]
 notes = "explorations/named-problems/final-checks/typical-values"
-spark = "R126 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality."
+spark = "R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality."
 closest = "Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions."
 searched = "See the 27 December 2026 D40 search in typical-values/PRIOR.md."

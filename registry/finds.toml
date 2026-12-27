@@ -904,11 +904,11 @@ paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
 tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
 
 [[find]]
-id = "N67"
+id = "N68"
 title = "Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one."
 use = "Researchers studying stability can test a single late point response against a positive lower rate. A tube median with initial data requires a separate analysis."
 size = "useful"
-results = ["R125", "R126"]
+results = ["R126", "R127"]
 closest = "N66 gave a stretched exponential scale. Positive propagators admit path concatenation, and complex path sums on trees have known growth laws. Neither argument transfers directly to these signed interval counts."
 ours = "A uniform bound over interval centres for signed, exponentially decaying count weights. The companion note obtains a deterministic log rate for bounded nonnegative weights without requiring decay. We found no earlier example in the sources checked."
 search = "full"
