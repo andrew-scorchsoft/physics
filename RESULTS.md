@@ -129,6 +129,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R103](#r103) | If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | 🔗 Conditional | 👀 Read only | [notes](explorations/named-problems/q0214/anomaly) |
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
 | [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
+| [R106](#r106) | In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density. | ✅ Proved | ⚪ No separate check | [notes](explorations/open-problems) |
 
 ## Details
 
@@ -366,7 +367,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Computer-assisted proof, with every rounding error bounded. A separate program confirmed the slightly weaker limit 0.27074.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** No specialist has checked it. It leaves out rotation, crusts, magnetic fields and slow phase changes. The number was already known; the proof is what's new.
+- **Weak point:** No specialist has checked it. It leaves out rotation, crusts, magnetic fields and slow phase changes. The number was already known, and what we add is the proof.
 - **Used in:** [C14](CLAIMS.md#c14)
 - **Source:** [G08](PAPERS.md#g08)
 
@@ -388,7 +389,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Follows from the table in G08, because light can circle outside a star only if GM/Rc² is at least 1/3.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** The exact threshold is only a calculation, about 0.721. The same assumptions as R25 apply.
+- **Weak point:** R72 later gave the exact limit at every cap, which puts the threshold at about 0.721. The same assumptions as R25 apply.
 - **Source:** [G08](PAPERS.md#g08)
 
 <a id="r28"></a>
@@ -444,7 +445,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Exact counterexamples in rational numbers, rebuilt from the authors' source files with separate code.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** We chose the ten papers by hand, so this says nothing about how common such errors are. Journal versions haven't all been checked.
+- **Weak point:** We chose the ten papers by hand, so this says nothing about how common such errors are. The authors of one of the six (2011.11262) had already published an erratum, which we think still leaves a fault. Journal versions haven't all been checked.
 - **Source:** [notes](explorations/wave-1/t18-25)
 
 <a id="r34"></a>
@@ -694,7 +695,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The ceiling was known. We prove that it's reached, using the game in R60. An agent told only the question, with a hint about which games to try, found the same limit by another route.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** The size needed is enormous, and the two settings must be correlated with each other. For independent settings we only have the ceiling. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more.
+- **Weak point:** The size needed is enormous, and the two settings must be correlated with each other. For independent settings the answer lies between a sixth and a half of the entanglement (R76, R77). It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more.
 - **Used in:** [C15](CLAIMS.md#c15)
 - **Source:** [notes](explorations/price-of-conspiracy)
 
@@ -1159,3 +1160,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Not proved at the two couplings where terms tie. The typical one-two-one shape is still open. Kaneko (zenodo.23128024) published the main point first.
 - **Used in:** [C20](CLAIMS.md#c20)
 - **Source:** [notes](explorations/named-problems/q0059/solve)
+
+<a id="r106"></a>
+### R106 · ✅ Proved
+
+**In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density.**
+
+- **Why:** Add evenly spaced points along one straight path to a random sprinkling. Few enough land in any region to pass the counting rule, but the longest chain follows them. A referee repaired the first version.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
+- **Source:** [notes](explorations/open-problems)

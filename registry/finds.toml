@@ -1,0 +1,836 @@
+# What we think we've added that isn't already out there, big or small. Builds NEW.md.
+# After editing, run: python tools/build.py. Every result that isn't false must be in one [[find]] or one [[skip]].
+#
+# size:    main | useful | small
+# results: the R ids behind it. Use anomalies = ["A02"] or claims = ["C07"] for faults in published work
+# search:  full (citation lists read or several separate searches, and the closest papers opened) | light | none. Say what and when in searched
+# paper:   the ID of our paper it's in, or: worth writing | maybe | no. Anything "worth writing" goes in a [[write]] block
+# tell:    whose question it answers, or whose paper it affects, and whether Andrew has written to them. Leave it out if nobody.
+#          Most finds don't justify an email. The tests are in OUTBOX.md, under "Before we email anyone"
+#
+# Say "we found no earlier example". Don't upgrade search or paper without doing the work.
+
+[[write]]
+title = "Why noise blows up on a random spacetime, and how to stop it"
+finds = ["N01", "N07"]
+why = "One result says what goes wrong and the other says how to avoid it. It answers part of a question asked in print."
+needs = "A full search for the second half, and a fresh referee for the parts of its proofs that were corrected late."
+
+[[write]]
+title = "Checking published stability rules for Higgs models"
+finds = ["N10", "N11"]
+why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
+needs = "Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked."
+
+[[write]]
+title = "What relativity costs a classical theory of gravity"
+finds = ["N04"]
+why = "Four linked proofs make one point: such a theory can't sense spin unless it gives something up."
+needs = "Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front."
+
+[[write]]
+title = "Quaternion symmetry: an anomaly and an odd string model"
+finds = ["N08", "N09", "N31"]
+why = "All three come from the same small symmetry group, and one answers a published question."
+needs = "Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation."
+
+[[write]]
+title = "A comment on one gravitational-wave limit"
+finds = ["N12"]
+why = "The published number could wrongly rule out signals. A short comment is drafted."
+needs = "Ask the authors first."
+
+[[find]]
+id = "N01"
+title = "On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts."
+use = "People building discrete spacetime theories, called causal sets, can see which wave equations to avoid."
+size = "main"
+results = ["R100"]
+closest = "Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in simulations first and asked for the mechanism. Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models."
+ours = "A proof for flat spacetime of any dimension from two up, for weights that depend only on causal order and are constant or die off exponentially. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value."
+search = "full"
+searched = "27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. No MathSciNet, and we can't claim to have covered the large literature on random wave equations."
+paper = "worth writing"
+paper_note = "A blind agent proved it too, and it answers part of a question asked in print. Needs R101 beside it to say what escapes."
+tell = "Kaneko, who asked for the reason behind the growth. Worth considering once the paper's last checks are done."
+
+[[find]]
+id = "N02"
+title = "Measure many copies of an entangled pair together, and the most evidence a Bell test can give per copy against hidden instructions is exactly the pair's entanglement, for pure states."
+use = "People who study the foundations of quantum theory can use it as the answer to a question from 2003 about how Bell tests and entanglement match up."
+size = "main"
+results = ["R59", "R60"]
+closest = "Horodecki and Murta (https://arxiv.org/abs/1407.6999) proved that the evidence can't be more than this. Van Dam, Gill and Grunwald (https://arxiv.org/abs/quant-ph/0307125) defined the many-copy limit without giving its value. Buhrman and others (https://arxiv.org/abs/1012.5043) had a similar game that classical players win with chance about 4/(ln d)^2."
+ours = "A proof that the known ceiling is reached, and the game that reaches it, which classical players win with chance at most d^(-1+o(1)). It needs the two settings to be correlated with each other. The sizes needed are far too big to test."
+search = "full"
+searched = "26 December 2026: arXiv, the web, GitHub and papers citing the closest ones, then a second search in different words. We couldn't get the papers citing 1012.5043. Low-degree tests and 2-to-2 games got only a light look."
+paper = "F01"
+paper_note = "It's the paper's main theorem."
+tell = "Van Dam, Gill and Grunwald, who raised the question in 2003. No email planned: nothing they published needs correcting."
+
+[[find]]
+id = "N03"
+title = "Whatever limit you put on the speed of sound inside a star, up to the speed of light, the most compact stable star is made of the stiffest matter that limit allows."
+use = "Neutron star researchers can turn a star's mass and radius into a minimum speed of sound inside it, without relying on an unproved conjecture."
+size = "main"
+results = ["R72", "R25", "R26", "R27"]
+closest = "Urbano and Veermäe (arXiv:1810.07137) stated the rule in 2018 and said a rigorous proof was missing. Yukie Maeda (https://zenodo.org/records/25660854) proved the light-speed case before us, with much the same two main ideas. The limiting numbers were already published, for example by Zhao and Lattimer (arXiv:1808.02858)."
+ours = "A computer-assisted proof for every cap below light speed. It gives a compactness limit of 0.270734 when the squared speed of sound stays below a third of light's. It also means a stable star inside its own light ring needs a squared sound speed of at least about 0.721 of light's, a crossing Maeda's files already list for the stiffest stars. It assumes no rotation, no crust or magnetic field, and fast phase changes. No specialist has checked it."
+search = "full"
+searched = "Two searches on 26 December 2026, the second on the final claim by a different agent: Zenodo, arXiv, INSPIRE (including 104 papers citing Urbano and Veermäe), OpenAlex, GitHub and the web. Not opened: Hartle's 1978 review, which may cover general caps, and Rhoades and Ruffini (1974)."
+paper = "G10"
+paper_note = "G08 has the earlier case of one third and the table of caps. G10 replaces the table with the exact limit."
+
+[[find]]
+id = "N04"
+title = "If gravity isn't quantum, obeys relativity exactly and doesn't completely wipe out quantum superpositions, then under our assumptions it can't sense which way a planet spins."
+use = "Physicists building or testing theories in which gravity stays classical, who can see which assumption their theory has to give up."
+size = "main"
+results = ["R31", "R82", "R83", "R84"]
+closest = "Bednorz and Belzig (arXiv:2203.13187) already have the key symmetry step, for noise. Oppenheim, Russo and Weller-Davies (arXiv:2401.05514) state without proof that a positive local rule can't capture the rest of Einstein's equations. Oppenheim and Sajjad (arXiv:2605.05375) found the same sign problem in their own model. Pearle (arXiv:quant-ph/9902046) already said which parts of the noise cause collapse."
+ours = "The step from noise to records and forces. If one finite, relativistic, quadratic rule limits the lost coherence for every pair of sources, no classical record can depend on anything but the trace of matter's stress, however large the metric's noise. We also prove versions for two kinds of jumpy noise and for the whole of de Sitter space. It doesn't show that gravity is quantum. Few published theories meet all the assumptions, and a preferred frame or noise that depends on matter escapes."
+search = "full"
+searched = "26 December 2026: arXiv and the web, in several rounds by the authors and the referees of all four pieces, repeated for some of the final claims. The first passes missed a 2022 paper that has the key step. Citation lists and GitHub weren't searched for the de Sitter part."
+paper = "worth writing"
+paper_note = "Four linked proofs make one clear point, and a blind agent proved the central one too. The credits to earlier work must come first."
+
+[[find]]
+id = "N05"
+title = "In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed."
+use = "Theorists who use black hole models to study hot quantum fluids can use it to test whether a model is stable."
+size = "main"
+results = ["R19", "R20"]
+closest = "Lucas (arXiv:1710.01005, Eq. 4) conjectured that sound can't outrun chaos, though not for this kind of model. Cherman, Cohen and Nellore (arXiv:0905.0903) conjectured the maximum speed of sound at high temperature. Yang and Yuan (arXiv:1705.07587) published an argument for that maximum at every temperature, but as we read it, it compares branes in different theories."
+ours = "A proof of both from stability, at every temperature, for uncharged branes in two-derivative gravity with neutral scalars. We also give the exact minimum speed of chaos for a given speed of sound, and show that no better formula of that kind exists for uncharged branes. The 12 published states we tested that break the sound limit (arXiv:1702.00017) are all unstable. The ordering can fail with charge. No specialist has checked it."
+search = "light"
+searched = "Two searches on 26 December 2026: arXiv abstract queries, web searches and citation trails. No INSPIRE full text or citation graph."
+paper = "G07"
+paper_note = "Already written up."
+
+[[find]]
+id = "N06"
+title = "In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way."
+use = "Anyone measuring large-scale galaxy flows from the journal or VizieR copy of Cosmicflows-4, who should check the sign before using the Sloan rows."
+size = "main"
+results = []
+anomalies = ["A02"]
+closest = "Tully et al. 2023 (arXiv:2209.11238) describes this step in words and doesn't print the formula. Howlett et al. 2022 (arXiv:2201.03112), equation 6, gives the right sign. A 2026 paper co-written by the list's lead author (arXiv:2608.14265) uses the Sloan part and doesn't mention a problem."
+ours = "We show that 34,045 listed distances follow the source ratio with a slope of about +5 where the source's formula gives -5, while the southern 6dF galaxies give -5. Raw galaxy sizes show the same reversal without using anyone's formula. A separate agent confirmed it from its own downloads, in the journal's table as well as VizieR's. The authors' own database may already be right, and we haven't seen it. A separate test using galaxy motions failed to confirm the fault, and one published comparison leans the other way."
+search = "light"
+searched = "26 December 2026: three web searches for an erratum, a sign error or a reversal, plus one for the database's notes. No correction notice found. We've written to an author and are waiting."
+paper = "maybe"
+paper_note = "A short note would help users, but wait for the author's reply and a look at the original database first."
+tell = "Cullan Howlett. Sent on 26 December 2026, see [M02](OUTBOX.md#m02)."
+
+[[find]]
+id = "N07"
+title = "On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows."
+use = "People working on causal sets get a recipe for a free field with mass, and a warning about the usual way of adding one."
+size = "useful"
+results = ["R101"]
+closest = "https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'."
+ours = "Proofs of when the noise grows and when it doesn't, for weights that count the elements in between and for functions of one local weight. Other kinds are a conjecture. Realistic forces aren't covered."
+search = "light"
+searched = "27 December 2026: three web searches, plus the text of five papers. Work on random scatterers is a large field that we didn't search properly."
+paper = "worth writing"
+paper_note = "It belongs with R100 in one paper. It needs a proper search first."
+
+[[find]]
+id = "N08"
+title = "A theory with a single particle of one simple kind, carrying a certain eight-element symmetry called Q8, is inconsistent by our proof, although a published paper says such theories are all fine."
+use = "People who build particle models with this symmetry, or with the larger SL(2,3), need an even number of these particles."
+size = "useful"
+results = ["R104"]
+closest = "Davighi, Gripaios and Lohitsiri (https://arxiv.org/abs/2207.10700, section 4.2) say all Q8 representations are free of anomalies in four dimensions. Frampton and Kephart (https://arxiv.org/abs/hep-ph/9409330) and Luhn (https://arxiv.org/abs/0807.1749) already asked for an even number, for a different reason. The mathematics is mostly in the topology literature (Bayen and Bruner, Trans. AMS 348, 1996, 2201)."
+ours = "The statement as physics, what it means for SL(2,3), and an explicit flat five-dimensional space that shows it. A blind agent proved it three ways."
+search = "full"
+searched = "27 December 2026: the text of 30 of the 33 papers citing 2207.10700, Crossref, arXiv, Zenodo and the web, with no correction found. We couldn't open the 1990s source that the published statement cites."
+paper = "worth writing"
+paper_note = "It disputes a line in a published paper. The authors should hear about it, once someone has opened the source they cite."
+tell = "Davighi, Gripaios and Lohitsiri. Sent on 27 December 2026, see [M03](OUTBOX.md#m03)."
+
+[[find]]
+id = "N09"
+title = "A pattern seen in some five-dimensional string theories, an even count of force-carrying particle families when there's no neutral matter, isn't a law: we built one with seven."
+use = "People mapping which string theories can exist can stop looking for a rule that forces an even number everywhere."
+size = "useful"
+results = ["R102"]
+closest = "Baykara, Hamada, Tarazi and Vafa (https://arxiv.org/abs/2309.15152) reported only even counts and asked if a symmetry explains it. https://arxiv.org/abs/2406.00129 suggested trying non-cyclic orbifolds but built none. A six-dimensional theory with no known string origin (https://arxiv.org/abs/2311.00868) would give the same content by our counting."
+ours = "An explicit string model with an odd count, using the quaternion group. A second agent rebuilt it with its own code. It's perturbative only, and its spectrum was worked out by computer, not proved."
+search = "full"
+searched = "26 and 27 December 2026: INSPIRE citing lists for the closest papers, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. We haven't read all the old scans of free-fermion and lattice models, the likeliest place for a miss."
+paper = "worth writing"
+paper_note = "It answers a question in a published paper. Pair it with R103."
+tell = "Baykara, Hamada, Tarazi and Vafa, who asked whether a symmetry explains the even counts. Wait until the model is more than a computer result."
+
+[[find]]
+id = "N10"
+title = "Six of ten published rules for when a Higgs model is stable give wrong answers as printed on arXiv, and three other papers print couplings that give no stable floor."
+use = "People who build or scan models with extra Higgs fields, who can avoid borrowing a faulty rule or example."
+size = "useful"
+results = ["R33", "R91"]
+closest = "Kannike (arXiv:2401.15126) explained the slip in the two-singlet rule, and that paper's authors published an erratum in 2025. Tooby-Smith (arXiv:2603.08139) found an error in an older two-doublet rule. The simple tests that catch the three bad sets of couplings were already known."
+ours = "Exact counterexamples to the lists in 2203.11462, 1907.07153, 2111.08582, 2606.26752, the 341 papers (2206.05024 and 2002.08758) and 2011.11262, where we find a fault left after the erratum. Exact falling directions for the couplings printed in 2612.12540, 1401.3345 and 2501.14669 (Appendix D). All at the simplest level of calculation. One of those papers calls its numbers somewhat arbitrary, and another says its appendix has little bearing on its results. Our reading of the erratum hasn't been refereed."
+search = "full"
+searched = "26 December 2026: arXiv listings, INSPIRE errata and citation lists for the failing papers, a pool of 396 related papers, and web searches for corrections. Not every citing paper was opened, and two journal versions couldn't be."
+paper = "worth writing"
+paper_note = "A short list of corrections with exact examples would be practical. The authors should be told first, and nobody has contacted them."
+tell = "The authors of each list, before any paper. Worth considering one at a time, after the last checks."
+
+[[find]]
+id = "N11"
+title = "We found a complete formula for when one Higgs model, the alternative left-right model, has a stable floor."
+use = "People who scan the couplings of that model, who can replace a published list that misses some unstable cases."
+size = "useful"
+results = ["R34"]
+closest = "The published list in arXiv:2111.08582 has the first two conditions. arXiv:2109.01671 and arXiv:2211.08445 test the far end of the third condition in closely related models."
+ours = "The formula for a worst direction that lies strictly between the two ends, and a proof that the three conditions together are exactly right. The same work gives a complete rule for part of the ordinary left-right model (Theorem A in explorations/wave-2/t18-103), which has no result number of its own."
+search = "full"
+searched = "26 December 2026: arXiv listings, INSPIRE records and citation lists, and web searches. Not every citing paper was opened."
+paper = "worth writing"
+paper_note = "It belongs in the same paper as the faulty stability rules."
+
+[[find]]
+id = "N12"
+title = "A published limit on one extension of Einstein's gravity seems to use a formula outside the range where it works. Solving the same equations fully gives a much looser limit at the paper's own settings."
+use = "People who test that theory with gravitational waves shouldn't rule out signals using the published number as it stands."
+size = "useful"
+results = ["R47"]
+closest = "Nie and others (https://arxiv.org/abs/2410.10973) published the limit of 1.1e-5. Serra and others (https://arxiv.org/abs/2205.08551) already had the key physics, a time shift that grows in step with the coupling."
+ours = "The full solution, which gives 6.6e-4 in place of 1.1e-5 at the paper's choice of gamma = 0.9. The number depends strongly on gamma, so it isn't a replacement limit. A referee also found two likely misprints that don't affect the result."
+search = "full"
+searched = "26 December 2026: arXiv, the papers citing it on INSPIRE, Crossref and the web, plus two theses searched in full text. We found no earlier correction."
+paper = "worth writing"
+paper_note = "A short, narrow comment is drafted. The authors haven't been asked, so write to them first."
+tell = "Nie and co-authors, before any comment is published. Worth considering after one more independent check."
+
+[[find]]
+id = "N13"
+title = "The older Sloan survey's redshifts read about 10 to 15 km/s too low for galaxies full of old stars, while young galaxies are about right."
+use = "Astronomers using older Sloan redshifts to look for tiny shifts, such as gravity's effect on light in galaxy clusters."
+size = "useful"
+results = []
+anomalies = ["A03"]
+closest = "Maddox et al. 2013 (arXiv:1305.6154) saw offsets linked to galaxy colour and an unexplained 7.3 km/s shift. Sadeh et al. 2015 (arXiv:1410.5262) suspected a bias of a few km/s from template fitting."
+ours = "A measured trend with stellar age, seen against MaNGA, radio surveys and DESI. The DESI test was predicted before it was run. DESI shows a smaller gap than MaNGA (about 10 to 11 km/s against 15), and the predicted rise with star speed didn't appear there. The cause isn't shown. Newer Sloan spectra weren't tested."
+search = "light"
+searched = "26 December 2026: a short web search when it was found, then two more for DESI compared with old Sloan redshifts by stellar age."
+paper = "maybe"
+paper_note = "A short data note would be useful, once some old spectra have been refitted with other templates to show the cause."
+
+[[find]]
+id = "N14"
+title = "One entry in the 2026 particle data tables looks 100 times too big."
+use = "The Particle Data Group, and anyone who uses the average rate for the decay of a neutral B meson to K*(892) and a photon."
+size = "useful"
+results = []
+closest = "The Belle II paper (arXiv:2411.10127) and the Particle Data Group's own footnote both give 4.14 x 10^-5. The listing (S042R16) prints 4140 x 10^-6."
+ours = "We spotted the mismatch, and a referee confirmed it. The likely cause is a missing 10^-2 when the result was rescaled, which fits the arithmetic exactly but is our best guess. The wrong value went into the average. By our estimate the average barely moves, from 4.20 to 4.16, but its error is nearly twice as big as it should be. A scan of the other averaged entries found no more slips of this kind."
+search = "light"
+searched = "26 December 2026: the Particle Data Group's live site and its list of corrections, where it didn't appear. We've written to them and are waiting."
+paper = "no"
+paper_note = "A correction to the table is all it needs."
+tell = "The Particle Data Group. Sent on 26 December 2026, see [M01](OUTBOX.md#m01)."
+
+[[find]]
+id = "N15"
+title = "If the two sides of a Bell test choose their settings independently, the evidence per run is at most half the entanglement, and we found a game that gets at least a sixth."
+use = "People who design Bell tests or study their limits can see what independent settings cost."
+size = "useful"
+results = ["R76", "R77"]
+closest = "Horodecki and Murta (https://arxiv.org/abs/1407.6999) have the ceiling without the half. Hasegawa, Le Gall and Modanese (https://arxiv.org/abs/2505.16457) already had perfect games with independent settings and exponentially small classical scores, at a rate of at most 0.085 bits per pair."
+ours = "The half limit, for every state and test. Also a magic square over larger number systems, with a proved rate of a sixth of a bit per pair. The true limit is still unknown."
+search = "full"
+searched = "26 December 2026: the arXiv API, the web, citation lists on Semantic Scholar, and GitHub. Low-degree tests and older Kochen-Specker papers got only a light look."
+paper = "F02"
+paper_note = "These are the paper's two main results."
+
+[[find]]
+id = "N16"
+title = "In a published game on n entangled pairs that needs only simple quantum circuits, players without quantum links win with chance at most 7 x 2^(-n/2), so one perfect run with 60 pairs gives 27 bits of evidence."
+use = "Teams with quantum computers can use it to design a test where a single run says a lot, though we haven't modelled errors at 60 pairs."
+size = "useful"
+results = ["R69"]
+closest = "Leon Bankston (https://arxiv.org/abs/2212.09933) published the game in 2022, showed that quantum players always win and that classical players win exponentially rarely, and asked for a better way to bound it."
+ours = "An explicit bound at every size. The game, the perfect play and the exponential fall are Bankston's."
+search = "full"
+searched = "26 December 2026: the arXiv API, the web and Semantic Scholar. Low-degree tests, 2-to-2 games and Grassmann graphs got only a light search, and they're the likeliest place for a missed relative."
+paper = "F01"
+paper_note = "It's the paper's second result. F02 simulates a 20-pair version (prediction P12)."
+
+[[find]]
+id = "N17"
+title = "Two electrically charged model black holes can give the same answers to any finite list of shear tests chosen in advance, yet have different horizon areas, and still pass the standard linear stability tests."
+use = "Theorists who try to work out a horizon from boundary measurements can use it to see what a finite set of readings can't settle."
+size = "useful"
+results = ["R73", "R62", "R75", "R78", "R58", "R57"]
+closest = "Mohsenvand (arXiv:2612.01537v2, Sections XVIII to XXIII) already has uncharged horizons that finite shear readings can't tell apart, with much larger gaps, including examples within one fixed theory. That paper shows its examples with varying scalar matter are unstable, and asks about charged theories with stable states."
+ours = "Pairs with charge that match in mass, charge, chemical potential and every reading on the list. One pair differs in entropy by 3.0689% and passes the linear tests at every real momentum, for work settings up to 2.7. Any finite list of nonzero shear frequencies can be matched too, with a gap that may be much smaller. A separate pair differs by over 10.48 percentage points, but it matches only two readings and passed a weaker stability test. The theory may have to change with the list, and knowing the temperature settles the question."
+search = "light"
+searched = "Targeted searches on 26 December 2026 of arXiv, the web and indexed GitHub pages, for each stage of the work (explorations/shear-gap, G09, explorations/stable-shear and G12)."
+paper = "G12"
+paper_note = "G12 has the strongest pair and G09 the earlier ones. The one-scalar version (R75) is only in the working notes."
+
+[[find]]
+id = "N18"
+title = "For one published pair of shear readings, a charged model black hole that passes a basic stability test can have at most 75.09% of the reference area, and the best possible limit is no lower than 74.7664%."
+use = "Anyone following up Mohsenvand's preprint gets a partial answer to its question about how close stable charged horizons can come to the limit."
+size = "useful"
+results = ["R56", "R17", "R18"]
+closest = "Mohsenvand (arXiv:2612.01537v2, Eq. 143 and Figure 53) has the sharp limit of 77.56% for a wider class that ignores stability, and asks how closely stable charged solutions can approach it."
+ours = "A tighter limit from the stability test, and a family of examples showing that it can't be lowered much further. The electrical part of the energy must also exceed 10.14% of the thermal part. It covers one class of theories, one pair of invented readings, and uniform disturbances only. The exact best limit is still unknown."
+search = "light"
+searched = "26 December 2026: arXiv, indexed GitHub pages and the web, including charged stable planar branes, scalar hair, minimum work and horizon area."
+paper = "G06B"
+paper_note = "G06B has the older range of 73.45% to 75.40%. The tighter range is only in explorations/shear-gap, so G06B could have a new version."
+tell = "Mohsenvand, whose question it partly answers. No email planned: the exact limit is still unknown."
+
+[[find]]
+id = "N19"
+title = "A round, still gas cloud that can survive a small squeeze can only be so tightly packed, however its gas is layered, and the limit is the one astronomers already use for gas at a single temperature."
+use = "Astronomers studying star-forming gas can use it to argue that uneven temperature alone can't hold up an overpacked core, if they use the hottest gas in it."
+size = "useful"
+results = ["R65", "R66"]
+closest = "Urbano and Veermäe's conjecture for neutron stars (arXiv:1810.07137), of which this is the weak-gravity end. Cabrera Iglesias (https://zenodo.org/records/23740962) proved the weaker limit that ignores stability. Bonnor and Ebert found the critical cloud itself in the 1950s. Maeda (https://zenodo.org/records/25660854) used a similar approach on relativistic stars."
+ours = "A proof by hand that a stable cloud has GM/(R s²) of at most 2.4345, where s caps the speed of sound, and that only the critical Bonnor-Ebert cloud reaches it. A computer-assisted version covers layers of different gas. Experts would expect the answer. It leaves out spin, turbulence, magnetic fields and phase changes that take time. No specialist has checked it."
+search = "full"
+searched = "Two searches on 26 December 2026, the second on the final result by a different agent: arXiv, Zenodo, OpenAlex, Crossref, ADS, GitHub and the web. The maths literature on the Gelfand problem was the thinnest part. Ebert (1955) and several books weren't opened."
+paper = "G11"
+paper_note = "Already written up."
+
+[[find]]
+id = "N20"
+title = "If gravity isn't quantum and its random noise is equally strong at every scale, LIGO's quiet detectors mean every solid should heat itself at 580 watts per kilogram or more, which cold copper plainly doesn't."
+use = "People testing theories of non-quantum gravity can see that this simple version is closed, though its authors already doubted it."
+size = "useful"
+results = ["R44", "R45", "R71"]
+closest = "https://arxiv.org/abs/2603.29230 had already called the original model excluded when LIGO and interference limits are combined. Piccione (https://arxiv.org/abs/2511.00644) has the heating formula. Heat had been used against older models of classical gravity (https://arxiv.org/abs/1404.3214 and https://arxiv.org/abs/2109.14980)."
+ours = "The least heat at the strength that LIGO and LISA Pathfinder allow. Also a second clash, a factor of about 640, with the 2025 sodium-cluster experiment, and an elementary proof that no arrangement of mass inside the cluster avoids it."
+search = "full"
+searched = "26 December 2026: arXiv, the web and papers citing the closest ones, in several rounds. One key 2014 paper was missed until late, and the records say another miss is quite possible."
+paper = "maybe"
+paper_note = "A draft exists in explorations/ligo/classical/paper. Much of the argument was already known, and we've stopped the heat work."
+
+[[find]]
+id = "N21"
+title = "We mapped how fast sound must travel inside a neutron star before a small, very dense twin of the usual 1.4-sun star could exist, for five models of nuclear matter."
+use = "People who read star sizes from gravitational waves can use it to say what a small, dense star would mean for the matter inside."
+size = "useful"
+results = ["R48", "R49"]
+closest = "Alford and others (https://arxiv.org/abs/1501.07902) ruled out separate dense branches in 2015 for two nuclear models, when sound's squared speed stays below 1/3 of light's. Essick (https://arxiv.org/abs/2405.05395) found that small dense stars can get round the usual limits. https://arxiv.org/abs/2601.16674 has the closest map."
+ours = "The map of the speed needed against how far nuclear matter is trusted, and a floor of about 470 on how easily a 1.4-sun star can be stretched at that 1/3 limit. Both hold for quick changes of form. They come from searches in one family of matter, so they aren't proofs. Slow changes remove the limit."
+search = "light"
+searched = "26 December 2026: arXiv, part of Semantic Scholar's citation lists and the web. Two referees searched again. INSPIRE's citation search failed, so the records call coverage of citing papers thin."
+paper = "maybe"
+paper_note = "The records say it could make a short note for one family of matter."
+
+[[find]]
+id = "N22"
+title = "To join gravity and the other forces in one rotation-type group, with only standard families of matter left over, the group must have exactly 14 dimensions."
+use = "People who build models that unify gravity with the other forces, as a quick test of which groups can work."
+size = "useful"
+results = ["R29"]
+closest = "Agrawal, Nee and Reig (arXiv:2611.24671) have the version without gravity, by a similar argument. Nesti and Percacci (arXiv:0909.4537) list the four groups and count families for the standard way of fitting the smaller groups inside."
+ours = "A proof that includes gravity's Lorentz group and covers every way of fitting the pieces together. It also shows that one basic multiplet holds one or two families, never three. It assumes four dimensions and no other unpaired matter."
+search = "full"
+searched = "26 December 2026: web and arXiv searches, and the titles of papers citing Nesti and Percacci (67) and Fonseca (29). The referee searched separately. Nobody searched for the added corollary on unbroken SO(10) or Pati-Salam symmetry, and papers behind paywalls weren't checked."
+paper = "maybe"
+paper_note = "A clean theorem, but a modest step beyond Agrawal, Nee and Reig."
+
+[[find]]
+id = "N23"
+title = "Any list of quantum averages that combines up to three readings can be copied by a made-to-order classical system, even if you also record how it reacts to small pushes."
+use = "People who claim that a signal proves something is quantum, who need a fourth-order test or an extra stated assumption."
+size = "useful"
+results = ["R35"]
+closest = "Bednorz, Bednorz and Belzig (arXiv:1308.4239) already have this for plain averages, including the exception where an exact match fails."
+ours = "We add the responses to small pushes and every ordering of the readings, using a classical system that obeys Hamilton's equations, and say exactly when the match is perfect. For systems with finitely many levels in a steady state, one classical system does it at all times. The imitator is built from the answers and isn't meant to be natural."
+search = "full"
+searched = "26 December 2026: three rounds of web and arXiv searches, one of them by the referee. Two old papers on classical equilibrium states couldn't be opened, and several others were read only as abstracts."
+paper = "maybe"
+paper_note = "A useful warning with a short proof, but a specialist might call the algebra an exercise."
+
+[[find]]
+id = "N24"
+title = "If a small go-between passes a signal between two quantum bits by perfectly reversible motion, it must contain a full quantum bit itself."
+use = "Theorists who study what an experiment on gravity and entanglement would really prove."
+size = "useful"
+results = ["R86"]
+closest = "Galley, Giacomini and Selby (arXiv:2012.01441) show that such a go-between isn't classical, with weaker assumptions. Marletto and Vedral (arXiv:2003.07974) show that it needs two properties that can't be measured together. Li (Zenodo 25387475) has a related result with different assumptions."
+ours = "A proof that 'not classical' becomes 'contains a qubit' when the go-between is finite, exactly reversible and visible to separate local measurements. We also settle the case where its states form a ball: only the ordinary three-dimensional one works. That's very far from real gravity."
+search = "full"
+searched = "26 December 2026: arXiv, Zenodo, the web, and papers citing five of the closest works. The referee searched again but didn't use a citation index. The area moves weekly, so it needs searching again."
+paper = "maybe"
+paper_note = "It's a tidy theorem with strong assumptions. A version that allows a little noise would be worth much more."
+
+[[find]]
+id = "N25"
+title = "If gravity can never create quantum links, there's a minimum price: the random jitter in one body's momentum times the jitter in the pair's total can't both be tiny."
+use = "People designing experiments on whether gravity is quantum, who can see where unavoidable noise would have to turn up. The levels are far out of reach today."
+size = "useful"
+results = ["R85"]
+closest = "Angeli et al. (arXiv:2501.13030) already proved that classical gravity must change total momentum. Miki et al. (arXiv:2611.17642) have a related noise bound for linear models. The memoryless Newtonian case follows in one line from arXiv:2603.26075 and arXiv:2605.26215."
+ours = "A floor that holds for any length of time and any memory, plus an example that reaches it. It needs bodies that start unentangled, momentum conserved on average, and an average push that doesn't depend on where the pair is. Without the last condition only a quarter of the floor is left."
+search = "light"
+searched = "26 December 2026: web and arXiv abstract searches by the author, then separately by the referee. No citation lists."
+paper = "maybe"
+paper_note = "The headline is already published, so it would have to be about the size of the price."
+
+[[find]]
+id = "N26"
+title = "A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters."
+use = "Theorists working on whether string theory can be derived from basic rules, who can see which assumption does the work."
+size = "useful"
+results = ["R36", "R90"]
+closest = "Elvang, Herderschee and Morales (arXiv:2601.11705) have the relations with full supersymmetry, and say that it restricts much more than less supersymmetry does. Chen, Huang and Wen (arXiv:1505.07093) use the same mechanism in simpler theories."
+ours = "A proof that with eight supercharges the published rule fixes none of the four-gluon numbers. An exact computer calculation, not a proof, that twelve supercharges give the same first two numbers as sixteen. The twelve case assumes an extra symmetry and isn't settled at higher order. Applying the rule to more six-particle collisions might restore some of the numbers in the eight case."
+search = "full"
+searched = "26 December 2026: web and arXiv queries, plus the titles of all papers INSPIRE lists as citing three of the closest papers (35, 12 and 6). The referees searched separately. Semantic Scholar wasn't available."
+paper = "maybe"
+paper_note = "Recent papers ask this question. It needs the open cases settled, and an expert might find the half case expected."
+
+[[find]]
+id = "N27"
+title = "If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons."
+use = "Theorists who use high-energy consistency rules, mainly for the step that makes a commonly assumed limit safe."
+size = "useful"
+results = ["R89"]
+closest = "Bossard, Howe and Stelle (arXiv:1009.0743) proved that the key number is zero. With Berman et al. (arXiv:2607.14230), the result is one line from print if good behaviour at zero deflection is assumed. Caron-Huot et al. (arXiv:2102.08951) state that such limits converge, without proof."
+ours = "We drop the zero-deflection assumption by proving that good behaviour averaged over small deflections is enough, for every spin and mass at once. We also give examples showing that the averaging matters. It says nothing against M-theory."
+search = "light"
+searched = "26 December 2026: two rounds of web and arXiv searches by the author, and separate ones by the referee. Several papers were only searched for key words."
+paper = "maybe"
+paper_note = "Specialists may see it as a short step from known results."
+
+[[find]]
+id = "N28"
+title = "A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances."
+use = "People working on discrete models of space, such as Wolfram's, who can stop looking for exact symmetry and test large scales instead."
+size = "useful"
+results = ["R95", "R96"]
+closest = "Bombelli, Henson and Sorkin (arXiv:gr-qc/0605006) and Hossenfelder (arXiv:1504.06070) already ruled out related exact cases. The mathematics is a short step from work such as Tessera and Tointon (arXiv:2210.02867). Sparse fast lanes are a known trick for ordinary distances (see arXiv:2110.00055)."
+ours = "A proof that covers any connected network with finite links and slower than exponential growth, and an explicit network whose longest paths tend to exact relativistic time in every fixed direction. The answer is put in by hand, so it isn't evidence that a simple rule could do it."
+search = "light"
+searched = "26 December 2026: arXiv, INSPIRE citation lists, the web and GitHub for the exact result. The built network had only the referee's seven web searches."
+paper = "maybe"
+paper_note = "The two results together make a clear point for a short paper, but nothing in it is deep."
+
+[[find]]
+id = "N29"
+title = "If a hidden conspiracy explains the 2018 quasar Bell test, it had to hold at least 43 bits about the detector settings, and be in place 7.78 billion years ago or more."
+use = "Anyone arguing about whether hidden variables could be linked to our choices can turn a published p-value into a number of bits."
+size = "small"
+results = ["R61"]
+closest = "Grudka and others (https://arxiv.org/abs/1209.3745) already proved that bits of conspiracy equal bits of evidence. The change-of-measure step is standard."
+ours = "A rule for turning a real experiment's p-value into a minimum number of bits, with numbers for four published tests. It assumes that outcomes are local, allows a 1 in 1,000 chance of error, and takes the photons caught as a fair sample."
+search = "light"
+searched = "26 December 2026. The records call it a light search and don't list the terms for this result separately."
+paper = "F01"
+paper_note = "It's Theorem 13 there."
+
+[[find]]
+id = "N30"
+title = "Measure many copies of a GHZ state together, a kind of entanglement shared by three or more parties, and the most Bell evidence per copy tends to exactly one bit, however many parties there are."
+use = "It's mostly of interest to people who compare kinds of entanglement."
+size = "small"
+results = ["R70"]
+closest = "The parity game (https://arxiv.org/abs/2206.11252, equation 3) already gives one bit for single copies with ever more parties."
+ours = "The many-copy limit for a fixed number of parties. It follows quickly from our game for pairs, and it counts evidence against fully local models only."
+search = "light"
+searched = "26 December 2026, as one line of a wider search of the arXiv API, the web and Semantic Scholar. The records don't say how much of it was aimed at this result."
+paper = "no"
+paper_note = "A short corollary. It isn't in F01 or F02."
+
+[[find]]
+id = "N31"
+title = "In five-dimensional gravity theories of this kind, where a certain hidden eight-element symmetry holds, the number of force families plus matter families must be even."
+use = "People building five-dimensional string models can use it as a consistency check, but only where that symmetry is present."
+size = "small"
+results = ["R103"]
+closest = "Sacchi, Sela and Zafrir (https://arxiv.org/abs/2305.08185, section 3.1) published the core count for theories without gravity."
+ours = "The step to theories with gravity, where the symmetry has to be gauged, with the graviton's partner included and matter counted at the special points. It's conditional: it assumes no hidden extra sector."
+search = "full"
+searched = "26 and 27 December 2026: arXiv, the web, INSPIRE citing lists and the text of close papers. Some arXiv queries in the earlier search returned nothing, which may be a fault in the queries."
+paper = "worth writing"
+paper_note = "It belongs in one paper with R102, which it helps to explain."
+
+[[find]]
+id = "N32"
+title = "In one theory of discrete spacetime, we worked out exactly how fast the contribution of some simple two-layer webs grows, webs that people hoped would cancel out."
+use = "People working on causal sets can use it to see where the usual argument for ruling out layered webs falls short."
+size = "small"
+results = ["R105"]
+closest = "Kaneko (https://doi.org/10.5281/zenodo.23128024, not peer reviewed) published the main point first, that rare webs can carry the sum. An anonymous preprint (https://doi.org/10.5281/zenodo.24751936, not peer reviewed) has the rate at one coupling and conjectures growth at all of them."
+ours = "A formula for the rate and a proof of that conjecture, except at two couplings where the proof has a gap. Also a proof of growth for some lopsided three-layer webs, by a route Kaneko suggested. The typical shape is still open."
+search = "full"
+searched = "26 and 27 December 2026: arXiv, INSPIRE citing lists, the web, Zenodo and GitHub, plus combinatorics papers on counting graphs. The corner had six records in ten weeks, so search again before publishing."
+paper = "maybe"
+paper_note = "It's a real step on a stated conjecture, but the main point was published first and the typical case is open."
+
+[[find]]
+id = "N33"
+title = "Blurring how gravity feels matter can't rescue that non-quantum theory by itself, because its waves would still carry at least 10,000 times too much energy."
+use = "People trying to repair the theory can see that blur needs help from something else, such as quieter travelling waves."
+size = "small"
+results = ["R68"]
+closest = "Diosi and Lukacs (https://arxiv.org/abs/gr-qc/9302028) had the same squeeze in outline in 1993, for another model. https://arxiv.org/abs/2611.38148 limits the blur from both sides, without the wave energy."
+ours = "The limit for this theory, with real force tests and LISA Pathfinder data, and a floor that doesn't depend on how the noise changes with wavelength. It assumes that waves and still fields share one noise strength at each wavelength."
+search = "full"
+searched = "26 December 2026: arXiv, the web, GitHub and Semantic Scholar citation lists. The service refused some lists, so papers citing the two closest ones weren't all checked."
+paper = "maybe"
+paper_note = "It would only make sense as part of the heat paper."
+
+[[find]]
+id = "N34"
+title = "Letting the noise of non-quantum gravity change with distance or frequency doesn't rescue it by itself either, if Newton's law still holds inside atomic nuclei."
+use = "People working on the theory can see that the way out its authors count on needs something more."
+size = "small"
+results = ["R92"]
+closest = "Kafri, Milburn and Taylor (https://arxiv.org/abs/1404.3214) had the heat of about G hbar/a^3 per kilogram in 2014. Tilloy and Diosi (https://arxiv.org/abs/1706.01856) have the exact floor, and Vinante and Ulbricht (https://arxiv.org/abs/2109.14980) the copper limit."
+ours = "It's known in substance. We add noise that depends on both frequency and distance in any way, a constant for real nuclei, and a separate limit from carbon-12. Nobody has tested gravity inside nuclei."
+search = "light"
+searched = "26 December 2026: INSPIRE citing lists, arXiv and the web, but before the final theorem was written. A deeper search on the final wording was never done, and the carbon search was thin."
+paper = "maybe"
+paper_note = "It's Theorem 3 of the draft heat paper. Too little is ours for a paper of its own."
+
+[[find]]
+id = "N35"
+title = "If a black hole's surface had evenly spaced energy steps, one of them exactly at zero, it couldn't swallow a gentle wave and stay silent: some must come back within half a set time."
+use = "Theorists who model black holes with stepped horizons can check whether their assumptions fit together. LIGO couldn't see the effect."
+size = "small"
+results = ["R46"]
+closest = "Zhang and Liu (https://arxiv.org/abs/2612.07567) already showed that evenly spaced levels must recur and clash with a smooth horizon. Fahn and Pesci (https://arxiv.org/abs/2507.18709) argue that an area gap keeps soft waves out."
+ours = "The limit of half the return time, and the least amount that must come back. It needs a linear response, which a real merger probably breaks. Levels offset by half a step escape it."
+search = "full"
+searched = "26 December 2026: arXiv, INSPIRE with papers citing the seven closest, Zenodo and the web. A referee searched again in four phrasings."
+paper = "no"
+paper_note = "It only sorts models, and nothing could be observed."
+
+[[find]]
+id = "N36"
+title = "If gravitons are slightly fuzzy, as one 2003 idea suggests, the sharpest 2020 lab data say the fuzziness is smaller than about 0.095 mm, hardly better than the old limit."
+use = "People planning short-range gravity tests can see that this kind of experiment can't close the window that's left, from about 0.02 to 0.095 mm."
+size = "small"
+results = ["R54"]
+closest = "Adelberger and others (https://arxiv.org/abs/hep-ph/0611223) set 0.098 mm from 2006 data with the same formula. Braccini and others (https://arxiv.org/abs/2611.38148) used the 2020 data to limit a different way for gravity to switch off, at about 0.027 mm."
+ours = "A fit of this formula to the 2020 data, checked by a referee and a blind agent, and a reason why sharper versions of the test won't help much. The gain over 2006 isn't solid."
+search = "full"
+searched = "26 December 2026: papers citing Sundrum, Adelberger or Lee on INSPIRE, plus INSPIRE full text, arXiv, OpenAlex, GitHub and the web. Not searched: theses in Chinese."
+paper = "no"
+paper_note = "The limit barely moves, and some of the experiment's gaps had to be read from a graph."
+
+[[find]]
+id = "N37"
+title = "A theory in which gravity gets stronger where matter is thin would spoil Saturn's orbit, if you use the matter density at each point as it stands."
+use = "People working on refracted gravity can see how badly the plain version misses, and that it needs density averaged over at least Saturn's distance from the Sun."
+size = "small"
+results = ["R51"]
+closest = "The theory's authors (https://arxiv.org/abs/1603.04943) already suggested averaging density over 'tens of astronomical units or larger' and left it for later."
+ours = "A Solar System calculation with sourced densities. The change is about 1 part in 100,000 at the least, where the orbit allows about 2 parts in 10 billion. Three times more dust still leaves it about 1,000 times over. The later relativistic version escapes this."
+search = "full"
+searched = "26 December 2026: arXiv, INSPIRE and the web, including everything citing refracted gravity. We found no published Solar System calculation."
+paper = "no"
+paper_note = "The authors already saw the problem, and their later version avoids it."
+
+[[find]]
+id = "N38"
+title = "One group, SL(12,C), has room for gravity's symmetry, the known forces and exactly three clean families of matter, but some of the particles have the wrong kind of spin."
+use = "People who build unified models with complex groups, as a list of what fits and what the spin rules forbid."
+size = "small"
+results = ["R87", "R88"]
+closest = "Agrawal, Nee and Reig (arXiv:2611.24671) have the matching sets without gravity, including three families without threefold copying. Chkareuli (arXiv:2411.11854 and arXiv:2511.19210) studies SL(2N,C) models and notes the wrong spins. Nesti and Percacci (arXiv:0706.3307) treat smaller complex rotation groups."
+ours = "Explicit sets of matter that include Lorentz symmetry, a proof that SO(14,C) is the only complex rotation group that can hold clean families, and a proof that the usual spin rules leave no families in the simple SL sets. It lists particles only and isn't a working theory."
+search = "light"
+searched = "26 December 2026: web searches by the author and again by the referee. Neither went through citation lists or papers behind paywalls."
+paper = "maybe"
+paper_note = "It could be a section of a paper on the 14-dimension result."
+
+[[find]]
+id = "N39"
+title = "Close to Einstein's theory, only his own keeps the edge of a fully charged black hole perfectly smooth when distant matter pulls on it gently."
+use = "Theorists who study small corrections to gravity. It says nothing about black holes we can observe."
+size = "small"
+results = ["R37"]
+closest = "Zhang (arXiv:2612.01349) already gives most of the simpler, four-derivative half for electric holes. Horowitz et al. (arXiv:2403.00051) give related shifts for spinning holes."
+ours = "The full statement that no correction with up to six derivatives passes, including magnetic charge and odd tides. One term hides at first order in the tide and gives itself away at second. It holds to first order in the size of the corrections."
+search = "light"
+searched = "26 December 2026: web and arXiv searches by the author and a shorter one by the referee. Some supersymmetry papers were read only as abstracts, and our notes say a specialist in that area should look."
+paper = "maybe"
+paper_note = "It's a complete small theorem, but for a narrow audience."
+
+[[find]]
+id = "N40"
+title = "Two solid objects can't become entangled by one simple kind of classical gravity if they're mirror-symmetric and are shifted within 72 degrees of the line between them."
+use = "People planning experiments to see whether gravity can entangle two masses, when choosing shapes and directions."
+size = "small"
+results = ["R41"]
+closest = "Al-Jiddah (Zenodo 25304596) already has the case of zero angle, and spheres at every angle. Layton and Panella (arXiv:2612.39828) and Al-Jiddah both showed first that plates shifted sideways can entangle."
+ours = "The safe range from 0 to 72 degrees for bodies that aren't spheres. It covers only the least noisy models, with no smearing."
+search = "full"
+searched = "26 December 2026: web, arXiv and Zenodo searches, and Semantic Scholar's lists of papers citing two of the closest works. The first search missed two papers that had the headline result."
+paper = "no"
+paper_note = "It's one safety rule beside two very recent papers that have the main result."
+
+[[find]]
+id = "N41"
+title = "Steadily watching the simplest kind of quantum clock can slow it, but only by scrambling it at no less than an exact minimum rate."
+use = "Nobody much, beyond people asking whether being watched could be what slows time."
+size = "small"
+results = ["R43"]
+closest = "Goan and Milburn (arXiv:cond-mat/0103005) showed in 2001 that measuring such a system slows it. Greenfield et al. (arXiv:2506.12679) have the exact case that reaches our limit."
+ours = "The proof that no other steady way of watching does better. It covers two-level clocks only, and clocks with more levels can escape."
+search = "light"
+searched = "26 December 2026: several rounds of web and arXiv searches. Textbooks on nuclear magnetic resonance, the likeliest place to find it, weren't checked."
+paper = "no"
+paper_note = "The proof is short and specialists may well know it."
+
+[[find]]
+id = "N42"
+title = "If all probabilities are positive and relativity holds, space can't seem to lose dimensions at any scale, by one common measure."
+use = "People comparing quantum gravity theories that claim space looks two-dimensional at tiny scales."
+size = "small"
+results = ["R38"]
+closest = "arXiv:1006.0984 has the key step. arXiv:1005.1509 has a close cousin of the bound for one family. The review arXiv:1705.05417 already notes the clash at very short distances."
+ours = "The bound at every scale for any positive case. The same notes give an exact price for a drop in dimension. It doesn't cover the graviton or the usual gauge-invariant quantities."
+search = "light"
+searched = "26 December 2026: web and arXiv searches by the author, repeated after the result, and separate ones by the referee, who added two close papers."
+paper = "no"
+paper_note = "It's a few lines from known facts."
+
+[[find]]
+id = "N43"
+title = "Gravity can't be trapped on a flat wall inside a world without gravity, if local energy adds up to the same total whatever the shape of the box."
+use = "Theorists who hope that gravity is an edge effect of ordinary matter in more dimensions."
+size = "small"
+results = ["R39"]
+closest = "Elvang and Polchinski (arXiv:hep-th/0209104) already made the main point in a bracketed remark. Lopuszanski's 1984 paper, which we couldn't open, probably has one of our steps in four dimensions."
+ours = "Only a written proof that works slice by slice and avoids a difficult integral, plus examples showing why the obvious proof isn't enough."
+search = "full"
+searched = "26 December 2026: web searches, plus the titles of INSPIRE's 56 papers citing Elvang and Polchinski and 60 recent papers citing Weinberg and Witten. The original Weinberg-Witten paper and Lopuszanski's papers weren't opened."
+paper = "no"
+paper_note = "The headline is already known."
+
+[[find]]
+id = "N44"
+title = "However a network's links are spread, a moving observer sees the mix of link directions change by at least a fixed amount that depends only on their speed."
+use = "People who model space as a network, as an exact test of how far one can look the same to everyone."
+size = "small"
+results = ["R94"]
+closest = "Boguñá and Krioukov (arXiv:2610.03247) and Bombelli, Henson and Sorkin (arXiv:gr-qc/0605006) already explain why finite links and exact relativity clash."
+ours = "The exact size of the smallest change in three space dimensions, averaged over the direction of motion, and the spread that reaches it. A blind agent found the same number."
+search = "full"
+searched = "26 December 2026: arXiv, INSPIRE citation lists, the web and GitHub, by an agent that didn't write the claim. The referee also looked."
+paper = "maybe"
+paper_note = "Specialists may call it a short exercise, but it could open a short paper on networks and relativity."
+
+[[find]]
+id = "N45"
+title = "Ask three or more observers a yes/no question about one quantum link: if no two can both get a yes, and each gets one at least half the time, every answer is just a coin toss."
+use = "Nobody much, beyond people trying to build networks whose links are quantum and blurry."
+size = "small"
+results = ["R97"]
+closest = "Liang, Spekkens and Wiseman (arXiv:1010.1273) study the same three exclusive questions."
+ours = "The statement that each answer is then exactly half and half, and tells you nothing about any separate system. It fails for two observers."
+search = "light"
+searched = "26 December 2026: web and arXiv searches by the author, an agent searching for earlier work, and the referee. No citation lists for this claim are recorded."
+paper = "no"
+paper_note = "It's a three-line proof."
+
+[[find]]
+id = "N46"
+title = "If space has a hidden preferred frame, averaging over regions with different frames makes the tell-tale sign bigger, not smaller."
+use = "People who hope that quantum blur could hide a preferred frame in a discrete model of space."
+size = "small"
+results = ["R98"]
+closest = "Collins et al. (arXiv:gr-qc/0403053) worked out the leak from a hidden frame. Corichi and Sudarsky (arXiv:gr-qc/0503078) suggested that superposing moving states could avoid the limits."
+ours = "The exact factor by which averaging multiplies the leak, which is never below one. It holds at the simplest loop level, for regions much bigger than the cut-off and much smaller than the particle's wavelength. The most natural case, frames that vary at the network's own spacing, isn't covered."
+search = "light"
+searched = "26 December 2026: web and arXiv searches by the author, an agent searching for earlier work, and the referee. Our notes say the factor is simple and may be known."
+paper = "no"
+paper_note = "The maths is one boosted tensor, and the natural case is still open."
+
+[[find]]
+id = "N47"
+title = "Released positions for Dark Energy Survey supernovae seem to sit slightly west of their host galaxies, by up to about one arcsecond on some camera chips."
+use = "Anyone using the release's positions to study where supernovae sit inside galaxies. We saw no sign that it affects distances."
+size = "small"
+results = []
+anomalies = ["A04"]
+closest = "Kessler et al. 2015 (arXiv:1507.05137, section 3.2.1) already describe the likely cause: a rough star catalogue at the discovery stage."
+ours = "The size and pattern of the shift in the released positions. It's 0.13 arcseconds in the middle of the range, up to 0.96, and the same for each chip and season. A check on 175 hosts against Pan-STARRS suggests that the supernova positions are wrong and not the hosts."
+search = "light"
+searched = "December 2026: we didn't find the shift described in the papers opened. No dedicated search is recorded."
+paper = "no"
+paper_note = "A line to the survey team would be enough."
+tell = "The Dark Energy Survey team. No email planned: we saw no effect on distances, and they've described the likely cause."
+
+[[find]]
+id = "N48"
+title = "One long, smooth stretch of a model black hole's boundary can measure its horizon area from both sides, and separates the pair that a chosen list of early tests can't."
+use = "Theorists who design ways to read a horizon from its boundary can use it as a simpler experiment. It has no laboratory use yet."
+size = "small"
+results = ["R80", "R79"]
+closest = "Mohsenvand (arXiv:2612.01537v2, Sections XVIII to XXII) already gives two-sided area ranges from several optimised pulses, which can converge faster, and the area ceiling from two frequencies."
+ours = "A two-sided range from a single fixed cosine pulse, and from one real or two imaginary frequencies. The shear loss divided by frequency is lowest at zero frequency in these models, and the cosine is the best pulse shape for this measure when the pulse is long. The range needs a known limit on the geometry near the horizon."
+search = "light"
+searched = "26 December 2026: arXiv, the web and indexed GitHub pages, including transport bounds at nonzero frequency and horizon area from work. Described as a targeted search."
+paper = "G12"
+paper_note = "Already written up."
+
+[[find]]
+id = "N49"
+title = "When shear readings of a model horizon have small timing errors, two well-placed readings end up as good as the whole record."
+use = "Theorists who study how to recover a horizon from noisy data can use it to choose where to measure. Few others will need it."
+size = "small"
+results = ["R81", "R74"]
+closest = "Mohsenvand (arXiv:2612.01537v2, Eqs. 180 and 184) already has the two-reading estimate. Cancelling known error terms is classical Richardson extrapolation."
+ours = "Matching limits showing that, in the worst case, no method can do better to leading order, even with the full noisy record. With exact readings, we also show how the error falls as readings are added, up to a set number. The work settings must be exact, and the law near the horizon must be smooth to a known degree."
+search = "light"
+searched = "26 December 2026: arXiv, the web and indexed GitHub pages, for finite-time shear reconstruction, minimax timing noise and extrapolation. Our notes say it wasn't exhaustive."
+paper = "G12"
+paper_note = "R81 is in G12. R74 is the earlier version with four readings, in explorations/stable-shear/bounds."
+
+[[find]]
+id = "N50"
+title = "If you know the laws of the model first, almost any three exact shear readings are enough to tell horizons of different area apart."
+use = "It shows theorists that the ambiguity in the other shear results comes from not knowing the laws in advance."
+size = "small"
+results = ["R63", "R64"]
+closest = "Sontag's identification principle (arXiv:math/0111135) already gives the general rule. We apply it."
+ours = "The application to charged horizons with one scalar field and analytic laws. An exact continuous stretch of readings also fixes the area. But if the laws may vary, two curves can be as close as you like over a fixed range while the areas stay a fixed amount apart. The result says nothing about noise."
+search = "light"
+searched = "26 December 2026: arXiv, the web and indexed GitHub pages, including horizon reconstruction, analytic continuation, finite observations and nonuniqueness."
+paper = "G09"
+paper_note = "Already written up."
+
+[[find]]
+id = "N51"
+title = "Two charged model black holes can match in their ordinary thermodynamics and at every frequency of uniform shear, yet spread chaos at slightly different speeds."
+use = "Theorists who reconstruct horizons from boundary data can use it as a worked example of what uniform shear can't see."
+size = "small"
+results = ["R13"]
+closest = "Yan and co-authors (arXiv:2004.12112) already discuss the one combination of the geometry that shear can see, and suggest adding other data. Fan and Yang (arXiv:2511.12886) expect current and shear data to be combined."
+ours = "An explicit pair in one theory, with chaos speeds of 0.789 and 0.782, checked against growing modes at every real momentum. It relies on published equations for those modes."
+search = "none"
+paper = "G04"
+paper_note = "The paper compares close earlier work and claims no priority, but we found no record of a search for this pair. Search before saying more."
+
+[[find]]
+id = "N52"
+title = "Some published unstable model black holes have three more growing modes than the paper plotted, and all three grow faster."
+use = "Anyone who uses Buchel's black branes gets the missing fast rates, and a proposed way to count fast modes from the shape of the field."
+size = "small"
+results = ["R15", "R16"]
+closest = "Buchel (arXiv:2011.11509, Fig. 11) found the instability and plotted one growing mode for each of three backgrounds. Ficek and Maliborski (arXiv:2312.02760) saw a similar count numerically on a spherical background."
+ours = "The three faster rates, found by three numerical methods. We also propose a theorem that a field with i zero crossings has exactly i modes growing faster than 2 pi T. It agrees in 17 examples. It covers one type of field on a fixed background and assumes the starting solution exists. Buchel didn't claim his plot was complete."
+search = "none"
+paper = "G06"
+paper_note = "G06 mentions a literature search but gives no terms, date or result. Do one before saying more."
+
+[[find]]
+id = "N53"
+title = "Charged model black holes that pass every stability test we ran can spread chaos more slowly than the standard charged black hole."
+use = "It gives numbers to beat for anyone looking for the slowest possible chaos in stable charged models."
+size = "small"
+results = ["R22"]
+closest = "Our own G07 has a limit for charged branes, but the states we found near an earlier version of it are unstable. Our notes list published limits on the chaos speed from above, such as Mezei (arXiv:1612.00082), and one from below by the speed at which entanglement spreads (Mezei and Stanford, arXiv:1608.05101)."
+ours = "Worked examples in two flat directions, such as a squared speed of 0.539 against 0.600 for Reissner-Nordström at the same charge. The true minimum is unknown, and the searches were short."
+search = "none"
+paper = "no"
+paper_note = "It needs a proof of the true minimum, or a proper search, first. Our literature searches looked for a lower limit, not for examples like these."
+
+[[find]]
+id = "N54"
+title = "If hot gluons lose energy the way simple gravity models do, published computer simulations limit how sticky they can be, but only loosely."
+use = "Physicists who simulate hot gluons can see that this kind of data won't test the gravity prediction, even if it gets much more precise."
+size = "small"
+results = ["R93"]
+closest = "Altenkort and co-authors (arXiv:2211.08230) have the 2022 data, and their fits without a peak already give narrower values. Kajantie and co-authors (arXiv:1302.1432) compared a gravity model with such data first. Meyer (arXiv:0704.1801) had a cap from other assumptions."
+ours = "A cap that holds for every allowed shape instead of a few chosen fits: viscosity over entropy of up to about 0.40 with the 2022 data and 0.52 with the 2026 data, at 1.5 times the critical temperature. The gravity value is 0.080. It assumes at least 70% of the free-gluon background at high frequencies. Along the way we noticed that both papers seem to print a free-gluon formula 16 times too large, which their fits absorb."
+search = "light"
+searched = "Five web searches on 26 December 2026."
+paper = "no"
+paper_note = "It's mostly a negative result, and the published errors come without their correlations."
+
+[[find]]
+id = "N55"
+title = "A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it."
+use = "Anyone citing that sentence as evidence that chaos always outruns sound."
+size = "small"
+results = []
+claims = ["C07"]
+closest = "Amrahi, Asadi and Taghinavaz (arXiv:2305.00298, Eqs. 61 and 62) say the squared speed of chaos is at least 1/3 for every such black hole."
+ours = "Differentiating their own Eq. (60) gives M/2r⁴ where the text has M/4r⁴. With that, the speed of chaos falls to zero at the highest charge. It concerns one sentence about one example, and we haven't tested their other results."
+search = "none"
+paper = "no"
+paper_note = "A one-line correction. The authors haven't been told."
+tell = "Its authors. No email planned: it's one sentence about one example."
+
+[[find]]
+id = "N56"
+title = "If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor."
+use = "People working on causal sets, a theory of discrete spacetime, now know that a condition on time has to be assumed separately or replaced."
+size = "small"
+results = ["R106"]
+closest = "Basu, Sidoravicius and Sly showed that extra points on a diagonal lengthen the longest chain (https://arxiv.org/abs/1408.3464), which is most of the idea in two dimensions. The author who asked the question has since found a route that avoids it (https://arxiv.org/abs/2610.36695)."
+ours = "An explicit example, with a proof, for flat spacetime of any dimension from two up. It answers a question left open in https://arxiv.org/abs/2607.05840, whose main theorem isn't affected."
+search = "light"
+searched = "INSPIRE, arXiv, the web and GitHub on 26 December 2026. Zenodo wasn't searched."
+paper = "no"
+paper_note = "It's one short example, and the author no longer needs the condition."
+
+[[skip]]
+result = "R03"
+why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."
+
+[[skip]]
+result = "R04"
+why = "It tests our own abandoned examples with other people's data and method."
+
+[[skip]]
+result = "R05"
+why = "It scores our own model, which has been replaced, and the data preferred standard cosmology."
+
+[[skip]]
+result = "R06"
+why = "It's a limit on our own version 12 model, with no search recorded."
+
+[[skip]]
+result = "R07"
+why = "It's an energy test for our own toy model, using a known method (Dowling et al., quant-ph/0408086), and the paper itself gives a simpler test."
+
+[[skip]]
+result = "R08"
+why = "The small-sphere result rederives established work by Jacobson and others, and the paper says its own examples are there so each step can be checked."
+
+[[skip]]
+result = "R09"
+why = "It's a conditional reworking of well-studied links between energy and gravity. The paper claims no priority and records no search."
+
+[[skip]]
+result = "R11"
+why = "The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished."
+
+[[skip]]
+result = "R14"
+why = "The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs."
+
+[[skip]]
+result = "R23"
+why = "It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it."
+
+[[skip]]
+result = "R24"
+why = "Dylan Liu and the key-problems repo both posted counterexamples before us."
+
+[[skip]]
+result = "R28"
+why = "It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65."
+
+[[skip]]
+result = "R40"
+why = "The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line."
+
+[[skip]]
+result = "R50"
+why = "Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best."

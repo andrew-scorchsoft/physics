@@ -31,7 +31,7 @@ No. We tried 38 explanations and tested two. The Cosmicflows-4 one failed. The S
 
 1. Get the original Cosmicflows-4 table and check the sign. Don't publicise it before then.
 2. Refit some old Sloan spectra with different template spectra.
-3. A person should decide whether to tell the Particle Data Group about a slip. One 2026 entry (S042R16, Belle II) is 100 times too large. We confirmed it against the paper.
+3. **Done on 26 December 2026 ([M01](../../OUTBOX.md#m01)).** Tell the Particle Data Group about a slip. One 2026 entry (S042R16, Belle II) is 100 times too large. We confirmed it against the paper.
 4. Next time, push each locked claim before opening the hidden half. This time the order rests on file dates and the teams' word.
 
 Details are in the [referee's report](referee/REPORT.md).
