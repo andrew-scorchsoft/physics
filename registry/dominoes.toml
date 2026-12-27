@@ -25,8 +25,8 @@ helps = [
 
 [[domino]]
 id = "K02"
-standing = "small"
-standing_note = "Three steps are still unproved and look provable. We tested the riskiest one on a computer and it survived. It would be a tidy proof, not new physics."
+standing = "active"
+standing_note = "Checking uniqueness near the origin, the inverse bound and the size of the vector and Jacobian terms, starting with maximally supersymmetric Yang–Mills theory."
 opportunity = "A formula that counts the hidden states of certain black holes has been checked by computer but has three unproved steps. The paper itself lists them. They look provable with textbook facts about symmetry groups."
 who = "Mathematical physicists who count black hole states. They could cite a theorem instead of a numerical check. They would still have to assume that this solution is the dominant one."
 title = "Prove the missing steps in a black hole count, for every gauge group"

@@ -551,6 +551,7 @@ latest = ["2612.35637", "2612.11902"]
 scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
 scorers = 2
 score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
+status = "active"
 
 [[problem]]
 id = "Q0243"
@@ -573,6 +574,7 @@ scores = [1, 3, 5, 1, 5, 4, 2]
 scorers = 1
 score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
 race = true
+status = "active"
 
 [[problem]]
 id = "Q0244"
@@ -593,6 +595,7 @@ latest = ["2612.35637", "2608.18209"]
 scores = [2, 3, 5, 1, 4, 5, 4]
 scorers = 1
 score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
+status = "active"
 
 [[problem]]
 id = "Q0246"

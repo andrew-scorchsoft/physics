@@ -147,13 +147,13 @@
 <a id="q0244"></a>
 ### Q0244 · Does the large-size black hole formula hold for every gauge group?
 
-**64 out of 100 · rank 246 · Still open · Not started**
+**64 out of 100 · rank 246 · Still open · Active**
 
 - **The question:** A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?
 - **In the authors' words:** "in general for the part that comes from the matter" ... "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not.
 - **Is it still open?** The source leaves an error of order N log N in general, and its numerical fits for three other families of groups show no such term. 2608.18209 studies those groups too. No general proof was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (we're on it)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2608.18209](https://arxiv.org/abs/2608.18209)
 
@@ -220,13 +220,13 @@
 <a id="q0242"></a>
 ### Q0242 · Do the equations behind a black hole's count have only one relevant solution?
 
-**62 out of 100 · rank 336 · Still open · Not started**
+**62 out of 100 · rank 336 · Still open · Active**
 
 - **The question:** A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?
 - **In the authors' words:** "so that uniqueness holds among those that could" ... "We conjecture that the solution over the origin is unique, up to" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Numerical evidence.
 - **What would settle it:** A proof of uniqueness for every rank, or a second solution found at some higher rank.
 - **Is it still open?** The source follows solutions at low rank and conjectures uniqueness at every rank. 2612.11902 finds complete solution sets at low rank only. No proof or second solution was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (we're on it)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4.5, suits ai agents 4.5, worth it even if we fall short 3. First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
 
@@ -566,13 +566,13 @@
 <a id="q0243"></a>
 ### Q0243 · Can a numerical bound behind a black hole entropy formula be proved?
 
-**56 out of 100 · rank 648 · Still open · Not started · Others may be racing for it**
+**56 out of 100 · rank 648 · Still open · Active · Others may be racing for it**
 
 - **The question:** The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?
 - **In the authors' words:** "That a solution of the BAEs lies next to the basic one is proved for" ... "but we have not proved it" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not.
 - **Is it still open?** The source states this bound as an unproved assumption that was checked numerically. No later proof was found; the source is from December 2026. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (we're on it)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 2. First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
 - **Note from the check:** Source is only days or weeks old.

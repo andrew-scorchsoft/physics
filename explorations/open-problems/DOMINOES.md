@@ -11,7 +11,7 @@ What single piece of research would move the most problems at once? The pieces o
 | The work | Status | Our chance (1 to 5) | What would change if it worked |
 | --- | --- | ---: | --- |
 | [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs, not fully searched | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
-| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Up for grabs, small gain | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
+| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | We're on it | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
 | [K18 · Which charge rule keeps a strongly driven universe smooth?](#k18) | We're on it | 3 | If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed. |
 | [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | Up for grabs, small gain | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
 | [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
@@ -54,9 +54,9 @@ Gravity's sum over histories should never give a negative probability. A recent 
 <a id="k02"></a>
 ## K02 · Prove the missing steps in a black hole count, for every gauge group
 
-**Value 0.4 · reach 0.4 · our chance 5 out of 5 · up for grabs, small gain**
+**Value 0.4 · reach 0.4 · our chance 5 out of 5 · we're on it**
 
-Three steps are still unproved and look provable. We tested the riskiest one on a computer and it survived. It would be a tidy proof, not new physics.
+Checking uniqueness near the origin, the inverse bound and the size of the vector and Jacobian terms, starting with maximally supersymmetric Yang–Mills theory.
 
 A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them.
 
