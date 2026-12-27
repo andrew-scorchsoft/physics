@@ -102,9 +102,63 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 **Next:** the repeat of the Δ = 8 ending with the other code is running, by an agent that hasn't been told the answer. If the ending holds, the next step is a calculation that follows the field through time as it's slowly turned up.
 
 **Also running, 27 December 2026:**
-- **Time:** has anyone followed this through time already, and could we?
-- **Why:** which condition really decides whether things stay smooth, worked out by argument. That agent writes its prediction down before it sees our numbers.
-- **Fermions:** do charged particles like electrons, which can't pile into one state, protect as well as the ones tested so far?
+- **Time:** finished, see below.
+- **Light particles at strong fields:** where do smooth solutions exist? This tests the prediction about Δ = 2 below, and the agent hasn't been told it.
+- **Why:** finished, see below.
+- **Fermions:** the first test is finished, see below. A second agent is now working it out from scratch, without the answer.
+
+## Why that charge? A partial answer
+
+**27 December 2026. One agent, not refereed.** [Report](why/REPORT.md), and [its prediction](why/PREDICTION.frozen.md), written before it opened our numbers. It wasn't fully blind, because its instructions listed the possible conditions.
+
+Two different things have to hold for smooth solutions to carry on at any strength (CONJECTURE):
+
+1. **A small charged lump has to hold together.** For matter treated as charged dust, that needs more electric push than gravity: a short proof, PROVED for dust only and possibly known already. The edge of the universe adds a little trapping energy, which turns the condition into roughly the weak gravity charge (ARGUED). It's only sharp for heavy particles.
+2. **A wide, even middle has to hold together** once the field is very strong. That needs the stricter large black hole condition from our first prediction. In quick one-dimensional runs, nothing weaker was enough (NUMERICAL, one method).
+
+**What it would mean.** For light particles the second condition asks for less, so only the first matters, and it happens to sit close to the weak gravity charge. The 2017 paper showed full solutions only for a light particle. So the match would be partly explained and partly an accident of which case was tested.
+
+**How its prediction did against our earlier runs**
+
+| It said | Our runs |
+| --- | --- |
+| Δ = 8 and Δ = 10 stop at the weak gravity charge | Right |
+| Δ = 8 stops near strength 9 | **Wrong.** It stops at 7.245 |
+| Δ = 6 stops at the weak gravity charge | **Not seen** up to 7.73 |
+| Δ = 8 at 1.05 and 1.10 times that charge also stops | Not seen up to 8.27 and 9.18, so undecided |
+
+**What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
+- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test.
+- Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
+
+We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.
+
+## Could we follow it through time?
+
+**27 December 2026. One agent, not checked by another.** [Report](time/REPORT.md).
+
+- **We found nobody who has done it.** The one similar simulation, in 1702.05490, had no charged particle. The authors of the 2017 match say in print that they hadn't done this one. Most of the papers searched were judged by title.
+- **Their method won't work here.** It uses light rays as its grid lines, and the charged lump bends light so much that the rays cross inside it (NUMERICAL, two checks on the same saved solutions).
+- **Another method might, but it's a long shot.** The agent puts our chance of a convincing answer at 10% to 15%. The hard part is writing code that stays stable, not computer time.
+- **Do this first:** check whether the smooth solutions are stable, by looking for small wobbles that grow. It needs only a few hours of computing. If they're unstable *before* the point where they end, our claim changes.
+
+**A limit on our wording.** Only solutions connected to the starting point have been followed. A separate smooth family at stronger fields hasn't been ruled out.
+
+## Do particles like electrons protect too?
+
+**27 December 2026. NUMERICAL, one agent, one set of equations, not refereed.** [Report](fermions/REPORT.md), and [what we said would kill it](fermions/KILL.md), written first. This is [Q0885](../open-problems/areas/black-holes.md#q0885).
+
+Every particle above is the kind that can pile into one state without limit. Electrons can't: each needs its own. The 2017 paper says in a footnote that such particles need "a more complicated analysis". We found nobody who had done it. The agent did the simplest case, a 1/r field, treating the particles as a charged fluid.
+
+- **Enough charge isn't enough.** To remove the limit smoothly, the particles also need enough combined weight. That depends on how many types there are, how strong the electric force is, and how big the box-like universe is compared with the smallest possible length.
+- **The charge needed is higher too:** √2 times the point where electric push matches gravity. That number was already known for uniform clouds, and heavy particles of the other kind need the same.
+- **With too little weight,** the smooth solutions stop, as if the particles weren't there. That doesn't show a singularity is exposed: another solution or a hidden black hole might take over.
+
+**Why it might matter.** The conjecture talks about charge and mass. It says nothing about this weight condition. So the published link could depend on the kind of particle it was tested with.
+
+**Why it might not.** An expert may say it's expected, because too few particles don't weigh enough to matter. For real electrons in anything large, the weight condition is easily met. And the published match was for fields that fade faster, which we haven't tried with these particles.
+
+**Next:** the independent repeat. If the thresholds agree, try the faster-fading field.
 
 ## What each outcome would mean
 

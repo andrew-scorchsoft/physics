@@ -87,7 +87,7 @@
 - **In the authors' words:** "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case" ... "Whether or not generic spherically-symmetric solutions decay sufficiently fast on the event horizon for this scenario to materialize remains open, however" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Non-vanishing cosmological constant.
 - **What would settle it:** A theorem giving the fading rate for typical data in the full equations, or a simulation precise enough to show which side of the threshold it falls.
 - **Is it still open?** 1810.00886 simulated the full round equations and found no mass inflation near the maximum charge. 2506.08075 proves rough data can restore the instability. We found no theorem on decay for typical data. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12)
+- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12) (up for grabs, small gain)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 3. First calculation: double-null evolution of charged round collapse with a cosmological constant, reading off the decay rate. Tests whether physics stays predictable.
 - **Later papers opened:** [1810.00886](https://arxiv.org/abs/1810.00886), [2506.08075](https://arxiv.org/abs/2506.08075), [2309.14420](https://arxiv.org/abs/2309.14420)
 - **Note from the check:** Overlaps with Q0262; the simulation predates the source.
@@ -569,7 +569,7 @@
 - **In the authors' words:** "proving such a statement is indeed key to a complete resolution of the spherically-symmetric version of Strong Cosmic Censorship for the (massive)" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), The Klein--Gordon equation for massive scalar fields.
 - **What would settle it:** A proof of the predicted fading rate for the full equations with round symmetry.
 - **Is it still open?** Searched decay of massive fields on dynamical black holes. 2412.17927 proves tails for massless uncharged fields, and 2511.23242 treats massless waves settling to Schwarzschild. No massive result for the full round equations found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12)
+- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12) (up for grabs, small gain)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 1, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 5, suits ai agents 2, worth it even if we fall short 3. A hard proof in mathematical relativity. Numerics can support the rate but would not settle it.
 - **Later papers opened:** [2412.17927](https://arxiv.org/abs/2412.17927), [2511.23242](https://arxiv.org/abs/2511.23242)
 

@@ -7,4 +7,6 @@ Finished papers with their source, code and results. [PAPERS.md](../PAPERS.md) h
 - [gravity](gravity): Gravity 01 to 12
 - [foundations](foundations): quantum foundations, the price of a conspiracy, and what independent settings cost
 
+**Every new paper ends by saying what it leaves open.** The questions go in [DIRECTIONS.md](../DIRECTIONS.md), marked as ours, so anyone can pick one up.
+
 When we find a mistake, we publish a new version or a later paper and record it in [RESULTS.md](../RESULTS.md). We keep the old versions of the dark-sector papers so you can see what changed.

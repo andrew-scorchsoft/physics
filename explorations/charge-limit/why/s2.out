@@ -1,0 +1,34 @@
+Delta 6.0 weak 6.0 scale-inv 6.0 horizon 6.244997998398398 N 90
+reached mu 7.322022210422981
+mu 1.050 qfold -17.8745 (past-fold steps 0) psi0 -0.000 N0 1.0000 Gmin 1.000 ratio 1.050
+mu 1.100 qfold 6.1015 (past-fold steps 2) psi0 0.641 N0 0.0952 Gmin 0.268 ratio 1.450
+mu 1.150 qfold 5.9694 (past-fold steps 2) psi0 0.840 N0 0.0154 Gmin 0.117 ratio 2.159
+mu 1.200 qfold 5.6656 (past-fold steps 3) psi0 0.921 N0 0.0013 Gmin 0.019 ratio 2.756
+mu 1.300 qfold 5.6005 (past-fold steps 1) psi0 0.601 N0 0.0019 Gmin 0.010 ratio 1.182
+mu 1.500 qfold 5.9198 (past-fold steps 1) psi0 0.424 N0 0.0098 Gmin 0.019 ratio 0.834
+mu 2.000 qfold 6.2464 (past-fold steps 4) psi0 0.297 N0 0.0098 Gmin 0.019 ratio 0.770
+mu 3.000 qfold 6.4853 (past-fold steps 2) psi0 0.250 N0 0.0027 Gmin 0.018 ratio 0.748
+mu 5.000 qfold 6.7072 (past-fold steps 12) psi0 0.197 N0 0.0005 Gmin 0.021 ratio 0.724
+Delta 8.0 weak 8.0 scale-inv 8.94427190999916 horizon 9.1104335791443 N 100
+reached mu 5.749994871987502
+mu 1.050 qfold 8.0290 (past-fold steps 2) psi0 0.465 N0 0.2095 Gmin 0.367 ratio 1.216
+mu 1.100 qfold 7.9805 (past-fold steps 2) psi0 0.742 N0 0.0178 Gmin 0.097 ratio 1.862
+mu 1.200 qfold 7.7260 (past-fold steps 7) psi0 0.499 N0 0.0078 Gmin 0.014 ratio 1.109
+mu 1.300 qfold 7.6458 (past-fold steps 1) psi0 0.435 N0 0.0017 Gmin 0.008 ratio 1.027
+mu 1.500 qfold 8.2493 (past-fold steps 1) psi0 0.288 N0 0.0115 Gmin 0.020 ratio 0.831
+mu 2.000 qfold 8.8046 (past-fold steps 4) psi0 0.207 N0 0.0082 Gmin 0.014 ratio 0.786
+mu 3.000 qfold 9.4184 (past-fold steps 1) psi0 0.169 N0 0.0032 Gmin 0.015 ratio 0.724
+mu 5.000 qfold 9.7308 (past-fold steps 3) psi0 0.137 N0 0.0007 Gmin 0.029 ratio 0.694
+Delta 3.5 weak 3.5 scale-inv 1.8708286933869707 horizon 2.5495097567963922 N 90
+reached mu 8.313819760968745
+mu 1.050 qfold -20.6052 (past-fold steps 0) psi0 0.000 N0 1.0000 Gmin 1.000 ratio 1.050
+mu 1.100 qfold 2.6880 (past-fold steps 3) psi0 0.771 N0 0.1684 Gmin 0.558 ratio 4.002
+mu 1.150 qfold 3.6245 (past-fold steps 2) psi0 0.681 N0 0.1842 Gmin 0.505 ratio 1.451
+mu 1.200 qfold 3.6486 (past-fold steps 2) psi0 0.838 N0 0.0756 Gmin 0.371 ratio 1.869
+mu 1.300 qfold 3.5552 (past-fold steps 1) psi0 0.976 N0 0.0251 Gmin 0.252 ratio 2.337
+mu 1.400 qfold 3.3491 (past-fold steps 1) psi0 1.101 N0 0.0059 Gmin 0.136 ratio 3.072
+mu 1.700 qfold 2.8915 (past-fold steps 1) psi0 0.899 N0 0.0008 Gmin 0.013 ratio 1.338
+mu 2.000 qfold 2.9949 (past-fold steps 5) psi0 0.768 N0 0.0032 Gmin 0.025 ratio 0.866
+mu 3.000 qfold 3.0197 (past-fold steps 2) psi0 0.607 N0 0.0031 Gmin 0.022 ratio 0.748
+mu 5.000 qfold 3.1154 (past-fold steps 2) psi0 0.474 N0 0.0041 Gmin 0.028 ratio 0.713
+mu 8.000 qfold 3.1897 (past-fold steps 5) psi0 0.395 N0 0.0053 Gmin 0.036 ratio 0.676

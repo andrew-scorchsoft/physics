@@ -25,7 +25,7 @@
 - **In the authors' words:** "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors" ... "Whether any other consistent models of this type can be defined is unclear" [2201.10452](https://arxiv.org/abs/2201.10452) (2022), Examples for semiclassical gravity models.
 - **What would settle it:** A classification theorem that lists every allowed rule linking quantum matter to classical gravity, or a proof that only the known ones survive.
 - **Is it still open?** 2203.01332 classifies every memoryless rule linking classical and quantum systems into two types. 2301.10261 shows consistent classical gravity must be irreversible. Neither lists the rules that also keep full general relativity. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (ruled out)
+- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (already published)
 - **Also named in:** [1804.01394](https://arxiv.org/abs/1804.01394), [2512.18617](https://arxiv.org/abs/2512.18617)
 - **Scores:** step towards unification 4.5, chance of real progress by ai agents 2, clear finish line 3.5, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 4. A complete classification with full relativity is hard. Applying the known two types to the constraint algebra is a possible start.
 - **Later papers opened:** [2203.01332](https://arxiv.org/abs/2203.01332), [2301.10261](https://arxiv.org/abs/2301.10261)
@@ -39,7 +39,7 @@
 - **In the authors' words:** "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations" ... "Whether a consistent, fully relativistic model compatible with general relativity and the semiclassical coupling exists, remains an open problem" [2201.10452](https://arxiv.org/abs/2201.10452) (2022), Summary and discussion.
 - **What would settle it:** An explicit relativistic collapse law shown to conserve energy in the way Einstein's equations need, without faster-than-light signals, or a proof that none exists.
 - **Is it still open?** 2611.31247 and 2611.24227 propose causal collapse rules with classical gravity, one claiming to conserve energy and momentum. Both are November 2026 preprints, developed mainly for weak gravity, and we found no independent check. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (ruled out)
+- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (already published)
 - **Also named in:** [2307.10136](https://arxiv.org/abs/2307.10136), [2509.02051](https://arxiv.org/abs/2509.02051)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 2.5, suits ai agents 3.5, worth it even if we fall short 3.5. First calculation: independently check whether the November 2026 collapse rules conserve energy and avoid signalling beyond weak gravity.
 - **Later papers opened:** [2611.31247](https://arxiv.org/abs/2611.31247), [2611.24227](https://arxiv.org/abs/2611.24227), [2402.17024](https://arxiv.org/abs/2402.17024)
@@ -127,7 +127,7 @@
 - **In the authors' words:** "Lorentz invariance has been broken by gauge-fixing prior to quantization" ... "There is no physical representation of the Lorentz group in the Hilbert space of the quantized gravitational perturbations, so we do not know" [1305.5231](https://arxiv.org/abs/1305.5231) (2013), The initial state of the gravitational field.
 - **What would settle it:** A description of the bath that states how it changes with speed, and a rate for the effect that all observers agree on.
 - **Is it still open?** Searched thermal graviton baths, moving frames and decoherence. 1911.10207 treats thermal gravitons in cosmology and 2606.09344 describes linear gravity relationally. We found no rule for how the bath changes with speed, and no agreed rate. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01)
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: boost a thermal graviton spectrum and recompute the noise rate for a moving mass.
 - **Later papers opened:** [1911.10207](https://arxiv.org/abs/1911.10207), [2606.09344](https://arxiv.org/abs/2606.09344)
 
@@ -189,7 +189,7 @@
 - **In the authors' words:** "their gravitational interactions do not involve derivatives of the metric" ... "An extended description to accommodate fermions without this simplifying restriction is a subject for future work" [1511.06678](https://arxiv.org/abs/1511.06678) (2015), Derivation of the general gravitational master equation.
 - **What would settle it:** A derived equation for such particles that gives the right answer in the slow-moving limit and a definite rate for electrons.
 - **Is it still open?** 2605.12955 derives a decoherence rate for spin-half particles emitting gravitons, using a quantum Boltzmann equation. It covers one process and is a recent preprint. We found no general version for all matter particles. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01)
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2.5, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 3.5. First calculation: trace out weak gravitational noise for a Dirac field and check the slow limit. Effects are unmeasurably small.
 - **Later papers opened:** [2605.12955](https://arxiv.org/abs/2605.12955)
 
@@ -202,7 +202,7 @@
 - **In the authors' words:** "in the high temperature Markovian case" ... "It would be interesting to explore the time evolution of the reduced density matrix element in other temperature regimes" [2504.11991](https://arxiv.org/abs/2504.11991) (2025), Main Features.
 - **What would settle it:** Solutions of the paper's equation at low and middling temperatures, checked by a separate numerical method.
 - **Is it still open?** 2608.06121 derives a master equation to leading order in gravity and 2512.01590 gives a way to compute the state directly. We found no solution of the source equation at low temperature. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01)
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: integrate the memory equation numerically at low temperature and check with a second method.
 - **Later papers opened:** [2608.06121](https://arxiv.org/abs/2608.06121), [2512.01590](https://arxiv.org/abs/2512.01590)
 
@@ -314,7 +314,7 @@
 - **In the authors' words:** "is not established here as a universal finite-time law" ... "Its applicability requires the phase coarse graining to remain valid near" [2609.08584](https://arxiv.org/abs/2609.08584) (2026), Frequency integral and infrared scaling.
 - **What would settle it:** A calculation for a real start and stop time, with no sharp cut, that confirms the fourth power or replaces it.
 - **Is it still open?** 2607.20867 already does a finite-time calculation with a smooth path. For inflation's gravitational waves its exponent has no fourth-power growth. 2609.08584 says its own fourth power is not an established law. Other time histories were not checked. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01)
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 2, suits ai agents 4, worth it even if we fall short 3. First calculation: redo the finite-time rate for other time histories. A recent paper did the main case.
 - **Later papers opened:** [2607.20867](https://arxiv.org/abs/2607.20867), [2609.08584](https://arxiv.org/abs/2609.08584)
 
@@ -327,7 +327,7 @@
 - **In the authors' words:** "The detailed comparison of the differences in induced decoherence will serve as a means to confirm the validity of SEP. We leave the investigation of this possibility to future work" [2309.07236](https://arxiv.org/abs/2309.07236) (2023), Conclusions.
 - **What would settle it:** A calculation of the rate for two different systems that shows either a common law or a definite difference to look for.
 - **Is it still open?** Searched the equivalence principle together with decoherence by gravitational waves. 2108.08438 tests the principle through a phase, not a rate. We found no calculation comparing two different quantum systems. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01)
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. First calculation: apply the standard influence functional to two systems, such as a mass pair and an atom.
 - **Later papers opened:** [2108.08438](https://arxiv.org/abs/2108.08438)
 
@@ -376,6 +376,6 @@
 - **In the authors' words:** "the squeezing angle of the gravitational wave affects the decoherence rate" ... "Positive decoherence rate is observed for certain squeezing angles, which warrants deeper investigation in future studies" [2309.07236](https://arxiv.org/abs/2309.07236) (2023), Behavior of decaying solution.
 - **What would settle it:** An exact or higher-order calculation of the particle's state over time for squeezed waves at those angles.
 - **Is it still open?** 2607.20867 gives an exact squeezed-wave result for a mass in two places. Its loss of coherence is never negative, so squeezing only weakens or strengthens it. The source's spinning particle was not redone. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01)
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 4, clear finish line 3, do physicists want it? 1, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 2. First calculation: numerically exact spin state under squeezed waves. Likely just a failure of the approximation, as a related case shows.
 - **Later papers opened:** [2607.20867](https://arxiv.org/abs/2607.20867)

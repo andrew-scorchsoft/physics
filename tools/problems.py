@@ -25,13 +25,15 @@ order = lambda p: (-total(p), -s(p, "payoff"), -s(p, "chance"), p["id"])
 RANK = sorted((p for p in ALL if "scores" in p and p["state"] != "solved"), key=order)
 DOM = tomllib.loads(f.read_text()).get("domino", []) if (f := ROOT / "registry/dominoes.toml").exists() else []
 PULL = {"settles": 1, "narrows": 0.5, "tool": 0.25}
-BY = {p["id"]: p for p in ALL}
+OURS, HOW = "🌱 Ours", {"settles": "Settle it", "narrows": "Narrow it", "tool": "Give a tool"}
+MINE = tomllib.loads((ROOT / "registry/directions.toml").read_text())["direction"]   # questions our own work raised
+BY = {p["id"]: p for p in ALL} | {d["id"]: {**d, "ours": True, "state": "open", **({"scores": [d["importance"]]} if "importance" in d else {})} for d in MINE}
 # A linked problem counts by how big a step it would be (payoff, turned from 1-5 into 0-1), not by how easy it is.
 reach = lambda d: sum(PULL[h["how"]] * (BY[h["id"]]["scores"][0] - 1) / 4 for h in d["helps"] if "scores" in BY[h["id"]] and BY[h["id"]]["state"] != "solved")
-STAND = {"open": "Up for grabs", "active": "We're on it", "done": "Done", "out": "Ruled out"}
+STAND = {"open": "Up for grabs, not fully searched", "small": "Up for grabs, small gain", "active": "We're on it", "done": "Done", "taken": "Already published", "out": "Ruled out"}
 stand = lambda d: d.get("standing", "open")
 value = lambda d: reach(d) * d["chance"] / 5
-link = lambda p, up="": f'[{p["id"]} · {p["title"]}]({up}{HOME}/areas/{p["area"]}.md#{p["id"].lower()})'
+link = lambda p, up="": f'[{p["id"]} · {p["title"]}]({up}DIRECTIONS.md#{p["id"].lower()}) {OURS}' if p.get("ours") else f'[{p["id"]} · {p["title"]}]({up}{HOME}/areas/{p["area"]}.md#{p["id"].lower()})'
 arx = lambda a: f"[{a}](https://arxiv.org/abs/{a})"
 
 def problems():
@@ -44,6 +46,10 @@ def problems():
         if len(p.get("quote", "").split()) > 45: bad.append(f'{p["id"]}: quote is over 45 words')
         if "scores" in p and (len(p["scores"]) != len(CRIT) or any(not 1 <= x <= 5 for x in p["scores"])): bad.append(f'{p["id"]}: needs {len(CRIT)} scores from 1 to 5')
         if p.get("status") in ("done", "dropped") and not p.get("outcome"): bad.append(f'{p["id"]}: say what happened')
+    for d in MINE:
+        bad += [f'{d["id"]}: missing {k}' for k in ("title", "question", "why", "first", "kill") if not d.get(k)]
+        if int(d["id"][1:]) > 12: bad += [f'{d["id"]}: missing {k}' for k in ("spark", "closest", "searched") if not d.get(k)]   # asked for since 27 December 2026
+        bad += [f'{d["id"]}: {h["id"]} needs a published problem, how ({", ".join(PULL)}) and why' for h in d.get("helps", []) if not h["id"].startswith("Q") or h["id"] not in BY or h.get("how") not in PULL or not h.get("why")]
     for d in DOM:
         if stand(d) not in STAND: bad.append(f'{d["id"]}: standing must be one of {", ".join(STAND)}')
         if stand(d) != "open" and not d.get("standing_note"): bad.append(f'{d["id"]}: say why it is {stand(d)}')
@@ -60,7 +66,7 @@ def pages():
          "> [!NOTE]\n> **\"Still open\" means we looked and found no answer.** It isn't a guarantee. Do a full search before you start on one. The scores are AI judgement calls, so small gaps mean nothing.\n",
          f"[How we built this]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Raw data](registry/problems) · [The 1,000 ideas we retired](IDEAS.md)\n",
          "## Top 100\n", "🏁 means other AI teams may already be on it.\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
-    doms = sorted(DOM, key=lambda d: (-value(d), d["id"])); live = [d for d in doms if stand(d) in ("open", "active")]; shut = [d for d in doms if d not in live]
+    doms = sorted(DOM, key=lambda d: (-value(d), d["id"])); live = [d for d in doms if stand(d) in ("open", "small", "active")]; shut = [d for d in doms if d not in live]
     nshut = f" {len(shut)} more turned out to be published or not to work, and they're listed there too." if shut else ""
     if doms:
         o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[Where each opportunity lies, with every link explained]({HOME}/DOMINOES.md).{nshut} **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.\n", "| Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |", "| ---: | --- | ---: | ---: | --- | --- |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} | {d["matters"]} | {STAND[stand(d)]} |' for d in live] + [""]
@@ -68,6 +74,8 @@ def pages():
     o += [row(k, p) for k, p in enumerate(RANK[:100], 1)]
     moon = sorted((p for p in RANK if s(p, "chance") < 1.5 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
     if moon: o += ["\n## Moonshots\n", "A big payoff, but little chance for AI agents alone. Scores here leave out the cap for low chance.\n", "| Score | Problem | Named in |", "| ---: | --- | --- |"] + [f'| {total(p, False)} | {link(p)} | {arx(p["paper"])} ({p["year"]}) |' for p in moon]
+    ours = [d for d in MINE if d["status"] not in ("done", "dropped", "parked")]
+    if ours: o += [f"\n## Questions we've added\n", f"These came up in our own work, not from a published paper, so they're kept out of the ranking above and marked {OURS}. [What sparked each one, and the full list](DIRECTIONS.md).\n", "| Question | Published problems it would move |", "| --- | --- |"] + [f'| {link(BY[d["id"]])} | {", ".join(link(BY[h["id"]]) for h in d.get("helps", [])) or "Not linked to one yet"} |' for d in ours]
     o += ["\n## By area\n", "| Area | Problems | Best one |", "| --- | ---: | --- |"]
     out, place = {}, {p["id"]: k for k, p in enumerate(RANK, 1)}
     for a, name in AREAS.items():
@@ -81,6 +89,8 @@ def pages():
                   f'- **Is it still open?** {p["state_note"]} {"" if p["looked"] == "not yet" else "Looked on " + p["looked"] + "."}']
             hit = [d for d in DOM if any(h["id"] == p["id"] for h in d["helps"])]
             if hit: q.append("- **Dominoes that would move it:** " + ", ".join(f'[{d["title"]}](../DOMINOES.md#{d["id"].lower()})' + ("" if stand(d) == "open" else f" ({STAND[stand(d)].lower()})") for d in hit))
+            ask = [d for d in MINE if d["status"] not in ("done", "dropped") and any(h["id"] == p["id"] for h in d.get("helps", []))]
+            if ask: q.append("- **Our own questions that would move it:** " + ", ".join(f'[{d["id"]} · {d["title"]}](../../../DIRECTIONS.md#{d["id"].lower()}) {OURS}' for d in ask))
             if p.get("also"): q.append("- **Also named in:** " + ", ".join(map(arx, p["also"])))
             if "scores" in p: q.append("- **Scores:** " + ", ".join(f'{c["name"].lower()} {x}' for c, x in zip(CRIT, p["scores"])) + (f'. {p["score_note"]}' if p.get("score_note") else ""))
             if p.get("latest"): q.append("- **Later papers opened:** " + ", ".join(map(arx, p["latest"])))
@@ -89,12 +99,12 @@ def pages():
             q.append("")
         out[f"{HOME}/areas/{a}.md"] = "\n".join(q)
     if doms:
-        w = [NOTE.replace("registry/problems/ and problem_rubric.toml", "registry/dominoes.toml") + "# Dominoes: one piece of work, many problems\n", f"What single piece of research would move the most problems at once? [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)\n"]
+        w = [NOTE.replace("registry/problems/ and problem_rubric.toml", "registry/dominoes.toml") + "# Dominoes: one piece of work, many problems\n", f"What single piece of research would move the most problems at once? The pieces of work are our own suggestions. The problems come from published papers, unless they're marked {OURS}. [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)\n"]
         w += ["## At a glance\n", "**Before you start on one, search again.** Many of our best-looking ideas have turned out to be published already. What would change matters more than the value.\n", "| The work | Status | Our chance (1 to 5) | What would change if it worked |", "| --- | --- | ---: | --- |"] + [f'| [{d["id"]} · {d["title"]}](#{d["id"].lower()}) | {STAND[stand(d)]} | {d["chance"]} | {d["matters"]} |' for d in live] + [""]
         if shut: w += ["**Ruled out or finished**\n", "| The work | Status | Why |", "| --- | --- | --- |"] + [f'| [{d["id"]} · {d["title"]}](#{d["id"].lower()}) | {STAND[stand(d)]} | {d["standing_note"]} |' for d in shut] + [""]
         for d in live + shut:
-            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5 · {STAND[stand(d)].lower()}**\n', *([d["standing_note"] + "\n"] if d.get("standing_note") else []), d["work"] + "\n", f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
-            w += [f'| {link(BY[h["id"]], "../../")} | {dict(settles="Settle it", narrows="Narrow it", tool="Give a tool")[h["how"]]} | {h["why"]} |' for h in d["helps"]] + [""]
+            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5 · {STAND[stand(d)].lower()}**\n', *([d["standing_note"] + "\n"] if d.get("standing_note") else []), d["work"] + "\n", *([f'- **Where the opportunity is:** {d["opportunity"]}'] if d.get("opportunity") else []), *([f'- **Who could use it:** {d["who"]}'] if d.get("who") else []), f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
+            w += [f'| {link(BY[h["id"]], "../../")} | {HOW[h["how"]]} | {h["why"]} |' for h in d["helps"]] + [""]
         out[f"{HOME}/DOMINOES.md"] = "\n".join(w)
     out["OPEN-PROBLEMS.md"] = "\n".join(o + [""])
     r = [NOTE + "# How we score an open problem\n", "Each question gets 1 to 5, multiplied by its weight. The most a problem can score is 100.\n", "| Question | Weight | 1 means | 3 means | 5 means |", "| --- | ---: | --- | --- | --- |"]

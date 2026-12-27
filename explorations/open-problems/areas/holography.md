@@ -165,7 +165,7 @@
 - **In the authors' words:** "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), Discussion.
 - **What would settle it:** A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities.
 - **Is it still open?** 1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4550 the protected list. We found no complete table including unprotected vibrations. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (already published)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 4.5, worth it even if we fall short 4. First calculation: numerically solve the coupled vibration equations on one Y(p,q) space. Useful, but stays inside one model family.
 - **Later papers opened:** [1201.5394](https://arxiv.org/abs/1201.5394), [1311.4550](https://arxiv.org/abs/1311.4550)
 - **Note from the check:** Both partial answers are older than the source.
