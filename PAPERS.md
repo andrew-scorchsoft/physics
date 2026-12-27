@@ -498,12 +498,12 @@ If gravity isn't quantum it has to jostle matter at random. This asks whether a 
 
 Which measurements along one radial line can tell an expanding universe from a trapped region where the spheres shrink?
 
-**Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free, and with the size of the sphere it decides trapping. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
+**Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
 
 - **What it leaves open:** Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?
 - **Questions it raised:** [D84](DIRECTIONS.md#d84)
 - **AI used:** OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2
-- **Checks so far:** AI review of the three parent drafts, a symbolic check of the main identity and a separate AI referee for this version. See independent-review/REPAIRS.md.
+- **Checks so far:** AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md.
 
 <a id="g25"></a>
 ## G25 · How long can a magnetic black hole imitate expansion?
@@ -528,7 +528,7 @@ Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum s
 
 Can the round metric, affine history and pulled-back stress agree on two different event horizons?
 
-**Verdict:** The radius limit is a known area bound plus an explicit converse. The new part is an exact least peak feeding rate. Version 2 states a condition that version 1 left inside the proofs: ingoing light must already be converging when the record starts. Without it the least rate can fall to zero. A small technical result.
+**Verdict:** The radius limit is a known area bound plus an explicit converse. The new part is an exact least peak feeding rate. Version 2 states a condition that version 1 left inside the proofs: ingoing light must already be converging when the record starts. Without it, and with no limit on the starting mass, the least rate can be made as small as we like. A small technical result.
 
 - **Results:** [R210](RESULTS.md#r210)
 - **What it leaves open:** Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?

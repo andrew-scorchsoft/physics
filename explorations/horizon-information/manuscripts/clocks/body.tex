@@ -1,5 +1,5 @@
 \begin{abstract}
-Two falling clocks can move apart exactly as they would in an expanding universe while every sphere around them shrinks. Which measurements along a radial line can tell the two apart? In spherical symmetry the answer is short. Fix the radial metric. Matching the focusing of light in both radial directions, and the reduced equation for spherical waves, matches every component of the stress except one combination, the energy density minus the radial pressure. That component, together with the size of the sphere, decides whether light is trapped. For a radial metric of de Sitter type, all the ambiguous geometries are the known dilaton solutions of two-dimensional de Sitter gravity, shifted by a constant. This gives in one stroke the extra matter tension they need, the size of the largest laboratory that can be fooled, and a limit on how long ordinary matter can keep up the illusion. A tidal measurement across the radial line, or a physical field reading at both ends of a radial interval, breaks the ambiguity. Most ingredients are known, and we say which. The note is a caution for arguments that read cosmic expansion off radial clocks.
+Two falling clocks can move apart exactly as they would in an expanding universe while every sphere around them shrinks. Which measurements along a radial line can tell the two apart? In spherical symmetry the answer is short. Fix the radial metric. Matching the focusing of light in both radial directions, and the reduced equation for spherical waves, matches every component of the stress except one combination, the energy density minus the radial pressure. That component, together with the size of the sphere, decides whether the sphere is trapped or the time-reverse of trapped. Whether spheres shrink or grow is a further reading. For a radial metric of de Sitter type, all the ambiguous geometries are the known dilaton solutions of two-dimensional de Sitter gravity, shifted by a constant. This gives in one stroke the extra matter tension they need, and the size of the largest laboratory that can be fooled. If the wave test is dropped, the strong energy condition still limits how far one family of clocks can separate. Comparing sphere sizes along two independent radial directions breaks the ambiguity. So do calibrated field readings across an interval in each radial direction. Most ingredients are known, and we say which. The note is a caution for arguments that read cosmic expansion off radial clocks.
 \end{abstract}
 
 \section{Two clocks and a shrinking sphere}
@@ -8,7 +8,7 @@ Two people fall side by side along one radial line. They exchange light signals 
 
 How much more must they measure? We add two stronger tests. One is the focusing of narrow light beams sent along the line both ways. The other is the equation obeyed by spherical waves, in the form usually used in calculations. Even with all of this, a shrinking region can pass. The point of this note is to say exactly why, and what it costs.
 
-\take{Clocks, beams and reduced waves on a radial line fix the pull of gravity along the line and the sideways pressure. They leave out one number, the energy density minus the radial pressure. That number, together with the size of the sphere, decides whether the sphere is trapped.}
+\take{Clocks, beams and reduced waves on a radial line fix the pull of gravity along the line and the sideways pressure. They leave out one number, the energy density minus the radial pressure. That number, together with the size of the sphere, decides whether the sphere is trapped \emph{or the time-reverse of trapped}. Whether the sphere is shrinking or growing is a separate reading.}
 
 This version replaces three longer drafts, Gravity 24 (version 1), 25 and 28. They remain available for detailed constructions \cite{drafts}. We found on review that they share the lemma below.
 
@@ -43,14 +43,14 @@ In any spherical spacetime
 The Ricci tensor of \eqref{eq:metric} is $Kh_{ab}-2M_{ab}$ on the radial plane and $k-U$ on each unit direction along the sphere, where $k=(1-|\nabla R|^2)/R^2$. The scalar curvature is $2K-4U+2k$. So the Einstein tensor has null components $-2N_\pm$, sideways pressure $U-K$ and radial trace $2U-2k$.
 \end{proof}
 
-Matching $h$, $N_\pm$ and $U$ therefore matches the radial momentum fluxes and the sideways pressure exactly. Only $\rho-p_r$ is left, and by \eqref{eq:sign} it fixes the sign of $|\nabla R|^2$ once the radius is known. The missing quantity is also the sectional curvature $k=2m/R^3$ of the sphere directions, with $m$ the Misner--Sharp mass.
+Matching $h$, $N_\pm$ and $U$ therefore matches the radial momentum fluxes and the sideways pressure exactly. Only $\rho-p_r$ is left, and by \eqref{eq:sign} it fixes the sign of $|\nabla R|^2$ once the radius is known. That sign doesn't separate a shrinking trapped sphere from its time-reverse. For example $h=-dT^2+dX^2$ with $R=1+\epsilon T$ or $1-\epsilon T$ gives the same data at $T=0$. The missing quantity is also the sectional curvature $k=2m/R^3$ of the sphere directions, with $m$ the Misner--Sharp mass.
 
 \subsection{How much freedom is left?}
 
 Suppose we know $h$ and all of $M$, but not $R$.
 
 \begin{proposition}\label{prop:freedom}
-On a connected region the solutions $R$ of $\nabla\nabla R=MR$ form a linear space of dimension at most three. If $R$ and $S$ are two of them, $R\,\nabla S-S\,\nabla R$ is a Killing field of $h$, and it vanishes only if $S/R$ is constant. The dimension is three on every small disc exactly when $h$ has constant curvature $K$ and $M=-Kh$.
+On a connected region the solutions $R$ of $\nabla\nabla R=MR$ form a linear space of dimension at most three. If $R>0$ and $S$ are two of them, $R\,\nabla S-S\,\nabla R$ is a Killing field of $h$, and it vanishes identically only if $S/R$ is constant. The dimension is three on every small disc exactly when $h$ has constant curvature $K$ and $M=-Kh$.
 \end{proposition}
 \begin{proof}
 Along any curve the equation is a linear system for $(R,\nabla R)$, which gives the first claim. For $\omega=R\,dS-S\,dR$ one finds $\nabla_a\omega_b=\nabla_aR\nabla_bS-\nabla_aS\nabla_bR$, which is antisymmetric. If all initial values of $(R,\nabla R)$ are allowed, the integrability condition from commuting derivatives must hold identically. Its $\nabla R$ part gives $M=-Kh$, and its $R$ part then gives $\nabla K=0$. The converse is the same calculation.
@@ -102,7 +102,7 @@ Two consequences follow at once.
 \begin{equation}\label{eq:three}
    \frac{b-R_f}{b-R_i}<\frac{3-\lambda}{1-\lambda}.
 \end{equation}
-Without a cosmological constant this is a factor of three. The number belongs to this family of clocks. Another family in the same region reaches $3+2\sqrt2\simeq5.8$. For magnetic matter with causal laws, Gravity 25 constructs explicit laws that approach \eqref{eq:three}, and shows that for $\lambda>1$ one law allows any factor \cite{drafts}. That threshold matches the known relation for charged Nariai solutions.
+Without a cosmological constant this is a factor of three. The number belongs to this family of clocks. With $\Lambda=0$ another flat slicing of the same geometry approaches $3+2\sqrt2\simeq5.8$. For magnetic matter with causal laws, Gravity 25 constructs explicit laws that approach \eqref{eq:three}, and shows that for $\lambda>1$ one law allows any factor \cite{drafts}. That threshold matches charged Nariai solutions, where $H^2=\Lambda-Q^2/R^4<\Lambda$.
 
 \subsection{The largest laboratory that can be fooled}
 
@@ -126,17 +126,17 @@ If the wave test is dropped, no width limit survives. With $R=b-\alpha Xe^{HT}$ 
 
 \section{What would settle the question?}
 
-Suppose $h$, $N_\pm$ and $U$ are known. By \eqref{eq:sign}, the value of $\rho-p_r$ and the radius then settle whether a sphere is trapped. There are several ways to get at the sign.
+Suppose $h$, $N_\pm$ and $U$ are known. What is missing is the gradient of $\log R$, which has two components. Its sign in each null direction is what we want.
 
-\emph{Look sideways.} The curvature $k=2m/R^3$ of the sphere directions appears in the tides felt by an observer who moves across the radial line. Two neighbouring clocks at different angles are simpler still. They approach each other in a trapped region and separate in an expanding one. The tidal reading needs the radius too, since $|\nabla R|^2=1-kR^2$. The neighbouring clocks don't.
+\emph{Look sideways.} Two neighbouring clocks at different angles move together or apart at the rate at which $R$ changes along their path. If such a pair separates, the sphere isn't future trapped. If the pair approaches, one pair isn't enough, because clocks falling towards a hole from outside approach too. Two pairs with known, different radial velocities give the whole gradient of $\log R$, and so both expansions, without the radius. The curvature $k=2m/R^3$ also appears in the tides felt by an observer who moves across the radial line. With the radius it gives $|\nabla R|^2=1-kR^2$. That tells trapped from untrapped, but not shrinking from growing.
 
-\emph{Compare two spheres.} An observer who can measure the area of nearby spheres reads the sign off directly. Visser makes a closely related point about which horizons are locally observable \cite{visser}.
+\emph{Compare two spheres.} An observer who can measure the area of nearby spheres in both radial directions reads the signs off directly. Visser makes a closely related point about which horizons are locally observable \cite{visser}.
 
-\emph{Read a physical field.} The reduced wave $\psi=R\phi$ hides $R$, but the field $\phi$ doesn't. In effect a calibrated field sent along one side of a small region and read at the target gives the ratio of $R$ at two points. Two such readings, one for each radial direction, determine both expansions. This is the experiment of Gravity 28. If each reading has error $\delta$, the supplied coefficients have error $\eta$ and the region has side at least $h_0$, the best worst-case error is of order
+\emph{Read a physical field.} The reduced wave $\psi=R\phi$ hides $R$, but the field $\phi$ doesn't. In effect a calibrated field sent along one side of a small region and read at the target gives the ratio of $R$ at two points. Two such readings, one for each radial direction, determine both expansions. This is the experiment of Gravity 28. If each reading has error $\delta$, the supplied coefficients have error $\eta$ and the region has side $s$ with $h_0\le s\le1$ in fixed units, the best worst-case error is of order
 \begin{equation}\label{eq:rate}
   \delta+\sqrt{\delta\eta}+\eta h_0 .
 \end{equation}
-All three terms are those of the classical problem of differentiating a noisy function with a bounded second derivative. They appear in Theorem~1 of Haimovich et al.\ \cite{haim}. What Gravity 28 adds is that this simple reduction can't be beaten by cleverer incoming waves, even for pairs that obey the dominant energy condition and share a null record. The experiment needs instruments all over the spheres and control of waves from both sides. Someone with that access could measure the areas instead.
+This is the least value of $\delta/s+\eta s$. All three terms are those of the classical problem of differentiating a noisy function with a bounded second derivative. They appear in Theorem~1 of Haimovich et al.\ \cite{haim}. What Gravity 28 adds is that this simple reduction can't be beaten by cleverer incoming waves, even for pairs that obey the dominant energy condition and share a null record. The experiment needs instruments all over the spheres and control of waves from both sides. Someone with that access could measure the areas instead.
 
 \emph{A concrete pair.} On a small region with $h=-2\,du\,dv$ take
 \[

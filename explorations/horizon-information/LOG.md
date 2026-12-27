@@ -36,3 +36,7 @@ All calculations are theoretical or synthetic. No claims of direct detection and
 3. D76 excludes the original long waiting time in the specified regime. We kept the separate initially Schwarzschild result distinct. AI readers checked the flux comparison, finite-time inverse construction, endpoint argument and uniform estimates. The exterior code tests the nonlinear equations at two resolutions. The second code tests linear limiting profiles. At duration 10,000 the scaled ratios 9.887629 and 80.966923 differ from the corresponding limiting coefficients by less than 0.3%. This comparison cannot establish optimality.
 4. D79 includes a matching lower construction with a common null record. AI checks included an independent route to the main noise balance and a review of the bounded-gradient extension. The two solvers compare physical field values, assuming control on both incoming sides.
 5. Compiled the five manuscripts (56 pages) and ran all 26 calculation scripts. No astrophysical measurements, external peer review or formal proof check. D81, D82 and D83 isolate fixed-energy absorption, control from one exterior and a retimed encounter.
+
+## Repairs to Gravity 24–28 · 27 December 2026
+
+An independent AI review found missing credit, one missing condition and much overlap. Gravity 27, 26 and 24 have version 2. Gravity 25 and 28 are superseded and kept. Two fresh AI referees checked the new versions. All 26 local scripts ran successfully again. [What changed and how it was checked](independent-review/REPAIRS.md).

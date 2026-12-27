@@ -1485,7 +1485,7 @@ status = "proved"
 checked = "read"
 claim = "A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum."
 why = "The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test."
-weak = "Specific matter models, smooth continuous record, same Λ and chosen future completion class. The rate needs ingoing light to be converging at the first cut, which the record doesn't show. Without that the infimum can fall to zero. The radius limit is the known area bound. No identification of the two spacetimes."
+weak = "Specific matter models, smooth continuous record, same Λ and chosen future completion class. The rate needs ingoing light to be converging at the first cut, which the record doesn't show. Without that, and with no limit on the starting mass, the infimum can fall to zero. The radius limit is the known area bound. No identification of the two spacetimes."
 
 [[result]]
 id = "R175"

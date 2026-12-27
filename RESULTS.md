@@ -1969,7 +1969,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. The rate needs ingoing light to be converging at the first cut, which the record doesn't show. Without that the infimum can fall to zero. The radius limit is the known area bound. No identification of the two spacetimes.
+- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. The rate needs ingoing light to be converging at the first cut, which the record doesn't show. Without that, and with no limit on the starting mass, the infimum can fall to zero. The radius limit is the known area bound. No identification of the two spacetimes.
 - **Used in:** [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79), [D85](DIRECTIONS.md#d85)
 - **Source:** [notes](explorations/horizon-information/events.md)
 

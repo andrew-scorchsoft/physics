@@ -487,11 +487,11 @@ status = "current"
 folder = "explorations/horizon-information/manuscripts/clocks"
 pdf = "radial-clocks-and-waves.pdf"
 summary = "Which measurements along one radial line can tell an expanding universe from a trapped region where the spheres shrink?"
-verdict = "Matching clocks, light focusing and reduced waves leaves one stress component free, and with the size of the sphere it decides trapping. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it."
+verdict = "Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it."
 leaves_open = "Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?"
 builds_on = []
 ai = "OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2"
-checks = "AI review of the three parent drafts, a symbolic check of the main identity and a separate AI referee for this version. See independent-review/REPAIRS.md."
+checks = "AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md."
 
 [[paper]]
 id = "G25"
@@ -517,7 +517,7 @@ status = "current"
 folder = "explorations/horizon-information/manuscripts/records"
 pdf = "matching-horizon-histories.pdf"
 summary = "Can the round metric, affine history and pulled-back stress agree on two different event horizons?"
-verdict = "The radius limit is a known area bound plus an explicit converse. The new part is an exact least peak feeding rate. Version 2 states a condition that version 1 left inside the proofs: ingoing light must already be converging when the record starts. Without it the least rate can fall to zero. A small technical result."
+verdict = "The radius limit is a known area bound plus an explicit converse. The new part is an exact least peak feeding rate. Version 2 states a condition that version 1 left inside the proofs: ingoing light must already be converging when the record starts. Without it, and with no limit on the starting mass, the least rate can be made as small as we like. A small technical result."
 leaves_open = "Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?"
 builds_on = []
 ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
