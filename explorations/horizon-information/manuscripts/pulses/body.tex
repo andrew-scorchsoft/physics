@@ -1,10 +1,10 @@
 \begin{abstract}
-Send a spherical pulse of a massless scalar field at a Schwarzschild black hole of radius $r_h$ that was undisturbed before. Long waves mostly bounce off, so how little can the hole absorb? With full self-gravity, the fraction $M/I$ of the incident energy that has entered the outer marginal sphere after an advanced time $d$ is at least $\cos^2\theta$, where $\theta\tan\theta=d/(2r_h)$ and $0<\theta<\pi/2$. This holds at every duration and strength, for solutions that stay smooth in our chart. The best possible bound at each duration is the one given by the linear wave equation, so self-gravity never lowers the \emph{least} absorbed fraction. For a long pulse that has finished, weighed any fixed time after it ends, the least fraction under a fixed energy ceiling is asymptotic to $4\pi^2(r_h/d)^2$, or $16\pi^2(r_h/d)^2$ if the field itself must return to zero. Weighed at the instant the pulse stops, the constants are smaller, $\pi^2$ and about $80.76$. All four numbers follow formally from the known low-frequency absorption law. What we add is a proof that they survive self-gravity, and a bound at every duration.
+Send a spherical pulse of a massless scalar field at a Schwarzschild black hole of radius $r_h$ that was undisturbed before. Long waves mostly bounce off, so how little can the hole absorb? With full self-gravity, the fraction $M/I$ of the incident energy that has entered the outer marginal sphere after an advanced time $d$ is at least $\cos^2\beta$, where $\beta\tan\beta=d/(2r_h)$ and $0<\beta<\pi/2$. This holds at every duration and strength, for solutions that stay smooth in our chart. The best possible bound at each duration is the one given by the linear wave equation, so at this reading self-gravity never lowers the \emph{least} absorbed fraction. For a long pulse that has finished, weighed any fixed time after it ends, the least fraction under a fixed energy ceiling is asymptotic to $4\pi^2(r_h/d)^2$, or $16\pi^2(r_h/d)^2$ if the field itself must return to zero. Weighed at the instant the pulse stops, the constants are smaller, $\pi^2$ and about $80.76$. All four numbers follow formally from the known low-frequency absorption law. What we add is a proof that they survive self-gravity, and a bound at every duration.
 \end{abstract}
 
 \section{The question and the known answer for weak, slow waves}
 
-A black hole is a poor absorber of waves much longer than itself. For a weak wave of frequency $\omega$ in the spherical mode, the absorbed fraction is $4\omega^2r_h^2$ as $\omega\to0$. Equivalently the absorption cross section equals the horizon area \cite[eq.~(13)]{dgm}. We use $G=c=1$ throughout.
+A black hole is a poor absorber of waves much longer than itself. For a weak wave of frequency $\omega$ in the spherical mode, the absorbed fraction is $4\omega^2r_h^2$ as $\omega\to0$. This follows from \cite[eq.~(13)]{dgm}. Equivalently the absorption cross section equals the horizon area \cite[eq.~(16)]{dgm}. We use $G=c=1$ throughout.
 
 De Cesare and Oliveri \cite{dco} turned this into a formula for pulses. Let $\mathcal I(v)$ be the incident radiation field at advanced time $v$. To second order in a weak, slowly varying wave, their eqs.~(3.12) and (4.2) give the mass gained by the hole. In our notation the absorbed fraction is
 \begin{equation}\label{eq:slow}
@@ -25,13 +25,13 @@ Field also returns to zero & $4k^2\simeq80.8$ & $\mathbf{16\pi^2\simeq157.9}$\\
 \end{center}
 Entries are the limits of $(d/r_h)^2$ times the least absorbed fraction, and $k\simeq4.4934$ is the smallest positive root of $\tan k=k$. The right-hand column answers the question in the title. In the left-hand column the hole is weighed before it has finished swallowing the end of the pulse.
 
-\take{Formula \eqref{eq:slow} is a weak-field statement about slowly varying waves. It leaves two questions open. Can a strong pulse use its own gravity to be absorbed less? And can a pulse with abrupt features, or of moderate length, do better? For the \emph{smallest} fraction over all pulses, the answer to both is no.}
+\take{Formula \eqref{eq:slow} is a weak-field statement about slowly varying waves. Can a strong pulse use its own gravity to lower the \emph{least} fraction? Weighed as the window closes, no, at any length. For finished pulses, not to leading order as $d$ grows. Can abrupt features beat the long-pulse constants? Again not to leading order. At moderate lengths \eqref{eq:slow} isn't a lower bound. Theorem~\ref{th:operator} replaces it.}
 
 \subsection{What is proved, and what is not}
 
 Theorem~\ref{th:all} gives an explicit lower bound at every duration and every incident energy. Theorem~\ref{th:operator} identifies the exact infimum at each duration with a linear quantity. Theorem~\ref{th:finished} gives the constants for finished pulses and Theorem~\ref{th:cutoff} those at the cutoff.
 
-These theorems compare the best pulses. They don't say that self-gravity raises the absorbed fraction of each \emph{individual} pulse. At the instant a pulse stops, that is false: an example is given in Section~\ref{sec:num}. The infima are approached here by weak pulses. We also assume spherical symmetry, and don't prove that strong pulses stay smooth in our chart.
+These theorems compare the best pulses. They don't say that self-gravity raises the absorbed fraction of each \emph{individual} pulse. At the instant a pulse stops, numerical evidence says that is false, and Section~\ref{sec:num} gives an example. The infima are approached here by weak pulses. We also assume spherical symmetry, and don't prove that strong pulses stay smooth in our chart.
 
 \section{Set-up}
 
@@ -72,7 +72,7 @@ We call $M$ the absorbed energy and $M/I$ the absorbed fraction. In spherical sy
 \begin{theorem}\label{th:all}
 For every solution as above and every $d\in(0,\ell]$,
 \begin{equation}\label{eq:cos}
-   M(d)\ \ge\ \cos^2\!\theta\;I(d),\qquad \theta\tan\theta=\frac{d}{2r_h},\quad 0<\theta<\tfrac\pi2 .
+   M(d)\ \ge\ \cos^2\!\beta\;I(d),\qquad \beta\tan\beta=\frac{d}{2r_h},\quad 0<\beta<\tfrac\pi2 .
 \end{equation}
 In particular $M(d)\ge\bigl(1+d/(\pi r_h)\bigr)^{-2}I(d)$.
 \end{theorem}
@@ -98,7 +98,7 @@ By Lemma~\ref{lem:tube} and $D\le1$, $\int_0^d(H')^2\,dv\le2M(d)$. It remains to
  \frac{\int_0^d(H'+\frac12H)^2}{\int_0^d(H')^2}
    =1+\frac{\frac12H(d)^2+\frac14\int_0^dH^2}{\int_0^d(H')^2}
 \]
-over $H\in H^1(0,d)$ with $H(0)=0$. The numerator of the last fraction is compact relative to its denominator, so a maximum $1+\nu$ with $\nu>0$ is attained. The Euler equation and end condition are $-\nu H''=\frac14H$ and $\nu H'(d)=\frac12H(d)$. Hence $H=\sin\kappa v$ with $4\nu\kappa^2=1$ and $\kappa d\,\tan\kappa d=d/2$. The largest $\nu$ has the smallest $\kappa$, for which $\theta=\kappa d$ lies in $(0,\pi/2)$. Then $1+\nu=1+(d/2\theta)^2=1/\cos^2\theta$, which proves \eqref{eq:cos}. For the explicit version use the triangle inequality and $\|H\|_2\le(2d/\pi)\|H'\|_2$ instead.
+over $H\in H^1(0,d)$ with $H(0)=0$. The numerator of the last fraction is compact relative to its denominator, so a maximum $1+\nu$ with $\nu>0$ is attained. The Euler equation and end condition are $-\nu H''=\frac14H$ and $\nu H'(d)=\frac12H(d)$. Hence $H=\sin\kappa v$ with $4\nu\kappa^2=1$ and $\kappa d\,\tan\kappa d=d/2$. The largest $\nu$ has the smallest $\kappa$, for which $\beta=\kappa d$ lies in $(0,\pi/2)$. Then $1+\nu=1+(d/2\beta)^2=1/\cos^2\beta$, which proves \eqref{eq:cos}. For the explicit version use the triangle inequality and $\|H\|_2\le(2d/\pi)\|H'\|_2$ instead.
 \end{proof}
 
 The theorem needs no restriction on the energy. For short windows a second bound is better.
@@ -120,7 +120,11 @@ The bound \eqref{eq:cos} overtakes this one near $d=12.3\,r_h$. Within one horiz
 
 \section{The best bound is the linear one}
 
-On fixed Schwarzschild with $r_h=1$, let $\mathcal K_d$ take the horizon derivative $a=\partial_v\psi(\cdot,1)$ of a linear solution that starts from zero to the incident derivative $\mathcal I'$ on $[0,d]$. Lemma~\ref{lem:linear} below shows that this is well defined.
+On fixed Schwarzschild with $r_h=1$, let $\mathcal K_d$ take the horizon derivative $a=\partial_v\psi(\cdot,1)$ of a linear solution that starts from zero to the incident derivative $\mathcal I'$ on $[0,d]$. Lemma~\ref{lem:linear} below shows that this is well defined for smooth $a$ vanishing near zero. Its pointwise bound gives
+\[
+ |\mathcal K_da-a|\le\tfrac12\sup_{[0,d]}\Bigl|\int_0^va\Bigr|\le\tfrac12\sqrt d\,\|a\|_2 ,
+\]
+so $\mathcal K_d$ extends to a bounded operator on $L^2(0,d)$.
 
 \begin{theorem}\label{th:operator}
 Let $\rho(d)$ be the infimum of $M(d)/I(d)$ over all solutions as above with $I(d)>0$. The incident radiation may continue past $d$. Then for every $d>0$
@@ -175,7 +179,7 @@ Conversely, take a smooth nonzero horizon derivative supported inside $(0,d)$ an
 
 \subsection{Statements}
 
-Fix an energy ceiling $E>0$, which may be as large as we like, and a delay $s>0$. Consider solutions whose incident derivative $\mathcal I'$ is smooth with compact support in $(0,d)$ and $0<I(d)\le E$. After $d$ no more energy arrives.
+Fix $r_h$, an energy ceiling $E>0$, which may be as large as we like, and a delay $s>0$. Consider solutions that exist up to $v=d+s$, whose incident derivative $\mathcal I'$ is smooth with compact support in $(0,d)$ and $0<I(d)\le E$. After $d$ no more energy arrives.
 
 \begin{theorem}[Finished pulses]\label{th:finished}
 Let $\rho_s(d)$ be the infimum of $M(d+s)/I(d)$ over this class, and $\bar\rho_s(d)$ the infimum when also $\mathcal I(d)=0$. For every fixed $s>0$ and $E>0$,
@@ -193,7 +197,7 @@ With $\rho(d)$ as in Theorem~\ref{th:operator}, and $\bar\rho_0(d)$ the infimum 
 \]
 \end{theorem}
 
-Since $M$ never decreases, the lower limits in Theorem~\ref{th:finished} hold for every later reading as well. The two theorems don't conflict. A pulse that is best at the cutoff leaves a field of finite size near the hole, which falls in within a few $r_h$. Its fraction then grows from order $(r_h/d)^2$ to order $r_h/d$. In the linear problem the change sets in after a delay of order $r_h^2/d$.
+The limit $\pi^2$ also holds for pulses that stop. Cutting the input off smoothly just before $d$ changes it as little as we like in $L^2$, and by Lemma~\ref{lem:linear} the horizon derivative changes no more. Since $M$ never decreases, the lower limits in Theorem~\ref{th:finished} hold for every later reading as well. The two theorems don't conflict. A pulse that is best at the cutoff leaves a field of finite size near the hole, which falls in within a few $r_h$. Its fraction then grows from order $(r_h/d)^2$ to order $r_h/d$. In our linear calculations the change sets in after a delay of order $r_h^2/d$.
 
 \subsection{The field near the hole follows the pulse}
 
@@ -206,27 +210,27 @@ Consider a sequence of solutions on $[0,\ell]$ with $\ell\to\infty$, $I(\ell)\le
 \end{equation}
 \end{lemma}
 \begin{proof}
-The first two claims are Lemma~\ref{lem:tube}, $D\le1$ and Cauchy--Schwarz. Fix $L_*>2$. For large $\ell$, $R\le1+2m_*<L_*$.
+The first two claims are Lemma~\ref{lem:tube}, $D\le1$ and Cauchy--Schwarz. Fix $r_*>2$. For large $\ell$, $R\le1+2m_*<r_*$.
 
 \emph{The excess mass at bounded radius is small.} At fixed $u\le\ell$ extend $\theta$ and $D$ below $R(v)$ by their values at $R(v)$, and $c\tau$ by zero. With norms on $[0,u]$ let
 \[
  A(r)=\|\theta/\sqrt D\|_2,\qquad C(r)=\|c\tau/\sqrt D\|_2 .
 \]
-By \eqref{eq:trans} and Lemma~\ref{lem:tube}, $A(r)^2-C(r)^2=2\mu\bigl(u,\max(r,R(u))\bigr)\ge2M(u)=:a^2$, and $A(1)=a$. Since $\theta_r=-c\tau/r$ and $D_r\ge0$, $(A^2)'\le2AC/r\le2A\sqrt{A^2-a^2}/r$ almost everywhere. Integrating, $A(r)\le a\cosh(\log r)$, or $A=0$ if $a=0$ by the same inequality. So for $R(u)\le r\le L_*$
+By \eqref{eq:trans} and Lemma~\ref{lem:tube}, $A(r)^2-C(r)^2=2\mu\bigl(u,\max(r,R(u))\bigr)\ge2M(u)=:a^2$, and $A(1)=a$. Since $\theta_r=-c\tau/r$ and $D_r\ge0$, $(A^2)'\le2AC/r\le2A\sqrt{A^2-a^2}/r$ almost everywhere. Integrating, $A(r)\le a\cosh(\log r)$, or $A=0$ if $a=0$ by the same inequality. So for $R(u)\le r\le r_*$
 \[
-  0\le\mu(u,r)\le M(u)\cosh^2(\log r)\le C_{L_*}m_* .
+  0\le\mu(u,r)\le M(u)\cosh^2(\log r)\le C_{r_*}m_* .
 \]
 
-\emph{The field there is nearly constant.} Along a backward outgoing ray from $(v,r)$ with $R\le r\le L_*$ the radius stays between the marginal sphere and $L_*$, so $c_r\ge D/(2L_*^2)$. From $L\tau=-c_r\tau-L\phi$ and $L\mu=r^2(L\phi)^2/(2D)$,
+\emph{The field there is nearly constant.} Along a backward outgoing ray from $(v,r)$ with $R\le r\le r_*$ the radius stays between the marginal sphere and $r_*$, so $c_r\ge D/(2r_*^2)$. From $L\tau=-c_r\tau-L\phi$ and $L\mu=r^2(L\phi)^2/(2D)$,
 \[
- |\tau(v,r)|^2\le\Bigl(\int_0^vD\,e^{-L_*^{-2}\int_{v'}^vD}\,dv'\Bigr)\Bigl(\int_0^v\frac{(L\phi)^2}{D}\,dv'\Bigr)\le2L_*^2\,\mu(v,r).
+ |\tau(v,r)|^2\le\Bigl(\int_0^vD\,e^{-r_*^{-2}\int_{v'}^vD}\,dv'\Bigr)\Bigl(\int_0^v\frac{(L\phi)^2}{D}\,dv'\Bigr)\le2r_*^2\,\mu(v,r).
 \]
-On the marginal sphere $\frac{d}{dv}\phi(v,R)=(\theta+R'\tau)/R$. This differs from $w'$ by at most $2m_*|\theta|+R'|\tau|$, whose integral is at most $2m_*N+C_{L_*}m_*^{3/2}$. Integrating $\phi_r=\tau/r$ outwards adds at most $C_{L_*}\sqrt{m_*}$. As $\sqrt{m_*}=N/\sqrt{2\ell}$,
+On the marginal sphere $\frac{d}{dv}\phi(v,R)=(\theta+R'\tau)/R$. This differs from $w'$ by at most $2m_*|\theta|+R'|\tau|$, whose integral is at most $2m_*N+C_{r_*}m_*^{3/2}$. Integrating $\phi_r=\tau/r$ outwards adds at most $C_{r_*}\sqrt{m_*}$. As $\sqrt{m_*}=N/\sqrt{2\ell}$,
 \[
- \sup_{0\le v\le\ell,\ R\le r\le L_*}|\phi(v,r)-w(v)|=o(N).
+ \sup_{0\le v\le\ell,\ R\le r\le r_*}|\phi(v,r)-w(v)|=o(N).
 \]
 
-\emph{Passing to infinity.} By Theorem~\ref{th:all}'s comparison $|\phi|\le h\le N$. Also $\int_R^\infty c_r\,dr=\frac12$, and $c_r\le(\frac12+E)/r^2$ gives $\int_{L_*}^\infty c_r\,dr\le(\frac12+E)/L_*$. Insert these in \eqref{eq:infinity}. The error is at most $o(N)+2N(\frac12+E)/L_*$. Let $\ell\to\infty$, then $L_*\to\infty$.
+\emph{Passing to infinity.} By Theorem~\ref{th:all}'s comparison $|\phi|\le h\le N$. Also $\int_R^\infty c_r\,dr=\frac12$, and $c_r\le(\frac12+E)/r^2$ gives $\int_{r_*}^\infty c_r\,dr\le(\frac12+E)/r_*$. Insert these in \eqref{eq:infinity}. The error is at most $o(N)+2N(\frac12+E)/r_*$. Let $\ell\to\infty$, then $r_*\to\infty$.
 \end{proof}
 
 \subsection{Lower bounds}
@@ -276,7 +280,7 @@ This completes the proofs of Theorems~\ref{th:finished} and \ref{th:cutoff}. The
 
 \section{Numerical checks}\label{sec:num}
 
-These checks support the theorems and don't replace the proofs. The scripts are listed in \cite{notes}. The first table shows how close the explicit bound is to the exact infimum \eqref{eq:operator}, computed from a discretised $\mathcal K_d$. All entries are multiplied by $(d/r_h)^2$.
+These checks support the theorems and don't replace the proofs. The scripts are listed in \cite{notes}. A separate code written for the review of this version reproduced the strong-pulse table and the entries for finished pulses at $d=400r_h$. The first table shows how close the explicit bound is to the exact infimum \eqref{eq:operator}, computed from a discretised $\mathcal K_d$. All entries are multiplied by $(d/r_h)^2$.
 \begin{center}
 \small
 \begin{tabular}{@{}lrrrrrrr@{}}
@@ -315,7 +319,11 @@ $d/r_h$ & Bound \eqref{eq:cos} & $\rho(d)$ & $A=0.01$ & $0.1$ & $0.3$ & $0.6$\\
 \bottomrule
 \end{tabular}
 \end{center}
-In this family stronger pulses are absorbed more. That isn't a theorem for each pulse. For one signed pulse with $d=3r_h$, two independent codes find that the reflected fraction read at the instant the pulse stops \emph{rises} from $3.903\times10^{-5}$ for a weak pulse to $4.098\times10^{-5}$ at $I=0.1r_h$. Read later, a search over random pulses found no such case.
+In this family stronger pulses are absorbed more. That isn't a theorem for each pulse. Take $d=3r_h$ and
+\[
+ \mathcal I'\propto -0.01\sin\frac{\pi v}{d}-0.49\sin\frac{2\pi v}{d}+0.03\sin\frac{3\pi v}{d}+\sin\frac{4\pi v}{d}.
+\]
+The reflected fraction, read at the instant this pulse stops, \emph{rises} from $5.41\times10^{-7}$ for a weak pulse to $5.88\times10^{-7}$ at $I=0.05r_h$ and $6.33\times10^{-7}$ at $I=0.1r_h$. Two resolutions of a spectral code agree to nine digits, and two other codes find the same effect in different pulses. Read later, a search over random pulses found no such case.
 
 \section{Relation to earlier work, and what is left open}
 
@@ -324,7 +332,7 @@ Low-frequency absorption by black holes is classical, and the universal result i
 Three questions are open.
 \begin{enumerate}
 \setlength{\itemsep}{1pt}
-\item For each finished pulse, is the fraction finally absorbed at least that of the same pulse without self-gravity?
+\item For each finished pulse, is the fraction finally absorbed at least that of the same pulse without self-gravity? Even the least fraction at a given finite $d$ is open for finished pulses. We compared only the leading long-pulse limits.
 \item What are the least fractions when the incident energy is prescribed, not just bounded above?
 \item How do charge and a cosmological constant change the constants? With a cosmological constant the transmission no longer vanishes at zero frequency, so the inverse-square law should stop at the cosmological scale.
 \end{enumerate}
@@ -416,5 +424,5 @@ the stated limit.\hfill$\square$
 \bibitem{malec} E. Malec, N. \'O Murchadha and T. Chmaj, \emph{Spherical scalar waves and gravity---redshift and backscattering}, \arx{gr-qc/9712022}.
 \bibitem{guzman} F.~S. Guzm\'an and F.~D. Lora-Clavijo, \emph{Spherical non-linear absorption of cosmological scalar fields onto a black hole}, \arx{1201.3598}.
 \bibitem{luk} J. Luk, S.-J. Oh and S. Yang, \emph{Dynamical black holes with prescribed masses in spherical symmetry}, \arx{1702.05717}.
-\bibitem{notes} A. Ward, \emph{Independent AI review of Gravity 24--28}, reports and scripts in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/horizon-information/independent-review}{the research repository}. The tables use \texttt{numerics/g27\_linear\_norm.py}, \texttt{blind/B4\_check.py}, \texttt{referees/G27\_checks.py} and \texttt{editorial/senior\_monotone.py}.
+\bibitem{notes} A. Ward, \emph{Independent AI review of Gravity 24--28}, reports and scripts in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/horizon-information/independent-review}{the research repository}. The tables use \texttt{numerics/g27\_linear\_norm.py}, \texttt{blind/B4\_check.py}, \texttt{referees/G27\_checks.py} and \texttt{editorial/senior\_monotone.py}. The example pulse uses \texttt{individual\_pulse.py} beside this manuscript.
 \end{thebibliography}
