@@ -51,7 +51,7 @@ A 1987 rule says that an SU(N) multiplet's cubic index and its second index are 
 
 ## Who might use it
 
-Few people. Someone about to search elementary SL(n) multiplets for three families could skip it, but we know of nobody doing that. Chkareuli, who builds SL(2N,C) models, has already left elementary quarks and leptons for composite ones, so this agrees with his choice and doesn't change it. People working on SO(3,11) and SO(7,7) get a reason why other groups are harder. It would fit best as one part of a paper with R29, R87 and R88.
+Few people. Someone about to search elementary SL(n) multiplets for three families could skip it, but we know of nobody doing that. Chkareuli, who builds SL(2N,C) models, has already left elementary quarks and leptons for composite ones, so this agrees with their choice and doesn't change it. People working on SO(3,11) and SO(7,7) get a reason why other groups are harder. It would fit best as one part of a paper with R29, R87 and R88.
 
 **Ways out**
 

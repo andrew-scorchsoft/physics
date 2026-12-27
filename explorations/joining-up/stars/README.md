@@ -4,9 +4,9 @@
 
 ## The answer
 
-**One star could prove that pressure beats a third of energy density inside it.** Hermann Bondi had the idea first, in 1964. If density never rises outwards and is always at least three times the pressure, he showed that `GM/(Rc²)` stays below 0.319 ([paper](https://doi.org/10.1098/rspa.1964.0234)). We've read only his abstract. A more compact star must break one of those conditions.
+**One star could prove that pressure beats a third of energy density inside it.** Hermann Bondi had the idea first, in 1964. If density never rises outwards and is always at least three times the pressure, they showed that `GM/(Rc²)` stays below 0.319 ([paper](https://doi.org/10.1098/rspa.1964.0234)). We've read only their abstract. A more compact star must break one of those conditions.
 
-**We tighten his number by 2% to 3%.** If sound can't beat light either, and the star is stable, the limit is **0.312583**. Physicists call the sign of `eps - 3p` the sign of the "trace anomaly", and argue about whether it can go negative.
+**We tighten their number by 2% to 3%.** If sound can't beat light either, and the star is stable, the limit is **0.312583**. Physicists call the sign of `eps - 3p` the sign of the "trace anomaly", and argue about whether it can go negative.
 
 **One pulsar may already be close.** PSR J1614-2230's first X-ray radius puts 14% of its probability past 0.3126. That proves nothing yet: the source is faint and only one team has measured it.
 
@@ -88,7 +88,7 @@ What we got wrong is marked FALSE in [DEAD-ENDS.md](DEAD-ENDS.md). R72 has its o
 
 ## What this leaves open
 
-1. **What does Bondi's full paper say?** We find a star at 0.3228 that seems to meet his conditions, above his 0.319. Does he assume something more?
+1. **What does Bondi's full paper say?** We find a star at 0.3228 that seems to meet their conditions, above their 0.319. Do they assume something more?
 2. **Is J1614 really that small?** A second team's radius, good to 0.5 km, would test the 1/3 rung with no nuclear theory.
 3. **Why do X-ray teams get 11.35 to 14.12 km for J0437?** They disagree about its non-thermal X-rays. Fitting all the models to one data set would show how much that matters.
 4. **Does the evidence for a negative trace anomaly survive a change of prior?** Rerun Brandes and Weise's own code with a flat prior on sound squared, and report the best fit on each side.

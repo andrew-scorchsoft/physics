@@ -121,7 +121,7 @@ Corollary B uses none of the parts of wave 2 marked as unread by a fresh referee
 
 I think there would be three responses.
 
-- **"It's a known kind of condition."** Chkareuli (2511.19210, page 25) speaks of "cubic SL(2N,C)³ anomalies" and notes that his cancel because the theory is vector-like. So imposing the rule isn't eccentric.
+- **"It's a known kind of condition."** Chkareuli (2511.19210, page 25) speaks of "cubic SL(2N,C)³ anomalies" and notes that theirs cancel because the theory is vector-like. So imposing the rule isn't eccentric.
 - **"You don't need it."** Only Lorentz and the Standard Model are unbroken, and whole families are anomaly-free under those. A broken, formally anomalous group can be described at low energy with an extra Goldstone-type term. Then three copies of V in SL(32,C) aren't excluded.
 - **"Which phase is it computed in?"** Above the breaking scale these models have no background metric, so the usual calculation isn't available.
 

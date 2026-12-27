@@ -34,7 +34,7 @@ Electrons cool slowly, so they shouldn't be compared directly with a light budge
 - Does the tuned mix always glow at order G²? The numbers say yes. There's no proof.
 - Protons in the tuned case, and spin 3/2 and above.
 
-**What isn't ours.** Pearle ([2007](https://arxiv.org/abs/quant-ph/0611212), sections 6.1 to 6.3) already has fermion pairs made by two spacelike kicks, through a scalar coupling. He has no pull and no least noise. [SEARCH-FINAL.md](../SEARCH-FINAL.md) says what was searched for the main claim, on 27 December 2026. It found no earlier example of that. **It didn't search for this extension to electrons, light and massive spin 1,** so don't call it ours yet.
+**What isn't ours.** Pearle ([2007](https://arxiv.org/abs/quant-ph/0611212), sections 6.1 to 6.3) already has fermion pairs made by two spacelike kicks, through a scalar coupling. They have no pull and no least noise. [SEARCH-FINAL.md](../SEARCH-FINAL.md) says what was searched for the main claim, on 27 December 2026. It found no earlier example of that. **It didn't search for this extension to electrons, light and massive spin 1,** so don't call it ours yet.
 
 **Has it met the bar?** No. It removes a real limit from the glow argument, and doesn't change who would use it.
 

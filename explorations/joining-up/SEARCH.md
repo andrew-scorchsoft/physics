@@ -47,7 +47,7 @@ So with 15 states per family and nothing else, N is even at once. That doesn't e
 - Credit the 1987 papers, Chang and Soo, and Maraner.
 - Say "even, or none". Say that the two-group conclusion leans on R29 and R88 for the rotation groups, not on the new theorem.
 - Name the mirror-fermion way out (SO(1,21)).
-- Soften "Who might use it". Chkareuli has already left elementary SL(2N,C) matter, so the theorem confirms his choice and doesn't change it.
+- Soften "Who might use it". Chkareuli has already left elementary SL(2N,C) matter, so the theorem confirms their choice and doesn't change it.
 
 ### Scores (5 is best)
 
@@ -66,7 +66,7 @@ So with 15 states per family and nothing else, N is even at once. That doesn't e
 
 | Paper | Opened | What it has | What it lacks |
 | --- | --- | --- | --- |
-| Caponi, [Zenodo 25095780](https://zenodo.org/records/25095780), v7.9, 11 December 2026, not peer reviewed | Sections 1, 4 and 5, and most of 2 | **The closest.** "The preferred frame alone is not the cure." Open question 4: a dark vacuum "needs a gravitational response that vanishes at all timelike four-momenta", and causality forbids that, so "the glow is forced in record-sourced models" | He marks it tentative. His rate is for one smeared noise. He doesn't say that a relativistic *average* makes the glow unlimited when the *noise* has a frame |
+| Caponi, [Zenodo 25095780](https://zenodo.org/records/25095780), v7.9, 11 December 2026, not peer reviewed | Sections 1, 4 and 5, and most of 2 | **The closest.** "The preferred frame alone is not the cure." Open question 4: a dark vacuum "needs a gravitational response that vanishes at all timelike four-momenta", and causality forbids that, so "the glow is forced in record-sourced models" | They mark it tentative. Their rate is for one smeared noise. They don't say that a relativistic *average* makes the glow unlimited when the *noise* has a frame |
 | Oppenheim and Sajjad, [2605.05375](https://arxiv.org/abs/2605.05375) section IV and appendix C | Those parts | **The target.** Offers noise with a preferred frame, or noise at timelike momentum only, as repairs. Leaves "a detailed investigation to future work" | Any look at light made from the vacuum |
 | Cline, Jeon and Moore, [hep-ph/0311312](https://arxiv.org/abs/hep-ph/0311312) | In full | The method for ghosts: the sum over boosts diverges, the gamma-ray sky limits the cut-off to about 3 MeV, and pairs that take too long to form are left out | Classical gravity and noise |
 | Garriga and Vilenkin, [1202.1239](https://arxiv.org/abs/1202.1239) | Introduction, and text search | Calls the boost sum a "standard argument". **Also a way out:** a starting surface for the vacuum tames it if the force is smeared. **Missing from our notes** | Classical gravity |

@@ -1,6 +1,6 @@
 # Classical gravity: the hidden rest frame has to sit in the average pull
 
-**27 December 2026. AI work, checked by other AI agents. No specialist has checked it. It doesn't meet the project's bar.** It follows open question 4 of Mario Caponi's note of 11 December 2026 ([Zenodo 25095780](https://zenodo.org/records/25095780)). He argues, tentatively, that classical gravity forces empty space to glow. We support that, and ask what has to break relativity to keep the glow finite.
+**27 December 2026. AI work, checked by other AI agents. No specialist has checked it. It doesn't meet the project's bar.** It follows open question 4 of Mario Caponi's note of 11 December 2026 ([Zenodo 25095780](https://zenodo.org/records/25095780)). They argue, tentatively, that classical gravity forces empty space to glow. We support that, and ask what has to break relativity to keep the glow finite.
 
 ## The short answer
 

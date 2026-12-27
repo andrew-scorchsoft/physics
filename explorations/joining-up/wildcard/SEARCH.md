@@ -6,7 +6,7 @@ Done on 27 December 2026 by a searcher who had no part in the claim. This checks
 
 **We found no earlier example of positivity from unitarity being combined with the supersymmetry equation to limit the space of vacua.** But most of the parts are already published, and more of them than `PRIOR-WORK.md` says:
 
-- The gradient bound (Theorem 3) is, as mathematics, a **published 1998 theorem of Borbély**. It should be credited to him. What is left is a one-line application of it.
+- The gradient bound (Theorem 3) is, as mathematics, a **published 1998 theorem of Borbély**. It should be credited to them. What is left is a one-line application of it.
 - The value 1/sqrt(D-2) was **already derived from the Laplace equation**, in both D = 10 and D = 9, by 2506.03253. That covers far limits, with an assumed exponential form. Our D = 9 circle is the one in their figure 3.
 - In D = 9, supersymmetry gives much more than one Laplace equation. **1505.05861 fixes almost the whole function.** This paper was missing from our notes, and it makes the D = 9 proof shorter and stronger.
 - The rate 1/sqrt(72) in Theorem 2 is **exactly the minimum rate conjectured in 2306.16450** for D = 10. Our notes call that paper "less sharp". That is wrong and should be changed.
@@ -60,7 +60,7 @@ sup abs(grad f)/f <= [ (n-1)K + sqrt( ((n-1)K)^2 + 4 lambda ) ] / 2.
 
 It is sharp on hyperbolic space. With n = 2, K = 1, lambda = 3/4 this is 3/2, which is Theorem 3. The proof also uses Bochner's formula.
 
-*Others to credit.* Yau (1975) proved the bound without the sharp constant; that is what Borbély says of him, and we did not open it. Sullivan, "Related aspects of positivity in Riemannian geometry", J. Diff. Geom. 25 (1987) 327, Theorem 2.11, writes every positive solution on hyperbolic space as a unique positive mix of Poisson-kernel powers. That gives the bound in one line, since each such power has slope exactly 3/2. Fox's lecture notes on geometric analysis (Theorem 8.20) give the estimate for lambda <= 0 only, which is the wrong sign for us, and say "it is not clear who first obtained the sharp estimate". 1505.07623 has weighted versions, also with the other sign. Do **not** credit Li and Wang for our case: we could not open their 2002 paper, and what others quote from it is not for this sign.
+*Others to credit.* Yau (1975) proved the bound without the sharp constant; that is what Borbély says of them, and we did not open it. Sullivan, "Related aspects of positivity in Riemannian geometry", J. Diff. Geom. 25 (1987) 327, Theorem 2.11, writes every positive solution on hyperbolic space as a unique positive mix of Poisson-kernel powers. That gives the bound in one line, since each such power has slope exactly 3/2. Fox's lecture notes on geometric analysis (Theorem 8.20) give the estimate for lambda <= 0 only, which is the wrong sign for us, and say "it is not clear who first obtained the sharp estimate". 1505.07623 has weighted versions, also with the other sign. Do **not** credit Li and Wang for our case: we could not open their 2002 paper, and what others quote from it is not for this sign.
 
 ### van de Heisteeg, Vafa, Wiesner, Wu, 2310.07213, and 2303.13580
 

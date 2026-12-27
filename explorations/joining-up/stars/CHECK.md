@@ -102,7 +102,7 @@ Our own scan of a `p = eps/3` core inside the stiffest allowed envelope gives th
 | Sound no faster than light, stability not needed | 0.3170 | the same scan |
 | Sound no faster than light, and stable | 0.3126 | README |
 
-- **We can't match Bondi's 0.319.** We find a star at 0.3228 that seems to meet his stated conditions. Either his full text adds a condition, or his number is slightly low. Someone needs to read the paper before we say more.
+- **We can't match Bondi's 0.319.** We find a star at 0.3228 that seems to meet their stated conditions. Either their full text adds a condition, or their number is slightly low. Someone needs to read the paper before we say more.
 - **What's left to claim is small:** adding light-speed sound and stability takes 0.319 (or 0.323) down to 0.3126, a gain of 2% to 3%.
 - **0.3170 may be the more useful number**, because it needs no stability argument, so slow phase changes can't spoil it. It's the best of one family, not a proof.
 
