@@ -322,6 +322,19 @@ The two don't come together as the throat grows, at least up to size 3. NUMERICA
 
 **Why the size was off.** Our smallest size only says when the throat becomes unstable. A star's throat can be bigger, and this one is. The agent found what fixes it: far down the throat the particle can fade quickly or slowly, and the slow way has to be cancelled exactly for the solution to join up outside. Only one size does that. With no number fitted, this predicts three growth rates, and all three match to about 0.1% (the reason is ARGUED, the match NUMERICAL).
 
-**The best part: the large black hole line turns up again.** As the charge rises, the throat grows: 4.5, 5.1, 6.0, 7.3, 8.6, 11.1. Above a certain charge there's no throat at all. The agent put the switch at e² ÷ alpha = 13/6 (CONJECTURE). In our units that's *exactly* our large black hole line, q² = 2Δ(Δ − 3) + 3 = 39 at Δ = 6, and nobody had told it about that. So the line seems to matter for a particle that interacts with itself too, in round stars. The runs place the switch between e = 0.46 and 0.47, and the line is at 0.4655.
+**The best part: the large black hole line turns up again.** As the charge rises, the throat grows: 4.5, 5.1, 6.0, 7.3, 8.6, 11.1 (corrected below to 11.25). Above a certain charge there's no throat at all. The agent put the switch at e² ÷ alpha = 13/6 (CONJECTURE). In our units that's *exactly* our large black hole line, q² = 2Δ(Δ − 3) + 3 = 39 at Δ = 6, and nobody had told it about that. So the line seems to matter for a particle that interacts with itself too, in round stars. The runs place the switch between e = 0.46 and 0.47, and the line is at 0.4655.
 
-**The lower end of the range moves.** Here throats start at e = 0.42, which is 0.94 of the weak gravity charge. So "between the weak gravity charge and the line" is only right for a particle that doesn't interact with itself. The top of the range looks general. The bottom isn't.
+**The lower end of the range moves.** Here throats start at e = 0.42, which is 0.94 of the weak gravity charge. So "between the weak gravity charge and the line" is only right for a particle that doesn't interact with itself. ~~The top of the range looks general.~~ **FALSE,** see the referee below. The bottom isn't general either.
+
+### What the referee found, 27 December 2026
+
+A fresh agent wrote its own code from the paper's equations, with a different method, and tried to break all this. [Its report](star-curve-2022/referee/REPORT.md). NUMERICAL unless marked.
+
+- **The endless throat holds up.** At e = 0.45 it gets a size of 7.347753, the same as ours. So do the endless growth at e = 0.5 and 1, and the separate family at e = 0.4.
+- **One of our sizes was wrong.** At e = 0.46 it's 11.25, not 11.06. Close to the line the size settles very slowly, and our run stopped too early. Also 8.61, not 8.60.
+- **The line is confirmed for this model.** Throats were followed to size 609, right up to 13/6. At e = 0.465 there's a throat of size 36.8, and at 0.466 and 0.467 there's none. Our six sizes alone could *not* have picked out 13/6. What picks it out is the particle becoming unstable in an endlessly large throat (ARGUED).
+- **But the line isn't a general rule.** Turn up the particle's pull on itself and the throats stop *below* the line: at 2.1635 when alpha is 0.12, and 2.1348 when it's 0.15, against 13/6 = 2.1667. The change comes at about alpha = 0.107, and the paper used 0.1, so the match was partly luck. (These runs used only the star's core, on one grid.)
+- **The lower switch** is between e = 0.4186 and 0.4187.
+- **The paper's plotted particle number** really is off, by up to about 9%, and it's off with no charge too. No convention we tried explains it. We can't tell why. It doesn't change what the paper concludes about spirals.
+
+**What we can now say.** For a particle with no pull on itself, or a weak enough one, the large black hole line marks where the throats stop. With a stronger pull they stop sooner. We haven't searched for whether this condition is already in print for these stars.

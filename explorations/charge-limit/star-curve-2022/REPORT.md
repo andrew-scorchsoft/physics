@@ -1,5 +1,7 @@
 # Charged boson stars of arXiv:2209.07978: reproducing the curves, and why e = 0.45 stops
 
+> **Refereed since, 27 December 2026.** [The referee](referee/REPORT.md) confirmed the main results and corrected the throat radius at e = 0.46 to 11.249 (not 11.063) and at e = 0.455 to 8.608. It also found that the 13/6 limit only holds for a weak enough self-interaction. The text below is as first written.
+
 Blind run. I read only the paper's LaTeX and figure files. I did not read anything under `explorations/charge-limit` or the repository's history.
 All results are NUMERICAL unless labelled. Nothing here is a proof, and no fresh agent has refereed it.
 
