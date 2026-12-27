@@ -1615,7 +1615,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The two radial metrics agree in freely falling coordinates. Radial pencils have zero tidal focusing. The separate static converse in rigidity.md shows what exact de Sitter distance and drift force under null convergence.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Only direct radial signals, clock times and infinitesimal beam distances match. The stress is engineered, the lifetime is finite and the hole does not evaporate. No specialist review.
-- **Used in:** [D63](DIRECTIONS.md#d63), [D64](DIRECTIONS.md#d64)
+- **Used in:** [D63](DIRECTIONS.md#d63), [D64](DIRECTIONS.md#d64), [D72](DIRECTIONS.md#d72)
 - **Source:** [notes](explorations/horizon-information/radial.md)
 
 <a id="r172"></a>
@@ -1637,7 +1637,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The spacing and time constants are sharp in their separate classes. The first follows by comparing shell density to its mean. The second counts downward crossings of the horizon time curve.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Uses the specified spherical slicing and dust proper time. Stability concerns variations on a slice. These spheres are not independent black holes or additive entropy reservoirs.
-- **Used in:** [C23](CLAIMS.md#c23)
+- **Used in:** [C23](CLAIMS.md#c23), [D71](DIRECTIONS.md#d71)
 - **Source:** [notes](explorations/horizon-information/nesting.md)
 
 <a id="r174"></a>
@@ -1648,6 +1648,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
+- **Used in:** [D71](DIRECTIONS.md#d71)
 - **Source:** [notes](explorations/horizon-information/events.md)
 
 <a id="r175"></a>
@@ -1678,6 +1679,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Transverse pressure is strictly increasing with field magnitude. A per-law gap excludes the threshold. A smooth Maxwell completion with a self-dual action supplies the examples.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Sharpness at zero vacuum energy uses different laws. The long positive-vacuum family varies classical flux, has two horizons and uses separate minimally coupled light signals. No collapse result.
+- **Used in:** [D72](DIRECTIONS.md#d72)
 - **Source:** [notes](explorations/horizon-information/matter.md)
 
 <a id="r186"></a>
