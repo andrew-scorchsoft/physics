@@ -1,0 +1,36 @@
+# How much charge keeps a driven universe smooth?
+
+**Gravity 32 · Version 1, 27 December 2026 · Research draft for review**
+
+[Read the paper](how-much-charge-keeps-a-driven-universe-smooth.pdf) · [LaTeX](manuscript.tex) · [Notes, reports and code](../../../explorations/charge-limit/README.md)
+
+In 2017, physicists found that a charged particle can stop an unhidden singularity from forming in a box-like universe. The charge it needs looked exactly like the one asked for by the weak gravity conjecture, which says that gravity is always the weakest force. People quote that match as a clue about quantum gravity.
+
+**We find that the match is close, but not exact.** In the 2017 paper's own example, the most charge that's needed is 0.982 of the weak gravity value. For heavier particles it goes over 1, and for heavy enough ones a stricter rule takes over, which comes from large black holes.
+
+## What it doesn't show
+
+- **No singularity is shown to be exposed,** and the weak gravity conjecture isn't shown to be wrong.
+- It only covers solutions that don't change with time and have no black hole. We haven't tested whether they're stable.
+- It's all numerical. No specialist has checked it.
+
+## Check it
+
+| What | Where |
+| --- | --- |
+| Build the figures and PDF | `bash build.sh` |
+| Light particles: programs, logs and a referee's report | [light](../../../explorations/charge-limit/light/README.md) |
+| Heavy particles: two programs and a referee | [heavy](../../../explorations/charge-limit/heavy) |
+| The simpler round problem | [throats](../../../explorations/charge-limit/throats) |
+| Every prediction, with its score | [PREDICTION-THROATS.md](../../../explorations/charge-limit/PREDICTION-THROATS.md) |
+| The searches for earlier work | [the last one](../../../explorations/charge-limit/PRIOR-WORK-FINAL.md) |
+
+## What to try to break
+
+1. **Strength 10 and 0.985 of the weak gravity charge, for the lightest particle.** We say that a smooth solution exists. Three published curves say it doesn't.
+2. **The overshoot of 0.18% at Δ = 6.** The field to use is in [best-fields.json](../../../explorations/charge-limit/light/runs/heavier-climb/best-fields.json).
+3. **Stability.** If the solutions go unstable before they end, the end points matter less.
+
+## What it leaves open
+
+Are the solutions stable? What do they turn into when they run out? Why is the charge needed so close to the weak gravity value? And is there a sharp ceiling over every shape of edge field?

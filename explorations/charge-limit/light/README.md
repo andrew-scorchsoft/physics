@@ -181,6 +181,6 @@ NUMERICAL, one code. The agent wasn't shown the prediction. [Its report](REPORT.
 | 7 | plain 1/r⁸ | 1.002178 | **1.002184** ± 0.000005 |
 
 - **The overshoot is tiny, but it's real in these equations.** The two codes agree at least 300 times more closely than the size of the overshoot. The second also found both peaks again in a different coordinate system.
-- **At exactly the weak gravity charge, the Δ = 6 branch turns back,** at 0.9912 of the peak field's strength. The plain 1/r⁸ field at Δ = 6 doesn't. So whether that charge is enough depends on the shape of the edge field.
+- **At exactly the weak gravity charge, the Δ = 6 branch turns back,** at 0.9912 of the peak field's strength. The plain 1/r⁸ field at Δ = 6 gets past that point. So whether the branch turns back there depends on the shape of the edge field. But getting past isn't the end of it: with the plain field it [runs into an endless throat](../heavy/repeat/REPORT.md) later, near strength 14. So for Δ = 6 the weak gravity charge isn't enough for either field.
 - **What wasn't blind:** the second agent already knew from its own earlier work that the Δ = 7 branch turns back. The height was blind.
 - **The peaks at Δ = 4 and 5 still rest on one code.**
