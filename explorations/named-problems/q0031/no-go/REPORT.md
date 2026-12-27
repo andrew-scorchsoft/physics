@@ -19,8 +19,8 @@
 | C | Defining φ directly as (kernel) × (source), with any bounded order-only kernel, never grows exponentially | PROVED | One line, `PROOF.md` |
 | D | Johnston's massive propagators grow, in 2D and 4D | PROVED (case of A) | `mass2d.py`, `predict.py` |
 | E | At small mass the 4D rms rate is 0.127 m²ℓ | CONJECTURE (leading-order argument) | Runs agree at larger mass |
-| F | exp(L) in 2D does not grow, and it has an explicit inverse exp(−L). So "every order-only field equation is unstable" is **false** | NUMERICAL | `expL.py` |
-| G | ~~Adding a mass to exp(L) brings growth back~~ **Not established.** In our 2D runs the rms turns up slightly at m = 0.5 and 0.7, but falls steadily at m = 1 (0.176 to 0.040 between τ = 6 and 60) | CAN'T TELL | `mass2d.py` |
+| F | exp(L) in 2D does not grow exponentially, and it has an explicit inverse exp(−L). So "every order-only field equation is unstable" is **false** | PROVED later, unrefereed | [`../escape`](../escape/REPORT.md), Theorem 2; `expL.py` |
+| G | Adding a mass to exp(L) brings growth back, at every mass except at most one. Settled later: our run at m = 1 fell because it sits next to the one exception (m = 1.0597). Longer runs show it turning up again | PROVED later, unrefereed | [`../escape`](../escape/REPORT.md), Theorem 3 and `long.py` |
 | H | At weak noise in 4D, the typical element grows like the rms, not just rare spikes. This isn't general: in the referee's 2D runs the typical element grows more slowly | NUMERICAL | Kurtosis near 3 in 4D, 13 to 300 in 2D |
 | I | One single sprinkling contains exponentially large values with probability 1. **True but no evidence of growth:** there are infinitely many elements at each proper time, so even exp(L) does this | PROVED, a remark only | `PROOF.md`, extensions |
 
@@ -55,7 +55,7 @@ Direct simulation, adding a point to 150,000 sprinklings, gives totals 1.898 ± 
 | Weights that use more than the interval between y and x | Not covered | Open |
 | Symmetric or "square-root" forms | Not tested | BᵀB is not retarded, so it is a different problem |
 
-So "don't invert B" is not the right lesson. "Don't sum repeated local insertions" fits Theorem A, but the m = 1 run with exp(L) hints that some repeated rules escape too. **That hint is worth following: it would be a massive field whose noise dies away.**
+So "don't invert B" is not the right lesson. The better one is "don't add a uniform mass or force by repeated insertion". We followed up the m = 1 run, and it was a finite-time effect: see [the escape report](../escape/REPORT.md).
 
 **exp(L), started from one element.** 6 sprinklings of 8,000 elements.
 

@@ -1,8 +1,9 @@
 """Runs long.cpp over masses and sprinklings, prints rms of G against tau, and the late rate of ln rms."""
+Build: g++ -O3 -march=native long.cpp -o SCRATCH/long ; run: python3 long.py SCRATCH
 import subprocess,sys,os,numpy as np
 S=sys.argv[1]; NS=4; bins=[6,24,60,120,240,500,1000,1700,2500]
 print("rms of G (nearest pole pair alone in brackets) at tau =",bins)
-for m,N in (("0",1e6),("0.5",4e6),("0.7",4e6),("0.9",4e6),("1.0",4e6),("star",4e6),("1.1",4e6),("1.2",1e6),("1.5",2e4)):
+for m,N in (("0",1e6),("0.5",4e6),("0.7",4e6),("0.9",4e6),("1.0",4e6),("star",4e6),("1.1",4e6),("1.2",1e5),("1.5",2e4),("0.4",4e6),("0.3",4e6),("0.2",4e6),("p0.1",1e7),("p1.0597",4e6)):
     subprocess.run(["python3","coef.py",m,f"{S}/c{m}"],check=True); R=[]
     for seed in range(1,NS+1):
         o=subprocess.run([f"{S}/long",str(N),str(seed),f"{S}/c{m}"],capture_output=True,text=True); R.append(np.array([l.split() for l in o.stdout.splitlines()],float))

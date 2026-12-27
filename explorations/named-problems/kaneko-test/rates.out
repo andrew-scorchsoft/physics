@@ -1,0 +1,27 @@
+== BD zeros off 0 of g (winding on cut): -3.0
+  zero (-25.384041310112803+3.795224816943991j) rest-frame rate 0.3755983314406443
+  int d3x G, formula vs stepping: [(1, -3.1841, -3.1841), (3, -2.035, -2.0355), (6, -17.5547, -17.5549), (11, -73.1047, -73.1035)]
+  eps 0.3    volume-only exact root 0.6057   sqrt law n/a (mean grows at 0.376)
+  eps 0.1    volume-only exact root 0.4375   sqrt law n/a (mean grows at 0.376)
+  eps 0.05   volume-only exact root nan   sqrt law n/a (mean grows at 0.376)
+  eps 0.03   volume-only exact root nan   sqrt law n/a (mean grows at 0.376)
+  eps 0.01   volume-only exact root nan   sqrt law n/a (mean grows at 0.376)
+  eps 0.003  volume-only exact root nan   sqrt law n/a (mean grows at 0.376)
+== K5 zeros off 0 of g (winding on cut): -1.0
+  int d3x G, formula vs stepping: [(1, -3.0357, -3.0362), (3, -4.202, -4.2035), (6, -9.526, -9.5288), (11, -16.6794, -16.6844)]
+  int tau (aG)^2 = 0.50473, asymptotic rate = 1.2592 sqrt(eps)
+  eps 0.3    volume-only exact root 0.5203   sqrt law 0.6897
+  eps 0.1    volume-only exact root 0.3342   sqrt law 0.3982
+  eps 0.05   volume-only exact root 0.2485   sqrt law 0.2816
+  eps 0.03   volume-only exact root 0.1983   sqrt law 0.2181
+  eps 0.01   volume-only exact root 0.1197   sqrt law 0.1259
+  eps 0.003  volume-only exact root 0.0674   sqrt law 0.0690
+== K7 zeros off 0 of g (winding on cut): -1.0
+  int d3x G, formula vs stepping: [(1, -2.179, -2.1783), (3, -3.8832, -3.8807), (6, -6.655, -6.6505), (11, -12.9001, -12.8918)]
+  int tau (aG)^2 = 0.34429, asymptotic rate = 1.0400 sqrt(eps)
+  eps 0.3    volume-only exact root 0.4520   sqrt law 0.5696
+  eps 0.1    volume-only exact root 0.2867   sqrt law 0.3289
+  eps 0.05   volume-only exact root 0.2115   sqrt law 0.2326
+  eps 0.03   volume-only exact root 0.1679   sqrt law 0.1801
+  eps 0.01   volume-only exact root 0.1004   sqrt law 0.1040
+  eps 0.003  volume-only exact root 0.0561   sqrt law 0.0570
