@@ -50,7 +50,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **When we add something, make sure it's found and shared**
 - Sort every result that stands into `registry/finds.toml`: a find if we found no earlier example, or a skip with a reason. Small finds count. This builds `NEW.md`, and `tools/check.py` fails until it's done.
-- Say who could use it. If we've answered someone's question or found a mistake in their paper, fill in `tell` and draft a short message for Andrew. Never contact anyone yourself.
+- Say who could use it. If it could really help an author, or the people using their paper or data, fill in `tell` and suggest an email to Andrew. Never contact anyone yourself.
 - Ask whether it's worth a paper, on its own or with other finds. If it is, mark it "worth writing" and tell Andrew. Before writing, it needs a full search and a referee.
 
 **When a result holds up, or fails**
@@ -59,7 +59,8 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Check `RESULTS.md` and `PREDICTIONS.md` for results that say more together than apart.
 - If nothing could be observed, say so. Most maths results predict nothing, and an invented link is worse than none.
 
-**If Andrew mentions a reply or an email**
+**If you want to suggest an email, or Andrew mentions one**
+- Physicists are busy people who deserve our respect, and they probably get plenty of AI-written messages already. Only suggest an email if we're very sure and it matters, or if the value to physics clearly outweighs bothering them. The tests and checks are in `OUTBOX.md`, under "Before we email anyone".
 - Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
 
 **Before you finish**

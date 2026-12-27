@@ -62,7 +62,7 @@ def pages():
         weak = [RES[r]["weak"] for r in f["results"] if RES[r].get("weak")]
         if len(weak) == 1: o.append(f"- **Weak point:** {weak[0]}")
         o.append(f'- **Paper:** {f["paper_note"]}')
-        if f.get("tell"): o.append(f'- **Who we should tell:** {f["tell"]}')
+        if f.get("tell"): o.append(f'- **Who might want to know:** {f["tell"]}')
         if f["results"]: o.append(f'- **The full record:** {res(f["results"])}')
         if f.get("anomalies"): o.append("- **The full record:** " + ", ".join(f"[{a}](ANOMALIES.md#{a.lower()})" for a in f["anomalies"]))
         if f.get("claims"): o.append("- **The full record:** " + ", ".join(f"[{c}](CLAIMS.md#{c.lower()})" for c in f["claims"]))
