@@ -1,0 +1,43 @@
+\newpage
+\section{An exact value at each smooth step}\label{value}
+Choose a desired value $d^*\in(67/92,1)$ for the present label. Choose $16\le\Lambda_-<\Lambda_+$ with $d(\Lambda_-)<d^*<d(\Lambda_+)$, possible by~\eqref{law}. Keep this interval fixed while reducing $k$. All preceding estimates are uniform on it. The contraction for $G$ depends continuously on $\Lambda$ in the uniform norm, by the same integrable majorants as in Section~\ref{contraction} and a common contraction constant. The fixed profiles depend continuously with derivatives on each compact interval away from zero by the integral equations.
+
+\subsection{Two simultaneous scalar equations}
+Use the compact rectangle of $\Lambda$ and $\tau$ from Sections~\ref{mass} and~\ref{response}. The continuous function $F(h)-1$ is positive on the low-$\tau$ edge and negative on the high-$\tau$ edge. On its closed zero set the smooth background and local response $D_Q$ are continuous. For this statement $k$ is fixed. The joins have positive slopes, the root is positive away from the unchanged boundary and the static kernel is absent, so the regular shooting charts apply. By uniformity in~\eqref{law}, $D_Q-d^*$ is negative on the part of this zero set on the low-$\Lambda$ edge, positive on the high edge.
+
+Suppose there is no simultaneous solution. Unite the low-$\Lambda$ edge with the part of the zero set having $D_Q<d^*$, and the high edge with the part having $D_Q>d^*$. These are disjoint compact sets. Let $g_*$ be distance to the former minus distance to the latter. Add $F(h)-1$ to $\tau$, subtract $g_*$ from $\Lambda$ and clip each coordinate to its interval. This continuous self-map of a rectangle has a fixed point by Brouwer's theorem. The strict signs exclude the edges. An interior fixed point requires $g_*=0$ on the zero set, a contradiction.
+
+\take{The argument uses the charge response only on actual mass matches. It requires neither a unique mass root nor a nonzero derivative with respect to the tuning parameter. The next step must keep the response exact when the action becomes analytic.}
+
+\subsection{Local thermodynamics}
+With $H_A=h^{-2}$ and $E=A_G\varepsilon$, G15's fixed-law first law and scaling give $E_Q=\mu$, $H_A E_{H_A}=1$ at our data and
+\[
+ H_A E_{H_AQ}=1/2-D_Q,\quad H_A^2 E_{H_AH_A}=D_Q,\quad
+ H_A^2\det\nabla^2 E=D_Q-1/4 .
+\]
+Thus the Hessian is positive definite. Taking the Schur complement gives $(\partial_\mu Q)_T=4D_Q/(4D_Q-1)$, and $C_Q/s=1/D_Q$ by differentiating temperature at fixed charge.
+
+\newpage
+\section{A fifth independent direction}\label{fifth}
+The four G15 matching equations equate $(\phi,p,q,f)$ from the boundary and horizon at a regular slice. We append one equation for $D_Q$. We need an independent change of the law that preserves the original match.
+
+Choose a compact subinterval of $0<x<1$ with a slice strictly to its left, both on the target and beyond the protected field range. Change $C$ to $C+\epsilon P_c$ with $P_c$ smooth, supported in the interval, and
+\[
+ \int R P_c\,\D\log x=0 .
+\]
+Keep $\phi,q$ fixed. Reintegrating $\dot f=-RC$ changes $f$ only in the interval. Thus $h$, both endpoint data and the full matching conditions remain fixed. For small $\epsilon$ invert to $K,U$ and continue the positive root through the changed part and beyond $h$. The law below the support is unchanged. Cut off changes in $a_f,\mathcal K$ strictly beyond the horizon field. At this fixed step the relevant root is strictly positive on a compact interval, so the operation is smooth.
+
+\subsection{Detecting the change}
+Use $\Delta=\partial_\epsilon|_0$. Differentiating~\eqref{responseid} with $u,P(h)$ fixed gives
+\[
+ \Delta D_Q=\Delta\mathcal E[Z_s]
+ =\int \big[4u\,\Delta n\,\dot Z_s^2
+        -2\,\dot{\big((1+u)P_c-\dot P_c\big)}\,Z_s^2\big]\,\D\log x .
+\]
+Only the form coefficients vary on the right. Indeed differentiating $\mathcal T Z_s=u_b$ changes the inverse pairing by minus this form variation. Write $\mathscr D=x\partial_x$. Along a subsequence $\Lambda\to\Lambda_0$ and $P_c\to P_0$ in $C^2$, multiply by $k^2$ and use Section~\ref{response}. On the support $\Delta n$ is bounded, and $kZ_s$ has bounded first derivative in $L^2$, so the kinetic part tends to zero. Two integrations by parts in the limit yield
+\[
+ k^2\Delta D_Q\longrightarrow
+ 2\left(\frac5{3M_{\Lambda_0}}\right)^2
+ \int P_0(\mathscr D+\mathscr D^2)G_0^{-2}\,\D\log x .
+\]
+The weight is $-96x^3/5+32x^4+O(x^5)$, not proportional to $R_0=12x^3/5$. Take two disjoint nonnegative smooth bumps near points with different ratios of these weights. Subtract a multiple of the second to cancel the $R$ integral exactly. The multiple converges to the corresponding $R_0$ ratio, and the limiting integral is nonzero for sufficiently narrow fixed supports. Compactness of the $\Lambda$ interval now gives a nonzero fifth derivative direction for every sufficiently small step.

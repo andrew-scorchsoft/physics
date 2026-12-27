@@ -31,29 +31,38 @@ The bracket cannot stay nonnegative from a shrinking pivot $s$ to one with $a(1)
 
 \newpage
 \section{A scalar margin without logarithmic loss}\label{margin}
-Take $x_+=k^3$, $x_-=e^{-100}x_+$. Let $\zeta=1$ up to $1/8$, decrease linearly in $\log x$ to zero at $1/4$, and stay zero. On $[x_-,1]$ set
+Take $x_+=k^3$, $x_-=e^{-100}x_+$. On $[x_-,1]$ set
 \[
- a=ka_0+3k^2\zeta .
+ a=ka_0+8k^2G^3 I,\qquad B_c=C-(3+u)I+(2+S)A/8 .
 \]
-All inequalities at corners apply to both one-sided derivatives. Here $J,\cos L_x$ tend uniformly to one, since $\sqrt k|\log x_-|\to0$. In particular $A\ge0.99x$, $\cos L_x\ge0.99$ and $|E_m|=kAGS\le1.4kA$.
-
-\subsection{Bounds for the trial coefficient}
-On this range $0\le a_0\le5$, $a\le6k$ for small $k$. Near zero the formula in Section~\ref{scalar} gives $a_0=4-4k/3+O(x)$ uniformly here. On compact intervals away from zero use $C^1$ convergence of $G$ and
+Adding $k^2G^2 p_a$ to $ka_0$ changes $B_a/(k^2G^2)$ by $\dot p_a-k p_a^2/(4n)$. With $p_a=8IG$ the derivative cancels the total derivative in~\eqref{square}. We obtain the exact identities
+\begin{align}
+ 4uC-a&=4kG B_c,\nonumber\\
+ B_a&=k^2G^2\left\{\tfrac12[S(2+S)+\Lambda\cos L_x]A
+                  -16k I^2G^2/n\right\}.\label{reserve}
+\end{align}
+Here $a=O(k)$ with a linear zero at one, since $I$ and $n$ vanish linearly and $\dot G(1)\to5/6$. Throughout this range $J,\cos L_x$ tend uniformly to one by $\sqrt k|\log x_-|\to0$. Also $S\to2/3$, $C\to2-x$, $I\to(1-x)/3$, $B_c\to1+x/3$ uniformly. Since $I^2/(nA)=I(G-1)/A=O(1)$ by $G-1=O(x^{3-4k})$ near zero,
 \[
- \dot G_0=\frac{20x^3(x^2+2x+3)}{(5+5x+5x^2-3x^3)^2}>0 .
+ \frac{B_a}{k^2G^2 A}=\Lambda/2+8/9+o(1)\ge80/9+o(1).
 \]
-The limit of $a_0$ is at most four by G20~\cite[Section 8]{g20} or direct differentiation. The zero at one is simple. Also $G-1\le(9/8)x$ by $I\le3(1-x)/8$, $m\ge(1-x^3)/3$ and $r(x)\le x^{3-4k}$, here using the radial factor of~\eqref{fixed}.
+At small $x$ in this range $a=4k+4k^2/3+O(kx)$ by the estimate for $a_0$ in Section~\ref{trial}.
 
-\subsection{Paying for the taper}
-Equation~\eqref{square} has one possibly negative contribution besides the cosine. In units of $k^2$ its magnitude is bounded by $2G a_0(G-1)\le20 A$. Where $\zeta$ is nonzero, $1/n\le6x^3$ by the bounds for $m$ and $r(x)$ and $x_-^{-4k}\to1$. The increase of the square cost is at most $8k^2/n\le4k^2 A$. The taper derivative costs at most $3k^2/\log2\le36k^2 A$ on its support. Thus
-\begin{equation}\label{reserve}
- B_a\ge (0.49\Lambda-60)k^2 A .
-\end{equation}
-On $x\ge1/8$ the remaining three costs of~\eqref{bulk} sum to at most $(32+9)k^2+4k^2 A\le336k^2 A$. This leaves a strict margin for $\Lambda\ge1024$. At smaller $x$ we use a different completion.
-
+\subsection{A sharper completion for $3/7\le x\le1$}
+In $\mathcal Q_o+\dot{(aY^2)}$ complete the $X$ and $B$ squares with $\dot Y=X-B+ruY$. The mixed $BY$ coefficient is $2(4uC-a)$. The remaining scalar coefficient is exactly
+\[
+ B_a+4urD-4u^2Cr+2aru-\frac{(4uC-a)^2}{4D}
+ =B_a-\frac{(4uC-a)^2}{4C}+\frac{ra^2}{4C}+4urD .
+\]
+Spend $AZ_m^2/2$ on $2E_mYZ_m$, where $E_m=-kAGS$. The total loss in units $k^2G^2 A$ is at most
+\[
+ \frac{4B_c^2}{CA}+2S^2
+ =\frac{4(1+x/3)^2}{x(2-x)}+\frac89+o(1)
+ \le\frac{256}{33}+\frac89+o(1)<8.7 .
+\]
+The rational term has its minimum at $3/4$, so it suffices to check the endpoints. The reserve exceeds $8.8$ in these units.
 \newpage
 \section{Retaining the gravitational primitive}\label{mixed}
-Consider $x_-\le x\le1/4$. Use $\dot r=r(1-r)(A/C-1-u)$ for the momentum ratio. Put
+Consider $x_-\le x\le1/2$. Use $\dot r=r(1-r)(A/C-1-u)$ for the momentum ratio. Put
 \[
  W_r=\frac{4r}{(1-r)(2-r)^2},\qquad b_r=\frac{2}{(2-r)^2}.
 \]
@@ -67,22 +76,24 @@ Add $\dot{(aY^2+F_g)}$ to $\mathcal Q_o$ and minimise in $X,U_m$. The costs are 
 This follows by substituting $\dot G_m=U_m+B-ruY$ and $\dot Y=X-B+ruY$. In particular the first mixed coefficient has a factor $r$ at small momentum.
 
 \subsection{Uniform allocation of the three squares}
-Here $A/C<1/5$ and $C\le2$. The $U_m$ cost uses at most $CW_r/8$, since $C\beta^2/(nW_r)=Cr(1-r)/(4n)$. The $G_m Z_m$ term costs at most $CW_r G_m^2/2$ plus
+Here $n>1$ since $n\ge (x^{-3+4k}-1)/(3-4k)$, and $A/C\le1/3+o(1)$. The $U_m$ cost uses at most $CW_r/8$ since $C\beta^2/(nW_r)=Cr(1-r)/(4n)$. The $G_m Z_m$ term costs at most $CW_r G_m^2/2$ plus
 \[
- \frac{A^2r(1-r)(3-r)^2}{2C} Z_m^2\le A Z_m^2/4 .
+ \frac{A^2r(1-r)(3-r)^2}{2C} Z_m^2
+ \le\frac98(A/C) A Z_m^2<0.38 A Z_m^2
 \]
-Use $CW_r G_m^2/4$ on the $G_mY$ term. The remaining cost is $O(k^2r)Y^2$ since $W_r\ge r$. Together with $4u^2CrY^2$ this fits strictly inside $4urDY^2$ for small $k$, independently of $r$. The $YZ_m$ coefficient has modulus at most $17kA$ by $D\ge C\ge1$. Spend $AZ_m^2/2+145k^2 A Y^2$ on it. In view of~\eqref{reserve} this leaves at least
-\[
- AZ_m^2/4+50k^2 A Y^2 .
-\]
-The factor $A$ in the last cost is essential. A constant loss of order $k^2$ would reproduce the obstruction in Section~\ref{wave}.
+for $Z_m\ne0$. Spend $CW_r G_m^2/4$ on $G_mY$. The remaining cost is $O(k^2r)Y^2$ since $W_r\ge r$. Together with the other terms of order $k^2r$ this fits strictly inside $4urDY^2$ for small $k$, independently of $r$.
 
+The $YZ_m$ coefficient in units $kGA$ has modulus at most $2S+4|B_c|/C\le40/9+o(1)<4.5$. Spend $0.6AZ_m^2$ and at most $(4.5^2/2.4)k^2G^2 A Y^2$ on this term. Since $4.5^2/2.4<8.8$, this leaves at least
+\[
+ 0.02AZ_m^2+0.1k^2G^2 A Y^2 .
+\]
+The factor $A$ in the cost is essential. A constant loss of order $k^2$ would reproduce the obstruction in Section~\ref{wave}.
 \newpage
 \section{From the boundary to the horizon}\label{switch}
-Combine the preceding two completions with weights $\zeta$ on the gravitational one and $1-\zeta$ on~\eqref{bulk}. The extra term $\dot\zeta F_g$ is nonnegative. Therefore on $[x_-,1]$,
+Let $\zeta=1$ through $3/7$, decrease linearly in $\log x$ to zero at $1/2$, then stay zero. Combine the gravitational completion with weight $\zeta$ and the sharper completion of Section~\ref{margin} with weight $1-\zeta$. The extra term $\dot\zeta F_g$ is nonnegative. Therefore on $[x_-,1]$,
 \[
  \mathcal Q_m=\mathcal Q_o+\dot{(aY^2+\zeta F_g)}
- \ge AZ_m^2/4+50k^2 A Y^2 .
+ \ge 0.02AZ_m^2+0.1k^2G^2 A Y^2 .
 \]
 The homogeneous density on $[t,1]$ after adding $\dot{(aY^2)}$ is bounded below by $B_aY^2$ by scalar completion alone.
 
@@ -93,7 +104,7 @@ On $0<x\le x_+$, $A<C$ and
 \]
 Indeed before $b_0$, $A\asymp b$, $u\asymp(\alpha b)^2$, $1/n=O(b^3)$ with fixed-step constants. On the two joins use $A\asymp b$, $k\le u\le1$ and the same bound for $1/n$. On the target to $x_+$ the three ratios are $O(kx^2),O(x^4/k),O(x^3)$ since $k|\log x_2|$ is bounded. G16, Section 4 gives $\mathcal Q_i\ge AZ_m^2/12$.
 
-In the overlap $[x_-,x_+]$, $a-2Cu-3A=(5/3+o(1))k^2>0$. Consequently $F_1-aY^2-F_g\le AZ_m^2$. Let $\rho$ be one up to $x_-$, decrease linearly in $\log x$ to zero at $x_+$ and stay zero. The combined density
+In the overlap $[x_-,x_+]$, $a-2Cu-3A=(4/3+o(1))k^2>0$. Consequently $F_1-aY^2-F_g\le AZ_m^2$. Let $\rho$ be one up to $x_-$, decrease linearly in $\log x$ to zero at $x_+$ and stay zero. The combined density
 \[
  \rho\mathcal Q_i+(1-\rho)\mathcal Q_m+
  \dot\rho(F_1-aY^2-\zeta F_g)
