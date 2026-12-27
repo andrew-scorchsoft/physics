@@ -98,7 +98,7 @@ By Lemma~\ref{lem:tube} and $D\le1$, $\int_0^d(H')^2\,dv\le2M(d)$. It remains to
  \frac{\int_0^d(H'+\frac12H)^2}{\int_0^d(H')^2}
    =1+\frac{\frac12H(d)^2+\frac14\int_0^dH^2}{\int_0^d(H')^2}
 \]
-over $H\in H^1(0,d)$ with $H(0)=0$. The numerator of the last fraction is compact relative to its denominator, so a maximum $1+\nu$ with $\nu>0$ is attained. The Euler equation and end condition are $-\nu H''=\frac14H$ and $\nu H'(d)=\frac12H(d)$. Hence $H=\sin\kappa v$ with $4\nu\kappa^2=1$ and $\kappa d\,\tan\kappa d=d/2$. The largest $\nu$ has the smallest $\kappa$, for which $\beta=\kappa d$ lies in $(0,\pi/2)$. Then $1+\nu=1+(d/2\beta)^2=1/\cos^2\beta$, which proves \eqref{eq:cos}. For the explicit version use the triangle inequality and $\|H\|_2\le(2d/\pi)\|H'\|_2$ instead.
+over $H\in H^1(0,d)$ with $H(0)=0$. The numerator of the last fraction is compact relative to its denominator, so a maximum $1+\nu$ with $\nu>0$ is attained. The Euler equation and end condition are $-\nu H''=\frac14H$ and $\nu H'(d)=\frac12H(d)$. Hence $H=\sin\kappa v$ with $4\nu\kappa^2=1$ and $\kappa d\,\tan\kappa d=d/2$. The largest $\nu$ has the smallest $\kappa$, for which $\beta=\kappa d$ lies in $(0,\pi/2)$. Then $1+\nu=1+(d/2\beta)^2=1/\cos^2\beta$, which proves \eqref{eq:cos}. This maximum is the known norm of the identity plus a multiple of the Volterra operator \cite[Theorem~2.1]{volterra}. For the explicit version use the triangle inequality and $\|H\|_2\le(2d/\pi)\|H'\|_2$ instead.
 \end{proof}
 
 The theorem needs no restriction on the energy. For short windows a second bound is better.
@@ -327,7 +327,7 @@ The reflected fraction, read at the instant this pulse stops, \emph{rises} from 
 
 \section{Relation to earlier work, and what is left open}
 
-Low-frequency absorption by black holes is classical, and the universal result is in \cite{dgm}. Formula \eqref{eq:slow} is due to De Cesare and Oliveri \cite{dco}, for slowly varying waves at second order. Boonserm and Visser bound transmission at fixed frequency on a fixed background \cite{visser}. Malec, \'O Murchadha and Chmaj bound the backscattering of initially outgoing waves, including self-gravity \cite{malec}. Those are upper bounds on what the hole receives, so they don't imply ours. Guzm\'an and Lora-Clavijo evolve ingoing pulses with self-gravity and find partial absorption for broad packets \cite{guzman}. Luk, Oh and Yang construct solutions with prescribed initial and final Bondi masses \cite{luk}, for data with a regular centre and no hole present at the start. We found no earlier example of a lower bound on the absorbed fraction that holds at every amplitude, or of its comparison with the linear problem. The comparison method and the mass identities are standard.
+Low-frequency absorption by black holes is classical, and the universal result is in \cite{dgm}. Formula \eqref{eq:slow} is due to De Cesare and Oliveri \cite{dco}, for slowly varying waves at second order. Marsa and Choptuik sent self-gravitating scalar pulses at a black hole numerically and found that wider pulses are absorbed less \cite{marsa}. Boonserm and Visser bound transmission at fixed frequency on a fixed background \cite{visser}. Malec, \'O Murchadha and Chmaj bound the backscattering of initially outgoing waves, including self-gravity \cite{malec}. Those are upper bounds on what the hole receives, so they don't imply ours. Guzm\'an and Lora-Clavijo evolve ingoing pulses with self-gravity and find partial absorption for broad packets \cite{guzman}. Luk, Oh and Yang construct solutions with prescribed initial and final Bondi masses \cite{luk}, for data with a regular centre and no hole present at the start. In Christodoulou's line of work, enough mass in a thin shell must form a trapped surface \cite[Theorem~1.1]{anlim}. That is a threshold for strong, short pulses. We searched arXiv, INSPIRE and the web on 27 December 2026 and found no earlier example of a lower bound on the absorbed fraction that holds at every amplitude, or of its comparison with the linear problem. The comparison method and the mass identities are standard.
 
 Three questions are open.
 \begin{enumerate}
@@ -415,7 +415,7 @@ for $M'$ now gives
 the stated limit.\hfill$\square$
 
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \raggedright
 \bibitem{dgm} S.~R. Das, G. Gibbons and S.~D. Mathur, \emph{Universality of Low Energy Absorption Cross Sections for Black Holes}, \arx{hep-th/9609052}.
 \bibitem{dco} M. de Cesare and R. Oliveri, \emph{Backreaction of scalar waves on black holes at low frequencies}, \arx{2305.04970}.
@@ -424,5 +424,8 @@ the stated limit.\hfill$\square$
 \bibitem{malec} E. Malec, N. \'O Murchadha and T. Chmaj, \emph{Spherical scalar waves and gravity---redshift and backscattering}, \arx{gr-qc/9712022}.
 \bibitem{guzman} F.~S. Guzm\'an and F.~D. Lora-Clavijo, \emph{Spherical non-linear absorption of cosmological scalar fields onto a black hole}, \arx{1201.3598}.
 \bibitem{luk} J. Luk, S.-J. Oh and S. Yang, \emph{Dynamical black holes with prescribed masses in spherical symmetry}, \arx{1702.05717}.
+\bibitem{volterra} T. Ransford and N. Walsh, \emph{Norms of polynomials of the Volterra operator}, \arx{2206.09947}.
+\bibitem{marsa} R.~L. Marsa and M.~W. Choptuik, \emph{Black Hole--Scalar Field Interactions in Spherical Symmetry}, \arx{gr-qc/9607034}.
+\bibitem{anlim} X. An and Z.~F. Lim, \emph{Trapped surface formation for spherically symmetric Einstein--Maxwell-charged scalar field system with double null foliation}, \arx{2005.04090}.
 \bibitem{notes} A. Ward, \emph{Independent AI review of Gravity 24--28}, reports and scripts in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/horizon-information/independent-review}{the research repository}. The tables use \texttt{numerics/g27\_linear\_norm.py}, \texttt{blind/B4\_check.py}, \texttt{referees/G27\_checks.py} and \texttt{editorial/senior\_monotone.py}. The example pulse uses \texttt{individual\_pulse.py} beside this manuscript.
 \end{thebibliography}

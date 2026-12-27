@@ -1489,7 +1489,7 @@ The strongest case comes first. None of these is ready yet.
 ✅ Proved · 🔍 Light search · In [G24](PAPERS.md#g24)
 
 - **Who could use it:** Researchers inferring spacetime from clocks can check whether adding local optics and a radial wave potential makes the sign of the sphere expansion identifiable.
-- **Closest earlier work:** The radii are the known dilaton solutions of two-dimensional de Sitter gravity (Maldacena, Turiaci and Yang 1904.01911). Aldrovandi et al. and the Killing field identity of He et al. imply the exact compatibility restriction. De Sitter cores and angular deficits are established.
+- **Closest earlier work:** The radii are the known dilaton solutions of two-dimensional de Sitter gravity (Maldacena, Turiaci and Yang 1904.01911), and the stress is that of Grumiller 1011.3625. Aldrovandi et al. and the Killing field identity of He et al. imply the exact compatibility restriction. De Sitter cores and angular deficits are established.
 - **What we add:** We found no earlier example in the sources checked of the statement that such a laboratory fits exactly when it lies inside one de Sitter observer's event horizon, together with an exterior completion.
 - **What we searched:** 27 December 2026. See PRIOR.md and equivalence.md on conformal frames, warps, de Sitter regions, optical degeneracy and wave propagation.
 - **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width is the diameter of one de Sitter observer's event horizon and the radii are known two-dimensional dilaton solutions. Without a cosmological constant the matter must break the strong energy condition. The width bound puts no universal ceiling on the expansion rate.
@@ -1774,7 +1774,7 @@ The strongest case comes first. None of these is ready yet.
 ✅ Proved · 🔎 Full search · In [G27](PAPERS.md#g27)
 
 - **Who could use it:** Researchers comparing dynamical accretion with weak-field scattering get a guaranteed floor on absorption at any duration and strength, and sharp values for long pulses.
-- **Closest earlier work:** De Cesare and Oliveri 2305.04970, eqs. (3.12) and (4.2), give the mass gain of slowly varying pulses at second order, which yields all the constants formally. Das, Gibbons and Mathur give the universal low-frequency absorption. Guzmán and Lora-Clavijo simulate self-gravitating pulses.
+- **Closest earlier work:** De Cesare and Oliveri 2305.04970, eqs. (3.12) and (4.2), give the mass gain of slowly varying pulses at second order, which yields all the constants formally. The angle in the bound is a known norm for the Volterra operator (Ransford and Walsh 2206.09947, Theorem 2.1). Das, Gibbons and Mathur give the universal low-frequency absorption. Marsa and Choptuik gr-qc/9607034 and Guzmán and Lora-Clavijo simulate self-gravitating pulses.
 - **What we add:** We found no earlier example in the sources checked of a lower bound valid at every amplitude and duration, or of a proof that the linear constants survive self-gravity.
 - **What we searched:** 27 December 2026. Separate search agents covered arXiv, Zenodo, GitHub, INSPIRE listings and citing papers. See independent-review/literature in the horizon exploration.
 - **Paper:** Gravity 27 version 2. The infima are approached by weak pulses. Fixed energy is a separate question.

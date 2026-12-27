@@ -86,7 +86,7 @@ The wave coefficient also matches if and only if $b=0$.
 $N_\pm=0$ means $\nabla\nabla R=\lambda h$ for a function $\lambda$. Taking a divergence and commuting derivatives gives $\nabla\lambda=2\nabla\lambda+H^2\nabla R$, so $\lambda=-H^2(R-b)$. The rest follows from Proposition~\ref{prop:stress} with $U=2\lambda/R$.
 \end{proof}
 
-The functions $\varphi$ are the dilaton solutions of Jackiw--Teitelboim gravity on two-dimensional de Sitter space. See Maldacena, Turiaci and Yang \cite[eqs.~(2.2)--(2.4)]{mty} and \cite[eq.~(2.13)]{second}. In that theory too, the sphere size is a separate field that radial clocks don't feel. The solutions and the first integral aren't new here. The shift $b$ is what an observer who skips the wave test cannot see.
+The functions $\varphi$ are the dilaton solutions of Jackiw--Teitelboim gravity on two-dimensional de Sitter space. See Maldacena, Turiaci and Yang \cite[eqs.~(2.2)--(2.4)]{mty} and \cite[eq.~(2.13)]{second}. In that theory too, the sphere size is a separate field that radial clocks don't feel. The solutions and the first integral aren't ours. The shift $b$ is what an observer who skips the wave test cannot see.
 
 \subsection{Passing every test needs sideways tension}
 
@@ -146,9 +146,17 @@ Both have $M=0$, so clocks, beams and reduced waves agree exactly. At $u=v=0$ on
 
 \section{What is known, and what this note adds}
 
-Known: the warped-product formulas behind Proposition~\ref{prop:stress}, the Killing identity \cite{hpw}, the solutions of \eqref{eq:shift} \cite{mty,second}, the strong energy condition for causal electrodynamics \cite{energy}, optimal differentiation \cite{haim}, and trapped surfaces in de Sitter space \cite{ellis}. That a radial metric doesn't fix the size of the spheres is clear from \eqref{eq:metric}.
+Most of the ingredients are known.
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item The equations behind Proposition~\ref{prop:stress} are the spherical Einstein equations, as in Hayward \cite[eqs.~(10a)--(10c)]{hayward}. An and Wong give the Hessian form \cite[eq.~(1.6a)]{anwong}.
+\item Proposition~\ref{prop:freedom} is the local Lorentzian version of results by He, Petersen and Wylie \cite[Prop.~1.1, Lemmas~1.4, 1.5 and~3.1]{hpw}. Their Theorem~C asks a closely related question about warped products over one base.
+\item The radii in \eqref{eq:shift} are known dilatons \cite{mty,second}. The stress in \eqref{eq:tension} is that of Grumiller's model of gravity at large distances \cite[eqs.~(8), (13)--(15)]{grumiller}, with his Rindler acceleration equal to $H^2b$. Halilsoy, Gurtug and Mazharimousavi derive a limit on the radius from the strong energy condition for the same lapse \cite[eq.~(24)]{halilsoy}.
+\item The strong energy condition for causal electrodynamics \cite{energy}, optimal differentiation \cite{haim} and trapped surfaces in de Sitter space \cite{ellis} are established too.
+\item That observations along the light cone can fit very different universes is shown by Mustapha, Hellaby and Ellis \cite{mhe}.
+\end{itemize}
 
-%%PRIOR%%
+We searched arXiv, INSPIRE, Zenodo and the web on 27 December 2026. We found no earlier example of three things. One is the reading of these equations as a list of what clocks, beams and waves leave out. Another is Corollary~\ref{cor:rigid}. The last is Theorem~\ref{th:width}, with its link to one observer's event horizon. Each is a short step from the results above. Parts of the search failed or stopped early, and the record says which \cite{review}.
 
 \subsection{Limits}
 
@@ -163,7 +171,7 @@ Everything here is spherically symmetric and classical. The matter is described 
 \item In quantum Jackiw--Teitelboim gravity, can an observer inside tell a growing dilaton from a shrinking one?
 \end{enumerate}
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \raggedright
 \bibitem{hpw} C. He, P. Petersen and W. Wylie, \emph{Warped product rigidity}, \arx{1110.2455}.
 \bibitem{mty} J. Maldacena, G.~J. Turiaci and Z. Yang, \emph{Two dimensional Nearly de Sitter gravity}, \arx{1904.01911}.
@@ -173,5 +181,11 @@ Everything here is spherically symmetric and classical. The matter is described 
 \bibitem{haim} H. Haimovich, R. Seeber, R. Aldana-L\'opez and D. G\'omez-Guti\'errez, \emph{Differentiator for noisy sampled signals with best worst-case accuracy}, \arx{2106.05320}.
 \bibitem{visser} M. Visser, \emph{Physical observability of horizons}, \arx{1407.7295}.
 \bibitem{ellis} G.~F.~R. Ellis, \emph{Closed trapped surfaces in cosmology}, \arx{gr-qc/0304039}.
+\bibitem{hayward} S.~A. Hayward, \emph{Gravitational Energy in Spherical Symmetry}, \arx{gr-qc/9408002}.
+\bibitem{anwong} X. An and W.~W.~Y. Wong, \emph{Warped Product Space-times}, \arx{1707.01483}.
+\bibitem{grumiller} D. Grumiller, \emph{Model for gravity at large distances}, \arx{1011.3625}.
+\bibitem{halilsoy} M. Halilsoy, O. Gurtug and S.~H. Mazharimousavi, \emph{Modified Rindler acceleration as a nonlinear electromagnetic effect}, \arx{1212.2159}.
+\bibitem{mhe} N. Mustapha, C. Hellaby and G.~F.~R. Ellis, \emph{Large Scale Inhomogeneity Versus Source Evolution -- Can We Distinguish Them Observationally?}, \arx{gr-qc/9808079}.
+\bibitem{review} A. Ward, \emph{Independent AI review of Gravity 24--28}, in the same repository: \texttt{independent-review/literature}.
 \bibitem{drafts} A. Ward, Gravity 24 (version 1), Gravity 25 and Gravity 28, in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/horizon-information/manuscripts}{the research repository}: folders \texttt{clocks/v1}, \texttt{magnetic} and \texttt{signals}. AI-assisted drafts. No specialist has reviewed them.
 \end{thebibliography}
