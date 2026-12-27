@@ -1,24 +1,28 @@
 # Q0031: does Lorentz-invariant discreteness make classical linear fields unstable?
 
-**Answer: discreteness alone does not. Any "local" linear field equation solved step by step on a sprinkling does.**
+**Answer: discreteness alone does not. Any linear rule that steps forward does, if its weights are constant, die off exponentially, or are a sum of both.**
+
+**The fair one-line version, in the referee's words:** "In flat space, take any linear field rule that steps forward on a Poisson sprinkling, with weights that depend only on the order in between and are constant, exponentially decaying, or a sum of the two. The mean square of its response, averaged over sprinklings, grows exponentially in proper time, however weak the noise. Fields defined directly by a bounded kernel don't."
+
+> **Refereed, then corrected, 27 December 2026.** [A separate AI agent](../../referee-nogo/REPORT.md) checked every step of Theorem A's proof and couldn't break it. We've made its corrections below. Two matter most. Claim I is true but says nothing about growth. Claim G was wrong to leave out our own m = 1 run, where the noise **falls**. Nobody has re-read the corrected text.
 
 - Conjecture 7 of `../solve/REPORT.md` is true: the full operator grows for every ε > 0. This is now a theorem, and it covers far more than that family.
 - The cure is not simply "use links". Johnston's massless 4D propagator is fine, because nothing is repeated. His **massive** propagator is a repeated sum, and it grows.
 - There are Lorentz-invariant rules that do not grow. We found two kinds. Both avoid a local field equation.
 
-No referee or specialist has checked this. Proofs are in `PROOF.md`. This has not met the project's bar.
+No specialist has checked this. Proofs are in `PROOF.md`. This has not met the project's bar.
 
 | # | Claim | Label | How checked |
 | --- | --- | --- | --- |
 | A | If the weight between two elements depends only on the order between them and dies off exponentially with proper time (or is constant), the mean square grows exponentially. True for any number of layers, any weights, any ε, in every dimension ≥ 2 | PROVED | `PROOF.md`. Key step tested by two methods, `lemma.py` |
-| B | For small ε the rms rate of the full L=5 operator is at least 1.29√ε per ℓ_k, the volume-only value | PROVED as a lower bound. Equality is CONJECTURE | `PROOF.md`; data in `../solve` |
+| B | In 4D, for small ε, the rms rate of the full L=5 operator is at least 1.29√ε per ℓ_k, the volume-only value. This is a lim sup, not growth at every large time | PROVED as a lower bound. Equality is CONJECTURE | `PROOF.md`; data in `../solve` |
 | C | Defining φ directly as (kernel) × (source), with any bounded order-only kernel, never grows exponentially | PROVED | One line, `PROOF.md` |
 | D | Johnston's massive propagators grow, in 2D and 4D | PROVED (case of A) | `mass2d.py`, `predict.py` |
 | E | At small mass the 4D rms rate is 0.127 m²ℓ | CONJECTURE (leading-order argument) | Runs agree at larger mass |
 | F | exp(L) in 2D does not grow, and it has an explicit inverse exp(−L). So "every order-only field equation is unstable" is **false** | NUMERICAL | `expL.py` |
-| G | Adding a mass to exp(L) brings growth back | NUMERICAL | `mass2d.py` |
-| H | The typical element grows like the rms, not just rare spikes | NUMERICAL | Kurtosis stays near 3 |
-| I | One single sprinkling contains exponentially large values with probability 1 | PROVED | `PROOF.md`, extensions |
+| G | ~~Adding a mass to exp(L) brings growth back~~ **Not established.** In our 2D runs the rms turns up slightly at m = 0.5 and 0.7, but falls steadily at m = 1 (0.176 to 0.040 between τ = 6 and 60) | CAN'T TELL | `mass2d.py` |
+| H | At weak noise in 4D, the typical element grows like the rms, not just rare spikes. This isn't general: in the referee's 2D runs the typical element grows more slowly | NUMERICAL | Kurtosis near 3 in 4D, 13 to 300 in 2D |
+| I | One single sprinkling contains exponentially large values with probability 1. **True but no evidence of growth:** there are infinitely many elements at each proper time, so even exp(L) does this | PROVED, a remark only | `PROOF.md`, extensions |
 
 ## 1. Why it happens
 
@@ -41,7 +45,7 @@ Direct simulation, adding a point to 150,000 sprinklings, gives totals 1.898 ± 
 | Option | Does it grow? | Why |
 | --- | --- | --- |
 | Tuned weights, more layers | Yes, PROVED | Theorem A |
-| Weights using longest chains, links or any other feature of the interval | Yes, PROVED, if they die off exponentially in proper time | Theorem A |
+| Weights using longest chains, links or any other feature of the interval | Yes, PROVED, if they die off exponentially in proper time for every order, not just on average. (exp(−L) dies off on average and escapes) | Theorem A |
 | ε shrinking with density | The rate is about 2.6 ℓ²/ℓ_k³ for the mean square. It goes to 0 if ℓ → 0 with ℓ_k ≫ (ℓ²T)^{1/3} | Fine as a limit, but not at fixed ℓ |
 | Johnston, massless 4D | **No**, PROVED | Nothing is repeated. Relative noise falls: 14.6%, 9.8%, 7.3%, 7.4% at t = 4.5, 7.5, 10.5, 11.5 |
 | Johnston, massive | Yes, PROVED | The mass is a repeated insertion, and each one lets noise in |
@@ -51,7 +55,7 @@ Direct simulation, adding a point to 150,000 sprinklings, gives totals 1.898 ± 
 | Weights that use more than the interval between y and x | Not covered | Open |
 | Symmetric or "square-root" forms | Not tested | BᵀB is not retarded, so it is a different problem |
 
-So "don't invert B" is not the right lesson. **The lesson is "don't sum repeated local insertions on one fixed sprinkling".**
+So "don't invert B" is not the right lesson. "Don't sum repeated local insertions" fits Theorem A, but the m = 1 run with exp(L) hints that some repeated rules escape too. **That hint is worth following: it would be a massive field whose noise dies away.**
 
 **exp(L), started from one element.** 6 sprinklings of 8,000 elements.
 
@@ -129,7 +133,7 @@ Blurring starts the noise variance 10⁻⁴¹ (10⁻¹⁵ m) to 10⁻⁵⁶ (1 m
 
 ## 5. What this does and does not say
 
-- **It says:** on one sprinkling, a linear equation cannot be Lorentz invariant, retarded, local (in the sense of Theorem A) and free of growth, all at once.
+- **It says:** a linear equation on a sprinkling can't be Lorentz invariant, retarded, local (in the sense of Theorem A) and free of mean-square growth, all at once. "Local" here is a definition we chose. The mean square is averaged over sprinklings, and growth of a typical element isn't proved.
 - **It does not say** that matter on causal sets is impossible. The average over sprinklings is fine. A sum over causal sets might cancel the noise. Kernels defined directly do not grow.
 - The price of the direct route is that interactions, masses and backgrounds cannot be added in the usual way, by repeating a local term. Free fields survive easily. **Whether an interacting theory can is the open question this points to.**
 

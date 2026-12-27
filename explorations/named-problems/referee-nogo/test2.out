@@ -1,0 +1,18 @@
+averaged response r(v): [2.0, 1.1637, 1.0593, 1.0134, 1.0048, 1.0025]
+eps=0.5  sqrt(2 eps)=1.000 = small-eps rate of ln E phi^2 per l_k
+  v=2 tau=2.00 mean/eps 1.093+-0.014 (exact 1.078) E phi^2/eps^2 9.400+-0.096  volume-only 16.238  median 2.848 kurt 5.2
+  v=8 tau=4.00 mean/eps 1.016+-0.048 (exact 1.018) E phi^2/eps^2 94.860+-1.680  volume-only 246.049  median 19.564 kurt 13.5
+  v=20 tau=6.32 mean/eps 0.578+-0.208 (exact 1.005) E phi^2/eps^2 1736.872+-53.918  volume-only 7050.683  median 227.261 kurt 39.5
+  v=40 tau=8.94 mean/eps 1.735+-1.326 (exact 1.001) E phi^2/eps^2 52759.517+-2399.591  volume-only 338680.943  median 4169.916 kurt 63.1
+  v=80 tau=12.65 mean/eps -14.328+-21.622 (exact 1.000) E phi^2/eps^2 7013043.936+-521332.117  volume-only nan  median 298616.650 kurt 83.9
+eps=0.1  sqrt(2 eps)=0.447 = small-eps rate of ln E phi^2 per l_k
+  v=2 tau=2.00 mean/eps 1.075+-0.005 (exact 1.078) E phi^2/eps^2 1.607+-0.011  volume-only 2.407  median 1.137 kurt 2.0
+  v=8 tau=4.00 mean/eps 1.009+-0.011 (exact 1.018) E phi^2/eps^2 1.987+-0.033  volume-only 4.790  median 0.838 kurt 3.3
+  v=20 tau=6.32 mean/eps 0.987+-0.019 (exact 1.005) E phi^2/eps^2 3.191+-0.086  volume-only 13.190  median 0.812 kurt 5.4
+  v=40 tau=8.94 mean/eps 0.994+-0.028 (exact 1.001) E phi^2/eps^2 5.851+-0.203  volume-only 45.767  median 1.159 kurt 8.2
+  v=80 tau=12.65 mean/eps 1.086+-0.079 (exact 1.000) E phi^2/eps^2 16.624+-1.075  volume-only nan  median 2.455 kurt 11.5
+eps=0.03  sqrt(2 eps)=0.245 = small-eps rate of ln E phi^2 per l_k
+  v=2 tau=2.00 mean/eps 1.078+-0.003 (exact 1.078) E phi^2/eps^2 1.269+-0.007  volume-only 1.478  median 1.155 kurt 1.3
+  v=8 tau=4.00 mean/eps 1.015+-0.006 (exact 1.018) E phi^2/eps^2 1.192+-0.014  volume-only 1.733  median 0.984 kurt 1.6
+  v=20 tau=6.32 mean/eps 1.010+-0.011 (exact 1.005) E phi^2/eps^2 1.269+-0.028  volume-only 2.490  median 0.916 kurt 2.0
+  v=35 tau=8.37 mean/eps 0.995+-0.016 (exact 1.002) E phi^2/eps^2 1.362+-0.040  volume-only 3.658  median 0.878 kurt 2.3

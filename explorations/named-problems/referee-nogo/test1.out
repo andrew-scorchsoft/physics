@@ -1,0 +1,10 @@
+k=1.0 predicted asymptotic d ln S/d tau = 0.6871
+ V=   5 tau=  3.2 mean +0.3295+-0.0023 (exact +0.3269)  E phi^2 1.1942+-0.0057 (exact 1.1784)  median phi^2 0.0000 kurt 5.6
+ V=  20 tau=  6.3 mean +0.0764+-0.0083 (exact +0.0765)  E phi^2 6.8613+-0.0743 (exact 6.8117)  median phi^2 1.0000 kurt 12.7
+ V=  60 tau= 11.0 mean +0.0824+-0.0562 (exact +0.1079)  E phi^2 126.3796+-3.3796 (exact 122.9758)  median phi^2 16.0000 kurt 29.6
+ V= 120 tau= 15.5 mean +0.6230+-0.3783 (exact +0.1095)  E phi^2 2863.2586+-352.8308 (exact 2323.9003)  median phi^2 196.0000 kurt 304.7
+k=0.5 predicted asymptotic d ln S/d tau = 0.2481
+ V=  20 tau=  6.3 mean -0.1152+-0.0009 (exact -0.1144)  E phi^2 0.1004+-0.0007 (exact 0.1011)  median phi^2 0.0289 kurt 5.6
+ V= 100 tau= 14.1 mean -0.0770+-0.0034 (exact -0.0753)  E phi^2 0.4581+-0.0078 (exact 0.4517)  median phi^2 0.1040 kurt 12.7
+ V= 300 tau= 24.5 mean +0.0006+-0.0172 (exact -0.0114)  E phi^2 4.4119+-0.1280 (exact 4.3726)  median phi^2 0.8657 kurt 13.6
+ V= 800 tau= 40.0 mean -0.0232+-0.1602 (exact -0.0037)  E phi^2 153.9948+-7.8384 (exact 158.8450)  median phi^2 25.2500 kurt 16.5
