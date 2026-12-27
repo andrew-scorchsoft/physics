@@ -2758,7 +2758,7 @@ None of this says whether a result matters, or whether specialists already know 
 **The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings.**
 
 - **Why:** Predicted first. Two methods agree on the radii to four figures. The branch should start at 0.5576, and the paper plots it from 0.558.
-- **Weak point:** Not refereed as a whole. The plotted masses are 1% to 5% below the endings.
+- **Weak point:** Not refereed as a whole. The plotted masses are about 2% to 5% below the endings.
 - **Source:** [G32](PAPERS.md#g32)
 
 <a id="r276"></a>

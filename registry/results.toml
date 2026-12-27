@@ -2163,7 +2163,7 @@ exploration = "explorations/charge-limit/paper-2012/REPORT.md"
 status = "numerical"
 claim = "The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings."
 why = "Predicted first. Two methods agree on the radii to four figures. The branch should start at 0.5576, and the paper plots it from 0.558."
-weak = "Not refereed as a whole. The plotted masses are 1% to 5% below the endings."
+weak = "Not refereed as a whole. The plotted masses are about 2% to 5% below the endings."
 
 [[result]]
 id = "R276"
