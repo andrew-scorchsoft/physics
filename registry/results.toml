@@ -1284,3 +1284,57 @@ checked = "read"
 claim = "In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%."
 why = "The screened spherical Green function has positive Taylor coefficients. Two projected moments give an error-tolerant test."
 weak = "The outgoing lapse matters. Even uniform infall gives uneven growth under changed slicing. These are local variations, not finite-time evolution."
+
+[[result]]
+id = "R184"
+exploration = "explorations/horizon-information/scalar.md"
+status = "proved"
+checked = "read"
+claim = "In spherical four-dimensional Einstein gravity with one real scalar and one Maxwell field of positive kinetic coupling, |R−2U| ≤ 2√(Rkk Rll) for opposite radial null vectors with k·l = −1 in the stated normalisation. The quadratic clock region of R171 is impossible in that class."
+why = "The trace-free angular Einstein equation controls the scalar's angular gradient by the two mixed electromagnetic components. A displaced polar origin in an Einstein static solution realises equality."
+weak = "Does not require field symmetry. Does require the specified matter content. The finite-error test needs curvature as well as beam data."
+
+[[result]]
+id = "R185"
+exploration = "explorations/horizon-information/matter.md"
+status = "proved"
+checked = "read"
+claim = "For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws."
+why = "Transverse pressure is strictly increasing with field magnitude. A per-law gap excludes the threshold. A smooth Maxwell completion with a self-dual action supplies the examples."
+weak = "Sharpness at zero vacuum energy uses different laws. The long positive-vacuum family varies classical flux, has two horizons and uses separate minimally coupled light signals. No collapse result."
+
+[[result]]
+id = "R186"
+exploration = "explorations/horizon-information/perturbations.md"
+status = "conditional"
+checked = "read"
+claim = "For one R185 family, the two radiative master systems have a positive static operator and an interior energy bound proportional to exp(−T) in comoving measure, uniform over harmonics and interval length on the specified shrinking range of parameters."
+why = "Both shifted mass matrices have a gap uniform in angular momentum near the limiting geometry. A time rescaling controls their integrated variation. The dipole variables are checked separately against the constraints."
+weak = "Conditional on the master reduction. The estimate controls its variables for prescribed data in the clock coordinates. It does not give uniform metric reconstruction, exterior preparation or nonlinear stability."
+
+[[result]]
+id = "R187"
+exploration = "explorations/horizon-information/infall.md"
+status = "proved"
+checked = "read"
+claim = "For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H."
+why = "The forced geodesic equation bounds all pulse shapes. A smooth sequence attains the limit even as the peak dust tide vanishes. Thin shell quadrature and proper-time evolution check it."
+weak = "A bound relative to a specific initial geodesic and family of spacetimes with classical null dust. It makes no evaporation or generic accretion claim."
+
+[[result]]
+id = "R188"
+exploration = "explorations/horizon-information/hedgehog.md"
+status = "proved"
+checked = "read"
+claim = "One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point."
+why = "A sequence of scalar minima sets the radial scale. A shear invariant controls both angular speeds while leaving the stress on the background unchanged."
+weak = "The asymptotic scalar changes along the family. The action is defined for positive X and degenerates at the vacuum limit. No formation or coupled mode stability claim."
+
+[[result]]
+id = "R189"
+exploration = "explorations/horizon-information/incoming.md"
+status = "proved"
+checked = "read"
+claim = "In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required."
+why = "Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data."
+weak = "A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open."

@@ -37,7 +37,7 @@ q=A-4dz+3z^2,\qquad
 2q+zq_z=2A-12dz+12z^2 .
 $$
 
-On $0\le z\le d$ the minima of these last two expressions are $2(1-\alpha^2-d^2)$ and $2(1-\alpha^2)-d^2$, both positive. The radial null energy condition is saturated. The stress diverges at the singularity. We have not supplied a field theory realising the anisotropic matter or shown its dynamical stability.
+On $0\le z\le d$ the minima of these last two expressions are $2(1-\alpha^2-d^2)$ and $2(1-\alpha^2)-d^2$, both positive. The radial null energy condition is saturated. The stress diverges at the singularity. This argument alone gives no matter action or stability guarantee. [D63](matter.md) tests particular field theories and explains where the exterior must change.
 
 **Smooth asymptotically flat extension.** At $r=b$, $q=1-\alpha^2\in(0,1)$ and $|rq'/q|<2$. Just to the right, blend the analytic logarithmic slope $rq'/q$ smoothly to $-2$ by a convex combination with a flat-ended step on $[b,b+\delta]$. Integrate this prescribed logarithmic slope from $b$. Take $\delta$ so small that the original slope stays in $(-2,2)$ and $(1-\alpha^2)(1+\delta/b)^2<1$. Thus $0<q<1$ on the transition and thereafter $q\propto r^{-2}$. Integrating $(rf)'=1-q$ from $f(b)=\alpha^2$ keeps $f>0$, and $m$ tends to a finite positive mass. The continuation is smooth, satisfies the same energy condition, and has $f\to1$ at infinity. It fixes $t$ as time normalised at infinity. We require neither a monotone $f$ nor vacuum outside $b$.
 

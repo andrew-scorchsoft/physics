@@ -56,8 +56,9 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
-| Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Active | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
+| Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
+| Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Idea | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
 
 ## How scoring works
 
@@ -776,13 +777,14 @@ Does a fixed exterior bound the number or total area of stable nested marginal s
 <a id="d63"></a>
 ### D63 · Can a stable matter theory reproduce the radial clock construction?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?
 
 - **Why it matters:** The example specifies stress from geometry. A matter theory would tell us if a real instability prevents the imitation.
 - **First step:** Test magnetic nonlinear electrodynamics on the radial interval. Check the characteristic speeds and the transition to the exterior before studying collapse.
 - **What would kill it:** A forced loss of hyperbolicity or an exponentially growing physical mode would rule out that realisation.
+- **How it ended:** R184–R189. One fixed magnetic action works for long experiments with sufficient positive vacuum energy and passes a conditional linear test. A sharp infall bound measures what a falling clock loses. A different flat action works locally but admits large linear amplification from one exterior.
 - **Grows from:** [R171](RESULTS.md#r171)
 - **What we saw:** The radial pressure equals minus the density throughout the example. This saturates one energy inequality and does not imply stability.
 - **Closest published work:** Boonserm et al. 1910.08008 discuss matter decompositions of Kiselev metrics. Searched: 27 December 2026. See PRIOR.md for the geometry and limitations of the search. No claim that all candidate matter theories are unstudied.
@@ -802,6 +804,21 @@ With finite errors in angular diameter distance and redshift drift over a finite
 - **What we saw:** The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies.
 - **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d70"></a>
+### D70 · Does the geometry react before the two pulses meet?
+
+**Not scored yet · Idea**
+
+In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point?
+
+- **Why it matters:** Large linear gradients from bounded energy could be cut off by the very change of geometry they generate. This decides what an interior observer could see.
+- **First step:** Use spherical symmetry and evolve the scalar and area radius on intersecting null surfaces. Compare the change of the spherical mass and the location of the collision with the unperturbed minimum of −f.
+- **What would kill it:** Reject a claimed threshold if it depends on the null coordinate scale or compares the waves at events the perturbed clocks cannot reach.
+- **Grows from:** [R188](RESULTS.md#r188), [R189](RESULTS.md#r189)
+- **What we saw:** The invariant gradient grows at least as 1/λ, and the background metric coefficient at the meeting point has magnitude λ². The linear calculation freezes the geometry.
+- **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon. Searched: 27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family.
+- **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
 
 ## Add a direction
 

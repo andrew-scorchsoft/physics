@@ -57,7 +57,7 @@ $$
 We want $y>1/2$ and $-2<y_w<4y-2$, giving dominant energy and $|k_0|<1$.
 
 * Continue the inner formula to a small $\delta>0$. On $[\delta,2\delta]$ blend its derivative $y_w$ smoothly to $-1$, with a flat-ended increasing step. The strict inequalities persist by continuity for small $\delta$.
-* Continue at slope $-1$ to $y=0.90$. There $q_0$ tends to $\exp[2(4/3-0.90)](0.90/(4/3))^2>1.08$ as $\delta\to0$.
+* Continue at slope $-1$ to $y=0.90$. There $q_0$ tends to $\exp[2(4/3-0.90)]\,(0.90/(4/3))^2>1.08$ as $\delta\to0$.
 * Blend the slope to $-0.10$ over width $0.01$, hold to $y=0.60$, then blend it to zero over width $0.01$. The inequalities follow directly. At the end of the first of these blends $q_0>1$ and thereafter $k_0>0$. The final constant $y\in[0.599,0.60]$ gives $F_0\propto X^{1/y}$ and finite mass.
 
 Let $G$ fall smoothly from $X$ to zero by multiplying it by a flat-ended cutoff on $0<w<\delta$. For large $j$ the strict inequalities persist on this compact transition. Here $q$ increases from $1+\lambda^2$. It continues increasing to $y=1$, then decreases to zero. Thus $rf$ starts negative at $b$, decreases until $q=1$, then increases to infinity. Its unique zero is simple and lies in the region with $k>0$. The ingoing chart and outgoing-ray comparison of [radial.md](radial.md) give a future event horizon relative to the asymptotically flat end.

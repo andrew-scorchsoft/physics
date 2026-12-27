@@ -64,6 +64,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N85](#n85) | Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N96](#n96) | Inside a black hole, radial clocks can agree exactly with exponential cosmic expansion for any chosen finite experiment. | ✅ Proved | 🔍 Light search | Worth a paper |
 | [N97](#n97) | Stability and duration limit how much nested marginal area can accumulate. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N104](#n104) | Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small. | 🔗 Conditional | 🔍 Light search | Worth a paper |
+| [N105](#n105) | Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -102,6 +104,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N72](#n72) | Only one physical solution reaches the origin in the interior Cardy regime at each rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N75](#n75) | A cancellation argument for the wider class once the inverse is controlled. | 🔗 Conditional | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N98](#n98) | A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N103](#n103) | A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -114,7 +117,7 @@ The strongest case comes first. None of these is ready yet.
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
 | **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
-| **What radial clocks can and cannot tell us about a horizon** | [N96](#n96) | A construction, a partial converse and a failure test through transverse tides and scalar waves address one question. | A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Test the dependence on the matter model. |
+| **What radial clocks can and cannot tell us about a horizon** | [N96](#n96), [N104](#n104) | A construction, a partial converse and a failure test through transverse tides and scalar waves address one question. | A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Use the magnetic duration and pulse results. Separate the conditional radiative estimates from the main theorem. |
 
 ## Details
 
@@ -1142,6 +1145,46 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** An idealised classical reconstruction with an exact threshold. No observational claim.
 - **The full record:** [R174](RESULTS.md#r174)
 - **Working notes:** [explorations/horizon-information/events_optimum.md](explorations/horizon-information/events_optimum.md)
+
+<a id="n103"></a>
+### N103 · A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers reconstructing matter from spherical geometries can test a proposed scalar and Maxwell source without assuming that either field inherits rotations.
+- **Closest earlier work:** Smolić studies a single scalar and Barjašić et al. study electromagnetic symmetry inheritance. See scalar.md.
+- **What we add:** We found no earlier example in the sources checked of this mixed pointwise inequality with a saturating solution.
+- **What we searched:** 27 December 2026. See scalar.md and PRIOR.md on symmetry inheritance and mixed sources.
+- **Weak point:** Does not require field symmetry. Does require the specified matter content. The finite-error test needs curvature as well as beam data.
+- **Paper:** Could be a lemma in a paper on the clock geometry. Check related Rainich criteria first.
+- **The full record:** [R184](RESULTS.md#r184)
+- **Working notes:** [explorations/horizon-information/scalar.md](explorations/horizon-information/scalar.md)
+
+<a id="n104"></a>
+### N104 · Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small.
+
+🔗 Conditional · 🔍 Light search · Worth a paper
+
+- **Who could use it:** Relativists can distinguish a local clock match from a match supported by one magnetic theory, then test which observations change under infall.
+- **Closest earlier work:** Halilsoy et al. have the lapse. Russo and Townsend supply the causal completion machinery. Wang and Wu give the generalised Vaidya class. See PRIOR.md for the wave results.
+- **What we add:** We found no earlier example in the sources checked combining the sharp clock and vacuum thresholds, the fixed-law realisation and a sharp proper-time loss under infall.
+- **What we searched:** 27 December 2026. See D63 in PRIOR.md and the individual notes on magnetic models, Nariai and null pulses.
+- **Paper:** Use the duration bound and the infall calculation with R171. Keep the longer radiative analysis separate until the reduction and the dipole comparison are checked.
+- **The full record:** [R185](RESULTS.md#r185), [R186](RESULTS.md#r186), [R187](RESULTS.md#r187)
+- **Working notes:** [explorations/horizon-information/matter.md](explorations/horizon-information/matter.md)
+
+<a id="n105"></a>
+### N105 · Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing uniform black-hole stability can separate linear amplification at regular points from singular behaviour at a Cauchy horizon.
+- **Closest earlier work:** Bahamonde supplies background equations for angular maps. Dafermos and Shlapentokh-Rothman use translated radiation in Kerr. Kehle and Shlapentokh-Rothman study interior scattering.
+- **What we add:** We found no earlier example in the sources checked of this fixed action, long radial experiment and one-sided compact input yielding this invariant bound without an inner horizon.
+- **What we searched:** 27 December 2026. See PRIOR.md, hedgehog.md and incoming.md on angular fields, scattering and blueshift.
+- **Paper:** Keep separate from the magnetic model. Test whether the geometry changes before the large-gradient regime can be reached.
+- **The full record:** [R188](RESULTS.md#r188), [R189](RESULTS.md#r189)
+- **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
 
 ## What we left out, and why
 

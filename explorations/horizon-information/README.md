@@ -1,6 +1,6 @@
 # Can falling into a black hole look like cosmic expansion?
 
-**D60 · Research notes, 27 December 2026 · Classical gravity, with a separate discussion of evaporation**
+**D60 and D63 · Research notes, 27 December 2026 · Classical gravity, with a separate discussion of evaporation**
 
 Suppose two people falling through a black hole exchange light signals. Could their clocks, the redshift and even how large they appear to each other tell exactly the same story as two people moving apart in an expanding universe?
 
@@ -9,7 +9,7 @@ Suppose two people falling through a black hole exchange light signals. Could th
 [Read the construction](radial.md) · [Check the converse](rigidity.md) · [Follow the fading clock](redshift.md)
 
 > [!IMPORTANT]
-> The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. We have not established that such matter can form from realistic initial conditions or remain stable. No specialist has checked this work.
+> The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. We now have explicit matter models and some linear estimates. Formation by collapse and nonlinear stability remain open. No specialist has checked this work.
 
 ## The two experiments
 
@@ -17,7 +17,27 @@ Set the expansion rate to one in the chosen time units. The receiver and emitter
 
 Follow the same clocks from time zero to two. Their separation along the chosen line increases by a factor of 7.39. In one example the deeper clock's sphere meanwhile falls from a radius of 0.444 to 0.084. Both measurements are meaningful. Radial distance between neighbours and the radius inferred from the area of a surrounding sphere are different quantities.
 
-Now ask about eternity. In this example every falling clock has a finite lifetime. To imitate a longer and longer record we must change the model. Even in ordinary Schwarzschild geometry a receiver outside can spend forever watching light emitted over a finite stretch of the falling clock's life.
+Now ask about eternity. In this example every falling clock has a finite lifetime. For longer and longer records we must choose different black-hole solutions. The same matter law can supply them. Even in ordinary Schwarzschild geometry a receiver outside can spend forever watching light emitted over a finite stretch of the falling clock's life.
+
+## What would happen if we dropped more matter in?
+
+In the [magnetic example](matter.md) a black-hole horizon and a cosmological horizon surround a narrow region where observers can hover. Send in a spherical pulse. The black-hole horizon of the final static solution moves outwards and the cosmological one moves inwards until they coincide. Someone already falling inside has a different experience.
+
+* Two falling observers side by side see their separation contract faster as the pulse crosses. Two aligned along the radius feel no instantaneous jump in their radial stretching rate in the thin-pulse limit. Their stretching acceleration changes.
+* The longer the original imitation, the easier it is to erase the static region. A tenfold gain in the maximum separation factor costs about a hundredfold reduction in the mass margin, measured in the specified mass parameter.
+* Yet even at that threshold the loss of time for the interior clock can be small. Start twice as far from the midpoint in areal radius as the original black-hole horizon is. In the long-experiment limit the most time the specified clock loses is $\log(25/24)/H$, about **0.041 expansion times**. [The pulse calculation](infall.md) includes a smooth example where even the peak dust tide tends to zero.
+
+The distinction matters. A large change in which static observers are possible can accompany a small change in a freely falling clock. We are comparing classical solutions with specified sources. No microscopic pressure from information storage is assumed.
+
+## Which matter can do this?
+
+| Matter choice | What passes | Where it fails or remains open |
+| --- | --- | --- |
+| [One real scalar and a Maxwell field](scalar.md), the class in [PR 48](https://github.com/andrew-scorchsoft/physics/pull/48) | A curvature inequality tests even fields that do not share the metric's symmetries. | The exact quadratic clock geometry is impossible on any open strip. The planar AdS result in that PR remains a different problem. |
+| [Nonlinear magnetic field](matter.md) | With $\Lambda/H^2>1$, one can choose a single causal law admitting arbitrarily long finite radial experiments. [Two radiative sectors](perturbations.md) pass a static mode test and an interior decay test for one such law. | At zero vacuum energy, expansion by a factor of three is the sharp supremum for the chosen clocks in the original quadratic geometry. The positive-vacuum example has different asymptotics. The mode tests use [a separate dipole derivation](dipole.md). |
+| [Angular fields and one more scalar](hedgehog.md) | One fixed action works for arbitrarily long radial experiments with a flat asymptotic end and one simple horizon. Its radial patch uses a different integration constant. | [Two incoming pulses](incoming.md) can produce an arbitrarily large invariant gradient across the family in linear theory. Incoming energy stays bounded but the delay grows. The action degenerates in the limit of zero angular gradient. |
+
+For the last example, part of the early pulse scatters into the opposite direction. A late pulse meets it where a radial length scale is very small. A single observer's motion cannot explain away the large scalar contraction. The estimate compares different holes. It does not show an instability growing forever in any one hole. The nonlinear change of the geometry could intervene before the predicted amplification occurs.
 
 ## What changes when information enters?
 
@@ -51,6 +71,10 @@ do
 done
 ```
 
-[Prior work](PRIOR.md) · [Failed interpretations](DEAD-ENDS.md) · [What was checked](LOG.md) · [D60 in the register](../../DIRECTIONS.md#d60)
+[Prior work](PRIOR.md) · [Failed interpretations](DEAD-ENDS.md) · [What was checked](LOG.md) · [D60 in the register](../../DIRECTIONS.md#d60) · [D63 in the register](../../DIRECTIONS.md#d63)
 
 The most useful next tests are to realise the geometry in a physical matter theory and to bound what survives finite precision in the optical data. The central contribution, if it withstands scrutiny, is a limit on what one direction of observation can establish about spacetime.
+
+## What remains open
+
+The most direct next test is to let the pulses change the mass and the geometry while they travel. Can the pulses still meet with large invariant gradients before that change cuts off the amplification? Separately, the magnetic calculation needs control of the tidal forces reconstructed from the radiative variables. Neither question follows from a clock match alone.

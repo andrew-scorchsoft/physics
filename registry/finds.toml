@@ -1149,9 +1149,9 @@ notes = "explorations/horizon-information"
 
 [[write]]
 title = "What radial clocks can and cannot tell us about a horizon"
-finds = ["N96"]
+finds = ["N96", "N104"]
 why = "A construction, a partial converse and a failure test through transverse tides and scalar waves address one question."
-needs = "A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Test the dependence on the matter model."
+needs = "A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Use the magnetic duration and pulse results. Separate the conditional radiative estimates from the main theorem."
 
 [[find]]
 id = "N97"
@@ -1184,3 +1184,45 @@ notes = "explorations/horizon-information/events_optimum.md"
 [[skip]]
 result = "R175"
 why = "Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases."
+
+[[find]]
+id = "N103"
+title = "A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry."
+use = "Researchers reconstructing matter from spherical geometries can test a proposed scalar and Maxwell source without assuming that either field inherits rotations."
+size = "small"
+results = ["R184"]
+closest = "Smolić studies a single scalar and Barjašić et al. study electromagnetic symmetry inheritance. See scalar.md."
+ours = "We found no earlier example in the sources checked of this mixed pointwise inequality with a saturating solution."
+search = "light"
+searched = "27 December 2026. See scalar.md and PRIOR.md on symmetry inheritance and mixed sources."
+paper = "maybe"
+paper_note = "Could be a lemma in a paper on the clock geometry. Check related Rainich criteria first."
+notes = "explorations/horizon-information/scalar.md"
+
+[[find]]
+id = "N104"
+title = "Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small."
+use = "Relativists can distinguish a local clock match from a match supported by one magnetic theory, then test which observations change under infall."
+size = "useful"
+results = ["R185", "R186", "R187"]
+closest = "Halilsoy et al. have the lapse. Russo and Townsend supply the causal completion machinery. Wang and Wu give the generalised Vaidya class. See PRIOR.md for the wave results."
+ours = "We found no earlier example in the sources checked combining the sharp clock and vacuum thresholds, the fixed-law realisation and a sharp proper-time loss under infall."
+search = "light"
+searched = "27 December 2026. See D63 in PRIOR.md and the individual notes on magnetic models, Nariai and null pulses."
+paper = "worth writing"
+paper_note = "Use the duration bound and the infall calculation with R171. Keep the longer radiative analysis separate until the reduction and the dipole comparison are checked."
+notes = "explorations/horizon-information/matter.md"
+
+[[find]]
+id = "N105"
+title = "Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family."
+use = "Researchers testing uniform black-hole stability can separate linear amplification at regular points from singular behaviour at a Cauchy horizon."
+size = "useful"
+results = ["R188", "R189"]
+closest = "Bahamonde supplies background equations for angular maps. Dafermos and Shlapentokh-Rothman use translated radiation in Kerr. Kehle and Shlapentokh-Rothman study interior scattering."
+ours = "We found no earlier example in the sources checked of this fixed action, long radial experiment and one-sided compact input yielding this invariant bound without an inner horizon."
+search = "light"
+searched = "27 December 2026. See PRIOR.md, hedgehog.md and incoming.md on angular fields, scattering and blueshift."
+paper = "maybe"
+paper_note = "Keep separate from the magnetic model. Test whether the geometry changes before the large-gradient regime can be reached."
+notes = "explorations/horizon-information/incoming.md"

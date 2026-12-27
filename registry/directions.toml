@@ -827,7 +827,7 @@ verdict = "A classical inverse problem with sharp model limits. It does not esta
 [[direction]]
 id = "D63"
 title = "Can a stable matter theory reproduce the radial clock construction?"
-status = "active"
+status = "done"
 question = "Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?"
 why = "The example specifies stress from geometry. A matter theory would tell us if a real instability prevents the imitation."
 first = "Test magnetic nonlinear electrodynamics on the radial interval. Check the characteristic speeds and the transition to the exterior before studying collapse."
@@ -837,6 +837,8 @@ notes = "explorations/horizon-information"
 spark = "The radial pressure equals minus the density throughout the example. This saturates one energy inequality and does not imply stability."
 closest = "Boonserm et al. 1910.08008 discuss matter decompositions of Kiselev metrics."
 searched = "27 December 2026. See PRIOR.md for the geometry and limitations of the search. No claim that all candidate matter theories are unstudied."
+outcome = "R184–R189. One fixed magnetic action works for long experiments with sufficient positive vacuum energy and passes a conditional linear test. A sharp infall bound measures what a falling clock loses. A different flat action works locally but admits large linear amplification from one exterior."
+verdict = "Partial. The perturbation tests and the obstruction apply to specified theories. Full coupled nonlinear stability and formation by collapse remain open."
 
 [[direction]]
 id = "D64"
@@ -851,3 +853,17 @@ notes = "explorations/horizon-information"
 spark = "The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies."
 closest = "Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison."
 searched = "27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md."
+
+[[direction]]
+id = "D70"
+title = "Does the geometry react before the two pulses meet?"
+status = "idea"
+question = "In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point?"
+why = "Large linear gradients from bounded energy could be cut off by the very change of geometry they generate. This decides what an interior observer could see."
+first = "Use spherical symmetry and evolve the scalar and area radius on intersecting null surfaces. Compare the change of the spherical mass and the location of the collision with the unperturbed minimum of −f."
+kill = "Reject a claimed threshold if it depends on the null coordinate scale or compares the waves at events the perturbed clocks cannot reach."
+from = ["R188", "R189"]
+notes = "explorations/horizon-information/incoming.md"
+spark = "The invariant gradient grows at least as 1/λ, and the background metric coefficient at the meeting point has magnitude λ². The linear calculation freezes the geometry."
+closest = "Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon."
+searched = "27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family."
