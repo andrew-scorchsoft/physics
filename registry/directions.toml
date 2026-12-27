@@ -763,3 +763,17 @@ closest = "Complex directed polymers on trees admit sharper analysis using indep
 searched = "See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md."
 outcome = "Partial. R150 gives upper bounds 1.38 and 1.28 at ε = 0.03. Refining the same sufficient test can improve either bound by at most 0.03."
 verdict = "The gap below 0.1 remains open. A lower sum for the sufficient test does not bound the rate from below."
+
+[[direction]]
+id = "D54"
+title = "What is the leading weak-noise point rate with signed count weights?"
+status = "active"
+question = "Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero?"
+why = "A matching bound would identify the scale of the instability for researchers varying smearing in point-source simulations."
+first = "Combine the weighted point recursion in D51 with Appendix I.4 of G13. Check normalisations, summation over every order, and the order of limits."
+kill = "A restriction to finite windows, a missing term from a skipped vertex, or a different resolvent normalisation could invalidate the comparison."
+from = ["G13", "R150"]
+notes = "explorations/named-problems/final-checks/typical-values"
+spark = "The mass of the visited term in D51 equals the transform of the kernel in Proposition B4. D51 studies a different detector limit."
+closest = "See G13 Theorem 4 and Proposition B4 and the D51 point estimates at ffd790a."
+searched = "See the G13 and D51 searches on weak noise, count corrections and retarded point responses."

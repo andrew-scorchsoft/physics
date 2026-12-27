@@ -52,6 +52,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
+| Not yet | [D54 · What is the leading weak-noise point rate with signed count weights?](#d54) | Active | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 
 ## How scoring works
 
@@ -703,6 +704,21 @@ For the six-layer count rule at ε = 0.03, can finite calculations give upper an
 - **Grows from:** [R140](RESULTS.md#r140), [R150](RESULTS.md#r150), [G13](PAPERS.md#g13)
 - **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
 - **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d54"></a>
+### D54 · What is the leading weak-noise point rate with signed count weights?
+
+**Not scored yet · Active**
+
+Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero?
+
+- **Why it matters:** A matching bound would identify the scale of the instability for researchers varying smearing in point-source simulations.
+- **First step:** Combine the weighted point recursion in D51 with Appendix I.4 of G13. Check normalisations, summation over every order, and the order of limits.
+- **What would kill it:** A restriction to finite windows, a missing term from a skipped vertex, or a different resolvent normalisation could invalidate the comparison.
+- **Grows from:** [G13](PAPERS.md#g13), [R150](RESULTS.md#r150)
+- **What we saw:** The mass of the visited term in D51 equals the transform of the kernel in Proposition B4. D51 studies a different detector limit.
+- **Closest published work:** See G13 Theorem 4 and Proposition B4 and the D51 point estimates at ffd790a. Searched: See the G13 and D51 searches on weak noise, count corrections and retarded point responses.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction
