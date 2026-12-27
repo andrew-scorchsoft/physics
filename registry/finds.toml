@@ -962,7 +962,7 @@ ours = "We found no earlier example combining one analytic law and one neutral s
 search = "full"
 searched = "27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample."
 paper = "G15"
-paper_note = "A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537."
+paper_note = "A narrow negative result about two local stability tests. G16 subsequently addresses finite momentum on a specially chosen sequence. This does not settle the general stability question in 2612.01537."
 notes = "papers/gravity/gravity-15"
 
 [[find]]
@@ -992,3 +992,17 @@ searched = "27 December 2026. See typical-values/PRIOR.md for searches of causal
 paper = "G13"
 paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
 tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
+
+[[find]]
+id = "N67"
+title = "Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas."
+use = "Researchers studying inference of horizon entropy can separate the effect of linear mode stability from stronger assumptions about the radial profile or a lower bound on the scalar potential."
+size = "useful"
+results = ["R125"]
+closest = "Mohsenvand (2612.01537v2, Sections XXIII and XXV) gives a radially unstable neutral family and discusses charged stability. Donos and Gauntlett (1303.4398, Section 2) exhibit finite-momentum instabilities in related theories. Matrix completion for coupled systems is established in 1809.00795 and 1909.04049."
+ours = "We found no earlier example combining one analytic law, a neutral scalar, fixed mass density, charge density and chemical potential, infinitely many areas, a positive local Hessian and exclusion of growing Fourier modes at every real momentum under these boundary conditions."
+search = "full"
+searched = "27 December 2026. Web, full-text arXiv, indexed GitHub, Zenodo, citations and recent preprints. Searched again for the combined claim, matrix deformations and fixed-law multiplicity. See the G16 prior-work record."
+paper = "G16"
+paper_note = "A conditional result about planar AdS horizons. Its physical scope depends on the earlier perturbation reduction. The analytic matching and mode domain need outside review."
+notes = "papers/gravity/gravity-16"

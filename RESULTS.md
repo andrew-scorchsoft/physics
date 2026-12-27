@@ -151,6 +151,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R137](#r137) | In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
 | [R138](#r138) | The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
 | [R139](#r139) | The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
+| [R125](#r125) | The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | 🔗 Conditional | 👀 Read only | [G16](PAPERS.md#g16) |
 
 ## Details
 
@@ -1421,3 +1422,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Joining chains end to end shows that average length per unit time can only rise towards its limit. With two space dimensions it's already past the one-dimensional value, in two separate codes.
 - **Weak point:** The bound comes from a simulated average, so it carries a small statistical error. Older published numbers already pointed this way.
 - **Source:** [notes](explorations/dominoes/k03)
+
+<a id="r125"></a>
+### R125 · 🔗 Conditional
+
+**The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122.**
+
+- **Why:** Two exact total derivatives give complementary lower bounds on the coupled longitudinal energy. A logarithmic transition between them has a controlled cost. Strict inequalities independent of momentum survive the analytic corrections. G12 and G15 cover the transverse and homogeneous sectors.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the G12 reconstruction modulo gauge and endpoint conditions and the G15 existence argument. The potential is unbounded below. Mode exclusion gives no uniform decay, nonlinear stability or global thermodynamic preference. No outside specialist review.
+- **Used in:** [D37](DIRECTIONS.md#d37)
+- **Source:** [G16](PAPERS.md#g16)
