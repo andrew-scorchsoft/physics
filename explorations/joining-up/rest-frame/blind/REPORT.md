@@ -70,7 +70,7 @@ for the stated window. It is dominated by m near mu and k near Lambda.
 
 On conserved tensors an invariant, causal response is F(p^2) P_2 + F_0(p^2) P_0. Light sees only F. By (3), whatever frame the noise has,
 
-    dGamma >= [|F| - Im F](m^2) * m^4/(8 pi) * dm^2 d^3k/(2 E (2 pi)^4).
+    dGamma >= (|F| - Im F)(m^2) * m^4/(8 pi) * dm^2 d^3k/(2 E (2 pi)^4).
 
 The right side is Lorentz invariant and int d^3k/E over each mass shell is infinite (grows as k_max^2).
 So the number of pairs per unit volume and time is infinite unless |F| = Im F for almost every m^2 > 0,
