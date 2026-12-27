@@ -208,3 +208,23 @@ NUMERICAL, not refereed. Above, we guessed that all the 1/r⁸ endings lie on on
 - So either those two throats end bigger than we predicted, or the strength peaks and comes back down as the throat gets even longer.
 - The second could happen (ARGUED, after the fact, so it doesn't count until tested). A throat this big takes an enormous length to become round, and an out-of-round one has to be bigger to be stable. As it rounds off, the size it needs would fall back to ours.
 - Either way, the solutions at 1.12 seem to end, and those at 1.15 don't. The switch near 1.139 doesn't depend on this.
+
+## Point 4 fails for the biggest throats, and why, 27 December 2026
+
+NUMERICAL. A fresh referee, who had seen all of our numbers, set out to break this page. [Its report](heavy/referee/REPORT.md). It got the smaller sizes again with its own code. Then it settled the misses at 1.10 and 1.12, against us.
+
+**What we'd missed.** We assumed that only the throat's own stability matters. But the space just outside a big throat stays out of round for a very long way, and the particle can gather there too. At Δ = 8 with a 1/r⁸ field, that happens first once the charge passes about 1.09 times the weak gravity charge. Beyond that, the outside decides the size.
+
+| Charge ÷ weak gravity charge | Our round problem: size, strength | The referee's rule: size, strength | Full solutions: size, strength |
+| --- | --- | --- | --- |
+| 1.10 | 1.4344, 15.162 | 1.4426, 15.228 | 1.442 ± 0.003, 15.22 ± 0.02 |
+| 1.12 | 2.1365, 21.09 | 2.309, 22.58 | 2.32 ± 0.06, 22.8 ± 0.5 |
+
+- **Point 4 is FALSE for big throats.** Above about 1.09 the size does depend on the edge field. The round problem then gives only the smallest size it could be. Up to 1.05 it's exact, for both fields we tried.
+- **Our suggested way out is FALSE too.** The strength doesn't peak and come back down. It rises to its limit (ARGUED).
+- **Point 1 still holds.** No throat is smaller than the stable size.
+- **The endings on the bare curve still hold,** and the referee showed the same for the 1/r³ field: 5.0606 and 5.6301, against our 5.0606 and 5.6305.
+- **The match to the 2012 paper isn't affected,** because everything there is exactly round.
+- **Above the line, "heading for the power −17.2" was too strong.** At 1.15 it has already passed that and is still getting steeper. What the runs show is no ending as far as they went.
+
+**This isn't a blind success for the new rule.** The referee had seen the numbers it explains. It's also ARGUED, not proved, its black holes come from one code, and nobody has searched for earlier work on it. So it needs its own test: with a different edge field, the size at 1.12 should change.
