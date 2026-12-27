@@ -9,7 +9,7 @@ Earnshaw's theorem says that steady electric fields can't hold a charge stably a
 Take a region of space with steady gravity, steady electric fields and nothing else in it, and a dark energy that is zero or positive. Put in a point particle whose charge is at least its mass, in the units where a fully charged black hole has the two equal. Every known charged particle passes that easily.
 
 1. **It has no stable resting place.** The one exception is a perfect standoff, where every nearby point is equally good. That needs zero dark energy.
-2. **It drifts off at a minimum rate,** at least the square root of a third of the dark energy density term, Λ. In our universe that's about once every 18 billion years, so nobody will see it.
+2. **It drifts off at a minimum rate,** at least the square root of a third of the dark energy density term, Λ. In our universe the drift takes about 18 billion years to grow threefold, so nobody will see it.
 3. **The limit is exact.** For any particle with less charge than mass, some steady field can hold it. (Checked on one example by series.)
 
 With negative dark energy it can be held, and at charge equal to mass the strengths of the trap add up to exactly the size of Λ.
