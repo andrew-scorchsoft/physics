@@ -44,12 +44,18 @@ if __name__=='__main__':
            ('a=e^T,k=0,0..1,D_f=2.5 (de Sitter)',ex,ex,ex,lambda t:0*t,0.,1.,2.5/np.e,0)]
     for nm,a,ad,add,Hd,T0,T1,L,k in cases:
         res=[]
-        for n in (7,10):
+        for n in (5,7):
             o=ops(a,ad,T0,T1,0.,L,n=n,m=2*n+3); tt=o['T']; Mnn=add(tt)/a(tt); Mss=-((ad(tt)/a(tt))**2+k/a(tt)**2)
-            lo,hi=0.,8.
-            for _ in range(16):
+            lo,hi=0.,2.
+            for _ in range(12):
                 m=(lo+hi)/2; 
                 if feasible(o,Mnn,Mss,m): hi=m
                 else: lo=m
             res.append(hi)
-        print('  %-36s eps* = %.4f (deg 7) %.4f (deg 10);  necessary bound eps >= %.4f'%(nm,*res,bound(a,ad,Hd,T0,T1,L,k)),flush=True)
+        print('  %-36s eps* = %.4f (deg 5) %.4f (deg 7);  necessary bound eps >= %.4f'%(nm,*res,bound(a,ad,Hd,T0,T1,L,k)),flush=True)
+    print('de Sitter reference (a=e^T, T in [0,1]) just past the critical width: eps* (upper estimate, deg 6)')
+    for Df in (1.9,2.02,2.1,2.25):
+        o=ops(ex,ex,0.,1.,0.,Df/np.e,n=6,m=15); lo,hi=0.,2.
+        for _ in range(12):
+            m=(lo+hi)/2; lo,hi=(lo,m) if feasible(o,1.,-1.,m) else (m,hi)
+        print('  D_f H=%g eps* <= %.4f'%(Df,hi),flush=True)

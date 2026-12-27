@@ -1,20 +1,23 @@
 """Blind check B4 (r_h=1). f=J', g=r_h d_v phi_H.  f = g + n*g, n = kernel from horizon to past null infinity.
-Method 1 (time domain): Chebyshev in x=1/r gives n(v); Toeplitz matrices give true optimal pulses.
+Method 1 (time domain): characteristic wave equation gives n(v); Toeplitz matrices give true optimal pulses.
 Method 2 (frequency domain): radial ODE gives greybody factor Gamma(w), independent of method 1."""
 import os
 os.environ.setdefault("OPENBLAS_NUM_THREADS","2")
 import numpy as np, scipy.linalg as sl
 from scipy.integrate import solve_ivp, trapezoid
 pi=np.pi; X1=4.493409457909064
-def cheb(N):
-    t=np.cos(pi*np.arange(N+1)/N); c=np.r_[2,np.ones(N-1),2]*(-1)**np.arange(N+1)
-    X=np.tile(t,(N+1,1)).T; D=np.outer(c,1/c)/(X-X.T+np.eye(N+1)); D-=np.diag(D.sum(1)); return D,t
-def kernel(vmax,dv,N=70):
-    D,t=cheb(N); D=2*D; x=(1+t)/2                      # x[0]=1 horizon, x[-1]=0 infinity
-    Q=np.zeros((N+1,N+1)); Q[1:,1:]=np.linalg.inv(D[1:,1:])   # chi_x=-x psi/2, chi(1)=0
-    B=Q@np.diag(-x/2); L=B+np.diag((1-x)*x**2/2)@D
-    E=sl.expm(L*dv); p=np.ones(N+1); out=[]
-    for _ in range(int(round(vmax/dv))+1): out.append(B[-1]@p); p=E@p
+def kernel(vmax,dv,dw=.1):
+    # psi_{wv}=V psi/4 (w=-u, r*=(v+w)/2), psi=1 on horizon w=-inf and on v=0; n(v)=psi_v(w=inf). RK4 in v.
+    w=np.r_[np.arange(-vmax-45,60,dw),60+np.cumsum(dw*1.02**np.arange(700))]
+    y=np.r_[np.linspace(-40,3,4000),np.log(np.geomspace(np.exp(3.),1e8,4000))]  # y=ln(r-1)
+    R=1+np.exp(y); rs=R+y; VV=np.exp(y)/R**4
+    hw=np.diff(w)/2
+    def rhs(v,p):
+        q=np.interp((v+w)/2,rs,VV,left=0.)*p/4; return np.r_[0,np.cumsum(hw*(q[1:]+q[:-1]))]
+    p=np.ones(len(w)); out=[]; v=0.
+    for _ in range(int(round(vmax/dv))+1):
+        k1=rhs(v,p); out.append(k1[-1]); k2=rhs(v+dv/2,p+dv/2*k1); k3=rhs(v+dv/2,p+dv/2*k2); k4=rhs(v+dv,p+dv*k3)
+        p=p+dv/6*(k1+2*k2+2*k3+k4); v+=dv
     return np.array(out)
 def gamma(w):
     # psi=exp(-iw r*)u ; F u''+(F'-2iw)u'-u/r^3=0, u regular at r=1
@@ -25,9 +28,11 @@ def gamma(w):
     V=F/rm**3; k=np.sqrt(w*w-V); kp=0                    # WKB flux split
     A=(psi-dpsi/(1j*k))/2; return 1/(abs(A)**2*k/w)
 if __name__=="__main__":
-    n=kernel(1000,0.01); 
+    n0=kernel(450,0.1); v0=np.arange(len(n0))*.1
+    from scipy.interpolate import CubicSpline
+    n=CubicSpline(v0,n0)(np.arange(44901)*.01)
     print("n(0),n(1),n(5),n(20)",n[0],n[100],n[500],n[2000]," min dn",np.diff(n).min()," max",n.max())
-    for v in(50,200,1000): print("  v(1/2-n) at",v,v*(.5-n[int(v/.01)]))
+    for v in(50,200,440): print("  v(1/2-n) at",v,v*(.5-n[int(v/.01)]))
     # step response g+n*g=1 and C(s)
     dv=.01; K=6000; g=np.zeros(K); 
     for i in range(K): g[i]=(1-dv*(n[1:i+1]@g[:i][::-1]))/(1+dv*n[0]/2)

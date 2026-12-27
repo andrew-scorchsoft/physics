@@ -59,10 +59,9 @@ def bondi(news,T,N=96,nt=None,beta=None,xmax=1.0,amp=1.):
     return z[:,N+1],tubemass(x,mu)
 def tubemass(x,mu):
     # solve (1-x)/2 = x mu(x) : R=1/x, M=(R-1)/2
-    N=len(x)-1; from scipy.optimize import brentq
+    from scipy.optimize import brentq
     out=[]
     for m in mu:
-        P=np.polynomial.chebyshev.Chebyshev.fit(np.linspace(-1,1,3),[0,0,0],2) if 0 else None
         from scipy.interpolate import CubicSpline
         s=CubicSpline(x[::-1],m[::-1]); g=lambda y:(1-y)/2-y*s(y)
         xs=x[::-1]; G=g(xs); j=np.where(G<=0)[0]
@@ -117,10 +116,15 @@ if __name__=='__main__':
     for T in (1,4,12,60):
         sh=(lambda v:np.array([.04*np.sin(np.pi*v/T)**6*np.cos(np.pi*v/T)])) if T<60 else (lambda v:np.array([.01*np.sin(np.pi*v/T)**6]))
         r=[]
-        for N,nt in ((64,None),(110,None)):
-            I,M=bondi(sh,T,N=N,xmax=1.02); r.append((M/I)[0])
+        for N,nt in ((110,None),(160,None)):
+            I,M=bondi(sh,T,N=N,beta=5.,xmax=1.02); r.append((M/I)[0])
         q=[]
         if T<60:
             for N in (80,140):
                 I,M=dn(sh,T,N=N); q.append((M/I)[0])
         print(T,'paper',pap[T],'bondi',['%.8f'%a for a in r],'double-null',['%.8f'%a for a in q])
+    print('longer / stronger pulses, sin^p: double-null vs spectral Bondi')
+    for T,amp,p,kw in ((20,.04,6,{}),(30,.04,6,{}),(6,.3,4,dict(beta=5)),(6,1.,4,dict(beta=5))):
+        sh=lambda v:np.array([amp*np.sin(np.pi*v/T)**p])
+        I,M=dn_auto(sh,T,N=160,**kw); I2,M2=bondi(sh,T,N=160,xmax=1.02 if amp<1 else 1.0)
+        print('  T=%g amp=%g I=%.4g  dn %.9f  bondi %.9f'%(T,amp,I[0],(M/I)[0],(M2/I2)[0]))

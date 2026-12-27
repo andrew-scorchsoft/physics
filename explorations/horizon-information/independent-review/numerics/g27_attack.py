@@ -12,8 +12,7 @@ J=7
 def run(C,M0,V,**k):
     """C (batch,J) shape coefs; amplitude set so tube mass M0 : R'=theta^2 (tube gauge) => int theta^2=2 M0"""
     j=np.arange(1,J+1); 
-    basis=np.array([1.]+[0]*0) if 0 else None
-    def raw(t): return C@np.r_[1.,np.cos(np.pi*j[:-1]*t)] if 0 else C@np.cos(np.pi*(j-1)*t)
+    def raw(t): return C@np.cos(np.pi*(j-1)*t)
     n=(C**2)@np.r_[1.,.5*np.ones(J-1)]                 # int_0^1 raw^2
     s=np.sqrt(2*M0/(n*V)); r=tube(lambda t:s*raw(t),V,**k); 
     return r['M']/r['I']/rho(r['d']),r

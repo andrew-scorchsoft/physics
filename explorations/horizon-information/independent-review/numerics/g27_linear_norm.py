@@ -66,7 +66,7 @@ def norm(K2,d,N,zero=False,vec=False):
     if vec: return np.sqrt(w[0]),V[:,0],K(V[:,0])
     return np.sqrt(w[0])
 if __name__=='__main__':
-    tabs=[kernel_table(N=110),kernel_table(N=150),kernel_table(N=150,beta=11.,rtol=1e-11)]
+    tabs=[kernel_table(N=200,beta=11.,rtol=1e-9),kernel_table(N=300,beta=11.,rtol=1e-9),kernel_table(N=400,beta=12.,rtol=1e-9)]
     for v in (1e-9,.5,1,3,10,30,100,1000,1e4):
         print('k(%g)'%v,*['%.10f'%np.interp(np.log1p(v),np.log1p(t[0]),t[1]) for t in tabs])
     K2=[k2fun(t) for t in tabs]

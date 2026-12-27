@@ -23,8 +23,7 @@ def khat(s):
     X=(a*t**p).sum(); Xp=(p[1:]*a[1:]*t**(p[1:]-1)).sum()
     R=max(60.,40/abs(s))
     def f(r,y): return [y[1],2*r/(r-1)*(y[0]/(2*r**3)-s*y[1]-y[1]/(2*r*r))]
-    if s.real*0+abs(s)*0==0:
-        q=solve_ivp(f,(1+t,R),[X,Xp],method='DOP853',rtol=1e-12,atol=1e-14)
+    q=solve_ivp(f,(1+t,R),[X,Xp],method='DOP853',rtol=1e-12,atol=1e-14)
     X=q.y[0,-1]
     # asymptotic X=Xinf*sum b_n r^-n
     b=[1+0j,0j]
@@ -43,6 +42,6 @@ def euler(v,M=11):
     return base*sum(comb(M,j)*2.**-M*part[16+j] for j in range(M+1))
 if __name__=='__main__':
     from g27_linear_norm import kernel_table
-    t,k,_,_=kernel_table(N=150)
+    t,k,_,_=kernel_table(N=300,beta=10.,rtol=1e-9)
     for v in (.5,1,3,10,30,100):
         i=np.searchsorted(t,v); print(v,'Laplace %.8f'%euler(t[i]),'time-domain %.8f'%k[i])
