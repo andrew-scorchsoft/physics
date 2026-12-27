@@ -42,3 +42,13 @@ So as the charge rises towards that line, the throat has to be bigger and bigger
 ## What it would mean
 
 If it holds, there are two different questions with two different answers. *Can space stay smooth with no black hole at any strength?* That would need the larger, large black hole charge. *Is anything exposed?* Perhaps not, even below it, because the ending is a horizon and not a blow-up. That second part is about static solutions only.
+
+## Added after the search for earlier work, 27 December 2026
+
+The prediction above stays as we wrote it. No test results had come back when this was added. [The full search](PRIOR-WORK-THROATS.md) found:
+
+- **The wording of point 1 has a gap.** The stability test only fails *between* two sizes. At Δ = 8 and the weak gravity charge, that's radii from 0.111 to 0.597. Very small throats pass it too, so something else has to rule them out. A throat ending with a radius *between* the two sizes would kill the prediction. One with a very small radius wouldn't, but it would mean our explanation is incomplete.
+- **Parts are KNOWN.** The stability formula is eq. 39 of [1610.03496](https://arxiv.org/abs/1610.03496). A charged star that looks like a black hole at zero temperature from outside is in [1301.2452](https://arxiv.org/abs/1301.2452), and the magnetic version is older ([hep-th/9905223](https://arxiv.org/abs/hep-th/9905223), [1010.4178](https://arxiv.org/abs/1010.4178)). The two critical charges for light particles are in [1606.00830](https://arxiv.org/abs/1606.00830).
+- **We found nobody saying** that for heavy particles these endings fill the gap between the two charges, that the throat's size grows without limit at the larger one, or that this decides what happens under a localised edge field.
+- **An extra test, on somebody else's numbers.** [1209.2378](https://arxiv.org/abs/1209.2378) studied heavy charged stars in 2012 (Δ = 11.6) and found a largest mass it doesn't explain. If we're right, its largest masses are throat endings.
+- **"Hidden" is only a maybe.** Nobody has shown that hovering black holes actually form. The authors of the 2017 match raised that idea themselves, for charges below the weak gravity one.
