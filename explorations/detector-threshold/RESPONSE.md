@@ -8,7 +8,7 @@ In the [cube experiment](LOCATION.md), keep the nominal weights, the nominal pre
 $$
  \rho\,m,\qquad m=1+bQ(\zeta)/X,\qquad X=T/L\asymp\log T .
 $$
-Fix $R\ge4$ and let $T\to\infty$. The statements hold for fixed $b$, and along bounded sequences $b$ tending to a limit. Positivity holds eventually. A receiver gain $f$ multiplies the original receiver by any fixed smooth real function of $\zeta$. Use the same sample for all readings $S_b(f)$. Write $\sigma_0$ for the homogeneous standard deviation with gain one, and
+Fix $R\ge4$ and let $T\to\infty$. The statements hold for fixed $b$, and for $b_T$ tending to the displayed $b$. Positivity holds eventually. A receiver gain $f$ multiplies the original receiver by any fixed smooth real function of $\zeta$. Use the same sample for all readings $S_b(f)$. Write $\sigma_0$ for the homogeneous standard deviation with gain one, and
 $$
  d\nu(\zeta)=p(\zeta)^4\,d^2\zeta\bigg/\int p^4,\quad
  p(\zeta)=\phi(y+1/2)\phi(z+1/2),\quad
@@ -180,6 +180,12 @@ $$
  \nabla_t\log\int e^{t\cdot q}\,d\nu .
 $$
 The Hessian is the covariance matrix of $q$ under the exponentially tilted probability. It is positive definite because a nonzero linear combination of $Q_1,Q_2$ cannot be constant on the open square. Integrating the Hessian on a segment proves injectivity. Thus the limiting **population** covariances identify both coefficients, without needing the overall noise normalisation. For $\theta\ne0$ the positive axis makes angle $\tfrac12\operatorname{atan2}(\theta_2,\theta_1)$ from $z$ towards $y$ modulo $\pi$. The square pulse is not rotationally invariant. Invert the two ratios using its actual weight before taking the angle. Estimating these covariances would require replication or additional information.
+
+For an exactly centred sign test throughout the logarithmic band, see [the mirrored design](READOUT.md). It needs neither a separate sample nor the nominal mean.
+
+## Checks
+
+Separate AI readers checked the frozen column and the reversed terminal operation, the projected convolution with signed changes, the normal comparison and the decision bounds. A blind derivation starting with the column estimates recovered the exponential and its factor of one half. The [numerical checks](check_response.py) compare two integrations of the limit, not finite-sample simulations. No outside specialist has verified these arguments.
 
 ## What remains open
 
