@@ -110,6 +110,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N141](#n141) | Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
+| [N149](#n149) | A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount | ✅ Proved | 🔎 Full search | In [F04](PAPERS.md#f04) |
 
 ## Small, but we found nobody who'd done it
 
@@ -159,6 +160,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N117](#n117) | A sharp static bound survives uncertainty in drift and frequency. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N120](#n120) | Two calibrated readings recover both null expansions with matching worst-case noise orders. | ✅ Proved | 🔍 Light search | In [G28](PAPERS.md#g28) |
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -1968,6 +1970,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Section 6 gives the trade-off and its application. The bound is consistent with the published bias result.
 - **The full record:** [R249](RESULTS.md#r249)
 - **Working notes:** [explorations/bell-settings/short/PROOF.md](explorations/bell-settings/short/PROOF.md)
+
+<a id="n149"></a>
+### N149 · A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount
+
+✅ Proved · 🔎 Full search · In [F04](PAPERS.md#f04)
+
+- **Who could use it:** Bell experiment designers can estimate when the full disagreement pattern is informative and when changing measurements matters more than increasing size.
+- **Closest earlier work:** Bankston 2212.09933 defines the game. Hayashi and Tan 1504.02536 give the transition against uniform output. Rao gives concentration for repeated games.
+- **What we add:** We found no earlier example of the full noisy comparison against all local strategies for this game, including the matching decay order above the threshold.
+- **What we searched:** 27 December 2026. See bell-settings/scale/FINAL-SEARCH.md and the pre-proof reviews of games, random maps and measurement controls.
+- **Paper:** AI-reviewed research draft. No experimental data or universal size limit.
+- **The full record:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **Working notes:** [explorations/bell-settings/scale](explorations/bell-settings/scale)
+
+<a id="n150"></a>
+### N150 · A necessary loss from finite control and noise in uncorrected Bell measurements
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** A restriction on programmable measurement circuits without resets.
+- **Closest earlier work:** Beigi and Mehrabi 2610.28902 give the entropy inequality. F03 gives the cost of measurement choices.
+- **What we add:** Combining both gives a deficit uniform over circuit depth. We found no earlier example in this restricted Bell model.
+- **What we searched:** 27 December 2026. See bell-settings/scale/PRIOR-CONTROL.md and FINAL-SEARCH.md.
+- **Weak point:** Assumes the cited entropy theorem, unitaries between layers and no fresh ancillas, resets or error correction. No matching construction.
+- **Paper:** Short corollary under a different hardware model. Keep separate from F04.
+- **The full record:** [R267](RESULTS.md#r267)
+- **Working notes:** [explorations/bell-settings/scale/CONTROL.md](explorations/bell-settings/scale/CONTROL.md)
 
 ## What we left out, and why
 

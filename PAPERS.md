@@ -611,3 +611,19 @@ Can a Bell test approach a bit of evidence per entangled pair with only a fixed 
 - **Questions it raised:** [D99](DIRECTIONS.md#d99)
 - **AI used:** OpenAI Codex with independent AI literature searches, derivations and critical reviews
 - **Checks so far:** Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review.
+
+<a id="f04"></a>
+## F04 · When a larger Bell experiment tells us less
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-04/noisy-pauli.pdf) · [Source and files](papers/foundations/foundations-04)
+
+Can adding noisy pairs destroy all the statistical evidence in a Bell experiment while the same state still supports a growing signal?
+
+**Verdict:** Yes. At 12% independent phase flips one collective test loses evidence exponentially while parallel CHSH retains a linear amount. Keeping individual error rates fixed and correlating the errors can reverse the first conclusion too. Ideal measurements, no specialist review.
+
+- **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
+- **Results:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **What it leaves open:** Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?
+- **Questions it raised:** [D110](DIRECTIONS.md#d110)
+- **AI used:** OpenAI Codex with independent AI search, derivation, numerical tests and critical review
+- **Checks so far:** Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist.
