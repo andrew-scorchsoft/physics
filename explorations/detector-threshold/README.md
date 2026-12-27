@@ -1,7 +1,73 @@
-# Does the variance locate the loss of a typical signal?
+# What a detector sees at the transition
 
-D52 and D54 · 27 December 2026 · In progress
+D52 and D54 · 27 December 2026 · Working proof
 
-Take the [D49 pulse](../smearing-limit) and the [D51 probability experiment](../typical-smearing). Test the scale where the ratio of distance to amplification length is proportional to the logarithm of the resolution.
+A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
-Reject an argument that simply substitutes a point growth rate for the signed detector. Test the polynomial cost at each smooth endpoint, the maximum allowed proper time and the effect of changed counts. Variance divergence by itself cannot exclude convergence in probability.
+## Experiment and result
+
+Use precisely the [two pulses](../finite-detectors/FIXED.md) and the [six-layer reading](../smearing-limit/PROOF.md). One Poisson process in flat four-dimensional spacetime supplies all the sampled points and all the interval counts. Use the width of one window as the unit, fix the separation $R\ge4$, take $h\downarrow0$ with $0<\ell=\rho^{-1/4}\le h$ and set
+
+$$
+ T=1/h,\quad X=\ell^2/h^3,\quad D=2\sqrt R,\quad
+ \gamma=D\lambda_*,\qquad
+ \lambda_*=\left(\pi\int_0^\infty s\, r(s)^2\,ds\right)^{1/2}.
+$$
+
+Here $r$ is the [regular mean resolvent](../smearing-limit/MEAN.md) evaluated at proper time $s$. The measured reading is $S$, the continuum reading is $S_0>0$, and $\sigma_T(X)$ is the standard deviation of $S$. The mean is $S_0+O(T^{-2})$. Whenever $X/\log T$ stays in a compact subinterval of $(0,\infty)$,
+
+$$
+ \log \sigma_T(X)=\gamma X-\log T-4(\log X-\log\log X)^2+O(\log X),
+ \qquad
+ \frac{S-\mathbb ES}{\sigma_T(X)}\ \Longrightarrow\ \mathcal N(0,1).
+ \tag{1}
+$$
+
+For all large $T$ let $X_*(T)$ be the unique value with $\sigma_T(X_*)=1$. With $u=\log\log T$,
+
+$$
+ \gamma X_*(T)=\log T+4(u-\log u)^2+O(u). \tag{2}
+$$
+
+For **any** sequence of allowed densities the following hold.
+
+* $S\to S_0$ in probability if and only if it converges in mean square, equivalently $X-X_*\to-\infty$.
+* If $X-X_*\to s$ finite, then $S\Rightarrow\mathcal N(S_0,e^{2\gamma s})$, where the second parameter is variance.
+* If $X-X_*\to+\infty$, the probability of lying in any interval of fixed length tends to zero, uniformly in its centre.
+
+In particular, at $X=a\log T$ the detector recovers the pulse for $0<a\le1/\gamma$ **including equality**, and escapes for $a>1/\gamma$. D52 used the lab time span $R+1$ instead of the window width. Thus for its $T_D=(R+1)T$ and $x=(R+1)X$ the answer is
+
+$$
+ \lim_{T_D\to\infty}\frac{x_0(T_D)}{\log T_D}
+ =\frac{R+1}{2\sqrt R\,\lambda_*}.
+$$
+
+The power rule $h=\ell^\alpha$ recovers the continuum reading precisely for $0<\alpha\le2/3$ among $0<\alpha\le1$. Above that boundary [the earlier probability argument](../typical-smearing) gives the stronger escape from every polynomial interval in inverse spacing. These results concern this linear inverse and these smooth fixed pulses. They give no finite density guarantee or direct astronomical prediction.
+
+## Proof of the transition law
+
+**Tests set before the calculation.** A point growth rate alone misses the polynomial cost at a smooth endpoint. A variance calculation alone cannot rule out rare events. The proof must retain changes in the counts even when a path skips an inserted point.
+
+1. [Reduce the exact chain expansion](REDUCTION.md) to two signed endpoint kernels and a causal stochastic integral $F$. Writing $L=T/X$, $w=\log X$, $b=\exp[-2(w-\log w)^2]$, the upper estimate is $\mathbb E F^2\le L^2 b^4 X^{O(1)}$.
+2. [Bound the same integral from below](LOWER.md) by $L^2 b^4 X^{-O(1)}$ in mean square. Four flat faces cost the factor $b^2$ in standard deviation. This cost resolves which side contains the leading-order equality.
+3. [Control the conditional variance](GAUSSIAN.md) of the last integral to get a normal limit. Here the box called $D$ in that lemma is a region, and the kernel called $R$ there is $\mathcal R$ in the reduction. The lower bound is $L^{2-o(1)}$, as required.
+
+By the reduction the standard deviation of the retained part is
+$\kappa T^{-6}L^4 e^{\lambda_L DX}(\mathbb EF^2)^{1/2}$. Its relative root mean square error is at most
+
+$$
+ X^{O(1)}\left(L^{-1}+b^{-2}e^{-\lambda_L DX}\right)=o(1).
+$$
+
+The approximation and the original reading use the same sample. Thus the reverse triangle inequality and convergence in mean square of the standardised difference transfer both assertions of (1), using $(\lambda_L-\lambda_*)X=o(1)$ and $\log L=\log T-\log X$.
+
+**Why the error in (1) does not spoil the fixed-shift law.** At fixed $T$, [the exact chaos expansion](../smearing-limit/TRANSITION.md) makes $\sigma_T(X)^2$ a series in $(X/T)^2$ with nonnegative coefficients and zero constant term. It is finite even at $X=T$. Thus it is continuous, strictly increasing once any coefficient is nonzero, and $f_T(y)=\log \sigma_T(e^y)$ is convex. Equation (1) brackets the unit crossing between any two fixed multiples of $\log T$ straddling $1/\gamma$. Substituting $\log X_* = u+O(1)$ proves (2).
+
+For $X/\log T\to 1/\gamma$, take the left and right secants at $y=\log X$ of widths $\eta>0$ fixed. By (1), after dividing by $X$, these slopes tend to $\gamma(1-e^{-\eta})/\eta$ and $\gamma(e^\eta-1)/\eta$. Squeezing and then sending $\eta\downarrow0$ yields $d\log\sigma_T(X)/dX\to\gamma$ along every such sequence. Differentiability holds inside the radius of convergence. Integrating on any bounded shift from the crossing gives $\sigma_T(X_*+s+o(1))\to e^{\gamma s}$. The mean limit and (1) now give the fixed-shift law.
+
+Monotonicity and comparison with arbitrary fixed shifts give vanishing or diverging variance at offsets tending to minus or plus infinity, respectively. Vanishing variance gives recovery by the mean estimate. In the divergent case inside the logarithmic band, standardise and use uniform convergence of distribution functions to the continuous normal limit. Intervals of fixed length shrink to length zero in these units. Beyond the band use [D51](../typical-smearing) for $X\ge C\log T$ with its sufficiently large $C$. Finally any sequence of offsets failing to tend to minus infinity has a subsequence tending to a finite offset or plus infinity, excluding convergence in probability. This also proves the equivalence for arbitrary sequences.
+
+## What remains open
+
+Equation (2) still has an unbounded additive uncertainty. Can the normalisation, the smoothed endpoint integrals and the sum over central step counts be evaluated to relative error $o(1)$ to predict the location within one transition width? The [prior work search](PRIOR.md) includes the known scalar saddle estimate that may help. The exact location and the four-face correction should also be tested separately for other pulse shapes.
+

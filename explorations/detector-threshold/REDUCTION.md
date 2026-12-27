@@ -76,7 +76,14 @@ $$
 
 ## The cost of an interior count change
 
-By the [ordered add-one expansion](../smearing-limit/PROOF.md), a term specifies which marks are visited and which lie in each changed edge. In an ordered multiple integral against $M$ its kernel is the corresponding mean chain with $k^{(m)}$ on an edge containing $m$ marks. Its squared norm includes $\epsilon$ per mark, so in norm estimates attach $L^{-1}$ per mark. Multiplication of all the time weights, including the two pulses, introduces exactly $e^{-\lambda_L DX}$ independent of the path.
+Let $Y=S/(kappa T^{-6})$. The [ordered add-one kernels](../smearing-limit/PROOF.md) $F_n=epsilon^{-n}mathbb EDelta_{z_1}cdotsDelta_{z_n}Y$ give the actual coupled expansion by [Last and Penrose, Theorem 1.3](https://arxiv.org/abs/0909.3205),
+
+$$
+ Y-mathbb EY=sum_{nge1}int_{t_1<cdots<t_n}
+ F_n(z_1,ldots,z_n),M(dz_1)cdots M(dz_n).
+$$
+
+The time ordering cancels the factorial. In this expansion a term specifies which marks are visited and which lie in each changed edge. In an ordered multiple integral against $M$ its kernel is the corresponding mean chain with $k^{(m)}$ on an edge containing $m$ marks. Its squared norm includes $\epsilon$ per mark, so in norm estimates attach $L^{-1}$ per mark. Multiplication of all the time weights, including the two pulses, introduces exactly $e^{-\lambda_L DX}$ independent of the path.
 
 Before the terminal operation the possibilities in [COUNTS §5](../typical-smearing/COUNTS.md), including these norm factors, are a visit $\bar V$ propagating by $\mathcal R$, a changed edge $\bar B_m$ starting from the ordinary density, or a visit and a changed edge starting exactly there, $\bar C_m$. The initial ordinary density is $L^2 h_J$ of norm $\lesssim_* bL^4$. There is no fixed initial atom. Work in full space for these operations to preserve the Fourier estimates. Causality orders distinct groups without a cut.
 
