@@ -2185,7 +2185,7 @@ id = "R280"
 paper = "G21"
 exploration = "explorations/detector-threshold/DESIGN105.md"
 status = "numerical"
-claim = "At one per cent relative read noise the five-setting scan and a single turned variance need about 166 and 314 times X squared independent realisations respectively for 95 per cent limiting discrimination of the two specified Figure 6 alternatives."
+claim = "At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively."
 why = "Propagate the joint covariance with equal group sizes including the reference. Independent quadrature and a separate high precision calculation reproduced the estimates and the larger costs for unknown moments."
 weak = "Rounded sufficient multipliers for chosen designs and energy normalisation. No optimisation, full inverse simulation at these sizes or finite density claim. The scan uses wider spatial access."
 

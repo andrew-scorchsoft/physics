@@ -131,4 +131,3 @@ On $|e|\le d$ the divisor is at least $1-d$. The bound does not count denominato
 ## What remains open
 
 Can one give useful explicit values of the three budgets for a quantitatively bounded class of time profiles? Which gains minimise the limiting noise of a chosen moment under a common physical noise model? Equation (1) concerns independent samples of the random spacetime. Repeating the electronics measurement on the same realisation does not generate such samples.
-

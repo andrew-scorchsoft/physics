@@ -18,4 +18,3 @@ $$
        =14.76511369
 $$
 with $v=1$ in the scan notation and six equal groups charged. The homogeneous group cancels in the linear contrast. Applying $4\Phi^{-1}(0.95)^2 V/\Delta^2$ gives $313.57381$ for the scalar and $165.66848$ for the scan. Rounding up yields **314** and **166** as stated. These are multipliers of $X^2$ in a limiting decision with known alternatives, not counts for a fixed apparatus or a confidence guarantee on an unknown duration.
-

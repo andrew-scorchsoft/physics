@@ -268,7 +268,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R277](#r277) | For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R278](#r278) | At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R279](#r279) | For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
-| [R280](#r280) | At one per cent relative read noise the five-setting scan and a single turned variance need about 166 and 314 times X squared independent realisations respectively for 95 per cent limiting discrimination of the two specified Figure 6 alternatives. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R280](#r280) | At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R281](#r281) | At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
@@ -2784,7 +2784,7 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r280"></a>
 ### R280 · 🔢 Numerical
 
-**At one per cent relative read noise the five-setting scan and a single turned variance need about 166 and 314 times X squared independent realisations respectively for 95 per cent limiting discrimination of the two specified Figure 6 alternatives.**
+**At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively.**
 
 - **Why:** Propagate the joint covariance with equal group sizes including the reference. Independent quadrature and a separate high precision calculation reproduced the estimates and the larger costs for unknown moments.
 - **Weak point:** Rounded sufficient multipliers for chosen designs and energy normalisation. No optimisation, full inverse simulation at these sizes or finite density claim. The scan uses wider spatial access.
