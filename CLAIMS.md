@@ -197,7 +197,7 @@ Science moves when people check each other's work. This page records published c
 - **What they say:** States that matter with the highest allowed speed of sound gives the most compact stable star, whatever the cap. The authors say a rigorous analytic proof is missing.
 - **What we found:** We have a computer-assisted proof for every cap up to the speed of light, for stars that don't spin and matter that changes phase quickly.
 - **In fairness:** Our proof relies on a computer, so it isn't the analytic proof they asked for.
-- **Earlier work:** [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the light-speed case before us. [Enrique Cabrera Iglesias](https://doi.org/10.5281/zenodo.24958313) proved a weaker limit of 0.3 for the 1/3 cap without needing stability.
+- **Earlier work:** [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the light-speed case before us. [Enzo Cabrera Iglesias](https://doi.org/10.5281/zenodo.24958313) proved a weaker limit of 0.3 for the 1/3 cap without needing stability.
 - **Evidence:** [R25](RESULTS.md#r25), [R72](RESULTS.md#r72)
 - **What would change our mind:** A stable star above any value in the G08 table.
 
@@ -209,7 +209,7 @@ Science moves when people check each other's work. This page records published c
 - **Source:** [Van Dam, Gill and Grunwald (2003)](https://arxiv.org/abs/quant-ph/0307125), Section VI
 - **What they say:** Less entangled states can give stronger Bell tests. The authors call it 'one possibility' that this disappears with joint measurements on several pairs, and define the many-copy limit without giving its value.
 - **What we found:** For pure states it does disappear, if the two settings may be correlated with each other. The many-copy limit is then exactly the entanglement entropy.
-- **In fairness:** They raised it as a possibility, not a claim. They preferred tests with independent settings, where we only have the upper bound. The mismatch for single pairs is real and still stands.
+- **In fairness:** They raised it as a possibility, not a claim. They preferred tests with independent settings, where we can only place the answer between a sixth and a half of the entanglement (R76 and R77). The mismatch for single pairs is real and still stands.
 - **Earlier work:** [Horodecki and Murta](https://arxiv.org/abs/1407.6999) already proved that the limit can't be higher.
 - **Evidence:** [R59](RESULTS.md#r59)
 - **What would change our mind:** A mistake in the game behind R60, or a classical strategy that beats its bound.

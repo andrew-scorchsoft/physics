@@ -39,7 +39,7 @@ A Belle II result for the decay B⁰ → K*(892)⁰γ is stored 100 times too la
 
 **The likely cause is a missing "× 10⁻²".** PDG's footnote rescales the result from an assumed 48.61 to (48.6 ± 0.8) × 10⁻². The first number has no "× 10⁻²", so the result gets multiplied by 100: 4.14 × 10⁻⁵ × 48.61 / 0.486 = 0.00414, which is exactly what's stored. The matching entry for the charged decay has the "× 10⁻²" and is stored correctly. Checked on PDG's live site on 26 December 2026. It wasn't on their list of corrections.
 
-So the central value barely moves, but the error is nearly twice as big as it should be, because the most precise result is almost ignored. We scanned the other averaged entries for the same kind of slip and found no more. **Someone should tell PDG. We haven't.** Reproduce it with `scripts/09_pdg_entry_check.py`.
+So the central value barely moves, but the error is nearly twice as big as it should be, because the most precise result is almost ignored. We scanned the other averaged entries for the same kind of slip and found no more. Andrew wrote to the Particle Data Group on 26 December 2026 ([M01](../../../OUTBOX.md#m01)). Reproduce it with `scripts/09_pdg_entry_check.py`.
 
 ## What failed or was explained away
 
