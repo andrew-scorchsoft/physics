@@ -843,7 +843,7 @@ verdict = "Partial. The perturbation tests and the obstruction apply to specifie
 [[direction]]
 id = "D64"
 title = "Do imperfect clock data still constrain a black hole's radial geometry?"
-status = "idea"
+status = "active"
 question = "With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?"
 why = "This would tell simulation users when differentiating an observed clock record is worthwhile and when an apparent distinction is just noise."
 first = "Replace each distance and drift by an interval, propagate the error in the integrated deficit in rigidity.md, and test sharpness against positive concave distance functions."
@@ -905,7 +905,7 @@ verdict = "This restricts particular measurements. It does not bound the Hubble 
 [[direction]]
 id = "D76"
 title = "How much mass remains between two pulses sent from one exterior?"
-status = "idea"
+status = "active"
 question = "For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ?"
 why = "This decides whether large interior gradients in R195 can actually be prepared from the outside or whether the geometry changes too soon."
 first = "Propagate one pulse first. Fix the exterior time normalisation, measure both directional fluxes on the entry sphere, and use their signed balance to estimate the weighted mass on the long collar before scheduling a second pulse."
