@@ -61,3 +61,7 @@ Let $Q=4(z^2-y^2)$ and choose a nonnegative smooth bump $\psi$ compactly support
 * For $G=\psi'(t)Q$, both windows still agree but $\overline G=0$. The leading centred covariance is homogeneous for every fixed gain. At a fixed crossing offset, fixed nondegenerate Gaussian output noise makes the two sign laws converge in total variation to the same law by the smoothing argument in NOISE87. This conclusion does not give a rate or rule out a finer noiseless statistic.
 
 These examples separate the existence of a propagation effect from its longitudinal localisation. The limiting covariance sees segment averages. Many distinct profiles share those averages. The discontinuous outside-windows control of [the finite test](FINITE87.md) is a different intensity and is not covered by this smooth theorem.
+
+## Review and scope
+
+A separate AI reviewer checked the Fourier extension, reverse-time estimates and projected maximal inequality. A second derivation given only the smooth-profile question and earlier papers recovered the same segment and coefficient by spherical integration and ordered insertion times. These checks rely on the existing homogeneous estimates. No independent specialist has verified them. The first correction for profiles of zero segment average remains open.
