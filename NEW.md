@@ -56,6 +56,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N67](#n67) | Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas. | 🔗 Conditional | 🔎 Full search | In [G16](PAPERS.md#g16) |
+| [N73](#n73) | A bounded inverse for both model families and a Fourier test for further unitary quivers. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
+| [N74](#n74) | The displaced B, C and D orbits share an explicit finite correction up to exponentially small errors in rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 
 ## Small, but we found nobody who'd done it
 
@@ -91,6 +93,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N58](#n58) | A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N59](#n59) | Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster. | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N72](#n72) | Only one physical solution reaches the origin in the interior Cardy regime at each rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
+| [N75](#n75) | A cancellation argument for the wider class once the inverse is controlled. | 🔗 Conditional | 🔎 Full search | In [G18](PAPERS.md#g18) |
 
 ## Papers worth writing next
 
@@ -102,7 +106,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
-| **Three unproved steps in a black hole count** | [N57](#n57) | It answers three questions that a December 2026 paper lists as unproved, with short proofs. | Check for a new version of that paper first, since its authors may be proving the same steps. |
+| **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
 
 ## Details
 
@@ -827,7 +831,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Eghrari, Fazzi and Krawczyk (https://arxiv.org/abs/2612.35637) state all three as unproved and check them numerically. For chains of equal SU(N) groups, https://arxiv.org/abs/2007.12604 already has the cancellation, and https://arxiv.org/abs/2212.11925 has the SU(N) case exactly.
 - **What we add:** Uniqueness near the origin for every group, a simple test for the bound with an example where it fails, and an exact formula with a bounded remainder for the other groups, unequal sizes and more kinds of matter.
 - **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the proofs. Some citing papers were checked by title only.
-- **Paper:** A short technical note. It tidies up a derivation and doesn't change the entropy.
+- **Paper:** G18 credits this parallel calculation. Its mixed-matter test and exceptional points remain separate from that paper.
 - **Who might want to know:** The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees.
 - **The full record:** [R107](RESULTS.md#r107), [R108](RESULTS.md#r108), [R109](RESULTS.md#r109)
 
@@ -979,6 +983,63 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R125](RESULTS.md#r125)
 - **Working notes:** [papers/gravity/gravity-16](papers/gravity/gravity-16)
 
+<a id="n72"></a>
+### N72 · Only one physical solution reaches the origin in the interior Cardy regime at each rank.
+
+✅ Proved · 🔎 Full search · In [G18](PAPERS.md#g18)
+
+- **Who could use it:** People following branches of Bethe equations can rule out extra contributions splitting away from the root walls near this saddle.
+- **Closest earlier work:** Eghrari, Fazzi and Krawczyk (2612.35637), §§3.1.4 and D.3.3, report low-rank evidence. The affine weight count itself is standard.
+- **What we add:** The strip argument overlaps with N57. The companion calculation also gives an explicit sufficient condition for a rank-independent strip and cutoff.
+- **What we searched:** 27 December 2026. See explorations/bethe-cardy/prior-work.md and origin.md for the closest sources, searches and limits.
+- **Weak point:** Requires the specified anomaly conditions and a positive distance from chiral walls. This local count cannot compare the orbit with other saddles. Only AI has checked it.
+- **Paper:** Proposition 2 gives the fixed-rank result. The companion origin note supplies the uniform version.
+- **Who might want to know:** Directly relevant to the authors of 2612.35637. No contact.
+- **The full record:** [R131](RESULTS.md#r131)
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
+<a id="n73"></a>
+### N73 · A bounded inverse for both model families and a Fourier test for further unitary quivers.
+
+✅ Proved · 🔎 Full search · In [G18](PAPERS.md#g18)
+
+- **Who could use it:** Researchers can justify the large-rank Newton step at fixed interior potentials or look for a singular block before doing a large solve.
+- **Closest earlier work:** Assumption (A) after (B.39) in 2612.35637. Mamroud (2212.11925) already diagonalised the unitary example. The quiver Hilbert matrix is also known.
+- **What we add:** An independent maximum-norm proof of the two examples in N57, plus a sufficient path-count test for oriented unitary quivers.
+- **What we searched:** 27 December 2026. Independent searches of arXiv, the web, GitHub and indexed Zenodo records. See prior-work.md and quivers.md in the notes.
+- **Paper:** Section 3 covers B, C and D. The wider unitary and Laufer results are in the companion notes.
+- **The full record:** [R132](RESULTS.md#r132), [R133](RESULTS.md#r133)
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
+<a id="n74"></a>
+### N74 · The displaced B, C and D orbits share an explicit finite correction up to exponentially small errors in rank.
+
+✅ Proved · 🔎 Full search · In [G18](PAPERS.md#g18)
+
+- **Who could use it:** Researchers computing black hole indices can calculate the correction without solving a sequence of large systems. It gives a target for comparison with gravity.
+- **Closest earlier work:** The authors of 2612.35637 found numerical agreement. Mamroud (2212.11925) obtained the absence of further inverse powers for unitary contributions.
+- **What we add:** Equation (2) of limit.md and an exponential estimate for the displaced orbit. A diagonal term in the determinant cancels a term needed to evaluate the sine product. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. Searches for finite corrections, all orders in rank, orthogonal and symplectic indices, the displaced orbit and the source by name and identifier. See prior-work.md for the limits.
+- **Weak point:** This is a statement about a single contribution at equal angular fugacities. It leaves the leading exponential rate and the full index open. No outside specialist has checked the proofs.
+- **Paper:** Theorem 1 and its proof in sections 3 to 9. Dominance remains open.
+- **Who might want to know:** Relevant to the authors and users of 2612.35637. No contact.
+- **The full record:** [R135](RESULTS.md#r135)
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
+<a id="n75"></a>
+### N75 · A cancellation argument for the wider class once the inverse is controlled.
+
+🔗 Conditional · 🔎 Full search · In [G18](PAPERS.md#g18)
+
+- **Who could use it:** The remaining task for other matter is to verify one inverse estimate. The close pairs in the vector product can then be handled together.
+- **Closest earlier work:** Appendix B.2 of 2612.35637 leaves an error of order rank times log rank.
+- **What we add:** A second derivation of the cancellation in N57, using smooth spacing and a direct estimate of the trace and squared matrix entries. N74 evaluates the remaining term for B, C and D.
+- **What we searched:** 27 December 2026. See explorations/bethe-cardy/prior-work.md, including the follow-up search on the actual cancellation.
+- **Weak point:** The inverse condition remains open for unrestricted matter. The result concerns one orbit at fixed interior parameters with a separate small-parameter estimate. It does not establish dominance.
+- **Paper:** Section 5 proves the exact identity for three adjoints. The companion cancellation note gives the wider conditional result.
+- **The full record:** [R134](RESULTS.md#r134)
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -994,6 +1055,7 @@ Every result that still stands is either above or here.
 | [R09](RESULTS.md#r09) | It's a conditional reworking of well-studied links between energy and gravity. The paper claims no priority and records no search. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
+| [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |

@@ -50,6 +50,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 
 ## How scoring works
 
@@ -669,6 +670,21 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d47"></a>
+### D47 · Do the B and C contributions agree exactly at finite rank?
+
+**Not scored yet · Idea**
+
+For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch?
+
+- **Why it matters:** This would distinguish a duality acting on one individual contribution from one requiring a sum over many solutions.
+- **First step:** Compare the rank-three and rank-four series expansions through the first terms that depend on grid length, following the branch from small angular potential.
+- **What would kill it:** A verified nonzero coefficient in their difference, or a pole on one side with no counterpart on the other.
+- **Grows from:** [G18](PAPERS.md#g18), [R135](RESULTS.md#r135), [R136](RESULTS.md#r136), [C22](CLAIMS.md#c22)
+- **What we saw:** The B and C values agree in the 48-case comparison even where D separates. The common limit leaves exponentially small differences undecided.
+- **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
 
 ## Add a direction
 
