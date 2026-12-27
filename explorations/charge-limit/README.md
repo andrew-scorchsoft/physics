@@ -149,7 +149,8 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 - **Known, so not ours:** the stability formula, the large black hole line, and stars that end inside a throat. That ending is in print for other set-ups, in universes like this one too ([1301.2452](https://arxiv.org/abs/1301.2452), [1309.2911](https://arxiv.org/abs/1309.2911), [2209.07978](https://arxiv.org/abs/2209.07978), [2610.27246](https://arxiv.org/abs/2610.27246)).
 - **Easy for a specialist to guess:** that no family of these solutions can go on for ever below the line.
 - **We found no earlier example of:** the range of charges where heavy particles end this way, what sets the throat's size, the match with the 2012 paper's masses, or any of this for a localised edge field.
-- **Not finished:** we haven't read 2610.27246 in full. It came out in October 2026 and is the closest recent paper. A 2019 thesis on a nearby set-up couldn't be opened.
+- **The closest recent papers, now read in full:** 2610.27246 (October 2026) has the same kind of ending, but for a much smaller charge and a different cause. One curve in 2209.07978 stops, unexplained, at a charge inside our range. That needs a rerun before we write anything up.
+- **Still unread:** a 2019 undergraduate thesis on a nearby set-up. We could only get its abstract.
 
 **Still unexplained.** Both codes give a peak curvature about 1.9 times a published curve, and both run past a published maximum strength for one field. In the repeat, the solutions themselves match the paper to within about 1%, so the difference seems to be in how curvature is measured or drawn.
 
