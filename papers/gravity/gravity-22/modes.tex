@@ -1,0 +1,104 @@
+\newpage
+\section{Why the previous wave estimate fails}\label{wave}
+The static calculation does not control coupled modes at nonzero wave number. We use the master system and endpoint hypotheses of G16~\cite[Sections 2--4 and 8--9]{g16}. For a wave number $p_m>0$ write
+\[
+ m_p=p_m^2/q,\quad r_p=m_p/(m_p+bC),\quad D=C/(1-r_p),\quad
+ \beta=r_p/(2-r_p).
+\]
+For this section only write $r=r_p$, unrelated to the radial factor in~\eqref{fixed}. Use $Y,Z_m,G_m$ for the scalar, electric and gravitational variables $y,z,G$ of G16. Put
+\[
+ B=rG_m-AZ_m/(2D),\quad X=\dot Y+B-ruY,\quad
+ U_m=\dot G_m-B+ruY,\quad E_m=\dot A+(u-1)A .
+\]
+The outer form per log radius after removal of the G16 endpoint primitive is
+\begin{align*}
+ \mathcal Q_o={}&\mathcal D+4DB^2+8uCYB+
+ (4urD-4u^2Cr-\dot P)Y^2+2E_mYZ_m+AZ_m^2,\\
+ \mathcal D\ge{}&4nuX^2+4nU_m^2 .
+\end{align*}
+The inner one is $\mathcal Q_i=\mathcal Q_o+\dot F_1$, with
+\[
+ F_g=-2C\beta G_m^2,\qquad F_1=2CuY^2+2A(Y^2-YZ_m)+F_g.
+\]
+
+\subsection{The cost of dropping a square}
+For $a\ge0$, set $B_a=-\dot P+\dot a-a^2/(4nu)$. G19~\cite[Sections 8--9]{g19} gives
+\begin{equation}\label{bulk}
+ \mathcal Q_o+\dot{(aY^2)}\ge AZ_m^2/2+
+ \big[B_a-4u^2C-a^2/(4C)-2E_m^2/A\big]Y^2 .
+\end{equation}
+The bracket cannot stay nonnegative from a shrinking pivot $s$ to one with $a(1)=0$ and $a(s)\ge 2Cu+3A$ there. Indeed test the scalar square on $Y=1/G$. By~\eqref{square} its integral before adding the derivative is $ka_0(s)/G(s)^2+O_\Lambda(k^2)$. The bracket would require at least $a(s)/G(s)^2+4k^2\log(1/s)$. Yet $ka_0(s)\le4k+O(kA)$ and $2Cu+3A\ge4k+(3-O(k))A$, using $G-1=O(A)$ and $2-C\le A/(1-6k)$. This is impossible. We retain $F_g$ on the small-$x$ side.
+
+\newpage
+\section{A scalar margin without logarithmic loss}\label{margin}
+Take $x_+=k^3$, $x_-=e^{-100}x_+$. Let $\zeta=1$ up to $1/8$, decrease linearly in $\log x$ to zero at $1/4$, and stay zero. On $[x_-,1]$ set
+\[
+ a=ka_0+3k^2\zeta .
+\]
+All inequalities at corners apply to both one-sided derivatives. Here $J,\cos L_x$ tend uniformly to one, since $\sqrt k|\log x_-|\to0$. In particular $A\ge0.99x$, $\cos L_x\ge0.99$ and $|E_m|=kAGS\le1.4kA$.
+
+\subsection{Bounds for the trial coefficient}
+On this range $0\le a_0\le5$, $a\le6k$ for small $k$. Near zero the formula in Section~\ref{scalar} gives $a_0=4-4k/3+O(x)$ uniformly here. On compact intervals away from zero use $C^1$ convergence of $G$ and
+\[
+ \dot G_0=\frac{20x^3(x^2+2x+3)}{(5+5x+5x^2-3x^3)^2}>0 .
+\]
+The limit of $a_0$ is at most four by G20~\cite[Section 8]{g20} or direct differentiation. The zero at one is simple. Also $G-1\le(9/8)x$ by $I\le3(1-x)/8$, $m\ge(1-x^3)/3$ and $r(x)\le x^{3-4k}$, here using the radial factor of~\eqref{fixed}.
+
+\subsection{Paying for the taper}
+Equation~\eqref{square} has one possibly negative contribution besides the cosine. In units of $k^2$ its magnitude is bounded by $2G a_0(G-1)\le20 A$. Where $\zeta$ is nonzero, $1/n\le6x^3$ by the bounds for $m$ and $r(x)$ and $x_-^{-4k}\to1$. The increase of the square cost is at most $8k^2/n\le4k^2 A$. The taper derivative costs at most $3k^2/\log2\le36k^2 A$ on its support. Thus
+\begin{equation}\label{reserve}
+ B_a\ge (0.49\Lambda-60)k^2 A .
+\end{equation}
+On $x\ge1/8$ the remaining three costs of~\eqref{bulk} sum to at most $(32+9)k^2+4k^2 A\le336k^2 A$. This leaves a strict margin for $\Lambda\ge1024$. At smaller $x$ we use a different completion.
+
+\newpage
+\section{Retaining the gravitational primitive}\label{mixed}
+Consider $x_-\le x\le1/4$. Use $\dot r=r(1-r)(A/C-1-u)$ for the momentum ratio. Put
+\[
+ W_r=\frac{4r}{(1-r)(2-r)^2},\qquad b_r=\frac{2}{(2-r)^2}.
+\]
+Add $\dot{(aY^2+F_g)}$ to $\mathcal Q_o$ and minimise in $X,U_m$. The costs are $a^2Y^2/(4nu)$ and $C^2\beta^2G_m^2/n$. The remaining quadratic lower bound is
+\begin{align*}
+ & [B_a+4urD-4u^2Cr+2aru]Y^2+(A+A^2/D)Z_m^2\\
+ &+[CW_r+2A\beta^2+2Cb_r r(1-r)u-C^2\beta^2/n]G_m^2\\
+ &+ r(8uC-2a+4C\beta u)G_mY-2A(r+\beta)G_m Z_m\\
+ &+[2E_m-(4uC-a)A/D]YZ_m .
+\end{align*}
+This follows by substituting $\dot G_m=U_m+B-ruY$ and $\dot Y=X-B+ruY$. In particular the first mixed coefficient has a factor $r$ at small momentum.
+
+\subsection{Uniform allocation of the three squares}
+Here $A/C<1/5$ and $C\le2$. The $U_m$ cost uses at most $CW_r/8$, since $C\beta^2/(nW_r)=Cr(1-r)/(4n)$. The $G_m Z_m$ term costs at most $CW_r G_m^2/2$ plus
+\[
+ \frac{A^2r(1-r)(3-r)^2}{2C} Z_m^2\le A Z_m^2/4 .
+\]
+Use $CW_r G_m^2/4$ on the $G_mY$ term. The remaining cost is $O(k^2r)Y^2$ since $W_r\ge r$. Together with $4u^2CrY^2$ this fits strictly inside $4urDY^2$ for small $k$, independently of $r$. The $YZ_m$ coefficient has modulus at most $17kA$ by $D\ge C\ge1$. Spend $AZ_m^2/2+145k^2 A Y^2$ on it. In view of~\eqref{reserve} this leaves at least
+\[
+ AZ_m^2/4+50k^2 A Y^2 .
+\]
+The factor $A$ in the last cost is essential. A constant loss of order $k^2$ would reproduce the obstruction in Section~\ref{wave}.
+
+\newpage
+\section{From the boundary to the horizon}\label{switch}
+Combine the preceding two completions with weights $\zeta$ on the gravitational one and $1-\zeta$ on~\eqref{bulk}. The extra term $\dot\zeta F_g$ is nonnegative. Therefore on $[x_-,1]$,
+\[
+ \mathcal Q_m=\mathcal Q_o+\dot{(aY^2+\zeta F_g)}
+ \ge AZ_m^2/4+50k^2 A Y^2 .
+\]
+The homogeneous density on $[t,1]$ after adding $\dot{(aY^2)}$ is bounded below by $B_aY^2$ by scalar completion alone.
+
+\subsection{Boundary switch}
+On $0<x\le x_+$, $A<C$ and
+\[
+ \max\{C^2u/(An),\ A/(un),\ C/n\}<1/64 .
+\]
+Indeed before $b_0$, $A\asymp b$, $u\asymp(\alpha b)^2$, $1/n=O(b^3)$ with fixed-step constants. On the two joins use $A\asymp b$, $k\le u\le1$ and the same bound for $1/n$. On the target to $x_+$ the three ratios are $O(kx^2),O(x^4/k),O(x^3)$ since $k|\log x_2|$ is bounded. G16, Section 4 gives $\mathcal Q_i\ge AZ_m^2/12$.
+
+In the overlap $[x_-,x_+]$, $a-2Cu-3A=(5/3+o(1))k^2>0$. Consequently $F_1-aY^2-F_g\le AZ_m^2$. Let $\rho$ be one up to $x_-$, decrease linearly in $\log x$ to zero at $x_+$ and stay zero. The combined density
+\[
+ \rho\mathcal Q_i+(1-\rho)\mathcal Q_m+
+ \dot\rho(F_1-aY^2-\zeta F_g)
+\]
+is nonnegative since the switch costs at most $AZ_m^2/100$. It differs from $\mathcal Q_o$ by a total derivative with continuous primitive, zero at both endpoints under the G16 conditions. The linear zero of $a$ at one suffices.
+
+\subsection{Scope of the wave statement}
+For a growing ingoing mode $e^{\nu t_{\rm time}}$, the integrated G16 identity would equate a nonnegative quantity to $-\nu^2$ times a positive norm, impossible for $\operatorname{Re}\nu>0$. This uses G16's master reduction, source-free Robin condition, horizon decay and reconstruction hypotheses. G16, Section 9 treats the transverse and remaining zero-momentum sectors. The homogeneous scalar test here supplies the missing zero-momentum case.
