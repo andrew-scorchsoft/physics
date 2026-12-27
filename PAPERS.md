@@ -291,7 +291,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -338,7 +338,7 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
-- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
