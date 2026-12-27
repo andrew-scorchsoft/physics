@@ -46,6 +46,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N26](#n26) | A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
+| [N63](#n63) | A fixed gravity law can turn noisy area recovery into a choice from a finite list. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
+| [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
 
 ## Small, but we found nobody who'd done it
 
@@ -805,6 +808,46 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** It's one short example, and the author no longer needs the condition.
 - **The full record:** [R106](RESULTS.md#r106)
 
+<a id="n62"></a>
+### N62 · The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use.
+
+🔗 Conditional · 🔎 Full search · In [G14](PAPERS.md#g14)
+
+- **Who could use it:** Researchers extracting viscosity or entropy from gravity models can choose a set of frequencies and calculate the worst error before collecting data.
+- **Closest earlier work:** Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz and Chebyshev give the weights. Osipenko and Stesin (1993) and Osipenko (1994) give analytic precedents for both noise orders.
+- **What we add:** We found no earlier example matching both error rates with charged horizon pairs in one analytic action per pair. A scalar stability test can replace a supplied radial cap. The action can vary with the noise level.
+- **What we searched:** 27 December 2026. Web, arXiv including full-text search, indexed GitHub and Zenodo, citing papers and references on spectral inversion, viscosity, pole exclusion and optimal differentiation. Scope and limitations in the working notes.
+- **Paper:** The time and trial costs in Mohsenvand remain open. No outside specialist review.
+- **The full record:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118)
+- **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
+<a id="n63"></a>
+### N63 · A fixed gravity law can turn noisy area recovery into a choice from a finite list.
+
+🔗 Conditional · 🔎 Full search · In [G14](PAPERS.md#g14)
+
+- **Who could use it:** Researchers comparing branches of charged scalar black branes can separate ambiguity in a single model from bounds that vary the action.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) has finite-time ambiguity in one smooth theory. Promsiri et al. (2302.04654, Section III) find coexisting branches by shooting. Bierstone and Milman (1988, Proposition 2.10) supply local stratification.
+- **What we add:** We found no earlier example proving finiteness of the possible areas under the stated hypotheses. The proof controls accumulation even at limits that lose a strict inequality. It allows several fields to vary simultaneously.
+- **What we searched:** 27 December 2026. Web, arXiv including full text, indexed GitHub and Zenodo for fixed-action ambiguity, shooting, analytic dependence, scalar hair, coupled fields, first laws and area finiteness. See the paper and prior work notes.
+- **Weak point:** Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap.
+- **Paper:** Theorem 2 and the several-field corollary require a radial inequality and analytic extension through the closed field range. No outside specialist review.
+- **The full record:** [R120](RESULTS.md#r120)
+- **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
+<a id="n64"></a>
+### N64 · One charged theory can hide infinitely many areas from noisy low-frequency shear.
+
+🔗 Conditional · 🔎 Full search · In [G15](PAPERS.md#g15)
+
+- **Who could use it:** Researchers studying horizon reconstruction can test which stability or potential assumptions are essential before treating a fixed law as a finite catalogue.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) already embeds a countable neutral family in a smooth two-field theory, with radial instability. Kleihaus et al. (1007.1630) find nonuniqueness in charged boson shells. Herdeiro et al. (1806.05190) find a hot zero-area limit at varying charge-to-mass ratio.
+- **What we add:** We found no earlier example combining one analytic law and one neutral scalar with fixed mass, charge and chemical potential, infinitely many distinct areas, a nonnegative homogeneous scalar form and a positive local energy Hessian.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample.
+- **Paper:** A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537.
+- **The full record:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
+- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -819,6 +862,7 @@ Every result that still stands is either above or here.
 | [R08](RESULTS.md#r08) | The small-sphere result rederives established work by Jacobson and others, and the paper says its own examples are there so each step can be checked. |
 | [R09](RESULTS.md#r09) | It's a conditional reworking of well-studied links between energy and gravity. The paper claims no priority and records no search. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |

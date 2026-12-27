@@ -1,0 +1,77 @@
+\newpage
+\section{Matching from both ends}\label{charts}
+For each solution fix $\alpha,h$ and an interior slice $b=\sigma$ with $\phi(\sigma)>S_0$. Denote the law parameters by $\mathcal P=(A,B)$ and allow $\psi=\phi(h)$ to vary. Shoot to $\sigma$ from the boundary at fixed $C_0,Q,\alpha$ and from the horizon at fixed $g,Q,h,\psi$. Use the four coordinates
+\[
+ Y=(\phi,p,q,f),\qquad
+ \mathcal M(\mathcal P,\psi)=Y_{\rm hor}(\sigma)-Y_{\rm bdry}(\sigma).
+\]
+At the slice, $C=[2D(u-3)-X]/(2qb^3)$ by~\eqref{geom}. Thus a zero of the residual gives a full match, even at $u=3$. Along either shot $C_b=-K/q$ follows by differentiating this constraint using~\eqref{rad}. The horizon data are
+\[
+ q_h=-X(h,\psi)/(2gh^3),\qquad p_h=2X_\phi(h,\psi)/(hX(h,\psi)).
+\]
+
+\subsection{Dependence on a smooth law}
+We need continuous differentiability in $\psi$ and in the pair $\mathcal P$ on a compact real field interval containing $[0,\psi]$ in its interior. Use the $C^{10}$ norm. Here are details extending G14's endpoint charts~\cite{g14} to these intermediate smooth laws.
+
+At zero use $\phi=ba$, $r=a_b$, $D=1+\phi^2/4+b^3 w$ and $X(b,ba)=-6-b^2a^2+b^4 V_0(b,a)$. The integral Taylor remainder extends $V_0$ and its needed derivatives continuously in the law. With $p=a+br$, substitution gives
+\begin{align*}
+ w_b&=r^2/4+p^2a^2/16+bp^2w/4+V_0/2,\\
+ D r_b&=(V_0)_a+(a^2/4-bw-b^2V_0/2)p-(ba^2/2+2b^2w)r .
+\end{align*}
+This is regular at $(a,r,w)=(\alpha,0,-C_0/3)$. Integrate $q$ from one.
+
+At the other end write $\xi=b-h$, $D=\xi l$. The expressions for $\xi\partial_\xi(\phi,l,p)$ are
+\[
+ \xi p,\qquad [(3+u)\xi l+X/2]/b-l,\qquad
+ [X_\phi-b(\xi l+X/2)p]/(b^2 l).
+\]
+Subtract the regular values $(\psi,X(h,\psi)/(2h),p_h)$ from the unknowns to obtain $\xi w_\xi=Nw+G(\xi,w)$, with $G(0,0)=G_w(0,0)=0$. The first row of $N$ vanishes and the lower right block is $-I_2$, so $N^2=-N$. The integral equation
+\[
+ w(\xi)=\int_0^1 [I+(1-t)N]G(t\xi,w(t\xi))\,\frac{\D t}{t}
+\]
+contracts on a fixed sufficiently large ball of continuous $w/\xi$ on a short interval. Indeed $G(\xi,\xi v)/\xi$ extends by integrating a first derivative and its derivative in $v$ tends uniformly to zero on the ball. The divided map is continuously differentiable in the parameters. Inverting identity minus its derivative by a Neumann series gives differentiability of the fixed point.
+
+\newpage
+\section{Four independent changes beyond the old range}\label{inversemap}
+The horizon differential equation also gives continuous dependence of $w_\xi$ through zero. Integrate $q$ from $q_h$ and use ordinary dependence between the regular charts and $\sigma$. For analytic laws, the local contraction works on a small complex disc, so the solutions are analytic at the endpoints.
+
+These facts ensure that the strict certificate in Section~\ref{certificate} is open at each match. In particular $p,p_b,q,f$ are continuous in the data up to the endpoints, and $C_b=-K/q$ controls $C_b,C_{bb}$. On $[0,b_*]$ the minimum of $L_s$ is positive. At $h$, $f_b(h)=-gh^2/q_h<0$ protects positivity on the exterior.
+
+\subsection{A local right inverse}
+Consider the smooth extension just obtained, with reference slice data $Y_0$. We show that perturbations involving only fields above $S_0$, together with changes in $\psi$, can make $\mathcal M$ equal to any sufficiently small four-vector. It is important that the same field theory describes every earlier state, even after the correction.
+
+For $Y$ near $Y_0$, compute $C(\sigma)$ by the constraint. Solve the original equations with these data a short way to the right of $\sigma$. Blend the resulting $e,C$ smoothly back to the reference $e,C$ by the end of this short interval, with a cutoff constant near both ends. Strict $e>0$ and $C_b<0$ persist and $C(h)=g$ is unchanged. Integrate $\phi_b=e/b$ and $q_b=qu/b$ from their prescribed slice values.
+
+Add a scalar multiple of a fixed nonnegative, nonzero smooth bump to $C$, strictly between the end of the join and $h$. Use its coefficient to impose
+\[
+ f(\sigma)=\int_\sigma^h b^2 C(b)/q(b)\,\D b .
+\]
+The right side has positive derivative in the coefficient since $q$ is already fixed. The coefficient tends to zero at $Y_0$, so strict decrease persists. Define $f$ by this integral with variable lower endpoint. It agrees with the local shot near $\sigma$.
+
+Reconstruct $U,K$ by~\eqref{inverse}. Keep the original law up to a common splice inside the unchanged collar, above all nearby slice fields. This is possible since the laws agree from each perturbed slice field through a common interval above the original $\phi(\sigma)$ because the initial collar has positive length and $Y$ is sufficiently close. Continue $W_\phi=\sqrt{(U+6W^2)/8}$ there from its unchanged value. Strict positivity on the compact reference segment persists locally. Recover $A,B$ as before.
+
+Use a short collar beyond $h$ as in Section~\ref{certificate}, continuing the original $e,C$ and the signed integral for $f$. The inverse of $\phi$ exists on a common interval reaching beyond all nearby $\psi(Y)$. Cut off the changes beyond those fields. All these operations depend smoothly on the four data, with compactly supported law changes above $S_0$. The boundary shot stays unchanged. Horizon regularity and uniqueness give
+\[
+ \mathcal M(\mathcal P(Y),\psi(Y))=Y-Y_0 .
+\]
+Differentiating gives four smooth directions with identity matching matrix, each consisting of a law change and a change of the terminal scalar.
+
+\newpage
+\section{One analytic law with infinitely many matches}\label{limit}
+Inductively keep finitely many exact matches and four directions per match giving an invertible joint matching matrix. Each direction now comprises an entire real law change and a vector of changes of the horizon scalars. The slopes, horizon radii, slices and certificate pivots stay fixed once chosen. The empty list starts the induction.
+
+At stage $n$ choose $r>n$ larger than the previous radii of protection and covering all previous compact field intervals. Take $S_0>2r+1$. Use Sections~\ref{cross}--\ref{certificate} to add a smooth match with $h_n>2h_{n-1}$ (take $h_1>1$) and $\alpha_n>n+4$. Old solutions and old derivative rows in their original directions are unchanged. Indeed $W$ on an old interval integrates only from zero to that interval. Extend the old directions by zero in the new scalar coordinate and append the four directions of Section~\ref{inversemap}, with zero changes of earlier scalar coordinates. The joint matrix is block lower triangular with invertible diagonal blocks.
+
+\subsection{Restoring exact matches}
+For every component $a$ of the smooth law increment and of the four new law directions use
+\[
+ a_\epsilon(z)=\frac1{\sqrt\pi\epsilon}\int_{\R} a(t)\exp[-(z-t)^2/\epsilon^2]\,\D t .
+\]
+These entire functions are real on the real axis. Differentiating the convolution on $a$ gives $C^{10}$ convergence on real compact intervals. They tend uniformly to zero on $|z|\le r$ since $(t-\operatorname{Re} z)^2-(\operatorname{Im}z)^2\ge(S_0-r)^2-r^2>0$ on their input support.
+
+Keep the old directions and all scalar coordinates during approximation. Add a linear combination of all the resulting directions to the approximated data. In these $4n$ coefficients the joint residual converges in $C^1$ near zero to the smooth-stage map with zero value and invertible derivative $J_0$ there. Indeed the arguments and their coefficient derivatives converge uniformly on a small closed coefficient ball in the real function norms of Section~\ref{charts}. Subtracting $J_0^{-1}$ times the residual from the identity is then a contraction into that ball. Its fixed point tends to zero and the corrected derivative stays invertible. Every direction is bounded on the protected complex disc at this fixed stage, uniformly for small $\epsilon$. Hence we restore all equations exactly with arbitrarily small change there and retain every strict certificate.
+
+\subsection{Taking the limit}
+After stage $j$ choose a closed ball of radius $\delta_j>0$ around its law on its compact real intervals in $C^{10}$ and its first $j$ terminal scalars in maximum norm. Take it within the neighbourhood where shooting exists and matches retain their strict conditions. At stage $n>j$ require the increment there below $2^{-(n-j+1)}\delta_j$ for each earlier $j$ and below $2^{-n}$ on the protected complex disc. These are finitely many achievable requirements at each step.
+
+The laws converge locally uniformly on the complex plane to an entire real pair, with derivatives converging on compact sets. Each terminal scalar converges. Continuity preserves every exact match inside its own ball. Formula~\eqref{parameters} gives the single action claimed in Section~\ref{setup}. \hfill$\square$

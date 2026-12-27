@@ -1,0 +1,126 @@
+\newpage
+\section{Crossing the old field range}\label{cross}
+Fix the current entire pair $A,B$ and any positive field cutoff $S_0$. We will leave it unchanged for $\phi\le S_0$ and construct a smooth extension supporting one further solution with arbitrarily large $h$. The extension will have a strict, open certificate for~\eqref{energy}.
+
+\subsection{The neutral limit}
+Start at the boundary with $\alpha>0$ and put $s=\alpha b$. In the $s$ coordinate the slope is one, the mass parameter is $C_0/\alpha^3$, and the squared flux is $Q^2/\alpha^4$. Indeed the rescaled $C$ is $C/\alpha^3$. At the limiting zero values there is an explicit solution
+\begin{equation}\label{wall}
+ f=1,\qquad q=W(\phi),\qquad \frac{\D\phi}{\D\log s}=\frac{4W_\phi}{W}.
+\end{equation}
+Substitution verifies~\eqref{geom}--\eqref{rad}. The right side is $\phi+O(\phi^3)$, so choosing the scale gives $\phi=s+O(s^3)$. Every finite positive field value is attained at a finite $s$ since $W_\phi>0$ there. We need no continuation past infinite field.
+
+Choose $0<s_0<s_1$ on this solution with $\phi(s_0)>S_0$. The actual charged boundary shot converges smoothly on $[0,s_1]$ to~\eqref{wall} by the regular boundary chart in Section~\ref{charts} and ordinary continuous dependence thereafter. Put $b_i=s_i/\alpha$ for $i=0,1$. For large $\alpha$, $\phi(b_0)>S_0$, and $p>0$ up to $b_1$. On this interval, in the original units,
+\[
+ 1\le q\lesssim1,\quad u\asymp s^2,\quad C=2-O(\alpha^{-1}),\quad
+ -\dot C=O(\alpha^{-1}),\quad F:=1-f=O(R).
+\]
+Constants throughout a step may depend on the old law and the two chosen points. We use $k$ for a small positive exponent below, first choosing $k$, then taking $\alpha$ sufficiently large for that $k$.
+
+\subsection{Reconstructing a segment}
+Prescribe smooth $u>0$ and $C$ with $C_b<0$ to the right of $b_0$, matching the old solution in a collar. Integrate $\dot \phi=2\sqrt u$, $\dot q=uq$ and $\dot F=RC$. Since $\phi$ increases, we can set
+\begin{equation}\label{inverse}
+ K=-q C_b,\qquad U=-2q^2\big[(3-u)f+R(C-\dot C/4)\big]
+\end{equation}
+as functions of the field, using $Q=1$. To check the scalar equation differentiate $X=2D(u-3)-2qb^3C$, subtract the explicit $2b^4K$ from $\dot X$ and divide by $e$. This gives $X_\phi=D\dot e+Xe/2$, equivalent to~\eqref{rad}. The remaining question is whether the new $U$ still admits an increasing $W$ in~\eqref{parameters}.
+
+\newpage
+\section{A charged tail of adjustable length}\label{tail}
+Take $0<k<1/4$. On $[b_0,b_1]$ use a smooth nondecreasing switch, constant zero and one in collars of the endpoints and fixed as a function of $s$. Blend the old $u$ to $k$. Set $u=k$ thereafter, so $q=q_1(b/b_1)^k$ for $b\ge b_1$, where $q_1=q(b_1)$ stays bounded uniformly for small $k$. Define
+\[
+ d=3-k,\qquad J=2/d-1/(d+1/2),\qquad
+ h^d=q_1 b_1^{-k}\lambda,\qquad \frac1{2J}\le\lambda\le\frac2J .
+\]
+Thus $h\to\infty$ at fixed $k$ as $\alpha\to\infty$. Write $x=b/h$, $x_1=b_1/h$. On $[x_1,1]$ take
+\begin{equation}\label{power}
+ R=\lambda x^d,\qquad C=2-\sqrt{x}.
+\end{equation}
+Use the same switch to blend the old $C$ to this formula on the join. Here $\sqrt x\asymp\alpha^{-3/(2d)}$ dominates the old $O(\alpha^{-1})$ drop from two. Both functions decrease and the new one lies lower, so $C_b<0$ through the join. Both $C$ and $\dot C$ stay uniformly bounded because the logarithmic derivative of the switch is bounded.
+
+\subsection{Imposing the exact thermodynamic data}
+The $F$ integral on the power-law segment gives
+\begin{equation}\label{tailF}
+ F=R\left(\frac2d-\frac{\sqrt x}{d+1/2}\right)+E_0,\qquad E_0=O(x_1^d).
+\end{equation}
+Indeed $F(b_1)\le 2b_1^3/3=2q_1R(b_1)/3$. The constant $E_0$ is continuous in $\lambda$ and tends uniformly to zero. Thus $F(h)=\lambda J+E_0$ crosses one as $\lambda$ varies. Choose a root. Now $C(h)=1$, $\lambda=1/J+o(1)$, and $f$ is positive until its simple horizon zero. In particular $v_b(h)=-h^2$. All radial profiles extend smoothly a little beyond $h$.
+
+\subsection{The scales that will matter}
+Let $b_*=kh$. It lies well beyond $b_1$ once $\alpha$ is sufficiently large. Up to $b_*$, $F/R$ stays bounded independently of small $k$ by~\eqref{tailF} and the prefix bound on $q$. On this interval $f\ge1/2$ for sufficiently small $k$ and large $\alpha$. We have
+\begin{equation}\label{budget}
+ \int_0^{b_*}\frac{R}{u}\,\D\log b
+ =o_\alpha(1)+\frac{\lambda}{kd}(k^d-x_1^d)
+ =o_\alpha(1)+O(k^2).
+\end{equation}
+On the prefix $R/u\lesssim\alpha^{-3}s$. The join costs $O_k(\alpha^{-3})$ since $u$ has a positive lower bound there at fixed $k$. Finally $k^{d-1}=k^{2-k}=O(k^2)$. Here and below $o_\alpha(1)$ is taken at fixed $k$, and constants in the separate $O(k^2)$ term are independent of small $k$.
+
+\newpage
+\section{Why the construction can be repeated}\label{barrier}
+Write $y=W/q$. An increasing superpotential for~\eqref{inverse} requires
+\begin{equation}\label{y}
+ \dot y=\sqrt{u[3y^2-(3-u)f-R(C-\dot C/4)]}-uy .
+\end{equation}
+On the old prefix this holds with the original $W$. We must keep the square root strictly positive once the modification begins. The charge profile in~\eqref{power} gives a small positive margin at the precise place we need it.
+
+\subsection{A cancellation before $b_*$}
+Define
+\[
+ B_0=\frac{y-1+F/2}{R}-\frac C6,\qquad
+ V=3(y^2-1)+(3-u)F-R(C-\dot C/4).
+\]
+At fixed $\alpha$, $y-1=O_\alpha(b^4)$ since $W$ and $q$ both start with $1+\alpha^2 b^2/8$ and have no cubic. Since $F/R\to C_0/3$, $B_0\to0$ at zero.
+
+While $|B_0|\le1$ up to $b_*$, $|y-1|+|V|\lesssim R$. Moreover $R/u$ is uniformly small there by the pointwise estimates behind~\eqref{budget}. Thus $|V|\le u/2$ and the square root in~\eqref{y} is $u+V/2+O(V^2/u)$. Substitution gives
+\begin{align*}
+ \dot y&=(3-u)(y-1+F/2)-R(C-\dot C/4)/2
+                  +3(y-1)^2/2+O(V^2/u),\\
+ \dot B_0&=-\dot C/24+O(R/u),
+\end{align*}
+using $\dot R=(3-u)R$ and $\dot F=RC$. Integrating from zero gives $B_0=(2-C)/24+O(k^2)+o_\alpha(1)$ throughout this interval. The right side has modulus below $1/2$ since $C$ decreases to $2-\sqrt{k}$. This closes the continuation argument, excluding either a first exit or a vanishing radicand away from zero.
+
+\subsection{A barrier from $b_*$ to $h$}
+At $x=k$ use~\eqref{tailF} to obtain
+\[
+ \frac{y-1}{R}=-\frac{k}{3d}
+   +\sqrt k\left(\frac{1}{2(d+1/2)}-\frac18\right)+O(k^2)+o_\alpha(1).
+\]
+The bracket tends to $1/56$. Hence $y>1$ there. For $k\le x\le1$ the square bracket in~\eqref{y} at $y=1$ exceeds $k$ by
+\[
+ dF-R(C-\dot C/4)=R\sqrt x\left(\frac78-\frac{d}{d+1/2}\right)+dE_0>0 .
+\]
+The coefficient also tends to $1/56$ and the leading term has a positive minimum at fixed $k$. Thus $\dot y>0$ at $y=1$. The solution stays above one with at most linear growth in $y$ on this finite log interval. We obtain $W_\phi>0$ through the horizon and a short collar beyond.
+
+\newpage
+\section{Controlling every homogeneous scalar trial}\label{certificate}
+One advantage of keeping $u=k$ on the long tail is that the form coefficient becomes particularly simple,
+\[
+ P=4(1+k)-(1+2k)\sqrt x,\qquad b_1\le b\le h .
+\]
+Hence $-P_b>0$ throughout $[b_*,h]$, and
+\[
+ 4-P(b_*)=(1+2k)\sqrt k-4k .
+\]
+The prefix may contain regions where $-P_b$ is negative. On the prefix the cost of changing a trial instead controls the form. Write
+\[
+ M=\max_{[0,b_*]}|P-4|,\quad
+ I_*=\int_0^{b_*}\frac{\D b}{L_s}
+     =\int_0^{b_*}\frac R{4uf}\,\D\log b,\quad
+ N^2=\int_0^{b_*}L_s Y_b^2\,\D b .
+\]
+The coefficient $L_s=p^2qf$ extends to $\alpha^2$ at zero. By~\eqref{budget}, $I_*=O(k^2)+o_\alpha(1)$ and $M$ stays bounded at this step independently of small $k$. Cauchy--Schwarz gives $\sup |Y|\le |Y(b_*)|+\sqrt{I_*}N$ on the prefix. Integrating $-(P-4)_bY^2$ by parts therefore gives
+\begin{align*}
+ \mathcal E_{[0,b_*]}[Y]
+ &\ge(1-2MI_*)N^2-2M\sqrt{I_*}\,N|Y(b_*)|+(4-P(b_*))Y(b_*)^2\\
+ &\ge(\tfrac12-2MI_*)N^2+(4-P(b_*)-2M^2I_*)Y(b_*)^2 .
+\end{align*}
+Both coefficients are strictly positive for small enough $k$, then large enough $\alpha$. Together with the tail sign and closure this proves nonnegativity on the entire domain of~\eqref{energy}. No positive spectral gap is asserted.
+
+\take{\textbf{Certificate retained at each stage.}\quad With $b_*$ fixed for this solution, retain $p>0$ and
+\[
+ \tfrac12-2MI_*>0,\qquad 4-P(b_*)-2M^2I_*>0,\qquad
+ \min_{[b_*,h]}(-P_b)>0 .
+\]
+These strict inequalities will survive sufficiently small perturbations at a match.}
+
+\subsection{Completing the smooth extension}
+On the new field segment recover $A=\phi^{-2}\log(4W_\phi/\phi)$ and $B=\phi^{-2}\log K$. They agree smoothly with the old pair near $\phi(b_0)>S_0$ by local uniqueness of the increasing branch. Cut off their differences from the old pair beyond the new terminal field $\psi=\phi(h)$, within the collar of smooth extension. The changes now have compact support in $(S_0,\infty)$. They leave every old solution intact.
+
+For fixed old law and $S_0$ we can take $h$ as large as desired by increasing $\alpha$. This finishes one smooth step. Repeating smooth steps alone would give no reason for the limiting law to be analytic. The next three sections address that problem.

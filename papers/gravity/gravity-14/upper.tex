@@ -1,0 +1,172 @@
+\newpage
+\section{A common disc without shear poles}\label{disc}
+Now let the action vary. We first prove the upper estimate for any geometry of Section~\ref{model} with a supplied cap $q_h\le K_q$. Set
+\[
+ r=b/h,\qquad M=(C_0/3)^{2/3},\qquad D_s=3K_q H/g,\qquad \rho=g/(3K_q M).
+\]
+As $1=\int_0^h b^2 C/q\,\D b$ we have $H\le M$. Integrating from $b$ to $h$ instead gives $\D z/\D r\le D_s/(1-r^3)$, with $\rho D_s\le1$.
+
+For $\kappa>0$ let $a_\kappa=-\A F'/(\kappa F)$ at $\omega=i\kappa$. Then $a_\kappa'=\kappa(a_\kappa^2/\A-\A)$ and $a_\kappa(\infty)=H$. On the half-line from $z$ onwards, $\kappa a_\kappa(z)$ is the minimum of $\int \A[(F')^2+\kappa^2 F^2]\,\D z$ for value one at $z$ and decay. Comparing with constant coefficients $H$ and $\A(z)$ gives $H\le a_\kappa(z)\le\A(z)$.
+
+\subsection{Continuation by contraction}
+Put $u=(a_\kappa-H)/H$. Integrate the differential equation backwards to obtain
+\[
+ u(r)=\kappa\int_r^1[t^{-2}-t^2-2t^2u(t)-t^2u(t)^2]\,\frac{\D z}{\D t}\,\D t .
+\]
+Use the norm $\sup_{0<r<1} r|u(r)|/(1-r)$ on continuous functions. For $|\kappa|\le\rho$ this map preserves the closed ball of radius four. Indeed with $S=1+t+t^2$ the integrand including $\kappa$ has modulus at most
+\[
+ \frac{1+t+17t^2-7t^3}{t^2 S}\le\frac4{t^2},
+ \qquad 4S-(1+t+17t^2-7t^3)=(1-t)[2+(1-t)(7t+1)] .
+\]
+For a difference, the corresponding bound is $t^{-2}\|u-\tilde u\|$ times $t^2(8-6t)/S\le25/27$, since $S-t^2(8-6t)=5/9-t/3+(1+6t)(t-2/3)^2\ge2/9$. The iterates from zero are polynomial in $\kappa$ and converge uniformly in norm. For positive $\kappa$ the physical solution lies in the ball, since
+\[
+ 0\le u\le\kappa I/H,\qquad I(z)=\int_z^\infty(\A-H^2/\A)\,\D z'
+ \le(4HD_s/3)(1-r)/r
+\]
+by $(1-t^4)/(1-t^3)\le4/3$. The boundary law, with $\ell=\lim_{z\downarrow0}(I-1/z)$ finite since $b=z+O(z^3)$, is therefore
+\begin{equation}\label{Y}
+ Y(\kappa)=\lim_{z\downarrow0}(a_\kappa-\kappa/z)
+ =-\mathcal B(i\kappa)/\kappa=H+\ell\kappa+E(\kappa),\qquad
+ E=-\kappa H\int_0^\infty r^2(2u+u^2)\,\D z .
+\end{equation}
+The integral converges uniformly, with $|E|\le H\int_0^1[8r+16(1-r)]/(1+r+r^2)\,\D r=H(20\pi/(3\sqrt3)-4\log 3)<8H$. This continues $Y$ analytically inside the disc, continuously to its edge, with real coefficients and $E(0)=0$. For each geometry a smooth simple horizon gives an exponentially decaying wave potential. The Jost argument of Section~\ref{comparewaves} gives holomorphy of the ingoing response for $\operatorname{Re}\kappa>0$ and continuity to the frequency axis, including the removable quotient at zero. The identity theorem therefore identifies our extension with the physical real tones as well. The same identification applies in Section~\ref{weighted}. Poles in the disc are excluded. This concerns only the shear channel near zero and gives no bound on damping at large real frequencies.
+
+\newpage
+\section{A second route using scalar stability}\label{stab}
+For states obeying~\eqref{first} we can already use $K_*$ from~\eqref{compact}. We now give an independent route if the pointwise inequality is dropped and the scalar quadratic form is known to be nonnegative on the trials below. This gives a common frequency scale even without a bound on $q_h$ as input.
+
+\subsection{Controlling the distance to the tail}
+Use $t=-\log f$, $x=1-f$, $c=C/g$, $u=bq_b/q$, $w=-b C_b/C$, $G=u+w$, and
+\[
+ R=Cb^3/q,\qquad J=R/f,\qquad \Delta=R|_{x=1}=g h^3/q_h .
+\]
+Then $R_x=3-G$, $J_t=J+3-G$, $(\log b)_t=1/J$ and $z_t=\A/C$. Thus $0<\Delta\le3$. Assume the tangent scalar form and its domain as in Gravity 05~\cite{g05}. Explicitly the required inequality for trial multiplier $\eta$ and $\sigma=\eta^2$ is
+\[
+ C_0/g\ \ge\int_0^\infty c[-\sigma_t+G(-\sigma_t-2\eta_t^2)+2w\eta_t^2]\,\D t .
+\]
+On a G12 axis this follows by integrating the form's potential term with coefficient $2C(1+G)$ once. Its kinetic term divided by $2g$ is $\int 2cu\eta_t^2\,\D t$. At any depth $a\ge0$ take $\eta=1$ for $t\le a$ and $\eta=e^{(a-t)/2}$ beyond. The trial $\eta b\phi_b$ preserves the zero quadratic source. The multiplier decays as $\sqrt f$ at the horizon and its corner can be smoothed in the form norm. Boundary conditions excluding these trials need separate treatment.
+
+Before $a$ the integrand is zero. After $a$ it is $ce^{a-t}(1+G/2+w/2)$. Since $c\ge1$, $w\ge0$, integration of $(e^{-t}J)_t=e^{-t}(3-G)$ gives
+\[
+ 0\le J(a)-\Delta e^a+3=\int_a^\infty e^{a-t}G\,\D t\le2(C_0/g-1).
+\]
+Set $T=\log(6/\Delta)\ge\log2$, $P=2C_0/g+1$, $M_1=2^{2/3} M$, $L_0=M_1/g$ and $L=(4+P/2)L_0$. Up to $T$ we have $J\le P$. Since $1-e^{-t}\le C_0b^3/3$, $\A\le M_1 t^{-2/3}$ up to $t=1$ and $\A\le M_1$ for $t\ge\log 2$. For $1\le t\le T$ integration of $(\log\A)_t=-2/J$ gives $\A\le M_1 e^{-2(t-1)/P}$. Hence $z_T=z(T)\le(3+P/2)L_0=L-L_0$, including $T<1$.
+
+Beyond $T$, $J\ge3e^{t-T}$, so $\log(h/b)\le e^{-(t-T)}/3$ and $t-T\ge(z-z_T)/L_0$. We have obtained an envelope in optical distance throughout the exterior,
+\[
+ 0\le 1-H^2/\A^2\le\tfrac43 W(z),\qquad W(z)=\exp[-(z-z_T)_+/L_0].
+\]
+The estimate permits a long interval in $t$ where $\A$ is already small. It is the length in $z$ that matters for waves.
+
+\newpage
+\section{Uniform control of the boundary remainder}\label{weighted}
+For this alternative construction take $\rho=1/(8L)$ and
+\[
+ K(z)=\int_z^\infty\A W\,\D x\le L\A(z) W(z).
+\]
+Here monotonicity of $\A$ and $\int_z^\infty W\,\D x\le L W(z)$ give the inequality. Put $a_\kappa=H+\kappa p_\kappa$. The equation for $p=p_\kappa$ is
+\[
+ p=I-\int_z^\infty(2\kappa Hp+\kappa^2p^2)/\A\,\D x .
+\]
+In the norm $\sup |p|/K$ this map sends the closed ball of radius two into itself for $|\kappa|\le\rho$. Indeed $I\le4K/3$ and the right side has norm at most $4/3+4|\kappa|L+4|\kappa|^2L^2<2$. Its Lipschitz constant is at most $2|\kappa|L+4|\kappa|^2L^2<1$. Iteration again gives an analytic function, agreeing for $\kappa>0$ in the disc with the physical solution by $0\le p\le I$.
+
+\subsection{The finite part}
+The apparent singularity of $K$ at the boundary does not prevent a uniform bound on the nonlinear term. Changing integration order and using $\A(t)/\A(z)\le1$ for $z\le t$ gives
+\begin{align*}
+ \int_0^\infty K^2/\A\,\D z
+ &=2\int_0^\infty K(t)\A(t)W(t)\left(\int_0^t\A(z)^{-1}\,\D z\right)\D t\\
+ &\le 2\int_0^\infty tK(t)\,\D t
+ =\int_0^\infty z^2\A W\,\D z\le4L+2M_1L^3 .
+\end{align*}
+Indeed $b'\ge1/2$ up to $b=(3/(2C_0))^{1/3}$ since $f\ge1/2$ there. Thus $\A\le4/z^2+M_1$ everywhere. Integrating the constant and exponential pieces gives $\int W\le L$ and $\int z^2 W\le2L^3$. Taking the boundary limit as in~\eqref{Y} now gives
+\[
+ |E|=\left|-\kappa^2\int_0^\infty(2Hp+\kappa p^2)/\A\,\D z\right|
+ \le4|\kappa|^2 ML^2+4|\kappa|^3(4L+2M_1 L^3)\le M,
+\]
+using $ML^2=2^{4/3}(C_0/g)^2(4+P/2)^2/9\ge1$ and $M_1<2M$. These same majorants justify analyticity of the finite part.
+
+\subsection{A stronger relative estimate for real tones}
+Adding the two radial equations shows that $S=(a_\kappa+a_{-\kappa})/2$ obeys $S'=\kappa^2(p_\kappa+p_{-\kappa})S/\A$ with $S(\infty)=H$. The boundary divergences cancel, hence
+\[
+ \frac{Y(\kappa)+Y(-\kappa)}2
+ =H\exp\left[-\kappa^2\int_0^\infty(p_\kappa+p_{-\kappa})/\A\,\D z\right].
+\]
+The integral has modulus at most $4L^2$. The even part differs from $H$ by at most $H(e^{1/16}-1)\le H/15$. This estimate uses the smaller radius derived from the scalar form. Laplace data also see the odd part.
+\newpage
+\section{Where to measure}\label{design}
+With the radius $\rho$ chosen above, fix $s>1$ and use $\Omega=\rho/s$. Measure at positive settings $\Omega x_j$ for $0\le j<n$. Write $e_0=2$, $e_j=1$ for $j>0$, and $U_k$ for Chebyshev polynomials of the second kind. For noisy values $\tilde y_j$, set $\widehat H=\sum_j w_j\tilde y_j$. We give the rules first, followed by their proof. The real rule is a form of the classical Riesz differentiation formula~\cite{chu}. See also Rivlin~\cite{rivlin} on stable differentiation.
+
+\subsection{Real tones}
+For $n\ge1$, use $m=2n-1$ and the dissipative part $y_R$,
+\[
+ x_j=\cos(j\pi/m),\qquad
+ w_j=\frac{2(-1)^{n-1+j}}{\Omega e_j m x_j^2},\qquad
+ \beta=\frac{8}{(s^2-1)U_{m-1}(s)},\qquad N=m .
+\]
+Odd symmetry of $y_R$ supplies the reflected values in Figure~1. Their errors are also reflected, so we cannot count them as independent readings.
+
+\subsection{Laplace probes}
+For $n=m\ge2$ use $y_L$,
+\[
+ x_j=\cos^2(j\pi/(2m)),\qquad
+ w_j=\frac{2(-1)^{m-1+j}}{\Omega e_j x_j},\qquad
+ \beta=\frac{8m}{(s-1)U_{m-1}(2s-1)},\qquad N=\frac{4m^2-1}{3}.
+\]
+Here zero lies at an endpoint. The known value $y_L(0)=0$ costs no reading. The design also removes the unknown $\ell$ in~\eqref{Y}.
+
+\take{\textbf{Area guarantee.}\enspace For either design using the cap in Section~\ref{disc},
+\[
+ |\widehat H-H|\le \beta H+N\delta/\Omega .
+\]
+With the scalar form radius of Section~\ref{weighted}, replace $\beta H$ by $\beta H/120$ for real tones and by $\beta M/8$ for Laplace probes.}
+
+\subsection{What the interval tells an observer}
+In the capped case put $c=N\delta/\Omega$. Intersect $0<H\le M$ with the lower constraint $H\ge(\widehat H-c)/(1+\beta)$ and, when $\beta<1$, the upper constraint $H\le(\widehat H+c)/(1-\beta)$. An empty intersection flags a failure of the joint assumptions on geometry, data and errors. A nonempty intersection need not consist solely of attainable areas.
+
+The advantage of many tones has a cost. The smallest real frequency is $\Omega\sin(\pi/(2m))$. The smallest Laplace parameter is $\Omega\sin^2(\pi/(2m))$. Increasing $m$ can therefore demand long observation times even when the number of distinct settings is modest. Theorem~1 contains no bound on acquisition time.
+
+\newpage
+\section{Interpolation error and the cost of noise}\label{interpolation}
+For a real tone $\mathcal B(\omega)=i\omega Y(-i\omega)$. Since $Y$ has real Taylor coefficients, $y_R(\Omega x)/(\Omega x)$ is its even part evaluated at $-i\Omega x$. As a function of $v=x^2$, this equals $H$ plus an analytic remainder bounded by $8H$ on $|v|\le s^2$. For Laplace values use $v=x$. The quotient $y_L(\Omega x)/(\Omega x)$ is $H+\ell\Omega v$ plus a remainder bounded by $8H$ on $|v|\le s$. Analyticity on a closed disc here means analyticity in its interior and continuity on its boundary.
+
+Interpolate the divided values at $v_j$ by a polynomial of degree at most $n-1$ and evaluate at zero. Constants are reproduced and the Laplace linear term vanishes there since $n\ge2$. Write $P(v)=\prod_j(v-v_j)$ and $R=s^2$ or $s$ respectively. The remainder $G$ contributes interpolation error
+\[
+ \frac{1}{2\pi i}\oint_{|v|=R}\frac{G(v)}{v}\frac{P(0)}{P(v)}\,\D v .
+\]
+Indeed the residues subtract the interpolant from $G(0)$. Take the limit from smaller circles. Since all nodes are positive, $|P(v)|\ge P(R)$ on the circle, so the bias is at most $8H|P(0)|/P(R)$.
+
+\subsection{Constants in the two designs}
+Up to constant factors, $U_{m-1}(\cos\theta)=\sin(m\theta)/\sin\theta$ gives the nodal polynomials
+\[
+ P_R(v)=(v-1)U_{m-1}(\sqrt v),\qquad P_L(v)=(v-1)U_{m-1}(2v-1).
+\]
+The first is polynomial because $m$ is odd. Substitution in the bias bound and $w_j=-P(0)/(\Omega x_j v_j P'(v_j))$ yields Section~\ref{design}. In the scalar form case replace $8H$ in the contour estimate by $H/15$ or $M$ respectively.
+
+For real tones the quotient $T_m(x)/x$ of the first-kind Chebyshev polynomial is exact under interpolation in $x^2$. Its numerator alternates as $(-1)^j$ at the nodes, matching the weight signs up to a common sign. Hence $\Omega\sum |w_j|=|T'_m(0)|=m$. For Laplace probes,
+\[
+ \Omega\sum |w_j|=1+2\sum_{k=1}^{m-1}\csc^2(k\pi/(2m))=(4m^2-1)/3 .
+\]
+Twice differentiating the logarithm of the shifted-sine product for $\sin(2mt)$ and removing the $k=0$ term at $t\to0$ gives the last sum after pairing. Choosing errors with the signs of the weights attains the noise term.
+
+Finally set $\epsilon=\delta/(\rho M)$ and $t=\operatorname{arcosh}(s)$ or $\operatorname{arcosh}(2s-1)$ respectively. Take the next admissible $m$ above $\log(1/\epsilon)/t$. Since $U_{m-1}(\cosh t)=\sinh(mt)/\sinh t$, the biases divided by $M$ are $O(\epsilon)$ and $O(m\epsilon)$. The noise terms are $O(m\epsilon)$ and $O(m^2\epsilon)$. This proves the upper half of Theorem~1.
+\medskip
+\begin{center}
+\begin{tikzpicture}[x=1.39cm,y=1.21cm,font=\sffamily\footnotesize]
+\foreach \y/\val in {0/0.001,1/0.01,2/0.1}{
+ \draw[ink!18] (3,\y)--(10,\y);
+ \node[ink,anchor=east] at (2.92,\y) {\val};
+}
+\foreach \n in {3,...,10}{
+ \node[ink,below] at (\n,-.02){\n};
+}
+\draw[ink!45] (3,2.40)--(3,0)--(10,0);
+\draw[teal,thick] plot[mark=*,mark size=1.7pt] coordinates {
+(3,{log10(37.96529)}) (4,{log10(3.69672)}) (5,{log10(1.50777)}) (6,{log10(1.62202)}) (7,{log10(1.90164)}) (8,{log10(2.19313)}) (9,{log10(2.48547)}) (10,{log10(2.77787)})};
+\draw[rust,thick] plot[mark=square*,mark size=1.7pt] coordinates {
+(3,{log10(198.89453)}) (4,{log10(27.294)}) (5,{log10(10.74278)}) (6,{log10(12.42739)}) (7,{log10(16.65333)}) (8,{log10(21.74996)}) (9,{log10(27.5474)}) (10,{log10(34.02891)})};
+\node[rust,right] at (10,1.53){Laplace};
+\node[teal,right] at (10,.44){Real};
+\node[ink,below] at (6.5,-.31){Number of readings};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{\sffamily\color{ink}Figure 2.}\enspace Absolute area error bound $\beta M+N\delta/\Omega$ on a log scale for $\delta=10^{-6}$ and the settings of Section~\ref{numbers}. At five readings the bias is already small. Adding more nodes with the same $s$ increases the noise penalty. An observer free to ignore extra readings can always keep the earlier design.}

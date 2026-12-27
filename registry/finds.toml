@@ -828,3 +828,49 @@ why = "The deciding step was published in 2010 (arXiv:1009.0743), and the rest i
 [[skip]]
 result = "R50"
 why = "Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best."
+
+[[find]]
+id = "N62"
+title = "The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use."
+use = "Researchers extracting viscosity or entropy from gravity models can choose a set of frequencies and calculate the worst error before collecting data."
+size = "useful"
+results = ["R117", "R118"]
+closest = "Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz and Chebyshev give the weights. Osipenko and Stesin (1993) and Osipenko (1994) give analytic precedents for both noise orders."
+ours = "We found no earlier example matching both error rates with charged horizon pairs in one analytic action per pair. A scalar stability test can replace a supplied radial cap. The action can vary with the noise level."
+search = "full"
+searched = "27 December 2026. Web, arXiv including full-text search, indexed GitHub and Zenodo, citing papers and references on spectral inversion, viscosity, pole exclusion and optimal differentiation. Scope and limitations in the working notes."
+paper = "G14"
+paper_note = "The time and trial costs in Mohsenvand remain open. No outside specialist review."
+notes = "explorations/noisy-shear"
+
+[[skip]]
+result = "R119"
+why = "A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model."
+
+[[find]]
+id = "N63"
+title = "A fixed gravity law can turn noisy area recovery into a choice from a finite list."
+use = "Researchers comparing branches of charged scalar black branes can separate ambiguity in a single model from bounds that vary the action."
+size = "useful"
+results = ["R120"]
+closest = "Mohsenvand (2612.01537v2, Section XXIII) has finite-time ambiguity in one smooth theory. Promsiri et al. (2302.04654, Section III) find coexisting branches by shooting. Bierstone and Milman (1988, Proposition 2.10) supply local stratification."
+ours = "We found no earlier example proving finiteness of the possible areas under the stated hypotheses. The proof controls accumulation even at limits that lose a strict inequality. It allows several fields to vary simultaneously."
+search = "full"
+searched = "27 December 2026. Web, arXiv including full text, indexed GitHub and Zenodo for fixed-action ambiguity, shooting, analytic dependence, scalar hair, coupled fields, first laws and area finiteness. See the paper and prior work notes."
+paper = "G14"
+paper_note = "Theorem 2 and the several-field corollary require a radial inequality and analytic extension through the closed field range. No outside specialist review."
+notes = "explorations/noisy-shear"
+
+[[find]]
+id = "N64"
+title = "One charged theory can hide infinitely many areas from noisy low-frequency shear."
+use = "Researchers studying horizon reconstruction can test which stability or potential assumptions are essential before treating a fixed law as a finite catalogue."
+size = "useful"
+results = ["R121", "R122"]
+closest = "Mohsenvand (2612.01537v2, Section XXIII) already embeds a countable neutral family in a smooth two-field theory, with radial instability. Kleihaus et al. (1007.1630) find nonuniqueness in charged boson shells. Herdeiro et al. (1806.05190) find a hot zero-area limit at varying charge-to-mass ratio."
+ours = "We found no earlier example combining one analytic law and one neutral scalar with fixed mass, charge and chemical potential, infinitely many distinct areas, a nonnegative homogeneous scalar form and a positive local energy Hessian."
+search = "full"
+searched = "27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample."
+paper = "G15"
+paper_note = "A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537."
+notes = "papers/gravity/gravity-15"

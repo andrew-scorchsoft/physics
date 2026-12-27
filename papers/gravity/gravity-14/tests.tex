@@ -1,0 +1,77 @@
+\newpage
+\section{Choosing the readings}\label{numbers}
+How much information does a known catalogue save? If it contains two or more distinct areas, one sufficiently accurate reading suffices. Even a single Laplace value works, although the corresponding rule in Section~\ref{design} uses at least two to cancel the unknown linear term.
+
+\subsection{One reading in a fixed theory}
+Use $a,K_*$ from~\eqref{compact}, $M=a^{-2}$ and $\rho=g/(3K_* M)$. Changing variables in the finite part of Section~\ref{disc} gives
+\[
+ \ell=-\frac1h+\int_0^h\frac{G_1(b)-1}{b^2}\,\D b,\qquad
+ G_1(b)=\frac{1-(b/h)^4}{q f}.
+\]
+Indeed $1/b-1/z\to0$ at the boundary. For $x=b/a\le1/2$, we have $f\ge1-x^3$ and $\log q\le3x^2/4$ by~\eqref{S}. Thus $G_1-1\le x^3/(1-x^3)\le x^2$ and $1-G_1\le\log q+x^4\le x^2$. Further in, use $f\ge g(h^3-b^3)/(3K_*)$ and $(1-r^4)/(1-r^3)\le4/3$ for $r=b/h$. Splitting the integral at $a/2$ gives
+\[
+ 0\le G_1\le\frac{4K_*}{ga^3},\qquad
+ |\ell|\le\lambda=\frac1a\left(\frac32+\frac{8K_*}{ga^3}\right).
+\]
+The analytic remainder in $Y$ vanishes at zero and has modulus at most $8M$ on the disc. Schwarz's lemma and the reading error therefore give, for either noisy datum,
+\[
+ \left|\frac{\widetilde y_i(\nu)}{\nu}-H\right|
+ \le D_1\nu+\frac{\delta}{\nu},\qquad
+ D_1=\lambda+8M/\rho,\quad 0<\nu<\rho,\quad i=R,L .
+\]
+The $\ell$ term cancels for real tones. Take $\nu=\Delta_H/(4D_1)$, which lies inside the disc since $\Delta_H\le M$. For $\delta<\nu\Delta_H/4$ the nearest catalogue entry is unique and correct.
+
+\subsection{Five or seven readings without a catalogue}
+Return to Theorem 1 with the supplied cap. Here $M\simeq2.918236$ and $\rho\simeq0.01367955$. Take $s=2$ for real tones and $s=3.5$ for Laplace values. The error column bounds $\beta M+\delta\sum_j|w_j|$ from above, before any data arrive. For five real tones the two contributions are about $0.000192$ and $0.001316$.
+
+\begin{center}\small
+\begin{tabular}{@{}lccrcc@{}}\toprule
+Probe & $\delta$ & $n$ & Error & Interval for I & Interval for II\\\midrule
+Real    & $10^{-6}$ & 5 & 0.001508 & $[0.998618,1.001382]$ & $[1.029305,1.032073]$\\
+Laplace & $10^{-6}$ & 5 & 0.010743 & $[0.990776,1.009239]$ & $[1.021440,1.039952]$\\
+Real    & $10^{-8}$ & 7 & 0.00002000 & $[0.999980,1.000020]$ & $[1.030669,1.030709]$\\
+Laplace & $10^{-8}$ & 7 & 0.0001890 & $[0.999825,1.000175]$ & $[1.030514,1.030864]$\\\bottomrule
+\end{tabular}
+\end{center}
+The intervals use clean numerical readings on the G12 input splines, retaining the stated noise allowance and rounding outwards. We checked the radial admittance against wave integration. Neither calculation encloses numerical error. The prior bounds alone suffice to distinguish $1$ from $40000/38809$ under either five-reading design, since even $0.010743$ is less than half the gap.
+
+\newpage
+\section{What changes with a finite strain ramp?}\label{ramps}
+The spectral designs count readings. At fixed largest setting their smallest frequencies decrease as $1/n$ and $1/n^2$ respectively. Resolving a tone or forming a Laplace transform can require a long record. A prescribed strain ramp instead fixes the duration of the drive.
+
+Let $W[j]$ be the quadratic coefficient of dissipated work per unit area for a small strain with rate proportional to $j$, after removing reversible work~\cite{g12}. Use $\mathcal E=A_G W[j]/\|j\|_2^2$. For $x=\pi t/(2d)$ take the unit-integral rate
+\[
+ j(t)=\frac{\pi(\cos x-\gamma\cos 3x)}{4d(1+\gamma/3)}
+ \quad (|t|\le d),\qquad j(t)=0\quad (|t|>d).
+\]
+
+\subsection{A cosine bound without a supplied radial cap}
+Take $\gamma=0$ and impose the scalar form and trial hypotheses of Section~\ref{stab}~\cite{g05}. By Section~\ref{weighted}, $I\le4K/3$ and the integral estimates yield
+\[
+ \int_0^\infty I/\A\,\D z\le4L^2/3,\qquad
+ \int_0^\infty I^2/\A\,\D z\le16(4L+2M_1L^3)/9 .
+\]
+Put $P_\kappa=2Y(\kappa)-Y(2\kappa)$. The cosine spectral weight comparison and the admittance bounds at positive $\kappa$ in G12 give
+\begin{align*}
+ 0\le\mathcal E-H&\le4(P_{1/d}-H)
+ \le\frac8{d^2}\int_0^\infty\frac{I(2H+3I/d)}{\A}\,\D z\\
+ &\le\frac{64HL^2}{3d^2}+\frac{128(4L+2M_1L^3)}{3d^3}.
+\end{align*}
+Replacing $H$ on the right by $M$ gives a uniform absolute error bound. The last term prevents a uniform relative conclusion from this estimate when $H$ can be arbitrarily small.
+
+\subsection{An experiment on the two input splines}
+Suppose only I and II are possible and the absolute error in $\mathcal E$ is at most $0.010$. A gap above $0.020$ separates them. We selected the third harmonic after trying several shapes on this pair.
+
+\begin{center}\small
+\begin{tabular}{@{}rrcccc@{}}\toprule
+$d$ & $\gamma$ & $\mathcal E_{\rm I}$ & $\mathcal E_{\rm II}$ & $\Delta\mathcal E$ & $A_G\Delta W$\\\midrule
+6    & 0    & 1.246246 & 1.259219 & 0.012973 & 0.001334\\
+10   & 0    & 1.134956 & 1.153916 & 0.018960 & 0.001170\\
+10.8 & 0    & 1.123124 & 1.142884 & 0.019760 & 0.001129\\
+10.8 & 0.15 & 1.123478 & 1.143695 & 0.020217 & 0.001071\\
+12   & 0    & 1.108478 & 1.129283 & 0.020805 & 0.001069\\\bottomrule
+\end{tabular}
+\end{center}
+At $d=10.8$ the harmonic moves the gap past the threshold, yet reduces the raw contrast. Indeed $\|j\|_2^2=\pi^2(1+\gamma^2)/[16d(1+\gamma/3)^2]$, so a fixed raw work error grows linearly with $d$ after normalisation.
+
+Retarded propagation along characteristics and frequency integration of the ingoing wave agreed within $10^{-7}$ in normalised work. This numerical check establishes neither a shortest duration nor a guarantee for the analytic replacements. G12 proves separation for those replacements at $d=600$ with the supplied cap.
