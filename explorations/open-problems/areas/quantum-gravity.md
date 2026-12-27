@@ -1009,6 +1009,7 @@
 - **In the authors' words:** "the nature of spacetime symmetries in the continuum limit is an open question" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Causal dynamical triangulations.
 - **What would settle it:** Measuring quantities in the smooth limit that differ between full general covariance and a preferred slicing.
 - **Is it still open?** Searched CDT foliation and Horava-Lifshitz papers. In 2+1 dimensions a version without slicing also gives a de Sitter universe (1307.5469), while 2212.11043 argues tuning is needed to reach general relativity. No 4D test found. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](../../../DIRECTIONS.md#d29) 🌱 Ours
 - **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 3. Big question for lattice gravity, but needs large simulations and a covariant observable nobody has agreed.
 - **Later papers opened:** [1307.5469](https://arxiv.org/abs/1307.5469), [2212.11043](https://arxiv.org/abs/2212.11043)
 

@@ -1,0 +1,35 @@
+b1 0.95 290.659
+b1 1.0 172.125
+b1 1.01 156.086
+b1 1.02 141.86
+b1 1.03 129.221
+b1 1.04 117.973
+b1 1.05 107.825
+b1 1.06 98.772
+b1 1.07 90.683
+b1 1.0756 86.5
+b1 1.08 83.35
+x=1.4142 b=0.01 amax=0.67753 folds[(0.67753, 0.5272, 1.3195)] end a=0.26651 R0=0.0543 w0=1.6147 n=152 ds=8e-13 throat(len,alpha,R)=(0, 0, 0)
+x=1.4142 b=0.1 amax=0.67805 folds[(0.67805, 0.5273, 1.3197)] end a=0.27004 R0=0.0544 w0=1.6172 n=149 ds=2e-12 throat(len,alpha,R)=(0, 0, 0)
+x=1.4142 b=1 amax=0.68336 folds[(0.68336, 0.5281, 1.3215), (0.30393, 0.0571, 1.6396)] end a=0.30591 R0=0.0552 w0=1.6413 n=151 ds=1e-13 throat(len,alpha,R)=(0, 0, 0)
+x=1.4142 b=3 amax=0.69649 folds[(0.69649, 0.5042, 1.3587), (0.3645, 0.067, 1.6799), (0.37302, 0.062, 1.6717)] end a=0.37209 R0=0.0623 w0=1.6631 n=136 ds=5e-05 throat(len,alpha,R)=(0.89, 0.5618, 0.179)
+x=1.4142 b=10 amax=0.75369 folds[(0.75369, 0.4876, 1.4234)] end a=0.66395 R0=0.2461 w0=1.8055 n=115 ds=3e-13 throat(len,alpha,R)=(11.84, 1.4965, 0.2659)
+x=1.4142 b=30 amax=1.02645 folds[] end a=1.02645 R0=0.7009 w0=1.4111 n=89 ds=2e-13 throat(len,alpha,R)=(10.5, 1.9636, 0.4663)
+x=1.4142 b=100 amax=1.25691 folds[] end a=1.25691 R0=0.8825 w0=1.1665 n=103 ds=8e-13 throat(len,alpha,R)=(9.53, 2.107, 0.6407)
+x=1.4142 b=300 amax=1.39955 folds[] end a=1.39955 R0=0.9351 w0=1.0739 n=1978 ds=7e-13 throat(len,alpha,R)=(7.16, 2.1669, 0.7666)
+b2 1.076 302.2937 b x^4 405.208 ends True True
+b2 1.08 147.7678 b x^4 201.036 ends True True
+b2 1.09 128.5651 b x^4 181.48 ends True True
+b2 1.1 113.5889 b x^4 166.306 ends True True
+b2 1.15 69.0984 b x^4 120.854 ends True True
+b2 1.2 46.9369 b x^4 97.328 ends True True
+b2 1.3 25.3689 b x^4 72.456 ends True True
+b2 1.4142 14.225 b x^4 56.898 ends True True
+b2 1.5 9.5932 b x^4 48.566 ends True True
+b2 1.7 4.2535 b x^4 35.525 ends True True
+b2 2 1.6295 b x^4 26.072 ends True True
+b2 2.5 0.5096 b x^4 19.906 ends True True
+b2 3 0.2146 b x^4 17.386 ends True True
+b2 5 0.0232 b x^4 14.492 ends True True
+b2 10 0.001 b x^4 10.002 ends False True
+b2 30 0.0 b x^4 10.002 ends False True

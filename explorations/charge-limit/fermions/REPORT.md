@@ -2,6 +2,8 @@
 
 27 December 2026. Q0885, first test. One agent, one set of equations, two ways of solving them. No independent referee and no specialist has checked it.
 
+**Note added later the same day:** an [independent repeat](repeat/REPORT.md) agrees with the thresholds. It also finds that above q/m = sqrt 2 smooth solutions exist at every strength whatever the weight. Below the weight threshold, reaching them takes a jump.
+
 ## Short answer
 
 **In the simplest case, enough charge alone isn't enough. You also need a big enough universe, or many species.** A charged scalar needs only charge, because any number of quanta share one state. A cloud of spin-half particles removes the published limit a = 0.677 smoothly only if both of these hold (NUMERICAL, static solutions, fluid approximation):

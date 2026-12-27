@@ -1,0 +1,13 @@
+start True
+S100c #0 W0/Rc=-0.21 Rc=1.634e-03 tl=1e-05 nR=181 a=8.903291 q=1.00000 K=648.467 (R=0.0003) K0=578.54 xi2=1.0e-05 F2=10.998 phi=0.32941 phi0=0.31603 lapse=0.001034 lap0=0.001243 minat W=-0.0004
+  mref 1 solves, step 0.42 of lag 1.19
+S100c #1 W0/Rc=-0.24 Rc=1.038e-03 tl=9e-06 nR=195 a=8.968876 q=1.00000 K=615.105 (R=0.0003) K0=542.75 xi2=1.0e-05 F2=11.042 phi=0.32586 phi0=0.31140 lapse=0.0005487 lap0=0.0006645 minat W=-0.0003
+  dl 0.60 change 0.31 lag 0.51 slopes [ 2.087 -2.003  0.    -1.659 -1.806] time 145
+S100c #2 W0/Rc=-0.23 Rc=4.296e-04 tl=8e-06 nR=209 a=9.029121 q=1.00000 K=589.229 (R=0.0001) K0=518.91 xi2=1.0e-05 F2=11.096 phi=0.32290 phi0=0.30842 lapse=0.0002338 lap0=0.0002833 minat W=-0.0001
+  dl 0.80 change 0.33 lag 0.67 slopes [ 2.131 -2.004  0.    -1.72  -1.849] time 147
+  mref 1 solves, step 0.64 of lag 0.79
+  mref 1 solves, step 0.67 of lag 0.74
+  mref 1 solves, step 0.61 of lag 0.82
+  mref 1 solves, step 0.64 of lag 0.78
+S100c #3 W0/Rc=-0.30 Rc=5.160e-04 tl=8e-06 nR=229 a=9.068188 q=1.00000 K=575.362 (R=0.0002) K0=485.23 xi2=1.0e-05 F2=11.137 phi=0.32127 phi0=0.30175 lapse=9.826e-05 lap0=0.000123 minat W=-0.0002
+  dl 0.80 change 0.22 lag 0.72 slopes [ 2.086 -2.007  0.    -1.804 -1.895] time 356

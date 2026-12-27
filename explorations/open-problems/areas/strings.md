@@ -107,16 +107,17 @@
 - **Later papers opened:** [2610.27058](https://arxiv.org/abs/2610.27058), [2507.17802](https://arxiv.org/abs/2507.17802)
 
 <a id="q0215"></a>
-### Q0215 · What is the smallest possible string theory in five dimensions with eight supersymmetries?
+### Q0215 · What is the smallest possible string theory with eight supersymmetries?
 
 **73 out of 100 · rank 18 · Still open · Not started**
 
-- **The question:** In known five-dimensional string models with this amount of supersymmetry, the number of photon-like fields plus the number of neutral matter multiplets is at least three. Can it be two, one or zero?
+- **The question:** Count the photon-like fields and the neutral matter multiplets in known string models with this amount of supersymmetry. The smallest total is two in five dimensions and three in four dimensions. Can it be smaller?
 - **In the authors' words:** "with the two choices describing whether we are compactifying IIA or IIB on the corresponding manifold" ... "It would be interesting to understand if examples with" [2309.15152](https://arxiv.org/abs/2309.15152) (2023), 5d freely acting  Z.
-- **What would settle it:** A model with a total below three, or a proof that three is the minimum.
-- **Is it still open?** Searched for minimal five-dimensional models. The source reports a minimum total of three. We found no smaller example and no proof. 2511.09613 bounds discrete symmetries only. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3.5. First calculation: scan asymmetric orbifolds and geometric models for a total below three. A smaller model settles it.
-- **Later papers opened:** [2511.09613](https://arxiv.org/abs/2511.09613), [2309.15152](https://arxiv.org/abs/2309.15152)
+- **What would settle it:** A model with a smaller total, or a proof that there is none.
+- **Is it still open?** The source (Table 3 and sections 4 and 5) has a five-dimensional model with a total of two, and a four-dimensional minimum of three. It says it couldn't build smaller ones or rule them out. 2602.22354 also has a five-dimensional model with two. We found no smaller example and no proof. Corrected on 27 December 2026: we first said three was the five-dimensional minimum. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D19 · Can less familiar symmetry groups give an even smaller string theory?](../../../DIRECTIONS.md#d19) 🌱 Ours
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3.5. First calculation: scan asymmetric orbifolds and geometric models for a smaller total. A smaller model settles it.
+- **Later papers opened:** [2602.22354](https://arxiv.org/abs/2602.22354), [2511.09613](https://arxiv.org/abs/2511.09613), [2309.15152](https://arxiv.org/abs/2309.15152)
 
 <a id="q0903"></a>
 ### Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?

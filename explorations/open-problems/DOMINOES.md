@@ -11,9 +11,10 @@ What single piece of research would move the most problems at once? The pieces o
 | The work | Status | Our chance (1 to 5) | What would change if it worked |
 | --- | --- | ---: | --- |
 | [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs, not fully searched | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
-| [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
 | [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Up for grabs, small gain | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
+| [K18 · Which charge rule keeps a strongly driven universe smooth?](#k18) | We're on it | 3 | If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed. |
 | [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | Up for grabs, small gain | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
+| [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
 | [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | Up for grabs, small gain | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Up for grabs, not fully searched | 2 | If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice. |
 | [K17 · Test the many-axion rules on a public database of hidden shapes](#k17) | Up for grabs, small gain | 2 | A rule that failed in a trusted example would be out. The likely result is that the answer depends on which effects you count. |
@@ -50,24 +51,6 @@ Gravity's sum over histories should never give a negative probability. A recent 
 | [Q0886 · How does 'gravity is weakest' work when forces are tangled together?](../../explorations/open-problems/areas/quantum-gravity.md#q0886) | Narrow it | With the tangling terms switched on, the same argument picks out one mixed inequality to compare with known string cases. This only works for wormholes that carry both electric and magnetic flux, since the terms vanish for simple round electric ones. |
 | [Q0357 · What does the rule 'gravity is weakest' say when there are many axions?](../../explorations/open-problems/areas/strings.md#q0357) | Narrow it | Many axions give a definite region that the tunnelling effects must cover, which can then be checked against the string model list. |
 
-<a id="k09"></a>
-## K09 · Can charged fermions or tiny corrections hide an exposed singularity?
-
-**Value 0.4 · reach 1.0 · our chance 2 out of 5 · we're on it**
-
-We're testing the fermion half now. The other half, tiny corrections, is mostly published already ([1906.00235](https://arxiv.org/abs/1906.00235)).
-
-In a box-like universe, a strong enough electric field at the edge makes a singularity that no black hole hides. A light charged particle without spin is known to prevent it. Build one solver for this static set-up and try two other cures: a cloud of charged spin-half particles, and only the small corrections that a heavy particle leaves behind.
-
-- **What would change if it worked:** It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state.
-- **First step:** Reproduce the published maximum field strength of 0.678 (1702.05490) with a static solver, then add the leading four-field term.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Two real gaps with one solver, and a result either way says something. Hard two-dimensional numerics near a singularity. I would do this second. Already out there: Searched the text of 1702.05490. Abstracts opened: 1709.07880 (spinless cure, matching the weak gravity charge), 2207.11703 (spin-one cure), 2401.07866, 1912.11161, 2612.08194. INSPIRE searches found no fermion or correction version.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0885 · Can spinning charged particles stop naked singularities from forming?](../../explorations/open-problems/areas/black-holes.md#q0885) | Settle it | A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question. |
-| [Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?](../../explorations/open-problems/areas/black-holes.md#q0891) | Settle it | Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first. |
-
 <a id="k02"></a>
 ## K02 · Prove the missing steps in a black hole count, for every gauge group
 
@@ -89,6 +72,24 @@ A black hole's entropy can be read from a special solution of some algebraic equ
 | [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
 | [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
 
+<a id="k18"></a>
+## K18 · Which charge rule keeps a strongly driven universe smooth?
+
+**Value 0.4 · reach 0.6 · our chance 3 out of 5 · we're on it**
+
+We're on it now: [the notes](../charge-limit/README.md) and [what we predict](../charge-limit/PREDICTION-THROATS.md).
+
+Find where static solutions stop for heavy and light particles, and decide whether the rule for small black holes or the rule for large flat ones sets the end point. Then check whether those solutions are stable.
+
+- **What would change if it worked:** If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed.
+- **First step:** Look for a wobble that goes unstable before the solutions end, at lowest energy 8 and the weak gravity charge. If there is one, the end points don't matter.
+- **Checked:** One agent proposed it and a different one tried to break it. Cut Q0885: how spinless particles end says nothing about particles with spin. That needs a separate calculation with different matter, so only the solver is shared, and it's already listed under K09. Q0882 survives only if you accept hidden singularities as the judge between versions of the rule. Q0976 can't go above 'narrows' while the calculation is static. Read our notes on 1709.07880, 1509.01647, 2503.05862 and 2201.08380, not the papers again. A light arXiv search found no rival.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0976 · Why does hiding singularities need gravity to be the weakest force?](../../explorations/open-problems/areas/black-holes.md#q0976) | Narrow it | It gives cases where the solutions stop although the weak gravity charge is met, so the two limits don't match exactly for heavy particles in static solutions. Settling it needs to show what happens over time. |
+| [Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?](../../explorations/open-problems/areas/holography.md#q0882) | Narrow it | Several versions of the rule compete in a universe with an edge. If smoothness follows the large black hole version, that's one physical reason to prefer it. One simple model can't show that it holds in every theory. |
+
 <a id="k06"></a>
 ## K06 · One number for both runaway inflation and rare black holes in the early universe
 
@@ -109,6 +110,24 @@ In a flat spot during inflation, random kicks decide how long each patch keeps e
 | [Q0629 · Can inflation make many black holes without going on forever somewhere?](../../explorations/open-problems/areas/early-universe.md#q0629) | Settle it | Endless inflation needs a rate of 3 or less, while plenty of black holes only needs a rate below about 36 in the simplest flat spot. A scan of realistic shapes would give an explicit example in the gap or show why none exists. |
 | [Q0630 · How many black holes from inflation hide a baby universe inside?](../../explorations/open-problems/areas/early-universe.md#q0630) | Narrow it | The same decay rate gives the share of patches still inflating long after their neighbours stop, which are the candidates for hidden baby universes. Joining them to Einstein's equations is still needed. |
 | [Q0349 · How many black holes would a bump during inflation really make?](../../explorations/open-problems/areas/early-universe.md#q0349) | Narrow it | With the noise changed for unusual motion energy, the solver gives the true spread of ripples for a bump. The collapse step would still use a standard threshold. |
+
+<a id="k09"></a>
+## K09 · Can charged fermions or tiny corrections hide an exposed singularity?
+
+**Value 0.3 · reach 0.8 · our chance 2 out of 5 · we're on it**
+
+We're testing the fermion half now. The other half, tiny corrections, is mostly published already ([1906.00235](https://arxiv.org/abs/1906.00235)).
+
+In a box-like universe, a strong enough electric field at the edge makes a singularity that no black hole hides. A light charged particle without spin is known to prevent it. Build one solver for this static set-up and try two other cures: a cloud of charged spin-half particles, and only the small corrections that a heavy particle leaves behind.
+
+- **What would change if it worked:** It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state.
+- **First step:** Reproduce the published maximum field strength of 0.678 (1702.05490) with a static solver, then add the leading four-field term.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Two real gaps with one solver, and a result either way says something. Hard two-dimensional numerics near a singularity. I would do this second. Already out there: Searched the text of 1702.05490. Abstracts opened: 1709.07880 (spinless cure, matching the weak gravity charge), 2207.11703 (spin-one cure), 2401.07866, 1912.11161, 2612.08194. INSPIRE searches found no fermion or correction version.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0885 · Can spinning charged particles stop naked singularities from forming?](../../explorations/open-problems/areas/black-holes.md#q0885) | Narrow it | A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It can't settle it: the solutions don't change with time, and the paper asks about spinning particles of the other kind. It treats the particles in bulk, which a critic may question. |
+| [Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?](../../explorations/open-problems/areas/black-holes.md#q0891) | Settle it | Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first. |
 
 <a id="k10"></a>
 ## K10 · Exact numbers for closed two-dimensional universes with an observer

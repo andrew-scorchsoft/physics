@@ -712,23 +712,23 @@ outcome = "Answered by another session (R102 to R104), NUMERICAL. The even patte
 
 [[problem]]
 id = "Q0215"
-title = "What is the smallest possible string theory in five dimensions with eight supersymmetries?"
-question = "In known five-dimensional string models with this amount of supersymmetry, the number of photon-like fields plus the number of neutral matter multiplets is at least three. Can it be two, one or zero?"
+title = "What is the smallest possible string theory with eight supersymmetries?"
+question = "Count the photon-like fields and the neutral matter multiplets in known string models with this amount of supersymmetry. The smallest total is two in five dimensions and three in four dimensions. Can it be smaller?"
 quote = "It would be interesting to understand if examples with"
 paper = "2309.15152"
 where = "5d freely acting  Z"
 year = 2023
 cites = 40
-settled_by = "A model with a total below three, or a proof that three is the minimum."
+settled_by = "A model with a smaller total, or a proof that there is none."
 also = []
 state = "open"
-state_note = "Searched for minimal five-dimensional models. The source reports a minimum total of three. We found no smaller example and no proof. 2511.09613 bounds discrete symmetries only."
+state_note = "The source (Table 3 and sections 4 and 5) has a five-dimensional model with a total of two, and a four-dimensional minimum of three. It says it couldn't build smaller ones or rule them out. 2602.22354 also has a five-dimensional model with two. We found no smaller example and no proof. Corrected on 27 December 2026: we first said three was the five-dimensional minimum."
 looked = "2026-12-26"
 context = "with the two choices describing whether we are compactifying IIA or IIB on the corresponding manifold"
-latest = ["2511.09613", "2309.15152"]
+latest = ["2602.22354", "2511.09613", "2309.15152"]
 scores = [3, 3, 5, 3, 4, 5, 3.5]
 scorers = 2
-score_note = "First calculation: scan asymmetric orbifolds and geometric models for a total below three. A smaller model settles it."
+score_note = "First calculation: scan asymmetric orbifolds and geometric models for a smaller total. A smaller model settles it."
 
 [[problem]]
 id = "Q0218"
