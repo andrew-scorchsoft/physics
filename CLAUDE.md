@@ -70,6 +70,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 **If you want to suggest an email, or Andrew mentions one**
 - Physicists are busy people who deserve our respect, and they probably get plenty of AI-written messages already. Only suggest an email if we're very sure and it matters, or if the value to physics clearly outweighs bothering them. The tests and checks are in `OUTBOX.md`, under "Before we email anyone".
 - Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
+- When you draft one, also save it as a draft in Andrew's Gmail, if you have a connector for it. Attach the PDF of any paper that supports it. Use the address the person prints on their own paper, or leave it blank and say so. Never send it: Andrew does that.
 
 **Before you finish**
 - Edit `registry/*.toml`, not the pages built from it.
