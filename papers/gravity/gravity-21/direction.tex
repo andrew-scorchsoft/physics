@@ -1,0 +1,199 @@
+\section{Keeping the directional signal}\label{sec:direction}
+Turning both windows together preserves a common target only under
+appropriate symmetry. A lab-fixed receiver gain and a perturbation of
+the point density lead to different conclusions. We first leave the
+geometry and propagation unchanged.
+
+Use the aligned quartic windows with reading $Y_\phi$, mean $\mu_T$,
+continuum signal $s$ and standard deviation $\sigma$. Define a fixed
+gain $1+\delta Q$ in lab axes and window units, with $Q(y,z)=4(z^2-y^2)$.
+For $|\delta|\le0.8$ it is nonnegative everywhere on the rotated supports.
+Write $Y_\phi^\delta$ for the reading with this gain, and $P_\phi$ for
+the reading with the receiver weighted by $Q_\phi$, the quadrupole
+turned \emph{with} the windows. In particular $Y_0^\delta=Y_0+\delta P_0$.
+Write $q_T=\E P_0$ and $q=\lim q_T$.
+
+\defn{Directional response.}
+Reflection kills the mixed $yz$ term when the lab gain is expressed
+in the rotating frame. Consequently
+\[
+ \E Y_\phi^\delta=\mu_T+\delta q_T\cos(2\phi),\qquad
+ 0.054<q/s<0.063\quad(R\ge4).
+\]
+The \src{ANISOTROPY}{enclosure} integrates the continuum light-cone
+kernel using bounds for the transverse delay and a
+\prooflink{detector-threshold/check_anisotropy.py}{ball arithmetic check}.
+For $\delta=0.1$ the uniform rotation mean loses between $0.54\%$ and
+$0.63\%$ of $s$ relative to the desired direction-zero signal, even
+when its random error vanishes.
+
+Let brackets mean the half-turn average or a grid $\phi_j=j\pi/N$,
+$0\le j<N$, with $N\ge3$. Put $V=\Var\langle Y_\phi\rangle$. There are two ways
+to preserve the direction-zero mean exactly at every density.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Available data & Estimator & Leading variance\\
+\midrule
+Scalar readings & $\langle(1+2\cos(2\phi))Y_\phi^\delta\rangle$ & $3V$\\
+Field at receiver & $\langle Y_\phi\rangle+\delta P_0$ & $V$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\color{ink}\sffamily\textbf{Table 4.} Variances in the logarithmic band.
+In the second row retain the unweighted readout as well as the
+quadrupole. The same propagation solves supply both.\par}
+
+\subsection{The cost of making the correction}
+The receiver coordinates near the dominant tip have scales $r^{-2}$
+and $r^{-1}$, where $r=X^{1/4}$. Multiplying by $r^2Q$ leaves a polynomial
+in the scaled coordinates, bounded in every required weighted norm.
+Using the signed endpoint bounds gives
+$\sd(Y_\phi^\delta-Y_\phi)=O(|\delta|\sigma/r^2)=o(\sqrt V)$
+uniformly in $\phi$. This proves the second row and allows the first
+row to use the unmodified covariance to leading order.
+
+Define $A_\tau=\langle(1+2\tau\cos(2\phi))Y_\phi^\delta\rangle$,
+$0\le\tau\le1$. The cosine mode of the covariance has eigenvalue
+$V_2=\langle\operatorname{Cov}(Y_0,Y_\phi)\cos(2\phi)\rangle$.
+The factor $1-\cos(2\phi)$ removes the small-angle singularity, so
+$V-V_2=O(\sigma^2/r)=o(V)$ by Section~\ref{sec:average}.
+The cosine has mean square $1/2$. Thus
+\[
+ \E A_\tau=\mu_T+\tau\delta q_T,\qquad
+ \Var A_\tau=(1+2\tau^2+o(1))V .
+\]
+For the original covariance, a change of weights preserving both
+moments is orthogonal to the two retained modes. This gives a leading
+minimum at $\tau=1$ among deterministic weights of uniformly bounded total
+variation reproducing the constant and cosine on the same grid or
+circle. The signed weights matter. Nonnegative weights preserving the
+cosine at its maximum must stay at zero modulo $\pi$.
+
+For the target $s+\delta q$ put $b=\E Y_0^\delta-(s+\delta q)$
+and $d=\delta q_T$. Comparing the two scalar choices gives
+\[
+ \operatorname{MSE}(A_0)-\operatorname{MSE}(A_1)
+    =d^2-2bd-2V+o(V).
+\]
+With negligible mean error $b$, the extra variance is worth paying
+when $d^2$ exceeds $2V$ by a sufficient margin. Both corrections in
+Table~4 have Gaussian limits after centring and scaling. Halfway
+between the single and continuous-average crossings, both continuous
+corrections recover the directional signal. The uncorrected angular
+mean tends to $s$ instead.
+
+\subsection{A later transition for the directional part alone}
+The quadrupole vanishes exactly where the leading noise concentrates.
+Let $\overline P$ denote its continuous average. In the same band,
+\begin{equation}\label{eq:quadrupole}
+ \frac{\Var P_0}{\sigma^2}\sim\frac1{4ar^4},\qquad
+ \frac{\Var\overline P}{\sigma^2}\sim\frac{D_a}{4ar^5}.
+\end{equation}
+In particular the ordinary angular cost $\log r$ disappears.
+To see why, repeat the mixed overlap calculation for $r^2P_\phi$.
+At angular distance $w/r$, each scaled receiver weight tends to
+$4t^2$ in the long coordinate $t$ of Section~\ref{sec:average}.
+The product adds a factor $16t^4$ to the numerator of the profile.
+Putting $Z=\int_{\mathbb R}e^{-16at^4}\,dt$, integration by parts
+gives $\int t^4 e^{-16at^4}\,dt=Z/(64a)$. This gives the first
+equivalent and the normalised correlation profile
+\[
+ \mathcal C(w)=\frac{64a}{Z}\int_{\mathbb R}t^4
+                  e^{-16at^4-aw^2t^2}\,dt .
+\]
+
+\begin{center}
+\begin{tikzpicture}[x=1.24cm,y=3.3cm,font=\small\sffamily]
+\foreach \y in {0,0.25,0.5,0.75,1}{
+ \draw[ink!17] (0,\y)--(10,\y);
+ \node[left,ink] at (0,\y) {\y};}
+\foreach \x in {0,2,4,6,8,10} \node[below,ink] at (\x,0) {$\x$};
+\draw[teal,very thick] plot coordinates {(0,1.000000) (0.1,0.998750) (0.2,0.995020) (0.3,0.988871) (0.4,0.980401) (0.5,0.969743) (0.6,0.957059) (0.7,0.942537) (0.8,0.926380) (0.9,0.908806) (1,0.890037) (1.1,0.870294) (1.2,0.849794) (1.3,0.828745) (1.4,0.807339) (1.5,0.785756) (1.6,0.764154) (1.7,0.742675) (1.8,0.721441) (1.9,0.700555) (2,0.680103) (2.1,0.660152) (2.2,0.640757) (2.3,0.621956) (2.4,0.603777) (2.5,0.586237) (2.6,0.569343) (2.7,0.553096) (2.8,0.537490) (2.9,0.522514) (3,0.508154) (3.1,0.494392) (3.2,0.481209) (3.3,0.468584) (3.4,0.456494) (3.5,0.444917) (3.6,0.433830) (3.7,0.423211) (3.8,0.413037) (3.9,0.403287) (4,0.393941) (4.1,0.384977) (4.2,0.376377) (4.3,0.368122) (4.4,0.360195) (4.5,0.352578) (4.6,0.345257) (4.7,0.338215) (4.8,0.331439) (4.9,0.324916) (5,0.318632) (5.1,0.312576) (5.2,0.306737) (5.3,0.301103) (5.4,0.295665) (5.5,0.290413) (5.6,0.285339) (5.7,0.280434) (5.8,0.275690) (5.9,0.271100) (6,0.266657) (6.1,0.262353) (6.2,0.258183) (6.3,0.254141) (6.4,0.250222) (6.5,0.246419) (6.6,0.242728) (6.7,0.239144) (6.8,0.235663) (6.9,0.232281) (7,0.228992) (7.1,0.225795) (7.2,0.222684) (7.3,0.219657) (7.4,0.216711) (7.5,0.213841) (7.6,0.211046) (7.7,0.208322) (7.8,0.205667) (7.9,0.203079) (8,0.200554) (8.1,0.198090) (8.2,0.195686) (8.3,0.193340) (8.4,0.191048) (8.5,0.188810) (8.6,0.186623) (8.7,0.184487) (8.8,0.182398) (8.9,0.180356) (9,0.178358) (9.1,0.176405) (9.2,0.174493) (9.3,0.172622) (9.4,0.170791) (9.5,0.168998) (9.6,0.167242) (9.7,0.165523) (9.8,0.163838) (9.9,0.162187) (10,0.160568)};
+\draw[rust,very thick,densely dashed] plot coordinates {(0,1.000000) (0.1,0.996253) (0.2,0.985114) (0.3,0.966883) (0.4,0.942045) (0.5,0.911242) (0.6,0.875245) (0.7,0.834914) (0.8,0.791164) (0.9,0.744925) (1,0.697106) (1.1,0.648569) (1.2,0.600098) (1.3,0.552386) (1.4,0.506024) (1.5,0.461491) (1.6,0.419158) (1.7,0.379296) (1.8,0.342079) (1.9,0.307597) (2,0.275870) (2.1,0.246859) (2.2,0.220477) (2.3,0.196605) (2.4,0.175097) (2.5,0.155793) (2.6,0.138523) (2.7,0.123116) (2.8,0.109405) (2.9,0.097226) (3,0.086425) (3.1,0.076857) (3.2,0.068390) (3.3,0.060902) (3.4,0.054282) (3.5,0.048429) (3.6,0.043254) (3.7,0.038678) (3.8,0.034628) (3.9,0.031043) (4,0.027866) (4.1,0.025049) (4.2,0.022549) (4.3,0.020326) (4.4,0.018350) (4.5,0.016589) (4.6,0.015019) (4.7,0.013617) (4.8,0.012363) (4.9,0.011241) (5,0.010235) (5.1,0.009332) (5.2,0.008520) (5.3,0.007790) (5.4,0.007131) (5.5,0.006537) (5.6,0.005999) (5.7,0.005513) (5.8,0.005073) (5.9,0.004673) (6,0.004310) (6.1,0.003980) (6.2,0.003679) (6.3,0.003404) (6.4,0.003154) (6.5,0.002925) (6.6,0.002715) (6.7,0.002523) (6.8,0.002347) (6.9,0.002185) (7,0.002037) (7.1,0.001900) (7.2,0.001774) (7.3,0.001658) (7.4,0.001551) (7.5,0.001451) (7.6,0.001360) (7.7,0.001275) (7.8,0.001196) (7.9,0.001123) (8,0.001056) (8.1,0.000993) (8.2,0.000935) (8.3,0.000880) (8.4,0.000829) (8.5,0.000782) (8.6,0.000738) (8.7,0.000697) (8.8,0.000659) (8.9,0.000623) (9,0.000589) (9.1,0.000558) (9.2,0.000528) (9.3,0.000501) (9.4,0.000475) (9.5,0.000451) (9.6,0.000428) (9.7,0.000406) (9.8,0.000386) (9.9,0.000367) (10,0.000349)};
+\draw[ink!35,dashed] (3,.086425)--(3,.508154);
+\fill[teal] (3,.508154) circle(2.3pt);
+\fill[rust] (3,.086425) circle(2.3pt);
+\node[above right,teal] at (3,.508154) {Ordinary reading\quad $Q(3)\simeq0.508$};
+\node[above right,rust] at (3,.051) {Quadrupole\quad $\mathcal C(3)\simeq0.086$};
+\node[below,ink] at (5,-.15) {Scaled angular separation $w=X^{1/4}\theta$};
+\end{tikzpicture}
+\end{center}
+{\small\color{ink}\sffamily\textbf{Figure 3.} Limiting correlations at $R=4$, each relative to its own zero-angle variance. The directional part decorrelates faster. Both curves use the one-dimensional profile integrals, independently of the finite simulations.\par}
+
+Its tail decays as $w^{-5}$. The \src{ANISOTROPY}{weighted cell estimate}
+bounds the normalised covariance by $C/(1+r\sin\theta)^5$
+over the entire half-circle of distances. The two receiver factors
+supply four powers of the cell radius divided by $r$.
+Dominated convergence and $(2/\pi)\int_0^\infty\mathcal C(w)\,dw=D_a$
+give the second equivalent. The same estimate gives the grid laws in
+the supplement. For this observable $N/r\to\infty$ suffices to reach
+the continuous leading variance.
+
+With $r_x=((\log T)/\gamma)^{1/4}$ the crossing for $\overline P$ is
+above the individual aligned crossing by
+$\log(4ar_x^5/D_a)/(2\gamma)+o(1)$. The normal limit applies since the
+retained variance has lost only powers of $X$. There are schedules
+where the ordinary angular mean escapes every bounded interval and the
+angular quadrupole still recovers $q$. This measures the directional
+part alone. Inferring the full amplitude from it would require a separate calibration of $q/s$.
+
+\section{Changing the point density}\label{sec:local}
+Could the point pattern reveal a preferred direction that the wave
+reading misses? Keep the nominal weights and normalisation. In a fixed
+lab box containing the causal hull change the Poisson intensity from
+$\rho$ to $\rho(1+u)$, where $u=g/\sqrt\rho$. Let $P,P'$ denote
+these laws. Take deterministic profiles satisfying
+\[
+  \|g\|_2^2=o(\log L),\qquad \|u\|_\infty=o(1)
+\]
+in lab volume. Throughout the logarithmic band, for the cubes, the
+aligned quartic readings, their angular means and the constructions in
+Table~4 and \eqref{eq:quadrupole}, set $Y=(S-\E_P S)/\sd_P S$. Then
+\[
+ Y\ \Longrightarrow\ \mathcal N(0,1)\ \text{under }P',
+ \qquad \E_{P'}Y\to0,\qquad \E_{P'}Y^2\to1 .
+\]
+For example set $g=(\log L)^{1/4}g_0$ with $g_0$ a fixed bounded
+nonzero quadrupole. The point-pattern score
+$\int u(dN-\rho\,dx)$ has means zero and $\|g\|_2^2$, and both
+variances are asymptotic to $\|g\|_2^2$. A threshold halfway between
+the means distinguishes the laws with both error probabilities tending
+to zero. For every threshold on $Y$ the difference of
+acceptance probabilities tends to zero uniformly, by continuity of the
+normal distribution. This makes no claim about arbitrary tests of $Y$.
+
+\subsection{Why the result survives a change of law}
+The likelihood ratio has second moment $e^{\|g\|_2^2}=L^{o(1)}$.
+The \src{LOCAL}{change-of-measure proof} compensates the last
+stochastic integral under the new law. The drift is the mixed bracket
+with the score. The fourth-moment inequality \eqref{eq:jumpfour} and the
+common envelope of Section~\ref{sec:gauss} bound the fourth moment
+of the drift by $L^{-4+o(1)}$ under $P$. Cauchy--Schwarz transfers its smallness in
+mean square. The new bracket tends to one and its large jumps are
+negligible under $P'$ by the quantitative estimates in that section.
+
+A change of law can amplify rare errors. For the centred remainder
+$A$ in \eqref{eq:reduction}, let $c_n(T)\eps^n$ be the nominal variance
+of its order $n$. Translating each compensated integral as in the affine composition estimate of Le \cite{le} and using
+Cauchy--Schwarz gives, for any $b>0$,
+\[
+ \E_{P'}A^2\le e^{\|g\|_2^2/b}
+   \sum_n c_n(T)\big[(1+\|u\|_\infty+b)\eps\big]^n .
+\]
+The series is the homogeneous remainder variance at a nearby density,
+because the retained patterns are independent of $\eps$ after extracting
+the powers in \eqref{eq:chaos}. Taking
+$b=\sqrt{(1+\|g\|_2^2)/\log L}$ changes $X$ by $o(\log L)$ and costs
+$L^{o(1)}$. The polynomial saving in the remainder therefore persists.
+
+Even where the spread diverges the absolute mean shift is
+$O_\eta(L^{-1+\eta})$ for every $\eta>0$. To see this, in an auxiliary
+comparison increase both intensities by a fixed factor $1/\alpha$
+and use the corresponding smearing weights. See also the Poisson perturbation formula in \cite{last}. The powers in the
+mean chain cancel exactly at fixed relative profile. Hence the
+absolute shift is bounded by the homogeneous standard deviation at
+$\sqrt\alpha X$ times $(e^{\|g\|_2^2/\alpha}-1)^{1/2}$. Take $\alpha>0$
+small enough that $\gamma\sqrt\alpha X\le(\eta/2)\log L$.
+The distributional proof assumes a uniformly vanishing relative modulation. A fixed distortion
+of the density or a change in the wave equation remains open.

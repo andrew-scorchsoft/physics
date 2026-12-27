@@ -7,7 +7,7 @@
 {\sffamily\fontsize{14}{18}\selectfont\color{teal}A sharp smearing threshold for a sampled causal-set inverse\par}
 \vspace{4mm}
 {\large Andrew Ward\par}
-{\small Version 3, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
+{\small Version 4, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
 \vspace{4mm}
 {\color{teal}\hrule height 1pt}
 
@@ -16,18 +16,19 @@ Does averaging a wave over a smooth detector recover the continuum signal on one
 
 In window units let $\ell$ be the spacing, $h$ the smearing length, $T=1/h$ and $X=\ell^2/h^3$. For cubical supports and fixed smooth pulses centred a null separation $(R,R,0,0)$ apart, the unit standard deviation crossing is asymptotic to $\log T/(2\sqrt R\,\lambda_*)$, with $\lambda_*\simeq1.259324$. We locate it to additive $o(1)$ by a formula involving the signed endpoint response. Across bounded offsets from this crossing the reading has a Gaussian limit. Recovery in probability and in mean square are equivalent. For $h=\ell^\alpha$ the boundary is $\alpha=2/3$, with recovery at equality.
 
-For a pulse with one quartic direction, turning the receiver through a right angle can switch failure to recovery even with the longest proper time fixed. Rotating both windows together instead preserves the continuum target. We derive the variance of the angular mean, including the logarithmic cost of correlations between nearby orientations. It can recover the same signal where a prescribed individual reading escapes every bounded interval.
+For a pulse with one quartic direction, turning the receiver through a right angle can switch failure to recovery even with the longest proper time fixed. Rotating both windows together instead preserves the continuum target. We derive the variance of the angular mean, including the logarithmic cost of correlations between nearby orientations. It can recover the same signal where an individual reading escapes. A directional readout removes the logarithmic cost for the quadrupole alone. We also exhibit density changes detectable from the points while the standardised wave reading retains its Gaussian limit.
 
 \take{\textbf{How to reduce the noise on one sample.} Keep the points and all interval counts. Turn the source and receiver together, compute each paired reading and average. For the quartic pulse in the logarithmic band, $\lceil X^{1/4}\rceil$ equally spaced orientations on a half-turn match the leading variance of continuous rotation.}
 
 \subsection*{Scope and finite tests}
-For cubes in the logarithmic band, replacing counts by true volumes preserves the mean and reduces the limiting standard deviation by a factor between $5.23$ and $5.46$. Separate computer-assisted bounds prove a factor above two on a small finite parameter range. More than nine million simulated configurations test the two cube rules far from the transition. They do not calibrate the limiting probabilities or the angular gain at finite density. The analysis concerns a specified linear inverse in flat spacetime.
+For cubes in the logarithmic band, replacing counts by true volumes preserves the mean and reduces the limiting standard deviation by a factor between $5.23$ and $5.46$. Separate computer-assisted bounds prove a factor above two on a small finite parameter range. For $R=4$ a unit crossing is excluded at $1\le T\le2.5$ and guaranteed at $T\ge10^5$. In a separate finite test of quartic windows, eight orientations reduced empirical variance by about $9\%$. These experiments do not locate the transition.
 
 \medskip
 {\small\sffamily\color{teal}\textbf{Reading guide}\enspace
-\hyperref[sec:flat]{Rotation experiment, \S\ref{sec:flat}}\quad
-\hyperref[sec:average]{Angular gain, \S\ref{sec:average}}\quad
-\hyperref[sec:small]{Finite tests, \S\ref{sec:small}}\par}
+\hyperref[sec:average]{Rotation, \S\ref{sec:average}}\quad
+\hyperref[sec:experiment]{Trials, \S\ref{sec:experiment}}\quad
+\hyperref[sec:direction]{Direction, \S\ref{sec:direction}}\quad
+\hyperref[sec:local]{Density, \S\ref{sec:local}}\par}
 
 \newpage
 \section{A wave measured on one sample}

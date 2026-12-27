@@ -1,6 +1,6 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61 and D62 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72 and D73 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
@@ -81,13 +81,20 @@ All constants and integrals are defined in [LOCATION](LOCATION.md). Substituting
 
 * [Paired readings](PAIRED.md) use the same vertices and change the edge weights. There is an exact common mean. The [spectral proof](SPECTRAL.md) with an [independent direct term](DIRECT_BOUND.md) encloses the limiting count-to-volume standard deviation ratio between 5.23 and 5.46. At the volume rule's tolerance crossing, the volume rule passes while the count rule fails on 57.5–58.4% of shared samples in the limit. The [real-space calculation](DIRECT.md) is an independent numerical estimate.
 * [Rounded supports](ROUNDED.md) give a different proper-time maximum and a curvature-dependent overlap. At $R=4$ and $X=0.22\log T$ the balls recover their continuum signal and cubes escape all bounded intervals. This compares two different pulse averages.
-* [Finite sizes](FINITE.md) show why the explicit centre can mislead a simulation. [Conditioning the propagation on two null sums](BRIDGE.md) gives a rigorous finite correction for one part of the calculation. The full finite crossing is unknown.
+* [Finite sizes](FINITE.md) show why the explicit centre can mislead a simulation. [Conditioning the propagation on two null sums](BRIDGE.md) gives a rigorous finite correction for one part of the calculation. The crossing at T = 100 is unknown. The [finite bracket](BRACKET.md) guarantees one at every T ≥ 100,000 for the R = 4 cubes.
 
 ## Turning both windows on one sample
 
 [Flat directions](FLAT.md) allow a receiver rotation to switch the outcome even with fixed maximum proper time. The stronger control keeps the target unchanged. Rotate **both** pulses together and average the paired readings. [The covariance estimate](MITIGATION.md) and [the sharp angular gain](AVERAGE.md) explain why distinct orientations help and why the returns eventually diminish. With $r=X^{1/4}$ the uniform angular average has asymptotic variance $D_a(\log r)/r$ times that of one aligned pair. The [reference solver](rotation_reading.py) reuses the same interval counts. The asymptotic design assumes the logarithmic band.
 
 For the original cubes, [the separation certificate](SEPARATION.md) proves a ratio of standard deviations above 2.03 at $R=4$ for $1\le T,L\le1.01$. [The absolute bound](ABSOLUTE.md) rules out the unit crossing throughout $1\le T\le2.5$. [Direct finite tests](SAMPLES.md) compare the actual signed readings. Their empirical ratios depend strongly on the density and are sensitive to uncommon events. See [the extended search](PRIOR3.md).
+
+## Finite rotations and imperfect symmetry
+
+* [Angular tests](ANGLE_SAMPLES.md) compare grids of 1, 2, 4, 8 and 16 orientations on each sample. Eight missed the 10% empirical variance benchmark at the primary setting. Two gave nearly all of the observed reduction. The conditional dispersion statistic answers a different question.
+* [Explicit crossing proof](BRACKET.md) uses [run and geometry checks](check_bracket.py). At T = 100,000 we prove existence below X = 83,000, leaving a large interval of uncertainty.
+* [Directional weights and receiver corrections](ANISOTROPY.md) restore the signal for a lab-fixed quadrupole response, with a [numerical certificate](check_anisotropy.py) that its amplitude is nonzero. The quadrupole alone has a later transition and a faster angular decorrelation.
+* [Density changes](LOCAL.md) treat weak deviations of the geometry itself. A known spatial profile can be detected in the points while the scalar threshold law remains unchanged in the logarithmic band. The [follow-up search](PRIOR4.md) distinguishes these results from established symmetry, coherence and change-of-measure methods.
 
 ## Checks and limits
 
@@ -111,12 +118,16 @@ python explorations/detector-threshold/certify_absolute.py
 python explorations/detector-threshold/check_flat.py
 python explorations/detector-threshold/check_average.py
 python explorations/detector-threshold/rotation_reading.py
+python explorations/detector-threshold/check_bracket.py
+python explorations/detector-threshold/check_anisotropy.py --check
 # Optional full Monte Carlo replay, requires g++ with C++17
 python explorations/detector-threshold/finite_sample.py
+python explorations/detector-threshold/angle_sample.py
+python explorations/detector-threshold/angle_sample.py --connections
 ~~~
 
 The [pattern check](check_patterns.py) enumerates 177,138 patterns through order 11 and tests the projected coefficient for the limiting step distribution by two methods. It does not test finite-density accuracy. Separate AI readers examined the reduction, noncancellation, fourth moments, centre, two-dimensional projection and the endpoint approximation. The review caught a factor of two in an intermediate limiting density, corrected before using it here. No outside specialist has checked the combined argument. The [search record](PRIOR.md) and [follow-up](PRIOR2.md) include inaccessible work. Additional readers checked the two integrations, paired law, geometric cutoff, finite-size inequalities and conditional propagation estimate.
 
 ## What remains open
 
-How large is the angular gain at feasible finite densities? A full finite error bound after both signed endpoints are restored is still missing. If the original rotational symmetry is imperfect, how much bias is introduced by averaging?
+How much can unseen tails move the finite variance estimates? Can one narrow the full crossing bracket to help calibrate simulations? Which larger perturbations of the density move the scalar transition? See [D77 and D78](../../DIRECTIONS.md#d77).

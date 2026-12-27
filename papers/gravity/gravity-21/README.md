@@ -1,14 +1,27 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 3 · 27 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 4 · 27 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58, D59, D61 and D62. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72 and D73. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 4
+
+[Version 3](https://github.com/andrew-scorchsoft/physics/blob/fc7ec3db49f2b6df21b1a82c96b144b08fb53a61/papers/gravity/gravity-21/when-a-wave-survives.pdf) established a limiting gain from turning the two pulses together. This version tests that gain on finite samples and asks which parts of the signal the average might discard.
+
+| Section | Evidence | What changes |
+| --- | --- | --- |
+| §14 · [Angular trials](../../../explorations/detector-threshold/ANGLE_SAMPLES.md) | 6,864,896 draws across two sampling methods | Eight angles reduced empirical variance by 9.050% at the primary setting. The repeat gave 9.021%. The perpendicular pair captured about 98% of the observed sixteen-angle gain. Rare samples still limit inference. |
+| §15 · [Full crossing](../../../explorations/detector-threshold/BRACKET.md) | Explicit upper and lower bounds | For the cubes at R = 4 the crossing exists for every T ≥ 100,000. At T = 100,000 it is below 83,000. This wide interval leaves its practical location open. |
+| §16 · [Directional response](../../../explorations/detector-threshold/ANISOTROPY.md) | Weighted covariance and an interval check of the continuum signal | A fixed preferred axis can bias the mean. Signed weights restore the target at three times the leading variance. With access to the receiver field a second readout avoids this penalty. The quadrupole alone remains measurable later. |
+| §17 · [Inhomogeneous point patterns](../../../explorations/detector-threshold/LOCAL.md) | Change of measure for the martingale and the full remainder | Within the stated range the point pattern can reveal a density modulation while every threshold on the standardised scalar reading has the same limiting behaviour. |
+
+[Search and scope](../../../explorations/detector-threshold/PRIOR4.md) · [Predeclared tests](../../../explorations/detector-threshold/TESTS.md) · [Next questions](../../../DIRECTIONS.md#d77). The proof checks include independent AI derivations of the directional law and finite existence, a separate pattern enumeration, a replay with fresh compilation, and a check of the density perturbation by a second method. No outside specialist has reviewed this draft.
 
 ## What changed in version 3
 
@@ -59,8 +72,12 @@ python explorations/detector-threshold/certify_absolute.py
 python explorations/detector-threshold/check_flat.py
 python explorations/detector-threshold/check_average.py
 python explorations/detector-threshold/rotation_reading.py
+python explorations/detector-threshold/check_bracket.py
+python explorations/detector-threshold/check_anisotropy.py --check
 # Optional full Monte Carlo replay, requires g++ with C++17
 python explorations/detector-threshold/finite_sample.py
+python explorations/detector-threshold/angle_sample.py
+python explorations/detector-threshold/angle_sample.py --connections
 ~~~
 
 The independent [coefficient certificate](https://github.com/andrew-scorchsoft/physics/blob/d8e8f809894b9726aeef03cba74a2609ae9c9f3b/explorations/named-problems/final-checks/typical-values/weak/upweak_enclose.md) was rerun with both scripts at that revision. For the six-layer case the interval endpoints are 1.259323971 and 1.259323973. This enclosure concerns the exponential rate. The [signed endpoint certificate](../../../explorations/detector-threshold/SPECTRAL.md) gives 5.23 < m < 5.46 for equation (14). A [separate real-space check](../../../explorations/detector-threshold/DIRECT.md) estimates 5.325.
@@ -69,4 +86,4 @@ Separate AI readers considered the arguments, including a final review of the as
 
 ## What remains open
 
-The priority is a useful quantitative gain for common rotations at a finite density. The true crossing beyond the excluded range and the cost of imperfect symmetry remain open. This model gives no direct astronomical prediction.
+The priorities are to control the influence of unseen tails in the finite angular trials and to determine how large an intensity change moves the wave transition. The first cube crossing between the exclusion and existence bounds is unresolved. This model gives no direct astronomical prediction.
