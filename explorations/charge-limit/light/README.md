@@ -68,7 +68,7 @@ The referee wrote a new code that uses the 2017 paper's own coordinates and meth
 
 ## What it means
 
-For this field, the charge that matters is 0.982 times the weak gravity charge. The published evidence for an exact match was this case, so that evidence goes away. It doesn't show that either idea about gravity is wrong. For a field fading as 1/r, [an earlier run](../full/REPORT.md) gave about 0.89. If the peak moves about like that as the field's shape changes, what's left is a question: is the weak gravity charge the highest peak that any shape can reach? For light particles that could still be true. Heavy particles miss on the other side.
+For this field, the charge that matters is 0.982 times the weak gravity charge. The published evidence for an exact match was this case, so that evidence goes away. It doesn't show that either idea about gravity is wrong. Three other edge fields peak within 0.004 of it, [below](#how-it-did-27-december-2026). For a field fading as 1/r, [an earlier run](../full/REPORT.md) gave about 0.89, which needs redoing. What's left is a question: is the weak gravity charge the highest peak that any shape can reach? For light particles that could still be true. Heavy particles miss on the other side.
 
 **What would kill it:** an independent code that finds no smooth solution at strength 10 and 0.985 times the weak gravity charge. **The first try, 27 December 2026: it found one,** on three grids and in two coordinate systems. **The second try, the same day: the referee's code found it too.**
 
