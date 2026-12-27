@@ -2,7 +2,7 @@
 
 26 December 2026. One agent's work, then [rebuilt from scratch by another](../../referee-orbifold/REPORT.md) with its own code. **No specialist has checked it.**
 
-> **Corrected after the rebuild.** Model B (7 vector multiplets, no hypers) survives. Model A (11 and none) is **FALSE**: it has 3 hypers. A lookup in `q8.py` compared two kinds of fraction that never match, so it silently dropped every hyper of that type in frame 111p. We've fixed the code. `rerun_fixed.py` repeats three of the 5d frames. The text below is corrected. Struck-through lines show what we said first.
+> **Corrected after the rebuild.** Model B (7 vector multiplets, no hypers) survives. Model A (11 and none) is **FALSE**: it has 3 hypers. A lookup in `q8.py` compared two kinds of fraction that never match, so it silently dropped every hyper of that type in frame 111p. We've fixed the code. We've rerun frames 111, 111p and 222a (`rerun_fixed.py`). Only model A changed. The text below is corrected. Struck-through lines show what we said first.
 
 ## Result
 

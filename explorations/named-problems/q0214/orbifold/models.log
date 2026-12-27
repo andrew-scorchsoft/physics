@@ -1,3 +1,4 @@
+NOTE: made before the key fix in q8.py. The hyper counts for lift 0 are wrong: it has n_H = 3 (see rerun_fixed.log). The matrices and phases are right.
 untwisted n_V=5 n_H(14')=0
 ambient coords (n,w; l1..l4; r1..r4), form 2nw+l^2-r^2; basis columns of Gamma:
 [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1/2, 1/2, 1/2, 1/2, 1/2, 1/2, 1/2, 1/2], [0, 0, 0, 1, -1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, -1, 0, 0, 0, 0], [0, 0, 0, 0, 0, -4, -1, -1, -1, -1], [0, 0, 0, 0, 0, 0, 0, 1, -1, 0], [0, 0, 0, 0, 0, -4, 0, 0, -1, -1], [0, 0, 0, 0, 0, 5, 0, 0, 0, 1], [0, 0, 0, 0, 0, -2, 0, 0, 0, 0]]
