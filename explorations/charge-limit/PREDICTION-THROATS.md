@@ -113,7 +113,7 @@ The measurements came in about 15 minutes after the numbers above were committed
 
 ## The extra test on the 2012 paper: passed, 27 December 2026
 
-NUMERICAL. We said that the unexplained largest masses in [1209.2378](https://arxiv.org/abs/1209.2378) (Hu, Liu and Pando Zayas) would turn out to be throat endings. An agent who wasn't told that worked out where the paper's solutions end. [Its report](paper-2012/REPORT.md). They do end that way: a frozen star, with an extremal charged black hole outside it.
+NUMERICAL. We said that the largest masses in [1209.2378](https://arxiv.org/abs/1209.2378) (Hu, Liu and Pando Zayas), which aren't explained there, would turn out to be throat endings. An agent who wasn't told that worked out where the paper's solutions end. [Its report](paper-2012/REPORT.md). They do end that way: a frozen star, with an extremal charged black hole outside it.
 
 Then we ran our own round problem for the paper's particle (Δ = 11.61). It's a different method and different code, and the agent hadn't seen it. The charge is in the paper's units, where the weak gravity charge is 0.5806.
 

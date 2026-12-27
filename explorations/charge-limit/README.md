@@ -155,7 +155,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **Also running, 27 December 2026:**
 - **Time:** finished, see below.
-- **Light particles at strong fields:** where do smooth solutions exist? This tests the prediction about Δ = 2 below, and the agent hasn't been told it.
+- **Light particles at strong fields:** first map finished, and [it disagrees with the 2017 paper](light/README.md). Being checked by a second code.
 - **Why:** finished, see below.
 - **Fermions:** the first test is finished, see below. A second agent worked it out from scratch and agrees.
 
@@ -180,7 +180,7 @@ Two different things have to hold for smooth solutions to carry on at any streng
 | Δ = 8 at 1.05 and 1.10 times that charge also stops | **Right at 1.05,** near 10.73 in the repeat (one grid). At 1.10 it was still going at 14.45, so undecided |
 
 **What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
-- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test.
+- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test. **Result:** they come back at 11.30, in one code. [Details](light/README.md).
 - Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
 
 We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.
