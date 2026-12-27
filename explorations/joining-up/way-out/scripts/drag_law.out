@@ -1,0 +1,2 @@
+1/kap = 40 um: Es <= 1.9e+05 eV.  Quanta per collision, N_s B with N_s = (k/Es)^4: 1e+13 eV: 2e-07, 1e+15 eV: 3e+01, 1e+17 eV: 4e+09, 1e+19 eV: 5e+17, 1e+20 eV: 5e+21
+1/kap = 10 um: Es <= 3.9e+04 eV.  Quanta per collision, N_s B with N_s = (k/Es)^4: 1e+13 eV: 1e-04, 1e+15 eV: 2e+04, 1e+17 eV: 2e+12, 1e+19 eV: 2e+20, 1e+20 eV: 3e+24

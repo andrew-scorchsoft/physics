@@ -1,0 +1,12 @@
+check against glow/scripts/sky.py (sharp cut-offs, 52 um): highest pair energy 7.01e+05 eV (there: 0.7 MeV)
+
+ 1/kap        flat law, largest 1/tau (eV)    delay law (m2=1), largest 1/tau    photon energy where it binds
+   4e-05 m     1.31e+05     2.04e+05    3.0e+05 eV
+   2e-05 m     5.97e+04     9.27e+04    1.4e+05 eV
+   1e-05 m     2.76e+04     4.24e+04    3.0e+04 eV
+   1e-06 m     1.15e+03     1.82e+03    3.8e+03 eV
+   1e-07 m     1.00e+02     1.51e+02    1.6e+02 eV
+   1e-08 m     1.16e+01     1.76e+01    1.2e+02 eV
+   1e-09 m     2.37e+00     3.08e+00    7.1e+01 eV
+   1e-10 m     2.31e+00     2.77e+00    6.9e+01 eV
+   1e-13 m     2.54e+00     3.05e+00    7.6e+01 eV
