@@ -1,4 +1,4 @@
-"""Referee checks for Gravity 26. Standalone (numpy, scipy, sympy). About 10 s."""
+"""Referee checks for Gravity 26. Standalone (numpy, scipy, sympy). A few seconds. Supports G26.md."""
 from math import sqrt
 import numpy as np, sympy as sp
 from scipy.integrate import solve_ivp, quad
@@ -65,8 +65,8 @@ def stops(rate):
                   events=[ev, ex], max_step=.02, rtol=1e-9, atol=1e-13)
     return len(s.t_events[0]) > 0
 for k in range(20):
-    c = rng.uniform(0, 1, 6); w = rng.uniform(1, 200, 6)
-    assert not stops(lambda v: .999*Fs*(1-c@np.sin(w*v)**2/6*rng.choice([.2, 1])))
+    c = rng.uniform(0, 1, 6)*rng.choice([.2, 1]); w = rng.uniform(1, 200, 6)
+    assert not stops(lambda v: .999*Fs*(1-c@np.sin(w*v)**2/6))
 assert stops(lambda v: 1.001*Fs)
 print(f"   F*={Fs:.8f}: 20 random rates below .999F* never stop before R_N; 1.001F* stops")
 

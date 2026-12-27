@@ -13,7 +13,7 @@ from scipy.optimize import brentq
 
 rng = np.random.default_rng(1)
 
-# ---------- A: the paper's explicit law (Sec. 6), Hamiltonian form of Russo-Townsend (1.21)
+# ---------- A: the paper's explicit law (Sec. 7), Hamiltonian form of Russo-Townsend (1.21)
 x0 = 25/9
 def step(t):
     if t <= 0: return 0.
