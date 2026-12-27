@@ -1,0 +1,3 @@
+# D101. Try to defeat the angular mode cost
+
+27 December 2026. Test whether even one oscillator with a continuum of outcomes can identify the angle well enough for a low-rank comparison. Allow angle-dependent, band-dependent choices of accessible one-particle subspace and an arbitrary measurement on the corresponding Fock space. Include every trial. Look for an adaptive advantage, erasure by phase correction, and spurious gains from small grids. Check aperture, duration and whether an ideal mode measurement requires a nonlocal apparatus. The relevant resource is the dimension of a subspace of the one-graviton space, distinct from the dimension of the Fock space built over it.
