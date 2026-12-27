@@ -28,7 +28,7 @@ Written down before any work.
 | Job | Told our answer? |
 | --- | --- |
 | Full search for earlier work | Yes |
-| Solve the general question from scratch | No |
+| [Solve the general question from scratch](blind/REPORT.md) | No. **It also says the shared part is one line.** It adds some extras, including that an expanding universe may bring back a safe noise level |
 | [Try to break the link](break/REPORT.md) | Yes. **Verdict: kill it.** They share one known line and little else |
 
 At the same time, three more agents are looking sideways across everything in the repo. That's in [look-sideways](../look-sideways/README.md).
