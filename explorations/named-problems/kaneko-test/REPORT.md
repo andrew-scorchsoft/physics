@@ -2,6 +2,8 @@
 
 **Verdict: the theory passes, but the √ε law itself isn't tested.** We predicted their ten growth and decay rates from their setup alone, and eight fall inside our stated errors. The apparent threshold near ε = 0.03 to 0.05 comes from their window and their averaging. In our runs, single elements grow below it. But their rates do rise faster than √ε, and so do ours.
 
+> **Corrected, 27 December 2026.** Kaneko's code turned out to be open after all, and three of our guesses about it were wrong: the tube, the time bin and the order of averaging. So the comparison below isn't like for like, and the paper doesn't use it. [The rerun with their definitions is here](../final-checks/kaneko-definitions/README.md). Claim 3 now also holds in their own published data.
+
 Source: Kaneko, [zenodo.23091783](https://doi.org/10.5281/zenodo.23091783) (2 October 2026, not peer reviewed), section 6. Nobody but the author of this report has checked it, and no specialist has.
 
 | # | Claim | Label |
