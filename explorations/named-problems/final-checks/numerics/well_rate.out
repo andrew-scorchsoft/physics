@@ -1,0 +1,2 @@
+{'nx': 12, 'nz': 24, 'dT': 0.1} omega^2 0.2466  rate*rho: stop only 0.0148, stop and jump 0.0293
+{'nx': 18, 'nz': 36, 'dT': 0.05, 'Tm': 350.0} omega^2 0.2466  rate*rho: stop only 0.0148, stop and jump 0.0294

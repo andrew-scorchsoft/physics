@@ -1,0 +1,7 @@
+/home/user/physics/explorations/named-problems/final-checks/kaneko-definitions/rerun.py:27: RuntimeWarning: Mean of empty slice
+  R=[one(90000+1000*b+s) for s in range(B)]; sig=np.nanmean([x[0] for x in R],0)
+== n_k 3000 eps 0.03: 1 batches of 3
+K5n  Kaneko's signal: mean +0.032, scatter of a batch nan, batches [0.032]  | single-element rms, last 4 windows: +0.138 +- 0.019, 3 of 3 positive
+K5V  Kaneko's signal: mean -0.136, scatter of a batch nan, batches [-0.136]  | single-element rms, last 4 windows: +0.099 +- 0.005, 3 of 3 positive
+K7n  Kaneko's signal: mean -0.078, scatter of a batch nan, batches [-0.078]  | single-element rms, last 4 windows: +0.087 +- 0.016, 3 of 3 positive
+K7V  Kaneko's signal: mean -0.195, scatter of a batch nan, batches [-0.195]  | single-element rms, last 4 windows: +0.068 +- 0.008, 3 of 3 positive

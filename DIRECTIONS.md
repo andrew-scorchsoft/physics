@@ -40,6 +40,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
+| Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
 
 ## How scoring works
 
@@ -503,6 +504,21 @@ On a single random web of points, waves that obey relativity exactly grow withou
 - **Grows from:** [R100](RESULTS.md#r100), [R101](RESULTS.md#r101)
 - **What we saw:** R100's own weak point says 'a sum over causal sets might avoid it'. explorations/named-problems/q0031/escape/REPORT.md, section 5, notes that ordinary averaging fixes the average field but not its square, and that a quantum sum 'is untouched here'.
 - **Closest published work:** arXiv 2306.04800 (parts read) says that a full sum over causal sets and fields 'is beyond our current understanding'. arXiv 2407.03395 (parts read) works out ordinary averages and variances over webs, not a quantum sum. Searched: 27 December 2026, a light search. The web, arXiv and Zenodo for causal sets with noise, sums over histories and averages over sprinklings. No calculation of this found.
+- **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d31"></a>
+### D31 · Does noise slowly break up every bound state on a random spacetime?
+
+**Not scored yet · Idea**
+
+If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own?
+
+- **Why it matters:** Atoms are bound states. If noise always wins, one fixed web can't hold an atom for ever, however fine it is, and only a quantum sum over webs could save it. The rate would be far too slow to see.
+- **First step:** Try to prove it in two dimensions. Use the averaged response with the well included, in place of the free one, in the equation for the mean square. Then check the predicted rate against simulations at three densities.
+- **What would kill it:** One well that binds where the mean square stays bounded, in a proof or in long runs.
+- **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
+- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density.
+- **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
 
 ## Add a direction

@@ -1,0 +1,21 @@
+I to tau=5: 0.525962 const 1.28544
+I to tau=6: 0.526787 const 1.28645
+I to tau=7: 0.527095 const 1.28682
+I to tau=8: 0.527128 const 1.28687
+cut-offs .2<=tau<=3, |r|>=.02 keep 0.9508 of the integral
+sigma 1.00  sigma^2 N / limit 0.5977   delta(Omega=10) 0.7985 delta(100) 0.9999  mean energy*sigma 2.602
+sigma 0.30  sigma^2 N / limit 0.9009   delta(Omega=10) 0.2062 delta(100) 0.8613  mean energy*sigma 2.148
+sigma 0.10  sigma^2 N / limit 0.9811   delta(Omega=10) 0.0300 delta(100) 0.2980  mean energy*sigma 2.030
+sigma 0.03  sigma^2 N / limit 0.9975   delta(Omega=10) 0.0030 delta(100) 0.0389  mean energy*sigma 2.002
+sigma 0.01  sigma^2 N / limit 0.9996   delta(Omega=10) 0.0002 delta(100) 0.0046  mean energy*sigma 1.999
+overlap of [0,x] and [0,x'], both proper time 4 in 4D, rapidity gap eta (fraction of volume):
+  eta 0 1.0
+  eta 1 0.260701
+  eta 2 0.0463255
+  eta 3 0.00698
+  eta 4 0.0009625
+  eta 6 1.95e-05
+
+real	0m38.183s
+user	0m38.041s
+sys	0m0.416s
