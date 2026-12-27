@@ -1771,7 +1771,7 @@ verdict = "Worth a specialist check for designing Bell experiments. This does no
 [[direction]]
 id = "D110"
 title = "Can an efficient referee keep the evidence in a noisy Pauli test?"
-status = "idea"
+status = "active"
 question = "For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?"
 why = "It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract."
 first = "Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law."
@@ -1885,7 +1885,7 @@ verdict = "A limit on observing nonlocality under a measurement restriction. No 
 [[direction]]
 id = "D120"
 title = "How many qubits must the other laboratory measure together?"
-status = "idea"
+status = "active"
 question = "In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?"
 why = "It would turn an observer limit into a resource estimate for collective readout."
 first = "Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds."
@@ -1895,3 +1895,31 @@ notes = "explorations/bell-settings/counts/BLOCKS.md"
 spark = "A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n."
 closest = "Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts."
 searched = "27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality."
+
+[[direction]]
+id = "D122"
+title = "Is there one law for when a limited observer stops seeing quantum behaviour?"
+status = "active"
+question = "For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair?"
+why = "It would replace separate limits on counting precision, joint control and pair quality by one resource rule, and say what a Bell experiment on many pairs has to pay for."
+first = "Test the rule in the large-n limit, where the readouts act like position and momentum with a random Planck constant. Try to break it with partially entangled pairs, where the mean commutator is nonzero."
+kill = "A persistent violation above the predicted noise, or a pair state whose threshold has a different power. Or the rule is already published in this form."
+from = ["F05", "R288", "R290"]
+notes = "explorations/bell-settings/observers/README.md"
+spark = "In F05 the commutator of two spin counts is a third spin of typical size √n, and its square root is the fourth-root law."
+closest = "Navascués and Wunderlich 0907.0372, Kofler and Brukner quant-ph/0609079 and Gallego and Dakić 2104.03988. Full search under way."
+searched = "Started 27 December 2026."
+
+[[direction]]
+id = "D123"
+title = "Does removing heat force every error-corrected machine to grow like its surface?"
+status = "active"
+question = "If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape?"
+why = "It would test a scaling limit that does not depend on one code or architecture, and name the exact assumption a machine has to break to avoid it."
+first = "Search reversible computing, heat removal and self-correcting memory. Then try to build a counterexample from a memory in thermal equilibrium."
+kill = "Already published for quantum error correction, or a passive or concentrated-entropy design that evades it under the same assumptions."
+from = ["F04"]
+notes = "explorations/scaling-limits/README.md"
+spark = "FAULTS.md found no size limit that survives a change of design. Entropy leaving through a surface depends on neither the code nor the layout."
+closest = "Search under way."
+searched = "Started 27 December 2026."

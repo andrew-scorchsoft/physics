@@ -61,12 +61,14 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D107 · Can the impulse strength be predicted from the early radiation?](#d107) | Idea | For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge? |
 | Not yet | [D108 · How many events resolve the second expansion?](#d108) | Idea | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
 | Not yet | [D109 · What survives a minimum averaging length?](#d109) | Idea | Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L? |
-| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Idea | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
+| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Active | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
 | Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
 | Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
 | Not yet | [D119 · When do macroscopic counters hide every Bell signal?](#d119) | Done | Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts? |
-| Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Idea | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
+| Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Active | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
+| Not yet | [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](#d122) | Active | For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair? |
+| Not yet | [D123 · Does removing heat force every error-corrected machine to grow like its surface?](#d123) | Active | If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -775,7 +777,7 @@ Does the finite signed focusing test admit an analogue if tests must satisfy ∫
 <a id="d110"></a>
 ### D110 · Can an efficient referee keep the evidence in a noisy Pauli test?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?
 
@@ -851,7 +853,7 @@ Can one bound full statistical strength uniformly over measurement axes, includi
 <a id="d120"></a>
 ### D120 · How many qubits must the other laboratory measure together?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?
 
@@ -862,6 +864,36 @@ In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed 
 - **What we saw:** A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n.
 - **Closest published work:** Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts. Searched: 27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality.
 - **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
+
+<a id="d122"></a>
+### D122 · Is there one law for when a limited observer stops seeing quantum behaviour?
+
+**Not scored yet · Active**
+
+For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair?
+
+- **Why it matters:** It would replace separate limits on counting precision, joint control and pair quality by one resource rule, and say what a Bell experiment on many pairs has to pay for.
+- **First step:** Test the rule in the large-n limit, where the readouts act like position and momentum with a random Planck constant. Try to break it with partially entangled pairs, where the mean commutator is nonzero.
+- **What would kill it:** A persistent violation above the predicted noise, or a pair state whose threshold has a different power. Or the rule is already published in this form.
+- **Grows from:** [F05](PAPERS.md#f05), [R288](RESULTS.md#r288), [R290](RESULTS.md#r290)
+- **What we saw:** In F05 the commutator of two spin counts is a third spin of typical size √n, and its square root is the fourth-root law.
+- **Closest published work:** Navascués and Wunderlich 0907.0372, Kofler and Brukner quant-ph/0609079 and Gallego and Dakić 2104.03988. Full search under way. Searched: Started 27 December 2026.
+- **Working notes:** [explorations/bell-settings/observers/README.md](explorations/bell-settings/observers/README.md)
+
+<a id="d123"></a>
+### D123 · Does removing heat force every error-corrected machine to grow like its surface?
+
+**Not scored yet · Active**
+
+If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape?
+
+- **Why it matters:** It would test a scaling limit that does not depend on one code or architecture, and name the exact assumption a machine has to break to avoid it.
+- **First step:** Search reversible computing, heat removal and self-correcting memory. Then try to build a counterexample from a memory in thermal equilibrium.
+- **What would kill it:** Already published for quantum error correction, or a passive or concentrated-entropy design that evades it under the same assumptions.
+- **Grows from:** [F04](PAPERS.md#f04)
+- **What we saw:** FAULTS.md found no size limit that survives a change of design. Entropy leaving through a surface depends on neither the code nor the layout.
+- **Closest published work:** Search under way. Searched: Started 27 December 2026.
+- **Working notes:** [explorations/scaling-limits/README.md](explorations/scaling-limits/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

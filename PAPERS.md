@@ -621,7 +621,7 @@ Can adding noisy pairs destroy all the statistical evidence in a Bell experiment
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
 - **What it leaves open:** Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?
-- **Questions it raised:** [D110](DIRECTIONS.md#d110)
+- **Questions it raised:** [D110](DIRECTIONS.md#d110), [D123](DIRECTIONS.md#d123)
 - **AI used:** OpenAI Codex with independent AI search, derivation, numerical tests and critical review
 - **Checks so far:** Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist.
 
@@ -652,6 +652,6 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 - **Builds on:** [F04](PAPERS.md#f04)
 - **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
 - **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
-- **Questions it raised:** [D120](DIRECTIONS.md#d120)
+- **Questions it raised:** [D120](DIRECTIONS.md#d120), [D122](DIRECTIONS.md#d122)
 - **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
 - **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.

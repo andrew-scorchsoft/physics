@@ -3079,6 +3079,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One spin-coherent measurement supplies a common classical variable. Its simulated component differs from the sharp component by mean square j/3 in sector j, and the mean total spin is at most √(3n)/2.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Noise is added once to the count. This does not model faulty gates or a noisy source.
+- **Used in:** [D122](DIRECTIONS.md#d122)
 - **Source:** [F05](PAPERS.md#f05)
 
 <a id="r289"></a>
@@ -3099,7 +3100,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Condition on block spins, couple conditional spin means and residual fluctuations to a common Gaussian vector, then compare shifted detector laws.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
-- **Used in:** [D120](DIRECTIONS.md#d120)
+- **Used in:** [D120](DIRECTIONS.md#d120), [D122](DIRECTIONS.md#d122)
 - **Source:** [F05](PAPERS.md#f05)
 
 <a id="r291"></a>

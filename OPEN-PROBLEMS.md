@@ -202,6 +202,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D120 · How many qubits must the other laboratory measure together?](DIRECTIONS.md#d120) 🌱 Ours | Not linked to one yet |
+| [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](DIRECTIONS.md#d122) 🌱 Ours | Not linked to one yet |
+| [D123 · Does removing heat force every error-corrected machine to grow like its surface?](DIRECTIONS.md#d123) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
