@@ -11,14 +11,13 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 8 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 9 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
 | 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs |
 | 0.4 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
 | 0.3 | [How longest chains through random spacetime points vary and spread](explorations/open-problems/DOMINOES.md#k03) | 2 | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. | We're on it |
-| 0.3 | [One number for both runaway inflation and rare black holes in the early universe](explorations/open-problems/DOMINOES.md#k06) | 3 | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. | We're on it |
 | 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs |
 | 0.1 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. | Up for grabs |
 | 0.1 | [Hunt for a two-person Bell inequality that quantum theory cannot break](explorations/open-problems/DOMINOES.md#k13) | 3 | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. | Up for grabs |
@@ -123,7 +122,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 92 | 67 | [Q0033 · Does a discrete spacetime give black holes the right entanglement entropy?](explorations/open-problems/areas/black-holes.md#q0033) | [1903.11544](https://arxiv.org/abs/1903.11544) (2019) | Not started |
 | 93 | 67 | [Q0194 · Which new gravity term exactly cancels a quantum flaw in N=4 supergravity?](explorations/open-problems/areas/amplitudes.md#q0194) | [2612.41288](https://arxiv.org/abs/2612.41288) (2026) | Not started |
 | 94 | 67 | [Q0237 · Do wrapped branes explain every term in the black hole state count?](explorations/open-problems/areas/holography.md#q0237) | [2308.05191](https://arxiv.org/abs/2308.05191) (2023) | Not started |
-| 95 | 67 | [Q0629 · Can inflation make many black holes without going on forever somewhere?](explorations/open-problems/areas/early-universe.md#q0629) | [2507.15522](https://arxiv.org/abs/2507.15522) (2025) | Active |
+| 95 | 67 | [Q0629 · Can inflation make many black holes without going on forever somewhere?](explorations/open-problems/areas/early-universe.md#q0629) | [2507.15522](https://arxiv.org/abs/2507.15522) (2025) | Done |
 | 96 | 67 | [Q0098 · Can entanglement across time be defined and measured in a chain of spins?](explorations/open-problems/areas/quantum-information.md#q0098) | [2507.17847](https://arxiv.org/abs/2507.17847) (2025) | Not started |
 | 97 | 67 | [Q0536 · Do our cosmic distance markers change behaviour in the nearby universe?](explorations/open-problems/areas/dark-energy.md#q0536) | [2302.05709](https://arxiv.org/abs/2302.05709) (2023) | Not started |
 | 98 | 67 | [Q0771 · Can a universe where time comes from clocks contain a causal loop?](explorations/open-problems/areas/quantum-foundations.md#q0771) | [2105.02304](https://arxiv.org/abs/2105.02304) (2021) | Not started |

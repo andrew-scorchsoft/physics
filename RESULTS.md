@@ -138,6 +138,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R112](#r112) | In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k10) |
 | [R113](#r113) | We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k08) |
 | [R114](#r114) | The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k08) |
+| [R115](#r115) | On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k06) |
+| [R116](#r116) | Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30. | 🔢 Numerical |  | [notes](explorations/dominoes/k06) |
 
 ## Details
 
@@ -1259,3 +1261,22 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** It's one small member with four groups. An earlier search missed the counterexample because it only tried weights up to 2.
 - **Source:** [notes](explorations/dominoes/k08)
+
+<a id="r115"></a>
+### R115 · ✅ Proved
+
+**On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick.**
+
+- **Why:** The slowest rate at which such a region stops inflating can't exceed a simple limit set only by the distance from the bottom of the dip to the top of the next hump. Steep-sided dips reach that limit.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It uses the usual simplified equation for quantum kicks, which may fail for very rare paths. It isn't proved once the field's momentum is included. The limit was already published for one shape of dip.
+- **Source:** [notes](explorations/dominoes/k06)
+
+<a id="r116"></a>
+### R116 · 🔢 Numerical
+
+**Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30.**
+
+- **Why:** Its slope never gets small enough for quantum kicks to win. Two sets of code agree on the rate, and theirs matches the published spectrum.
+- **Weak point:** It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known.
+- **Source:** [notes](explorations/dominoes/k06)

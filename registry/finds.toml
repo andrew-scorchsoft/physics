@@ -841,6 +841,20 @@ paper = "maybe"
 paper_note = "A short note, once the unread files are checked and the remaining three-group members are tried."
 tell = "The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner."
 
+[[find]]
+id = "N61"
+title = "Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does."
+use = "People designing inflation models that make black holes can see which shapes avoid endless inflation: keep the curve sloping downhill."
+size = "useful"
+results = ["R115", "R116"]
+closest = "https://arxiv.org/abs/2507.15522 asks the question and has the limit for one shape of dip. https://arxiv.org/abs/gr-qc/0608019 has the test for sloping curves, and https://arxiv.org/abs/2612.03968 has the published curve."
+ours = "A limit for a dip of any shape and depth, and the test run over the full range on a published curve that passes it."
+search = "full"
+searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, with a second search on the final claims. Most papers were read around key words, and the maths literature on the dip limit wasn't searched widely."
+paper = "maybe"
+paper_note = "A short note could answer the authors' question. It needs quantum noise worked out along each path first."
+tell = "Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."

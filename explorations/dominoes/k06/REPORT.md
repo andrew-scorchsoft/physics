@@ -1,12 +1,12 @@
 # K06: can an inflection-point model make all the dark matter as black holes without inflating forever?
 
-27 December 2026. A fresh AI referee [derived both bounds before seeing ours and rebuilt the example](REFEREE.md). The answer held, but our safety margin was overstated and one number was wrong. This page has the corrections. Nobody has checked `cusp.py`, which was added afterwards, and no specialist has checked anything. Definitions and earlier work are in [PRIOR-WORK.md](PRIOR-WORK.md), and a second search on the final claims is in [PRIOR-WORK-2.md](PRIOR-WORK-2.md).
+27 December 2026. A fresh AI referee [derived both bounds before seeing ours and rebuilt the example](REFEREE.md). The answer held, but our safety margin was overstated and one number was wrong. This page has the corrections. Another agent then [computed the published potential's rate without seeing ours](REFEREE-CUSP.md), and its numbers are used below. No specialist has checked anything. Definitions and earlier work are in [PRIOR-WORK.md](PRIOR-WORK.md), and a second search on the final claims is in [PRIOR-WORK-2.md](PRIOR-WORK-2.md).
 
 ## Answer
 
 The question is from arXiv:2507.15522 (Tomberg and Dimopoulos): "Whether a non-eternal inflection point model can produce a high abundance of PBHs is an open question." Their test is that inflation is eternal when the lowest rate λ₁ is 3 or less.
 
-- **Yes, if the potential always slopes downhill.** A potential published this month by others ([2612.03968](https://arxiv.org/abs/2612.03968)), with about a third of the dark matter as black holes, has λ₁ of about 89 from the CMB scale to the end. Our own smooth example can be tuned to make all the dark matter for any one counting recipe. Then λ₁ is between 46 and 650 in our nine counts. A Gaussian-window Press-Schechter count gives 17 (δ_c = 0.45) or 8 (0.55). With noise computed along the background path these fall by 2 to 3 times, and the last is then at the border. (NUMERICAL, with proved lower bounds for the source's equation.)
+- **Yes, if the potential always slopes downhill.** A potential published this month by others ([2612.03968](https://arxiv.org/abs/2612.03968)), with about a third of the dark matter as black holes, has λ₁ of about 95 from the CMB scale to the end. Our own smooth example can be tuned to make all the dark matter for any one counting recipe. Then λ₁ is between 46 and 650 in our nine counts. A Gaussian-window Press-Schechter count gives 17 (δ_c = 0.45) or 8 (0.55). With noise computed along the background path, the rates for our own model fall by 2 to 3 times, and the last is then at the border. (NUMERICAL, with proved lower bounds for the source's equation.)
 - **No, for the authors' own shape, a minimum followed by a maximum, unless the pair is less than 0.64 of one quantum kick apart.** (PROVED for the source's equation.) Their three examples are about 2,700 to 165,000 kicks apart, using H/2π and their rounded parameters.
 
 On this test, black hole dark matter doesn't force eternal inflation. A dip wider than 0.64 of a kick does. So does any wide enough stretch with a slope well below √6 σ, dip or not. *An earlier version said eternal inflation is a feature of having a dip. That was FALSE as worded.* **This does not meet the project's bar.** It answers a question the authors asked, under the assumptions below. It is not a step towards unification.
@@ -34,15 +34,19 @@ Notation: M_Pl = 1, σ = H/2π is one quantum kick per e-fold, and s = −d(ln V
 
 ## B. The examples
 
-**One we didn't design.** The "smoothed cusp" of [2612.03968](https://arxiv.org/abs/2612.03968) always slopes downhill, has n_s = 0.976 and r = 0.031 by its authors' numbers, and makes about 32% of the dark matter as black holes. They don't mention eternal inflation. We rebuilt it from the printed formula in slow roll (`cusp.py`, NUMERICAL):
+**One we didn't design.** The "smoothed cusp" of [2612.03968](https://arxiv.org/abs/2612.03968) always slopes downhill, has n_s = 0.976 and r = 0.031 by its authors' numbers, and makes about 32% of the dark matter as black holes. They don't mention eternal inflation. A fresh agent rebuilt it from the printed formula, with exact perturbations (NUMERICAL). Its n_s, r and peak power match the authors' table:
 
-| Their threshold | Our peak power, theirs | Slowest slope, in σ | λ₁, CMB scale to the end |
-|---|---|---|---|
-| 0.45 | 0.0029, 0.0039 | 18.4 | 170 |
-| 0.55 (the main case) | 0.0056, 0.0055 | 13.4 | 89 |
-| 0.60 | 0.0086, 0.0078 | 10.8 | 58 |
+| Their threshold | n_s | Peak power | Slowest slope, in σ | λ₁, CMB scale to the end |
+|---|---|---|---|---|
+| 0.45 | 1.094 | 0.0039 | 16.6 | 138 |
+| 0.55 (the main case) | 0.976 | 0.0055 | 13.8 | 95 |
+| 0.60 | 0.906 | 0.0078 | 11.5 | 67 |
 
-Each rate sits between the proved bound and the rate on a window, which agree to 0.2 or better. Slow roll gets n_s wrong here (0.92 for the main case), because the potential has a step near the CMB scale. That changes the overall height a little, not the answer. Only the main case fits the CMB.
+- Two methods for the rate agree to 1e-5. Including momentum changes nothing visible, and a local estimate with noise from the modes gives 79 to 111 for the main case.
+- The overall height would have to be 33 times bigger before the rate fell to 3.
+- Only the main case fits the CMB. Nobody here checked the authors' count of black holes.
+- This holds up to the CMB scale only. Much higher up, at φ of about 17, the potential is flat enough to be eternal, as plateau models always are.
+- Our own quick version, `cusp.py`, sets the height by slow roll and gives 170, 89 and 58. The table above is the better one.
 
 **One tuned to all the dark matter.** It's a step onto a sloping floor, much like [2209.14183](https://arxiv.org/abs/2209.14183) with a smooth end.
 

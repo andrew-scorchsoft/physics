@@ -48,6 +48,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N57](#n57) | Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N60](#n60) | For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N61](#n61) | Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -863,6 +864,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short note, once the unread files are checked and the remaining three-group members are tried.
 - **Who might want to know:** The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner.
 - **The full record:** [R113](RESULTS.md#r113), [R114](RESULTS.md#r114)
+
+<a id="n61"></a>
+### N61 · Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing inflation models that make black holes can see which shapes avoid endless inflation: keep the curve sloping downhill.
+- **Closest earlier work:** https://arxiv.org/abs/2507.15522 asks the question and has the limit for one shape of dip. https://arxiv.org/abs/gr-qc/0608019 has the test for sloping curves, and https://arxiv.org/abs/2612.03968 has the published curve.
+- **What we add:** A limit for a dip of any shape and depth, and the test run over the full range on a published curve that passes it.
+- **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, with a second search on the final claims. Most papers were read around key words, and the maths literature on the dip limit wasn't searched widely.
+- **Paper:** A short note could answer the authors' question. It needs quantum noise worked out along each path first.
+- **Who might want to know:** Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them.
+- **The full record:** [R115](RESULTS.md#r115), [R116](RESULTS.md#r116)
 
 ## What we left out, and why
 
