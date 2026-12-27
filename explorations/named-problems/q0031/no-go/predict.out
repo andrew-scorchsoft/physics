@@ -1,0 +1,80 @@
+Johnston massive, m^2 l^2 = 0.5 asymptotic rms rate .1275 m^2 = 0.06375
+  J_0.5       3.5 mean  5.915e-03 (th  6.339e-03)  rms 6.852e-03+-2e-04 (th 6.885e-03)  kurt 2.19  typ/rms 0.69
+  J_0.5       6.5 mean  5.075e-04 (th  3.201e-04)  rms 4.000e-03+-9e-05 (th 3.725e-03)  kurt 3.36  typ/rms 0.51
+  J_0.5       9.5 mean -3.939e-03 (th -4.285e-03)  rms 6.029e-03+-3e-04 (th 6.000e-03)  kurt 2.66  typ/rms 0.56
+  J_0.5      12.5 mean  4.093e-03 (th  4.767e-03)  rms 6.864e-03+-6e-04 (th 6.888e-03)  kurt 3.01  typ/rms 0.52
+  J_0.5      15.5 mean -9.263e-04 (th -4.907e-04)  rms 6.782e-03+-6e-04 (th 6.090e-03)  kurt 2.96  typ/rms 0.51
+  J_0.5      18.5 mean -4.191e-03 (th -6.818e-03)  rms 8.695e-03+-4e-04 (th 9.939e-03)  kurt 2.84  typ/rms 0.52
+Johnston massive, m^2 l^2 = 1.0 asymptotic rms rate .1275 m^2 = 0.1275
+  J_1         3.5 mean  2.173e-02 (th  2.328e-02)  rms 2.596e-02+-8e-04 (th 2.561e-02)  kurt 2.41  typ/rms 0.63
+  J_1         6.5 mean -1.902e-02 (th -2.144e-02)  rms 2.857e-02+-2e-03 (th 2.812e-02)  kurt 3.16  typ/rms 0.53
+  J_1         9.5 mean  2.017e-02 (th  2.278e-02)  rms 3.924e-02+-4e-03 (th 3.709e-02)  kurt 3.32  typ/rms 0.50
+  J_1        12.5 mean -1.856e-02 (th -1.772e-02)  rms 5.967e-02+-6e-03 (th 5.348e-02)  kurt 3.36  typ/rms 0.48
+  J_1        15.5 mean -8.009e-03 (th -1.471e-02)  rms 1.033e-01+-9e-03 (th 9.354e-02)  kurt 2.97  typ/rms 0.50
+  J_1        18.5 mean  1.571e-01 (th  1.290e-01)  rms 2.523e-01+-4e-02 (th 2.185e-01)  kurt 2.67  typ/rms 0.50
+Johnston massive, m^2 l^2 = 2.0 asymptotic rms rate .1275 m^2 = 0.255
+  J_2         3.5 mean  7.195e-02 (th  7.708e-02)  rms 9.429e-02+-3e-03 (th 8.911e-02)  kurt 2.77  typ/rms 0.55
+  J_2         6.5 mean -1.268e-01 (th -1.408e-01)  rms 1.901e-01+-1e-02 (th 1.791e-01)  kurt 3.32  typ/rms 0.52
+  J_2         9.5 mean  2.818e-01 (th  3.215e-01)  rms 4.855e-01+-5e-02 (th 4.529e-01)  kurt 3.23  typ/rms 0.50
+  J_2        12.5 mean -6.393e-01 (th -6.919e-01)  rms 1.510e+00+-2e-01 (th 1.297e+00)  kurt 3.15  typ/rms 0.49
+  J_2        15.5 mean  9.388e-01 (th  8.300e-01)  rms 5.212e+00+-7e-01 (th 4.278e+00)  kurt 2.92  typ/rms 0.46
+  J_2        18.5 mean -1.127e+00 (th  3.955e+00)  rms 1.960e+01+-3e+00 (th 1.733e+01)  kurt 3.24  typ/rms 0.37
+Johnston massive, m^2 l^2 = 4.0 asymptotic rms rate .1275 m^2 = 0.51
+  J_4         3.5 mean  1.755e-01 (th  1.880e-01)  rms 3.393e-01+-9e-03 (th 2.905e-01)  kurt 3.11  typ/rms 0.51
+  J_4         6.5 mean  3.605e-01 (th  3.743e-01)  rms 1.417e+00+-6e-02 (th 1.260e+00)  kurt 4.12  typ/rms 0.47
+  J_4         9.5 mean -7.902e+00 (th -8.383e+00)  rms 1.148e+01+-8e-01 (th 1.087e+01)  kurt 3.81  typ/rms 0.48
+  J_4        12.5 mean  5.571e+01 (th  5.549e+01)  rms 8.242e+01+-1e+01 (th 7.182e+01)  kurt 3.07  typ/rms 0.49
+  J_4        15.5 mean -3.456e+01 (th -1.691e+01)  rms 5.080e+02+-5e+01 (th 4.371e+02)  kurt 3.87  typ/rms 0.46
+  J_4        18.5 mean -3.092e+03 (th -3.713e+03)  rms 5.244e+03+-1e+03 (th 5.257e+03)  kurt 2.92  typ/rms 0.42
+L5 full operator eps 1 (kurtosis and typical size)
+  L5n_1       6.5 mean  9.493e+03 (th        nan)  rms 1.219e+06+-1e+05 (th nan)  kurt 60.63  typ/rms 0.17
+  L5n_1      12.5 mean  1.288e+10 (th        nan)  rms 1.370e+12+-3e+11 (th nan)  kurt 26.82  typ/rms 0.15
+  L5n_1      17.5 mean -1.717e+16 (th        nan)  rms 2.274e+17+-6e+16 (th nan)  kurt 19.01  typ/rms 0.09
+L5 full operator eps 0.3 (kurtosis and typical size)
+  L5n_0.3     6.5 mean  3.390e-02 (th        nan)  rms 6.075e+00+-8e-02 (th nan)  kurt 3.51  typ/rms 0.50
+  L5n_0.3    12.5 mean  3.690e+00 (th        nan)  rms 2.981e+02+-1e+01 (th nan)  kurt 3.67  typ/rms 0.51
+  L5n_0.3    17.5 mean -4.281e+02 (th        nan)  rms 9.552e+03+-6e+02 (th nan)  kurt 3.76  typ/rms 0.48
+L5 full operator eps 0.1 (kurtosis and typical size)
+  L5n_0.1     6.5 mean -5.372e-03 (th        nan)  rms 8.697e-02+-2e-03 (th nan)  kurt 3.12  typ/rms 0.52
+  L5n_0.1    12.5 mean  2.059e-02 (th        nan)  rms 2.791e-01+-6e-03 (th nan)  kurt 2.94  typ/rms 0.53
+  L5n_0.1    17.5 mean  1.138e-02 (th        nan)  rms 8.404e-01+-2e-02 (th nan)  kurt 2.86  typ/rms 0.56
+L5 full operator eps 0.03 (kurtosis and typical size)
+  L5n_0.03    6.5 mean -2.560e-04 (th        nan)  rms 6.682e-03+-1e-04 (th nan)  kurt 3.03  typ/rms 0.53
+  L5n_0.03   12.5 mean -6.562e-04 (th        nan)  rms 9.575e-03+-1e-04 (th nan)  kurt 3.03  typ/rms 0.52
+  L5n_0.03   17.5 mean  1.289e-04 (th        nan)  rms 1.261e-02+-3e-04 (th nan)  kurt 2.98  typ/rms 0.52
+smooth homogeneous source, cone runs
+  L5V_0.3     2.5 mean -1.554e+00 (th -1.561e+00)  rms 1.711e+00+-8e-03 (th 1.718e+00)  kurt 1.81  typ/rms 0.80
+  L5V_0.3     4.5 mean -1.885e+00 (th -1.898e+00)  rms 3.506e+00+-2e-02 (th 3.504e+00)  kurt 3.16  typ/rms 0.52
+  L5V_0.3     6.5 mean -2.174e+00 (th -2.055e+00)  rms 7.817e+00+-6e-02 (th 7.749e+00)  kurt 3.35  typ/rms 0.51
+  L5V_0.3     8.5 mean -1.936e+00 (th -2.094e+00)  rms 1.678e+01+-2e-01 (th 1.708e+01)  kurt 3.13  typ/rms 0.51
+  L5V_0.3    10.5 mean -1.720e+00 (th -2.124e+00)  rms 3.701e+01+-1e+00 (th 3.749e+01)  kurt 3.22  typ/rms 0.51
+  L5V_0.3    11.5 mean  4.835e+00 (th -2.131e+00)  rms 5.357e+01+-1e+00 (th 5.522e+01)  kurt 2.84  typ/rms 0.55
+  L5n_0.3     2.5 mean -1.531e+00 (th -1.561e+00)  rms 2.302e+00+-1e-02 (th 1.718e+00)  kurt 3.09  typ/rms 0.65
+  L5n_0.3     4.5 mean -1.886e+00 (th -1.898e+00)  rms 1.223e+01+-8e-02 (th 3.504e+00)  kurt 4.58  typ/rms 0.50
+  L5n_0.3     6.5 mean -1.872e+00 (th -2.055e+00)  rms 5.220e+01+-2e-01 (th 7.749e+00)  kurt 3.70  typ/rms 0.50
+  L5n_0.3     8.5 mean  1.711e+00 (th -2.094e+00)  rms 2.262e+02+-4e+00 (th 1.708e+01)  kurt 3.68  typ/rms 0.49
+  L5n_0.3    10.5 mean -3.566e+01 (th -2.124e+00)  rms 9.786e+02+-4e+01 (th 3.749e+01)  kurt 3.65  typ/rms 0.50
+  L5n_0.3    11.5 mean  1.582e+02 (th -2.131e+00)  rms 1.980e+03+-1e+02 (th 5.522e+01)  kurt 2.82  typ/rms 0.53
+  L5V_0.1     2.5 mean -9.248e-01 (th -9.292e-01)  rms 9.551e-01+-4e-03 (th 9.598e-01)  kurt 1.28  typ/rms 0.94
+  L5V_0.1     4.5 mean -1.064e+00 (th -1.069e+00)  rms 1.303e+00+-7e-03 (th 1.304e+00)  kurt 2.22  typ/rms 0.64
+  L5V_0.1     6.5 mean -1.144e+00 (th -1.131e+00)  rms 1.881e+00+-2e-02 (th 1.870e+00)  kurt 2.82  typ/rms 0.55
+  L5V_0.1     8.5 mean -1.095e+00 (th -1.167e+00)  rms 2.713e+00+-2e-02 (th 2.742e+00)  kurt 3.07  typ/rms 0.52
+  L5V_0.1    10.5 mean -1.137e+00 (th -1.203e+00)  rms 4.106e+00+-1e-01 (th 4.031e+00)  kurt 2.95  typ/rms 0.51
+  L5V_0.1    11.5 mean -1.181e+00 (th -1.213e+00)  rms 5.075e+00+-2e-01 (th 4.873e+00)  kurt 2.98  typ/rms 0.54
+  L5n_0.1     2.5 mean -9.231e-01 (th -9.292e-01)  rms 9.800e-01+-3e-03 (th 9.598e-01)  kurt 1.43  typ/rms 0.87
+  L5n_0.1     4.5 mean -1.059e+00 (th -1.069e+00)  rms 2.102e+00+-1e-02 (th 1.304e+00)  kurt 2.94  typ/rms 0.55
+  L5n_0.1     6.5 mean -1.077e+00 (th -1.131e+00)  rms 4.022e+00+-4e-02 (th 1.870e+00)  kurt 3.47  typ/rms 0.52
+  L5n_0.1     8.5 mean -1.287e+00 (th -1.167e+00)  rms 7.133e+00+-1e-01 (th 2.742e+00)  kurt 3.16  typ/rms 0.51
+  L5n_0.1    10.5 mean -1.432e+00 (th -1.203e+00)  rms 1.251e+01+-4e-01 (th 4.031e+00)  kurt 3.40  typ/rms 0.52
+  L5n_0.1    11.5 mean -3.529e+00 (th -1.213e+00)  rms 1.726e+01+-9e-01 (th 4.873e+00)  kurt 2.85  typ/rms 0.51
+  J_1         2.5 mean -9.503e-01 (th -9.613e-01)  rms 1.226e+00+-5e-03 (th 1.222e+00)  kurt 2.43  typ/rms 0.48
+  J_1         4.5 mean -2.346e+00 (th -2.368e+00)  rms 2.732e+00+-2e-02 (th 2.664e+00)  kurt 1.74  typ/rms 0.70
+  J_1         6.5 mean  8.361e+00 (th  8.377e+00)  rms 8.944e+00+-5e-02 (th 8.687e+00)  kurt 1.52  typ/rms 0.86
+  J_1         8.5 mean -1.023e+00 (th -1.039e+00)  rms 7.203e+00+-1e-01 (th 6.394e+00)  kurt 3.32  typ/rms 0.51
+  J_1        10.5 mean -3.077e+01 (th -3.035e+01)  rms 3.322e+01+-1e+00 (th 3.149e+01)  kurt 1.52  typ/rms 0.83
+  J_1        11.5 mean -1.429e+01 (th -1.466e+01)  rms 2.257e+01+-1e+00 (th 2.153e+01)  kurt 2.16  typ/rms 0.57
+Johnston massless, no inversion, source 1: noise/mean
+  t 4.5 mean 8.246 (th 8.294) sd 1.1997 (independent-link th 0.7341) rel 0.1455
+  t 7.5 mean 25.613 (th 25.754) sd 2.5034 (independent-link th 1.2936) rel 0.0977
+  t 10.5 mean 51.908 (th 52.085) sd 3.7983 (independent-link th 1.8396) rel 0.0732
+  t 11.5 mean 62.161 (th 62.659) sd 4.5941 (independent-link th 2.0177) rel 0.0739

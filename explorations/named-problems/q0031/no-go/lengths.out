@@ -1,0 +1,20 @@
+averaged massive propagator: root of 1+m^2 a e(Z)=0, growth rate Re sqrt Z, against (sqrt6/4) m^3, and noise rate .1275 m^2
+  m^2 l^2=0.01: Z=-0.0102+0.0001j |f|=7e-16 rate 0.00063  leading 0.00061  noise 0.00128
+  m^2 l^2=0.03: Z=-0.0314+0.0012j |f|=7e-18 rate 0.00334  leading 0.00318  noise 0.00382
+  m^2 l^2=0.043: Z=-0.0456+0.0025j |f|=2e-16 rate 0.00578  leading 0.00546  noise 0.00548
+  m^2 l^2=0.1: Z=-0.1095+0.0138j |f|=1e-16 rate 0.02077  leading 0.01936  noise 0.01275
+  m^2 l^2=0.3: Z=-0.3212+0.1106j |f|=0e+00 rate 0.09620  leading 0.10062  noise 0.03825
+  m^2 l^2=1.0: Z=-0.7553+0.6179j |f|=6e-17 rate 0.33209  leading 0.61237  noise 0.12750
+  m^2 l^2=2.0: Z=-1.0175+1.2517j |f|=4e-16 rate 0.54572  leading 1.73205  noise 0.25500
+  m^2 l^2=4.0: Z=-1.2190+2.2021j |f|=4e-16 rate 0.80562  leading 4.89898  noise 0.51000
+Johnston massive, electron mass: rms e-folds in 242 s; blurred over one Compton length noise=signal after 1.89e+04 s
+Johnston massive, proton mass: rms e-folds in 7.16e-05 s; blurred over one Compton length noise=signal after 0.0048 s
+L=5 member, age 13.8 Gyr. smallest nonlocality length lk allowed:
+  one rms e-fold in the age (old criterion)      3.53e-15 m
+  finite age, pointwise noise=signal cosh(sT)=2   4.05e-15 m
+  blurred over 1e-15 m, noise=signal             9.76e-16 m
+  blurred over 1e-06 m, noise=signal             9.13e-16 m
+  blurred over 1e+00 m, noise=signal             8.80e-16 m
+  blurred over 1e+26 m, noise=signal             7.75e-16 m
+boost needed at lk=3.5e-15: step length c/sigma over lk =1.8e+40; distance from the light cone lk^2/(2 step) = 9.6e-56 m
+e-folding of rms at lk=1e-19 m: 2.76 h; steps then 1.5e+12 m, boost 1.5e+31
