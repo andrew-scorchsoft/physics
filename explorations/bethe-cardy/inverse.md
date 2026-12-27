@@ -17,7 +17,8 @@ linear in rank to the logarithm. Everything below concerns one branch.
 ## 1. Conventions and test
 
 Use the maximum coordinate norm in (B.32), on the zero-sum subspace
-at each unitary node. Write $t=u_{\rm basic}/\omega$, $P=\gamma h^\vee$,
+at each unitary node. Extending by the identity on the constant modes
+leaves determinants on those subspaces unchanged. Write $t=u_{\rm basic}/\omega$, $P=\gamma h^\vee$,
 $Q=\exp(-2\pi i/\omega)$ and $y_I=\tilde y_I$ of (B.6). Thus
 $|y_I|,|Q/y_I|<1$. Set $z_I=y_I$ for $\eta=-1$ and $z_I=Q/y_I$
 for $\eta=+1$. A weight $w$ adds, in row $j$ on node $a$, the following
@@ -123,7 +124,7 @@ at most twice the kernel bound divided by $P$.
 ## 3. Laufer's two different ranks
 
 Here $P_1=N$, $P_2=2N$. Use the two full unitary grids and choose the
-weight of $A$ as $e_j^{(1)}-e_k^{(2)}$, with the opposite for $B$.
+weight of $B$ as in (E.7), namely $e_j^{(1)}-e_k^{(2)}$, with the opposite for $A$.
 Exchanging the labels transposes the unscaled off-diagonal coefficients.
 Put $z=\exp(2\pi i\eta(\omega-\eta/2)/(4\omega))$.
 The charges in §3.2 give
@@ -132,7 +133,7 @@ $$
 Q=z^8,\qquad z_\Phi=z^2,\qquad z_\Psi=z^3,\qquad z_A z_B=z^4.
 $$
 
-At frequency $m$ write $v=z^m$, $a=z_A^m$, $b=z_B^m$. Use the
+At frequency $m$ write $v=z^m$, $a=z_B^m$, $b=z_A^m$. Use the
 vectors $e^{2\pi i m\eta t_j}$ on each node. With coefficients in
 this unnormalised basis the matrix of the low modes is
 
@@ -147,7 +148,7 @@ $$
 
 Indeed, diagonal sums over the other grid vanish. For the first row
 the coefficient of $e^{2\pi i m\eta(t_j-t_k)}$ comes from the first
-exponential of $A$ and the second of $B$. Summing over $2N$ points
+exponential of $B$ and the second of $A$. Summing over $2N$ points
 and dividing by $N$ gives the factor two. The reverse sum gives one
 half. Only the second node has adjoints. For opposite frequency
 interchange $a,b$ in the off-diagonal entries. No complex conjugation
