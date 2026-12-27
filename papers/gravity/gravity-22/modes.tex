@@ -1,115 +1,133 @@
 \newpage
-\section{Why the previous wave estimate fails}\label{wave}
-The static calculation does not control coupled modes at nonzero wave number. We use the master system and endpoint hypotheses of G16~\cite[Sections 2--4 and 8--9]{g16}. For a wave number $p_m>0$ write
+\section{The coupled wave energy}\label{wave}
+For $p_m>0$ use the longitudinal master form of G16~\cite[Sections 2--4]{g16}, divided by $g$. Its background $C,A,V,d$ become $gC,gA,gn,gD$ in our notation. For scalar, electric and gravitational masters $\Psi_i$, let
 \[
- m_p=p_m^2/q,\quad r_p=m_p/(m_p+bC),\quad D=C/(1-r_p),\quad
- \beta=r_p/(2-r_p).
+ Y=\Psi_1/p,\quad Z_m=p_m\Psi_2/(Q\sqrt K),\quad M_m=b\Psi_3/2 .
 \]
-In the wave estimates write $r=r_p$, unrelated to the radial factor in~\eqref{fixed}. Use $Y,Z_m,G_m$ for the scalar, electric and gravitational variables $y,z,G$ of G16. Put
-\[
- B=rG_m-AZ_m/(2D),\quad X=\dot Y+B-ruY,\quad
- U_m=\dot G_m-B+ruY,\quad E_m=\dot A+(u-1)A .
-\]
-The outer form per log radius after removal of the G16 endpoint primitive is
+Here $p>0$ throughout the closed interval. Use $r$ for the momentum ratio in this section and the next four, distinct from the factor in~\eqref{fixed}. Write
 \begin{align*}
- \mathcal Q_o={}&\mathcal D+4DB^2+8uCYB+
- (4urD-4u^2Cr-\dot P)Y^2+2E_mYZ_m+AZ_m^2,\\
- \mathcal D\ge{}&4nuX^2+4nU_m^2 .
+ w_m&=\frac{p_m^2}{gqb},\quad D=C+w_m,\quad r=w_m/D,\quad
+ \beta=r/(2-r),\quad B=rM_m-\frac{A}{2D}Z_m,\\
+ X_m&=\dot Y+B-ruY,\quad J_m=\dot Z_m+2B-2ruY,\quad U_m=\dot M_m-B+ruY,\\
+ E_m&=\dot A+(u-1)A,\qquad
+ \mathcal D=4nu X_m^2+(nA/w_m)J_m^2+4nU_m^2 .
 \end{align*}
-The inner one is $\mathcal Q_i=\mathcal Q_o+\dot F_1$, with
-\[
- F_g=-2C\beta G_m^2,\qquad F_1=2CuY^2+2A(Y^2-YZ_m)+F_g.
-\]
-
-\subsection{The cost of dropping a square}
-For $a\ge0$, set $B_a=-\dot P+\dot a-a^2/(4nu)$. G19~\cite[Sections 8--9]{g19} gives
-\begin{equation}\label{bulk}
- \mathcal Q_o+\dot{(aY^2)}\ge AZ_m^2/2+
- \big[B_a-4u^2C-a^2/(4C)-2E_m^2/A\big]Y^2 .
-\end{equation}
-The bracket cannot stay nonnegative from a shrinking pivot $s$ on the target to one with $a(1)=0$ and $a(s)\ge 2Cu+3A$ there. Indeed test the scalar square on $Y=1/G$. By~\eqref{square} its integral before adding the derivative is $ka_0(s)/G(s)^2+O_\Lambda(k^2)$. The bracket would require at least $a(s)/G(s)^2+4k^2\log(1/s)$. Yet $ka_0(s)\le4k+O(kA)$ and $2Cu+3A\ge4k+(3-O(k))A$, using $G-1=O(A)$ and $2-C\le A/(1-6k)$. This is impossible. We retain $F_g$ on the small-$x$ side.
-
-\newpage
-\section{A scalar margin without logarithmic loss}\label{margin}
-Take $x_+=k^3$, $x_-=e^{-100}x_+$. On $[x_-,1]$ set
-\[
- a=ka_0+8k^2G^3 I,\qquad B_c=C-(3+u)I+(2+S)A/8 .
-\]
-Adding $k^2G^2 p_a$ to $ka_0$ changes $B_a/(k^2G^2)$ by $\dot p_a-k p_a^2/(4n)$. With $p_a=8IG$ the derivative cancels the total derivative in~\eqref{square}. We obtain the exact identities
+The real form per $\D\log b$, up to the G16 primitive vanishing at both ends, is
 \begin{align}
- 4uC-a&=4kG B_c,\nonumber\\
- B_a&=k^2G^2\left\{\tfrac12[S(2+S)+\Lambda\cos L_x]A
-                  -16k I^2G^2/n\right\}.\label{reserve}
+ \mathcal Q_o={}&\mathcal D+4DB^2+8uCYB+2E_mYZ_m+AZ_m^2\nonumber\\
+ &+(4uw_m-4u^2Cr-\dot P)Y^2 .\label{waveform}
 \end{align}
-Here $a=O(k)$ with a linear zero at one, since $I$ and $n$ vanish linearly and $\dot G(1)\to5/6$. Throughout this range $J,\cos L_x$ tend uniformly to one by $\sqrt k|\log x_-|\to0$. Also $S\to2/3$, $C\to2-x$, $I\to(1-x)/3$, $B_c\to1+x/3$ uniformly. Since $I^2/(nA)=I(G-1)/A=O(1)$ by $G-1=O(x^{3-4k})$ near zero,
+A second representation is $\mathcal Q_i=\mathcal Q_o+\dot F_1$, where
 \[
- \frac{B_a}{k^2G^2 A}=\Lambda/2+8/9+o(1)\ge80/9+o(1).
+ F_g=-2C\beta M_m^2,\qquad F_1=2CuY^2+2A(Y^2-YZ_m)+F_g .
 \]
-At small $x$ in this range $a=4k+4k^2/3+O(kx)$ by the estimate for $a_0$ in Section~\ref{trial}.
+These identities use $\dot r=r(1-r)(A/C-1-u)$. They are algebraic for general inputs.
 
-\subsection{A sharper completion for $3/7\le x\le1$}
-In $\mathcal Q_o+\dot{(aY^2)}$ complete the $X$ and $B$ squares with $\dot Y=X-B+ruY$. The mixed $BY$ coefficient is $2(4uC-a)$. The remaining scalar coefficient is exactly
-\[
- B_a+4urD-4u^2Cr+2aru-\frac{(4uC-a)^2}{4D}
- =B_a-\frac{(4uC-a)^2}{4C}+\frac{ra^2}{4C}+4urD .
-\]
-Spend $AZ_m^2/2$ on $2E_mYZ_m$, where $E_m=-kAGS$. The total loss in units $k^2G^2 A$ is at most
-\[
- \frac{4B_c^2}{CA}+2S^2
- =\frac{4(1+x/3)^2}{x(2-x)}+\frac89+o(1)
- \le\frac{256}{33}+\frac89+o(1)<8.7 .
-\]
-The rational term has its minimum at $3/4$, so it suffices to check the endpoints. The reserve exceeds $8.8$ in these units.
+\subsection{Which boundary conditions enter?}
+Use the G16 spatial form with free boundary trace and the Robin condition on the operator domain. In physical variables $\Psi_b(0)=-L(0)\Psi(0)$, with symmetric $L(0)$ having only $L_{13}=\alpha/2$, $L_{23}=Q/p_m$, $L_{33}=gc/p_m^2$ and their reflections nonzero. At a simple horizon the ingoing fields and $qf\Psi_b$ decay as $O((h-b)^{\operatorname{Re}\nu/(gh^2)})$ for a growing mode. We assume the master reduction, endpoint conditions and reconstruction in G16 at the inputs in question. The next calculation concerns the form itself.
+
 \newpage
-\section{Retaining the gravitational primitive}\label{mixed}
-Consider $x_-\le x\le1/2$. Use $\dot r=r(1-r)(A/C-1-u)$ for the momentum ratio. Put
+\section{A necessary test at long wavelength}\label{long}
+Fix any exterior of Section~\ref{setup} with $p>0$ admitting a regular charge variation. No slope limit or special target is needed. Write $Z_s=Q(\partial_Q\phi)_h/e-1/2$, which solves $\mathcal T Z_s=u_b$ even if there is a kernel. Formula~\eqref{responseid} still holds with this choice. For a constant $z$ and a regular scalar trial $y$ take
 \[
- W_r=\frac{4r}{(1-r)(2-r)^2},\qquad b_r=\frac{2}{(2-r)^2}.
+ Z_m=z/C,\quad M_m=(z/c-Z_m)/2,\quad Y=y+Z_m/2,\quad
+ L_m=\dot Z_m+2M_m-2uY .
 \]
-Add $\dot{(aY^2+F_g)}$ to $\mathcal Q_o$ and minimise in $X,U_m$. The costs are $a^2Y^2/(4nu)$ and $C^2\beta^2G_m^2/n$. The remaining quadratic lower bound is
+Then $J_m=r L_m$, $U_m=-J_m/2$ and $X_m=\dot y+J_m/2$. Substitution into~\eqref{waveform} gives
 \begin{align*}
- & [B_a+4urD-4u^2Cr+2aru]Y^2+(A+A^2/D)Z_m^2\\
- &+[CW_r+2A\beta^2+2Cb_r r(1-r)u-C^2\beta^2/n]G_m^2\\
- &+ r(8uC-2a+4C\beta u)G_mY-2A(r+\beta)G_m Z_m\\
- &+[2E_m-(4uC-a)A/D]YZ_m .
+ \mathcal Q_o={}&4nu\dot y^2-\dot P y^2-2z\dot u y
+ +\frac{z^2}2\frac{\D}{\D\log b}\left(\frac{1-u}C+\frac A{C^2}\right)+\mathcal R,\\
+ \mathcal R={}&4w_m(M_m^2+uY^2)+4nur\dot y L_m+
+ [nr^2(1+u+A/w_m)-Cr]L_m^2 .
 \end{align*}
-This follows by substituting $\dot G_m=U_m+B-ruY$ and $\dot Y=X-B+ruY$. In particular the first mixed coefficient has a factor $r$ at small momentum.
 
-\subsection{Uniform allocation of the three squares}
-Here $n>1$ since $n\ge (x^{-3+4k}-1)/(3-4k)$, and $A/C\le1/3+o(1)$. The $U_m$ cost uses at most $CW_r/8$ since $C\beta^2/(nW_r)=Cr(1-r)/(4n)$. The $G_m Z_m$ term costs at most $CW_r G_m^2/2$ plus
-\[
- \frac{A^2r(1-r)(3-r)^2}{2C} Z_m^2
- \le\frac98(A/C) A Z_m^2<0.38 A Z_m^2
-\]
-for $Z_m\ne0$. Spend $CW_r G_m^2/4$ on $G_mY$. The remaining cost is $O(k^2r)Y^2$ since $W_r\ge r$. Together with the other terms of order $k^2r$ this fits strictly inside $4urDY^2$ for small $k$, independently of $r$.
+\subsection{Why the limit is admissible}
+At zero $C=c-a_\circ b+O(b^2)$ with $a_\circ=Q^2/g$, so $M_m=O(b)$ and $A/C^2+1/c-1/C=O(b^2)$. Thus $L_m=O(b^2)$. Each master is regular for fixed $p_m>0$, although the electric trace need not stay bounded as $p_m\to0$. With $n=O(b^{-3})$, $u=O(b^2)$ and $r\lesssim p_m^2/(b+p_m^2)$, the remainder is $O(p_m^2 b+r b^2+r^2 b)$ near zero and $O(p_m^2)$ elsewhere. Its absolute log integral is $O(p_m^2)$. The Robin form allows a free outer trace. For each fixed momentum one can cut off the bounded trials towards the horizon as in Section~\ref{upper}, paying arbitrarily little energy.
 
-The $YZ_m$ coefficient in units $kGA$ has modulus at most $2S+4|B_c|/C\le40/9+o(1)<4.5$. Spend $0.6AZ_m^2$ and at most $(4.5^2/2.4)k^2G^2 A Y^2$ on this term. Since $4.5^2/2.4<8.8$, this leaves at least
-\[
- 0.02AZ_m^2+0.1k^2G^2 A Y^2 .
-\]
-The factor $A$ in the cost is essential. A constant loss of order $k^2$ would reproduce the obstruction in Section~\ref{wave}.
+Set $y=z Z_s$. Integration and~\eqref{responseid} give
+\begin{align*}
+ \int\mathcal Q_o\,\D\log b
+ &= z^2\left[\frac{1-u(h)+A(h)-1/c}{2}-\langle u_b,Z_s\rangle\right]+O(p_m^2)\\
+ &=z^2\left[D_Q-\frac{t^2}{2c}\right]+O(p_m^2).
+\end{align*}
+Hence below the thermodynamic threshold the form has a negative direction at every sufficiently small positive momentum. With $z=0$ and $y$ arbitrary the limit is $\mathcal E[y]$. Thus nonnegativity along any sequence $p_m\downarrow0$ also implies homogeneous nonnegativity. This test alone gives no physical reconstruction.
+
 \newpage
-\section{From the boundary to the horizon}\label{switch}
-Let $\zeta=1$ through $3/7$, decrease linearly in $\log x$ to zero at $1/2$, then stay zero. Combine the gravitational completion with weight $\zeta$ and the sharper completion of Section~\ref{margin} with weight $1-\zeta$. The extra term $\dot\zeta F_g$ is nonnegative. Therefore on $[x_-,1]$,
+\section{Redistributing the scalar energy}\label{margin}
+Return to the construction. We now seek a sufficient estimate with the same threshold. Take $x_+=k^3$, $x_-=e^{-100}x_+$ and write
 \[
- \mathcal Q_m=\mathcal Q_o+\dot{(aY^2+\zeta F_g)}
- \ge 0.02AZ_m^2+0.1k^2G^2 A Y^2 .
+ B_*=\frac c2+\frac{2-t}3 x,\quad b_*=\frac{c(4+t)}{3t},\quad
+ \ell_*=\frac{2+t}2,\quad C_*=c-tx,\quad
+ \sigma+2B_*/C_*=b_*/C_* .
 \]
-The homogeneous density on $[t,1]$ after adding $\dot{(aY^2)}$ is bounded below by $B_aY^2$ by scalar completion alone.
+Fix a compact tuning interval $[\Lambda_-,\Lambda_+]$ above $\Lambda_*$. Choose $\epsilon>0$ with $\gamma=(\Lambda_--\Lambda_*)/2-\epsilon/t>0$. On $[x_-,1]$ define
+\begin{align*}
+ p_a(1)&=0,\quad
+ p_a'(x)=t\left[\frac{b_*^2}{\ell_* C_*^2}
+       -\frac{\sigma(2+\sigma)+\Lambda_*}{2}\right]-\epsilon,\\
+ a&=ka_0+k^2G^2(8IG+p_a),\qquad B_a=-\dot P+\dot a-\frac{a^2}{4nu}.
+\end{align*}
+The prime means ordinary $x$ derivative. Since $\int_0^1 t b_*^2/(\ell_* C_*^2)\,\D x=M_{\Lambda_*}$, $p_a(0)=-2c/3+\epsilon$. By~\eqref{square}, the exact identities are
+\begin{align*}
+ \frac{B_a}{k^2G^2}
+ &=\tfrac12[S(2+S)+\Lambda\cos L_x]A+\dot p_a-\frac{k(8IG+p_a)^2}{4n},\\
+ \frac{4uC-a}{4kG}&=C-(3+u)I+(2+S)A/8-kGp_a/4 .
+\end{align*}
+Here $a=O(k(1-x))$ by endpoint smoothness. Near the other end $a=2ck+\epsilon k^2+O(kx)$ by Section~\ref{trial}. Throughout this interval $J,\cos L_x\to1$ uniformly since $\sqrt k|\log x_-|\to0$. Also $I\to c(1-x)/6$ and $(8IG+p_a)^2/(nA)$ is bounded by the endpoint zeros and $1/n=O(x^{3-Mk})$ near zero. Thus uniformly,
+\begin{align}
+ \frac{B_a}{k^2G^2 A}&=\frac{b_*^2}{\ell_* C_*^2}+
+ \frac{\Lambda-\Lambda_*}2-\frac\epsilon t+o(1),\label{reserve}\\
+ \frac{4uC-a}{4kG}&=B_*+o(1),\qquad E_m=-kAGS .\nonumber
+\end{align}
+The first term in~\eqref{reserve} exactly pays the limiting electric cost in the next section. The surplus stays strictly positive even for tuning intervals close to the threshold, with $k$ chosen separately for each such interval.
 
-\subsection{Boundary switch}
-On $0<x\le x_+$, $A<C$ and
+\newpage
+\section{The electric square at small momentum}\label{mixed}
+Let $w_h=w_m(h)<\sqrt k$, so $w_m=w_h q_h/(xq)\le 2\sqrt k/x$ on $[x_-,1]$. Set
+\[
+ \theta=1-x,\qquad l=t^2x(1-x)/2,\qquad F=aY^2+\theta F_g+l Z_m^2 .
+\]
+In $\mathcal Q_o+\dot F$ complete the squares in $X_m,U_m,J_m$. Their costs are $a^2Y^2/(4nu)$, $\theta^2C^2\beta^2 M_m^2/n$ and $l^2w_m Z_m^2/(nA)$. The remaining polynomial has coefficients below, with mixed entries multiplying the indicated product once. Write $W_r=4r/[(1-r)(2-r)^2]\ge r$, $\beta_r=2/(2-r)^2$.
+\begin{align*}
+ [Y^2]&=B_a+4uw_m-4u^2Cr+2aru,\\
+ [M_m^2]&=4xDr^2+\theta(CW_r+2A\beta^2+2C\beta_r r(1-r)u)\\
+ &\hspace{15mm}+2xC\beta-\theta^2 C^2\beta^2/n,\\
+ [Z_m^2]&=A+A^2/D+\dot l+2l A/D-l^2w_m/(nA),\\
+ [M_mY]&=r(8uC-2a+4\theta C\beta u),\\
+ [M_m Z_m]&=-4Ar+2\theta A\beta(1-r)-4lr,\\
+ [YZ_m]&=2E_m-(4uC-a)A/D+4lru .
+\end{align*}
+Use $A\asymp x$, $l=O(A(1-x))$, $n\gtrsim1-x$ and $n\gtrsim x^{-2}$ up to $1/2$. Then $Ar$, $\theta^2r/n$ and $l^2w_m/(n A^2)$ are $O(\sqrt k)$. The gravitational diagonal is at least a fixed multiple of $r$ since $\theta+x=1$, $\beta\ge r/2$. Completing its two mixed terms costs $O(k^2r)Y^2+O(A^2r)Z_m^2$. The former fits inside $uw_mY^2$ together with the scalar errors. The latter is $o(A)Z_m^2$.
+
+Since $1/D=(1-r)/C$, the electric coefficient divided by $A$ tends uniformly to
+\[
+ 1+tx/C_*+\dot l/(tx)+2l/C_*=\ell_* .
+\]
+The last mixed coefficient is $-2kGA[b_*/C_*+o(1)]+O(krA)$. Spend another $uw_mY^2$ and $O(krA^2)Z_m^2$ on the latter error. The remaining electric square costs $k^2G^2 A[b_*^2/(\ell_* C_*^2)+o(1)]Y^2$, strictly covered by~\eqref{reserve}. By retaining a sufficiently small fixed fraction of the electric diagonal, we still have $\mathcal Q_o+\dot F\ge c_1 A Z_m^2$ for some $c_1>0$.
+
+\newpage
+\section{Larger momentum and the boundary}\label{switch}
+If $w_h\ge\sqrt k$ use $F=aY^2$ alone. Completing the $X_m$ and $B$ squares, then spending $AZ_m^2/2$ on the electric cross term gives
+\[
+ \mathcal Q_o+\dot F\ge\tfrac12 AZ_m^2+
+ \left[B_a-\frac{(4uC-a)^2}{4C}+\frac{ra^2}{4C}
+              +4u w_m-\frac{2E_m^2}A\right]Y^2 .
+\]
+The negative terms are $O(k^2)$ while $4uw_m\ge4 k^{3/2}$ since $q$ increases. Thus both momentum ranges give the same positive electric margin with $c_1$ reduced if necessary.
+
+\subsection{Switching to the boundary estimate}
+For $0<x\le x_+$ we have $A<C$ and
 \[
  \max\{C^2u/(An),\ A/(un),\ C/n\}<1/64 .
 \]
-Indeed before $b_0$, $A\asymp b$, $u\asymp(\alpha b)^2$, $1/n=O(b^3)$ with fixed-step constants. On the two joins use $A\asymp b$, $k\le u\le1$ and the same bound for $1/n$. On the target to $x_+$ the three ratios are $O(kx^2),O(x^4/k),O(x^3)$ since $k|\log x_2|$ is bounded. G16, Section 4 gives $\mathcal Q_i\ge AZ_m^2/12$.
+Through $b_0$ use $A\asymp b$, $u\asymp(\alpha b)^2$, $1/n=O(b^3)$ at this step. On the joins use $A\asymp b$, $k\le u\le1$ and the same bound on $1/n$. From $x_2$ to $x_+$ the ratios are $O(kx^2),O(x^4/k),O(x^3)$ as $k|\log x_2|$ is bounded. Hence G16, Section 4 gives $\mathcal Q_i\ge AZ_m^2/12$.
 
-In the overlap $[x_-,x_+]$, $a-2Cu-3A=(4/3+o(1))k^2>0$. Consequently $F_1-aY^2-F_g\le AZ_m^2$. Let $\rho$ be one up to $x_-$, decrease linearly in $\log x$ to zero at $x_+$ and stay zero. The combined density
+On $[x_-,x_+]$, $a-2Cu-2A\ge\epsilon k^2/2$ by Section~\ref{margin}. For either choice of $F$, $F_g\le0$ and completion in $Y$ give
 \[
- \rho\mathcal Q_i+(1-\rho)\mathcal Q_m+
- \dot\rho(F_1-aY^2-\zeta F_g)
+ F_1-F\le \frac{A^2 Z_m^2}{a-2Cu-2A}\le O_\epsilon(k)A Z_m^2 .
 \]
-is nonnegative since the switch costs at most $AZ_m^2/100$. It differs from $\mathcal Q_o$ by a total derivative with continuous primitive, zero at both endpoints under the G16 conditions. The linear zero of $a$ at one suffices.
-
-\subsection{Scope of the wave statement}
-For a growing ingoing mode $e^{\nu t_{\rm time}}$, the integrated G16 identity would equate a nonnegative quantity to $-\nu^2$ times a positive norm, impossible for $\operatorname{Re}\nu>0$. This uses G16's master reduction, source-free Robin condition, horizon decay and reconstruction hypotheses. G16, Section 9 treats the transverse and remaining zero-momentum sectors. The homogeneous scalar test here supplies the missing zero-momentum case.
+Take $\rho$ equal to one through $x_-$, decreasing linearly in $\log x$ to zero at $x_+$ and zero thereafter. The density
+\[
+ \rho\mathcal Q_i+(1-\rho)(\mathcal Q_o+\dot F)+\dot\rho(F_1-F)
+\]
+is nonnegative for small $k$. Its added primitive vanishes at both ends. This proves the sign on smooth trials cut off towards the horizon with free outer trace, then by closure on the Robin form domain. Thus for a growing ingoing mode $e^{\nu t_{\rm time}}$, G16 would equate a nonnegative integral to $-\nu^2$ times a positive norm, impossible for $\operatorname{Re}\nu>0$. This uses the assumptions of Section~\ref{wave}. G16, Section 9 treats the transverse and remaining zero-momentum sectors. Section~\ref{trial} covers the homogeneous scalar.

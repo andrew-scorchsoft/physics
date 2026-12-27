@@ -745,7 +745,7 @@ spark = "Section 8 gives separate divergences of the horizon potential derivativ
 closest = "Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion."
 searched = "27 December 2026. G19 prior work includes prescribed lists, bounded gauge derivatives and limiting electric profiles."
 notes = "papers/gravity/gravity-19"
-outcome = "No, conditionally. R160 realises an infinite list even with bounded couplings and first derivatives tending to zero. R151 constrains the limiting area on an escaping ray."
+outcome = "No, conditionally. R178 realises an infinite list even with bounded couplings and first derivatives tending to zero. R151 constrains the limiting area on an escaping ray."
 verdict = "conditional"
 
 [[direction]]
@@ -770,12 +770,12 @@ question = "Under D42 with the Maxwell coefficient bounded above and away from z
 why = "The scalar force and gauge slope can both vanish at infinity in G19. The rapid change in slope, which affects the linearised equations, remains uncontrolled."
 first = "Try a fixed small pivot with electric curvature proportional to k and a longer logarithmic ramp for the scalar slope. Control two field derivatives on both joins and collars before analytic matching."
 kill = "A finiteness theorem under these bounds, or one analytic law with infinitely many distinct areas satisfying all the bounds and the homogeneous test."
-from = ["G19", "R160", "R151"]
+from = ["G19", "R178", "R151"]
 spark = "Section 16 shows that the reciprocal Maxwell coefficient has unbounded second derivative at the matched horizons. Reducing the quadratic correction loses the sign estimate at the shrinking pivot."
 closest = "Promsiri et al. (2302.04654, Section III) use a growing Maxwell coefficient. The extremal limiting analysis of Goldstein et al. (0911.3586, Section 2.2) has different horizon data."
 searched = "27 December 2026. G20 search included bounded curvature, vanishing derivatives through third order and higher regularity conditions."
 notes = "papers/gravity/gravity-20"
-outcome = "No, conditionally. R161 gives an infinite list with all derivatives of orders one through three tending to zero, retaining the earlier local tests and conditional mode exclusion."
+outcome = "No, conditionally. R179 gives an infinite list with all derivatives of orders one through three tending to zero, retaining the earlier local tests and conditional mode exclusion."
 verdict = "conditional"
 
 [[direction]]
@@ -786,38 +786,53 @@ question = "With the G20 bounds and decay through third order, do globally bound
 why = "The same electric correction that restores the energy margin in G20 drives the fourth derivative of the gauge coefficient out of bounds. A higher-order calculation could distinguish a limitation of this estimate from a genuine restriction on the action."
 first = "Retain the next term in both the radial background and the wave energy. Test whether a correction proportional to k still gives a positive margin and whether the joins can keep four field derivatives bounded."
 kill = "A finiteness theorem under these hypotheses, or one matched infinite family satisfying all of them and the homogeneous test."
-from = ["G20", "R161"]
+from = ["G20", "R179"]
 spark = "G20 Sections 12 and 14 give a fourth derivative of log K proportional to k to the power −1/3 at the smooth horizon and preserve divergence at the exact matches."
 closest = "Cadoni and Pani (1102.3820, Section 5) use quadratic laws outside the global bounds. Brihaye et al. (2504.01255, Section 2) use a bounded potential with a charged complex scalar and spherical horizon."
 searched = "27 December 2026. G20 prior-work record covers fourth derivatives, Lipschitz control of third derivatives and bounds at every finite order."
 notes = "papers/gravity/gravity-22"
-outcome = "No, conditional on the earlier construction. R162 gives decay and absolute integrability at every positive derivative order in one action. R163 also prescribes the local fixed-area response at each label."
+outcome = "No, conditional on the earlier construction. R180 gives decay and absolute integrability at every positive derivative order in one action. R181 also prescribes the local fixed-area response at each label."
 verdict = "conditional"
 
 [[direction]]
-id = "D61"
+id = "D67"
 title = "How low can the common charge response be with the coupled mode test?"
-status = "active"
+status = "done"
 question = "Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum?"
 why = "The homogeneous form and the positive Hessian permit this range. A higher threshold from a true growing mode would reveal a restriction missed by those two tests."
-first = "Keep the electric and gravitational squares together in G22 Sections 14–16. Test momenta comparable to the shrinking scalar stiffness, then check any proposed negative direction in the unreduced system."
+first = "Keep the electric and gravitational squares together in G22 v1 Sections 14–16. Test momenta comparable to the shrinking scalar stiffness, then check the mode assumptions."
 kill = "Cover the entire interval by a valid coupled estimate, or exhibit a genuine instability and distinguish a restriction of the chosen profile from a universal one."
-from = ["G22", "R163"]
-spark = "The bound 67/92 comes from a sufficient energy inequality. Section 23 still gives the static result down to 1/4."
+from = ["G22", "R181"]
+spark = "The bound 67/92 came from a sufficient inequality in G22 v1. Its Section 23 reached 1/4 with the static tests alone."
 closest = "Donos and Gauntlett (1303.4398, discussion after 2.19) find finite-momentum instabilities despite a zero-momentum test, in a different setting."
 searched = "27 December 2026. G22 search covered local thermodynamics, stability at nonzero momentum, equal responses and isentropic permittivity."
 notes = "papers/gravity/gravity-22"
+outcome = "Yes under G16. R181 realises the full open interval for arbitrary nonextremal positive inputs. R182 gives necessary bounds and R183 separates the homogeneous and long-wavelength tests. Formerly D61 on this branch, renumbered to avoid the independent G21 entry."
+verdict = "conditional"
 
 [[direction]]
-id = "D62"
+id = "D68"
 title = "Does bounded analytic continuation to a fixed strip restore finiteness?"
 status = "idea"
 question = "Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur?"
 why = "An estimate coupling all derivative orders could restrict the repeated adjustments that separate the areas. Real-line integrability at every fixed order does not give such an estimate."
 first = "Estimate the norm on the strip of each analytic matching correction, including the fifth direction. Compare exponential decay from moving the support with growth from shrinking Gaussian width."
 kill = "Construct a single such bounded-strip theory meeting the same independent response tests, or prove compactness of the escaping sequence under the additional bound."
-from = ["G22", "R162"]
-spark = "Section 22 controls changes on growing compact discs. It gives no strip bound near the moving support of a correction."
+from = ["G22", "R180"]
+spark = "G22 v2 Section 26 controls changes on growing compact discs. It gives no strip bound near the moving support of a correction."
 closest = "Hoischen approximation in Burke (2016, Theorem 1.2) controls increasing real derivative orders and interpolation. This does not give the required uniform strip bound or the integrated gravitational matches."
 searched = "27 December 2026. G22 approximation and black-brane searches plus bounded holomorphic strip, nonuniqueness, charged scalar couplings and susceptibility."
+notes = "papers/gravity/gravity-22"
+[[direction]]
+id = "D69"
+title = "Can a marginal charged brane pass the full longitudinal energy test?"
+status = "idea"
+question = "At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum?"
+why = "The Hessian then has a zero eigenvalue. The leading diffusive sign vanishes and the strict margin used in the construction disappears. A marginal example would separate positivity of the wave energy from strict local convexity."
+first = "Compute the first nonzero momentum correction after minimising the coupled energy about the static charge variation. Control the boundary interval b of order momentum squared and check the other two channels before drawing a sign conclusion."
+kill = "Exhibit a regular exterior with the exact response and a valid completion at every momentum, or prove a negative direction for every such exterior."
+from = ["G22", "R182", "R183"]
+spark = "G22 v2 Sections 17 and 28 realise the equality for the homogeneous test and identify the vanishing term in the longitudinal trial."
+closest = "Maeda et al. (0809.4074, IV.15) have zero diffusion on a critical line with a different gauge coupling. Gladden et al. (2507.21346, 2.41) fix the leading sign. Neither decides this full form."
+searched = "27 December 2026. AdS critical dynamics, marginal stability, diffusion and correlated stability. See G22 signed-response literature note."
 notes = "papers/gravity/gravity-22"

@@ -10,7 +10,7 @@ We move the asymptotic value of $\mathcal K$ at each finite stage, paying for on
  L_j-\epsilon_j<W(\psi_j)\le W(+\infty)<L_{j+1},\qquad
  |\mathcal K(+\infty)-d_j|<\epsilon_j,\qquad \sup U<-2 .
 \end{equation}
-At the smooth match $y_*(1)\to1$, so $W(\psi_j)\to L_j$ by Section~\ref{transport}. Its remaining rise is $O(\sqrt k)$ plus the old integrated tail past $\psi_j\to\infty$. The new $\mathcal K$ limit is exactly $d_j$. On the modified exterior $u\le1$ gives $-U/2\ge2f+b^3$ and $f\ge1-2b^3/3$, hence $-U/2\ge3/2$ by using also $f\ge0$. On the extension $W\ge1$ and $w$ is small. The old law applies below the modification. This proves the strict requirements at the smooth step.
+At the smooth match $y_*(1)\to1$, so $W(\psi_j)\to L_j$ by Section~\ref{transport}. Its remaining rise is $O(\sqrt k)$ plus the old integrated tail past $\psi_j\to\infty$. The new $\mathcal K$ limit is exactly $d_j$. On the joins $f=1-o(1)$, $q\ge1$ and $u\le1$, so $-U/2\ge 2-o(1)$. On the target use $-U/2=(3-k)W_*^2$, with $W_*$ increasing from at least $1-o(1)$ by Section~\ref{incoming}. On the extension $W\ge1$ and $w$ is small. The old law applies below the modification. This proves the strict requirements at the smooth step.
 
 \subsection{Order of choices}
 Choose $S_j$ beyond twice the protected complex radius plus one. Past $S_j$ require the old $w$ and $\mathcal K'$ through order $j$ smaller than $\epsilon_j$ in both supremum and $L^1$ norms. Then choose $\xi_0$ and finally $k$ small enough to make $\sqrt k$, $|q_h-L_j|$ and $|q(b_0)-W_{\rm old}(\phi(b_0))|$ smaller than $\epsilon_j$. Impose all fixed-step error bounds through order $j$ before passing on. In particular take $\Lambda\sqrt k<1/12$ even when the chosen tuning intervals grow with the label. We can also ensure $\psi_j>j$.
@@ -28,9 +28,9 @@ The joins and closing interval have bounded field length. On the scalar interpol
 Throughout the joins $w=qe/4$ up to negligible errors with every fixed field derivative. Indeed $d-u=O(R)$ from Section~\ref{incoming}. Its log derivatives are $O_m(R)$ up to polynomial losses in $1/k$: differentiate $3(y^2-1)+(3-u)F-R(C+A/4)$, using $\dot y=u(1-y)+(d-u)/(\sqrt{d/u}+1)$, $d\asymp u\ge k$ and the prescribed smooth profiles. Each conversion to field derivatives costs only a further polynomial factor. Now use $q_\phi=qe/4$.
 
 \subsection{The electric average remembers earlier fields}
-For the electric switch in~\eqref{mix}, $G-1$ and its fixed log derivatives are negligible. All fixed field derivatives of $\omega$ are bounded and those of $\dot\omega$ are $O_m(\sqrt k)$. For $x\le x_2$ the positive log derivatives of order $m$ of $H$ are $O_m(\eta k^{m/2}+r(x))$ by~\eqref{S}. Thus $|\mathcal D^m J|\lesssim_m k^{m/2}J$ there. Differentiate $j_p=h^{-1}\int_0^1 J(vx)\,\D v$ under the integral using $J(vx)\le v^{-6k}J(x)$. This bounds its field derivatives on the switch.
+For the electric switch in~\eqref{mix}, $G-1$ and its fixed log derivatives are negligible. All fixed field derivatives of $\omega$ are bounded and those of $\dot\omega$ are $O_m(\sqrt k)$. For $x\le x_2$ the positive log derivatives of order $m$ of $H$ are $O_m(\eta k^{m/2}+r(x))$ by~\eqref{S}. Thus $|\mathcal D^m J|\lesssim_m k^{m/2}J$ there. Differentiate $j_p=th^{-1}\int_0^1 J(vx)\,\D v$ under the integral using $J(vx)\le v^{-Mk}J(x)$. This bounds its field derivatives on the switch.
 
-For $s=\log(b/b_1)$, $J_e=K_{\rm old}(\phi)/q$,
+For $s=\log(b/b_1)$, $J_e=Q^2K_{\rm old}(\phi)/(gq)$,
 \[
  j_e(s)=e^{-s}j_e(0)+\int_0^s e^{-v}J_e(s-v)\,\D v .
 \]
@@ -46,7 +46,7 @@ Write $\|v\|_*=\|v\|_\infty+\|v\|_{L^1(\R)}$. Reflect the increments of $a_f=\ph
 The constants are independent of late $j$. Fixed-step negligible terms are made smaller than $\epsilon_j$ on bounded joins or $\sqrt k\,\epsilon_j$ on the long segment by reducing $k$ at that step. This is a finite requirement at each stage.
 
 \subsection{The augmented matching map}
-Fix each $\alpha,h$ and slice once selected. Use the four G15 residuals and the response residual $D_Q-d^*$. For nearby laws off the matching locus, define the last row by shooting the nearby source-free branch at fixed $h,Q$ independently of the first four residuals. Invertibility of the source derivative in the horizon field follows as in G15, Section 10, from absence of a regular static kernel. The branch gives the intended response at every match nearby by local uniqueness.
+Fix each $\alpha,h$ and slice once selected. Use the four G15 residuals and the response residual $D_Q-d^*$. For nearby laws off the matching locus, define the last row by shooting the nearby source-free branch at fixed $h,Q$ with the reference factor $Q^2/g$ held fixed. Invertibility of the source derivative in the horizon field follows as in G15, Section 10, from absence of a regular static kernel. The branch gives the intended response at every match nearby by local uniqueness.
 
 The charts of G15, Sections 7--9, are $C^2$ in the finite parameters and law on a compact real interval with, say, $C^{14}$ control of $(a_f,\mathcal K/\phi^2)$. Indeed the boundary Taylor remainders allow two parameter differentiations. At the horizon write the vanishing remainder divided by $b-h$ under the contraction as an integral of its first derivative. Two further differentiations have continuous bounded integrands on the fixed small ball, and the inverse of identity minus the contraction derivative stays bounded. Thus the charge derivative is $C^1$ as required.
 
@@ -56,33 +56,29 @@ Use the four directions of the G15 local right inverse, supported beyond $S_j$ t
 \section{The diagonal limit}\label{diagonal}
 Convolve the increments of $a_f$ and $\mathcal K'$ with $\exp(-z^2/\epsilon^2)/(\sqrt\pi\epsilon)$. Integrate the latter from zero. This gives even entire increments with $\mathcal K(0)=0$. Apply the same procedure to the new directions. On the protected disc of radius $R_c$, all these changes tend uniformly to zero as $\epsilon\downarrow0$ since $(S_j-R_c)^2-R_c^2>0$. On the real line all fixed derivatives of the convolved inputs converge in both norms by compact support and Gaussian tails. This holds also with the weight $\phi^2$ for the error in $a_f$. Integrating the derivative error controls $\mathcal K$ uniformly, including its limit at infinity. For the quotient at zero use $\mathcal K/\phi^2=\int_0^1(1-s)\mathcal K''(s\phi)\,\D s$.
 
-As in G15, the residual maps in $5j$ coefficients converge in $C^1$ near zero. Subtract their product with the inverse smooth derivative from the identity to get a contraction on a sufficiently small ball. It restores all equations with coefficients tending to zero. The older directions are fixed at this step. The change in $w$ is multiplicative by $\exp(\phi^2\Delta a_f)$, so the error in the preceding $\|\cdot\|_*$ estimates through the required orders can be made smaller than $\epsilon_j$, using integrability of the smooth slope and all its derivatives. Retain~\eqref{keep}, $\psi_j>j$ and the strict tests below.
+As in G15, the residual maps in $5j$ coefficients converge in $C^1$ near zero. Subtract their product with the inverse smooth derivative from the identity to get a contraction on a sufficiently small ball. It restores all equations with coefficients tending to zero. The corrected matrix stays invertible by $C^1$ proximity. The older directions are fixed at this step. The change in $w$ is multiplicative by $\exp(\phi^2\Delta a_f)$, so the error in the preceding $\|\cdot\|_*$ estimates through the required orders can be made smaller than $\epsilon_j$, using integrability of the smooth slope and all its derivatives. Retain~\eqref{keep}, $\psi_j>j$ and the strict tests below.
 
 \subsection{What must stay open under perturbation}
-Freeze $a,\rho,\zeta$ as functions of $x$ at each fixed label. Retain the strict bounds in the coupled completions with slack, the inner ratios and the overlap inequality. In particular $a^2/n$ extends continuously by zero at one since $f/(1-x)$ is positive and continuous there. The inner ratios extend by zero at the boundary. The estimates in Sections~\ref{margin}--\ref{switch} use only strict background bounds after the momentum factors have been taken out.
+Freeze $a,\rho,\theta,l$ as functions of $x$ at each fixed label. Keep the strict inner ratios, the overlap surplus and the estimates in Section~\ref{conclusion}. In particular $a^2/n$, $\theta^2/n$ and $l^2/n$ extend by zero at one since $f/(1-x)$ is positive there. The inner ratios extend by zero at the boundary.
 
-For the homogeneous form retain $B_a>0$ on $[t,1]$ and
+For the homogeneous form retain $B_a>0$ on $[\xi,1]$ and
 \[
- \tfrac12-2\sqrt{I_sJ_s}>0,\qquad 4-P(ht)+a(t)-2J_s>0 .
+ \tfrac12-2\sqrt{I_sJ_s}>0,\qquad 2c-P(h\xi)+a(\xi)-2J_s>0 .
 \]
-The latter coefficient is $(4/3+o(1))k^2$ at the smooth step. These suffice by the prefix integration in Section~\ref{trial}, spending $N_s^2/2+2J_sY_t^2$ on the first cross term. Keep the local shooting charts, positive slopes and simple horizons. No lower bound uniform in the label is needed.
+The latter coefficient is $(\epsilon+o(1))k^2$ at the smooth step. These suffice by Section~\ref{trial}, spending $N_s^2/2+2J_s Y_\xi^2$ on the cross term. Keep the local shooting charts, positive slopes and simple horizons.
 
 \newpage
 \section{One action for the entire list}\label{conclusion}
-For clarity the strict inequalities used for the wave argument can be stored without any wave number. Put $G_u=\sqrt{u/k}$ at a nearby match. On $[x_-,1]$ keep $1/2<G_u<2$, $|a|<100k$ and $B_a/(k^2G_u^2 A)>8.8$. For $x\ge3/7$ keep
+There is no need for a lower bound uniform in the label. We detail how to keep the estimates uniform in momentum. At a nearby match put $G_u=\sqrt{u/k}$. On $[x_-,1]$ keep $1/2<G_u<2B$, $|a|/k$ bounded by a fixed large constant, $q_h/q<2$, $n>(1-x)/2$ in the interior and $n>\mathrm{const.}\,x^{-2}$ for $x\le1/2$. These hold strictly at the smooth match by Section~\ref{contraction} and $k|\log x_-|\to0$. Keep
 \[
- \frac{(4uC-a)^2/(4C)+2E_m^2/A}{k^2G_u^2 A}<8.7 .
+ \frac{B_a}{k^2G_u^2 A}>
+ \frac{b_*^2}{\ell_* C_*^2}+\frac{\gamma}2,\qquad
+ \left(\frac A{tx},C,\frac{E_m}{kG_u A},\frac{4uC-a}{4kG_u}\right)
+ \quad\text{close to}\quad (1,C_*,-\sigma,B_*) .
 \]
-For $x_-\le x\le1/2$ keep $n>1$, $9A/(8C)<0.38$ and
-\[
- \frac{2|E_m|+A|4uC-a|/C}{kG_u A}<4.5 .
-\]
-These bounds suffice also to absorb the $O(k^2 r)$ terms with absolute constants by taking $k$ sufficiently small in advance. The exact endpoint values and monotonicity give $1\le C\le2$. The strict overlap and inner bounds in Section~\ref{switch} complete the test.
+Here $\gamma>0$ is the fixed slack of Section~\ref{margin}. Choose the uniform tolerance so the errors it produces in the last two coefficients of Section~\ref{mixed} use less than half the remaining Schur complement margin. This is possible by continuity on the compact limiting range, since $C_*,\ell_*\ge1$. The remaining errors there tend uniformly to zero. At larger momentum $4u w_m>k^{3/2}$ still dominates. The split at $w_h=\sqrt k$ is taken afresh on each exterior. The inequalities thus involve only finitely many strict background comparisons.
 
 \subsection{Taking the limit}
 As in G15, after each stage $i$ choose a closed ball of radius $b_i^*>0$ in the required compact real law norms and terminal scalars, contained in the open neighbourhood just described. At each later step $j$ require changes there below $2^{-(j-i+1)}b_i^*$, and complex errors in $a_f,\mathcal K$ below $2^{-j}$ on increasing discs of radii at least $j$. These requirements are finite at each stage. The limits are entire, and continuity in each protected ball preserves all five equations and strict tests.
 
 For every fixed $m\ge0$ the increments of $w^{(m)}$ and $\mathcal K^{(m+1)}$ sum absolutely in both norms by $\sum\Delta_j<\infty$. The finitely many early stages have finite norms as well. Thus these derivatives are integrable and vanish at both ends by uniform convergence. Integrating from zero gives uniform convergence of $W,\mathcal K$ on the full real line. The stage limits in~\eqref{keep} give $W\to L$ and $\mathcal K\to\log\kappa$ on both rays. Every positive derivative of $8w^2-6W^2$ or $\exp(\pm\mathcal K)$ has a bounded, integrable, vanishing factor in each product and all other factors bounded. The global potential bounds follow from $W\le L$ and~\eqref{keep}. This proves the construction under the stated inputs. \hfill$\square$
-
-\subsection{If only the scalar and thermodynamic tests are required}
-The construction then covers every $d_j^*\in(1/4,1)$. Indeed choose compact tuning intervals with $\Lambda>80/27$ instead of $\Lambda\ge16$. The target, static limit and fifth direction use only fixed positive $\Lambda$. Equation~\eqref{reserve} still gives $B_a>0$, the homogeneous pivot has the same positive surplus, and the Hessian requires exactly $D_Q>1/4$. Omit the coupled wave tests from the protected balls. This argument makes no assertion about nonzero momentum in the enlarged range.

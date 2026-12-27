@@ -1,4 +1,4 @@
-# D61 · Which fixed-area charge responses pass the wave test?
+# Gravity 22 · Which fixed-area charge responses pass the wave test?
 
 **Independent search, 27 December 2026.** We found no earlier example realising the full open interval below with all the stated tests, and no general obstruction inside it. The lower endpoint follows from planar thermodynamics. The upper inequality for monotone profiles is already implicit in the earlier charge variation. The questions that need separate arguments are strictness for nonconstant profiles even when the scalar turns, and realisability up to both open endpoints with the coupled waves included. A search cannot verify those arguments or establish priority.
 

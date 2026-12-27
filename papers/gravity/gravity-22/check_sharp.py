@@ -187,9 +187,52 @@ def limiting_trial():
     print("Longitudinal constrained limit, boundary cancellation and threshold exactly verified.")
 
 
+def branch_checks():
+    t,x,b,g,Q,a,e,eb,C,R = symbols(
+        't x b g Q a e eb C R',positive=True)
+    c = 1+t
+    # a = -C_b, R = K_phi/K. No division by e or p.
+    u, ub = e**2/4, e*eb/2
+    ab = a*(e*R-u)/b
+    Pb = 2*((1+u)*(-a)+C*ub + a+b*ab)
+    Le = a*e-C*eb-2*a*R
+    F = (a*e-(C-1)*eb)/2-a*R
+    same(e*Le,-Pb)
+    same(2*F, Le+eb)
+    same(e*F,-Pb/2+ub)
+    # General tangent identities. X/(q b^4)=2Nb, X_phi/(q b^4)=(Ne)_b.
+    N,Nb,chi,cb,ell,dh,h,dQ,cb2,Xpp=symbols(
+        'N Nb chi cb ell dh h dQ cb2 Xpp')
+    lb=e*cb/2
+    dN=N*(e*chi/2-ell)+g*dh/h-g*(C-1)*dQ/(2*Q)
+    dNb=Nb*(e*chi/2-ell)+N*(eb*chi/2+e*cb/2-lb)+g*a*dQ/(2*Q)
+    same(2*dNb,(Nb*e+N*eb)*chi-2*Nb*ell+g*a*dQ/Q)
+    scalar=(e*dNb+eb*dN+Nb*b*cb+N*(cb+b*cb2)
+            -Xpp*chi-g*a*R*dQ/Q+(Nb*e+N*eb)*ell)
+    Lchi=(-(N+b*Nb)*cb-b*N*cb2+(Xpp-Nb*e**2/2-N*e*eb)*chi)/g
+    same(scalar/g, -Lchi+F*dQ/Q+dh*eb/h)
+    # Check the dilation forcing directly.
+    same(2*F-eb,Le)
+    d, B = symbols('d B')
+    same(t-t**2/(2*c), t*(2+t)/(2*c))
+    same(B-c*B**2/(t*(2+t)),t*(2+t)/(4*c)-c*(B-t*(2+t)/(2*c))**2/(t*(2+t)))
+    heat=d+(1-t)/2
+    chiT=Q**2/g*heat/(c*d/2-t**2/4)
+    same(2*g*c*chiT-4*Q**2,4*Q**2/(2*c*d-t**2))
+    # Check negative as well as positive tuning for fixed t.
+    L,eps = symbols('Lambda eps')
+    S=4*c/(3*t)-2
+    M=2*c*(4+t)/(9*t)+t*L/2
+    signed=(-2*c/3+eps)*(1-x)
+    same((S*(2+S)+L)/2+diff(signed,x)/t,(M-eps)/t)
+    same(M.subs(L,-4*c*(4+t)/(9*t**2)),0)
+    print("Charge, moving horizon, scalar tangent, strict bound, diffusion and signed extension OK.")
+
+
 if __name__=='__main__':
     longitudinal()
     target_scalar()
     limiting_profile()
     strict_upper()
     limiting_trial()
+    branch_checks()

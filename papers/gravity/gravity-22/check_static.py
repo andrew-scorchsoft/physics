@@ -104,3 +104,12 @@ if __name__ == "__main__":
             # Regression tolerance for these runs only, not an error estimate.
             np.testing.assert_allclose((D, V, E), (limit, (4+t)/(3*M), M),
                                        rtol=1e-4, atol=0.)
+
+    # Test the signed extension and both sides of the thermodynamic threshold.
+    print("Prescribed limiting responses at t=1")
+    for d in (-1., .25, 1/3, .9):
+        M = 25/(9*(1-d))
+        lam = 2*(M - 20/9)
+        D, V, E = response(1e-6, lam, 20000)
+        print(f"limit={d:.9f}  Lambda={lam:.9f}  d={D:.9f}  kGZ={V:.9f}  E/k²={E:.9f}")
+        np.testing.assert_allclose((D, V, E), (d, 5/(3*M), M), rtol=1e-4, atol=0.)

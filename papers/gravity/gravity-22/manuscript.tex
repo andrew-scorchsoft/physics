@@ -4,89 +4,118 @@
 
 {\sffamily\bfseries\fontsize{27}{31}\selectfont\color{ink}Charged horizons with\\identical response\par}
 \vspace{3mm}
-{\sffamily\fontsize{15}{19}\selectfont\color{teal}Infinitely many areas in one analytic theory with\\integrable coupling derivatives of every positive order\par}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}The sharp range of charge response for infinitely many\\planar horizon areas in one analytic theory\par}
 \vspace{4mm}
 {\large Andrew Ward\par}
-{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+{\small Version 2, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
 \vspace{4mm}
 {\color{teal}\hrule height 1pt}
 
 \subsection*{Abstract}
-Could an electrical response measurement distinguish charged black branes with the same mass density, electric flux and chemical potential? We construct a family in four-dimensional Einstein gravity with a Maxwell field and one neutral scalar. One analytic action realises a prescribed infinite sequence of planar horizon area densities approaching a positive limit. The derivative of chemical potential with respect to electric flux at fixed area can take exactly the same value on every member. More generally, its value can be prescribed separately at each label in an open interval.
+Can an electrical measurement distinguish charged black branes with identical energy density, electric flux and chemical potential? We determine the range of the fixed-area derivative of chemical potential with respect to flux for a class of four-dimensional planar Einstein--Maxwell solutions with a neutral scalar. A positive definite local energy Hessian fixes the lower endpoint. Nonnegativity of the constrained scalar energy gives a strict upper bound for every nonconstant profile, including profiles with turning points.
 
-The scalar potential, Maxwell coefficient and reciprocal have finite limits on both real rays. Each derivative of positive order tends to zero and has finite absolute integral. A centred electric profile gives an exact exponential reference for the scalar equation. A term retained in the gravitational wave energy permits the small electric curvature needed to tune the response. A variation preserving the mass integral then supplies the extra freedom needed to keep that response exact during analytic approximation.
+Every value strictly between these bounds occurs. More strongly, for any allowed sequence of areas converging to a positive limit, one can prescribe the derivative independently at each area. A single analytic action realises the whole list. The scalar potential, Maxwell coefficient and reciprocal have finite limits at both real infinities. Every derivative of positive order tends to zero and has finite absolute integral.
 
-\take{\textbf{Example.}\quad In the units below the areas can decrease to $5/12$ while the inverse charge susceptibility at fixed area is always $3/4$. Then the isothermal charge susceptibility is $3/2$ and the heat capacity at fixed charge divided by entropy is $4/3$ throughout the list. The last two equalities follow from the same response condition.}
+A long-wavelength trial detects the thermodynamic threshold directly in the coupled energy. Retaining the electric derivative square lets the construction reach that threshold from above while keeping the energy nonnegative at every momentum.
+
+\take{\textbf{Example.}\quad With unit flux, chemical potential and horizon parameter, the exact open interval is $(1/4,1)$. All the states can have the same derivative $1/3$. Alternatively, the isothermal susceptibility can grow arbitrarily quickly as their areas converge.}
 
 \subsection*{Scope}
-Every listed state has positive local thermodynamic Hessian and passes the homogeneous scalar form test. Exclusion of exponentially growing modes at all real wave numbers is conditional on the reduction and boundary assumptions of Gravity 16. The theory is tailored to the data. Temperature distinguishes the areas. Earlier research drafts supply parts of the argument, and no external specialist has reviewed this work.
+The action is tailored to the chosen data. Temperature distinguishes the areas. Exclusion of exponentially growing modes assumes the physical reduction and boundary conditions of Gravity 16. This is a mathematical existence result for asymptotically AdS branes. No external specialist has reviewed it.
 
 \newpage
-\large
+\linespread{1.16}\large
 \setlength{\parskip}{6pt plus .5pt minus .5pt}
 \setlength{\abovedisplayskip}{8pt plus 2pt minus 1pt}
 \setlength{\belowdisplayskip}{8pt plus 2pt minus 1pt}
-\section{The model and the result}\label{setup}
+\section{The model and the question}\label{setup}
 Set the AdS radius to one and let $A_G=16\pi G_4$. Use
 \begin{align*}
  I_{\rm act}&=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}\left[R_{\rm sc}-\tfrac12(\partial\phi)^2
  -U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\D^4x,\\
- \D s^2&=b^{-2}[-f\D t^2+\D b^2/(q^2 f)+\D\mathbf x^2],\quad A_t=C-1 .
+ \D s^2&=b^{-2}[-f\D t_{\rm time}^2+\D b^2/(q^2 f)+\D\mathbf x^2].
 \end{align*}
-Set $Q=1$, $C(0)=2$, $C(h)=1$ at the first simple zero $h$ of $f$. Write $p=\phi_b$, $e=bp$, $u=e^2/4$, $R=b^3/q$, $K=1/Z$, $A=-\dot C$ and $\dot{\ }=b\partial_b$. The inverse equations of G15~\cite[Sections 1--3]{g15} are
+Use smooth couplings on the field range, smooth endpoints, $q,Z>0$, $f>0$ before the first simple zero $h$ and the undeformed dimension-one boundary condition. At zero take
 \[
- \dot q=uq,\quad \dot f=-RC,\quad C_b=-K/q,\quad
- U=-2q^2[(3-u)f+R(C+A/4)] .
+ q=f=1,\quad\phi=\alpha b+O(b^3),\quad U=-6-\phi^2+O(\phi^4),\quad Z=1+O(\phi^2).
 \]
-For $p>0$ the scalar equation follows by differentiation. At zero use $q=f=1$, $\phi=\alpha b+O(b^3)$, $U=-6-\phi^2+O(\phi^4)$, $Z=1+O(\phi^2)$ and the undeformed dimension-one boundary condition.
+Fix flux $Q>0$, chemical potential $\mu>0$ and scaled energy density $E=A_G\varepsilon$ with $g=3E/2-Q\mu>0$. Define
+\[
+ t=Q\mu/g,\quad c=1+t,\quad C=-qf_b/(gb^2),\quad C(0)=c,\quad C(h)=1 .
+\]
+Write $p=\phi_b$, $e=bp$, $u=e^2/4$, $R=gb^3/q$, $n=f/R$, $K=1/Z$, $A=-\dot C$ and $\dot{\ }=b\partial_b$. In these units the inverse equations of G15~\cite[Sections 1--3]{g15} are
+\begin{align*}
+ \dot q&=uq,\quad \dot f=-RC,\quad C_b=-Q^2K/(gq),\quad A_t=g(C-1)/Q,\\
+ U&=-2q^2[(3-u)f+R(C+A/4)] .
+\end{align*}
+For $p>0$ the scalar equation follows by differentiation. With $H_A=h^{-2}$ we have $A_G s=4\pi H_A$, $A_G\rho_{\rm charge}=Q$ and $4\pi T=gh^2$.
 
-\take{\textbf{Construction theorem.}\quad Choose $1<L_1<L_2<\dots\to L<\infty$ and any $d_j^*\in(67/92,1)$, independently for each $j$. Set $h_j^3=12L_j/5$, $h_\infty^3=12L/5$, $\kappa=L/h_\infty$. One pair of even entire $U,Z$ admits regular exteriors with $p>0$,
+\subsection{One local measurement}
+On a regular source-free branch at fixed action measure
 \[
- H_{A,j}=h_j^{-2}\downarrow h_\infty^{-2}>0,\qquad
- D_{Q,j}=(\partial_Q\mu)_{h_j}=d_j^* .
+ D_Q=\frac{Q^2}{g}\left(\frac{\partial\mu}{\partial Q}\right)_{h}.
 \]
-On $\R$, $-6L^2\le U\le-2$, and $Z,K$ are bounded above and away from zero. As $|\phi|\to\infty$, $U\to-6L^2$ and $K\to\kappa$. For $B=U,Z,K$ and every integer $m\ge1$,
+The prefactor is evaluated at the reference state. The neighbouring states may have different $g,E,\mu,\alpha$. The question is how much measuring $D_Q$ adds to knowing $E,Q,\mu$ at that state.
+
+\subsection{How to read the argument}
+Sections~\ref{example}--\ref{strict} derive the restrictions on any one state. Sections~\ref{target}--\ref{response} construct a smooth exterior and calculate its response. Section~\ref{long} gives an independent long-wavelength test. Sections~\ref{margin}--\ref{conclusion} prove sufficiency and preserve the response while passing to one analytic action. Sections~\ref{signed} and~\ref{spectral} separate the scalar and longitudinal tests.
+
+\subsection{What changed in this version}
+Version 1 gave a sufficient coupled estimate for $67/92<D_Q<1$ at $t=1$. Version 2 treats arbitrary positive inputs with $g>0$, proves the necessary bounds and gives the full interval, the long-wavelength trial and the separate result for the homogeneous test.
+
+\newpage
+\section{A sharp interval and simultaneous realisation}\label{theorem}
+\textbf{Necessary bounds.} Suppose a nonconstant scalar solution lies on a regular twice differentiable local branch in $(H_A,Q)$ with positive definite energy Hessian. Suppose also that the constrained homogeneous scalar form is nonnegative. Then
+\begin{equation}\label{interval}
+ \frac{t^2}{2c}<D_Q<t,\qquad\text{or equivalently}\qquad
+ \frac{\mu^2}{3E}<\left(\frac{\partial\mu}{\partial Q}\right)_h<\frac{\mu}{Q}.
+\end{equation}
+This allows turning points of the scalar. For $p>0$ a separate longitudinal form test detects the lower endpoint at arbitrarily small positive momenta.
+
+\take{\textbf{Construction theorem.}\quad Fix $E,Q,\mu$ as in Section~\ref{setup}. Choose any $1<L_1<L_2<\cdots\to L<\infty$ and any $d_j^*\in(t^2/(2c),t)$ independently at each label. Set
+\[
+ h_j^3=\frac{12L_j}{g(4+t)},\quad h_\infty^3=\frac{12L}{g(4+t)},\qquad
+ \kappa=\frac{gtL}{Q^2h_\infty}.
+\]
+One pair of even entire functions $U,Z$ admits regular exteriors with $p>0$ and
+\[
+ H_{A,j}=h_j^{-2}\downarrow h_\infty^{-2}>0,\qquad D_{Q,j}=d_j^* .
+\]
+They meet both static tests above and have nonnegative G16 spatial forms at every real momentum. Under the G16 physical assumptions there are no exponentially growing Fourier modes.}
+
+On the real line $-6L^2\le U\le-2$, and $Z,K$ are bounded above and away from zero. At both ends $U\to-6L^2$, $K\to\kappa$. For $B=U,Z,K$ and every integer $m\ge1$,
 \[
  B^{(m)}\in L^1(\R),\qquad B^{(m)}(\phi)\to0\quad (|\phi|\to\infty).
 \]
-The listed solutions satisfy the local and conditional mode tests stated on the cover.}
+Thus each derivative, including order zero, has finite total variation. Bounds may depend on order. Gravity 20~\cite{g20} controlled derivatives through order three and had an unbounded fourth derivative of $\log K$. Here the same action works for all orders.
 
-At each label $A_G\varepsilon=4/3$, $A_G\rho_{\rm charge}=\mu=1$, $4\pi T=h_j^2$, $A_G s=4\pi H_{A,j}$. The derivative varies $Q$ within a branch at fixed action. Other branches are allowed. Derivative bounds can depend on $m$.
-
-\subsection{Which part depends on which input?}
-The background construction uses the inverse equations and regular shooting charts of G15. The static response uses its constrained scalar form and fixed-area variation. Only the all-wavelength conclusion needs the physical mode assumptions of G16. With just the homogeneous scalar and local thermodynamic tests, the argument covers the full interval $1/4<d_j^*<1$ by Section~\ref{conclusion}.
-
-\newpage
-\section{What the same data can hide}\label{example}
-Take $L=\sqrt{12/5}$ and $L_j=L-(L-1)2^{-j}$. Then $h_\infty=L$, so $K\to1$. Choose $d_j^*=3/4$ throughout. The table uses the exact area formula with displayed values rounded. The last row describes the numerical limit of the sequence. Existence of a further regular solution there is not required.
+\subsection{Quantifiers}
+A different pair of lists may require a different action. Other branches may exist. The theorem prescribes the listed states without requiring a further regular state at the limiting area or a uniform distance from either response endpoint.
 
 \begin{center}
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
-Label & Area density & $4\pi T$ & $(\partial_Q\mu)_h$ & $(\partial_\mu Q)_T$\\
-\midrule
-1 & 0.47454 & 2.10728 & $3/4$ & $3/2$ \\
-2 & 0.44326 & 2.25602 & $3/4$ & $3/2$ \\
-3 & 0.42945 & 2.32857 & $3/4$ & $3/2$ \\
-4 & 0.42294 & 2.36442 & $3/4$ & $3/2$ \\
-8 & 0.41705 & 2.39778 & $3/4$ & $3/2$ \\
-\midrule
-Limit & $5/12$ & $12/5$ & $3/4$ & $3/2$\\
-\bottomrule
-\end{tabular}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+ \node[anchor=west,ink,font=\sffamily\bfseries\small] at (-.2,1.25) {Which responses can occur at unit inputs?};
+ \draw[<-,rust,line width=1.4pt] (0,0)--(4,0);
+ \draw[teal,line width=2.1pt] (4,0)--(13,0);
+ \foreach \x/\lab in {4/{1/4},13/{1}}{
+   \draw[ink,line width=1.1pt,fill=white] (\x,0) circle (.084);
+   \node[below,ink] at (\x,-.06){$\lab$};
+ }
+ \fill[teal] (5,0) circle (.075);
+ \node[below,teal] at (5,-.06){$1/3$};
+ \node[rust] at (1.9,.48){Negative long-wave trial};
+ \node[teal] at (8.5,.48){All tests can pass};
+ \node[ink,anchor=west] at (13.2,0){$D_Q$};
+\end{tikzpicture}
 \end{center}
-The rows refer to distinct states. One cannot differentiate down the table to obtain a susceptibility. Measuring the temperature would give the area immediately, since $4\pi T H_A=1$. The ambiguity concerns a particular set of inputs to the inverse problem. The charge derivative is an additional piece of information about the neighbourhood of each state. It can be chosen even to alternate between two values as the area converges.
-
-\subsection{Why smoothness looked relevant}
-Gravity 20~\cite{g20} gave a single theory in which derivatives through order three vanish at large field, but the fourth derivative of the logarithm of the reciprocal Maxwell coefficient diverges on a subsequence. D57 asked whether bounding fourth derivatives restores finiteness. Here the couplings and every derivative have finite total variation on the real line. This follows by integrating the absolute value of the next derivative. Bounds may grow with order.
-
-\subsection{How to read the proof}
-Sections~\ref{target}--\ref{transport} build one smooth extension and control the superpotential that permits another extension later. Sections~\ref{scalar}--\ref{response} compute a static response by matching upper and lower variational bounds. Sections~\ref{wave}--\ref{switch} address nonzero spatial momentum separately. Sections~\ref{value}--\ref{fifth} impose the response exactly and exhibit an independent way to change it. Sections~\ref{variation}--\ref{conclusion} control total variation and the analytic limit.
+{\small\textbf{\sffamily\color{ink}Figure 1.}\enspace The interval for nonconstant monotone scalars. A positive definite Hessian excludes $1/4$. At $1$ only a constant scalar can pass the homogeneous test. The marked interior value gives the example in Section~\ref{example}.}
+\input{necessity}
 \input{target}
 \input{join}
 \input{static}
 \input{modes}
 \input{match}
 \input{bounds}
+\input{contrast}
 \input{context}
 \end{document}

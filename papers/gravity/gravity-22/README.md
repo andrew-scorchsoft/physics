@@ -1,23 +1,42 @@
 # Charged horizons with identical response
 
-**Gravity 22 · Version 1, 27 December 2026 · Research draft for review**
+**Gravity 22 · Version 2, 27 December 2026 · Research draft for specialist review**
 
-[Read the paper](charged-horizons-with-identical-response.pdf) · [LaTeX source](manuscript.tex) · [Literature search](PRIOR-WORK.md) · [Previous result](../gravity-20/)
+[Read the paper](charged-horizons-with-identical-response.pdf) · [LaTeX source](manuscript.tex) · [Version 1](https://github.com/andrew-scorchsoft/physics/blob/51d8a10ea2505c741a4009f5f4e9017c236fe3ad/papers/gravity/gravity-22/charged-horizons-with-identical-response.pdf) · [Gravity 20](../gravity-20/)
 
-**D57 asks whether bounded fourth derivatives restore finiteness. The proposed answer is no.** One tailored analytic action can realise an infinite sequence of charged planar horizon areas at the same mass density, charge density and chemical potential. Every positive derivative of the potential, the Maxwell coefficient and its reciprocal vanishes at both real infinities and has finite absolute integral. The bounds can depend on derivative order.
+## What can an electrical measurement tell us about the area?
 
-We can also prescribe the inverse charge susceptibility at fixed area on **each** of the listed solutions. For instance, all of them can have the value 3/4. That fixes the isothermal charge susceptibility at 3/2 and the ratio of fixed-charge heat capacity to entropy at 4/3 in our units. These equations follow from one extra independent response. The temperature and absolute heat capacity distinguish the solutions.
+One tailored analytic action can realise infinitely many charged planar horizon areas at the same scaled energy density $E$, flux $Q$ and chemical potential $\mu$. Even the same fixed-area charge derivative can occur on every branch. Temperature distinguishes the areas because $4\pi T H_A=g=3E/2-Q\mu$.
 
-## What to check
+The sharp response range for nonconstant scalar profiles with positive local energy Hessian and nonnegative constrained homogeneous form is
 
-1. [Target and contraction](target.tex). The interrupted D57 draft contained an integral equation and an exponential reference. We use electric curvature proportional to the small parameter k, keeping effects at order k² in the scalar energy.
-2. [Incoming solution](join.tex). The centring integral matches the coefficient of the leading incoming error exactly. A weighted equation then propagates errors smaller than any power of k.
-3. [Fixed-area response](static.tex). A variational calculation gives the limiting response 1 − 50/(40 + 9Λ). The constant in its denominator depends on a boundary contribution that would be lost by replacing the entire solution by the auxiliary target.
-4. [Coupled modes](modes.tex). The old energy bound incurs a logarithmic loss at this scale. Keeping the gravitational part of an earlier total derivative avoids that loss.
-5. [Exact response](match.tex). A two-parameter intermediate value argument gives a smooth solution. A local change preserving the mass integral supplies a fifth independent direction for the analytic correction.
-6. [All derivative orders](bounds.tex). Moving the asymptotic electric coefficient at each finite stage makes the absolute integrals summable for any allowed list. The matching procedure preserves all five conditions at each label.
+$$
+\frac{\mu^2}{3E}<\left(\frac{\partial\mu}{\partial Q}\right)_h<\frac{\mu}{Q}.
+$$
 
-The coupled statement covers prescribed responses strictly between 67/92 and 1. For the homogeneous scalar form and the positive local thermodynamic Hessian alone, the interval is (1/4, 1). The construction gives a separate action for each chosen pair of lists. See Section 1 for the allowed areas.
+For fixed $Q,\mu,g>0$, **every sequence** of derivatives strictly inside this interval can be prescribed at the respective areas of any list allowed by Section 2. The construction also passes the coupled spatial form tests at every momentum. Excluding exponentially growing physical modes assumes the reduction, reconstruction and endpoint conditions of [Gravity 16](../gravity-16/). Every derivative of positive order of the scalar potential, Maxwell coefficient and reciprocal tends to zero and has finite absolute integral on the real line. The bounds may depend on derivative order.
+
+With $Q=\mu=g=1$ the interval is $(1/4,1)$. Version 1 reached only $(67/92,1)$ with its sufficient coupled estimate. Setting the derivative to $1/3$ everywhere fixes the isothermal susceptibility at 4 and the heat capacity per entropy at 3. These are consequences of one additional measurement. Alternatively the isothermal susceptibility can grow as quickly as desired while temperatures approach a finite positive limit.
+
+## Where to check the proof
+
+1. [Necessity](necessity.tex), Sections 3–5. The lower bound follows from the Hessian. A constrained two-variable energy calculation gives a strict upper bound even if the scalar turns. A compatible constant scalar can saturate it.
+2. [Target](target.tex) and [incoming solution](join.tex), Sections 6–12. Centring an electric profile selects an exact exponential reference. Matching the incoming coefficient permits repeated extensions along the field line.
+3. [Static response](static.tex), Sections 13–15. Matching upper and lower variational bounds gives the limiting tuning law. The boundary interval changes its leading coefficient.
+4. [Longitudinal trial and sufficient wave estimate](modes.tex), Sections 16–20. A constrained small-momentum trial recovers the thermodynamic threshold. Keeping the electric derivative square and redistributing the scalar energy controls all momenta above it.
+5. [Exact matching](match.tex) and [analytic limit](bounds.tex), Sections 21–27. A mass-preserving change of the electric profile gives a fifth independent direction. It keeps each charge response exact after analytic approximation.
+6. [Signed extension](contrast.tex) and [spectral interpretation](context.tex), Sections 28–30. With only the homogeneous test, any finite charge derivative below the upper endpoint can occur, including a list unbounded below. Below the threshold there is a negative longitudinal master eigenvalue at every sufficiently small nonzero momentum. No physical converse is assumed.
+
+The proof uses background and static results from [Gravity 15](../gravity-15/). Independent AI-assisted calculations and reviews checked the inequalities, endpoint arguments, numerical limits and matching. No external specialist has reviewed this draft. It makes no claim of nonlinear stability, global preference or astronomical prediction.
+
+## Research record
+
+- [Regularity and identical responses](PRIOR-WORK.md)
+- [Sharp interval and wave test](D61-PRIOR-WORK.md)
+- [Signed responses, diffusion and the marginal case](SIGNED-PRIOR-WORK.md)
+- [Original disproof attempts and outcome](D61.md)
+
+The former D61 and D62 on this branch are D67 and D68 in the combined numbering to avoid overlap with Gravity 21. The original note filenames remain available. D57 and D67 close conditionally. D68 asks about a bounded complex strip and D69 about nonnegativity at exact Hessian equality.
 
 ## Reproduction
 
@@ -30,10 +49,4 @@ pdflatex -halt-on-error -jobname=charged-horizons-with-identical-response manusc
 pdflatex -halt-on-error -jobname=charged-horizons-with-identical-response manuscript.tex
 ```
 
-[Exact checks](check_construction.py) include [the wave algebra](check_energy.py) and inherited tests. [The numerical check](check_static.py) solves the original static flux problem on the auxiliary target and evaluates a trial energy by separate quadrature. It treats the short boundary interval as a jump. See the final page for the two grid sizes, truncations and results. Neither test constructs the infinite analytic law or verifies the whole proof.
-
-The background and static argument use [Gravity 15](../gravity-15/). Exclusion of exponentially growing Fourier modes additionally assumes the physical reduction and endpoint conditions of [Gravity 16](../gravity-16/). Independent AI-assisted readings and calculations have checked the argument. No external specialist has reviewed it. We draw no conclusion about nonlinear stability, global thermodynamic preference or astronomical observations.
-
-## Open questions
-
-Can one extend the coupled result down to the thermodynamic threshold of 1/4? Would a common bound on the couplings in a complex strip instead restore finiteness? The proof identifies the estimates that would need to change.
+[Exact checks](check_construction.py) run the inherited identities, [version 1 algebra](check_energy.py) and [version 2 algebra](check_sharp.py). The [numerical check](check_static.py) solves the original static flux equation and evaluates the trial energy by separate quadrature on the auxiliary profile. It models the short boundary interval by a jump. Page 32 reports the grid sizes, truncations and values. These tests do not simulate the final action or formally certify the analytic proof.

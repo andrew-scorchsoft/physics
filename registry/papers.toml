@@ -411,12 +411,12 @@ line = "gravity"
 status = "current"
 folder = "papers/gravity/gravity-22"
 pdf = "charged-horizons-with-identical-response.pdf"
-summary = "Infinitely many planar areas can share mass density, electric flux, chemical potential and the same fixed-area charge response. One analytic action has integrable derivatives of every positive order."
-verdict = "Conditional answer to D57. Uses earlier shooting results and assumes the G16 physical mode reduction for the all-wavelength statement. Temperature distinguishes the areas. No outside specialist review."
+summary = "One analytic action can realise infinitely many charged planar areas with the same energy, flux, chemical potential and charge response. The full open interval of responses is attainable, with integrable coupling derivatives of every positive order."
+verdict = "Version 2 answers D57 and D67 conditionally. The sharp range at unit inputs is (1/4, 1). Temperature distinguishes the areas. The all-wavelength mode conclusion assumes the G16 physical reduction and boundary conditions. No external specialist review."
 builds_on = ["G15", "G16", "G19", "G20"]
 ai = "OpenAI Codex with parallel derivations and critical readings"
-checks = "Independent derivations of the static coefficient and positive root, critical readings of wave inequalities and analytic corrections, exact SymPy identities and a two-grid numerical check on the auxiliary target with a collapsed boundary interval. No formal verification."
-leaves_open = "Can the mode estimate reach the thermodynamic threshold of 1/4? Would a uniform bound on an entire strip around the real field line restore finiteness?"
+checks = "Independent derivations of the necessary bounds, critical readings of shooting, coupled inequalities and analytic correction, exact SymPy checks and 13 numerical cases on the auxiliary profile with a collapsed boundary interval. The full proof has no formal verification."
+leaves_open = "At a singular Hessian can the longitudinal energy stay nonnegative at every momentum? Does bounded continuation to a fixed complex strip force finitely many areas?"
 
 [[paper]]
 id = "F01"
