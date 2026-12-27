@@ -201,3 +201,14 @@ first = "Done in explorations/all-caps. Yes, for every cap up to light speed, if
 kill = "A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof."
 from = ["G08", "D11"]
 notes = "explorations/all-caps"
+
+[[direction]]
+id = "D13"
+title = "How accurately can noisy shear spectra reveal a horizon?"
+status = "active"
+question = "Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair?"
+why = "G12 distinguishes exact uniqueness from finite ambiguity. A useful reconstruction also needs a guarantee for noisy data."
+first = "Test whether the geometry assumptions keep poles away from zero uniformly. Compare any bound with direct propagation on the input splines."
+kill = "A sequence of allowed geometries with poles approaching zero would defeat the analytic route. Inconsistent independent wave solvers would defeat the proposed pulse test."
+from = ["G12", "R78", "R79", "R80", "C08"]
+spark = "Section 7 of G12 leaves optimisation over other estimators open. Section 8 only gives a sufficient duration."
