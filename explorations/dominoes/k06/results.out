@@ -1,0 +1,63 @@
+# python rate.py zeta1.0 fpt1.0 comp0.587 comp0.5
+conv       alpha  (min s/sigma)^2/2 | A shooting, cells sigma/2, sigma/4 | B matrix, dy 1/4, 1/8 | C rigorous | cells
+zeta1.0     9.09      46.1832       |    46.1931    46.1931          |   46.1931   46.1931   |   46.183  | 1.2e+07
+fpt1.0     12.61      86.0899       |    86.1014    86.1014          |   86.1014   86.1014   |   86.090  | 1.2e+07
+comp0.587  11.62      73.6120       |    73.6232    73.6231          |   73.6231   73.6231   |   73.612  | 1.2e+07
+comp0.5    15.61     129.8042       |   129.8169   129.8169          |  129.8169  129.8169   |  129.804  | 1.2e+07
+# python rate.py (other conventions)
+zeta0.6    16.21     139.6987       |   139.7116   139.7116          |  139.7115  139.7115   |  139.699  | 1.2e+07
+exp31.0    30.84     490.9046       |   490.9222   490.9222          |  490.9220  490.9220   |  490.905  | 1.2e+07
+exp30.6    35.48     646.7595       |   646.7781   646.7781          |  646.7780  646.7780   |  646.760  | 1.2e+07
+fpt0.6     18.07     172.7389       |   172.7528   172.7528          |  172.7528  172.7528   |  172.739  | 1.2e+07
+comp0.42   20.07     211.3472       |   211.3613   211.3613          |  211.3612  211.3612   |  211.347  | 1.2e+07
+# python extras.py
+(1) V = 1 at phi = -53.7, epsilon there 0.37; min s^2/(2 sigma^2) over all V < 1 = 38.53; bound lambda_1 >= 38.90 (at phi = -53.726)
+    inflection points of V (V'' = 0) at phi = ['-0.69800', '0.85200', '0.87119', '1.87027']
+(2) floor chosen so that (min s/sigma)^2/2 = 3
+    min s/sigma = 2.449, peak P = 0.096, slowest speed = 6.62 sigma
+    zeta1.0   beta_max = 2.4e-05  f_PBH = 5.9e+11
+    comp0.5   beta_max = 7.2e-03  f_PBH = 4.1e+14
+    zeta0.6   beta_max = 7.4e-03  f_PBH = 1.0e+15
+    exp31.0   beta_max = 9.9e-02  f_PBH = 7.9e+16
+    exp30.6   beta_max = 1.3e-01  f_PBH = 1.4e+17
+    fpt1.0    beta_max = 6.5e-03  f_PBH = 2.1e+16
+    fpt0.6    beta_max = 3.1e-02  f_PBH = 1.2e+17
+    comp0.42  beta_max = 3.3e-02  f_PBH = 4.0e+15
+    comp0.587 beta_max = 5.1e-04  f_PBH = 1.1e+13
+(3) light holes against the extragalactic gamma-ray limits of arXiv:2002.12778, eqs photon1/photon2, epsilon = 0.1
+    zeta1.0   f = 1.03, mean mass 1.9e+20 g, sum of f/limit over all masses above 2.5e13 g = 3.0e-10
+    comp0.5   f = 0.93, mean mass 3.8e+20 g, sum of f/limit over all masses above 2.5e13 g = 1.1e-05
+    zeta0.6   f = 0.99, mean mass 1.9e+20 g, sum of f/limit over all masses above 2.5e13 g = 5.4e-05
+    exp31.0   f = 1.05, mean mass 2.0e+20 g, sum of f/limit over all masses above 2.5e13 g = 2.2e-07
+    exp30.6   f = 0.91, mean mass 2.0e+20 g, sum of f/limit over all masses above 2.5e13 g = 1.9e-06
+    fpt1.0    f = 0.92, mean mass 1.9e+20 g, sum of f/limit over all masses above 2.5e13 g = 2.8e-01
+    fpt0.6    f = 0.97, mean mass 1.9e+20 g, sum of f/limit over all masses above 2.5e13 g = 4.3e-07
+    comp0.42  f = 1.08, mean mass 3.7e+20 g, sum of f/limit over all masses above 2.5e13 g = 1.2e-02
+    comp0.587 f = 0.99, mean mass 3.6e+20 g, sum of f/limit over all masses above 2.5e13 g = 9.9e-09
+# python nogo.py
+1. 580 wells: largest lambda_1/bound = 0.140 (length), 0.195 over 2922 windows (curvature). Widest well with lambda_1 > 3: l = 0.186; the bound allows 0.641
+2. window R (in sigma): max|(ln V)''| needed within R of a stationary point for lambda_1 > 3
+   0.7: 0.911;   0.8: 1.859;   1: 2.662;   1.5: 2.990;   2: 3.000;   3: 3.000;   4: 3.000;
+   source model I: min-to-max distance = 74439 sigma
+   source model II: min-to-max distance = 155621 sigma
+   source model III: min-to-max distance = 2662 sigma
+3. dip width/sigma, min-max distance/sigma, max|(ln V)''|, one-variable rate, two-variable rate, same with friction 60, largest change in P(k), N_end
+    0.10  0.130     70.1    7.91  50.38+-0.24   9.14+-0.07   1.4e-03 54.00
+    0.20  0.260     35.1    2.60   4.20+-0.03   2.90+-0.01   2.9e-03 54.00
+    0.40  0.520     17.5    0.62   1.31+-0.01   0.64+-0.01   5.8e-03 54.01
+    0.60  0.720     11.7    0.21   0.55+-0.01   0.21+-0.00   8.7e-03 54.01
+    0.80  1.040      8.8    0.08   0.26+-0.00   0.08+-0.00   1.2e-02 54.02
+    1.20  1.500      5.8    0.02   0.06+-0.00   0.02+-0.00   1.8e-02 54.02
+    2.00  2.500      3.5    0.00   0.00+-0.00   0.00+-0.00   3.0e-02 54.04
+# python momentum.py zeta1.0
+zeta1.0 sc=0.5: S/sigma where the slope is smallest 1.614; min s^2/(2S^2) = 17.5; one-variable rate with noise S(phi) = 17.6
+zeta1.0 sc=0.1: S/sigma where the slope is smallest 0.165; min s^2/(2S^2) = 20.6; one-variable rate with noise S(phi) = 21.6
+zeta1.0 sc=0.01: S/sigma where the slope is smallest 0.001; min s^2/(2S^2) = 20.8; one-variable rate with noise S(phi) = 21.8
+zeta1.0 two-variable rate, dt=0.004: 46.1832 + 0.0096 +- 0.0002
+zeta1.0 two-variable rate, dt=0.002: 46.1832 + 0.0098 +- 0.0003
+# python momentum.py comp0.587
+comp0.587 sc=0.5: S/sigma where the slope is smallest 1.543; min s^2/(2S^2) = 27.9; one-variable rate with noise S(phi) = 28.0
+comp0.587 sc=0.1: S/sigma where the slope is smallest 0.194; min s^2/(2S^2) = 31.2; one-variable rate with noise S(phi) = 32.1
+comp0.587 sc=0.01: S/sigma where the slope is smallest 0.002; min s^2/(2S^2) = 31.4; one-variable rate with noise S(phi) = 32.4
+comp0.587 two-variable rate, dt=0.004: 73.6120 + 0.0108 +- 0.0002
+comp0.587 two-variable rate, dt=0.002: 73.6120 + 0.0109 +- 0.0003

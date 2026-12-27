@@ -333,7 +333,7 @@ Real oscillations and Laplace probes have different precision limits for recover
 
 Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian.
 
-**Verdict:** A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review.
+**Verdict:** A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. G16 subsequently treats finite wavelengths with tighter parameter choices. The earlier finiteness theorem uses an extra inequality. No specialist review.
 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
@@ -341,6 +341,22 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 - **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
+
+<a id="g16"></a>
+## G16 · Mode stability at every wavelength
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-16/mode-stability-at-every-wavelength.pdf) · [Source and files](papers/gravity/gravity-16)
+
+Can waves that redistribute charge eliminate the infinite choice of horizon areas? Two estimates for the coupled perturbation energy exclude exponentially growing modes at every real spatial momentum on a carefully chosen G15 sequence.
+
+**Verdict:** Conditional answer to D36 using the G12 physical mode reduction and G15 analytic matching. No nonlinear stability or global preference claim. No outside specialist review.
+
+- **Builds on:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15)
+- **Results:** [R125](RESULTS.md#r125)
+- **What it leaves open:** With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?
+- **Questions it raised:** [D37](DIRECTIONS.md#d37)
+- **AI used:** OpenAI Codex with parallel derivation, numerical, literature and review agents
+- **Checks so far:** Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy
