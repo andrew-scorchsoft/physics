@@ -960,19 +960,21 @@ helps = [
 [[direction]]
 id = "D89"
 title = "How much entangling must gravity be capable of if empty space is to stay dark?"
-status = "active"
+status = "done"
 question = "Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?"
 why = "Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one."
 first = "Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts."
 kill = "An arbitrarily small amount of entangling already allows a perfectly dark vacuum with the full pull."
 from = ["R219", "R176"]
-notes = "explorations/joining-up/exact"
+notes = "explorations/joining-up/d89"
 spark = "Lemma 1 of Gravity 23 uses the test for no entangling as a yes or no. The one-oscillator example meets its bound exactly, so any slack must come from entangling."
-closest = "Fabiano and others (2603.26075) and Panwar and Chaturvedi (2611.21546) trade entangling against noise for slow masses. Namiki (1511.03321) bounds how good a channel can be if it carries only a few levels of coherence."
-searched = "27 December 2026, in joining-up/paper/SEARCH.md, claim J. Partly answered for slow masses. We found nobody who asks it for relativistic fields and the vacuum."
+closest = "Hillery and collaborators (2311.00142) give quantitative negativity witnesses. Pal and Bandyopadhyay (1712.08423) imply the finite-dimensional Kraus bound."
+searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for both searches, close precedents and limits."
 helps = [
   { id = "Q0285", how = "narrows", why = "It would say how close to classical gravity can be, not only whether it's classical." },
 ]
+outcome = "R227–R231. For orthogonal modes at exact darkness the minimum Bell negativity is r²/2. A uniform linear correction at positive glow fails. Sharp worst-case corrections depend on the occupation tail. With a large reference, exact darkness forces ordinary negativity to grow at least as volume times the boost count. Both densities can vanish if total glow grows sublinearly. Slow masses alone give no bound."
+verdict = "Worth a specialist paper on the limits of vacuum-noise tests. Neither a steady entanglement rate nor a breakthrough in gravity. The open physical steps are D93 and D94. AI checks only."
 
 [[direction]]
 id = "D60"

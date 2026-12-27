@@ -109,8 +109,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
 | Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
-| Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Idea | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
+| Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Done | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
+| Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Idea | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
+| Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Idea | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
 
 ## How scoring works
 
@@ -1495,18 +1497,19 @@ Is there a medium with its own energy and equations of motion that softens the p
 <a id="d89"></a>
 ### D89 · How much entangling must gravity be capable of if empty space is to stay dark?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?
 
 - **Why it matters:** Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one.
 - **First step:** Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts.
 - **What would kill it:** An arbitrarily small amount of entangling already allows a perfectly dark vacuum with the full pull.
+- **How it ended:** R227–R231. For orthogonal modes at exact darkness the minimum Bell negativity is r²/2. A uniform linear correction at positive glow fails. Sharp worst-case corrections depend on the occupation tail. With a large reference, exact darkness forces ordinary negativity to grow at least as volume times the boost count. Both densities can vanish if total glow grows sublinearly. Slow masses alone give no bound.
 - **Grows from:** [R219](RESULTS.md#r219), [R176](RESULTS.md#r176)
 - **What we saw:** Lemma 1 of Gravity 23 uses the test for no entangling as a yes or no. The one-oscillator example meets its bound exactly, so any slack must come from entangling.
-- **Closest published work:** Fabiano and others (2603.26075) and Panwar and Chaturvedi (2611.21546) trade entangling against noise for slow masses. Namiki (1511.03321) bounds how good a channel can be if it carries only a few levels of coherence. Searched: 27 December 2026, in joining-up/paper/SEARCH.md, claim J. Partly answered for slow masses. We found nobody who asks it for relativistic fields and the vacuum.
+- **Closest published work:** Hillery and collaborators (2311.00142) give quantitative negativity witnesses. Pal and Bandyopadhyay (1712.08423) imply the finite-dimensional Kraus bound. Searched: 27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for both searches, close precedents and limits.
 - **Published problems it would move:** [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) (narrow it: It would say how close to classical gravity can be, not only whether it's classical.)
-- **Working notes:** [explorations/joining-up/exact](explorations/joining-up/exact)
+- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
 
 <a id="d92"></a>
 ### D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?
@@ -1522,6 +1525,36 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 - **What we saw:** In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption.
 - **Closest published work:** De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse. Searched: 27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully.
 - **Working notes:** [explorations/horizon-information/independent-review/editorial/SENIOR.md](explorations/horizon-information/independent-review/editorial/SENIOR.md)
+
+<a id="d93"></a>
+### D93 · When do separate field tests work simultaneously?
+
+**Not scored yet · Idea**
+
+For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation?
+
+- **Why it matters:** That would force an extensive log-negativity even with correlated errors. The ordinary negativity count alone permits a channel that can send only logarithmically many qubits.
+- **First step:** In a massive lattice field with finite propagation speed, approximate the preparations and readouts by operators in separated regions. Bound the sum of the effects of all remote preparations on one witness uniformly in the box size, then examine the continuum limit.
+- **What would kill it:** A genuinely local family meeting the one-pair hypotheses while defeating all such simultaneous tests, or a published locality theorem implying the needed uniform bound.
+- **Grows from:** [D89](DIRECTIONS.md#d89)
+- **What we saw:** The pair projection in JOINT discards simultaneous preparations. The product witness in PHYSICS only needs good marginals of one state, regardless of their correlations.
+- **Closest published work:** Lami (2610.12454) covers the product-witness method. Yin and Lucas (2106.09726) bound propagation for certain lattice bosons. Searched: 27 December 2026, d89/FINAL-SEARCH.md. We found no earlier example deriving uniform simultaneous preparations from the field response assumptions.
+- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
+
+<a id="d94"></a>
+### D94 · Does the vacuum–pair interference signal survive gravitational radiation?
+
+**Not scored yet · Idea**
+
+For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit?
+
+- **Why it matters:** An ordinary scattering probability cannot guarantee the nonzero amplitude required by D89. Soft radiation may distinguish the vacuum and pair branches.
+- **First step:** Include a source and reference to balance four-momentum between branches. Compute the soft-state overlap for a narrow spin-two packet, first at fixed resolution, then with the infrared cutoff tied to the run time.
+- **What would kill it:** A detector-independent superselection rule eliminates this coherence, or a dressed finite-time calculation already gives the uniform bound or its failure.
+- **Grows from:** [D89](DIRECTIONS.md#d89)
+- **What we saw:** The tree-level amplitude Gs/5 uses a common environment state, while the same cross section would survive orthogonal environment records.
+- **Closest published work:** Carney and collaborators (1706.03782, 1803.02370) address soft decoherence and interference with dressed scattering states. Searched: 27 December 2026, gravitational soft radiation, dressing, finite-time interference, two-photon conversion and vacuum superpositions. See d89/PHYSICAL-CHECK.md. We found no earlier example of this specific boosted finite-run test.
+- **Working notes:** [explorations/joining-up/d89/PHYSICAL-CHECK.md](explorations/joining-up/d89/PHYSICAL-CHECK.md)
 
 ## Add a direction
 

@@ -103,6 +103,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N119](#n119) | The minimum scalar fraction absorbed by a Schwarzschild hole has two different long-window constants. | ✅ Proved | 🔍 Light search | In [G27](PAPERS.md#g27) |
 | [N120](#n120) | Two calibrated readings recover both null expansions with matching worst-case noise orders. | ✅ Proved | 🔍 Light search | In [G28](PAPERS.md#g28) |
 | [N122](#n122) | Wave fluctuations reveal which transverse axis is denser | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N127](#n127) | How a vacuum-noise inequality changes when the channel transmits a little entanglement | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N128](#n128) | A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -162,6 +164,7 @@ The strongest case comes first. None of these is ready yet.
 | **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
 | **How do fixed weights and direct links compare with the G21 detector?** | [N78](#n78), [N79](#n79) | G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
+| **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 
 ## Details
 
@@ -1806,6 +1809,32 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 6, Section 18. The Gaussian design is an application of the joint law.
 - **Who might want to know:** Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation.
 - **The full record:** [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
+
+<a id="n127"></a>
+### N127 · How a vacuum-noise inequality changes when the channel transmits a little entanglement
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum optics and channel researchers can bound an interference response with ordinary Bell negativity and decide which occupation tails must be controlled.
+- **Closest earlier work:** Hillery and collaborators use projected and weighted witnesses. Pal and collaborators give the amplitude-damping spectrum.
+- **What we add:** We found no earlier example of these matching square-root and logarithmically corrected orders for unbounded annihilation probes. The minimum over all dark maps supplies the other endpoint.
+- **What we searched:** 27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md, including prior witness methods and loss formulas.
+- **Paper:** Combine with N128. The sharp orders concern classes of channels. The loss formula alone would not justify a paper.
+- **The full record:** [R227](RESULTS.md#r227), [R229](RESULTS.md#r229)
+- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
+
+<a id="n128"></a>
+### N128 · A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People modelling relativistic transfer can test which resource claims actually follow from one vacuum–pair response before assuming independent channels at different boosts.
+- **Closest earlier work:** Pal and Bandyopadhyay imply the finite-dimensional Kraus bound. Multirail amplification and the unrestricted Gaussian threshold are known. Gravity 23 counts boosted packets.
+- **What we add:** We found no earlier example of this joint packet bound with a positive-glow extension and a matching distinction between exact darkness and vanishing glow density.
+- **What we searched:** 27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for earlier work and search gaps.
+- **Paper:** With N127. The examples are deliberately nonlocal. A steady rate of Bell pairs does not follow.
+- **The full record:** [R230](RESULTS.md#r230), [R231](RESULTS.md#r231)
+- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
 
 ## What we left out, and why
 

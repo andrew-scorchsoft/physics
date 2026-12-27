@@ -247,6 +247,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R215](#r215) | In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
 | [R217](#r217) | For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R218](#r218) | The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R227](#r227) | With a pure vacuum output and normalised interference amplitude t, the minimum balanced Bell negativity is t²/2. The minimum after optimising the input and reference is t²/(1+2t−t²). Loss attains both. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/d89/ONE.md) |
+| [R228](#r228) | A fixed constant times ordinary negativity added to the vacuum occupation preserves the exact PPT response inequality for bosons. | ❌ False |  | [notes](explorations/joining-up/d89/cell.md) |
+| [R229](#r229) | For ordinary Bell negativity B the worst excess of squared response divided by the PPT heat factor over vacuum occupation has sharp order √B under the stated first-moment bounds. A uniform exponential vacuum tail improves the sharp order to B log(1/B). | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d89/RATES.md) |
+| [R230](#r230) | At exact darkness one joint reference can witness ordinary negativity at least proportional to volume times the boost count. For boson pairs with glow the bound instead controls a product of total count plus two and twice the optimised negativity plus one, with a correction for the density. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d89/FIELD.md) |
+| [R231](#r231) | Even with fixed response in every boosted cell, vacuum particle density and optimised ordinary negativity per volume can both tend to zero. At exact darkness the log-negativity density can still vanish. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d89/THERMAL.md) |
 
 ## Details
 
@@ -2533,3 +2538,52 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only.
 - **Used in:** [D87](DIRECTIONS.md#d87)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r227"></a>
+### R227 · ✅ Proved
+
+**With a pure vacuum output and normalised interference amplitude t, the minimum balanced Bell negativity is t²/2. The minimum after optimising the input and reference is t²/(1+2t−t²). Loss attains both.**
+
+- **Why:** The partial transpose contains a two-dimensional test. Complete positivity limits the matter population left in vacuum. Dropping positive terms proves the matching upper bound for arbitrary reference vectors.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One use on a vacuum and matter code. For pairs t includes the norm of the two-particle target. The damping spectrum was known. A blind solver corrected its optimisation after checking explicit numbers.
+- **Source:** [notes](explorations/joining-up/d89/ONE.md)
+
+<a id="r228"></a>
+### R228 · ❌ False
+
+**A fixed constant times ordinary negativity added to the vacuum occupation preserves the exact PPT response inequality for bosons.**
+
+- **Why:** Changing a coherence high in a geometric occupation tail defeats every coefficient, even at a fixed positive response and uniformly bounded moments of every order. The same construction defeats a linear penalty for optimised negativity, log-negativity or diamond distance to PPT.
+- **Weak point:** These channels approach a nonzero glow at the PPT threshold. They do not evade the dark bound.
+- **Source:** [notes](explorations/joining-up/d89/cell.md)
+
+<a id="r229"></a>
+### R229 · ✅ Proved
+
+**For ordinary Bell negativity B the worst excess of squared response divided by the PPT heat factor over vacuum occupation has sharp order √B under the stated first-moment bounds. A uniform exponential vacuum tail improves the sharp order to B log(1/B).**
+
+- **Why:** Interpolate sector by sector between positivity of the channel output and a repaired transpose. Broad rare components and one modified geometric link give matching lower examples. A separate check covered both proofs and the number cutoffs.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Worst-case orders for sufficiently generous fixed bounds. Singles need no matter occupation bound. The pair examples for the square root allow unequal occupations. No exact frontier at every heat.
+- **Source:** [notes](explorations/joining-up/d89/RATES.md)
+
+<a id="r230"></a>
+### R230 · ✅ Proved
+
+**At exact darkness one joint reference can witness ordinary negativity at least proportional to volume times the boost count. For boson pairs with glow the bound instead controls a product of total count plus two and twice the optimised negativity plus one, with a correction for the density.**
+
+- **Why:** Spatial translations and the boost count bound the packet projections. A joint number-weighted witness has bounded transpose on every sector. The blind derivation recovered the dark count and the single-boson product. A fresh check covered pairs and the box limit.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed run before the volume limit. Requires the specified response and heat in regulated channels. Switching is included. The known finite-code inequality alone does not give this field count.
+- **Source:** [notes](explorations/joining-up/d89/FIELD.md)
+
+<a id="r231"></a>
+### R231 · ✅ Proved
+
+**Even with fixed response in every boosted cell, vacuum particle density and optimised ordinary negativity per volume can both tend to zero. At exact darkness the log-negativity density can still vanish.**
+
+- **Why:** On a restricted input code, adding a geometric background gives a transpose repair uniform in the number of modes. Two components give the pair example. A separate dark pair projection needs only logarithmically many qubits. A blind calculation also found a fixed-number background.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The examples discard sectors globally. Total glow grows in the first example. They need not be local, consistent between run lengths or able to transmit simultaneous separate preparations.
+- **Source:** [notes](explorations/joining-up/d89/THERMAL.md)

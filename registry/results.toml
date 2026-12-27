@@ -1980,3 +1980,47 @@ checked = "read"
 claim = "The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability."
 why = "Disjoint gains become independent in the Gaussian limit. The gain pairs see opposite changes in noise. A comparison with independent chi-squares gives the guarantee, and adding Gaussian noise to extreme pairs gives the upper bound."
 weak = "The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only."
+
+[[result]]
+id = "R227"
+exploration = "explorations/joining-up/d89/ONE.md"
+status = "proved"
+checked = "again"
+claim = "With a pure vacuum output and normalised interference amplitude t, the minimum balanced Bell negativity is t²/2. The minimum after optimising the input and reference is t²/(1+2t−t²). Loss attains both."
+why = "The partial transpose contains a two-dimensional test. Complete positivity limits the matter population left in vacuum. Dropping positive terms proves the matching upper bound for arbitrary reference vectors."
+weak = "One use on a vacuum and matter code. For pairs t includes the norm of the two-particle target. The damping spectrum was known. A blind solver corrected its optimisation after checking explicit numbers."
+
+[[result]]
+id = "R228"
+exploration = "explorations/joining-up/d89/cell.md"
+status = "false"
+claim = "A fixed constant times ordinary negativity added to the vacuum occupation preserves the exact PPT response inequality for bosons."
+why = "Changing a coherence high in a geometric occupation tail defeats every coefficient, even at a fixed positive response and uniformly bounded moments of every order. The same construction defeats a linear penalty for optimised negativity, log-negativity or diamond distance to PPT."
+weak = "These channels approach a nonzero glow at the PPT threshold. They do not evade the dark bound."
+
+[[result]]
+id = "R229"
+exploration = "explorations/joining-up/d89/RATES.md"
+status = "proved"
+checked = "read"
+claim = "For ordinary Bell negativity B the worst excess of squared response divided by the PPT heat factor over vacuum occupation has sharp order √B under the stated first-moment bounds. A uniform exponential vacuum tail improves the sharp order to B log(1/B)."
+why = "Interpolate sector by sector between positivity of the channel output and a repaired transpose. Broad rare components and one modified geometric link give matching lower examples. A separate check covered both proofs and the number cutoffs."
+weak = "Worst-case orders for sufficiently generous fixed bounds. Singles need no matter occupation bound. The pair examples for the square root allow unequal occupations. No exact frontier at every heat."
+
+[[result]]
+id = "R230"
+exploration = "explorations/joining-up/d89/FIELD.md"
+status = "proved"
+checked = "read"
+claim = "At exact darkness one joint reference can witness ordinary negativity at least proportional to volume times the boost count. For boson pairs with glow the bound instead controls a product of total count plus two and twice the optimised negativity plus one, with a correction for the density."
+why = "Spatial translations and the boost count bound the packet projections. A joint number-weighted witness has bounded transpose on every sector. The blind derivation recovered the dark count and the single-boson product. A fresh check covered pairs and the box limit."
+weak = "Fixed run before the volume limit. Requires the specified response and heat in regulated channels. Switching is included. The known finite-code inequality alone does not give this field count."
+
+[[result]]
+id = "R231"
+exploration = "explorations/joining-up/d89/THERMAL.md"
+status = "proved"
+checked = "read"
+claim = "Even with fixed response in every boosted cell, vacuum particle density and optimised ordinary negativity per volume can both tend to zero. At exact darkness the log-negativity density can still vanish."
+why = "On a restricted input code, adding a geometric background gives a transpose repair uniform in the number of modes. Two components give the pair example. A separate dark pair projection needs only logarithmically many qubits. A blind calculation also found a fixed-number background."
+weak = "The examples discard sectors globally. Total glow grows in the first example. They need not be local, consistent between run lengths or able to transmit simultaneous separate preparations."

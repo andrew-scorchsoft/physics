@@ -1838,3 +1838,37 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE
 paper = "G21"
 paper_note = "Version 6, Section 18. The Gaussian design is an application of the joint law."
 tell = "Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation."
+
+[[write]]
+title = "How much entanglement does a quiet vacuum require?"
+finds = ["N127", "N128"]
+why = "The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails."
+needs = "Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses."
+
+[[find]]
+id = "N127"
+title = "How a vacuum-noise inequality changes when the channel transmits a little entanglement"
+size = "useful"
+results = ["R227", "R229"]
+use = "Quantum optics and channel researchers can bound an interference response with ordinary Bell negativity and decide which occupation tails must be controlled."
+closest = "Hillery and collaborators use projected and weighted witnesses. Pal and collaborators give the amplitude-damping spectrum."
+ours = "We found no earlier example of these matching square-root and logarithmically corrected orders for unbounded annihilation probes. The minimum over all dark maps supplies the other endpoint."
+search = "full"
+searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md, including prior witness methods and loss formulas."
+paper = "worth writing"
+paper_note = "Combine with N128. The sharp orders concern classes of channels. The loss formula alone would not justify a paper."
+notes = "explorations/joining-up/d89"
+
+[[find]]
+id = "N128"
+title = "A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound"
+size = "useful"
+results = ["R230", "R231"]
+use = "People modelling relativistic transfer can test which resource claims actually follow from one vacuum–pair response before assuming independent channels at different boosts."
+closest = "Pal and Bandyopadhyay imply the finite-dimensional Kraus bound. Multirail amplification and the unrestricted Gaussian threshold are known. Gravity 23 counts boosted packets."
+ours = "We found no earlier example of this joint packet bound with a positive-glow extension and a matching distinction between exact darkness and vanishing glow density."
+search = "full"
+searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for earlier work and search gaps."
+paper = "worth writing"
+paper_note = "With N127. The examples are deliberately nonlocal. A steady rate of Bell pairs does not follow."
+notes = "explorations/joining-up/d89"
