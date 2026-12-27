@@ -1,7 +1,7 @@
 # exact formulae for the 2D pair (density 1) against Monte Carlo
 import subprocess, numpy as np
 from mpmath import mp, besselj, besseli, quad, sqrt, pi, exp, factorial, linspace, sin
-B='/tmp/claude-0/s/639107236518/scratchpad/rm/pair2d'
+B='OUTPUT_FOLDER'
 def EK2(m2,t):  # (1/4) sum_k (m^2/2)^k/k! J_k(m t)^2
     m=sqrt(m2); return sum((mp.mpf(m2)/2)**k/factorial(k)*besselj(k,m*t)**2 for k in range(80))/4
 def EG2(m2,t):  # pole term + cut term

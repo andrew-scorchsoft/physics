@@ -109,7 +109,7 @@ It works like a chain reaction. A small or weak region loses noise through its w
 | (1 fm)⁻² | 8×10⁻¹² | about 7×10²⁹ | No |
 | Coulomb, 1/r | | infinite | No |
 
-Any potential that binds has q ≥ 1, so claim 8 never covers atoms.
+**FALSE as first written:** "Any potential that binds has q ≥ 1." A very narrow, very deep well can bind with q below 1. **Corrected:** any potential that binds has q > 1 as long as it's nowhere stronger than 0.07/ℓ² (Appendix E of Gravity 13). At the Planck length that covers any smooth potential met in a laboratory. A Coulomb potential isn't bounded, but its q is infinite anyway. So claim 8 still never covers atoms.
 
 **A binding well makes the noise grow (NUMERICAL in 2D, found by the referee and checked by nobody else).** A bound state never leaves, so noise keeps feeding it. In 2D, with the mass built in, the mean square rose from 0.09 to between 8 and 11 by t = 228, while the average alone stayed at 0.07. The rate falls as density rises. The referee's leading-order estimate for a hydrogen-like atom at Planck density is about 2×10⁻⁸⁴ per second (CONJECTURE). So atoms would be safe in practice, but not because the noise is bounded.
 

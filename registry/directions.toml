@@ -201,3 +201,18 @@ first = "Done in explorations/all-caps. Yes, for every cap up to light speed, if
 kill = "A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof."
 from = ["G08", "D11"]
 notes = "explorations/all-caps"
+
+[[direction]]
+id = "D31"
+title = "Does noise slowly break up every bound state on a random spacetime?"
+status = "idea"
+question = "If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own?"
+why = "Atoms are bound states. If noise always wins, one fixed web can't hold an atom for ever, however fine it is, and only a quantum sum over webs could save it. The rate would be far too slow to see."
+first = "Try to prove it in two dimensions. Use the averaged response with the well included, in place of the free one, in the equation for the mean square. Then check the predicted rate against simulations at three densities."
+kill = "One well that binds where the mean square stays bounded, in a proof or in long runs."
+from = ["R101", "R100"]
+notes = "explorations/named-problems"
+spark = "A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density."
+closest = "Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set."
+searched = "27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched."
+was = "T04-108"   # its number on the retired list

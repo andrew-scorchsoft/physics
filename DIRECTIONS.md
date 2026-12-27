@@ -23,6 +23,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
+| Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
 
 ## How scoring works
 
@@ -208,6 +209,21 @@ Could a cold-atom or optical experiment run the v12 energy test?
 - **First step:** Work out how much noise and loss the 42% margin can take.
 - **What would kill it:** Realistic losses removing the margin.
 - **Grows from:** [DS12](PAPERS.md#ds12), [R07](RESULTS.md#r07)
+
+<a id="d31"></a>
+### D31 · Does noise slowly break up every bound state on a random spacetime?
+
+**Not scored yet · Idea**
+
+If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own?
+
+- **Why it matters:** Atoms are bound states. If noise always wins, one fixed web can't hold an atom for ever, however fine it is, and only a quantum sum over webs could save it. The rate would be far too slow to see.
+- **First step:** Try to prove it in two dimensions. Use the averaged response with the well included, in place of the free one, in the equation for the mean square. Then check the predicted rate against simulations at three densities.
+- **What would kill it:** One well that binds where the mean square stays bounded, in a proof or in long runs.
+- **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
+- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density.
+- **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
+- **Working notes:** [explorations/named-problems](explorations/named-problems)
 
 ## Add a direction
 

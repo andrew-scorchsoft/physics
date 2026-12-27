@@ -260,8 +260,8 @@ Science moves when people check each other's work. This page records published c
 
 - **Source:** [Kaneko (2026), not peer reviewed](https://doi.org/10.5281/zenodo.23091783), Section 6 and open problem 4
 - **What they say:** Waves grow on single sprinklings at strong noise even when the averaged equation is stable, and decay at weak noise in the sizes simulated. The paper asks for the mechanism and the rate.
-- **What we found:** Noise is enough on its own, and in mean square the growth has no threshold. The apparent threshold comes from the size of the region and from taking a median. Our prediction, made before opening the table, matched 8 of the 10 rates within its errors.
-- **In fairness:** Kaneko saw the growth first, said the mechanism wasn't identified, and limited the decay to the sizes simulated. The rates do rise faster than our weak-noise formula at the strengths simulated, as ours do.
+- **What we found:** Noise is enough on its own, and in mean square the growth has no threshold. The signal in the paper is a median, averaged over sprinklings, which hides most of the noise until it dominates. In the paper's own run at a smearing of 0.03, single elements rise over the last four time windows while the signal falls. Our own program, using the paper's definitions, gives similar rates. An earlier comparison of ours guessed the definitions wrongly, and we've withdrawn it.
+- **In fairness:** Kaneko saw the growth first in four dimensions, said the mechanism wasn't identified, and limited the decay to the sizes simulated. The rise in that run is from three sprinklings and is smaller without the last window. We don't have the exact rate, or how it depends on the size of the region.
 - **Earlier work:** We found no earlier answer on 27 December 2026.
 - **Evidence:** [R100](RESULTS.md#r100)
 - **What would change our mind:** Single-element rms at a smearing of 0.03 falling again in larger regions.

@@ -171,6 +171,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D07 · Make the instability count watertight](DIRECTIONS.md#d07) 🌱 Ours | Not linked to one yet |
 | [D08 · Get direction from entanglement alone](DIRECTIONS.md#d08) 🌱 Ours | Not linked to one yet |
 | [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
+| [D31 · Does noise slowly break up every bound state on a random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

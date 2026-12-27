@@ -123,8 +123,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R97](#r97) | Ask three or more observers yes/no questions about one quantum link. If no two can both get a yes, and each gets a yes at least half the time, every answer is an exact coin toss that tells you nothing about any separate system. | ✅ Proved | ✍️ Worked out again | [notes](explorations/blurry-network) |
 | [R98](#r98) | At one loop, averaging a preferred-frame cut-off over regions with different frames multiplies the split in particles' top speeds by 1 + (4/3) times the average of sinh squared of the frames' rapidity. That's never below 1, so averaging can't hide the frame. | ✅ Proved | ✍️ Worked out again | [notes](explorations/blurry-network/leak) |
 | [R99](#r99) | Quantum uncertainty about its links lets a network with finitely many states per region obey relativity exactly. | ❌ False |  | [notes](explorations/blurry-network) |
-| [R100](#r100) | Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0031/no-go) |
-| [R101](#r101) | On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0031/escape) |
+| [R100](#r100) | Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0031/no-go) |
+| [R101](#r101) | On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0031/escape) |
 | [R102](#r102) | There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even. | 🔢 Numerical |  | [notes](explorations/named-problems/q0214/orbifold) |
 | [R103](#r103) | If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | 🔗 Conditional | 👀 Read only | [notes](explorations/named-problems/q0214/anomaly) |
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
@@ -1100,22 +1100,23 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r100"></a>
 ### R100 · ✅ Proved
 
-**Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise.**
+**Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise.**
 
-- **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved the same theorem, and a referee checked every step.
-- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19)
+- **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. The square-root law is only a lower bound and hasn't been tested by simulation. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Used in:** [C19](CLAIMS.md#c19), [D31](DIRECTIONS.md#d31)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
 ### R101 · ✅ Proved
 
-**On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most.**
+**On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most.**
 
-- **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point.
+- **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Used in:** [D31](DIRECTIONS.md#d31)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
 <a id="r102"></a>

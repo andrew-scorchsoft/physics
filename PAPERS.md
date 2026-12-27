@@ -279,6 +279,19 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
+<a id="g13"></a>
+## G13 · Why noise blows up on a random spacetime, and how to stop it
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-13/why-noise-blows-up.pdf) · [Source and files](papers/gravity/gravity-13)
+
+On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves gets noisier without limit. Building the mass in from the start, instead of adding it bit by bit, stops it for a free wave.
+
+**Verdict:** A useful specialist result, not a breakthrough. It answers part of a question that Kaneko asked in print, after Kaneko and Gupta had seen fields grow in simulations. It covers flat space, a classical field and the mean square, not a typical value. It doesn't show that real forces are safe. No specialist has checked it.
+
+- **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical values must grow, and whether the weak-noise rate is exact.
+- **AI used:** Claude, with separate agents for the proofs, code, searches and refereeing
+- **Checks so far:** Two referees read the finished paper cold, half each, and found no gap in a proof and one false side remark, now fixed. A fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced.
+
 <a id="f01"></a>
 ## F01 · The price of a conspiracy
 
