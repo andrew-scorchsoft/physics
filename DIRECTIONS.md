@@ -23,9 +23,9 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
-| Not yet | [D13 · How accurately can noisy shear spectra reveal a horizon?](#d13) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
-| Not yet | [D14 · Put a time budget on shear measurements](#d14) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
-| Not yet | [D15 · Keep the gravity law fixed as precision improves](#d15) | Idea | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
+| Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Active | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
+| Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
+| Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Active | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 
 ## How scoring works
 
@@ -212,47 +212,47 @@ Could a cold-atom or optical experiment run the v12 energy test?
 - **What would kill it:** Realistic losses removing the margin.
 - **Grows from:** [DS12](PAPERS.md#ds12), [R07](RESULTS.md#r07)
 
-<a id="d13"></a>
-### D13 · How accurately can noisy shear spectra reveal a horizon?
+<a id="d32"></a>
+### D32 · How accurately can noisy shear spectra reveal a horizon?
 
-**Not scored yet · Done**
+**Not scored yet · Active**
 
 Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair?
 
 - **Why it matters:** G12 distinguishes exact uniqueness from finite ambiguity. A useful reconstruction also needs a guarantee for noisy data.
-- **First step:** The matching worst-case rates are in R107. R108 gives a frequency scale from scalar stability. R109 finds a shorter ramp on the two input splines.
+- **First step:** The matching worst-case rates are in R115. R116 gives a frequency scale from scalar stability. R117 finds a shorter ramp on the two input splines.
 - **What would kill it:** A sequence of allowed geometries with poles approaching zero would defeat the analytic route. Inconsistent independent wave solvers would defeat the proposed pulse test.
 - **Grows from:** [G12](PAPERS.md#g12), [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [C08](CLAIMS.md#c08)
 - **What we saw:** Section 7 of G12 leaves optimisation over other estimators open. Section 8 only gives a sufficient duration.
 - **Closest published work:** Mohsenvand (2612.01537v2, Sections XX and XXII) studies work bounds and frequency combinations. Riesz and Chebyshev interpolation supply the classical sampling methods. Searched: 27 December 2026, arXiv, web, GitHub and Zenodo, including queries for matching inverse bounds. See the prior work review in the notes.
 - **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
 
-<a id="d14"></a>
-### D14 · Put a time budget on shear measurements
+<a id="d33"></a>
+### D33 · Put a time budget on shear measurements
 
 **Not scored yet · Idea**
 
 How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work?
 
 - **Why it matters:** A precise low-frequency value can require a long observation, while a longer ramp can amplify raw errors after normalisation.
-- **First step:** Bound the difference in raw work over all admissible rates for the two long-tail constructions in D13. Compare with a multi-duration cosine design.
+- **First step:** Bound the difference in raw work over all admissible rates for the two long-tail constructions in D32. Compare with a multi-duration cosine design.
 - **What would kill it:** An existing sharp result for these data, or an experiment with unbounded gain under the chosen resource constraints.
-- **Grows from:** [R80](RESULTS.md#r80), [R107](RESULTS.md#r107), [R109](RESULTS.md#r109)
+- **Grows from:** [R80](RESULTS.md#r80), [R115](RESULTS.md#r115), [R117](RESULTS.md#r117)
 - **What we saw:** The third harmonic improves the normalised gap but shrinks the raw one at the same duration and net strain.
-- **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about trial counts and precision for optimised work in a finite band. These would be prescribed ramps. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo. See the D13 search record.
+- **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about trial counts and precision for optimised work in a finite band. These would be prescribed ramps. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo. See the D32 search record.
 
-<a id="d15"></a>
-### D15 · Keep the gravity law fixed as precision improves
+<a id="d34"></a>
+### D34 · Keep the gravity law fixed as precision improves
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential?
 
 - **Why it matters:** It would separate the intrinsic difficulty of measuring a horizon in a single theory from the freedom to choose a theory.
 - **First step:** Check whether the strict shooting tests force a finite set of branches on compact horizon data. Identify where accumulation could occur.
 - **What would kill it:** Compactness and isolation at all admissible solutions, or a single action with an accumulating family meeting the spectral bounds.
-- **Grows from:** [R78](RESULTS.md#r78), [R107](RESULTS.md#r107)
-- **What we saw:** The paired solutions in D13 share couplings at each error level, but the construction changes those couplings when the error decreases.
+- **Grows from:** [R78](RESULTS.md#r78), [R115](RESULTS.md#r115)
+- **What we saw:** The paired solutions in D32 share couplings at each error level, but the construction changes those couplings when the error decreases.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXIII) uses a common smooth theory for work data. G12 fixes a common analytic theory within each pair. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo for fixed-action ambiguity, noisy shear and inverse scattering.
 
 ## Add a direction

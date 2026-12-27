@@ -130,9 +130,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
 | [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
 | [R106](#r106) | In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density. | ✅ Proved | ⚪ No separate check | [notes](explorations/open-problems) |
-| [R107](#r107) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear) |
-| [R108](#r108) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear/STABILITY.md) |
-| [R109](#r109) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [notes](explorations/noisy-shear/PULSES.md) |
+| [R115](#r115) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear) |
+| [R116](#r116) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear/STABILITY.md) |
+| [R117](#r117) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [notes](explorations/noisy-shear/PULSES.md) |
 
 ## Details
 
@@ -891,7 +891,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows. Mohsenvand (Section XX) already has an uncharged example that one frequency combination can't settle, even at fixed temperature.
-- **Used in:** [D13](DIRECTIONS.md#d13), [D15](DIRECTIONS.md#d15)
+- **Used in:** [D32](DIRECTIONS.md#d32), [D34](DIRECTIONS.md#d34)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r79"></a>
@@ -902,7 +902,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The energy of each real wave projection increases inwards. A second argument controls the difference of two imaginary-frequency radial flows. The existing two-frequency area ceiling is due to Mohsenvand.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The quantitative lower bounds use a cap on q at the horizon, a known nonextremal parameter g and the massless shear wave equation. Frequency resolution or long causal records are required.
-- **Used in:** [D13](DIRECTIONS.md#d13)
+- **Used in:** [D32](DIRECTIONS.md#d32)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r80"></a>
@@ -913,7 +913,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm. Mohsenvand already gives two-sided area intervals from several optimised pulses, and those can converge faster.
-- **Used in:** [D13](DIRECTIONS.md#d13), [D14](DIRECTIONS.md#d14)
+- **Used in:** [D32](DIRECTIONS.md#d32), [D33](DIRECTIONS.md#d33)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r81"></a>
@@ -1177,19 +1177,19 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
 - **Source:** [notes](explorations/open-problems)
 
-<a id="r107"></a>
-### R107 · 🔗 Conditional
+<a id="r115"></a>
+### R115 · 🔗 Conditional
 
 **In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units.**
 
 - **Why:** A common disc free of poles controls interpolation. Two horizon constructions match the error rates even with the entire noisy response on the allowed frequencies. A separate agent given the question alone recovered both orders.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The bound counts readings and places no limit on time. It assumes the G12 wave and stability framework.
-- **Used in:** [D14](DIRECTIONS.md#d14), [D15](DIRECTIONS.md#d15)
+- **Used in:** [D33](DIRECTIONS.md#d33), [D34](DIRECTIONS.md#d34)
 - **Source:** [notes](explorations/noisy-shear)
 
-<a id="r108"></a>
-### R108 · 🔗 Conditional
+<a id="r116"></a>
+### R116 · 🔗 Conditional
 
 **Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed.**
 
@@ -1198,12 +1198,12 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates.
 - **Source:** [notes](explorations/noisy-shear/STABILITY.md)
 
-<a id="r109"></a>
-### R109 · 🔢 Numerical
+<a id="r117"></a>
+### R117 · 🔢 Numerical
 
 **A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast.**
 
 - **Why:** Time-domain propagation on three grids and a separate frequency integration agree on both sides of the decision threshold.
 - **Weak point:** Two input splines before analytic transfer. The harmonic was selected on these examples. No rigorous global minimum duration or laboratory test.
-- **Used in:** [D14](DIRECTIONS.md#d14)
+- **Used in:** [D33](DIRECTIONS.md#d33)
 - **Source:** [notes](explorations/noisy-shear/PULSES.md)

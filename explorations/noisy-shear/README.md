@@ -1,6 +1,6 @@
 # How accurately can noisy shear measurements reveal a horizon?
 
-**D13 · Research notes for review · 27 December 2026**
+**D32 · Research notes for review · 27 December 2026**
 
 In [Gravity 12](../../papers/gravity/gravity-12/), a horizon's area density is the slope of a response curve at zero frequency. That slope fixes the entropy density in the models we study. Measuring the slope directly would answer the question. Instead imagine you can measure points on the curve, each with a small unknown error.
 

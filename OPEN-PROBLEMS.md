@@ -171,8 +171,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D07 · Make the instability count watertight](DIRECTIONS.md#d07) 🌱 Ours | Not linked to one yet |
 | [D08 · Get direction from entanglement alone](DIRECTIONS.md#d08) 🌱 Ours | Not linked to one yet |
 | [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
-| [D14 · Put a time budget on shear measurements](DIRECTIONS.md#d14) 🌱 Ours | Not linked to one yet |
-| [D15 · Keep the gravity law fixed as precision improves](DIRECTIONS.md#d15) 🌱 Ours | Not linked to one yet |
+| [D32 · How accurately can noisy shear spectra reveal a horizon?](DIRECTIONS.md#d32) 🌱 Ours | Not linked to one yet |
+| [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
+| [D34 · Keep the gravity law fixed as precision improves](DIRECTIONS.md#d34) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
