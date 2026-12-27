@@ -37,9 +37,10 @@ def orth(b,par=None,ny=None,nt=None,al=None,fac=1.,verb=0,maponly=None):
     h.setref(lowpass(h,V,.7)); r=h.solve(V,b.lam(),itmax=10,verb=verb)
     if r is None: return None
     if verb==0: print('  orth: shift %.2f par'%np.abs(S-s0[:,None]).max(),np.round(par,3),'al %.2f'%h.al,flush=True)
-    b.g=h; b.U=r[0]; b.cur=None
+    Uold=b.U; b.g=h; b.U=r[0]; b.cur=None
     if b.tan is not None: 
-        sg=np.sign(b.tan[1]); o=b.tan; Phi_t=regrid(g,o[0],h); b.tan=(Phi_t,o[1]); b.tangent()
+        o=b.tan; top=lambda gg,UU,T:float((T[...,6]@gg.wax)[(UU[...,6]@gg.wax).argmax()]); before=top(g,Uold,o[0]); b.tan=None; b.tangent()   # orientation: the peak of the scalar on the axis must keep growing (or falling), which does not depend on coordinates
+        if before*top(h,b.U,b.tan[0])<0: b.tan=(-b.tan[0],-b.tan[1])
     return True
 def shear(b): U=b.U[1:-1,1:]; return (np.sqrt(1-b.g.z[1:]**2)[None]*np.abs(U[...,3])/np.sqrt(U[...,1]*U[...,2])).max()
 if __name__=='__main__':

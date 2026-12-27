@@ -3,7 +3,7 @@
 **Started 27 December 2026. Nothing here meets the bar yet.** Problems [Q0976](../open-problems/areas/black-holes.md#q0976), [Q0885](../open-problems/areas/black-holes.md#q0885) and [Q0891](../open-problems/areas/black-holes.md#q0891) on our list.
 
 **Where it stands, 27 December 2026.** The match between the two ideas was reported as exact. In our calculations it isn't, on either side:
-- **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree.
+- **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree. Three other edge fields peak between 0.982 and 0.986, on one code.
 - **Heavy particles** (Δ above about 5.45) need *more*: at that charge the solutions run out, and we think the line is 1.139 for Δ = 8. [Details](#why-heavy-particles-run-out-two-calculations-agree).
 
 NUMERICAL, with no specialist's check. It's about static solutions, not about what happens in time. It doesn't show that either idea is wrong.

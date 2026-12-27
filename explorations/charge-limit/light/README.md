@@ -58,7 +58,7 @@ The referee wrote a new code that uses the 2017 paper's own coordinates and meth
 
 ## What's still wrong, or weak
 
-- **One field shape and one particle.** The weak gravity charge might still be the right limit once every possible field shape is allowed. This is the biggest gap.
+- **Four field shapes and one particle.** They peak at 0.982 to 0.986, below. The weak gravity charge might still be the right limit once every possible shape is allowed. This is the biggest gap.
 - **The published curvature at strength 8.5 is still unexplained.** All three of our codes give about 765, and the paper's figure reads 407. The referee tried coarse grids, other definitions and slips in the units, and none of them fits.
 - **A static solution isn't the whole story.** Turning the field up slowly at 0.97 still runs into the gap between 8.83 and 11.30. So the paper's main worry, that something goes wrong below the limit, still holds there. We haven't tested stability, or followed anything through time.
 - **A turning point isn't a singularity.** The curvature is finite where our solutions turn back. What happens after that is unknown.
@@ -72,10 +72,38 @@ For this field, the charge that matters is 0.982 times the weak gravity charge. 
 
 **What would kill it:** an independent code that finds no smooth solution at strength 10 and 0.985 times the weak gravity charge. **The first try, 27 December 2026: it found one,** on three grids and in two coordinate systems. **The second try, the same day: the referee's code found it too.**
 
-## Prediction: other edge fields
+## Prediction: other edge fields (half wrong)
 
 Committed on 27 December 2026, before any of these runs. CONJECTURE. Still Δ = 2:
 - For fields that fade as 1/r⁴ and 1/r², the curve also rises, peaks and falls.
 - The peak gets lower as the field gets broader: below 0.982 for 1/r⁴, and lower again for 1/r², but above 0.89.
 
 **What would kill it:** a peak that's the same for every shape, or a curve that reaches 1.
+
+### How it did, 27 December 2026
+
+NUMERICAL, one code. The agent wasn't told what we expected. [Its report](REPORT.md#other-edge-fields-delta--2-t--0).
+
+| Edge field fades as | Highest charge needed (1 = weak gravity charge) | At strength |
+| --- | --- | --- |
+| 1/r² | 0.9855 | 3.55 |
+| 1/r⁴ | 0.9841 | 6.30 |
+| 1/r⁸ | 0.9822 | 9.78 |
+| 1/r¹² | 0.9816 | 12.34 |
+
+- **The shape of the curve: right.** It rises, peaks below 1 and falls for 1/r⁴ and 1/r². For 1/r¹² only the top was mapped.
+- **The height: FALSE.** We said the peak would get lower as the field gets broader. It gets slightly *higher*. Each top is the same on three grids.
+- **What we'd got wrong.** We were reading a trend from our earlier 0.89 for a 1/r field. That number doesn't fit this trend. Either 1/r really is a special case, or 0.89 is wrong. It came from an older code and from extending a straight line, so it needs redoing.
+- **What's striking** is how little the peak moves: 0.982 to 0.986, while the strength changes by more than three times.
+
+## Next prediction: does anything reach the weak gravity charge?
+
+Committed on 27 December 2026, before any of these runs. CONJECTURE.
+
+There seem to be two separate humps in the charge needed. The first is near the weak gravity charge, just after the bare solutions run out. The second, for heavy particles only, climbs to the large black hole line. This is about the first one.
+
+1. **For Δ = 2, no shape of edge field pushes the first hump to 1.** That includes rings, flat tops and fields that fade as 1/r¹·⁵.
+2. **The hump's height depends on the particle, and 1 isn't special.** Our heavy runs already say it's below 1 at Δ = 6, above 1 at Δ = 7, and between 1.003 and 1.005 at Δ = 8, for 1/r⁸. So at Δ = 4 it should lie between 0.982 and 1.
+3. **For a 1/r field at Δ = 2,** done properly, the old 0.89 moves by more than 0.02. This one is close to a guess.
+
+**What would kill it:** a shape that reaches 1 at Δ = 2 kills the first. Then the weak gravity charge could still be the exact limit for light particles, once every shape is allowed. A hump at Δ = 4 outside that range kills the second.

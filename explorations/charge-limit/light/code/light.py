@@ -45,15 +45,21 @@ def tolog(U,T): W=T.copy(); W[...,LG]=T[...,LG]/U[...,LG]; return W
 def pred(U,T,C,h):
     D=h*tolog(U,T)+(.5*h*h*C if C is not None else 0); V=U+D; V[...,LG]=U[...,LG]*np.exp(np.clip(D[...,LG],-1.,1.)); return V
 def ip(A,B): return (A*B*WF).sum()
-def mk(ny,nt,al,par,De=2.,q=2.,n=8.):
-    prof=lambda R:(1+R*R)**(-n/2); g=G(nt,ygrid(ny,*par),De,q,al,prof=prof); g.prof=prof; g.par=tuple(par); return g
+NN=float(os.environ.get('NPROF','8'))   # edge field mu=a(1+r^2)^(-NPROF/2); one value per process
+YEND=float(os.environ.get('YEND','1'))   # clustering of radial nodes at both ends
+def mk(ny,nt,al,par,De=2.,q=2.,n=None):
+    n=NN if n is None else n
+    prof=lambda R:(1+R*R)**(-n/2); g=G(nt,ygrid(ny,*par,end=YEND),De,q,al,prof=prof); g.prof=prof; g.par=tuple(par); return g
+def signs(b):
+    """most negative value of the scalar relative to its maximum (0 when there is no node)"""
+    P=b.U[1:-1,1:,6]; return float(max(0.,-P.min())/np.abs(P).max())
 class Br:
     def __init__(b,g,U,a,name): b.g,b.U,b.a,b.name=g,U,a,name; b.tan=None; b.cur=None; b.k=0; b.d=None; g.a0=a
     @staticmethod
     def load(f,name,mode='a'):
-        d=pickle.load(open(f,'rb')); par=d.get('par',(.6,.2,2.5)); g=mk(10,d['nt'],d['al'],par,d['De'],d['q']); y=d['y']; prof=g.prof
+        d=pickle.load(open(f,'rb')); assert d.get('n',8.)==NN,'edge field mismatch'; par=d.get('par',(.6,.2,2.5)); g=mk(10,d['nt'],d['al'],par,d['De'],d['q']); y=d['y']; prof=g.prof
         g=G(d['nt'],y,d['De'],d['q'],d['al'],prof=prof); g.prof=prof; g.par=par; g.setref(d.get('Ur')); b=Br(g,d['U'],d['a'],name); g.mode=mode; return b
-    def save(b,t): pickle.dump(dict(U=b.U,a=b.a,y=b.g.y,nt=b.g.nt,al=b.g.al,De=b.g.De,q=b.g.q,Ur=b.g.Ur,par=b.g.par,d=b.d,mode=b.g.mode),open('sol/%s_%s.pkl'%(b.name,t),'wb'))
+    def save(b,t): pickle.dump(dict(U=b.U,a=b.a,y=b.g.y,nt=b.g.nt,al=b.g.al,De=b.g.De,q=b.g.q,Ur=b.g.Ur,par=b.g.par,d=b.d,mode=b.g.mode,n=NN),open('sol/%s_%s.pkl'%(b.name,t),'wb'))
     def lam(b): return b.g.getlam(b.a)
     def setlam(b,l):
         if b.g.mode=='a': b.a=l
@@ -73,7 +79,7 @@ class Br:
     def rec(b,extra=''):
         g=b.g; d=g.diag(b.U,b.a); A=g.ax(b.U)[1:-1]; y=g.y[1:-1]
         j=np.abs(A[:,6]).argmax(); jj=slice(max(j-2,0),j+3); p=np.polyfit(y[jj]-y[j],A[jj,6],min(4,len(y[jj])-1)); t=np.linspace((y[jj]-y[j])[0],(y[jj]-y[j])[-1],401); d['Phimax']=np.polyval(p,t).max()
-        _,dd=g.F(b.U,b.a); x2=np.abs(dd['xi2']).reshape(g.ny-2,g.nt-1); d['xi2b']=x2[:,g.th[1:]>.012].max(); d['xi2b_rel']=np.sqrt(d['xi2b'])/d['Kmax']**.25; d.update(a=b.a,rq=g.q/g.De,k=b.k,ny=g.ny,nt=g.nt,al=g.al,par=[float(x) for x in g.par],tl=float(b.tan[1]) if b.tan else 0.,mode=g.mode,h=extra); d={k:(float(v) if isinstance(v,(np.floating,)) else v) for k,v in d.items()}
+        _,dd=g.F(b.U,b.a); x2=np.abs(dd['xi2']).reshape(g.ny-2,g.nt-1); d['xi2b']=x2[:,g.th[1:]>.012].max(); d['xi2b_rel']=np.sqrt(d['xi2b'])/d['Kmax']**.25; d.update(a=b.a,rq=g.q/g.De,k=b.k,ny=g.ny,nt=g.nt,al=g.al,par=[float(x) for x in g.par],tl=float(b.tan[1]) if b.tan else 0.,mode=g.mode,h=extra,n=NN,nodes=signs(b),src=float(np.abs(b.U[:,0,6]).max())); d={k:(float(v) if isinstance(v,(np.floating,)) else v) for k,v in d.items()}
         open(b.name+'.jl','a').write(json.dumps(d)+'\n'); b.d=d
         print('%3d a %.6f rq %.6f Phi %.5f @%.3f Q0 %.5f K %.5g @%.3f xi2 %.1e/%.1e tl %+.2e g %dx%d %s'%(b.k,b.a,d['rq'],d['Phimax'],d['Phipos'],d['Q0ax'],d['Kmax'],d['Kpos'],d['xi2'],d['xi2b'],d['tl'],g.ny,g.nt,extra),flush=True); return d
     def reref(b):
