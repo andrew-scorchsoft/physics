@@ -51,6 +51,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
 | [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N67](#n67) | Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas. | 🔗 Conditional | 🔎 Full search | In [G16](PAPERS.md#g16) |
 
 ## Small, but we found nobody who'd done it
 
@@ -846,7 +847,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) already embeds a countable neutral family in a smooth two-field theory, with radial instability. Kleihaus et al. (1007.1630) find nonuniqueness in charged boson shells. Herdeiro et al. (1806.05190) find a hot zero-area limit at varying charge-to-mass ratio.
 - **What we add:** We found no earlier example combining one analytic law and one neutral scalar with fixed mass, charge and chemical potential, infinitely many distinct areas, a nonnegative homogeneous scalar form and a positive local energy Hessian.
 - **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample.
-- **Paper:** A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537.
+- **Paper:** A narrow negative result about two local stability tests. G16 subsequently addresses finite momentum on a specially chosen sequence. This does not settle the general stability question in 2612.01537.
 - **The full record:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
 
@@ -877,6 +878,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9.
 - **Who might want to know:** Relevant to Kaneko’s problem 4. M04 is awaiting a reply.
 - **The full record:** [R124](RESULTS.md#r124)
+
+<a id="n67"></a>
+### N67 · Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas.
+
+🔗 Conditional · 🔎 Full search · In [G16](PAPERS.md#g16)
+
+- **Who could use it:** Researchers studying inference of horizon entropy can separate the effect of linear mode stability from stronger assumptions about the radial profile or a lower bound on the scalar potential.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Sections XXIII and XXV) gives a radially unstable neutral family and discusses charged stability. Donos and Gauntlett (1303.4398, Section 2) exhibit finite-momentum instabilities in related theories. Matrix completion for coupled systems is established in 1809.00795 and 1909.04049.
+- **What we add:** We found no earlier example combining one analytic law, a neutral scalar, fixed mass density, charge density and chemical potential, infinitely many areas, a positive local Hessian and exclusion of growing Fourier modes at every real momentum under these boundary conditions.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub, Zenodo, citations and recent preprints. Searched again for the combined claim, matrix deformations and fixed-law multiplicity. See the G16 prior-work record.
+- **Weak point:** Assumes the G12 reconstruction modulo gauge and endpoint conditions and the G15 existence argument. The potential is unbounded below. Mode exclusion gives no uniform decay, nonlinear stability or global thermodynamic preference. No outside specialist review.
+- **Paper:** A conditional result about planar AdS horizons. Its physical scope depends on the earlier perturbation reduction. The analytic matching and mode domain need outside review.
+- **The full record:** [R125](RESULTS.md#r125)
+- **Working notes:** [papers/gravity/gravity-16](papers/gravity/gravity-16)
 
 ## What we left out, and why
 

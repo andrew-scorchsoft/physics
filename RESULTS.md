@@ -138,6 +138,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 | [R123](#r123) | In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R124](#r124) | Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R125](#r125) | The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | 🔗 Conditional | 👀 Read only | [G16](PAPERS.md#g16) |
 
 ## Details
 
@@ -1281,3 +1282,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Used in:** [D40](DIRECTIONS.md#d40)
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r125"></a>
+### R125 · 🔗 Conditional
+
+**The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122.**
+
+- **Why:** Two exact total derivatives give complementary lower bounds on the coupled longitudinal energy. A logarithmic transition between them has a controlled cost. Strict inequalities independent of momentum survive the analytic corrections. G12 and G15 cover the transverse and homogeneous sectors.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the G12 reconstruction modulo gauge and endpoint conditions and the G15 existence argument. The potential is unbounded below. Mode exclusion gives no uniform decay, nonlinear stability or global thermodynamic preference. No outside specialist review.
+- **Used in:** [D37](DIRECTIONS.md#d37)
+- **Source:** [G16](PAPERS.md#g16)

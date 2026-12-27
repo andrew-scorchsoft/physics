@@ -34,6 +34,7 @@ flowchart TD
     G13["G13<br/>Noise on causal sets"]
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
+    G16["G16<br/>All wavelengths"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -67,6 +68,9 @@ flowchart TD
   G05 --> G15
   G12 --> G15
   G14 --> G15
+  G12 --> G16
+  G14 --> G16
+  G15 --> G16
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -132,6 +136,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R121](RESULTS.md#r121) One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member. | None | [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37) |
 | [R123](RESULTS.md#r123) In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | None | [D39](DIRECTIONS.md#d39) |
 | [R124](RESULTS.md#r124) Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | None | [D40](DIRECTIONS.md#d40) |
+| [R125](RESULTS.md#r125) The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | None | [D37](DIRECTIONS.md#d37) |
 
 ## The thread running through it
 
