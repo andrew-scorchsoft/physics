@@ -30,7 +30,7 @@ Here $\log0=-\infty$. The supremum concerns marginal probabilities. It does not 
 
 \sub{J.2. Which earlier estimates apply}
 
-We use the D49 decay and interior estimates (\href{https://github.com/andrew-scorchsoft/physics/blob/6a5ceeac30240219982afbe9419f3014f6948c41/explorations/smearing-limit/MEAN.md}{MEAN}, \href{https://github.com/andrew-scorchsoft/physics/blob/6a5ceeac30240219982afbe9419f3014f6948c41/explorations/smearing-limit/INTERIOR.md}{INTERIOR} and \href{https://github.com/andrew-scorchsoft/physics/blob/6a5ceeac30240219982afbe9419f3014f6948c41/explorations/smearing-limit/PROOF.md}{PROOF}) and the D51 estimates on ordered differences and on a random displacement (\href{https://github.com/andrew-scorchsoft/physics/blob/6a5ceeac30240219982afbe9419f3014f6948c41/explorations/typical-smearing/COUNTS.md}{COUNTS} and \href{https://github.com/andrew-scorchsoft/physics/blob/6a5ceeac30240219982afbe9419f3014f6948c41/explorations/typical-smearing/POINT.md}{POINT}). These linked working proofs are part of the argument. They refer to the six-layer rule. We specify below why the same estimates apply to eight layers. Both endpoints are inserted. We do not use their detector conclusions.
+We use the D49 decay and interior estimates (\href{https://github.com/andrew-scorchsoft/physics/blob/main/papers/gravity/gravity-13/supplement/MEAN.md}{MEAN}, \href{https://github.com/andrew-scorchsoft/physics/blob/main/papers/gravity/gravity-13/supplement/INTERIOR.md}{INTERIOR} and \href{https://github.com/andrew-scorchsoft/physics/blob/main/papers/gravity/gravity-13/supplement/PROOF.md}{PROOF}) and the D51 estimates on ordered differences and on a random displacement (\href{https://github.com/andrew-scorchsoft/physics/blob/main/papers/gravity/gravity-13/supplement/COUNTS.md}{COUNTS} and \href{https://github.com/andrew-scorchsoft/physics/blob/main/papers/gravity/gravity-13/supplement/POINT.md}{POINT}). These working proofs are part of the argument, so they're kept with the paper as a supplement. They refer to the six-layer rule. We specify below why the same estimates apply to eight layers. Both endpoints are inserted. We do not use their detector conclusions.
 
 In increasing order from zero, the exact input arrays are
 
@@ -68,7 +68,7 @@ For $n$ marks in increasing time order let $h_n$ be the norm of $e^{-\lambda x^0
 
 This estimate counts paths skipping marks, including a changed edge starting at a visited mark or ending at the prescribed receiver. Its uniformity in order is crucial. Thus $h_n\le 2L\beta^{n+1}\exp(C_1 n\Lambda^2/L)$ for large $L$.
 
-Take $\lambda=c+K\Lambda^2/L$ for fixed $K$ sufficiently large. Equation (J2) gives $\beta\exp(C_1\Lambda^2/L)<1$. The Poisson isometry (I1) and monotone convergence give
+The order of choices matters. Fix the compact interval of $\lambda$ around $c$ first, say $[c/2,2c]$. That fixes $C$ and $C_1$. Then choose $K$ large, and only then take $L$ large enough that $\lambda=c+K\Lambda^2/L$ lies in the interval. Equation (J2) gives $\beta\exp(C_1\Lambda^2/L)<1$. The Poisson isometry (I1) and monotone convergence give
 
 \[
  I(\lambda)=\int e^{-2\lambda x^0/L}\E |F(x)|^2\,d^4x
@@ -113,14 +113,14 @@ Apply G.5 with table threshold $32D$ for $D\ge1$. The conditional error on the h
 
 \sub{J.5. The starting scale}
 
-Use the starting-scale argument below with $a=1,b=3$. In its local notation $d=l$, $c_*=c$ and the unstarred $c$ there denotes a buffer fraction. To state the precise Gaussian input let $\lambda_L$ solve $\beta^2=1-l^{-2}$, so $\lambda_L\to c$ by (J2) and monotonicity. For this damping write $a_0=R^2$ and $v=\sum_{j\ge1}\eps^{j-1}a_0^{*j}$. For an independent displacement $Y$ of density at most $C L^{-4}$, $Y^0\asymp L l^2$, $|\mathbf Y|\le CL$, POINT (1) and (5) give
+Use the starting-scale argument below with $a=1,b=3$. Several letters change meaning in J.5. There $d=l=\log L$, $c_*$ is the coefficient called $c$ elsewhere, and the unstarred $c$ is a buffer fraction. The cutoff is $B=S^{1/4}d^{1/10}$, not $C_0S^{1/4}$. The letter $Q$ is the later endpoint, not the inserted law of J.4, and $A=p-P$ is a displacement, not a duration. The point $v$ is unrelated to the variance function $v(\cdot)$, and $M(\cdot)$ is a first absolute moment, not the second moment of J.1. To state the precise Gaussian input let $\lambda_L$ solve $\beta^2=1-l^{-2}$, so $\lambda_L\to c$ by (J2) and monotonicity. For this damping write $a_0=R^2$ and $v=\sum_{j\ge1}\eps^{j-1}a_0^{*j}$. For an independent displacement $Y$ of density at most $C L^{-4}$, $Y^0\asymp L l^2$, $|\mathbf Y|\le CL$, POINT (1) and (5) give
 \[
  \frac{e^{-\lambda_L Y^0/L}F(Y)}{\eps\sqrt{v(Y)-a_0(Y)}}\ \Longrightarrow\ {\cal N}(0,1),
  \qquad v(Y)-a_0(Y)\ge c_1 L^{-2} l^{-4}.
 \]
 Also (J3) gives $I(\lambda_L)\le C\eps^2 L^2l^2$, since $\Lambda^2/L=o(l^{-2})$. This is POINT (7) with the raw normalisation restored.
 
-The random-displacement input is from \href{https://github.com/andrew-scorchsoft/physics/blob/ffd790a3f551a112f986da819ca8f327f7f15d10/explorations/typical-smearing/POINT.md}{D51 POINT}, equations (1), (5) and (7). The empty-link construction adapts \href{https://github.com/andrew-scorchsoft/physics/blob/ffd790a3f551a112f986da819ca8f327f7f15d10/explorations/typical-smearing/GEOMETRY.md}{GEOMETRY} and \href{https://github.com/andrew-scorchsoft/physics/blob/ffd790a3f551a112f986da819ca8f327f7f15d10/explorations/typical-smearing/BYPASS.md}{BYPASS}. We need two separated sets of switches and must account for \textbf{all} interactions between them.
+The random-displacement input is from \href{https://github.com/andrew-scorchsoft/physics/blob/main/papers/gravity/gravity-13/supplement/POINT.md}{D51 POINT}, equations (1), (5) and (7). The empty-link construction adapts \href{https://github.com/andrew-scorchsoft/physics/blob/ffd790a3f551a112f986da819ca8f327f7f15d10/explorations/typical-smearing/GEOMETRY.md}{GEOMETRY} and \href{https://github.com/andrew-scorchsoft/physics/blob/ffd790a3f551a112f986da819ca8f327f7f15d10/explorations/typical-smearing/BYPASS.md}{BYPASS}. We need two separated sets of switches and must account for \textbf{all} interactions between them.
 
 \textbf{Starting-scale claim.} Use smearing units, $L=\eps^{-1/2}$, $d=\log L$, intensity $L^2$ and $c_*=\left(\pi\int_0^\infty t r(t)^2dt\right)^{1/2}$. Here $r$ is the regular mean kernel of the relevant rule as checked above and $F$ the raw point response. Take a core with endpoints $P=(0,\mathbf 0)$ and $Q=(S,\mathbf 0)$. As in G.1, each end can optionally have one empty exterior step, with squared length in $[1/L,2/L]$, and a toggle at the corresponding core endpoint. Its boost is arbitrary. Let $G$ be the response with the indicated differences taken. We claim that for any $0<a<b<\infty$ and $0<z<c_*$,
 \[
