@@ -673,7 +673,7 @@ verdict = "conditional"
 [[direction]]
 id = "D37"
 title = "Bound the potential below in the finite-area question"
-status = "idea"
+status = "active"
 question = "If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions?"
 why = "A potential floor excludes the G15 runaway even after G16 rules out growing Fourier modes on a selected sequence. It bounds the horizon coordinate but could leave accumulation at positive area."
 first = "Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data."
