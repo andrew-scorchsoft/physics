@@ -1,6 +1,6 @@
 # Blocks of a vanishing fraction of the pairs lose all evidence
 
-D120 · 27 December 2026. AI-assisted, no specialist review. Status: PROVED below, with a complete written proof, but **no independent referee has read it yet**. Constants are absolute and not evaluated.
+D120 · 27 December 2026. AI-assisted, no specialist review. Status: PROVED below, with a complete written proof, checked by one independent referee. See [Status](#status). Constants are absolute and not evaluated.
 
 ## Setting
 
@@ -27,9 +27,11 @@ The second sentence holds because extra independent noise is local processing by
 **Consequences.**
 
 1. At $s=c_0n^{1/4}$ with $c_0$ fixed, $K\to0$ whenever $k=o(n)$, uniformly over Bob's measurements, the partitions and the questions.
-2. At $s=c_0n^{1/4}$, if $K\ge\delta$ persists as $n\to\infty$, then for large $n$ the largest block has $k\ge c'n/\ln(C'/(\delta\min(c_0^2,1)))$. A persistent violation needs a joint measurement on a fixed fraction of the pairs. The fraction needed falls at most logarithmically in $1/\delta$.
+2. At $s=c_0n^{1/4}$, if $K\ge\delta$ persists as $n\to\infty$, then for $n\ge n_1(\delta,c_0)$ the largest block has $k\ge c'n/\ln(C'/(\delta\min(c_0^2,1)))$. A persistent violation needs a joint measurement on a fixed fraction of the pairs. The fraction needed falls at most logarithmically in $1/\delta$.
 3. If $k\le c''n/\ln n$ then $K\le C\,n^{1/3}\ln^2n/s^2$ for $s\le n^{1/4}$. So such blocks lose everything once $s/(n^{1/6}\ln n)\to\infty$, well below $n^{1/4}$.
 4. Since $e^{-cn/k}\le C\sqrt{k/n}$, the conjectured form follows with an extra term: $K\le C(\sqrt k+n^{1/3}\ln^2n)/s^2$ for $s\le n^{1/4}$.
+
+**The noise is essential.** The formula holds for every $s\le n^{1/4}$, but it says something about small blocks only when $s$ is large enough. The main argument needs $x\le1$ (defined under Reductions), which forces $s^2\ge n^{1/3}$, that is $s\ge n^{1/6}$. Below that scale the bound grows with $n$. Some condition of this kind cannot be avoided. [JOINT-NUMBERS.md](JOINT-NUMBERS.md), section 5, gives a one-way LOCC strategy with blocks of **two** qubits, for every odd $n$. Alice reports the parity of her count. Bob makes Bell measurements on $(n-1)/2$ pairs and measures the last qubit in a basis set by their results. CHSH is exactly $2\sqrt2$ at $s=0$ and stays above 2 for $s$ below about $0.344$, whatever $n$ is. So "blocks of size $o(n)$ lose all evidence" is false for a nearly perfect counter. This example does not show that $n^{1/6}$ or $n^{1/4}$ is the true scale for small blocks. The range from $0.344$ to about $n^{1/6}$ is open.
 
 **Side bound (any Bob, any $s>0$).** $K\le\frac12\log_2\!\big(1+2\sqrt{3n}/s^2\big)+0.21$. See step 7.
 
@@ -59,7 +61,7 @@ Steps 1 to 6 assume $x:=(\sqrt n/s^2)\,\varepsilon\le1$ and $s^2\le\sqrt n$. So 
 
 ## Step 0. Merging and spin sectors
 
-Let $h=\max(k,\lceil n/(A\ln n)\rceil)$ with $A$ a large constant fixed later. Merge blocks greedily until each group has at least $h$ qubits, and add any remainder to the last group. This gives groups $i=1,\dots,M$ of sizes $n_i\in[h,3h]$, so $n/(3h)\le M\le n/h$. Hence $M\le A\ln n$, and $M$ is at least any constant we need. The effects are still PPT across unions of groups.
+Let $h=\max(k,\lceil n/(A\ln n)\rceil)$ with $A$ a large constant fixed in step 5. Merge blocks greedily until each group has at least $h$ qubits, and add any remainder to the last group. This gives groups $i=1,\dots,M$ of sizes $n_i\in[h,3h]$, so $n/(3h)\le M\le n/h$. Hence $M\le A\ln n$, and $M$ is at least any constant we need. The effects are still PPT across unions of groups.
 
 Group $i$ has space $\bigoplus_jV_j\otimes\mathbb C^{\rm mult}$. Record the total spins $\vec\jmath=(j_1,\dots,j_M)$, which commute with everything Alice measures. Then trace out the multiplicity spaces. Both are local operations with local operators, so they preserve the PPT property. Given $\vec\jmath$ we have positive $E_b$ on $\bigotimes_iV_{j_i}$, PPT across the groups, with $\sum_bE_b=I$ after normalisation, and
 $$
@@ -80,7 +82,7 @@ With $du$ the uniform probability on the sphere, $\int M_u^2du=I$ by Schur's lem
 
 Define a new joint law of $(\vec u,\vec m',b)$, with density $d^{-1}\operatorname{tr}\big(E_b\,M_{\vec u}\Pi^a_{\vec m'}M_{\vec u}\big)$, where $M_{\vec u}=\bigotimes_iM_{u_i}$ and $\Pi^a_{\vec m'}=\bigotimes_i\Pi^{a}_{m_i'}$. By covariance $\int M_u\Pi^a_{m'}M_udu$ commutes with $a\cdot J$, so it equals $\sum_mK(m'|m)\Pi^a_m$. Here $K$ is stochastic, and doubly stochastic by taking traces. So $(\vec m',b)$ arises from the true $(\vec m,b)$ by passing each $m_i$ through its own kernel $K$. This couples $X_0=\sum m_i$, the true sharp count, to $X_1=\sum m'_i$ with the same $b$.
 
-**Cost.** Ignoring $b$, the $m_i$ are independent and uniform on levels, so $m_i'-m_i$ are independent. They have mean zero by symmetry. Averaging over $a$,
+**Cost.** Ignoring $b$, the $m_i$ are independent and uniform on levels, so $m_i'-m_i$ are independent. They have mean zero by symmetry. The question $a$ stays fixed. By rotation invariance the integral over $u$ at fixed $a$ may be replaced by an average over $a$ at fixed $u=\hat z$, since $\|[a\cdot J,M_u]\|_2$ depends only on the angle between $a$ and $u$. So for every single $a$,
 $$
  \mathbb E(m'-m)^2=\frac{1}{3(2j+1)}\sum_{c}\|[J_c,M_z]\|_2^2
  =\frac{1}{3(2j+1)}\sum_m(M_{m+1}-M_m)^2(j-m)(j+m+1),
@@ -97,7 +99,7 @@ Under the new law $\vec\jmath,\vec u$ are independent, with each $u_i$ uniform, 
 $$
  \rho_v=\frac{e^{\lambda v\cdot J}}{\operatorname{tr}e^{\lambda v\cdot J}},\qquad \mu_i=\operatorname{tr}(\rho_{u_i}\,u_i\cdot J)\in[0,j_i].
 $$
-Let $\eta\in\{\pm1\}^M$ minimise $|\sum_i\eta_i\mu_iu_i|$, with ties broken lexicographically. The rule depends only on inner products, so it is unchanged if all $u_i$ are rotated together. Put
+Let $\eta\in\{\pm1\}^M$ minimise $|\sum_i\eta_i\mu_iu_i|$, with ties broken by taking the lexicographically first. This tie-break always acts, since $\eta$ and $-\eta$ give the same length. The rule depends only on inner products, so it is unchanged if all $u_i$ are rotated together. Put
 $$
  v_i=\eta_iu_i,\quad \vec\kappa=\sum_i\mu_iv_i,\quad\kappa=|\vec\kappa|,\quad V=\sum_i\mu_iu_i,\quad S=\{i:\eta_i=-1\}.
 $$
@@ -119,6 +121,7 @@ From here $J:=J^++J^-$ is the total spin in this *reversed* picture. The state $
 $$
  N=j_++j_-+1,\qquad q=j_+-j_-.
 $$
+If $S$ is empty then $j_-=0$, and if $S$ contains every group then $j_+=0$.
 $D_a$, $J$ and the spins $j_\pm$ are compatible: $j_\pm$ commute with $D$ and $J$. We may replace each $\omega_b$ by its pinching to the $j_\pm$ sectors without changing any quantity used below. So $N,q$ count as further labels.
 
 **Moments.** Let $\delta=J-\vec\kappa$, and for a vector $\psi$ put $m_2(\psi)^2=\sum_c\|\delta_c\psi\|^2$ and $m_4(\psi)^2=\sum_{c,d}\|\delta_c\delta_d\psi\|^2$. Write $\mathbb E_\omega$ for the sum over eigenvectors of $\omega$ with their weights. Let $W=1+\lambda^{-1}\sum_ij_i$. Then
@@ -162,7 +165,7 @@ The diagonal parts satisfy $P_lDP_l=N\,P_lnP_l$. So the two operators agree up t
 $$
  c(t)=N-\sqrt{(N^2-t^2)_+},\qquad T_{\rm lin}=Nn-c(\kappa)\,n_\perp,\quad n_\perp=n-(\hat\kappa\cdot n)\hat\kappa .
 $$
-This is linear in $n$ with coefficients fixed by the labels.
+If $\kappa=0$ then $c(\kappa)=0$ and $\hat\kappa$ may be any unit vector. This is linear in $n$ with coefficients fixed by the labels.
 
 **Lemma 2.** Let $\kappa\le N/2$. For every unit vector $\varphi\in\mathcal K_q$ (in the domain of $J^2$), $R_a:=A_a-a\cdot T_{\rm lin}$ obeys
 $$
@@ -193,7 +196,7 @@ $$
 $$
  H^2(p,p')\le\mathbb E_\theta\,\theta^2\sup_{|\tau|\le|\theta|}\operatorname{tr}\big(\omega\,e^{-i\tau X'}(X-X')^2e^{i\tau X'}\big),\qquad\theta\sim N(0,1/(4s^2)).
 $$
-*Proof.* Let $g^2$ be the $N(0,s^2)$ density. Then $\sqrt{p(y,b)}=\|g(y-X)\omega_b^{1/2}\|_2$, so $(\sqrt p-\sqrt{p'})^2\le\|(g(y-X)-g(y-X'))\omega_b^{1/2}\|_2^2$. Integrate over $y$. By Plancherel this is $\mathbb E_\theta\|(e^{i\theta X}-e^{i\theta X'})\omega_b^{1/2}\|_2^2$, since $|\hat g|^2$ is the density of $N(0,1/(4s^2))$. Then use $e^{i\theta X}-e^{i\theta X'}=i\int_0^\theta e^{i(\theta-\tau)X}(X-X')e^{i\tau X'}d\tau$ and sum over $b$. $\square$
+*Proof.* Let $g^2$ be the $N(0,s^2)$ density. Then $\sqrt{p(y,b)}=\|g(y-X)\omega_b^{1/2}\|_2$, so $(\sqrt p-\sqrt{p'})^2\le\|(g(y-X)-g(y-X'))\omega_b^{1/2}\|_2^2$. Integrate over $y$. By Plancherel this is $\mathbb E_\theta\|(e^{i\theta X}-e^{i\theta X'})\omega_b^{1/2}\|_2^2$, since $|\hat g|^2$ is the density of $N(0,1/(4s^2))$. Then use $e^{i\theta X}-e^{i\theta X'}=i\int_0^\theta e^{i(\theta-\tau)X}(X-X')e^{i\tau X'}d\tau$. For each $b$, Cauchy–Schwarz in $\tau$ bounds the squared norm by $|\theta|\,\big|\int_0^\theta\|(X-X')e^{i\tau X'}\omega_b^{1/2}\|_2^2\,d\tau\big|$. Only then sum over $b$, which gives $\omega$, and take the supremum over $\tau$. So the supremum sits outside the sum. $\square$
 
 **Comparison 2.** Apply Lemma 3 with $X=A_a$ and $X'=a\cdot T_{\rm lin}$ in each sector $(N,q)$. Call a sector and label **bad** if $N<|V|/2$ or $\kappa>|V|/4$. In a good one $\kappa\le N/2$. Use $H^2\le2\,\cdot$ probability on bad ones. On good ones combine Lemma 2, (2), (1) and $1/N^2\le4/|V|^2$. Terms with $\theta^2N^2$ in the numerator lose the $N^{-2}$, and the $\theta^4N^4$ term becomes $\theta^4N^2$. Since $\mathbb E\theta^{2p}=C_ps^{-2p}$, given the labels
 $$
@@ -206,9 +209,9 @@ $$
 $$
  \varrho=\sqrt{N^2+q^2-\kappa^2},\qquad T=\varrho\,\hat T,\quad\hat T=T_{\rm lin}/|T_{\rm lin}| .
 $$
-On bad ones put $\hat T=n$ and $\varrho=\sqrt{(N^2+q^2-\kappa^2)_+}$. For $\kappa\le N/2$ we have $|T_{\rm lin}|^2=N^2-\kappa^2+(\vec\kappa\cdot n)^2\ge\frac34N^2$, so
+On bad ones put $\hat T=n$ and $\varrho=\sqrt{(N^2+q^2-\kappa^2)_+}$. For $\kappa\le N/2$ we have $|T_{\rm lin}|^2=N^2-\kappa^2+(\vec\kappa\cdot n)^2\ge\frac34N^2$, and also $\varrho^2\ge\frac34N^2$, so
 $$
- |T-T_{\rm lin}|=\big|\varrho-|T_{\rm lin}|\big|\le\frac{2}{\sqrt3N}\,|q^2-(\vec\kappa\cdot n)^2| .
+ |T-T_{\rm lin}|=\big|\varrho-|T_{\rm lin}|\big|\le\frac{1}{\sqrt3N}\,|q^2-(\vec\kappa\cdot n)^2| .
 $$
 Let $f=q-\vec\kappa\cdot n$, a multiplication operator with $f\psi=n\cdot\delta\psi$. Then $\|f\psi\|\le m_2$. Also $f^2\psi=\sum_cn_cf\delta_c\psi$, and $f\delta_c\psi=\delta_c(n\cdot\delta\psi)+[f,J_c]\psi$. The commutator vector has norm at most $\kappa$, and $\delta_cn_d=n_d\delta_c+i\epsilon_{cde}n_e$. So $\|f^2\psi\|\le m_4+m_2+\kappa$. As $q+\vec\kappa\cdot n=f+2\vec\kappa\cdot n$,
 $$
@@ -224,7 +227,7 @@ $$
 $$
 By (1) for $\delta'$, $\mathbb E(\chi-\kappa^2+\frac34)^2\le C(W^2+\kappa^2W+1)$. On good sectors $\varrho\ge\frac{\sqrt3}2N$, so $|\varrho-L-\frac12|\le\frac2{\sqrt3N}|\chi-\kappa^2+\frac34|$.
 
-Now draw $L$ from its conditional law given $\varrho$ (labels averaged out), independently of everything else, and set $T_0=(L+\frac12)\hat T$. Since $\hat T$ is uniform and independent of $(\varrho,L)$, **$T_0$ is a uniform direction times $L+\frac12$, a law that depends only on $n$.** As $|a\cdot(T-T_0)|\le|\varrho-L-\frac12|$, the cost $H_4^2$ of replacing $a\cdot T$ by $a\cdot T_0$, averaged over labels, is at most the average of the right side of (3).
+Now draw $L$ from its conditional law given $\varrho$ (labels averaged out), conditionally independent of everything else given $\varrho$, and set $T_0=(L+\frac12)\hat T$. Since $\hat T$ is uniform and independent of $(\varrho,L)$, **$T_0$ is a uniform direction times $L+\frac12$, a law that depends only on $n$.** As $|a\cdot(T-T_0)|\le|\varrho-L-\frac12|$, the cost $H_4^2$ of replacing $a\cdot T$ by $a\cdot T_0$, averaged over labels, is at most the average of the right side of (3).
 
 **The local model $Q$.** Share $T_0$. Alice outputs $a\cdot T_0+sZ$. Bob, knowing $y$, samples $b$ from the conditional law given $T_0$ constructed above. That law never involved $a$. If the partition was random, he first draws it. By the triangle inequality $H^2(P_{ay},Q_{ay})\le4(H_1^2+H_2^2+H_3^2+H_4^2)$ for every $a,y$.
 
@@ -241,6 +244,8 @@ Second, $N^2+q^2=2(J^+)^2+2(J^-)^2+1=(J^{\rm old})^2+\chi+1$, so $\mathbb EN^2\l
 - (a) $\sum j_i^2\le36n$, so $\kappa\le6\sqrt n$ and $W\le C\sqrt{nM}/\lambda$;
 - (b) $\mathbb E[\kappa^{10}\mid\vec\jmath]^{1/10}\le C\sqrt n\,e^{-c_1M}$;
 - (c) $\Pr(|V|\le r\mid\vec\jmath)\le C(r/\sqrt n)^3$ for all $r>0$, so $\mathbb E[|V|^{-5/2}\mid\vec\jmath]\le Cn^{-5/4}$ and $\mathbb E[|V|^{-2}\mid\vec\jmath]\le C/n$.
+
+**Order of the constants.** Fix $c_0$, then $C_0$ (which sets $\epsilon$ and $\theta_0$), then $c_1,c_2,c_6,M_0$. None of these depends on $A$. Next fix $A$ with $Ac_6/4>1/6$. Then fix $n_0$. Only $n_0$ and the outer constants $C$ may depend on $A$.
 
 *Proof.* *The event.* Call $i$ *normal* if $c_0\sqrt h\le j_i\le C_0\sqrt h$, *large* if $j_i>C_0\sqrt h$, *small* otherwise. $\mathcal L$ requires three things.
 
@@ -288,7 +293,7 @@ Write $z=\sqrt n/s^2\ge1$ and $\varepsilon_M=Me^{-c_6M}+Mn^{-1/6}$ with $c_6=\mi
 
 (For the last three, $zn^{-1/6}$ and $ze^{-c_1M}$ are at most 1 up to a constant because $z\varepsilon_M\le1$.)
 
-If $h=k$ then $M\ge n/(3k)$. Otherwise $M\ge\frac A4\ln n$, and $A$ large makes $Me^{-c_6M}\le n^{-1/6}$. Always $M\le A\ln n$. So $\varepsilon_M\le C\varepsilon$ after decreasing the $c$ in $\varepsilon$. We have shown, for all $a,y$,
+If $h=k$ then $M\ge n/(3k)$. Otherwise $M\ge\frac A4\ln n$, and $Ac_6/4>1/6$ makes $Me^{-c_6M}\le n^{-1/6}$ for large $n$. Always $M\le A\ln n$. So $\varepsilon_M\le C\varepsilon$ after decreasing the $c$ in $\varepsilon$. We have shown, for all $a,y$,
 $$
  H^2(P_{ay},Q_{ay})\le C_7z\varepsilon\quad\text{whenever }z\ge1,\ z\varepsilon\le1 . \tag{4}
 $$
@@ -311,7 +316,7 @@ $$
 
 ## Step 7. Conclusion
 
-Let $z=\sqrt n/s^2\ge1$. By (5), $B\le C\ln(e+z)$.
+Let $z=\sqrt n/s^2\ge1$. By (5), $B\le C\ln(e+z)$. As set out under Reductions, $n$ and $n/k$ are large here, so $\varepsilon\le1$ and $\ln(e/\varepsilon)\ge1$. (At moderate $n$, near $e^6$, $\varepsilon$ can exceed $e$. Those cases are covered by the SPIN bound.)
 
 *Case $C_7z\varepsilon\le1$.* Take $\gamma=C_7z\varepsilon$. The mixture $Q'$ is a single local model, with one shared coin, used for all questions. Lemma 5 and (4) give $K\le Cz\varepsilon(1+\ln(e+z)+\ln(1/(z\varepsilon))_+)$. As $1\le z\le C/\varepsilon$, both logarithms are at most $C\ln(e/\varepsilon)$. So $K\le Cz\,\varepsilon\ln(e/\varepsilon)$.
 
@@ -325,6 +330,16 @@ Finally $\varepsilon\ln(e/\varepsilon)\le C(e^{-c'n/k}+n^{-1/6}\ln^2n)$. If the 
 2. Step 4: the law of $L$ is partition-free only because the look in step 1 leaves the averaged state maximally mixed, and the joint law of $(N,q,L)$ is taken in the old picture while $T$ is read in the reversed one. The two are glued only through $(\text{labels},N,q)$. The glue is used after the labels are averaged out.
 3. Lemma 4(b) is what gives $e^{-cn/k}$. Without it, fixed-dimension vector balancing gives $\kappa\le C\max_ij_i$ and a leading term of order $\sqrt k/s^2$ up to logarithms.
 
+## Prior work
+
+We opened these three on 27 December 2026. [PRIOR.md](PRIOR.md) has the full search. The reversal trick is not ours.
+
+- **Two blocks, known.** [Becker, Datta, Lami and Rouzé, *Convergence rates for the quantum central limit theorem*, arXiv:1912.06129](https://arxiv.org/abs/1912.06129), Lemma 16, (65)–(66). Mixing any two states on an equal beam splitter gives a nonnegative Wigner function. The proof reflects one of the two states in phase space, which turns the convolution into the trace of a product of two positive operators. In our reading, this is the two-block case of the sign flip in step 2, for position and momentum in place of spin. They note that the mathematics was already known.
+- **All subsets at once, known for another task.** [Miao, *Reading long-range information from a separable quantum record requires entangled measurements*, arXiv:2611.14295](https://arxiv.org/abs/2611.14295), Theorem 2. For effects that are PPT across every cut of the probes, the proof averages the measurement over partial transposes on all subsets. The task is guessing whether two distant spins agree. We choose one subset, after a look at the block directions, instead of averaging.
+- **Depth as a fraction, for another task.** [Jiang, *How Many Copies Must a Quantum Work Meter Entangle?*, Zenodo 25137730](https://zenodo.org/records/25137730), (3). For a thermodynamic work measurement at the smallest joint batch, the least entanglement depth of the measurement effects tends to $1/\sqrt2$ of the batch. So a lower bound on measurement entanglement as a fixed fraction has a precedent.
+
+None of the three has a Bell test. What we add is the spin version with many blocks, the leftover for random block spins, and one local model for every question. We found no earlier example of that, within the limits listed in PRIOR.md.
+
 ## Numerical checks
 
 NUMERICAL. In scratch code, for five pairs $(j_+,j_-)$ up to 7, the formula in Lemma 1 for the reduced elements of $D$, and the relations $[n_1,n_2]=0$, $n\cdot n=1$, $J\cdot n=q$, held to $10^{-12}$.
@@ -336,9 +351,15 @@ NUMERICAL. In scratch code, for five pairs $(j_+,j_-)$ up to 7, the formula in L
 
 These test the algebra. They do not test the theorem as a whole.
 
+## Status
+
+- **Checked by one independent referee.** [REVIEW-JOINT.md](REVIEW-JOINT.md) re-derived every step and found the theorem correct as stated. It also tested the identities and the local model numerically, on small cases only.
+- The referee asked for eight minor fixes, F1 to F8. All are now applied. They change wording, conventions and one harmless factor (F8). The theorem is unchanged. Nobody has re-read the text since the fixes, or the remark on noise and the prior-work section, which were added at the same time.
+- **Not checked by a specialist.**
+
 ## What remains open
 
-- Is the term $n^{-1/6}$ real? It comes from trading the gentle look against the reading error. Can blocks of $n/\ln n$ pairs keep a violation for noise between constant and $n^{1/6}$? Neither side is known here.
+- Is the term $n^{-1/6}$ real? It comes from trading the gentle look against the reading error. Below $s\approx0.344$ blocks of two already violate CHSH for odd $n$. Between there and $n^{1/6}$, can blocks of at most $n/\ln n$ qubits keep a violation that does not fade? Neither side is known here.
 - Is $e^{-cn/k}$ the right decay for blocks of a fixed fraction $k=\epsilon n$ at $s\sim n^{1/4}$? A lower bound would need an explicit product measurement on $1/\epsilon$ blocks. We have none.
 - What if the blocks share entanglement, or overlap as in a shallow circuit? The reversal step then fails, and we have no replacement.
 - What if Alice's own reading is a sum of separate noisy block readings instead of one noisy total?
