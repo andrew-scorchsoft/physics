@@ -16,6 +16,8 @@ def quantities(ks, vs, chi, Xop=X):
         gtot=sum(np.linalg.norm(k@o - ci*o)**2 for k, ci in zip(ks, c)))
 def A(q): return q['y']/(2*np.sqrt(q['nu']*(2*q['H'] + 2*q['nu'] + q['Gam'])) + q['nu']/2 + np.sqrt(q['nu']*q['g']))
 def B(q): return q['y1']/(2*np.sqrt(q['pi']*q['Gam']) + np.sqrt(q['pi']*q['g']))
+def F2(ks, vs, q):                                      # right side of (8), S = 1
+    n = [(v.conj()@num@v).real for v in vs]; f = sum(np.linalg.norm(k[:, 0])**2*x*(x + 1) for k, x in zip(ks, n)); return q['y']/((2*np.sqrt(q['Gam']) + np.sqrt(q['g']))*np.sqrt(f))
 def unpack(z, J, D):
     i = 0; ks, vs = [], []
     for _ in range(J):
@@ -33,6 +35,11 @@ for f, nm in ((A, "A"), (B, "B")):
     for t in range(6):
         J = 2; r = minimize(lambda z: -f(quantities(*unpack(z, J, 3), chi)), rng.normal(size=J*21), method='Powell', options=dict(maxiter=12, maxfev=12000)); best = max(best, -r.fun)
     print(f"   hostile search on ({nm}): {best:.4f}")
+top = 0
+for _ in range(4000):
+    J = rng.integers(1, 5); z = rng.normal(size=J*21)*10**rng.uniform(-2, 1, size=J*21); ks, vs = unpack(z, J, 3); top = max(top, F2(ks, vs, quantities(ks, vs, chi)))
+r = [minimize(lambda z: -F2(*unpack(z, 1, 3), quantities(*unpack(z, 1, 3), chi)), rng.normal(size=21), method='Powell', options=dict(maxiter=12, maxfev=8000)).fun for _ in range(5)]
+print(f"   (8), the mean-square bound: {top:.4f} over 4000 random sets; hostile search {-min(r):.4f}")
 print("2. The rare flash of joint-kicks: pull fixed at 0.1, vacuum glow -> 0, and what pays for it")
 def flash(d, R=.1, m=3): 
     return [np.array([[d, np.exp(-2j*np.pi*j/m)], [0, 0]])/np.sqrt(m) for j in range(m)], [2*np.pi*j/m for j in range(m)]
