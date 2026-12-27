@@ -305,3 +305,23 @@ The two don't come together as the throat grows, at least up to size 3. NUMERICA
 4. At e = 0.4, below the weak gravity charge, there's no such ending. The curve spirals, as the paper shows.
 
 **What would kill it:** an ending at e = 0.45 with a size below 6.00, or no throat at all, or a throat ending at e = 0.5.
+
+### How that went, 27 December 2026
+
+**The endless throat is there, but we got its size wrong.** NUMERICAL. The agent wasn't told our prediction. It matched the paper's curves to the thickness of a line first. [Its report](star-curve-2022/REPORT.md).
+
+| What we said | What it found | Score |
+| --- | --- | --- |
+| At e = 0.45 the curve ends with an endless throat | It does. Followed until the throat's narrowest measure was 2e-22, in 128-bit arithmetic | **Right** |
+| Its size is at least 6.00 | 7.3478 | **Right** |
+| Its size is within 2% of 6.00 | It's 22% bigger | **FALSE** |
+| At e = 0.5, no throat of this kind | The star grows without limit instead | **Right** |
+| At e = 0.4, a spiral and no throat | The published curve does spiral. But a *separate* family of stars, which the paper doesn't show, ends in a throat of size 3.69 | **Half wrong** |
+
+**Why the paper's curve seems to stop (ARGUED).** The solutions turn back towards a weaker star at that point. If you step the star's central strength upwards, as the plotted points suggest, you can't follow it round. The paper doesn't say how it stepped, so this is our reading. The part that's plotted is fine, and we matched it.
+
+**Why the size was off.** Our smallest size only says when the throat becomes unstable. A star's throat can be bigger, and this one is. The agent found what fixes it: far down the throat the particle can fade quickly or slowly, and the slow way has to be cancelled exactly for the solution to join up outside. Only one size does that. With no number fitted, this predicts three growth rates, and all three match to about 0.1% (the reason is ARGUED, the match NUMERICAL).
+
+**The best part: the large black hole line turns up again.** As the charge rises, the throat grows: 4.5, 5.1, 6.0, 7.3, 8.6, 11.1. Above a certain charge there's no throat at all. The agent put the switch at e² ÷ alpha = 13/6 (CONJECTURE). In our units that's *exactly* our large black hole line, q² = 2Δ(Δ − 3) + 3 = 39 at Δ = 6, and nobody had told it about that. So the line seems to matter for a particle that interacts with itself too, in round stars. The runs place the switch between e = 0.46 and 0.47, and the line is at 0.4655.
+
+**The lower end of the range moves.** Here throats start at e = 0.42, which is 0.94 of the weak gravity charge. So "between the weak gravity charge and the line" is only right for a particle that doesn't interact with itself. The top of the range looks general. The bottom isn't.
