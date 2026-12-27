@@ -1042,3 +1042,45 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for 
 paper = "G21"
 paper_note = "Version 2, Section 10. The resource lower bound applies only to the stated direct test."
 tell = "For researchers planning simulations. No outreach proposed."
+
+[[find]]
+id = "N106"
+title = "An interval-count penalty is visible even on small samples of the full wave detector"
+size = "useful"
+results = ["R190", "R191", "R192"]
+use = "Simulation authors can test the actual signed recursion at feasible point counts, reproduce a bounded comparison and exclude an interval of smearing scales for a unit crossing."
+closest = "Kaneko already compared count and volume rules in a different experiment. Overlapping intervals, shared endpoints, Riesz convolutions and diamond antichains have established uses."
+ours = "We found no earlier example for this inverse of a finite variance ratio bound, a certified interval with no crossing and a reproducible matched test using both sampled windows."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md and the linked earlier comparisons."
+paper = "G21"
+paper_note = "Version 3, Section 12. The finite trials do not test the transition law."
+tell = "Useful for researchers comparing causal-set propagators. M04 concerns G13. Hold further outreach pending review."
+
+[[find]]
+id = "N107"
+title = "A quarter turn can reverse detector recovery at fixed longest proper time"
+size = "useful"
+results = ["R193"]
+use = "One can isolate the role of geometric overlap from the exponential rate by turning the receiver without moving the centres."
+closest = "Known finite-type cap estimates and Gaussian beam overlaps have related angular scalings. N89 changes the longest proper time as well as the overlap."
+ours = "We found no earlier example of this relative overlap calculation for the full inverse or its paired recovery and escape example. The crossover is uniform down to angles of order X^(−1/4)."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md on quartic tips and rotation."
+paper = "G21"
+paper_note = "Version 3, Section 9. Turning both windows together instead motivates N108."
+tell = "For researchers choosing finite pulse shapes. No further outreach proposed."
+
+[[find]]
+id = "N108"
+title = "Many orientations on one sprinkling recover the same signal when a single orientation fails"
+size = "useful"
+results = ["R194"]
+use = "A simulation can keep the same vertices, interval counts and target, average paired orientations, and use the covariance law to choose a grid near the point of diminishing returns."
+closest = "Group averaging is classical. Symmetry-related lattice estimators include correlation sums, and thin-tube angular overlaps have logarithmic costs. None of these alone fixes the covariance of the signed inverse."
+ours = "We found no earlier example of this angular covariance coefficient, grid law and resulting recovery schedule for the specified two-window detector."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and angular comparison and limits of the search."
+paper = "G21"
+paper_note = "Version 3, Sections 9 and 10. The co-rotation result is the main practical extension. Its finite-density performance remains open."
+tell = "Of possible use to researchers testing fluctuations on individual causal sets. Seek independent assessment before considering a separate follow-up to M04."

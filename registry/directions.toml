@@ -920,7 +920,7 @@ verdict = "G21 v2. Positive curvature is stronger than strict convexity. D62 iso
 [[direction]]
 id = "D61"
 title = "How accurate is the paired comparison before the limiting regime?"
-status = "active"
+status = "done"
 question = "At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit?"
 why = "First priority after G21 v2. A ratio may cancel the shared geometry and be cheaper to validate than an absolute crossing. It would make the comparison useful for choosing a simulation."
 first = "Condition on both null sums as in BRIDGE. Integrate the resulting bounded transverse expectation with the finite signed endpoints. Use a common denominator to bound the ratio and separately bound the discarded patterns."
@@ -928,12 +928,15 @@ kill = "If the ends or discarded terms dominate, isolate the first one, bound it
 from = ["G21", "R160", "R162", "R163"]
 spark = "At separation 32L and L = 10 the radial cutoff alone removes over 72% of the ideal central density, while both weights use that same central kernel."
 closest = "G21 v2 bounds the inversion and radial errors separately. The exact finite detector crossing and covariance remain unknown."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and BRIDGE.md."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and BRIDGE.md."
+notes = "explorations/detector-threshold"
+outcome = "PARTIAL. R190–R192. For R = 4 the full ratio exceeds 2.03 on 1 ≤ T,L ≤ 1.01. The unit crossing is impossible for 1 ≤ T ≤ 2.5. The three small-sample comparisons were run and reproduced."
+verdict = "G21 v3. The finite separation is proved. A one-log-unit location of the true crossing remains open beyond the excluded interval, carried forward in D72."
 
 [[direction]]
 id = "D62"
 title = "What happens at a smooth detector tip with a flat direction?"
-status = "active"
+status = "done"
 question = "If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change?"
 why = "Second priority after G21 v2. This would separate the general role of proper time from the restrictions needed for a curvature formula."
 first = "Keep the two flat directions aligned across the tips. Rescale the quartic coordinate by T X^(−1/4) and keep propagation at L √X. Prove a relative bound for the resulting small overlap."
@@ -941,4 +944,46 @@ kill = "If a second saddle or a Fourier tail is comparable with the proposed ove
 from = ["G21", "R161"]
 spark = "Positive curvature makes the three spatial widths match those of propagation. Smooth strict convexity allows a broader width, so a bounded absolute error may swamp the signal."
 closest = "G21 v2 and ROUNDED cover the nondegenerate case. Classical convex overlap asymptotics do not give the signed propagated detector."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and ROUNDED.md."
+notes = "explorations/detector-threshold"
+outcome = "R193 and R194. A relative quarter turn can reverse the answer at fixed longest proper time. Joint rotations preserve the continuum signal and let a grid recover it where an individual orientation fails."
+verdict = "G21 v3 gives the angular correlation scale, coefficient and optimal average in this class. D71 asks how much of this can be used at finite density."
+
+[[direction]]
+id = "D71"
+title = "How much does turning the two pulses together help at finite density?"
+status = "next"
+question = "For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?"
+why = "First priority after G21 v3. A usable gain at feasible densities would turn the recovery theorem into a practical tool."
+first = "Use the exact variance drop as half a mean squared difference between two orientations, with the same counts. Integrate over the two-endpoint configurations first. Bound the omitted tail independently before running a matched trial."
+kill = "If the gain is smaller than the sampling or tail uncertainty, give that limit. If total compute dominates, compare at equal cost with independent samples where those are available."
+from = ["G21", "R190", "R191", "R194"]
+spark = "The limiting per-reading covariance falls as the inverse scaled angle, but that angular scale moves very slowly with density. A strict finite reduction need not be large."
+closest = "G21 v3 proves the asymptotic grid law and a strict projection inequality. The cube simulation measures another effect."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md and AVERAGE.md."
+
+[[direction]]
+id = "D72"
+title = "Can one bracket the actual full crossing beyond the excluded scales?"
+status = "idea"
+question = "At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?"
+why = "Second priority after G21 v3. The finite exclusion and the eventual crossing leave a gap that an extrapolation cannot close."
+first = "Track exact signed contributions for small shared interior posets. Use weighted chain bounds only on the remaining paths. Check whether the gap narrows faster than the enumeration cost grows."
+kill = "If absolute chain majorants grow faster than the included signed sum can control, quantify the obstruction and stop using this route."
+from = ["G21", "R162", "R163", "R190", "R191"]
+spark = "A count-aware path bound excludes every unit crossing up to T = 2.5. An antichain event supplies a finite lower bound but does not yet reach one."
+closest = "G21 v3, Sections 12 and 13. The proof of eventual existence does not locate a finite crossing."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md, ABSOLUTE.md and SEPARATION.md."
+
+[[direction]]
+id = "D73"
+title = "How sensitive is angular averaging to a weak preferred direction?"
+status = "idea"
+question = "If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?"
+why = "This checks which symmetry assumptions are essential before adapting the same-sample construction."
+first = "Prescribe a quadrupolar perturbation of the source or the response with a known first variation. Compare the uniform grid to a weighted grid preserving that harmonic."
+kill = "If the variation changes the leading growth rate, repeat the comparison in the shifted band before claiming a gain."
+from = ["G21", "R194"]
+spark = "Co-rotation preserves the target exactly in the symmetric model. A preferred direction may cause an orientation average to estimate a different quantity."
+closest = "Group averaging and approximate symmetry are established. The signed causal inverse also has a rapidly changing variance near the threshold."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and inverse searches. Additional searches for angular averaging of causal-set waves with anisotropic density found no earlier example for this detector."

@@ -376,13 +376,13 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
 
-For one six-layer causal-set inverse we locate a sharp threshold with a Gaussian transition. On a common sample, exact volume and interval counts have the same mean but their limiting standard deviations differ by a factor of about 5.3. Changing the pulse shape can switch recovery on or off.
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare counts and exact volumes.
 
 **Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
 
 - **Builds on:** [G13](PAPERS.md#g13)
-- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
-- **What it leaves open:** Can the finite propagation bounds be integrated against the signed ends to locate a true crossing? What happens at a tip with zero curvature in one direction?
-- **Questions it raised:** [D61](DIRECTIONS.md#d61), [D62](DIRECTIONS.md#d62)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194)
+- **What it leaves open:** How large is the finite angular gain? Can the full crossing be enclosed beyond T = 2.5? What if the underlying problem lacks exact rotation symmetry?
+- **Questions it raised:** [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72), [D73](DIRECTIONS.md#d73)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
-- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Finite tests cover contacts, switches, 177,138 patterns and explicit chain enumeration.
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft.

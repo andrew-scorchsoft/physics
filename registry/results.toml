@@ -1141,3 +1141,52 @@ checked = "read"
 claim = "Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient."
 why = "Two independent simplex laws condition the steps. A Bessel sum mixes their number. A Hankel norm controls the mean radial cost and monotonicity bounds simultaneous success."
 weak = "Computer-assisted. The estimate is for the projected central kernel. The original signed ends and the error of the reduction must still be included for a finite-density guarantee. AI review only."
+
+[[result]]
+id = "R190"
+paper = "G21"
+exploration = "explorations/detector-threshold/SEPARATION.md"
+status = "proved"
+checked = "read"
+claim = "On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean."
+why = "For the volume inverse bound the exact ordered variance by radial convolutions. For counts retain disjoint realisations with two endpoints and an antichain in their diamond. Enclose both integrals by interval arithmetic."
+weak = "A small finite square outside the transition. The bound is one-sided and does not estimate the ratio closely. AI review only."
+
+[[result]]
+id = "R191"
+paper = "G21"
+exploration = "explorations/detector-threshold/ABSOLUTE.md"
+status = "proved"
+checked = "read"
+claim = "At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here."
+why = "Monotonicity in the variance series reduces the problem to ε = 1. Weighted chain sums bound the second moment including both window occupancies and the point counts on each edge."
+weak = "Absolute normalisation only. It need not be small relative to the signal. The location of the crossing at larger T remains open. Computer-assisted, with AI review only."
+
+[[result]]
+id = "R192"
+paper = "G21"
+exploration = "explorations/detector-threshold/SAMPLES.md"
+status = "numerical"
+claim = "In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274."
+why = "The predeclared test used one Poisson process per pair of readings, with full chain recursion. The 9,060,352 configurations include repeats and an initially outlying check. A new run reproduced all saved blocks."
+weak = "Magnitude is not an accuracy score. The ratio estimates are sensitive to rare configurations. This is a simulation outside the logarithmic band, with no observation of a physical signal or of the angular effect."
+
+[[result]]
+id = "R193"
+paper = "G21"
+exploration = "explorations/detector-threshold/FLAT.md"
+status = "proved"
+checked = "read"
+claim = "For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4)."
+why = "When the tilted pulse is broader than the central displacement, select three independent spatial columns to control endpoint errors relative to the small overlap. The remaining integral gives the crossover."
+weak = "These two relative angles generally have different continuum signals. The example concerns asymptotic schedules and finite-order tips. AI review only."
+
+[[result]]
+id = "R194"
+paper = "G21"
+exploration = "explorations/detector-threshold/AVERAGE.md"
+status = "proved"
+checked = "read"
+claim = "Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval."
+why = "Distinct fixed orientations decorrelate. The mixed signed covariance at intermediate separation is asymptotic in correlation units to Cₐ/(rθ). Summing it gives the logarithm, the finite-grid correction and the crossing shift. Group projection gives exact minimum variance in the linear class at every density."
+weak = "The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only."

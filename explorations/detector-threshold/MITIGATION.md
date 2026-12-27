@@ -67,7 +67,7 @@ For input point $p$ all contributing terms have $p\preceq z$, including a change
 $$
  \mathcal T_{\lambda_L} f(z,y)=
  e^{-\eta(z^0+y^0)}
- \mathcal T_{\lambda_L/2}\big[e^{\eta p^0} f(p)\big](z,y).
+ \mathcal T_{\lambda_L/2}\big[e^{\eta p^0} f(p)\big]\,(z,y).
 $$
 Decompose the input in spatial cells $m$ and time slabs $jL\le p^0<(j+1)L$. Restrict the output base to cell $k$ and time slab $i$. For any sufficiently small fixed $\alpha>0$, multiplication by $e^{\alpha y^0/L}$ leaves the factor in $y$ bounded by one. The norm from that input piece to that output piece is at most $CL e^{-c(i-j)}$, and vanishes unless $i\ge j$ and $(i-j+1)L\ge b(|k-m|-\sqrt3)_+$. This uses the causal separation of the base from $p$. By the discrete convolution inequality $\ell^1*\ell^2\to\ell^2$ in the time index, the norm between the two spatial cells, summing all times, is at most
 $$

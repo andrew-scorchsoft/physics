@@ -155,6 +155,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R161](#r161) | The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R162](#r162) | At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R163](#r163) | Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R190](#r190) | On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R191](#r191) | At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R192](#r192) | In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R193](#r193) | For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R194](#r194) | Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -1469,7 +1474,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Concavity of the face cost bounds the error of the first inversion step over whole ranges. Validated integration and a lower volume sum give the resource bound.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** These are constraints on two approximations, with no lower bound for alternative algorithms or location of the actual finite crossing. Computer-assisted. AI review only.
-- **Used in:** [D61](DIRECTIONS.md#d61)
+- **Used in:** [D61](DIRECTIONS.md#d61), [D72](DIRECTIONS.md#d72)
 - **Source:** [G21](PAPERS.md#g21)
 
 <a id="r163"></a>
@@ -1480,5 +1485,57 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two independent simplex laws condition the steps. A Bessel sum mixes their number. A Hankel norm controls the mean radial cost and monotonicity bounds simultaneous success.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Computer-assisted. The estimate is for the projected central kernel. The original signed ends and the error of the reduction must still be included for a finite-density guarantee. AI review only.
-- **Used in:** [D61](DIRECTIONS.md#d61)
+- **Used in:** [D61](DIRECTIONS.md#d61), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r190"></a>
+### R190 · ✅ Proved
+
+**On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean.**
+
+- **Why:** For the volume inverse bound the exact ordered variance by radial convolutions. For counts retain disjoint realisations with two endpoints and an antichain in their diamond. Enclose both integrals by interval arithmetic.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A small finite square outside the transition. The bound is one-sided and does not estimate the ratio closely. AI review only.
+- **Used in:** [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r191"></a>
+### R191 · ✅ Proved
+
+**At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here.**
+
+- **Why:** Monotonicity in the variance series reduces the problem to ε = 1. Weighted chain sums bound the second moment including both window occupancies and the point counts on each edge.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Absolute normalisation only. It need not be small relative to the signal. The location of the crossing at larger T remains open. Computer-assisted, with AI review only.
+- **Used in:** [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r192"></a>
+### R192 · 🔢 Numerical
+
+**In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274.**
+
+- **Why:** The predeclared test used one Poisson process per pair of readings, with full chain recursion. The 9,060,352 configurations include repeats and an initially outlying check. A new run reproduced all saved blocks.
+- **Weak point:** Magnitude is not an accuracy score. The ratio estimates are sensitive to rare configurations. This is a simulation outside the logarithmic band, with no observation of a physical signal or of the angular effect.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r193"></a>
+### R193 · ✅ Proved
+
+**For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4).**
+
+- **Why:** When the tilted pulse is broader than the central displacement, select three independent spatial columns to control endpoint errors relative to the small overlap. The remaining integral gives the crossover.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** These two relative angles generally have different continuum signals. The example concerns asymptotic schedules and finite-order tips. AI review only.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r194"></a>
+### R194 · ✅ Proved
+
+**Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval.**
+
+- **Why:** Distinct fixed orientations decorrelate. The mixed signed covariance at intermediate separation is asymptotic in correlation units to Cₐ/(rθ). Summing it gives the logarithm, the finite-grid correction and the crossing shift. Group projection gives exact minimum variance in the linear class at every density.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only.
+- **Used in:** [D71](DIRECTIONS.md#d71), [D73](DIRECTIONS.md#d73)
 - **Source:** [G21](PAPERS.md#g21)

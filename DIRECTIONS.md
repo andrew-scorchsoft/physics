@@ -16,6 +16,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
+- [D71 · How much does turning the two pulses together help at finite density?](#d71)
 
 ## All candidates
 
@@ -71,8 +72,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 | Not yet | [D58 · Can the detector crossing be tested at a feasible density?](#d58) | Done | For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation? |
 | Not yet | [D59 · How much does detector shape change the threshold?](#d59) | Done | Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre? |
-| Not yet | [D61 · How accurate is the paired comparison before the limiting regime?](#d61) | Active | At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit? |
-| Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Active | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
+| Not yet | [D61 · How accurate is the paired comparison before the limiting regime?](#d61) | Done | At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit? |
+| Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
+| Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Next | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
+| Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Idea | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
+| Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Idea | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
 
 ## How scoring works
 
@@ -871,30 +875,76 @@ Replace the two cubical supports in G21 by smooth strictly convex supports with 
 <a id="d61"></a>
 ### D61 · How accurate is the paired comparison before the limiting regime?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit?
 
 - **Why it matters:** First priority after G21 v2. A ratio may cancel the shared geometry and be cheaper to validate than an absolute crossing. It would make the comparison useful for choosing a simulation.
 - **First step:** Condition on both null sums as in BRIDGE. Integrate the resulting bounded transverse expectation with the finite signed endpoints. Use a common denominator to bound the ratio and separately bound the discarded patterns.
 - **What would kill it:** If the ends or discarded terms dominate, isolate the first one, bound its size and stop treating the central estimate as an error bar for the detector.
+- **How it ended:** PARTIAL. R190–R192. For R = 4 the full ratio exceeds 2.03 on 1 ≤ T,L ≤ 1.01. The unit crossing is impossible for 1 ≤ T ≤ 2.5. The three small-sample comparisons were run and reproduced.
 - **Grows from:** [G21](PAPERS.md#g21), [R160](RESULTS.md#r160), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
 - **What we saw:** At separation 32L and L = 10 the radial cutoff alone removes over 72% of the ideal central density, while both weights use that same central kernel.
-- **Closest published work:** G21 v2 bounds the inversion and radial errors separately. The exact finite detector crossing and covariance remain unknown. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md and BRIDGE.md.
+- **Closest published work:** G21 v2 bounds the inversion and radial errors separately. The exact finite detector crossing and covariance remain unknown. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and BRIDGE.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
 <a id="d62"></a>
 ### D62 · What happens at a smooth detector tip with a flat direction?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change?
 
 - **Why it matters:** Second priority after G21 v2. This would separate the general role of proper time from the restrictions needed for a curvature formula.
 - **First step:** Keep the two flat directions aligned across the tips. Rescale the quartic coordinate by T X^(−1/4) and keep propagation at L √X. Prove a relative bound for the resulting small overlap.
 - **What would kill it:** If a second saddle or a Fourier tail is comparable with the proposed overlap, the local quartic formula is insufficient.
+- **How it ended:** R193 and R194. A relative quarter turn can reverse the answer at fixed longest proper time. Joint rotations preserve the continuum signal and let a grid recover it where an individual orientation fails.
 - **Grows from:** [G21](PAPERS.md#g21), [R161](RESULTS.md#r161)
 - **What we saw:** Positive curvature makes the three spatial widths match those of propagation. Smooth strict convexity allows a broader width, so a bounded absolute error may swamp the signal.
-- **Closest published work:** G21 v2 and ROUNDED cover the nondegenerate case. Classical convex overlap asymptotics do not give the signed propagated detector. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md.
+- **Closest published work:** G21 v2 and ROUNDED cover the nondegenerate case. Classical convex overlap asymptotics do not give the signed propagated detector. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and ROUNDED.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d71"></a>
+### D71 · How much does turning the two pulses together help at finite density?
+
+**Not scored yet · Next**
+
+For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?
+
+- **Why it matters:** First priority after G21 v3. A usable gain at feasible densities would turn the recovery theorem into a practical tool.
+- **First step:** Use the exact variance drop as half a mean squared difference between two orientations, with the same counts. Integrate over the two-endpoint configurations first. Bound the omitted tail independently before running a matched trial.
+- **What would kill it:** If the gain is smaller than the sampling or tail uncertainty, give that limit. If total compute dominates, compare at equal cost with independent samples where those are available.
+- **Grows from:** [G21](PAPERS.md#g21), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R194](RESULTS.md#r194)
+- **What we saw:** The limiting per-reading covariance falls as the inverse scaled angle, but that angular scale moves very slowly with density. A strict finite reduction need not be large.
+- **Closest published work:** G21 v3 proves the asymptotic grid law and a strict projection inequality. The cube simulation measures another effect. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md and AVERAGE.md.
+
+<a id="d72"></a>
+### D72 · Can one bracket the actual full crossing beyond the excluded scales?
+
+**Not scored yet · Idea**
+
+At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?
+
+- **Why it matters:** Second priority after G21 v3. The finite exclusion and the eventual crossing leave a gap that an extrapolation cannot close.
+- **First step:** Track exact signed contributions for small shared interior posets. Use weighted chain bounds only on the remaining paths. Check whether the gap narrows faster than the enumeration cost grows.
+- **What would kill it:** If absolute chain majorants grow faster than the included signed sum can control, quantify the obstruction and stop using this route.
+- **Grows from:** [G21](PAPERS.md#g21), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191)
+- **What we saw:** A count-aware path bound excludes every unit crossing up to T = 2.5. An antichain event supplies a finite lower bound but does not yet reach one.
+- **Closest published work:** G21 v3, Sections 12 and 13. The proof of eventual existence does not locate a finite crossing. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md, ABSOLUTE.md and SEPARATION.md.
+
+<a id="d73"></a>
+### D73 · How sensitive is angular averaging to a weak preferred direction?
+
+**Not scored yet · Idea**
+
+If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?
+
+- **Why it matters:** This checks which symmetry assumptions are essential before adapting the same-sample construction.
+- **First step:** Prescribe a quadrupolar perturbation of the source or the response with a known first variation. Compare the uniform grid to a weighted grid preserving that harmonic.
+- **What would kill it:** If the variation changes the leading growth rate, repeat the comparison in the shifted band before claiming a gain.
+- **Grows from:** [G21](PAPERS.md#g21), [R194](RESULTS.md#r194)
+- **What we saw:** Co-rotation preserves the target exactly in the symmetric model. A preferred direction may cause an orientation average to estimate a different quantity.
+- **Closest published work:** Group averaging and approximate symmetry are established. The signed causal inverse also has a rapidly changing variance near the threshold. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and inverse searches. Additional searches for angular averaging of causal-set waves with anisotropic density found no earlier example for this detector.
 
 ## Add a direction
 

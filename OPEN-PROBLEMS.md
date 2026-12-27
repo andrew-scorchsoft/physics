@@ -193,8 +193,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D61 · How accurate is the paired comparison before the limiting regime?](DIRECTIONS.md#d61) 🌱 Ours | Not linked to one yet |
-| [D62 · What happens at a smooth detector tip with a flat direction?](DIRECTIONS.md#d62) 🌱 Ours | Not linked to one yet |
+| [D71 · How much does turning the two pulses together help at finite density?](DIRECTIONS.md#d71) 🌱 Ours | Not linked to one yet |
+| [D72 · Can one bracket the actual full crossing beyond the excluded scales?](DIRECTIONS.md#d72) 🌱 Ours | Not linked to one yet |
+| [D73 · How sensitive is angular averaging to a weak preferred direction?](DIRECTIONS.md#d73) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
