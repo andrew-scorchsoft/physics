@@ -1434,7 +1434,7 @@ searched = "27 December 2026. Checked the same Vaidya and horizon continuation l
 [[direction]]
 id = "D87"
 title = "When can the mirrored sign test work on a finite sprinkling?"
-status = "active"
+status = "done"
 question = "Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?"
 why = "The asymptotic test uses weak parts of the pulse and exact arithmetic. Its limiting accuracy may be misleading at finite density."
 first = "Start with a single odd pair. Separate support occupancy from propagation error. Bound ties and the error of comparing squared outputs, then test the same gains on paired finite simulations with a fixed noise model."
@@ -1443,4 +1443,34 @@ from = ["G21", "R217", "R218"]
 spark = "The ideal eight-pair example gives a 95.3% limiting guarantee, but the positive region carries just 0.33% of the transverse fourth-power weight."
 closest = "Gaussian variance tests compare idealised channels. G21 v6 proves only fixed-gain weak convergence for this spatial comparison."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and the follow-up search on finite density, spatial resolution, normal approximation and quadrupole sign tests."
-notes = "explorations/detector-threshold/READOUT.md"
+notes = "explorations/detector-threshold/FINITE87.md"
+outcome = "R226 misses the five-point target in all 20 full tests. R224 isolates a smooth interior response with unchanged windows in the limit. R225 bounds the limiting precision cost and improves the design."
+verdict = "NUMERICAL finite test at admissible lower contrasts. No significant outside-only advantage there. The smooth interior law is PROVED subject to the G21 estimates. No finite calibration at |b|=1."
+
+[[direction]]
+id = "D90"
+title = "Can an interior change be detected at finite density with unchanged windows?"
+status = "next"
+question = "For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise?"
+why = "First priority for G21 after D87. A successful control would establish that propagation alone carries usable information in an attainable regime."
+first = "Choose an admissible smooth bump with a transverse cutoff outside the aperture. Compute its exact segment average and bound the information in the accessible interior points before choosing the density and a fixed smooth approximation to the eight bands. Predeclare the comparison before sampling."
+kill = "Check that all intensities are nonnegative and both endpoint laws identical. Stop if a bound using the complete accessible point pattern misses the target, or if precision and computation make the test infeasible."
+from = ["G21", "R224", "R225", "R226"]
+spark = "The smooth interior example preserves the limiting signal, while every low-density outside-only interval includes chance. The original polynomial reaches 25 far outside the aperture."
+closest = "R224 gives a limiting response. R225 optimises for positive noise after the limit. R226 tests an abrupt control with a different contrast."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md on finite Poisson tests, propagation, readout noise and interior changes."
+notes = "explorations/detector-threshold/BULK.md"
+
+[[direction]]
+id = "D91"
+title = "What remains when all the segment averages vanish?"
+status = "idea"
+question = "For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation."
+why = "This decides whether the same receiver can recover any longitudinal information beyond the leading segment average."
+first = "Compare profiles with zero integral and different first time moments. Separate tilted face displacements, fluctuations of the path and the second variation of the frozen visit before expanding."
+kill = "An expansion of the exponential alone cannot decide this. Require a smaller remainder on the complete inverse, including the end counts."
+from = ["G21", "R224"]
+spark = "Opposite interior profiles can have identical leading laws even though their intensity fields differ on an open set."
+closest = "Transport attenuation uses integrated profiles, while the sampled inverse uses timelike variance paths with fluctuating endpoints."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md for transport and bridge comparisons. Refresh the subleading asymptotic search before attempting a proof."
+notes = "explorations/detector-threshold/BULK.md"

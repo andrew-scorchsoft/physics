@@ -1,0 +1,127 @@
+\clearpage
+\section{What travels between the windows?}\label{sec:interior}
+
+Changing the density throughout the experiment also changes which points land on the receiver. Can a wave reveal the sign when even an observer given every point in both windows would have to guess? For the limiting experiment the answer is yes.
+
+\defn{Theorem 7 (interior response).}
+Use the assumptions of Theorem~6, allowing $m=1+bG/X$ for any fixed real $G$ smooth on a neighbourhood of the closed causal hull in lab window units. The mean bound and joint limit hold with $Q$ in \eqref{eq:response} replaced by
+\[
+ \overline G(\zeta)=\int_0^1G\big(-\tfrac12+(R+1)a,\ \tfrac12+(R-1)a,\ \zeta\big)\,da .
+\]
+Thus the leading covariance measures an average on each of a family of parallel timelike segments. The line between the window centres is null.
+
+\begin{center}
+\begin{minipage}[c]{.43\linewidth}
+\centering
+\begin{tikzpicture}[x=.97cm,y=.97cm,font=\sffamily\footnotesize]
+\fill[mist] (-.67,1.1) rectangle (4.8,2.9);
+\draw[->,ink] (-.77,-.76)--(4.97,-.76) node[right] {$x$};
+\draw[->,ink] (-.77,-.76)--(-.77,4.86) node[above] {$t$};
+\foreach \i in {0,4}{
+  \draw[ink,fill=ink!7] (\i-.5,\i-.5) rectangle (\i+.5,\i+.5);
+  \fill[ink] (\i,\i) circle (1.6pt);
+}
+\draw[rust,densely dashed,very thick] (0,0)--(4,4);
+\draw[teal,line width=1.4pt] (.5,-.5)--(3.5,4.5);
+\foreach \x/\y in {.5/-.5,3.5/4.5}{\fill[teal] (\x,\y) circle (2pt);}
+\node[ink,anchor=west] at (.75,-.05) {source};
+\node[ink,anchor=east] at (3.2,4.17) {receiver};
+\node[teal,align=left,anchor=west] at (3,1.9) {interior\\change};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.55\linewidth}
+{\small\sffamily\color{ink}\textbf{Figure 5.} At $R=4$, the extreme tips differ by five in time and three in longitudinal position. The solid segment has proper length four. Dashes join the centres. The shaded interval illustrates a density change confined to the gap.\par}
+\medskip
+
+Choose a smooth bump $\psi$ of integral one supported strictly inside $(1/2,R-1/2)$. For $Q=4(z^2-y^2)$ take
+\[
+ G=(R+1)\psi(t)Q.
+\]
+Now $\overline G=Q$. Both signs have exactly the same endpoint law at every admissible density. Inversion still centres the odd gains, so the limiting sign guarantee \eqref{eq:readout} is unchanged. The peak contrast can be larger in the gap.
+\end{minipage}
+\end{center}
+
+\defn{Proof.}
+Two steps extend the argument of Theorem~6. First the average of $G$ over a diamond admits a smooth extension in its two tips, even at null separation. Cut off $G$ smoothly beyond the hull and Fourier invert. At fixed rest time the unit diamond has a spatial ball of radius $r$. For tip displacement $w$ the angular average on its shell of radius $u\le r$ contributes $\sin\sqrt v/\sqrt v$, with $v=u^2\xi^\top(ww^\top-w^2\eta)\xi\ge0$ for a Fourier covector $\xi$ and Minkowski metric $\eta$. Average over shells with density $3u^2/r^3$. Extend by the series at zero and cut off on the negative side. Differentiating costs only polynomial powers of $|\xi|$. Smooth tip cutoffs give the weighted Fourier bounds of Section~\ref{sec:response} and keep the diagonal exact.
+
+Second, centre the time increments and control all four partial sums by the two-list estimate, using the other list for the projected density. For $j\sim\gamma X$ steps, insertion $i$ samples the segment at $(i-1)/j$ up to a vanishing error. For $k$ insertions the ordered Riemann sum divided by $j^k$ tends to $\overline G^k/k!$. Each changed mass still gives $1/2$. The same summable bound gives the exponential in \eqref{eq:response}. See the \src{BULK}{full proof}.
+
+\take{\textbf{What the covariance misses.} Two changes with the same segment averages have the same leading covariance. In particular $G=\psi'(t)Q$ gives $\overline G=0$. At the crossing, adding fixed independent nondegenerate Gaussian errors makes the two sign laws for this example converge in total variation to the same law. Indeed weak convergence gives pointwise convergence of the convolved densities. Integrating their minimum with the limiting density gives convergence in $L^1$. No decision on these fixed noisy outputs can then retain an advantage.}
+
+\clearpage
+\subsection{What the sign test costs in precision}
+
+For the contrasting case $\overline G=Q$, take $R=4$, $|b|=1$ at the homogeneous unit crossing. Cap every absolute gain at one and add independent centred Gaussian errors of standard deviation $\tau>0$ to the physical signed sums. Choose eight fixed smooth odd gains and their mirrors, with all sixteen supports disjoint. Use equal priors. The same smoothing argument allows arbitrary decisions for each fixed design.
+
+\defn{The best comparison for a design.}
+Write $w=\gamma Q/2$. The limiting variances for a pair at the positive sign are
+\[
+ U_i=\tau^2+\int f_i^2e^w\,d\nu,\qquad V_i=\tau^2+\int f_i^2e^{-w}\,d\nu .
+\]
+Exchange the signs and the two variances swap. Orient each pair so $a_i=\tfrac12\log(U_i/V_i)\ge0$. The likelihood test weights the difference of the two squared readings by $1/V_i-1/U_i$. The \src{NOISE87}{Gaussian calculation} gives its error as
+\[
+ \frac1\pi\int_0^{\pi/2}\exp\!\left\{-\tfrac12\sum_i L_\theta(a_i)\right\}d\theta,
+ \qquad L_\theta(a)=\log(1+\sec^2\theta\,\sinh^2 a).
+\]
+For a ceiling on performance, use $\tau^2\sinh a_i=\int f_i^2\sinh(w-a_i)\,d\nu$. Put $a_0=0.52$ and $d=L_\theta(a_0)$. Drop negative excesses over $d$. Since at most one $f_i$ is active at any point, multiplying the identity by each positive excess divided by $\tau^2\sinh a_i$ gives
+\[
+ \sum_i L_\theta(a_i)\le 8d+\frac{1}{\tau^2}
+ \int_{w>a_0}\max_{a_0\le a\le w}
+ \frac{(L_\theta(a)-d)\sinh(w-a)}{\sinh a}\,d\nu .
+\]
+Inserting this bound gives a lower bound on error for every such fixed design.
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Design or upper bound & Output noise SD at 95\% success\\
+\midrule
+Figure 4 discs, common rescaling to peak one & 0.00035170\\
+Best common variance ratio, supremum & 0.00866219\\
+Eight unequal bands, limit of smooth cutoffs & 0.00963441\\
+Ceiling for all disjoint mirrored designs above & 0.00969181\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Use successive lower band edges in $Q$ at $0.2156,0.2350,0.2498,0.2640,0.2792,0.2966,0.3188,0.3524$ and end at one. Use $\operatorname{sign}z$ inside each band, then approximate from within by smooth odd gains. Boundary curves have zero mass. At $\tau=0.0096$ the limiting band accuracy is about $95.017\%$, leaving room for smoothing. The discs reach only $50.268\%$ there. Both comparisons use the best weights for that design. Unlike the unweighted noiseless test, this rule accounts for the different losses of contrast once each channel has the same absolute noise floor.
+
+The band design tolerates about 27 times the noise standard deviation of the discs. These are \prooflink{detector-threshold/check_noise87.py}{numerical integrations}, without interval certification. The \src{PRIOR87}{prior work} includes related angular integrals and allocation bounds. The calculation imposes no minimum feature size and takes the wave limit before optimising.
+
+\clearpage
+\subsection{What can a finite sample tell us?}
+
+For the original profile $G=Q$ throughout the hull, the benchmark $|b|=1$ is expensive even to define. At $R=4$ any causal path through a point with $|z|>1/2$ must cross at least three units longitudinally and $2(|z|-1/2)$ in total transverse travel within five units of time. Thus $9+4(|z|-1/2)^2\le25$. Both transverse coordinates are bounded by $5/2$. Two null legs through $(2,2,0,5/2)$ attain the extreme on the closed hull. Consequently $\sup|Q|=25$, and nonnegative intensity throughout requires
+\[
+ X\ge25|b|,\qquad \rho=L^6X^4\ge390625\quad\text{when }|b|=1,\ L\ge1 .
+\]
+This is a positivity condition alone. It cannot tell us when the Gaussian approximation works.
+
+\defn{Two finite obstructions.}
+The 32 discs in Figure 4 cover transverse area $A=32\pi(0.02)^2$. The source and the covered part of the receiver have independent counts of means $\rho$ and $\rho A$ for either sign. If either count vanishes the wave sums are all zero. Even with independent output noise, no rule restricted to those readings can exceed
+\[
+ \tfrac12+\tfrac12(1-e^{-\rho})(1-e^{-\rho A})
+\]
+in equal-prior accuracy. At $\rho=4$ this is under $57.30\%$.
+
+For the \src{TESTS}{predeclared finite experiment} we took $m=1\pm0.04 Q$ throughout the hull. Even access to every point in both windows alone gives less than $54.77\%$ success for $\rho\le16$, by the \src{FINITE87}{Poisson affinity bound}. Indeed, for one unit window put $d=\int(1-\sqrt{1-0.04^2Q^2})$. The two-window affinity is $e^{-2\rho d}$. Cauchy--Schwarz bounds success by $(1+\sqrt{1-e^{-4\rho d}})/2$. Use $\int Q^2=8/45$ and $|Q|\le1$ inside a window. A wave can also depend on intervening points. To isolate this possibility we repeated the test with the same contrast outside the windows and homogeneous density inside both. This abrupt mask differs from the smooth example of Figure~5.
+
+\defn{The primary setting.}
+At $\rho=4$, $L=1$ we used 524,288 paired draws. We compared the unweighted energies of the peak-rescaled discs and, separately, one broad pair with gain $2z\exp[0.05(1-1/Q)]$ for $Q>0$, zero elsewhere, and its mirror. The extra error acts independently on each signed sum. Ties earn half credit.
+
+\begin{center}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Gains & Added SD & Full accuracy (\%) & Outside only (\%)\\
+\midrule
+Discs & 0 & $50.0969\pm0.0159$ & $50.0007\pm0.0073$\\
+Discs & $10^{-10}$ & $50.0131\pm0.0153$ & $50.0026\pm0.0137$\\
+Broad & 0 & $50.5375\pm0.0568$ & $50.0196\pm0.0440$\\
+Broad & $10^{-10}$ & $50.1482\pm0.0589$ & $50.0093\pm0.0532$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The noiseless discs tied on $88.95\%$ of individual sign trials. Receiver coordinates alone scored $51.3051\pm0.0537\%$. That comparison shows why the small full-model advantage cannot establish propagation on its own. Across 1,589,248 paired draws at densities 1, 4 and 16, every outside-only interval included chance. All 20 full-readout upper endpoints fell below $51.28\%$, missing the prespecified $55\%$ target.
+
+The intervals use the \src{PRIOR87}{empirical Bernstein bound} simultaneously at 99\% for 63 comparisons. They cover sampling uncertainty only. A log-domain replay at the receiver changed accuracies by less than 0.00024 percentage points. The \src{FINITE87}{full report} includes the second solver and archived block moments. Here $|b|=0.04X$, far below one. These runs leave finite accuracy for the $|b|=1$ benchmark open.

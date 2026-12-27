@@ -1,14 +1,22 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 6 · 27 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 7 · 27 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78 and D80. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80 and D87. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 7
+
+[Version 6](https://github.com/andrew-scorchsoft/physics/blob/f03ab9d899ae65cc0d4fbddd2331e709bd5f94e4/papers/gravity/gravity-21/when-a-wave-survives.pdf) left open how much of the sign test comes from the points that happen to land on the receiver. Section 19, pp. 38–40, separates three questions.
+
+* **Can the interior alone carry the signal?** Yes in the limit. [Theorem 7](../../../explorations/detector-threshold/BULK.md) gives a timelike segment average for each transverse position. A smooth change confined to the gap can reproduce the full quadrupole response with identical sampling laws at both ends. A profile with zero average on every segment leaves the leading covariance unchanged.
+* **What does readout precision cost?** At the limiting homogeneous crossing, with equal peak constraints and independent Gaussian errors, [eight bands](../../../explorations/detector-threshold/NOISE87.md) tolerate about 27 times the output noise standard deviation of the original discs at 95% accuracy. The bounds use numerical integration and fixed designs.
+* **Can we see it at accessible densities?** [The finite test](../../../explorations/detector-threshold/FINITE87.md) used 1,589,248 paired draws. Every outside-only interval included chance. The finite contrast was smaller than the limiting benchmark requires, and the outside-only control used a sharp mask. [Search record](../../../explorations/detector-threshold/PRIOR87.md).
 
 ## What changed in version 6
 
@@ -94,7 +102,12 @@ python explorations/detector-threshold/check_anisotropy.py --check
 python explorations/detector-threshold/check_harmonics.py --check
 python explorations/detector-threshold/check_tilt.py
 python explorations/detector-threshold/check_response.py
+python explorations/detector-threshold/check_noise87.py
+python explorations/detector-threshold/check_sign.py
+python explorations/detector-threshold/check_sign_trace.py
 # Optional full Monte Carlo replay, requires g++ with C++17
+python explorations/detector-threshold/check_sign.py --run /tmp/g21-sign --jobs 6
+python explorations/detector-threshold/check_sign_trace.py /tmp/g21-sign/*.jsonl
 python explorations/detector-threshold/finite_sample.py
 python explorations/detector-threshold/angle_sample.py
 python explorations/detector-threshold/angle_sample.py --connections
@@ -108,4 +121,4 @@ Separate AI readers considered the arguments, including a final review of the as
 
 ## What remains open
 
-The priority is to [test finite density and precision](../../../DIRECTIONS.md#d87) for the mirrored readout. How the finite angular gain approaches the transition is also unresolved. The first cube crossing between the exclusion and existence bounds is unresolved. This model gives no direct astronomical prediction.
+The priority is to [detect a smooth interior change at finite density](../../../DIRECTIONS.md#d90) with both windows unchanged. The [next correction for zero segment averages](../../../DIRECTIONS.md#d91) could say whether the wave reveals any longitudinal detail. How the finite angular gain approaches the transition is also unresolved. The first cube crossing between the exclusion and existence bounds is unresolved. This model gives no direct astronomical prediction.

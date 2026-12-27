@@ -17,6 +17,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
+- [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90)
 
 ## All candidates
 
@@ -105,7 +106,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
 | Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
 | Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
-| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Active | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
+| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Done | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
+| Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Next | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
+| Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Idea | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
 
 ## How scoring works
 
@@ -1425,17 +1428,48 @@ For the exact history in Gravity 26, how does a fixed upper bound on the absolut
 <a id="d87"></a>
 ### D87 · When can the mirrored sign test work on a finite sprinkling?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?
 
 - **Why it matters:** The asymptotic test uses weak parts of the pulse and exact arithmetic. Its limiting accuracy may be misleading at finite density.
 - **First step:** Start with a single odd pair. Separate support occupancy from propagation error. Bound ties and the error of comparing squared outputs, then test the same gains on paired finite simulations with a fixed noise model.
 - **What would kill it:** If empty supports or the necessary gain swamp the contrast at feasible densities, rule out that design in the tested regime. A Gaussian-limit calculation alone is insufficient.
+- **How it ended:** R226 misses the five-point target in all 20 full tests. R224 isolates a smooth interior response with unchanged windows in the limit. R225 bounds the limiting precision cost and improves the design.
 - **Grows from:** [G21](PAPERS.md#g21), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
 - **What we saw:** The ideal eight-pair example gives a 95.3% limiting guarantee, but the positive region carries just 0.33% of the transverse fourth-power weight.
 - **Closest published work:** Gaussian variance tests compare idealised channels. G21 v6 proves only fixed-gain weak convergence for this spatial comparison. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and the follow-up search on finite density, spatial resolution, normal approximation and quadrupole sign tests.
-- **Working notes:** [explorations/detector-threshold/READOUT.md](explorations/detector-threshold/READOUT.md)
+- **Working notes:** [explorations/detector-threshold/FINITE87.md](explorations/detector-threshold/FINITE87.md)
+
+<a id="d90"></a>
+### D90 · Can an interior change be detected at finite density with unchanged windows?
+
+**Not scored yet · Next**
+
+For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise?
+
+- **Why it matters:** First priority for G21 after D87. A successful control would establish that propagation alone carries usable information in an attainable regime.
+- **First step:** Choose an admissible smooth bump with a transverse cutoff outside the aperture. Compute its exact segment average and bound the information in the accessible interior points before choosing the density and a fixed smooth approximation to the eight bands. Predeclare the comparison before sampling.
+- **What would kill it:** Check that all intensities are nonnegative and both endpoint laws identical. Stop if a bound using the complete accessible point pattern misses the target, or if precision and computation make the test infeasible.
+- **Grows from:** [G21](PAPERS.md#g21), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226)
+- **What we saw:** The smooth interior example preserves the limiting signal, while every low-density outside-only interval includes chance. The original polynomial reaches 25 far outside the aperture.
+- **Closest published work:** R224 gives a limiting response. R225 optimises for positive noise after the limit. R226 tests an abrupt control with a different contrast. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR87.md on finite Poisson tests, propagation, readout noise and interior changes.
+- **Working notes:** [explorations/detector-threshold/BULK.md](explorations/detector-threshold/BULK.md)
+
+<a id="d91"></a>
+### D91 · What remains when all the segment averages vanish?
+
+**Not scored yet · Idea**
+
+For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation.
+
+- **Why it matters:** This decides whether the same receiver can recover any longitudinal information beyond the leading segment average.
+- **First step:** Compare profiles with zero integral and different first time moments. Separate tilted face displacements, fluctuations of the path and the second variation of the frozen visit before expanding.
+- **What would kill it:** An expansion of the exponential alone cannot decide this. Require a smaller remainder on the complete inverse, including the end counts.
+- **Grows from:** [G21](PAPERS.md#g21), [R224](RESULTS.md#r224)
+- **What we saw:** Opposite interior profiles can have identical leading laws even though their intensity fields differ on an open set.
+- **Closest published work:** Transport attenuation uses integrated profiles, while the sampled inverse uses timelike variance paths with fluctuating endpoints. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR87.md for transport and bridge comparisons. Refresh the subleading asymptotic search before attempting a proof.
+- **Working notes:** [explorations/detector-threshold/BULK.md](explorations/detector-threshold/BULK.md)
 
 ## Add a direction
 

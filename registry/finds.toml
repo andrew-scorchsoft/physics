@@ -1718,3 +1718,17 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE
 paper = "G21"
 paper_note = "Version 6, Section 18. The Gaussian design is an application of the joint law."
 tell = "Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation."
+
+[[find]]
+id = "N126"
+title = "A wave can reveal a density change between two unchanged windows"
+size = "useful"
+results = ["R224", "R225", "R226"]
+use = "Causal-set simulations can separate a bulk response from information carried by the sampling of the source and receiver. The segment law gives a positive example and a null control with identical endpoint statistics."
+closest = "Line integrals in transport, angular Gaussian error integrals and weighted partition duals have precedents. The earlier cube result R217 allowed only transverse quadratics."
+ours = "We found no earlier example of this timelike covariance rule for the sampled inverse, the associated bounded-gain comparison or these finite endpoint controls."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md and PRIOR_RESPONSE.md."
+paper = "G21"
+paper_note = "Version 7, Section 19. Theorem 7 gives the interior response. The readout bounds and finite test state separate regimes."
+tell = "Useful to researchers comparing simulated propagation and point data. The accessible finite tests have yet to resolve a propagation-only signal."

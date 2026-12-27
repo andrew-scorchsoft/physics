@@ -97,6 +97,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N119](#n119) | The minimum scalar fraction absorbed by a Schwarzschild hole has two different long-window constants. | ✅ Proved | 🔍 Light search | In [G27](PAPERS.md#g27) |
 | [N120](#n120) | Two calibrated readings recover both null expansions with matching worst-case noise orders. | ✅ Proved | 🔍 Light search | In [G28](PAPERS.md#g28) |
 | [N122](#n122) | Wave fluctuations reveal which transverse axis is denser | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1680,6 +1681,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 6, Section 18. The Gaussian design is an application of the joint law.
 - **Who might want to know:** Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation.
 - **The full record:** [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
+
+<a id="n126"></a>
+### N126 · A wave can reveal a density change between two unchanged windows
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Causal-set simulations can separate a bulk response from information carried by the sampling of the source and receiver. The segment law gives a positive example and a null control with identical endpoint statistics.
+- **Closest earlier work:** Line integrals in transport, angular Gaussian error integrals and weighted partition duals have precedents. The earlier cube result R217 allowed only transverse quadratics.
+- **What we add:** We found no earlier example of this timelike covariance rule for the sampled inverse, the associated bounded-gain comparison or these finite endpoint controls.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR87.md and PRIOR_RESPONSE.md.
+- **Paper:** Version 7, Section 19. Theorem 7 gives the interior response. The readout bounds and finite test state separate regimes.
+- **Who might want to know:** Useful to researchers comparing simulated propagation and point data. The accessible finite tests have yet to resolve a propagation-only signal.
+- **The full record:** [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226)
 
 ## What we left out, and why
 
