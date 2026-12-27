@@ -1,0 +1,86 @@
+### check.py
+1. Ward identity on each leg: pure coordinate shift + T(P) on the moved second kick = 0.  Relative size of the sum:
+   leg 1: 7e-16 (without the contact term 1e+00);  leg 2: 6e-16 (8e-01)
+   leg 1: 2e-15 (without the contact term 1e+00);  leg 2: 1e-15 (6e-01)
+   leg 1: 9e-16 (without the contact term 1e+00);  leg 2: 7e-16 (1e+00)
+   leg 1: 4e-16 (without the contact term 1e+00);  leg 2: 7e-16 (7e-01)
+2. Total angular momentum: J <= 2 part removed
+   p1.X 6.1e-01 -> 2e-12,  p2.X 6.1e-01 -> 2e-12,  contact term's share of J>=3: 1e-14,  J>=3 part 6.4e-03
+   p1.X 4.3e+00 -> 4e-13,  p2.X 4.3e+00 -> 4e-13,  contact term's share of J>=3: 5e-15,  J>=3 part 1.2e-01
+   p1.X 6.9e-01 -> 6e-13,  p2.X 6.9e-01 -> 6e-13,  contact term's share of J>=3: 6e-15,  J>=3 part 1.8e-02
+3. Spin sum by explicit spinors against gamma traces (full X, relative difference)
+   8e-15
+4. Double pole at d1 = 0 (complex direction), J >= 3 only:  d1^2 t  against  -A(Q1) A(Q2)/2
+   pole 5576028.8525 (imag 1e-09)   -A(Q1) A(Q2)/2 = 5576028.8525
+   pole     -43.4550 (imag 4e-15)   -A(Q1) A(Q2)/2 =     -43.4550
+   pole     -38.8884 (imag 1e-13)   -A(Q1) A(Q2)/2 =     -38.8884
+   pole     650.1485 (imag 6e-13)   -A(Q1) A(Q2)/2 =     650.1485
+   pole    -183.5675 (imag 1e-11)   -A(Q1) A(Q2)/2 =    -183.5675
+5. Without the spin-connection part of the contact term the Ward identity fails:
+   spin connection on : 9e-16
+   spin connection off: 5e-01
+### nonzero.py
+1. two codes, integral of t and of |t| over directions (|t| has kinks, so its grids agree less well):
+   w=3.286: 9.3693256870e+02  9.3693256870e+02;   9.7379e+02  9.7350e+02
+   w=1.700: 2.9151880286e+02  2.9151880286e+02;   2.9152e+02  2.9152e+02
+   w=3.144: -1.3745682197e+03  -1.3745682197e+03;   1.4018e+03  1.4009e+03
+   w=1.328: -2.0332990280e+01  -2.0332990280e+01;   2.0425e+01  2.0423e+01
+2. four traces (f2 f2, f2 f0, f0 f2, f0 f0) as functions of direction: least singular value, each scaled to 1; least/typical mix
+   60 settings: least singular value 6.15e-03;  600 mixes with Newton's pull: least / Einstein 1.11e-02;  tuned mix (A = 0): least / Einstein 9.78e-01
+### others.py
+1. spin 1, exact polynomials in x = Q^2, spacelike (x > 0) and pair making (x = -s): sum(T.T - |tr|^2/3), sum |tr|^2
+   m=1: spin-2 sum [ 8.       -9.333333  2.166667 -0.        0.       -0.      ]  trace sum [12.  4.  1. -0.  0. -0.]
+      crossing at s=6.3: 152.795000 vs direct 152.795000;  26.490000 vs 26.490000
+      least R2, R0 over 4 < s < 400: 80.003 12.000
+   m=0: spin-2 sum [-0.  0.  2.  0. -0.  0.]  trace sum [-0.  0. -0.  0. -0. -0.]
+      crossing at s=6.3: 79.380000 vs direct 79.380000;  -0.000000 vs 0.000000
+2. massive vector: the matrix left on the inner line, C = a + b (direction of p)^2.  Columns: f2, f0 parts
+   Q^2= 0.05: a =    2.5692 f2   -0.6667 f0,  b =   -0.1687 f2   -0.0337 f0,  determinant -0.1992
+   Q^2= 0.50: a =    1.9167 f2   -0.6667 f0,  b =   -1.8750 f2   -0.3750 f0,  determinant -1.9688
+   Q^2= 2.00: a =    2.6667 f2   -0.6667 f0,  b =  -10.0000 f2   -2.0000 f0,  determinant -12.0000
+   Q^2= 8.00: a =   50.6667 f2   -0.6667 f0,  b =  -80.0000 f2  -16.0000 f0,  determinant -864.0000
+   Q^2=30.00: a =  842.6667 f2   -0.6667 f0,  b = -850.0000 f2 -170.0000 f0,  determinant -143820.0000
+   light: the same matrix on the two real polarisations of a null inner line, f2 part, divided by Q^4 (expect 1, 0, 0, 1):
+   Q^2 = 0.5 [1. 0. 0. 1.]
+   Q^2 = 4.0 [1. 0. 0. 1.]
+3. two kicks, pole diagrams only, J >= 3 kept: conservation, and size of the spin-summed trace.  Kicks along z
+   massive vector p1.X 1.1e+02 -> 5e-11;  integral of |t|, (f2f2, f2f0, f0f2, f0f0): 1.82e+02 4.58e+00 4.60e+00 5.80e-01;  least singular value 2.58e-03
+   massive vector p1.X 3.8e+00 -> 5e-12;  integral of |t|, (f2f2, f2f0, f0f2, f0f0): 4.15e+00 1.88e-01 2.29e-01 2.77e-02;  least singular value 3.70e-02
+   massive vector p1.X 2.8e+02 -> 9e-11;  integral of |t|, (f2f2, f2f0, f0f2, f0f0): 2.14e+02 1.65e+00 1.56e+00 3.19e-01;  least singular value 6.02e-02
+   light          p1.X 2.4e+01 -> 8e-12;  integral of |t|, (f2f2, f2f0, f0f2, f0f0): 5.93e+01 8.46e-17 9.56e-26 2.08e-26
+   light          p1.X 3.9e+01 -> 9e-12;  integral of |t|, (f2f2, f2f0, f0f2, f0f0): 5.24e+01 5.60e-17 2.80e-26 6.15e-27
+   light          p1.X 5.2e+01 -> 1e-11;  integral of |t|, (f2f2, f2f0, f0f2, f0f0): 4.30e+01 5.17e-17 1.72e-26 3.47e-27
+### mix_small.py
+pair mass  2.05 m: |X|^2 all J 1.1302, J>=3 1.1719e-05 (tensor code 1.1719e-05);  Einstein/trace-only 1.53e+02;  least mix/trace-only 0.564 at f2 = -0.127, 0.014
+pair mass   2.4 m: |X|^2 all J 6.2285, J>=3 3.4916e-03 (tensor code 3.4916e-03);  Einstein/trace-only 2.32e+02;  least mix/trace-only 0.706 at f2 = -0.108, 0.008
+pair mass     3 m: |X|^2 all J 9.5019, J>=3 3.8323e-02 (tensor code 3.8323e-02);  Einstein/trace-only 2.95e+02;  least mix/trace-only 0.769 at f2 = 0.004, -0.112
+pair mass     4 m: |X|^2 all J 10.8104, J>=3 2.4149e-01 (tensor code 2.4149e-01);  Einstein/trace-only 3.52e+02;  least mix/trace-only 0.725 at f2 = -0.080, 0.008
+pair mass     6 m: |X|^2 all J 11.4580, J>=3 1.1708e+00 (tensor code 1.1708e+00);  Einstein/trace-only 6.07e+02;  least mix/trace-only 0.725 at f2 = -0.054, 0.004
+pair mass    10 m: |X|^2 all J 13.0125, J>=3 3.6835e+00 (tensor code 3.6837e+00);  Einstein/trace-only 1.89e+03;  least mix/trace-only 0.786 at f2 = -0.026, 0.002
+pair mass    20 m: |X|^2 all J 16.8643, J>=3 8.7466e+00 (tensor code 8.7467e+00);  Einstein/trace-only 1.41e+04;  least mix/trace-only 0.868 at f2 = -0.009, 0.000
+pair mass    40 m: |X|^2 all J 21.7980, J>=3 1.4463e+01 (tensor code 1.5128e+01);  Einstein/trace-only 1.34e+05;  least mix/trace-only 0.883 at f2 = -0.002, 0.000
+### size.py
+budgets: critical density 4787 eV/cm^3;  2.2e-07 electrons/cm^3;  3 to 60 keV sky 4.1e-05 eV/cm^3
+  pair mass 2.4 m: sum over spins of |X|^2, averaged over directions (m = 1): 6.23
+  pair mass 4.0 m: sum over spins of |X|^2, averaged over directions (m = 1): 10.81
+  pair mass 10.0 m: sum over spins of |X|^2, averaged over directions (m = 1): 13.01
+pairs made: K, energy eV/cm^3, number/cm^3 (trace-only | any mix)
+  4.0e+07 eV: 3.7e-07 2.3e-14 | 1.3e-07 7.9e-15;  if 1/(2 pi)^4 were left out: 5.8e-04
+  1.8e+08 eV: 1.1e-03 1.5e-11 | 4.6e-04 6.3e-12;  if 1/(2 pi)^4 were left out: 1.7e+00
+  1.0e+09 eV: 8.0e+00 2.0e-08 | 3.8e+00 9.3e-09;  if 1/(2 pi)^4 were left out: 1.3e+04
+  1.0e+10 eV: 1.1e+06 2.8e-04 | 5.6e+05 1.4e-04;  if 1/(2 pi)^4 were left out: 1.8e+09
+kicks 52 um to 1 m, trace only: critical density: K = 3.45 GeV, boost at 52 um 5e+11; number of electrons: K = 1.78 GeV, boost at 52 um 2e+11; X-ray sky: K = 1.00 GeV, boost at 52 um 1e+11; old light budget 6.2e-5: K = 0.10 GeV, boost at 52 um 1e+10
+kicks 52 um to 1 m, any mix, J>=3: critical density: K = 3.97 GeV, boost at 52 um 5e+11; number of electrons: K = 2.13 GeV, boost at 52 um 3e+11; X-ray sky: K = 1.01 GeV, boost at 52 um 1e+11; old light budget 6.2e-5: K = 0.12 GeV, boost at 52 um 2e+10
+kicks 52 um to 0.000104 m, trace only: critical density: K = 9.71 GeV, boost at 52 um 1e+12; number of electrons: K = 6.42 GeV, boost at 52 um 8e+11; X-ray sky: K = 1.11 GeV, boost at 52 um 1e+11; old light budget 6.2e-5: K = 0.29 GeV, boost at 52 um 4e+10
+kicks 52 um to 0.000104 m, any mix, J>=3: critical density: K = 11.15 GeV, boost at 52 um 1e+12; number of electrons: K = 7.62 GeV, boost at 52 um 1e+12; X-ray sky: K = 1.13 GeV, boost at 52 um 1e+11; old light budget 6.2e-5: K = 0.34 GeV, boost at 52 um 4e+10
+exactly relativistic, any mix: log10 of energy / critical density if pairs may take this long to form (time = K/Q^2, 1 m, pair mass < 4 m)
+  age: 20.3
+  100 Mpc: 15.4
+  10 kpc: 3.4
+microwave cooling time (yr) at electron energy [5.10999e+07 5.10999e+08 5.10999e+09] : [2.33653082e+10 2.33653082e+09 2.33653082e+08]  photon (eV) [8.45333333e+00 8.45333333e+02 8.45333333e+04]
+### size_check.py
+pair mass 2.6: direct / formula = 0.9996
+pair mass 6.0: direct / formula = 1.0020
+K = 1.8e+08 eV: energy 1.067e-03 (referee's code) and 1.067e-03 eV/cm^3
+K = 1.0e+09 eV: energy 8.039e+00 (referee's code) and 8.039e+00 eV/cm^3
+K = 3.5e+09 eV: energy 5.143e+03 (referee's code) and 5.144e+03 eV/cm^3
