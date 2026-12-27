@@ -58,7 +58,7 @@ The referee wrote a new code that uses the 2017 paper's own coordinates and meth
 
 ## What's still wrong, or weak
 
-- **Four field shapes and one particle.** They peak at 0.982 to 0.986, below. The weak gravity charge might still be the right limit once every possible shape is allowed. This is the biggest gap.
+- **Not every field shape has been tried.** A search over many shapes stalled at 0.987, [below](#how-that-went-27-december-2026). A search isn't a proof.
 - **The published curvature at strength 8.5 is still unexplained.** All three of our codes give about 765, and the paper's figure reads 407. The referee tried coarse grids, other definitions and slips in the units, and none of them fits.
 - **A static solution isn't the whole story.** Turning the field up slowly at 0.97 still runs into the gap between 8.83 and 11.30. So the paper's main worry, that something goes wrong below the limit, still holds there. We haven't tested stability, or followed anything through time.
 - **It contradicts a published sentence.** [1901.11096](https://arxiv.org/abs/1901.11096), by two of the 2017 authors, finds solutions that turn back at finite curvature in a different theory. It then says this "does not seem to occur" in ours. In our runs it does. We found nobody else reporting that, or a peak below the weak gravity charge. [What the search covered](../PRIOR-WORK-NEW-POINTS.md).
@@ -70,7 +70,7 @@ The referee wrote a new code that uses the 2017 paper's own coordinates and meth
 
 ## What it means
 
-For this field, the charge that matters is 0.982 times the weak gravity charge. The published evidence for an exact match was this case, so that evidence goes away. It doesn't show that either idea about gravity is wrong. Three other edge fields peak within 0.004 of it, [below](#how-it-did-27-december-2026). For a field fading as 1/r, [an earlier run](../full/REPORT.md) gave about 0.89, which needs redoing. What's left is a question: is the weak gravity charge the highest peak that any shape can reach? For light particles that could still be true. Heavy particles miss on the other side.
+For this field, the charge that matters is 0.982 times the weak gravity charge. The published evidence for an exact match was this case, so that evidence goes away. It doesn't show that either idea about gravity is wrong. Three other edge fields peak within 0.004 of it, [below](#how-it-did-27-december-2026). For a field fading as 1/r, [an earlier run](../full/REPORT.md) gave about 0.89, and a careful repeat gives [0.8972](#how-that-went-27-december-2026). We then asked whether the weak gravity charge is the highest peak that any shape can reach. For this particle it looks as if it isn't: a search over many shapes stalled at 0.987. Heavy particles miss on the other side.
 
 **What would kill it:** an independent code that finds no smooth solution at strength 10 and 0.985 times the weak gravity charge. **The first try, 27 December 2026: it found one,** on three grids and in two coordinate systems. **The second try, the same day: the referee's code found it too.**
 
@@ -109,3 +109,43 @@ There seem to be two separate humps in the charge needed. The first is near the 
 3. **For a 1/r field at Δ = 2,** done properly, the old 0.89 moves by more than 0.02. This one is close to a guess.
 
 **What would kill it:** a shape that reaches 1 at Δ = 2 kills the first. Then the weak gravity charge could still be the exact limit for light particles, once every shape is allowed. A hump at Δ = 4 outside that range kills the second.
+
+### How that went, 27 December 2026
+
+NUMERICAL, one code. The agent wasn't shown the prediction. [Its report](REPORT.md#pushing-the-top-higher-n--1-and-larger-delta).
+
+**1. Does any shape reach 1 at Δ = 2? None found, as predicted.** The agent let the edge field change shape step by step, always moving towards a higher charge. It used up to 18 bumps, positive or negative, so rings, holes and outer bumps were all allowed. Three very different starts stalled at almost the same height:
+
+| Started from | Charge at the start | Charge at the end |
+| --- | --- | --- |
+| A single bump, 1/r⁴ | 0.98405 | **0.98704** |
+| A ring | 0.97845 | 0.98688 |
+| Two bumps | 0.95711 | 0.98699 |
+
+- The best one is the same on three grids. [Its exact shape](runs/top-search/best-field.json).
+- **So the ceiling seems to be about 0.987, not 1** (CONJECTURE). A search that stalls isn't a proof. A separate higher peak could have been missed, and only fields that are the same all the way round were tried.
+- For fields fading as 1/r¹·⁵, the peak is 0.9802.
+
+**2. Does the height depend on the particle? Yes, as predicted so far.** For a 1/r⁸ field, on three grids each:
+
+| Particle (Δ) | 2 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- |
+| Peak (1 = weak gravity charge) | 0.9822 | 0.98566 | 0.99513 | 0.99990 |
+
+- It should pass 1 just above Δ = 6. We predicted above 1 at Δ = 7, and that hasn't been run.
+- Δ = 6 misses by one part in ten thousand. Nothing makes the climb stop at 1, so that looks like a coincidence.
+
+**3. Does the 1/r figure move from 0.89 by more than 0.02? FALSE.** Done properly, it's **0.8972**, at strength 0.933, on three grids. The old number was right. The trend with broader fields turns over somewhere between 1/r⁴ and 1/r¹·⁵, and we'd wrongly blamed the number that didn't fit.
+
+## Next prediction: the best field for heavier particles
+
+**Committed on 27 December 2026, before any of these runs.** CONJECTURE. At Δ = 2, choosing the best edge field raised the peak by 0.0048. So the same search should do something more important for Δ = 5 and 6.
+
+1. **At Δ = 6, a better field pushes the peak past 1,** by at least 0.001.
+2. **At Δ = 4 it stays below 1.** The gap there is 0.014, about three times what the search gained at Δ = 2.
+3. **At Δ = 5 it's too close to call.** The gap is 0.0049. We make no prediction.
+4. **At Δ = 7 with the plain 1/r⁸ field, the peak is above 1.** Same as before.
+
+**Why it matters.** Our reason for heavy particles failing is the large black hole rule, which only asks for more than the weak gravity charge above Δ = 5.45. A peak above 1 at Δ = 5 would mean the weak gravity charge can fall short there too, for some fields. Then our rule would be missing something.
+
+**What would kill it:** a search at Δ = 6 that stalls below 1. Then 1 might be a real ceiling after all, and our heavy results near it would need another look.

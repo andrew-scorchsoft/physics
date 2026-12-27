@@ -3,7 +3,7 @@
 **Started 27 December 2026. Nothing here meets the bar yet.** Problems [Q0976](../open-problems/areas/black-holes.md#q0976), [Q0885](../open-problems/areas/black-holes.md#q0885) and [Q0891](../open-problems/areas/black-holes.md#q0891) on our list.
 
 **Where it stands, 27 December 2026.** The match between the two ideas was reported as exact. In our calculations it isn't, on either side:
-- **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree. Three other edge fields peak between 0.982 and 0.986, on one code.
+- **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree. A search over many other edge fields [stalled at 0.987](light/README.md#how-that-went-27-december-2026), on one code.
 - **Heavy particles** (Δ above about 5.45) need *more*: at that charge the solutions run out, and the charge that's enough seems to lie between 1.126 and 1.139 for Δ = 8. [Details](#why-heavy-particles-run-out-two-calculations-agree).
 
 NUMERICAL, with no specialist's check. It's about static solutions, not about what happens in time. It doesn't show that either idea is wrong.
@@ -48,7 +48,7 @@ We wrote these down before running any of them.
 
 **Dropped:** the idea that a small correction to electromagnetism makes things worse (Q0891). That's KNOWN in a closely related form, for fields that fade faster ([1906.00235](https://arxiv.org/abs/1906.00235), Table 1).
 
-**Two loose ends in test 3.** Its solver ran past a published maximum for one faster-fading field (2.76 against 2.64), and its peak curvature for another was 1.6 to 1.8 times the published figure's. The agent didn't find out why. Until someone does, the 0.89 is provisional.
+**Two loose ends in test 3.** Its solver ran past a published maximum for one faster-fading field (2.76 against 2.64), and its peak curvature for another was 1.6 to 1.8 times the published figure's. The agent didn't find out why. Until someone does, the 0.89 is provisional. **Update, 27 December 2026:** a newer code, passing the turning point directly on three grids, gives [0.8972](light/README.md#how-that-went-27-december-2026). So the 0.89 holds up.
 
 ## A prediction, written down before testing it
 

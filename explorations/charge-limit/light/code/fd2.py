@@ -29,6 +29,14 @@ def ygrid(ny,y0=.5,w=.1,A=0.,end=1.):
     Y=np.linspace(0,1,20001); d=1+A/(1+((Y-y0)/w)**2)+end*(np.exp(-Y/.08)+np.exp(-(1-Y)/.08))
     c=np.r_[0,np.cumsum((d[1:]+d[:-1])/2)]; c/=c[-1]; from scipy.interpolate import CubicSpline
     y=CubicSpline(c,Y)(np.linspace(0,1,ny)); y[0]=0;y[-1]=1; return y
+PW=float(os.environ.get('YPW','1'))   # R=y sqrt(2-y^2)/(1-y^2)^PW : PW=2 makes tails like R^(-1/2) smooth at the horizon
+def Rof(y,p):
+    with np.errstate(divide='ignore'): return y*np.sqrt(2-y*y)/(1-y*y)**p
+def gof(y,p):   # dy/dlnR and its y derivative
+    x=y*y; N=1+(p-1)*x*(2-x); A=y*(2-x)*(1-x)/2; return A/N,((2-9*x+5*x*x)/2)/N-A/N**2*(p-1)*(4*y-4*y**3)
+def ysrc(y,p,p0):   # y on map p0 with the same R as y on map p
+    if p==p0: return y
+    u=np.linspace(0,1,40001)[1:-1]; u=np.concatenate([u,1-np.logspace(-5,-12,400)]); u.sort(); o=np.array(y,float); m=(y>0)&(y<1); o[m]=np.interp(np.log(Rof(y[m],p)),np.log(Rof(u,p0)),u); return o
 class G2:
     hw=4
     def __init__(s,nt,y,De,q,al=1.5,prof=lambda R:(1+R*R)**-4.):
@@ -40,8 +48,8 @@ class G2:
         Dt=D1/t1[:,None]; Dtt=D2/t1[:,None]**2-(t2/t1**3)[:,None]*D1
         s.th=th; sn=np.sin(th); s.z=np.cos(th); s.z[0]=0.
         s.Dz=-Dt/sn[:,None]; s.Dzz=Dtt/sn[:,None]**2-(np.cos(th)/sn**3)[:,None]*Dt; s.Dt=Dt
-        with np.errstate(divide='ignore'): s.R=y*np.sqrt(2-y*y)/(1-y*y)
-        g=y*(2-y*y)*(1-y*y)/2; gp=(2-9*y**2+5*y**4)/2+0*y   # dy/ds ; d/dy of y(2-y^2)(1-y^2)/2 = (2-9y^2+5y^4)/2
+        s.pw=PW; s.R=Rof(y,PW)
+        g,gp=gof(y,PW)
         s.st=[]; h=s.hw; ny=s.ny
         for i in range(ny):
             lo,hi=max(0,i-h),min(ny-1,i+h); c=fornberg(y[i],y[lo:hi+1],2)
@@ -150,6 +158,6 @@ def regrid(s,U,t):
         else: L=w/d; W[i]=L/L.sum()
     W=W[:,:nt]+W[:,::-1][:,:nt]
     V=np.einsum('ij,kjf->kif',W,U); O=np.empty((t.ny,t.nt,nf))
-    for i,y in enumerate(t.y):
+    for i,y in enumerate(ysrc(t.y,t.pw,s.pw)):
         k=np.clip(np.searchsorted(s.y,y)-4,0,s.ny-8); O[i]=np.tensordot(fornberg(y,s.y[k:k+8],0)[:,0],V[k:k+8],1)
     return O

@@ -1,14 +1,43 @@
 # continuation in a (fixed q) or in q (fixed a) for the Delta=2 hairy branch. lam = a, or lam = SQ*q/De
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'; os.environ['OMP_NUM_THREADS']='1'
-import sys,time,pickle,json; from hair import *
+from g3 import prefold, eqsG
+import sys,time,pickle,json; from hair import *; import fd2
 SQ=100.
 class G(G3):
     mode='a'; a0=0.
+    def setmu(s,spec):
+        s.prof=profof(spec)
+        with np.errstate(all='ignore'): s.mu=np.where(np.isinf(s.R),0,s.R*s.prof(np.where(np.isinf(s.R),1,s.R)))
+        L=[[1.,1.,spec]] if not isinstance(spec,(list,tuple)) else spec; s.mu[-1]=sum(t[0]*t[1] for t in L if t[2]==1); s.ir=bool(any(t[2]==1 for t in L))
+    ir=False
+    def F(s,U,a,jac=False):
+        o=G3.F(s,U,a,jac)
+        if not s.ir: return o
+        # edge field falling as 1/r: at R=infinity impose the equations themselves (s-derivatives vanish there) instead of pure AdS
+        R=o[0]; z=s.z[1:]; P=prefold(z,s.De); pick=lambda W:np.moveaxis(s.jets(W)[:,-1:,1:],3,1).reshape(6,nf,-1)[[0,2,1,5,4,3]]
+        if s.Ur is None: ref=None
+        else:
+            w=pick(s.Ur); w[:,5:]=0; _,d=eqsG(P,w,s.q,s.De,None); ref=(d['G'],d['dG'])
+        if ref is None:
+            w=pick(s.ads()); _,d=eqsG(P,w,s.q,s.De,None); ref=(d['G'],d['dG'])
+        v=pick(U); F0,d=eqsG(P,v,s.q,s.De,ref); R[-1,1:]=F0.T
+        s.irxi=np.abs(d['xi2']).max()
+        if not jac: return o
+        M=v.shape[2]; c=np.zeros((6,nf,nf,M)); h=1e-30; gi=d['gi']; pn=[-.5]*5+[1.,1.]
+        for e in range(nf): c[3,e,e]=pn[e]*gi[2,2]; c[5,e,e]=pn[e]*gi[1,1]; c[4,e,e]=2*pn[e]*gi[1,2]
+        vc=v.astype(complex)
+        for k,ko in ((0,0),(1,2),(2,1)):
+            for f in range(nf): vc[k,f]+=1j*h; c[ko,:,f]=eqsG(P,vc,s.q,s.De,ref)[0].imag/h; vc[k,f]-=1j*h
+        return R,o[1],np.concatenate([o[2],c.reshape(6,nf,nf,1,s.nt-1)],3)
+    def rowblocks(s,c,i):
+        if not(s.ir and i==s.ny-1): return G3.rowblocks(s,c,i)
+        nb=s.nt*nf; I1=np.eye(s.nt)[1:]; C=c[:,:,:,-1]; M=C[0][:,:,:,None]*I1+C[1][:,:,:,None]*s.Dz[1:]+C[3][:,:,:,None]*s.Dzz[1:]
+        B=np.zeros((nb,nb)); B[nf:]=np.transpose(M,(2,0,3,1)).reshape(nb-nf,nb); B[:nf,:nf]=np.eye(nf); return [(i,B)]
     def getlam(s,a): return a if s.mode=='a' else SQ*s.q/s.De
     def lin(s,U,a,rhs=()):
         """R and solutions of J X=[-R,-dF/dlam]"""
         R,d,c=s.F(U,a,True); Fa=np.zeros(s.shape)
-        if s.mode=='a': T=s.dbc(1.)-s.dbc(0.); Fa[0]=-T[0];Fa[-1]=-T[-1];Fa[:,0]=-T[:,0]
+        if s.mode=='a': T=s.dbc(1.)-s.dbc(0.); Fa[0]=-T[0];Fa[-1]=0 if s.ir else -T[-1];Fa[:,0]=-T[:,0]
         else:
             q=s.q; e=1e-5; s.q=q+e; Fp=s.F(U,a)[0]; s.q=q-e; Fm=s.F(U,a)[0]; s.q=q; Fa=(Fp-Fm)/(2*e)*s.De/SQ   # F is quadratic in q, so the central difference is exact up to rounding
         X=s.btsolve(c,np.stack([-R.ravel(),-Fa.ravel()],1)); return R,[X[:,k].reshape(s.shape) for k in range(2)]
@@ -33,6 +62,11 @@ class G(G3):
         print('   fail itmax',['%.1e'%x for x in sts]); return None
 WF=np.array([0,0,0,0,0,0,1e4])   # arclength weights per field
 LG=[0,1,2,4]
+PIN=[False]
+def psolve(h,V,lam,itmax=9,verb=0):
+    """re-solve after a change of grid or reference. With PIN the peak scalar is held and q floats, which stays well posed at a fold"""
+    if not PIN[0]: return h.solve(V,lam,itmax=itmax,verb=verb)
+    A=np.abs(V[...,6]); j=np.unravel_index(A.argmax(),A.shape); W=np.zeros(V.shape); W[j[0],j[1],6]=1.; return h.solve(V,lam,con=(W,0.,V[j[0],j[1],6]),itmax=itmax,verb=verb)
 def lpr(g,U,keep=.7):
     """angular low-pass that keeps Q2=Q4 on the axis (no conical defect in the reference metric)"""
     sn2=(1-g.z**2)[None]; W=U.copy(); W[...,2]=(U[...,2]-U[...,4])/sn2; W=lowpass(g,W,keep); W[...,2]=W[...,4]+sn2*W[...,2]; W[:,0]=U[:,0]; return W
@@ -45,11 +79,20 @@ def tolog(U,T): W=T.copy(); W[...,LG]=T[...,LG]/U[...,LG]; return W
 def pred(U,T,C,h):
     D=h*tolog(U,T)+(.5*h*h*C if C is not None else 0); V=U+D; V[...,LG]=U[...,LG]*np.exp(np.clip(D[...,LG],-1.,1.)); return V
 def ip(A,B): return (A*B*WF).sum()
-NN=float(os.environ.get('NPROF','8'))   # edge field mu=a(1+r^2)^(-NPROF/2); one value per process
+NN=json.loads(os.environ.get('NPROF','8'))   # a number n, or a list of [c,b,n] / [c,b,n,k] terms c (1+(r/b)^2k)^(-n/2k)
+def profof(n):
+    if not isinstance(n,(list,tuple)): return lambda R:(1+R*R)**(-n/2)
+    def f(R):
+        S=0.
+        for t in n:
+            k=t[3] if len(t)>3 else 1; x=np.log(R/t[1]+1e-300)*2*k; S=S+t[0]*np.exp(-t[2]/(2*k)*np.logaddexp(0,x))
+        return S
+    return f
+_dum=0   # edge field mu=a(1+r^2)^(-NPROF/2); one value per process
 YEND=float(os.environ.get('YEND','1'))   # clustering of radial nodes at both ends
 def mk(ny,nt,al,par,De=2.,q=2.,n=None):
     n=NN if n is None else n
-    prof=lambda R:(1+R*R)**(-n/2); g=G(nt,ygrid(ny,*par,end=YEND),De,q,al,prof=prof); g.prof=prof; g.par=tuple(par); return g
+    prof=profof(n); g=G(nt,ygrid(ny,*par,end=YEND),De,q,al,prof=prof); g.setmu(n); g.par=tuple(par); return g
 def signs(b):
     """most negative value of the scalar relative to its maximum (0 when there is no node)"""
     P=b.U[1:-1,1:,6]; return float(max(0.,-P.min())/np.abs(P).max())
@@ -57,9 +100,13 @@ class Br:
     def __init__(b,g,U,a,name): b.g,b.U,b.a,b.name=g,U,a,name; b.tan=None; b.cur=None; b.k=0; b.d=None; g.a0=a
     @staticmethod
     def load(f,name,mode='a'):
-        d=pickle.load(open(f,'rb')); assert d.get('n',8.)==NN,'edge field mismatch'; par=d.get('par',(.6,.2,2.5)); g=mk(10,d['nt'],d['al'],par,d['De'],d['q']); y=d['y']; prof=g.prof
-        g=G(d['nt'],y,d['De'],d['q'],d['al'],prof=prof); g.prof=prof; g.par=par; g.setref(d.get('Ur')); b=Br(g,d['U'],d['a'],name); g.mode=mode; return b
-    def save(b,t): pickle.dump(dict(U=b.U,a=b.a,y=b.g.y,nt=b.g.nt,al=b.g.al,De=b.g.De,q=b.g.q,Ur=b.g.Ur,par=b.g.par,d=b.d,mode=b.g.mode,n=NN),open('sol/%s_%s.pkl'%(b.name,t),'wb'))
+        global NN
+        d=pickle.load(open(f,'rb')); NN=d.get('n',8.); par=d.get('par',(.6,.2,2.5)); g=mk(10,d['nt'],d['al'],par,d['De'],d['q']); y=d['y']; prof=g.prof
+        g=G(d['nt'],y,d['De'],d['q'],d['al'],prof=prof); g.setmu(NN); g.par=par; g.setref(d.get('Ur')); 
+        b=Br(g,d['U'],d['a'],name); g.mode=mode; p0=d.get('pw',1.)
+        if p0!=g.pw: g.__dict__.update(pw=p0,R=fd2.Rof(y,p0)); b.oldmap=True   # caller must regrid before solving
+        return b
+    def save(b,t): pickle.dump(dict(U=b.U,a=b.a,y=b.g.y,nt=b.g.nt,al=b.g.al,De=b.g.De,q=b.g.q,Ur=b.g.Ur,par=b.g.par,d=b.d,mode=b.g.mode,n=NN,pw=b.g.pw),open('sol/%s_%s.pkl'%(b.name,t),'wb'))
     def lam(b): return b.g.getlam(b.a)
     def setlam(b,l):
         if b.g.mode=='a': b.a=l
@@ -83,14 +130,14 @@ class Br:
         open(b.name+'.jl','a').write(json.dumps(d)+'\n'); b.d=d
         print('%3d a %.6f rq %.6f Phi %.5f @%.3f Q0 %.5f K %.5g @%.3f xi2 %.1e/%.1e tl %+.2e g %dx%d %s'%(b.k,b.a,d['rq'],d['Phimax'],d['Phipos'],d['Q0ax'],d['Kmax'],d['Kpos'],d['xi2'],d['xi2b'],d['tl'],g.ny,g.nt,extra),flush=True); return d
     def reref(b):
-        b.g.setref(lowpass(b.g,b.U,.7)); r=b.g.solve(b.U,b.lam(),itmax=8)
+        b.g.setref(lowpass(b.g,b.U,.7)); r=psolve(b.g,b.U,b.lam(),itmax=8)
         if r is None: print('  reref failed'); return False
-        b.U=r[0]; b.tangent(); return True
+        b.U=r[0]; b.setlam(r[1]) if PIN[0] else None; b.tangent(); return True
     def width(b): A=np.abs(b.g.ax(b.U)[1:-1,6]); y=b.g.y[1:-1]; m=y[A>.5*A.max()]; return y[A.argmax()],np.ptp(m)/2
     def regrid(b,ny,nt,al,par):
         g=b.g; h=mk(ny,nt,al,par,g.De,g.q); h.prof=g.prof; h.mode=g.mode; h.a0=g.a0; 
         if g.Ur is not None: h.setref(lowpass(h,regrid(g,g.Ur,h),.7))
-        r=h.solve(regrid(g,b.U,h),b.lam(),itmax=9)
+        r=psolve(h,regrid(g,b.U,h),b.lam(),itmax=9)
         if r is None: return False
         t=(regrid(g,b.tan[0],h),b.tan[1]) if b.tan else None; b.cur=regrid(g,b.cur,h) if b.cur is not None else None; b.g=h; b.U=r[0]; b.tan=t
         if t: b.tangent()

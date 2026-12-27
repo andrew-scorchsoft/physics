@@ -1,4 +1,5 @@
 from light import *
+import fd2
 from scipy.interpolate import RectBivariateSpline as RB, CubicSpline as CS, make_interp_spline as MI
 def orth(b,par=None,ny=None,nt=None,al=None,fac=1.,verb=0,maponly=None):
     """change coordinates so that surfaces of constant s are orthogonal to surfaces of constant z (Q3=0), then re-solve with the result as reference"""
@@ -10,7 +11,7 @@ def orth(b,par=None,ny=None,nt=None,al=None,fac=1.,verb=0,maponly=None):
     N=2*g.nt-1; vs=np.cos(np.pi*np.arange(N+1)/N)[::-1]; F=np.concatenate([b.U,b.U[:,::-1]],1)[:,::-1]
     W=F.copy(); W[...,LG]=np.log(F[...,LG]); ts=np.pi/2*np.sinh(g.al*vs)/np.sinh(g.al); W[...,2]=(F[...,2]-F[...,4])/np.sin(ts)[None]**2
     sp=[RB(g.y,vs,W[...,f],kx=5,ky=5,s=0) for f in range(nf)]; c=RB(g.y,vs,F[...,3]/F[...,1]*fac,kx=5,ky=5,s=0)
-    yi=h.y[1:-1] if maponly is None else maponly; lnR=lambda y:np.log(y*np.sqrt(2-y*y)/(1-y*y)); gy=lambda y:y*(2-y*y)*(1-y*y)/2   # dy/ds=gy(y), s=-lnR
+    yi=h.y[1:-1] if maponly is None else maponly; lnR=lambda y:np.log(fd2.Rof(y,g.pw)); gy=lambda y:fd2.gof(y,g.pw)[0]   # dy/ds=gy(y), s=-lnR
     # target angles as source v: theta=(pi/2) sinh(al v)/sinh(al) with the SOURCE al
     sh=np.sinh(g.al); vt=np.arcsinh(h.th*2/np.pi*sh)/g.al; dz=lambda v:-np.sin(np.pi/2*np.sinh(g.al*v)/sh)*np.pi/2*g.al*np.cosh(g.al*v)/sh   # dz/dv
     f=lambda v,y:c.ev(y,np.full_like(y,v))*dz(v)*gy(y)      # s=-lnR so dy/ds=-gy; dy/dv along the orthogonal curve
@@ -22,7 +23,7 @@ def orth(b,par=None,ny=None,nt=None,al=None,fac=1.,verb=0,maponly=None):
         Y[:,j]=y
     if maponly is not None: return Y[:,-1]
     if np.diff(Y,axis=0).min()<=0: print('  orth: not monotone'); return None
-    V=h.ads(); V[0]=b.U[0,0]*0+h.dbc(b.a)[0]; V[-1]=h.dbc(b.a)[-1]; S=-lnR(Y); s0=-lnR(yi)
+    V=h.ads(); V[0]=b.U[0,0]*0+h.dbc(b.a)[0]; V[-1]=h.dbc(b.a)[-1] if not h.ir else np.array([[sp0 for sp0 in [0]*nf]]*nt)*0.+regrid(g,b.U,h)[-1]; S=-lnR(Y); s0=-lnR(yi)
     dY=np.empty_like(Y); Yf=np.vstack([np.zeros((1,nt)),Y,np.ones((1,nt))])
     for j in range(nt): dY[:,j]=MI(h.y,Yf[:,j],k=5).derivative()(yi)
     A=dY*gy(yi)[:,None]/gy(Y)       # ds/ds'
@@ -34,7 +35,7 @@ def orth(b,par=None,ny=None,nt=None,al=None,fac=1.,verb=0,maponly=None):
     if verb: print('  max shift in s %.3f'%np.abs(S-s0[:,None]).max(),'A range',A.min(),A.max(),'min Q2',V[...,2].min())
     if verb:
         h.setref(V.copy()); R=np.abs(h.F(V,b.a)[0]); print('  pulled-back residual per field',R.max((0,1)),'at',[(round(float(h.y[i]),3),round(float(h.th[j]),4)) for i,j in [np.unravel_index(R[...,k].argmax(),R.shape[:2]) for k in range(nf)]]); print('  away from axis',R[:,h.th>.03].max((0,1)))
-    h.setref(lowpass(h,V,.7)); r=h.solve(V,b.lam(),itmax=10,verb=verb)
+    h.setref(lowpass(h,V,.7)); r=psolve(h,V,b.lam(),itmax=10,verb=verb)
     if r is None: return None
     if verb==0: print('  orth: shift %.2f par'%np.abs(S-s0[:,None]).max(),np.round(par,3),'al %.2f'%h.al,flush=True)
     Uold=b.U; b.g=h; b.U=r[0]; b.cur=None

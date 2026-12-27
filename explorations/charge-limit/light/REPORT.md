@@ -219,3 +219,131 @@ Max K taken on the axis, with a spline through the peak. All points have a DeTur
 - Away from the top, most entries rest on one grid. At n = 8 and n = 4 the single-grid values that were repeated agreed to 1e-5.
 - There is no stability test and no time evolution.
 - Two early n = 4 runs (a = 6.1 and 6.4, logs N4q) lost accuracy near the axis before the fold. They are kept but not used. The later runs change coordinates sooner, which cured it.
+
+
+# Pushing the top higher, n = 1, and larger Delta
+
+Same status as above: NUMERICAL, one code, nobody else has checked it, and no literature search was done. I was told there are written expectations and did not see them. "The top" is the maximum over a of the fold charge q/q_W. Everything is at T = 0.
+
+## Short answer
+
+- **I did not reach q/q_W = 1 at Delta = 2.** The best edge field I found gives **0.98704** (three grids). A direct climb over a wide class of edge fields, begun from three very different shapes, stalled at 0.9869 to 0.9870 each time.
+- That is evidence for a ceiling near 0.987 in the class I searched. It is not a proof, and it does not cover every smooth edge field.
+- **The rise at small n does not continue.** Within mu = a (1+r^2)^(-n/2) the best n is between 1.5 and 4. The top falls to 0.980 at n = 1.5 and to **0.8972 at n = 1**.
+- **The older n = 1 number was right.** The fold itself gives 0.8972 at a = 0.933, against the older 0.89 near a = 0.9.
+- **Delta = 4, n = 8 gives 0.98566 at a = 7.815** (three grids), higher than 0.9822 at Delta = 2.
+- **The top rises with Delta at n = 8:** 0.9822, 0.98566, 0.99513 and 0.99990 for Delta = 2, 4, 5 and 6. I added Delta = 6 because Delta = 5 came out so close to 1. At Delta = 6 it stops one part in ten thousand short of the bound.
+
+## All the tops
+
+| Delta | edge field | top, q/q_W | at a | K at the top | grids |
+|---|---|---|---|---|---|
+| 2 | best found by the climb (below) | **0.98704** | | 2.5e4 | 88x34, 104x42, 124x48: all 0.987036 |
+| 2 | n = 2 (earlier section) | 0.98550 | 3.55 | 2.5e4 | three |
+| 2 | n = 4 (earlier section) | 0.98405 | 6.30 | 2.5e4 | three |
+| 2 | n = 1.5 | 0.98024 | 2.517 | 2.2e4 | 96x40, 104x38, 110x44: 0.980237, 0.980237, 0.980236 |
+| 2 | ring, a r^2/(1+r^2)^3 | 0.97845 | 20.9 | 2.6e4 | one, 100x38 |
+| 2 | flat top, a/(1+r^8) | 0.97501 | 4.30 | 2.5e4 | one, 100x38 |
+| 2 | two bumps, 5.47/(1+r^2)^2 + 0.119/(1+(r/32)^2)^2 | 0.95711 | | 1.8e4 | one, 104x36 |
+| 2 | **n = 1** | **0.89722** | 0.933 | 1.2e4 | 104x34, 120x38, 140x42: 0.897219, 0.897222, 0.897223 |
+| 4 | **n = 8** | **0.98566** | 7.815 | 1.4e4 | 88x36, 104x42, 120x48: all 0.985655 |
+| 5 | **n = 8** | **0.99513** | 7.603 | 1.7e4 | 90x38, 108x44, 124x50: all 0.995126 |
+| 6 | n = 8 (extra) | **0.99990** | 7.468 | 2.0e4 | 90x38, 104x42, 122x50: all 0.999900 |
+
+## 1. The climb at Delta = 2
+
+**Method.** At a fold, the change of the fold charge under any small change of the edge field follows from one extra linear solve. So I followed the fold itself while changing the edge field, and moved uphill. The edge field was a sum of up to 18 terms c_k (1+(r/b_k)^2)^(-2), with either sign allowed and widths b_k from 0.18 to 128. That class includes rings, holes, shoulders and separate outer bumps. I did not include fields that vary round the circle.
+
+Checks on the method:
+
+- It gives 0.984050 for n = 4 at a = 6.3, the value from the earlier runs.
+- Predicted and actual gains agree for small steps, for example +0.004828 against +0.004798.
+- Its derivative in a vanishes at the tops found earlier by scanning.
+
+| started from | start | end of the climb | size of the slope left, start to end |
+|---|---|---|---|
+| n = 4 top | 0.98405 | **0.98704** | 0.029 to 0.002 |
+| ring top | 0.97845 | 0.98688 | 0.060 to 0.002 |
+| two-bump top | 0.95711 | 0.98699 | 0.272 to 0.004 |
+
+- I stopped the second and third by hand when gains had fallen to about 1e-5 a step, so they could creep a little higher. I saw no sign of either passing 0.9871 by a useful amount.
+- **The three end points are not the same field**, but they share a pattern: a main bump with r mu about 1.95 to 2.1, a dip where the high-curvature core sits (r of about 2.4 to 3), then a second, weaker bump at r of about 20 to 30, with r mu between 0.34 and 0.79 along the climbs. The charge hardly depends on the strength of the second bump, so this is a flat ridge.
+- The best field, r mu(r) at a few radii: 0.51 at r = 0.08, 1.23 at 0.22, 1.95 at 0.6, 1.54 at 1, 0.84 at 1.65, 0.22 at 4.5, 0.16 at 7.4, 0.50 at 20, 0.36 at 55, 0.05 at 245. The exact coefficients are in `sol/G2_top.pkl`.
+- At the best field the remaining pull is towards a broader main bump. Its size is below 1e-3 in q/q_W per unit of r mu per unit of ln r, everywhere.
+- At every Delta = 2 top with a finite-range field, the core looks alike: scalar peak 1.13 to 1.16 and K of 1.8e4 to 2.9e4. My guess is that the core is nearly universal and the edge field only shifts its charge by a per cent or two (CONJECTURE).
+
+**Dropped early:** the ring and the flat top as they stand, since their tops are 0.978 and 0.975. The ring was still used as a start for the climb.
+
+**n = 1.5.** At a = 2.6 the fold is at 0.9795. The top is at a = 2.517. The tail falls as r^(-1/2) in r mu, so I changed the radial map to R proportional to (1-y)^(-2) far out, which makes that tail smooth at the horizon. The same change moved a repeated fold (a field close to n = 4) by 1e-6. One warning: the DeTurck norm squared on the 104x38 grid was 5e-4 at the top, larger than elsewhere. The other two grids give the same charge to 1e-6.
+
+## 2. n = 1 done directly
+
+**The horizon.** Here r mu tends to a constant a, so the solution does not return to pure AdS at the horizon. The older boundary condition in this code (pure AdS there) would be wrong. I replaced it by the field equations themselves at R = infinity, where the radial derivatives drop out. The state at the horizon is then the scale-invariant solution for mu = a/r, scalar included.
+
+Checks before trusting it:
+
+- With no scalar, a separate shooting code reproduces the closed form a^2 = p0^2 (1-p0)(1+3 p0), with p0 the AdS2 radius on the axis, to 1e-7. Its maximum is a = 0.6775. (I derived the closed form here and have not looked up a reference for it.)
+- With the scalar, the shooting code and the horizon row of the main code agree: at a = 1 the scalar on the axis is 0.651 in both, and at a = 0.70 it is 0.297 in both.
+- At q_W the pure 1/r field has a scalar for a above 0.613. The scalar horizon state exists for every a I tried, from 0.61 to 9.9 at q_W and to 5.6 at 0.9 q_W, with no fold. **So the horizon does not set the limit near the top. A core at finite r does.**
+- Corrections to the horizon state die off slowly and oscillate, as R^(-0.50) cos(0.61 ln R) at a = 0.85. My first attempt on the old radial map did not resolve this and gave two different answers on two grids. I threw it away. With R proportional to (1-y)^(-4) the DeTurck norm squared fell from 3e-3 to 1e-9.
+
+**Result.** The top is 0.89722 at a = 0.933, with the fold passed directly and three grids agreeing to 4e-6.
+
+| a | fold charge, q/q_W |
+|---|---|
+| 0.933 | 0.89722, the top |
+| 0.950 | 0.89704 |
+| 1.20 | below 0.900, still falling steeply when stopped |
+
+- The core sits very far out, at r of about 1900 at the top. K there is 1.2e4, half the value for the other fields.
+- So the older 0.89 near a = 0.9 is confirmed. It does break the trend from n = 12 down to 2, because the trend itself turns over near n = 2.
+- At q_W the branch was followed from a = 0.9 to 1.46 with no fold.
+
+## 3. Larger Delta, n = 8
+
+**Fall-off.** The scalar is written as z^(Delta-1) times a smooth function that is set to zero at the boundary. That leaves only the z^Delta fall-off. For Delta = 4 and 5 the other fall-off, z^(3-Delta), grows at the boundary, so it cannot appear in a smooth solution at all. The charge at the bound is q_W = Delta in these units.
+
+**Delta = 4.** Onset at q_W: a = 6.754. At q_W there is no fold up to a = 9.26.
+
+| a | fold charge, q/q_W | K there |
+|---|---|---|
+| 7.75 | 0.98508 | 9e3 |
+| 7.815 | **0.98566** | 1.4e4 |
+| 8.00 | 0.98141 | 5.3e4 |
+
+- The hump is much sharper than at Delta = 2, and the scalar at the top is smaller (about 0.75).
+
+**Delta = 5.** The top is **0.99513 at a = 7.603**, on three grids. The fold at a = 7.65 is at 0.99447, and at a = 7.566 it is at 0.99482.
+
+**Delta = 6 (not asked for).** The top is **0.99990 at a = 7.468**, on three grids that agree to 1e-6.
+
+- At q_W the Delta = 6 branch passes just above this hump without folding. Its slope da/ds drops to about 0.007 near a = 7.45, then the run was stopped.
+- This fits the earlier heavy-scalar work with the related older solver. There the Delta = 6 branch at q_W also only just got through, with its smallest slope at a = 7.457, and the Delta = 8 branch folded at q_W but not at 1.02 q_W.
+- **So at n = 8 the top crosses the bound just above Delta = 6.** Reading that together: below it, static solutions at q_W carry on past the bare a_max; above it, the onset branch ends. The crossing point itself is an estimate (ARGUED from the values at 5 and 6 and the older Delta = 8 fold). I did not compute a top at any Delta above 6.
+- I have not tried other edge fields for Delta above 2. Since the edge field moves the top by about half a per cent at Delta = 2, **a better edge field might well push the Delta = 5 or 6 top past 1** (CONJECTURE). That looks like the easiest place to get a crossing.
+
+| Delta (n = 8) | top, q/q_W | at a | scalar peak | K |
+|---|---|---|---|---|
+| 2 | 0.9822 | 9.78 | about 1.15 | 3e4 |
+| 4 | 0.98566 | 7.815 | 0.75 | 1.4e4 |
+| 5 | 0.99513 | 7.603 | 0.68 | 1.7e4 |
+| 6 | 0.99990 | 7.468 | 0.63 | 2.0e4 |
+
+## What failed
+
+- Nothing reached q/q_W = 1, or 0.988, at Delta = 2.
+- The first n = 1 attempt (old radial map) was not resolved, as above.
+- The first Delta = 4 climb in a overshot because the hump is so sharp. I restarted it closer in.
+- Three Delta = 4 and 5 runs crashed because they started from a poorly resolved point past the fold. I restarted each from a cleaner point before it.
+- At Delta = 5, a = 7.85, the last step had a DeTurck norm squared of 0.3, so I do not count that fold (0.9849).
+- The onset helper fix from the last round is in place for these runs. Without it the Delta = 4 onset could have been wrong.
+
+## Limits of this section
+
+- The climb finds local maxima. Three starts agreeing makes a much higher peak in this class less likely, but does not exclude one.
+- Only fields symmetric about the axis were tried.
+- The critical charge here is the fold on the branch joined to the q_W branch. I did not look for separate branches.
+- Every solution kept has a scalar of one sign. No stability test and no time evolution.
+- For the ring, flat-top and two-bump fields the tops rest on one grid each.
+
+Files: `search.py` (climb), `topa.py` (top in a), `auto.py` and `homo2.py` (move between edge fields), `n1.py`, `n1b.py`, `n1exp.py`, `ir1.py`, `ir2.py` (n = 1), `dhomo.py` (move between Deltas).

@@ -4,7 +4,7 @@ def onset(De,q,n,tag='A'):
     prof=lambda R:(1+R*R)**(-n/2); prev=None
     for a,f in L:
         if a<1: continue
-        d=pickle.load(open(f,'rb')); g=G2(d['nt'],d['y'],De,q,prof=prof); p=part(g,d['U'])[0]*np.sqrt(De*(De-3)) if De>3 else 0
+        d=pickle.load(open(f,'rb')); g=G2(d['nt'],d['y'],De,q,d.get('al') or 1.5,prof=prof); p=part(g,d['U'])[0]*np.sqrt(De*(De-3)) if De>3 else 0
         if p>1.05*q: continue
         qm=qmin(g,d['U'],De); 
         if qm<q:
