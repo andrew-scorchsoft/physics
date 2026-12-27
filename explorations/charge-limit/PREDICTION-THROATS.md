@@ -171,7 +171,7 @@ Committed before running any of it. CONJECTURE. Everything so far used one shape
 
 **What would kill it:** a throat that has clearly settled at another size, or an ending at 1.15 or 1.20.
 
-### How it did, 27 December 2026
+### How the second edge field did, 27 December 2026
 
 NUMERICAL. The agent wasn't told what we expected. Nobody has refereed this part. [Its report](heavy/repeat/REPORT.md#another-edge-field).
 
