@@ -123,13 +123,13 @@
 <a id="q0310"></a>
 ### Q0310 · How does a warm bath of gravitons look to a moving observer?
 
-**65 out of 100 · rank 176 · Still open · Not started**
+**65 out of 100 · rank 176 · Partly solved · Not started**
 
 - **The question:** A bath of random gravitational waves at some temperature should make quantum objects act classically. The usual way to describe quantum gravitational waves picks a special frame, so it is unclear how the bath looks when you move. What is the rule, and does the predicted effect depend on your speed?
 - **In the authors' words:** "Lorentz invariance has been broken by gauge-fixing prior to quantization" ... "There is no physical representation of the Lorentz group in the Hilbert space of the quantized gravitational perturbations, so we do not know" [1305.5231](https://arxiv.org/abs/1305.5231) (2013), The initial state of the gravitational field.
 - **What would settle it:** A description of the bath that states how it changes with speed, and a rate for the effect that all observers agree on.
-- **Is it still open?** Searched thermal graviton baths, moving frames and decoherence. 1911.10207 treats thermal gravitons in cosmology and 2606.09344 describes linear gravity relationally. We found no rule for how the bath changes with speed, and no agreed rate. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
+- **Is it still open?** For an ordinary thermal bath of gravitons, we showed every observer finds the same total blur, and worked out how it depends on speed (R111). The source doubts that such a description exists, so its deeper question stays open. [Our notes](../../dominoes/k01/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (ruled out)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: boost a thermal graviton spectrum and recompute the noise rate for a moving mass.
 - **Later papers opened:** [1911.10207](https://arxiv.org/abs/1911.10207), [2606.09344](https://arxiv.org/abs/2606.09344)
 
@@ -190,10 +190,10 @@
 - **The question:** There is a general equation for how quantum gravitational noise spoils the quantum behaviour of light and similar fields. Electrons, quarks and neutrinos feel gravity in a more complicated way, which the equation leaves out. What is the version that includes them?
 - **In the authors' words:** "their gravitational interactions do not involve derivatives of the metric" ... "An extended description to accommodate fermions without this simplifying restriction is a subject for future work" [1511.06678](https://arxiv.org/abs/1511.06678) (2015), Derivation of the general gravitational master equation.
 - **What would settle it:** A derived equation for such particles that gives the right answer in the slow-moving limit and a definite rate for electrons.
-- **Is it still open?** 2605.12955 derives a decoherence rate for spin-half particles emitting gravitons, using a quantum Boltzmann equation. It covers one process and is a recent preprint. We found no general version for all matter particles. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
+- **Is it still open?** 1701.04122 claims an extension that covers electrons and similar particles, and 2605.12955 derives a rate for one process. We haven't checked either in full. [Our notes](../../dominoes/k01/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (ruled out)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2.5, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 3.5. First calculation: trace out weak gravitational noise for a Dirac field and check the slow limit. Effects are unmeasurably small.
-- **Later papers opened:** [2605.12955](https://arxiv.org/abs/2605.12955)
+- **Later papers opened:** [1701.04122](https://arxiv.org/abs/1701.04122), [2605.12955](https://arxiv.org/abs/2605.12955)
 
 <a id="q0295"></a>
 ### Q0295 · How does very cold gravity noise blur a quantum object over time?
@@ -203,8 +203,8 @@
 - **The question:** Random gravitational waves should make a mass that is in two places at once settle into one. The simple formula works when the waves are hot. In cold surroundings the noise has a memory, so how does the blurring grow with time there?
 - **In the authors' words:** "in the high temperature Markovian case" ... "It would be interesting to explore the time evolution of the reduced density matrix element in other temperature regimes" [2504.11991](https://arxiv.org/abs/2504.11991) (2025), Main Features.
 - **What would settle it:** Solutions of the paper's equation at low and middling temperatures, checked by a separate numerical method.
-- **Is it still open?** 2608.06121 derives a master equation to leading order in gravity and 2512.01590 gives a way to compute the state directly. We found no solution of the source equation at low temperature. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
+- **Is it still open?** 2608.06121 derives a master equation to leading order in gravity and 2512.01590 gives a way to compute the state directly. We have an unrefereed formula for the leading term at every temperature. The rest of the source's equation is unsolved. [Our notes](../../dominoes/k01/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (ruled out)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: integrate the memory equation numerically at low temperature and check with a second method.
 - **Later papers opened:** [2608.06121](https://arxiv.org/abs/2608.06121), [2512.01590](https://arxiv.org/abs/2512.01590)
 
@@ -315,8 +315,8 @@
 - **The question:** A new calculation says that background gravitational waves from the early universe erase a quantum superposition at a rate that rises with the fourth power of the time you wait. It relies on a sharp cut in the maths that ties the lowest energy to the waiting time. Does a proper finite-time calculation give the same law?
 - **In the authors' words:** "is not established here as a universal finite-time law" ... "Its applicability requires the phase coarse graining to remain valid near" [2609.08584](https://arxiv.org/abs/2609.08584) (2026), Frequency integral and infrared scaling.
 - **What would settle it:** A calculation for a real start and stop time, with no sharp cut, that confirms the fourth power or replaces it.
-- **Is it still open?** 2607.20867 already does a finite-time calculation with a smooth path. For inflation's gravitational waves its exponent has no fourth-power growth. 2609.08584 says its own fourth power is not an established law. Other time histories were not checked. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
+- **Is it still open?** 2607.20867 does a finite-time calculation with a smooth path. By our own calculation (R111), the blur doesn't change if the same loop is run more slowly. The fourth power appears only when the branches fly apart at a fixed speed. Fixed paths and a flat spectrum only. [Our notes](../../dominoes/k01/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (ruled out)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 2, suits ai agents 4, worth it even if we fall short 3. First calculation: redo the finite-time rate for other time histories. A recent paper did the main case.
 - **Later papers opened:** [2607.20867](https://arxiv.org/abs/2607.20867), [2609.08584](https://arxiv.org/abs/2609.08584)
 
@@ -328,8 +328,8 @@
 - **The question:** The equivalence principle says gravity acts on all things alike, including things held together by gravity. It is unclear how this carries over to quantum objects. Would two different quantum systems lose their quantum behaviour at matching rates in the same gravitational waves?
 - **In the authors' words:** "The detailed comparison of the differences in induced decoherence will serve as a means to confirm the validity of SEP. We leave the investigation of this possibility to future work" [2309.07236](https://arxiv.org/abs/2309.07236) (2023), Conclusions.
 - **What would settle it:** A calculation of the rate for two different systems that shows either a common law or a definite difference to look for.
-- **Is it still open?** Searched the equivalence principle together with decoherence by gravitational waves. 2108.08438 tests the principle through a phase, not a rate. We found no calculation comparing two different quantum systems. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
+- **Is it still open?** 2108.08438 tests the principle through a phase, not a rate. A published general formula says two small slow bodies blur alike if their mass is spread in the same way, but it assumes the principle, so it can't test it. [Our notes](../../dominoes/k01/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (ruled out)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. First calculation: apply the standard influence functional to two systems, such as a mass pair and an atom.
 - **Later papers opened:** [2108.08438](https://arxiv.org/abs/2108.08438)
 
@@ -377,7 +377,7 @@
 - **The question:** Background gravitational waves should slowly spoil the quantum state of a spinning particle. If the waves are 'squeezed', with quantum noise moved from one part of the wave to another, the calculated rate changes sign at some angles. Is that a real return of quantum behaviour or a flaw in the approximation?
 - **In the authors' words:** "the squeezing angle of the gravitational wave affects the decoherence rate" ... "Positive decoherence rate is observed for certain squeezing angles, which warrants deeper investigation in future studies" [2309.07236](https://arxiv.org/abs/2309.07236) (2023), Behavior of decaying solution.
 - **What would settle it:** An exact or higher-order calculation of the particle's state over time for squeezed waves at those angles.
-- **Is it still open?** 2607.20867 gives an exact squeezed-wave result for a mass in two places. Its loss of coherence is never negative, so squeezing only weakens or strengthens it. The source's spinning particle was not redone. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (already published)
+- **Is it still open?** 2607.20867 shows squeezing never restores a mass's coherence. We found the source's sign change comes from a slip in one integral (R110), checked only by AI. The spinning particle's full motion was not redone. [Our notes](../../dominoes/k01/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [One formula for how graviton noise blurs any quantum object](../DOMINOES.md#k01) (ruled out)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 4, clear finish line 3, do physicists want it? 1, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 2. First calculation: numerically exact spin state under squeezed waves. Likely just a failure of the approximation, as a related case shows.
 - **Later papers opened:** [2607.20867](https://arxiv.org/abs/2607.20867)

@@ -19,17 +19,18 @@
 <a id="q0058"></a>
 ### Q0058 · How much does the longest chain through random spacetime points vary?
 
-**70 out of 100 · rank 47 · Still open · Not started · Others may be racing for it**
+**70 out of 100 · rank 47 · Partly solved · Done · Others may be racing for it**
 
 - **The question:** Scatter points at random in flat spacetime; the longest chain of events, each able to influence the next, measures elapsed time. How fast do its random variations grow with point density? The exact power is known only for one space dimension.
 - **In the authors' words:** "even though the exact value of $\beta_d$ is unknown, by knowing that it is smaller than one" [2401.17376](https://arxiv.org/abs/2401.17376) (2024), Proper times in Minkowski spacetimes.
 - **What would settle it:** A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it.
-- **Is it still open?** Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (already published)
+- **Is it still open?** The link to surface growth is in Prähofer's 2003 thesis (section 7.1), which measured 0.240 with two space dimensions and 0.1665 with three, for other cone shapes. Our runs with the round light cone give 0.240 with two, and don't settle three. No proof was found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (done)
 - **Also named in:** [1510.05612](https://arxiv.org/abs/1510.05612)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 5, clear finish line 4.5, do physicists want it? 2, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4.5. First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power.
 - **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840)
 - **Note from the check:** Maths literature on random partial orders was only lightly searched.
+- **What happened:** Answered in part by us (R137). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)
 
 <a id="q0511"></a>
 ### Q0511 · Do all building blocks of two-dimensional theories hide the same pattern?
@@ -147,15 +148,16 @@
 <a id="q0244"></a>
 ### Q0244 · Does the large-size black hole formula hold for every gauge group?
 
-**64 out of 100 · rank 246 · Still open · Not started**
+**64 out of 100 · rank 246 · Partly solved · Done**
 
 - **The question:** A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?
 - **In the authors' words:** "in general for the part that comes from the matter" ... "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not.
-- **Is it still open?** The source leaves an error of order N log N in general, and its numerical fits for three other families of groups show no such term. 2608.18209 studies those groups too. No general proof was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
+- **Is it still open?** 2007.12604 already showed the cancellation for chains of equal SU(N) groups. We proved it for the other groups in the source's class, checked only by AI. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (done)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics.
-- **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2608.18209](https://arxiv.org/abs/2608.18209)
+- **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2608.18209](https://arxiv.org/abs/2608.18209), [2007.12604](https://arxiv.org/abs/2007.12604)
+- **What happened:** Answered by us (R109). No term grows like N log N or N, and what's left has an exact formula. It needs small coupling, or large N wherever R108's bound holds. [Full account](../../dominoes/k02/PROOFS.md)
 
 <a id="q0011"></a>
 ### Q0011 · Does every region of space have a state whose natural clock is geometric?
@@ -220,15 +222,16 @@
 <a id="q0242"></a>
 ### Q0242 · Do the equations behind a black hole's count have only one relevant solution?
 
-**62 out of 100 · rank 336 · Still open · Not started**
+**62 out of 100 · rank 336 · Partly solved · Done**
 
 - **The question:** A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?
 - **In the authors' words:** "so that uniqueness holds among those that could" ... "We conjecture that the solution over the origin is unique, up to" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Numerical evidence.
 - **What would settle it:** A proof of uniqueness for every rank, or a second solution found at some higher rank.
-- **Is it still open?** The source follows solutions at low rank and conjectures uniqueness at every rank. 2612.11902 finds complete solution sets at low rank only. No proof or second solution was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
+- **Is it still open?** Proved by us for every gauge group near the high-temperature limit, checked only by AI. The limit needed depends on the group's size. We found no earlier proof. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (done)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4.5, suits ai agents 4.5, worth it even if we fall short 3. First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
+- **What happened:** Answered by us (R107). There is exactly one relevant solution near the origin for every group, once you're close enough to the limit. Whether it dominates the count is still open. [Full account](../../dominoes/k02/PROOFS.md)
 
 <a id="q0514"></a>
 ### Q0514 · Is a pattern in a famous random-matrix integral always true?
@@ -566,16 +569,17 @@
 <a id="q0243"></a>
 ### Q0243 · Can a numerical bound behind a black hole entropy formula be proved?
 
-**56 out of 100 · rank 648 · Still open · Not started · Others may be racing for it**
+**56 out of 100 · rank 648 · Partly solved · Done · Others may be racing for it**
 
 - **The question:** The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?
 - **In the authors' words:** "That a solution of the BAEs lies next to the basic one is proved for" ... "but we have not proved it" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not.
-- **Is it still open?** The source states this bound as an unproved assumption that was checked numerically. No later proof was found; the source is from December 2026. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
+- **Is it still open?** We proved when the bound holds, checked only by AI: at large size, everywhere except a fixed set of isolated points, which is empty for the theory the source tested. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (done)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 2. First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
 - **Note from the check:** Source is only days or weeks old.
+- **What happened:** Answered by us (R108). The bound holds at large size outside a fixed set of isolated points. That set is empty for the theory the source tested, but one theory in its class has such points. [Full account](../../dominoes/k02/PROOFS.md)
 
 <a id="q0709"></a>
 ### Q0709 · Can an exactly solvable four-dimensional model be built in any dimension?

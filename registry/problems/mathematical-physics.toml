@@ -81,6 +81,7 @@ score_note = "First calculation: build the lowest tensor products of the modules
 
 [[problem]]
 id = "Q0058"
+status = "done"
 title = "How much does the longest chain through random spacetime points vary?"
 question = "Scatter points at random in flat spacetime; the longest chain of events, each able to influence the next, measures elapsed time. How fast do its random variations grow with point density? The exact power is known only for one space dimension."
 quote = "even though the exact value of $\\beta_d$ is unknown, by knowing that it is smaller than one"
@@ -90,8 +91,8 @@ year = 2024
 cites = 10
 settled_by = "A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it."
 also = ["1510.05612"]
-state = "open"
-state_note = "Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found."
+state = "partly"
+state_note = "The link to surface growth is in Prähofer's 2003 thesis (section 7.1), which measured 0.240 with two space dimensions and 0.1665 with three, for other cone shapes. Our runs with the round light cone give 0.240 with two, and don't settle three. No proof was found."
 looked = "2026-12-26"
 latest = ["2607.05840"]
 flag = "Maths literature on random partial orders was only lightly searched"
@@ -99,6 +100,7 @@ scores = [1.5, 5, 4.5, 2, 3.5, 4.5, 4.5]
 scorers = 2
 score_note = "First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power."
 race = true
+outcome = "Answered in part by us (R137). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)"
 
 [[problem]]
 id = "Q0062"
@@ -534,6 +536,7 @@ score_note = "Needs new analytic number-theory style estimates. A counterexample
 
 [[problem]]
 id = "Q0242"
+status = "done"
 title = "Do the equations behind a black hole's count have only one relevant solution?"
 question = "A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?"
 quote = "We conjecture that the solution over the origin is unique, up to"
@@ -543,17 +546,19 @@ year = 2026
 cites = 0
 settled_by = "A proof of uniqueness for every rank, or a second solution found at some higher rank."
 also = []
-state = "open"
-state_note = "The source follows solutions at low rank and conjectures uniqueness at every rank. 2612.11902 finds complete solution sets at low rank only. No proof or second solution was found."
+state = "partly"
+state_note = "Proved by us for every gauge group near the high-temperature limit, checked only by AI. The limit needed depends on the group's size. We found no earlier proof."
 looked = "2026-12-26"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
 scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
 scorers = 2
 score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
+outcome = "Answered by us (R107). There is exactly one relevant solution near the origin for every group, once you're close enough to the limit. Whether it dominates the count is still open. [Full account](../../dominoes/k02/PROOFS.md)"
 
 [[problem]]
 id = "Q0243"
+status = "done"
 title = "Can a numerical bound behind a black hole entropy formula be proved?"
 question = "The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?"
 quote = "but we have not proved it"
@@ -563,8 +568,8 @@ year = 2026
 cites = 0
 settled_by = "A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not."
 also = []
-state = "open"
-state_note = "The source states this bound as an unproved assumption that was checked numerically. No later proof was found; the source is from December 2026."
+state = "partly"
+state_note = "We proved when the bound holds, checked only by AI: at large size, everywhere except a fixed set of isolated points, which is empty for the theory the source tested."
 looked = "2026-12-26"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 latest = ["2612.35637", "2612.11902"]
@@ -573,9 +578,11 @@ scores = [1, 3, 5, 1, 5, 4, 2]
 scorers = 1
 score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
 race = true
+outcome = "Answered by us (R108). The bound holds at large size outside a fixed set of isolated points. That set is empty for the theory the source tested, but one theory in its class has such points. [Full account](../../dominoes/k02/PROOFS.md)"
 
 [[problem]]
 id = "Q0244"
+status = "done"
 title = "Does the large-size black hole formula hold for every gauge group?"
 question = "A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?"
 quote = "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order"
@@ -585,14 +592,15 @@ year = 2026
 cites = 0
 settled_by = "A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not."
 also = []
-state = "open"
-state_note = "The source leaves an error of order N log N in general, and its numerical fits for three other families of groups show no such term. 2608.18209 studies those groups too. No general proof was found."
+state = "partly"
+state_note = "2007.12604 already showed the cancellation for chains of equal SU(N) groups. We proved it for the other groups in the source's class, checked only by AI."
 looked = "2026-12-26"
 context = "in general for the part that comes from the matter"
-latest = ["2612.35637", "2608.18209"]
+latest = ["2612.35637", "2608.18209", "2007.12604"]
 scores = [2, 3, 5, 1, 4, 5, 4]
 scorers = 1
 score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
+outcome = "Answered by us (R109). No term grows like N log N or N, and what's left has an exact formula. It needs small coupling, or large N wherever R108's bound holds. [Full account](../../dominoes/k02/PROOFS.md)"
 
 [[problem]]
 id = "Q0246"

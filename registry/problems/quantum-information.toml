@@ -41,6 +41,7 @@ score_note = "First calculation: continue interval entropies of a small interact
 
 [[problem]]
 id = "Q0100"
+status = "done"
 title = "Can one class of checks be dropped when testing holographic entropy rules?"
 question = "A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?"
 quote = "We leave the proof of this statement for future work"
@@ -51,7 +52,7 @@ cites = 17
 settled_by = "A proof that the unphysical strings never add a condition, or an inequality where they do."
 also = []
 state = "partly"
-state_note = "2612.19239 proves that a check on physical strings always extends to all strings if maps may take fractional values. For the usual zero-or-one maps it says the answer is unknown. It also gives a counterexample to 2506.18086, which claimed more."
+state_note = "Answered both ways by an unrefereed December 2026 record (zenodo.24752793). Leaving out the strings makes no difference when the distinct terms on the larger side have equal weights, but it can matter in general. We checked its two examples. Whether it ever matters for an independent rule is open. [Our notes](../../dominoes/k08/PRIOR-WORK.md)"
 looked = "2026-12-26"
 context = "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant"
 latest = ["2612.19239", "2506.18086", "2403.13283"]
@@ -60,6 +61,7 @@ scores = [1, 3, 5, 2, 3, 5, 2]
 scorers = 1
 score_note = "First calculation: search small inequalities for one where unphysical strings block the zero-one map."
 race = true
+outcome = "Answered by someone else before we got there. Dropping the strings is safe in one large class but not always. Only the case of independent rules is open."
 
 [[problem]]
 id = "Q0101"
@@ -143,6 +145,7 @@ race = true
 
 [[problem]]
 id = "Q0109"
+status = "done"
 title = "Which of the generalised doughnut-shaped entropy inequalities are true?"
 question = "Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?"
 quote = "We conjecture a multi-parameter generalization of the toric inequalities of"
@@ -152,14 +155,15 @@ year = 2024
 cites = 9
 settled_by = "A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest."
 also = []
-state = "open"
-state_note = "Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family."
+state = "partly"
+state_note = "The source proves some parameter ranges. We decided all the superbalanced three-group members, and the balanced ones with a group of one, checked only by AI. The rest is open."
 looked = "2026-12-26"
 latest = ["2408.04741"]
 scores = [1.5, 4, 5, 1.5, 4, 5, 4]
 scorers = 2
 score_note = "First calculation: test the conjecture by contraction maps and random graph geometries across parameters. Finite but narrow."
 race = true
+outcome = "Answered in part by us (R113 and R114). We have the exact condition for much of the three-group case and a breaking example for each false member. Balanced members with no group of one, and most with four or more groups, are still open. [Our notes](../../dominoes/k08/REPORT.md)"
 
 [[problem]]
 id = "Q0127"
