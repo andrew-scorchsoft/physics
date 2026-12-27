@@ -28,16 +28,28 @@ At $X=a\log T$ this puts equality $a=1/\gamma$ on the recovery side. At $h=\ell^
 The second distinction concerns the noise itself. Even on the side where a typical reading misses every bounded target, the expected pulse remains correct. Within the transition band the Gaussian law explains how this happens. The spread of the signed readings grows, while their centre continues to approach the continuum value. Improving the mean alone would not fix this loss of precision.
 
 \input{shape}
+\input{flat}
+\input{average}
 \input{paired}
+\input{small}
 \input{finite}
 \section{Checks, limits and open questions}
+\subsection{What the comparison establishes}
+Two distinct features of a measurement matter. The longest available proper time fixes the exponential growth rate. The overlap between the two tilted windows determines how much of that growth reaches the detector. A quarter turn isolates the second effect while holding the first fixed.
+
+The angular mean uses this distinction constructively. It keeps the continuum signal, the source--receiver alignment and the random geometry. It exploits the fact that different orientations become sensitive to different parts of that geometry. The variance reduction is strict at finite density. Its asymptotic size depends on correlations at small angles, so treating the readings as independent would eventually overstate the gain.
+
+The finite cube test asks a separate question. Exact interval volumes require an embedding. The angular procedure still uses count weights on every edge, although positioning the pulses requires coordinates. The finite comparison of weights gives no measurement of the angular gain.
+
+\subsection{How to check the result}
 The spectral and coefficient calculations use \sm{MEAN}{ball arithmetic for the mean} and the independent interval calculation \cite{cert}. The finite algebra checks cover 360 contact configurations and 512 four- or six-point configurations. A \prooflink{detector-threshold/check_patterns.py}{separate enumeration} classifies all 177,138 operation patterns at orders 3 through 11. It also evaluates the limiting projected density by a gamma series and angular quadrature. These tests do not establish the infinite-order estimates or the density needed to see the transition.
 
-This work uses OpenAI Codex for derivations, implementation, drafting and separate AI reviews. The reviewers examined the count reduction, endpoint cancellation, projected law, fourth moments and transfer to the full detector. The checks caught a factor of two in an intermediate projected density and a missing cross term in a rounded-window cutoff estimate. Both are corrected here. No independent specialist has validated this paper. The \src{PRIOR}{literature comparison} with its \src{PRIOR2}{follow-up} records prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
+This work uses OpenAI Codex for derivations, implementation, drafting and separate AI reviews. The reviewers examined the count reduction, endpoint cancellation, projected law, fourth moments and transfer to the full detector. The checks caught a factor of two in an intermediate projected density and a missing cross term in a rounded-window cutoff estimate. Both are corrected here. No independent specialist has validated this paper. The \src{PRIOR}{literature comparison}, \src{PRIOR2}{shape and weight review} and \src{PRIOR3}{finite and angular review} record prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
 
 \defn{What remains open.}
-At finite density the outstanding error is $\log\sigma_T-\log P_T$ for the full inverse. The \prooflink{detector-threshold/paired_reading.py}{small-configuration implementation} gives a reproducible check of the two weights against direct enumeration. It does not validate the asymptotic law. Another open case is a strictly convex window with vanishing curvature in one direction at its tip. The present results do not address curved spacetime, nonlinear evolution or a sum over geometries.
+At finite density the outstanding error is $\log\sigma_T-\log P_T$ for the full inverse. The \prooflink{detector-threshold/paired_reading.py}{small-configuration implementation} gives a reproducible check of the two weights against direct enumeration. It does not validate the asymptotic law. A practical next test is to bound the angular gain at a finite density where the individual reading has appreciable relative error. A second question is how the result changes if the point density or the wave equation breaks transverse rotation symmetry. In that case an angular mean could change the target as well as the noise. The present results do not address curved spacetime, nonlinear evolution or a sum over geometries.
 
+\clearpage
 \begingroup\small
 \begin{thebibliography}{10}
 \bibitem{sorkin} R. D. Sorkin, \emph{Does locality fail at intermediate length-scales?} In D. Oriti (ed.), Approaches to Quantum Gravity, Cambridge University Press (2009), pp.~26--43. \arx{gr-qc/0703099}, p.~10.
@@ -50,5 +62,9 @@ At finite density the outstanding error is $\log\sigma_T-\log P_T$ for the full 
 \bibitem{cert} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/blob/d8e8f809894b9726aeef03cba74a2609ae9c9f3b/explorations/named-problems/final-checks/typical-values/weak/upweak_enclose.md}{\emph{Enclosing the two weak-noise coefficients}} (2026), six-layer case. Integer interval calculation and scripts.
 \bibitem{lp} G. Last and M. D. Penrose, \emph{Poisson process Fock space representation, chaos expansion and covariance inequalities}, Probab. Theory Relat. Fields \textbf{150}, 663 (2011). \arx{0909.3205}, Theorems~1.1 and 1.3.
 \bibitem{saddle} S. Asmussen, J. L. Jensen and L. Rojas-Nandayapa, \href{https://pure.au.dk/ws/files/69804982/math_thiele_2013_06.pdf}{\emph{On the Laplace transform of the lognormal distribution}}, Propositions 2.1--2.2. The scalar saddle underlying \eqref{eq:saddle} is known.
+\bibitem{group} S. Chen, E. Dobriban and J. H. Lee, \emph{A Group-Theoretic Framework for Data Augmentation}, \arx{1907.10905}, Lemma~1.
+\bibitem{lattice} E. Shintani et al., \emph{Covariant approximation averaging}, \arx{1402.0244}, equations (12)--(14).
+\bibitem{circle} J. S. Brauchart, D. P. Hardin and E. B. Saff, \emph{The Riesz energy of the $N$-th roots of unity: an asymptotic expansion for large $N$}, \arx{0808.1291}, Theorem~1.3.
+\bibitem{johnston} S. Johnston, \emph{Correction terms for propagators and d'Alembertians due to spacetime discreteness}, \arx{1411.2614}, equations (28)--(30).
 \end{thebibliography}
 \endgroup

@@ -1,14 +1,27 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 2 · 27 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 3 · 27 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58 and D59. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61 and D62. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 3
+
+[Version 2](https://github.com/andrew-scorchsoft/physics/blob/f02648dc92bf3eb95b50b8f7eb5c108ca3d63e26/papers/gravity/gravity-21/when-a-wave-survives.pdf) set out the limiting comparison. Version 3 adds a way to recover a common target on the same sample and the first finite tests in this study.
+
+| Where to look | What is tested |
+| --- | --- |
+| §9, [rotation](../../../explorations/detector-threshold/FLAT.md) | Turn the receiver alone. The longest proper time is unchanged, but a quarter turn can switch escape to recovery. |
+| §§9–10, [common rotations](../../../explorations/detector-threshold/MITIGATION.md) and [optimal averaging](../../../explorations/detector-threshold/AVERAGE.md) | Turn the two pulses together. Each pair has exactly the same law. Averaging on one sprinkling can recover the common continuum target while an individual orientation fails. |
+| §12, [finite separation](../../../explorations/detector-threshold/SEPARATION.md) and [absolute bound](../../../explorations/detector-threshold/ABSOLUTE.md) | For the cubes at $R=4$ the standard deviation ratio is above 2.03 over a small finite square. The unit crossing is excluded for $1\le T\le2.5$. |
+| §12, [matched trials](../../../explorations/detector-threshold/SAMPLES.md) | 9,060,352 finite draws, including repeats. At $T=1$ these test count versus volume weights, far from the transition. They do not measure the angular gain. |
+
+The [angle solver](../../../explorations/detector-threshold/rotation_reading.py) takes supplied lab coordinates, builds the order and counts once and returns each orientation and their mean. The [prior comparison](../../../explorations/detector-threshold/PRIOR3.md) identifies earlier results on group averaging, conditioning and geometric overlap.
 
 ## What changed in version 2
 
@@ -18,7 +31,7 @@ The [original draft](https://github.com/andrew-scorchsoft/physics/blob/6b191d936
 * **Section 9** compares [counts with true volumes](../../../explorations/detector-threshold/PAIRED.md) on one sample. Volume weights require the embedding. The four outcomes in Table 1 distinguish a change of spread from a change of which samples succeed. The [reference solver](../../../explorations/detector-threshold/paired_reading.py) evaluates supplied small configurations.
 * **Section 10** separates the [error in locating a crossing](../../../explorations/detector-threshold/FINITE.md) from the unknown error of the underlying approximation. The [conditional calculation](../../../explorations/detector-threshold/BRIDGE.md) bounds the effect of one finite radial cutoff.
 
-These are results for a specified mathematical experiment. The percentages are limiting probabilities. No finite simulation or observation of the transition is claimed. See the [extended prior comparison](../../../explorations/detector-threshold/PRIOR2.md).
+These are results for a specified mathematical experiment. The percentages in Table 1 are limiting probabilities. They have not been observed in a finite simulation of the transition. See the [extended prior comparison](../../../explorations/detector-threshold/PRIOR2.md).
 
 ## How to check the argument
 
@@ -41,12 +54,19 @@ python explorations/detector-threshold/certify_paired.py
 python explorations/detector-threshold/certify_bridge.py
 python explorations/detector-threshold/check_feasibility.py
 python explorations/detector-threshold/direct_mass.py
+python explorations/detector-threshold/certify_separation.py
+python explorations/detector-threshold/certify_absolute.py
+python explorations/detector-threshold/check_flat.py
+python explorations/detector-threshold/check_average.py
+python explorations/detector-threshold/rotation_reading.py
+# Optional full Monte Carlo replay, requires g++ with C++17
+python explorations/detector-threshold/finite_sample.py
 ~~~
 
 The independent [coefficient certificate](https://github.com/andrew-scorchsoft/physics/blob/d8e8f809894b9726aeef03cba74a2609ae9c9f3b/explorations/named-problems/final-checks/typical-values/weak/upweak_enclose.md) was rerun with both scripts at that revision. For the six-layer case the interval endpoints are 1.259323971 and 1.259323973. This enclosure concerns the exponential rate. The [signed endpoint certificate](../../../explorations/detector-threshold/SPECTRAL.md) gives 5.23 < m < 5.46 for equation (14). A [separate real-space check](../../../explorations/detector-threshold/DIRECT.md) estimates 5.325.
 
-Separate AI readers considered the arguments, including a final review of the assembled paper. The reviews caught a density normalisation and a missing cross term in the curved-window cutoff. Both were corrected. The finite checks test identities and a projected limiting constant. They cannot verify the large-density limit. No independent specialist has reviewed the paper.
+Separate AI readers considered the arguments, including a final review of the assembled paper. The reviews caught a density normalisation and a missing cross term in the curved-window cutoff. Both were corrected. Fresh readers checked the angular proof, the mixed covariance and grid estimate, both finite certificates, simulation design and assembled text. The matched simulation replay reproduced the block summaries exactly on the reference system. It cannot verify the large-density limit. No independent specialist has reviewed the paper.
 
 ## What remains open
 
-The first priority is a relative bound on the finite signed detector after both ends are restored. A second is the transition law with one zero-curvature direction. This model gives no direct astronomical prediction.
+The priority is a useful quantitative gain for common rotations at a finite density. The true crossing beyond the excluded range and the cost of imperfect symmetry remain open. This model gives no direct astronomical prediction.

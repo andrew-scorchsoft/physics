@@ -1,6 +1,6 @@
 # What a detector sees at the transition
 
-D52, D54, D58 and D59 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61 and D62 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
@@ -83,6 +83,12 @@ All constants and integrals are defined in [LOCATION](LOCATION.md). Substituting
 * [Rounded supports](ROUNDED.md) give a different proper-time maximum and a curvature-dependent overlap. At $R=4$ and $X=0.22\log T$ the balls recover their continuum signal and cubes escape all bounded intervals. This compares two different pulse averages.
 * [Finite sizes](FINITE.md) show why the explicit centre can mislead a simulation. [Conditioning the propagation on two null sums](BRIDGE.md) gives a rigorous finite correction for one part of the calculation. The full finite crossing is unknown.
 
+## Turning both windows on one sample
+
+[Flat directions](FLAT.md) allow a receiver rotation to switch the outcome even with fixed maximum proper time. The stronger control keeps the target unchanged. Rotate **both** pulses together and average the paired readings. [The covariance estimate](MITIGATION.md) and [the sharp angular gain](AVERAGE.md) explain why distinct orientations help and why the returns eventually diminish. With $r=X^{1/4}$ the uniform angular average has asymptotic variance $D_a(\log r)/r$ times that of one aligned pair. The [reference solver](rotation_reading.py) reuses the same interval counts. The asymptotic design assumes the logarithmic band.
+
+For the original cubes, [the separation certificate](SEPARATION.md) proves a ratio of standard deviations above 2.03 at $R=4$ for $1\le T,L\le1.01$. [The absolute bound](ABSOLUTE.md) rules out the unit crossing throughout $1\le T\le2.5$. [Direct finite tests](SAMPLES.md) compare the actual signed readings. Their empirical ratios depend strongly on the density and are sensitive to uncommon events. See [the extended search](PRIOR3.md).
+
 ## Checks and limits
 
 Run the following from the repository root. Use Python 3.10 or later with assertions enabled, python-flint 0.9.0 for the certificates, and NumPy and SciPy for the separate numerical quadratures.
@@ -100,10 +106,17 @@ python explorations/detector-threshold/certify_paired.py
 python explorations/detector-threshold/certify_bridge.py
 python explorations/detector-threshold/check_feasibility.py
 python explorations/detector-threshold/direct_mass.py
+python explorations/detector-threshold/certify_separation.py
+python explorations/detector-threshold/certify_absolute.py
+python explorations/detector-threshold/check_flat.py
+python explorations/detector-threshold/check_average.py
+python explorations/detector-threshold/rotation_reading.py
+# Optional full Monte Carlo replay, requires g++ with C++17
+python explorations/detector-threshold/finite_sample.py
 ~~~
 
 The [pattern check](check_patterns.py) enumerates 177,138 patterns through order 11 and tests the projected coefficient for the limiting step distribution by two methods. It does not test finite-density accuracy. Separate AI readers examined the reduction, noncancellation, fourth moments, centre, two-dimensional projection and the endpoint approximation. The review caught a factor of two in an intermediate limiting density, corrected before using it here. No outside specialist has checked the combined argument. The [search record](PRIOR.md) and [follow-up](PRIOR2.md) include inaccessible work. Additional readers checked the two integrations, paired law, geometric cutoff, finite-size inequalities and conditional propagation estimate.
 
 ## What remains open
 
-The next step is to bound the relative error after inserting both finite signed endpoints into the conditional propagation integral. A second question concerns a rounded support with zero curvature in one direction at a tip. Neither the existing error bound nor the positive-curvature formula decides these cases.
+How large is the angular gain at feasible finite densities? A full finite error bound after both signed endpoints are restored is still missing. If the original rotational symmetry is imperfect, how much bias is introduced by averaging?

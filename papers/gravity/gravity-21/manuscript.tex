@@ -7,7 +7,7 @@
 {\sffamily\fontsize{14}{18}\selectfont\color{teal}A sharp smearing threshold for a sampled causal-set inverse\par}
 \vspace{4mm}
 {\large Andrew Ward\par}
-{\small Version 2, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
+{\small Version 3, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
 \vspace{4mm}
 {\color{teal}\hrule height 1pt}
 
@@ -16,12 +16,18 @@ Does averaging a wave over a smooth detector recover the continuum signal on one
 
 In window units let $\ell$ be the spacing, $h$ the smearing length, $T=1/h$ and $X=\ell^2/h^3$. For cubical supports and fixed smooth pulses centred a null separation $(R,R,0,0)$ apart, the unit standard deviation crossing is asymptotic to $\log T/(2\sqrt R\,\lambda_*)$, with $\lambda_*\simeq1.259324$. We locate it to additive $o(1)$ by a formula involving the signed endpoint response. Across bounded offsets from this crossing the reading has a Gaussian limit. Recovery in probability and in mean square are equivalent. For $h=\ell^\alpha$ the boundary is $\alpha=2/3$, with recovery at equality.
 
-Two comparisons explain what drives the transition. The longest timelike separation across the windows sets the growth rate. At the same spacing and smearing, a ball can recover its own continuum average while the cubical reading escapes every bounded interval. In the logarithmic transition band, using exact interval volumes in place of counts preserves the mean and reduces the asymptotic standard deviation by a factor between $5.23$ and $5.46$. The entire family interpolating between the two weights converges after centring and scaling to one random quadratic.
+For a pulse with one quartic direction, turning the receiver through a right angle can switch failure to recovery even with the longest proper time fixed. Rotating both windows together instead preserves the continuum target. We derive the variance of the angular mean, including the logarithmic cost of correlations between nearby orientations. It can recover the same signal where a prescribed individual reading escapes every bounded interval.
 
-\take{\textbf{What a single sample shows.} Where the volume rule recovers a pulse within a fixed tolerance about 68\% of the time, the count rule succeeds about 15\% of the time. These are limiting probabilities for the same detector on the same random geometry. On about 58\% of samples the volume rule succeeds and the count rule fails.}
+\take{\textbf{How to reduce the noise on one sample.} Keep the points and all interval counts. Turn the source and receiver together, compute each paired reading and average. For the quartic pulse in the logarithmic band, $\lceil X^{1/4}\rceil$ equally spaced orientations on a half-turn match the leading variance of continuous rotation.}
 
-\subsection*{Scope}
-We study one linear inverse in flat spacetime. The proof uses computer-assisted bounds and linked technical supplements. We quantify a large finite-size error in inverting the limiting formula. The density needed to observe the transition with a specified accuracy remains open.
+\subsection*{Scope and finite tests}
+For cubes in the logarithmic band, replacing counts by true volumes preserves the mean and reduces the limiting standard deviation by a factor between $5.23$ and $5.46$. Separate computer-assisted bounds prove a factor above two on a small finite parameter range. More than nine million simulated configurations test the two cube rules far from the transition. They do not calibrate the limiting probabilities or the angular gain at finite density. The analysis concerns a specified linear inverse in flat spacetime.
+
+\medskip
+{\small\sffamily\color{teal}\textbf{Reading guide}\enspace
+\hyperref[sec:flat]{Rotation experiment, \S\ref{sec:flat}}\quad
+\hyperref[sec:average]{Angular gain, \S\ref{sec:average}}\quad
+\hyperref[sec:small]{Finite tests, \S\ref{sec:small}}\par}
 
 \newpage
 \section{A wave measured on one sample}
