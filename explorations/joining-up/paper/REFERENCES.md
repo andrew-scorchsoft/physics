@@ -1,8 +1,8 @@
 # References for the paper
 
-**27 December 2026. AI work.** 45 entries. Each one was opened: we downloaded the text and read the part that we cite, not always the whole paper. Authors and titles were copied from arXiv's own records by script, or from Crossref or Zenodo where there's no arXiv number. Titles are as on arXiv, with the published title noted where it differs. What each paper says, with quotations: [SEARCH.md](SEARCH.md).
+**27 December 2026. AI work.** 59 entries. Each one was opened: we downloaded the text and read the part that we cite, not always the whole paper. Authors and titles were copied from arXiv's own records by script, or from Crossref or Zenodo where there's no arXiv number. Titles are as on arXiv, with the published title noted where it differs. What each paper says, with quotations: [SEARCH.md](SEARCH.md).
 
-"A" to "D" are the paper's four claims.
+"A" to "D" are the paper's first four claims. "E" to "G" are the three from the second search: the exact theorem, causal flashes, and delay against pulsars.
 
 ## Relativity, collapse and the vacuum
 
@@ -69,6 +69,30 @@
 | Giulio Chiribella, Jinyu Xie | Optimal design and quantum benchmarks for coherent state amplifiers | [1301.1170](https://arxiv.org/abs/1301.1170) | Phys. Rev. Lett. 110, 213602 (2013) | C: classical limits on amplifiers, rare successes included |
 | Ryo Namiki, Koji Azuma | Quantum Benchmark via an Uncertainty Product of Canonical Variables | [1404.2643](https://arxiv.org/abs/1404.2643) | Phys. Rev. Lett. 114, 140503 (2015) | C: response against noise for channels that cannot carry entanglement |
 
+## Local detectors, light cones and the vacuum (second search)
+
+| Authors | Title | arXiv | Published | What we cite it for |
+| --- | --- | --- | --- | --- |
+| Asher Peres, Daniel R. Terno | Quantum Information and Relativity Theory | [quant-ph/0212023](https://arxiv.org/abs/quant-ph/0212023) | Rev. Mod. Phys. 76, 93-123 (2004) | E: a local detector must have dark counts |
+| Riccardo Falcone, Claudio Conti | An inequality for relativistic local quantum measurements | [2509.11599](https://arxiv.org/abs/2509.11599) | Phys. Rev. D 113, L061702 (2026), as "Inequality for relativistic local quantum measurements" | E and F: response against vacuum false alarms, from locality |
+| Rob Clifton, Hans Halvorson | Entanglement and Open Systems in Algebraic Quantum Field Theory | [quant-ph/0001107](https://arxiv.org/abs/quant-ph/0001107) | Stud. Hist. Philos. Mod. Phys. 32, 1-31 (2001) | E: limits on removing entanglement by local operations |
+| Detlev Buchholz, John E. Roberts | New Light on Infrared Problems: Sectors, Statistics, Symmetries and Spectrum | [1304.2794](https://arxiv.org/abs/1304.2794) | Commun. Math. Phys. 330, 935-972 (2014) | F: a light cone holds everything if all particles have mass, and not if some are massless |
+| Alexander Strohmaier, Edward Witten | The Timelike Tube Theorem in Curved Spacetime | [2303.16380](https://arxiv.org/abs/2303.16380) | Commun. Math. Phys. 405, 153 (2024) | F: states the tube theorem, and credits Borchers and Araki |
+| Charis Anastopoulos, Ntina Savvidou | Detection times are not local observables in quantum field theory | [2611.02135](https://arxiv.org/abs/2611.02135) | arXiv only, as far as we found | F: false alarms add up with time, and the usual cure is a nearly local detector |
+
+## Delayed gravity (second search)
+
+| Authors | Title | arXiv | Published | What we cite it for |
+| --- | --- | --- | --- | --- |
+| Huan Yang, Larry R. Price, Nicolas D. Smith, Rana X Adhikari, Haixing Miao, Yanbei Chen | Towards the Laboratory Search for Space-Time Dissipation | [1504.02545](https://arxiv.org/abs/1504.02545) | arXiv only, as far as we found. The paper's own author order differs | G: a star braked by its own delayed gravity, and limits from binary pulsars |
+| Lajos Diósi | Note on Possible Emergence Time of Newtonian Gravity | [1209.2110](https://arxiv.org/abs/1209.2110) | Phys. Lett. A 377, 1782-1783 (2013) | G: a delay of about 1 ms, suggested by collapse theory |
+| Lajos Diósi | Equation and test of possible delay time of Newton force | [1406.1338](https://arxiv.org/abs/1406.1338) | EPJ Web Conf. 78, 02001 (2014) | G: a delay that moves with the source, so stars in free fall escape |
+| S. Carlip | Aberration and the Speed of Gravity | [gr-qc/9909087](https://arxiv.org/abs/gr-qc/9909087) | Phys. Lett. A 267, 81-87 (2000) | G: Laplace's and Van Flandern's limits, and why Einstein's gravity escapes them |
+| Clifford M. Will | The Confrontation between General Relativity and Experiment | [1403.7377](https://arxiv.org/abs/1403.7377) | Living Rev. Relativity 17, 4 (2014) | G: pulsar limits on a pair of stars pushing itself. Section 4.4 only |
+| Gary Gibbons, Clifford M. Will | On the Multiple Deaths of Whitehead's Theory of Gravity | [gr-qc/0611006](https://arxiv.org/abs/gr-qc/0611006) | Stud. Hist. Philos. Mod. Phys. 39, 41-61 (2008) | G: a theory killed by self-push in a binary pulsar |
+| Matteo Fadel, Andrea Vinante | Probing gravity at megahertz frequencies with levitated rotors | [2611.06893](https://arxiv.org/abs/2611.06893) | arXiv only, as far as we found | G: a proposed laboratory test of a delay in gravity |
+| Guy D. Moore, Ann E. Nelson | Lower Bound on the Propagation Speed of Gravity from Gravitational Cherenkov Radiation | [hep-ph/0106220](https://arxiv.org/abs/hep-ph/0106220) | JHEP 09 (2001) 023 | Cosmic rays against gravity slower than light. For the sound-cone law. Abstract and introduction only |
+
 ## Worth citing, but not opened
 
 Don't quote these, or say what's in them, until someone has read them.
@@ -80,7 +104,11 @@ Don't quote these, or say what's in them, until someone has read them.
 | Lajos Diósi, "Relativistic theory for continuous measurement of quantum fields", Phys. Rev. A 42, 5086-5092 (1990) | Abstract only |
 | Carlton M. Caves, "Quantum limits on noise in linear amplifiers", Phys. Rev. D 26, 1817-1839 (1982) | Abstract only |
 | Man-Duen Choi, "A Schwarz inequality for positive linear maps on C\*-algebras", Illinois J. Math. 18, 565-574 (1974) | Blocked. Later papers cite it for the general inequality |
+| P. Sadowski, S. L. Woronowicz, "Total sets in quantum field theory", Rep. Math. Phys. 2, 113-120 (1971), doi 10.1016/0034-4877(71)90024-3 | Abstract only. Buchholz and Roberts credit it for light cones with a mass gap |
+| H. J. Borchers, "Über die Vollständigkeit lorentzinvarianter Felder in einer zeitartigen Röhre", Nuovo Cimento 19, 787-793 (1961), doi 10.1007/BF02733373 | Paywalled. Strohmaier and Witten credit it for the tube theorem |
+| Huzihiro Araki, "A generalization of Borchers theorem", Helv. Phys. Acta 36 (1963), p. 132 | Not opened: the archive asks for a human check. Credited beside Borchers |
+| T. Van Flandern, Phys. Lett. A 250, 1 (1998), on the speed of gravity | Known only through Carlip |
 
 ## Opened, and left out
 
-Useful if a referee asks: 0902.2361, 0908.2415, 1502.05031, 1706.01856, 1709.03809, 2301.10261, 2302.03075, 2401.05514, 2511.00852, 2511.10738, 2602.19377, 2603.11204, gr-qc/0403053, hep-ph/0311312, quant-ph/0302031 and quant-ph/0605001.
+Useful if a referee asks: 0902.2361, 0908.2415, 1502.05031, 1706.01856, 1709.03809, 2301.10261, 2302.03075, 2401.05514, 2511.00852, 2511.10738, 2602.19377, 2601.10354, 2603.11204, 2612.00097, 0805.0806, gr-qc/9408037, gr-qc/0403053, hep-ph/0311312, quant-ph/0302031 and quant-ph/0605001.

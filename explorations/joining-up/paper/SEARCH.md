@@ -1,8 +1,10 @@
-# Has anyone made these four claims before?
+# Has anyone made these claims before?
 
 **27 December 2026. AI work, by an agent that wrote none of the claims.** No specialist has checked it. "Opened" means we downloaded the paper and read the parts quoted here, not always the whole thing. A script checked the quotations against each paper's text. Three that it couldn't match, because of two-column pages, were checked by eye. References: [REFERENCES.md](REFERENCES.md).
 
 ## The short answer
+
+Four claims here, A to D. Three later ones, E to G, are in [the second search](#second-search-the-final-wordings).
 
 | Claim | Verdict |
 | --- | --- |
@@ -178,3 +180,122 @@ We checked that numbers, names and titles are right. We didn't recheck every sen
 ## Checks we ran
 
 - The mapping to Verch and Werner's definition, on 200 random maps that can't entangle and 200 that may, to rounding error. It's an identity, so both agree. Only the *sign* needs "can't entangle". The script was throwaway, and isn't in the repo.
+
+## Second search: the final wordings
+
+**27 December 2026, later the same day.** Three more claims, same rules, same agent. We read the README pages of the [exact theorem](../exact/README.md), [causal flashes](../causal-flashes/README.md) and the [way out](../way-out/README.md) for what they claim, and parts of the proofs of the first two. We didn't check any proof.
+
+| Claim | Verdict |
+| --- | --- |
+| **E.** Any strength: if it can't entangle, and the change it makes looks the same at every boost and isn't zero, the vacuum makes at least T^d particles per unit volume. Robust form: the sum over boosts of response²/(1 + heat) is finite | **We found no earlier example of either form.** The inequality is KNOWN (2005). So is the endless sum over boosts (1990). That a response costs false alarms in the vacuum is KNOWN for *local* detectors, from a different cause |
+| **F.** Causal flashes whose vacuum false alarms get as rare as you like by looking back longer, if there's a mass gap, and their price | **Split.** The look-back fact is KNOWN, without our energy weight: Sadowski and Woronowicz, 1971, as credited by Buchholz and Roberts. We found no earlier example of the flash model or the price |
+| **G.** A pull delayed on a cosmic clock can't keep the vacuum dark and also fit the double pulsar | **Split.** The braking and the pulsar test are KNOWN: Yang and others, 2015. We found no earlier example of a *least* delay set by vacuum heating, or of the clash |
+
+### What the paper should change
+
+1. **E: cite Falcone and Conti,** and say how ours differs. Their cause is locality. Ours is "can't entangle". A reader who knows theirs will ask.
+2. **E: don't present "a response costs vacuum clicks" as the insight.** It's in a 2004 review. Ours is the sum over boosts, for an agent that can't entangle.
+3. **F: call the look-back fact KNOWN,** and claim only the weight and the use.
+4. **F: don't credit the timelike tube theorem for it.** It's a different theorem. [Why](#the-look-back-fact-and-the-tube-theorem)
+5. **G: credit Yang and others for the braking formula, the binary-pulsar limits, and the link between delay and noise.** Claim only the least delay and the clash.
+6. **G: keep it apart from Laplace's argument.** His is about two bodies circling each other. Ours is a star braking itself.
+
+### E. The exact theorem
+
+**1. Verch and Werner, [quant-ph/0403089](https://arxiv.org/abs/quant-ph/0403089), Lemma 3.4.** It has the inequality. [See above](#why-the-inequality-in-c-is-known). It has no boosts and no count of particles.
+
+**2. Falcone and Conti, [2509.11599](https://arxiv.org/abs/2509.11599), introduction and equations (8) and (9).** For any detector confined to a finite region, they bound the chance of a click by the chance of a false alarm in the vacuum.
+
+> "We thus unveil a fundamental correlation between responsivity (i.e., the efficiency in converting particles into signals) and dark counts (or false positives), stemming directly from the requirement of locality in the underlying quantum measurement."
+
+- **What it has:** a response paid for in vacuum clicks, for a detector of any kind, with no approximation in its strength.
+- **What we'd add:** a different cause (can't entangle, so the agent may be as non-local as it likes), two kinds of matter, real particles made, and the sum over boosts. Their bound is for one region, so it gives no infinity.
+
+**3. Peres and Terno, [quant-ph/0212023](https://arxiv.org/abs/quant-ph/0212023), the section with the Reeh-Schlieder theorem.** The older root:
+
+> "if a local operator is used to model a detector, that detector must have "dark counts": it has a finite probability to "click" in a vacuum."
+
+- **What we'd add:** a size for the price, and a reason other than locality.
+
+**4. Clifton and Halvorson, [quant-ph/0001107](https://arxiv.org/abs/quant-ph/0001107), abstract.** They join relativity to limits on *removing* entanglement: in many regions "no local operations can be performed that will disentangle that region's state from that of its spacelike complement".
+
+- **What we'd add:** they ask what local operations can't undo. We ask what an agent that can't entangle must create. No response or glow there.
+
+**5. Namiki and Azuma, [1404.2643](https://arxiv.org/abs/1404.2643), and Piccione, [2610.10980](https://arxiv.org/abs/2610.10980).** Both are above. The first has response against noise for channels that can't carry entanglement, without relativity. The second has "nothing or infinitely much" for a relativistic glow, without a response.
+
+**The robust form.** It follows in a few lines once the inequality and the sum over boosts are side by side. We found nobody who had put them there. Expect a referee to call the pieces standard. The joining is what we'd claim.
+
+### F. Causal flashes
+
+**1. Buchholz and Roberts, [1304.2794](https://arxiv.org/abs/1304.2794), introduction.** They have the look-back fact *and* its failure for massless matter:
+
+> "In the massive case, the unital C*–algebras A(V) generated by the local observables in any given light cone V are generically irreducible"
+
+> "In the presence of massless particles, however, the algebra A(V) of observables localized in V is highly reducible"
+
+Their reason is ours too: "by Huygens principle, outgoing massless particles created in the past of a given light cone V will never enter that cone".
+
+- **What we'd add:** the energy weight, and the use in a flash.
+
+**2. Sadowski and Woronowicz, "Total sets in quantum field theory" (1971).** *Abstract only.* The journal refused us, and we found no free copy. The abstract says that for certain "total" sets the algebra of the set "coincides with the Haag algebra assigned to the whole Minkowski space", and that the paper gives a general test for it. That a light cone is such a set when there's a mass gap, we have only from Buchholz and Roberts.
+
+**3. Falcone and Conti, 2509.11599 again.** They have the same trade from the other side. False alarms can't be zero, and a small detector must respond weakly if its false alarms are rare. They look at finite regions and work examples with a massless field. They don't let the region grow into the past.
+
+**4. Anastopoulos and Savvidou, [2611.02135](https://arxiv.org/abs/2611.02135), Theorem 1, Corollary 2 and the discussion.** From November 2026. Clicks with a time stamp, in a law that's the same at all times, can't be local to any bounded region. They say of a local model that its false-alarm rate is one "whose accumulated contribution grows linearly with recording duration". And: "particle detectors are often represented by approximately local observables, in order to reconcile macroscopic localization with zero vacuum response".
+
+- **What it means for us:** the usual cure for false alarms is a detector with faint tails in *every* direction. Ours has tails only in the past, so it stays causal. That's the point to stress. Our flash rates aren't chances that add up to at most one, so their theorem doesn't seem to forbid our model. *That's our reading, and nobody has checked it.*
+
+**5. Unruh and Wald, [hep-th/9503024](https://arxiv.org/abs/hep-th/9503024), and Piccione, 2610.10980.** Both are above. The first has "rare in the vacuum, violent elsewhere". The second has relativistic flashes for quantum fields. Neither has two species, a pull, or a price in heat or damage. Tumulka's flash model with interaction ([2002.00482](https://arxiv.org/abs/2002.00482), text searched, not read through) has a fixed number of particles, so it has no vacuum to disturb.
+
+**The price.** We found no earlier example. The nearest idea is Unruh and Wald's trade.
+
+#### The look-back fact and the tube theorem
+
+Strohmaier and Witten, [2303.16380](https://arxiv.org/abs/2303.16380), introduction, state the tube theorem: "the algebra of observables in an open set U is the same as the corresponding algebra of observables in its "timelike envelope" E(U)". They say that it was "originally proved by Borchers [1] and Araki [2] for quantum fields in Minkowski space."
+
+- **It isn't our lemma.** The envelope is what you reach by bending timelike curves with fixed ends. For a past light cone, that's the cone itself. So the theorem gives nothing outside the cone. The mass gap does that.
+- **It may still help.** A thin tube around someone's whole past has the past cone as its envelope. So with a mass gap, the two theorems together suggest that a flash could watch one thin tube, not the whole cone, and still get false alarms as rare as it likes. *CONJECTURE: this is our reading, and nobody has checked it. The tube theorem has conditions, and our lemma's energy weight would need its own proof.*
+
+### G. Delay against pulsars
+
+**1. Yang, Price, Smith, Miao, Chen and Adhikari, [1504.02545](https://arxiv.org/abs/1504.02545), sections III.A and IV.A.** They delay Einstein's equation in a preferred frame. Equation (3.1) is the braking, a = -(GM/R³) v ∫ t K(t) dt:
+
+> "This self-gravitational force is dissipative for the object's motion, as it generates acceleration anti-parallel to the direction of motion"
+
+They then use binary pulsars, the double pulsar included: "systems give really stringent upper bound on φ at low frequencies". They also call delayed gravity "the dynamical consequence of the coupling" and collapse noise "the stochastic back action".
+
+- **What it has:** the braking, the pulsar limit, and the idea that delay and noise belong together.
+- **What we'd add:** the least delay, from the glow of empty space, and so the clash.
+
+**2. Diósi, [1209.2110](https://arxiv.org/abs/1209.2110) and [1406.1338](https://arxiv.org/abs/1406.1338).** Newton's pull takes a time to appear, about 1 ms, a size suggested by collapse theory. The second paper says that its rule "is irrelevant for purely gravitational many-body systems as long as the bodies are distant and/or in slow motion".
+
+- **This matters for our wording.** In 1406.1338 the delay is counted in the frame that moves and falls *with the source*. So it has no cosmic clock, and a star in free fall doesn't brake. Our clash doesn't touch it. The paper should say so.
+- **What we'd add:** a least delay, not a suggested one, for delays on a cosmic clock.
+
+**3. Carlip, [gr-qc/9909087](https://arxiv.org/abs/gr-qc/9909087), introduction and section 1.** The old argument: with a central pull that arrives late, the "tangential accelerations make orbits drastically unstable". "Laplace concluded in 1805 that the speed of (Newtonian) gravity must be at least 7×10^6 c", and Van Flandern "raised this limit to 2 × 10^10 c". Carlip shows that in Einstein's theory the effect "is almost exactly canceled by velocity-dependent terms".
+
+- **What we'd add:** nothing on orbits. These are upper limits on a delay. None gives a least one.
+
+**4. Will, [1403.7377](https://arxiv.org/abs/1403.7377), section 4.4, and Gibbons and Will, [gr-qc/0611006](https://arxiv.org/abs/gr-qc/0611006).** They use the binary pulsar against theories in which a pair of stars pushes itself along. The second kills Whitehead's theory that way: precise timing "rules out this effect by a factor of a million".
+
+- **What it has:** "self-push against pulsars" as an established test.
+- **What we'd add:** the least delay. Theirs is a pair pushed by its own orbit, not a star braking against a frame.
+
+**5. Fadel and Vinante, [2611.06893](https://arxiv.org/abs/2611.06893).** From November 2026, and not in our notes. They propose to measure gravity's delay at megahertz rates with spinning magnets, down to about 10⁻⁸ s. They say that a delay of this kind "requires a preferred frame", and that theories of emergent gravity "do not themselves predict its value, which we therefore treat as a free phenomenological parameter".
+
+- **Who could use G:** these authors. They cite Diósi. A text search for "pulsar" and "Yang" in their paper found nothing. If the delay is on a cosmic clock and is the same at every frequency, or is a simple relaxation, the pulsar limits rule out what they could see. If it moves with the source, as Diósi's does, or appears only at high frequency, they don't. *Open the paper in full before suggesting an email.*
+
+**One more thing, for the sound-cone law.** We weren't asked to search it, and it needs its own search. Start with Moore and Nelson, [hep-ph/0106220](https://arxiv.org/abs/hep-ph/0106220): if gravity is slower than light, "one expects particles moving faster than the speed of gravity to emit "gravi-Cherenkov radiation"", and cosmic rays limit that. The [way out's proof page](../way-out/PROOF.md) has a rough estimate for one cosmic-ray proton, which we didn't check, but doesn't cite this paper.
+
+### What we searched the second time
+
+Counts are approximate.
+
+| Where | What |
+| --- | --- |
+| arXiv abstracts | About 45 searches: dark counts, local detectors, separable and entanglement-breaking channels in field theory, light cones and mass gaps, relativistic flashes, delayed or non-local gravity, preferred frames and pulsars |
+| INSPIRE | About 30 title and full-text searches, such as "lower bound on the delay" with gravity and collapse, and "flash" with "past light cone" and "vacuum" (32 hits, all titles read) |
+| Papers citing | 2509.11599 (4), 1504.02545 (3), 1209.2110 (7), 1406.1338 (2), 1312.6404 (9), 1304.2794 (61). Titles read, and the likely ones opened. We saw only some of those citing quant-ph/0403089 |
+| Zenodo, GitHub, OpenAlex, open web | Four, three, three and two searches. Zenodo's and OpenAlex's results were mostly unrelated, so treat these as weak |
+
+**Gaps.** We couldn't open Sadowski and Woronowicz (abstract only), Borchers 1961 (paywalled), or Araki 1963, "A generalization of Borchers theorem" (the archive asks for a human check, and we left it there). Van Flandern's paper is known only through Carlip. We didn't look in books on algebraic field theory, where the look-back fact is likely to be set out too.
