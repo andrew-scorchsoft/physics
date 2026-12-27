@@ -697,3 +697,17 @@ closest = "Kaneko, Zenodo 23091783, sections 6 and 7, measures a different stati
 searched = "See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits."
 outcome = "R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. The typical exponential rate remains open."
 verdict = "A specialist follow-up to G13. No specialist has checked the proof."
+
+[[direction]]
+id = "D39"
+title = "How fast does a typical signed point response grow?"
+status = "active"
+question = "Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign?"
+why = "A typical rate would tell causal-set wave modellers whether polynomial amplification can account for the large late fields in this source model."
+first = "Test a chain of nearly null segments for mixed differences that factor across many junctions."
+kill = "A kernel with polynomially tight typical responses, or bypass terms or conditioning errors of the same order as the proposed product."
+from = ["R123", "G13"]
+notes = "explorations/named-problems/final-checks/typical-values"
+spark = "The four-edge argument gives many independent switches. A product of increasing degree must survive the cancellations between chains."
+closest = "Kaneko, Zenodo 23091783, sections 6 and 7, asks about a different finite-time observable."
+searched = "See typical-values/PRIOR.md for the search on rate bounds and related work."
