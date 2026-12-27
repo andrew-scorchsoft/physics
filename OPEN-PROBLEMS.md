@@ -199,8 +199,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
 | [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
-| [D93 · When do separate field tests work simultaneously?](DIRECTIONS.md#d93) 🌱 Ours | Not linked to one yet |
-| [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](DIRECTIONS.md#d94) 🌱 Ours | Not linked to one yet |
+| [D100 · How large must a coherent vacuum and pair detector be?](DIRECTIONS.md#d100) 🌱 Ours | Not linked to one yet |
+| [D101 · How far can access to gravitational radiation reduce the number of angular modes needed?](DIRECTIONS.md#d101) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

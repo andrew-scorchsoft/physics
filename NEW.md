@@ -102,6 +102,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N122](#n122) | Wave fluctuations reveal which transverse axis is denser | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N127](#n127) | How a vacuum-noise inequality changes when the channel transmits a little entanglement | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N128](#n128) | A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N135](#n135) | How much locality makes many isolated entanglement tests work at once? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N136](#n136) | How many angular modes preserve a joint Maxwell-pair fringe after losing soft gravitons? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -150,6 +152,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N112](#n112) | A finite scale where the full cube noise must cross one | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N117](#n117) | A sharp static bound survives uncertainty in drift and frequency. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N120](#n120) | Two calibrated readings recover both null expansions with matching worst-case noise orders. | ✅ Proved | 🔍 Light search | In [G28](PAPERS.md#g28) |
+| [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -164,7 +167,7 @@ The strongest case comes first. None of these is ready yet.
 | **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
 | **How do fixed weights and direct links compare with the G21 detector?** | [N78](#n78), [N79](#n79) | G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
-| **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
+| **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 
 ## Details
 
@@ -1835,6 +1838,46 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** With N127. The examples are deliberately nonlocal. A steady rate of Bell pairs does not follow.
 - **The full record:** [R230](RESULTS.md#r230), [R231](RESULTS.md#r231)
 - **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
+
+<a id="n135"></a>
+### N135 · How much locality makes many isolated entanglement tests work at once?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Channel and field theorists can separate a causal guarantee from the much weaker statement that each distant input has a small effect. This identifies an additional hypothesis that excludes the D89 counterexamples.
+- **Closest earlier work:** Van Luijk and collaborators localise operations. Bostelmann and collaborators remove distant probes. Lami gives the product witness method. Kronenberg and Spinka count graph exclusions. Buys and collaborators obtain a related counting scale.
+- **What we add:** We found no earlier example of the sharp summability criterion with an all-input quantum obstruction and matching growth for the random exclusion channel. A second-moment refinement keeps the log-negativity quadratic per admitted dark test.
+- **What we searched:** 27 December 2026. See d93/SEARCH.md and FINAL-SEARCH.md for the two searches and gaps.
+- **Paper:** Include the sharp obstruction and local repair with N127 and N128. Keep spatial density at fixed time separate from steady rates.
+- **The full record:** [R239](RESULTS.md#r239), [R240](RESULTS.md#r240)
+- **Working notes:** [explorations/joining-up/d93](explorations/joining-up/d93)
+
+<a id="n136"></a>
+### N136 · How many angular modes preserve a joint Maxwell-pair fringe after losing soft gravitons?
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Anyone translating a scattering amplitude into an entanglement test needs to distinguish the full joint comparison, a fixed packet projection and transfer without access to the reference.
+- **Closest earlier work:** Addazi and collaborators and Matsui supply the soft exponent. Carney and collaborators separate incoming and outgoing coherence. Åberg gives rank-filtered interference. Caruso and collaborators give the one-excitation negativity.
+- **What we add:** We found no earlier example deriving the spin-two residual dressing factor and matching angular mode count for this kernel with the stated uniform control of the intersected radiation band.
+- **What we searched:** 27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches and inaccessible recent sources.
+- **Paper:** A model calculation. Establish what a finite quantum source and readout can actually implement before proposing a physics paper.
+- **The full record:** [R241](RESULTS.md#r241), [R242](RESULTS.md#r242)
+- **Working notes:** [explorations/joining-up/d94](explorations/joining-up/d94)
+
+<a id="n137"></a>
+### N137 · A reference delay can change the soft record even for a compact difference of stresses
+
+🔗 Conditional · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Tests of finite-time visibility can use these conserved examples to check switching, choice of frame and the order of limits.
+- **Closest earlier work:** Matsui treats closed histories. Bondarenco and Shul’ga obtain a related formation scale. Directional differences cancelling line sums are known in discrete tomography.
+- **What we add:** We found no earlier example with these uniform two-cutoff estimates for null-pair histories and the coefficient 18 from the compact construction.
+- **What we searched:** 27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches.
+- **Weak point:** A is the known single-event overlap coefficient at fixed distinct axes. These are prescribed linear sources. Only the stress difference has compact support. The cut does not model all switching or radiation in a finite Maxwell experiment.
+- **Paper:** A diagnostic for N136. The numerical coefficient depends on the chosen paths.
+- **The full record:** [R243](RESULTS.md#r243)
+- **Working notes:** [explorations/joining-up/d94](explorations/joining-up/d94)
 
 ## What we left out, and why
 

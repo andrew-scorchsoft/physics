@@ -253,6 +253,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R230](#r230) | At exact darkness one joint reference can witness ordinary negativity at least proportional to volume times the boost count. For boson pairs with glow the bound instead controls a product of total count plus two and twice the optimised negativity plus one, with a correction for the density. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d89/FIELD.md) |
 | [R231](#r231) | Even with fixed response in every boosted cell, vacuum particle density and optimised ordinary negativity per volume can both tend to zero. At exact darkness the log-negativity density can still vanish. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d89/THERMAL.md) |
 | [R232](#r232) | Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R239](#r239) | At fixed time a normal translation-covariant channel with a pure vacuum output and pair amplitude t>0 permits a positive spatial density of simultaneous entangled tests under the stated local control and propagation hypotheses. For m admitted tests the log-negativity is at least m t²/(80 ln 2) bits. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d93/LOCAL.md) |
+| [R240](#r240) | Given compatible local ports with a uniform isolated gap, a decreasing radial bound on the effect of changing one remote input guarantees a positive density of simultaneous uniform gaps for every lattice channel family exactly when that bound is summable over sites. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d93/THRESHOLD.md) |
+| [R241](#r241) | In a matched two-path leading-soft model the joint interference can retain the full conversion amplitude while ordinary negativity vanishes. A fixed fraction of the signal requires and admits order a ln a coherent angular modes at large outgoing cloud parameter a. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d94/PACKET.md) |
+| [R242](#r242) | With incomplete radial incoming dressing the matched joint readout for a spin-two Maxwell pair acquires the factor 5 times the integral of (1−x)⁴ exp[−b h(x)] from zero to one, asymptotic to 5/(b ln b) for large residual parameter b. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d94/BLIND.md) |
+| [R243](#r243) | Matching zero-frequency records does not protect all growing histories. In a conserved source model with lab band [1/T, Ω] and rest ceiling Λ, the exponent for a compact stress difference of scale L is 18 A ln₊[L min(Λ, Ω/γ)] + O(1) uniformly for boosts that fit. It vanishes if ΩL/γ tends to zero. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d94/HISTORIES.md) |
 
 ## Details
 
@@ -2598,3 +2603,55 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970.
 - **Source:** [G27](PAPERS.md#g27)
+
+<a id="r239"></a>
+### R239 · ✅ Proved
+
+**At fixed time a normal translation-covariant channel with a pure vacuum output and pair amplitude t>0 permits a positive spatial density of simultaneous entangled tests under the stated local control and propagation hypotheses. For m admitted tests the log-negativity is at least m t²/(80 ln 2) bits.**
+
+- **Why:** Localise the two unitaries on the isolated state. Pull back bounded readouts and cancel all distant operations on one local approximant. The empty diagonal gives a small second moment for a tilted witness, retaining the quadratic order even for correlated errors.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The spacing can depend on t, time and apparatus. No bounded-energy controls or uniform implementation in gravity established. A blind derivation also obtained the packing argument and checked passive bosons. A separate review covered the quadratic refinement.
+- **Used in:** [D100](DIRECTIONS.md#d100)
+- **Source:** [notes](explorations/joining-up/d93/LOCAL.md)
+
+<a id="r240"></a>
+### R240 · ✅ Proved
+
+**Given compatible local ports with a uniform isolated gap, a decreasing radial bound on the effect of changing one remote input guarantees a positive density of simultaneous uniform gaps for every lattice channel family exactly when that bound is summable over sites.**
+
+- **Why:** Telescope over a sparse grid on arbitrary backgrounds. Conversely, measure random occupied edges and reset both ends. The channel preserves the full one-excitation code. Counting independent strings and testing sparse superpositions bound its best log-negativity above and below by constants times N ln²(e+W)/(1+W), for N sites and row sum W of the edge weights.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The growth law is for this example. A bound on the whole distant region is stronger. No threshold for a force law follows. The power-law boundary was obtained independently. A fresh check covered general weights and both growth bounds.
+- **Source:** [notes](explorations/joining-up/d93/THRESHOLD.md)
+
+<a id="r241"></a>
+### R241 · 🔗 Conditional
+
+**In a matched two-path leading-soft model the joint interference can retain the full conversion amplitude while ordinary negativity vanishes. A fixed fraction of the signal requires and admits order a ln a coherent angular modes at large outgoing cloud parameter a.**
+
+- **Why:** The trace of the angular block stays fixed. Its purity falls as C_f/(2a ln a) from the two collinear endpoints. A rank bound and a matching angular partition give the mode count. Intersecting a lab band with the rest-frame soft ceiling preserves the leading constants uniformly in boost.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes ideal reference transmission, common outgoing clouds at equal momenta and no other path record. The equivalents concern a fixed total momentum. Only an upper bound on negativity extends to momentum spread under a common environment assumption. This is joint interference, not an unassisted transfer test.
+- **Used in:** [D101](DIRECTIONS.md#d101)
+- **Source:** [notes](explorations/joining-up/d94/PACKET.md)
+
+<a id="r242"></a>
+### R242 · 🔗 Conditional
+
+**With incomplete radial incoming dressing the matched joint readout for a spin-two Maxwell pair acquires the factor 5 times the integral of (1−x)⁴ exp[−b h(x)] from zero to one, asymptotic to 5/(b ln b) for large residual parameter b.**
+
+- **Why:** The spin-two projector and angular graviton overlap commute with rotations in the stated construction. The trace on the five-dimensional subspace fixes the multiplier. A row bound gives the same upper order for shrinking packets.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The leading displacement ansatz specifies the unmatched incoming bandwidth. A real apparatus might keep b bounded. The selected harmonic alone does not fix a density matrix. Independent calculation checked against quadrature and a fresh review.
+- **Source:** [notes](explorations/joining-up/d94/BLIND.md)
+
+<a id="r243"></a>
+### R243 · 🔗 Conditional
+
+**Matching zero-frequency records does not protect all growing histories. In a conserved source model with lab band [1/T, Ω] and rest ceiling Λ, the exponent for a compact stress difference of scale L is 18 A ln₊[L min(Λ, Ω/γ)] + O(1) uniformly for boosts that fit. It vanishes if ΩL/γ tends to zero.**
+
+- **Why:** Four directional differences close the null rays. The 16 translated vertices have one double coincidence, giving squared weight 18. Angular integration controls the oscillatory terms. A delayed single event instead has coefficient 2. Two numerical integrations and a separate count check the result.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A is the known single-event overlap coefficient at fixed distinct axes. These are prescribed linear sources. Only the stress difference has compact support. The cut does not model all switching or radiation in a finite Maxwell experiment.
+- **Source:** [notes](explorations/joining-up/d94/HISTORIES.md)

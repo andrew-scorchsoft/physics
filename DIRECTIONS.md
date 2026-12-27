@@ -54,6 +54,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 19 | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
+| Not yet | [D100 · How large must a coherent vacuum and pair detector be?](#d100) | Idea | For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device? |
+| Not yet | [D101 · How far can access to gravitational radiation reduce the number of angular modes needed?](#d101) | Idea | If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -111,8 +113,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Done | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
-| Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Active | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
-| Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Active | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
+| Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Done | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
+| Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Parked | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
 
 ## How scoring works
 
@@ -627,6 +629,36 @@ On a single random web of points, waves that obey relativity exactly grow withou
 - **What we saw:** R100's own weak point says 'a sum over causal sets might avoid it'. explorations/named-problems/q0031/escape/REPORT.md, section 5, notes that ordinary averaging fixes the average field but not its square, and that a quantum sum 'is untouched here'.
 - **Closest published work:** arXiv 2306.04800 (parts read) says that a full sum over causal sets and fields 'is beyond our current understanding'. arXiv 2407.03395 (parts read) works out ordinary averages and variances over webs, not a quantum sum. Searched: 27 December 2026, a light search. The web, arXiv and Zenodo for causal sets with noise, sums over histories and averages over sprinklings. No calculation of this found.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d100"></a>
+### D100 · How large must a coherent vacuum and pair detector be?
+
+**Not scored yet · Idea**
+
+For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device?
+
+- **Why it matters:** The simultaneous test needs errors of order t² for amplitude t. A growing detector radius can make the guaranteed density very small.
+- **First step:** Fix a packet, an energy budget and a causal control window scaling with the radius. Compare a complementary-region false-click bound with a smooth probe construction. Test transfer on an entangled input and require bounds uniform as a short-distance cutoff is removed.
+- **What would kill it:** A known detector theorem gives this cost, or the energy and control budget excludes arbitrarily accurate transfer at any radius.
+- **Grows from:** [D93](DIRECTIONS.md#d93), [R239](RESULTS.md#r239)
+- **What we saw:** LOCAL uses pointwise unitary approximation with no radius estimate. At fixed radius, taking false clicks to zero can erase the response.
+- **Closest published work:** Falcone and Conti 2509.11599 and 2601.10354 bound clicks at fixed region. Fewster and collaborators 2203.09529 analyse asymptotic measurements. Neither gives this deterministic qubit cost. Searched: 27 December 2026. See d93/FINAL-SEARCH.md on localised states, detector sensitivity, energy costs and causal control.
+- **Working notes:** [explorations/joining-up/d93/FINAL-SEARCH.md](explorations/joining-up/d93/FINAL-SEARCH.md)
+
+<a id="d101"></a>
+### D101 · How far can access to gravitational radiation reduce the number of angular modes needed?
+
+**Not scored yet · Idea**
+
+If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows?
+
+- **Why it matters:** This distinguishes genuine recovery of a phase from keeping a tiny, unusually coherent subset of events.
+- **First step:** In the matched cloud model trace the inaccessible modes. Let each measurement outcome on the accessible modes choose a different rank-r comparison and phase. Optimise the weighted sum with all outcomes counted, then restrict the aperture and duration.
+- **What would kill it:** An existing recovery theorem gives the joint trade, or a bounded number of accessible modes already suffices for fixed r without discarding runs.
+- **Grows from:** [D94](DIRECTIONS.md#d94), [R241](RESULTS.md#r241)
+- **What we saw:** PACKET needs order a ln a comparison modes when all radiation is lost. The radiation records the angle even when it cannot distinguish the two species at that angle.
+- **Closest published work:** Åberg quant-ph/0612146 treats filtered interference. Miatto and collaborators 1410.2313 optimise visibility with partial environment access. The two constraints act together here. Searched: 27 December 2026. See d94/FINAL-SEARCH.md on environment recovery, dressing, feedback and restricted readouts.
+- **Working notes:** [explorations/joining-up/d94/FINAL-SEARCH.md](explorations/joining-up/d94/FINAL-SEARCH.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
@@ -1529,32 +1561,34 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 <a id="d93"></a>
 ### D93 · When do separate field tests work simultaneously?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation?
 
 - **Why it matters:** That would force an extensive log-negativity even with correlated errors. The ordinary negativity count alone permits a channel that can send only logarithmically many qubits.
 - **First step:** In a massive lattice field with finite propagation speed, approximate the preparations and readouts by operators in separated regions. Bound the sum of the effects of all remote preparations on one witness uniformly in the box size, then examine the continuum limit.
 - **What would kill it:** A genuinely local family meeting the one-pair hypotheses while defeating all such simultaneous tests, or a published locality theorem implying the needed uniform bound.
+- **How it ended:** R239–R240. Yes at fixed time under the specified local control and propagation assumptions. For bounds on one remote change at a time, summability over sites is sharp as a universal guarantee. A random exclusion channel can pass every isolated test while defeating even arbitrary joint codes.
 - **Grows from:** [D89](DIRECTIONS.md#d89)
 - **What we saw:** The pair projection in JOINT discards simultaneous preparations. The product witness in PHYSICS only needs good marginals of one state, regardless of their correlations.
-- **Closest published work:** Lami (2610.12454) covers the product-witness method. Yin and Lucas (2106.09726) bound propagation for certain lattice bosons. Searched: 27 December 2026, d89/FINAL-SEARCH.md. We found no earlier example deriving uniform simultaneous preparations from the field response assumptions.
-- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
+- **Closest published work:** Lami (2610.12454) covers the product-witness method. Yin and Lucas (2106.09726) bound propagation for certain lattice bosons. Searched: 27 December 2026. See d93/SEARCH.md and FINAL-SEARCH.md for the locality, witness and graph precedents.
+- **Working notes:** [explorations/joining-up/d93](explorations/joining-up/d93)
 
 <a id="d94"></a>
 ### D94 · Does the vacuum–pair interference signal survive gravitational radiation?
 
-**Not scored yet · Active**
+**Not scored yet · Parked**
 
 For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit?
 
 - **Why it matters:** An ordinary scattering probability cannot guarantee the nonzero amplitude required by D89. Soft radiation may distinguish the vacuum and pair branches.
 - **First step:** Include a source and reference to balance four-momentum between branches. Compute the soft-state overlap for a narrow spin-two packet, first at fixed resolution, then with the infrared cutoff tied to the run time.
 - **What would kill it:** A detector-independent superselection rule eliminates this coherence, or a dressed finite-time calculation already gives the uniform bound or its failure.
+- **How it ended:** R241–R243. A balanced reference can preserve the full joint fringe even while ordinary negativity tends to zero. A fixed packet, incomplete dressing or a delay can lose the signal. The estimates are uniform in boost for the specified band models. The interference observable and the unassisted channel test differ.
 - **Grows from:** [D89](DIRECTIONS.md#d89)
 - **What we saw:** The tree-level amplitude Gs/5 uses a common environment state, while the same cross section would survive orthogonal environment records.
-- **Closest published work:** Carney and collaborators (1706.03782, 1803.02370) address soft decoherence and interference with dressed scattering states. Searched: 27 December 2026, gravitational soft radiation, dressing, finite-time interference, two-photon conversion and vacuum superpositions. See d89/PHYSICAL-CHECK.md. We found no earlier example of this specific boosted finite-run test.
-- **Working notes:** [explorations/joining-up/d89/PHYSICAL-CHECK.md](explorations/joining-up/d89/PHYSICAL-CHECK.md)
+- **Closest published work:** Carney and collaborators (1706.03782, 1803.02370) address soft decoherence and interference with dressed scattering states. Searched: 27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md, including prior work on filtered interference and soft dressing.
+- **Working notes:** [explorations/joining-up/d94](explorations/joining-up/d94)
 
 ## Add a direction
 

@@ -1841,7 +1841,7 @@ tell = "Relevant to researchers simulating smeared wave propagation. A practical
 
 [[write]]
 title = "How much entanglement does a quiet vacuum require?"
-finds = ["N127", "N128"]
+finds = ["N127", "N128", "N135"]
 why = "The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails."
 needs = "Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses."
 
@@ -1872,3 +1872,45 @@ searched = "27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for earlier 
 paper = "worth writing"
 paper_note = "With N127. The examples are deliberately nonlocal. A steady rate of Bell pairs does not follow."
 notes = "explorations/joining-up/d89"
+
+[[find]]
+id = "N135"
+title = "How much locality makes many isolated entanglement tests work at once?"
+size = "useful"
+results = ["R239", "R240"]
+use = "Channel and field theorists can separate a causal guarantee from the much weaker statement that each distant input has a small effect. This identifies an additional hypothesis that excludes the D89 counterexamples."
+closest = "Van Luijk and collaborators localise operations. Bostelmann and collaborators remove distant probes. Lami gives the product witness method. Kronenberg and Spinka count graph exclusions. Buys and collaborators obtain a related counting scale."
+ours = "We found no earlier example of the sharp summability criterion with an all-input quantum obstruction and matching growth for the random exclusion channel. A second-moment refinement keeps the log-negativity quadratic per admitted dark test."
+search = "full"
+searched = "27 December 2026. See d93/SEARCH.md and FINAL-SEARCH.md for the two searches and gaps."
+paper = "worth writing"
+paper_note = "Include the sharp obstruction and local repair with N127 and N128. Keep spatial density at fixed time separate from steady rates."
+notes = "explorations/joining-up/d93"
+
+[[find]]
+id = "N136"
+title = "How many angular modes preserve a joint Maxwell-pair fringe after losing soft gravitons?"
+size = "useful"
+results = ["R241", "R242"]
+use = "Anyone translating a scattering amplitude into an entanglement test needs to distinguish the full joint comparison, a fixed packet projection and transfer without access to the reference."
+closest = "Addazi and collaborators and Matsui supply the soft exponent. Carney and collaborators separate incoming and outgoing coherence. Åberg gives rank-filtered interference. Caruso and collaborators give the one-excitation negativity."
+ours = "We found no earlier example deriving the spin-two residual dressing factor and matching angular mode count for this kernel with the stated uniform control of the intersected radiation band."
+search = "full"
+searched = "27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches and inaccessible recent sources."
+paper = "maybe"
+paper_note = "A model calculation. Establish what a finite quantum source and readout can actually implement before proposing a physics paper."
+notes = "explorations/joining-up/d94"
+
+[[find]]
+id = "N137"
+title = "A reference delay can change the soft record even for a compact difference of stresses"
+size = "small"
+results = ["R243"]
+use = "Tests of finite-time visibility can use these conserved examples to check switching, choice of frame and the order of limits."
+closest = "Matsui treats closed histories. Bondarenco and Shul’ga obtain a related formation scale. Directional differences cancelling line sums are known in discrete tomography."
+ours = "We found no earlier example with these uniform two-cutoff estimates for null-pair histories and the coefficient 18 from the compact construction."
+search = "full"
+searched = "27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches."
+paper = "no"
+paper_note = "A diagnostic for N136. The numerical coefficient depends on the chosen paths."
+notes = "explorations/joining-up/d94"
