@@ -64,3 +64,37 @@ def interval(mode, readings, rho, s, delta, M):
     if hi <= 0 or lo > hi:
         raise ValueError("Data and bounds are incompatible")
     return estimate, lo, hi
+
+
+def stability_scale(C0, g):
+    """Return (area ceiling, disc radius) under the scalar form in STABILITY.md."""
+    if not (isfinite(C0) and isfinite(g) and C0 >= g > 0):
+        raise ValueError("Require finite C0 >= g > 0")
+    M = (C0/3)**(2/3)
+    L = (4.5+C0/g)*2**(2/3)*M/g
+    if not (isfinite(L) and L > 0 and .125/L > 0):
+        raise ArithmeticError("Stability scale outside floating point range")
+    return M, .125/L
+
+
+def stable_interval(mode, readings, C0, g, s, delta):
+    """Use when tangent trials are admissible and nonnegative, without a q cap.
+
+    Generate the frequencies using grid(mode, n, stability_scale(C0, g)[1], s).
+    Do not use the capped Laplace relative error formula in this case.
+    """
+    M, rho = stability_scale(C0, g)
+    if not (isfinite(delta) and delta >= 0 and all(map(isfinite, readings))):
+        raise ValueError("Require finite readings and finite delta >= 0")
+    _, w, b = grid(mode, len(readings), rho, s)
+    estimate = fsum(a*y for a, y in zip(w, readings))
+    noise = delta*fsum(map(abs, w))
+    radius = noise + b*M/(120 if mode == "real" else 8)
+    lo, hi = max(0., estimate-radius), min(M, estimate+radius)
+    if mode == "real":
+        lo = max(lo, (estimate-noise)/(1+b/120))
+        if b < 120:
+            hi = min(hi, (estimate+noise)/(1-b/120))
+    if hi <= 0 or lo > hi:
+        raise ValueError("Data and stability bounds are incompatible")
+    return estimate, lo, hi

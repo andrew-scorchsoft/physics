@@ -1,7 +1,7 @@
 """Checks on the disc, weights and interval. Run with assertions enabled."""
 from math import copysign, fsum, isclose, prod
 
-from sampling import grid, interval
+from sampling import grid, interval, stability_scale, stable_interval
 
 
 def check_disc():
@@ -81,9 +81,33 @@ def check_intervals():
     print("Contact cancellation, both worst noise signs and invalid zero data checked")
 
 
+def check_stability():
+    C0, g = 15., .12
+    M, rho = stability_scale(C0, g)
+    assert isclose(M, 5**(2/3))
+    assert isclose(1/rho, 8*129.5*10**(2/3)/.12)
+    for mode in ("real", "laplace"):
+        freq, w, b = grid(mode, 6, rho, 2.)
+        for H in (.0001, 1.02):
+            delta = 1.e-12
+            for sign in (-1, 1):
+                data = [f*(H+(0 if mode == "real" else 200*f))
+                        + sign*copysign(delta, weight) for f, weight in zip(freq, w)]
+                value, lo, hi = stable_interval(mode, data, C0, g, 2., delta)
+                assert lo <= H <= hi
+                noise = delta*fsum(map(abs, w))
+                assert isclose(abs(value-H), noise, rel_tol=1e-8)
+                if mode == "laplace":
+                    assert isclose(hi-value, noise+b*M/8)
+                else:
+                    assert isclose(hi, (value+noise)/(1-b/120))
+    print("Stable scale, relative real and absolute Laplace intervals checked")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run without -O")
     check_disc()
     check_weights()
     check_intervals()
+    check_stability()

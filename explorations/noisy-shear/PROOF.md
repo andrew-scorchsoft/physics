@@ -47,7 +47,7 @@ O\big(\epsilon\log(1/\epsilon)\big),\qquad
 O\big(\epsilon\log^2(1/\epsilon)\big).
 $$
 
-This compares upper bounds. It establishes neither optimality for the geometric class nor an advantage at every finite noise level. The smallest scale tends to zero as $1/n$ for the tones and $1/n^2$ for the Laplace probes. Acquisition time and cost are unbounded in this limit.
+These upper bounds alone do not establish optimality. See [the real-frequency obstruction](LOWER.md) and [the Laplace obstruction](IMAGINARY.md) for the matching lower bounds in the G12 example class. There is no guarantee of an advantage at every finite noise level. The smallest scale tends to zero as $1/n$ for the tones and $1/n^2$ for the Laplace probes. Acquisition time and cost are unbounded in this limit.
 
 ## 1. A common disc of analyticity
 
