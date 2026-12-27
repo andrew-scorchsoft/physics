@@ -49,6 +49,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
 | [N63](#n63) | A fixed gravity law can turn noisy area recovery into a choice from a finite list. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
 | [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
+| [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 
 ## Small, but we found nobody who'd done it
 
@@ -103,11 +105,11 @@ The strongest case comes first. None of these is ready yet.
 
 - **Who could use it:** People building discrete spacetime theories, called causal sets, can see which wave equations to avoid.
 - **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
-- **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value.
+- **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It isolates a mechanism for mean-square growth in a different source model. See N65 and N66 for typical values.
 - **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations.
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Paper:** It's the paper's main theorem.
-- **Who might want to know:** Kaneko, who asked for the reason behind the growth. A short email is drafted for Andrew to decide on.
+- **Who might want to know:** Kaneko received version 2. See M04 in OUTBOX.md.
 - **The full record:** [R100](RESULTS.md#r100)
 
 <a id="n02"></a>
@@ -847,6 +849,34 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537.
 - **The full record:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
+<a id="n65"></a>
+### N65 · With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers simulating causal-set waves can distinguish a typical instability from rare events that inflate a variance.
+- **Closest earlier work:** Gravity 13 established a variance bound. Section 7 of its independent check proposed divergence in probability. Kaneko (Zenodo 23091783, open problem 4) studied finite windows with a different signal and initial layer.
+- **What we add:** An independent proof with an interval-probability bound and an exact limiting probability for compact sources. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. Separate searches of arXiv, GitHub, indexed Zenodo records and the web for typical growth, random waves and concentration bounds. The closest articles and limitations are listed in the working note. No exhaustive priority claim.
+- **Weak point:** The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration.
+- **Paper:** Version 4, Section 8 and Appendix F.1–F.5 and F.9.
+- **Who might want to know:** Relevant to Kaneko’s open problem 4, with different observables. No additional outreach.
+- **The full record:** [R123](RESULTS.md#r123)
+
+<a id="n66"></a>
+### N66 · For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers testing the stability of a causal-set inverse can rule out polynomial amplification as the entire long-time effect, even with signed weights.
+- **Closest earlier work:** N65 controls polynomial intervals. Grebennikov (arXiv 2610.08708, Theorem 1.2) gives interval bounds with exponential dependence on polynomial degree. Kaneko’s finite tube signal is a different observable.
+- **What we add:** The product argument for many bends gives a stretched exponential lower scale with a polynomial bound on the failure probability. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. See typical-values/PRIOR.md for searches of causal-set inverse operators, signed path sums, random waves and polynomial concentration, including the access limits.
+- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
+- **Paper:** Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9.
+- **Who might want to know:** Relevant to Kaneko’s problem 4. M04 is awaiting a reply.
+- **The full record:** [R124](RESULTS.md#r124)
 
 ## What we left out, and why
 
