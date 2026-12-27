@@ -227,4 +227,9 @@ NUMERICAL. A fresh referee, who had seen all of our numbers, set out to break th
 - **The match to the 2012 paper isn't affected,** because everything there is exactly round.
 - **Above the line, "heading for the power −17.2" was too strong.** At 1.15 it has already passed that and is still getting steeper. What the runs show is no ending as far as they went.
 
-**This isn't a blind success for the new rule.** The referee had seen the numbers it explains. It's also ARGUED, not proved, its black holes come from one code, and nobody has searched for earlier work on it. So it needs its own test: with a different edge field, the size at 1.12 should change.
+**This isn't a blind success for the new rule.** The referee had seen the numbers it explains. It's also ARGUED, not proved, its black holes come from one code, and it may have a rival. So it needs its own test: with a different edge field, the size at 1.12 should change.
+
+**Earlier work on the new rule.** [The search](PRIOR-WORK-NEW-POINTS.md) found no earlier example of the whole idea, but the parts are KNOWN:
+- That a big hole's dents fade very slowly is in [2210.02473](https://arxiv.org/abs/2210.02473).
+- [1302.6586](https://arxiv.org/abs/1302.6586) is the closest. It works out the critical charge of rippled black holes in nearly the same way, but only at temperatures above zero. It explains the change by the field being stronger in some places. That's the rival to our "slow fading" story, and we haven't ruled it out.
+- [1007.3745](https://arxiv.org/abs/1007.3745) argues that for big *round* holes, the throat alone decides. We agree for round ones. What we'd add is that this fails when a big hole is out of round.
