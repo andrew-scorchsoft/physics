@@ -14,6 +14,14 @@ Some physicists suspect that space and time are made of separate points, scatter
 
 **No specialist has checked this.** AI wrote it and AI refereed it. It's a useful result for people who build discrete spacetime theories, not a breakthrough.
 
+## Versions
+
+All are from 27 December 2026. No theorem's statement has been withdrawn.
+
+- **Version 3, this one.** Section 5 now says that the late rise in Kaneko's signal leans on the last time window, which Kaneko had already explained, and that we don't explain the onset they saw. The other changes are small points of wording. A [fourth referee](reviews/referee-4.md) checked the version 2 corrections and asked for these.
+- **[Version 2](https://github.com/andrew-scorchsoft/physics/blob/7a8d39e/papers/gravity/gravity-13/why-noise-blows-up.pdf), the one emailed to Kaneko.** It corrected a false inequality in the proof of Theorem 4, gave Theorem 2 and Corollary 3 for the variance as well as the mean square, and compared the same time windows for both measures of Kaneko's run.
+- **[Version 1](https://github.com/andrew-scorchsoft/physics/blob/853bbea/papers/gravity/gravity-13/why-noise-blows-up.pdf).**
+
 ## Limits to know about
 
 - Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.

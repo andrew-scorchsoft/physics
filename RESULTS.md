@@ -1267,4 +1267,5 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Thin independent groups of points with fair coins. With many separated groups the effect of changing three points together survives any signs of the weights. A fresh reader checked the proof. Two exact calculations also agree on 512 finite configurations.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration.
+- **Used in:** [D39](DIRECTIONS.md#d39)
 - **Source:** [notes](explorations/named-problems/final-checks/typical-values)
