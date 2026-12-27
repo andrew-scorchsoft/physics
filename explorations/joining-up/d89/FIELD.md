@@ -63,7 +63,7 @@ The witness on the right, transposed on the reference, has norm at most F_h. On 
 
 Its absolute value is bounded by (1/n) Σ_ij w_j ‖A_j v_i‖² ≤ F_h Σ_i ‖v_i‖² by exchanging i,j in Cauchy–Schwarz. Lower sectors give zero. This proves (3) by trace duality. For unbounded singles take finite total-number sections, then use boundedness of the weighted operator and finite vacuum mean to pass to the limit. To integrate, use finite quadratures approximating the frame matrices in norm and the mean compressed amplitude. This is possible by simple-function approximation of the joint integrand, or empirical averages (the packet momenta in the fixed box occupy a finite band and the compressed amplitudes are bounded). The required reference size may grow. For singles with unbounded A_i the amplitudes themselves are bounded by √(1+G) by ordinary CP. The estimate holds for each quadrature before the limit.
 
-For fixed T with G proportional to V, (3) need only force order one E. [THERMAL](THERMAL.md) shows why that matters. There is no general positive lower bound on a sum of glow density and joint negativity density at nonzero r. Taking zero glow **exactly** before the volume limit is essential.
+For fixed T with G proportional to V, (3) need only force order one E. [THERMAL](THERMAL.md) shows why that matters. There is no general positive lower bound on a sum of glow density and joint negativity density at nonzero r. Zero limiting density alone need not have the consequence of exact darkness. A bounded total G would still force extensive E.
 
 ## 3. What time means
 
