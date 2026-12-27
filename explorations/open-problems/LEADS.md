@@ -2,6 +2,18 @@
 
 **26 December 2026.** Agents were asked to break our [dominoes](DOMINOES.md). On the way they came up with possible answers to some listed problems. **None of these has been refereed unless it says so**, and none meets the bar of a breakthrough. They are saved here so nobody has to find them twice. Before using one: search for earlier work, then give it to a fresh referee.
 
+## The best of these: a calm string universe without supersymmetry doesn't stay calm
+
+[Q0188](areas/strings.md#q0188). NUMERICAL, one agent, one method, no referee. [Full report and scripts](leads/Q0188/REPORT.md).
+
+Some string universes without supersymmetry have exactly zero vacuum energy at the first level of precision (one loop). Two 2026 papers, [2602.07113](https://arxiv.org/abs/2602.07113) and [2607.15349](https://arxiv.org/abs/2607.15349), say the next level (two loops) is their main open question. An agent sent to talk us out of working on it found three things:
+
+- **The reason for the zero doesn't carry over.** This has been in print for one model since 1998 ([hep-th/9807076](https://arxiv.org/abs/hep-th/9807076), section 3). The agent has a short argument that it fails for the whole class. It leans on a published conjecture, and failing doesn't by itself mean the energy isn't zero.
+- **For that 1998 model, the two-loop energy looks non-zero.** The agent built the full expression from published formulas and added it up. It was positive at all 8,463 points tried. We found nobody who had done the sum.
+- **There's a gap.** A possible extra term at the edge of the calculation ([1304.2832](https://arxiv.org/abs/1304.2832), section 3.2) wasn't checked, and the physical sign and size aren't fixed.
+
+**Would it matter?** Not much. Experts expect a non-zero answer. It would take the 1998 model off the table and help the 2026 authors. To finish it, a fresh agent should rebuild the sum another way, check that a supersymmetric version gives zero, and deal with the extra term.
+
 ## From checking "Prove the missing steps in a black hole count, for every gauge group"
 
 Unrefereed sketches found while checking. [Q0242](areas/mathematical-physics.md#q0242): uniqueness over the origin follows from counting regular weights at level zero. [Q0243](areas/mathematical-physics.md#q0243): for N=4 with B, C, D groups the limiting eigenvalues are prod_a(1-y_a^n)/(1-q^n); numerics at N=15 and 60 converge to this like 1/N. [Q0244](areas/mathematical-physics.md#q0244): prod over positive roots of 4 sin^2(pi<rho,alpha>/h) = h^rank |P/Q^vee|, checked to 8 digits up to rank 100, cancels det K.

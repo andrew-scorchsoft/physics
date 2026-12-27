@@ -138,10 +138,10 @@
 - **The question:** Every known string theory without supersymmetry either has a tachyon, which signals instability, or is pushed by quantum loops so that its fields roll away. Is there one with neither problem in flat space?
 - **In the authors' words:** "It is not known how to obtain a non-supersymmetric theory from perturbative string theory that does not have either tachyons or rolling problems" [2212.06187](https://arxiv.org/abs/2212.06187) (2022), Model building.
 - **What would settle it:** An explicit model with no tachyon and vanishing vacuum energy at every loop order that can be tested, or a no-go theorem.
-- **Is it still open?** 2602.07113 and 2607.15349 classify models whose one-loop vacuum energy vanishes. Cancellation at higher loops is only called possible, and we found no proof or no-go theorem. Looked on 2026-12-26.
+- **Is it still open?** The one-loop reason for the zero fails at two loops, as hep-th/9807076 said in 1998. For that model our own rough sum gives a two-loop energy that isn't zero (one agent, one method, no referee, see LEADS.md). Nobody has done it for the 2026 models in 2602.07113 and 2607.15349, and a proof covering all string universes is out of reach. Looked on 2026-12-27.
 - **Also named in:** [2406.00129](https://arxiv.org/abs/2406.00129)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 1.5, clear finish line 4.5, do physicists want it? 4.5, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3.5. Decades of model building have not controlled higher loops. A real answer would matter greatly, but days of computing will not reach it.
-- **Later papers opened:** [2607.15349](https://arxiv.org/abs/2607.15349), [2602.07113](https://arxiv.org/abs/2602.07113)
+- **Later papers opened:** [2602.07113](https://arxiv.org/abs/2602.07113), [2607.15349](https://arxiv.org/abs/2607.15349), [hep-th/0312181](https://arxiv.org/abs/hep-th/0312181)
 
 <a id="q0186"></a>
 ### Q0186 · Do strings become light at the far edges of theories without supersymmetry?
