@@ -50,7 +50,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
-| Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Active | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
+| Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
+| Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Idea | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
 
 ## How scoring works
 
@@ -675,17 +676,33 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 <a id="d42"></a>
 ### D42 · Bound the scalar force and inverse gauge coupling
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas?
 
 - **Why it matters:** G17 keeps the potential finite but needs steep field dependence and a gauge coupling that approaches zero. This question tests whether those features are essential.
 - **First step:** Use the G17 neutral limit to constrain the regularity of the far-field potential. Check whether a smoother replacement for the square-root charge profile can retain the superpotential barrier and mode inequalities.
 - **What would kill it:** A finiteness theorem under the two additional bounds, or one action realising infinitely many distinct areas while meeting them.
+- **How it ended:** No, conditionally. R150 realises an infinite list even with bounded couplings and first derivatives tending to zero. R151 constrains the limiting area on an escaping ray.
 - **Grows from:** [G17](PAPERS.md#g17), [R128](RESULTS.md#r128), [R129](RESULTS.md#r129)
 - **What we saw:** Section 8 gives separate divergences of the horizon potential derivative and the inverse gauge coupling at the inner end of the join.
-- **Closest published work:** Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion. Searched: 27 December 2026. G17 prior work and targeted searches for bounded gauge coupling and potential derivative, charged planar uniqueness and scalar hair.
-- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+- **Closest published work:** Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion. Searched: 27 December 2026. G19 prior work includes prescribed lists, bounded gauge derivatives and limiting electric profiles.
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
+
+<a id="d53"></a>
+### D53 · Bound the second derivatives in the charged horizon problem
+
+**Not scored yet · Idea**
+
+Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas?
+
+- **Why it matters:** The scalar force and gauge slope can both vanish at infinity in G19. The rapid change in slope, which affects the linearised equations, remains uncontrolled.
+- **First step:** Try a fixed small pivot with electric curvature proportional to k and a longer logarithmic ramp for the scalar slope. Control two field derivatives on both joins and collars before analytic matching.
+- **What would kill it:** A finiteness theorem under these bounds, or one analytic law with infinitely many distinct areas satisfying all the bounds and the homogeneous test.
+- **Grows from:** [G19](PAPERS.md#g19), [R150](RESULTS.md#r150), [R151](RESULTS.md#r151)
+- **What we saw:** Section 16 shows that the reciprocal Maxwell coefficient has unbounded second derivative at the matched horizons. Reducing the quadratic correction loses the sign estimate at the shrinking pivot.
+- **Closest published work:** Promsiri et al. (2302.04654, Section III) use a growing Maxwell coefficient. The extremal limiting analysis of Goldstein et al. (0911.3586, Section 2.2) has different horizon data. Searched: 27 December 2026. G19 search included global bounds on the second derivatives of both couplings and on the derivatives of the reciprocal.
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
 
 ## Add a direction
 

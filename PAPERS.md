@@ -369,9 +369,24 @@ A bounded scalar potential permits infinitely many charged horizon areas approac
 - **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16)
 - **Results:** [R128](RESULTS.md#r128), [R129](RESULTS.md#r129), [R130](RESULTS.md#r130)
 - **What it leaves open:** Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?
-- **Questions it raised:** [D42](DIRECTIONS.md#d42)
 - **AI used:** OpenAI Codex with parallel construction, obstruction, search and review agents
 - **Checks so far:** Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments.
+
+<a id="g19"></a>
+## G19 · Bounded forces and charged horizons
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-19/bounded-forces-and-charged-horizons.pdf) · [Source and files](papers/gravity/gravity-19)
+
+One analytic action permits infinitely many charged horizon areas at the same mass, charge and chemical potential even when the potential, Maxwell coefficient and its reciprocal are bounded and all three slopes tend to zero. The limiting couplings determine the limiting area on an escaping scalar ray.
+
+**Verdict:** Conditional answer to D42. Uses G15 and G17 shooting arguments and G16 mode assumptions. The scalar range and gauge curvature remain unbounded. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17)
+- **Results:** [R150](RESULTS.md#r150), [R151](RESULTS.md#r151)
+- **What it leaves open:** Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?
+- **Questions it raised:** [D53](DIRECTIONS.md#d53)
+- **AI used:** OpenAI Codex with parallel construction, obstruction, literature and review agents
+- **Checks so far:** Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

@@ -1048,3 +1048,31 @@ searched = "27 December 2026. G17 search plus full-text arXiv, web, references, 
 paper = "G17"
 paper_note = "The two integration methods test the limiting profile. The rate relies on the written transfer and separation arguments."
 notes = "papers/gravity/gravity-17"
+
+[[find]]
+id = "N82"
+title = "Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas."
+use = "Researchers modelling charged horizons can distinguish pointwise control of the action and its first derivatives from control of the number of admissible states."
+size = "useful"
+results = ["R150"]
+closest = "G17 needs a divergent force and reciprocal coupling. Mohsenvand (2612.01537v2, Section XXIII) gives a neutral two-field family with radial instability. Promsiri et al. (2302.04654, Section III) study charged planar scalarisation with a bounded reciprocal coefficient."
+ours = "We found no earlier fixed-action example with a prescribed positive-limit list, these global bounds and the same three inputs passing both local tests and the stated mode exclusion."
+search = "full"
+searched = "27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, recent preprints and references. Repeated for the prescribed sequence, analytic law and gauge derivative. See G19."
+paper = "G19"
+paper_note = "Conditional on the earlier construction and mode reduction. No calibrated observational prediction or outside specialist review."
+notes = "papers/gravity/gravity-19"
+
+[[find]]
+id = "N83"
+title = "The limiting couplings constrain the only possible area on an escaping ray."
+use = "A mismatch rules out this way of obtaining an infinite list without solving every charged boundary problem."
+size = "useful"
+results = ["R151"]
+closest = "Goldstein et al. (0911.3586, Section 2.2) consider an extremal horizon with a running scalar. Blázquez-Salcedo et al. (2011.01326, Figure 2) find a limiting electrovacuum exterior with a double zero."
+ours = "We found no prior result imposing this relation for a fixed-input nonextremal sequence with an escaping neutral limit, including the case of turning charged profiles under the full scalar test."
+search = "full"
+searched = "27 December 2026. G19 prior work and separate searches for limiting electrovacuum exteriors, radial identities, running scalars, attractors and finite-area limits."
+paper = "G19"
+paper_note = "The endpoint restriction is conditional on the G17 neutral limit. The proof does not treat a finite stationary endpoint."
+notes = "papers/gravity/gravity-19"

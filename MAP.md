@@ -36,6 +36,7 @@ flowchart TD
     G15["G15<br/>Infinite area list"]
     G16["G16<br/>All wavelengths"]
     G17["G17<br/>Bounded potential"]
+    G19["G19<br/>Bounded forces"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -75,6 +76,10 @@ flowchart TD
   G14 --> G17
   G15 --> G17
   G16 --> G17
+  G14 --> G19
+  G15 --> G19
+  G16 --> G19
+  G17 --> G19
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -144,6 +149,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R125](RESULTS.md#r125) The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | None | [D37](DIRECTIONS.md#d37) |
 | [R128](RESULTS.md#r128) For any increasing sequence above one with finite limit L, one even analytic action can realise all the corresponding cubed horizon coordinates (21/8 times each number). The area densities approach a positive limit at fixed mass, charge and chemical potential with −6L² ≤ U ≤ −2 everywhere. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at all real momenta. | None | [D42](DIRECTIONS.md#d42) |
 | [R129](RESULTS.md#r129) For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction. | None | [D42](DIRECTIONS.md#d42) |
+| [R150](RESULTS.md#r150) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
+| [R151](RESULTS.md#r151) For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | None | [D53](DIRECTIONS.md#d53) |
 
 ## The thread running through it
 

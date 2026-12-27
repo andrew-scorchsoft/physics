@@ -32,3 +32,5 @@ The first script runs the G15 and G16 symbolic checks, then checks the local alg
 ## What remains open
 
 Can infinitely many areas still occur if both the potential derivative and the inverse gauge coupling stay bounded as well?
+
+**Follow-up.** [Gravity 19](../gravity-19/) gives a conditional negative answer to D42. The potential derivative and inverse Maxwell coefficient can both stay bounded.

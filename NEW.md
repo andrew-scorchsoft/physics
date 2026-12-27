@@ -59,6 +59,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N69](#n69) | A potential floor still permits infinitely many charged horizon areas above zero. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
 | [N70](#n70) | One perturbation restores finiteness outside a countable set of parameters. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
 | [N71](#n71) | A noisy shear tone can estimate area accurately while infinitely many labels remain possible. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
+| [N82](#n82) | Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas. | 🔗 Conditional | 🔎 Full search | In [G19](PAPERS.md#g19) |
+| [N83](#n83) | The limiting couplings constrain the only possible area on an escaping ray. | 🔗 Conditional | 🔎 Full search | In [G19](PAPERS.md#g19) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1023,6 +1025,34 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** The two integration methods test the limiting profile. The rate relies on the written transfer and separation arguments.
 - **The full record:** [R130](RESULTS.md#r130)
 - **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
+<a id="n82"></a>
+### N82 · Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas.
+
+🔗 Conditional · 🔎 Full search · In [G19](PAPERS.md#g19)
+
+- **Who could use it:** Researchers modelling charged horizons can distinguish pointwise control of the action and its first derivatives from control of the number of admissible states.
+- **Closest earlier work:** G17 needs a divergent force and reciprocal coupling. Mohsenvand (2612.01537v2, Section XXIII) gives a neutral two-field family with radial instability. Promsiri et al. (2302.04654, Section III) study charged planar scalarisation with a bounded reciprocal coefficient.
+- **What we add:** We found no earlier fixed-action example with a prescribed positive-limit list, these global bounds and the same three inputs passing both local tests and the stated mode exclusion.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, recent preprints and references. Repeated for the prescribed sequence, analytic law and gauge derivative. See G19.
+- **Weak point:** The action depends on the list. Uses the G15 and G17 existence arguments and the G16 physical mode assumptions. The gauge coefficient has unbounded second derivative. No nonlinear stability, global preference or outside specialist review.
+- **Paper:** Conditional on the earlier construction and mode reduction. No calibrated observational prediction or outside specialist review.
+- **The full record:** [R150](RESULTS.md#r150)
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
+
+<a id="n83"></a>
+### N83 · The limiting couplings constrain the only possible area on an escaping ray.
+
+🔗 Conditional · 🔎 Full search · In [G19](PAPERS.md#g19)
+
+- **Who could use it:** A mismatch rules out this way of obtaining an infinite list without solving every charged boundary problem.
+- **Closest earlier work:** Goldstein et al. (0911.3586, Section 2.2) consider an extremal horizon with a running scalar. Blázquez-Salcedo et al. (2011.01326, Figure 2) find a limiting electrovacuum exterior with a double zero.
+- **What we add:** We found no prior result imposing this relation for a fixed-input nonextremal sequence with an escaping neutral limit, including the case of turning charged profiles under the full scalar test.
+- **What we searched:** 27 December 2026. G19 prior work and separate searches for limiting electrovacuum exteriors, radial identities, running scalars, attractors and finite-area limits.
+- **Weak point:** Relies on G14 and G17 for the neutral limiting solution. The relation applies on the selected escaping ray. Finite stationary endpoints and a reciprocal coefficient without a limit require separate arguments. The necessary condition alone does not give existence.
+- **Paper:** The endpoint restriction is conditional on the G17 neutral limit. The proof does not treat a finite stationary endpoint.
+- **The full record:** [R151](RESULTS.md#r151)
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
 
 ## What we left out, and why
 
