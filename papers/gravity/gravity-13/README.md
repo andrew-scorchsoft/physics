@@ -40,6 +40,6 @@ python3 figure.py figure.pdf         # the figure
 
 ## What to try to break
 
-1. **Theorem 2.** Find a rule in the class whose mean square stays bounded.
-2. **Theorem 6(b)**, the most intricate proof. Find a power series with a finite radius of convergence whose noise doesn't grow.
+1. **Theorem 2.** Find a rule in the class, with an average that isn't zero everywhere, whose mean square stays bounded.
+2. **Theorem 6(b)**, the most intricate proof. Find a power series with a finite, non-zero radius of convergence whose noise doesn't grow.
 3. **Our claim that nobody had this before.** We couldn't search MathSciNet, and the literature on random wave equations is large.

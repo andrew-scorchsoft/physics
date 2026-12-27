@@ -29,4 +29,4 @@ The rise is smaller without the last window, and over all seven windows it's abo
 | 0.03, 1000 | −0.17 ± 0.03, −0.24 | −0.18 ± 0.07, −0.30 | +0.05, +0.02 |
 @@ROWS@@
 
-Our ε = 0.03 rates sit a little above Kaneko's in the smaller region, by one and a half to two errors. Kaneko's own errors aren't known to us, so we don't read anything into it.
+Our ε = 0.03 rates sit a little above Kaneko's in the smaller region, by one and a half to two errors. Kaneko's table gives no errors, so we don't read anything into it.

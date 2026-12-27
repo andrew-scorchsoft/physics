@@ -290,7 +290,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical values must grow, and whether the weak-noise rate is exact.
 - **AI used:** Claude, with separate agents for the proofs, code, searches and refereeing
-- **Checks so far:** Two referees read the finished paper cold, half each, and found no gap in a proof and one false side remark, now fixed. A fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced.
+- **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

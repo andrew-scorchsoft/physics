@@ -12,3 +12,7 @@ On 27 December 2026 we rechecked R100 and R101 before writing them up as [Gravit
 | [kaneko-definitions](kaneko-definitions/README.md) | Kaneko's published run, and our own runs with their exact settings | Single elements grow in Kaneko's own data at weak noise |
 
 The finished paper then had two more referees and a source check: see its [reviews folder](../../../papers/gravity/gravity-13/reviews).
+
+## An idea nobody has checked
+
+With weights that depend on the true volume, nothing can jump, so the mean square M obeys M = g² + ρ g² ∗ M exactly. Then the growth rate σ should solve ρ∫g²e^(−σt) dᴰx = 1, which would make the square-root law exact for volumes, not just a lower bound. The agent that checked the paper's fixes sketched this. Its formula gives rates of about 0.25 and 0.20 at ε = 0.1, against 0.23 and 0.18 in our runs. It isn't in the paper, because no referee has read it.
