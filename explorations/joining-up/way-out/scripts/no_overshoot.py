@@ -31,7 +31,7 @@ def kernel(kap, W, E0):
         A[i] *= gl.c/(4*np.pi)/(gl.hbc*100)**3/gl.budget(e)
     return A
 def bound(L, nW=700, nE=45):
-    kap = gl.hbc/L; K = {40e-6: 6e5, 10e-6: 1.3e5, 1.: 9.5e10}[L]
+    kap = gl.hbc/L; K = {52e-6: 6e5, 40e-6: 6e5, 10e-6: 1.3e5, 1.: 9.5e10}[L]
     W = np.geomspace(K*3e-3, K*3e3, nW); E0 = np.geomspace(K*2e-3, K*30, nE); A = kernel(kap, W, E0)
     cj = 1/W[:-1]-1/W[1:]                                                                  # int dw/w^2 over the cell
     def dual(l):
