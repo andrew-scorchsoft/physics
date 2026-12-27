@@ -9,6 +9,17 @@ Good papers end by saying what they leave open. These are the questions that cam
 
 Scores are judgement calls, so argue with them. **Not yet** means no separate agent has scored it.
 
+## Next to explore
+
+These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
+
+- [D03 · Use one star to test the speed of sound in dense matter](#d03)
+- [D49 · Can changing the smearing recover a reliable wave?](#d49)
+- [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
+- [D46 · Can a horizon change state before shear reveals its area?](#d46)
+
+## All candidates
+
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
@@ -20,10 +31,12 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Next | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 | 22 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](#d19) | Idea | The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer? |
+| 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Next | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
@@ -39,6 +52,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D23 · How much of the entanglement can a fair Bell test turn into evidence?](#d23) | Idea | In a Bell test where the two sides choose their settings independently, how much evidence against ordinary local causes can each entangled pair give at best? We know the answer lies between a sixth and a half of the entanglement. |
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
+| 19 | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -50,10 +64,9 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
-| Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Active | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
-| Not yet | [D44 · When does a direct signal run out of links?](#d44) | Active | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
-| Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Active | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
-| Not yet | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
+| Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
+| Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
+| Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 
 ## How scoring works
 
@@ -83,10 +96,12 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D15](#d15) | 3 | 4 | 4 | 1 | 4 | 5 | **24** |
 | [D22](#d22) | 2 | 4 | 5 | 3 | 3 | 5 | **24** |
 | [D11](#d11) | 2 | 4 | 5 | 2 | 3 | 5 | **23** |
+| [D49](#d49) | 3 | 3 | 4 | 1 | 4 | 5 | **23** |
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
 | [D10](#d10) | 3 | 2 | 4 | 5 | 3 | 2 | **22** |
 | [D19](#d19) | 3 | 3 | 4 | 1 | 3 | 5 | **22** |
+| [D50](#d50) | 3 | 2 | 4 | 2 | 4 | 4 | **22** |
 | [D05](#d05) | 2 | 3 | 4 | 1 | 4 | 5 | **21** |
 | [D07](#d07) | 2 | 3 | 5 | 1 | 4 | 4 | **21** |
 | [D16](#d16) | 4 | 2 | 3 | 1 | 4 | 3 | **21** |
@@ -102,6 +117,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D23](#d23) | 2 | 2 | 4 | 2 | 3 | 4 | **19** |
 | [D26](#d26) | 2 | 3 | 3 | 3 | 3 | 3 | **19** |
 | [D28](#d28) | 2 | 3 | 4 | 1 | 3 | 4 | **19** |
+| [D46](#d46) | 3 | 2 | 3 | 1 | 4 | 3 | **19** |
 | [D18](#d18) | 3 | 1 | 2 | 1 | 4 | 3 | **17** |
 
 ## Details
@@ -230,6 +246,21 @@ If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the
 - **Grows from:** [G08](PAPERS.md#g08), [R28](RESULTS.md#r28)
 - **Working notes:** [explorations/critical-cloud](explorations/critical-cloud)
 
+<a id="d49"></a>
+### D49 · Can changing the smearing recover a reliable wave?
+
+**23 out of 35 · Next**
+
+For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows?
+
+- **Why it matters:** First priority from the detector and Bell review. Fixed coefficients fail on this apparatus, while direct links work. Changing the coefficients with density is the main escape still to test.
+- **First step:** Fix the G13 six-layer family and normalisation. With point spacing ℓ and nonlocality length ℓ_k, test ε = (ℓ/ℓ_k)^4 as both lengths shrink. Bound the bias of the mean and the probability of absolute error separately on the FIXED pulse.
+- **What would kill it:** If the mean alone fails on the proposed path, reject that path before analysing noise. A sharp existing single-sprinkling convergence theorem would settle the covered cases.
+- **Grows from:** [G13](PAPERS.md#g13), [R142](RESULTS.md#r142), [R145](RESULTS.md#r145)
+- **What we saw:** FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε.
+- **Closest published work:** Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate. Searched: 27 December 2026. See finite-detectors/CONTINUUM-PRIOR.md.
+- **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+
 <a id="d02"></a>
 ### D02 · Repair the 'heaviest is most compact' rule
 
@@ -284,6 +315,21 @@ The smallest known string models with eight supersymmetries have two photon-like
 - **Closest published work:** arXiv 2309.15152 (Table 3 and sections 4 and 5 read) finds a five-dimensional model with two vector multiplets and no hypermultiplets, and a minimum of three in four dimensions, using cyclic groups. It couldn't build smaller ones or rule them out. arXiv 2602.22354 (section 4.3.3) has a five-dimensional model with two as well. arXiv 2607.15349 (parts read) classifies non-cyclic groups, including the quaternion group, but for models with no supersymmetry. Searched: 27 December 2026, a light search. arXiv abstracts and the web for non-abelian asymmetric orbifolds in five dimensions with eight supercharges, plus Zenodo. None with a smaller total found. An earlier version of this entry wrongly gave three as the five-dimensional minimum.
 - **Published problems it would move:** [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) (narrow it: A smaller model settles it. A scan with no hit only narrows it, because other constructions exist.)
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d50"></a>
+### D50 · Can short Bell questions extract nearly one bit per pair?
+
+**22 out of 35 · Next**
+
+Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?
+
+- **Why it matters:** Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target.
+- **First step:** Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly.
+- **What would kill it:** A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively.
+- **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R146](RESULTS.md#r146)
+- **What we saw:** BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction.
+- **Closest published work:** Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings. Searched: 27 December 2026. See bell-settings/PRIOR.md.
+- **Working notes:** [explorations/bell-settings](explorations/bell-settings)
 
 <a id="d05"></a>
 ### D05 · The true minimum speed of chaos with charge
@@ -503,6 +549,20 @@ We built pairs of charged horizons with different sizes that give identical answ
 - **Closest published work:** arXiv 2612.01537 (section XXV read) asks what limits remain in a charged theory with stable varying states, without choosing a string-derived one. arXiv 2004.12112 (abstract only) trains a neural network to rebuild a black hole from frequency-dependent shear data. Searched: 27 December 2026, a light search. The web for rebuilding black holes from shear data in string-derived theories. No study of this ambiguity in a derived theory found.
 - **Working notes:** [explorations/stable-shear](explorations/stable-shear)
 
+<a id="d46"></a>
+### D46 · Can a horizon change state before shear reveals its area?
+
+**19 out of 35 · Next**
+
+On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state?
+
+- **Why it matters:** Third in this review and next for horizons. A mode test alone cannot show that an observer has time to measure a metastable state.
+- **First step:** Find a model with two preparable branches, a common ensemble and a computable decay channel. Compare 95% discrimination at equal priors with 5% decay under the same finite drive and noise budget. Withhold independent temperature measurements.
+- **What would kill it:** No shared accessible sector, a competing thermometer allowed by the protocol, or a lower bound on the lifetime much longer than a feasible distinguishing measurement.
+- **Grows from:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
+- **What we saw:** G12 separates a pair by a longer ramp. G15 explicitly leaves global thermodynamic preference open. At fixed energy and charge, different entropies cannot both maximise entropy in one sector.
+- **Closest published work:** Hoyos et al. (2601.09787) compute critical bubbles in a different holographic model. Their lifetimes cannot be assigned to G15. Searched: 27 December 2026. Holographic nucleation, work thermometry, shear and metastability on arXiv and the web.
+
 <a id="d18"></a>
 ### D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?
 
@@ -676,58 +736,50 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 <a id="d43"></a>
 ### D43 · Can a finite detector average away the growth of a causal-set wave?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay?
 
 - **Why it matters:** A point reading could grow while every useful finite recording stays quiet.
 - **First step:** Use the earliest emitter and latest receiver in retarded time. Try to isolate their contribution in the presence of every other sampled endpoint.
 - **What would kill it:** A bypass through another endpoint, a conditioning error, or cancellation leaving a tight signal with positive probability despite a strictly timelike pair.
+- **How it ended:** R142 and R143. Even a fixed smooth apparatus can fail as density rises. R144 gives the fixed-density rate conditional on G13 v6.
 - **Grows from:** [G02](PAPERS.md#g02), [G12](PAPERS.md#g12), [G13](PAPERS.md#g13), [R124](RESULTS.md#r124)
 - **What we saw:** G13 Appendix F.9 treats a sampled source but a single receiver. The boost no longer tends to the identity for an outgoing signal.
 - **Closest published work:** Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson and Sorkin (1009.3058) use direct links. Searched: 27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web.
+- **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
 
 <a id="d44"></a>
 ### D44 · When does a direct signal run out of links?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration?
 
 - **Why it matters:** A quiet direct rule may give no signal at all. The probability of missing a pulse matters alongside its mean.
 - **First step:** Test factorial moments with shared endpoints and overlapping causal intervals.
 - **What would kill it:** A surviving correlation term at the critical scale, or the same law already derived for these windows.
+- **How it ended:** R145 gives the threshold, marked Poisson limit and concentration by forcing one link and bounding the other links that change.
 - **Grows from:** [G13](PAPERS.md#g13), [R101](RESULTS.md#r101)
 - **What we saw:** G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone.
 - **Closest published work:** Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source. Searched: 27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web.
+- **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other?
 
 - **Why it matters:** The two extremes in F01 and F02 leave the cost of partially correlated questions unclear.
 - **First step:** Combine a fixed mixture of the F02 models with a shared table of outcomes. Try perfectly matched, skew and independent questions first.
 - **What would kill it:** A local simulation that secretly depends on the settings, a distribution violating the proposed entropy cost, or an existing bound that subsumes it.
+- **How it ended:** R146 bounds the mutual information and both conditional entropies, also for mixed states.
 - **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R76](RESULTS.md#r76)
 - **What we saw:** F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step.
 - **Closest published work:** Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games. Searched: 27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web.
-
-<a id="d46"></a>
-### D46 · Can a horizon change state before shear reveals its area?
-
-**Not scored yet · Next**
-
-On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state?
-
-- **Why it matters:** Priority for the next horizon project. A mode test alone cannot show that an observer has time to measure a metastable state.
-- **First step:** Find a model with two preparable branches, a common ensemble and a computable decay channel. Compare 95% discrimination at equal priors with 5% decay under the same finite drive and noise budget. Withhold independent temperature measurements.
-- **What would kill it:** No shared accessible sector, a competing thermometer allowed by the protocol, or a lower bound on the lifetime much longer than a feasible distinguishing measurement.
-- **Grows from:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
-- **What we saw:** G12 separates a pair by a longer ramp. G15 explicitly leaves global thermodynamic preference open. At fixed energy and charge, different entropies cannot both maximise entropy in one sector.
-- **Closest published work:** Hoyos et al. (2601.09787) compute critical bubbles in a different holographic model. Their lifetimes cannot be assigned to G15. Searched: 27 December 2026. Holographic nucleation, work thermometry, shear and metastability on arXiv and the web.
+- **Working notes:** [explorations/bell-settings](explorations/bell-settings)
 
 ## Add a direction
 

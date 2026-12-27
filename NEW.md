@@ -51,6 +51,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
 | [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N78](#n78) | A growing number of samples in a fixed smooth detector need not suppress the noise in a recursive causal-set wave. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N79](#n79) | A finite source and detector give a critical Poisson law for direct links. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N80](#n80) | A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable. | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -95,6 +98,8 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
+| **Can a smooth detector recover a wave on one causal set?** | [N78](#n78), [N79](#n79) | The same finite apparatus distinguishes two mechanisms in the continuum limit. The proof allows cancellation between all pairs. | Have a specialist check the point estimate and endpoint conditioning. Separate fixed weights from fixed physical smearing length and treat the exact rate as conditional. |
+| **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
 
 ## Details
 
@@ -878,6 +883,45 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Relevant to Kaneko’s problem 4. M04 is awaiting a reply.
 - **The full record:** [R124](RESULTS.md#r124)
 
+<a id="n78"></a>
+### N78 · A growing number of samples in a fixed smooth detector need not suppress the noise in a recursive causal-set wave.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People designing discrete wave operators can test a sampled inverse before relying on its average.
+- **Closest earlier work:** Sorkin (gr-qc/0703099, p. 10) raises averaging. G13 v4 covers a point receiver. The mean limits in Johnston (0806.3083) and X, Dowker and Surya (1701.07212) involve different rules.
+- **What we add:** Two signed sampled windows, including fixed smooth pulses as density increases, using tilted projections and a transverse bend. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. See explorations/finite-detectors/PRIOR.md and CONTINUUM-PRIOR.md, including gaps in Zenodo coverage.
+- **Paper:** Lead with the fixed experiment and give the direct link control.
+- **Who might want to know:** Relevant to authors testing smeared causal-set inverses. Check R124 and the one-bend transfer with a specialist before suggesting outreach.
+- **The full record:** [R142](RESULTS.md#r142), [R143](RESULTS.md#r143)
+
+<a id="n79"></a>
+### N79 · A finite source and detector give a critical Poisson law for direct links.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People testing massless scalar propagation can distinguish a reliable signal from a mean carried by rare links.
+- **Closest earlier work:** Dowker, Henson and Sorkin (1009.3058) anticipate signal loss. Tsilioukas et al. (2612.35925, eq. 25) have the shell factor at one observer. General Palm approximation is known.
+- **What we add:** An error bound for two sampled spacetime volumes, including shared endpoints, the marked limit and the exact recovery criterion for nonzero signals. We found no earlier example of the combination.
+- **What we searched:** 27 December 2026. Direct propagation, pair processes, Poisson approximation and empty intervals, with sources and access limits in finite-detectors/PRIOR.md.
+- **Weak point:** A single flat Poisson spacetime with the full intervening intervals. A worldline source changes the problem. Two quadratures test the mean only. Earlier authors predicted signal loss and obtained the shell factor for a single observer.
+- **Paper:** A control for the recursive result. The qualitative cut-out is already known.
+- **The full record:** [R145](RESULTS.md#r145)
+
+<a id="n80"></a>
+### N80 · A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Bell-game designers can reject proposals that need too little entropy in either setting.
+- **Closest earlier work:** F02 covers independence. Massar and Pironio (quant-ph/0210103) guess a setting with missed detections. Sutter et al. (1604.03023) give the recovery inequality.
+- **What we add:** An explicit cost in mutual information and in both conditional entropies at a prescribed evidence level, including mixed states. We found no earlier example of these joint requirements.
+- **What we searched:** 27 December 2026. Statistical strength, input dependence, compression and relative entropy on arXiv, the web, indexed GitHub and Zenodo results. See bell-settings/PRIOR.md.
+- **Weak point:** The state is independent of the settings, measurements are local and all trials count. The bounds are necessary and need not be sharp. The synthetic tests do not compute entanglement of formation.
+- **Paper:** A short companion to F02. Include the finite-size ceiling from the published white-noise model.
+- **The full record:** [R146](RESULTS.md#r146)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -894,6 +938,7 @@ Every result that still stands is either above or here.
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
+| [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |

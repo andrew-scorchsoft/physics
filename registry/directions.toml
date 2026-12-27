@@ -731,7 +731,7 @@ searched = "See the 27 December 2026 search on growth rates in typical-values/PR
 [[direction]]
 id = "D43"
 title = "Can a finite detector average away the growth of a causal-set wave?"
-status = "active"
+status = "done"
 question = "At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay?"
 why = "A point reading could grow while every useful finite recording stays quiet."
 first = "Use the earliest emitter and latest receiver in retarded time. Try to isolate their contribution in the presence of every other sampled endpoint."
@@ -740,11 +740,14 @@ from = ["G02", "G12", "G13", "R124"]
 spark = "G13 Appendix F.9 treats a sampled source but a single receiver. The boost no longer tends to the identity for an outgoing signal."
 closest = "Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson and Sorkin (1009.3058) use direct links."
 searched = "27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web."
+notes = "explorations/finite-detectors"
+outcome = "R142 and R143. Even a fixed smooth apparatus can fail as density rises. R144 gives the fixed-density rate conditional on G13 v6."
+verdict = "Worth writing with the direct control. Keep changing smearing open in D49."
 
 [[direction]]
 id = "D44"
 title = "When does a direct signal run out of links?"
-status = "active"
+status = "done"
 question = "For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration?"
 why = "A quiet direct rule may give no signal at all. The probability of missing a pulse matters alongside its mean."
 first = "Test factorial moments with shared endpoints and overlapping causal intervals."
@@ -753,11 +756,14 @@ from = ["G13", "R101"]
 spark = "G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone."
 closest = "Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source."
 searched = "27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web."
+notes = "explorations/finite-detectors"
+outcome = "R145 gives the threshold, marked Poisson limit and concentration by forcing one link and bounding the other links that change."
+verdict = "The direct control for D43. Earlier work already anticipated signal loss."
 
 [[direction]]
 id = "D45"
 title = "How much randomness do the two Bell settings need?"
-status = "active"
+status = "done"
 question = "For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other?"
 why = "The two extremes in F01 and F02 leave the cost of partially correlated questions unclear."
 first = "Combine a fixed mixture of the F02 models with a shared table of outcomes. Try perfectly matched, skew and independent questions first."
@@ -766,16 +772,65 @@ from = ["F01", "F02", "R76"]
 spark = "F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step."
 closest = "Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games."
 searched = "27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web."
+notes = "explorations/bell-settings"
+outcome = "R146 bounds the mutual information and both conditional entropies, also for mixed states."
+verdict = "A short companion to F02. Attainability with short questions remains open in D50."
 
 [[direction]]
 id = "D46"
 title = "Can a horizon change state before shear reveals its area?"
 status = "next"
+importance = 3
+tractable = 2
+checkable = 3
+data = 1
+novel = 4
+fit = 3
 question = "On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state?"
-why = "Priority for the next horizon project. A mode test alone cannot show that an observer has time to measure a metastable state."
+why = "Third in this review and next for horizons. A mode test alone cannot show that an observer has time to measure a metastable state."
 first = "Find a model with two preparable branches, a common ensemble and a computable decay channel. Compare 95% discrimination at equal priors with 5% decay under the same finite drive and noise budget. Withhold independent temperature measurements."
 kill = "No shared accessible sector, a competing thermometer allowed by the protocol, or a lower bound on the lifetime much longer than a feasible distinguishing measurement."
 from = ["G12", "G14", "G15", "R121"]
 spark = "G12 separates a pair by a longer ramp. G15 explicitly leaves global thermodynamic preference open. At fixed energy and charge, different entropies cannot both maximise entropy in one sector."
 closest = "Hoyos et al. (2601.09787) compute critical bubbles in a different holographic model. Their lifetimes cannot be assigned to G15."
 searched = "27 December 2026. Holographic nucleation, work thermometry, shear and metastability on arXiv and the web."
+
+[[direction]]
+id = "D49"
+title = "Can changing the smearing recover a reliable wave?"
+status = "next"
+importance = 3
+tractable = 3
+checkable = 4
+data = 1
+novel = 4
+fit = 5
+question = "For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows?"
+why = "First priority from the detector and Bell review. Fixed coefficients fail on this apparatus, while direct links work. Changing the coefficients with density is the main escape still to test."
+first = "Fix the G13 six-layer family and normalisation. With point spacing ℓ and nonlocality length ℓ_k, test ε = (ℓ/ℓ_k)^4 as both lengths shrink. Bound the bias of the mean and the probability of absolute error separately on the FIXED pulse."
+kill = "If the mean alone fails on the proposed path, reject that path before analysing noise. A sharp existing single-sprinkling convergence theorem would settle the covered cases."
+from = ["G13", "R142", "R145"]
+notes = "explorations/finite-detectors"
+spark = "FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε."
+closest = "Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate."
+searched = "27 December 2026. See finite-detectors/CONTINUUM-PRIOR.md."
+
+[[direction]]
+id = "D50"
+title = "Can short Bell questions extract nearly one bit per pair?"
+status = "next"
+importance = 3
+tractable = 2
+checkable = 4
+data = 2
+novel = 4
+fit = 4
+question = "Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?"
+why = "Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target."
+first = "Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly."
+kill = "A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively."
+from = ["F01", "F02", "R146"]
+notes = "explorations/bell-settings"
+spark = "BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction."
+closest = "Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings."
+searched = "27 December 2026. See bell-settings/PRIOR.md."

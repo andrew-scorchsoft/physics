@@ -138,6 +138,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 | [R123](#r123) | In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R124](#r124) | Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R142](#r142) | In flat 3+1 dimensional spacetime one fixed pair of smooth compact pulses defeats every fixed nonzero exponentially count-decaying recursive rule. As Poisson density increases, the signed reading escapes intervals of every polynomial radius in probability, uniformly for null translations of at least four box widths. A direct massless link kernel recovers the continuum reading at fixed separation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/FIXED.md) |
+| [R143](#r143) | At fixed Poisson density the signed response of two bounded sampled windows under the R142 recursion beats every power of distance in probability on the event of a positive retarded gap. With no positive gap the response vanishes almost surely. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/RECURSIVE.md) |
+| [R144](#r144) | Assuming the signed point-rate limit in Gravity 13 v6, the log of one plus the absolute fixed-density detector reading divided by the square root of distance approaches the point rate times the square root of twice the largest positive sampled retarded gap, with zero for no gap. | 🔗 Conditional | 👀 Read only | [notes](explorations/finite-detectors/RATE.md) |
+| [R145](#r145) | For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/DIRECT.md) |
+| [R146](#r146) | With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/BOUNDS.md) |
 
 ## Details
 
@@ -1281,3 +1286,56 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Used in:** [D40](DIRECTIONS.md#d40), [D43](DIRECTIONS.md#d43)
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r142"></a>
+### R142 · ✅ Proved
+
+**In flat 3+1 dimensional spacetime one fixed pair of smooth compact pulses defeats every fixed nonzero exponentially count-decaying recursive rule. As Poisson density increases, the signed reading escapes intervals of every polynomial radius in probability, uniformly for null translations of at least four box widths. A direct massless link kernel recovers the continuum reading at fixed separation.**
+
+- **Why:** Rank the two samples using different null directions. Only the two extreme points can see a switch near a transverse bend. The G13 point estimate makes many switch slopes large, even allowing the pulse to vanish smoothly at the boundary. See FIXED and UNIFORM.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses R124 and fixed coefficients in spacing units. The amplitude may be rescaled by factors with at most polynomial reciprocal. This result gives no useful onset density and no exclusion of changing smearing or quantum sums. AI review only.
+- **Used in:** [D49](DIRECTIONS.md#d49)
+- **Source:** [notes](explorations/finite-detectors/FIXED.md)
+
+<a id="r143"></a>
+### R143 · ✅ Proved
+
+**At fixed Poisson density the signed response of two bounded sampled windows under the R142 recursion beats every power of distance in probability on the event of a positive retarded gap. With no positive gap the response vanishes almost surely.**
+
+- **Why:** A transverse chain in the extreme pair's rest frame isolates its highest mixed coefficient. Every other endpoint is excluded at one of the two ends. The two-point insertion integral keeps the conditioning cost finite.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The delay and profiles are fixed. The probability of a connection can be less than one. This is a linear reading, not a median over an initial layer.
+- **Source:** [notes](explorations/finite-detectors/RECURSIVE.md)
+
+<a id="r144"></a>
+### R144 · 🔗 Conditional
+
+**Assuming the signed point-rate limit in Gravity 13 v6, the log of one plus the absolute fixed-density detector reading divided by the square root of distance approaches the point rate times the square root of twice the largest positive sampled retarded gap, with zero for no gap.**
+
+- **Why:** The insertion formula controls errors simultaneously for all pairs since the expected pair count stays bounded. The unique largest positive gap then dominates the signed sum.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on Theorem 13 at the commit pinned in RATE.md. The proxy is random. This argument does not give the rate in an increasing-density experiment.
+- **Source:** [notes](explorations/finite-detectors/RATE.md)
+
+<a id="r145"></a>
+### R145 · ✅ Proved
+
+**For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum.**
+
+- **Why:** Forcing a link changes few other links. Bound the effects of common endpoints, blocking and overlapping empty intervals separately. Thinning interpolation gives a total variation estimate against the current mean measure.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A single flat Poisson spacetime with the full intervening intervals. A worldline source changes the problem. Two quadratures test the mean only. Earlier authors predicted signal loss and obtained the shell factor for a single observer.
+- **Used in:** [D49](DIRECTIONS.md#d49)
+- **Source:** [notes](explorations/finite-detectors/DIRECT.md)
+
+<a id="r146"></a>
+### R146 · ✅ Proved
+
+**With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive.**
+
+- **Why:** The relative entropy comparison pays for changing the distribution of an advance setting on the target side. A separate local table that always returns answers gives the conditional bound. Joint convexity extends both inequalities to mixed states.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The state is independent of the settings, measurements are local and all trials count. The bounds are necessary and need not be sharp. The synthetic tests do not compute entanglement of formation.
+- **Used in:** [D50](DIRECTIONS.md#d50)
+- **Source:** [notes](explorations/bell-settings/BOUNDS.md)

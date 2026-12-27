@@ -902,3 +902,59 @@ searched = "27 December 2026. See typical-values/PRIOR.md for searches of causal
 paper = "G13"
 paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
 tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
+
+[[find]]
+id = "N78"
+title = "A growing number of samples in a fixed smooth detector need not suppress the noise in a recursive causal-set wave."
+size = "useful"
+results = ["R142", "R143"]
+use = "People designing discrete wave operators can test a sampled inverse before relying on its average."
+closest = "Sorkin (gr-qc/0703099, p. 10) raises averaging. G13 v4 covers a point receiver. The mean limits in Johnston (0806.3083) and X, Dowker and Surya (1701.07212) involve different rules."
+ours = "Two signed sampled windows, including fixed smooth pulses as density increases, using tilted projections and a transverse bend. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. See explorations/finite-detectors/PRIOR.md and CONTINUUM-PRIOR.md, including gaps in Zenodo coverage."
+paper = "worth writing"
+paper_note = "Lead with the fixed experiment and give the direct link control."
+tell = "Relevant to authors testing smeared causal-set inverses. Check R124 and the one-bend transfer with a specialist before suggesting outreach."
+
+[[find]]
+id = "N79"
+title = "A finite source and detector give a critical Poisson law for direct links."
+size = "useful"
+results = ["R145"]
+use = "People testing massless scalar propagation can distinguish a reliable signal from a mean carried by rare links."
+closest = "Dowker, Henson and Sorkin (1009.3058) anticipate signal loss. Tsilioukas et al. (2612.35925, eq. 25) have the shell factor at one observer. General Palm approximation is known."
+ours = "An error bound for two sampled spacetime volumes, including shared endpoints, the marked limit and the exact recovery criterion for nonzero signals. We found no earlier example of the combination."
+search = "full"
+searched = "27 December 2026. Direct propagation, pair processes, Poisson approximation and empty intervals, with sources and access limits in finite-detectors/PRIOR.md."
+paper = "worth writing"
+paper_note = "A control for the recursive result. The qualitative cut-out is already known."
+
+[[find]]
+id = "N80"
+title = "A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable."
+size = "useful"
+results = ["R146"]
+use = "Bell-game designers can reject proposals that need too little entropy in either setting."
+closest = "F02 covers independence. Massar and Pironio (quant-ph/0210103) guess a setting with missed detections. Sutter et al. (1604.03023) give the recovery inequality."
+ours = "An explicit cost in mutual information and in both conditional entropies at a prescribed evidence level, including mixed states. We found no earlier example of these joint requirements."
+search = "full"
+searched = "27 December 2026. Statistical strength, input dependence, compression and relative entropy on arXiv, the web, indexed GitHub and Zenodo results. See bell-settings/PRIOR.md."
+paper = "worth writing"
+paper_note = "A short companion to F02. Include the finite-size ceiling from the published white-noise model."
+
+[[skip]]
+result = "R144"
+why = "Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed."
+
+[[write]]
+title = "Can a smooth detector recover a wave on one causal set?"
+finds = ["N78", "N79"]
+why = "The same finite apparatus distinguishes two mechanisms in the continuum limit. The proof allows cancellation between all pairs."
+needs = "Have a specialist check the point estimate and endpoint conditioning. Separate fixed weights from fixed physical smearing length and treat the exact rate as conditional."
+
+[[write]]
+title = "How much randomness does a Bell test need?"
+finds = ["N80"]
+why = "The two complementary lower bounds quantify the setting cost between the F01 and F02 cases."
+needs = "Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions."
