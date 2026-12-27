@@ -798,7 +798,7 @@ searched = "27 December 2026. Holographic nucleation, work thermometry, shear an
 [[direction]]
 id = "D49"
 title = "Can changing the smearing recover a reliable wave?"
-status = "next"
+status = "active"
 importance = 3
 tractable = 3
 checkable = 4
