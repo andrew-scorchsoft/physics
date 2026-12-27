@@ -960,7 +960,7 @@ helps = [
 [[direction]]
 id = "D89"
 title = "How much entangling must gravity be capable of if empty space is to stay dark?"
-status = "idea"
+status = "active"
 question = "Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?"
 why = "Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one."
 first = "Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts."
