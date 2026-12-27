@@ -13,6 +13,32 @@ What failed on the way, kept so that nobody repeats it. The two older lists stil
 - **"R32 is true after all."** Don't say so. R32 is about finite heating. This needs endless time, empty space and order G².
 - **"It must fail above 0.7 MeV."** Too strong. Einstein's response can't hold over the whole region up to there.
 
+- **"Noise, memory and decoherence are otherwise free."** FALSE. Noise tied to the record gets round the bound. See the next section.
+- **"Two kicks have the same amplitude, whatever noise they come from."** FALSE. The square of the disturbance treats the record's noise and decoherence differently, so the contact term differs. Leaving out pairs of spin 0 repairs the proof ([section 4](PROOF.md#4-order-g²-a-pull-that-sees-only-the-trace)).
+- **"The pion glow is 10⁴ eV/cm³ by 0.3 GeV."** Not a floor. Nearly all of it is pair spin 0, which depends on that contact term. About 40 is the safe figure.
+- **"A trace-only pull closes the tens-of-metres way out by 25 powers of ten."** Mixed up. 25 is for any mix with Newton's pull. A trace-only pull gives 26, but it has no pull on light, so there's nothing for it to close.
+- **"Einstein's law on light is tested at 52 micrometres."** FALSE. Those tests are of the pull between masses. That's a mix of spin 2 and spin 0, and light feels only spin 2.
+
+## The counterexample: noise tied to the record
+
+The final referee found this ([section 2](REFEREE-FINAL.md#2-the-counterexample-hunt), `referee-final-code/correlated.py`). It's why the setting now says that other noise is independent of the record.
+
+Take one momentum and a real response F. Matter feels phi + chi, where phi is the record, with variance M. chi is hidden noise with variance D and covariance c with the record.
+
+- Positivity needs only D - c²/M - F²/(4M) >= 0.
+- The noise on matter is N = M + D + 2c.
+- Choose c = -M and D = M + F²/(4M). Then **N = F²/(4M)**, which is as small as you like for a large M.
+
+The average pull is still F, and the vacuum is nearly dark.
+
+**Why it's a direct force in disguise.** With c = -M, the hidden noise is minus the record's own noise, plus an independent part. So matter feels phi + chi = F T + (a little noise). The record's noise has gone, and the pull arrives as a plain force that never needed the record. Nothing here says that such a force is impossible. It's just not a pull carried by a classical record, and it's the kind that could entangle two masses.
+
+**In between (our own remark, not refereed).** Given the record, the average of chi is (c/M)(phi - F T). So the record carries a share (1 + c/M) of the pull, and the rest is direct. Then
+
+  N = (M + c)²/M + (D - c²/M) >= (M + c)²/M + F²/(4M) >= |1 + c/M| |F|.
+
+So the least noise is set by the share that the record carries. `repairs.py` checks it at 200,000 random settings. We've shown it only for one direction and a real F.
+
 ## Ideas that don't help
 
 - **Louder noise.** It makes more light.

@@ -1,81 +1,60 @@
 # Classical gravity: the hidden rest frame has to sit in the average pull
 
-> **Changes are on the way.** A [final referee](REFEREE-FINAL.md) found the main proofs sound but four things wrong here. The setting must say that any other noise is independent of the record, or there's a counterexample. Equation (3) is wrong for noise from decoherence, though the theorem can be repaired. The tests at 52 micrometres are of the pull between masses, not on light. And "at least 25 powers of ten" is the figure for any mix, not for the trace-only pull.
-
-**27 December 2026. AI work, checked by other AI agents. No specialist has checked it. It doesn't meet the project's bar.** It answers part of a question that Mario Caponi left open on 11 December 2026: open question 4 of [Zenodo 25095780](https://zenodo.org/records/25095780). He argues, tentatively, that if gravity comes from a classical record, then causality forces empty space to glow. We support that, work out the least glow, and ask who has to break relativity to keep it finite.
+**27 December 2026. AI work, checked by other AI agents. No specialist has checked it. It doesn't meet the project's bar.** It follows open question 4 of Mario Caponi's note of 11 December 2026 ([Zenodo 25095780](https://zenodo.org/records/25095780)). He argues, tentatively, that classical gravity forces empty space to glow. We support that, and ask what has to break relativity to keep the glow finite.
 
 ## The short answer
 
-Suppose gravity is a classical, noisy field. Its pull on matter then needs a least amount of noise. If that noise looks the same to every observer, things go wrong, so some authors suggest noise with its own rest frame.
+If gravity is a classical field, its pull on matter needs a least amount of noise. It's already known that if everything is relativistic, noise included, empty space gives out either nothing or an infinite amount. So why not give the noise its own rest frame?
 
-**That isn't enough.** The *average pull* sets the least noise. If the average is relativistic, the least noise is too, whatever frame the actual noise has. That noise makes pairs of photons out of empty space, equally at every speed. There's no top speed, so the total is infinite. Louder noise only makes more.
+**That isn't enough.** The *average pull* sets the least noise. If the average is relativistic, so is the least noise, whatever frame the actual noise has. It makes pairs of particles equally at every speed, and there's no top speed. Louder noise makes more. So the average pull itself has to break relativity somewhere.
 
-So the rest frame has to show up in the average pull. For Einstein's pull on light, a glow this bright would be seen unless the average changes by a pair energy of about **0.7 MeV**. That assumes Einstein's law, tested for static fields down to 52 micrometres, also holds there for changing ones.
+**Why would anyone keep the average relativistic if the noise isn't?** Because that repair has been sketched in print. Oppenheim and Sajjad ([2605.05375](https://arxiv.org/abs/2605.05375), Appendix C) offer noise with a preferred frame and, as we read it, leave Einstein's average equations alone.
 
 ## What we claim
 
-**Setting.** Flat space. Evolution linear in the quantum state, with positive probabilities, unchanged on average by shifts in space and time. The part of the pull we discuss is carried by a classical record that matter feels directly, noise included. The record's average response F is linear for weak sources. Noise, memory and decoherence are otherwise free, may have a rest frame, and may come with extra friction.
+**Setting.** Flat space. Evolution linear in the quantum state, with positive probabilities, unchanged on average by shifts in space and time. Matter feels a classical record directly, noise included. The record's average response F is linear for weak sources. **Any other noise is independent of the record.** Otherwise noise is free, and may have memory, friction and a rest frame.
 
 | | Claim | Status |
 | --- | --- | --- |
-| **(a)** | **Order G, any noise with finite second moments.** At timelike P the vacuum makes light at a rate of at least (\|F2\| - \|Im F2\|) s²/(8 pi) per d⁴P/(2 pi)⁴. That's G s for Einstein's response. If F2 is also causal and relativistic, the total is infinite, unless F2 is pure friction at every s > 0. In that case it has no exact 1/Q² part | **PROVED** at lowest order. Refereed before the merge |
-| **(b1)** | **Order G², uniform Gaussian noise, a trace-only pull, and a massive scalar that feels the trace.** If F is causal, relativistic and not zero, the rate is infinite | **PROVED** at lowest order. Refereed before the merge |
-| **(b2)** | **The same for any mix of spin 2 and spin 0,** for an elementary massive scalar with any curvature coupling. No static pull is needed | **PROVED as written, at lowest order. NOT YET REFEREED** |
-| **(c)** | If F2 is Einstein's for all timelike p² down to -1/(52 micrometres)², up to a total pair energy E in the cosmic frame, then E can't exceed about **0.7 MeV** | **NUMERICAL.** Three codes agree |
-| **(d)** | If a trace-only Newton pull is exactly relativistic between 52 micrometres and 1 metre, space fills with pions. To avoid it, the pull must stop being relativistic by a boost of about **4 x 10¹⁰** | **NUMERICAL, order of magnitude. NOT YET REFEREED** as merged. Two codes agree |
+| **(a)** | **Light, order G, any noise with finite second moments.** If the spin-2 part F2 is causal, relativistic and not zero, the vacuum makes light at an infinite rate. The exception is pure friction, which has no exact 1/Q² part. For Einstein's response the rate is at least G s per d⁴P/(2 pi)⁴, where s is the pair's mass squared | **PROVED**, refereed |
+| **(b1)** | **A massive scalar, order G², uniform Gaussian noise, trace-only pull.** If F is causal, relativistic and not zero, the rate is infinite | **PROVED.** The theorem was refereed. **Its repaired proof wasn't** |
+| **(b2)** | **An elementary massive scalar, any mix of spin 2 and spin 0.** Infinite at order G or G² | **PROVED**, refereed. **A shorter last step wasn't** |
+| **(c)** | If F2 is Einstein's for all timelike p² down to -1/(52 micrometres)², up to a total pair energy E in the cosmic frame, then E can't exceed about **0.7 MeV** | **NUMERICAL**, refereed |
+| **(d)** | If a trace-only Newton pull is exactly relativistic between 52 micrometres and 1 metre, space fills with pions. To avoid that, it must stop being relativistic by a boost of about **4 x 10¹⁰** | **NUMERICAL**, order of magnitude, refereed |
 
-F2 is the spin-2 part, s is the pair's invariant mass squared, and hbar = c = 1. "Infinite" means that the lowest order has no finite rate in unlimited time.
+All proofs are at lowest order. "Infinite" means that it has no finite rate in unlimited time.
 
-## Which theories does it touch?
-
-- **Yes:** both repairs sketched by Oppenheim and Sajjad ([2605.05375](https://arxiv.org/abs/2605.05375), Appendix C), if the average stays Einstein's at every boost. Also the weak-field version of the trace-only theory in [2401.05514](https://arxiv.org/abs/2401.05514), if its matter has a massive scalar.
-- **No:** Newtonian models such as Tilloy and Diósi's, gravity that follows an average of the quantum state, collapse models with no pull, and models that subtract the vacuum by hand.
-
-Oppenheim and Sajjad present their repairs as sketches for future work. They already say that their linear theory may need a cut-off above 100 metres, unless the couplings change with scale, as they expect. **We narrow their options. We don't rule out their theory.** [The full table and quotes](PRIOR-WORK.md#which-published-models-does-it-touch)
+**Electrons.** [spin-half](spin-half/README.md) extends (b2) to electrons and light. **A referee is reading it now**, so we don't rely on it here.
 
 ## The numbers, with their assumptions
 
-- **0.7 MeV** (a boost of 2 x 10⁸) goes with metric disturbances at 52 micrometres, as c divided by frequency. Each photon's own wavelength over 2 pi is twice that. A sky ten times brighter would give 1.4 MeV. [Other lengths](PROOF.md#7-numbers-from-light-at-order-g)
-- **If the average is exactly relativistic,** only the time a pair needs to form limits light at order G. Then light must stop feeling Einstein's pull below **tens of metres, roughly 20 to 150**. It depends on how you treat the microwave background: 20 is cautious, 43 ignores its refraction and 150 includes it.
-- **At order G² that way out closes** for the trace-only pull in (d). The glow is too bright by at least 25 powers of ten.
+- **0.7 MeV takes two leaps.** Gravity has been tested at 52 micrometres between masses. That doesn't fix the pull on light. The tests were also static, and this needs changing fields. A sky ten times brighter gives 1.4 MeV. [Other lengths](PROOF.md#7-numbers-from-light-at-order-g)
+- **If the average is exactly relativistic,** at order G light must stop feeling Einstein's pull below tens of metres, roughly 20 to 150.
+- **At order G² that way out closes** for any mix with Newton's static pull, treating pions as points. The glow is too bright by at least 25 powers of ten.
 
-No experiment has tested the average pull at these boosts, so nothing here clashes with data.
+We know of no experiment that tests the average pull at these boosts, but haven't searched for one.
+
+## Which theories does it touch?
+
+- **Yes:** both repairs in Oppenheim and Sajjad's Appendix C, if the average stays Einstein's at every boost. Also the weak-field version of the trace-only theory in [2401.05514](https://arxiv.org/abs/2401.05514).
+- **No:** Newtonian models, gravity that follows an average of the quantum state, collapse with no pull, and models that subtract the vacuum by hand.
+- **Being checked separately:** Vaidhyanathan and Milburn, [2512.19346](https://arxiv.org/abs/2512.19346).
+
+Oppenheim and Sajjad call for more work on their repairs, and already expect that their linear theory may need a cut-off. **We narrow their options. We don't rule out their theory.** [Table and quotes](PRIOR-WORK.md#which-published-models-does-it-touch)
 
 ## What isn't ours
 
-The least noise set by the average pull is in [2603.26075](https://arxiv.org/abs/2603.26075) for slow masses. The boost sum is called "standard" in [1202.1239](https://arxiv.org/abs/1202.1239). The gamma-ray method, with the same cuts, is Cline, Jeon and Moore's ([hep-ph/0311312](https://arxiv.org/abs/hep-ph/0311312)). Two kicks making pairs is Pearle's ([quant-ph/9902046](https://arxiv.org/abs/quant-ph/9902046)). The rule for noise that treats all observers alike is Bednorz and Belzig's ([2203.13187](https://arxiv.org/abs/2203.13187)). [2511.10738](https://arxiv.org/abs/2511.10738) has the energy that builds up in the classical waves themselves. [2611.17642](https://arxiv.org/abs/2611.17642) shows why the record must be truly classical: with quantum links in the noise, the same set-up copies quantum gravity.
+The fully relativistic case (Pearle, Myrvold, Piccione and Bassi), the least noise (Braginsky and Khalili, Clerk and others, Miao, Fabiano and others), two kicks making pairs (Pearle) and the gamma-ray method (Cline, Jeon and Moore). Tilloy hoped that feedback might cool the vacuum. [Details](PRIOR-WORK.md)
 
-We found no earlier example of the joined statement. We haven't searched for (b2) on its own.
-
-## Who would do something differently
-
-People completing a relativistic classical gravity. They'd have to choose where the *average* law breaks relativity, instead of changing only the noise. That's perhaps ten groups.
+[We found no earlier example](SEARCH-FINAL.md) of the step from a relativistic average to an infinite glow whatever frame the noise has.
 
 ## What it leaves open
 
-- **What average law works?** Can someone write one with a rest frame that gives Newton's force and light bending, passes the pulsar tests, and stays dark enough?
-- **Does (b2) hold for real matter?** It's shown for an elementary scalar. Electrons need a sum over spins, and pions are only partly covered.
-- **Can strongly non-Gaussian noise keep order G² dark?** Our matrix inequality says nothing about it.
-- **Does a beginning help?** Garriga and Vilenkin tame the boost sum with a starting surface and a smeared force. Nobody has tried it here.
-- **Can part of the pull bypass the record** without making gravity quantum? The floor covers only the part that the record carries.
+- What average law with a rest frame gives Newton's force and light bending, passes the pulsar tests, and stays dark enough?
+- Can strongly non-Gaussian noise keep order G² dark?
 
-## What would change our mind
-
-- A linear theory with a classical record, positive probabilities and a causal, relativistic average that keeps the vacuum dark, or finitely bright, at order G.
-- A mistake in step 1 or step 5 of [section 5](PROOF.md#5-any-mix-of-spin-2-and-spin-0-at-second-order-not-yet-refereed). Those are the newest parts.
-- Evidence that Einstein's average response on light already fails at 52 micrometres for changing fields. Then (c) wouldn't apply.
+**What would change our mind:** a theory in this setting that stays dark, or a mistake in the [parts that changed after their referee](PROOF.md#what-changed-after-its-referee).
 
 ## Files
 
-[Proof](PROOF.md) · [Earlier work](PRIOR-WORK.md) · [Dead ends](DEAD-ENDS.md) · [Second referee's report](REFEREE-GAP.md)
-
-| Script in `scripts/` | What it does | Time |
-| --- | --- | --- |
-| `rate.py` | The glow at order G, two ways | 10 s |
-| `sky.py`, `lengths.py` | The 0.7 MeV table by two codes, and the 20 to 150 metres | 15 s |
-| `friction.py` | Extra drag doesn't help | 1 s |
-| `two_kicks.py` | Light's strength, the matrix inequality, two kicks, a toy oscillator | 30 s |
-| `mix.py` | Any mix of spins: conservation, the pole, the tuned case | 10 s |
-| `age.py` | The size at order G², for pions | 3 s |
-
-They need NumPy and SciPy. `lengths.py` and `friction.py` are the first referee's code.
+[Proof](PROOF.md) · [Earlier work](PRIOR-WORK.md) · [Dead ends](DEAD-ENDS.md) · [Final referee](REFEREE-FINAL.md) · [Final search](SEARCH-FINAL.md) · [Second referee](REFEREE-GAP.md) · `scripts/` (one minute in all)

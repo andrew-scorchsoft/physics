@@ -9,9 +9,11 @@ t0 = 13.8e9*3.156e7/6.58212e-16                         # 1/eV
 cm = (hbc*100)**3                                       # eV^4 -> eV/cm^3: divide by this
 x, wx = np.polynomial.legendre.leggauss(80); m = 1.35e8
 def strength(y):
-    """|X|^2 (m = 1) over two-body phase space, identical particles, two nearly light-like head-on kicks, pair mass y"""
-    w = y/2; q2 = w*w-1
-    return .5*np.sum(wx/2*(4/(w*w-q2*x*x)-2)**2)*np.sqrt(q2)/w/(8*np.pi)
+    """|X|^2 (m = 1) over two-body phase space, identical particles, two nearly light-like head-on kicks, pair mass y.
+    SAFE leaves out pair spin 0, which depends on how decoherence couples (PROOF.md section 4)."""
+    w = y/2; q2 = w*w-1; X = 4/(w*w-q2*x*x)-2
+    if SAFE: X = X-np.sum(wx/2*X)
+    return .5*np.sum(wx/2*X**2)*np.sqrt(q2)/w/(8*np.pi)
 def dens(K, lo=1., hi=52e-6, ymax=200., t=t0):
     """eV/cm^3 made so far in pairs of total energy < K, kicks with 1/Q between hi and lo metres"""
     y = 2+np.geomspace(1e-6, min(ymax, K/m)-2, 500); L = 2*np.log(lo/hi)
@@ -20,11 +22,13 @@ def dens(K, lo=1., hi=52e-6, ymax=200., t=t0):
     return np.trapezoid(kk*lam*y*m*m, y)/(2*np.pi)**4*t/cm
 B1, B2 = 1e-17/1.602177e-19/1e6, 5.8e-7                 # eV/cm^3
 print(f"budgets: {B1:.1e} (1e-17 J/m^3) and {B2:.1e} eV/cm^3 (gamma-ray cascades);  threshold 2m = {2*m:.2e} eV")
-for lo in (1., 1.04e-4):
-    for B in (B1, B2):
-        Ks = 2*m*(1+np.geomspace(1e-5, 1, 300)); K = Ks[np.argmax([dens(k, lo) > B for k in Ks])]
-        print(f"  kicks 52 um to {lo:g} m, budget {B:.1e}: passed at total pair energy {K/1e9:.3f} GeV; kick boost (K/2)/Q at 52 um {K/2*52e-6/hbc:.0e}, at {lo:g} m {K/2*lo/hbc:.0e}")
-    print(f"     made by 0.3 GeV: {dens(3e8, lo):.0e} eV/cm^3")
+for SAFE in (True, False):
+    print("-- without pair spin 0 (the figures to quote)" if SAFE else "-- all pair spins, record's contact term (not a floor)")
+    for lo in (1., 1.04e-4):
+        for B in (B1, B2):
+            Ks = 2*m*(1+np.geomspace(1e-5, 1, 300)); K = Ks[np.argmax([dens(k, lo) > B for k in Ks])]
+            print(f"  kicks 52 um to {lo:g} m, budget {B:.1e}: passed at total pair energy {K/1e9:.4f} GeV; kick boost (K/2)/Q at 52 um {K/2*52e-6/hbc:.0e}, at {lo:g} m {K/2*lo/hbc:.0e}")
+        print(f"     made by 0.3 GeV: {dens(3e8, lo):.0e} eV/cm^3")
+    for f, n in ((1, 'age'), (42, '100 Mpc'), (4.2e5, '10 kpc')):
+        print(f"exactly relativistic, forming time < {n}, pair mass < 4m: 10^{np.log10(dens(hbc**2*t0/f, ymax=4.)/B1):.1f} times the first budget")
 for Q, n in ((52e-6, '52 um'), (1., '1 m')): print(f"forming time K/Q^2 at K = 0.3 GeV, {n}: {3e8*(Q/hbc)**2*6.58212e-16:.1e} s   (age 4.4e17 s)")
-for f, n in ((1, 'age'), (42, '100 Mpc'), (4.2e5, '10 kpc')):
-    print(f"exactly relativistic, forming time < {n}, pair mass < 4m: 10^{np.log10(dens(hbc**2*t0/f, ymax=4.)/B1):.0f} times the first budget")
