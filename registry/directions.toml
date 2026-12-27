@@ -1178,7 +1178,7 @@ verdict = "A positive continuum limit and a two-sided mean-square scale. G21 com
 [[direction]]
 id = "D50"
 title = "Can short Bell questions extract nearly one bit per pair?"
-status = "next"
+status = "active"
 importance = 3
 tractable = 2
 checkable = 4
