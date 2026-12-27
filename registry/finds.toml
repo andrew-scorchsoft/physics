@@ -902,3 +902,71 @@ searched = "27 December 2026. See typical-values/PRIOR.md for searches of causal
 paper = "G13"
 paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
 tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
+
+[[write]]
+title = "The finite term in the Bethe–Cardy count beyond the unitary series"
+finds = ["N72", "N73", "N74", "N75"]
+why = "The explicit common correction and exponential error explain why a numerical fit can look exact. The same work removes two technical assumptions for the examples in a recent preprint."
+needs = "Check the latest source and the conventions of its finite-rank plots. Give the full proof of the orbit normalisation and the exponential error an independent specialist reading."
+
+[[find]]
+id = "N72"
+title = "Only one physical solution reaches the origin in the interior Cardy regime at each rank."
+use = "People following branches of Bethe equations can rule out extra contributions splitting away from the root walls near this saddle."
+size = "small"
+results = ["R131"]
+closest = "Eghrari, Fazzi and Krawczyk (2612.35637), §§3.1.4 and D.3.3, report low-rank evidence. The affine weight count itself is standard."
+ours = "The exact correction preserves every affine root wall on an entire strip. This controls all logarithm branches together."
+search = "full"
+searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md and origin.md for the closest sources, searches and limits."
+paper = "worth writing"
+paper_note = "A lemma to include with the finite-term calculation."
+notes = "explorations/bethe-cardy"
+tell = "Directly relevant to the authors of 2612.35637. No contact."
+
+[[find]]
+id = "N73"
+title = "A bounded inverse for both model families and a Fourier test for further unitary quivers."
+use = "Researchers can justify the large-rank Newton step at fixed interior potentials or look for a singular block before doing a large solve."
+size = "useful"
+results = ["R132", "R133"]
+closest = "Assumption (A) after (B.39) in 2612.35637. Mamroud (2212.11925) already diagonalised the unitary example. The quiver Hilbert matrix is also known."
+ours = "A maximum-norm proof on the reflected grids, a two-node factorisation for Laufer and a criterion for oriented unitary quivers, including a sufficient path-count test."
+search = "full"
+searched = "27 December 2026. Independent searches of arXiv, the web, GitHub and indexed Zenodo records. See prior-work.md and quivers.md in the notes."
+paper = "worth writing"
+paper_note = "Supplies the inverse estimate for the finite term."
+notes = "explorations/bethe-cardy"
+
+[[find]]
+id = "N74"
+title = "The displaced B, C and D orbits share an explicit finite correction up to exponentially small errors in rank."
+use = "Researchers computing black hole indices can calculate the correction without solving a sequence of large systems. It gives a target for comparison with gravity."
+size = "useful"
+results = ["R135"]
+closest = "The authors of 2612.35637 found numerical agreement. Mamroud (2212.11925) obtained the absence of further inverse powers for unitary contributions."
+ours = "Equation (2) of limit.md and an exponential estimate for the displaced orbit. A diagonal term in the determinant cancels a term needed to evaluate the sine product. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. Searches for finite corrections, all orders in rank, orthogonal and symplectic indices, the displaced orbit and the source by name and identifier. See prior-work.md for the limits."
+paper = "worth writing"
+paper_note = "The main reason to write a short technical paper. A statement about one orbit, with no proof that it dominates."
+notes = "explorations/bethe-cardy"
+tell = "Relevant to the authors and users of 2612.35637. No contact."
+
+[[find]]
+id = "N75"
+title = "A cancellation argument for the wider class once the inverse is controlled."
+use = "The remaining task for other matter is to verify one inverse estimate. The close pairs in the vector product can then be handled together."
+size = "small"
+results = ["R134"]
+closest = "Appendix B.2 of 2612.35637 leaves an error of order rank times log rank."
+ours = "On the specified logarithmic branch the Bethe equation removes the potentially linear displacement. Smooth spacing bounds and the coroot normalisation give a bounded correction."
+search = "full"
+searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md, including the follow-up search on the actual cancellation."
+paper = "worth writing"
+paper_note = "A conditional extension of the example calculations."
+notes = "explorations/bethe-cardy"
+
+[[skip]]
+result = "R136"
+why = "A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result."

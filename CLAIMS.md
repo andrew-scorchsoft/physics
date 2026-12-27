@@ -28,6 +28,7 @@ Science moves when people check each other's work. This page records published c
 | [C18](#c18) | Five-dimensional string theories without hypermultiplets always have an even number of vector multiplets | Baykara, Hamada, Tarazi and Vafa (2023) | ❌ Counterexample found |
 | [C19](#c19) | What makes waves grow on a single causal set? | Kaneko (2026), not peer reviewed | 🧩 Partly answered |
 | [C20](#c20) | The two-layer sum grows at every coupling in its window when each causal set counts once | Anonymous (2026), not peer reviewed | ✅ Proved for some models |
+| [C22](#c22) | Does the finite correction already agree across ranks and series? | Eghrari, Fazzi and Krawczyk (2026) | 🔍 Explained differently |
 
 ## Details
 
@@ -278,3 +279,16 @@ Science moves when people check each other's work. This page records published c
 - **Earlier work:** We found no earlier proof on 27 December 2026. This corner moves fast, with six records in ten weeks.
 - **Evidence:** [R105](RESULTS.md#r105)
 - **What would change our mind:** A mistake in Theorem 1 of explorations/named-problems/q0059/solve.
+
+<a id="c22"></a>
+### C22 · Does the finite correction already agree across ranks and series?
+
+🔍 Explained differently, based on computer calculations
+
+- **Source:** [Eghrari, Fazzi and Krawczyk (2026)](https://arxiv.org/abs/2612.35637), Section 3.1.4, numerical discussion of (3.12) and Figure 4b
+- **What they say:** Their numerical comparison describes the residual after removing the entropy term and log multiplicity as independent of rank and series.
+- **What we found:** We recover a common limit. On the branch tracked from small angular potential, B and D give different real parts at rank four using (3.15), ε = 1 and the positive sheet. The difference is about 0.166, falling below 0.00000001 by rank 16. R135 explains why differences become hard to resolve.
+- **In fairness:** This concerns a literal finite-rank reading of a numerical observation. The paper's bounded remainder in (B.75) allows these differences. We did not inspect the authors' raw data and have no disagreement about the leading entropy.
+- **Evidence:** [R135](RESULTS.md#r135), [R136](RESULTS.md#r136)
+- **Check it yourself:** Run the direct and modular calculations in [the K02 notes](explorations/bethe-cardy/README.md). Compare real parts, which are insensitive to logarithm branches.
+- **What would change our mind:** A mismatch in the tracked physical solution, chemical potentials, multiplicity or conventions, or evidence that only the asymptotic statement was intended.

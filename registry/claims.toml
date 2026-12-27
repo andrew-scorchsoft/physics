@@ -296,3 +296,18 @@ evidence = ["R105"]
 fair = "The question, the method and the first rate are theirs."
 prior = "We found no earlier proof on 27 December 2026. This corner moves fast, with six records in ten weeks."
 change = "A mistake in Theorem 1 of explorations/named-problems/q0059/solve."
+
+[[claim]]
+id = "C22"
+title = "Does the finite correction already agree across ranks and series?"
+who = "Eghrari, Fazzi and Krawczyk (2026)"
+url = "https://arxiv.org/abs/2612.35637"
+where = "Section 3.1.4, numerical discussion of (3.12) and Figure 4b"
+says = "Their numerical comparison describes the residual after removing the entropy term and log multiplicity as independent of rank and series."
+verdict = "reinterpreted"
+strength = "numerical"
+finding = "We recover a common limit. On the branch tracked from small angular potential, B and D give different real parts at rank four using (3.15), ε = 1 and the positive sheet. The difference is about 0.166, falling below 0.00000001 by rank 16. R135 explains why differences become hard to resolve."
+evidence = ["R135", "R136"]
+fair = "This concerns a literal finite-rank reading of a numerical observation. The paper's bounded remainder in (B.75) allows these differences. We did not inspect the authors' raw data and have no disagreement about the leading entropy."
+check = "Run the direct and modular calculations in [the K02 notes](explorations/bethe-cardy/README.md). Compare real parts, which are insensitive to logarithm branches."
+change = "A mismatch in the tracked physical solution, chemical potentials, multiplicity or conventions, or evidence that only the asymptotic statement was intended."

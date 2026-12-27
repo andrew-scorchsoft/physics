@@ -16,10 +16,10 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
 | 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs, not fully searched |
-| 0.4 | [Prove the missing steps in a black hole count, for every gauge group](explorations/open-problems/DOMINOES.md#k02) | 3 | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. | We're on it |
 | 0.4 | [Which charge rule keeps a strongly driven universe smooth?](explorations/open-problems/DOMINOES.md#k18) | 2 | 3 | If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed. | We're on it |
 | 0.3 | [One number for both runaway inflation and rare black holes in the early universe](explorations/open-problems/DOMINOES.md#k06) | 3 | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. | Up for grabs, small gain |
 | 0.3 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
+| 0.2 | [Prove the missing steps in a black hole count, for every gauge group](explorations/open-problems/DOMINOES.md#k02) | 3 | 5 | It would remove an assumption in the black hole count for more theories. The leading entropy stays the same. | Up for grabs, small gain |
 | 0.2 | [Exact numbers for closed two-dimensional universes with an observer](explorations/open-problems/DOMINOES.md#k10) | 2 | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. | Up for grabs, small gain |
 | 0.2 | [Does gravity's infinite symmetry survive one loop with both graviton spins?](explorations/open-problems/DOMINOES.md#k14) | 2 | 2 | If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice. | Up for grabs, not fully searched |
 | 0.2 | [Test the many-axion rules on a public database of hidden shapes](explorations/open-problems/DOMINOES.md#k17) | 2 | 2 | A rule that failed in a trusted example would be out. The likely result is that the answer depends on which effects you count. | Up for grabs, small gain |
@@ -191,6 +191,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
 | [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
+| [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

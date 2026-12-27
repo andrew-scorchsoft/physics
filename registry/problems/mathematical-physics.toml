@@ -543,15 +543,17 @@ year = 2026
 cites = 0
 settled_by = "A proof of uniqueness for every rank, or a second solution found at some higher rank."
 also = []
-state = "open"
-state_note = "The source follows solutions at low rank and conjectures uniqueness at every rank. 2612.11902 finds complete solution sets at low rank only. No proof or second solution was found."
-looked = "2026-12-26"
+state = "partly"
+state_note = "R131 gives one physical orbit at every finite rank in the stated interior limit. The estimate requires separation from chiral walls. There has been no specialist review."
+looked = "2026-12-27"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
 scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
 scorers = 2
 score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
-status = "active"
+status = "done"
+outcome = "All logarithm branches in a strip reduce to one regular affine weight orbit. [Argument and conditions](../../bethe-cardy/origin.md)"
+verdict = "Proved for the interior Cardy regime. No global uniqueness claim."
 
 [[problem]]
 id = "Q0243"
@@ -564,9 +566,9 @@ year = 2026
 cites = 0
 settled_by = "A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not."
 also = []
-state = "open"
-state_note = "The source states this bound as an unproved assumption that was checked numerically. No later proof was found; the source is from December 2026."
-looked = "2026-12-26"
+state = "partly"
+state_note = "R132 proves the uniform bound at sufficiently large ranks in the two examples in the source, exactly the quantifier of Assumption (A). R133 gives a test for oriented unitary quivers. General matter remains open."
+looked = "2026-12-27"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 latest = ["2612.35637", "2612.11902"]
 flag = "Source is only days or weeks old"
@@ -574,7 +576,9 @@ scores = [1, 3, 5, 1, 5, 4, 2]
 scorers = 1
 score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
 race = true
-status = "active"
+status = "done"
+outcome = "The maximum row norm stays bounded in the four classical series of maximally supersymmetric Yang–Mills theory and Laufer’s theory. [Proof](../../bethe-cardy/inverse.md) and [quiver extension](../../bethe-cardy/quivers.md)"
+verdict = "Proved for the stated examples. No bound uniform up to a chemical-potential wall."
 
 [[problem]]
 id = "Q0244"
@@ -587,15 +591,17 @@ year = 2026
 cites = 0
 settled_by = "A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not."
 also = []
-state = "open"
-state_note = "The source leaves an error of order N log N in general, and its numerical fits for three other families of groups show no such term. 2608.18209 studies those groups too. No general proof was found."
-looked = "2026-12-26"
+state = "partly"
+state_note = "R134 gives the stronger bounded remainder under Assumption (A). R132 verifies that assumption in both examples. R135 computes the common limiting correction for B, C and D. Other representations still require an inverse check."
+looked = "2026-12-27"
 context = "in general for the part that comes from the matter"
 latest = ["2612.35637", "2608.18209"]
 scores = [2, 3, 5, 1, 4, 5, 4]
 scorers = 1
 score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
-status = "active"
+status = "done"
+outcome = "The exact branch equation cancels the apparently linear displacement. For B, C and D an explicit common term remains, with exponentially small errors in rank. [Proof and calculations](../../bethe-cardy/README.md)"
+verdict = "Conditional in general. Proved in the examples on one orbit. No proof of dominance."
 
 [[problem]]
 id = "Q0246"

@@ -138,6 +138,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 | [R123](#r123) | In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R124](#r124) | Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R131](#r131) | In the interior Cardy regime of K02, at every finite rank exactly one physical Bethe orbit approaches the origin. The small-parameter threshold can be chosen uniformly in the stated classical families. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/origin.md) |
+| [R132](#r132) | At fixed interior chemical potentials, Assumption (A) of arXiv:2612.35637 holds at sufficiently large rank in all four classical series of maximally supersymmetric Yang–Mills theory and in Laufer’s unequal-rank example. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/inverse.md) |
+| [R133](#r133) | For fixed special-unitary quivers with adjoints, oriented bifundamentals and comparable node sizes, Assumption (A) is equivalent to nonsingularity of one node-sized matrix per positive Fourier frequency. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/quivers.md) |
+| [R134](#r134) | For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source. | 🔗 Conditional | 👀 Read only | [notes](explorations/bethe-cardy/cancellation.md) |
+| [R135](#r135) | For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/exponential.md) |
+| [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/bethe-cardy) |
 
 ## Details
 
@@ -1281,3 +1287,65 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Used in:** [D40](DIRECTIONS.md#d40)
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r131"></a>
+### R131 · ✅ Proved
+
+**In the interior Cardy regime of K02, at every finite rank exactly one physical Bethe orbit approaches the origin. The small-parameter threshold can be chosen uniformly in the stated classical families.**
+
+- **Why:** Invert the full correction on a strip containing every branch over the origin. The inverse preserves affine root walls exactly. Wall targets contribute zero, and the level-zero alcove contains just one regular target.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the specified anomaly conditions and a positive distance from chiral walls. This local count cannot compare the orbit with other saddles. Only AI has checked it.
+- **Source:** [notes](explorations/bethe-cardy/origin.md)
+
+<a id="r132"></a>
+### R132 · ✅ Proved
+
+**At fixed interior chemical potentials, Assumption (A) of arXiv:2612.35637 holds at sufficiently large rank in all four classical series of maximally supersymmetric Yang–Mills theory and in Laufer’s unequal-rank example.**
+
+- **Why:** The low frequencies give bounded projections with summable inverse corrections. The remaining terms are small in maximum row norm. For Laufer the determinant of each two-node block factors independently of the baryonic potential. Independent derivations recovered the main inverse bounds and a separate product calculation tested the matrices.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The constants depend on the parameters. This gives no uniform estimate up to a wall or at every small rank. Only AI review.
+- **Source:** [notes](explorations/bethe-cardy/inverse.md)
+
+<a id="r133"></a>
+### R133 · ✅ Proved
+
+**For fixed special-unitary quivers with adjoints, oriented bifundamentals and comparable node sizes, Assumption (A) is equivalent to nonsingularity of one node-sized matrix per positive Fourier frequency.**
+
+- **Why:** Lift a singular block to an approximate null vector, or sum the inverses of the retained blocks and absorb the tail. An exact graded path resolution with polynomial growth suffices for nonsingularity.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The path-algebra hypotheses are extra. The test does not cover all tensor matter or mixed classical groups. AI review only.
+- **Source:** [notes](explorations/bethe-cardy/quivers.md)
+
+<a id="r134"></a>
+### R134 · 🔗 Conditional
+
+**For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source.**
+
+- **Why:** Use the exact Bethe equations to remove the linear displacement, bound relative changes of neighbouring positions, and combine the level-zero sine product with the lattice Jacobian. Character estimates keep the residual determinant and all other terms bounded.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The inverse condition remains open for unrestricted matter. The result concerns one orbit at fixed interior parameters with a separate small-parameter estimate. It does not establish dominance.
+- **Source:** [notes](explorations/bethe-cardy/cancellation.md)
+
+<a id="r135"></a>
+### R135 · ✅ Proved
+
+**For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters.**
+
+- **Why:** The Jacobian diagonal cancels the diagonal correction in the doubled sine product. Analytic quadrature on the resulting periodic grid leaves no further inverse powers of rank. A separate derivation of the limiting series and an independent check of the exponential estimate agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This is a statement about a single contribution at equal angular fugacities. It leaves the leading exponential rate and the full index open. No outside specialist has checked the proofs.
+- **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
+- **Source:** [notes](explorations/bethe-cardy/exponential.md)
+
+<a id="r136"></a>
+### R136 · 🔢 Numerical
+
+**Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit.**
+
+- **Why:** Direct elliptic products and a modular calculation agree across 48 cases. The difference in the real parts cannot come from the choice of logarithm. At rank 32 the same two cases agree to ten decimal places.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder.
+- **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
+- **Source:** [notes](explorations/bethe-cardy)
