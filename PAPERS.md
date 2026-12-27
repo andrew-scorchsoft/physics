@@ -306,7 +306,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124), [R126](RESULTS.md#r126), [R140](RESULTS.md#r140), [R141](RESULTS.md#r141), [R150](RESULTS.md#r150), [R155](RESULTS.md#r155), [R156](RESULTS.md#r156), [R157](RESULTS.md#r157)
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up a bound state on a typical random spacetime, or only on rare ones (D31). Whether a quantum sum over many of them cancels the growth. How tightly we can bound the signed point rate (D48), whether an RMS limit exists at fixed smearing (D56), whether the two rates differ there, and how detector averaging changes them.
-- **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56), [D97](DIRECTIONS.md#d97)
+- **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
 - **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states.
 
@@ -474,7 +474,7 @@ For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averag
 - **Builds on:** [G13](PAPERS.md#g13)
 - **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
 - **What it leaves open:** Where does the first cube crossing occur? What contrast survives pixelation and calibrated noise? Can a second geometry separate time profiles with matching statistics? How do finite rotation gains evolve towards the transition?
-- **Questions it raised:** [D97](DIRECTIONS.md#d97), [D102](DIRECTIONS.md#d102), [D103](DIRECTIONS.md#d103)
+- **Questions it raised:** [D102](DIRECTIONS.md#d102), [D103](DIRECTIONS.md#d103)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
 - **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs.
 
@@ -530,7 +530,6 @@ Can the round metric, affine history and pulled-back stress agree on two differe
 
 - **Results:** [R210](RESULTS.md#r210)
 - **What it leaves open:** Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?
-- **Questions it raised:** [D97](DIRECTIONS.md#d97), [D98](DIRECTIONS.md#d98)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** AI checks of the affine reconstruction, comparison and smoothing argument, then an AI review that derived the rate blind and found the missing condition. Two directions of numerical shooting and a rescaled calculation of the next term.
 
@@ -575,8 +574,7 @@ How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadl
 
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R233](RESULTS.md#r233)
-- **What it leaves open:** Does the same upper bound hold through settling or under a bandwidth constraint? How does the final gain of a given waveform compare with its linear prediction?
-- **Questions it raised:** [D95](DIRECTIONS.md#d95)
+- **What it leaves open:** [Supplement](explorations/horizon-information/observers/final-absorption.pdf) R259–260 covers final marginal mass and derivative constraints. How does the final gain of a given waveform compare with its linear prediction?
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform.
 
@@ -591,7 +589,21 @@ Can a second pulse reach a reflected ray after the first one changes the mass an
 
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R235](RESULTS.md#r235)
-- **What it leaves open:** Is the growth rate optimal for fixed widths? Do equal amplitudes suffice? Does any large response survive a finite detector window or nonspherical perturbations?
-- **Questions it raised:** [D96](DIRECTIONS.md#d96)
+- **What it leaves open:** [Supplement](explorations/horizon-information/observers/tidal-impulse.pdf) R261 gives finite focusing even for identical waveforms on an extended quiet cone. Is the growth rate optimal for fixed widths? What survives nonspherical perturbations?
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** A separate AI construction with tails found the growth mechanism. Adversarial readers checked the separated-packet proof, including long-time estimates and the crossing. Symbolic curvature and transport checks only. No simulation of the full encounter.
+
+<a id="g31"></a>
+## G31 · Measuring the second null expansion from causal order
+
+🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/observers/second-expansion.pdf) · [Source and files](explorations/horizon-information/observers)
+
+Do relations between the successors of a marked point reveal whether a second light front shrinks?
+
+**Verdict:** Two far successors fail at first order. A closed mixed chain or a pair among three far successors resolves the missing expansion on a labelled cut. Unknown constant density still permits a compactness estimate in spherical symmetry.
+
+- **Builds on:** [G26](PAPERS.md#g26)
+- **Results:** [R262](RESULTS.md#r262)
+- **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
+- **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
+- **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.

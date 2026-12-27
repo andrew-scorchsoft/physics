@@ -56,6 +56,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D107 · Can the impulse strength be predicted from the early radiation?](#d107) | Idea | For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge? |
+| Not yet | [D108 · How many events resolve the second expansion?](#d108) | Idea | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
+| Not yet | [D109 · What survives a minimum averaging length?](#d109) | Idea | Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -115,10 +118,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
 | Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
-| Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Active | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
-| Not yet | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](#d96) | Active | For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations? |
-| Not yet | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](#d97) | Active | For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample? |
-| Not yet | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](#d98) | Active | On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels? |
+| Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Done | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
+| Not yet | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](#d96) | Done | For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations? |
+| Not yet | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](#d97) | Done | For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample? |
+| Not yet | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](#d98) | Done | On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels? |
 
 ## How scoring works
 
@@ -663,6 +666,51 @@ Can a second source and receiver geometry separate the disjoint time profiles of
 - **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
 - **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
 - **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
+
+<a id="d107"></a>
+### D107 · Can the impulse strength be predicted from the early radiation?
+
+**Not scored yet · Idea**
+
+For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge?
+
+- **Why it matters:** A velocity change could then be compared directly with an exterior preparation.
+- **First step:** Express the jump through the lapse and pass to a scaled limit along the reflected labels.
+- **What would kill it:** Two sequences with the same scaled data and different jumps disprove a universal coefficient.
+- **Grows from:** [R261](RESULTS.md#r261)
+- **What we saw:** The first moment fixes the timing but leaves a bounded positive strength interval.
+- **Closest published work:** Eilon 1612.06931 treats shock narrowing in a charged model. Searched: 27 December 2026. See observers/detprior.md and lastprior.md.
+- **Working notes:** [explorations/horizon-information/observers/detproof.md](explorations/horizon-information/observers/detproof.md)
+
+<a id="d108"></a>
+### D108 · How many events resolve the second expansion?
+
+**Not scored yet · Idea**
+
+Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?
+
+- **Why it matters:** The counts exist in simulation code. Large weights could make sign recovery impractical.
+- **First step:** Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale.
+- **What would kill it:** Check for sign-indistinguishable laws or an irreducible bias before extrapolating.
+- **Grows from:** [R262](RESULTS.md#r262)
+- **What we saw:** The mixed response is nonzero but one coefficient exceeds 270.
+- **Closest published work:** The single-sprinkling candidate treats ordinary counts. Eichhorn et al. 2605.06813 study a two-dimensional ladder model. Searched: 27 December 2026. See observers/orderprior.md and orderfinal.md.
+- **Working notes:** [explorations/horizon-information/observers/geometry.md](explorations/horizon-information/observers/geometry.md)
+
+<a id="d109"></a>
+### D109 · What survives a minimum averaging length?
+
+**Not scored yet · Idea**
+
+Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L?
+
+- **Why it matters:** Short negative pulses might evade the full-class obstruction in a restricted experiment.
+- **First step:** Restrict the spectral dual with a second multiplier and examine a symmetric valley.
+- **What would kill it:** Require L below the Poincaré length. A valley passing only with the restriction would refute unchanged thresholds.
+- **Grows from:** [R263](RESULTS.md#r263)
+- **What we saw:** The optimiser in the full test probes slopes on the scale of the readings.
+- **Closest published work:** Fliss and Rolph 2610.38713 discuss smearing and spectral comparisons. Searched: 27 December 2026. See observers/signprior.md and lastprior.md.
+- **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
@@ -1603,63 +1651,67 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 <a id="d95"></a>
 ### D95 · Does the sharp absorption bound survive until the hole settles?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget?
 
 - **Why it matters:** Settled mass removes an arbitrary measurement deadline. D92 instead compares the same waveform at different strengths.
 - **First step:** Choose a smooth near-minimising profile vanishing on both end intervals. Bound the residual energy that can still return from the far region after switch-off, uniformly as duration grows.
 - **What would kill it:** An unavoidable extra mass of order E/d² in the tail would change the answer. A compact pulse cannot also have a strict frequency cutoff, so use a derivative budget.
+- **How it ended:** R259 and R260. The fixed-load absorption coefficients survive to the limiting marginal mass. A derivative budget adds a quartic endpoint cost and forces an exponential switch.
 - **Grows from:** [R233](RESULTS.md#r233), [G29](PAPERS.md#g29)
 - **What we saw:** The terminal penalty becomes a Dirichlet condition, but the forward estimates use a fixed lag ceiling.
-- **Closest published work:** The linear calculation in review B4 and low-frequency formula in 2305.04970 predict the constants. G27 v2 proves them at fixed lag with an energy ceiling. Searched: 27 December 2026. Nonlinear collapse, low-frequency absorption, final Bondi mass and backscatter searches in prior81.md and final81.md.
-- **Working notes:** [explorations/horizon-information/follow-up/final81.md](explorations/horizon-information/follow-up/final81.md)
+- **Closest published work:** The linear calculation in review B4 and low-frequency formula in 2305.04970 predict the constants. G27 v2 proves them at fixed lag with an energy ceiling. Searched: 27 December 2026. Nonlinear collapse, low-frequency absorption, final Bondi mass and backscatter searches in prior81.md and final81.md. See also observers/tailprior.md, tailproof.md and lastprior.md.
+- **Working notes:** [explorations/horizon-information/observers/settled.md](explorations/horizon-information/observers/settled.md)
 
 <a id="d96"></a>
 ### D96 · Does the large interior curvature survive averaging by a freely falling detector?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations?
 
 - **Why it matters:** A diverging pointwise curvature may leave a finite or vanishing kick. Distinguishing these outcomes would determine which stability norms matter.
 - **First step:** Construct a common geodesic segment with a fixed entry frame and estimate the proper-time duration of the large signal. Compare the contraction with its time integral before optimising the amplitudes.
 - **What would kill it:** No claim about a fixed detector if the controlled domain shrinks before a common response window fits. Rule out divergent response if the height times the effective width stays bounded and the tails are controlled.
+- **How it ended:** R261. Two identical incident pulses can give finite transverse focusing at vanishing energy.
 - **Grows from:** [R235](RESULTS.md#r235), [G30](PAPERS.md#g30)
 - **What we saw:** The crossing is regular for every parameter and the proof uses an interior extension of possibly shrinking width. It only gives a lower example for the optimum at fixed profile widths.
-- **Closest published work:** Eilon 1612.06931 studies shock sharpening in charged accretion. Gelles and Pretorius 2602.11256 see large curvature in a different charged collapse model. Searched: 27 December 2026. Interior scattering, transient growth, charged shocks, shell encounters and angular perturbations in prior81.md and final81.md. Check the weak singularity literature before starting.
-- **Working notes:** [explorations/horizon-information/follow-up/final81.md](explorations/horizon-information/follow-up/final81.md)
+- **Closest published work:** Eilon 1612.06931 studies shock sharpening in charged accretion. Gelles and Pretorius 2602.11256 see large curvature in a different charged collapse model. Searched: 27 December 2026. Interior scattering, transient growth, charged shocks, shell encounters and angular perturbations in prior81.md and final81.md. Check the weak singularity literature before starting. See also observers/detprior.md and lastprior.md.
+- **Working notes:** [explorations/horizon-information/observers/detproof.md](explorations/horizon-information/observers/detproof.md)
 
 <a id="d97"></a>
 ### D97 · Can one extra causal order relation reveal the other expansion of a horizon?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample?
 
 - **Why it matters:** This tests whether additional discrete information can distinguish two different continuations of a common intrinsic null record.
 - **First step:** Evaluate the chain response on the direction (−13,8,6) in the normalisation of the cited candidate. Check the observer calibration before computing covariances.
 - **What would kill it:** If that derivative vanishes the proposed first-order statistic fails. If it survives, a mean alone cannot establish one-sample recovery.
+- **How it ended:** R262. Order among successors measures a missing null expansion.
 - **Grows from:** [G13](PAPERS.md#g13), [G21](PAPERS.md#g21), [G26](PAPERS.md#g26), [R236](RESULTS.md#r236)
 - **What we saw:** An ordinary horizon count discards the order of two successors. A candidate derivation reports that all unsplit counts miss one direction.
-- **Closest published work:** Barton et al. 1909.08620 and the unrefereed candidate 10.5281/zenodo.24759406 treat the unsplit counts. Searched: 27 December 2026. Initial search for horizon molecule moments, chains, link bias, thinning and geometric estimators. See connections.md.
+- **Closest published work:** Barton et al. 1909.08620 and the unrefereed candidate 10.5281/zenodo.24759406 treat the unsplit counts. Searched: 27 December 2026. Initial search for horizon molecule moments, chains, link bias, thinning and geometric estimators. See connections.md. See also observers/orderprior.md, orderfinal.md, nodensity.md and massprior.md.
 - **Published problems it would move:** [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) (give a tool: Would compare discrete estimators of a signed extrinsic curvature on a marked cut.)
-- **Working notes:** [explorations/horizon-information/follow-up/connections.md](explorations/horizon-information/follow-up/connections.md)
+- **Working notes:** [explorations/horizon-information/observers/geometry.md](explorations/horizon-information/observers/geometry.md)
 
 <a id="d98"></a>
 ### D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels?
 
 - **Why it matters:** A constraint on negative energy alone can miss compensation by positive focusing. A bound with the actual smearing class would allow a precise rejection test.
 - **First step:** Use Rkk = −2r″/r and the test class in connections.md. Bound the best signed quadratic form on one valley with fixed collars, then compare multiple valleys.
 - **What would kill it:** Try narrow positive compensating pulses or disturbances near the endpoints. Do not infer a quantum state from a geometric interpolant.
+- **How it ended:** R263. A finite convex test gives the sharp signed focusing threshold.
 - **Grows from:** [G26](PAPERS.md#g26), [R237](RESULTS.md#r237)
 - **What we saw:** The earlier reversal calculation uses the negative part. The finite-cut calculation shows that freedom between observations can erase an obstruction.
-- **Closest published work:** Freivogel et al. 2012.11569 apply smeared bounds to wormholes and evaporation. Check the Jacobi formulation in 2610.38713 before attempting the sharp interpolation. Searched: 27 December 2026. Preliminary search on smeared energy, Harnack inequalities and null-ray geometry. Coverage limits in connections.md.
-- **Working notes:** [explorations/horizon-information/follow-up/connections.md](explorations/horizon-information/follow-up/connections.md)
+- **Closest published work:** Freivogel et al. 2012.11569 apply smeared bounds to wormholes and evaporation. Check the Jacobi formulation in 2610.38713 before attempting the sharp interpolation. Searched: 27 December 2026. Preliminary search on smeared energy, Harnack inequalities and null-ray geometry. Coverage limits in connections.md. See also observers/signprior.md and lastprior.md.
+- **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
 
 ## Add a direction
 

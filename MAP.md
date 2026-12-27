@@ -49,6 +49,7 @@ flowchart TD
     G28["G28<br/>Measuring trapping"]
     G29["G29<br/>Fixed-energy absorption"]
     G30["G30<br/>Retimed pulses"]
+    G31["G31<br/>Second expansion"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -109,6 +110,7 @@ flowchart TD
   G27 --> G28
   G27 --> G29
   G27 --> G30
+  G26 --> G31
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -249,6 +251,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R245](RESULTS.md#r245) For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | None | [D103](DIRECTIONS.md#d103) |
 | [R246](RESULTS.md#r246) For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | None | [D103](DIRECTIONS.md#d103) |
 | [R247](RESULTS.md#r247) For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | None | [D103](DIRECTIONS.md#d103) |
+| [R261](RESULTS.md#r261) In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | None | [D107](DIRECTIONS.md#d107) |
+| [R262](RESULTS.md#r262) Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | None | [D108](DIRECTIONS.md#d108) |
+| [R263](RESULTS.md#r263) For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | None | [D109](DIRECTIONS.md#d109) |
 
 ## The thread running through it
 

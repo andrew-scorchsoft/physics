@@ -108,6 +108,11 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N144](#n144) | The fixed-load absorption coefficients survive to the limiting marginal mass. | ✅ Proved | 🔎 Full search | In [G29](PAPERS.md#g29) |
+| [N145](#n145) | A derivative budget adds a quartic endpoint cost and forces an exponential switch. | ✅ Proved | 🔎 Full search | In [G29](PAPERS.md#g29) |
+| [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
+| [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
+| [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -1939,6 +1944,76 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91.
 - **Who might want to know:** A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny.
 - **The full record:** [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
+
+<a id="n144"></a>
+### N144 · The fixed-load absorption coefficients survive to the limiting marginal mass.
+
+✅ Proved · 🔎 Full search · In [G29](PAPERS.md#g29)
+
+- **Who could use it:** Scattering analysts can remove the arbitrary deadline in a minimum-absorption problem.
+- **Closest earlier work:** De Cesare and Oliveri §IV (2305.04970) predict the functional. Malec (gr-qc/9712022) treats backscatter. G29 stops at bounded delay.
+- **What we add:** We found no earlier example of an exact-energy upper construction for the full nonlinear tail at this order in the sources checked.
+- **What we searched:** 27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/tailprior.md, tailproof.md and lastprior.md. Coverage is incomplete.
+- **Weak point:** Spherical massless scalar and smooth G29 exterior. No per-waveform comparison or global settlement theorem.
+- **Paper:** Supplement on final absorption.
+- **The full record:** [R259](RESULTS.md#r259)
+- **Working notes:** [explorations/horizon-information/observers/settled.md](explorations/horizon-information/observers/settled.md)
+
+<a id="n145"></a>
+### N145 · A derivative budget adds a quartic endpoint cost and forces an exponential switch.
+
+✅ Proved · 🔎 Full search · In [G29](PAPERS.md#g29)
+
+- **Who could use it:** Pulse optimisation can distinguish the cost of stopping from absorption during the delay.
+- **Closest earlier work:** Boni and Carlone (2211.12062), (9), and Holmer and Liu (1510.03491), Proposition 1.3, give the trace mechanism. G29 gives the transfer.
+- **What we add:** We found no earlier example of the terminal law and necessary switch in this gravitational problem in the sources checked.
+- **What we searched:** 27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/budgetcheck.md, tailprior.md and lastprior.md. Coverage is incomplete.
+- **Weak point:** G29 stopped inputs, unit radius. The waveform statement is asymptotic.
+- **Paper:** Included with final absorption to separate the two derivative budgets.
+- **The full record:** [R260](RESULTS.md#r260)
+- **Working notes:** [explorations/horizon-information/observers/budgetcheck.md](explorations/horizon-information/observers/budgetcheck.md)
+
+<a id="n146"></a>
+### N146 · Two identical incident pulses can give finite transverse focusing at vanishing energy.
+
+✅ Proved · 🔎 Full search · In [G30](PAPERS.md#g30)
+
+- **Who could use it:** Interior-stability researchers can separate invariant curvature, peak frame components and relative motion.
+- **Closest earlier work:** Eilon (1612.06931) studies shock widths. Bhattacharjee et al. (1905.12905) study prescribed impulses. G30 gives a pointwise example.
+- **What we add:** We found no earlier example of the combined equal-waveform preparation, uniform extension and fixed-window response in this theory in the sources checked.
+- **What we searched:** 27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/detprior.md and lastprior.md. Coverage is incomplete.
+- **Weak point:** The background and timing vary. No convergence of the coefficient, finite-body estimate, singularity or nonspherical stability is established.
+- **Paper:** Supplement to G30. Retain the quiet extension and distinction between time averaging and spatial extent.
+- **The full record:** [R261](RESULTS.md#r261)
+- **Working notes:** [explorations/horizon-information/observers/detproof.md](explorations/horizon-information/observers/detproof.md)
+
+<a id="n147"></a>
+### N147 · Order among successors measures a missing null expansion.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal-set researchers can use existing counts to test for trapping and distinguish matched spherical records.
+- **Closest earlier work:** Barton et al. 1909.08620 give ordinary counts. Candidate 10.5281/zenodo.24759406 gives the defect and thinning. Homšak and Veroni code 72eebab counts both HRV types.
+- **What we add:** We found no earlier example of this curvature response, all-n rank test or complementary expansion estimator in the sources checked.
+- **What we searched:** 27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/orderprior.md, orderfinal.md, nodensity.md and massprior.md. Coverage is incomplete.
+- **Weak point:** Regular four-dimensional slab, complete caps and marked sides. The sign of an integral does not fix every local sign. No finite-density calibration.
+- **Paper:** Separate draft because the rank and sampling calculations apply beyond the original matched horizons.
+- **The full record:** [R262](RESULTS.md#r262)
+- **Working notes:** [explorations/horizon-information/observers/geometry.md](explorations/horizon-information/observers/geometry.md)
+
+<a id="n148"></a>
+### N148 · A finite convex test gives the sharp signed focusing threshold.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing energy assumptions can exclude whole classes of interpolation even with compensation.
+- **Closest earlier work:** Fliss and Rolph §4.1 (2610.38713) give spectral positivity. Damanik and Remling use paired log derivatives. The inverse-cube segment solution is classical.
+- **What we add:** We found no earlier example of this finite necessary and sufficient test with arbitrary radius boxes and collar lengths in the sources checked.
+- **What we searched:** 27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/signprior.md and lastprior.md. Coverage is incomplete.
+- **Weak point:** Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied.
+- **Paper:** Keep as a note until the smearing class or a matter model supplies a direct application.
+- **The full record:** [R263](RESULTS.md#r263)
+- **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
 
 ## What we left out, and why
 

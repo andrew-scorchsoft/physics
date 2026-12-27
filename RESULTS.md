@@ -261,6 +261,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R245](#r245) | For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | ✅ Proved | ✍️ Worked out again | [G21](PAPERS.md#g21) |
 | [R246](#r246) | For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R247](#r247) | For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R259](#r259) | At each exact positive energy the long-pulse minimum fraction times d² in unit initial radius tends to 4π² or 16π² with return, at every delay with ds tending to infinity and at final marginal mass. A fixed positive derivative ceiling permits the same minima. A strict scaled quotient ceiling above the Dirichlet threshold forces the same asymptote even at switch-off. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/settled.md) |
+| [R260](#r260) | At fixed energy E and unscaled ceiling B on the squared derivative integral, ds approaching finite γ gives the minimum of 4∫u′² + γu(1)² + E u(1)⁴/(2B) at unit norm, with u(0)=0 and zero mean for return. Every optimal sequence after sign choice has the same rescaled exponential terminal deficit. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/budgetcheck.md) |
+| [R261](#r261) | In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/detproof.md) |
+| [R262](#r262) | Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | ✅ Proved | 👀 Read only | [G31](PAPERS.md#g31) |
+| [R263](#r263) | For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/signed.md) |
 
 ## Details
 
@@ -2695,3 +2700,56 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information.
 - **Used in:** [D103](DIRECTIONS.md#d103)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r259"></a>
+### R259 · ✅ Proved
+
+**At each exact positive energy the long-pulse minimum fraction times d² in unit initial radius tends to 4π² or 16π² with return, at every delay with ds tending to infinity and at final marginal mass. A fixed positive derivative ceiling permits the same minima. A strict scaled quotient ceiling above the Dirichlet threshold forces the same asymptote even at switch-off.**
+
+- **Why:** Transfer the flux to a large fixed sphere. Subtract a slowly varying term in the energy identity. The remaining feedback has coefficient approaching one half uniformly in time.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Spherical massless scalar and smooth G29 exterior. No per-waveform comparison or global settlement theorem.
+- **Source:** [notes](explorations/horizon-information/observers/settled.md)
+
+<a id="r260"></a>
+### R260 · ✅ Proved
+
+**At fixed energy E and unscaled ceiling B on the squared derivative integral, ds approaching finite γ gives the minimum of 4∫u′² + γu(1)² + E u(1)⁴/(2B) at unit norm, with u(0)=0 and zero mean for return. Every optimal sequence after sign choice has the same rescaled exponential terminal deficit.**
+
+- **Why:** Separate the slow and terminal intervals. Apply the half-line trace inequality and tune smooth approximate deficits with slack. Complete the square against a Robin eigenproblem.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** G29 stopped inputs, unit radius. The waveform statement is asymptotic.
+- **Source:** [notes](explorations/horizon-information/observers/budgetcheck.md)
+
+<a id="r261"></a>
+### R261 · ✅ Proved
+
+**In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral.**
+
+- **Why:** Extend the collar estimates, follow a nonzero interval of outgoing labels, shoot for a fixed entry frame and bound the first moment. The rotation Jacobi field gives the velocity law.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The background and timing vary. No convergence of the coefficient, finite-body estimate, singularity or nonspherical stability is established.
+- **Used in:** [D107](DIRECTIONS.md#d107)
+- **Source:** [notes](explorations/horizon-information/observers/detproof.md)
+
+<a id="r262"></a>
+### R262 · ✅ Proved
+
+**Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable.**
+
+- **Why:** Vary the cap pair and interval volumes. A primitive of fixed sign gives the all-n result. Use conditional colouring at two scales.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Regular four-dimensional slab, complete caps and marked sides. The sign of an integral does not fix every local sign. No finite-density calibration.
+- **Used in:** [D108](DIRECTIONS.md#d108)
+- **Source:** [G31](PAPERS.md#g31)
+
+<a id="r263"></a>
+### R263 · ✅ Proved
+
+**For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained.**
+
+- **Why:** Minimise over log slopes segment by segment with a Pinney test function. The nodal multiplier gives the ground-state identity. Enlarge the collars and smooth while fixing all increments.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied.
+- **Used in:** [D109](DIRECTIONS.md#d109)
+- **Source:** [notes](explorations/horizon-information/observers/signed.md)
