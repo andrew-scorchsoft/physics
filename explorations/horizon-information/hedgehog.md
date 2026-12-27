@@ -124,7 +124,7 @@ $$
 $$
 It grows to at least a constant times $1/\lambda$ at $b$, even with the shrinking proper volume. A single fixed initial bump at $t=0$ already gives this energy growth, since one $R_\pm$ stays large over a translated interval. The second pulse makes the scalar contraction large too.
 
-The data start on a trapped slice. We have shown neither that both pulses can be sent from the same exterior nor that a growing mode exists for any one fixed $j$. The result concerns amplification across the family in the linearised equations. At finite perturbation amplitude the scalar stress enters at second order, and this calculation does not control backreaction.
+This proof starts on a trapped slice. A [separate construction](incoming.md) drives amplification from one exterior with no past-horizon input. Neither proves a growing mode at any fixed $j$. The result concerns amplification across the family in the linearised equations. At finite perturbation amplitude the scalar stress enters at second order, and this calculation does not control backreaction.
 
 **Limits.** The tail has $F_X\to0$ at infinity. We make no claim of a regular vacuum theory at $X=0$, global well-posedness for asymptotic perturbations, formation by collapse, or uniform stability to changes of the mass constant. A change $\Delta m$ shifts $f(b)$ by $-2\Delta m/b$ against a background $-\lambda^2$. Do coupled polar or axial perturbations grow? Can the asymptotic degeneracy be removed while retaining the clock interval?
 
