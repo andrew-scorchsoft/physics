@@ -1,8 +1,12 @@
 # How often can the field stay small?
 
-Gravity 13 follow-up · D38–D41 and D48 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
+Gravity 13 follow-up · D38–D41, D48 and D55 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
 
 [Original question and proposed Theorem C](../double-check/does-weak-noise-grow.md) · [Audit of Section 7](AUDIT.md) · [Literature check](PRIOR.md) · [Gravity 13](../../../../papers/gravity/gravity-13/README.md)
+
+## Leading weak-noise rate in version 8
+
+[Theorem 15 and its working proof](weak/README.md) connect Theorem 4 to D51. For both signed count rules the typical log rate and the lower and upper RMS log rates are asymptotic to $(s_*/2)\sqrt{\epsilon}$. See the [interval certificates](weak/upweak_enclose.md), [search](weak/wprior.md) and [review](../../../../papers/gravity/gravity-13/reviews/referee-9.md). This answer concerns a prescribed point. The detector threshold is a separate problem.
 
 ## Upper bounds in version 7
 
@@ -172,7 +176,7 @@ An AI agent given only the problem independently found a thinning construction. 
 ## Scope and open questions
 
 - The divergence is in probability at late observation times. It makes no assertion of eventual growth at every time on a given realisation. For a point source or conditional on a nonempty active sample, along geometric sequences on a common process, inserting only the observation being evaluated each time, summability in (1) does imply almost sure escape of every fixed bounded interval by Borel–Cantelli.
-- Does the normalised logarithm converge to a deterministic rate for signed weights? The four-edge estimate alone allows polynomial growth. R126 gives exponential growth in probability. It gives no useful onset time, especially as smearing changes.
+- R140 gives the limiting log rate for signed count weights. How does it compare to the RMS exponent at fixed smearing? The four-edge estimate alone allows polynomial growth. R126 gives exponential growth in probability. It gives no useful onset time, especially as smearing changes.
 - Can the proof handle slowly decaying count weights, changing density, or a measured field averaged over a tube? Which parts survive on curved backgrounds?
 - There is no direct observational prediction here. A finite simulation with declining amplitudes cannot refute this asymptotic claim. A fixed admissible kernel retaining a positive bounded-interval probability along an unbounded sequence of times would refute it.
 

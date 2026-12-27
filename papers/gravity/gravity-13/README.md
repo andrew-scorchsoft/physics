@@ -22,11 +22,25 @@ For the point source, Theorem 13 gives a deterministic positive finite rate $g$.
 
 For the two rules at $\epsilon=0.03$, Theorem 14 bounds $g\ell_k$ by 1.38 for six layers and 1.28 for eight. Both bounds also control the upper exponential rate of the root mean square and, almost surely, the upper rate over all late times on one fixed ray. These separate ceilings cannot tell us which actual rate is larger.
 
+## What changes at weak noise
+
+For both signed count rules the typical log rate and both late-time RMS exponents have leading term $c\sqrt{\epsilon}$ per nonlocality length. Theorem 15 on page 7 gives the answer. The general lower bound in Theorem 4 still applies more widely.
+
+| Rule | Certified range for $c$ |
+| --- | --- |
+| Six layers | 1.259323971 to 1.259323973 |
+| Eight layers | 1.039822804 to 1.039822806 |
+
+A fourfold reduction of $\epsilon$ halves the rate to leading order. At sufficiently weak noise the six-layer rule grows faster. We cannot use this calculation to order the rates at 0.03. The coefficients concern an inserted source and receiver, not the onset of Kaneko’s tube signal.
+
+Appendix J uses the linked D49 and D51 estimates. The mean-square argument does not require a Gaussian limit. Typical growth needs the separate argument that transfers a large central response to the prescribed endpoints. The result also gives a joint limit for any deterministic $T\ge L\log^2 L$, with $L=1/\sqrt{\epsilon}$. It gives no simultaneous bound at all such times on one cloud.
+
 ## Versions
 
 All are from 27 December 2026. No theorem's statement has been withdrawn.
 
-- **Version 7, this one.** [Appendix I](signed.tex) keeps cancellations in the mean and accounts for shared points between intervals. [Certificates and limits](../../../explorations/named-problems/final-checks/typical-values/d48.md) · [Review](reviews/referee-8.md).
+- **Version 8, this one.** [Appendix J](weak.tex) gives the sharp leading weak-noise rate for both count rules. [Proof and certificates](../../../explorations/named-problems/final-checks/typical-values/weak/README.md) · [Review](reviews/referee-9.md).
+- **[Version 7](https://github.com/andrew-scorchsoft/physics/blob/0bda971092217a16ab93fcbd55636435d38bf6a7/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix I](signed.tex) keeps cancellations in the mean and accounts for shared points between intervals. [Certificates and limits](../../../explorations/named-problems/final-checks/typical-values/d48.md) · [Review](reviews/referee-8.md).
 - **[Version 6](https://github.com/andrew-scorchsoft/physics/blob/d2c138b19a08a9a396eb5bb5d239da213886c84e/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix H](limit.tex) proves Theorem 13 and gives a formula and [upper bounds](../../../explorations/named-problems/final-checks/typical-values/bounds.md). [Matched fits](../../../explorations/named-problems/final-checks/typical-values/comparison.md) show how signs affect Kaneko’s finite-time statistic. See the [review and corrections](reviews/referee-7.md).
 - **[Version 5](https://github.com/andrew-scorchsoft/physics/blob/5688867d22191612dc70b026f0e71640331d1578/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 gives Theorem 12. [Appendix G](rate.tex) treats signed weights by splitting the interval and retaining the effects of paths that jump over boundary points. See the [review](reviews/referee-6.md) and the [separate limiting-rate proof for nonnegative weights](../../../explorations/named-problems/final-checks/typical-values/NONNEGATIVE.md).
 - **[Version 4](https://github.com/andrew-scorchsoft/physics/blob/716d035/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 and Appendix F give two bounds on the probability of a small field. The [checks](reviews/referee-5.md) cover both the four-edge construction and the argument with many successive bends. [Working notes and prior work](../../../explorations/named-problems/final-checks/typical-values/README.md).
@@ -37,8 +51,8 @@ All are from 27 December 2026. No theorem's statement has been withdrawn.
 ## Limits to know about
 
 - Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.
-- We have no tight numerical value for the signed rate, onset time or prediction for the median signal in Kaneko’s tube. The proof concerns convergence in probability. Only the regularised log rate has a moment convergence statement.
-- The square-root law for weak noise is proved only as a lower bound, in the limit, when the weights use counts. With true volumes it's exact. No simulation has tested it.
+- At fixed positive noise we have no tight numerical value for the signed rate, onset time or prediction for the median signal in Kaneko’s tube. The proof concerns convergence in probability. Only the regularised log rate has a moment convergence statement.
+- Theorem 15 establishes the leading square-root law for two lists. A matching upper bound for arbitrary lists in Theorem 4 remains open. No simulation here tests the weak-noise limit.
 - **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. A force that binds seems to make the noise grow, very slowly.
 
 ## Check it
@@ -51,6 +65,10 @@ python3 typical-values/check_switches.py
 python3 typical-values/check_split.py
 python3 -I typical-values/bounds.py
 python3 -I typical-values/check_upper.py
+python3 -I typical-values/weak/upweak.py
+python3 -I typical-values/weak/upweak_enclose.py
+python3 -I typical-values/weak/weak_switch.py
+python3 -I typical-values/weak/upweak_rate.py
 cat numerics/README.md               # what each script checks
 cd numerics && python3 theory2d.py   # the exact numbers in Theorem 1
 python3 figure.py figure.pdf         # the figure
@@ -58,7 +76,7 @@ python3 figure.py figure.pdf         # the figure
 
 | Folder or file | What it holds |
 | --- | --- |
-| `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `signed.tex`, `*.pdf`, `build.sh` | The paper |
+| `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `signed.tex`, `weak.tex`, `*.pdf`, `build.sh` | The paper |
 | [reviews](reviews) | What the AI referees and the source check found in this paper, and what we changed |
 | [final-checks](../../../explorations/named-problems/final-checks) | The checks made before writing: searches, referees and second calculations |
 
@@ -70,4 +88,5 @@ python3 figure.py figure.pdf         # the figure
 4. **Theorem 12.** Check whether dropping the selection indicator in (G6) really gives the required independent child laws and whether the errors contract in G.6.
 5. **Theorem 13.** Test the exposure order in H.6, including which events remain measurable, and the uniformity of both endpoint transfers in H.7.
 6. **Theorem 14.** Check the skipped marks in I.1, the shared volume in I.3 and the Poisson comparison converting the integral to a pointwise estimate in I.4.
-7. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.
+7. **Theorem 15.** Test the weighted all-order comparison in J.3, the choice of pairs before thinning in J.5 and the cost of jumps that skip both inner points.
+8. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.

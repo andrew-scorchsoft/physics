@@ -777,3 +777,33 @@ closest = "Complex directed polymers on trees admit sharper analysis using indep
 searched = "See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md."
 outcome = "Partial. R150 gives upper bounds 1.38 and 1.28 at ε = 0.03. Refining the same sufficient test can improve either bound by at most 0.03."
 verdict = "The gap below 0.1 remains open. A lower sum for the sufficient test does not bound the rate from below."
+
+[[direction]]
+id = "D55"
+title = "What is the leading weak-noise point rate with signed count weights?"
+status = "done"
+question = "Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero?"
+why = "A matching bound would identify the scale of the instability for researchers varying smearing in point-source simulations."
+first = "Combine the weighted point recursion in D51 with Appendix I.4 of G13. Check normalisations, summation over every order, and the order of limits."
+kill = "A restriction to finite windows, a missing term from a skipped vertex, or a different resolvent normalisation could invalidate the comparison."
+from = ["G13", "R150"]
+notes = "explorations/named-problems/final-checks/typical-values/weak"
+spark = "The mass of the visited term in D51 equals the transform of the kernel in Proposition B4. D51 studies a different detector limit."
+closest = "See G13 Theorem 4 and Proposition B4 and the D51 point estimates at ffd790a."
+searched = "See the G13 and D51 searches on weak noise, count corrections and retarded point responses."
+outcome = "Yes for both exact lists in Section 5. R155 and R156 identify s*/2 for the typical rate as well as both RMS exponents. G13 Theorem 15 gives certified intervals."
+verdict = "A useful specialist result for signed point responses, with linked working proofs and AI checks only. This is distinct from the D51 detector threshold."
+
+[[direction]]
+id = "D56"
+title = "Does the root mean square have a limiting rate at fixed weak noise?"
+status = "idea"
+question = "For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε?"
+why = "R155 controls only the leading term of both. Existence at fixed noise would allow a sharp comparison with the typical rate in R140."
+first = "Pair the ordered expansions and split at their first common visited mark. Try to bound the signed remainder with no common visit using D51's expansion in blocks of one or two changed edges. Check whether the resulting renewal kernel has a unique leading singularity."
+kill = "The remainder needs an integrable bound after damping, uniformly in the order. If that works, test for other singularities at the same real part. A pair of distinct subsequential log rates would refute the claim."
+from = ["G13", "R155", "R156"]
+notes = "explorations/named-problems/final-checks/typical-values/weak"
+spark = "In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions."
+closest = "Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign."
+searched = "27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals."
