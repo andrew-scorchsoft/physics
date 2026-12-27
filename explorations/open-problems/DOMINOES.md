@@ -10,7 +10,6 @@ What single piece of research would move the most problems at once? [How we work
 
 | The work | Status | Our chance (1 to 5) | What would change if it worked |
 | --- | --- | ---: | --- |
-| [K01 · One formula for how graviton noise blurs any quantum object](#k01) | We're on it | 5 | Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence. |
 | [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
 | [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
 | [K03 · How longest chains through random spacetime points vary and spread](#k03) | We're on it | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
@@ -25,33 +24,12 @@ What single piece of research would move the most problems at once? [How we work
 
 | The work | Status | Why |
 | --- | --- | --- |
+| [K01 · One formula for how graviton noise blurs any quantum object](#k01) | Ruled out | The general formula was already published ([1808.01372](https://arxiv.org/abs/1808.01372), [2607.20867](https://arxiv.org/abs/2607.20867)), and the effect is far too small to measure. Along the way we found that one paper's hint of returning quantum behaviour comes from a slip in an integral (R110). [Our notes](../dominoes/k01/REPORT.md). |
 | [K05 · Finite limits on light's self-interaction with gravity in four dimensions](#k05) | Ruled out | The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space. |
 | [K04 · Prove memoryless noise can't obey relativity in any local quantum field theory](#k04) | Ruled out | A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV). |
 | [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Done | All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md). |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Ruled out | Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md). |
 | [K07 · One solver for how curved spaces with a single special direction vibrate](#k07) | Ruled out | Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count. |
-
-<a id="k01"></a>
-## K01 · One formula for how graviton noise blurs any quantum object
-
-**Value 1.3 · reach 1.3 · our chance 5 out of 5 · we're on it**
-
-Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
-
-Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases.
-
-- **What would change if it worked:** Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence.
-- **First step:** Write the exponent with both conserved sources and a moving thermal bath, and check it against the exact slow-mass result in 2607.20867.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 3 links cut, the rest kept. Its view: Genuinely one calculation with several quick answers, mostly on paper. The weakness is importance: nobody can measure it. Do it only as a short note. Already out there: Opened 2607.20867 (exact exponent for vacuum and squeezed waves, slow mass, one smooth path) and 2609.08584 (soft-graviton version with the sharp cut). Abstracts opened: 2504.11991, 1808.01372, 2605.12955, 2608.07257, 2309.07236, 2602.22517.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0310 · How does a warm bath of gravitons look to a moving observer?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0310) | Settle it | A thermal bath is fixed by a temperature and a direction of motion, so its occupation depends only on the wave momentum seen in the bath's rest frame. With conserved sources the total blur is then a pure number that every observer agrees on. |
-| [Q0299 · How quickly do low-energy gravitons erase quantum superpositions?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0299) | Settle it | Putting a real start and stop into the integral replaces the sharp cut. Our check (see finds) shows that the fourth power comes from the branches moving apart, not from waiting. |
-| [Q0293 · Do gravitational waves disturb all quantum objects in the same way?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0293) | Settle it | For small slow objects only the difference in quadrupole (lopsidedness) enters, so two objects can be compared by one definite ratio. |
-| [Q0295 · How does very cold gravity noise blur a quantum object over time?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0295) | Narrow it | Cold noise with memory is a special case of the integral, but the source's full equation also has a back-reaction term. |
-| [Q0292 · Can certain gravitational waves make a quantum system less fuzzy for a while?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0292) | Narrow it | The total blur for squeezed waves can't be negative, so a negative rate can only mean temporary recovery. The source's spinning particle still needs its own calculation. |
-| [Q0311 · How does gravity's quantum noise act on electrons and other matter particles?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0311) | Narrow it | A spin-half current can be put in as the source for electrons, which gives a number for fixed histories but not the general equation asked for. |
 
 <a id="k11"></a>
 ## K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars
@@ -210,6 +188,28 @@ Rules about entanglement in universes with a gravity twin are proved by finding 
 | [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](../../explorations/open-problems/areas/quantum-information.md#q0109) | Narrow it | For each set of small parameter values the tool gives a certified yes or a breaking geometry. That gives a reliable map of which values hold, from which a general rule can be guessed and proved. |
 | [Q0100 · Can one class of checks be dropped when testing holographic entropy rules?](../../explorations/open-problems/areas/quantum-information.md#q0100) | Narrow it | A puzzle solver can compare zero-or-one tables with and without the impossible strings. One rule where they differ settles it, and only rules with a repeated region on the larger side need checking. |
 | [Q0108 · What are all the entropy rules for six regions in a holographic universe?](../../explorations/open-problems/areas/quantum-information.md#q0108) | Give a tool | It judges candidate six-region rules quickly, but does not show that the list is complete. |
+
+<a id="k01"></a>
+## K01 · One formula for how graviton noise blurs any quantum object
+
+**Value 1.3 · reach 1.3 · our chance 5 out of 5 · ruled out**
+
+The general formula was already published ([1808.01372](https://arxiv.org/abs/1808.01372), [2607.20867](https://arxiv.org/abs/2607.20867)), and the effect is far too small to measure. Along the way we found that one paper's hint of returning quantum behaviour comes from a slip in an integral (R110). [Our notes](../dominoes/k01/REPORT.md).
+
+Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases.
+
+- **What would change if it worked:** Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence.
+- **First step:** Write the exponent with both conserved sources and a moving thermal bath, and check it against the exact slow-mass result in 2607.20867.
+- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 3 links cut, the rest kept. Its view: Genuinely one calculation with several quick answers, mostly on paper. The weakness is importance: nobody can measure it. Do it only as a short note. Already out there: Opened 2607.20867 (exact exponent for vacuum and squeezed waves, slow mass, one smooth path) and 2609.08584 (soft-graviton version with the sharp cut). Abstracts opened: 2504.11991, 1808.01372, 2605.12955, 2608.07257, 2309.07236, 2602.22517.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0310 · How does a warm bath of gravitons look to a moving observer?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0310) | Settle it | A thermal bath is fixed by a temperature and a direction of motion, so its occupation depends only on the wave momentum seen in the bath's rest frame. With conserved sources the total blur is then a pure number that every observer agrees on. |
+| [Q0299 · How quickly do low-energy gravitons erase quantum superpositions?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0299) | Settle it | Putting a real start and stop into the integral replaces the sharp cut. Our check (see finds) shows that the fourth power comes from the branches moving apart, not from waiting. |
+| [Q0293 · Do gravitational waves disturb all quantum objects in the same way?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0293) | Settle it | For small slow objects only the difference in quadrupole (lopsidedness) enters, so two objects can be compared by one definite ratio. |
+| [Q0295 · How does very cold gravity noise blur a quantum object over time?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0295) | Narrow it | Cold noise with memory is a special case of the integral, but the source's full equation also has a back-reaction term. |
+| [Q0292 · Can certain gravitational waves make a quantum system less fuzzy for a while?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0292) | Narrow it | The total blur for squeezed waves can't be negative, so a negative rate can only mean temporary recovery. The source's spinning particle still needs its own calculation. |
+| [Q0311 · How does gravity's quantum noise act on electrons and other matter particles?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0311) | Narrow it | A spin-half current can be put in as the source for electrons, which gives a number for fixed histories but not the general equation asked for. |
 
 <a id="k05"></a>
 ## K05 · Finite limits on light's self-interaction with gravity in four dimensions

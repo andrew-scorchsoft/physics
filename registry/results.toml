@@ -936,3 +936,21 @@ checked = "again"
 claim = "For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows."
 why = "One piece cancels through a known product of sines. The other cancels through the equation that the solution itself obeys."
 weak = "It covers small coupling, or large N wherever R108's bound holds. The cancellation was already known for chains of equal SU(N) groups (2007.12604). The leading entropy doesn't change."
+
+[[result]]
+id = "R110"
+exploration = "explorations/dominoes/k01"
+status = "proved"
+checked = "blind"
+claim = "Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength."
+why = "For each frequency the total is minus the square of one number. The paper's own last appendix agrees, but the formula in its main text doesn't match it."
+weak = "It covers the paper's own model, not the spinning particle's full motion. We read the arXiv versions, not the journal's pages. The rate at a single moment can still change sign."
+
+[[result]]
+id = "R111"
+exploration = "explorations/dominoes/k01"
+status = "proved"
+checked = "again"
+claim = "With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer."
+why = "Both follow from a published general formula: one by rescaling time, the other because every piece of it looks the same to all observers."
+weak = "The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure."

@@ -80,6 +80,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N54](#n54) | If hot gluons lose energy the way simple gravity models do, published computer simulations limit how sticky they can be, but only loosely. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N55](#n55) | A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it. | 📊 Possible fault in published work | ⚠️ Not searched yet | Too small for a paper |
 | [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N58](#n58) | A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral. | ✅ Proved | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -820,6 +821,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short technical note. It tidies up a derivation and doesn't change the entropy.
 - **Who might want to know:** The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees.
 - **The full record:** [R107](RESULTS.md#r107), [R108](RESULTS.md#r108), [R109](RESULTS.md#r109)
+
+<a id="n58"></a>
+### N58 · A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral.
+
+✅ Proved · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone planning to use that paper's estimate of a 1% effect. Corrected in the same way, the effect is thousands of times smaller at the same squeezing.
+- **Closest earlier work:** https://arxiv.org/abs/2607.20867 already shows that squeezed waves never restore a mass's coherence. The general formula behind both results is in https://arxiv.org/abs/1808.01372.
+- **What we add:** Where the published formula parts from its own appendix, how far out it is, and a likely cause. Also two short rules: how the blur depends on the time taken and on the observer's speed.
+- **What we searched:** INSPIRE citing lists, Crossref, Zenodo, GitHub and the web on 27 December 2026. Citing papers were checked by title only.
+- **Paper:** The effect can't be measured and the general formula is known.
+- **Who might want to know:** Its five authors. Not yet: we haven't seen the journal's own version of the formula.
+- **The full record:** [R110](RESULTS.md#r110), [R111](RESULTS.md#r111)
+- **The full record:** [C21](CLAIMS.md#c21)
 
 ## What we left out, and why
 

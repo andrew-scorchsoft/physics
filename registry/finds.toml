@@ -799,6 +799,21 @@ paper = "worth writing"
 paper_note = "A short technical note. It tidies up a derivation and doesn't change the entropy."
 tell = "The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees."
 
+[[find]]
+id = "N58"
+title = "A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral."
+use = "Anyone planning to use that paper's estimate of a 1% effect. Corrected in the same way, the effect is thousands of times smaller at the same squeezing."
+size = "small"
+results = ["R110", "R111"]
+claims = ["C21"]
+closest = "https://arxiv.org/abs/2607.20867 already shows that squeezed waves never restore a mass's coherence. The general formula behind both results is in https://arxiv.org/abs/1808.01372."
+ours = "Where the published formula parts from its own appendix, how far out it is, and a likely cause. Also two short rules: how the blur depends on the time taken and on the observer's speed."
+search = "light"
+searched = "INSPIRE citing lists, Crossref, Zenodo, GitHub and the web on 27 December 2026. Citing papers were checked by title only."
+paper = "no"
+paper_note = "The effect can't be measured and the general formula is known."
+tell = "Its five authors. Not yet: we haven't seen the journal's own version of the formula."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."

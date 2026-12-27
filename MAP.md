@@ -100,6 +100,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R103](RESULTS.md#r103) If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | [C18](CLAIMS.md#c18) | None |
 | [R104](RESULTS.md#r104) One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | [C17](CLAIMS.md#c17) | None |
 | [R105](RESULTS.md#r105) Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | [C20](CLAIMS.md#c20) | None |
+| [R110](RESULTS.md#r110) Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | [C21](CLAIMS.md#c21) | None |
 
 ## The thread running through it
 

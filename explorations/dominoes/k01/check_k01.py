@@ -76,7 +76,7 @@ tail = 2*2*quad(lambda a: ga(a)**2*(1/(9 - a) + 1/(9 + a))/2, -8, 8)[0]   # one 
 show("time-domain form, Gaussian (target pi)", .5*(K.sum()*d*d + tail), np.pi, 2e-3)
 mp.mp.dps = 20
 tri = mp.quad(lambda y: (1 - mp.sin(y)/y)**2/y**3, [mp.mpf('1e-3'), 1, 5, 10, 20, 40, 80, 160]) + 1/mp.mpf(2)/160**2
-print(f"   straight out and back at speed v for time T: I = {float(tri):.5f} V^2 T^4 (sharp cut gives 1)")
+print(f"   straight out and back at speed v for time T: I = {float(tri):.5f} V^4 T^4 (sharp cut gives 1)")
 n = 2**20; L = 400.; tt = np.arange(n)*L/n; q = np.minimum(tt, 1 - tt).clip(0)**2; w = 2*np.pi*np.arange(n//2 + 1)/L
 show("same number by FFT", np.trapezoid(w*np.abs(np.fft.rfft(q)*L/n)**2, w), float(tri), 1e-4)
 def hold(T):                                                        # tanh ramps of width 1, held for T

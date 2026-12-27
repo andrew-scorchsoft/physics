@@ -1,6 +1,6 @@
 # K01: one formula for graviton blur
 
-27 December 2026. One agent, with a check script. **No referee has read this and no specialist has checked it.**
+27 December 2026. One agent, with a check script. A fresh AI referee [worked out result 1 before seeing ours, then checked results 2 and 3](REFEREE.md). They held, and the report's nine wording fixes are in. Nobody has refereed results 4 to 6, and no specialist has checked any of it.
 
 **Bottom line.** The general formula isn't ours: it was in print by 2018. Of the six questions, one is answered outright (Q0292), two under stated assumptions (Q0299 and Q0310) and two in part (Q0293 and Q0295). The sixth (Q0311) already had its equation claimed in print. The effect is far too small to measure: at most about 10⁻²⁷ in the published estimates, and usually far less. **This doesn't meet the bar.** It's a tidy-up, worth a short note at most.
 
@@ -20,7 +20,7 @@ Sources are in [PRIOR-WORK.md](PRIOR-WORK.md). It assumes weak gravity, waves th
 
 | Problem | Does the question reduce to the formula? | Result |
 | --- | --- | --- |
-| Q0292 | The sign question does. The spinning particle's full motion doesn't | **Answered**: the sign change isn't physical |
+| Q0292 | The sign question does. The spinning particle's full motion doesn't | **Answered** for the paper's own model: the sign change isn't physical |
 | Q0299 | Yes | **Answered** for fixed histories and a flat spectrum. The growth laws were already on our leads page |
 | Q0310 | Yes, if the bath is an ordinary thermal state of gravitons | **Answered** on that reading only |
 | Q0295 | Only the leading term | **Partly**: full time law at every temperature for that term |
@@ -33,15 +33,15 @@ So the domino's claim that it "settles" Q0293 is too strong, and Q0292 is strong
 
 ### 1. Q0292: the returning coherence is a slip in the formula, not physics
 
-The source, 2309.07236, finds a rate that changes sign with the squeezing angle and says it "warrants deeper investigation".
+The source, 2309.07236, finds a total loss, integrated over the whole loop, that changes sign with the squeezing angle and says it "warrants deeper investigation".
 
-**PROVED (one line).** Its rate is a kernel Re[u(t)u\*(t′)] integrated over both times from 0 to τ. For each frequency that's |∫u dt|², which can't be negative. So with the source's own minus sign, coherence is lost at every angle, squeezing strength and cut-off.
+**PROVED (one line).** Its **total exponent** Γ, which it calls the decoherence rate, is minus a kernel Re[u(t)u\*(t′)] integrated over both times from 0 to τ. For each frequency the double integral is |∫u dt|², which can't be negative. The rate at one moment can still change sign. So over the whole loop coherence is lost at every angle, squeezing strength and cut-off.
 
-**The paper disagrees with itself.** Its last appendix integrates the same thing and gets −(0.0022 + 0.00085 cos φ − 0.00084 sin φ), which never changes sign. We get 0.00228, 0.00086 and −0.00085 by direct integration (NUMERICAL). The closed form in its main text has an angle part 11 times the steady part, so it does change sign, and so does its figure.
+**The paper disagrees with itself.** Its last appendix integrates the same thing and gets −(0.0022 + 0.00085 cos φ − 0.00084 sin φ), which never changes sign. We get 0.00228, 0.00086 and −0.00085 by direct integration (NUMERICAL). Ours multiply cosh 2r and sinh 2r. The appendix writes e^(2r) for both, which is twice too large at strong squeezing. The closed form in its main text has an angle part 11 times the steady part, so it does change sign, and so does its figure.
 
-- **It matters for the headline.** At angle π/2 and r = 1.2 the main-text formula is about 6,000 times larger than the integral it stands for. With the rest of the paper's normalisation left alone, the claimed 1% loss would need r of about 5.6, not 1.2.
-- **We don't know where the slip came in.** We read arXiv v2, not the journal version. The figure doesn't match the printed closed form's signs either.
-- **A second worry, not settled.** The two branches move at +v and −v, so mv² is the same in both and the leading difference should vanish in flight. Two 2026 papers say mirror-image branches don't blur at this order. The source gets a non-zero v⁴ term. The authors would need to explain this.
+- **It matters for the headline.** At angle π/2 and r = 1.2 the main-text formula is about 6,000 times larger than the integral it stands for. If we accept the paper's 1% at r = 1.2 and correct only this integral, the same loss needs r of about 5.6 (5.4 from the plotted curve). We couldn't rebuild the paper's overall size from its stated constants, so 5.6 isn't a prediction.
+- **Where the slip came in.** It's in the last integration: the rate printed just before it is right. Replacing sin y by y in one term reproduces two of the three wrong coefficients exactly, up to a sign. That's an inference, and the third isn't explained. We read arXiv v1 and v2, not the journal's own pages. The figure doesn't match the printed closed form's signs either.
+- **A second worry, not settled.** The two branches move at +v and −v, so mv² is the same in both and the leading difference should vanish in flight. Two 2026 papers say mirror-image branches don't blur at this order. The source gets a non-zero v⁴ term. The authors would need to explain this. By a hand check with the paper's own spinors, the leading term cancels unless one shared momentum is used for both branches.
 - **Rates can still dip below zero for a while.** Only the total is bound to be positive. That's ordinary, and the total for any state is covered by 2607.20867.
 
 ### 2. Q0299: what replaces the sharp cut
@@ -54,9 +54,9 @@ No cut-off is needed for a closed loop. Three laws follow:
 
 - **Same shape and size, stretched in time: no change at all.** Replacing t by t/T leaves the double integral alone. PROVED.
 - **Held apart at a fixed size: grows as the logarithm of the time.** The coefficient is 2 per e-fold (NUMERICAL, 1.99993).
-- **Flying apart at fixed speed and back: grows as T⁴**, because the size grows as T and Γ goes as size⁴. PROVED by scaling.
+- **Flying apart at fixed speed and back, with ΔQ growing as the square of the separation (one branch at rest, say): grows as T⁴.** PROVED by scaling. Mirror-image branches have no blur at this order.
 
-So T⁴ measures how far the branches got, not how long you waited. Even then the sharp cut overshoots: for a straight trip out and back the coefficient is **0.148**, against 1 from the cut-off formula in 2609.08584 (NUMERICAL, two methods).
+So T⁴ measures how far the branches got, not how long you waited. For a straight trip out and back in total time T the coefficient is **(ln 2 − ¼)/3 = 0.148** (PROVED). The cut-off formula in 2609.08584 gives 1, but for branches that part and never return, so only the power can be compared. *An earlier version said the sharp cut overshoots. That was FALSE as a general statement.*
 
 A spectrum Ω ∝ ω^s gives T^(−s) at fixed shape and size. A sudden jump in ΔQ makes the integral infinite, so a start and stop must be smooth. All this needs T far shorter than the age of the universe.
 
@@ -111,6 +111,6 @@ The operator equation is in print for bosons and is claimed for fermions. As an 
 
 ## What to do next
 
-1. **Get a fresh referee for result 1.** It's the only part that corrects a published claim. If it holds, telling the authors could help them, because later papers cite that estimate.
+1. **Compare the closed form in the journal's own pages** before anyone thinks of telling the authors about result 1.
 2. Update the registry: Q0292, Q0299 and Q0310 answered as above, Q0311 mostly known through 1701.04122, and Q0293 and Q0295 partly.
 3. Don't write a paper. Every general statement is known, and we found no earlier example only of these: the self-contradiction in result 1, the time-domain form and 0.148 in result 2, and the direction factors in result 3.

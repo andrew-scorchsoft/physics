@@ -3,8 +3,8 @@
 
 [[domino]]
 id = "K01"
-standing = "active"
-standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
+standing = "out"
+standing_note = "The general formula was already published ([1808.01372](https://arxiv.org/abs/1808.01372), [2607.20867](https://arxiv.org/abs/2607.20867)), and the effect is far too small to measure. Along the way we found that one paper's hint of returning quantum behaviour comes from a slip in an integral (R110). [Our notes](../dominoes/k01/REPORT.md)."
 title = "One formula for how graviton noise blurs any quantum object"
 work = "Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases."
 chance = 5

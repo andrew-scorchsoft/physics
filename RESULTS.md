@@ -133,6 +133,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R107](#r107) | Close to the high-temperature limit, the equations used to count a supersymmetric black hole's states have exactly one relevant solution near the origin, for every gauge group of any fixed size. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
 | [R108](#r108) | The bound assumed in 2612.35637 holds for large groups at every coupling outside a fixed set of isolated points, given by small explicit determinants. The set is empty for the maximally supersymmetric theory with orthogonal and symplectic groups and for Laufer's theory, but not for every theory in the class. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
 | [R109](#r109) | For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
+| [R110](#r110) | Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k01) |
+| [R111](#r111) | With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k01) |
 
 ## Details
 
@@ -1203,3 +1205,24 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** It covers small coupling, or large N wherever R108's bound holds. The cancellation was already known for chains of equal SU(N) groups (2007.12604). The leading entropy doesn't change.
 - **Source:** [notes](explorations/dominoes/k02)
+
+<a id="r110"></a>
+### R110 · ✅ Proved
+
+**Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength.**
+
+- **Why:** For each frequency the total is minus the square of one number. The paper's own last appendix agrees, but the formula in its main text doesn't match it.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It covers the paper's own model, not the spinning particle's full motion. We read the arXiv versions, not the journal's pages. The rate at a single moment can still change sign.
+- **Used in:** [C21](CLAIMS.md#c21)
+- **Source:** [notes](explorations/dominoes/k01)
+
+<a id="r111"></a>
+### R111 · ✅ Proved
+
+**With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer.**
+
+- **Why:** Both follow from a published general formula: one by rescaling time, the other because every piece of it looks the same to all observers.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure.
+- **Source:** [notes](explorations/dominoes/k01)
