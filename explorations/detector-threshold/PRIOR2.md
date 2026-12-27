@@ -8,7 +8,7 @@ D58 and D59 · Independent search · 27 December 2026
 * The asymptotic displacement between the two unit crossings when interval counts are replaced by their true-volume mean weights, or the limiting correlation of those two readings on the same sprinkling.
 * A relative variance formula and Gaussian transition for smooth rounded supports with isolated opposing tips, including the effect of the boundary curvatures.
 
-These are search targets. A limiting displacement does not bound a finite-density error. A correlation between two different weight rules requires a mixed moment on the same sample. Two separate variance calculations would leave that question open.
+These are search targets. The full finite-density bound in the first item remains open here too. A limiting displacement does not bound a finite-density error. A correlation between two different weight rules requires a mixed moment on the same sample. Two separate variance calculations would leave that question open.
 
 ## Which comparisons have already been made?
 
@@ -34,3 +34,7 @@ These are search targets. A limiting displacement does not bound a finite-densit
 ## Search limits
 
 I followed [the G21 search](PRIOR.md), its linked earlier checks and bibliographies, including Johnston's reference to his simulations and subsequent work on the generalised operators. I searched for later papers citing the direct-link detector and finite-density propagator studies by title and author. I checked web and arXiv results including indexed full text, indexed Zenodo records, GitHub repository searches and source, [Quantavane's recent results](https://quantavane.com/results/new/) and Evidence Press, including December 2026 releases. Search terms covered volume versus interval count, thinning, paired covariance, single-sprinkling stability, finite-density corrections, critical windows, growing-time stochastic waves, Poisson chaos, random flights, multivariate renewal, smooth detector smearing, convex overlap and curvature. Citation and repository coverage is incomplete. The search cannot establish priority.
+
+## Final comparison after the calculation
+
+A second search on 27 December 2026 combined causal-set inverse, paired weights on one sprinkling, true volume, interval noise, Gaussian threshold, detector geometry, variance reduction and control variates in web and indexed full-text literature searches. We found no earlier example in the accessible material of the specific quadratic limit in [PAIRED](PAIRED.md), its mixed covariance or the positive-curvature law in [ROUNDED](ROUNDED.md). Optimisation by orthogonal projection and cancellation of quadratics by third differences are elementary consequences. The new question for this observable is why only two end corrections survive even though the chain length grows. The paired calculation compares the same two kinds of weights previously studied by Kaneko in a different apparatus.
