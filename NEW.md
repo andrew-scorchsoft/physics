@@ -108,6 +108,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N142](#n142) | Eight active pixels can carry a directional signal from the gap | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N143](#n143) | Which features of an interior change can a second view recover? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1939,6 +1941,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91.
 - **Who might want to know:** A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny.
 - **The full record:** [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
+
+<a id="n142"></a>
+### N142 · Eight active pixels can carry a directional signal from the gap
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Simulators can test the propagation signal with labelled pixels and a fixed total read noise budget.
+- **Closest earlier work:** Quantisation, threshold codes and Gaussian comparison bounds are known. R244 used exact spatial gains at a different noise scale.
+- **What we add:** We found no earlier example of this replicated pixel result with identical endpoint sampling and independent homogeneous calibration for the specified inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR102.md for the search and the check after replication.
+- **Weak point:** The primary 75% comparison beat chance but both intervals include 55%. Conditional on calibration, separate 99% coverage per family. Only the readout is pixelated. No real instrument sensitivity follows.
+- **Paper:** Version 9, Section 21. The primary 75% intervals include 55%.
+- **Who might want to know:** Useful to causal-set simulation researchers, with no physical sensitivity calibration.
+- **The full record:** [R255](RESULTS.md#r255)
+
+<a id="n143"></a>
+### N143 · Which features of an interior change can a second view recover?
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Wave simulation researchers can target a timing statistic and test ambiguities that survive arbitrary separate viewing angles.
+- **Closest earlier work:** Duration and fourth moments, equal-power triples, moment cancellation and imaging from wave correlations have precedents. R247 treats one fixed geometry.
+- **What we add:** We found no earlier example of the two-separation recovery, the ordinary variance distinction for the stated pair or the all-angle ambiguity through the first correction of this inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR103.md on tomography, projected propagation, matched powers, timing and stability.
+- **Paper:** Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes.
+- **Who might want to know:** The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open.
+- **The full record:** [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258)
 
 ## What we left out, and why
 

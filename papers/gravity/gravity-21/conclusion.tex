@@ -39,6 +39,7 @@ The second distinction concerns the noise itself. Even on the side where a typic
 \input{response}
 \input{finite-sign}
 \input{interior}
+\input{views}
 \clearpage
 \section{Checks, limits and open questions}
 \subsection{What the comparison establishes}
@@ -54,7 +55,7 @@ extra weighted sum at the receiver restores that response. The
 directional component can even remain measurable after noise overwhelms
 the ordinary average. Conversely, a pattern detectable in the points
 can leave every threshold on the standardised wave reading asymptotically
-unchanged. For cubes a change between unchanged windows can appear in the noise. The first correction can retain time ordering even where the leading covariance is blind. It still leaves physically distinct profiles indistinguishable at that order.}
+unchanged. For cubes a change between unchanged windows can appear in the noise. The first correction can retain time ordering even where the leading covariance is blind. Turning the apparatus can reveal the spacing of two changes. Other profiles agree at this order even across all separate views.}
 
 \subsection{How to check the result}
 The spectral and coefficient calculations use \sm{MEAN}{ball arithmetic for the mean} and the independent interval calculation \cite{cert}. The finite algebra checks cover 360 contact configurations and 512 four- or six-point configurations. A \prooflink{detector-threshold/check_patterns.py}{separate enumeration} classifies all 177,138 operation patterns at orders 3 through 11. It also evaluates the limiting projected density by a gamma series and angular quadrature. These tests do not establish the infinite-order estimates or the density needed to see the transition.
@@ -64,7 +65,7 @@ OpenAI Codex assisted the derivations, implementation, writing and separate AI r
 The \src{PRIOR}{literature comparison}, \src{PRIOR2}{shape and weight review}, \src{PRIOR3}{finite and angular review}, \src{PRIOR4}{comparison of directional and density tests} and \src{PRIOR5}{path sampling and smooth perturbation review} record prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
 
 \defn{What remains open.}
-We still lack the full error $\log\sigma_T-\log P_T$ near the cube crossing. Can a second window geometry distinguish the profiles in Figure~6? What contrast can a pixelated receiver detect under a calibrated noise model? The model assumes linear evolution on a fixed flat background.
+We still lack the full error $\log\sigma_T-\log P_T$ near the cube crossing. Can cross covariances between views distinguish the profiles in Figure~7? How many samples would give a stable estimate of the duration of a change? The model assumes linear evolution on a fixed flat background.
 
 \clearpage
 \begingroup\small

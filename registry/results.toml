@@ -2110,3 +2110,42 @@ checked = "read"
 claim = "For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair."
 why = "Axis exchange separates a first time moment. Two remaining gain products form a positive definite Gram matrix for the two quadratic statistics. Moving disjoint symmetric bumps preserves all three numbers."
 weak = "A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information."
+
+[[result]]
+id = "R255"
+paper = "G21"
+exploration = "explorations/detector-threshold/PIXELS102.md"
+status = "numerical"
+claim = "At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance."
+why = "Independent calibration fixes the total Gaussian noise RMS at 1% of the median homogeneous eight-by-eight norm. Two samplers and solvers give simultaneous lower limits above 55% at 90% contrast for both 4 and 8 pixels per side under the doubling rule."
+weak = "The primary 75% comparison beat chance but both intervals include 55%. Conditional on calibration, separate 99% coverage per family. Only the readout is pixelated. No real instrument sensitivity follows."
+
+[[result]]
+id = "R256"
+paper = "G21"
+exploration = "explorations/detector-threshold/TURN103.md"
+status = "proved"
+checked = "read"
+claim = "After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration."
+why = "All straight full-support line integrals agree. Fluctuations away from the line give a quadratic polynomial in the squared transverse coordinate. Its slope distinguishes the pulse spacings. A separate calculation checked the coefficients and the uniform sign bound."
+weak = "Ordinary sign bound for the specified turn at R=4 and the stated widths and offsets. Fixed lab quadrupole, centred population comparisons and G21 estimates. No finite rate."
+
+[[result]]
+id = "R257"
+paper = "G21"
+exploration = "explorations/detector-threshold/TWO103.md"
+status = "proved"
+checked = "read"
+claim = "For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4."
+why = "At the longer separation the extra primitive term drops out of the constant. A cubic gain separates the odd response from the three even coefficients. Two slopes then separate the second moment from the integrated squared primitive. A separate reader checked the inversion and conditioning."
+weak = "Requires a common profile and multiplier, the G21 estimates and a homogeneous comparison at each separation. The scaled power basis gives a poorly conditioned system. No finite precision guarantee."
+
+[[result]]
+id = "R258"
+paper = "G21"
+exploration = "explorations/detector-threshold/ALLVIEWS103.md"
+status = "proved"
+checked = "read"
+claim = "Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign."
+why = "Permuting homogeneous increments and translating a marked visit cancel the linear term under vanishing moments. A second argument uses independent random labels. The remaining integrals reduce to matched powers of the offsets through degree four."
+weak = "Uses the G21 estimates. Fixed smooth transverse gains with the full change inside the gap and the spatial polynomial uncut near the hull. Does not compare cross covariances between views, higher orders or complete finite laws."

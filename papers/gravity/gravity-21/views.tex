@@ -1,0 +1,98 @@
+\clearpage
+\section{What changes with the receiver?}\label{sec:views}
+
+\subsection{How much spatial precision does the sign test need?}
+
+The bands on page~43 use the exact transverse coordinates. Here the receiver integrates the same physical contributions into square pixels. The simulation still evaluates the pulse and interval counts at the actual points. The decision sees only one digitised array. Source and receiver samples again have the same laws under the two signs.
+
+\defn{A calibration independent of the test.}
+Keep $R=4,L=1,\rho=64$ and replace $0.9$ in the directional contrast by $c$. The \src{PLAN102}{protocol} fixes a scale $S$ using 1,024 independent homogeneous samples. The median Euclidean norm of the raw $8\times8$ arrays was $6.16016\times10^{-6}$. On an $N\times N$ grid add independent Gaussian noise of standard deviation $\tau=\alpha S/N$ per pixel. The expected total squared noise before conversion is then $(\alpha S)^2$ at every resolution. Use $\alpha=0.01$ in the table.
+
+At each pixel centre assign the sign of $z^2-y^2$. Diagonals contribute zero. Round the absolute noisy pixel value in noise units to the nearest integer and cap it at $2047$. The main rule awards one point on reaching four, and one more per doubling. Select the side with the larger total. Break ties with a fair coin, scored by their expectation. The one-bit rule counts only the first threshold.
+
+\begin{center}
+{\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Grid, contrast and rule & 16,384 pairs (\%) & Replication, 8,192 pairs (\%)\\
+\midrule
+$8\times8$, 75\%, doubling (primary) & 55.52 [54.64, 56.40] & 55.28 [53.97, 56.60]\\
+$8\times8$, 50\%, doubling & 54.09 [53.21, 54.96] & 54.60 [53.31, 55.88]\\
+$8\times8$, 90\%, doubling & 55.91 [55.03, 56.79] & 56.65 [55.33, 57.97]\\
+$4\times4$, 90\%, doubling & 56.08 [55.16, 57.01] & 56.48 [55.10, 57.87]\\
+$4\times4$, 50\%, one bit & 53.25 [52.44, 54.07] & 53.41 [52.18, 54.63]\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+The primary test beat chance. Both intervals include 55\%. Of 81 settings and rules only two cleared 55\% in both experiments, the doubling comparisons at 90\% in the table. The \src{PIXELS102}{first experiment} includes 30 additional upper bounds. The \src{REPLICA102}{replication} changes the sampler, solver and seeds. Each family has simultaneous 99\% coverage separately, conditional on the frozen calibration and sampling assumptions.
+
+\take{\textbf{Eight contributing pixels.} On a $4\times4$ array, eight centres lie on the diagonals. For each remaining pixel the doubling score is the number of thresholds $(2^j-1/2)\tau$, $j=2,\dots,10$, reached in absolute value. These ten possible scores fit in four bits. The analogue thresholds still matter. A uniform four-bit converter could change the result.}
+
+The \src{PRIOR102}{comparison with detector work} distinguishes this simulation scale from physical calibration. At fixed per-channel standard deviation $0.0096$, even the upper confidence limits for all disjoint peak-one designs were at most $50.32\%$ at the three contrasts. Changing $\alpha$ also changes the saturation level. None of these tests measures the asymptotic time correction.
+
+\clearpage
+\subsection{A quarter turn separates the two histories in Figure 6}
+
+Return to the logarithmic band and intensity $1+bG/X$ relative to the nominal density. Fix $s=t-2$ and $G=4H(s)(z^2-y^2)$ in lab coordinates, with $H$ smooth, odd and supported strictly inside $|s|<3/2$. Keep any spatial cutoff flat near all hulls used. The centre of the apparatus stays at $(2,2,0,0)$. Turn both windows about this point so their separation lies along $y$ and $z$ stays fixed. For $R=4$ their centres become $(0,2,-2,0)$ and $(4,2,2,0)$.
+
+\defn{Theorem 10 (timing from a second axis).}
+For the histories in Figure~6 take $H_d(s)=\frac{d}{ds}(\varphi(s-d)+\varphi(s+d))$ for the same nonzero even smooth bump of half-width $0.22$. Set $d_1=0.50$, $d_2=1.11$ and let $\Delta$ mean farther minus nearer. No straight segment covering the whole support distinguishes them in Theorem~7. Yet at $R=4$ after the turn leaving $z$ fixed the ordinary population variance is lower for the farther pair for all sufficiently large parameters in the band, for either fixed sign of $b\ne0$. A weighted reading measures the difference in the opposite direction. For $q=z^2$, $k=q-\langle q\rangle$, $\langle f\rangle=\int f\,d\nu$, $u=((R-1)/(R+1))^2$ and $A_j=\int s^jH^2\,ds$,
+\[
+ \lim\frac{X\,\Delta C_b(1,k)}{\sigma_0^2}
+ =2 b^2\gamma (3-u)u\,\operatorname{Var}_\nu(q)
+       \frac{A_0}{R+1}(d_2^2-d_1^2)>0 .
+\]
+
+\defn{Why the turn works.}
+The line value in the new view is $4H(s)(q-us^2)$. On any straight segment the spatial factor is at most quadratic in time, and the moments of $H_d$ through degree two are independent of $d$. The first correction also uses fluctuations away from the line. The \src{TURN103}{calculation} applies Theorem~8 and the general form of Theorem~9 in \src{EVEN91}{equation (10)}. The odd part agrees. In the even part the multiplier under $b^2\gamma/16$ is $E(q)=c_0+c_1 q+c_2q^2$. Writing $\psi(s)=\int_{-\infty}^s H(r)\,dr$ gives
+\[
+ (R+1)c_1=32\left[(3-u)u A_2+(2-u)(1-u)\int\psi^2\,ds\right],
+ \quad (R+1)c_2=-16(3-u) A_0 .
+\]
+Only the $A_2$ term survives the centred gain and subtraction. For the scalar, the \src{REF103}{constant term check} gives $\Delta E(q)\le-0.3461 A_0(d_2^2-d_1^2)/5$ over the whole aperture for the stated pair.
+
+\defn{How much can two separations reveal?}
+For general odd $H$, at $R=5+2\sqrt6$ the coefficient of an extra primitive term in $c_0$ vanishes, exposing $A_4$ after calibration. \src{TWO103}{Six population quantities} at this separation and $R=4$ on the turned axis determine every first correction for centred coordinate-axis views at fixed $R\ge4$. These include information on $A_2/A_0$ and $A_4/A_0$ for nonzero signals. The \src{REF102}{four-gain matrix} can be badly conditioned. In the scaled power basis its condition number is about $2.59$ million. Changing basis alters this number and the errors together. We have no finite precision guarantee.
+
+\clearpage
+\subsection{Two different histories that every separate view misses}
+
+The preceding distinction might suggest that enough directions would locate any time profile. Even a continuum of directions can miss a change at the order considered here.
+
+\defn{Theorem 11 (an ambiguity for every fixed view).}
+Take the same spatial quadrupole and use
+\[
+ C_1=\{\pm\sqrt j/2:j=1,5,6\},\qquad
+ C_2=\{\pm\sqrt j/2:j=2,3,7\},\qquad
+ H_C(s)=\sum_{d\in C}\varphi'(s-d),
+\]
+where $\varphi$ is a nonzero even smooth function of integral zero supported inside $(-0.03,0.03)$. One can use the second derivative of an even bump. The two histories have disjoint supports. For every fixed common spatial rotation and translation of the windows, and every fixed $R\ge4$ with the support strictly in the gap, they agree through order $1/X$ in the centred covariance divided by $\sigma_0^2$ for all fixed smooth transverse gain pairs. The result holds at either physical sign separately. Take the spatial polynomial throughout the sampled region. As in \src{ALLVIEWS103}{the proof}, a positive smooth saturation outside $|bG/X|\le 1/2$ eventually leaves each fixed compact hull unchanged.
+
+\begin{center}
+\begin{tikzpicture}[x=3.6cm,y=.62cm,font=\sffamily\small]
+\foreach \y/\col/\list/\name in {1/teal/{1,5,6}/1,0/rust/{2,3,7}/2}{
+ \draw[ink!40] (-1.5,\y)--(1.5,\y);
+ \node[anchor=east,ink] at (-1.53,\y) {$C_{\name}$};
+ \foreach \j in \list {
+  \foreach \sg in {-1,1}{
+   \fill[\col] ({\sg*sqrt(\j)/2-.03},\y-.24) rectangle ({\sg*sqrt(\j)/2+.03},\y+.24);
+  }
+ }
+}
+\foreach \a in {-1.5,-1,-.5,0,.5,1,1.5}{
+ \draw[ink!50] (\a,-.4)--(\a,-.53);
+ \node[ink,below] at (\a,-.53) {\pgfmathprintnumber{\a}};
+}
+\node[ink,right] at (1.6,-.8) {$s$};
+\end{tikzpicture}
+\end{center}
+{\small\sffamily\color{ink}\textbf{Figure 7.} Each bar marks the allowed time interval of a copy of the same pulse. The offsets in the two rows have equal power sums through degree four. The integer triples are a \src{PRIOR103}{known equal-power example}.\par}
+
+\medskip
+\defn{Proof outline.}
+Each translated pulse has vanishing moments through degree two. The integral on every full segment vanishes even when both tips move slightly. In the linear term permute the homogeneous increments while holding their sum fixed. The deviation from the actual interpolating segment has mean zero. Its second moment is proportional to $a(1-a)$ at fraction $a$. The resulting Hessian integral vanishes by differentiating the zero segment integral once in each tip. The \src{ALLREF103}{independent argument} also checks the remaining linear visit error by translating its whole causal interval along the segment.
+
+In the even term, the axial and transverse primitives return to zero after each pulse. The axial primitive has zero mean too. The squares in the covariance correction therefore add over the disjoint intervals. On a translated interval each integral is polynomial in the offset of degree at most four. The matched power sums finish the proof.
+
+\take{The result compares covariances within each view. It leaves open what two views measured jointly on one random spacetime could reveal, what higher orders contain and what happens if a window intersects the change.}

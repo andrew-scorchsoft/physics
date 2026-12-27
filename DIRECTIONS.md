@@ -15,7 +15,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102)
+- [D104 · Can two views of the same random spacetime separate the matched histories?](#d104)
+- [D105 · How many independent samples would resolve the duration of an interior change?](#d105)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -54,8 +55,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 19 | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
-| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
-| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Done | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
+| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Done | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Next | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
+| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Next | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -637,32 +640,64 @@ On a single random web of points, waves that obey relativity exactly grow withou
 <a id="d102"></a>
 ### D102 · What contrast can a pixelated receiver detect at a calibrated noise level?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?
 
 - **Why it matters:** First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes.
 - **First step:** Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver.
 - **What would kill it:** If the coupled Gaussian bound excludes 55%, report that exclusion for the chosen budget. Reject an apparent gain that uses endpoint information, extra independent samples per decision or a noise scale chosen after seeing the answers.
+- **How it ended:** R255. At 50% contrast a one-bit rule beat chance. At 75% the primary rule did not establish 55%. At 90% the 4 by 4 and 8 by 8 doubling comparisons cleared 55% twice at a 1% noise budget.
 - **Grows from:** [G21](PAPERS.md#g21), [R244](RESULTS.md#r244)
 - **What we saw:** The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096.
-- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing.
-- **Working notes:** [explorations/detector-threshold/FINITE90.md](explorations/detector-threshold/FINITE90.md)
+- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR102.md for finite readout, calibration and compression, including a follow-up after replication.
+- **Working notes:** [explorations/detector-threshold/PIXELS102.md](explorations/detector-threshold/PIXELS102.md)
 
 <a id="d103"></a>
 ### D103 · Can a second window geometry distinguish changes at different times with the same three statistics?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?
 
 - **Why it matters:** This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply.
 - **First step:** Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting.
 - **What would kill it:** Discard any geometry that samples the perturbation at either end. If the averages and first corrections depend only on the same three statistics throughout the proposed family, state that obstruction.
+- **How it ended:** R256–258. Every straight full-support line average misses the distinction. A quarter turn separates the Figure 6 pair in the first covariance correction. Two separations suffice for the centred axial family. A different pair survives all separate views through this order.
 - **Grows from:** [G21](PAPERS.md#g21), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
 - **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
-- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
-- **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
+- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md on restricted projections, time moments, propagation and ambiguity.
+- **Working notes:** [explorations/detector-threshold/TURN103.md](explorations/detector-threshold/TURN103.md)
+
+<a id="d104"></a>
+### D104 · Can two views of the same random spacetime separate the matched histories?
+
+**Not scored yet · Next**
+
+For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?
+
+- **Why it matters:** First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement.
+- **First step:** Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap.
+- **What would kill it:** An overlap bound of smaller order than 1/X for the changed kernels rules out that angle regime. Reject endpoint leakage, disjoint hulls and mere recombinations of transverse gains in a single view.
+- **Grows from:** [G21](PAPERS.md#g21), [R258](RESULTS.md#r258)
+- **What we saw:** The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap.
+- **Closest published work:** The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md for covariance identities, angular bounds and tilted transmission correlations. Refresh the search before proof.
+- **Working notes:** [explorations/detector-threshold/ALLVIEWS103.md](explorations/detector-threshold/ALLVIEWS103.md)
+
+<a id="d105"></a>
+### D105 · How many independent samples would resolve the duration of an interior change?
+
+**Not scored yet · Next**
+
+For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?
+
+- **Why it matters:** First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply.
+- **First step:** Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything.
+- **What would kill it:** Do not infer sampling precision from a Gaussian weak limit or a better matrix condition number alone. If finite-X bias can dominate at the proposed scale, report the unresolved bias separately.
+- **Grows from:** [G21](PAPERS.md#g21), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257)
+- **What we saw:** A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors.
+- **Closest published work:** Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md for stability, dependent errors and finite covariance estimation. Refresh on robust estimation before testing.
+- **Working notes:** [explorations/detector-threshold/TWO103.md](explorations/detector-threshold/TWO103.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

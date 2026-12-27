@@ -1964,3 +1964,31 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md and
 paper = "G21"
 paper_note = "Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91."
 tell = "A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny."
+
+[[find]]
+id = "N142"
+title = "Eight active pixels can carry a directional signal from the gap"
+size = "useful"
+results = ["R255"]
+use = "Simulators can test the propagation signal with labelled pixels and a fixed total read noise budget."
+closest = "Quantisation, threshold codes and Gaussian comparison bounds are known. R244 used exact spatial gains at a different noise scale."
+ours = "We found no earlier example of this replicated pixel result with identical endpoint sampling and independent homogeneous calibration for the specified inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR102.md for the search and the check after replication."
+paper = "G21"
+paper_note = "Version 9, Section 21. The primary 75% intervals include 55%."
+tell = "Useful to causal-set simulation researchers, with no physical sensitivity calibration."
+
+[[find]]
+id = "N143"
+title = "Which features of an interior change can a second view recover?"
+size = "useful"
+results = ["R256", "R257", "R258"]
+use = "Wave simulation researchers can target a timing statistic and test ambiguities that survive arbitrary separate viewing angles."
+closest = "Duration and fourth moments, equal-power triples, moment cancellation and imaging from wave correlations have precedents. R247 treats one fixed geometry."
+ours = "We found no earlier example of the two-separation recovery, the ordinary variance distinction for the stated pair or the all-angle ambiguity through the first correction of this inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md on tomography, projected propagation, matched powers, timing and stability."
+paper = "G21"
+paper_note = "Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes."
+tell = "The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open."

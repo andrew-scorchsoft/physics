@@ -1,8 +1,12 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90 and D91 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102 and D103 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
+
+**Version 9.** A [quarter turn](TURN103.md) separates the Figure 6 histories. [Two separations](TWO103.md) determine the centred coordinate-axis family through the first correction. A [different pair](ALLVIEWS103.md) still agrees through this order for all separate views with the complete perturbation in the gap. See the [review](REF103.md), [independent cancellation argument](ALLREF103.md), [algebra checks](check_views103.py) and [prior work](PRIOR103.md).
+
+The [pixel test](PIXELS102.md) and [replication](REPLICA102.md) assess one finite sample at a time. They test a different question from the population covariance results. See the [protocol](PLAN102.md), [search](PRIOR102.md) and [review of the solvers and inversion](REF102.md).
 
 **Version 8.** A smooth change strictly between identical endpoint samples can be detected in a [finite experiment](FINITE90.md) and a [separate replication](REPLICATE90.md) at high contrast and low read noise. The [initial protocol](PLAN90.md), [higher density protocol](HIGH90.md) and [search](PRIOR90.md) distinguish the primary tests from the secondary logarithmic comparison.
 
@@ -138,6 +142,9 @@ python explorations/detector-threshold/check_average.py
 python explorations/detector-threshold/rotation_reading.py
 python explorations/detector-threshold/check_bracket.py
 python explorations/detector-threshold/check_anisotropy.py --check
+python explorations/detector-threshold/check_views103.py
+python explorations/detector-threshold/check_pixels102.py
+python explorations/detector-threshold/replicate102.py
 python explorations/detector-threshold/check_odd91.py
 python explorations/detector-threshold/check_interior.py
 python explorations/detector-threshold/check_higher.py
@@ -156,4 +163,4 @@ The [pattern check](check_patterns.py) enumerates 177,138 patterns through order
 
 ## What remains open
 
-[D102](../../DIRECTIONS.md#d102) asks what a pixelated receiver could distinguish at a calibrated noise level. [D103](../../DIRECTIONS.md#d103) asks whether a second geometry can distinguish the disjoint histories in Figure 6. How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations?
+[D104](../../DIRECTIONS.md#d104) asks if different views of the same sample can distinguish the matched histories. [D105](../../DIRECTIONS.md#d105) asks how many samples it takes to estimate a duration. How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations?

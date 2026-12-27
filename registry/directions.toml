@@ -1637,7 +1637,7 @@ searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreacti
 [[direction]]
 id = "D102"
 title = "What contrast can a pixelated receiver detect at a calibrated noise level?"
-status = "active"
+status = "done"
 question = "With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?"
 why = "First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes."
 first = "Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver."
@@ -1645,13 +1645,15 @@ kill = "If the coupled Gaussian bound excludes 55%, report that exclusion for th
 from = ["G21", "R244"]
 spark = "The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096."
 closest = "R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing."
-notes = "explorations/detector-threshold/FINITE90.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR102.md for finite readout, calibration and compression, including a follow-up after replication."
+notes = "explorations/detector-threshold/PIXELS102.md"
+outcome = "R255. At 50% contrast a one-bit rule beat chance. At 75% the primary rule did not establish 55%. At 90% the 4 by 4 and 8 by 8 doubling comparisons cleared 55% twice at a 1% noise budget."
+verdict = "NUMERICAL. The lower contrasts were detectable but missed the materiality criterion. No minimum contrast established. Noise and quantisation scales are illustrative."
 
 [[direction]]
 id = "D103"
 title = "Can a second window geometry distinguish changes at different times with the same three statistics?"
-status = "active"
+status = "done"
 question = "Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?"
 why = "This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply."
 first = "Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting."
@@ -1659,5 +1661,35 @@ kill = "Discard any geometry that samples the perturbation at either end. If the
 from = ["G21", "R245", "R246", "R247"]
 spark = "Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry."
 closest = "R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof."
-notes = "explorations/detector-threshold/MOMENTS91.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md on restricted projections, time moments, propagation and ambiguity."
+notes = "explorations/detector-threshold/TURN103.md"
+outcome = "R256–258. Every straight full-support line average misses the distinction. A quarter turn separates the Figure 6 pair in the first covariance correction. Two separations suffice for the centred axial family. A different pair survives all separate views through this order."
+verdict = "PROVED subject to the G21 estimates. Fixed spatial polynomial and smooth gains, each view separately. AI checks only. No guarantee of finite sample stability."
+
+[[direction]]
+id = "D104"
+title = "Can two views of the same random spacetime separate the matched histories?"
+status = "next"
+question = "For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?"
+why = "First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement."
+first = "Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap."
+kill = "An overlap bound of smaller order than 1/X for the changed kernels rules out that angle regime. Reject endpoint leakage, disjoint hulls and mere recombinations of transverse gains in a single view."
+from = ["G21", "R258"]
+spark = "The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap."
+closest = "The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md for covariance identities, angular bounds and tilted transmission correlations. Refresh the search before proof."
+notes = "explorations/detector-threshold/ALLVIEWS103.md"
+
+[[direction]]
+id = "D105"
+title = "How many independent samples would resolve the duration of an interior change?"
+status = "next"
+question = "For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?"
+why = "First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply."
+first = "Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything."
+kill = "Do not infer sampling precision from a Gaussian weak limit or a better matrix condition number alone. If finite-X bias can dominate at the proposed scale, report the unresolved bias separately."
+from = ["G21", "R255", "R256", "R257"]
+spark = "A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors."
+closest = "Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md for stability, dependent errors and finite covariance estimation. Refresh on robust estimation before testing."
+notes = "explorations/detector-threshold/TWO103.md"
