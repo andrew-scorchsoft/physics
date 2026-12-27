@@ -67,6 +67,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
 | Not yet | [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](#d121) | Dropped | Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape? |
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Active | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
+| Not yet | [D126 · Can a relativistic web of points have a quantum vacuum of its own?](#d126) | Active | Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response. |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -862,6 +863,21 @@ On a random, relativistic web of points, no rule conserves energy and momentum. 
 - **What we saw:** Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run.
 - **Closest published work:** Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings. Searched: 27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points.
 - **Working notes:** [explorations/points-glow/README.md](explorations/points-glow/README.md)
+
+<a id="d126"></a>
+### D126 · Can a relativistic web of points have a quantum vacuum of its own?
+
+**Not scored yet · Active**
+
+Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response.
+
+- **Why it matters:** The best-known way to make spacetime grainy without breaking relativity uses such a web, and its standard vacuum is meant to come from the web alone. If no finite one exists, something has to give: relativity, the fixed web or the vacuum.
+- **First step:** Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work.
+- **What would kill it:** It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions.
+- **Grows from:** [R100](RESULTS.md#r100)
+- **What we saw:** The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps.
+- **Closest published work:** Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. The search for D125 found no paper on how the field's spread at a point scales on a sprinkling. The full search for this claim is under way.
+- **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

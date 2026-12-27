@@ -1895,3 +1895,18 @@ notes = "explorations/points-glow/README.md"
 spark = "Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run."
 closest = "Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings."
 searched = "27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points."
+
+[[direction]]
+id = "D126"
+title = "Can a relativistic web of points have a quantum vacuum of its own?"
+status = "active"
+question = "Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response."
+why = "The best-known way to make spacetime grainy without breaking relativity uses such a web, and its standard vacuum is meant to come from the web alone. If no finite one exists, something has to give: relativity, the fixed web or the vacuum."
+first = "Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work."
+kill = "It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions."
+from = ["R100"]
+notes = "explorations/no-shared-vacuum/README.md"
+spark = "The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps."
+closest = "Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time."
+searched = "27 December 2026. The search for D125 found no paper on how the field's spread at a point scales on a sprinkling. The full search for this claim is under way."
+

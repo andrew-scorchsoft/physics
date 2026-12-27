@@ -34,6 +34,6 @@ Nobody writes "empty space lights up" until 1 to 4 are passed.
 | --- | --- | --- |
 | Full search | Yes | [PRIOR-WORK.md](PRIOR-WORK.md). **Partly known.** We found no earlier rate, so test 1 isn't met. It doubts the judge's steep growth can last |
 | Work out the rate from the papers | No | [blind](blind/REPORT.md) |
-| Break it: tests 3 and 4 | Yes | [break](break/REPORT.md) |
+| Break it: tests 3 and 4 | Yes | [break](break/REPORT.md). **Downgraded.** Test 4 fired: a regular lattice does the same with this rule, so it isn't about relativity. The growing part is in the free field. The part that's truly due to randomness is steady shot noise, as anyone would expect. This led to [a sharper question](../no-shared-vacuum/README.md) |
 
 If it survives those, three more follow: bigger runs, a proof and the ways out. Then a fresh referee.
