@@ -251,6 +251,10 @@ descendant = false
 helps = ["T09", "T10", "T18"]
 scores = [3, 3, 4, 4, 3, 2, 4, 2]
 scorer_notes = ["One certified stable coefficient set kills it. Proving no-go over all eight-layer coefficients is harder; Aslanbeigi-Saravani-Sorkin covers only the minimal case."]
+status = "done"
+verdict = "false"
+outcome = "Six layers are enough for an operator that's stable on average, and five aren't. Kaneko, Khedayr and Umemoto published that on Zenodo between October and December 2026, so it's KNOWN. We proved it separately. But a stable average isn't enough: on a sprinkling the mean square still grows (R100). See explorations/named-problems."
+prior_check = "INSPIRE, arXiv, Zenodo, GitHub and the web, 27 December 2026, by a separate agent. It found the answer in zenodo.23091783, 24459340 and 24782221. See explorations/named-problems/PRIOR-WORK.md."
 
 [[idea]]
 id = "T04-25"
@@ -706,3 +710,31 @@ helps = ["T03", "T05"]
 spotted_in = "T04-104"
 spotted_by = "Referee for T04-104"
 spark = "The referee showed that our averaging result covers only regions much bigger than the cut-off. It says nothing about the most natural case."
+
+[[idea]]
+id = "T04-107"
+title = "Can matter on a causal set cope when the background that gives it mass changes?"
+claim = "There's an order-only rule for a field on a causal set whose noise doesn't grow exponentially, and whose mass can change smoothly from one region to another."
+why = "Known elementary masses come from the Higgs field, which fills all of space. Adding such a mass step by step makes the noise explode. Building it in from the start is safe, but only for a mass that never changes."
+first = "In two dimensions, take a mass that switches from one value to another. Look for a bounded kernel whose average is the continuum one, and measure its mean square on sprinklings."
+kill = "A proof that any order-only kernel with the right average for a changing mass has a mean square that grows exponentially."
+closest = "2604.24812 and 0806.3083 give massive propagators for a constant mass. Neither treats noise in a changing background. Light search only."
+descendant = true
+helps = ["T09", "T10"]
+spotted_in = "T04-24"
+spotted_by = "Referee for the escape theorems in explorations/named-problems"
+spark = "The referee pointed out that a uniform background is both the case that grows and the case nature uses."
+
+[[idea]]
+id = "T04-108"
+title = "Does noise slowly destroy every bound state on a causal set?"
+claim = "On a sprinkling, a massive field held in any static well that binds has a mean square that grows exponentially, even with the mass built into its propagator, at a rate that falls in proportion to one over the density."
+why = "Atoms are bound states. If noise always wins, a fixed causal set can't hold one for ever, however fine it is, and only a sum over causal sets could save it."
+first = "Prove it in two dimensions by using the averaged response with the well included, instead of the free one, in the renewal equation. Then compare the rate with simulations at three densities."
+kill = "One binding well where the mean square stays bounded in the proof or in long runs."
+closest = "Theorem 5 in explorations/named-problems/q0031/escape covers only potentials too weak to bind. The literature on random scatterers hasn't been searched."
+descendant = true
+helps = ["T10"]
+spotted_in = "T04-24"
+spotted_by = "Referee for the escape theorems in explorations/named-problems"
+spark = "In the referee's own 2D runs the mean square in a binding well rose from 0.09 to about 10, while the average stayed at 0.07. A rough estimate for an atom is 2e-84 per second."

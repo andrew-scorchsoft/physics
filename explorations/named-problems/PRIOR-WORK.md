@@ -28,7 +28,7 @@ Searched 27 December 2026 by one AI agent. "Opened" means we read the relevant s
 
 | Source | What it has |
 | --- | --- |
-| **Kaneko, [zenodo.23091783](https://doi.org/10.5281/zenodo.23091783), 2 Oct 2026, section 6** (not peer reviewed). **The closest** | Solves Bφ = 0 on single 4D sprinklings, for operators whose average is stable. "For ε ≥ 0.1 all kernels eventually grow." Growth is much weaker when counts are replaced by volumes, which "points to the fluctuations of the interval counts". For ε ≤ 0.03 the field decays over his window. Then: "The comparison does not identify the mechanism", and "Whether the decay persists over longer times and larger regions is not settled". His **open problem 4** asks for the mechanism and the rate |
+| **Kaneko, [zenodo.23091783](https://doi.org/10.5281/zenodo.23091783), 2 Oct 2026, section 6** (not peer reviewed). **The closest** | Solves Bφ = 0 on single 4D sprinklings, for operators whose average is stable. "For ε ≥ 0.1 all kernels eventually grow." Growth is much weaker when counts are replaced by volumes, which "points to the fluctuations of the interval counts". For ε ≤ 0.03 the field decays over their window. Then: "The comparison does not identify the mechanism", and "Whether the decay persists over longer times and larger regions is not settled". Their **open problem 4** asks for the mechanism and the rate |
 | Tsilioukas and others, [2612.35925](https://arxiv.org/abs/2612.35925), 21 Dec 2026 | Correlated variance on sprinklings "grows faster than linearly". Can't say whether that's a transient, diffusion or an instability |
 | Sorkin, [gr-qc/0703099](https://arxiv.org/abs/gr-qc/0703099) | Poses the question. Noise in the evolved field "might" stay small, but "it remains to be demonstrated" |
 | Johnston, [0806.3083](https://arxiv.org/abs/0806.3083) section 3.3 and thesis [1010.5514](https://arxiv.org/abs/1010.5514) | Small runs suggest noise falls with density. "Further work is needed" for large volumes. The thesis lists the variance of the propagators as future work |
@@ -60,10 +60,10 @@ Swerves (gr-qc/0311055 and its citers) spread a particle's momentum, not a field
 
 1. A proof, for every D ≥ 2 and every weight in the class, sharp or smeared.
 2. The step showing that noise in the counts can't cancel noise in the positions, because the steps can be boosted apart.
-3. An answer to Kaneko's open problem 4: amplification by the random weights is enough on its own, and his decay at small ε can't last in mean square.
+3. An answer to Kaneko's open problem 4: amplification by the random weights is enough on its own, and their decay at small ε can't last in mean square.
 4. The way out: fields defined as kernel times source.
 
-**A tension to test.** Kaneko reports a growth rate that rises "roughly linearly with ε" above an onset near ε = 0.03 to 0.05. We have a lower bound that goes as √ε with no onset. His runs are short and average only 3 to 8 sprinklings, so both can be true. **Work out our bound for his two kernels (exact coefficients in his section 6) and compare with his table 8.** That tests us on someone else's data.
+**A tension to test.** Kaneko reports a growth rate that rises "roughly linearly with ε" above an onset near ε = 0.03 to 0.05. We have a lower bound that goes as √ε with no onset. Their runs are short and average only 3 to 8 sprinklings, so both can be true. **Work out our bound for their two kernels (exact coefficients in their section 6) and compare with their table 8.** That tests us on someone else's data.
 
 **Verdict: PARTLY KNOWN.** Say "Kaneko saw this growth and asked why. We prove it for a wide class." Don't say we discovered it.
 **What would change our mind:** a paper on wave equations with Lorentz-invariant Poisson noise in 3+1 dimensions, or a theorem on random kernels over non-amenable groups that contains this one.
@@ -148,11 +148,11 @@ Our certificate is a further independent check. Our bound on the averaged evolut
 
 **Our claim.** With such an averaged-stable operator, the field's variance on single sprinklings grows exponentially, from Poisson noise alone. The rate goes as √ε in the volume-only model.
 
-- **The growth itself is KNOWN as a numerical fact:** Kaneko, section 6, for two other averaged-stable operators, two to three months before us. He also ran the comparison that points to noise in the counts.
+- **The growth itself is KNOWN as a numerical fact:** Kaneko, section 6, for two other averaged-stable operators, two to three months before us. They also ran the comparison that points to noise in the counts.
 - **The mechanism and the square root are KNOWN in 1+1D** in the stochastic wave equation literature: Balan and Ndongo, under G.
 - 2612.35925 saw faster-than-linear growth and left the cause open.
 
-**What is left for us:** the 4D volume-only theorem for every ε > 0, its constant, and the lower bound for the full operator. Our data differ from Kaneko's reading of his own ("roughly linearly" in ε, with an onset). See the test proposed under G.
+**What is left for us:** the 4D volume-only theorem for every ε > 0, its constant, and the lower bound for the full operator. Our data differ from Kaneko's reading of their own ("roughly linearly" in ε, with an onset). See the test proposed under G.
 
 **Verdict: PARTLY KNOWN.** Best told as part of G, not as a separate result.
 

@@ -3,7 +3,7 @@ phi_bar and the noise obey, with r=a G_reg and density 1/eps:
  g_z(x) = r(x-z) - int_{layer} r(x-y)u(y-z)dy   (response at x to a layer element z; later paths may not re-enter the layer)
  mean m = int_layer g_z dz ;  S(x) = m^2 + eps int_layer g_z^2 dz + eps int_{t_z>1} r(x-z)^2 S(z) dz.
 Convolution done in spatial Fourier space. Also the average of phi over a ball of radius rho about the axis and time bin dt.
-usage: curve.py kernel eps rho dt"""
+usage: curve.py kernel eps... (set KZ_CACHE to a scratch folder)"""
 import sys,numpy as np; from kernels import *; from green import green,trap,F; import os
 Z0=-25.384+3.795j; TM=12.3
 def rhat(k):

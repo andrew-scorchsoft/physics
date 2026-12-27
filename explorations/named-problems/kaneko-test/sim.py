@@ -1,4 +1,4 @@
-"""Our own runs in Kaneko's set-up. usage: sim.py nk eps seeds...   n = interval-count weights, V = true-volume weights.
+"""Our own runs in Kaneko's set-up. usage: sim.py nk eps seeds... (KZ_CACHE = scratch folder holding the compiled layer.c as "layer")   n = interval-count weights, V = true-volume weights.
 Signal = median of phi over the central tube r<rho per time bin dt (his figure caption speaks of the median signal in time bins of a central tube).
 Reported per window of 1.25: rms of that signal, and rms and median |phi| of single elements in the tube."""
 import sys,os,subprocess,numpy as np; from kernels import *

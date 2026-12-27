@@ -123,6 +123,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R97](#r97) | Ask three or more observers yes/no questions about one quantum link. If no two can both get a yes, and each gets a yes at least half the time, every answer is an exact coin toss that tells you nothing about any separate system. | ✅ Proved | ✍️ Worked out again | [notes](explorations/blurry-network) |
 | [R98](#r98) | At one loop, averaging a preferred-frame cut-off over regions with different frames multiplies the split in particles' top speeds by 1 + (4/3) times the average of sinh squared of the frames' rapidity. That's never below 1, so averaging can't hide the frame. | ✅ Proved | ✍️ Worked out again | [notes](explorations/blurry-network/leak) |
 | [R99](#r99) | Quantum uncertainty about its links lets a network with finitely many states per region obey relativity exactly. | ❌ False |  | [notes](explorations/blurry-network) |
+| [R100](#r100) | Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0031/no-go) |
+| [R101](#r101) | On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0031/escape) |
+| [R102](#r102) | There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even. | 🔢 Numerical |  | [notes](explorations/named-problems/q0214/orbifold) |
+| [R103](#r103) | If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | 🔗 Conditional | 👀 Read only | [notes](explorations/named-problems/q0214/anomaly) |
+| [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
+| [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
 
 ## Details
 
@@ -1089,3 +1095,67 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Finite regions were already known to rule out exact symmetry. In every version we could calculate, blur left the hidden frame visible once particles interact.
 - **Weak point:** Regions that aren't definite are a possible way out. So is symmetry that's only approximate.
 - **Source:** [notes](explorations/blurry-network)
+
+<a id="r100"></a>
+### R100 · ✅ Proved
+
+**Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise.**
+
+- **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved the same theorem, and a referee checked every step.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Used in:** [C19](CLAIMS.md#c19)
+- **Source:** [notes](explorations/named-problems/q0031/no-go)
+
+<a id="r101"></a>
+### R101 · ✅ Proved
+
+**On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most.**
+
+- **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light.
+- **Source:** [notes](explorations/named-problems/q0031/escape)
+
+<a id="r102"></a>
+### R102 · 🔢 Numerical
+
+**There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even.**
+
+- **Why:** It's an asymmetric orbifold of a five-torus by the quaternion group. A second agent rebuilt it with its own code and got the same spectrum and anomaly class.
+- **Weak point:** Perturbative only. A first model with 11 turned out to be a bug and is marked FALSE. We found no earlier string example, but a published six-dimensional theory with no known string origin would give the same content.
+- **Used in:** [C18](CLAIMS.md#c18)
+- **Source:** [notes](explorations/named-problems/q0214/orbifold)
+
+<a id="r103"></a>
+### R103 · 🔗 Conditional
+
+**If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones.**
+
+- **Why:** A mod 2 anomaly counts the gauginos, hyperinos and gravitino. The model in R102 obeys it wherever we found that symmetry, and a separate recount agrees.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It assumes no hidden gapped sector. The core count was published for theories without gravity (2305.08185). It says nothing where the symmetry is absent.
+- **Used in:** [C18](CLAIMS.md#c18)
+- **Source:** [notes](explorations/named-problems/q0214/anomaly)
+
+<a id="r104"></a>
+### R104 · ✅ Proved
+
+**One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even.**
+
+- **Why:** There's an explicit flat five-dimensional space where that fermion has exactly one zero mode. A blind agent proved it three ways.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The mathematics behind it is mostly known, and an even number was already an old rule of thumb. We couldn't open the 1990s source that the published opposite statement cites.
+- **Used in:** [C17](CLAIMS.md#c17)
+- **Source:** [notes](explorations/named-problems/q0214/anomaly)
+
+<a id="r105"></a>
+### R105 · ✅ Proved
+
+**Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action.**
+
+- **Why:** Rare symmetric webs carry the sum, so the usual argument for suppressing layered causal sets doesn't cover them.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Not proved at the two couplings where terms tie. The typical one-two-one shape is still open. Kaneko (zenodo.23128024) published the main point first.
+- **Used in:** [C20](CLAIMS.md#c20)
+- **Source:** [notes](explorations/named-problems/q0059/solve)

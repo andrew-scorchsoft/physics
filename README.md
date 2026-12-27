@@ -86,6 +86,10 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | [C14](CLAIMS.md#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | ✅ Proved for some models |
 | [C15](CLAIMS.md#c15) | The mismatch between entanglement and Bell tests might vanish when many pairs are measured together | Van Dam, Gill and Grunwald (2003) | 👍 Supported |
 | [C16](CLAIMS.md#c16) | Classical players agree on hidden Pauli measurements exponentially rarely | Leon Bankston (2022) | 👍 Supported |
+| [C17](CLAIMS.md#c17) | Every representation of the quaternion group Q8 is free of anomalies in four dimensions | Davighi, Gripaios and Lohitsiri (2022) | ⚠️ Disputed |
+| [C18](CLAIMS.md#c18) | Five-dimensional string theories without hypermultiplets always have an even number of vector multiplets | Baykara, Hamada, Tarazi and Vafa (2023) | ❌ Counterexample found |
+| [C19](CLAIMS.md#c19) | What makes waves grow on a single causal set? | Kaneko (2026), not peer reviewed | 🧩 Partly answered |
+| [C20](CLAIMS.md#c20) | The two-layer sum grows at every coupling in its window when each causal set counts once | Anonymous (2026), not peer reviewed | ✅ Proved for some models |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
