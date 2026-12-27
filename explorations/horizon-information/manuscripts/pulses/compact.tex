@@ -1,0 +1,69 @@
+\subsection{The cost of returning the incident field to zero}
+
+The leading constant changes if the incoming \emph{radiation field} $\mathcal I$ itself has to vanish by the final time. Requiring only that the instantaneous energy flux vanish there would be a different condition.
+
+\begin{theorem}\label{th:compact}
+Fix $r_h$ and a finite energy ceiling $E>0$. Let $\rho_c(d)$ denote the infimum of Proposition~\ref{prop:optimal} for data smooth and compactly supported in $(v_i,T)$. Let $k=4.493409\ldots$ be the smallest strictly positive root of $\tan k=k$. Then
+\[
+                  \lim_{d/r_h\to\infty}(d/r_h)^2\rho_c(d)
+                      =4k^2=80.7629\ldots .
+\]
+\end{theorem}
+
+\begin{proof}
+Set $r_h=1$, $v_i=0$ again. We first show why cancellation at infinity imposes a mean constraint even in the coupled equations. Consider any sequence $d\to\infty$ for which $d^2 M(d)/I(d)$ stays bounded. It suffices to treat these sequences for a lower bound. Write $m_*=M(d)>0$, so $m_*=O(E/d^2)$, $N=\sqrt{2d m_*}$, and set
+\[
+  w(v)=\int_0^v\theta(s,R(s))\,ds,\qquad g_d(t)=w(dt)/N,\quad 0\le t\le1 .
+\]
+This primitive is signed. We have $g_d(0)=0$ and $\|g_d'\|_2\le1$ by the mass flux formula. We claim
+\begin{equation}\label{eq:meantransfer}
+    \left\|\frac{\mathcal I'(d\,\cdot)}{N}-\frac{g_d}{2}\right\|_{L^2(0,1)}
+       \longrightarrow0 .
+\end{equation}
+
+\paragraph{Uniform control on a bounded radial interval.}
+Fix $L_*>2$. For all large $d$, $R(v)\le1+2m_*<L_*$. At every $R(v)\le r\le L_*$, use \eqref{eq:radialbudget} and the bound on $A(r)$ with upper time $v$ to get
+\[
+ 0\le\mu(v,r)\le M(v)\cosh^2(\log r)\le C_{L_*}m_* .
+\]
+Along a backward outgoing ray ending here the radius remains between the tube and $L_*$. Since $c_r=D(1/2+\mu)/r^2\ge D/(2L_*^2)$, the transport equation $L\tau=-c_r\tau-L\phi$ gives
+\[
+ |\tau(v,r)|^2\le
+ \left(\int_0^v D(s)e^{-L_*^{-2}\int_s^v D(z)dz}ds\right)
+ \left(\int_0^v \frac{(L\phi)^2}{D}\,ds\right)
+ \le 2L_*^2\mu(v,r).
+\]
+The integrals are on the ray and we used $L\mu=r^2(L\phi)^2/(2D)$.
+
+On the tube, the total derivative of $\phi$ is $\theta/R+R'\tau/R$. The first term differs from $\theta$ in integrated absolute value by at most $2m_* N$, and $\int_0^d R'=2m_*$. Integrating also $\phi_r=\tau/r$ gives
+\[
+ \sup_{0\le v\le d,\ R(v)\le r\le L_*}|\phi(v,r)-w(v)|
+       \le 2m_*N+C_{L_*}(\sqrt{m_*}+m_*^{3/2})=o(N).
+\]
+This estimate is relative to $N$ even for incident energies tending to zero.
+
+\paragraph{Passing to infinity.}
+The positive comparison gives $|\phi|\le N$, and $|w|\le N$. In the exterior $\mu(v,r)\le I(v)\le E$. Hence
+\[
+ \int_R^\infty c_r\,dr=1/2,\qquad
+ \int_{L_*}^\infty c_r\,dr\le(1/2+E)/L_* .
+\]
+Use $\mathcal I'=\theta(v,R)+\int_R^\infty c_r\phi\,dr$. After division by $N$ the tube term has scaled $L^2(0,1)$ norm at most $1/d$. Apply the preceding uniform estimate, then let $L_*\to\infty$, proving \eqref{eq:meantransfer}.
+
+\paragraph{The limiting variational problem.}
+First select a subsequence realising the lower limit of $d^2m_*/I(d)$. Pass to a further subsequence with $g_d\to g$ uniformly and weakly in $H^1$. Compactness follows from the uniform derivative bound and the zero initial value. By \eqref{eq:meantransfer} the endpoint condition $\mathcal I(d)=\mathcal I(0)=0$ gives $\int_0^1 g=0$. Furthermore
+\[
+ \frac{I(d)}{d^2m_*}\longrightarrow\frac14\int_0^1g^2,\qquad
+ g(0)=0,\qquad \int_0^1 (g')^2\le1.
+\]
+For functions with this zero value and zero mean, the least Rayleigh quotient is $k^2$. Indeed a minimiser at unit $L^2$ norm exists by compactness. Its equation is $-g''=k^2g+\mathrm{constant}$ with $g'(1)=0$. The quotient is positive. The solutions satisfying the endpoint conditions are multiples of $\cos(k(1-t))-\cos k$. The mean condition is $\sin k=k\cos k$. Every positive root gives a test function with that quotient, so the first is optimal. This proves the lower limit.
+
+\paragraph{Matching compact inputs.}
+Approximate the minimiser in $H^1$ by smooth $g$ vanishing near zero and having zero mean, correcting any mean error by a fixed smooth bump $b$ of integral one in $(0,1)$. For each such fixed $g$, generate the linear incident profiles $P_g,P_b$ as above. Since $P_g(d)/d\to0$ and $P_b(d)/d\to1/2$, the linear horizon trace with scaled profile
+\[
+               g-\frac{P_g(d)}{P_b(d)}b
+\]
+produces radiation vanishing at both endpoints, and the coefficient of $b$ tends to zero. Its incident derivative at $dt$ converges in $L^2(0,1)$ to $g/2$. Approximate the incident trace by a smooth compact input with derivative error $o(d^{-1/2})$ as in Proposition~\ref{prop:optimal}. The linear contraction there controls the horizon derivative error by the same amount. The finite-time small-amplitude construction now gives $\limsup d^2\rho_c(d)\le4\|g'\|_2^2/\|g\|_2^2$. Take the approximation limit in $g$. The incident amplitude may be taken as small as necessary separately for each duration.
+\end{proof}
+
+The ratio of the two leading constants is about $8.18$. The extra restriction is a cancellation of the incoming waveform. It does not prescribe the sign of its energy flux. Neither constant predicts the fraction for a generic pulse, or the late-time fate of the field after the measuring interval.
