@@ -1516,3 +1516,45 @@ spark = "The ideal eight-pair example gives a 95.3% limiting guarantee, but the 
 closest = "Gaussian variance tests compare idealised channels. G21 v6 proves only fixed-gain weak convergence for this spatial comparison."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and the follow-up search on finite density, spatial resolution, normal approximation and quadrupole sign tests."
 notes = "explorations/detector-threshold/READOUT.md"
+
+[[direction]]
+id = "D92"
+title = "Does self-gravity ever lower the share of a pulse that a black hole absorbs?"
+status = "idea"
+question = "Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?"
+why = "R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field."
+first = "Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof."
+kill = "One finished pulse whose final absorbed fraction falls as its strength rises, confirmed in two codes."
+from = ["G27", "R212", "R215"]
+notes = "explorations/horizon-information/independent-review/editorial/SENIOR.md"
+spark = "In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption."
+closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse."
+searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."
+
+[[direction]]
+id = "D93"
+title = "When do separate field tests work simultaneously?"
+status = "idea"
+question = "For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation?"
+why = "That would force an extensive log-negativity even with correlated errors. The ordinary negativity count alone permits a channel that can send only logarithmically many qubits."
+first = "In a massive lattice field with finite propagation speed, approximate the preparations and readouts by operators in separated regions. Bound the sum of the effects of all remote preparations on one witness uniformly in the box size, then examine the continuum limit."
+kill = "A genuinely local family meeting the one-pair hypotheses while defeating all such simultaneous tests, or a published locality theorem implying the needed uniform bound."
+from = ["D89"]
+notes = "explorations/joining-up/d89"
+spark = "The pair projection in JOINT discards simultaneous preparations. The product witness in PHYSICS only needs good marginals of one state, regardless of their correlations."
+closest = "Lami (2610.12454) covers the product-witness method. Yin and Lucas (2106.09726) bound propagation for certain lattice bosons."
+searched = "27 December 2026, d89/FINAL-SEARCH.md. We found no earlier example deriving uniform simultaneous preparations from the field response assumptions."
+
+[[direction]]
+id = "D94"
+title = "Does the vacuum–pair interference signal survive gravitational radiation?"
+status = "idea"
+question = "For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit?"
+why = "An ordinary scattering probability cannot guarantee the nonzero amplitude required by D89. Soft radiation may distinguish the vacuum and pair branches."
+first = "Include a source and reference to balance four-momentum between branches. Compute the soft-state overlap for a narrow spin-two packet, first at fixed resolution, then with the infrared cutoff tied to the run time."
+kill = "A detector-independent superselection rule eliminates this coherence, or a dressed finite-time calculation already gives the uniform bound or its failure."
+from = ["D89"]
+notes = "explorations/joining-up/d89/PHYSICAL-CHECK.md"
+spark = "The tree-level amplitude Gs/5 uses a common environment state, while the same cross section would survive orthogonal environment records."
+closest = "Carney and collaborators (1706.03782, 1803.02370) address soft decoherence and interference with dressed scattering states."
+searched = "27 December 2026, gravitational soft radiation, dressing, finite-time interference, two-photon conversion and vacuum superpositions. See d89/PHYSICAL-CHECK.md. We found no earlier example of this specific boosted finite-run test."
