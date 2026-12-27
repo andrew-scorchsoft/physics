@@ -10,7 +10,7 @@ Retain input vacuum O and the one-particle modes i=1,…,m. Replace other sector
     i,O  ↦ √η a_i† P/√(1+n)
     i,j  ↦ η a_i† P a_j/(1+n) + (1−η) δ_ij P.
 
-The response to every normalised wave packet is r. Vacuum glow is mn. The stimulated packet has excess mean η(1+n)=r² (the geometric mean of (N+1)² divided by 1+n, minus 1+n, is n, so the excited occupation before mixing is 1+2n). Orthogonal packets keep their vacuum populations. The channel commutes with passive rotations, hence with spatial translations for a momentum band.
+The response to every normalised wave packet is r. Vacuum glow is mn. The stimulated packet has excess mean η(1+n)=r² (the expectation of (N+1)² in the geometric state divided by 1+n, minus 1+n, is n, so the excited occupation before mixing is 1+2n). Orthogonal packets keep their vacuum populations. The channel commutes with passive rotations, hence with spatial translations for a momentum band.
 
 **The global ceiling is independent of m**:
 
@@ -24,6 +24,8 @@ Indeed form the unnormalised input-transposed Choi matrix, with row 0, column i 
 Use P^½ a_i†=√t a_i† P^½ and the commutator. The array without the last diagonal correction is a positive column times its adjoint. Geometric tails make the sandwiched products trace class, so finite-number quadratic forms suffice. Adding max(0,r²/n−1) times the Choi matrix of the operation measuring the excited sector and preparing P thus restores PPT. Every pure reference input is a local filtering of the unnormalised Choi vector on its input index (conjugate the filter after transposition). The added positive term then has trace at most that coefficient. This bounds the negative sum, also for mixtures. Where n≥r² the channel is PPT. Below it Gravity 23's one-cell inequality already rules out PPT. Equivalently this example is loss followed by a quantum-limited amplifier on a restricted code. We do not claim a new amplifier threshold.
 
 For equal input and output mode labels [FIELD](FIELD.md), (3) for singles reads (1+2E)(1+mn)≥mr². For m large and n small the upper and lower bounds match within a factor approaching two when mn→∞ and n→0. Thus the obstruction is quantitative. [blanket.py](blanket.py) constructs the isometry's Choi matrix and checks the repaired transpose with a Fock cutoff. In that check b=Tr P a a† replaces 1+n, and the ceiling is [η/(tb)−(1−η)]₊ because the truncated commutator is at most I. An independent construction with fixed total number appears in [BLIND](BLIND.md).
+
+**Credit.** See [Jochym-O’Connor, Brádler and Wilde, §2.1](https://arxiv.org/pdf/1103.0286) for the multirail amplifier on the one-particle sector and [Holevo, (36)](https://arxiv.org/pdf/0802.0235) for the corresponding full attenuator threshold. Our use is the uniform ceiling including coherences with the vacuum, then the density counterexample.
 
 ## A field and real pairs
 

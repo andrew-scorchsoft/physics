@@ -2,6 +2,8 @@
 
 27 December 2026. AI work. The starting techniques are KNOWN. See [the search](SEARCH.md), especially Chiribella and Kristjánsson on vacuum interference and Terhal and Horodecki and Vidal and Werner on singlet tests.
 
+**Credit.** The finite matched-code Hilbert–Schmidt test follows also from [Pal et al.](https://arxiv.org/pdf/1712.08423), Lemma 2 and (I.6)–(I.7), since the normalised Choi matrix dominates the vectorised Kraus term divided by the dimension. Their (II.3) and (II.11)–(II.12) also cover the damping comparison and its Choi spectrum. We use these facts to count a continuous family of overlapping packet tests.
+
 **Claim (PROVED below).** A large helper can test the vacuum coherences together. Ordinary negativity grows at least as their squared Hilbert–Schmidt norm divided by two. Log-negativity can grow only logarithmically in the number of alternatives in an explicit example. This distinction persists for boosted pairs in a field. Neither quantity here is an asymptotic cost of simulating the force.
 
 ## 1. A joint test
