@@ -28,7 +28,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
-| 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Idea | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
+| 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Active | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
@@ -339,7 +339,7 @@ If spacetime is a random web of points, is there a rule for how a field moves on
 <a id="d21"></a>
 ### D21 · How badly must non-quantum gravity break relativity to drag space around a planet?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Active**
 
 A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter?
 
