@@ -171,6 +171,22 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D07 · Make the instability count watertight](DIRECTIONS.md#d07) 🌱 Ours | Not linked to one yet |
 | [D08 · Get direction from entanglement alone](DIRECTIONS.md#d08) 🌱 Ours | Not linked to one yet |
 | [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
+| [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](DIRECTIONS.md#d14) 🌱 Ours | [Q0885 · Can spinning charged particles stop naked singularities from forming?](explorations/open-problems/areas/black-holes.md#q0885), [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D15 · Which charge rule keeps space smooth: small black holes or large ones?](DIRECTIONS.md#d15) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976), [Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?](explorations/open-problems/areas/holography.md#q0882) |
+| [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](DIRECTIONS.md#d16) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](DIRECTIONS.md#d17) 🌱 Ours | [Q0060 · What is the right way to compute interactions on discrete spacetime?](explorations/open-problems/areas/field-theory.md#q0060) |
+| [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](DIRECTIONS.md#d18) 🌱 Ours | Not linked to one yet |
+| [D19 · Can less familiar symmetry groups give a smaller five-dimensional string theory?](DIRECTIONS.md#d19) 🌱 Ours | [Q0215 · What is the smallest possible string theory in five dimensions with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215), [Q0188 · Is there a calm string vacuum without supersymmetry that loop corrections do not disturb?](explorations/open-problems/areas/strings.md#q0188) |
+| [D20 · Which published models of particle families break the quaternion counting rule?](DIRECTIONS.md#d20) 🌱 Ours | Not linked to one yet |
+| [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](DIRECTIONS.md#d21) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285), [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) |
+| [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](DIRECTIONS.md#d22) 🌱 Ours | Not linked to one yet |
+| [D23 · How much of the entanglement can a fair Bell test turn into evidence?](DIRECTIONS.md#d23) 🌱 Ours | Not linked to one yet |
+| [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](DIRECTIONS.md#d24) 🌱 Ours | Not linked to one yet |
+| [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](DIRECTIONS.md#d26) 🌱 Ours | Not linked to one yet |
+| [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](DIRECTIONS.md#d27) 🌱 Ours | [Q0420 · Do a few basic rules single out string theory uniquely?](explorations/open-problems/areas/strings.md#q0420), [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](explorations/open-problems/areas/amplitudes.md#q0148) |
+| [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](DIRECTIONS.md#d28) 🌱 Ours | Not linked to one yet |
+| [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](DIRECTIONS.md#d29) 🌱 Ours | [Q0027 · Do lattice models of quantum spacetime recover Einstein's full symmetry?](explorations/open-problems/areas/quantum-gravity.md#q0027) |
+| [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

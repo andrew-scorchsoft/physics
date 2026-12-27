@@ -11,6 +11,7 @@ claims, dirs = load("claims")["claim"], load("directions")["direction"]
 data = load("data")["data"]
 P = {p["id"]: p for p in papers}; R = {r["id"]: r for r in results}
 C = {c["id"]: c for c in claims}; D = {d["id"]: d for d in dirs}
+PRE, ANO = ({r["id"] for r in load(n)[n[:-1] if n != "anomalies" else "anomaly"]} for n in ("predictions", "anomalies"))
 
 STATUS = {"current": "🟢 Current", "superseded": "🟡 Superseded", "failed": "🔴 Failed"}
 RES = {"proved": "✅ Proved", "numerical": "🔢 Numerical", "conditional": "🔗 Conditional", "conjecture": "❓ Conjecture", "false": "❌ False"}
@@ -30,7 +31,7 @@ def score(d): return 2 * d["importance"] + sum(d[a] for a in AXES[1:]) if "impor
 def shown(d): return score(d) or "Not yet"
 def anchor(i): return f'<a id="{i.lower()}"></a>'
 def ref(i):
-    page = "PAPERS" if i in P else "RESULTS" if i in R else "CLAIMS" if i in C else "DIRECTIONS" if i in D else None
+    page = "PAPERS" if i in P else "RESULTS" if i in R else "CLAIMS" if i in C else "DIRECTIONS" if i in D else "PREDICTIONS" if i in PRE else "ANOMALIES" if i in ANO else None
     if not page: raise SystemExit(f"unknown id {i}")
     return f"[{i}]({page}.md#{i.lower()})"
 refs = lambda ids: ", ".join(ref(i) for i in ids)

@@ -15,7 +15,7 @@ for n in ("papers", "results", "claims", "directions"):
         for a in ("importance", "tractable", "checkable", "data", "novel", "fit"):
             if n == "directions" and (a in r or "importance" in r) and r.get(a) not in range(1, 6): bad.append(f'{r["id"]}: {a} must be 1 to 5. Score all six or none')
         if n == "results" and (r["status"] == "proved" or "checked" in r) and r.get("checked") not in ("software", "rerun", "blind", "again", "read", "author"): bad.append(f'{r["id"]}: add checked, saying how the proof was checked. RESULTS.md explains the labels')
-        if n == "papers" and r["status"] == "current" and r["date"] > "2026-12-26" and not r.get("leaves_open"): bad.append(f'{r["id"]}: add leaves_open, saying what the paper leaves open, and log each question in registry/directions.toml')
+        if n == "papers" and r["status"] == "current" and not r.get("leaves_open"): bad.append(f'{r["id"]}: add leaves_open, saying what the paper leaves open, and log each question in registry/directions.toml')
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
