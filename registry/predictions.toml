@@ -204,3 +204,16 @@ rivals = "Ordinary quantum mechanics expects a pass, so a pass favours nobody ne
 status = "waiting"
 date = "2026-12-26"
 by = "Session's main agent"
+
+[[prediction]]
+id = "P15"
+title = "In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01"
+expect = "For Kaneko's six-layer kernel at a smearing of 0.01, the rms of single elements stops falling by a time of about 9.4 nonlocality lengths, and is rising by the edge of a region of about 25,000 nonlocal elements. The published run had 1,000 and saw only decay."
+because = "Theorem A (R100) says the mean square must grow in the end, for a point start. The numbers are NUMERICAL, from the simplified theory that keeps only position noise. Noise in the counts should bring the growth earlier. It assumes the start on a thin layer behaves like a point start."
+from = ["T04-24"]
+where = "A simulation, not nature: about 2.5 million elements at a smearing of 0.01, averaged over several sprinklings. Use single-element rms, not a median over a tube, which hides the noise. In the real world we'd see nothing: the effect depends on the unknown nonlocality length, and on boosts far beyond any test."
+fails_if = "The single-element rms is still falling at the edge of a region of 50,000 nonlocal elements."
+rivals = "Anyone who takes the decay at weak noise as a real threshold expects it to keep falling."
+status = "ready"
+date = "2026-12-27"
+by = "Session's main agent, from the Kaneko test"

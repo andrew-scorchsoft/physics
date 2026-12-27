@@ -1,0 +1,40 @@
+1 lifts; relative anomaly order 1 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 2, 2) honest
+3 lifts; relative anomaly order 1 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 2, -2, -2) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 2, 2) honest
+3 lifts; relative anomaly order 1 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, -2, 2, -2) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 2, 2) honest
+6 lifts; relative anomaly order 2 ; honest rep: False
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, -2, -2, -2) NOT a rep
+     traces (1,-1,i,j,k) (2, 2, -2, 2, 2) NOT a rep
+     traces (1,-1,i,j,k) (2, 2, 2, -2, 2) NOT a rep
+     traces (1,-1,i,j,k) (2, 2, 2, 2, -2) NOT a rep
+3 lifts; relative anomaly order 1 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, -2, -2, 2) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 2, 2) honest
+4 lifts; relative anomaly order 1 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 2, 2) honest
+6 lifts; relative anomaly order 2 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, -2, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 0, -2, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 0, 0, -2) honest
+     traces (1,-1,i,j,k) (2, 2, 0, 0, 2) honest
+     traces (1,-1,i,j,k) (2, 2, 0, 2, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 0, 0) honest
+6 lifts; relative anomaly order 1 ; honest rep: True
+     traces (1,-1,i,j,k) (2, -2, 0, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, -2, 0, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 0, -2, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 0, 0, -2) honest
+     traces (1,-1,i,j,k) (2, 2, 0, 0, 2) honest
+     traces (1,-1,i,j,k) (2, 2, 0, 2, 0) honest
+     traces (1,-1,i,j,k) (2, 2, 2, 0, 0) honest

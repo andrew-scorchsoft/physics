@@ -847,3 +847,56 @@ status = "false"
 claim = "Quantum uncertainty about its links lets a network with finitely many states per region obey relativity exactly."
 why = "Finite regions were already known to rule out exact symmetry. In every version we could calculate, blur left the hidden frame visible once particles interact."
 weak = "Regions that aren't definite are a possible way out. So is symmetry that's only approximate."
+
+[[result]]
+id = "R100"
+exploration = "explorations/named-problems/q0031/no-go"
+status = "proved"
+checked = "blind"
+claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise."
+why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved the same theorem, and a referee checked every step."
+weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
+
+[[result]]
+id = "R101"
+exploration = "explorations/named-problems/q0031/escape"
+status = "proved"
+checked = "read"
+claim = "On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most."
+why = "Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point."
+weak = "Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light."
+
+[[result]]
+id = "R102"
+exploration = "explorations/named-problems/q0214/orbifold"
+status = "numerical"
+claim = "There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even."
+why = "It's an asymmetric orbifold of a five-torus by the quaternion group. A second agent rebuilt it with its own code and got the same spectrum and anomaly class."
+weak = "Perturbative only. A first model with 11 turned out to be a bug and is marked FALSE. We found no earlier string example, but a published six-dimensional theory with no known string origin would give the same content."
+
+[[result]]
+id = "R103"
+exploration = "explorations/named-problems/q0214/anomaly"
+status = "conditional"
+checked = "read"
+claim = "If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones."
+why = "A mod 2 anomaly counts the gauginos, hyperinos and gravitino. The model in R102 obeys it wherever we found that symmetry, and a separate recount agrees."
+weak = "It assumes no hidden gapped sector. The core count was published for theories without gravity (2305.08185). It says nothing where the symmetry is absent."
+
+[[result]]
+id = "R104"
+exploration = "explorations/named-problems/q0214/anomaly"
+status = "proved"
+checked = "blind"
+claim = "One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even."
+why = "There's an explicit flat five-dimensional space where that fermion has exactly one zero mode. A blind agent proved it three ways."
+weak = "The mathematics behind it is mostly known, and an even number was already an old rule of thumb. We couldn't open the 1990s source that the published opposite statement cites."
+
+[[result]]
+id = "R105"
+exploration = "explorations/named-problems/q0059/solve"
+status = "proved"
+checked = "read"
+claim = "Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action."
+why = "Rare symmetric webs carry the sum, so the usual argument for suppressing layered causal sets doesn't cover them."
+weak = "Not proved at the two couplings where terms tie. The typical one-two-one shape is still open. Kaneko (zenodo.23128024) published the main point first."

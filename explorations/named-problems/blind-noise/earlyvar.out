@@ -1,0 +1,10 @@
+eps=0.2  eps*V=5  Var/eps^3=13.041 +- 0.162
+eps=0.1  eps*V=5  Var/eps^3=7.288 +- 0.120
+eps=0.05  eps*V=5  Var/eps^3=5.240 +- 0.168
+eps=0.025  eps*V=5  Var/eps^3=4.559 +- 0.294
+eps=0.0125  eps*V=5  Var/eps^3=4.146 +- 0.614
+eps=0.2  eps*V=20  Var/eps^3=75.805 +- 1.875
+eps=0.1  eps*V=20  Var/eps^3=22.917 +- 0.710
+eps=0.05  eps*V=20  Var/eps^3=11.544 +- 0.608
+eps=0.025  eps*V=20  Var/eps^3=7.661 +- 0.896
+eps=0.0125  eps*V=20  Var/eps^3=6.011 +- 1.894

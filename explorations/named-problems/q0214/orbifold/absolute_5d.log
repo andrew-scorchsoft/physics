@@ -1,0 +1,34 @@
+same cycle used True
+interfaces used 25
+0 cocycle class 0 offsets seen via frame 111 [Fraction(0, 1)] n_V=11 n_H=0.0
+1 cocycle class 1/4 offsets seen via frame 111 [] 
+2 cocycle class 0 offsets seen via frame 111 [Fraction(0, 1)] n_V=11 n_H=0.0
+3 cocycle class 1/4 offsets seen via frame 111 [] 
+4 cocycle class 1/4 offsets seen via frame 111 [] 
+5 cocycle class 1/4 offsets seen via frame 111 [] 
+6 cocycle class 3/4 offsets seen via frame 111 [] 
+7 cocycle class 3/4 offsets seen via frame 111 [] 
+8 cocycle class 0 offsets seen via frame 111 [Fraction(0, 1)] n_V=11 n_H=0.0
+9 cocycle class 3/4 offsets seen via frame 111 [] 
+10 cocycle class 0 offsets seen via frame 111 [Fraction(0, 1)] n_V=11 n_H=0.0
+11 cocycle class 3/4 offsets seen via frame 111 [] 
+12 cocycle class 1/4 offsets seen via frame 111 [] 
+13 cocycle class 3/4 offsets seen via frame 111 [] 
+14 cocycle class 3/4 offsets seen via frame 111 [] 
+15 cocycle class 1/4 offsets seen via frame 111 [] 
+16 cocycle class 3/4 offsets seen via frame 111 [Fraction(0, 1)] 
+17 cocycle class 1/2 offsets seen via frame 111 [] n_V=7 n_H=0.0
+18 cocycle class 3/4 offsets seen via frame 111 [Fraction(0, 1)] 
+19 cocycle class 1/2 offsets seen via frame 111 [] n_V=7 n_H=0.0
+20 cocycle class 1/2 offsets seen via frame 111 [] n_V=7 n_H=0.0
+21 cocycle class 0 offsets seen via frame 111 [] n_V=7 n_H=0.0
+22 cocycle class 0 offsets seen via frame 111 [] n_V=7 n_H=0.0
+23 cocycle class 1/2 offsets seen via frame 111 [] n_V=7 n_H=0.0
+24 cocycle class 3/4 offsets seen via frame 111 [Fraction(0, 1)] 
+25 cocycle class 0 offsets seen via frame 111 [] n_V=7 n_H=0.0
+26 cocycle class 3/4 offsets seen via frame 111 [Fraction(0, 1)] 
+27 cocycle class 0 offsets seen via frame 111 [] n_V=7 n_H=0.0
+28 cocycle class 1/2 offsets seen via frame 111 [] n_V=7 n_H=0.0
+29 cocycle class 1/2 offsets seen via frame 111 [] n_V=7 n_H=0.0
+30 cocycle class 0 offsets seen via frame 111 [] n_V=7 n_H=0.0
+31 cocycle class 0 offsets seen via frame 111 [] n_V=7 n_H=0.0

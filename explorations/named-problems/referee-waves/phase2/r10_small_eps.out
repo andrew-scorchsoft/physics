@@ -1,0 +1,25 @@
+N 136136
+eps 0.03
+  t/lk 0.31  n  38440  count mean 1.000 var 0.0009268  median|dev|/rms 0.20 | volume var 0.0009441 exact 0.0009412 | ratio 0.98
+  t/lk 0.94  n  29549  count mean 1.003 var 0.02565  median|dev|/rms 0.56 | volume var 0.02216 exact 0.02201 | ratio 1.17
+  t/lk 1.56  n  22164  count mean 1.000 var 0.345  median|dev|/rms 0.60 | volume var 0.09584 exact 0.09828 | ratio 3.51
+  t/lk 2.18  n  16132  count mean 1.003 var 1.161  median|dev|/rms 0.65 | volume var 0.2622 exact 0.2636 | ratio 4.41
+  t/lk 2.81  n  11525  count mean 1.017 var 2.417  median|dev|/rms 0.63 | volume var 0.5373 exact 0.538 | ratio 4.49
+  t/lk 3.43  n   7889  count mean 0.937 var 4.275  median|dev|/rms 0.64 | volume var 0.9375 exact 0.9212 | ratio 4.64
+  t/lk 4.06  n   4942  count mean 0.876 var 6.504  median|dev|/rms 0.64 | volume var 1.483 exact 1.437 | ratio 4.53
+  t/lk 4.68  n   2925  count mean 0.699 var 10.33  median|dev|/rms 0.66 | volume var 2.206 exact 2.11 | ratio 4.89
+  t/lk 5.31  n   1571  count mean 0.636 var 13.29  median|dev|/rms 0.68 | volume var 2.836 exact 2.983 | ratio 4.46
+  t/lk 5.93  n    720  count mean 0.333 var 17.95  median|dev|/rms 0.66 | volume var 3.91 exact 4.103 | ratio 4.37
+  t/lk 6.55  n    242  count mean 0.284 var 28.14  median|dev|/rms 0.64 | volume var 6.109 exact 5.479 | ratio 5.14
+eps 0.01
+  t/lk 0.24  n  38440  count mean 1.000 var 0.0001062  median|dev|/rms 0.20 | volume var 0.000107 exact 0.0001068 | ratio 0.99
+  t/lk 0.71  n  29549  count mean 1.001 var 0.002763  median|dev|/rms 0.58 | volume var 0.003027 exact 0.002973 | ratio 0.93
+  t/lk 1.19  n  22164  count mean 0.998 var 0.02314  median|dev|/rms 0.59 | volume var 0.01381 exact 0.01436 | ratio 1.61
+  t/lk 1.66  n  16132  count mean 1.001 var 0.143  median|dev|/rms 0.63 | volume var 0.03637 exact 0.03867 | ratio 3.70
+  t/lk 2.13  n  11525  count mean 1.013 var 0.334  median|dev|/rms 0.66 | volume var 0.07932 exact 0.08146 | ratio 4.10
+  t/lk 2.61  n   7889  count mean 1.016 var 0.6131  median|dev|/rms 0.67 | volume var 0.1464 exact 0.1435 | ratio 4.27
+  t/lk 3.08  n   4942  count mean 0.952 var 0.9372  median|dev|/rms 0.66 | volume var 0.226 exact 0.2245 | ratio 4.17
+  t/lk 3.56  n   2925  count mean 0.992 var 1.421  median|dev|/rms 0.65 | volume var 0.3361 exact 0.3234 | ratio 4.39
+  t/lk 4.03  n   1571  count mean 1.018 var 1.893  median|dev|/rms 0.67 | volume var 0.4422 exact 0.4406 | ratio 4.30
+  t/lk 4.51  n    720  count mean 0.838 var 2.559  median|dev|/rms 0.66 | volume var 0.6064 exact 0.5767 | ratio 4.44
+  t/lk 4.98  n    242  count mean 0.743 var 3.453  median|dev|/rms 0.61 | volume var 0.7337 exact 0.7269 | ratio 4.75

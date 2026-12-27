@@ -81,6 +81,8 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T04-104 · Can a network that's blurry about its own links obey relativity exactly?](explorations/thousand-directions/territories/T04.md#t04-104) | T04-102 | Done |
 | Not scored yet | [T04-105 · Can a simple rule grow a network with relativity at large scales?](explorations/thousand-directions/territories/T04.md#t04-105) | T04-102 | Not started |
 | Not scored yet | [T04-106 · Does a frame that jitters at the network's own spacing still leak?](explorations/thousand-directions/territories/T04.md#t04-106) | T04-104 | Not started |
+| Not scored yet | [T04-107 · Can matter on a causal set cope when the background that gives it mass changes?](explorations/thousand-directions/territories/T04.md#t04-107) | T04-24 | Not started |
+| Not scored yet | [T04-108 · Does noise slowly destroy every bound state on a causal set?](explorations/thousand-directions/territories/T04.md#t04-108) | T04-24 | Not started |
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
 | Not scored yet | [T05-120 · Can non-quantum gravity live with quantum matter and still leave empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-120) | explorations/wave-2/t05-107 | Done |
 | Not scored yet | [T05-121 · Can one universal rule for quantum outcomes keep empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-121) | explorations/quiet-vacuum | Not started |
@@ -519,7 +521,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 264 | 64 | [T01-58 · Is the graviton's Regge trajectory forced to be convex?](explorations/thousand-directions/territories/T01.md#t01-58) | Core bet | Not started |
 | 265 | 64 | [T02-37 · Does the new path-integral derivation of the magnetic weak gravity bound survive a dilaton?](explorations/thousand-directions/territories/T02.md#t02-37) | Core bet | Not started |
 | 266 | 64 | [T04-09 · Does Standard Model matter destroy the healthy corner of quadratic gravity?](explorations/thousand-directions/territories/T04.md#t04-09) | Core bet | Not started |
-| 267 | 64 | [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](explorations/thousand-directions/territories/T04.md#t04-24) | Core bet | Not started |
+| 267 | 64 | [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](explorations/thousand-directions/territories/T04.md#t04-24) | Core bet | Done |
 | 268 | 64 | [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](explorations/thousand-directions/territories/T05.md#t05-22) | Core bet | Done |
 | 269 | 64 | [T14-21 · Are causality limits tighter in an expanding universe than in flat space?](explorations/thousand-directions/territories/T14.md#t14-21) | Core bet | Not started |
 | 270 | 64 | [T17-13 · Can four commuting symmetries produce Mercury's orbit?](explorations/thousand-directions/territories/T17.md#t17-13) | Quick win | Not started |

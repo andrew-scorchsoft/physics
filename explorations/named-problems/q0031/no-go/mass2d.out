@@ -1,0 +1,36 @@
+chains m = 0.5
+  tau   6 rms 4.1486e-02 +- 2e-03  theory 3.9632e-02
+  tau  12 rms 3.3593e-02 +- 2e-03  theory 3.2612e-02
+  tau  24 rms 3.4501e-02 +- 2e-03  theory 3.3574e-02
+  tau  40 rms 3.9785e-02 +- 2e-03  theory 3.7026e-02
+  tau  60 rms 4.8380e-02 +- 3e-03  theory 4.4525e-02
+chains m = 0.7
+  tau   6 rms 1.1866e-01 +- 6e-03  theory 1.1346e-01
+  tau  12 rms 9.7598e-02 +- 7e-03  theory 9.4233e-02
+  tau  24 rms 1.3583e-01 +- 8e-03  theory 1.3125e-01
+  tau  40 rms 2.3135e-01 +- 2e-02  theory 2.2565e-01
+  tau  60 rms 4.3223e-01 +- 4e-02  theory 4.6523e-01
+chains m = 1.0
+  tau   6 rms 3.2685e-01 +- 2e-02  theory 3.0600e-01
+  tau  12 rms 5.7911e-01 +- 5e-02  theory 5.4157e-01
+  tau  24 rms 2.1269e+00 +- 2e-01  theory 2.0313e+00
+  tau  40 rms 1.2199e+01 +- 1e+00  theory 1.3444e+01
+  tau  60 rms 1.1040e+02 +- 1e+01  theory 1.4391e+02
+exp(L) m = 0.5
+  tau   6 rms 4.8931e-02 +- 2e-03  theory nan
+  tau  12 rms 3.6176e-02 +- 2e-03  theory nan
+  tau  24 rms 3.4937e-02 +- 2e-03  theory nan
+  tau  40 rms 3.9882e-02 +- 3e-03  theory nan
+  tau  60 rms 5.0944e-02 +- 4e-03  theory nan
+exp(L) m = 0.7
+  tau   6 rms 7.8384e-02 +- 5e-03  theory nan
+  tau  12 rms 6.0279e-02 +- 3e-03  theory nan
+  tau  24 rms 5.6569e-02 +- 3e-03  theory nan
+  tau  40 rms 6.6675e-02 +- 4e-03  theory nan
+  tau  60 rms 8.6491e-02 +- 5e-03  theory nan
+exp(L) m = 1.0
+  tau   6 rms 1.7578e-01 +- 9e-03  theory nan
+  tau  12 rms 9.9523e-02 +- 4e-03  theory nan
+  tau  24 rms 6.4699e-02 +- 3e-03  theory nan
+  tau  40 rms 4.7257e-02 +- 2e-03  theory nan
+  tau  60 rms 3.9823e-02 +- 2e-03  theory nan

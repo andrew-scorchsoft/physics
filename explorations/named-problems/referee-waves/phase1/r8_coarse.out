@@ -1,0 +1,9 @@
+eps 0.3 window 0 lk  mean-square deviation: t3 39.4 t4 163 t5 725 t6 3.19e+03 t7 1.35e+04 t8 5.7e+04 t9 2.46e+05 t10 1.04e+06 
+eps 0.3 window 0.75 lk  mean-square deviation: t3 1.15 t4 5.25 t5 36.8 t6 138 t7 503 t8 2.34e+03 t9 5.65e+03 t10 2.67e+04  eff. no. of points 138
+eps 0.3 window 1.25 lk  mean-square deviation: t3 1.27 t4 4.32 t5 15.8 t6 56.2 t7 203 t8 483 t9 2.24e+03 t10 9.92e+03  eff. no. of points 800
+eps 0.1 window 0 lk  mean-square deviation: t3 2.04 t4 5.66 t5 11.7 t6 21.9 t7 39.6 t8 73.7 t9 133 t10 233 
+eps 0.1 window 0.75 lk  mean-square deviation: t3 0.0272 t4 0.0996 t5 0.186 t6 0.474 t7 1.21 t8 2.29 t9 4.49 t10 8.55  eff. no. of points 368
+eps 0.1 window 1.25 lk  mean-square deviation: t4 0.0395 t5 0.108 t6 0.275 t7 0.659 t8 0.953 t9 1.86 t10 3.03  eff. no. of points 1828
+eps 0.03 window 0 lk  mean-square deviation: t3 0.0946 t4 0.476 t5 1 t6 1.74 t7 2.63 t8 3.94 t9 5.76 t10 7.38 
+eps 0.03 window 0.75 lk  mean-square deviation: t3 0.00148 t4 0.00294 t5 0.00807 t6 0.0119 t7 0.0159 t8 0.022 t9 0.0421 t10 0.0573  eff. no. of points 994
+eps 0.03 window 1.25 lk  mean-square deviation: t5 0.00295 t6 0.003 t7 0.00524 t8 0.00848 t9 0.0101 t10 0.0143  eff. no. of points 4253

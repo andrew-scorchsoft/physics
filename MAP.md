@@ -95,6 +95,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R64](RESULTS.md#r64) An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | [C08](CLAIMS.md#c08) | None |
 | [R69](RESULTS.md#r69) In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence. | [C16](CLAIMS.md#c16) | None |
 | [R72](RESULTS.md#r72) Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | [C14](CLAIMS.md#c14) | None |
+| [R100](RESULTS.md#r100) Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. | [C19](CLAIMS.md#c19) | None |
+| [R102](RESULTS.md#r102) There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even. | [C18](CLAIMS.md#c18) | None |
+| [R103](RESULTS.md#r103) If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | [C18](CLAIMS.md#c18) | None |
+| [R104](RESULTS.md#r104) One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | [C17](CLAIMS.md#c17) | None |
+| [R105](RESULTS.md#r105) Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | [C20](CLAIMS.md#c20) | None |
 
 ## The thread running through it
 

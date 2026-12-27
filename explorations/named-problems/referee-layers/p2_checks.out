@@ -1,0 +1,16 @@
+beta 1.047 s12 mu*s 3.41 unique max at s:True  max P0 ratio 1.000  implied C' 4.79  D-facts True
+beta 1.047 s20 mu*s 3.24 unique max at s:True  max P0 ratio 1.000  implied C' 4.27  D-facts True
+beta 1.047 s32 mu*s 3.15 unique max at s:True  max P0 ratio 1.000  implied C' 3.98  D-facts True
+beta 1.047 s48 mu*s 3.10 unique max at s:True  max P0 ratio 0.999  implied C' 3.87  D-facts True
+beta 1.250 s12 mu*s 3.31 unique max at s:True  max P0 ratio 1.000  implied C' 6.61  D-facts True
+beta 1.250 s20 mu*s 3.29 unique max at s:True  max P0 ratio 1.000  implied C' 4.29  D-facts True
+beta 1.250 s32 mu*s 3.20 unique max at s:True  max P0 ratio 1.000  implied C' 4.03  D-facts True
+beta 1.250 s48 mu*s 3.13 unique max at s:True  max P0 ratio 1.000  implied C' 3.91  D-facts True
+beta 1.400 s12 mu*s 3.44 unique max at s:True  max P0 ratio 1.000  implied C' 4.84  D-facts True
+beta 1.400 s20 mu*s 3.23 unique max at s:True  max P0 ratio 1.000  implied C' 4.24  D-facts True
+beta 1.400 s32 mu*s 3.14 unique max at s:True  max P0 ratio 1.000  implied C' 3.98  D-facts True
+beta 1.400 s48 mu*s 3.09 unique max at s:True  max P0 ratio 0.999  implied C' 3.84  D-facts True
+beta 1.700 s12 mu*s 3.86 unique max at s:True  max P0 ratio 1.000  implied C' 6.30  D-facts True
+beta 1.700 s20 mu*s 3.40 unique max at s:True  max P0 ratio 1.000  implied C' 4.44  D-facts True
+beta 1.700 s32 mu*s 3.22 unique max at s:True  max P0 ratio 1.000  implied C' 4.08  D-facts True
+beta 1.700 s48 mu*s 3.14 unique max at s:True  max P0 ratio 1.000  implied C' 3.91  D-facts True

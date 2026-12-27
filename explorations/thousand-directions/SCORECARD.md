@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **38 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **39 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
 | Held up | 11 | 61.8 | 4.3 | 2.6 |
 | Wrong as written, but a corrected version holds | 10 | 69.4 | 3.7 | 2.9 |
-| False | 11 | 57.2 | 4.3 | 1.9 |
+| False | 12 | 57.8 | 4.2 | 2.0 |
 | Already published | 5 | 64.0 | 3.6 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -45,6 +45,7 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](../../explorations/thousand-directions/territories/T05.md#t05-107) | 65 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T05-119 · If the universe had a beginning, could a classical metric feel spin after all?](../../explorations/thousand-directions/territories/T05.md#t05-119) | 65 | 5 | 1 | False |
 | [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](../../explorations/thousand-directions/territories/T17.md#t17-102) | 65 | 4 | 3 | Held up |
+| [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](../../explorations/thousand-directions/territories/T04.md#t04-24) | 64 | 3 | 3 | False |
 | [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](../../explorations/thousand-directions/territories/T05.md#t05-22) | 64 | 3 | 3 | False |
 | [T05-101 · Could being watched by gravity be what slows time?](../../explorations/thousand-directions/territories/T05.md#t05-101) | 64 | 5 | 3 | Wrong as written, but a corrected version holds |
 | [T05-48 · If gravity entangles reversibly and is locally measurable, it must be a quantum system](../../explorations/thousand-directions/territories/T05.md#t05-48) | 63 | 2 | 3 | Wrong as written, but a corrected version holds |

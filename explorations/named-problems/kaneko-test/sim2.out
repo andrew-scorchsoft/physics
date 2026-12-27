@@ -1,0 +1,50 @@
+== n_k 1000 eps 0.01 sprinklings 2 (tube r<1.5, bin 0.125)
+BDn
+  median-signal rms  1.17e-01 9.56e-02 1.22e-01 1.54e-01 1.96e-01 2.54e-01  slope +0.194+-0.002  last 4 windows +0.195+-0.020
+  element rms        1.56e-01 1.29e-01 1.44e-01 1.80e-01 2.19e-01 2.66e-01  slope +0.149+-0.007  last 4 windows +0.163+-0.016
+  median |phi|       1.19e-01 9.06e-02 1.18e-01 1.51e-01 1.87e-01 2.21e-01  slope +0.179+-0.001  last 4 windows +0.166+-0.018
+BDV
+  median-signal rms  1.17e-01 9.35e-02 1.18e-01 1.49e-01 1.87e-01 2.36e-01  slope +0.185+-0.009  last 4 windows +0.185+-0.004
+  element rms        1.52e-01 1.18e-01 1.34e-01 1.67e-01 2.02e-01 2.43e-01  slope +0.148+-0.001  last 4 windows +0.158+-0.014
+  median |phi|       1.20e-01 9.01e-02 1.15e-01 1.49e-01 1.79e-01 2.09e-01  slope +0.170+-0.008  last 4 windows +0.159+-0.013
+K5n
+  median-signal rms  1.05e-01 3.54e-02 2.81e-02 2.04e-02 1.51e-02 1.32e-02  slope -0.208+-0.009  last 4 windows -0.205+-0.013
+  element rms        1.42e-01 6.54e-02 4.33e-02 3.44e-02 3.12e-02 2.97e-02  slope -0.153+-0.003  last 4 windows -0.099+-0.009
+  median |phi|       1.06e-01 4.40e-02 3.15e-02 2.42e-02 2.15e-02 2.03e-02  slope -0.154+-0.005  last 4 windows -0.114+-0.020
+K5V
+  median-signal rms  1.07e-01 3.33e-02 2.57e-02 1.91e-02 1.38e-02 1.27e-02  slope -0.204+-0.007  last 4 windows -0.195+-0.006
+  element rms        1.38e-01 5.13e-02 3.50e-02 2.83e-02 2.38e-02 2.29e-02  slope -0.160+-0.005  last 4 windows -0.116+-0.005
+  median |phi|       1.04e-01 3.63e-02 2.62e-02 2.07e-02 1.64e-02 1.59e-02  slope -0.169+-0.011  last 4 windows -0.138+-0.011
+K7n
+  median-signal rms  9.71e-02 2.48e-02 1.79e-02 1.60e-02 1.14e-02 5.79e-03  slope -0.269+-0.010  last 4 windows -0.298+-0.014
+  element rms        1.28e-01 4.90e-02 3.03e-02 2.55e-02 2.16e-02 1.86e-02  slope -0.182+-0.006  last 4 windows -0.131+-0.023
+  median |phi|       9.72e-02 3.14e-02 2.04e-02 1.78e-02 1.49e-02 1.28e-02  slope -0.168+-0.011  last 4 windows -0.125+-0.026
+K7V
+  median-signal rms  9.80e-02 2.34e-02 1.87e-02 1.71e-02 1.04e-02 5.36e-03  slope -0.282+-0.027  last 4 windows -0.339+-0.054
+  element rms        1.24e-01 3.78e-02 2.63e-02 2.25e-02 1.69e-02 1.41e-02  slope -0.193+-0.004  last 4 windows -0.173+-0.007
+  median |phi|       9.74e-02 2.40e-02 1.90e-02 1.65e-02 1.22e-02 9.87e-03  slope -0.178+-0.002  last 4 windows -0.182+-0.008
+== n_k 3000 eps 0.03 sprinklings 3 (tube r<1.5, bin 0.125)
+BDn
+  median-signal rms  1.18e-01 1.05e-01 1.35e-01 1.81e-01 2.33e-01 2.94e-01 4.17e-01 5.48e-01  slope +0.220+-0.016  last 4 windows +0.233+-0.024
+  element rms        1.75e-01 1.77e-01 1.92e-01 2.46e-01 3.24e-01 4.31e-01 6.07e-01 8.41e-01  slope +0.216+-0.006  last 4 windows +0.256+-0.008
+  median |phi|       1.24e-01 1.22e-01 1.41e-01 1.85e-01 2.40e-01 3.02e-01 4.25e-01 5.85e-01  slope +0.211+-0.010  last 4 windows +0.241+-0.015
+BDV
+  median-signal rms  1.20e-01 1.04e-01 1.43e-01 1.70e-01 2.24e-01 2.98e-01 3.94e-01 5.26e-01  slope +0.213+-0.014  last 4 windows +0.228+-0.006
+  element rms        1.64e-01 1.53e-01 1.72e-01 2.07e-01 2.77e-01 3.70e-01 5.05e-01 6.75e-01  slope +0.206+-0.007  last 4 windows +0.239+-0.003
+  median |phi|       1.23e-01 1.09e-01 1.40e-01 1.63e-01 2.16e-01 2.72e-01 3.71e-01 4.83e-01  slope +0.198+-0.015  last 4 windows +0.218+-0.010
+K5n
+  median-signal rms  1.05e-01 3.93e-02 3.62e-02 3.14e-02 2.35e-02 2.10e-02 3.18e-02 3.95e-02  slope -0.019+-0.066  last 4 windows +0.157+-0.135
+  element rms        1.62e-01 1.08e-01 8.38e-02 8.45e-02 8.45e-02 9.86e-02 1.13e-01 1.34e-01  slope +0.040+-0.013  last 4 windows +0.122+-0.017
+  median |phi|       1.08e-01 7.25e-02 5.71e-02 5.75e-02 5.78e-02 6.43e-02 7.57e-02 9.42e-02  slope +0.042+-0.014  last 4 windows +0.130+-0.011
+K5V
+  median-signal rms  1.08e-01 3.89e-02 3.41e-02 2.62e-02 1.86e-02 1.53e-02 1.46e-02 1.22e-02  slope -0.163+-0.004  last 4 windows -0.106+-0.038
+  element rms        1.49e-01 7.96e-02 5.71e-02 5.27e-02 5.43e-02 6.11e-02 6.74e-02 7.72e-02  slope +0.011+-0.011  last 4 windows +0.092+-0.006
+  median |phi|       1.09e-01 5.30e-02 4.00e-02 3.58e-02 3.70e-02 4.13e-02 4.35e-02 5.27e-02  slope +0.008+-0.008  last 4 windows +0.089+-0.002
+K7n
+  median-signal rms  9.81e-02 2.94e-02 2.71e-02 2.23e-02 1.08e-02 1.50e-02 1.80e-02 2.23e-02  slope -0.058+-0.066  last 4 windows +0.189+-0.184
+  element rms        1.43e-01 8.23e-02 5.97e-02 5.62e-02 5.23e-02 5.97e-02 6.63e-02 7.44e-02  slope -0.001+-0.013  last 4 windows +0.093+-0.021
+  median |phi|       1.00e-01 5.49e-02 4.04e-02 3.89e-02 3.59e-02 3.83e-02 4.52e-02 5.09e-02  slope -0.000+-0.016  last 4 windows +0.097+-0.031
+K7V
+  median-signal rms  1.00e-01 2.61e-02 2.21e-02 2.13e-02 1.17e-02 1.19e-02 9.99e-03 8.30e-03  slope -0.160+-0.028  last 4 windows -0.096+-0.045
+  element rms        1.34e-01 6.19e-02 4.06e-02 3.82e-02 3.55e-02 3.84e-02 4.19e-02 4.59e-02  slope -0.024+-0.013  last 4 windows +0.068+-0.012
+  median |phi|       1.01e-01 3.79e-02 2.75e-02 2.62e-02 2.37e-02 2.54e-02 2.71e-02 3.09e-02  slope -0.019+-0.004  last 4 windows +0.070+-0.010

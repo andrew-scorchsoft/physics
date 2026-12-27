@@ -1,0 +1,9 @@
+2D link transform z->0: C(exp(e^z E1(z))-1)*2z : ['1.034046', '1.0007857', '1.0000125']
+critical m = 1.0596787093896764422
+  z= 0.01  average response at m_c, over C: 0.98306735 vs massive pole 1/(2z+1/C)/C= 0.98250095
+  z= 0.001  average response at m_c, over C: 0.99823194 vs massive pole 1/(2z+1/C)/C= 0.99822209
+  z= 0.0001  average response at m_c, over C: 0.99982206 vs massive pole 1/(2z+1/C)/C= 0.99982192
+A^2 ball radius 1 m 3.816527748321428e-22
+A^2 cube side 1 m (centre) 1.44570460197347e-22
+q   ball radius 1 m 4.741896576275135e+24
+q   ball radius 1 Compton/(2pi) 0.7071067811865476

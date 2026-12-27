@@ -1,0 +1,4 @@
+tau<2.0: rate/sqrt(eps) = 1.2474   r=+1.532e-01
+tau<4.0: rate/sqrt(eps) = 1.2832   r=-8.526e-04
+tau<6.0: rate/sqrt(eps) = 1.2866   r=+1.308e-02
+tau<7.0: rate/sqrt(eps) = 1.2870   r=+4.477e-03
