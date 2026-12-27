@@ -101,12 +101,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
 | Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Done | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
 | Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Done | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
-| Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
-| Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
-| Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
-| Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
-| Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
-| Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
+| Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Active | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
+| Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Active | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
+| Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Active | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
+| Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Active | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
+| Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Active | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
+| Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Active | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
 | Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Idea | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
@@ -1373,7 +1373,7 @@ For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading c
 <a id="d81"></a>
 ### D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows?
 
@@ -1388,7 +1388,7 @@ Fix a positive energy in units of the initial horizon radius. Are the two leadin
 <a id="d82"></a>
 ### D82 · Can one exterior supply the two independent probes for a trapping test?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value?
 
@@ -1403,7 +1403,7 @@ In a specified exterior and trapped extension, can bounded incoming data from a 
 <a id="d83"></a>
 ### D83 · Can a retimed pulse still produce a large interior gradient?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass?
 
@@ -1418,7 +1418,7 @@ In the angular model of R211, what growth of the invariant scalar gradient can t
 <a id="d84"></a>
 ### D84 · Can one fixed matter theory hide the sign of trapping?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign?
 
@@ -1433,7 +1433,7 @@ Can two smooth spherical solutions of the same specified action agree on the rad
 <a id="d85"></a>
 ### D85 · What do a few uncertain horizon areas tell us about future accretion?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26?
 
@@ -1448,7 +1448,7 @@ Over all admissible histories through finitely many affine cut intervals, what l
 <a id="d86"></a>
 ### D86 · How fast must accretion be able to change to copy a horizon?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut?
 

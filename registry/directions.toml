@@ -1422,7 +1422,7 @@ verdict = "A local test of a marked sphere with access to both characteristic ed
 [[direction]]
 id = "D81"
 title = "Does a fixed incident energy change the minimum fraction a black hole absorbs?"
-status = "idea"
+status = "active"
 question = "Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows?"
 why = "The lower estimates apply but the matching sequences can have vanishing energy. A fixed load would test whether the self-gravity of the scalar adds an unavoidable cost."
 first = "Rescale the linear trial profiles to the required incident energy. Bound the change of the exterior lapse uniformly through the far region and compare the marginal flux with the linear one."
@@ -1436,7 +1436,7 @@ searched = "27 December 2026. See the finite-time and nonlinear absorption compa
 [[direction]]
 id = "D82"
 title = "Can one exterior supply the two independent probes for a trapping test?"
-status = "idea"
+status = "active"
 question = "In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value?"
 why = "Gravity 28 assumes control of both past edges. Real sources might be unable to excite the second independent profile before the geometry changes."
 first = "In a fixed background compute the direct and reflected profiles of two timed signals at the local diamond. Test rank and conditioning under an energy budget before adding mass evolution."
@@ -1450,7 +1450,7 @@ searched = "27 December 2026. See the comparisons on characteristic inverse meas
 [[direction]]
 id = "D83"
 title = "Can a retimed pulse still produce a large interior gradient?"
-status = "idea"
+status = "active"
 question = "In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass?"
 why = "The original meeting delay fails. A shorter delay could still allow large gradients from a single exterior."
 first = "Track a reflected ray using the corrected mass after the first pulse. Put a second bounded profile on the corresponding interval of advanced time and estimate both null derivatives where they meet."
@@ -1464,7 +1464,7 @@ searched = "27 December 2026. See the inner scattering and mass feedback discuss
 [[direction]]
 id = "D84"
 title = "Can one fixed matter theory hide the sign of trapping?"
-status = "idea"
+status = "active"
 question = "Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign?"
 why = "If a field equation fixes the missing derivative, a known matter law would supply information absent from the measurement protocol."
 first = "Fix the Einstein massless scalar equations and characteristic gauge. Compare their constraint and mixed equations for the two radii before trying to construct a pair. Track which matter data are actually measured."
@@ -1478,7 +1478,7 @@ searched = "27 December 2026. See manuscripts/signals/search.md. Follow-up searc
 [[direction]]
 id = "D85"
 title = "What do a few uncertain horizon areas tell us about future accretion?"
-status = "idea"
+status = "active"
 question = "Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26?"
 why = "An exact continuous record can force a divergent rate. Finite measurements could leave even the existence of a useful lower bound in doubt."
 first = "Fix the cosmological family, affine normalisation and positive cosmological constant. Use two radius intervals and their affine separation. Optimise the endpoint data over compatible histories, then allow uncertainty between cuts."
@@ -1492,7 +1492,7 @@ searched = "27 December 2026. See manuscripts/records/search.md and the follow-u
 [[direction]]
 id = "D86"
 title = "How fast must accretion be able to change to copy a horizon?"
-status = "idea"
+status = "active"
 question = "For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut?"
 why = "The current optimum allows very short transitions. A source that takes time to respond might fail before the geometric radius threshold."
 first = "Use the same time normalisation and terminal conditions as Gravity 26. Starting from the measured endpoint flux, bound its fastest ramp and taper. Compare the available radius gap with the gap consumed during those transitions."
