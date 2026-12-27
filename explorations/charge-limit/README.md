@@ -1,6 +1,6 @@
 # Does hiding singularities really need gravity to be the weakest force?
 
-**Started 27 December 2026. Nothing here meets the bar yet.** The main results are now in a paper, [Gravity 32](../../papers/gravity/gravity-32/README.md). Problems [Q0976](../open-problems/areas/black-holes.md#q0976), [Q0885](../open-problems/areas/black-holes.md#q0885) and [Q0891](../open-problems/areas/black-holes.md#q0891) on our list.
+**Started 27 December 2026. Nothing here meets the bar yet.** The main results are now in a paper, [Gravity 32](../../papers/gravity/gravity-32/README.md). We also asked [why the two charges are so close](why-close/README.md), and have a partial reason. Problems [Q0976](../open-problems/areas/black-holes.md#q0976), [Q0885](../open-problems/areas/black-holes.md#q0885) and [Q0891](../open-problems/areas/black-holes.md#q0891) on our list.
 
 **Where it stands, 27 December 2026.** The match between the two ideas was reported as exact. In our calculations it isn't, on either side:
 - **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree. A search over many other edge fields [stalled at 0.987](light/README.md#how-that-went-27-december-2026), on one code.

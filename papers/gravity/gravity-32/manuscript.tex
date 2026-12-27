@@ -190,7 +190,7 @@ No throat of a stable size can exist above $\qL$, apart from the tiny ones. That
 \textbf{Where it fails.} In that model the throats exist right up to $\qL$ and not above it. But this is only because the self-interaction is weak enough. In a rougher test, a somewhat stronger one made the throats stop at a lower charge. So $\qL$ isn't a universal boundary. It's what a particle with little or no self-interaction obeys.
 
 \section{What it means}
-\textbf{For the link between the two ideas.} The charge that keeps static solutions smooth isn't exactly the weak gravity charge, in the very example used to argue that it is. The two are still close, within about 2\% at the peak, for the best fields we found up to $\Delta=6$ and the $1/r^8$ field at $\Delta=7$. The next section gives a partial reason for both the closeness and the gap.
+\textbf{For the link between the two ideas.} The charge that keeps static solutions smooth isn't exactly the weak gravity charge, in the very example used to argue that it is. The two are still close, within about 2\% at the peak, for the best fields we found up to $\Delta=6$ and the $1/r^8$ field at $\Delta=7$. The next section gives a partial reason for the closeness, and a rough estimate of the gap.
 
 \textbf{For the form of the conjecture.} In a universe with an edge there are several versions of the weak gravity bound, and physicists haven't agreed on one~\cite{nn,lms}. If keeping static solutions smooth is the test, heavy particles favour a version that also covers large black holes.
 
@@ -207,19 +207,24 @@ No throat of a stable size can exist above $\qL$, apart from the tiny ones. That
 \end{itemize}
 
 \section{Why are they so close?}
-The authors of the match called it ``quite mysterious''~\cite{hs}. We have a partial reason. It builds on a hint in Ref.~\cite{chs}, that the charge near the middle looks like a small charged black hole.
+Horowitz and Santos call the link ``quite mysterious''~\cite{hs}. We have a partial, rough reason. It builds on a hint in Ref.~\cite{chs}, that the charge near the middle looks like a small charged black hole.
 
 \sub{The trap adds up to three}
-Write the static metric as $-N^2dt^2+g_{ij}dx^idx^j$ and let $P=A_t/N$. Ref.~\cite{hover} shows that a tiny extremal lump, with mass equal to charge, can hover at rest only where $P=1$ and $P$ is stationary. The field equations without the scalar give, at any stationary point of $P$,
+Write the static metric as $-N^2dt^2+g_{ij}dx^idx^j$ and let $P=A_t/N$. Ref.~\cite{hover} argues that a tiny extremal lump, with mass equal to charge, can hover at rest where $P=1$ and $P$ has a maximum, if it's at the same electric potential as the horizon far below. A note added to that paper says that other cases exist when the potentials differ. We take the equal case, because our scalar doesn't change with time when the potential is zero at that horizon. The field equations without the scalar give, at any stationary point of $P$,
 \begin{equation}
 \frac{\nabla^2P}{P}=-\bigl[\,3-(1-P^2)\,|\nabla\ln N|^2\,\bigr].\label{trap}
 \end{equation}
-So at $P=1$ the three curvatures $h_i$ of the trap add to exactly 3, \emph{whatever the edge field}. The proof is short. Maxwell's equation is $\nabla^i(N^{-1}\nabla_iA_t)=0$, and Einstein's gives $\nabla^2N/N=3+|\nabla A_t|^2/N^2$. Put $A_t=PN$ in both, and set $\nabla P=0$.
+So at $P=1$ the three curvatures $h_i$ of the trap add to exactly 3, \emph{whatever the edge field}. The proof is short. Maxwell's equation is $\nabla^i(N^{-1}\nabla_iA_t)=0$, and Einstein's gives $\nabla^2N/N=3+|\nabla A_t|^2/N^2$. Put $A_t=PN$ in both, and set $\nabla P=0$. This is a trap only if all three curvatures are positive, or at worst zero. The rule doesn't guarantee that, but we checked it for the $1/r^8$, $1/r^2$ and $1/r$ fields.
 
-A heavy scalar in a trap has a zero-point energy. To leading order it needs $q^2-q\sum_i\sqrt{h_i}=\Delta(\Delta-3)$. If the trap is even, each $h_i=1$ and this is $q=\Delta$, the weak gravity charge. If it's uneven, $\sum\sqrt{h_i}$ is below 3 and $q$ is slightly smaller. The sum is flat near its top, so the shape of the edge field hardly matters.
+A heavy scalar in a trap has a zero-point energy. It needs $q^2-q\sum_i\sqrt{h_i}=\Delta(\Delta-3)$, up to terms of order 1, which change $q$ by a fraction of order $1/\Delta^2$. It's a heavy-particle formula. At $\Delta=2$ it can have no solution at all. If the trap is even, each $h_i=1$ and this is $q=\Delta$, the weak gravity charge. If it's uneven, $\sum\sqrt{h_i}$ is below 3 and $q$ is slightly smaller. The sum is flat near its top, so this term changes little between compact edge fields. It isn't small for $1/r$, where one curvature is zero.
 
 \sub{Two corrections that nearly cancel}
-For real values of $\Delta$ there are two more effects. The hovering point accelerates, and solving the scalar in the scalar-free space at $P=1$ gives a charge below $\qW$: 0.880 at $\Delta=2$ and 0.982 at 6. And the lump has size and gravity of its own. In a perfectly even trap, which is empty anti-de Sitter space, the star's critical charge is above $\qW$: 1.122 at $\Delta=2$, as Ref.~\cite{gentle} found, and 1.017 at 6. Multiplying the two gives our estimate. That step is a guess, not a derivation. Nothing is fitted.
+For real values of $\Delta$ there are two more effects. The formula above leaves out smaller terms, because the hovering point accelerates and the trap isn't a perfect bowl. They matter more than the unevenness. Solving the scalar in full, in the scalar-free space at $P=1$, gives a charge below $\qW$: 0.879 at $\Delta=2$ and 0.981 at 6. And the lump has size and gravity of its own. In a perfectly even trap, which is empty anti-de Sitter space, the star's critical charge, where its two families merge, is above $\qW$: 1.122 at $\Delta=2$, as Ref.~\cite{gentle} found, and 1.017 at 6. Multiplying the two gives our estimate. Nothing is fitted, but two choices matter:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Multiplying is a guess, not a derivation.} Adding the two shifts is just as natural. It gives almost the same answer for heavy particles, but 1.001 at $\Delta=2$. We froze several rival estimates at the same time and named this one as the favourite.
+\item \textbf{The level depends on using the space at $P=1$.} Moving $P$ by 1\% moves the estimate by about 1\%, as much as the gaps themselves. $P=1$ is right for a tiny lump, but the real star isn't tiny. In empty anti-de Sitter space it sits where $P$ is about 1.4 at $\Delta=2$ and 1.1 at 6. Using the space at the actual peak strength made the estimate worse.
+\end{itemize}
+So being near $\qW$ is mostly built in by the extremal lump. What's tested is the size of the small gap.
 
 \begin{center}\small
 \begin{tabular}{@{}lccccc@{}}\toprule
@@ -229,18 +234,21 @@ Measured peak&0.9822&0.9857&0.9951&0.9999&1.0022\\\bottomrule
 \end{tabular}
 \end{center}
 
-The predictions were frozen before the agent opened any measured peak, though it had been told that the gaps were 0.2\% to 2\%. They miss by up to 0.8\%. The frozen file also gave the scalar's value at the centre of the star: 0.76 and 0.64 at $\Delta=4$ and 6, against 0.75 and 0.63 measured. So the object at the peak is close to the critical star of empty anti-de Sitter space, in a slightly uneven trap. The method also explains why the $1/r$ field falls well short at $\Delta=2$: its trap has one flat direction, and it gives 0.904 against 0.897. The agent had already seen that number.
+By its own log, the agent froze these predictions before it opened any measured peak, though it had been told that the gaps were 0.2\% to 2\%. They miss by up to 0.8\%. Finer grids later lowered every prediction by about 0.0005, and a referee's separate program agrees. We show the frozen numbers. The estimate beats simply guessing $\qW$ at $\Delta=2$, 4 and 5. It does worse at 6 and 7, and has the wrong sign at 7.
+
+The frozen file also gave the scalar's value at the centre of the star: 0.76 and 0.64 at $\Delta=4$ and 6, against 0.75 and 0.63 measured. At $\Delta=2$ the same star has 1.03, against about 1.15 measured, and the frozen peak curvature at $\Delta=4$ was about a third too high. So for $\Delta=4$ and above, the object at the peak is close to the critical star of empty anti-de Sitter space. The $1/r$ field should fall well short at $\Delta=2$, because its trap has one flat direction. It does: the estimate is 0.904 and the measurement 0.897. The agent had already seen that number.
 
 \sub{What it doesn't explain}
 \begin{itemize}\setlength{\itemsep}{1pt}
+\item For $\Delta=2$ it does worse on other edge fields. It gives 0.997 for $1/r^{1.5}$ and $1/r^2$, and 1.000 for the best field, against 0.980, 0.986 and 0.987 measured. So it misses by up to 1.6\%, and it doesn't show why no field we tried gets above 0.987.
 \item It puts the crossing of $\qW$ near $\Delta=8$. We measure it just above 6.
-\item Its one test on a new case was only fair. For $1/r$ at $\Delta=4$ it said 0.946, and a rough run gave about 0.960.
+\item Its one test on a new case was only fair. For $1/r$ at $\Delta=4$ it said that the gap would be 5.4\%, and a rough run gave about 4.0\%.
 \item At $\Delta=2$ each effect is about 12\%, so the close match there is mostly cancellation. We know no reason for that.
-\item Ref.~\cite{hs} found the match with two electric fields, and with a dilaton. The same reasoning gives the right bound for two fields. For the dilaton, a version of~(\ref{trap}) contains the right factor, $\sqrt{1+\alpha^2}$, but for a particle that feels the dilaton. The scalar in Ref.~\cite{hs} doesn't, so our reason doesn't cover it.
+\item Ref.~\cite{hs} found the match with two electric fields, and with a weakly coupled dilaton ($\alpha<1$). For stronger coupling it saw no approach to the bound at the strengths it reached. The same reasoning gives the right bound for two fields. For the dilaton, a version of~(\ref{trap}) contains the right factor, $\sqrt{1+\alpha^2}$, but for a particle that feels the dilaton. The scalar in Ref.~\cite{hs} doesn't, so our reason doesn't cover it.
 \end{itemize}
 
 \sub{A similar near miss}
-Charged stars in five-dimensional anti-de Sitter space have the same feature. For a massless scalar, Ref.~\cite{dfm} found that two families of stars merge at $e^2=32/3$ within numerical accuracy. That is also where small black holes first grow a scalar. The authors called it ``a numerical coincidence for which we do not have an explanation'', and allowed that it might only be close. It is only close. We get $e^2=10.531309$, which is 1.27\% lower. Ref.~\cite{b5} had already printed the same value in other units, without the comparison. For heavy scalars there is a reason: at the balance charge a star behaves like charged dust, whose push and pull cancel at any density. Only effects of relative size $1/\Delta$ are left to decide where the families merge. The ratio tends to $1+c/\Delta$, with $c=-0.1063$ in five dimensions and $+0.0514$ in four. The expansion is formal, not rigorous. A referee got the same equations and the same numbers with new code.
+Charged stars in five-dimensional anti-de Sitter space have the same feature. For a massless scalar, Ref.~\cite{dfm} found that two families of stars merge at $e^2=32/3$ within numerical accuracy. That is also where small black holes first grow a scalar. The authors called it ``a numerical coincidence for which we do not have an explanation'', and allowed that it might only be close. It is only close. We get $e^2=10.531309$, which is 1.27\% lower. Ref.~\cite{b5} had already printed what looks like the same value in other units (2.3696), without the comparison. Its text doesn't fix the conversion. We inferred a factor of $40/9$, which fits all three particle masses it lists. For heavy scalars there is a reason: at the balance charge a star behaves like charged dust, whose push and pull cancel at any density. Only effects of relative size $1/\Delta$ are left to decide where the families merge. The ratio tends to $1+c/\Delta$, with $c=-0.1063$ in five dimensions and $+0.0514$ in four. The expansion is formal, not rigorous. A referee got the same equations and the same numbers with new code.
 
 \section{How we checked it}
 All the checkers were AI agents. None is a specialist.
@@ -255,11 +263,11 @@ No end above $\qL$&One program, checked by a referee from the saved runs\\
 Bare hovering holes&One program, with a separate check of the scalar on it\\
 2012 stars&Two methods. Not refereed as a whole\\
 2022 stars&Two programs, the second a referee's. It corrected one radius and found where the rule fails\\
-Why they're close&The trap rule has a written proof, checked with computer algebra and on exact solutions. The estimate comes from one agent\\
+Why they're close&The trap rule has a written proof, checked with computer algebra and on exact solutions. The estimate comes from one agent. A referee got both factors with new code for the $1/r^8$ and $1/r$ fields. Nobody has derived the rule that multiplies them\\
 The 32/3 near miss&Three agents with separate programs, one of them a referee\\\bottomrule
 \end{tabular}
 \end{center}
-All the programs for edge fields solve the Einstein--DeTurck equations with Newton's method and step along each family, so that turning points are passed and not mistaken for ends. They share equations and mostly the same general method, so a mistake in the set-up itself would affect them all. The round problems use simpler equations and other methods. A second referee read this whole paper, checked its numbers against the reports, and got the same round throats with new code. That referee ran no solution with an edge field.
+All the programs for edge fields solve the Einstein--DeTurck equations with Newton's method and step along each family, so that turning points are passed and not mistaken for ends. They share equations and mostly the same general method, so a mistake in the set-up itself would affect them all. The round problems use simpler equations and other methods. A second referee read this whole paper, checked its numbers against the reports, and got the same round throats with new code. That referee ran no solution with an edge field. A third did the same for Section~7 alone. We made the changes they asked for, and nobody has read the paper again since.
 
 \textbf{Predictions that failed.} We thought broader fields would give lower peaks for $\Delta=2$; from $1/r^{12}$ to $1/r^2$ they give higher ones. We thought the round problem fixed every throat's size, and it doesn't for the biggest. We got the size of the 2022 throat wrong. We thought the lump picture would put the charge above the weak gravity value when there's a dilaton, and the published curves are below it. And our first test for heavy particles expected throats where the family turned back instead.
 
@@ -274,7 +282,7 @@ All the programs for edge fields solve the Einstein--DeTurck equations with Newt
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item \textbf{Are these static solutions stable?} In particular, does $\Delta=8$ at $\qW$ go unstable before its family turns back?
 \item \textbf{What does the family turn into?} If the field is pushed past the end, does a black hole form, and does it hide everything?
-\item \textbf{What fixes the gap exactly?} We multiply two effects together without deriving it. The way to do it properly is to solve for a star in a slightly uneven, accelerating trap.
+\item \textbf{What fixes the gap exactly?} We multiply two effects together without deriving it. The way to do it properly is to solve for a star in a slightly uneven, accelerating trap. That should also say which space to use, since the star isn't at $P=1$.
 \item \textbf{Why does the match survive a dilaton?} For weak coupling Ref.~\cite{hs} still finds it, and our reason doesn't apply.
 \item \textbf{Is there a sharp ceiling over all edge fields?} For $\Delta=2$ we find 0.987. A proof of any ceiling below 1 would settle whether the match can be exact.
 \item \textbf{Where exactly does the critical charge end up for heavy particles,} between $1.12\,\qW$ and $\qL$ at $\Delta=8$? We think it's above $1.126\,\qW$, but that end rests on an argument.

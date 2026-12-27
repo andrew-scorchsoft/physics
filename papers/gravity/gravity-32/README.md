@@ -8,6 +8,8 @@ In 2017, physicists found that a charged particle can stop an unhidden singulari
 
 **We find that the match is close, but not exact.** In the 2017 paper's own example, the most charge that's needed is 0.982 of the weak gravity value. For heavier particles it goes over 1, and for heavy enough ones a stricter rule takes over, which comes from large black holes.
 
+**We also have a partial reason for the closeness.** The field holds a tiny charged lump in a kind of bowl. At the balance point, the bowl's steepness in three directions adds up to exactly 3, whatever the field. That puts the charge needed near the weak gravity value, and we can roughly estimate the gap. One step of that estimate is a guess, and [its referee](../../../explorations/charge-limit/why-close/referee/REPORT.md) set out its weak points.
+
 ## What it doesn't show
 
 - **No singularity is shown to be exposed,** and the weak gravity conjecture isn't shown to be wrong.
@@ -23,6 +25,8 @@ In 2017, physicists found that a charged particle can stop an unhidden singulari
 | Heavy particles: two programs and a referee | [heavy](../../../explorations/charge-limit/heavy) |
 | The simpler round problem | [throats](../../../explorations/charge-limit/throats) |
 | Every prediction, with its score | [PREDICTION-THROATS.md](../../../explorations/charge-limit/PREDICTION-THROATS.md) |
+| Why they're close: predictions, tests and a referee | [why-close](../../../explorations/charge-limit/why-close/README.md) |
+| The referee of the whole paper | [report](../../../explorations/charge-limit/paper-referee/REPORT.md) |
 | The searches for earlier work | [the last one](../../../explorations/charge-limit/PRIOR-WORK-FINAL.md) |
 
 ## What to try to break
@@ -33,4 +37,4 @@ In 2017, physicists found that a charged particle can stop an unhidden singulari
 
 ## What it leaves open
 
-Are the solutions stable? What do they turn into when they run out? Why is the charge needed so close to the weak gravity value? And is there a sharp ceiling over every shape of edge field?
+Are the solutions stable? What do they turn into when they run out? What sets the exact gap from the weak gravity value? And is there a sharp ceiling over every shape of edge field?

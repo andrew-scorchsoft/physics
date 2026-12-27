@@ -3206,8 +3206,8 @@ None of this says whether a result matters, or whether specialists already know 
 
 **Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7.**
 
-- **Why:** Predictions were frozen before any measured peak was opened: 0.9870, 0.9939, 0.9967, 0.9985 and 0.9996 against 0.9822, 0.9857, 0.9951, 0.9999 and 1.0022. Nothing is fitted.
-- **Weak point:** Multiplying the effects is a guess. It puts the crossing of the weak gravity charge near 8, not just above 6, and its one new test was off by about 1.4 points. It doesn't cover a dilaton.
+- **Why:** By the agent's log, predictions were frozen before any measured peak was opened: 0.9870, 0.9939, 0.9967, 0.9985 and 0.9996 against 0.9822, 0.9857, 0.9951, 0.9999 and 1.0022. Nothing is fitted.
+- **Weak point:** Multiplying the effects is a guess, and the level depends on using the space where a tiny lump hovers. At lowest energy 2 it misses other edge fields by up to 1.6%. It puts the crossing of the weak gravity charge near 8, not just above 6, and its one new test was off by about 1.4 points. It doesn't cover a dilaton.
 - **Used in:** [D124](DIRECTIONS.md#d124)
 - **Source:** [G32](PAPERS.md#g32)
 
@@ -3217,7 +3217,7 @@ None of this says whether a result matters, or whether specialists already know 
 **For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4.**
 
 - **Why:** Shooting and collocation agree to about ten digits, and a referee's own code gives the same. The reduced heavy equations were derived twice and give the same c as the full ones.
-- **Weak point:** The value was already in print in other units (1301.2452). The heavy expansion is formal, not rigorous.
+- **Weak point:** What looks like the same value was already in print in other units (1301.2452), with a conversion we had to infer. The heavy expansion is formal, not rigorous.
 - **Source:** [G32](PAPERS.md#g32)
 
 <a id="r295"></a>

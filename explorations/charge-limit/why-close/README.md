@@ -8,14 +8,14 @@ The charge that keeps a driven universe smooth misses the weak gravity charge by
 
 1. A strong edge field makes a kind of bowl in the middle of the space. A tiny charged lump can hover in it where push and gravity balance.
 2. There, the bowl's steepness in its three directions **adds up to exactly 3, whatever the edge field**. (PROVED. It's a few lines of algebra.)
-3. An even bowl puts a heavy particle's charge right at the weak gravity value. A lopsided one puts it a little below.
+3. An even bowl puts a heavy particle's charge right at the weak gravity value. A lopsided or imperfect one puts it a little below.
 4. A real lump has size and its own gravity, and that pushes the charge back up.
 
 The two pushes nearly cancel. We don't know why they cancel as well as they do.
 
 ## How it did
 
-The predictions were [frozen](PREDICTION.md) before the agent opened any measured peak.
+By the agent's own log, the predictions were [frozen](PREDICTION.md) before it opened any measured peak.
 
 | Particle's lowest energy | 2 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,10 @@ The predictions were [frozen](PREDICTION.md) before the agent opened any measure
 
 - **What it gets right:** the size of the gap, the way it shrinks with heavier particles, and what the star at the peak looks like inside. It also gets most of the change from one edge field to another.
 - **What it gets wrong:** where the charge needed passes the weak gravity value. It says near 8, and we measure just above 6. For a slowly fading field at 4 it said 0.946, and a rough run gave about 0.960.
-- **The weak step:** multiplying the two pushes together is a guess, not a derivation.
+- **Where it does badly:** for the lightest particle and other edge fields it misses by up to 1.6%, about as big as the gap itself.
+- **The weak steps:** multiplying the two pushes together is a guess, not a derivation. And the answer depends on taking the point where a *tiny* lump hovers, when the real star isn't tiny. Moving that by 1% moves the answer by 1%.
+
+[A referee](referee/REPORT.md) checked the rule and got both pushes with new code. They think that "partial reason" is fair, as long as these weak points are stated.
 
 ## The pages
 

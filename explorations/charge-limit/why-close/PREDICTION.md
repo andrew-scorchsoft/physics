@@ -45,4 +45,4 @@ Addendum before opening anything (Sun Dec 27 21:16:33 UTC 2026): candidate F lar
 
 ---
 
-*Copied here before the agent had opened any measured peak. SHA-256 of the original file: `1ea8839978eb1c4c63ef8d89fb2a8e6d910f0aabf73c91ed42d48d322db464bb`. The task text had told it that the measured gaps are 0.2% to 2%.*
+*Correction: this first said that the file was copied here before the agent had opened any measured peak. That was wrong. By its log, the agent froze the file at 21:16:33 UTC and opened our reports at 21:17:39. This copy was committed at 21:18:17, 38 seconds later. So the order rests on the agent's own log, and not on this commit. SHA-256 of the original file: `1ea8839978eb1c4c63ef8d89fb2a8e6d910f0aabf73c91ed42d48d322db464bb`. The task text had told it that the measured gaps are 0.2% to 2%.*

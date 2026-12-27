@@ -71,7 +71,7 @@ So the object at the peak is, to a good approximation, the critical star of glob
 ## What fails
 - The crossing of 1: predicted near Delta 8, measured just above 6 (n = 8). The leftover (E minus measured) runs +0.004, +0.008, +0.001, -0.002, -0.003 for Delta 2, 4, 5, 6, 7. It is the same for each shape at Delta 4 to 6, so it belongs to the star, not the edge.
 - Sharpness of the hump in ln a: predicted -28, -42, -57 at Delta 4, 5, 6; measured about -15, -30, -35 to -55. Too sharp.
-- The level of D depends on using P = 1. At P = 0.9 it is 0.010 to 0.015 lower and at P = 1.1 it is 0.017 to 0.026 higher. P = 1 is the principled choice, but the agreement in LEVEL is softer than it looks. Differences between shapes hardly depend on the choice.
+- The level of D depends on using P = 1. At P = 0.9 it is 0.010 to 0.015 lower and at P = 1.1 it is 0.017 to 0.026 higher. **(Corrected by the referee: that is true of q times P, not of q. At P = 0.9, q itself goes up, to 0.965, 1.051 and 1.075 of Δ at Δ = 2, 4 and 6. So 1% in P moves the estimate by about 1%.)** P = 1 is the principled choice, but the agreement in LEVEL is softer than it looks. Differences between shapes hardly depend on the choice.
 - Using the scalar-free background at the actual peak strength instead of P = 1 gives E above 1.03 at Delta 4: FALSE as an improvement.
 - D as a strict upper bound "q <= q_W wherever P = 1" held in every case run (CONJECTURE, no proof).
 

@@ -2284,7 +2284,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** 1112.4447 reports the match and says that it may only be close. 1301.2452 has the true value in other units. 1112.3979 has both charges for four dimensions.
 - **What we add:** We found no earlier comparison showing that 32/3 fails, and no earlier heavy-particle law for the gap.
 - **What we searched:** 27 December 2026. See explorations/charge-limit/why-close/star-coincidence/REPORT.md and its referee's report.
-- **Weak point:** The value was already in print in other units (1301.2452). The heavy expansion is formal, not rigorous.
+- **Weak point:** What looks like the same value was already in print in other units (1301.2452), with a conversion we had to infer. The heavy expansion is formal, not rigorous.
 - **Paper:** Section 7. The 1 + c/Δ law could carry a short note of its own.
 - **The full record:** [R294](RESULTS.md#r294)
 
