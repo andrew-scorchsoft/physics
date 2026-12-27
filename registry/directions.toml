@@ -1546,3 +1546,15 @@ notes = "explorations/bell-settings/short/SHARED.md"
 spark = "D50 forces a shared cost of order at least n²/log n at this deficit, while edge sampling already lets each question given the other use at most n bits at a weaker deficit."
 closest = "Kotowski and Oszmaniec 2501.09339 give a logarithmic obstruction via a noisy local model. F01 reaches a sublinear deficit with much larger question budgets. Junge, Oikhberg and Palazuelos 1603.02581 preserve a bias ratio."
 searched = "27 December 2026. See bell-settings/short/FINAL-SEARCH.md, including game compression, classical success exponents, Pauli games, positive functionals and degree reduction."
+
+[[direction]]
+id = "D106"
+title = "When does increasing the size of a Bell experiment wash out the evidence?"
+status = "active"
+question = "How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows?"
+why = "Andrew asked whether the cost in F03 implies a maximum size for quantum computers. Separate an obstruction to this test from decoherence and from a limit on useful computation."
+first = "Search noise and parallel repetition results. Compare fixed local noise with noise growing with register size and with correlated phase errors at identical single-pair visibility."
+kill = "A scalable family with positive evidence per pair rules out universal dilution. Equal local noise with different collective evidence rules out a threshold from that noise alone."
+from = ["F01", "F02", "F03"]
+notes = "explorations/bell-settings/scale"
+spark = "D50 limits optimal evidence at fixed shared bits per pair. Does any realistic constraint force the rate to zero?"
