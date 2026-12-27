@@ -492,26 +492,26 @@ If gravity isn't quantum it has to jostle matter at random. This asks whether a 
 - **Checks so far:** Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search.
 
 <a id="g24"></a>
-## G24 · Can radial clocks and waves distinguish trapping from cosmic expansion?
+## G24 · What can radial clocks, light and waves say about expansion?
 
 🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/clocks/radial-clocks-and-waves.pdf) · [Source and files](explorations/horizon-information/manuscripts/clocks)
 
-How much of an expanding universe can a radial laboratory reproduce inside a black hole?
+Which measurements along one radial line can tell an expanding universe from a trapped region where the spheres shrink?
 
-**Verdict:** Matching both optical coefficients and the reduced wave equation forces constant reference curvature. The sharp final width in flat exponential slicing is below 2c/H. Physical wave amplitudes can differ.
+**Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
 
-- **What it leaves open:** Can a collapse in a fixed matter theory produce the required trapped patch? How much of the metric can be recovered from finitely many noisy readings?
-- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
-- **Checks so far:** Independent AI reading, integration of clock and beam trajectories and symbolic checks of the Hessian and error estimates. The static inverse companion makes different assumptions.
+- **What it leaves open:** Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?
+- **AI used:** OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2
+- **Checks so far:** AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md.
 
 <a id="g25"></a>
 ## G25 · How long can a magnetic black hole imitate expansion?
 
-🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/magnetic/magnetic-expansion-limits.pdf) · [Source and files](explorations/horizon-information/manuscripts/magnetic)
+🟡 Superseded · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/magnetic/magnetic-expansion-limits.pdf) · [Source and files](explorations/horizon-information/manuscripts/magnetic)
 
 Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum support?
 
-**Verdict:** The separation supremum over laws is (3−λ)/(1−λ) for λ below one, where λ is the nonnegative scaled vacuum term. At one, varying the law matters. Above one a single law suffices. There is a separate sharp bound on proper time lost under infall.
+**Verdict:** Correct as stated, but the bound and the threshold follow quickly from known energy conditions and the charged Nariai relation. The main point is now in Gravity 24 version 2. This draft keeps the explicit magnetic laws, which reach the bound (3−λ)/(1−λ), and the bound on clock time lost under infall.
 
 - **Builds on:** [G24](PAPERS.md#g24)
 - **Results:** [R209](RESULTS.md#r209)
@@ -526,37 +526,37 @@ Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum s
 
 Can the round metric, affine history and pulled-back stress agree on two different event horizons?
 
-**Verdict:** A sharp radius threshold and an exact least upper rate requirement govern the match in the dust and Vaidya models. The other null expansion distinguishes the histories.
+**Verdict:** The radius limit is a known area bound plus an explicit converse. The new part is an exact least peak feeding rate. Version 2 states a condition that version 1 left inside the proofs: ingoing light must already be converging when the record starts. Without it, and with no limit on the starting mass, the least rate can be made as small as we like. A small technical result.
 
 - **Results:** [R210](RESULTS.md#r210)
 - **What it leaves open:** Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?
 - **Questions it raised:** [D97](DIRECTIONS.md#d97), [D98](DIRECTIONS.md#d98)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
-- **Checks so far:** AI checks of the affine reconstruction, comparison and smoothing argument. Two directions of numerical shooting, a rescaled calculation of the next term and a check of the null generator.
+- **Checks so far:** AI checks of the affine reconstruction, comparison and smoothing argument, then an AI review that derived the rate blind and found the missing condition. Two directions of numerical shooting and a rescaled calculation of the next term.
 
 <a id="g27"></a>
 ## G27 · How much must a black hole absorb from a pulse of fixed duration?
 
 🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/pulses/black-hole-pulse-absorption.pdf) · [Source and files](explorations/horizon-information/manuscripts/pulses)
 
-How much energy reaches a spherical black hole by a specified advanced time, and can a reflected pulse still wait inside for a second signal?
+Long waves mostly bounce off a black hole. How little of a pulse can it get away with absorbing, once the pulse's own gravity is included?
 
-**Verdict:** Under a fixed energy ceiling the least fraction absorbed by a long-time cutoff in the initially Schwarzschild problem has leading constant π² or 80.7629 depending on whether the incident field must return to zero. In a different geometry mass gain limits the interior delay.
+**Verdict:** Self-gravity never lowers the least absorbed fraction, at any duration or strength. For a long finished pulse the least fraction is 4π²(r_h/d)², or 16π²(r_h/d)² if the field returns to zero. The constants follow formally from work by De Cesare and Oliveri, which version 1 didn't credit. The proof with self-gravity is ours. A useful specialist result, not a breakthrough. Version 2 also corrects the emphasis on 80.76, which holds only at the instant the pulse stops, and moves the interior problem to a separate note. No specialist has checked it.
 
-- **Results:** [R211](RESULTS.md#r211), [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
-- **What it leaves open:** What changes at fixed positive incident energy? In the interior example how large a gradient can a retimed encounter produce?
+- **Results:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215), [R232](RESULTS.md#r232)
+- **What it leaves open:** Does self-gravity ever lower the absorbed fraction of a particular finished pulse? What changes at a prescribed positive energy? How do charge and a cosmological constant change the constants?
 - **Questions it raised:** [D92](DIRECTIONS.md#d92)
-- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
-- **Checks so far:** Independent AI checks of the mass equations, delay, integrated exterior estimate and small-amplitude construction. A characteristic simulation checks example fractions at two resolutions against the tube flux. A separate linear solver tests both constants and the endpoint constraint.
+- **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review for version 1. Claude review agents and rewrite for version 2
+- **Checks so far:** A fresh AI referee rederived every step of version 2, found no error in the theorems and asked for wording fixes, which were made. Two earlier AI readers derived the constants from the question alone. Several separate codes agree on the values tested. Two pages of standard existence argument were followed but not rewritten.
 
 <a id="g28"></a>
 ## G28 · Which measurements determine trapping in spherical spacetime?
 
-🟢 Current · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/signals/measuring-trapping.pdf) · [Source and files](explorations/horizon-information/manuscripts/signals)
+🟡 Superseded · 2026-12-27 · [PDF](explorations/horizon-information/manuscripts/signals/measuring-trapping.pdf) · [Source and files](explorations/horizon-information/manuscripts/signals)
 
 Can two calibrated physical fields recover the two null expansions of a marked sphere?
 
-**Verdict:** Two controlled characteristic experiments suffice with exact supporting data. In a bounded local class, matching upper and lower error orders account for noise, uncertain focusing and the minimum experiment size.
+**Verdict:** Correct as stated, but the error rate is that of optimal numerical differentiation, and measuring the spheres directly would be easier. It isn't a parent paper: its proof uses none of the others. The main point is now in Gravity 24 version 2. This draft keeps the matching lower examples.
 
 - **Builds on:** [G24](PAPERS.md#g24), [G25](PAPERS.md#g25), [G26](PAPERS.md#g26), [G27](PAPERS.md#g27)
 - **Results:** [R213](RESULTS.md#r213), [R214](RESULTS.md#r214)

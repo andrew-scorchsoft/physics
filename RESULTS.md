@@ -240,11 +240,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R208](#r208) | In the static receiver problem a lower drift envelope and a last frequency bound give a sharp lower limit on the optical slope at an earlier distance. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/precision.md) |
 | [R209](#r209) | For 0 ≤ λ < 1 the supremum of the separation factor over the specified magnetic laws is (3−λ)/(1−λ). At λ = 1 varying laws allow unbounded growth though each fixed law has a finite limit. | ✅ Proved | 👀 Read only | [G25](PAPERS.md#g25) |
 | [R210](#r210) | With x = 1−ΛR_b² and A = √Λ Jp, the sharp future peak rate in R174 is A²/(4x) + Ax/10 + O(x²) as x tends to zero with the starting cut fixed. | ✅ Proved | 👀 Read only | [G26](PAPERS.md#g26) |
-| [R211](#r211) | In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ). | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
-| [R212](#r212) | For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R211](#r211) | In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ). | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/manuscripts/delay/body.tex) |
+| [R212](#r212) | For a spherical self-gravitating massless scalar sent at an initially undisturbed Schwarzschild exterior, the fraction absorbed by advanced time d is at least cos²θ with θ tan θ = d/(2r_h), hence at least (1+d/(πr_h))⁻², and at least exp(−d/(4r_h)). This holds at every incident energy. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
 | [R213](#r213) | For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients. | ✅ Proved | 👀 Read only | [G28](PAPERS.md#g28) |
 | [R214](#r214) | Bounding each trace derivative in L^q changes the middle term of R213 to δ^(1/(2+σ)) η^((1+σ)/(2+σ)) with σ = 1−1/q. | ✅ Proved | 👀 Read only | [G28](PAPERS.md#g28) |
-| [R215](#r215) | In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R215](#r215) | At every duration the infimum in R212 equals the linear value, the reciprocal squared norm of an inverse operator. If the hole is weighed at the instant the window ends, (d/r_h)² times the least fraction tends to π² if the radiation may continue and to 4k² ≈ 80.76 if the field has returned to zero, where tan k = k. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
 | [R233](#r233) | At any prescribed positive energy the long-duration infimum of the marginal mass fraction times (d/r_h)² tends to the lowest Rayleigh quotient with derivative cost 4, zero initial value and terminal penalty ds/r_h² in the limit. Returning radiation adds zero mean. At zero delay the values are π² and 4k² with tan k = k. At fixed positive delay they are 4π² and 16π². | ✅ Proved | 👥 Found twice | [G29](PAPERS.md#g29) |
 | [R234](#r234) | In a fixed Schwarzschild interior two compact spherical probes entering from one past infinity give uniformly independent gradients on compact target radius ranges. For squares of side h the optimal smallest singular value of the calibrated two-row response is of order h² under a unit incident energy budget. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/follow-up/probes.md) |
 | [R235](#r235) | In one angular Einstein matter theory two separated fixed-width inputs of sizes ε and A√ε from one past infinity, spaced by order 1/ε, give −(∇χ)² of order ε⁻¹ᐟ² at r=b and Ricci scalar tending to minus infinity. Incident energy is of order ε and mass excess is O(ε). | ✅ Proved | 👀 Read only | [G30](PAPERS.md#g30) |
@@ -253,6 +253,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R238](#r238) | For G26 dust imitation, a bound A on the absolute derivative of future influx moves the last feasible radius below N by B₀^(3/2)/(N√A) plus a strictly positive term of order 1/A as A grows. Two strict backward ray tests and smooth matching decide joint peak and derivative feasibility. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/follow-up/records.md) |
 | [R217](#r217) | For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R218](#r218) | The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R232](#r232) | Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
 
 ## Details
 
@@ -1974,7 +1975,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
+- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. The rate needs ingoing light to be converging at the first cut, which the record doesn't show. Without that, and with no limit on the starting mass, the infimum can fall to zero. The radius limit is the known area bound. No identification of the two spacetimes.
 - **Used in:** [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79), [D85](DIRECTIONS.md#d85)
 - **Source:** [notes](explorations/horizon-information/events.md)
 
@@ -2100,7 +2101,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width is the diameter of one de Sitter observer's event horizon and the radii are known two-dimensional dilaton solutions. Without a cosmological constant the matter must break the strong energy condition. The width bound puts no universal ceiling on the expansion rate.
 - **Used in:** [D79](DIRECTIONS.md#d79)
 - **Source:** [notes](explorations/horizon-information/equivalence.md)
 
@@ -2450,7 +2451,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Tangential pressure bounds the radius. Moving the exact join towards that radius gives a sequence of smooth Maxwell completions. Direct integration checks the pressure.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The law may vary. The fixed-clock and background restrictions of R185 apply.
+- **Weak point:** The law may vary. The fixed-clock and background restrictions of R185 apply. The upper bound is one line from the known strong energy condition for causal laws, and other clocks in the same region reach 3+2√2.
 - **Source:** [G25](PAPERS.md#g25)
 
 <a id="r210"></a>
@@ -2460,7 +2461,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A comparison equation bounds the square root integral uniformly. Rescaled numerical integration checks the coefficient without subtracting large rates.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** A is evaluated at the moving endpoint. The formula is for the infimum over smooth completions of the specified exact records.
+- **Weak point:** A is evaluated at the moving endpoint. The formula is for the infimum over smooth completions of the specified exact records, with ingoing light converging at the first cut, and for the advanced time normalised by the static future.
 - **Used in:** [D85](DIRECTIONS.md#d85), [D86](DIRECTIONS.md#d86)
 - **Source:** [G26](PAPERS.md#g26)
 
@@ -2473,16 +2474,16 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** An initially undisturbed cone, smooth development and small incident energy are assumed. It does not bound gradients at a retimed meeting or time spent above the entry sphere.
 - **Used in:** [D82](DIRECTIONS.md#d82), [D83](DIRECTIONS.md#d83)
-- **Source:** [G27](PAPERS.md#g27)
+- **Source:** [notes](explorations/horizon-information/manuscripts/delay/body.tex)
 
 <a id="r212"></a>
 ### R212 · ✅ Proved
 
-**For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling.**
+**For a spherical self-gravitating massless scalar sent at an initially undisturbed Schwarzschild exterior, the fraction absorbed by advanced time d is at least cos²θ with θ tan θ = d/(2r_h), hence at least (1+d/(πr_h))⁻², and at least exp(−d/(4r_h)). This holds at every incident energy.**
 
-- **Why:** Integrate a radial flux inequality at fixed radius and estimate the exterior tail. A linear inverse construction and a finite-time small-amplitude limit give the matching power. Two-resolution evolution checks examples.
+- **Why:** A comparison along outgoing rays bounds the incident field by the horizon flux. A one-dimensional variational problem gives the angle. Three nonlinear codes failed to beat the bound.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Smooth characteristic data and normalisation at infinity. The sharp power concerns an infimum allowing arbitrarily small energies, not a fixed energy or the eventual absorbed fraction.
+- **Weak point:** Smooth solutions in the chart up to the reading time and spherical symmetry. It bounds the smallest fraction and doesn't compare each pulse with its weak-field version.
 - **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
 
@@ -2493,7 +2494,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Transport three trial columns and solve the wave equation. Flat radial pairs with the dominant energy condition, identical null records and the same reduced potential give matching error orders.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** δ bounds each amplitude error, η the supplied Hessian error and h₀ the minimum side of a square ending at the target. Exact query control and marked spheres are assumed. The result is local.
+- **Weak point:** δ bounds each amplitude error, η the supplied Hessian error and h₀ the minimum side of a square ending at the target. Exact query control and marked spheres are assumed. The result is local. The upper rate is that of optimal numerical differentiation (2106.05320, Theorem 1), and anyone able to run the experiment could measure the sphere areas instead.
 - **Used in:** [D82](DIRECTIONS.md#d82), [D84](DIRECTIONS.md#d84)
 - **Source:** [G28](PAPERS.md#g28)
 
@@ -2510,11 +2511,11 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r215"></a>
 ### R215 · ✅ Proved
 
-**In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units.**
+**At every duration the infimum in R212 equals the linear value, the reciprocal squared norm of an inverse operator. If the hole is weighed at the instant the window ends, (d/r_h)² times the least fraction tends to π² if the radiation may continue and to 4k² ≈ 80.76 if the field has returned to zero, where tan k = k.**
 
-- **Why:** A positive comparison and small-amplitude limit give the operator identity. For compact support, transfer the endpoint constraint to a mean constraint and solve the resulting Rayleigh problem. A separate linear solver tests both constants.
+- **Why:** A positive comparison and small-amplitude limit give the operator identity. The constants follow formally from the low-frequency mass-gain formula of De Cesare and Oliveri, 2305.04970. The proof shows that they survive self-gravity.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The energy has a fixed finite positive ceiling with no positive lower limit. The compact condition concerns the incident field itself. Both energies refer to the same advanced-time window.
+- **Weak point:** These readings stop before the hole has swallowed the end of the pulse. R232 gives the values for finished pulses. The infima are approached by weak pulses.
 - **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
 
@@ -2603,3 +2604,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only.
 - **Used in:** [D87](DIRECTIONS.md#d87)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r232"></a>
+### R232 · ✅ Proved
+
+**Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero.**
+
+- **Why:** Near the hole the field follows twice the incident derivative, uniformly in time. Once the input stops, any field left behind would be swallowed too fast, so it must vanish in the limit. Slowly varying linear pulses attain the values. A linear solver gives 41 and 167 at d = 400 r_h.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970.
+- **Source:** [G27](PAPERS.md#g27)

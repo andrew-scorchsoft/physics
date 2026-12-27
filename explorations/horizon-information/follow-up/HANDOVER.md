@@ -36,3 +36,7 @@ D81–86 are complete in their registered scopes. See [the results and reproduct
 2. D96 has the greatest physical upside. A uniform domain for an infalling geodesic and a regular frame are prerequisites. The growth of a scalar curvature peak alone does not answer the detector question. A separate solution of the full characteristic problem would be valuable.
 3. D97 and D98 remain preliminary research proposals. Check the closest candidate papers again before any proof. For D97 test the rank before the variance, and the variance before any claim of single-sample recovery. See [connections](connections.md).
 4. Before integrating concurrent branches, check the number ranges against all active work, preserve unrelated TOML entries, regenerate pages and rerun the repository checks. Recheck the repaired G26 and G27 versions if they change. Do not promote a search result to a claim of priority.
+
+## Integration checkpoint
+
+[PR 57](https://github.com/andrew-scorchsoft/physics/pull/57) landed on main at fd29fb6 during the preparation of [draft PR 58](https://github.com/andrew-scorchsoft/physics/pull/58). This incorporates the repairs discussed above. The branch was brought up to date by retaining the repaired sources and registry entries and regenerating the conflicting index pages. For review start with Gravity 29's exact-energy upper bound and Gravity 30's uniform continuation to the crossing. This follow-up remains separate from the independent review.
