@@ -1518,7 +1518,7 @@ verdict = "PROVED in the stated model. Same positive-C chart, advanced-time norm
 [[direction]]
 id = "D95"
 title = "Does the sharp absorption bound survive until the hole settles?"
-status = "idea"
+status = "active"
 question = "At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget?"
 why = "Settled mass removes an arbitrary measurement deadline. D92 instead compares the same waveform at different strengths."
 first = "Choose a smooth near-minimising profile vanishing on both end intervals. Bound the residual energy that can still return from the far region after switch-off, uniformly as duration grows."
@@ -1532,7 +1532,7 @@ searched = "27 December 2026. Nonlinear collapse, low-frequency absorption, fina
 [[direction]]
 id = "D96"
 title = "Does the large interior curvature survive averaging by a freely falling detector?"
-status = "idea"
+status = "active"
 question = "For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations?"
 why = "A diverging pointwise curvature may leave a finite or vanishing kick. Distinguishing these outcomes would determine which stability norms matter."
 first = "Construct a common geodesic segment with a fixed entry frame and estimate the proper-time duration of the large signal. Compare the contraction with its time integral before optimising the amplitudes."
@@ -1546,7 +1546,7 @@ searched = "27 December 2026. Interior scattering, transient growth, charged sho
 [[direction]]
 id = "D97"
 title = "Can one extra causal order relation reveal the other expansion of a horizon?"
-status = "idea"
+status = "active"
 question = "For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample?"
 why = "This tests whether additional discrete information can distinguish two different continuations of a common intrinsic null record."
 first = "Evaluate the chain response on the direction (−13,8,6) in the normalisation of the cited candidate. Check the observer calibration before computing covariances."
@@ -1561,7 +1561,7 @@ helps = [{ id = "Q0963", how = "tool", why = "Would compare discrete estimators 
 [[direction]]
 id = "D98"
 title = "Can finite radius readings exclude repeated reversals under a signed energy bound?"
-status = "idea"
+status = "active"
 question = "On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels?"
 why = "A constraint on negative energy alone can miss compensation by positive focusing. A bound with the actual smearing class would allow a precise rejection test."
 first = "Use Rkk = −2r″/r and the test class in connections.md. Bound the best signed quadratic form on one valley with fixed collars, then compare multiple valleys."

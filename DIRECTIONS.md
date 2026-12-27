@@ -115,10 +115,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
 | Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
-| Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Idea | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
-| Not yet | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](#d96) | Idea | For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations? |
-| Not yet | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](#d97) | Idea | For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample? |
-| Not yet | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](#d98) | Idea | On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels? |
+| Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Active | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
+| Not yet | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](#d96) | Active | For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations? |
+| Not yet | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](#d97) | Active | For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample? |
+| Not yet | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](#d98) | Active | On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels? |
 
 ## How scoring works
 
@@ -1603,7 +1603,7 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 <a id="d95"></a>
 ### D95 · Does the sharp absorption bound survive until the hole settles?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget?
 
@@ -1618,7 +1618,7 @@ At prescribed energy do the long-duration minimum fractions for final marginal m
 <a id="d96"></a>
 ### D96 · Does the large interior curvature survive averaging by a freely falling detector?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations?
 
@@ -1633,7 +1633,7 @@ For the G30 family, bound an integral of the measured tidal tensor on a timelike
 <a id="d97"></a>
 ### D97 · Can one extra causal order relation reveal the other expansion of a horizon?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample?
 
@@ -1649,7 +1649,7 @@ For a labelled round cut, does splitting the two-successor count into chains and
 <a id="d98"></a>
 ### D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels?
 
