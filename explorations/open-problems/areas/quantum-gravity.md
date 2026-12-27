@@ -211,11 +211,11 @@
 - **The question:** At lowest order, graviton emission obeys an infinite set of symmetries. Quantum corrections add logarithms that change the low-energy laws behind them. Is the symmetry broken, deformed into a new one, or kept in a hidden form?
 - **In the authors' words:** "The fate of this infinite-dimensional algebra at loop-level remains an open question" ... "only the leading soft theorem in QED and gravity is all-loop exact while" [2403.13053](https://arxiv.org/abs/2403.13053) (2024), Introduction.
 - **What would settle it:** The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure.
-- **Is it still open?** 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14) (we're on it)
+- **Is it still open?** 2211.06417 (2022) shows the one-loop holomorphic collinear singularities don't form a consistent chiral algebra near self-dual gravity, though certain matter or an extra axion restores it. 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14) (ruled out)
 - **Also named in:** [1405.1410](https://arxiv.org/abs/1405.1410)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: commutators of the known one-loop corrected soft operators, checking whether they close.
-- **Later papers opened:** [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
+- **Later papers opened:** [2211.06417](https://arxiv.org/abs/2211.06417), [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
 - **Note from the check:** Part of the answer is older than the source..
 
 <a id="q0317"></a>

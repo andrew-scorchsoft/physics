@@ -88,10 +88,10 @@
 - **In the authors' words:** "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously" ... "These cases correspond to OPEs derived respectively from holomorphic and anti-holomorphic collinear limits, which have not been understood simultaneously in the celestial theory" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Introduction.
 - **What would settle it:** One consistent algebra or set of product rules containing both kinds, matched to a scattering process that uses both.
 - **Is it still open?** 2604.12854 builds a closed mixed-helicity algebra for gravity when one helicity is restricted to the wedge sector, using a shadow charge. Its abstract notes known difficulties in combining both sectors, and claims no unrestricted algebra. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14) (we're on it)
+- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14) (ruled out)
 - **Also named in:** [2606.24285](https://arxiv.org/abs/2606.24285)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 3.5, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 3.5. Needed if celestial holography is to describe real gravity, but known obstructions block a simple combined algebra.
-- **Later papers opened:** [2604.12854](https://arxiv.org/abs/2604.12854)
+- **Later papers opened:** [2604.12854](https://arxiv.org/abs/2604.12854), [2407.13558](https://arxiv.org/abs/2407.13558), [2601.04329](https://arxiv.org/abs/2601.04329)
 
 <a id="q0121"></a>
 ### Q0121 · Does gravity's newly found infinite symmetry predict anything about gravitons?

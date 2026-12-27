@@ -17,7 +17,6 @@ What single piece of research would move the most problems at once? [How we work
 | [K03 · How longest chains through random spacetime points vary and spread](#k03) | We're on it | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
 | [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | We're on it | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
 | [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | We're on it | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. |
-| [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | We're on it | 2 | If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice. |
 | [K12 · Open code to follow round charged black holes from outside to inner edge](#k12) | Up for grabs | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. |
 | [K15 · Test deformed string formulas with more than four colliding particles](#k15) | Up for grabs | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. |
 | [K13 · Hunt for a two-person Bell inequality that quantum theory cannot break](#k13) | Up for grabs | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. |
@@ -29,6 +28,7 @@ What single piece of research would move the most problems at once? [How we work
 | --- | --- | --- |
 | [K05 · Finite limits on light's self-interaction with gravity in four dimensions](#k05) | Ruled out | The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space. |
 | [K04 · Prove memoryless noise can't obey relativity in any local quantum field theory](#k04) | Ruled out | A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV). |
+| [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Ruled out | Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md). |
 | [K07 · One solver for how curved spaces with a single special direction vibrate](#k07) | Ruled out | Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count. |
 
 <a id="k01"></a>
@@ -162,24 +162,6 @@ Two-dimensional gravity can be rewritten as a problem about large random grids o
 | [Q0064 · Do tiny quantum gravity effects tame the end of a closed universe?](../../explorations/open-problems/areas/quantum-gravity.md#q0064) | Settle it | Replacing the step-by-step sum with the exact two-energy statistics gives the observer's two-point function near the crunch, which is what the source asks for. The long winding paths may need extra care. |
 | [Q0066 · How many quantum states can an observer in an expanding universe access?](../../explorations/open-problems/areas/quantum-gravity.md#q0066) | Narrow it | The same method gives the size of the state space once a rule for the expanding case and an energy window are chosen. The answer depends on that choice. |
 
-<a id="k14"></a>
-## K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?
-
-**Value 0.2 · reach 0.6 · our chance 2 out of 5 · we're on it**
-
-Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
-
-At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other.
-
-- **What would change if it worked:** If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice.
-- **First step:** Apply the tree-level double-residue test of 2211.09151 to mixed-spin graviton amplitudes, since a failure there ends the project before any loops.
-- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Links are weaker than claimed. Because graviton collinear limits get no loop corrections, the answer may be trivial or depend on the order of limits. I would not start here. Already out there: Opened 2310.16687 (one loop: graviton splitting functions are loop exact, wedge algebra survives), 2604.12854 (closed mixed algebra with one spin restricted), 2211.09151 (tree-level criterion; blames non-commuting limits), 2403.10443 (one-loop soft currents in gauge theory), 2403.13053 (source).
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0409 · Does gravity's infinite symmetry survive quantum corrections?](../../explorations/open-problems/areas/quantum-gravity.md#q0409) | Narrow it | The order check at one loop shows whether the hard-graviton product rules stay consistent. It does not give the commutators of the logarithm-corrected low-energy operators, which is what the problem asks for, because the two limits do not commute. |
-| [Q0114 · Can one celestial theory handle both spins of graviton at once?](../../explorations/open-problems/areas/holography.md#q0114) | Narrow it | Including both handednesses tests directly whether one set of product rules for both spins can survive beyond lowest order. A failure would rule out the simplest version. |
-
 <a id="k12"></a>
 ## K12 · Open code to follow round charged black holes from outside to inner edge
 
@@ -286,6 +268,24 @@ Some theories add random noise to quantum physics, to explain why big objects ar
 | [Q0308 · Can a collapse theory obey relativity without giving infinite answers?](../../explorations/open-problems/areas/quantum-foundations.md#q0308) | Settle it | Any memoryless, relativistic and local limit of the grid model would either heat empty space infinitely or do nothing, for interacting fields too. This is the proof the problem asks for, provided the limit is assumed local and memoryless. |
 | [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0286) | Narrow it | A relativistic collapse law must then have memory, be non-local or pick a preferred frame, which leaves a short list to test against Einstein's equations. |
 | [Q0285 · Which theories with classical gravity and quantum matter make sense?](../../explorations/open-problems/areas/gravity-quantum-tests.md#q0285) | Narrow it | It removes memoryless rules for quantum matter driving classical gravity whose matter part is local and relativistic around flat space. Curved space needs a separate argument. |
+
+<a id="k14"></a>
+## K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?
+
+**Value 0.2 · reach 0.6 · our chance 2 out of 5 · ruled out**
+
+Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md).
+
+At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other.
+
+- **What would change if it worked:** If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice.
+- **First step:** Apply the tree-level double-residue test of 2211.09151 to mixed-spin graviton amplitudes, since a failure there ends the project before any loops.
+- **Checked:** One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Links are weaker than claimed. Because graviton collinear limits get no loop corrections, the answer may be trivial or depend on the order of limits. I would not start here. Already out there: Opened 2310.16687 (one loop: graviton splitting functions are loop exact, wedge algebra survives), 2604.12854 (closed mixed algebra with one spin restricted), 2211.09151 (tree-level criterion; blames non-commuting limits), 2403.10443 (one-loop soft currents in gauge theory), 2403.13053 (source).
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0409 · Does gravity's infinite symmetry survive quantum corrections?](../../explorations/open-problems/areas/quantum-gravity.md#q0409) | Narrow it | The order check at one loop shows whether the hard-graviton product rules stay consistent. It does not give the commutators of the logarithm-corrected low-energy operators, which is what the problem asks for, because the two limits do not commute. |
+| [Q0114 · Can one celestial theory handle both spins of graviton at once?](../../explorations/open-problems/areas/holography.md#q0114) | Narrow it | Including both handednesses tests directly whether one set of product rules for both spins can survive beyond lowest order. A failure would rule out the simplest version. |
 
 <a id="k07"></a>
 ## K07 · One solver for how curved spaces with a single special direction vibrate

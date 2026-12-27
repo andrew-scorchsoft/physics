@@ -205,8 +205,8 @@ helps = [
 
 [[domino]]
 id = "K14"
-standing = "active"
-standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
+standing = "out"
+standing_note = "Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md)."
 title = "Does gravity's infinite symmetry survive one loop with both graviton spins?"
 work = "At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other."
 chance = 2

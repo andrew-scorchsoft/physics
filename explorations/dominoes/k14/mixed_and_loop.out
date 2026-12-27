@@ -1,0 +1,14 @@
+(a) lambda~_i = w_i (1, zb_i); 1+ 2+ 3- | - - +
+  z1->z2 first, zb2->zb3 second      : 4.976866033609148e-32
+  zb2->zb3 first, z1->z2 second      : -2.5887921031233154e-31
+  z1->z2 first, then zb_(12)->zb3    : 30.629424176315705
+  zb2->zb3 first, then z1->z_(23)    : 0.11619253275886018
+(b) one-loop A4(1+2+3+4+) = ([12][34]/<12><34>)^2 (s^2+t^2+u^2), constant dropped
+  z23^2 * A4 on s123=0 is independent of z23: True  value nonzero: True
+  tree A4(I- 4- 5+ 6+) at z_I=z3 nonzero: True
+  => first-moment obstruction Res_{z2->z3} z23 Res_{z1->z*} of the 6-graviton 1+2+3+4-5+6+ amplitude: nonzero
+(c) angle weight W_a = L+1 - (sum of helicities)/2 for four gravitons at L loops
+  L=0: {4: -3, 3: -1, 2: 1} (key = number of plus helicities)
+  L=1: {4: -2, 3: 0, 2: 2} (key = number of plus helicities)
+  L=2: {4: -1, 3: 1, 2: 3} (key = number of plus helicities)
+  L=3: {4: 0, 3: 2, 2: 4} (key = number of plus helicities)
