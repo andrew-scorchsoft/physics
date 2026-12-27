@@ -210,7 +210,7 @@ Two measurements limit both the size of a horizon and how much of its energy is 
 
 In a family of black hole models, stability forces chaos to spread faster than sound.
 
-**Verdict:** Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature.
+**Verdict:** A proof with an exact limit, for idealised uncharged models. It isn't a law of nature.
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R19](RESULTS.md#r19), [R20](RESULTS.md#r20)

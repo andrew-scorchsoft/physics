@@ -1865,3 +1865,17 @@ notes = "explorations/horizon-information/observers/signed.md"
 spark = "The optimiser in the full test probes slopes on the scale of the readings."
 closest = "Fliss and Rolph 2610.38713 discuss smearing and spectral comparisons."
 searched = "27 December 2026. See observers/signprior.md and lastprior.md."
+
+[[direction]]
+id = "D121"
+title = "Is one cause behind the noise on random spacetimes and the glow of classical gravity?"
+status = "active"
+question = "Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape?"
+why = "People who build discrete spacetimes and people who build non-quantum gravity seem to hit the same wall. One theorem with a full list of ways out would tell both what to give up, and let each borrow the other's repairs."
+first = "Full search for the general statement. Then give one agent only the question, and another the job of breaking the link."
+kill = "It's already published in general form. Or the only shared part is one line (an even spread over all boosts is infinite) and it predicts nothing that the two separate proofs don't. Or a repair that works in one setting has no meaning in the other."
+from = ["R100", "R164", "R219"]
+closest = "Pearle (1412.6723) and Banks, Susskind and Peskin have the no-fastest-boost argument for noise that is itself relativistic. The full search is under way."
+searched = "Started 27 December 2026. Earlier searches for G13 and G23 looked at each half alone."
+notes = "explorations/one-cause/README.md"
+spark = "G13's proof says 'There's always room': the steps of a given length fill a surface of infinite volume, one point for each boost. G23's says that a relativistic average sets the same least noise at every boost, and there's no top boost. Neither paper mentions the other."

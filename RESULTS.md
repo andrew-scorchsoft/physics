@@ -1285,7 +1285,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38)
+- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
@@ -1841,6 +1841,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The average pull sets the least noise. A relativistic average sets the same least noise at every boost, and there's no top boost. Three referees read it, and an agent given only the question found the same rate.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat space, weak gravity and lowest order only. Any other noise must be independent of the record, and a pull that's pure friction is an exception. If the noise is relativistic too, the infinite rate was already known.
+- **Used in:** [D121](DIRECTIONS.md#d121)
 - **Source:** [notes](explorations/joining-up/glow)
 
 <a id="r165"></a>
@@ -1933,7 +1934,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
-- **Used in:** [D89](DIRECTIONS.md#d89)
+- **Used in:** [D89](DIRECTIONS.md#d89), [D121](DIRECTIONS.md#d121)
 - **Source:** [notes](explorations/joining-up/exact)
 
 <a id="r220"></a>
