@@ -88,17 +88,35 @@ The measurements came in about 15 minutes after the numbers above were committed
 | 8 | 1.005 | 0.642 | 0.6420 ± 0.0002 | Right |
 | 8 | 1.01 | 0.663 | 0.6629 ± 0.0003 | Right |
 | 8 | 1.02 | 0.7067 | 0.7067 ± 0.0001 | Right. We'd seen an unsettled value of 0.7045 |
-| 8 | 1.05 | 0.863 | 0.8621 ± 0.0004 | Right, 0.1% off |
-| 8 | 1.10 | 1.434 | 1.442 ± 0.003 | 0.6% off, and the throat had nearly settled |
+| 8 | 1.05 | 0.863 | 0.8621 ± 0.0004 | Right. We'd read 0.863 between points, and the round problem really gives 0.8621 |
+| 8 | 1.10 | 1.434 | 1.442 ± 0.003 | 0.6% off. That's more than the quoted error, and the throat isn't yet round |
 | 10 | 1.02 | 0.549 | 0.5489 ± 0.0001 | Right |
 | 6 | 1 | 1.284 | 1.284 ± 0.003 | Agrees, but it hadn't settled. The longest throat reached 1.257 |
 | 7 | 1.02 | 0.904 | not run | |
 
-- **Point 1** (no throat smaller than the stable size): held in all eight.
+- **Point 1** (no throat smaller than the stable size): held in the seven that reached the limit. Δ = 6 was still below it, at 1.257, and heading for it.
 - **Point 2** (the ending strength runs off as the charge nears the large black hole line): fits so far. The endings go 9.68, 10.74, 15.22 at 1.02, 1.05 and 1.10. Nothing closer to the line has been run.
 - **Point 3** (Δ = 6 ends above 12.1): looks right. It extrapolates to about 13.95, but the end hasn't been reached.
 - **Point 4** (the size doesn't depend on what's outside): held, for one shape of edge field. Other shapes haven't been tried.
 
-**Something we hadn't predicted:** the ending strength depends only on the throat's size. All the endings lie on one curve, whatever the particle. That's probably the curve for a black hole at zero temperature hovering above the edge with no particle around it. If so, the round problem and that one curve together give every ending, without the full calculation.
+**Something we hadn't predicted:** for this edge field, all the endings we have lie on one curve of strength against throat size, whatever the particle. That's probably the curve for a black hole at zero temperature hovering above the edge with no particle around it. If so, the round problem and that one curve together give every ending, without the full calculation.
 
 **What's still missing:** a referee, a second code for the full throats, other edge fields, and whether any of this happens in time.
+
+## What the referee changed, 27 December 2026
+
+[The full report](throats/referee/REPORT.md): sound, with changes. It got six of the sizes with its own code. Three things above were too strong. The predictions stay as we wrote them, and these are the corrections:
+
+- **"Solutions never end in a throat" above the line doesn't show that they never end.** They could end in some other way.
+- **"The ending is a horizon and not a blow-up"** should say that curvature scalars stay finite. Tidal forces at the horizon probably grow without limit.
+- **This tests one calculation against another** that uses the same equations. It backs our explanation, not a claim about nature.
+
+## The deciding test, 27 December 2026
+
+Committed before running it. CONJECTURE. Δ = 8 with this edge field (n = 8):
+
+- **At 1.20 times the weak gravity charge,** solutions with no black hole carry on past strength 25, well beyond the ending at 1.10 (about 15.2). The middle settles towards the flat solution that the referee found, instead of forming a round throat.
+- **At 1.16,** the same, though the middle may take longer to settle.
+- **At 1.12,** they end in a throat of radius 2.137, at a strength well above 15.2.
+
+**What would kill it:** at 1.16 or 1.20 the solutions turn back, end in a throat or blow up at any strength we can reach. Then the large black hole charge isn't enough either, and only the throat explanation survives.

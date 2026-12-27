@@ -80,7 +80,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 | --- | --- |
 | Above Δ = 5.45, smooth solutions end at some finite strength | **Right for Δ = 8 and 10.** They end at strengths of 7.245 and 7.169. **Not seen at Δ = 6,** which was followed to 7.73 without ending. Light particles (Δ = 2) carry on past 14 |
 | They end with an endless throat | **FALSE for these,** which turn back on themselves with finite curvature. True for others found later, see the repeat below |
-| With enough extra charge, they don't end | **Holds as far as we looked.** At Δ = 8, 15% and 20% extra got past strengths of 10 and 11.8 |
+| With enough extra charge, they don't end | **Not tested far enough.** At Δ = 8, 15% and 20% extra got past strengths of 10 and 11.8, but 10% extra only ends at about 15.2 |
 | At Δ = 8 the dividing line is 1.14 times the weak gravity charge | **Not settled.** The early ending is already gone by 1.02. The agent argues that solutions between about 1.02 and 1.12 end later, at higher strength than it could reach |
 
 **It differs from what the 2017 paper says in passing.** That paper shows full solutions for Δ = 2 and says "other values of n and Delta have similar conclusions". At Δ = 8 and 10 our runs don't agree.
@@ -116,20 +116,29 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 - **A separate family of solutions** at Δ = 8 and the weak gravity charge. It runs from strength 7.366 to 9.137, and doesn't join the first one. Nothing was found in between, but the gap wasn't searched fully.
 - **A tiny bit more charge joins the two families up.** That happens between 1.003 and 1.005 times the weak gravity charge.
 - **Those longer families do end in an endless throat.** The ending strength is 9.264 at 1.005 times the charge, 9.677 at 1.02 and about 10.73 at 1.05. At 1.10 it was still going at 14.45. Only the one at 1.02 was checked on three grids.
-- **Nothing blows up at those endings.** Seen from outside, the star has sunk so far down that it looks like a small charged black hole.
+- **Curvature scalars stay finite at those endings.** Seen from outside, the star has sunk so far down that it looks like a small charged black hole.
 
 **So our first prediction was partly right after all.** We'd marked "they end with an endless throat" as FALSE. That's still true of the first family at exactly the weak gravity charge, which turns back. But the throat endings are real, and at 1.05 times the charge the solutions do end, as the explanation below said they should.
 
-## Why heavy particles run out: the prediction that worked
+## Why heavy particles run out: two calculations agree
 
-**27 December 2026. NUMERICAL, not refereed yet.** [The prediction, its numbers and how it did](PREDICTION-THROATS.md), committed before testing. [The round problem](throats/REPORT.md). [Earlier work](PRIOR-WORK-THROATS.md).
+**27 December 2026. NUMERICAL. Refereed by a separate agent, who found it [sound with changes](throats/referee/REPORT.md).** The changes are made below. No specialist has checked it. [The prediction, its numbers and how it did](PREDICTION-THROATS.md), committed before testing. [The round problem](throats/REPORT.md). [Earlier work](PRIOR-WORK-THROATS.md).
 
 - **The idea.** At the end, a little star sits at the bottom of an endless throat, which looks from outside like a small charged black hole at zero temperature. Far down there, the star can't tell what's outside. So a much simpler, perfectly round problem should fix the throat's size.
-- **It does.** The round problem gave exact sizes, which we committed first. The full calculation then found the same sizes: within about 0.1% for the six that settled, and 0.6% for the two that hadn't quite.
-- **Where the large black hole rule comes in.** The size needed grows with charge and becomes infinite exactly at that rule, 1.139 times the weak gravity charge at Δ = 8. Above it, there's no throat to end in.
+- **It does.** The round problem gave exact sizes, which we committed first. The full calculation then found the same sizes: within about 0.1% for the six that settled, and 0.6% for the one at 1.10 times the charge. For Δ = 6 the longest throat was 2% short, and a fit lands on the predicted value. The referee got the same sizes with its own code. This compares two calculations that use the same equations, so it tests our explanation, not nature.
+- **Where the large black hole rule comes in.** The size needed grows with charge and becomes infinite exactly at that rule, 1.139 times the weak gravity charge at Δ = 8. Above it, there's no throat of that kind to end in.
 - **Light particles are different.** For Δ = 2 the round problem has no throat endings at all. So the case that the 2017 paper showed in full couldn't have revealed any of this.
 
-**What it would mean, if it survives a referee.** For heavy particles, the weak gravity charge isn't what keeps space smooth at every strength: the larger, large black hole charge is. But the ending is a horizon, not a blow-up, so this isn't evidence that singularities get exposed. Nobody has followed it through time.
+**What we can say now.** For heavy particles, the weak gravity charge isn't enough to keep solutions with no black hole going at every strength, on the family that starts from the bare solution. At exactly that charge the family turns back. With a little more charge it ends in a throat.
+
+**What we can't say yet:**
+- **That the larger charge is enough.** "No throat" doesn't mean "carries on", because solutions can end in other ways. We conjecture that it's enough. Our runs above the line stop at strength 11.8, and the ending at 1.10 times the charge is at about 15.2, so they don't test it.
+- **That the larger charge is needed.** There could be separate families we haven't found.
+- **That anything is exposed.** Curvature scalars stay finite at the throat endings, though tidal forces probably grow without limit (ARGUED). Solutions probably carry on with a black hole hovering above the edge. So this isn't evidence against censorship or against weak gravity. The 2017 authors raise the same possibility themselves, for charges below the weak gravity one.
+
+**New support from the referee.** When the field is very strong, the middle looks flat, and that flat problem is easy. Solutions with no black hole appear there from 1.145 times the weak gravity charge at Δ = 8, and not at 1.14 or below. The line is 1.139. Δ = 10 fits too. NUMERICAL, one code.
+
+**The deciding test.** Follow Δ = 8 at 1.16 or 1.20 times the charge well past strength 15.2. [What we expect](PREDICTION-THROATS.md#the-deciding-test-27-december-2026), committed before running it.
 
 **What's known already.** The stability formula, and stars that end this way in related settings, are published. We found nobody using them to say where heavy particles run out, or linking them to a localised edge field.
 

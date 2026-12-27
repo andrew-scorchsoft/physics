@@ -10,7 +10,7 @@ Searched on 27 December 2026. This is a literature check, with some short arithm
 |---|---|
 | (a) Charged stars in this theory end in an endless AdS2 × S2 throat, for charges between the small and planar values | **Partly known.** Smooth stars turning into an extremal hole seen from outside is KNOWN in at least five related settings, one of them charged boson stars in AdS5. Critical charges for charged stars in AdS are KNOWN for light scalars. We found nobody who tied the throat to this window for heavy scalars |
 | (b) The throat's radius is bounded below by near-horizon stability, and goes to infinity at the planar value | **Partly known.** The stability formula, for every radius, and its planar limit are KNOWN. We found nobody using it to say where a star can end. **As worded it needs a fix,** see below |
-| (c) The planar condition decides whether smooth solutions exist at every strength of a localised field, and otherwise hovering holes hide things | **No earlier example found** for localised fields. The hiding half is raised in print by the original authors. A close relative for a uniform chemical potential and a massless scalar is published |
+| (c) The planar condition may decide whether smooth solutions exist at every strength of a localised field, and otherwise hovering holes hide things | **No earlier example found** for localised fields. The hiding half is raised in print by the original authors. A close relative for a uniform chemical potential and a massless scalar is published |
 
 **The three findings that matter most**
 
