@@ -193,8 +193,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D58 · Can the detector crossing be tested at a feasible density?](DIRECTIONS.md#d58) 🌱 Ours | Not linked to one yet |
-| [D59 · How much does detector shape change the threshold?](DIRECTIONS.md#d59) 🌱 Ours | Not linked to one yet |
+| [D61 · How accurate is the paired comparison before the limiting regime?](DIRECTIONS.md#d61) 🌱 Ours | Not linked to one yet |
+| [D62 · What happens at a smooth detector tip with a flat direction?](DIRECTIONS.md#d62) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

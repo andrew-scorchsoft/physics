@@ -151,6 +151,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R154](#r154) | The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/README.md) |
 | [R158](#r158) | For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R159](#r159) | In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R160](#r160) | Interpolate the six-layer weights between volume and count on one sample. The mean stays fixed. In the logarithmic band the centred readings scaled by the volume standard deviation converge as a curve to one Gaussian quadratic. The limiting count-to-volume standard deviation ratio lies between 5.23 and 5.46. At the volume tolerance crossing, 57.5–58.4% of samples pass only with volume in the limit. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R161](#r161) | The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R162](#r162) | At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R163](#r163) | Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -1420,7 +1424,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Retain the signed changes of counts on both ends. Low frequencies of the tilted pulses determine their norms, and a projected renewal density determines their transverse overlap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** One linear inverse on one pulse family. The integral in K is not numerically enclosed and the remainder is asymptotic. The spectral estimate is computer-assisted. AI review only.
+- **Weak point:** One linear inverse on one pulse family. R160 now encloses the integral in K. The remainder is asymptotic. The spectral estimate is computer-assisted. AI review only.
 - **Used in:** [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59)
 - **Source:** [G21](PAPERS.md#g21)
 
@@ -1433,4 +1437,48 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The Gaussian assertion is local to the stated band. This is convergence in probability over sprinklings, with no assertion about almost sure convergence along a coupled refinement or a real-world observation. AI review only.
 - **Used in:** [D58](DIRECTIONS.md#d58)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r160"></a>
+### R160 · ✅ Proved
+
+**Interpolate the six-layer weights between volume and count on one sample. The mean stays fixed. In the logarithmic band the centred readings scaled by the volume standard deviation converge as a curve to one Gaussian quadratic. The limiting count-to-volume standard deviation ratio lies between 5.23 and 5.46. At the volume tolerance crossing, 57.5–58.4% of samples pass only with volume in the limit.**
+
+- **Why:** A changed edge contributes the interpolation factor once. The two ends give the square of a mixed inner product in the covariance. A spectral calculation encloses both inner products. Real-space integration checks the result independently.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Computer-assisted. True volume requires the embedding. The variance floor covers mean-preserving linear combinations in this family. No finite-density accuracy claim or observation. AI review only.
+- **Used in:** [D61](DIRECTIONS.md#d61)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r161"></a>
+### R161 · ✅ Proved
+
+**The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample.**
+
+- **Why:** Boost to the longest proper separation. A quadratic tip localises on the same spatial scale as propagation. The two curvature matrices enter through a Gaussian overlap in three dimensions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pulse averages differ. This result covers the logarithmic band and positive curvature at the tips. Strict convexity alone is insufficient for the proof. AI review only.
+- **Used in:** [D62](DIRECTIONS.md#d62)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r162"></a>
+### R162 · ✅ Proved
+
+**At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points.**
+
+- **Why:** Concavity of the face cost bounds the error of the first inversion step over whole ranges. Validated integration and a lower volume sum give the resource bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** These are constraints on two approximations, with no lower bound for alternative algorithms or location of the actual finite crossing. Computer-assisted. AI review only.
+- **Used in:** [D61](DIRECTIONS.md#d61)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r163"></a>
+### R163 · ✅ Proved
+
+**Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient.**
+
+- **Why:** Two independent simplex laws condition the steps. A Bessel sum mixes their number. A Hankel norm controls the mean radial cost and monotonicity bounds simultaneous success.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Computer-assisted. The estimate is for the projected central kernel. The original signed ends and the error of the reduction must still be included for a finite-density guarantee. AI review only.
+- **Used in:** [D61](DIRECTIONS.md#d61)
 - **Source:** [G21](PAPERS.md#g21)

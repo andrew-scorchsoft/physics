@@ -1000,3 +1000,45 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR.md for t
 paper = "G21"
 paper_note = "One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band."
 tell = "Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material."
+
+[[find]]
+id = "N88"
+title = "How often interval counts and exact volume give different verdicts on the same wave"
+size = "useful"
+results = ["R160"]
+use = "Researchers can isolate the extra noise of intrinsic interval weights on a fixed sample. Four coupled solves give a cancellation test without fitting the absolute noise scale."
+closest = "Kaneko compares weight rules numerically in a different initial-layer experiment. G13 concerns point growth. Bai's public description covers thinning and response information."
+ours = "We found no earlier example of this joint Gaussian quadratic for the two sampled windows. It predicts which samples pass and sets a variance floor in this family of linear combinations."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for the comparison and access limits."
+paper = "G21"
+paper_note = "Version 2, Section 9. The reference implementation is for supplied small configurations only."
+tell = "Relevant to Kaneko's numerical comparison. M04 already concerns G13. Hold any follow-up pending review."
+
+[[find]]
+id = "N89"
+title = "Two detector shapes can fall on opposite sides of the same smearing schedule"
+size = "useful"
+results = ["R161"]
+use = "A simulation can hold the centre separation and coordinate widths fixed while testing whether the longest available proper time predicts recovery."
+closest = "Flat windows in G21 v1, known random-flight limits and known curvature dependence of ordinary convex overlap."
+ours = "We found no earlier example for this inverse of the positive-curvature law and relative overlap factor. It changes the leading proper time and the size of the correction."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md."
+paper = "G21"
+paper_note = "Version 2, Section 8. The pulses have distinct continuum targets."
+tell = "Useful to designers of finite-source simulations. No additional contact proposed."
+
+[[find]]
+id = "N90"
+title = "A finite test for one propagation error and a warning about the asymptotic crossing"
+size = "useful"
+results = ["R162", "R163"]
+use = "A researcher can check radial truncation without a full sprinkling and rule out misleading simulation targets before committing compute."
+closest = "Random-flight conditioning, renewal limits and scalar saddle estimates are established. G21 v1 gives the limiting curve without finite error control."
+ours = "We found no earlier example for this observable of a bound for the radial loss with its leading coefficient or an interval test of the inversion error. The full finite detector remains open."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for the conditional calculation and prior comparisons."
+paper = "G21"
+paper_note = "Version 2, Section 10. The resource lower bound applies only to the stated direct test."
+tell = "For researchers planning simulations. No outreach proposed."

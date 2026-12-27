@@ -888,7 +888,7 @@ verdict = "Combined in G21. This answers the single-sample question for one line
 [[direction]]
 id = "D58"
 title = "Can the detector crossing be tested at a feasible density?"
-status = "active"
+status = "done"
 question = "For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation?"
 why = "First priority after G21. The asymptotic centre gives a simulation target, but no error bar at accessible densities."
 first = "First enclose the step integral using the damped rest-frame bounds in PROFILE. Then compare the projected renewal sum with its limiting gamma series using explicit tails."
@@ -896,12 +896,15 @@ kill = "If the first certified density makes the full apparatus computationally 
 from = ["G21", "R158", "R159"]
 spark = "The limiting coefficient λ* is enclosed in an interval of width 2 × 10⁻⁹, but the factor m includes a signed count change that survives even at low frequency."
 closest = "G13 Appendix J and its interval calculation concern point growth. They do not enclose a sampled detector prefactor."
-searched = "27 December 2026. See detector-threshold/PRIOR.md including the explicit crossing search."
+searched = "27 December 2026. See detector-threshold/PRIOR.md and PRIOR2.md."
+notes = "explorations/detector-threshold"
+outcome = "PARTIAL. R160 encloses the signed mass between 5.23 and 5.46 and gives the paired law. R162 rules out simultaneous one-log-unit accuracy of the two predictions over a long finite range. R163 bounds the finite radial error."
+verdict = "G21 v2. Direct full-hull testing of the leading curve at ε ≤ 0.01 needs over 349 billion expected points. The true crossing remains unbounded at these scales. D61 takes up the remaining work."
 
 [[direction]]
 id = "D59"
 title = "How much does detector shape change the threshold?"
-status = "active"
+status = "done"
 question = "Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre?"
 why = "Second priority after G21. It distinguishes what comes from propagation from what the chosen profile imposes."
 first = "Keep the exponential of minus log squared distance to a face, first on two balls. Compare the transverse width of the tilted mass with the L times square root of X scale of the central steps."
@@ -909,4 +912,33 @@ kill = "If the two transverse scales coincide or their order reverses, a replace
 from = ["G21", "R158"]
 spark = "In LOCATION the fourth power of the transverse pulse appears because the central displacement is much narrower than a flat face."
 closest = "Known lognormal saddle estimates control scalar integrals. G21 uses two flat faces and two unscaled transverse profiles at each end."
-searched = "27 December 2026. See detector-threshold/PRIOR.md on other smooth profiles and detector geometry."
+searched = "27 December 2026. See detector-threshold/PRIOR2.md and ROUNDED.md."
+notes = "explorations/detector-threshold"
+outcome = "R161. The transition stays Gaussian in the logarithmic band for balls and the stated class of positively curved tips. The proper separation and boundary cost change."
+verdict = "G21 v2. Positive curvature is stronger than strict convexity. D62 isolates the first degenerate case. The far-side probability estimate outside the band is still specific to cubes."
+
+[[direction]]
+id = "D61"
+title = "How accurate is the paired comparison before the limiting regime?"
+status = "next"
+question = "At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit?"
+why = "First priority after G21 v2. A ratio may cancel the shared geometry and be cheaper to validate than an absolute crossing. It would make the comparison useful for choosing a simulation."
+first = "Condition on both null sums as in BRIDGE. Integrate the resulting bounded transverse expectation with the finite signed endpoints. Use a common denominator to bound the ratio and separately bound the discarded patterns."
+kill = "If the ends or discarded terms dominate, isolate the first one, bound its size and stop treating the central estimate as an error bar for the detector."
+from = ["G21", "R160", "R162", "R163"]
+spark = "At separation 32L and L = 10 the radial cutoff alone removes over 72% of the ideal central density, while both weights use that same central kernel."
+closest = "G21 v2 bounds the inversion and radial errors separately. The exact finite detector crossing and covariance remain unknown."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and BRIDGE.md."
+
+[[direction]]
+id = "D62"
+title = "What happens at a smooth detector tip with a flat direction?"
+status = "idea"
+question = "If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change?"
+why = "Second priority after G21 v2. This would separate the general role of proper time from the restrictions needed for a curvature formula."
+first = "Keep the two flat directions aligned across the tips. Rescale the quartic coordinate by T X^(−1/4) and keep propagation at L √X. Prove a relative bound for the resulting small overlap."
+kill = "If a second saddle or a Fourier tail is comparable with the proposed overlap, the local quartic formula is insufficient."
+from = ["G21", "R161"]
+spark = "Positive curvature makes the three spatial widths match those of propagation. Smooth strict convexity allows a broader width, so a bounded absolute error may swamp the signal."
+closest = "G21 v2 and ROUNDED cover the nondegenerate case. Classical convex overlap asymptotics do not give the signed propagated detector."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md."

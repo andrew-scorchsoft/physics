@@ -57,6 +57,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N81](#n81) | One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases. | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N84](#n84) | A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors. | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N87](#n87) | One smooth detector has a sharp threshold with a Gaussian transition on a random spacetime. | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N88](#n88) | How often interval counts and exact volume give different verdicts on the same wave | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N89](#n89) | Two detector shapes can fall on opposite sides of the same smearing schedule | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N90](#n90) | A finite test for one propagation error and a warning about the asymptotic crossing | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -963,6 +966,47 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band.
 - **Who might want to know:** Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material.
 - **The full record:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
+
+<a id="n88"></a>
+### N88 · How often interval counts and exact volume give different verdicts on the same wave
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers can isolate the extra noise of intrinsic interval weights on a fixed sample. Four coupled solves give a cancellation test without fitting the absolute noise scale.
+- **Closest earlier work:** Kaneko compares weight rules numerically in a different initial-layer experiment. G13 concerns point growth. Bai's public description covers thinning and response information.
+- **What we add:** We found no earlier example of this joint Gaussian quadratic for the two sampled windows. It predicts which samples pass and sets a variance floor in this family of linear combinations.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR2.md for the comparison and access limits.
+- **Weak point:** Computer-assisted. True volume requires the embedding. The variance floor covers mean-preserving linear combinations in this family. No finite-density accuracy claim or observation. AI review only.
+- **Paper:** Version 2, Section 9. The reference implementation is for supplied small configurations only.
+- **Who might want to know:** Relevant to Kaneko's numerical comparison. M04 already concerns G13. Hold any follow-up pending review.
+- **The full record:** [R160](RESULTS.md#r160)
+
+<a id="n89"></a>
+### N89 · Two detector shapes can fall on opposite sides of the same smearing schedule
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulation can hold the centre separation and coordinate widths fixed while testing whether the longest available proper time predicts recovery.
+- **Closest earlier work:** Flat windows in G21 v1, known random-flight limits and known curvature dependence of ordinary convex overlap.
+- **What we add:** We found no earlier example for this inverse of the positive-curvature law and relative overlap factor. It changes the leading proper time and the size of the correction.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md.
+- **Weak point:** The pulse averages differ. This result covers the logarithmic band and positive curvature at the tips. Strict convexity alone is insufficient for the proof. AI review only.
+- **Paper:** Version 2, Section 8. The pulses have distinct continuum targets.
+- **Who might want to know:** Useful to designers of finite-source simulations. No additional contact proposed.
+- **The full record:** [R161](RESULTS.md#r161)
+
+<a id="n90"></a>
+### N90 · A finite test for one propagation error and a warning about the asymptotic crossing
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A researcher can check radial truncation without a full sprinkling and rule out misleading simulation targets before committing compute.
+- **Closest earlier work:** Random-flight conditioning, renewal limits and scalar saddle estimates are established. G21 v1 gives the limiting curve without finite error control.
+- **What we add:** We found no earlier example for this observable of a bound for the radial loss with its leading coefficient or an interval test of the inversion error. The full finite detector remains open.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR2.md for the conditional calculation and prior comparisons.
+- **Paper:** Version 2, Section 10. The resource lower bound applies only to the stated direct test.
+- **Who might want to know:** For researchers planning simulations. No outreach proposed.
+- **The full record:** [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
 
 ## What we left out, and why
 

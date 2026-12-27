@@ -376,13 +376,13 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
 
-For one six-layer causal-set inverse we locate the smearing threshold between a reliable wave reading and a typical failure. The signed reading has a Gaussian law in the transition limit, even though the same random points set every weight and feed the detector.
+For one six-layer causal-set inverse we locate a sharp threshold with a Gaussian transition. On a common sample, exact volume and interval counts have the same mean but their limiting standard deviations differ by a factor of about 5.3. Changing the pulse shape can switch recovery on or off.
 
 **Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
 
 - **Builds on:** [G13](PAPERS.md#g13)
-- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
-- **What it leaves open:** Can the endpoint integral and finite-density errors be enclosed well enough to plan a simulation? What changes for rounded windows?
-- **Questions it raised:** [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
+- **What it leaves open:** Can the finite propagation bounds be integrated against the signed ends to locate a true crossing? What happens at a tip with zero curvature in one direction?
+- **Questions it raised:** [D61](DIRECTIONS.md#d61), [D62](DIRECTIONS.md#d62)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
-- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Finite tests cover contacts, switches and 177,138 patterns, with two numerical checks of the projected limiting coefficient.
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Finite tests cover contacts, switches, 177,138 patterns and explicit chain enumeration.
