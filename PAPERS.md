@@ -397,7 +397,7 @@ One analytic action permits infinitely many charged horizon areas at the same ma
 **Verdict:** Conditional answer to D42. Uses G15 and G17 shooting arguments and G16 mode assumptions. The scalar range and gauge curvature remain unbounded. No nonlinear stability claim or outside specialist review.
 
 - **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17)
-- **Results:** [R150](RESULTS.md#r150), [R151](RESULTS.md#r151)
+- **Results:** [R160](RESULTS.md#r160), [R151](RESULTS.md#r151)
 - **What it leaves open:** Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?
 - **AI used:** OpenAI Codex with parallel construction, obstruction, literature and review agents
 - **Checks so far:** Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny.
@@ -412,11 +412,26 @@ One analytic action still permits infinitely many charged horizon areas at the s
 **Verdict:** Conditional answer to D53. Uses earlier construction and mode arguments. The fourth derivative of the Maxwell coefficient is unbounded. No nonlinear stability claim or outside specialist review.
 
 - **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17), [G19](PAPERS.md#g19)
-- **Results:** [R157](RESULTS.md#r157)
+- **Results:** [R161](RESULTS.md#r161)
 - **What it leaves open:** Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?
-- **Questions it raised:** [D57](DIRECTIONS.md#d57)
 - **AI used:** OpenAI Codex with parallel derivation, obstruction, prior-work and review agents
 - **Checks so far:** Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments.
+
+<a id="g22"></a>
+## G22 · Charged horizons with identical response
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-22/charged-horizons-with-identical-response.pdf) · [Source and files](papers/gravity/gravity-22)
+
+Infinitely many planar areas can share mass density, electric flux, chemical potential and the same fixed-area charge response. One analytic action has integrable derivatives of every positive order.
+
+**Verdict:** Conditional answer to D57. Uses earlier shooting results and assumes the G16 physical mode reduction for the all-wavelength statement. Temperature distinguishes the areas. No outside specialist review.
+
+- **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G19](PAPERS.md#g19), [G20](PAPERS.md#g20)
+- **Results:** [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
+- **What it leaves open:** Can the mode estimate reach the thermodynamic threshold of 1/4? Would a uniform bound on an entire strip around the real field line restore finiteness?
+- **Questions it raised:** [D61](DIRECTIONS.md#d61), [D62](DIRECTIONS.md#d62)
+- **AI used:** OpenAI Codex with parallel derivations and critical readings
+- **Checks so far:** Independent derivations of the static coefficient and positive root, critical readings of wave inequalities and analytic corrections, exact SymPy identities and a two-grid numerical check on the auxiliary target with a collapsed boundary interval. No formal verification.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

@@ -93,4 +93,3 @@ if __name__ == "__main__":
             for steps in (10000, 20000):
                 D, V, E = response(k, lam, steps)
                 print(f"k={k:g}  grid={steps}  D_Q={D:.9f}  kGZ={V:.9f}  E/k²={E:.9f}")
-

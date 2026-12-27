@@ -404,6 +404,21 @@ checks = "Separate readings of root positivity, derivative estimates, the energy
 leaves_open = "Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?"
 
 [[paper]]
+id = "G22"
+title = "Charged horizons with identical response"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-22"
+pdf = "charged-horizons-with-identical-response.pdf"
+summary = "Infinitely many planar areas can share mass density, electric flux, chemical potential and the same fixed-area charge response. One analytic action has integrable derivatives of every positive order."
+verdict = "Conditional answer to D57. Uses earlier shooting results and assumes the G16 physical mode reduction for the all-wavelength statement. Temperature distinguishes the areas. No outside specialist review."
+builds_on = ["G15", "G16", "G19", "G20"]
+ai = "OpenAI Codex with parallel derivations and critical readings"
+checks = "Independent derivations of the static coefficient and positive root, critical readings of wave inequalities and analytic corrections, exact SymPy identities and a two-grid numerical check on the auxiliary target with a collapsed boundary interval. No formal verification."
+leaves_open = "Can the mode estimate reach the thermodynamic threshold of 1/4? Would a uniform bound on an entire strip around the real field line restore finiteness?"
+
+[[paper]]
 id = "F01"
 title = "The price of a conspiracy"
 date = "2026-12-26"

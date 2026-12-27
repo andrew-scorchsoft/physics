@@ -39,6 +39,7 @@ flowchart TD
     G18["G18<br/>Finite Bethe correction"]
     G19["G19<br/>Bounded forces"]
     G20["G20<br/>Vanishing derivatives"]
+    G22["G22<br/>Identical response"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -86,6 +87,10 @@ flowchart TD
   G16 --> G20
   G17 --> G20
   G19 --> G20
+  G15 --> G22
+  G16 --> G22
+  G19 --> G22
+  G20 --> G22
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -157,9 +162,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R129](RESULTS.md#r129) For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction. | None | [D42](DIRECTIONS.md#d42) |
 | [R135](RESULTS.md#r135) For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
 | [R136](RESULTS.md#r136) Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
-| [R150](RESULTS.md#r150) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
+| [R160](RESULTS.md#r160) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
 | [R151](RESULTS.md#r151) For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | None | [D53](DIRECTIONS.md#d53) |
-| [R157](RESULTS.md#r157) The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | None | [D57](DIRECTIONS.md#d57) |
+| [R161](RESULTS.md#r161) The prescribed positive-limit area lists of R160 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | None | [D57](DIRECTIONS.md#d57) |
+| [R162](RESULTS.md#r162) One pair of even entire couplings per prescribed list realises the charged planar areas of R160 with the same mass density, electric flux and chemical potential. Every positive derivative of the potential, Maxwell coefficient and reciprocal tends to zero and has finite absolute integral on the full real line. The homogeneous form and local Hessian pass, with all-momentum mode exclusion under G16. | None | [D62](DIRECTIONS.md#d62) |
+| [R163](RESULTS.md#r163) In R162 the fixed-action derivative of chemical potential with respect to charge at fixed area can be prescribed independently at each label in (67/92, 1), including one common value. With just the homogeneous and local Hessian tests the interval is (1/4, 1). These are sufficient ranges. | None | [D61](DIRECTIONS.md#d61) |
 
 ## The thread running through it
 

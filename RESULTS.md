@@ -161,9 +161,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R134](#r134) | For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source. | 🔗 Conditional | 👀 Read only | [notes](explorations/bethe-cardy/cancellation.md) |
 | [R135](#r135) | For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | ✅ Proved | 👀 Read only | [G18](PAPERS.md#g18) |
 | [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [G18](PAPERS.md#g18) |
-| [R150](#r150) | Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
+| [R160](#r160) | Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
 | [R151](#r151) | For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
-| [R157](#r157) | The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | 🔗 Conditional | 👀 Read only | [G20](PAPERS.md#g20) |
+| [R161](#r161) | The prescribed positive-limit area lists of R160 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | 🔗 Conditional | 👀 Read only | [G20](PAPERS.md#g20) |
+| [R162](#r162) | One pair of even entire couplings per prescribed list realises the charged planar areas of R160 with the same mass density, electric flux and chemical potential. Every positive derivative of the potential, Maxwell coefficient and reciprocal tends to zero and has finite absolute integral on the full real line. The homogeneous form and local Hessian pass, with all-momentum mode exclusion under G16. | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
+| [R163](#r163) | In R162 the fixed-action derivative of chemical potential with respect to charge at fixed area can be prescribed independently at each label in (67/92, 1), including one common value. With just the homogeneous and local Hessian tests the interval is (1/4, 1). These are sufficient ranges. | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
 
 ## Details
 
@@ -1540,8 +1542,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
 - **Source:** [G18](PAPERS.md#g18)
 
-<a id="r150"></a>
-### R150 · 🔗 Conditional
+<a id="r160"></a>
+### R160 · 🔗 Conditional
 
 **Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum.**
 
@@ -1562,13 +1564,35 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [D53](DIRECTIONS.md#d53)
 - **Source:** [G19](PAPERS.md#g19)
 
-<a id="r157"></a>
-### R157 · 🔗 Conditional
+<a id="r161"></a>
+### R161 · 🔗 Conditional
 
-**The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units.**
+**The prescribed positive-limit area lists of R160 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units.**
 
 - **Why:** A varying scalar slope cancels both the leading change of force and the leading scalar term in the wave estimate. A smaller electric correction restores strict positivity. An estimate weighted by the cubed radius controls the reconstruction, and subtracting the electric tangent before joining the old law prevents derivative loss.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review.
 - **Used in:** [D57](DIRECTIONS.md#d57)
 - **Source:** [G20](PAPERS.md#g20)
+
+<a id="r162"></a>
+### R162 · 🔗 Conditional
+
+**One pair of even entire couplings per prescribed list realises the charged planar areas of R160 with the same mass density, electric flux and chemical potential. Every positive derivative of the potential, Maxwell coefficient and reciprocal tends to zero and has finite absolute integral on the full real line. The homogeneous form and local Hessian pass, with all-momentum mode exclusion under G16.**
+
+- **Why:** Centring the electric slope matches the incoming superpotential to an exponential reference up to errors smaller than every power. Moving the gauge limit at each finite step makes the costs in absolute integral summable even for slowly converging lists.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses G15 shooting and the G16 physical reduction for the coupled test. The field range escapes and the derivative bounds depend on order. There is no claim of nonlinear stability or an observational prediction.
+- **Used in:** [D62](DIRECTIONS.md#d62)
+- **Source:** [G22](PAPERS.md#g22)
+
+<a id="r163"></a>
+### R163 · 🔗 Conditional
+
+**In R162 the fixed-action derivative of chemical potential with respect to charge at fixed area can be prescribed independently at each label in (67/92, 1), including one common value. With just the homogeneous and local Hessian tests the interval is (1/4, 1). These are sufficient ranges.**
+
+- **Why:** A nearly constant scalar trial sets the leading inverse pairing. Keeping a gravitational total derivative permits the critical electric curvature. A variation preserving the mass integral gives an independent fifth matching condition, keeping the response exact after analytic correction.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The temperature still distinguishes areas. Equal isothermal susceptibility and equal heat capacity per entropy follow from the same derivative. The numerical check replaces the boundary segment by a jump. Earlier draft dependencies and no outside specialist review.
+- **Used in:** [D61](DIRECTIONS.md#d61)
+- **Source:** [G22](PAPERS.md#g22)

@@ -1189,7 +1189,7 @@ why = "Direct elliptic products and a modular calculation agree across 48 cases.
 weak = "Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder."
 
 [[result]]
-id = "R150"
+id = "R160"
 paper = "G19"
 status = "conditional"
 checked = "read"
@@ -1207,10 +1207,28 @@ why = "A return near the boundary would cost too much increase of the warp facto
 weak = "Relies on G14 and G17 for the neutral limiting solution. The relation applies on the selected escaping ray. Finite stationary endpoints and a reciprocal coefficient without a limit require separate arguments. The necessary condition alone does not give existence."
 
 [[result]]
-id = "R157"
+id = "R161"
 paper = "G20"
 status = "conditional"
 checked = "read"
-claim = "The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units."
+claim = "The prescribed positive-limit area lists of R160 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units."
 why = "A varying scalar slope cancels both the leading change of force and the leading scalar term in the wave estimate. A smaller electric correction restores strict positivity. An estimate weighted by the cubed radius controls the reconstruction, and subtracting the electric tangent before joining the old law prevents derivative loss."
 weak = "Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review."
+
+[[result]]
+id = "R162"
+paper = "G22"
+status = "conditional"
+checked = "read"
+claim = "One pair of even entire couplings per prescribed list realises the charged planar areas of R160 with the same mass density, electric flux and chemical potential. Every positive derivative of the potential, Maxwell coefficient and reciprocal tends to zero and has finite absolute integral on the full real line. The homogeneous form and local Hessian pass, with all-momentum mode exclusion under G16."
+why = "Centring the electric slope matches the incoming superpotential to an exponential reference up to errors smaller than every power. Moving the gauge limit at each finite step makes the costs in absolute integral summable even for slowly converging lists."
+weak = "Uses G15 shooting and the G16 physical reduction for the coupled test. The field range escapes and the derivative bounds depend on order. There is no claim of nonlinear stability or an observational prediction."
+
+[[result]]
+id = "R163"
+paper = "G22"
+status = "conditional"
+checked = "read"
+claim = "In R162 the fixed-action derivative of chemical potential with respect to charge at fixed area can be prescribed independently at each label in (67/92, 1), including one common value. With just the homogeneous and local Hessian tests the interval is (1/4, 1). These are sufficient ranges."
+why = "A nearly constant scalar trial sets the leading inverse pairing. Keeping a gravitational total derivative permits the critical electric curvature. A variation preserving the mass integral gives an independent fifth matching condition, keeping the response exact after analytic correction."
+weak = "The temperature still distinguishes areas. Equal isothermal susceptibility and equal heat capacity per entropy follow from the same derivative. The numerical check replaces the boundary segment by a jump. Earlier draft dependencies and no outside specialist review."
