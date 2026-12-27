@@ -1100,3 +1100,31 @@ tell = "Relevant to Kaneko’s open problem 4. The existing correspondence in M0
 [[skip]]
 result = "R141"
 why = "A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate."
+
+[[find]]
+id = "N82"
+title = "Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third."
+use = "Researchers simulating the two count rules now have explicit ceilings on RMS growth and on almost every fixed observation ray at smearing 0.03."
+size = "useful"
+results = ["R150"]
+closest = "N77 gave upper bounds of 2.04 and 1.91. Even optimising the absolute-weight family in (H11) cannot get below 1.93419 and 1.82486. Existing positive lattice and tree arguments use different independence assumptions."
+ours = "We bound the signed rules by 1.38 and 1.28 and show how far this particular sufficient test can go. We found no earlier matching estimates in the sources checked."
+search = "full"
+searched = "27 December 2026. The D48 search in typical-values/d48prior.md and the earlier G13 searches cover arXiv, web, GitHub and indexed Zenodo records, including signed paths, Poisson differences and causal-set fluctuations."
+paper = "G13"
+paper_note = "Version 7, Theorem 14 and Appendix I. The companion calculation includes both rounding directions and the limits of the sufficient test."
+tell = "Relevant to users of the six- and eight-layer rules. This does not settle the initial-layer signal question."
+
+[[find]]
+id = "N85"
+title = "Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise."
+use = "Researchers testing the two rules can compare the log magnitude at a single receiver with an explicit coefficient. At sufficiently weak noise the six-layer rule grows faster than the eight-layer rule."
+size = "useful"
+results = ["R155", "R156"]
+closest = "Theorem 4 gives a lower bound on the second moment. Proposition B4 gives the true-volume rate. D51 provides a weighted point estimate and a Gaussian limit with a random displacement. Stochastic waves and complex polymers have related moment or typical rates with different independence assumptions."
+ours = "We found no earlier example in the sources checked of matching leading typical and RMS rates with these shared count changes. We pass to prescribed points, control all later deterministic times and enclose both coefficients using integer arithmetic."
+search = "full"
+searched = "27 December 2026. See typical-values/weak/wprior.md for full text and web searches including arXiv, GitHub and indexed Zenodo records, the nearest proofs and an embargoed item we could not check."
+paper = "G13"
+paper_note = "Version 8, Theorem 15 and Appendix J. The linked D49 and D51 working proofs are dependencies. No specialist review."
+tell = "Relevant to Kaneko and others simulating the two kernels. This concerns the magnitude of a point response, with no conclusion on the onset in a finite tube."

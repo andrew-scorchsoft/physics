@@ -1,5 +1,7 @@
 # Upper bounds on the signed point response
 
+For the sharper results at fixed smearing 0.03, see the [signed upper bounds](d48.md) and the [limit of this absolute-weight method](d48direct.md).
+
 Use G13's point-source convention in four dimensions and any bounded nonzero count rule. For $0<\alpha\le1$ set
 $$
  A_\alpha(V)=\rho\,\mathbb E|U(\mathrm{Pois}(\rho V))|^\alpha,\qquad

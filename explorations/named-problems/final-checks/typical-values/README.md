@@ -1,8 +1,16 @@
 # How often can the field stay small?
 
-Gravity 13 follow-up · D38–D41 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
+Gravity 13 follow-up · D38–D41, D48 and D55 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
 
 [Original question and proposed Theorem C](../double-check/does-weak-noise-grow.md) · [Audit of Section 7](AUDIT.md) · [Literature check](PRIOR.md) · [Gravity 13](../../../../papers/gravity/gravity-13/README.md)
+
+## Leading weak-noise rate in version 8
+
+[Theorem 15 and its working proof](weak/README.md) connect Theorem 4 to D51. For both signed count rules the typical log rate and the lower and upper RMS log rates are asymptotic to $(s_*/2)\sqrt{\epsilon}$. See the [interval certificates](weak/upweak_enclose.md), [search](weak/wprior.md) and [review](../../../../papers/gravity/gravity-13/reviews/referee-9.md). This answer concerns a prescribed point. The detector threshold is a separate problem.
+
+## Upper bounds in version 7
+
+[Theorem 14, proof and certificates](d48.md) give $g\ell_k<1.38$ for K5 and $g\ell_k<1.28$ for K7 at $\epsilon=0.03$. The bounds also hold for the upper rate of the root mean square and almost surely for the upper rate along one ray. The [absolute-weight calculation](d48direct.md) stops above 1.93 and 1.82 respectively. The improvement uses the signed mean and shared interval volume. The true rates remain unknown. [Review record](../../../../papers/gravity/gravity-13/reviews/referee-8.md).
 
 ## Limiting rate in version 6
 
@@ -14,7 +22,7 @@ $$
 
 The rate using $\log(1+|F_T|)$ converges in every finite $L^p$ for $p\ge1$. The proof transfers a large interior response to the boundary differences used in Appendix G, then compares long intervals with averages of independent shorter ones. [Review record](../../../../papers/gravity/gravity-13/reviews/referee-7.md).
 
-Equation (H10) gives a limit of finite integrals. At fixed weights $g$ scales as $\rho^{1/4}$. At $\varepsilon=0.03$ the [certified upper bounds](bounds.md) on $g\ell_k$ are 2.04 for six layers and 1.91 for eight. Finding a tight bracket remains open. The [matched fits](comparison.md) isolate the effect of changing the order of taking magnitudes and medians in a finite run. The archive contains initial-layer fields and cannot identify $g$.
+Equation (H10) gives a limit of finite integrals. At fixed weights $g$ scales as $\rho^{1/4}$. At $\varepsilon=0.03$ the [original certified upper bounds](bounds.md) on $g\ell_k$ are 2.04 for six layers and 1.91 for eight. Finding a tight bracket remains open. The [matched fits](comparison.md) isolate the effect of changing the order of taking magnitudes and medians in a finite run. The archive contains initial-layer fields and cannot identify $g$.
 
 ## Exponential lower bound in version 5
 
@@ -168,7 +176,7 @@ An AI agent given only the problem independently found a thinning construction. 
 ## Scope and open questions
 
 - The divergence is in probability at late observation times. It makes no assertion of eventual growth at every time on a given realisation. For a point source or conditional on a nonempty active sample, along geometric sequences on a common process, inserting only the observation being evaluated each time, summability in (1) does imply almost sure escape of every fixed bounded interval by Borel–Cantelli.
-- Does the normalised logarithm converge to a deterministic rate for signed weights? The four-edge estimate alone allows polynomial growth. R126 gives exponential growth in probability. It gives no useful onset time, especially as smearing changes.
+- R140 gives the limiting log rate for signed count weights. How does it compare to the RMS exponent at fixed smearing? The four-edge estimate alone allows polynomial growth. R126 gives exponential growth in probability. It gives no useful onset time, especially as smearing changes.
 - Can the proof handle slowly decaying count weights, changing density, or a measured field averaged over a tube? Which parts survive on curved backgrounds?
 - There is no direct observational prediction here. A finite simulation with declining amplitudes cannot refute this asymptotic claim. A fixed admissible kernel retaining a positive bounded-interval probability along an unbounded sequence of times would refute it.
 
