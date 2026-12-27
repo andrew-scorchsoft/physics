@@ -191,7 +191,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](DIRECTIONS.md#d89) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
-| [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
 | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](DIRECTIONS.md#d81) 🌱 Ours | Not linked to one yet |
 | [D82 · Can one exterior supply the two independent probes for a trapping test?](DIRECTIONS.md#d82) 🌱 Ours | Not linked to one yet |
 | [D83 · Can a retimed pulse still produce a large interior gradient?](DIRECTIONS.md#d83) 🌱 Ours | Not linked to one yet |
@@ -200,6 +199,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
 | [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
+| [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

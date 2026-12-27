@@ -248,6 +248,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R217](#r217) | For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R218](#r218) | The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R232](#r232) | Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R248](#r248) | To get n minus o(n) bits of mean Bell evidence from n Bell pairs, the mutual information between the settings divided by n must diverge. A deficit of order log n requires at least order n²/log n shared bits. | ✅ Proved | ✍️ Worked out again | [F03](PAPERS.md#f03) |
+| [R249](#r249) | If classical players win with probability O(2^(-n)) and players using n Bell pairs win at least as often as an inverse polynomial in n, each side needs at least 2^Ω(n²/log n) possible questions. | ✅ Proved | 👀 Read only | [F03](PAPERS.md#f03) |
+| [R250](#r250) | Bell tests on n pairs can give n minus o(n) bits of evidence with at most n bits of entropy in either question given the other. Both conditional entropies must be at least the evidence. | ✅ Proved | 👀 Read only | [F03](PAPERS.md#f03) |
+| [R251](#r251) | For arbitrary finite-dimensional states, approaching one bit of evidence per bit of entanglement of formation S as S grows requires the settings to share superlinear information in S. | ✅ Proved | 👀 Read only | [F03](PAPERS.md#f03) |
+| [R252](#r252) | For flat transitions between orthonormal bases on n Bell pairs and evidence E above one bit, each question has entropy at least (E−1)² divided by 2(n−E). | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/short/FLAT.md) |
+| [R253](#r253) | The exponential suppression of quantum wins in R249 would still follow if only the Shannon entropy of the questions were bounded by a linear function of n. | ❌ False |  | [notes](explorations/bell-settings/short/REVIEW.md) |
+| [R254](#r254) | If the deficit Δ between entanglement of formation S and average Bell evidence is sublinear in S, the questions must share at least order S²/(Δ+1) bits. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/short/REVIEW-STATES.md) |
 
 ## Details
 
@@ -2544,3 +2551,72 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970.
 - **Source:** [G27](PAPERS.md#g27)
+
+<a id="r248"></a>
+### R248 · ✅ Proved
+
+**To get n minus o(n) bits of mean Bell evidence from n Bell pairs, the mutual information between the settings divided by n must diverge. A deficit of order log n requires at least order n²/log n shared bits.**
+
+- **Why:** A complex walk operator bounds a moment of a positive Bell score. A local strategy pays for reweighting the whole path. Reversal lets the proof charge the information of the first question pair against a product law. See PROOF and SHARED in the D50 notes.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Finite local measurements, the setting law independent of the devices and all trials counted. The coefficient in the lower bound need not be sharp.
+- **Source:** [F03](PAPERS.md#f03)
+
+<a id="r249"></a>
+### R249 · ✅ Proved
+
+**If classical players win with probability O(2^(-n)) and players using n Bell pairs win at least as often as an inverse polynomial in n, each side needs at least 2^Ω(n²/log n) possible questions.**
+
+- **Why:** Equation (10) of F03 bounds the full win probability. These hypotheses include the Khot–Vishnoi guarantees at noise 1/2 minus 1/n. They apply to nonnegative games and concern both probabilities.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A ratio of biases alone is different. The entropy of very rare questions can be small even when their number is large. See the counterexample in the D50 review.
+- **Source:** [F03](PAPERS.md#f03)
+
+<a id="r250"></a>
+### R250 · ✅ Proved
+
+**Bell tests on n pairs can give n minus o(n) bits of evidence with at most n bits of entropy in either question given the other. Both conditional entropies must be at least the evidence.**
+
+- **Why:** Sample a public list of edges in the F01 game. A union bound controls all deterministic strategies and the degree at every question, while a fixed quantum strategy retains high success. The local guessing table gives the converse.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This existence proof uses F01 Theorem 10 and enormous marginal question alphabets. It gives no efficient generator.
+- **Source:** [F03](PAPERS.md#f03)
+
+<a id="r251"></a>
+### R251 · ✅ Proved
+
+**For arbitrary finite-dimensional states, approaching one bit of evidence per bit of entanglement of formation S as S grows requires the settings to share superlinear information in S.**
+
+- **Why:** Bound a fractional moment on each Schmidt block. Compare the coherent state to a mixture whose weights are inversely proportional to those moments. The normalisation cancels, leaving an entropy cost. Convexity then covers mixed inputs.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This is a necessary bound. Many mixed states cannot approach this evidence even with unrestricted settings. It does not assert that every entangled state breaks a Bell inequality.
+- **Source:** [F03](PAPERS.md#f03)
+
+<a id="r252"></a>
+### R252 · ✅ Proved
+
+**For flat transitions between orthonormal bases on n Bell pairs and evidence E above one bit, each question has entropy at least (E−1)² divided by 2(n−E).**
+
+- **Why:** The number of nonzero entries per row multiplies at most along a path of basis changes. A shared reference basis and correlated sampling turn this into a local comparison.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Each supported transition must have all its nonzero squared overlaps equal. This includes joint eigenbases of maximal commuting Pauli groups.
+- **Source:** [notes](explorations/bell-settings/short/FLAT.md)
+
+<a id="r253"></a>
+### R253 · ❌ False
+
+**The exponential suppression of quantum wins in R249 would still follow if only the Shannon entropy of the questions were bounded by a linear function of n.**
+
+- **Why:** A rare branch plays k copies of a noisy coset game on k² pairs. With branch probability 2^(−k), each entropy is at most k+1 and the local chance at most 2^(−k²), yet the quantum chance is at least 2^(−k)(2k−1)^(−2k).
+- **Weak point:** The win probability still vanishes. This does not challenge the mean evidence bound.
+- **Source:** [notes](explorations/bell-settings/short/REVIEW.md)
+
+<a id="r254"></a>
+### R254 · ✅ Proved
+
+**If the deficit Δ between entanglement of formation S and average Bell evidence is sublinear in S, the questions must share at least order S²/(Δ+1) bits.**
+
+- **Why:** An integrated tail estimate compares the coherent transcript with the ordered Schmidt amplitudes. It replaces the logarithmic Schmidt cost in F03 with a constant. Grouping setting information in wider classes keeps their entropy cost bounded too.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Section 9 received a separate AI check. It is a necessary cost, with no matching construction.
+- **Source:** [notes](explorations/bell-settings/short/REVIEW-STATES.md)

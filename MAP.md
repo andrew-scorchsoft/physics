@@ -51,6 +51,7 @@ flowchart TD
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
     F02["F02<br/>Independent settings"]
+    F03["F03<br/>Shared Bell settings"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -105,6 +106,8 @@ flowchart TD
   G25 --> G28
   G26 --> G28
   G27 --> G28
+  F01 --> F03
+  F02 --> F03
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed

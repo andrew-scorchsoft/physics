@@ -13,7 +13,6 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
-- [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 - [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87)
@@ -36,7 +35,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 | 22 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](#d19) | Idea | The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer? |
-| 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Next | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
+| 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Done | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
@@ -111,6 +110,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Idea | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
+| Not yet | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](#d99) | Idea | Is there a test on n Bell pairs with n minus O(log n) bits of statistical strength and only O(n²/log n) bits of mutual information between questions? |
 
 ## How scoring works
 
@@ -365,17 +365,18 @@ The smallest known string models with eight supersymmetries have two photon-like
 <a id="d50"></a>
 ### D50 · Can short Bell questions extract nearly one bit per pair?
 
-**22 out of 35 · Next**
+**22 out of 35 · Done**
 
 Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?
 
-- **Why it matters:** Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target.
+- **Why it matters:** Second priority from this review. The explicit F01 questions use exponentially many bits. D45 gave only a linear necessary cost. A logarithmic loss in evidence is the sharper target.
 - **First step:** Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly.
 - **What would kill it:** A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively.
+- **How it ended:** No. F03 and R248–R254. The mutual information between the questions must grow faster than n. Yet the uncertainty in either question given the other can stay at most n. The necessity extends to entanglement of formation.
 - **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R146](RESULTS.md#r146)
 - **What we saw:** BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction.
-- **Closest published work:** Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings. Searched: 27 December 2026. See bell-settings/PRIOR.md.
-- **Working notes:** [explorations/bell-settings](explorations/bell-settings)
+- **Closest published work:** Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings. Searched: 27 December 2026. See bell-settings/short/FINAL-SEARCH.md and the two independent pre-proof searches.
+- **Working notes:** [explorations/bell-settings/short](explorations/bell-settings/short)
 
 <a id="d05"></a>
 ### D05 · The true minimum speed of chaos with charge
@@ -1522,6 +1523,21 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 - **What we saw:** In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption.
 - **Closest published work:** De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse. Searched: 27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully.
 - **Working notes:** [explorations/horizon-information/independent-review/editorial/SENIOR.md](explorations/horizon-information/independent-review/editorial/SENIOR.md)
+
+<a id="d99"></a>
+### D99 · How much shared randomness is enough for near-maximal Bell evidence?
+
+**Not scored yet · Idea**
+
+Is there a test on n Bell pairs with n minus O(log n) bits of statistical strength and only O(n²/log n) bits of mutual information between questions?
+
+- **Why it matters:** This would match the necessary shared cost up to constants and decide whether near-optimal evidence can be obtained with vastly less coordination than in F01.
+- **First step:** First try to reach the logarithmic evidence deficit even with unrestricted questions. Then track the entropy of the questions themselves. Use the positive score bound in the D50 proof to reject proposed games early.
+- **What would kill it:** A larger unavoidable deficit, or a shared information lower bound growing faster than n²/log n for every logarithmic deficit, rules out this target. Merely shortening the list of partners per question leaves the shared cost untouched.
+- **Grows from:** [F01](PAPERS.md#f01), [F03](PAPERS.md#f03)
+- **What we saw:** D50 forces a shared cost of order at least n²/log n at this deficit, while edge sampling already lets each question given the other use at most n bits at a weaker deficit.
+- **Closest published work:** Kotowski and Oszmaniec 2501.09339 give a logarithmic obstruction via a noisy local model. F01 reaches a sublinear deficit with much larger question budgets. Junge, Oikhberg and Palazuelos 1603.02581 preserve a bias ratio. Searched: 27 December 2026. See bell-settings/short/FINAL-SEARCH.md, including game compression, classical success exponents, Pauli games, positive functionals and degree reduction.
+- **Working notes:** [explorations/bell-settings/short/SHARED.md](explorations/bell-settings/short/SHARED.md)
 
 ## Add a direction
 
