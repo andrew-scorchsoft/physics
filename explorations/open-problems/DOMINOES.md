@@ -2,7 +2,7 @@
 
 # Dominoes: one piece of work, many problems
 
-What single piece of research would move the most problems at once? [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)
+What single piece of research would move the most problems at once? The pieces of work are our own suggestions. The problems come from published papers, unless they're marked 🌱 Ours. [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)
 
 ## At a glance
 

@@ -44,6 +44,7 @@ Audits v9 and builds models that hide perfectly inside the standard expansion hi
 - **Builds on:** [DS09](PAPERS.md#ds09)
 - **Corrects:** [DS09](PAPERS.md#ds09)
 - **Results:** [R03](RESULTS.md#r03), [R04](RESULTS.md#r04)
+- **Questions it raised:** [D10](DIRECTIONS.md#d10)
 - **AI used:** AI-assisted; systems not named in the paper
 - **Checks so far:** Internal numerical checks.
 
@@ -72,6 +73,7 @@ A fully specified quantum model, an energy test for entanglement and a new fit t
 
 - **Builds on:** [DS11](PAPERS.md#ds11)
 - **Results:** [R06](RESULTS.md#r06), [R07](RESULTS.md#r07)
+- **Questions it raised:** [D09](DIRECTIONS.md#d09)
 - **AI used:** AI-assisted; systems not named in the paper
 - **Checks so far:** Internal checks, including a second integration method.
 
@@ -86,6 +88,7 @@ What small spheres can and can't tell you about the shape of spacetime.
 
 - **Builds on:** [ORIGINAL](PAPERS.md#original)
 - **Results:** [R08](RESULTS.md#r08)
+- **Questions it raised:** [D08](DIRECTIONS.md#d08)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Internal numerical checks.
 
@@ -172,6 +175,7 @@ Count how often a field crosses zero and you know how many fast instabilities th
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R16](RESULTS.md#r16)
+- **Questions it raised:** [D07](DIRECTIONS.md#d07)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Two independent numerical methods.
 
@@ -186,6 +190,7 @@ Two measurements limit both the size of a horizon and how much of its energy is 
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
+- **Questions it raised:** [D06](DIRECTIONS.md#d06)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra. Claude checked it and found the stable example
 - **Checks so far:** Re-derived by a second AI system.
 
@@ -200,6 +205,7 @@ In a family of black hole models, stability forces chaos to spread faster than s
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R19](RESULTS.md#r19), [R20](RESULTS.md#r20)
+- **Questions it raised:** [D05](DIRECTIONS.md#d05), [D06](DIRECTIONS.md#d06)
 - **AI used:** Claude
 - **Checks so far:** Three fresh AI referees, one reading the finished paper cold. 476 stable test cases, none below the limit.
 

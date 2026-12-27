@@ -160,6 +160,18 @@ A big payoff, but little chance for AI agents alone. Scores here leave out the c
 | 62 | [Q0200 · How do you build a quantum theory of vibrating membranes?](explorations/open-problems/areas/strings.md#q0200) | [2309.11554](https://arxiv.org/abs/2309.11554) (2023) |
 | 62 | [Q0397 · Does the gluon-gravity link hold beyond step-by-step approximations?](explorations/open-problems/areas/amplitudes.md#q0397) | [1507.01869](https://arxiv.org/abs/1507.01869) (2015) |
 
+## Questions we've added
+
+These came up in our own work, not from a published paper, so they're kept out of the ranking above and marked 🌱 Ours. [What sparked each one, and the full list](DIRECTIONS.md).
+
+| Question | Published problems it would move |
+| --- | --- |
+| [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) 🌱 Ours | Not linked to one yet |
+| [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) 🌱 Ours | Not linked to one yet |
+| [D07 · Make the instability count watertight](DIRECTIONS.md#d07) 🌱 Ours | Not linked to one yet |
+| [D08 · Get direction from entanglement alone](DIRECTIONS.md#d08) 🌱 Ours | Not linked to one yet |
+| [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
+
 ## By area
 
 | Area | Problems | Best one |

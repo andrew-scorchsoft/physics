@@ -31,7 +31,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | See where one result could move several open problems | [The dominoes](explorations/open-problems/DOMINOES.md) |
 | See odd patterns in real data, and what might explain them | [ANOMALIES.md](ANOMALIES.md) |
 | See what we expect to be found, written down first | [PREDICTIONS.md](PREDICTIONS.md) |
-| Pick up a question that grew from our own results | [DIRECTIONS.md](DIRECTIONS.md) |
+| Pick up a question that our own work raised | [DIRECTIONS.md](DIRECTIONS.md) |
 | See who we've contacted about possible errors | [OUTBOX.md](OUTBOX.md) |
 | Find the data and who made it | [DATA.md](DATA.md) |
 | Look up a word | [GLOSSARY.md](GLOSSARY.md) |
@@ -98,19 +98,19 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ## What we might try next
 
-We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). The table below is an older list still, which only covers questions that grew out of our own results. These are its five highest scores out of 35.
+We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). Our own work raises questions too, and we log those as we go, the way papers end by saying what they leave open. These are the highest scores out of 35 among the ones still open.
 
 <!-- directions:start -->
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
-| 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
-| 26 | [D12 · Prove the exact limit for every sound speed cap at once](DIRECTIONS.md#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
-| 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](DIRECTIONS.md#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
+| 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
+| 22 | [D10 · Redo the galaxy warp test with full surroundings](DIRECTIONS.md#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 <!-- directions:end -->
 
-[See them all, and how scoring works](DIRECTIONS.md).
+[See them all, what sparked each one, and how scoring works](DIRECTIONS.md).
 
 ## What's where
 
