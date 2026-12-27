@@ -8,7 +8,7 @@ A known upper limit on the redshift error and a lower envelope for the drift alr
 
 Use a static radial receiver, the affine gauge and independent freely receding emitters of the static calculation. Work in units $H=1$. Thus $x$ and the angular diameter distance $D$ below are multiplied by $H$, while $K=\dot z/(1+z)$ is divided by $H$. Assume $F>0$, $F(0)=1$, a positive beam away from its vertex, $D'(0)=1$, and radial null convergence $D''\le0$. Here $\dot z$ tracks the same emitter in reception time. The data may use a different emitter at each distance.
 
-Specify an earlier cut $x_0$ and a later cut $x_1$ with $0<y=D(x_0)<Y=D(x_1)<1$. They are ordered along the line of sight. The affine coordinates of the cuts are **not** supplied. Treat $D$ as a distance label. On the whole observed interval assume
+Specify an earlier cut $x_0$ and a later cut $x_1$ with $0<y=D(x_0)<Y=D(x_1)<1$. They are ordered along the line of sight. The affine coordinates of the cuts are **not** supplied. Treat $D$ as a distance label. On the whole interval $0<x\le x_1$ assume
 
 $$
  K\ge(1-e)D,\qquad w(x_1)=1/(1+z(x_1))\ge(1-d)(1-Y),
