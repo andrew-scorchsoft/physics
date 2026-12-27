@@ -1701,7 +1701,7 @@ verdict = "PARTIAL. The asymptotic sampling law and the obstruction to uniform a
 [[direction]]
 id = "D114"
 title = "Can a higher covariance correction distinguish the Figure 7 pair?"
-status = "next"
+status = "active"
 question = "For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?"
 why = "The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts."
 first = "Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision."
@@ -1715,7 +1715,7 @@ notes = "explorations/detector-threshold/JOINT104.md"
 [[direction]]
 id = "D115"
 title = "How fine must the sampling be for a bounded family of time profiles?"
-status = "next"
+status = "active"
 question = "For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?"
 why = "The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset."
 first = "Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference."
