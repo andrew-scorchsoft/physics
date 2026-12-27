@@ -96,7 +96,7 @@ Since a small grid can avoid work, a follow-up interleaved three timing replays 
 | 8 | 4.15 | 4.15 | 1.48 |
 | 16 | 4.76 | 4.77 | 1.70 |
 
-A second angle breaks even at roughly a 9.7% time premium for the measured 8.88% variance drop. The timing difference is too small and machine-dependent to settle that choice generally. Eight angles did not pay for themselves here.
+A second angle breaks even at roughly a 9.7% time premium for the measured 8.88% variance drop. The timing difference is too small and machine-dependent to settle that choice generally. Eight angles did not pay for themselves here. Two further complete timing replays gave CPU × variance ratios of 1, 1.53, 1.60, 1.72, 2.13 and 1, 0.90, 1.16, 1.47, 1.43. Thus the two-angle result even changed sides of break-even. The last replay reproduced all six files of statistical block summaries byte for byte. Replays reuse the seeds and do not increase the number of independent draws.
 
 From the repository root use Python 3.10+, NumPy, SciPy and a C++17 compiler named g++.
 
