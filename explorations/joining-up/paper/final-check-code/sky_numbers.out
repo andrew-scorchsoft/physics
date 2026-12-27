@@ -1,0 +1,24 @@
+unfiltered light, 1/s^.5 > 52 um: total pair energy 7.07e+05 eV, boost 1.9e+08
+unfiltered light, 1/s^.5 > 40 um: total pair energy 5.24e+05 eV, boost 1.1e+08
+Prop 3 least delay, 40 um: 5.94e-22 s; finer 5.92e-22 s
+Prop 3 least delay, 52 um: 4.39e-22 s; finer 4.4e-22 s
+Prop 3 least delay, 10 um: 2.84e-21 s; finer 2.84e-21 s
+tuning: 1e-28 s x 3e4 eV/hbar = 4.56e-09;  at 2e-4 eV 3.0e-17
+tuned filter hbar/tau=2e+04: worst glow/sky above 3 keV = 0.27 at 1.2e+04 eV
+tuned filter hbar/tau=2.5e+04: worst glow/sky above 3 keV = 0.42 at 1.4e+04 eV
+tuned filter hbar/tau=3e+04: worst glow/sky above 3 keV = 0.60 at 1.8e+04 eV
+tuned filter hbar/tau=4e+04: worst glow/sky above 3 keV = 1.01 at 2.3e+04 eV
+sound a=0.65 nm cs=0.1: ionises H at 1.37e-12/s; Newton short by 6.62e-06 at 1 mm; worst glow/sky above 3 keV 4.6e-05 at 3e+03 eV
+sound a=1.00 nm cs=0.1: ionises H at 7.90e-14/s; Newton short by 1.02e-05 at 1 mm; worst glow/sky above 3 keV 2.7e-07 at 3e+03 eV
+sound a=1.50 nm cs=0.1: ionises H at 3.75e-15/s; Newton short by 1.53e-05 at 1 mm; worst glow/sky above 3 keV 2.1e-09 at 3e+03 eV
+sound a=34.00 nm cs=0.99998: ionises H at 2.99e-14/s; Newton short by 3.46e-04 at 1 mm; worst glow/sky above 3 keV 2.3e+00 at 3e+03 eV
+sound a=40.00 nm cs=0.99998: ionises H at 1.31e-14/s; Newton short by 4.07e-04 at 1 mm; worst glow/sky above 3 keV 3.6e-01 at 3e+03 eV
+sound a=44.00 nm cs=0.99998: ionises H at 8.08e-15/s; Newton short by 4.48e-04 at 1 mm; worst glow/sky above 3 keV 1.2e-01 at 3e+03 eV
+Prop 4, window 1e+09 x/ 3.5: the most it can be at every boost there: 0.923
+Prop 4, window 1e+10 x/ 3.5: the most it can be at every boost there: 0.748
+Prop 4, window 1e+12 x/ 3.5: the most it can be at every boost there: 0.194
+Prop 4, window 1e+13 x/ 3.5: the most it can be at every boost there: 0.084
+Prop 4, window 1e+14 x/ 3.5: the most it can be at every boost there: 0.046
+Prop 4, window 1e+15 x/ 3.5: the most it can be at every boost there: 0.033
+Prop 4, all boosts 1e+12..1e+16: some boost is at or below 0.0299 (floor from beyond 40 um 0.0267)
+Prop 4, all boosts 7e+11..1e+16: some boost is at or below 0.0300 (floor from beyond 40 um 0.0267)

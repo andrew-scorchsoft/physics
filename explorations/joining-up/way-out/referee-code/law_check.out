@@ -1,0 +1,15 @@
+1. CAUCHY TEST on random lines p0+z b, b future timelike or null: int g/(z+i) dz = 0 and int g/(z-i) dz = 2 pi i g(p0+ib)
+   largest failures: 9.4e-11 and 1.3e-10 (typical size 1)
+   control, exp(-k^2) on a timelike line: 1.37
+2. g1 at rest: share of the Newton potential missing
+   1/kap=10 um: 52 um 0.0688, 100 um -0.0020, 200 um -0.0043
+   1/kap=15 um: 52 um 0.1807, 100 um 0.0276, 200 um -0.0062
+3. filter: max|g2| = 1.553; T sum rule (2/pi)int(1-Re g2)/w^2 = 6.4e-04
+4. CUBIC DRAG of the flat law on the double pulsar.  force = int d3k/(2pi)^3 k 4 pi G|rho_k|^2/k^2 Im g2, Im g2=40(k.v tau)^3
+   polytrope n=1      <rho>=6.1e+17; a(1/tau=1e-4 eV, 370 km/s)=4.0e-15 m/s2; at 2.8e4 eV 1.9e-40; double pulsar needs 1/tau > 1.6e-04 eV
+   1-(r/R)^2          <rho>=5.3e+17; a(1/tau=1e-4 eV, 370 km/s)=3.7e-15 m/s2; at 2.8e4 eV 1.8e-40; double pulsar needs 1/tau > 1.6e-04 eV
+   core + 1 km crust  <rho>=4.2e+17; a(1/tau=1e-4 eV, 370 km/s)=1.5e-14 m/s2; at 2.8e4 eV 7.0e-40; double pulsar needs 1/tau > 2.5e-04 eV
+   (lab edge quoted in PROOF: about 1e-4 eV, 1.5e-4 by window.py)
+   how small T is against the flat law's own clock: T_max/tau = 2e-09 at 28 keV, 7e-18 at 1e-4 eV
+5. ORBIT: dP/dt=-3 Gamma P, with and without a cosmic velocity, by integration (G M=1, a=1)
+   d ln P/d(Gamma t) = -3.0000

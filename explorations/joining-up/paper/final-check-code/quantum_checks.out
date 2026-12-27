@@ -1,0 +1,14 @@
+1. kappa=0.3: response 0.30000, glow 0.09000, kappa^2 0.09000
+1. kappa=0.8: response 0.80000, glow 0.64000, kappa^2 0.64000
+2. ask-first: least eig of Choi, of its partial transpose: 0.0e+00 0.0e+00; glow 0.0; response 0.0; change in <a> when matter replaces vacuum 0.50
+3. Lemma 3, sums of one-species kicks: 721 of 20000 random laws pass the no-entangling test; broken 0; largest ratios 0.9934 0.9939; mismatch with full matrices 1.1e-13
+   is the cross noise 'symmetric in position space'? causal two-way pull F(t)=theta(t)e^-t: q(t)=(F(t)-F(-t))/2, q(1)=0.184, q(-1)=-0.184
+4. Lemma 4 with extra friction, either sign: least (absorbed - bound) = 3.1e-10
+5. sound .1, boost 1.13: left 0.0150273 right 0.0150273
+5. sound .1, boost 10.07: left 0.0150282 right 0.0150282
+5. delay, boost 1.13: left 0.6876690 right 0.6876690
+5. delay, boost 10.07: left 0.9845584 right 0.9845584
+5. tuned, boost 1.13: left 0.3730442 right 0.3730442
+5. tuned, boost 10.07: left 0.9846689 right 0.9846689
+   least B(theta): 0.0
+6. no static limit: g at w=1e-3,1e-4,1e-5: [(0.367-0.425j), (0.144-0.267j), (0.055-0.008j)]

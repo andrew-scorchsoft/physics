@@ -1,0 +1,11 @@
+1. (A) heat-and-damage bound and (B) one-pair bound: left/right, must be <= 1
+   largest over 4000 random kick sets: [0.3469 0.5007]
+   hostile search on (A): 0.7070
+   hostile search on (B): 0.9741
+   (8), the mean-square bound: 0.3441 over 4000 random sets; hostile search 0.7065
+2. The rare flash of joint-kicks: pull fixed at 0.1, vacuum glow -> 0, and what pays for it
+   d=1.0  : <ab> pull 0.1000; one-pair pull 0.0980; vacuum glow 0.0198; heat with matter 0.0198
+   d=0.5  : <ab> pull 0.1000; one-pair pull 0.0927; vacuum glow 0.0193; heat with matter 0.0770
+   d=0.25 : <ab> pull 0.1000; one-pair pull 0.0769; vacuum glow 0.0175; heat with matter 0.2806
+3. (C) local bound: species 2 is left x right with an entangled vacuum; kicks on the left, chi' on the right
+   largest left/right over 3000 random cases: 0.1656  (must be <= 1)

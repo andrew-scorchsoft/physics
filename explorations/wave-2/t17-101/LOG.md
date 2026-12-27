@@ -39,7 +39,7 @@ The registry entries, the whole of `wave-1/t17-01` including both referee report
 
 ## 6. What the examples cost
 
-Every rank-two example mixes whole and half-integer spin, even among gauge bosons. Requiring the right spins kills rank two completely. At rank three a trick (a self-dual multiplet with a non-zero cubic sum) cancels anomalies, but only for 3,584 families at n = 32. Proposed as the next question.
+Every rank-two example mixes whole and half-integer spin, even among gauge bosons. Requiring the right spins kills rank two completely. At rank three a trick (a self-dual multiplet with a non-zero cubic sum) cancels anomalies, but only for 3,584 families at n = 32. (**FALSE**, corrected 27 December 2026: an exact set has 512.) Proposed as the next question.
 
 ## 7. Second literature pass, with the final claims
 

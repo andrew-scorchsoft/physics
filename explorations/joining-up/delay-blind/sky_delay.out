@@ -1,0 +1,29 @@
+check of the sky code (glow/scripts/sky.py gives 0.7 MeV at 52 um, 80 GeV at 1 m):
+  L=5.2e-05 m: sharp cut-off energy allowed for Einstein's response (no delay) = 7.042e+05 eV
+  L=4.0e-05 m: sharp cut-off energy allowed for Einstein's response (no delay) = 5.224e+05 eV
+  L=1.0e-05 m: sharp cut-off energy allowed for Einstein's response (no delay) = 1.100e+05 eV
+  L=1.0e+00 m: sharp cut-off energy allowed for Einstein's response (no delay) = 7.796e+10 eV
+L=4e-05 m, sky x1, S=|h|+Im h, sharp cut 5.23e+05 eV: T_min > 3.937e-21 s (dual certificate), solver 3.947e-21; kernel that passes everywhere has T = 4.109e-21 s (T w0/hbar = 3.26; glow/sky before stretching 1.00, stretched x1.001)
+L=4e-05 m, sky x10, S=|h|+Im h, sharp cut 1.01e+06 eV: T_min > 2.042e-21 s (dual certificate), solver 2.047e-21; kernel that passes everywhere has T = 2.130e-21 s (T w0/hbar = 3.26; glow/sky before stretching 1.01, stretched x1.002)
+L=4e-05 m, sky x1, S=|h| only, sharp cut 5.23e+05 eV: kernel that passes everywhere has T = 4.759e-21 s (T w0/hbar = 3.78; glow/sky before stretching 1.01, stretched x1.002)
+L=4e-05 m, sky x1, S=|h|-Im h (wrong sign, as a test), sharp cut 5.23e+05 eV: kernel that passes everywhere has T = 5.455e-20 s (T w0/hbar = 43.32; glow/sky before stretching 919.90, stretched x9.726)
+L=1e-05 m, sky x1, S=|h|+Im h, sharp cut 1.10e+05 eV: T_min > 1.867e-20 s (dual certificate), solver 1.872e-20; kernel that passes everywhere has T = 1.949e-20 s (T w0/hbar = 3.26; glow/sky before stretching 1.00, stretched x1.000)
+L=1e-05 m, sky x10, S=|h|+Im h, sharp cut 2.09e+05 eV: T_min > 9.849e-21 s (dual certificate), solver 9.876e-21; kernel that passes everywhere has T = 1.028e-20 s (T w0/hbar = 3.26; glow/sky before stretching 1.00, stretched x1.000)
+L=1e-05 m, sky x1, S=|h| only, sharp cut 1.10e+05 eV: kernel that passes everywhere has T = 2.295e-20 s (T w0/hbar = 3.84; glow/sky before stretching 1.00, stretched x1.000)
+L=1e-05 m, sky x1, S=|h|-Im h (wrong sign, as a test), sharp cut 1.10e+05 eV: kernel that passes everywhere has T = 3.045e-19 s (T w0/hbar = 50.90; glow/sky before stretching 1431.15, stretched x11.269)
+L=1 m, sky x1, S=|h|+Im h, sharp cut 7.84e+10 eV: T_min > 2.619e-26 s (dual certificate), solver 2.625e-26; kernel that passes everywhere has T = 3.763e-26 s (T w0/hbar = 4.48; glow/sky before stretching 1.55, stretched x1.305)
+L=1 m, sky x10, S=|h|+Im h, sharp cut 1.50e+11 eV: T_min > 1.381e-26 s (dual certificate), solver 1.385e-26; kernel that passes everywhere has T = 2.612e-26 s (T w0/hbar = 5.96; glow/sky before stretching 2.71, stretched x1.780)
+L=1 m, sky x1, S=|h| only, sharp cut 7.84e+10 eV: kernel that passes everywhere has T = 3.420e-26 s (T w0/hbar = 4.07; glow/sky before stretching 1.08, stretched x1.022)
+L=1 m, sky x1, S=|h|-Im h (wrong sign, as a test), sharp cut 7.84e+10 eV: kernel that passes everywhere has T = 4.019e-26 s (T w0/hbar = 4.79; glow/sky before stretching 1.19, stretched x1.049)
+longer trusted lengths (100 Mpc forming length):
+L=3 m, sky x1, S=|h|+Im h, sharp cut 2.61e+11 eV: kernel that passes everywhere has T = 1.384e-26 s (T w0/hbar = 5.49; glow/sky before stretching 2.08, stretched x1.679)
+L=10 m, sky x1, S=|h|+Im h, sharp cut 7.86e+11 eV: kernel that passes everywhere has T = 2.784e-27 s (T w0/hbar = 3.33; glow/sky before stretching 1.00, stretched x1.001)
+L=20 m, sky x1, S=|h|+Im h, sharp cut 1.27e+12 eV: kernel that passes everywhere has T = 1.688e-27 s (T w0/hbar = 3.27; glow/sky before stretching 0.99, stretched x1.000)
+L=30 m, sky x1, S=|h|+Im h, sharp cut 2.27e+12 eV: kernel that passes everywhere has T = 1.006e-27 s (T w0/hbar = 3.47; glow/sky before stretching 1.00, stretched x1.000)
+L=50 m, sky x1, S=|h|+Im h, sharp cut 1.04e+13 eV: kernel that passes everywhere has T = 2.612e-28 s (T w0/hbar = 4.14; glow/sky before stretching 1.00, stretched x1.000)
+L=65 m, sky x1, S=|h|+Im h, sharp cut 2.93e+13 eV: kernel that passes everywhere has T = 6.807e-29 s (T w0/hbar = 3.04; glow/sky before stretching 1.00, stretched x1.000)
+L=80 m sky x1: no delay needed
+
+real	1m6.715s
+user	1m33.035s
+sys	0m14.783s

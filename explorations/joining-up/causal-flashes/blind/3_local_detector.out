@@ -1,0 +1,15 @@
+ L    dark count eps^2/one-particle norm   max one-particle amplitude error
+  10     2.046e-03      1.190e-01
+  20     1.243e-06      5.399e-02
+  40     1.667e-09      1.346e-02
+  80     8.765e-15      2.498e-03
+ 160     1.104e-20      2.814e-04
+ 320     2.004e-29      1.072e-05
+
+vacuum creation rate per flash density and nbar, summed over frames |eta|<cut
+cut   fixed L=20 (exactly covariant)    L doubles every 2 units of rapidity from 20
+  2     4.9732e-06     4.9707e-06
+  4     9.9464e-06     4.9749e-06
+  6     1.4920e-05     4.9823e-06
+  8     1.9893e-05     4.9699e-06
+ 10     2.4866e-05     4.9674e-06

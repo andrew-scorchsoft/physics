@@ -236,6 +236,8 @@ In every example above except SL(64,R), V mixes half-integer and whole-number sp
 
 **At rank three Theorem 9 isn't true.** *Example (PROVED).* Take V = (2,1)⊗16, so n = 32, and T = V + V* + W + W*. Then Λ²V = (3,1)⊗120 + (1,1)⊗S²(16). Adding its conjugate gives a self-dual character, because 120 is self-dual and scalars never obstruct. T is self-dual and equal to its conjugate. So Λ²V ⊗ T with its conjugate has D = 0. All its spins are half-integer, but its cubic sum is (n-4)·4n = 3584, since T's own cubic sum vanishes. Therefore 3584 copies of V plus one copy of the dual of Λ²V ⊗ T are anomaly-free, with 3584 families. `rank3.py` finds no smaller number for this V at rank three. Three families would need other multiplets. We don't know whether they exist.
 
+**Corrected on 27 December 2026, after the referee read this section.** The first sentence is **FALSE**: an [exact set](../../joining-up/one-group/scripts/check_512.py) has 512 families. The last question now has an answer. With integer-spin gauge bosons, three families are impossible at every rank ([proof](../../joining-up/one-group/README.md)).
+
 ## 6. Higher rank, without the spin condition
 
 **PROVED by exact branching** (`verify.py` check G and `check_independent.py`). Take V = (2,1) + 5 + s singlets, with SU(5) unbroken. Λ^rV has only spin 0 and 1/2, and its spin-1/2 part is Λ^{r-1}(5 + s).

@@ -176,6 +176,20 @@ None of this says whether a result matters, or whether specialists already know 
 | [R155](#r155) | For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R156](#r156) | Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R157](#r157) | For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R164](#r164) | If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help. | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/glow) |
+| [R165](#r165) | The same holds for electrons, massive scalars and light whatever the mix of pulls, at second order at worst, if the noise is Gaussian and the same everywhere. Pure friction is no longer an exception. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/glow) |
+| [R166](#r166) | If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV. | 🔢 Numerical |  | [notes](explorations/joining-up/glow) |
+| [R167](#r167) | If one group of type SL(n) holds gravity's Lorentz symmetry, the forces and clean families, and every force carrier has whole-number spin, then an odd number of families needs an odd cubic index. With that index at zero, three families fit only in Spin(3,11) or Spin(7,7). | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/one-group) |
+| [R168](#r168) | In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8). | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/wildcard) |
+| [R169](#r169) | If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/joining-up/stars) |
+| [R170](#r170) | Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly. | 🔢 Numerical |  | [notes](explorations/joining-up/stars) |
+| [R176](#r176) | If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength. | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/no-entangling) |
+| [R177](#r177) | If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/no-entangling/joint-kicks) |
+| [R219](#r219) | At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/exact) |
+| [R220](#r220) | Rare, violent flashes that hit two kinds of matter at once can respect cause and effect, entangle nothing, have a relativistic pull and drag, and still make particles from empty space at a finite average rate. The price is that heat plus loss of coherence must grow faster than the square of the boost. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/causal-flashes) |
+| [R221](#r221) | Suppose that gravity is a classical field with independent noise, and that a causal filter on a cosmic clock acts on its pull and never makes it stronger than Einstein's. Then keeping the night sky dark needs an average delay of at least 5.9 x 10^-22 seconds. The double pulsar allows about 1 x 10^-28. | 🔢 Numerical |  | [notes](explorations/joining-up/way-out) |
+| [R222](#r222) | A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law. | 🔢 Numerical |  | [notes](explorations/joining-up/way-out) |
+| [R223](#r223) | If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked. | 🔢 Numerical |  | [notes](explorations/joining-up/way-out/slow-branch) |
 | [R171](#r171) | Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/radial.md) |
 | [R172](#r172) | The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/redshift.md) |
 | [R173](#r173) | Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/nesting.md) |
@@ -1096,7 +1110,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Exact branching finds three families and nothing left over. A referee's own code agrees.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works.
+- **Weak point:** It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works. Later work rules out three families there at every rank (explorations/joining-up/one-group).
 - **Source:** [notes](explorations/wave-2/t17-101)
 
 <a id="r88"></a>
@@ -1775,6 +1789,148 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates.
 - **Source:** [G13](PAPERS.md#g13)
 
+<a id="r164"></a>
+### R164 · ✅ Proved
+
+**If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help.**
+
+- **Why:** The average pull sets the least noise. A relativistic average sets the same least noise at every boost, and there's no top boost. Three referees read it, and an agent given only the question found the same rate.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat space, weak gravity and lowest order only. Any other noise must be independent of the record, and a pull that's pure friction is an exception. If the noise is relativistic too, the infinite rate was already known.
+- **Source:** [notes](explorations/joining-up/glow)
+
+<a id="r165"></a>
+### R165 · ✅ Proved
+
+**The same holds for electrons, massive scalars and light whatever the mix of pulls, at second order at worst, if the noise is Gaussian and the same everywhere. Pure friction is no longer an exception.**
+
+- **Why:** Two noise kicks can make a pair even when one can't. The pull of a particle on its twin fixes a term in the pair rate that can't cancel. Separate referees derived the key formula again for scalars and for electrons.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Lowest order, minimal coupling and independent noise only. A few steps that referees supplied have been read by us but by no second referee. Strongly non-Gaussian noise isn't covered. Massless electrons with a trace-only pull are an exception.
+- **Source:** [notes](explorations/joining-up/glow)
+
+<a id="r166"></a>
+### R166 · 🔢 Numerical
+
+**If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV.**
+
+- **Why:** Two agents' separate codes agree, and a blind solver got 0.35 to 1 MeV.
+- **Weak point:** It takes two leaps: from the tested pull between masses to the pull on light, and from static fields to changing ones.
+- **Source:** [notes](explorations/joining-up/glow)
+
+<a id="r167"></a>
+### R167 · ✅ Proved
+
+**If one group of type SL(n) holds gravity's Lorentz symmetry, the forces and clean families, and every force carrier has whole-number spin, then an odd number of families needs an odd cubic index. With that index at zero, three families fit only in Spin(3,11) or Spin(7,7).**
+
+- **Why:** Half the trace of a half turn on right-handed spinors, mod 2, counts families and is fixed by the cubic index. An agent given only the question reached the same two groups by a different proof.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It's about lists of particles, not a working theory. 'Index zero' is a rule about the big group, which a group broken from the start needn't obey. The rotation-group half rests on R29 and R88. Mirror families made heavy by strong forces escape.
+- **Source:** [notes](explorations/joining-up/one-group)
+
+<a id="r168"></a>
+### R168 · ✅ Proved
+
+**In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8).**
+
+- **Why:** A positive solution of that equation can't have a peak or change too fast. Two referees checked it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It's about the cutoff defined by that correction, not proof that light particles appear. Both inputs, and the mathematics of the slope limit, were already published. Our world doesn't have this much supersymmetry.
+- **Source:** [notes](explorations/joining-up/wildcard)
+
+<a id="r169"></a>
+### R169 · ✅ Proved
+
+**If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside.**
+
+- **Why:** A computer-assisted proof with every rounding error bounded, checked by two separate programs. A stable star with 0.3125826 exists.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Bondi published 0.319 for nearly the same case in 1964, so this is a 2 to 3% refinement. It rests on R72 and leaves out rotation, which raises the limit slightly, and slow phase changes.
+- **Used in:** [D66](DIRECTIONS.md#d66)
+- **Source:** [notes](explorations/joining-up/stars)
+
+<a id="r170"></a>
+### R170 · 🔢 Numerical
+
+**Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly.**
+
+- **Why:** Two agents' separate codes agree on the pattern. In 4,000 fake data sets where the 1/3 limit is true, a gap of 7 to 8 turned up about once in 30 to 80 tries.
+- **Weak point:** The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most.
+- **Used in:** [D66](DIRECTIONS.md#d66)
+- **Source:** [notes](explorations/joining-up/stars)
+
+<a id="r176"></a>
+### R176 · ✅ Proved
+
+**If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength.**
+
+- **Why:** Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems.
+- **Used in:** [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89)
+- **Source:** [notes](explorations/joining-up/no-entangling)
+
+<a id="r177"></a>
+### R177 · ✅ Proved
+
+**If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds.**
+
+- **Why:** The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The flashes here are built from whole wave packets. R220 has causal ones. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating.
+- **Used in:** [D65](DIRECTIONS.md#d65)
+- **Source:** [notes](explorations/joining-up/no-entangling/joint-kicks)
+
+<a id="r219"></a>
+### R219 · ✅ Proved
+
+**At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T.**
+
+- **Why:** Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
+- **Used in:** [D89](DIRECTIONS.md#d89)
+- **Source:** [notes](explorations/joining-up/exact)
+
+<a id="r220"></a>
+### R220 · ✅ Proved
+
+**Rare, violent flashes that hit two kinds of matter at once can respect cause and effect, entangle nothing, have a relativistic pull and drag, and still make particles from empty space at a finite average rate. The price is that heat plus loss of coherence must grow faster than the square of the boost.**
+
+- **Why:** The model is written down and its algebra was checked with explicit matrices. It looks far into the past, which makes false alarms rare if the pushing matter has mass. A referee checked it, and an agent given only the question reached the same answer.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A first-order toy model with scalar fields, not gravity. The mean square of the glow is infinite. The price assumes that the pull comes from kicks in a region that doesn't grow. That looking back makes false alarms rare was known.
+- **Source:** [notes](explorations/joining-up/causal-flashes)
+
+<a id="r221"></a>
+### R221 · 🔢 Numerical
+
+**Suppose that gravity is a classical field with independent noise, and that a causal filter on a cosmic clock acts on its pull and never makes it stronger than Einstein's. Then keeping the night sky dark needs an average delay of at least 5.9 x 10^-22 seconds. The double pulsar allows about 1 x 10^-28.**
+
+- **Why:** Less glow means more delay, by a sum rule, and a late pull brakes neutron stars. Several agents got the number with separate code, one from the question alone.
+- **Weak point:** It trusts Einstein's pull on light down to 40 micrometres, which nobody has tested, and uses a weak-field formula for neutron stars. A clock that falls with the star escapes, and so do filters that depend on wavelength in a rough way. The braking and the need for no average delay were known (Yang and others, Caponi).
+- **Source:** [notes](explorations/joining-up/way-out)
+
+<a id="r222"></a>
+### R222 · 🔢 Numerical
+
+**A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law.**
+
+- **Why:** The response is written down. It's causal and never stronger than Einstein's. Two referees tried to break it. One found that our earlier length, 0.65 nanometres, would ionise hydrogen too fast, and we corrected it.
+- **Weak point:** It's a formula written by hand, not a theory. It needs a preferred frame, and nobody knows if it's stable once matter reacts back, or how much of the broken relativity leaks into matter.
+- **Used in:** [D88](DIRECTIONS.md#d88)
+- **Source:** [notes](explorations/joining-up/way-out)
+
+<a id="r223"></a>
+### R223 · 🔢 Numerical
+
+**If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked.**
+
+- **Why:** A known dispersion relation ties the braking to the difference between the pull at rest and the pull that the sky allows for fast pairs of light. Three agents and our own code checked the relation.
+- **Weak point:** The braking can hide at 0.99998 of light speed, where nothing dense moves, so no measurement has to see it. The sky part is a numerical bound and trusts the pull on light down to 40 micrometres.
+- **Used in:** [D88](DIRECTIONS.md#d88)
+- **Source:** [notes](explorations/joining-up/way-out/slow-branch)
+
 <a id="r171"></a>
 ### R171 · ✅ Proved
 
@@ -2324,7 +2480,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Integrate a radial flux inequality at fixed radius and estimate the exterior tail. A linear inverse construction and a finite-time small-amplitude limit give the matching power. Two-resolution evolution checks examples.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Smooth characteristic data and normalisation at infinity. The sharp power concerns an infimum allowing arbitrarily small energies, not a fixed energy or the eventual absorbed fraction.
-- **Used in:** [D81](DIRECTIONS.md#d81)
+- **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
 
 <a id="r213"></a>
@@ -2356,7 +2512,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A positive comparison and small-amplitude limit give the operator identity. For compact support, transfer the endpoint constraint to a mean constraint and solve the resulting Rayleigh problem. A separate linear solver tests both constants.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The energy has a fixed finite positive ceiling with no positive lower limit. The compact condition concerns the incident field itself. Both energies refer to the same advanced-time window.
-- **Used in:** [D81](DIRECTIONS.md#d81)
+- **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
 
 <a id="r217"></a>

@@ -1,0 +1,7 @@
+energy made in 13.8 Gyr, eV/cm^3 (budgets are about 1e-7 to 1e-4; the critical density is 5e3)
+   electron  c_s = 0.1: trace-only 8e-87 +- 5e-88, spin-2 estimate 9e-49 +- 3e-49;  largest |g1 g2|/bound = 0.00 (bound 3e-52), least |k1||k2|/m^2 = 1.01
+   electron  c_s = 0.01: trace-only 3e-78 +- 2e-78, spin-2 estimate 6e-48 +- 1e-48;  largest |g1 g2|/bound = 0.00 (bound 2e-36), least |k1||k2|/m^2 = 1.00
+   electron  c_s = 0.95: trace-only 1e-82 +- 3e-83, spin-2 estimate 3e-44 +- 7e-45;  largest |g1 g2|/bound = 0.00 (bound 1e-60), least |k1||k2|/m^2 = 1.00
+   pion      c_s = 0.1: trace-only 9e-121 +- 4e-121, spin-2 estimate 2e-82 +- 1e-82;  largest |g1 g2|/bound = 0.00 (bound 5e-91), least |k1||k2|/m^2 = 1.01
+   pion      c_s = 0.01: trace-only 6e-110 +- 1e-110, spin-2 estimate 5e-71 +- 3e-71;  largest |g1 g2|/bound = 0.00 (bound 3e-75), least |k1||k2|/m^2 = 1.00
+   pion      c_s = 0.95: trace-only 4e-128 +- 1e-128, spin-2 estimate 1e-89 +- 5e-90;  largest |g1 g2|/bound = 0.00 (bound 2e-99), least |k1||k2|/m^2 = 1.01

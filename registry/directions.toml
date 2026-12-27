@@ -39,7 +39,7 @@ notes = "explorations/star-compactness"
 [[direction]]
 id = "D03"
 title = "Use one star to test the speed of sound in dense matter"
-status = "next"
+status = "done"
 importance = 5
 tractable = 3
 checkable = 4
@@ -51,6 +51,8 @@ why = "It's a central question about dense matter. If the limit holds, a stable 
 first = "The limit is now proved in [G08](PAPERS.md#g08). PSR J0740+6620 gives about 0.245, well below 0.271. Next, use the full uncertainties for several stars, and allow for rotation."
 kill = "D01 failing, or a published bound that already does better."
 from = ["D01", "C02"]
+outcome = "With no model of dense matter, a non-spinning stable star proves it if its radius is under 5.454 km per solar mass (R25, R72). That is 10.9 km at 2 Suns. Trusting one nuclear model up to normal density raises it to about 11.5 km. No star settles it yet. J1614-2230 has 68% of its probability past the line, from one team and a faint source (explorations/joining-up/stars)."
+verdict = "Answered, but nature hasn't obliged yet. We didn't work out how rotation moves this line."
 
 [[direction]]
 id = "D04"
@@ -362,7 +364,7 @@ searched = "27 December 2026, a light search. arXiv abstracts and the web for qu
 [[direction]]
 id = "D21"
 title = "How badly must non-quantum gravity break relativity to drag space around a planet?"
-status = "idea"
+status = "done"
 importance = 3
 tractable = 2
 checkable = 3
@@ -383,6 +385,8 @@ helps = [
   { id = "Q0285", how = "narrows", why = "It would put a price on the largest family of classical theories still allowed." },
   { id = "Q0286", how = "narrows", why = "It says how far a rule has to drift from exact relativity before it can match Einstein's equations for spinning bodies." },
 ]
+outcome = "Answered in part, and the question changed. A slightly preferred frame in the noise isn't enough: the average law itself must have one, or empty space glows without limit (R164, R165). For a trace-only pull at Newton's strength, the average must stop being relativistic by a boost of about 4 x 10^10. If gravity can't entangle, the same holds for pull and drag together (R176). We didn't work out the leak into matter for frame dragging itself."
+verdict = "A useful no-go for one class of theories, at lowest order. Not a breakthrough. No specialist has checked it."
 
 [[direction]]
 id = "D22"
@@ -901,6 +905,74 @@ notes = "explorations/named-problems/final-checks/typical-values/weak"
 spark = "In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions."
 closest = "Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign."
 searched = "27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals."
+
+[[direction]]
+id = "D65"
+title = "Can causal flashes keep empty space quiet if gravity can't entangle?"
+status = "done"
+question = "If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it?"
+why = "It's the largest gap in R176. The newest models of classical gravity use exactly such kicks. A proof that causality forbids it would leave non-entangling gravity with no quiet, relativistic version. An example would show how to build one."
+first = "Take the flash model behind R177 and ask whether its rare, violent flashes can be made from local field operators. Test whether causality limits how much heat fast matter can cause, since that is the condition the flashes break."
+kill = "A causal local flash model with a finite glow answers it one way. A bound on the heating from causality answers it the other."
+from = ["R176", "R177"]
+notes = "explorations/joining-up/no-entangling/joint-kicks"
+spark = "Section 3 of joint-kicks/PROOF.md: flashes that get rarer and more violent with boost beat the theorem, but only as whole wave packets. The second referee called a causality proof the next thing to try."
+closest = "Tilloy (1709.03809) and Carney and Taylor (2301.08378) have joint kicks for slow matter. Piccione and Bassi (2502.04996) call theirs a promising candidate for a relativistic version."
+searched = "27 December 2026, in no-entangling/SEARCH-FINAL.md and the joint-kicks folder. The relativistic case is described as open."
+helps = [
+  { id = "Q0285", how = "narrows", why = "It would settle whether any relativistic rule that can't entangle keeps empty space quiet, at least in flat space." },
+  { id = "Q0286", how = "narrows", why = "Flashes are a collapse law, so a proof either way tells people whether that route to relativity is open." },
+]
+outcome = "It depends on what the average law includes. If only the pull and the drag have to be relativistic, yes, at first order: there's an explicit causal model with a finite average glow (R220). If heat and loss of coherence have to be relativistic too, no. The model is a toy with scalar fields, and its mean square is infinite."
+verdict = "The gap in R176 is real, but it has a price that can be stated. No model of gravity itself does this yet. Not a breakthrough. No specialist has checked it."
+
+[[direction]]
+id = "D66"
+title = "Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?"
+status = "idea"
+question = "Brandes and Weise report Bayes factors of 5.6 to 10.9 for a negative trace anomaly inside heavy neutron stars. Do those survive a flat prior on the squared speed of sound, and what do the best fits on each side say?"
+why = "The sign of the trace anomaly is argued over as a clue to what dense matter is made of. If the evidence comes from the prior, the star data don't yet say anything about it."
+first = "Rerun their own method with the prior changed and nothing else, and report the best fit on each side next to the Bayes factor."
+kill = "The factor stays above 5 under several reasonable priors."
+from = ["R169", "R170"]
+notes = "explorations/joining-up/stars"
+spark = "CHECK.md: in an imitation of their method, changing only the prior moved the factor from 1.4 to 2.6 while the best fits stayed level. It never reached their 5.6, so it doesn't settle the matter."
+closest = "Essick and others (2305.07411) give the general warning about priors. We found no best-fit test of the sign."
+searched = "27 December 2026, in stars/CHECK.md."
+
+[[direction]]
+id = "D88"
+title = "Can a real medium keep a classical gravity's vacuum dark without braking slow stars?"
+status = "idea"
+question = "Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it?"
+why = "It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know."
+first = "Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter."
+kill = "The medium has runaway solutions for every choice of sound speed, or the leak into matter beats the published limits."
+from = ["R222", "R223"]
+notes = "explorations/joining-up/way-out"
+spark = "The sound-cone referee found that the filter gives energy to some sources and takes it from others, and couldn't tell whether matter plus medium is stable."
+closest = "Pospelov and Shang (1010.5249) work out the leak into matter when only quantum gravity breaks relativity. Pearle (0804.3427) has collapse noise that carries energy, but with no equation of motion. Einstein-aether and superfluid models are real media, but none is joined to a classical-record theory."
+searched = "27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No example and no no-go found."
+helps = [
+  { id = "Q0285", how = "narrows", why = "It would add a working classical theory to the list, or cross one route off it." },
+]
+
+[[direction]]
+id = "D89"
+title = "How much entangling must gravity be capable of if empty space is to stay dark?"
+status = "idea"
+question = "Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?"
+why = "Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one."
+first = "Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts."
+kill = "An arbitrarily small amount of entangling already allows a perfectly dark vacuum with the full pull."
+from = ["R219", "R176"]
+notes = "explorations/joining-up/exact"
+spark = "Lemma 1 of Gravity 23 uses the test for no entangling as a yes or no. The one-oscillator example meets its bound exactly, so any slack must come from entangling."
+closest = "Fabiano and others (2603.26075) and Panwar and Chaturvedi (2611.21546) trade entangling against noise for slow masses. Namiki (1511.03321) bounds how good a channel can be if it carries only a few levels of coherence."
+searched = "27 December 2026, in joining-up/paper/SEARCH.md, claim J. Partly answered for slow masses. We found nobody who asks it for relativistic fields and the vacuum."
+helps = [
+  { id = "Q0285", how = "narrows", why = "It would say how close to classical gravity can be, not only whether it's classical." },
+]
 
 [[direction]]
 id = "D60"
@@ -1450,7 +1522,7 @@ verdict = "NUMERICAL finite test at admissible lower contrasts. No significant o
 [[direction]]
 id = "D90"
 title = "Can an interior change be detected at finite density with unchanged windows?"
-status = "next"
+status = "active"
 question = "For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise?"
 why = "First priority for G21 after D87. A successful control would establish that propagation alone carries usable information in an attainable regime."
 first = "Choose an admissible smooth bump with a transverse cutoff outside the aperture. Compute its exact segment average and bound the information in the accessible interior points before choosing the density and a fixed smooth approximation to the eight bands. Predeclare the comparison before sampling."
@@ -1464,7 +1536,7 @@ notes = "explorations/detector-threshold/BULK.md"
 [[direction]]
 id = "D91"
 title = "What remains when all the segment averages vanish?"
-status = "idea"
+status = "active"
 question = "For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation."
 why = "This decides whether the same receiver can recover any longitudinal information beyond the leading segment average."
 first = "Compare profiles with zero integral and different first time moments. Separate tilted face displacements, fluctuations of the path and the second variation of the frozen visit before expanding."
@@ -1474,3 +1546,17 @@ spark = "Opposite interior profiles can have identical leading laws even though 
 closest = "Transport attenuation uses integrated profiles, while the sampled inverse uses timelike variance paths with fluctuating endpoints."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md for transport and bridge comparisons. Refresh the subleading asymptotic search before attempting a proof."
 notes = "explorations/detector-threshold/BULK.md"
+
+[[direction]]
+id = "D92"
+title = "Does self-gravity ever lower the share of a pulse that a black hole absorbs?"
+status = "idea"
+question = "Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?"
+why = "R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field."
+first = "Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof."
+kill = "One finished pulse whose final absorbed fraction falls as its strength rises, confirmed in two codes."
+from = ["G27", "R212", "R215"]
+notes = "explorations/horizon-information/independent-review/editorial/SENIOR.md"
+spark = "In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption."
+closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse."
+searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."

@@ -1,0 +1,5 @@
+flat law, 1/kap=4e-05 m: 1/tau <= 1.3e+05 eV
+k^4 drag law, 1/kap=4e-05 m: E <= 1.9e+05 eV
+flat law, 1/kap=1e-05 m: 1/tau <= 2.8e+04 eV
+k^4 drag law, 1/kap=1e-05 m: E <= 3.9e+04 eV
+flat law, 1/kap=1e-06 m: 1/tau <= 1.1e+03 eV

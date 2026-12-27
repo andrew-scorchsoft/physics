@@ -1,0 +1,22 @@
+1. PROPOSITION 4, |g| <= 1, best allowed law on two grids
+   4e-05 m, grid 70x30: T = 2.31e-22 s (optimal); page: 1.8e-22
+   4e-05 m, grid 110x48: T = 2.05e-22 s (optimal); page: 1.8e-22
+   1e-05 m, grid 70x30: T = 1.12e-21 s (optimal); page: 8.7e-22
+   1e-05 m, grid 110x48: T = 9.90e-22 s (optimal); page: 8.7e-22
+   1e+00 m, grid 70x30: T = 1.57e-27 s (optimal); page: 1.2e-27
+   1e+00 m, grid 110x48: T = 1.39e-27 s (optimal); page: 1.2e-27
+   4e-05 m, finer grid 170x75: T = 1.93e-22 s (optimal); falling towards the page's lower bound
+2. NO DRAG BELOW LIGHT SPEED: T = alpha/gam.  Each window of gam alone gives a bound, alpha >= gam_low x (least T in the window).  |g| <= 1 at all timelike momenta, no length assumed
+   gam from 1e+02 to 3e+03, grid 60x12: photons near 5e+01 eV, T >= 1.1e-18 s, alpha >= 1.1e-16 s = 3.2e-08 m (optimal)
+   gam from 1e+02 to 3e+03, grid 110x24: photons near 5e+01 eV, T >= 1.1e-18 s, alpha >= 1.1e-16 s = 3.2e-08 m (optimal)
+   gam from 1e+04 to 3e+05, grid 60x12: photons near 3e+02 eV, T >= 1.1e-19 s, alpha >= 1.1e-15 s = 3.2e-07 m (optimal)
+   gam from 1e+04 to 3e+05, grid 110x24: photons near 3e+02 eV, T >= 1.1e-19 s, alpha >= 1.1e-15 s = 3.2e-07 m (optimal)
+   gam from 1e+06 to 3e+07, grid 60x12: photons near 3e+03 eV, T >= 7.8e-21 s, alpha >= 7.8e-15 s = 2.3e-06 m (optimal)
+   gam from 1e+06 to 3e+07, grid 110x24: photons near 3e+03 eV, T >= 7.7e-21 s, alpha >= 7.7e-15 s = 2.3e-06 m (optimal)
+   gam from 1e+08 to 3e+09, grid 60x12: photons near 3e+04 eV, T >= 6.6e-22 s, alpha >= 6.6e-14 s = 2.0e-05 m (optimal)
+   gam from 1e+08 to 3e+09, grid 110x24: photons near 3e+04 eV, T >= 6.6e-22 s, alpha >= 6.6e-14 s = 2.0e-05 m (optimal)
+   gam from 1e+10 to 3e+11, grid 60x12: photons near 5e+05 eV, T >= 5.6e-23 s, alpha >= 5.6e-13 s = 1.7e-04 m (optimal)
+   gam from 1e+10 to 3e+11, grid 110x24: photons near 5e+05 eV, T >= 5.6e-23 s, alpha >= 5.6e-13 s = 1.7e-04 m (optimal)
+   gam from 1e+12 to 3e+13, grid 60x12: photons near 5e+06 eV, T >= 4.5e-24 s, alpha >= 4.5e-12 s = 1.4e-03 m (optimal)
+   gam from 1e+12 to 3e+13, grid 110x24: photons near 5e+06 eV, T >= 4.5e-24 s, alpha >= 4.5e-12 s = 1.4e-03 m (optimal)
+   Newton at 1 mm (1/r^2 term below 4.5e-4) allows alpha <= 7.1e-07 m

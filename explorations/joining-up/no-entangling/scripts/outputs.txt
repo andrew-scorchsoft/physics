@@ -1,0 +1,80 @@
+== two_modes.py
+random settings where the formula and the exact condition disagree: 0 of 20000
+F=1 damping A= 1.0 heating G=0.8000 G*A=0.8: generator min -0.1050, worst squeezed input -0.1050
+F=1 damping A= 1.0 heating G=1.3000 G*A=1.3: generator min +0.1388, worst squeezed input +0.1501
+F=1 damping A= 4.0 heating G=0.2000 G*A=0.8: generator min -0.0471, worst squeezed input -0.0469
+F=1 damping A= 4.0 heating G=0.3250 G*A=1.3: generator min +0.0705, worst squeezed input +0.0707
+F=1 damping A=16.0 heating G=0.0500 G*A=0.8: generator min -0.0125, worst squeezed input -0.0092
+F=1 damping A=16.0 heating G=0.0813 G*A=1.3: generator min +0.0187, worst squeezed input +0.0219
+
+== four_rates.py
+1500 random small systems. Positivity rule wrong 0 times, PPT rule wrong 0 times.
+464 pass both. Pull bound broken 0 times, least margin 0.1001.
+
+One-way and two-way pulls, strength 1, no drag: least G1 G2 that passes
+  two-way h=1, q=0: G1 G2 >= 1.   one-way h=q=1/2: G1 G2 >= 1/4.   (from the rule)
+
+Is the rule enough? At the edge (G1 A2 = A1 G2 = |h|^2, n = q = 0), rebuild the step from product operations
+  step g=1e-02: (product operations - (1 + gL))/g = 1.0e-01
+  step g=1e-03: (product operations - (1 + gL))/g = 9.8e-03
+  step g=1e-04: (product operations - (1 + gL))/g = 9.8e-04
+
+Cold common bath, pure friction D=1 on both (G=0, A=2, n=1, q=i, h=0): vacuum dark
+  effect on the vacuum 0.0e+00; positive: -9.1e-15; least partial transpose -2.520  -> it entangles excited matter
+
+== field.py
+each species: 7 states; energies [0.   2.   2.45 2.9 ]
+law                          noise/least   vac,vac  pair,vac    random  positive?     glow
+real pull, no drag                   1.0   -0.0000   -0.0000   -0.0000    -0.0000   2.5093
+real pull, no drag                   0.8   -0.0000   -0.0607   -0.2141    -0.0000   2.0075
+real pull, no drag                   0.5   -0.0000   -0.1519   -0.6178    -0.0000   1.2547
+real pull, drag 3|F|                 1.0   -0.0000   -0.0000   -0.0000    -0.0000   2.0913
+real pull, drag 3|F|                 0.8   -0.0000   -0.0800   -0.2101    -0.0000   1.6730
+real pull, drag 3|F|                 0.5   -0.0000   -0.2025   -0.7179    -0.0000   1.0456
+pure friction                        1.0   -0.0000   -0.0000   -0.0000    -0.0000   0.6282
+pure friction                        0.8   -0.0000   -0.0245   -0.1913    -0.0000   0.5025
+pure friction                        0.5   -0.0000   -0.0619   -0.5456    -0.0000   0.3141
+
+== floor.py
+Two-way law F12 = F21 = F with drag D = Im F on each (one field, like Einstein's): least mean emission
+  formula |F| - Im F (if |F| >= 2 Im F), else |F|^2/(4 Im F): largest relative miss 1.2e-12
+General law, 150 random settings: G1 + G2 over the first bound sqrt(D^2+|F|^2/4) - D is never below 2.001
+  Sharp form sqrt(D1^2+|F21|^2) - D1: never below 1.000000 of it. One-way pull with D2 = 0: between 1.000000 and 1.000000 of it
+
+Boost sums at fixed pair mass s = 5 m^2, F = 1/s, least glow, momenta up to K (units of m)
+       K     no drag  same drag 50F  framed w^5, both  framed, one only
+      10         115           1.15            0.4319               115
+      30    1.11e+03           11.1            0.4393          1.11e+03
+     100    1.25e+04            125            0.4396          1.25e+04
+     300    1.13e+05       1.13e+03            0.4396          1.13e+05
+
+== particle_only.py
+1a. Small field, scattering part only, noise |F| each, F = 1/(1+|s|) at spacelike momenta
+    effect on the vacuum: 0.0
+    noise 1.0 x least: lowest partial transpose, 25 random product inputs: -0.0000
+    noise 0.8 x least: lowest partial transpose, 25 random product inputs: -0.3207
+1b. Kick rate x energy for one particle, F = 1/(Q^2 (1+Q^2)^2), at three speeds (should agree)
+    [5.3695, 5.3694, 5.3688]
+2. Reach outside the light cone. The commutator of S(x) with S(0) is carried by the Wightman function
+    r in Compton lengths, size relative to r = 1, and exp(-(r-1)):
+       1  1.00e+00  1.00e+00
+       2  1.16e-01  3.68e-01
+       5  1.34e-03  1.83e-02
+      10  3.10e-06  1.23e-04
+      20  4.89e-11  5.60e-09
+    Compton length: electron 3.9e-13 m, proton 2.1e-16 m
+
+== repairs.py
+1. 1957 random channels with a positive partial transpose: least eigenvalue of E*(X+X) - E*(X)E*(X)+ is +0.0020
+   330 of the other 2043 break it with one random X. A swap breaks it: -1
+2. drag e w^5, growth rate over e^(-1/3)/2: [1.0034, 1.0, 1.0]
+   drag e w^1.5: least of sin 1.5t on 0 < t <= pi/2 is 1.5e-06 > 0, so no growing solution at any e or k
+   c w^5              total of s^2 (G1+G2) over s > 4 m^2, all boosts: 123.2
+   c w^1.5 (1+k^2)^2  total of s^2 (G1+G2) over s > 4 m^2, all boosts: 1015.1
+3. x1 x2 coupling g, drag allowed: settings that pass the exact test but have G1 G2 < (g/2)^2: 0 of 4000
+   So the emission rates have a floor g/2 whatever the drag, and the total noise G + A = 2G + 2D goes up with drag.
+   Lemma 1, real two-way F = 1: drag D, least G, total (G+A)/2: [(0.0, 1.0, 1.0), (1.0, 0.414, 1.414), (3.0, 0.162, 3.162)]
+4. Decay rate x energy for one particle at k = 0, 1, 5 (a relativistic rate gives a constant)
+   jumps phi-, phi+ (scalars), rate ~ 1/E: [1.0, 1.0, 1.0]   Poulin's pi-, pi+, rate ~ E: [1.0, 2.0, 26.0]
+   scattering-only kicks, time-ordered minus unordered: energy x energy shift at p = 0, 1, 3: [0.279, 0.452, 0.278]  (halved smoothing: [0.279, 0.452, 0.278] )
+

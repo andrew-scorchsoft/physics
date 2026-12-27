@@ -1,0 +1,25 @@
+1. SKY.  Pair energies up to K, invariant mass below hbar c/L
+   double pulsar: Gamma < 6.12e-21/s, T < 4.38e-29 s
+   L=5e-05 m: K(full)=7.05e+05 eV, K(half)=8.59e+05 eV binds at photon 4.9e+05 eV; T >= 1.91e-22 s; over pulsar limit 4.4e+06
+   L=4e-05 m: K(full)=5.23e+05 eV, K(half)=6.38e+05 eV binds at photon 3.5e+05 eV; T >= 2.58e-22 s; over pulsar limit 5.9e+06
+   L=1e-05 m: K(full)=1.10e+05 eV, K(half)=1.33e+05 eV binds at photon 7.8e+04 eV; T >= 1.24e-21 s; over pulsar limit 2.8e+07
+   L=1e-06 m: K(full)=4.45e+03 eV, K(half)=5.18e+03 eV binds at photon 3.1e+03 eV; T >= 3.18e-20 s; over pulsar limit 7.3e+08
+   L=1e+00 m: K(full)=7.81e+10 eV, K(half)=9.52e+10 eV binds at photon 5.5e+10 eV; T >= 1.73e-27 s; over pulsar limit 3.9e+01
+2. HOW GOOD IS wT<=1/4 ?  Real delay kernels, 40 um: least T the sky allows
+   gamma-2: T(1/eV)=1.9e-05, 1.3e-20 s
+   gamma-4: T(1/eV)=6.9e-06, 4.6e-21 s
+   gamma-12: T(1/eV)=1.0e-05, 6.7e-21 s
+3. No positivity: any causal filter with |g2|<=1.  T=(2/pi)int(1-Re g)dw/w^2, 1-Re g>=1-sqrt(2 fac); least T for int fac dw = J
+   optimum f=(1/2)(W/w)^4 above W: J=2W/3, T=(2/pi)(2/3)/W = 0.283/J  (positive-kernel bound: J=K/2, T=1/(4K)=0.125/J)
+   L=4e-05: J ~ K(half)/2=3.2e+05 eV: T >~ 5.8e-22 s (photon-energy dependence of J ignored)
+   L=1e-05: J ~ K(half)/2=6.7e+04 eV: T >~ 2.8e-21 s (photon-energy dependence of J ignored)
+4. LIGHT AVOIDED: order G^2, trace pull, pions, kicks 52 um to 1 m, pair spin 0 left out, filter weight (3/4)^2
+   made below 0.3 GeV: 40 eV/cm3 (glow page: about 40)
+   budget 6e-05: passed at K=2.7223e+08 eV, so T >= 6.0e-25 s, 1.4e+04 times the pulsar limit
+   budget 6e-07: passed at K=2.7086e+08 eV, so T >= 6.1e-25 s, 1.4e+04 times the pulsar limit
+5. GLOW THAT NOBODY SEES: only the critical density (4.8e3 eV/cm3) limits it.  energy = (1/2) G kap^4 K^3/(48 pi^3) t0
+   40 um: K <= 3.5e+08 eV, T >= 4.7e-25 s, 1e+04 times the pulsar limit
+6. Item 3 done properly, with the redshift sum: least T over all fac, for each photon energy (best bound kept)
+   L=4e-05 m: T >= 5.9e-22 s (photons of 3.7e+05 eV); 1e+07 times the pulsar limit
+   L=1e-05 m: T >= 2.8e-21 s (photons of 8.4e+04 eV); 6e+07 times the pulsar limit
+   L=1e+00 m: T >= 4.0e-27 s (photons of 5.5e+10 eV); 9e+01 times the pulsar limit

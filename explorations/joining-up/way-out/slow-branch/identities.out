@@ -1,0 +1,23 @@
+1. Each extreme form -iw(w^2-k.k)/(w^2-x^2 k.k) has Re >= 0 in the full 3+1 tube, and T(v) = (1-v^2)/(1-x^2 v^2)
+   least Re L/|L| over 2e5 random points: 6.6e-03 (must be >= 0)
+2. Formula (b), against exact L.  Drag taken from L just above the real axis (eps = 1e-3 for the smeared laws)
+   pure delay                                     v=0.3: 1.000000 / 1.000000  v=0.8: 1.000000 / 1.000000  v=0.99: 1.000000 / 1.000000
+   sound cone 0.3                                 v=0.3: 3.319806 / 3.319806  v=0.8: 3.235910 / 3.235910  v=0.99: 3.182925 / 3.182925
+   sound cone 0.95 + light cone + delay           v=0.3: 3.116855 / 3.116855  v=0.8: 2.084130 / 2.084130  v=0.99: 0.839812 / 0.839812
+   sqrt(w k)-like: harmonic mean of w and Z(1)    v=0.3: 0.488213 / 0.488213  v=0.8: 0.375000 / 0.375000  v=0.99: 0.123628 / 0.123628
+   an atom (drag ~ principal value 1/(x0^2-x^2), a distribution): use a contour above the cut
+      v=0.3: 0.940471 / 0.940471
+      v=0.8: 0.467775 / 0.467775
+      v=0.99: 0.030750 / 0.030750
+3. NEW, exact at one scale M, no leading form:  h(iM g, iM g v) = h(0,M) + (1/pi) int_0^inf dth Im g(M sinh th, M cosh th) [2coth th - tanh(th-a) - tanh(th+a)],  v = tanh a, g = cosh a
+   [(1+Z(.4))(1+Z(1))]^-8               M=0.3 a=0.0: 0.998606 / 0.998606
+   [(1+Z(.4))(1+Z(1))]^-8               M=1.0 a=1.5: 1.000000 / 1.000000
+   [(1+Z(.4))(1+Z(1))]^-8               M=5.0 a=3.0: 1.000000 / 1.000000
+   clock (1-iw)^-1 x (1+Z(1))^-1        M=0.3 a=0.0: 0.408284 / 0.408284
+   clock (1-iw)^-1 x (1+Z(1))^-1        M=1.0 a=1.5: 0.850854 / 0.850854
+   clock (1-iw)^-1 x (1+Z(1))^-1        M=5.0 a=3.0: 0.996754 / 0.996754
+   section 3's flat clock, overshoots   M=0.3 a=0.0: 0.326677 / 0.326677
+   section 3's flat clock, overshoots   M=1.0 a=1.5: 0.969861 / 0.969861
+   section 3's flat clock, overshoots   M=5.0 a=3.0: 0.999999 / 0.999999
+4. NEW.  Drag-free below c: T(v) <= ell0 sqrt(1/c^2 - v^2), equality only for the sound cone.  Random extreme laws (REPORT.md):
+   largest T(v)/bound: 0.999999 (must be <= 1)

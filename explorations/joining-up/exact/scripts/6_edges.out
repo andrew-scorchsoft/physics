@@ -1,0 +1,13 @@
+Occupation at fixed momentum as the run gets longer (B averaged over a band of T, since it oscillates)
+    T     A, k=1    A, k=10     B, k=1    B, k=10
+    10   0.5547    0.0210     0.05642   0.04233
+    40   2.7661    0.2335     0.05101   0.03021
+   160   11.5925    1.4762     0.05351   0.05599
+   640   46.8965    6.4441     0.05322   0.04987
+  2560   188.1126    26.3158     0.05327   0.05034
+Density with |k|<T, in 3 dimensions, over T^3
+    40   A 8.419e-04   B 6.589e-04
+   160   A 8.472e-04   B 6.598e-04
+   640   A 8.476e-04   B 6.598e-04
+B makes no steady glow at any momentum. Yet its total also grows as T^3, all of it from switching on and off,
+in modes with E up to T. So the total after a run is not enough to show a steady glow. Theorem 2(b) deals with this.

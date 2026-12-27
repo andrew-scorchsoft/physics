@@ -5,11 +5,11 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **40 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **41 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
-| Held up | 11 | 61.8 | 4.3 | 2.6 |
+| Held up | 12 | 61.2 | 4.1 | 2.7 |
 | Wrong as written, but a corrected version holds | 10 | 69.4 | 3.7 | 2.9 |
 | False | 12 | 57.8 | 4.2 | 2.0 |
 | Already published | 6 | 64.3 | 3.5 | 2.8 |
@@ -58,6 +58,7 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |
 | [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](../../explorations/thousand-directions/territories/T18.md#t18-103) | 59 | 4 | 3 | False |
 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](../../explorations/thousand-directions/territories/T15.md#t15-20) | 58 | 4 | 2 | False |
+| [T17-107 · Can SL(n,C) hold three families if every multiplet has the right kind of spin?](../../explorations/thousand-directions/territories/T17.md#t17-107) | 55 | 2 | 3 | Held up |
 | [T05-129 · One number for how much blur gravity can hide](../../explorations/thousand-directions/territories/T05.md#t05-129) | 40 | 5 | 1 | False |
 | [T15-104 · Does an evenly stepped horizon have to scramble?](../../explorations/thousand-directions/territories/T15.md#t15-104) | 40 | 5 | 1 | False |
 | [T05-126 · How quickly can classical gravity's noise fade between a still field and a wave?](../../explorations/thousand-directions/territories/T05.md#t05-126) | 40 | 5 | 1 | False |

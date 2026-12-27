@@ -1,0 +1,13 @@
+pair mass 2.4, Q^2 = 0.01: least/trace-only 0.702 at f2 = 0.0096, -0.1006;  Einstein/trace-only 230
+pair mass 2.4, Q^2 = 0.001: least/trace-only 0.701 at f2 = -0.0997, 0.0096;  Einstein/trace-only 232
+pair mass 4.0, Q^2 = 0.01: least/trace-only 0.724 at f2 = 0.0044, -0.0825;  Einstein/trace-only 351
+pair mass 4.0, Q^2 = 0.001: least/trace-only 0.723 at f2 = 0.0044, -0.0824;  Einstein/trace-only 352
+pair mass 10.0, Q^2 = 0.01: least/trace-only 0.786 at f2 = -0.0252, 0.0018;  Einstein/trace-only 1.89e+03
+pair mass 10.0, Q^2 = 0.001: least/trace-only 0.785 at f2 = 0.0019, -0.0262;  Einstein/trace-only 1.89e+03
+pair mass 20.0, Q^2 = 0.1: least/trace-only 0.868 at f2 = -0.0092, 0.0002;  Einstein/trace-only 1.41e+04
+pair mass 20.0, Q^2 = 0.01: least/trace-only 0.868 at f2 = -0.0093, 0.0002;  Einstein/trace-only 1.41e+04
+trace-only bound / Einstein bound for a light Dirac particle, J >= 3 (should fall as m^4):
+  m = 0.3: 7.28e-05,  / m^4 = 0.009
+  m = 0.1: 1.26e-06,  / m^4 = 0.013
+  m = 0.03: 1.06e-08,  / m^4 = 0.013
+  m = 0.01: 1.31e-10,  / m^4 = 0.013

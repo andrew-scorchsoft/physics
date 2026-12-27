@@ -1,0 +1,26 @@
+CP and PPT checks: min eigenvalue of D + i(A O + O A^T)/2, O=Omega (CP) or species-1-transposed (PPT)
+0 [np.float64(-0.0), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0)]
+1 [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+10 [np.float64(-0.0), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0)]
+100 [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+control: halve D11, min eigenvalues (CP, CP*, PPT, PPT*) must go negative
+[np.float64(-0.005194), np.float64(-0.005194), np.float64(-0.005194), np.float64(-0.005194)]
+
+k, exact propagation, formula, k^2*rate   (gam=0.5, D22=gam*E2)
+0 2.991106e-02 2.991106e-02 0.00000
+1 2.036350e-02 2.036350e-02 0.02036
+3 6.879677e-03 6.879677e-03 0.06192
+10 8.625704e-04 8.625704e-04 0.08626
+30 9.951696e-05 9.951696e-05 0.08957
+
+cut-off   total rate, damped species 2    |  undamped species 2, best possible D22(k)
+      10  0.021602   0.022723
+     100  0.024140   0.040155
+    1000  0.024398   0.057606
+   10000  0.024423   0.075057
+
+end-to-end response |G_2| on species 1's shell (should be constant if Lorentz invariant):
+0 0.42334893073604385 0.5291005291005292
+10 0.09732176887236045 0.5291005291005292
+100 0.009997211366905047 0.5291005291005292
+1000 0.0009999972102116748 0.5291005291005292

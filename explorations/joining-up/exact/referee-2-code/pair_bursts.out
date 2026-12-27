@@ -1,0 +1,11 @@
+M=2 <a_g a_h> = e^{-iu}.. (as the page prints): legal, sum of effects in [0.00,0.500]; |<O|D(a_g a_h)|psi>| = 0.0000..0.0000; |<psi|D(a_g a_h)|O>| = 0.3000; n_h=0.3173, page's 0.3173; own heat 1.1e-16; cross-cell heat 0.0e+00; other modes change by -0.3173
+M=2 <a_g a_h> = e^{+iu}.. (repaired): legal, sum of effects in [0.00,0.500]; |<O|D(a_g a_h)|psi>| = 0.3000..0.3000; |<psi|D(a_g a_h)|O>| = 0.0000; n_h=0.3173, page's 0.3173; own heat 1.1e-16; cross-cell heat 0.0e+00; other modes change by -0.3173
+M=3 <a_g a_h> = e^{-iu}.. (as the page prints): legal, sum of effects in [0.00,0.500]; |<O|D(a_g a_h)|psi>| = 0.0000..0.0000; |<psi|D(a_g a_h)|O>| = 0.3000; n_h=0.4429, page's 0.4429; own heat 1.1e-16; cross-cell heat 0.0e+00; other modes change by -0.4429
+M=3 <a_g a_h> = e^{+iu}.. (repaired): legal, sum of effects in [0.00,0.500]; |<O|D(a_g a_h)|psi>| = 0.3000..0.3000; |<psi|D(a_g a_h)|O>| = 0.0000; n_h=0.4429, page's 0.4429; own heat 1.1e-16; cross-cell heat 0.0e+00; other modes change by -0.4429
+M=4 <a_g a_h> = e^{-iu}.. (as the page prints): legal, sum of effects in [0.00,0.500]; |<O|D(a_g a_h)|psi>| = 0.0000..0.0000; |<psi|D(a_g a_h)|O>| = 0.3000; n_h=0.5407, page's 0.5407; own heat 1.1e-16; cross-cell heat 0.0e+00; other modes change by -0.5407
+M=4 <a_g a_h> = e^{+iu}.. (repaired): legal, sum of effects in [0.00,0.500]; |<O|D(a_g a_h)|psi>| = 0.3000..0.3000; |<psi|D(a_g a_h)|O>| = 0.0000; n_h=0.5407, page's 0.5407; own heat 1.1e-16; cross-cell heat 0.0e+00; other modes change by -0.5407
+cyclic shift (i,j)->(i+1,j+2) commutes with the law:  True
+
+A local version: every cell is its own system, and its kicks don't ask about the others (random pushes add up).
+Per cell n_ij(1+n_ij+d) >= r^2, so n_h = sum over j grows in proportion to M. Best case per cell: r=0.3, d=0: 0.0831
+   M, page's model n_h, floor for the local version (mean over modes): [(4, 0.54, np.float64(0.33)), (16, 1.18, np.float64(1.33)), (64, 2.4, np.float64(5.32)), (256, 4.8, np.float64(21.27)), (1024, 9.6, np.float64(85.09))]

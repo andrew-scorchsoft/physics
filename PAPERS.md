@@ -478,6 +478,19 @@ For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averag
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
 - **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver.
 
+<a id="g23"></a>
+## G23 · A quiet vacuum or a relativistic average
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-23/quiet-vacuum-or-relativistic-average.pdf) · [Source and files](papers/gravity/gravity-23)
+
+If gravity isn't quantum it has to jostle matter at random. This asks whether a preferred state of rest can hide in that jostling, and finds that for two wide kinds of theory it can't: either gravity's average effects show it too, or empty space fills with particles.
+
+**Verdict:** Three theorems in flat space, two of them at lowest order. They narrow what a non-quantum gravity can look like, and list the ways out, some of which survive every test we tried. They don't show that gravity is quantum. No specialist has checked the proofs.
+
+- **What it leaves open:** Can a real medium, and not just a formula, keep space dark without braking slow stars? Is there a full theory whose pull is Einstein's and whose drag has a rest frame? Can flashes driven by energy keep slow matter cool? For pairs of particles, does a steady response force a steady glow? And how much entangling does gravity need, for a given pull, if space is to stay dark?
+- **AI used:** Claude, with parallel agents for proofs, searches and checks
+- **Checks so far:** Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search.
+
 <a id="g24"></a>
 ## G24 · Can radial clocks and waves distinguish trapping from cosmic expansion?
 
@@ -534,6 +547,7 @@ How much energy reaches a spherical black hole by a specified advanced time, and
 
 - **Results:** [R211](RESULTS.md#r211), [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
 - **What it leaves open:** What changes at fixed positive incident energy? In the interior example how large a gradient can a retimed encounter produce?
+- **Questions it raised:** [D92](DIRECTIONS.md#d92)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** Independent AI checks of the mass equations, delay, integrated exterior estimate and small-amplitude construction. A characteristic simulation checks example fractions at two resolutions against the tube flux. A separate linear solver tests both constants and the endpoint constraint.
 

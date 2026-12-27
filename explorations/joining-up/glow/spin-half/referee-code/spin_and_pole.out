@@ -1,0 +1,41 @@
+2. Share of the amplitude with J >= 3
+  Dirac: whole 0.02, contact term 1e-14, X3 with/without contact differ 5e-13
+     leg 1: shift on X 4.0e+00, on X3 1.8e-12
+     leg 2: shift on X 4.0e+00, on X3 1.8e-12
+  Dirac m=0.001: whole 0.20, contact term 1e-14, X3 with/without contact differ 4e-14
+     leg 1: shift on X 2.4e+00, on X3 1.1e-13
+     leg 2: shift on X 2.2e+00, on X3 1.1e-13
+  light: whole 0.08, contact term 1e-14, X3 with/without contact differ 1e-13
+     leg 1: shift on X 6.7e+00, on X3 6.1e-13
+     leg 2: shift on X 6.8e+00, on X3 6.3e-13
+  Proca: whole 0.06, contact term 1e-14, X3 with/without contact differ 1e-13
+     leg 1: shift on X 4.9e+00, on X3 7.2e-13
+     leg 2: shift on X 4.7e+00, on X3 6.9e-13
+   Is J>=3 needed, or would J>=2 do? Dirac: shift on part with J>=2: 4.9e+00
+   Any local pair operator with one derivative at most: psibar G K_a psi, G = each of 16 gamma products
+     0 derivatives, J>=3 share 1e-14
+     1 derivatives, J>=3 share 1e-14
+     2 derivatives, J>=3 share 5e-01
+3. Double pole, mean round a circle of (d1)^2 t, divided by the prediction
+  Dirac m=1.0: ratio -0.031250000000-0.000000000000j
+  Dirac m=1.0: ratio -0.031250000000+0.000000000000j
+  Dirac m=1.0: ratio -0.031250000000-0.000000000000j
+  Dirac m=1.0: ratio -0.031250000000+0.000000000000j
+  Dirac m=1.0: ratio -0.031250000000+0.000000000000j
+  Dirac m=0.4: ratio -0.031250000000-0.000000000000j
+  Dirac m=0.4: ratio -0.031250000000-0.000000000000j
+  Dirac m=0.4: ratio -0.031250000000+0.000000000000j
+  Dirac m=0.4: ratio -0.031250000000+0.000000000000j
+  Dirac m=0.4: ratio -0.031250000000-0.000000000000j
+  light m=0.0: ratio 0.031250000000+0.000000000000j
+  light m=0.0: ratio 0.031250000000+0.000000000000j
+  light m=0.0: ratio 0.031250000000-0.000000000000j
+  light m=0.0: ratio 0.031250000000+0.000000000000j
+  light m=0.0: ratio 0.031250000000-0.000000000000j
+   Proca: a, b formulas
+  Proca: ratio 0.0625000000+0.0000000000j
+  Proca: ratio 0.0625000000+0.0000000000j
+  Proca: ratio 0.0625000000+0.0000000000j
+  Proca: ratio 0.0625000000+0.0000000000j
+  Proca: ratio 0.0625000000+0.0000000000j
+  Proca: ratio 0.0625000000+0.0000000000j

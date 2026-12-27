@@ -33,6 +33,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [pick-two](pick-two) | Whether networks like Wolfram's can obey relativity | Finished. Not exactly, but perhaps at large scales |
 | [branch-tax](branch-tax) | Whether many quantum branches cost a quantum computer accuracy | Finished. No sign of it at 56 qubits |
 | [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | Finished for now. Not in any version we could calculate |
+| [joining-up](joining-up) | Whether our own results say more together than apart | Finished. Two linked theorems on what gravity gives up if it isn't quantum. Worth a specialist paper; nothing meets the bar |
 
 ## Start a new one
 

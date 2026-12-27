@@ -1,0 +1,35 @@
+1. transversality p1^a X_ab,cd: size relative to X
+   xi=0 all spins: 2.2e+00
+   xi=0 spin>=4: 1.8e-12
+   xi=0.3 all spins: 2.0e+00
+   xi=0.3 spin>=4: 2.0e-12
+   seagull contributes to spin>=4 at 6.125034954696333e-13
+2. trace over spin>=4: integral, integral of |.|, min, max;  columns for several responses
+   E=2.9 Q1^2=8.170 Q2^2=6.720
+      Einstein f0=-f2/2            int= 7.306e-03 int|.|= 7.592e-03 min=-6.38e-05 max= 1.57e-03 cc= 5.16e+00
+      pure spin 2                  int= 7.547e-03 int|.|= 7.643e-03 min=-3.47e-05 max= 1.60e-03 cc= 8.61e+00
+      pure spin 0                  int= 9.439e-05 int|.|= 9.439e-05 min= 1.89e-08 max= 8.17e-05 cc= 1.72e+00
+      f0=-2 f2 (no static pull)    int= 6.866e-03 int|.|= 7.933e-03 min=-2.17e-04 max= 1.50e-03 cc=-5.44e-02
+      tuned to this mass           int= 6.899e-03 int|.|= 8.018e-03 min=-2.30e-04 max= 1.50e-03 cc= 0.00e+00
+   E=2.2 Q1^2=0.202 Q2^2=4.162
+      Einstein f0=-f2/2            int= 2.434e-03 int|.|= 3.695e-03 min=-1.40e-04 max= 8.66e-04 cc= 2.95e+01
+      pure spin 2                  int= 2.486e-03 int|.|= 3.651e-03 min=-1.14e-04 max= 8.83e-04 cc= 3.88e+01
+      pure spin 0                  int= 3.453e-05 int|.|= 3.453e-05 min= 5.34e-11 max= 2.66e-05 cc= 1.99e+00
+      f0=-2 f2 (no static pull)    int= 2.381e-03 int|.|= 3.865e-03 min=-2.04e-04 max= 8.25e-04 cc= 7.48e+00
+      tuned to this mass           int= 1.892e-03 int|.|= 4.392e-03 min=-3.51e-04 max= 7.54e-04 cc= 0.00e+00
+   E=6.0 Q1^2=1.240 Q2^2=1.240
+      Einstein f0=-f2/2            int= 3.493e+02 int|.|= 3.496e+02 min=-1.63e-01 max= 5.74e+01 cc= 1.31e+01
+      pure spin 2                  int= 3.494e+02 int|.|= 3.497e+02 min=-1.62e-01 max= 5.74e+01 cc= 1.36e+01
+      pure spin 0                  int= 1.577e-03 int|.|= 1.577e-03 min= 4.69e-07 max= 4.23e-03 cc= 2.41e-02
+      f0=-2 f2 (no static pull)    int= 3.491e+02 int|.|= 3.493e+02 min=-2.01e-01 max= 5.74e+01 cc= 1.14e+01
+      tuned to this mass           int= 3.456e+02 int|.|= 3.477e+02 min=-1.08e+00 max= 5.71e+01 cc= 0.00e+00
+   E=2.5 Q1^2=34.438 Q2^2=34.438
+      Einstein f0=-f2/2            int= 2.205e-06 int|.|= 2.361e-06 min=-3.65e-08 max= 4.56e-07 cc= 4.24e+00
+      pure spin 2                  int= 2.487e-06 int|.|= 2.487e-06 min= 4.40e-09 max= 4.89e-07 cc= 5.11e+01
+      pure spin 0                  int= 2.736e-07 int|.|= 2.736e-07 min= 1.70e-15 max= 1.96e-07 cc= 1.04e+02
+      f0=-2 f2 (no static pull)    int= 2.180e-06 int|.|= 2.954e-06 min=-1.77e-07 max= 7.05e-07 cc= 1.75e+02
+      tuned to this mass           int= 2.130e-06 int|.|= 2.394e-06 min=-5.68e-08 max= 4.46e-07 cc= 0.00e+00
+3. best cancellation: is there any (f2,f0)@p1,(f2,f0)@p2 with zero trace at every angle?
+   singular values [1.45231514 0.98194195 0.92814952 0.25516502]
+   singular values [1.27250094 1.02811808 0.90975276 0.70431845]
+   singular values [1.43632149e+00 1.00768831e+00 9.59971278e-01 4.83161986e-14]
