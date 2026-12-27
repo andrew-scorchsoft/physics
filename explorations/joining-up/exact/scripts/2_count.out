@@ -1,0 +1,20 @@
+largest F(k) / bound over all bins of |k|;   mean F over bins; 'uniform' = check with n(k)=1 up to K
+ d  m  packet   max F/bound   energy version max   density floor/true for n = 1 inside |k|<K
+ 1  1  ball    0.7881       0.6176       0.421
+ 1  1  slow    0.9744       0.9524       0.747
+ 1  1  side    0.9978       0.9893       0.860
+ 1  0  ball    0.6505       0.4045       0.299
+ 1  0  slow    0.5803       0.3165       0.218
+ 1  0  side    0.6426       0.4060       0.302
+ 2  1  ball    0.3485       0.2290       0.181
+ 2  1  slow    0.7708       0.7036       0.566
+ 2  1  side    0.8406       0.7669       0.706
+ 2  0  ball    0.2468       0.1318       0.094
+ 2  0  slow    0.3106       0.1672       0.069
+ 2  0  side    0.8047       0.7018       0.611
+ 3  1  ball    0.2146       0.1272       0.079
+ 3  1  slow    0.7145       0.6259       0.431
+ 3  1  side    0.7859       0.6981       0.592
+ 3  0  ball    0.1294       0.0631       0.030
+ 3  0  slow    0.2220       0.1203       0.025
+ 3  0  side    0.7378       0.6416       0.473

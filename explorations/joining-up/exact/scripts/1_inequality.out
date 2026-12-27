@@ -1,0 +1,39 @@
+Bose pair Y = a_g a_h. Fock cut-off c per mode. Columns: largest |r|^2 found / bound x(1+y)
+  c   x=<n_h>vac  y=<n_g>psi  bound      with PPT   ratio   | quantum mechanics only
+  3      0.01      0.05   0.01050   0.01049   0.9993  | 0.0505  (4.8 x bound)
+  3      0.01      1.00   0.02000   0.01970   0.9852  | 1.0100  (50.5 x bound)
+  3      0.10      0.30   0.13000   0.12394   0.9534  | 0.3300  (2.5 x bound)
+  3      0.30      1.00   0.60000   0.42387   0.7064  | 1.3000  (2.2 x bound)
+  4      0.01      0.05   0.01050   0.01050   1.0000  | 0.0505  (4.8 x bound)
+  4      0.01      1.00   0.02000   0.02000   0.9999  | 1.0100  (50.5 x bound)
+  4      0.10      0.30   0.13000   0.12944   0.9957  | 0.3300  (2.5 x bound)
+  4      0.30      1.00   0.60000   0.56538   0.9423  | 1.3000  (2.2 x bound)
+  5      0.01      0.05   0.01050   0.01050   1.0000  | 0.0505  (4.8 x bound)
+  5      0.01      1.00   0.02000   0.02000   1.0000  | 1.0100  (50.5 x bound)
+
+Control, a dark vacuum: x = 0
+  PPT: |r|^2 = 0.0   QM only: 1.0
+
+One-point response Y = a_h (bound is x; psi may be as hot as it likes: y <= 10)
+  c= 6 x=0.01  PPT 0.01000 ratio 1.0000 | QM only 1.0100
+  c= 6 x=0.10  PPT 0.10000 ratio 1.0000 | QM only 1.1000
+  c= 6 x=0.50  PPT 0.49993 ratio 0.9999 | QM only 1.5000
+  c=12 x=0.01  PPT 0.01000 ratio 1.0000 | QM only 1.0100
+  c=12 x=0.10  PPT 0.10000 ratio 1.0000 | QM only 1.1000
+  c=12 x=0.50  PPT 0.50000 ratio 1.0000 | QM only 1.5000
+
+Number-type response Y = a_g^+ a_h. Bound n_h(vac) n_g(psi) [PPT] or n_g(vac) n_h(psi) [QM only is enough]
+  n_g(vac)<=0.05 n_h(psi)<=0.5: QM only 0.02500, bound 0.02500, ratio 1.0000
+  n_g(vac)<=0.2 n_h(psi)<=1.0: QM only 0.20000, bound 0.20000, ratio 1.0000
+
+Fermions, exact (no cut-off). Y = c_g c_h, bound x whatever psi holds
+  x=0.01  PPT 0.00990 ratio 0.9900 | QM only 1.0000
+  x=0.10  PPT 0.09000 ratio 0.9000 | QM only 1.0000
+  x=0.40  PPT 0.24000 ratio 0.6000 | QM only 1.0000
+
+Least glow at fixed response r and excess heat d: max(n_g,n_h) in the vacuum, against
+mu = [sqrt((1+d)^2+4r^2)-(1+d)]/2.  Here x is raised until the response fits, with <n_g>psi <= x + d.
+  r=0.1 d=0.0: least 0.00995  mu 0.00990  ratio 1.005  (cut-off 4: an upper value)
+  r=0.1 d=0.5: least 0.00714  mu 0.00664  ratio 1.076  (cut-off 4: an upper value)
+  r=0.3 d=0.2: least 0.07227  mu 0.07082  ratio 1.020  (cut-off 4: an upper value)
+  r=0.3 d=1.0: least 0.05408  mu 0.04403  ratio 1.228  (cut-off 4: an upper value)
