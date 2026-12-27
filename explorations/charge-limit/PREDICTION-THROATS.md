@@ -227,9 +227,50 @@ NUMERICAL. A fresh referee, who had seen all of our numbers, set out to break th
 - **The match to the 2012 paper isn't affected,** because everything there is exactly round.
 - **Above the line, "heading for the power −17.2" was too strong.** At 1.15 it has already passed that and is still getting steeper. What the runs show is no ending as far as they went.
 
-**This isn't a blind success for the new rule.** The referee had seen the numbers it explains. It's also ARGUED, not proved, its black holes come from one code, and it may have a rival. So it needs its own test: with a different edge field, the size at 1.12 should change.
+**This isn't a blind success for the new rule.** The referee had seen the numbers it explains. It's also ARGUED, not proved, its black holes come from one code, and it may have a rival. So it needs [its own test](#the-next-test-written-down-before-running-it-27-december-2026).
 
 **Earlier work on the new rule.** [The search](PRIOR-WORK-NEW-POINTS.md) found no earlier example of the whole idea, but the parts are KNOWN:
 - That a big hole's dents fade very slowly is in [2210.02473](https://arxiv.org/abs/2210.02473).
 - [1302.6586](https://arxiv.org/abs/1302.6586) is the closest. It works out the critical charge of rippled black holes in nearly the same way, but only at temperatures above zero. It explains the change by the field being stronger in some places. That's the rival to our "slow fading" story, and we haven't ruled it out.
 - [1007.3745](https://arxiv.org/abs/1007.3745) argues that for big *round* holes, the throat alone decides. We agree for round ones. What we'd add is that this fails when a big hole is out of round.
+
+## The next test, written down before running it, 27 December 2026
+
+**Nobody has run this yet.** The referee worked out what its rule says for other edge fields at 1.12 times the weak gravity charge, Δ = 8. Our older round problem gives a different strength each time, so a full calculation can tell the two apart.
+
+| Edge field fades like | Round problem: ending strength | The referee's rule: ending strength and size | Gap in strength |
+| --- | --- | --- | --- |
+| 1/r⁶ (**the test**) | 17.792 ± 0.001 | **18.835 ± 0.005**, 2.279 | 1.04 |
+| 1/r¹² (one grid, provisional) | 26.48 | **28.68**, 2.338 | 2.20 |
+| 1/r⁸ (already run, not a test) | 21.088 | 22.58, 2.309 | 1.49 |
+
+**The prediction (CONJECTURE).** The full solutions go past 17.79 with the 1/r⁶ field, and past 26.48 with the 1/r¹² field, with an endless throat still forming. They never pass 18.84 and 28.68.
+
+**A sharper number (ARGUED, tuned on the 1/r⁸ run).** With the 1/r⁶ field, the strength is 17.79 when the clock at the centre runs about 3e-12 as fast as at the edge, give or take a factor of 5. It's 18.26 at about 3e-14, give or take a factor of 10.
+
+**What would kill the new rule:**
+- The strength stops rising, or turns back, below the referee's number by more than the errors. If it levels off at the round problem's number, our old point 4 was right after all.
+- The solutions go past 18.84 or 28.68 by more than the errors.
+- No throat forms.
+
+**What this test can't do:**
+- **It can't reach the ending.** The arithmetic runs out first, as it did for the 1/r⁸ field, 0.4 short. We'll score how far the solutions got, not a guess at where they'd stop.
+- **It can't show that the size changes with the edge field.** We said above that it could. The sizes are too close together, 2.279 against 2.309, and we can only read them to about 0.04.
+- **It can't rule out the rival,** that the field is simply stronger in some places. Both would let the outside decide.
+
+The agent that runs it won't be told these numbers.
+
+## Where exactly the line is: less sure than we said, 27 December 2026
+
+We'd said the ending strength grows without limit exactly at 1.1388 times the weak gravity charge at Δ = 8. For the throat alone, it does. But the referee followed its rule, with the outside included, to bigger throats:
+
+| Throat size | 2.0 | 2.1365 | 2.3 | 2.6 | 3.0 |
+| --- | --- | --- | --- | --- | --- |
+| Charge where the throat fails | 1.11753 | 1.12000 | 1.12244 | 1.12585 | 1.12897 |
+| Charge where the outside fails | 1.11552 | 1.11771 | 1.11990 | 1.12299 | 1.12590 |
+
+The two don't come together as the throat grows, at least up to size 3. NUMERICAL, one code.
+
+- **Still stands:** no ending of this kind can sit above 1.1388. The solutions at 1.15 fit that.
+- **Now only a CONJECTURE:** that the endings carry on right up to 1.1388. With a localised edge field they could stop anywhere from 1.126 to 1.139. If the difference stayed as it is, it would be about 1.135.
+- **What this doesn't touch:** at the weak gravity charge itself, and up to 1.12, heavy particles still run out.

@@ -79,3 +79,52 @@ I once stopped my own job by name instead of by process id. The listing afterwar
 ## Code
 
 `eqcheck_ref.py` (field equations against the paper), `round.py`, `three.py`, `three2.py`, `low.py` (radii), `byr.py`, `starz.py` (star family by r), `rnout.py` (round outside), `bare/thr.py`, `bare/thc.py` (critical charge of the bare hole), `bare/ray.py` (Rayleigh check), `bare/outer.py` (length check), `bare/nn.py`, `bare/nn2.py`, `bare/vn.py`, `bare/vn2.py` (other edge fields).
+
+## Added later: exact numbers for the n = 6 test, at Delta = 8 and 1.12 q_W
+
+NUMERICAL, with the same bare-hole code and refined-corner grids at N = 14 and N = 18. Nobody has run the full problem for these n.
+
+| n | outside mechanism: r | outside mechanism: a | round problem: r | a there | difference in a |
+|---|---|---|---|---|---|
+| 8 (already run) | 2.309 | 22.58 | 2.1365 | 21.088 | 1.49 |
+| **6** | **2.279 +- 0.001** | **18.835 +- 0.005** | 2.1365 | **17.792 +- 0.001** | 1.04 |
+| 4 | 2.222 +- 0.001 | 14.224 +- 0.005 | 2.1365 | 13.737 +- 0.001 | 0.49 |
+
+| n | r | a, N = 14 | a, N = 18 | x_c, N = 14 | x_c, N = 18 |
+|---|---|---|---|---|---|
+| 6 | 2.1365 | 17.79243 | 17.79214 | 1.1180502 | 1.1180489 |
+| 6 | 2.28 | 18.84410 | 18.84366 | 1.1200156 | 1.1200131 |
+| 6 | 2.30 | 18.99117 | 18.99071 | 1.1202638 | 1.1202610 |
+| 4 | 2.1365 | 13.73750 | 13.73730 | 1.1187575 | 1.1187571 |
+| 4 | 2.20 | 14.09779 | 14.09755 | 1.1196912 | 1.1196905 |
+| 4 | 2.25 | 14.38218 | - | 1.1203766 | - |
+
+The errors cover the grid change and the interpolation in r. They don't cover a mistake shared by both grids, because there is only one code. An older, unrefined grid gave 2.300 instead of 2.309 at n = 8.
+
+**Can a real run tell them apart?** The infinite throat can't be reached. Runs so far stop near redshift 5e-16, and at n = 8 that was 0.41 short of the ending in a.
+- **n = 6: yes, but without reaching the ending.** A run should pass 17.79 and keep climbing.
+- **n = 4: poor.** It should only reach about 13.74 near the limit of double precision, so it would barely pass the round value. Don't use it.
+- An extrapolated ending is weak evidence. Earlier ones carried errors of 0.3 to 0.5 in a.
+
+**A sharper number for n = 6 (ARGUED, calibrated on the n = 8 run, not derived).** I computed where the outer scalar solution first vanishes, then added the star's share of the length as measured at n = 8, reduced a little because n = 6 is rounder.
+- a = 17.79 at a central redshift of about 3e-12, good to a factor of about 5.
+- a = 18.26 at about 3e-14, good to a factor of about 10.
+
+**A better choice: n = 12 (one grid, N = 14, so provisional).** The outside mechanism puts the ending at r = 2.338, a = 28.68. The round problem gives r = 2.1365, a = 26.48. The difference in a is 2.20, twice that at n = 6. x_c = 1.1173774 at r = 2.1365 and 1.1195475 at r = 2.3. For n = 10, x_c(2.3) = 1.1196858.
+
+**Correction to the "clean test" above.** The predicted radii differ little between edge fields: 2.279, 2.309 and 2.338 for n = 6, 8 and 12. An extrapolated radius carries an error of about 0.04, so a run can't confirm that r varies with n this way. It can test whether the solutions go past the round amplitude and keep going, for a second edge field.
+
+## Added later: does the gap close as r grows? (NUMERICAL, Delta = 8, n = 8)
+
+| r | 2.0 | 2.1365 | 2.3 | 2.6 | 3.0 |
+|---|---|---|---|---|---|
+| x_BF | 1.11753 | 1.12000 | 1.12244 | 1.12585 | 1.12897 |
+| x_c | 1.11552 | 1.11771 | 1.11990 | 1.12299 | 1.12590 |
+| gap | 0.0020 | 0.0023 | 0.00255 | 0.00286 | 0.00307 |
+| grid | unrefined, N = 16 | N = 14 | N = 18 | N = 18 | N = 22 |
+
+- **The gap does not close up to r = 3.** It is still growing, though more slowly each time. At r = 3, N = 18 gives a gap of 0.00311 and N = 22 gives 0.00307. The Rayleigh check there agrees to 7e-6. N = 14 is too coarse at r = 3 (it gives 0.0051) and should be ignored.
+- r = 3.5 did not converge at N = 14, and I didn't push further.
+- So "the ending runs off to infinity at exactly 1.1388" is a CONJECTURE for a localised edge field. What does follow: x_c is never above x_BF, and x_BF is always below 1.1388 at these sizes, so an infinite throat of this kind can't sit above the line. The run-off charge is therefore at most 1.1388, and it is above 1.1259, because the ending at 1.1259 is still finite (r = 3, a = 28.66).
+- I first expected the gap to close, because a very wide hole looks flat nearly everywhere. That argument fails at its rim, where the edge field changes over a distance comparable to its own scale however large a is. So the rim could keep a finite gap. Open.
+- If the gap stayed near 0.003, the run-off would be near 1.135. The run at 1.15 is safe either way.

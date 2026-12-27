@@ -4,7 +4,7 @@
 
 **Where it stands, 27 December 2026.** The match between the two ideas was reported as exact. In our calculations it isn't, on either side:
 - **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree. Three other edge fields peak between 0.982 and 0.986, on one code.
-- **Heavy particles** (Δ above about 5.45) need *more*: at that charge the solutions run out, and we think the line is 1.139 for Δ = 8. [Details](#why-heavy-particles-run-out-two-calculations-agree).
+- **Heavy particles** (Δ above about 5.45) need *more*: at that charge the solutions run out, and the charge that's enough seems to lie between 1.126 and 1.139 for Δ = 8. [Details](#why-heavy-particles-run-out-two-calculations-agree).
 
 NUMERICAL, with no specialist's check. It's about static solutions, not about what happens in time. It doesn't show that either idea is wrong.
 
@@ -132,7 +132,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 - **The idea.** At the end, a little star sits at the bottom of an endless throat, which looks from outside like a small charged black hole at zero temperature. Far down there, the star can't tell what's outside. So a much simpler, perfectly round problem should fix the throat's size.
 - **It does.** The round problem gave exact sizes, which we committed first. The full calculation then found the same sizes: within about 0.1% for the six that settled, and 0.6% for the one at 1.10 times the charge. For Δ = 6 the longest throat was 2% short, and a fit lands on the predicted value. The referee got the same sizes with its own code. This compares two calculations that use the same equations, so it tests our explanation, not nature.
-- **Where the large black hole rule comes in.** The size needed grows with charge and becomes infinite exactly at that rule, 1.139 times the weak gravity charge at Δ = 8. Above it, there's no throat of that kind to end in.
+- **Where the large black hole rule comes in.** The size needed grows with charge and becomes infinite exactly at that rule, 1.139 times the weak gravity charge at Δ = 8. (That's for the throat alone. With the space around it included, [it could happen slightly sooner](PREDICTION-THROATS.md#where-exactly-the-line-is-less-sure-than-we-said-27-december-2026), from 1.126.) Above it, there's no throat of that kind to end in.
 - **Light particles are different.** For Δ = 2 the round problem has no throat endings at all. So the case that the 2017 paper showed in full couldn't have revealed any of this.
 
 **What we can say now.** For heavy particles, the weak gravity charge isn't enough to keep solutions with no black hole going at every strength, on the family that starts from the bare solution. At exactly that charge the family turns back. With a little more charge it ends in a throat.
