@@ -749,7 +749,7 @@ verdict = "A useful result about a point response. The value at a given smearing
 [[direction]]
 id = "D48"
 title = "Can we bound the signed point growth rate tightly at fixed smearing?"
-status = "next"
+status = "active"
 question = "For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?"
 why = "A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions."
 first = "Make the errors in (H9) explicit to turn finite log averages into lower bounds. For an upper bound keep cancellations within time slabs before applying absolute values across slabs."
