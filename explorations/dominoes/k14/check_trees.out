@@ -1,0 +1,7 @@
+gluon 6pt (1, 1, 1, -1, -1, 1) independent of reference spinors: True nonzero: True
+gluon 6pt (1, 1, -1, -1, -1, 1) independent of reference spinors: True nonzero: True
+Parke-Taylor ratio (constant): 1/2
+gluon all-plus, one-minus vanish: True True
+graviton 6pt (1, 1, 1, -1, -1, 1) same for three choices of KLT legs: True nonzero: True
+graviton 6pt (1, 1, -1, -1, -1, 1) same for three choices of KLT legs: True nonzero: True
+graviton 4pt over <12>^8[12]/(<34> prod<ij>): -1/4

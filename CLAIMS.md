@@ -28,6 +28,7 @@ Science moves when people check each other's work. This page records published c
 | [C18](#c18) | Five-dimensional string theories without hypermultiplets always have an even number of vector multiplets | Baykara, Hamada, Tarazi and Vafa (2023) | ❌ Counterexample found |
 | [C19](#c19) | What makes waves grow on a single causal set? | Kaneko (2026), not peer reviewed | 🧩 Partly answered |
 | [C20](#c20) | The two-layer sum grows at every coupling in its window when each causal set counts once | Anonymous (2026), not peer reviewed | ✅ Proved for some models |
+| [C21](#c21) | Squeezed gravitational waves can seem to restore quantum behaviour | Sharifian, Zarei, Abdi, Bartolo and Matarrese, Phys. Rev. D 109, 043510 (2024) | ⚠️ Disputed |
 | [C22](#c22) | Does the finite correction already agree across ranks and series? | Eghrari, Fazzi and Krawczyk (2026) | 🔍 Explained differently |
 
 ## Details
@@ -279,6 +280,19 @@ Science moves when people check each other's work. This page records published c
 - **Earlier work:** We found no earlier proof on 27 December 2026. This corner moves fast, with six records in ten weeks.
 - **Evidence:** [R105](RESULTS.md#r105)
 - **What would change our mind:** A mistake in Theorem 1 of explorations/named-problems/q0059/solve.
+
+<a id="c21"></a>
+### C21 · Squeezed gravitational waves can seem to restore quantum behaviour
+
+⚠️ Disputed, based on a written proof
+
+- **Source:** [Sharifian, Zarei, Abdi, Bartolo and Matarrese, Phys. Rev. D 109, 043510 (2024)](https://arxiv.org/abs/2309.07236), Main text, the closed formula for the spin-1/2 loop and its figure
+- **What they say:** Finds a positive decoherence rate at some squeezing angles, and says it 'warrants deeper investigation in future studies'.
+- **What we found:** The total over the loop can't change sign. The formula's last integration seems to have a slip, and at a squeezing of 1.2 and an angle of a right angle it gives about 6,000 times too much.
+- **In fairness:** The authors flagged the odd sign themselves. The step before the slip is right, and their last appendix gives the right sign and nearly the right numbers.
+- **Earlier work:** INSPIRE and Crossref list no erratum. We read the titles of the papers citing it on 27 December 2026, and none looked like a correction.
+- **Evidence:** [R110](RESULTS.md#r110)
+- **What would change our mind:** A journal version with a different formula, or a definition of the rate that isn't the total over the loop.
 
 <a id="c22"></a>
 ### C22 · Does the finite correction already agree across ranks and series?

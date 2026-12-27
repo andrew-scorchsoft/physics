@@ -298,6 +298,21 @@ prior = "We found no earlier proof on 27 December 2026. This corner moves fast, 
 change = "A mistake in Theorem 1 of explorations/named-problems/q0059/solve."
 
 [[claim]]
+id = "C21"
+title = "Squeezed gravitational waves can seem to restore quantum behaviour"
+who = "Sharifian, Zarei, Abdi, Bartolo and Matarrese, Phys. Rev. D 109, 043510 (2024)"
+url = "https://arxiv.org/abs/2309.07236"
+where = "Main text, the closed formula for the spin-1/2 loop and its figure"
+says = "Finds a positive decoherence rate at some squeezing angles, and says it 'warrants deeper investigation in future studies'."
+verdict = "disputed"
+strength = "proof"
+finding = "The total over the loop can't change sign. The formula's last integration seems to have a slip, and at a squeezing of 1.2 and an angle of a right angle it gives about 6,000 times too much."
+evidence = ["R110"]
+fair = "The authors flagged the odd sign themselves. The step before the slip is right, and their last appendix gives the right sign and nearly the right numbers."
+prior = "INSPIRE and Crossref list no erratum. We read the titles of the papers citing it on 27 December 2026, and none looked like a correction."
+change = "A journal version with a different formula, or a definition of the rate that isn't the total over the loop."
+
+[[claim]]
 id = "C22"
 title = "Does the finite correction already agree across ranks and series?"
 who = "Eghrari, Fazzi and Krawczyk (2026)"

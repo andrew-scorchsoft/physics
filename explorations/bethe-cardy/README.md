@@ -21,6 +21,11 @@ of the system of equations.
 > cancel it. The leading entropy formula is unchanged. There is no direct
 > observational prediction.
 
+A [parallel investigation](../dominoes/k02/PROOFS.md) obtained overlapping
+results on the three steps. Its Theorem 2 gives a test for mixed classical
+groups and an example where the bound can fail. The additional result
+here is the explicit series and its exponential rank error.
+
 ## What the three questions led to
 
 | Question | What we obtained | Main qualification |
@@ -128,8 +133,8 @@ cutoff alone cannot fix that problem.
 
 1. Is there a proof of dominance over the other orbits in any additional
    region, including the effects of continuous families?
-2. Which other matter contents guarantee an invertible limiting matrix,
-   especially with unitary, orthogonal and symplectic nodes together?
+2. Can the exceptional points of the mixed-group test occur in an
+   interacting theory with a known gravity dual?
 3. [Do B and C agree exactly at the same finite rank?](../../DIRECTIONS.md#d47)
    Their agreement in these tests persists even where D separates.
    The exponential estimate alone cannot decide this.

@@ -138,6 +138,19 @@ None of this says whether a result matters, or whether specialists already know 
 | [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 | [R123](#r123) | In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R124](#r124) | Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R107](#r107) | Close to the high-temperature limit, the equations used to count a supersymmetric black hole's states have exactly one relevant solution near the origin, for every gauge group of any fixed size. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
+| [R108](#r108) | The bound assumed in 2612.35637 holds for large groups at every coupling outside a fixed set of isolated points, given by small explicit determinants. The set is empty for the maximally supersymmetric theory with orthogonal and symplectic groups and for Laufer's theory, but not for every theory in the class. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
+| [R109](#r109) | For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
+| [R110](#r110) | Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k01) |
+| [R111](#r111) | With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k01) |
+| [R112](#r112) | In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k10) |
+| [R113](#r113) | We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k08) |
+| [R114](#r114) | The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k08) |
+| [R115](#r115) | On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k06) |
+| [R116](#r116) | Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30. | 🔢 Numerical |  | [notes](explorations/dominoes/k06) |
+| [R137](#r137) | In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
+| [R138](#r138) | The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
+| [R139](#r139) | The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
 | [R125](#r125) | The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | 🔗 Conditional | 👀 Read only | [G16](PAPERS.md#g16) |
 | [R131](#r131) | In the interior Cardy regime of K02, at every finite rank exactly one physical Bethe orbit approaches the origin. The small-parameter threshold can be chosen uniformly in the stated classical families. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/origin.md) |
 | [R132](#r132) | At fixed interior chemical potentials, Assumption (A) of arXiv:2612.35637 holds at sufficiently large rank in all four classical series of maximally supersymmetric Yang–Mills theory and in Laufer’s unequal-rank example. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/inverse.md) |
@@ -1288,6 +1301,133 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Used in:** [D40](DIRECTIONS.md#d40)
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r107"></a>
+### R107 · ✅ Proved
+
+**Close to the high-temperature limit, the equations used to count a supersymmetric black hole's states have exactly one relevant solution near the origin, for every gauge group of any fixed size.**
+
+- **Why:** The solutions sit next to a lattice. A counting fact about Lie algebras leaves one that isn't on a mirror line, and those on mirror lines contribute nothing.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** How close you must be to the limit depends on the size of the group. It doesn't show that this solution dominates the count. The three-dimensional version was known.
+- **Source:** [notes](explorations/dominoes/k02)
+
+<a id="r108"></a>
+### R108 · ✅ Proved
+
+**The bound assumed in 2612.35637 holds for large groups at every coupling outside a fixed set of isolated points, given by small explicit determinants. The set is empty for the maximally supersymmetric theory with orthogonal and symplectic groups and for Laufer's theory, but not for every theory in the class.**
+
+- **Why:** At large size the matrix turns into a small block for each frequency, and the bound fails only where a block is singular.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The example where it fails is probably a free theory at low energies, and the paper's leading result survives there. We have no interacting example with a known gravity twin.
+- **Source:** [notes](explorations/dominoes/k02)
+
+<a id="r109"></a>
+### R109 · ✅ Proved
+
+**For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows.**
+
+- **Why:** One piece cancels through a known product of sines. The other cancels through the equation that the solution itself obeys.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It covers small coupling, or large N wherever R108's bound holds. The cancellation was already known for chains of equal SU(N) groups (2007.12604). The leading entropy doesn't change.
+- **Source:** [notes](explorations/dominoes/k02)
+
+<a id="r110"></a>
+### R110 · ✅ Proved
+
+**Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength.**
+
+- **Why:** For each frequency the total is minus the square of one number. The paper's own last appendix agrees, but the formula in its main text doesn't match it.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It covers the paper's own model, not the spinning particle's full motion. We read the arXiv versions, not the journal's pages. The rate at a single moment can still change sign.
+- **Used in:** [C21](CLAIMS.md#c21)
+- **Source:** [notes](explorations/dominoes/k01)
+
+<a id="r111"></a>
+### R111 · ✅ Proved
+
+**With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer.**
+
+- **Why:** Both follow from a published general formula: one by rescaling time, the other because every piece of it looks the same to all observers.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure.
+- **Source:** [notes](explorations/dominoes/k01)
+
+<a id="r112"></a>
+### R112 · ✅ Proved
+
+**In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop.**
+
+- **Why:** The levels only change how likely each size of universe is, and that weight can't be negative. The growth happens at any fixed size, so nothing cancels it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory.
+- **Source:** [notes](explorations/dominoes/k10)
+
+<a id="r113"></a>
+### R113 · ✅ Proved
+
+**We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B.**
+
+- **Why:** Where they're true, they are sums of rules already proved. Where they're false, a simple star-shaped network breaks them.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** None gives a new independent rule. We first said a 2020 theorem already implied that for most of them, but 2611.21726 has refuted that theorem. Balanced members with no group of one, and most with four or more groups, are still undecided.
+- **Source:** [notes](explorations/dominoes/k08)
+
+<a id="r114"></a>
+### R114 · ✅ Proved
+
+**The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise.**
+
+- **Why:** A star-shaped network with one region of weight 3 gives 31 on the side that should be larger, against 33. At t = 0 the rule is a sum of three known ones.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It's one small member with four groups. An earlier search missed the counterexample because it only tried weights up to 2.
+- **Source:** [notes](explorations/dominoes/k08)
+
+<a id="r115"></a>
+### R115 · ✅ Proved
+
+**On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick.**
+
+- **Why:** The slowest rate at which such a region stops inflating can't exceed a simple limit set only by the distance from the bottom of the dip to the top of the next hump. Steep-sided dips reach that limit.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It uses the usual simplified equation for quantum kicks, which may fail for very rare paths. It isn't proved once the field's momentum is included. The limit was already published for one shape of dip.
+- **Source:** [notes](explorations/dominoes/k06)
+
+<a id="r116"></a>
+### R116 · 🔢 Numerical
+
+**Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30.**
+
+- **Why:** Its slope never gets small enough for quantum kicks to win. Two sets of code agree on the rate, and theirs matches the published spectrum.
+- **Weak point:** It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known.
+- **Source:** [notes](explorations/dominoes/k06)
+
+<a id="r137"></a>
+### R137 · 🔢 Numerical
+
+**In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled.**
+
+- **Why:** Four large exact simulations agree, and the method matched brute force on every point tested. With three dimensions, anything from about 0.15 to 0.22 fits.
+- **Weak point:** The same power was measured in 2003 for a square-shaped cone. A referee refitted the data but didn't rerun the program.
+- **Source:** [notes](explorations/dominoes/k03)
+
+<a id="r138"></a>
+### R138 · 🔢 Numerical
+
+**The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran.**
+
+- **Why:** Intervals of up to 280 million points' worth, and a referee's separate code, give the same widths. The ends are more pointed than an ellipsoid's.
+- **Weak point:** The power still drifts with size when there are three space dimensions. The shape may change at sizes nobody has reached.
+- **Source:** [notes](explorations/dominoes/k03)
+
+<a id="r139"></a>
+### R139 · 🔢 Numerical
+
+**The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one.**
+
+- **Why:** Joining chains end to end shows that average length per unit time can only rise towards its limit. With two space dimensions it's already past the one-dimensional value, in two separate codes.
+- **Weak point:** The bound comes from a simulated average, so it carries a small statistical error. Older published numbers already pointed this way.
+- **Source:** [notes](explorations/dominoes/k03)
 
 <a id="r125"></a>
 ### R125 · 🔗 Conditional

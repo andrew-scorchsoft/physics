@@ -46,6 +46,10 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N26](#n26) | A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N57](#n57) | Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N60](#n60) | For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N61](#n61) | Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N76](#n76) | How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
 | [N63](#n63) | A fixed gravity law can turn noisy area recovery into a choice from a finite list. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
 | [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
@@ -87,6 +91,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N54](#n54) | If hot gluons lose energy the way simple gravity models do, published computer simulations limit how sticky they can be, but only loosely. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N55](#n55) | A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it. | 📊 Possible fault in published work | ⚠️ Not searched yet | Too small for a paper |
 | [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N58](#n58) | A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N59](#n59) | Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N72](#n72) | Only one physical solution reaches the origin in the interior Cardy regime at each rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N75](#n75) | A cancellation argument for the wider class once the inverse is controlled. | 🔗 Conditional | 🔎 Full search | In [G18](PAPERS.md#g18) |
 
@@ -100,6 +106,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
+| **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
 
 ## Details
 
@@ -815,6 +822,85 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** It's one short example, and the author no longer needs the condition.
 - **The full record:** [R106](RESULTS.md#r106)
 
+<a id="n57"></a>
+### N57 · Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Anyone counting the states of supersymmetric black holes for gauge groups other than SU(N) can rely on the steps, and can test when the assumed bound holds.
+- **Closest earlier work:** Eghrari, Fazzi and Krawczyk (https://arxiv.org/abs/2612.35637) state all three as unproved and check them numerically. For chains of equal SU(N) groups, https://arxiv.org/abs/2007.12604 already has the cancellation, and https://arxiv.org/abs/2212.11925 has the SU(N) case exactly.
+- **What we add:** Uniqueness near the origin for every group, a simple test for the bound with an example where it fails, and an exact formula with a bounded remainder for the other groups, unequal sizes and more kinds of matter.
+- **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the proofs. Some citing papers were checked by title only.
+- **Paper:** G18 credits this parallel calculation. Its mixed-matter test and exceptional points remain separate from that paper.
+- **Who might want to know:** The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees.
+- **The full record:** [R107](RESULTS.md#r107), [R108](RESULTS.md#r108), [R109](RESULTS.md#r109)
+
+<a id="n58"></a>
+### N58 · A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral.
+
+✅ Proved · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone planning to use that paper's estimate of a 1% effect. Corrected in the same way, the effect is thousands of times smaller at the same squeezing.
+- **Closest earlier work:** https://arxiv.org/abs/2607.20867 already shows that squeezed waves never restore a mass's coherence. The general formula behind both results is in https://arxiv.org/abs/1808.01372.
+- **What we add:** Where the published formula parts from its own appendix, how far out it is, and a likely cause. Also two short rules: how the blur depends on the time taken and on the observer's speed.
+- **What we searched:** INSPIRE citing lists, Crossref, Zenodo, GitHub and the web on 27 December 2026. Citing papers were checked by title only.
+- **Paper:** The effect can't be measured and the general formula is known.
+- **Who might want to know:** Its five authors. Not yet: we haven't seen the journal's own version of the formula.
+- **The full record:** [R110](RESULTS.md#r110), [R111](RESULTS.md#r111)
+- **The full record:** [C21](CLAIMS.md#c21)
+
+<a id="n59"></a>
+### N59 · Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster.
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** People studying closed universes in this model can skip this route and look at paths that thread through handles.
+- **Closest earlier work:** https://arxiv.org/abs/2501.02632 gives the leading formula and asks whether finer corrections help. https://arxiv.org/abs/2602.22153 has similar measurements near a crunch, with no growth law.
+- **What we add:** The growth law, a proof that no spread of levels can cancel it for paths round one loop, and how much faster it gets with exact statistics.
+- **What we searched:** All 102 papers citing the source by title and abstract, the text of 13, arXiv, Zenodo, GitHub and the web on 27 December 2026.
+- **Weak point:** It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory.
+- **Paper:** A clear dead end in one toy model. It leaves the source's question open.
+- **The full record:** [R112](RESULTS.md#r112)
+
+<a id="n60"></a>
+### N60 · For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People mapping which entanglement patterns a universe with a gravity twin allows can drop these members, or test a new tool on them.
+- **Closest earlier work:** https://arxiv.org/abs/2408.04741 conjectures the family and proves some members. https://arxiv.org/abs/2002.04558 seemed to imply that most of the balanced ones can't be independent rules, but https://arxiv.org/abs/2611.21726 has refuted its theorem.
+- **What we add:** The exact conditions, a breaking network for each false member, and a written sum of known rules for each true one.
+- **What we searched:** INSPIRE, arXiv, Hexagon, Zenodo and the web on 27 December 2026. Two OpenRSI pages that cite the source were read later and don't cover it. A paper in a third GitHub repository and a 2026 thesis (Naskar, Northeastern) weren't read.
+- **Paper:** A short note, once the unread paper and thesis are checked and the remaining three-group members are tried.
+- **Who might want to know:** The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner.
+- **The full record:** [R113](RESULTS.md#r113), [R114](RESULTS.md#r114)
+
+<a id="n61"></a>
+### N61 · Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing inflation models that make black holes can see which shapes avoid endless inflation: keep the curve sloping downhill.
+- **Closest earlier work:** https://arxiv.org/abs/2507.15522 asks the question and has the limit for one shape of dip. https://arxiv.org/abs/gr-qc/0608019 has the test for sloping curves, and https://arxiv.org/abs/2612.03968 has the published curve.
+- **What we add:** A limit for a dip of any shape and depth, and the test run over the full range on a published curve that passes it.
+- **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, with a second search on the final claims. Most papers were read around key words, and the maths literature on the dip limit wasn't searched widely.
+- **Paper:** A short note could answer the authors' question. It needs quantum noise worked out along each path first.
+- **Who might want to know:** Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them.
+- **The full record:** [R115](RESULTS.md#r115), [R116](RESULTS.md#r116)
+
+<a id="n76"></a>
+### N76 · How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People working on causal sets, a theory of discrete spacetime, get better numbers for how accurately counting steps measures time. One suggested shortcut, the same time constant in every dimension, fails.
+- **Closest earlier work:** Prähofer's 2003 thesis (https://edoc.ub.uni-muenchen.de/1381/) measured the variation for other cone shapes. https://arxiv.org/abs/2611.09056 measured the width at smaller sizes, and https://arxiv.org/abs/2401.17376 suggests the equal constants in a footnote.
+- **What we add:** Runs with the round light cone in two and three space dimensions, at sizes well beyond the published ones, the shape against time, how much of the width is wandering, and a bound showing the constants differ.
+- **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the runs. Several arXiv abstract searches came back empty, so a miss is possible.
+- **Paper:** A short numerical note. It confirms expected powers, and three space dimensions would need much longer runs.
+- **Who might want to know:** The authors of 2611.09056, whose question it partly answers. No email planned: their conclusions stand.
+- **The full record:** [R137](RESULTS.md#r137), [R138](RESULTS.md#r138), [R139](RESULTS.md#r139)
+
 <a id="n62"></a>
 ### N62 · The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use.
 
@@ -904,7 +990,7 @@ The strongest case comes first. None of these is ready yet.
 
 - **Who could use it:** People following branches of Bethe equations can rule out extra contributions splitting away from the root walls near this saddle.
 - **Closest earlier work:** Eghrari, Fazzi and Krawczyk (2612.35637), §§3.1.4 and D.3.3, report low-rank evidence. The affine weight count itself is standard.
-- **What we add:** The exact correction preserves every affine root wall on an entire strip. This controls all logarithm branches together.
+- **What we add:** The strip argument overlaps with N57. The companion calculation also gives an explicit sufficient condition for a rank-independent strip and cutoff.
 - **What we searched:** 27 December 2026. See explorations/bethe-cardy/prior-work.md and origin.md for the closest sources, searches and limits.
 - **Weak point:** Requires the specified anomaly conditions and a positive distance from chiral walls. This local count cannot compare the orbit with other saddles. Only AI has checked it.
 - **Paper:** Proposition 2 gives the fixed-rank result. The companion origin note supplies the uniform version.
@@ -919,7 +1005,7 @@ The strongest case comes first. None of these is ready yet.
 
 - **Who could use it:** Researchers can justify the large-rank Newton step at fixed interior potentials or look for a singular block before doing a large solve.
 - **Closest earlier work:** Assumption (A) after (B.39) in 2612.35637. Mamroud (2212.11925) already diagonalised the unitary example. The quiver Hilbert matrix is also known.
-- **What we add:** A maximum-norm proof on the reflected grids, a two-node factorisation for Laufer and a criterion for oriented unitary quivers, including a sufficient path-count test.
+- **What we add:** An independent maximum-norm proof of the two examples in N57, plus a sufficient path-count test for oriented unitary quivers.
 - **What we searched:** 27 December 2026. Independent searches of arXiv, the web, GitHub and indexed Zenodo records. See prior-work.md and quivers.md in the notes.
 - **Paper:** Section 3 covers B, C and D. The wider unitary and Laufer results are in the companion notes.
 - **The full record:** [R132](RESULTS.md#r132), [R133](RESULTS.md#r133)
@@ -947,7 +1033,7 @@ The strongest case comes first. None of these is ready yet.
 
 - **Who could use it:** The remaining task for other matter is to verify one inverse estimate. The close pairs in the vector product can then be handled together.
 - **Closest earlier work:** Appendix B.2 of 2612.35637 leaves an error of order rank times log rank.
-- **What we add:** On the specified logarithmic branch the Bethe equation removes the potentially linear displacement. Smooth spacing bounds and the coroot normalisation give a bounded correction.
+- **What we add:** A second derivation of the cancellation in N57, using smooth spacing and a direct estimate of the trace and squared matrix entries. N74 evaluates the remaining term for B, C and D.
 - **What we searched:** 27 December 2026. See explorations/bethe-cardy/prior-work.md, including the follow-up search on the actual cancellation.
 - **Weak point:** The inverse condition remains open for unrestricted matter. The result concerns one orbit at fixed interior parameters with a separate small-parameter estimate. It does not establish dominance.
 - **Paper:** Section 5 proves the exact identity for three adjoints. The companion cancellation note gives the wider conditional result.

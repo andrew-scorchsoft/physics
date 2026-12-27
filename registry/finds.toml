@@ -34,6 +34,12 @@ finds = ["N12"]
 why = "The published number could wrongly rule out signals. A short comment is drafted."
 needs = "Ask the authors first."
 
+[[write]]
+title = "When the inverse bound in a black hole count fails for mixed matter"
+finds = ["N57"]
+why = "G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails."
+needs = "Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source."
+
 [[find]]
 id = "N01"
 title = "On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts."
@@ -773,6 +779,90 @@ searched = "INSPIRE, arXiv, the web and GitHub on 26 December 2026. Zenodo wasn'
 paper = "no"
 paper_note = "It's one short example, and the author no longer needs the condition."
 
+[[find]]
+id = "N57"
+title = "Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition."
+use = "Anyone counting the states of supersymmetric black holes for gauge groups other than SU(N) can rely on the steps, and can test when the assumed bound holds."
+size = "useful"
+results = ["R107", "R108", "R109"]
+closest = "Eghrari, Fazzi and Krawczyk (https://arxiv.org/abs/2612.35637) state all three as unproved and check them numerically. For chains of equal SU(N) groups, https://arxiv.org/abs/2007.12604 already has the cancellation, and https://arxiv.org/abs/2212.11925 has the SU(N) case exactly."
+ours = "Uniqueness near the origin for every group, a simple test for the bound with an example where it fails, and an exact formula with a bounded remainder for the other groups, unequal sizes and more kinds of matter."
+search = "full"
+searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the proofs. Some citing papers were checked by title only."
+paper = "worth writing"
+paper_note = "G18 credits this parallel calculation. Its mixed-matter test and exceptional points remain separate from that paper."
+tell = "The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees."
+
+[[find]]
+id = "N58"
+title = "A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral."
+use = "Anyone planning to use that paper's estimate of a 1% effect. Corrected in the same way, the effect is thousands of times smaller at the same squeezing."
+size = "small"
+results = ["R110", "R111"]
+claims = ["C21"]
+closest = "https://arxiv.org/abs/2607.20867 already shows that squeezed waves never restore a mass's coherence. The general formula behind both results is in https://arxiv.org/abs/1808.01372."
+ours = "Where the published formula parts from its own appendix, how far out it is, and a likely cause. Also two short rules: how the blur depends on the time taken and on the observer's speed."
+search = "light"
+searched = "INSPIRE citing lists, Crossref, Zenodo, GitHub and the web on 27 December 2026. Citing papers were checked by title only."
+paper = "no"
+paper_note = "The effect can't be measured and the general formula is known."
+tell = "Its five authors. Not yet: we haven't seen the journal's own version of the formula."
+
+[[find]]
+id = "N59"
+title = "Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster."
+use = "People studying closed universes in this model can skip this route and look at paths that thread through handles."
+size = "small"
+results = ["R112"]
+closest = "https://arxiv.org/abs/2501.02632 gives the leading formula and asks whether finer corrections help. https://arxiv.org/abs/2602.22153 has similar measurements near a crunch, with no growth law."
+ours = "The growth law, a proof that no spread of levels can cancel it for paths round one loop, and how much faster it gets with exact statistics."
+search = "full"
+searched = "All 102 papers citing the source by title and abstract, the text of 13, arXiv, Zenodo, GitHub and the web on 27 December 2026."
+paper = "no"
+paper_note = "A clear dead end in one toy model. It leaves the source's question open."
+
+[[find]]
+id = "N60"
+title = "For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule."
+use = "People mapping which entanglement patterns a universe with a gravity twin allows can drop these members, or test a new tool on them."
+size = "useful"
+results = ["R113", "R114"]
+closest = "https://arxiv.org/abs/2408.04741 conjectures the family and proves some members. https://arxiv.org/abs/2002.04558 seemed to imply that most of the balanced ones can't be independent rules, but https://arxiv.org/abs/2611.21726 has refuted its theorem."
+ours = "The exact conditions, a breaking network for each false member, and a written sum of known rules for each true one."
+search = "light"
+searched = "INSPIRE, arXiv, Hexagon, Zenodo and the web on 27 December 2026. Two OpenRSI pages that cite the source were read later and don't cover it. A paper in a third GitHub repository and a 2026 thesis (Naskar, Northeastern) weren't read."
+paper = "maybe"
+paper_note = "A short note, once the unread paper and thesis are checked and the remaining three-group members are tried."
+tell = "The authors of 2408.04741, who conjectured the family. No email planned: the search isn't finished and it's a specialist corner."
+
+[[find]]
+id = "N61"
+title = "Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does."
+use = "People designing inflation models that make black holes can see which shapes avoid endless inflation: keep the curve sloping downhill."
+size = "useful"
+results = ["R115", "R116"]
+closest = "https://arxiv.org/abs/2507.15522 asks the question and has the limit for one shape of dip. https://arxiv.org/abs/gr-qc/0608019 has the test for sloping curves, and https://arxiv.org/abs/2612.03968 has the published curve."
+ours = "A limit for a dip of any shape and depth, and the test run over the full range on a published curve that passes it."
+search = "full"
+searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, with a second search on the final claims. Most papers were read around key words, and the maths literature on the dip limit wasn't searched widely."
+paper = "maybe"
+paper_note = "A short note could answer the authors' question. It needs quantum noise worked out along each path first."
+tell = "Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them."
+
+[[find]]
+id = "N76"
+title = "How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make."
+use = "People working on causal sets, a theory of discrete spacetime, get better numbers for how accurately counting steps measures time. One suggested shortcut, the same time constant in every dimension, fails."
+size = "useful"
+results = ["R137", "R138", "R139"]
+closest = "Prähofer's 2003 thesis (https://edoc.ub.uni-muenchen.de/1381/) measured the variation for other cone shapes. https://arxiv.org/abs/2611.09056 measured the width at smaller sizes, and https://arxiv.org/abs/2401.17376 suggests the equal constants in a footnote."
+ours = "Runs with the round light cone in two and three space dimensions, at sizes well beyond the published ones, the shape against time, how much of the width is wandering, and a bound showing the constants differ."
+search = "full"
+searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the runs. Several arXiv abstract searches came back empty, so a miss is possible."
+paper = "maybe"
+paper_note = "A short numerical note. It confirms expected powers, and three space dimensions would need much longer runs."
+tell = "The authors of 2611.09056, whose question it partly answers. No email planned: their conclusions stand."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."
@@ -924,7 +1014,7 @@ use = "People following branches of Bethe equations can rule out extra contribut
 size = "small"
 results = ["R131"]
 closest = "Eghrari, Fazzi and Krawczyk (2612.35637), §§3.1.4 and D.3.3, report low-rank evidence. The affine weight count itself is standard."
-ours = "The exact correction preserves every affine root wall on an entire strip. This controls all logarithm branches together."
+ours = "The strip argument overlaps with N57. The companion calculation also gives an explicit sufficient condition for a rank-independent strip and cutoff."
 search = "full"
 searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md and origin.md for the closest sources, searches and limits."
 paper = "G18"
@@ -939,7 +1029,7 @@ use = "Researchers can justify the large-rank Newton step at fixed interior pote
 size = "useful"
 results = ["R132", "R133"]
 closest = "Assumption (A) after (B.39) in 2612.35637. Mamroud (2212.11925) already diagonalised the unitary example. The quiver Hilbert matrix is also known."
-ours = "A maximum-norm proof on the reflected grids, a two-node factorisation for Laufer and a criterion for oriented unitary quivers, including a sufficient path-count test."
+ours = "An independent maximum-norm proof of the two examples in N57, plus a sufficient path-count test for oriented unitary quivers."
 search = "full"
 searched = "27 December 2026. Independent searches of arXiv, the web, GitHub and indexed Zenodo records. See prior-work.md and quivers.md in the notes."
 paper = "G18"
@@ -968,7 +1058,7 @@ use = "The remaining task for other matter is to verify one inverse estimate. Th
 size = "small"
 results = ["R134"]
 closest = "Appendix B.2 of 2612.35637 leaves an error of order rank times log rank."
-ours = "On the specified logarithmic branch the Bethe equation removes the potentially linear displacement. Smooth spacing bounds and the coroot normalisation give a bounded correction."
+ours = "A second derivation of the cancellation in N57, using smooth spacing and a direct estimate of the trace and squared matrix entries. N74 evaluates the remaining term for B, C and D."
 search = "full"
 searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md, including the follow-up search on the actual cancellation."
 paper = "G18"

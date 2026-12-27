@@ -4,9 +4,9 @@
 
 [[domino]]
 id = "K01"
-standing = "taken"
-standing_note = "A 2024 paper already gives the blur for any source and any timing ([2407.02567](https://arxiv.org/abs/2407.02567)). Only special cases are left, and nobody could measure them."
-opportunity = "Gravitational waves should very slightly blur an object that is in two places at once. The proposal was one formula covering every case. That formula is already in print in general form."
+standing = "out"
+standing_note = "The general formula was already published ([2407.02567](https://arxiv.org/abs/2407.02567), [1808.01372](https://arxiv.org/abs/1808.01372), [2607.20867](https://arxiv.org/abs/2607.20867)), and the effect is far too small to measure. Along the way we found that one paper's hint of returning quantum behaviour comes from a slip in an integral (R110). [Our notes](../dominoes/k01/REPORT.md)."
+opportunity = "Little is left. The general formula is in print, and the effect is far too small to measure."
 who = "A few theorists could use it to settle small disagreements. No experiment could see the effect, which is about 3e-27 at most."
 title = "One formula for how graviton noise blurs any quantum object"
 work = "Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases."
@@ -25,27 +25,27 @@ helps = [
 
 [[domino]]
 id = "K02"
-standing = "small"
-standing_note = "The [first round](../bethe-cardy/README.md) covers both examples in the source. [Gravity 18](../../PAPERS.md#g18) gives the common correction for B, C and D. The main gap left is the inverse bound for more general matter. These AI-written proofs still need specialist scrutiny."
-opportunity = "For more general theories, can one test the bound with small matrices instead of solving larger and larger systems?"
-who = "Mathematical physicists computing the contributions of individual solutions to a supersymmetric black hole index."
+standing = "done"
+standing_note = "[R107–R109](../dominoes/k02/PROOFS.md) cover the three steps under the stated hypotheses. The [parallel calculation](../bethe-cardy/README.md) gives matching results for both examples. [Gravity 18](../../PAPERS.md#g18) goes further for B, C and D with an explicit common remainder and an exponential error bound. AI readers checked both derivations. No specialist has reviewed them."
+opportunity = "Can another orbit or a continuous family compete with this contribution? At finite rank, do B and C give exactly the same term?"
+who = "Mathematical physicists counting supersymmetric black hole states can compute one correction without solving a large system at each rank."
 title = "Prove the missing steps in a black hole count, for every gauge group"
-work = "We found one physical solution near the origin in the interior limit. For both examples of arXiv:2612.35637 we obtained the inverse estimate and the cancellation on the nearby solution. For B, C and D we also derived a common finite correction with exponentially small errors in rank. This does not show which solution dominates the sum."
+work = "An affine weight count controls the branches approaching the origin. Small matrices test the inverse bound at large rank, and a cancellation on the displaced solution keeps the remainder bounded wherever that test passes. The B, C and D calculation also evaluates the remainder in the limit."
 chance = 5
-matters = "It would remove an assumption in the black hole count for more theories. The leading entropy stays the same."
-first_step = "Extend the unitary quiver test to mixed orthogonal and symplectic nodes and two-index tensor matter. Look for a singular mode before trying to prove invertibility."
-checked = "R131–R136. Independent AI readers checked the proofs. Direct products, modular sums and a higher-precision calculation distinguish a common large-rank limit from an exact finite-rank identity. See the notes for prior work and limitations."
+matters = "The calculation removes a technical assumption for the two examples of arXiv:2612.35637. It leaves the leading entropy unchanged and does not establish dominance."
+first_step = "Compare the finite-rank expansions in [D47](../../DIRECTIONS.md#d47) and identify the leading modes distinguishing D from the other two series."
+checked = "Separate AI referees checked the proofs. Earlier unitary calculations already cover part of the cancellation. Direct products, modular sums and higher precision separate the common large-rank limit from exact equality across all three series. See the two investigations for the source searches and numerical tests."
 helps = [
-  { id = "Q0243", how = "narrows", why = "The bound now holds for both examples. A Fourier test handles oriented unitary quivers. Other classical matter still needs checking." },
-  { id = "Q0242", how = "settles", why = "The exact correction preserves root walls in a strip. The level-zero count gives one physical orbit at every rank for the stated interior limit." },
-  { id = "Q0244", how = "narrows", why = "The bounded remainder follows for the stated classical matter if the inverse stays bounded. This includes the two examples in the source." },
+  { id = "Q0243", how = "settles", why = "R108 tests small matrices for mixed matter. R132 and R133 give an independent bound for the source examples and a criterion for unitary quivers. The test can fail at exceptional parameters in other theories." },
+  { id = "Q0242", how = "settles", why = "R107 and R131 show that exactly one regular affine orbit reaches the origin at every fixed rank in the interior Cardy limit." },
+  { id = "Q0244", how = "settles", why = "R109 and R134 give a bounded remainder under the stated inverse bound. R135 evaluates it for B, C and D up to exponentially small errors in rank." },
 ]
 
 [[domino]]
 id = "K03"
-standing = "taken"
-standing_note = "M. Praehofer's 2003 thesis (LMU Munich, chapter 7) sets up the same problem in the study of growing surfaces and measures the exponents. He used square and cube shaped islands, not round ones. Discrete spacetime researchers may not know about it."
-opportunity = "In a universe made of random points, the longest chain of cause and effect acts as a clock. How accurate is it? The answer already exists in a different field, the study of growing surfaces, and people working on discrete spacetime may not know that."
+standing = "done"
+standing_note = "Two space dimensions are settled as far as simulation can: chains vary and spread as surface-growth theory predicts. Three aren't (R137 to R139). An earlier note here said nobody had measured the length power above one space dimension. That was wrong: a 2003 thesis had. [Our report](../dominoes/k03/REPORT.md)."
+opportunity = "With three space dimensions the length power still isn't pinned down. That needs runs many times longer. A proof is missing in every case above one space dimension."
 who = "The small causal set community. They could quote the known numbers instead of running new simulations."
 title = "How longest chains through random spacetime points vary and spread"
 work = "Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows."
@@ -93,9 +93,9 @@ helps = [
 
 [[domino]]
 id = "K06"
-standing = "small"
-standing_note = "\"One number for both\" is wrong for realistic models: [2507.15522](https://arxiv.org/abs/2507.15522) already has a counterexample. What's left is to find a smooth curve that fits the Big Bang's afterglow and makes many black holes without endless inflation. Our toy version suggests it's possible."
-opportunity = "A flat stretch in the energy curve that drove cosmic inflation can make black holes. It may also make inflation run forever somewhere, which spoils predictions. A 2025 paper asks whether you can have the black holes without the runaway. In simple models it looks easy. Nobody we found has shown it with a smooth curve that also fits the Big Bang's afterglow."
+standing = "done"
+standing_note = "Yes for curves that always slope downhill, no for curves with a real dip (R115, R116). Parts of this were already published, and it rests on a simplified equation for quantum noise. [Our report](../dominoes/k06/REPORT.md)."
+opportunity = "The answer rests on a simplified equation for quantum noise. Working out the real noise along the rare paths that inflate for ever could change it."
 who = "People who build models where early black holes are the dark matter. They could stop worrying about runaway inflation, or learn which shapes to avoid."
 title = "One number for both runaway inflation and rare black holes in the early universe"
 work = "In a flat spot during inflation, random kicks decide how long each patch keeps expanding. The slowest-fading pattern in that motion has a single decay rate. It sets how common very large ripples are, and so black holes, and also whether some patches inflate for ever. Map both across many shapes of flat spot."
@@ -127,9 +127,9 @@ helps = [
 
 [[domino]]
 id = "K08"
-standing = "taken"
-standing_note = "The method is in [2612.19239](https://arxiv.org/abs/2612.19239), and there's public code. **Something useful is left:** some rules rejected in 2024 ([2408.04741](https://arxiv.org/abs/2408.04741)) relied on a claim now shown to be wrong, so they need rechecking."
-opportunity = "Some rules about quantum information hold only in universes that work like holograms. The proposed tool would say true or false for any rule. That method and several public programs now exist. What is left is rechecking old verdicts."
+standing = "done"
+standing_note = "The tool had already been published ([zenodo.24752793](https://zenodo.org/records/24752793)), so we wrote our own and used it on the doubtful family. We now know exactly when many three-group members are true (R113, R114). None is a new independent rule. [Our report](../dominoes/k08/REPORT.md)."
+opportunity = "Three-group rules where no group has just one member are still undecided. The averaging trick that settled the others may work there."
 who = "The groups listing these rules. Some of the cases rejected in 2024 rested on a claim now known to be wrong, so they need a second look."
 title = "An exact computer judge for holographic entropy rules"
 work = "Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families."
@@ -160,9 +160,9 @@ helps = [
 
 [[domino]]
 id = "K10"
-standing = "small"
-standing_note = "Our estimate says the missing effects only matter absurdly close to the crunch, so a calculation may never reach them."
-opportunity = "Toy universes with two dimensions can be solved exactly. The hope is to see what quantum gravity does near a big crunch. The source paper already shows the simplest signal stays finite all the way there at first order. The full answer near the crunch is still open."
+standing = "out"
+standing_note = "Exact energy statistics can't stop the growth at the crunch, and they make it faster (R112). They only change how likely each size of universe is, and the growth happens at any size. Q0064 stays open, because paths that thread through handles weren't covered. [Our notes](../dominoes/k10/REPORT.md)."
+opportunity = "Paths that thread through handles weren't covered, and nobody has defined them properly yet."
 who = "Specialists in toy models of quantum gravity. They would learn whether the toy crunch is softened by quantum effects."
 title = "Exact numbers for closed two-dimensional universes with an observer"
 work = "Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach."
@@ -226,6 +226,8 @@ helps = [
 
 [[domino]]
 id = "K14"
+standing = "out"
+standing_note = "Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md)."
 title = "Does gravity's infinite symmetry survive one loop with both graviton spins?"
 work = "At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other."
 chance = 2

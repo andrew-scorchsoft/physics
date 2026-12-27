@@ -81,6 +81,7 @@ score_note = "First calculation: build the lowest tensor products of the modules
 
 [[problem]]
 id = "Q0058"
+status = "done"
 title = "How much does the longest chain through random spacetime points vary?"
 question = "Scatter points at random in flat spacetime; the longest chain of events, each able to influence the next, measures elapsed time. How fast do its random variations grow with point density? The exact power is known only for one space dimension."
 quote = "even though the exact value of $\\beta_d$ is unknown, by knowing that it is smaller than one"
@@ -90,8 +91,8 @@ year = 2024
 cites = 10
 settled_by = "A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it."
 also = ["1510.05612"]
-state = "open"
-state_note = "Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found."
+state = "partly"
+state_note = "The link to surface growth is in Prähofer's 2003 thesis (section 7.1), which measured 0.240 with two space dimensions and 0.1665 with three, for other cone shapes. Our runs with the round light cone give 0.240 with two, and don't settle three. No proof was found."
 looked = "2026-12-26"
 latest = ["2607.05840"]
 flag = "Maths literature on random partial orders was only lightly searched"
@@ -99,6 +100,7 @@ scores = [1.5, 5, 4.5, 2, 3.5, 4.5, 4.5]
 scorers = 2
 score_note = "First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power."
 race = true
+outcome = "Answered in part by us (R137). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)"
 
 [[problem]]
 id = "Q0062"
@@ -534,6 +536,7 @@ score_note = "Needs new analytic number-theory style estimates. A counterexample
 
 [[problem]]
 id = "Q0242"
+status = "done"
 title = "Do the equations behind a black hole's count have only one relevant solution?"
 question = "A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?"
 quote = "We conjecture that the solution over the origin is unique, up to"
@@ -544,19 +547,19 @@ cites = 0
 settled_by = "A proof of uniqueness for every rank, or a second solution found at some higher rank."
 also = []
 state = "partly"
-state_note = "R131 gives one physical orbit at every finite rank in the stated interior limit. The estimate requires separation from chiral walls. There has been no specialist review."
+state_note = "R107 and R131 give one physical orbit at each fixed rank in the interior Cardy limit. The chiral arguments must stay away from the chamber walls. Only AI readers have checked the proofs."
 looked = "2026-12-27"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
 scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
 scorers = 2
 score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
-status = "done"
-outcome = "All logarithm branches in a strip reduce to one regular affine weight orbit. [Argument and conditions](../../bethe-cardy/origin.md)"
-verdict = "Proved for the interior Cardy regime. No global uniqueness claim."
+outcome = "All logarithm branches near the origin reduce to one regular affine orbit. See the [group argument](../../dominoes/k02/PROOFS.md) and an [independent proof including a uniform version](../../bethe-cardy/origin.md)."
+verdict = "Proved in the stated limit. There is no global uniqueness claim."
 
 [[problem]]
 id = "Q0243"
+status = "done"
 title = "Can a numerical bound behind a black hole entropy formula be proved?"
 question = "The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?"
 quote = "but we have not proved it"
@@ -567,7 +570,7 @@ cites = 0
 settled_by = "A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not."
 also = []
 state = "partly"
-state_note = "R132 proves the uniform bound at sufficiently large ranks in the two examples in the source, exactly the quantifier of Assumption (A). R133 gives a test for oriented unitary quivers. General matter remains open."
+state_note = "R108 gives a test for the specified mixed matter, with possible exceptions. R132 verifies the uniform large-rank bound in both source examples and R133 gives a criterion for oriented unitary quivers."
 looked = "2026-12-27"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 latest = ["2612.35637", "2612.11902"]
@@ -576,12 +579,12 @@ scores = [1, 3, 5, 1, 5, 4, 2]
 scorers = 1
 score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
 race = true
-status = "done"
-outcome = "The maximum row norm stays bounded in the four classical series of maximally supersymmetric Yang–Mills theory and Laufer’s theory. [Proof](../../bethe-cardy/inverse.md) and [quiver extension](../../bethe-cardy/quivers.md)"
-verdict = "Proved for the stated examples. No bound uniform up to a chemical-potential wall."
+outcome = "Small matrices control the inverse. The example in R108 exhibits failure at exceptional points for other matter. See the [general test](../../dominoes/k02/PROOFS.md), [example proofs](../../bethe-cardy/inverse.md) and [unitary quivers](../../bethe-cardy/quivers.md)."
+verdict = "Proved for sufficiently large rank in the examples. No bound uniform up to a chemical-potential wall."
 
 [[problem]]
 id = "Q0244"
+status = "done"
 title = "Does the large-size black hole formula hold for every gauge group?"
 question = "A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?"
 quote = "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order"
@@ -592,16 +595,15 @@ cites = 0
 settled_by = "A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not."
 also = []
 state = "partly"
-state_note = "R134 gives the stronger bounded remainder under Assumption (A). R132 verifies that assumption in both examples. R135 computes the common limiting correction for B, C and D. Other representations still require an inverse check."
+state_note = "R109 and R134 give a bounded remainder on the displaced orbit under the inverse condition. The cancellation for chains of equal SU(N) groups was already known from 2007.12604."
 looked = "2026-12-27"
 context = "in general for the part that comes from the matter"
-latest = ["2612.35637", "2608.18209"]
+latest = ["2612.35637", "2608.18209", "2007.12604"]
 scores = [2, 3, 5, 1, 4, 5, 4]
 scorers = 1
 score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
-status = "done"
-outcome = "The exact branch equation cancels the apparently linear displacement. For B, C and D an explicit common term remains, with exponentially small errors in rank. [Proof and calculations](../../bethe-cardy/README.md)"
-verdict = "Conditional in general. Proved in the examples on one orbit. No proof of dominance."
+outcome = "The [general argument](../../dominoes/k02/PROOFS.md) controls the large terms at small angular parameter or where the large-rank inverse stays bounded. R135 and [Gravity 18](../../../papers/gravity/gravity-18/) give the common B, C and D limit with exponentially small errors in rank. [Independent calculations](../../bethe-cardy/README.md)"
+verdict = "Conditional for general matter. Proved for the two examples on one orbit. Dominance remains open."
 
 [[problem]]
 id = "Q0246"
