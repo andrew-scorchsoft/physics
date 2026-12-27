@@ -48,7 +48,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Idea | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
-| Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Active | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
+| Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
+| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 
 ## How scoring works
 
@@ -640,16 +641,32 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign?
 
 - **Why it matters:** A typical rate would tell causal-set wave modellers whether polynomial amplification can account for the large late fields in this source model.
 - **First step:** Test a chain of nearly null segments for mixed differences that factor across many junctions.
 - **What would kill it:** A kernel with polynomially tight typical responses, or bypass terms or conditioning errors of the same order as the proposed product.
+- **How it ended:** R124. The probability of falling inside any interval of radius exp(0.1 T^0.01 log T) is O(T^−0.005). This rules out every fixed polynomial scale for the point response.
 - **Grows from:** [R123](RESULTS.md#r123), [G13](PAPERS.md#g13)
 - **What we saw:** The four-edge argument gives many independent switches. A product of increasing degree must survive the cancellations between chains.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, asks about a different finite-time observable. Searched: See typical-values/PRIOR.md for the search on rate bounds and related work.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d40"></a>
+### D40 · Is the typical exponential rate positive for signed count weights?
+
+**Not scored yet · Idea**
+
+Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?
+
+- **Why it matters:** This separates growth on the exponential scale of the variance from slower amplification in most samples.
+- **First step:** Try a recursion that controls jumps over a fixed-size block without discarding all long edges globally. Test a finite signed layer rule before general smearing.
+- **What would kill it:** An admissible nonzero weight with log magnitude divided by T tending to zero in probability.
+- **Grows from:** [R124](RESULTS.md#r124), [G13](PAPERS.md#g13)
+- **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
+- **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction
