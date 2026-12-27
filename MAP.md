@@ -41,6 +41,11 @@ flowchart TD
     G20["G20<br/>Vanishing derivatives"]
     G22["G22<br/>Identical response"]
     G21["G21<br/>Wave detection threshold"]
+    G24["G24<br/>Radial clocks and waves"]
+    G25["G25<br/>Magnetic expansion limits"]
+    G26["G26<br/>Matching horizon histories"]
+    G27["G27<br/>Finite-time absorption"]
+    G28["G28<br/>Measuring trapping"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -94,6 +99,11 @@ flowchart TD
   G20 --> G22
   F01 --> F02
   G13 --> G21
+  G24 --> G25
+  G24 --> G28
+  G25 --> G28
+  G26 --> G28
+  G27 --> G28
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -180,12 +190,13 @@ Red outline: failed. Dashed outline: superseded.
 | [R171](RESULTS.md#r171) Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ. | None | [D63](DIRECTIONS.md#d63), [D64](DIRECTIONS.md#d64), [D75](DIRECTIONS.md#d75) |
 | [R172](RESULTS.md#r172) The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive. | None | [D64](DIRECTIONS.md#d64) |
 | [R173](RESULTS.md#r173) Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units. | [C23](CLAIMS.md#c23) | [D74](DIRECTIONS.md#d74) |
-| [R174](RESULTS.md#r174) A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum. | None | [D74](DIRECTIONS.md#d74) |
+| [R174](RESULTS.md#r174) A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum. | None | [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79), [D85](DIRECTIONS.md#d85) |
 | [R185](RESULTS.md#r185) For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws. | None | [D75](DIRECTIONS.md#d75) |
 | [R188](RESULTS.md#r188) One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point. | None | [D70](DIRECTIONS.md#d70) |
-| [R189](RESULTS.md#r189) In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | None | [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76) |
-| [R195](RESULTS.md#r195) For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | None | [D76](DIRECTIONS.md#d76) |
-| [R196](RESULTS.md#r196) At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | None | [D76](DIRECTIONS.md#d76) |
+| [R189](RESULTS.md#r189) In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | None | [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76), [D82](DIRECTIONS.md#d82) |
+| [R195](RESULTS.md#r195) For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | None | [D76](DIRECTIONS.md#d76), [D83](DIRECTIONS.md#d83) |
+| [R196](RESULTS.md#r196) At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | None | [D76](DIRECTIONS.md#d76), [D83](DIRECTIONS.md#d83) |
+| [R199](RESULTS.md#r199) With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | None | [D79](DIRECTIONS.md#d79) |
 | [R142](RESULTS.md#r142) In flat 3+1 dimensional spacetime one fixed pair of smooth compact pulses defeats every fixed nonzero exponentially count-decaying recursive rule. As Poisson density increases, the signed reading escapes intervals of every polynomial radius in probability, uniformly for null translations of at least four box widths. A direct massless link kernel recovers the continuum reading at fixed separation. | None | [D49](DIRECTIONS.md#d49) |
 | [R145](RESULTS.md#r145) For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum. | None | [D49](DIRECTIONS.md#d49) |
 | [R146](RESULTS.md#r146) With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive. | None | [D50](DIRECTIONS.md#d50) |
@@ -208,6 +219,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R203](RESULTS.md#r203) A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm. | None | [D78](DIRECTIONS.md#d78), [D80](DIRECTIONS.md#d80) |
 | [R204](RESULTS.md#r204) Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing. | None | [D78](DIRECTIONS.md#d78), [D80](DIRECTIONS.md#d80) |
 | [R207](RESULTS.md#r207) For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4). | None | [D80](DIRECTIONS.md#d80) |
+| [R210](RESULTS.md#r210) With x = 1−ΛR_b² and A = √Λ Jp, the sharp future peak rate in R174 is A²/(4x) + Ax/10 + O(x²) as x tends to zero with the starting cut fixed. | None | [D85](DIRECTIONS.md#d85), [D86](DIRECTIONS.md#d86) |
+| [R211](RESULTS.md#r211) In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ). | None | [D82](DIRECTIONS.md#d82), [D83](DIRECTIONS.md#d83) |
+| [R212](RESULTS.md#r212) For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling. | None | [D81](DIRECTIONS.md#d81) |
+| [R213](RESULTS.md#r213) For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients. | None | [D82](DIRECTIONS.md#d82), [D84](DIRECTIONS.md#d84) |
+| [R215](RESULTS.md#r215) In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units. | None | [D81](DIRECTIONS.md#d81) |
 
 ## The thread running through it
 

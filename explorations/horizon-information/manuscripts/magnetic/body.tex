@@ -1,0 +1,412 @@
+\begin{abstract}
+Freely falling clocks can move apart exponentially along a radius while their spheres of symmetry shrink. How long can a magnetic monopole support this behaviour? We fix a quadratic region with a de Sitter radial metric of expansion rate $H$, a particular geodesic congruence and a smooth magnetic law connected to the Maxwell vacuum. We impose positivity and a subluminal or luminal angular speed. Writing $\lambda=\Lambda/H^2$, we find that for $0\leq\lambda<1$ the sharp supremum of the separation factor over these laws is $(3-\lambda)/(1-\lambda)$. Every individual law has a strict gap below this value. At $\lambda=1$ the factor is unbounded across laws but bounded in each. For every $\lambda>1$ we construct one law supporting arbitrarily long finite experiments as the charge varies.
+
+In these long examples a small mass increment can close the static region. We give a sharp bound on the resulting loss of remaining proper time for a clock already inside, uniform over positive null dust profiles. Smooth pulses can attain the limiting bound even as their peak dust tide on the clock vanishes.
+\end{abstract}
+
+\section{What the clocks measure}
+
+Consider two observers falling side by side along a common radial line. Their distance on the comoving slices grows as $e^{HT}$ in physical proper time $T$. An exchange of direct radial light signals gives the same timings and redshifts as in a flat slicing of de Sitter spacetime. Yet observers at the same radius and different angles are approaching one another. This paper asks how the matter supporting the spacetime constrains the duration of the first experiment.
+
+\take{With zero cosmological constant the two radial clocks can separate by a factor arbitrarily close to three. To approach three one must change the magnetic law. A positive cosmological constant above a sharp threshold allows one law to support arbitrarily large factors.}
+
+The factor refers to a prescribed congruence in a specified metric. It puts no bound on the cosmological expansion rate of our Universe. We do not require that signals sent at every instant reach the other clock before the experiment ends.
+
+\subsection{Geometry and units}
+Set $G=c=1$ and measure lengths, times and masses in units of $H^{-1}$, holding $H>0$ fixed. Below, $r$ and $T$ are dimensionless and $\lambda=\Lambda/H^2\geq 0$ is the dimensionless cosmological constant. Likewise the stress components include the factor $H^{-2}$. In an open interval of areal radius suppose that
+\begin{equation}
+ ds^2=-f\,dt^2+\frac{dr^2}{f}+r^2 d\Omega^2,\qquad
+ f(r)=\alpha^2-(b-r)^2,\qquad
+ 0<\alpha<b,\quad \alpha^2+b^2<1 .
+ \label{eq:lapse}
+\end{equation}
+Here $d\Omega^2$ is the unit round metric. Use the future trapped branch $0<r<b-\alpha$ on which $r$ decreases to the future. The interval need not extend to a horizon. The metric outside it will be specified by the field equations in our examples.
+
+Set $y=b-r$, $z=y/\alpha$ and $T=\alpha t+\tfrac12\log|1-z^2|$. Define the comoving label $X=z e^{-T}$. In ingoing coordinates $dv=dt+dr/f$ the relation $dT=\alpha\,dv-dr/(\alpha+y)$ is regular at $y=\alpha$. Substitution gives
+\begin{equation}
+ ds^2=-dT^2+e^{2T}dX^2+(b-\alpha Xe^T)^2d\Omega^2 .
+ \label{eq:clock}
+\end{equation}
+The curves of constant $X$ and angles are unit timelike geodesics. The separation of neighbouring clocks on a $T$ slice is $e^T|dX|$, whereas at fixed $X$ a small angular separation scales as $b-\alpha Xe^T$. Define the logarithmic radial growth $N$ and the growth factor $L$ by
+\begin{equation}
+ N=T_f-T_i,\qquad
+ L=e^N=\frac{b-r_f}{b-r_i}, \qquad 0<r_f<r_i<b-\alpha .
+ \label{eq:factor}
+\end{equation}
+We use the clock interval itself to define $L$. A compact interval strictly inside the patch also admits nearby clocks over that interval by continuity.
+
+For a direct metric null ray between emission and reception, $|dX/dT|=e^{-T}$, so that
+\[
+ |X_o-X_e|=e^{-T_e}-e^{-T_o},
+ \qquad \frac{\nu_o}{\nu_e}=\frac{dT_e}{dT_o}=e^{T_e-T_o}.
+\]
+A direct infinitesimal radial beam also has the de Sitter angular diameter distance. Indeed the screen is isotropic and the areal radius $r$ is affine along each radial null geodesic by \eqref{eq:lapse}. The focusing equation with vertex at reception is $D''=(r''/r)D=0$ in past affine distance normalised to unit received frequency \cite{jacobson}. Thus $D=1-e^{T_e-T_o}$ from \eqref{eq:clock}. We use a separate, minimally coupled probe. The supporting nonlinear electromagnetic field can have different characteristic cones.
+
+\subsection{What is already known}
+The lapse \eqref{eq:lapse} is a special case of a familiar family. In Halilsoy, Gurtug and Mazharimousavi \cite[eqs.~(21)--(24)]{halilsoy}, set $m=0$, $2k=-(1-\alpha^2+b^2)$, $a=b$ and their cosmological coefficient $\Lambda=3$. They give an electric realisation. The constant, linear and quadratic terms also fit the generalised Kiselev family \cite{boonserm}. Dariescu et al.\ \cite{dariescu} study electric and magnetic power laws for Kiselev solutions. Here the coefficient of the quadratic term is set locally. The physical cosmological constant is determined at zero field.
+
+The construction uses known energy inequalities and a known self-dual completion of nonlinear electrodynamics \cite{energy,dual}. Related work treats regular magnetic centres \cite{bronnikov}, perturbation speeds in magnetic interiors \cite{defelice} and the horizon structure of asymptotically Reissner--Nordstr\"om solutions \cite{blackholes}. Our centre is singular. The two nearby horizons in the long examples are a black-hole horizon and a cosmological horizon. The Nariai limit of charged de Sitter holes has a de Sitter radial factor \cite{castro}. We keep the varying area of the spheres throughout the finite experiment.
+
+The questions addressed here are the sharp duration for the above clocks, whether the same matter action works across a family, and the remaining time lost by a specified observer when the static interval closes. These require respectively a local pressure test, a global extension of the constitutive law and an evolution along a perturbed timelike geodesic.
+
+\section{A pressure test and a gap for each fixed law}
+
+Write $W=8\pi\rho$ and $P=8\pi p_\perp$, including vacuum energy. In the radial two-plane the stress is proportional to the metric, with $p_r=-\rho$. Einstein's equations in the reciprocal gauge \eqref{eq:lapse} give
+\begin{equation}
+ q(r):=r^2 W=1-(rf)', \qquad q'(r)=-2rP .
+ \label{eq:q}
+\end{equation}
+In particular, putting $A=1-\alpha^2+b^2$,
+\begin{equation}
+ W=\frac{A}{r^2}-\frac{4b}{r}+3,\qquad P=\frac{2b}{r}-3 .
+ \label{eq:pressure}
+\end{equation}
+These eigenvalue statements remain valid when the Killing vector is spacelike.
+
+Take a source-free magnetic monopole with flux $4\pi Q$, $Q>0$, and magnitude $x=Q/r^2$. We fix the field units across solutions. On the entire magnetic branch from zero field impose
+\begin{equation}
+ W=\lambda+h(x),\quad h(0)=h'(0)=0,\quad
+ u(x)=h'(x)>0,\qquad
+ 0<\kappa(x)=\frac{x u'(x)}{u(x)}\leq 1\quad (x>0).
+ \label{eq:law}
+\end{equation}
+We take $h$ smooth on $[0,\infty)$. The examples have $h=kx^2/2$ near zero for some $k>0$. The last inequalities test one polarisation on magnetic backgrounds. Section~\ref{sec:action} checks both in explicit two-invariant theories. By \eqref{eq:q},
+\begin{equation}
+ P+\lambda=xu-h=\int_0^x t u'(t)\,dt>0 .
+ \label{eq:convex}
+\end{equation}
+This strict positivity uses only strict convexity. For causal electrodynamics the strong energy condition on the field already motivates the corresponding non-strict inequality \cite{energy}.
+
+\begin{theorem}[Duration and fixed-law gap]\label{thm:bound}
+On every interval satisfying \eqref{eq:lapse}--\eqref{eq:law},
+\[
+  L<\frac{3-\lambda}{1-\lambda} \qquad (0\leq\lambda<1).
+\]
+For a given law let $x_1 u(x_1)=1$ and set $\Delta=1-h(x_1)$. Then $\Delta>0$ and
+\begin{equation}
+ L<\frac{3-\lambda+\Delta}{1-\lambda+\Delta}
+ \qquad (0\leq\lambda<1+\Delta).
+ \label{eq:fixedgap}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Equations \eqref{eq:pressure} and \eqref{eq:convex} give $r_i<2b/(3-\lambda)$ for $\lambda<1$. Use $b-r_f<b$ in \eqref{eq:factor}. For the stronger statement, $xu(x)$ increases continuously from zero to infinity since $u>0$ is increasing. This defines $x_1$ uniquely, and \eqref{eq:convex} at $x_1$ gives $\Delta>0$.
+
+Differentiating the prescribed $W$ on the matched strip yields
+\[
+ xu=W+P=\frac{A-2br}{r^2},\qquad
+ \kappa=\frac{br}{A-2br}.
+\]
+Thus $\kappa\leq1$ implies $3br\leq A$, and $xu\ge b/r>1$. In particular $x>x_1$. The increasing function $xu-h$ exceeds $\Delta$ there. Replacing the pressure lower bound by $P>\Delta-\lambda$ proves \eqref{eq:fixedgap}.
+\end{proof}
+
+A real-analytic law on the connected domain $x>0$ faces a stronger obstruction. The exact patch prescribes
+\[
+ h(x)=\frac{A}{Q}x-\frac{4b}{\sqrt Q}\sqrt{x}+3-\lambda .
+\]
+Analytic continuation along the positive axis would force this identity down to arbitrarily small fields, where its derivative is negative. The smooth examples below necessarily lose real analyticity somewhere away from the vacuum. This argument uses an exact match on an open interval.
+
+\subsection{What changes for other observers?}
+If the total matter satisfies the strong energy condition on the patch, $\rho+p_r=0$ gives $P\geq0$ and hence $r\leq 2b/3$. The threefold bound then follows directly for the chosen clocks. A timelike curve of any orientation has $d\tau\leq -dr/\sqrt{-f}$ on the trapped branch. Its duration inside this restricted patch is at most
+\begin{equation}
+ \int_0^{\min(2b/3,b-\alpha)}
+ \frac{dr}{\sqrt{(b-r)^2-\alpha^2}}
+ =
+ \operatorname{arcosh}(b/\alpha)-
+ \operatorname{arcosh}\!\left(\max\{1,b/(3\alpha)\}\right)
+ \leq\operatorname{arcosh}3 .
+ \label{eq:path}
+\end{equation}
+The difference increases up to $b/\alpha=3$ and decreases thereafter by differentiation. This bounds a proper duration in units of $H^{-1}$. It does not bound radial growth for a freely chosen congruence.
+
+\section{Building the law and the exterior}
+
+The pressure test gives an upper bound. To see what can approach it, the value of the electromagnetic energy at the join must agree with the integral of its derivative from the vacuum. Matching slopes alone would leave the cosmological constant undetermined.
+
+\begin{lemma}[Smooth extension]\label{lem:join}
+Let a smooth high-field function $h_*$ be given from slightly below $x_0>0$ to infinity, with $u_*=h_*'>0$ and $0<\kappa_*=xu_*'/u_*<1$. If
+\begin{equation}
+ \frac12<\frac{h_*(x_0)}{x_0u_*(x_0)}<1 ,
+ \label{eq:join}
+\end{equation}
+there exists a smooth $h$ satisfying \eqref{eq:law}, equal to $h_*$ above $x_0$ and to $kx^2/2$ near zero for some $k>0$.
+\end{lemma}
+\begin{proof}
+Choose a smooth $\beta$ equal to $1$ near zero and $\kappa_*$ near $x_0$, and constant $s\in(0,1)$ in between. Use convex combinations with smooth steps constant near the ends of the two transition intervals. Put
+\[
+ u(x)=u_*(x_0)\exp\!\left(-\int_x^{x_0}\frac{\beta(z)}{z}\,dz\right),
+ \qquad h(x)=\int_0^x u(z)\,dz .
+\]
+Then $\kappa=\beta$, $u=kx$ near zero and $u=u_*$ near $x_0$. As the two end intervals shrink, $u(x)/u_*(x_0)$ tends pointwise in the interior to $(x/x_0)^s$ and is bounded by one. Thus $h(x_0)/(x_0u_*(x_0))$ tends to $1/(1+s)$. Pick two values of $s$ bracketing the target in \eqref{eq:join} through these limits. Fix sufficiently small end widths, then use continuity in $s$ to match $h(x_0)$ exactly. The laws now agree near the join.
+\end{proof}
+
+For every such extension, $u(x)/x$ is non-increasing, so $2h(x)\geq xu(x)$ by integration. Along with $W+P=xu>0$ this proves $W\geq |P|$ for $\lambda\geq0$. The dominant energy condition follows, including the radial tension.
+
+\begin{theorem}[Sharpness and the threshold]\label{thm:threshold}
+For $0\leq\lambda<1$ the first bound of Theorem~\ref{thm:bound} is sharp as a supremum over laws. At $\lambda=1$ the factors are unbounded over laws. For fixed $\lambda\geq0$, a single law supporting arbitrarily large finite $L$ exists if and only if $\lambda>1$. The examples have a smooth Maxwell weak-field region and use a continuously variable classical flux when the law is fixed.
+\end{theorem}
+
+\begin{proof}[Proof for $0\leq\lambda\leq1$]
+Take $b=1/2$ and choose $R$ strictly below and approaching $R_*=2b/(3-\lambda)$. Set
+\[
+ \alpha=b-R,\quad Q=1,\quad x_0=R^{-2},\qquad
+ h_*(x)=Ax-4b\sqrt{x}+3-\lambda .
+\]
+Here $A=1+R-R^2$ and $3bR<A$, so the derivative and speed conditions hold up to $r=R$ and a little beyond it. At the join,
+\[
+ x_0u_*(x_0)-h_*(x_0)=2b/R-3+\lambda\longrightarrow 0^+ ,
+ \qquad x_0u_*(x_0)=\frac{A-2bR}{R^2}>1 .
+\]
+The ratio in \eqref{eq:join} approaches one from below. Apply the lemma for each sufficiently large $R$ in the sequence.
+
+Integrate \eqref{eq:q} with $\lim_{r\downarrow0}rf=0$, fixing the free mass constant. The lapse is exactly \eqref{eq:lapse} up to $R$, where $f(R)=0$, $f'(R)=2\alpha>0$ and $q(R)=1-2R\alpha<1$. For $r>R$, $P$ is strictly decreasing in $r$ by \eqref{eq:convex}. At $\lambda=0$ it stays positive and $q$ decreases to zero. Thus $rf$ increases strictly outside $R$. The Maxwell tail gives finite mass and an asymptotically flat end.
+
+For $\lambda>0$, $P$ tends to $-\lambda$. The function $q$ increases eventually and tends to infinity. Any preceding decrease ends at its unique minimum if present, so $q$ crosses one exactly once beyond $R$. Consequently $rf$ first increases, then decreases to $-\infty$, giving one additional simple cosmological root. In both cases there is a static interval immediately outside $R$.
+
+Taking $r_i\uparrow R$ and $r_f\downarrow0$ gives the supremum $b/(b-R)$ for this interior. Then send $R\uparrow R_*$ to obtain the claimed factor for $\lambda<1$ and unbounded growth at $\lambda=1$. Theorem~\ref{thm:bound} excludes unbounded growth at or below one for any fixed law. At $\lambda=0$ a path of constant $t$ and angles in the trapped region also approaches equality in \eqref{eq:path}.
+\end{proof}
+
+\begin{proof}[Proof for $\lambda>1$]
+Choose $j>0$ with
+\[
+ j^2<\min\left\{\frac12,\frac{1}{2\lambda-1}\right\},
+ \qquad h_*(x)=(1+j^2)x-4j\sqrt{x}+3-\lambda .
+\]
+At $x=1/j^2$, $xu_*-h_*=\lambda-1$ and $2h_*-xu_*=1/j^2+1-2\lambda$ are both positive. Also
+\[
+ u_*=1+j^2-2j/\sqrt{x},\qquad
+ \kappa_*=\frac{j}{(1+j^2)\sqrt{x}-2j}
+\]
+is positive and decreasing from $j^2/(1-j^2)<1$ towards zero on $x\geq1/j^2$. Choose $x_0$ slightly below $1/j^2$ and apply Lemma~\ref{lem:join} \emph{once}.
+
+Vary $Q=1-\alpha^2$ with $\alpha\downarrow0$ and set $b=j\sqrt Q$. Again set $\lim_{r\downarrow0}rf=0$. Direct integration gives
+\begin{equation}
+ f=1-(1+j^2)Q+2j\sqrt Q\,r-r^2
+   =\alpha^2-(b-r)^2,\qquad r\leq\sqrt{Q/x_0}.
+ \label{eq:family}
+\end{equation}
+For small $\alpha$ both roots $r_h=b-\alpha$ and $r_c=b+\alpha$ lie strictly within the exact interval. At $r_c$, $q=1+2r_c\alpha>1$ and $P<0$. Thereafter $P$ decreases and $q$ increases, so $rf$ remains negative. The far end has a Maxwell field and positive vacuum energy.
+
+In each construction select the future black-hole branch of the inner boundary of the static region. In ingoing coordinates $dr/dv\leq f/2$ for future causal curves with $dv>0$ and the future constant-$v$ rays go inward. Below the smaller root (or sole root in the flat case) no future causal curve escapes to larger spheres. It terminates at the spacelike curvature singularity at $r=0$ if maximally extended to the future there. Above that root in the static region, outward rays escape to flat infinity or cross the future cosmological horizon in outgoing coordinates and reach the expanding conformal end. This identifies the black hole relative to that end.
+
+The available duration in \eqref{eq:family} tends to infinity as $\log(b/\alpha)$. In fact any compact radial rectangle in $(T,X)$ fits after a constant translation in $X$ to make $Xe^T>1$, then taking $\alpha$ small enough for $\alpha Xe^T<b$. Each individual clock has finite remaining lifetime.
+\end{proof}
+
+\section{A magnetic action with both polarisations controlled}\label{sec:action}
+
+Here we specify what the scalar function $h$ represents off the magnetic axis. This avoids extrapolating causality of one electromagnetic mode to the other. Let
+\[
+ F=\tfrac12(\mathbf B^2-\mathbf E^2),\quad G=\mathbf E\cdot\mathbf B,\qquad
+ U=\tfrac12(\sqrt{F^2+G^2}+F),\quad V=\tfrac12(\sqrt{F^2+G^2}-F).
+\]
+Use the Lagrangian density per unit metric volume $(\mathcal R-2\lambda)/(16\pi)-\mathcal L(F,G)$, with $\mathcal R$ the scalar curvature in our units. Set
+\[
+ g(\sigma)=\frac{h(\sqrt{2\sigma})}{k},\qquad
+ \nu(\sigma)=g'(\sigma)=\frac{u(x)}{kx},\qquad x=\sqrt{2\sigma}.
+\]
+Here $k$ is the Maxwell coefficient from the lemma. Then $g=\sigma$ near zero, $0<\nu\leq1$, $g''\leq0$ and $g'+2\sigma g''=\nu\kappa>0$. These are the self-dual causality conditions of Russo and Townsend \cite[eqs.~(1.23), (1.24), (4.1)]{dual}. With our sign for the matter action their construction reads
+\begin{equation}
+ V=(\sigma-U)\nu(\sigma)^2,\qquad
+ \mathcal L=\frac{k}{8\pi}
+       \left[g(\sigma)-\frac{2V}{\nu(\sigma)}\right],\qquad \sigma\geq U .
+ \label{eq:dual}
+\end{equation}
+The derivative of the right side of the first equation with respect to $\sigma$ is at least $\nu^2\kappa>0$. This defines a unique finite $\sigma$ for $0\le V<\lim_{\sigma\to\infty}\sigma\nu^2$. The upper electric invariant is finite here because $u$ approaches a finite positive limit. Every finite purely magnetic field is allowed. Near $F=G=0$ the Maxwell expression removes the square-root ambiguity.
+
+On the magnetic solution the two-form is $Q\sin\theta\,d\theta\wedge d\varphi$ and $x=Q/r^2$. The two-form and its constitutive dual are closed. The latter is a radial two-form with no angular dependence. This also works in the time-dependent spherical geometry below. Metric variation gives $W-\lambda=8\pi\mathcal L=h$ and $P+\lambda=8\pi(2F\mathcal L_F-\mathcal L)=xu-h$ at $G=0$, $F=x^2/2>0$.
+
+For a direct check, differentiation of \eqref{eq:dual} on this axis gives
+\[
+ 8\pi\mathcal L_F=k\nu,\qquad
+ 1+\frac{2F\mathcal L_{FF}}{\mathcal L_F}=\kappa,\qquad
+ 1-\frac{2F\mathcal L_{GG}}{\mathcal L_F}=\nu^{-2}.
+\]
+For the last equality expand $U=F+G^2/(4F)+O(G^4)$, $V=G^2/(4F)+O(G^4)$ at fixed $F$. It follows that $\sigma=F+(1+\nu(F)^{-2})G^2/(4F)+O(G^4)$. The middle equality agrees with the magnetic angular speed in the single-invariant calculation of De Felice and Tsujikawa \cite[eq.~(3.14)]{defelice}.
+
+Normalise the electromagnetic Lagrangian $-\mathcal L$ by $k/(8\pi)$ before Legendre transforming in $\mathbf E$. With the magnetic axis last, the Hessian of the resulting energy in the displacement and magnetic variables has vanishing mixed block and positive blocks
+\[
+ D_0=\operatorname{diag}(\nu^{-1},\nu^{-1},\nu),\qquad
+ B_0=\operatorname{diag}(\nu,\nu,\nu\kappa).
+\]
+Indeed $D_0$ inverts the electric response at zero electric field. The parity of \eqref{eq:dual} in $G$ eliminates mixed terms. For a unit wave normal $\mathbf n$ making angle $\theta$ with the magnetic axis, put $K\mathbf w=\mathbf n\times\mathbf w$. The Maxwell curl equations give the squared speeds on the transverse space as the two nonzero eigenvalues of $-KB_0KD_0$,
+\[
+ \cos^2\theta+\nu^2\sin^2\theta,\qquad
+ \cos^2\theta+\kappa\sin^2\theta .
+\]
+They lie in $(0,1]$ at each finite magnetic field. The positive energy Hessian symmetrises the curl equations in this local frame. These checks give no global mode stability statement or uniform estimate as the singularity is approached.
+
+\section{The mass increment that closes the static region}
+
+Use the long family \eqref{eq:family} at fixed $j$, hence $b\to b_0=j>0$. Add a nonnegative constant $m$ to the spherical mass, holding the charge fixed. The lapse changes by $-2m/r$ at every radius. The static region survives precisely for $m<m_c$, where
+\begin{equation}
+ r_p=\frac{2b+\sqrt{b^2+3\alpha^2}}{3},\qquad
+ m_c=\frac{r_p}{2}\big[\alpha^2-(b-r_p)^2\big]
+      =\frac{b\alpha^2}{2}+O(\alpha^4).
+ \label{eq:crit}
+\end{equation}
+Indeed $r_p$ is the unique maximiser of $rf$ in the original positive interval. Outside it the lapse cannot become positive after this shift. At equality the two static roots coalesce. In terms of the available logarithmic growth $N_{\rm avail}=\log(b/\alpha)$,
+\[
+ m_c=\frac{b^3}{2}\,e^{-2N_{\rm avail}}\big(1+O(\alpha^2)\big).
+\]
+Increasing the available separation factor tenfold thus reduces the mass margin by about a hundredfold near this limit.
+
+\subsection{A pulse of null dust}
+
+In ingoing coordinates now let the added mass vary with $v$. In the quadratic region write
+\begin{equation}
+ ds^2=-F_m\,dv^2+2\,dv\,dr+r^2d\Omega^2,\qquad
+ F_m=\alpha^2-(b-r)^2-\frac{2m(v)}r .
+ \label{eq:Vaidya}
+\end{equation}
+Apply the same subtraction to the completed lapse wherever the ingoing chart is used. We take a smooth pulse with $m$ initially zero, $m_v\geq0$ and $m$ eventually constant. The radial derivatives of the total spherical mass are unchanged. By the generalised Vaidya equations \cite[eqs.~(1)--(2)]{wang}, the extra stress is
+\[
+ T^{\rm dust}_{ab}=\frac{m_v}{4\pi r^2}(dv)_a(dv)_b .
+\]
+This is an additional source of null dust, separate from the nonlinear electromagnetic field. During accretion the roots of $F_m$ mark marginal spheres. Our conclusions concern the static interval of the final lapse and local clock measurements. No identification of a dynamical root with an event horizon is required.
+
+Consider a clock starting just before possible infall at $\tau=0$, $v=v_0$, with $y=b-r=C\alpha$ for fixed $C>1$. Take the initial velocity of \eqref{eq:clock}. Dots below denote dimensionless proper time derivatives,
+\[
+ \dot y(0)=C\alpha,\qquad \dot v(0)=\frac{1}{\alpha(1+C)} .
+\]
+Using $-F_m\dot v^2+2\dot v\dot r=-1$ and the radial geodesic equations,
+\begin{equation}
+ \ddot v=-(y+m/r^2)\dot v^2,\qquad
+ \ddot y=y+\frac{m}{r^2}+\frac{m_v}{r}\dot v^2 .
+ \label{eq:geo}
+\end{equation}
+Thus $\dot v$ stays positive and decreases while $r>0$. The inequality $\dot y\ge y>0$ follows by applying the integrating factor $e^\tau$ to $\dot y-y$.
+
+The radial stretching acceleration per unit length for a Jacobi field $J$ and the transverse one for neighbouring rotated geodesics are
+\begin{equation}
+ \frac{\ddot J}{J}=-\tfrac12\partial_r^2 F_m=1+\frac{2m}{r^3},
+ \qquad
+ \frac{\ddot r}{r}=-\frac yr-\frac{m}{r^3}-\frac{m_v\dot v^2}{r^2} .
+ \label{eq:tides}
+\end{equation}
+The radial formula uses the sectional curvature of the two-metric in \eqref{eq:Vaidya}, and the transverse one follows from rotational symmetry. Only the transverse expression contains the flux explicitly. For a thin initial shell first let the duration tend to zero at fixed $\alpha$. At $r_0=b-C\alpha$ the quantities $r,\dot v,J,\dot J$ stay continuous. Integrating \eqref{eq:geo} gives
+\[
+ \left[\frac{\dot r}{r}\right]=-\frac{\Delta m}{r_0^2\alpha(1+C)} .
+\]
+At $\Delta m=m_c$ this kick is $O(\alpha)$, although the ratio of its magnitude to the initial sideways contraction rate tends to $1/[2C(1+C)]$.
+
+\section{A sharp loss of remaining clock time}
+
+Burnett \cite[Sec.~V]{burnett} considers how long an observer can survive in a black hole when additional matter falls in. His pressure assumptions for trapped Schwarzschild data differ from the radial tension here. We ask how much time the particular clock in \eqref{eq:geo} can lose under any nonnegative incoming profile within a mass budget.
+
+\begin{theorem}[Uniform loss bound]\label{thm:loss}
+Let $m(v)=0$ for $v\le v_0$ and $0\leq m\leq\alpha^2\mu(\alpha)$ with $\mu(\alpha)\to\mu_0\geq0$ finite. Let $T_*$ be the remaining proper time of the specified clock to $r=0$ in \eqref{eq:Vaidya} and $T_*^0=\log[b/(C\alpha)]$ the time without the pulse. Uniformly over the allowed profiles,
+\begin{equation}
+ 0\leq T_*^0-T_*
+ \leq\log\!\left(1+\frac{\mu_0}{2b_0 C(1+C)}\right)+o(1)
+ \qquad(\alpha\downarrow0).
+ \label{eq:loss}
+\end{equation}
+Both bounds are attained in the limit. At budget $m_c$ the upper limit is $\log(1+1/[4C(1+C)])$. A sequence of smooth critical pulses attains it while the peak contribution of the dust to \eqref{eq:tides} along the clock tends to zero.
+\end{theorem}
+
+\begin{proof}
+Fix $0<\delta<b_0$ and first stop at $y=\delta$, at time $T_\delta$. Write $T_\delta^0=\log(\delta/(C\alpha))$ and $M=m/\alpha^2$ along the clock. Solving the forced equation \eqref{eq:geo} with the initial velocity above gives for $0\leq t\leq T_\delta$
+\begin{equation}
+ \frac{e^{-t}y(t)}{\alpha}
+ =C+\frac{1}{2\alpha}\int_0^t e^{-\tau}
+ (1-e^{-2(t-\tau)})\left(\frac{m}{r^2}\,d\tau+\frac{\dot v}{r}\,dm\right).
+ \label{eq:force}
+\end{equation}
+In this integral $t$ denotes elapsed proper time. The measure $dm$ is nonnegative. Since $r\ge b-\delta$ and $\alpha\dot v\leq1/(1+C)$, the ordinary integral contributes $O(\alpha)$ after the prefactor and the mass integral is bounded independently of the peak flux. Consequently $e^{-t}y(t)=O(\alpha)$ throughout and $e^{-T_\delta}=O(\alpha)$.
+
+Replace $1/r$ by $1/b$ in the weighted mass term at the stopping point. The error is $O(\alpha)$ because $e^{-\tau}(1/r-1/b)=e^{-\tau}y/(rb)$. Removing the end correction costs another $O(\alpha)$ since $e^{-\tau}e^{-2(T_\delta-\tau)}\leq e^{-T_\delta}$. Taking logarithms in \eqref{eq:force} gives
+\begin{equation}
+ T_\delta^0-T_\delta=
+ \log\!\left(1+\frac{1}{2Cb}\int_0^{T_\delta} e^{-\tau}\alpha\dot v\,dM\right)
+ +O(\alpha).
+ \label{eq:integral}
+\end{equation}
+The integral is between zero and $\mu(\alpha)/(1+C)$. The lower bound on the loss is exact by $\dot y\geq y$.
+
+To remove the cutoff, fix $0<\epsilon<b_0-\delta$. Until $r=\epsilon$, the variable $w=\dot y-y$ solves
+\[
+ dw+w\,d\tau=\frac{m}{r^2}\,d\tau+\frac{\dot v}{r}\,dm,\qquad w(0)=0.
+\]
+Using the decaying integrating kernel gives $0\leq w=O_\epsilon(\alpha)$ with no bound on $m_v$. The time from $y=\delta$ to $y=b-\epsilon$ therefore differs from the unperturbed time by $O_{\epsilon,\delta}(\alpha)$ by integration of $1/(y+w)$. The remaining time is at most $\log[b/(b-\epsilon)]$ in both cases. Sending $\alpha$ to zero and then $\epsilon$ to zero proves the uniform bound \eqref{eq:loss} and transfers the limiting losses from \eqref{eq:integral} to $r=0$.
+
+Zero loss is realised by taking zero flux. A pulse can also be delayed until after the clock ends since $\dot v\leq1/[\alpha(1+C)]$ and $T_*\leq T_*^0$. For the upper end, use a smooth nondecreasing step $S$ from zero to one on $[0,1]$, constant outside it, and take
+\begin{equation}
+ m(v)=\alpha^2\mu(\alpha)\,S\!\left(\sqrt{\alpha}(v-v_0)\right).
+ \label{eq:pulse}
+\end{equation}
+On the first unit of proper time, \eqref{eq:force} gives $y=O(\alpha)$ and $(1/\dot v)^{\displaystyle\cdot}=y+m/r^2=O(\alpha)$. Thus $\dot v$ is of order $1/\alpha$ there. The pulse passes in proper time $O(\sqrt{\alpha})$, throughout which $\alpha\dot v=1/(1+C)+O(\sqrt{\alpha})$. The integral in \eqref{eq:integral} tends to $\mu_0/(1+C)$. Meanwhile $m_v=O(\alpha^{5/2})$ and $r$ is bounded below on the support of the flux, so the dust tide $m_v\dot v^2/r^2$ is $O(\sqrt{\alpha})$. Taking $\mu=m_c/\alpha^2\to b_0/2$ gives the critical case.
+\end{proof}
+
+This last smallness statement applies only to the dust term. The background and the added mass can still produce large tides near the singularity. Likewise, with $J(0)=\dot J(0)=1$, comparison of \eqref{eq:tides} to constant coefficients gives $1\leq J/e^\tau\leq\exp(O(\alpha^2\tau))$ up to $y=\delta$. The estimate need not hold to $r=0$. Positive flux also focuses oppositely directed null beams, breaking the exact optical agreement.
+
+\section{Numerical examples and checks}
+
+Here is one explicit law for which the vacuum energy is an output. Set $j=1/2$, $x_0=25/9$ and $W=5x/4-2\sqrt x+3$ above $x_0$. Let $S(t)=a(t)/(a(t)+a(1-t))$ with $a(t)=e^{-1/t}$ for $t>0$ and zero otherwise. In the extension lemma take $\beta=1$ for $x\le2$, and on $2<x<x_0$ put
+\[
+ \beta=1+S\!\left(\frac{x-2}{x_0-2}\right)
+ \left(\frac{1}{2(5\sqrt{x}/4-1)}-1\right).
+\]
+Integrating backwards gives $\lambda=W(0)\simeq 2.1756907866$ and $k\simeq0.2523847008$. Independent quadrature and ODE evolution agree within $10^{-10}$. This law supports \eqref{eq:family} as the flux varies.
+
+For this example, with $C=2$ and budget $m_c$, the predicted largest limiting loss is $\log(25/24)\simeq 0.0408220$. We compare the thin-shell limit with a finite-width pulse in Table~\ref{tab:times}. In the constant-mass portion after an initial jump, conservation of $F_m\dot v-\dot r$ and the shell kick give a direct independent quadrature. Specifically put $D=m_c/[\alpha^2 r_0(1+C)]$. Then
+\[
+ \dot y^2=y^2+\alpha^2(2CD+D^2)+2m_c(1/r-1/r_0).
+\]
+Integrate $dy/\dot y$ from $C\alpha$ to the chosen endpoint for the perturbed time. For comparison the finite-width calculation integrates \eqref{eq:geo} in proper time, with the mass fraction $10s^3-15s^4+6s^5$ over $s=\tau/10^{-5}\in[0,1]$, extended by constants. This $C^2$ numerical profile defines a function of $v$ because $\dot v>0$. It differs from the smooth asymptotically low-peak sequence \eqref{eq:pulse}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Loss to $y=1/8$} & Loss to $r=0$\\
+\cmidrule(lr){2-3}\cmidrule(l){4-4}
+$\alpha$ & Thin shell & Finite width & Thin shell\\
+\midrule
+$10^{-2}$ & 0.043293617 & 0.043293265 & 0.046772916\\
+$10^{-3}$ & 0.041211213 & 0.041210879 & 0.041255441\\
+$10^{-4}$ & 0.040861933 & 0.040861599 & 0.040862467\\
+$10^{-5}$ & 0.040825994 & 0.040825661 & 0.040826001\\
+\bottomrule
+\end{tabular}
+\caption{Dimensionless time loss at the critical mass. The finite-$\alpha$ values can exceed the asymptotic bound. Multiply by $H^{-1}$ to obtain physical time.}
+\label{tab:times}
+\end{table}
+
+For a check of the threshold itself, let $R=(1-\varepsilon)R_*$ in Theorem~\ref{thm:threshold}. At $\lambda=1$, splicing three different laws with $\varepsilon=10^{-2},2\times10^{-3},5\times10^{-4}$ gives available factors of $100$, $500$ and $2000$ respectively. The check integrates the energy from the vacuum and independently evaluates the pressure integral in \eqref{eq:convex}. It also evolves the smooth pulse \eqref{eq:pulse} in scaled advanced time. For $\alpha=10^{-3}$ and $10^{-9}$ the sampled peak dust tide is about $0.00665$ and $0.00000703$ respectively.
+
+Reproduction files in the accompanying repository are \texttt{matter\_check.py} for the magnetic law and characteristics, \texttt{infall\_check.py} for the clock evolution, and \texttt{threshold\_check.py} for the varying-law construction. They use synthetic inputs. Numerical agreement tests the formulas at selected points and does not certify the limiting inequalities.
+
+\section{Scope and open questions}
+
+The cosmological threshold concerns one exact quadratic geometry, a chosen freely falling family and the magnetic conditions \eqref{eq:law}. Its sharpness uses smooth constitutive laws, a freely adjusted central integration constant and classical charge. A fixed action does not fix the charge, the asymptotic mass or a cosmological formation history. The mass budget in \eqref{eq:loss} measures a change of spherical mass at fixed radius. A local observer's flux can have a very different magnitude.
+
+Two tests would clarify the physical significance. First, what remains of the fixed-law gap if analytic magnetic laws need reproduce clock timings and optical distances only to a finite tolerance? Second, can nonspherical disturbances or solutions evolved from regular collapse data support the long clock intervals found here? The characteristic test and the exact null dust evolution answer neither stability question.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{jacobson} T. Jacobson, \emph{When is $g_{tt}g_{rr}=-1$?} \arx{0707.3222}.
+\bibitem{halilsoy} M. Halilsoy, O. Gurtug and S. H. Mazharimousavi,
+\emph{Modified Rindler acceleration as a nonlinear electromagnetic effect}, \arx{1212.2159}.
+\bibitem{boonserm} P. Boonserm, T. Ngampitipan, A. Simpson and M. Visser,
+\emph{Decomposition of total stress-energy for the generalised Kiselev black hole}, \arx{1910.08008}.
+\bibitem{dariescu} M.-A. Dariescu, C. Dariescu, V. Lungu and C. Stelea,
+\emph{The Kiselev solution in power-Maxwell electrodynamics}, \arx{2206.12876}.
+\bibitem{energy} J. G. Russo and P. K. Townsend,
+\emph{Causality and Energy Conditions in Nonlinear Electrodynamics}, \arx{2404.09994}.
+\bibitem{dual} J. G. Russo and P. K. Townsend,
+\emph{Dualities of Self-Dual Nonlinear Electrodynamics}, \arx{2407.02577}.
+\bibitem{bronnikov} K. A. Bronnikov,
+\emph{Regular magnetic black holes and monopoles from nonlinear electrodynamics}, \arx{gr-qc/0006014}.
+\bibitem{defelice} A. De Felice and S. Tsujikawa,
+\emph{Instability of nonsingular black holes in nonlinear electrodynamics}, \arx{2410.00314}.
+\bibitem{blackholes} J. G. Russo and P. K. Townsend,
+\emph{Black holes and causal nonlinear electrodynamics}, \arx{2601.07789}.
+\bibitem{castro} A. Castro, F. Mariani and C. Toldo,
+\emph{Near-extremal limits of de Sitter black holes},
+\href{https://doi.org/10.1007/JHEP07(2023)131}{JHEP 07 (2023) 131}.
+\bibitem{wang} A. Wang and Y. Wu,
+\emph{Generalized Vaidya Solutions}, \arx{gr-qc/9803038}.
+\bibitem{burnett} G. A. Burnett,
+\emph{Just how long can you live in a black hole and what can be done about it?}
+\arx{gr-qc/9504031}.
+\end{thebibliography}
