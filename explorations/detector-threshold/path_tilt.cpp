@@ -50,7 +50,7 @@ void setup(){
      double weight=mass[a][i]*mass[b][j]*upper[i][j]*factor*alloc;
      cells.push_back({mode,i,j,1/alloc,weight});probs.push_back(weight);tot+=weight;
    }
-   cerr<<"mode "<<mode<<" integral bound "<<setprecision(14)<<B<<"\n";
+   cerr<<"mode "<<mode<<" proposal mass "<<setprecision(14)<<B<<"\n";
  }
  choose=discrete_distribution<int>(probs.begin(),probs.end());
  cerr<<"total "<<tot<<"\n";
@@ -180,7 +180,7 @@ struct Sample {
    double den=(sq(f.second)+sq(g2.second)+k+kp)*.25;
    double A=tot*cl.bound*(k/upper[cl.i][cl.j])*f.first*g2.first/
      (den*sq(z)*pow(1+z,m==4?0:2*(4-a-b)));
-   if(abs(A)>2.00001*tot*cl.bound)throw runtime_error("bound");
+   if(abs(A)*(*max_element(L.begin(),L.end()))*(*max_element(R.begin(),R.end()))>2.00001*tot*cl.bound)throw runtime_error("bound");
    if(m==4)return {-A*xy,0,0,0};
    return {A*xy,A*(xy-l*r),A*(xy-s2),A*(s2-l*r)};
  }
