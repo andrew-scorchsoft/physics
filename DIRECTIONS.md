@@ -103,18 +103,22 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
 | Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Done | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
 | Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Done | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
-| Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
-| Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
-| Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
-| Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
-| Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
-| Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
+| Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Done | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
+| Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Done | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
+| Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Done | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
+| Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Done | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
+| Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Done | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
+| Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Done | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
 | Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Done | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Idea | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
 | Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
+| Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Idea | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
+| Not yet | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](#d96) | Idea | For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations? |
+| Not yet | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](#d97) | Idea | For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample? |
+| Not yet | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](#d98) | Idea | On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels? |
 
 ## How scoring works
 
@@ -1408,92 +1412,98 @@ For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading c
 <a id="d81"></a>
 ### D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows?
 
 - **Why it matters:** The lower estimates apply but the matching sequences can have vanishing energy. A fixed load would test whether the self-gravity of the scalar adds an unavoidable cost.
 - **First step:** Rescale the linear trial profiles to the required incident energy. Bound the change of the exterior lapse uniformly through the far region and compare the marginal flux with the linear one.
 - **What would kill it:** A bound that needs the energy to vanish with duration cannot settle the question. A sequence of finite-amplitude solutions attaining the constants would exclude an extra leading cost.
+- **How it ended:** R233. Fixed positive energy preserves both constants. Delayed readings obey a full terminal-penalty law.
 - **Grows from:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
 - **What we saw:** Both matching limits in Gravity 27 use arbitrarily small input at each duration.
 - **Closest published work:** Guzmán and Lora-Clavijo 1201.3598 compare nonlinear profiles. Das, Gibbons and Mathur hep-th/9609052 treat low-energy absorption. Searched: 27 December 2026. See the finite-time and nonlinear absorption comparisons in the pulse search notes.
-- **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
+- **Working notes:** [explorations/horizon-information/follow-up/absorption/manuscript.tex](explorations/horizon-information/follow-up/absorption/manuscript.tex)
 
 <a id="d82"></a>
 ### D82 · Can one exterior supply the two independent probes for a trapping test?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value?
 
 - **Why it matters:** Gravity 28 assumes control of both past edges. Real sources might be unable to excite the second independent profile before the geometry changes.
 - **First step:** In a fixed background compute the direct and reflected profiles of two timed signals at the local diamond. Test rank and conditioning under an energy budget before adding mass evolution.
 - **What would kill it:** Identical or nearly proportional responses across all admissible inputs rule out uniform control. Using freely prescribed interior data evades the question.
+- **How it ended:** R234. Both gradient directions are accessible. The optimised scalar response decays quadratically on shrinking squares.
 - **Grows from:** [R189](RESULTS.md#r189), [R211](RESULTS.md#r211), [R213](RESULTS.md#r213)
 - **What we saw:** A reflected pulse supplies a second direction in the earlier model, while its effect on the long delay constrains the experiment.
 - **Closest published work:** Kehle and Shlapentokh-Rothman 1804.05438 consider linear interior scattering. Stefanov and Yang 1607.08690 use boundary data. Searched: 27 December 2026. See the comparisons on characteristic inverse measurements and interior scattering in the signals and pulses notes.
-- **Working notes:** [explorations/horizon-information/manuscripts/signals/search.md](explorations/horizon-information/manuscripts/signals/search.md)
+- **Working notes:** [explorations/horizon-information/follow-up/probes.md](explorations/horizon-information/follow-up/probes.md)
 
 <a id="d83"></a>
 ### D83 · Can a retimed pulse still produce a large interior gradient?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass?
 
 - **Why it matters:** The original meeting delay fails. A shorter delay could still allow large gradients from a single exterior.
 - **First step:** Track a reflected ray using the corrected mass after the first pulse. Put a second bounded profile on the corresponding interval of advanced time and estimate both null derivatives where they meet.
 - **What would kill it:** A uniform bound on the product of the derivatives in the perturbed geometry would exclude the route. The linear profile on the unperturbed geometry does not settle it.
+- **How it ended:** R235. Two unequal compact pulses give unbounded invariant growth across the background family after retiming.
 - **Grows from:** [R195](RESULTS.md#r195), [R196](RESULTS.md#r196), [R211](RESULTS.md#r211)
 - **What we saw:** The delay obstruction only excludes the original timing. The location and curvature of a new encounter remain unknown.
 - **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift on Kerr. The gravity and boundary preparation here differ. Searched: 27 December 2026. See the inner scattering and mass feedback discussion in the pulse manuscript search.
-- **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
+- **Working notes:** [explorations/horizon-information/follow-up/collision-paper/manuscript.tex](explorations/horizon-information/follow-up/collision-paper/manuscript.tex)
 
 <a id="d84"></a>
 ### D84 · Can one fixed matter theory hide the sign of trapping?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign?
 
 - **Why it matters:** If a field equation fixes the missing derivative, a known matter law would supply information absent from the measurement protocol.
 - **First step:** Fix the Einstein massless scalar equations and characteristic gauge. Compare their constraint and mixed equations for the two radii before trying to construct a pair. Track which matter data are actually measured.
 - **What would kill it:** A uniqueness identity fixes the sign in that theory. A pair obtained by separately defining two stress tensors from the Einstein tensor alone does not answer the question.
+- **How it ended:** R236. A fixed positive kinetic action suffices for ambiguity. Exact radial scalar data force uniqueness.
 - **Grows from:** [G24](PAPERS.md#g24), [G25](PAPERS.md#g25), [G28](PAPERS.md#g28), [R213](RESULTS.md#r213)
 - **What we saw:** Gravity 28 permits different matter sources. Gravity 25 shows how restricting a law changes what a clock can imitate.
 - **Closest published work:** Dafermos on the spherical scalar equations and Stefanov and Yang on boundary data. The allowed observations here are local and restricted. Searched: 27 December 2026. See manuscripts/signals/search.md. Follow-up search on spherical inverse waves, trapping, matter equations and characteristic data did not locate this exact comparison.
-- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+- **Working notes:** [explorations/horizon-information/follow-up/matter.md](explorations/horizon-information/follow-up/matter.md)
 
 <a id="d85"></a>
 ### D85 · What do a few uncertain horizon areas tell us about future accretion?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26?
 
 - **Why it matters:** An exact continuous record can force a divergent rate. Finite measurements could leave even the existence of a useful lower bound in doubt.
 - **First step:** Fix the cosmological family, affine normalisation and positive cosmological constant. Use two radius intervals and their affine separation. Optimise the endpoint data over compatible histories, then allow uncertainty between cuts.
 - **What would kill it:** Exhibit compatible histories driving the inferred extra cost to zero, or show a positive lower bound with examples approaching it. Fixing the unmeasured endpoint derivative would evade the problem.
+- **How it ended:** R237. An exact optimisation and three-cut test distinguish the information in finite areas from the continuous dust prior.
 - **Grows from:** [G26](PAPERS.md#g26), [R174](RESULTS.md#r174), [R210](RESULTS.md#r210)
 - **What we saw:** The exact reconstruction in Gravity 26 uses continuous data. Its final section asks what remains when only a few cuts are known.
 - **Closest published work:** Faraoni on cosmological horizons and Ashtekar, Bonga and Kesavan on Vaidya influx with positive vacuum energy. Neither comparison supplies this finite-data optimisation. Searched: 27 December 2026. See manuscripts/records/search.md and the follow-up search for affine horizon reconstruction and bounded Vaidya accretion.
-- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+- **Working notes:** [explorations/horizon-information/follow-up/records.md](explorations/horizon-information/follow-up/records.md)
 
 <a id="d86"></a>
 ### D86 · How fast must accretion be able to change to copy a horizon?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut?
 
 - **Why it matters:** The current optimum allows very short transitions. A source that takes time to respond might fail before the geometric radius threshold.
 - **First step:** Use the same time normalisation and terminal conditions as Gravity 26. Starting from the measured endpoint flux, bound its fastest ramp and taper. Compare the available radius gap with the gap consumed during those transitions.
 - **What would kill it:** An admissible sequence with bounded ramp rate approaching the old infimum would remove the proposed extra cost. A discontinuous switch cannot demonstrate feasibility.
+- **How it ended:** R238. Finite response speed changes the threshold. A strict comparison test gives the two-term gap and scaled peak.
 - **Grows from:** [G26](PAPERS.md#g26), [R210](RESULTS.md#r210)
 - **What we saw:** The smoothing argument in Gravity 26 leaves the derivative of the influx uncontrolled even when the influx itself is capped.
 - **Closest published work:** The positive-vacuum Vaidya construction compared in manuscripts/records/search.md allows a freely chosen influx. Gravity 26 bounds its height. Searched: 27 December 2026. Checked the same Vaidya and horizon continuation literature as D85 for a rate-of-change constraint. A wider optimal-control search is needed before pursuing a priority claim.
-- **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+- **Working notes:** [explorations/horizon-information/follow-up/records.md](explorations/horizon-information/follow-up/records.md)
 
 <a id="d87"></a>
 ### D87 · When can the mirrored sign test work on a finite sprinkling?
@@ -1589,6 +1599,67 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 - **What we saw:** In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption.
 - **Closest published work:** De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse. Searched: 27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully.
 - **Working notes:** [explorations/horizon-information/independent-review/editorial/SENIOR.md](explorations/horizon-information/independent-review/editorial/SENIOR.md)
+
+<a id="d95"></a>
+### D95 · Does the sharp absorption bound survive until the hole settles?
+
+**Not scored yet · Idea**
+
+At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget?
+
+- **Why it matters:** Settled mass removes an arbitrary measurement deadline. D92 instead compares the same waveform at different strengths.
+- **First step:** Choose a smooth near-minimising profile vanishing on both end intervals. Bound the residual energy that can still return from the far region after switch-off, uniformly as duration grows.
+- **What would kill it:** An unavoidable extra mass of order E/d² in the tail would change the answer. A compact pulse cannot also have a strict frequency cutoff, so use a derivative budget.
+- **Grows from:** [R233](RESULTS.md#r233), [G29](PAPERS.md#g29)
+- **What we saw:** The terminal penalty becomes a Dirichlet condition, but the forward estimates use a fixed lag ceiling.
+- **Closest published work:** The linear calculation in review B4 and low-frequency formula in 2305.04970 predict the constants. G27 v2 proves them at fixed lag with an energy ceiling. Searched: 27 December 2026. Nonlinear collapse, low-frequency absorption, final Bondi mass and backscatter searches in prior81.md and final81.md.
+- **Working notes:** [explorations/horizon-information/follow-up/final81.md](explorations/horizon-information/follow-up/final81.md)
+
+<a id="d96"></a>
+### D96 · Does the large interior curvature survive averaging by a freely falling detector?
+
+**Not scored yet · Idea**
+
+For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations?
+
+- **Why it matters:** A diverging pointwise curvature may leave a finite or vanishing kick. Distinguishing these outcomes would determine which stability norms matter.
+- **First step:** Construct a common geodesic segment with a fixed entry frame and estimate the proper-time duration of the large signal. Compare the contraction with its time integral before optimising the amplitudes.
+- **What would kill it:** No claim about a fixed detector if the controlled domain shrinks before a common response window fits. Rule out divergent response if the height times the effective width stays bounded and the tails are controlled.
+- **Grows from:** [R235](RESULTS.md#r235), [G30](PAPERS.md#g30)
+- **What we saw:** The crossing is regular for every parameter and the proof uses an interior extension of possibly shrinking width. It only gives a lower example for the optimum at fixed profile widths.
+- **Closest published work:** Eilon 1612.06931 studies shock sharpening in charged accretion. Gelles and Pretorius 2602.11256 see large curvature in a different charged collapse model. Searched: 27 December 2026. Interior scattering, transient growth, charged shocks, shell encounters and angular perturbations in prior81.md and final81.md. Check the weak singularity literature before starting.
+- **Working notes:** [explorations/horizon-information/follow-up/final81.md](explorations/horizon-information/follow-up/final81.md)
+
+<a id="d97"></a>
+### D97 · Can one extra causal order relation reveal the other expansion of a horizon?
+
+**Not scored yet · Idea**
+
+For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample?
+
+- **Why it matters:** This tests whether additional discrete information can distinguish two different continuations of a common intrinsic null record.
+- **First step:** Evaluate the chain response on the direction (−13,8,6) in the normalisation of the cited candidate. Check the observer calibration before computing covariances.
+- **What would kill it:** If that derivative vanishes the proposed first-order statistic fails. If it survives, a mean alone cannot establish one-sample recovery.
+- **Grows from:** [G13](PAPERS.md#g13), [G21](PAPERS.md#g21), [G26](PAPERS.md#g26), [R236](RESULTS.md#r236)
+- **What we saw:** An ordinary horizon count discards the order of two successors. A candidate derivation reports that all unsplit counts miss one direction.
+- **Closest published work:** Barton et al. 1909.08620 and the unrefereed candidate 10.5281/zenodo.24759406 treat the unsplit counts. Searched: 27 December 2026. Initial search for horizon molecule moments, chains, link bias, thinning and geometric estimators. See connections.md.
+- **Published problems it would move:** [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) (give a tool: Would compare discrete estimators of a signed extrinsic curvature on a marked cut.)
+- **Working notes:** [explorations/horizon-information/follow-up/connections.md](explorations/horizon-information/follow-up/connections.md)
+
+<a id="d98"></a>
+### D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?
+
+**Not scored yet · Idea**
+
+On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels?
+
+- **Why it matters:** A constraint on negative energy alone can miss compensation by positive focusing. A bound with the actual smearing class would allow a precise rejection test.
+- **First step:** Use Rkk = −2r″/r and the test class in connections.md. Bound the best signed quadratic form on one valley with fixed collars, then compare multiple valleys.
+- **What would kill it:** Try narrow positive compensating pulses or disturbances near the endpoints. Do not infer a quantum state from a geometric interpolant.
+- **Grows from:** [G26](PAPERS.md#g26), [R237](RESULTS.md#r237)
+- **What we saw:** The earlier reversal calculation uses the negative part. The finite-cut calculation shows that freedom between observations can erase an obstruction.
+- **Closest published work:** Freivogel et al. 2012.11569 apply smeared bounds to wormholes and evaporation. Check the Jacobi formulation in 2610.38713 before attempting the sharp interpolation. Searched: 27 December 2026. Preliminary search on smeared energy, Harnack inequalities and null-ray geometry. Coverage limits in connections.md.
+- **Working notes:** [explorations/horizon-information/follow-up/connections.md](explorations/horizon-information/follow-up/connections.md)
 
 ## Add a direction
 

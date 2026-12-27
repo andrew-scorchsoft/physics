@@ -245,6 +245,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R213](#r213) | For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients. | ✅ Proved | 👀 Read only | [G28](PAPERS.md#g28) |
 | [R214](#r214) | Bounding each trace derivative in L^q changes the middle term of R213 to δ^(1/(2+σ)) η^((1+σ)/(2+σ)) with σ = 1−1/q. | ✅ Proved | 👀 Read only | [G28](PAPERS.md#g28) |
 | [R215](#r215) | At every duration the infimum in R212 equals the linear value, the reciprocal squared norm of an inverse operator. If the hole is weighed at the instant the window ends, (d/r_h)² times the least fraction tends to π² if the radiation may continue and to 4k² ≈ 80.76 if the field has returned to zero, where tan k = k. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R233](#r233) | At any prescribed positive energy the long-duration infimum of the marginal mass fraction times (d/r_h)² tends to the lowest Rayleigh quotient with derivative cost 4, zero initial value and terminal penalty ds/r_h² in the limit. Returning radiation adds zero mean. At zero delay the values are π² and 4k² with tan k = k. At fixed positive delay they are 4π² and 16π². | ✅ Proved | 👥 Found twice | [G29](PAPERS.md#g29) |
+| [R234](#r234) | In a fixed Schwarzschild interior two compact spherical probes entering from one past infinity give uniformly independent gradients on compact target radius ranges. For squares of side h the optimal smallest singular value of the calibrated two-row response is of order h² under a unit incident energy budget. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/follow-up/probes.md) |
+| [R235](#r235) | In one angular Einstein matter theory two separated fixed-width inputs of sizes ε and A√ε from one past infinity, spaced by order 1/ε, give −(∇χ)² of order ε⁻¹ᐟ² at r=b and Ricci scalar tending to minus infinity. Incident energy is of order ε and mass excess is O(ε). | ✅ Proved | 👀 Read only | [G30](PAPERS.md#g30) |
+| [R236](#r236) | In one positive-target Einstein wave-map action the same angular degree and identical radial metric, optical coefficients, reduced potential and intrinsic sheet record allow opposite transverse signs. For a radial massless scalar with zero cosmological constant the exact neighbourhood data fix the sign, even at stationarity. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/follow-up/matter.md) |
+| [R237](#r237) | For feasible closed affine-radius boxes below the limiting radius, a positive infimum of peak Vaidya influx after the last cut requires and suffices that an earlier upper endpoint touch a positive-slope chord between two lower endpoints ending at the final cut. Otherwise zero is attainable. An envelope optimisation gives the value. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/follow-up/records.md) |
+| [R238](#r238) | For G26 dust imitation, a bound A on the absolute derivative of future influx moves the last feasible radius below N by B₀^(3/2)/(N√A) plus a strictly positive term of order 1/A as A grows. Two strict backward ray tests and smooth matching decide joint peak and derivative feasibility. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/follow-up/records.md) |
 | [R217](#r217) | For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R218](#r218) | The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R224](#r224) | For the G21 cube wave law, a fixed smooth space-time density change bG/X enters the leading covariance through the average of G on each timelike segment joining the extreme tips at fixed transverse position. A change strictly between the two windows can reproduce the full limiting quadrupole signal with identical endpoint point processes in law. | ✅ Proved | 👥 Found twice | [G21](PAPERS.md#g21) |
@@ -2519,6 +2525,70 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** These readings stop before the hole has swallowed the end of the pulse. R232 gives the values for finished pulses. The infima are approached by weak pulses.
 - **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
+
+<a id="r233"></a>
+### R233 · ✅ Proved
+
+**At any prescribed positive energy the long-duration infimum of the marginal mass fraction times (d/r_h)² tends to the lowest Rayleigh quotient with derivative cost 4, zero initial value and terminal penalty ds/r_h² in the limit. Returning radiation adds zero mean. At zero delay the values are π² and 4k² with tan k = k. At fixed positive delay they are 4π² and 16π².**
+
+- **Why:** Transfer the flux to the rescaled horizon primitive. Invert on a fixed sphere, restart forward near the end and tune the actual energy and return constraint. A separate derivation used the moving sphere.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Initially Schwarzschild spherical massless scalar, smooth exterior and bounded delays. The minimising sequence may vary. Neither the final fraction nor a per-waveform comparison follows.
+- **Used in:** [D95](DIRECTIONS.md#d95)
+- **Source:** [G29](PAPERS.md#g29)
+
+<a id="r234"></a>
+### R234 · ✅ Proved
+
+**In a fixed Schwarzschild interior two compact spherical probes entering from one past infinity give uniformly independent gradients on compact target radius ranges. For squares of side h the optimal smallest singular value of the calibrated two-row response is of order h² under a unit incident energy budget.**
+
+- **Why:** Prepare traces on finite slabs and control the reflected derivative uniformly even for arbitrarily early starts. Two fixed illuminations give the lower bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Known geometry, fixed test fields and induced edge traces supplied. No uncalibrated exterior reconstruction or return signal from a trapped region.
+- **Source:** [notes](explorations/horizon-information/follow-up/probes.md)
+
+<a id="r235"></a>
+### R235 · ✅ Proved
+
+**In one angular Einstein matter theory two separated fixed-width inputs of sizes ε and A√ε from one past infinity, spaced by order 1/ε, give −(∇χ)² of order ε⁻¹ᐟ² at r=b and Ricci scalar tending to minus infinity. Incident energy is of order ε and mass excess is O(ε).**
+
+- **Why:** Prepare a reflected seed, control the tail using a square-integral bound, and drive the ray through b within a plateau of the late pulse. The early mass gain sets the shorter delay.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A family of pre-existing spherical interiors with discrete background parameter 0<λ≤ε. Each crossing is regular. No fixed-spacetime singularity, optimal exponent or detector effect follows.
+- **Used in:** [D96](DIRECTIONS.md#d96)
+- **Source:** [G30](PAPERS.md#g30)
+
+<a id="r236"></a>
+### R236 · ✅ Proved
+
+**In one positive-target Einstein wave-map action the same angular degree and identical radial metric, optical coefficients, reduced potential and intrinsic sheet record allow opposite transverse signs. For a radial massless scalar with zero cosmological constant the exact neighbourhood data fix the sign, even at stationarity.**
+
+- **Why:** Two critical latitudes support distinct affine radii. The scalar instead obeys a mixed constraint and its differentiated form. A separate sigma model with positive cosmological constant also pairs an expanding de Sitter patch with a trapped one in different sectors.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Local data omit the matter fields, angular sectional curvature and mixed stress. No common exterior. The optional full noise examples use a different constrained theory.
+- **Used in:** [D97](DIRECTIONS.md#d97)
+- **Source:** [notes](explorations/horizon-information/follow-up/matter.md)
+
+<a id="r237"></a>
+### R237 · ✅ Proved
+
+**For feasible closed affine-radius boxes below the limiting radius, a positive infimum of peak Vaidya influx after the last cut requires and suffices that an earlier upper endpoint touch a positive-slope chord between two lower endpoints ending at the final cut. Otherwise zero is attainable. An envelope optimisation gives the value.**
+
+- **Why:** Optimise radii and slopes together, round the upper tangent envelope and apply the G26 barrier. Tilting the terminal straight run gives the three-cut test in recordref.md.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One regular positive-C chart, smooth subextreme static completion, free unobserved pre-cut rates. A compulsory continuous dust history has a different optimisation.
+- **Used in:** [D98](DIRECTIONS.md#d98)
+- **Source:** [notes](explorations/horizon-information/follow-up/records.md)
+
+<a id="r238"></a>
+### R238 · ✅ Proved
+
+**For G26 dust imitation, a bound A on the absolute derivative of future influx moves the last feasible radius below N by B₀^(3/2)/(N√A) plus a strictly positive term of order 1/A as A grows. Two strict backward ray tests and smooth matching decide joint peak and derivative feasibility.**
+
+- **Why:** Compare cumulative masses for fastest braking and fastest allowed early delivery. Smooth within the controls, interpolate and expand the ray at the double root. Two shooting schemes check the expansion.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Same positive-C chart, advanced-time normalisation, exact dust segment and smooth subextreme static future. The gap concerns a supremum. No astrophysical rate cap inferred.
+- **Source:** [notes](explorations/horizon-information/follow-up/records.md)
 
 <a id="r217"></a>
 ### R217 · ✅ Proved
