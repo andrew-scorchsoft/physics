@@ -552,3 +552,33 @@ leaves_open = "Can one exterior supply the needed probes? Do the lower examples 
 builds_on = ["G24","G25","G26","G27"]
 ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
 checks = "A second AI derivation recovered the principal noise balance by edge transport. A separate reading covered the lower examples and derivative budgets. Two numerical wave solvers test the inversion."
+
+[[paper]]
+id = "G29"
+title = "Black-hole absorption at fixed incident energy"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/follow-up/absorption"
+pdf = "fixed-energy-absorption.pdf"
+summary = "How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadline when its incident energy is prescribed exactly?"
+verdict = "The four limiting coefficients survive at every fixed positive energy. A terminal penalty gives the entire transition for bounded delays."
+leaves_open = "Does the same upper bound hold through settling or under a bandwidth constraint? How does the final gain of a given waveform compare with its linear prediction?"
+builds_on = ["G27"]
+ai = "OpenAI Codex with parallel AI derivation, searches and critical review"
+checks = "Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform."
+
+[[paper]]
+id = "G30"
+title = "Retiming two scalar pulses inside a black hole"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/follow-up/collision-paper"
+pdf = "retimed-pulses.pdf"
+summary = "Can a second pulse reach a reflected ray after the first one changes the mass and cuts the waiting time short?"
+verdict = "Two separated pulses from one infinity can produce arbitrarily large timelike gradient magnitude and Ricci scalar magnitude at a regular sphere across a family of backgrounds, while their energy and local excess mass vanish."
+leaves_open = "Is the growth rate optimal for fixed widths? Do equal amplitudes suffice? Does any large response survive a finite detector window or nonspherical perturbations?"
+builds_on = ["G27"]
+ai = "OpenAI Codex with parallel AI derivation, searches and critical review"
+checks = "A separate AI construction with tails found the growth mechanism. Adversarial readers checked the separated-packet proof, including long-time estimates and the crossing. Symbolic curvature and transport checks only. No simulation of the full encounter."

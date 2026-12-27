@@ -192,12 +192,10 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](DIRECTIONS.md#d89) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](DIRECTIONS.md#d81) 🌱 Ours | Not linked to one yet |
-| [D82 · Can one exterior supply the two independent probes for a trapping test?](DIRECTIONS.md#d82) 🌱 Ours | Not linked to one yet |
-| [D83 · Can a retimed pulse still produce a large interior gradient?](DIRECTIONS.md#d83) 🌱 Ours | Not linked to one yet |
-| [D84 · Can one fixed matter theory hide the sign of trapping?](DIRECTIONS.md#d84) 🌱 Ours | Not linked to one yet |
-| [D85 · What do a few uncertain horizon areas tell us about future accretion?](DIRECTIONS.md#d85) 🌱 Ours | Not linked to one yet |
-| [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
+| [D95 · Does the sharp absorption bound survive until the hole settles?](DIRECTIONS.md#d95) 🌱 Ours | Not linked to one yet |
+| [D96 · Does the large interior curvature survive averaging by a freely falling detector?](DIRECTIONS.md#d96) 🌱 Ours | Not linked to one yet |
+| [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](DIRECTIONS.md#d97) 🌱 Ours | [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) |
+| [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](DIRECTIONS.md#d98) 🌱 Ours | Not linked to one yet |
 | [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
 
