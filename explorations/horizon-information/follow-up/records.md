@@ -145,3 +145,29 @@ $$
 \frac{1}{1+\sqrt{1-1/a_*}}. \tag{7}
 $$
 To see this test each fixed $f>0$ in (6), dividing by $X$. The limiting cost in radius units is $1/\sqrt{a_*}$ for $f\ge\sqrt{a_*}$ and $(1/f+f/a_*)/2$ otherwise. The strict criterion separates all values except equality, so monotonicity of feasibility in the cap proves the infimum limit. At $a_*=\infty$ this recovers $1/2$, the leading G26 constant. At $a_*=1$ the leading comparison alone does not decide feasibility. Formula (4) still applies. The argument neither changes the final static area theorem nor bounds an astrophysical luminosity.
+
+### The next term for the last cut
+
+With $F=\infty$ define $\zeta=A^{-1/2}$, $u_*=\lim_{r\uparrow N}[-J^2 R''(b)/(4r)]$. For the supremal feasible radius, the gap is
+$$
+X_{\rm crit}=\frac{B_0^{3/2}}{N}\zeta
+ +\left(\frac{B_0u_*}{2N}+\frac{B_0^3}{2N^3}\right)\zeta^2+O(\zeta^3).
+$$
+Thus the exact choice $A=B_0^3/(N^2 X^2)$ does not suffice for small $X$. A limiting ratio $a\to1$ alone still leaves the answer open.
+
+**Proof.** For the upper comparison write $\delta=N-Z(u_+)$ and $I=\int_0^T t u_+(t)\,dt$. The identity $d(R^2)/dt=g(R)-2m$ gives
+$$
+2N\delta-\delta^2=2I-\int_0^T[g(N)-g(R)]\,dt=2I+O(\zeta^3)
+$$
+since $T=O(\zeta)$, $R=N+O(\zeta)$ and $g'(N)=0$. The extended triangle gives $I=B^{3/2}\zeta-Bu_0\zeta^2+O(\zeta^3)$ uniformly. Expanding the smaller root for $\delta$ yields
+$$
+\delta=\frac{B^{3/2}}{N}\zeta+
+\left(\frac{B^3}{2N^3}-\frac{B u_0}{N}\right)\zeta^2+O(\zeta^3).
+$$
+The displayed polynomial in $\zeta$ is strictly increasing in $s$ for all small enough $\zeta$. The derivative of its leading coefficient is uniformly positive since $\partial_sB=p/2$ and the second coefficient has uniformly bounded derivative. Thus, within $O(\zeta^3)$, the infimum over $s$ is the polynomial at $s=J$. At this endpoint $dB_{\min}/dr=J R''/(2p)$ since $dJ/dr=h(r)/p$. Hence $B_{\min}=B_0+(Nu_*/B_0)X+O(X^2)$. Substitution for $X=O(\zeta)$ gives
+$$
+\inf_s\delta=\frac{B_0^{3/2}}{N}\zeta
+ +\frac{3u_*}{2\sqrt{B_0}}X\zeta
+ +\left(\frac{B_0^3}{2N^3}-\frac{B_0u_*}{N}\right)\zeta^2+O(\zeta^3).
+$$
+The lower and germ tests are slack here. Subtract this expression from $X$ and use the positive coefficient $1-3u_*\zeta/(2\sqrt{B_0})$ of $X$ to bracket the strict feasibility transition to $O(\zeta^3)$. This comparison does not assume monotonicity of the exact optimiser.
