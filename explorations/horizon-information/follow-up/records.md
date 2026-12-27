@@ -55,7 +55,7 @@ d_+(e)=\min_{i<n}\frac{e-a_i}{z_i}.
 $$
 Drop $e$ if $d_+\le0$ or $d_->d_+$. With specified affine scale use its prescribed $d$ and check these restrictions. Otherwise define $J(e,d)=\int_{e-d}^e h(D(t))\,dt$. The infimum for unknown affine scale is the infimum over allowed $e$ of
 $$
-\max\left\{L(D(e),J(e,d_-)D'(e)),\ 
+\max\left\{L(D(e),J(e,d_-)D'(e)),\quad
        \frac{-D''(e)}{4D(e)} J(e,d_-)^2\right\}. \tag{3}
 $$
 With fixed scale replace $d_-$ by $d$ throughout. Indeed both arguments of the maximum are invariant under the common change of affine scale and increase with duration at fixed endpoint. Apply G26 for each candidate curve and approach duration zero from above when necessary. For feasible data the infimum is positive if and only if durations have positive infimum. All allowed epochs lie in a compact interior subinterval with $h(D)$ and $D'$ bounded away from zero. For free scale, arbitrarily short durations occur exactly when all the epoch intervals intersect, assuming feasibility for some positive duration. Necessity follows by compactness and sufficiency by convex combination with the zero-duration configuration at a common epoch. This infimum is never attained by a dust match of positive duration.

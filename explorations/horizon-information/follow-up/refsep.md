@@ -11,7 +11,7 @@ From G27, Lτ=B_rτ−Lφ+DrF_χ/2. Commuting ∂_r past L gives ∂_r(rLφ)=Bτ
 With x=1/r, U=rτ=−φ_x, c=−B and ℱ=−f+2xμ, the constraint terms in (Dμ)_x are −xDU²μ/2−Dδq/(2x²)+DℱU²/4. The μ terms cancel. The displayed c_x follows by another cancellation. The θ_x factor is indeed r³ and that in the U transport is r². For the recovered φ, substituting the U equation gives (Lφ)_x=θ+xcU−Dr²F_χ/2=(xθ)_x. At x=0, U_v=−I' and the initial U is zero, giving φ=xI+O(x²). The tail q_0 proportional to r^(-2) makes f a polynomial near x=0 and removes an otherwise real differentiability concern. The singular-looking potential terms vanish there.
 
 The constraint residual is correct. One can remove any ambiguity about the extra potential term by writing explicitly, at fixed r,
-    
+
     μ_vr = −τ² μ_v/(2r) − (B/D)τ τ_v + r²F_χφ_v/2,
     J_r  = −τ² J/(2r)   − (B/D)τ τ_v + r²F_χφ_v/2.
 
