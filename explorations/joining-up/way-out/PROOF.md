@@ -160,6 +160,8 @@ All are above the pulsar's 1 x 10⁻²⁸ s, by 1.8 x 10⁶ in the main case but
 | **0.1** | **0.65 nm** | 1.7 x 10⁻¹⁶ s | 1.3 x 10⁻⁴ | 6.7 x 10⁻⁶ |
 | 0.01 | 0.07 nm | 1.8 x 10⁻¹⁶ s | 1.3 x 10⁻⁵ | 6.8 x 10⁻⁷ |
 
+**Correction (27 December 2026): the floors on a in this table are too low.** They use rounded ultraviolet sky levels. Light above 13.6 eV would also ionise hydrogen near us, and that's measured to be no more than about 2 to 8 x 10⁻¹⁴ per second (sources in Caponi's note). [The whole-paper referee](../paper/REFEREE.md) found it, and we checked it with our own code: at c_s = 0.1, a = 0.65 nm gives 1.3 x 10⁻¹² per second, 1.0 nm gives 7.6 x 10⁻¹⁴, and 1.5 nm gives 3.6 x 10⁻¹⁵. So the floor is about 1.0 to 1.2 nm, and the paper uses 1.5 nm.
+
 This uses **no** softening of gravity at micrometres (`sound_cone.py`). The referee says a stricter ultraviolet limit, which Caponi already used, would raise the least a by about 1.6. We haven't checked that. Gravitational waves still travel at exactly the speed of light.
 
 **Which c_s and a are allowed? (The referee's table. The author got the same numbers with separate code, `sound_checks.py`.)**
