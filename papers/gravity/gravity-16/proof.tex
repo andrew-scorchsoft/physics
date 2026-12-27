@@ -3,9 +3,9 @@
 We start from the source-free spatial form of G12~\cite[Section 3]{g12}, in the scalar, electric and gravitational order. For real master fields $\Psi=(\psi_1,\psi_2,\psi_3)^{\mathsf T}$ and spatial wave number $K>0$ put
 \[
  t=Q/\sqrt Z,\quad a=-C_b=t^2/q,\quad m=K^2/q,\quad
- \Delta=m+bC,\quad D=q\Delta,\qquad S=p^2,\quad \ell=q_b/q .
+ \Delta=m+bC,\quad D=q\Delta .
 \]
-Use the following matrices, writing $L$ for the connection in the derivative square,
+With $S=p^2$ and $\ell=q_b/q$ use the following matrices, writing $L$ for the connection in the derivative square,
 \[
  L=\begin{pmatrix}
  b-p_b/p&-bKtp/(2D)&K^2p/(2D)\\
@@ -24,7 +24,7 @@ Let $N$ be symmetric with entries
  E&=Sm\left[1-\frac{b^3 S C}{2\Delta}+\frac{b v S_b}{2\Delta}
           +\frac{S v(b^2m S+2b^2a+2m)}{8\Delta^2}\right].
 \end{align*}
-With time dependence $e^{\nu t_{\rm time}}$, the master equation has potential $T^{\mathsf T}NT-(vL)_b+v L^2$. For $\operatorname{Re}\nu>0$ the ingoing condition gives decay at the horizon. At the boundary the necessary Robin condition is $\Psi_b(0)=-L(0)\Psi(0)$. Integration by parts then gives, for complex modes with the real form extended by adding the two real components,
+With time dependence $e^{\nu t_{\rm time}}$, the master equation has potential $T^{\mathsf T}NT-(vL)_b+v L^2$. For $\operatorname{Re}\nu>0$ the ingoing condition gives decay at the horizon. More precisely both $\Psi$ and $v\Psi_b$ are $O((h-b)^{\operatorname{Re}\nu/h^2})$, as reviewed in Section~\ref{modes}. At the boundary the necessary Robin condition is $\Psi_b(0)=-L(0)\Psi(0)$. Integration by parts then gives, for complex modes with the real form extended by adding the real and imaginary contributions,
 \begin{equation}\label{energy}
  -\nu^2\int_0^h|\Psi|^2\,\frac{\D b}{v}
  =\int_0^h\left[v|\Psi_b+L\Psi|^2+(T\Psi)^\dagger N(T\Psi)\right]\D b .
@@ -32,7 +32,7 @@ With time dependence $e^{\nu t_{\rm time}}$, the master equation has potential $
 This use of the boundary condition is essential. Dropping the boundary term from the undeformed potential by itself would give a different test. Nonnegativity of the right side forces $-\nu^2$ real and nonnegative for any nonzero growing solution, which is impossible.
 
 \subsection{Why a different estimate is needed}
-The earlier pointwise sufficient test included $1-2s-v\max(0,-S_b)/(2C)>0$. For constant $s=\eta$ it reads $1-2\eta-4\eta v/(Cb^3)>0$. At $b/h=\eta$ in the G15 tail, $v/b^3$ is of order $\eta^{-3+\eta}$, so the test fails for small $\eta$. This failure concerns the estimate. It gives no negative trial for~\eqref{energy}.
+The earlier pointwise sufficient test included $1-2s-v\max(0,-S_b)/(2C)>0$. For constant $s=\eta$ it reads $1-2\eta-4\eta v/(Cb^3)>0$. At $b/h=\eta$ in the G15 tail, $v/b^3$ is of order $\eta^{-3+\eta}$, so the test fails for small $\eta$. For the final matches the large boundary slope also violates the necessary slope bound for that test (G15, Section 13). This failure concerns the estimate. It gives no negative trial for~\eqref{energy}.
 
 \newpage
 \section{Two identities for the same energy}\label{identities}
@@ -66,14 +66,14 @@ For a direct check, the scalar derivative in the original square is $p(\dot y+b^
 \[
  \dot r=r(1-r)(A/C-1-s).
 \]
-It removes the term with $S_b$ in $E$, supplying the derivative cross term $-8Vs^2 r y\dot y$ needed to complete $X^2$. The other derivative squares are unchanged.
+It removes the term with $S_b$ in $E$, supplying the derivative cross term $-8Vs^2 r y\dot y$ needed to complete $X^2$. The electric and gravitational derivative components of $\Psi_b+L\Psi$ are $tJ/(bK)$ and $2U/b^2$, respectively.
 
 Completing the $B$ square once more gives a useful alternate expression,
 \begin{equation}\label{outer}
  \mathcal Q_o=\mathcal D+4d(B+sCy/d)^2
  +(4srd-\dot P-4s^2 C)y^2+2[\dot A+(s-1)A]yz+A z^2 .
 \end{equation}
-At each fixed $K>0$, $F_0$ tends to zero at both endpoints. At zero the fields and $p,t$ are regular with $p(0),t(0)>0$. At the simple horizon $v$ tends to zero and a growing ingoing mode decays.
+At each fixed $K>0$, $F_0$ tends to zero at both endpoints. At zero the masters and $p,t$ are regular with $p(0),t(0)>0$. At the simple horizon $v$ tends to zero and a growing ingoing mode decays.
 
 \newpage
 \section{Controlling rapid background variation}\label{inner}
@@ -105,11 +105,11 @@ Since $W=4r^2/[(1-r)(2-r)]+4r(1-r)/(2-r)^2\ge r$, we have
 \[
  CrG^2\le\mathcal H,\qquad Ay^2\le2\mathcal H,\qquad Az^2\le6\mathcal H .
 \]
-For the last bound write $z=(z-y-\beta G)+(y-\beta G)+2\beta G$ and use $A\beta^2\le Cr$. Minimising in $X,J,U$ loses at most
+For the middle bound use $y=(y-\beta G)+\beta G$. For the last bound write $z=(z-y-\beta G)+(y-\beta G)+2\beta G$ and use $A\beta^2\le Cr$. Minimising in $X,J,U$ loses at most
 \[
  \frac{[2(Cs+A)y-Az]^2}{4Vs}+\frac{Ard}{V}y^2+\frac{C^2\beta^2}V G^2 .
 \]
-The first term is bounded by $[8C^2 s/(AV)+11 A/(sV)]\mathcal H$ by squaring sums. For the second use $y^2\le2(y+\gamma G)^2+2(1-r)^2G^2$ to obtain $[A/(2sV)+2A/V]\mathcal H$. The last costs at most $(C/V)\mathcal H$. Thus the total loss is at most $(45/2)\epsilon\mathcal H$, and $\mathcal Q_i\ge\mathcal H/2$. In particular there is no need to bound $s$ by a small number in~\eqref{small}.
+The first term is bounded by $[8C^2 s/(AV)+11 A/(sV)]\mathcal H$ by using $(a_1+a_2)^2\le2a_1^2+2a_2^2$ first to separate the $z$ term and then to split $(Cs+A)^2$. For the second use $y^2\le2(y+\gamma G)^2+2(1-r)^2G^2$ to obtain $[A/(2sV)+2A/V]\mathcal H$. The last costs at most $(C/V)\mathcal H$. Thus the total loss is at most $(45/2)\epsilon\mathcal H$, and $\mathcal Q_i\ge\mathcal H/2$. In particular there is no need to bound $s$ by a small number in~\eqref{small}.
 
 \newpage
 \section{A sufficient test for every positive momentum}\label{test}

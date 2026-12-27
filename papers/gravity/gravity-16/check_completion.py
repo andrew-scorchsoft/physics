@@ -4,6 +4,10 @@ Use the very matrices of the checked field-equation reduction. The six real
 master values and first derivatives are independent. No master equation or
 endpoint condition is needed here. Apply the identities to the real and
 imaginary parts separately for complex data.
+
+Notation in the paper: Z here is J in the derivative square, Q1 and
+Q2 are the outer and inner densities, F1 and F2 here are F_0 and -F_1.
+HF2 below is (2-r) times F2.
 """
 from pathlib import Path
 from runpy import run_path
