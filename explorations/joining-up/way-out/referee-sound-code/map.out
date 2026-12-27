@@ -1,0 +1,19 @@
+A/c equivalent to a drag rate Gam: 1.846 Gam (by hand: 1.846 Gam)
+speed of each star at 23 Hz: 0.050 c.  Limit used: A/c < 2.2e-6 per second, <rho> = 2.4e17 kg/m^3, full drag formula at 23 Hz
+  c_s     least a (sky)   largest a      set by        room (factor)   A/c at the least a, 1/s
+  0.0036   2.3e-11 m      2.4e-09 m    GW170817       105         2.1e-08
+  0.0050   3.2e-11 m      3.4e-09 m    GW170817       106         2.1e-08
+  0.0100   6.6e-11 m      7.1e-09 m    GW170817       107         2.1e-08
+  0.0200   1.4e-10 m      1.7e-08 m    GW170817       128         1.7e-08
+  0.0300   2.0e-10 m      3.9e-08 m    GW170817       191         1.2e-08
+  0.0400   2.7e-10 m      4.4e-08 m    Newton, 1 mm       162         4.8e-09
+  0.0600   4.1e-10 m      4.4e-08 m    Newton, 1 mm       108         0.0e+00
+  0.1000   6.5e-10 m      4.4e-08 m    Newton, 1 mm        68         0.0e+00
+  0.3000   1.7e-09 m      4.4e-08 m    Newton, 1 mm        26         0.0e+00
+  0.5000   2.6e-09 m      4.4e-08 m    Newton, 1 mm        17         0.0e+00
+  0.9000   5.6e-09 m      4.4e-08 m    Newton, 1 mm         8         0.0e+00
+  0.9900   1.0e-08 m      4.4e-08 m    Newton, 1 mm         4         0.0e+00
+  0.9999   3.0e-08 m      4.4e-08 m    Newton, 1 mm         1         0.0e+00
+One centimetre condition: next braking term equals the first when L^3 (pi/R)^2 = c T for a star with density sin(x)/x:
+   R = 10000 m: L = 0.82 cm; a tenth of the first when L = 0.38 cm
+   R = 12000 m: L = 0.92 cm; a tenth of the first when L = 0.43 cm
