@@ -876,7 +876,7 @@ Scatter points at random in flat spacetime, with no preferred frame, and put a q
 - **What would kill it:** It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions.
 - **Grows from:** [R100](RESULTS.md#r100)
 - **What we saw:** The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps.
-- **Closest published work:** Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. The search for D125 found no paper on how the field's spread at a point scales on a sprinkling. The full search for this claim is under way.
+- **Closest published work:** Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. The stronger version needs its own search.
 - **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
 
 <a id="d31"></a>

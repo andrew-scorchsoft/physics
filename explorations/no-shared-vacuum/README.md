@@ -30,5 +30,6 @@ Written down on 27 December 2026, before any check.
 | --- | --- |
 | [Referee: break the proof, line by line](referee/REPORT.md) | Yes. **It holds**, after three repairs to step 3. [The new proof](referee/PROOF.md) says more, and has a much shorter version for the usual rules |
 | [Answer the question from scratch](blind/REPORT.md) | No. **Same answer, by a different and simpler proof, and it goes further.** It covers two dimensions and every rule that respects cause and effect. Even a preferred frame doesn't help: the state must also pick a moment in time |
-| Full search | Yes |
+| [Full search](PRIOR-WORK.md) | Yes. **No earlier example found.** The recipe for the usual vacuum was already known to be in doubt on endless webs. The search came before the stronger version, so it needs repeating |
+| [Expanding space](de-sitter/REPORT.md): does it hold there too, against what a 2018 paper reports? | Yes |
 | [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |
