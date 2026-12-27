@@ -2,7 +2,7 @@
 
 **D63 · 27 December 2026**
 
-No such fields support the [clock metric](radial.md) on **any open radial interval**. Their combined stress can have more symmetry than either field. We prove a curvature bound that allows for this possibility, then give a solution where the extra symmetry really occurs.
+No such fields support the [clock metric](radial.md) on **any open interval of its quadratic radial region**. Their combined stress can have more symmetry than either field. We prove a curvature bound that allows for this possibility, then give a solution where the extra symmetry really occurs.
 
 Use the matter action of [Gravity 22, version 2, §§1–2](https://github.com/andrew-scorchsoft/physics/blob/39593aa2714b3b529d42d4238fbc1f64c3855261/papers/gravity/gravity-22/manuscript.tex) in four dimensions, with one real scalar, one source-free Maxwell field and smooth $U,Z$ with $Z>0$.
 
