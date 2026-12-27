@@ -962,3 +962,12 @@ checked = "read"
 claim = "On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known."
 why = "The even-part estimate behind R118 bounds the dissipative response by 16 times frequency times area divided by 15. All sufficiently small areas fit. A nonzero estimate on that record has unbounded relative error, while always returning zero attains one."
 weak = "Only dissipative data in the stated band, correlated adversarial errors before division by frequency and no temperature reading. The absolute area error still has a linear upper bound in the noise on this sequence."
+
+[[result]]
+id = "R124"
+paper = "G16"
+status = "conditional"
+checked = "read"
+claim = "The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122."
+why = "Two exact total derivatives give complementary lower bounds on the coupled longitudinal energy. A logarithmic transition between them has a controlled cost. Strict inequalities independent of momentum survive the analytic corrections. G12 and G15 cover the transverse and homogeneous sectors."
+weak = "Assumes the G12 reconstruction modulo gauge and endpoint conditions and the G15 existence argument. The potential is unbounded below. Mode exclusion gives no uniform decay, nonlinear stability or global thermodynamic preference. No outside specialist review."

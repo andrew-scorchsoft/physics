@@ -34,6 +34,7 @@ flowchart TD
     G13["G13<br/>Noise on causal sets"]
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
+    G16["G16<br/>All wavelengths"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -67,6 +68,9 @@ flowchart TD
   G05 --> G15
   G12 --> G15
   G14 --> G15
+  G12 --> G16
+  G14 --> G16
+  G15 --> G16
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -130,6 +134,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R119](RESULTS.md#r119) A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | None | [D33](DIRECTIONS.md#d33) |
 | [R120](RESULTS.md#r120) In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | None | [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35), [D37](DIRECTIONS.md#d37) |
 | [R121](RESULTS.md#r121) One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member. | None | [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37) |
+| [R124](RESULTS.md#r124) The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | None | [D37](DIRECTIONS.md#d37) |
 
 ## The thread running through it
 

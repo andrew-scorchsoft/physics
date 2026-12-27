@@ -322,11 +322,26 @@ status = "current"
 folder = "papers/gravity/gravity-15"
 pdf = "infinitely-many-horizon-areas.pdf"
 summary = "Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian."
-verdict = "A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review."
+verdict = "A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. G16 subsequently treats finite wavelengths with tighter parameter choices. The earlier finiteness theorem uses an extra inequality. No specialist review."
 builds_on = ["G05", "G12", "G14"]
 ai = "OpenAI Codex with parallel derivation, literature and review agents"
 checks = "Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument."
 leaves_open = "Would stability at every spatial momentum or a lower bound on the potential restore finiteness?"
+
+[[paper]]
+id = "G16"
+title = "Mode stability at every wavelength"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-16"
+pdf = "mode-stability-at-every-wavelength.pdf"
+summary = "Can waves that redistribute charge eliminate the infinite choice of horizon areas? Two estimates for the coupled perturbation energy exclude exponentially growing modes at every real spatial momentum on a carefully chosen G15 sequence."
+verdict = "Conditional answer to D36 using the G12 physical mode reduction and G15 analytic matching. No nonlinear stability or global preference claim. No outside specialist review."
+builds_on = ["G12", "G14", "G15"]
+ai = "OpenAI Codex with parallel derivation, numerical, literature and review agents"
+checks = "Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment."
+leaves_open = "With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?"
 
 [[paper]]
 id = "F01"
