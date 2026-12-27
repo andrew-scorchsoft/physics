@@ -59,7 +59,11 @@ Let $Z=\sup_{r\ge K}\|P(\cdot,r)\|$. Transport from radius $K$ or initial time a
 $$
  \|\psi(\cdot,r)-W(\cdot,r)\|\le (1+C/K)K\|\phi(\cdot,K)\|+C(r-K)Z .
 $$
-Indeed the Jacobian from crossing time at $y$ to crossing time at $r\ge y$ is $c(t_y,y)\exp(\int_{t_y}^{t_r}c_r\,dt)/c(t_r,r)=1+O(1/y)$ by differentiating the ray flow. Use only rays that crossed $y$ during the slab. Integrate $P/c$ in radius along them. All norms are finite on each smooth finite slab by compactified regularity.
+Differentiating the ray flow gives the Jacobian between crossing times at $y$ and $r\ge y$
+$$
+c(t_y,y)\exp(\int_{t_y}^{t_r}c_r\,dt)/c(t_r,r)=1+O(1/y).
+$$
+Use only rays that crossed $y$ during the slab. Integrate $P/c$ in radius along them. All norms are finite on each smooth finite slab by compactified regularity.
 
 By the interior estimate at $K^2$ and the global mass bound,
 $$
