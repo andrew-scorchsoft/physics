@@ -1,0 +1,106 @@
+\newpage
+\section{A stronger local thermodynamic test}\label{thermo}
+The sequence may also be chosen with positive definite local energy Hessian in entropy and charge density. This concerns a neighbourhood of each solution within its own branch. We include details because $T$ rises as the areas decrease across the sequence.
+
+\subsection{Charge derivative on a single branch}
+Keep the law fixed. In this calculation only, vary $Q$ at fixed $h$, allowing $g,C_0,\mu$ to respond. Write $\delta=\partial_Q|_h$, $\chi=\delta\phi=eY$ and $\ell=\delta\log q$. The regular static operator
+\[
+ \mathcal T Y=-(L_s Y_b)_b-P_bY
+\]
+has Neumann condition at zero and regularity at the horizon. It has no kernel by Section~\ref{certificate}, integrating directly against a regular solution since $L_s(h)=0$. This argument allows a bounded nondecaying static variation at the horizon.
+
+For clarity, at fixed $Q,h$ shoot the reduced system~\eqref{rad} from $h$ with parameter $\psi$ and use the chart at zero in Section~\ref{charts} with $r(0)$ free. A nearby interior trajectory reaching the boundary chart has regular chart coordinates by ordinary continuation back to zero. Normalise $q(0)=1$. If the derivative of the source $r(0)$ vanished, variation of $\psi$ would produce a nonzero regular kernel element, by the homogeneous version of the equations below. Hence the implicit function theorem gives a local source-free branch in $(h,Q)$.
+
+The fixed-area identities of G12~\cite{g12}, here in unscaled coordinates, give
+\[
+ \delta n=n(e\chi/2-\ell)-A_t/2,\qquad
+ \mathcal T Y=F_Q=-(A_t e/2)_b e-Qe K_\phi/q
+       =-P_b/(2Q)+g u_b/Q .
+\]
+Indeed differentiate $2n_b=X/(qb^4)$, $(ne)_b=X_\phi/(qb^4)$ and use $\ell_b=e\chi_b/2$. The derivative of $\delta n-n(e\chi/2-\ell)$ is $QK/(2q)$ and the integration constant is fixed at $h$. Substituting back in the second variation equation gives $F_Q$ above. For a fixed-charge variation the explicit forcing vanishes. Differentiating $\mu=\int_0^h QK/q\,\D b$ and integrating $A_{t,b}\ell$ by parts gives $\delta\mu=\mu/Q-\int_0^h F_Q Y\,\D b$.
+
+At our data $g=Q=\mu=1$, $\mathcal T1=-P_b$ yields
+\begin{equation}\label{sus}
+ \delta\mu=1-\frac{4-P(h)+4u(h)}4
+             -\langle u_b,\mathcal T^{-1}u_b\rangle .
+\end{equation}
+The inverse here denotes the regular static boundary problem. In particular $Z_0=Y-1/2$ solves $\mathcal T Z_0=u_b$, and $\langle u_b,Z_0\rangle=\mathcal E[Z_0]$ in the $\D b$ pairing. No bounded inverse on the continuous wave spectrum is assumed.
+
+\newpage
+\section{Keeping the Hessian positive}\label{hessian}
+At a smooth step $u=k$ on $[b_*,h]$. Put
+\[
+ a_0=\tfrac12-2MI_*,\qquad a_1=4-P(b_*)-2M^2 I_* .
+\]
+By Section~\ref{certificate} and integration by parts, every regular test satisfies
+\begin{align*}
+ \mathcal E[Y]&\ge a_0 N^2+a_1Y(b_*)^2,\\
+ |\langle u_b,Y\rangle|
+ &=\left| k Y(b_*)-\int_0^{b_*}u Y_b\,\D b\right|\\
+ &\le\left(\frac{k^2}{a_1}+\frac{\sup_{[0,b_*]}u^2\,I_*}{a_0}\right)^{1/2}
+       \mathcal E[Y]^{1/2}.
+\end{align*}
+Applying this to $Z_0$ bounds the last term in~\eqref{sus} by the expression in parentheses. In the order of choices already used, $a_0$ stays away from zero, $a_1$ is comparable to $\sqrt{k}$ and $\sup u$ on the prefix stays bounded. Thus at a smooth match,
+\[
+ \delta\mu=\tfrac34-\tfrac k2-\mathcal E[Z_0],
+ \qquad 0\le\mathcal E[Z_0]\le O(k^{3/2})+o_\alpha(1).
+\]
+Here $P(h)=3+2k$. Choose $k$ small and then $\alpha$ large so $\delta\mu>1/2$. This strict inequality is open by the local shooting argument and continuous differentiability in Section~\ref{charts}. Include it among the conditions defining every protected ball in Section~\ref{limit}. We do not need $u$ to remain constant after analytic approximation.
+
+\subsection{From susceptibility to the full two-variable Hessian}
+Write $E=A_G\varepsilon=2C_0/3$ and $H=h^{-2}$. The constant term at zero of $\delta n$ yields $\delta C_0=3\mu/2$ since $\phi$ and $\chi$ have no quadratic terms. Hence $E_Q=\mu$. Under a planar rescaling $b\mapsto\lambda b$ of the profiles, $(H,Q)$ scale by $\lambda^2$ and $E$ by $\lambda^3$. The source condition is preserved. Euler's identity gives $H E_H=C_0-Q\mu=g$. Differentiating the homogeneity relation gives
+\[
+ (\nabla^2 E)\binom H Q=\tfrac12\binom{g/H}{\mu},
+ \qquad H^2\det\nabla^2 E=\frac{C_0}2\,\delta\mu-\frac{\mu^2}4 .
+\]
+Both the determinant and $E_{QQ}$ are strictly positive. Entropy and charge density differ from $H,Q$ by fixed positive factors. This proves the local assertion.
+
+\take{The fixed-law first law constrains derivatives along branches. Our induction selects separated points. It does not vary $h$ continuously while holding mass and charge fixed. Local convexity does not establish global thermodynamic preference.}
+
+\newpage
+\section{What a shear observer can distinguish}\label{shear}
+A decreasing sequence of areas alone does not imply indistinguishable measurements. Here the form estimate of G14 also controls the dissipative response on a fixed nonempty frequency band. This connects the counterexample to an actual recovery problem in the model.
+
+\subsection{A common low-frequency band}
+Use the homogeneous ingoing shear wave and response convention of G14~\cite[Sections 1, 8--9]{g14}. At optical distance $z$ take the unit-source solution
+\[
+ (b^{-2}\mathcal F_\omega')'+\omega^2 b^{-2}\mathcal F_\omega=0,\qquad
+ \mathcal F_\omega=1+\omega^2 z^2/2+B_\omega z^3+O(z^4),
+ \qquad y(\omega)=3\operatorname{Im}B_\omega .
+\]
+Primes here mean optical derivatives. Set
+\[
+ M_0=(C_0/3)^{2/3},\qquad
+ L=(4.5+C_0/g)\,2^{2/3}M_0/g,\qquad \rho=1/(8L).
+\]
+This $\rho$ is common to every member. The translated tangent trials required by G14 are admissible by Section~\ref{form}. In fact their multipliers equal one up to a chosen value of $-\log f$ and decay as $\sqrt f$ thereafter. Their corner lies in the form domain. The monotonicity assumptions $q_b\ge0$ and $C_b\le0$ follow from~\eqref{geom}. The even-part estimate of G14 gives
+\begin{equation}\label{band}
+ \left|\frac{y_j(\omega)}{\omega}-H_j\right|\le H_j/15,\qquad 0<\omega\le\rho .
+\end{equation}
+This uses the scalar form version, which requires no uniform cap on $q_h$.
+
+\subsection{One set of noisy readings fits infinitely many states}
+Suppose each value $y(\omega)$ can have absolute error at most $\delta>0$ before division by frequency. Errors may be correlated. The all-zero record on the entire band fits every member with $H_j\le15\delta/(16\rho)$. Infinitely many members meet this condition. Even given the action and the whole catalogue, no method can uniformly identify the area exactly. On this sequence the optimal worst-case relative error $|\widehat H-H|/H$ is one if zero estimates are permitted. Any nonzero output on the zero record gives unbounded relative error as $j$ increases, and returning zero always attains one.
+
+In absolute error the same sequence is easier. At $\rho$ use the intervals $[14H_j/15,16H_j/15]$ for the divided response, enlarged by $\delta/\rho$ on each side. For $i<j$ the clean intervals are separated by at least $2H_i/3$ because $H_j<H_i/4$. Pick any consistent label. If two fit, the larger area is at most $3\delta/\rho$. This is an absolute guarantee on the labelled sequence only. We draw no conclusion here about higher frequencies, other response components or the sharp uniform rates over varying theories.
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[x=.94cm,y=1.32cm,font=\sffamily\footnotesize]
+ \fill[mist] (0,0) rectangle (11,1);
+ \draw[teal,thick] (0,1)--(11,1);
+ \draw[ink,->] (0,0)--(11.5,0);
+ \draw[ink,->] (0,0)--(0,2);
+ \draw[rust,thick] (0,0)--(11,1.7);
+ \draw[teal,thick,densely dashed] (0,0)--(11,1);
+ \draw[teal,thick,dotted] (0,0)--(11,.25);
+ \node[above left,ink] at (0,1.65) {$|y|$};
+ \node[left,ink] at (0,1) {$\delta$};
+ \node[below] at (11,0){$\rho$};
+ \node[below] at (0,0){$0$};
+ \node[below] at (5.5,0){Frequency};
+ \node[above,rust] at (9,1.48){Larger area};
+ \node[teal] at (1.65,.72){Noise band};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{\sffamily\color{ink}Figure 1.}\enspace Upper bounds $16\omega H/15$ from~\eqref{band}, illustrated at $1.7$, $1$ and $1/4$ times the threshold area $15\delta/(16\rho)$. The lower two bounds lie inside the noise allowance throughout the band. The lines show the estimate for illustrative areas.}
