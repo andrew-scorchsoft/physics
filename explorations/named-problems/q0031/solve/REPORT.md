@@ -4,17 +4,19 @@
 Five layers of neighbours beyond the nearest are enough to make the averaged equation stable, and four are not.
 But the noise from a single random causal set makes the field grow anyway. The growth can be made slow. We found no way to switch it off.
 
+> **The stable operator is KNOWN.** Three people published it before us, on Zenodo, without peer review: [Kaneko](https://doi.org/10.5281/zenodo.23091783) on 2 October 2026 (found numerically), [Khedayr](https://doi.org/10.5281/zenodo.24459340) on 23 November (a computer-assisted proof for one) and [Umemoto](https://doi.org/10.5281/zenodo.24782221) on 4 December (one exists with these layers, and none with fewer). We found them on 27 December, after our work was done. Ours is an independent check. Kaneko also saw the noise growth on single sprinklings, and asked for its mechanism and rate. Details are in [PRIOR-WORK.md](../../PRIOR-WORK.md).
+
 [A second AI agent refereed this](../../referee-waves/REPORT.md) with its own code. Nothing was broken, and we've made the changes it asked for. No specialist has checked it.
 
 | # | Claim | Label | How checked |
 | --- | --- | --- | --- |
-| 1 | One explicit L=5 operator has no zero of g except Z=0, both sides of the cut included | PROVED, computer-assisted | Interval arithmetic, `certify.py`. A separate floating-point count agrees |
+| 1 | One explicit L=5 operator has no zero of g except Z=0, both sides of the cut included | KNOWN that one exists (Kaneko, Khedayr, Umemoto). Ours is a separate computer-assisted proof | Interval arithmetic, `certify.py`. A separate floating-point count agrees |
 | 2 | Its averaged evolution has no growing mode beyond the straight-line growth □ already has | PROVED (section 2) | Argument below. Time stepping at k=0 agrees to 0.05% |
-| 3 | No L=3 or L=4 operator is stable, so L=5 is the smallest possible | PROVED, computer-assisted | `certify.py`, `l4cert.py` |
+| 3 | No L=3 or L=4 operator is stable, so L=5 is the smallest possible | KNOWN (Umemoto). Ours is a separate computer-assisted proof | `certify.py`, `l4cert.py` |
 | 4 | Averaging the field over sprinklings gives exactly the solution of the averaged equation | PROVED (section 4) | Simulations agree within errors |
 | 5 | On single sprinklings the field grows exponentially at strong noise (ε ≥ 0.1), for the L=5 operator too. At ε = 0.03 it's suggestive: a point start grows only about 2-fold, and a uniform start is better evidence | NUMERICAL | 6 sprinklings each at 20,000 elements, larger runs below. The referee's own code agrees |
 | 6 | If only the density noise is kept, the mean square always grows exponentially, however small ε is | PROVED for that simplified model | Simulation matches with no free parameters |
-| 7 | The full operator also grows for every ε > 0 | CONJECTURE | Trend in the data |
+| 7 | The full operator also grows for every ε > 0 | PROVED later, in [the no-go report](../no-go/REPORT.md) | Refereed, and proved again by a blind agent |
 | 8 | Every member of the family has Im g of both signs, so its standard quantisation has no lower bound on energy | KNOWN: 1502.01655, Appendix A | Section 5 |
 
 ## 1. The family, re-derived (`family.py`)

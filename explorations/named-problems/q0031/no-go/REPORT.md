@@ -139,6 +139,9 @@ Blurring starts the noise variance 10⁻⁴¹ (10⁻¹⁵ m) to 10⁻⁵⁶ (1 m
 
 ## Prior work
 
+**PARTLY KNOWN.** [Kaneko](https://doi.org/10.5281/zenodo.23091783) (2 October 2026, not peer reviewed) saw operators with a stable average grow on single sprinklings, and asked for the mechanism and rate. In 1+1 dimensions, growth at every noise strength is a theorem for a close cousin ([Balan and Ndongo](https://arxiv.org/abs/1505.04167)). Collapse models already use the idea that boosts give noise infinite room ([Pearle](https://arxiv.org/abs/1412.6723), [Myrvold](https://arxiv.org/abs/1709.03219)). We found no earlier example of the general theorem. The full search is in [PRIOR-WORK.md](../../PRIOR-WORK.md).
+
+
 Opened: 0806.3083 (section 3.3 on fluctuations), 1010.5514 (sections 3.8 and 4.7, and its open questions), 1411.2614 (conclusions: variance "a difficult question to address analytically"), 1701.07212 (conclusions: "we have not analysed the fluctuations"), 2604.24812, 2506.18745, 2307.08864 (searched for variance only), 0909.3205 (Theorem 1.1), gr-qc/0605006. Four web searches on 26 and 27 December 2026. We found no earlier example of this growth theorem, or of growth in the massive propagators. That is a light search, and it should be repeated before anyone relies on it.
 
 ## Weakest steps, for a referee
