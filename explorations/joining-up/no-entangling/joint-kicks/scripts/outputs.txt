@@ -15,12 +15,12 @@
   r=0.45: least glow over ALL non-entangling channels 0.282055, r^2 = 0.202500, (1-sqrt(1-4r^2))/2 = 0.282055
 == rare_flashes.py
 Small system, exact (Fock space cut at 60 a mode). R = 0.1
-   d      response   vacuum->pair |<0|Es(X)|1>|   glow <n>   <X+X>    heat with matter   bound R^2/(1+heat)
-  1.00   0.100000   (other entry 3.5e-17)   0.009902   0.010098   0.0099   0.009902
-  0.50   0.100000   (other entry 3.1e-17)   0.009629   0.010371   0.0385   0.009629
-  0.20   0.100000   (other entry 4.2e-17)   0.008284   0.011716   0.2071   0.008284
-  0.10   0.100000   (other entry 3.9e-17)   0.006180   0.013820   0.6180   0.006180
-  0.05   0.100000   (other entry 5.9e-17)   0.003904   0.016096   1.5616   0.003904
+   d      response   vacuum->pair |<0|Es(X)|1>|   glow <n>   <X+X>    heat with matter   bound R^2/(1+heat)   bound with excess heat, eq (5)
+  1.00   0.100000   (other entry 3.5e-17)   0.009902   0.010098   0.0099   0.009902               0.009902
+  0.50   0.100000   (other entry 3.1e-17)   0.009629   0.010371   0.0385   0.009629               0.009629
+  0.20   0.100000   (other entry 4.2e-17)   0.008284   0.011716   0.2071   0.008284               0.008284
+  0.10   0.100000   (other entry 3.9e-17)   0.006180   0.013820   0.6180   0.006180               0.006180
+  0.05   0.100000   (other entry 5.9e-17)   0.003904   0.016096   1.5616   0.003904               0.003904
 
 Packets at boost g, about g^3 cells per unit volume in each doubling of g, d = 0.5/g^5. Closed form: n = (sqrt(1+4x^2)-1)/2, <X+X> = n(2n+1)
    boost    response    glow <n>    <X+X>     glow x cells(g^3)

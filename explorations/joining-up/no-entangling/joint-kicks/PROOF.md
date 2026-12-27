@@ -1,12 +1,16 @@
 # Proof: kicks on both species at once
 
-**27 December 2026. AI work. NOT REFEREED. No specialist has checked it, and nobody has searched for earlier examples of the final wording.**
+**27 December 2026. AI work. No specialist has checked it.** [One AI referee](../REFEREE-2.md) read it. They passed the inequalities, the counterexample, Lemma 2, the packet count and the theorem with assumption 3. They found one false statement and some loose wording, repaired here.
+
+**Changed since the referee read it:** the excess-heat version in section 4 (assumption 3'), which is the referee's own argument; the statement about what every observer sees; the way out in section 3; and the wording of section 7. *The excess-heat version was checked by the author, not by a second referee.* Our search is in [PRIOR-WORK.md](PRIOR-WORK.md).
 
 | Part | Label |
 | --- | --- |
 | Section 2: the two exact inequalities | PROVED. **The first is KNOWN** ([Rahaman, Jaques and Paulsen](https://arxiv.org/abs/1801.05542)). The second is the same one-line argument, so treat it as known too |
 | Section 3: "the same response at every boost means infinitely many particles" | **FALSE for bosons**, by a joint-kick example in a model of separate modes |
-| Section 4: the theorem that survives | PROVED, given the assumptions there |
+| Section 4: the theorem that survives, with assumption 3 | PROVED, given the assumptions there. Refereed by one AI |
+| Section 4: the same with only the *excess* heat bounded, 3' | PROVED, given the assumptions there. The referee's argument, checked by the author, not by a second referee |
+| "It's enough that the average of the two-point function looks the same to every observer, and nothing is assumed about noise" | **FALSE as we first put it.** See section 4 |
 | Section 5: long times and weak coupling | PROVED for modes with a closed average law. Not shown for fields |
 | Section 6: a local theory can't be exactly dark | PROVED, but weak |
 | Section 7: flash models | PROVED for the cases listed. The relativistic versions are only sketched |
@@ -86,9 +90,11 @@ Here n = (sqrt(1 + 4x²) - 1)/2, so x² = n(n+1), and (2) holds as an equality. 
 
 **With a small chance p of using this kick at all, it's a first-order model too.** Everything above that changes the state is multiplied by p. So *in a model of separate modes, the parent's main theorem fails if joint kicks are simply allowed*, even with a relativistic pull and the same drag at every boost. (Species 1's own drag differs from zero by p d_k² n, which dies away at high boost.)
 
-**What it doesn't show.** The flashes act on whole packets. We haven't made it from local fields, or shown that it's causal beyond the average law. The parent's example 5.2 has the same limit.
+**What it doesn't show.** The flashes act on whole packets. We haven't made it from local fields, or shown that its average law is causal. The parent's 5.2 does better there.
 
-**The way out has a price you can see.** The heat that a fast pair of species 2 causes in species 1 must grow with its speed, even as seen from its own frame. So a different average does pick a frame: not that of the pair amplitude ab, but that of the number a⁺a.
+**There may be a stronger one.** The referee sketches a flash model in the full space of a free field ([REFEREE-2.md](../REFEREE-2.md), section 4). There, they say, the pull on an empty receiver is exactly linear and relativistic for every state of species 2, not just for no pair or one pair, and everything that happens to species 2 is relativistic too. The glow is still finite. It also lacks local kicks and a causal law. *Nobody has refereed it, and nothing here relies on it.*
+
+**The way out has a price you can see.** The extra heat that a fast pair of species 2 causes in species 1 must grow with its speed, even as seen from its own frame. So a different average does pick a frame: not that of the pair amplitude ab, but that of the number a⁺a.
 
 **Two traps on the way.**
 
@@ -100,6 +106,8 @@ Here n = (sqrt(1 + 4x²) - 1)/2, so x² = n(n+1), and (2) holds as an equality. 
 **Setting.** Species 1 is a free field with mass m > 0. The box has volume V and lasts for time T, and is as large as we like. |phi_0| is the one-particle weight Σ sigma_j |v_j><v_j|, or the like for the other partner.
 
 **Packets, boosted and shifted.** Let phi_0's one-particle momenta lie within rapidity rho of rest. Let D > 2 rho, and pick boosts whose directions on the mass shell are at least D apart, packed as tightly as possible, up to a top boost Gamma. For each boost u, shift the packets in the lab at equal times, on a lattice with step l/gamma along the boost and l across it, where l = pi/(m e^rho).
+
+One-particle states are normalised with the measure d³p/((2 pi)³ 2E).
 
 **Lemma 2 (PROVED).** The one-particle weights of all these packets add up to at most C, times the identity. C doesn't depend on the boost, Gamma or the box.
 
@@ -113,7 +121,7 @@ Here n = (sqrt(1 + 4x²) - 1)/2, so x² = n(n+1), and (2) holds as an equality. 
 
 A packet with boost gamma lasts gamma times longer. Call t_0 the time it needs at rest, plus its size. All of them fit if T >= Gamma t_0.
 
-**Theorem (PROVED, NOT REFEREED).** Suppose that
+**Theorem (PROVED. Refereed by one AI).** Suppose that
 
 1. the change of state is linear, and gravity can't entangle, in the sense of assumption N
 2. every packet that fits in the box, up to boost Gamma, has |r_k| >= r > 0
@@ -127,13 +135,34 @@ That grows as Gamma³. The energy per unit volume grows at least as Gamma⁴. **
 
 *Proof.* By (2), each packet has nu_k >= r²/(S + h). By Lemma 2, C N >= Σ dGamma(|phi_k|), so C <N> >= Σ nu_k. Count with (3). For the energy, each mode in packet k has at least gamma_k m e^{-rho}, and the sum of gamma² over the packets' velocities goes as Gamma⁴. Finally, take Gamma = T/t_0. A finite rate R would give at most RT. ∎
 
-**What each assumption means.**
+### Only the extra heat matters
+
+*The argument is the referee's. Checked by the author, not by a second referee.*
+
+H_k counts everything in the partner modes b when the matter chi_k is there. Some of that is glow that would be there anyway. Let nu'_k = Σ sigma_j <0|E*(b_j⁺b_j)|0> be that part. Replace assumption 3 with
+
+> 3'. *bosons only:* the **excess** heat, H_k - nu'_k, is at most h, with h >= 0, for the same packets.
+
+**Theorem' (PROVED).** With 1, 2 and 3', species 1's vacuum ends up with at least **mu K(Gamma)/C** particles per unit volume, partners a and b together, where
+
+  mu = [sqrt((S + h)² + 4r²) - (S + h)]/2 > 0,  (5)
+
+and C is large enough for both partners' weights in Lemma 2. For weak r, mu is about r²/(S + h).
+
+*Proof.* By (2), nu_k (S + h + nu'_k) >= r². Let m_k be the larger of nu_k and nu'_k. Then m_k (S + h + m_k) >= r², because the left side only went up. So m_k >= mu. Lemma 2 works for either partner, so C(<N_a> + <N_b>) >= Σ (nu_k + nu'_k) >= Σ m_k. Count with (3). If a and b are the same field, nu = nu' and the count is of N itself. ∎
+
+The energy bound and "no steady, finite rate" follow as before. The flashes in section 3 meet (5) exactly: there nu = nu' = d²n, S = 1 and h = n(1 - d²). They break 3', because h grows with the boost. So 3' is the right condition.
+
+### What each assumption means
 
 - *Assumption 2 is what "causal and relativistic average response" buys us.* If the response looks the same to a moving observer, r_k is one number. The lowest-order law makes it non-zero. But we've had to assume that this holds for the exact r.
-- *Assumption 3* follows if the average response of number, a⁺a, is also the same at every boost. Both ab and a⁺a are parts of one thing, the average of phi_1(x) phi_1(y). **So the clean statement is: the average response of species 1's two-point function looks the same to every observer.** T_1 alone isn't enough for bosons.
-- *Nothing is assumed about kicks,* joint or not, or about noise looking the same in every frame.
+- *Assumption 3'* follows if the change that species 2 makes in the average number a⁺a, b⁺b is also the same at every boost, and finite. Both ab and a⁺a are parts of one thing, the average of phi_1(x) phi_1(y). T_1 alone isn't enough for bosons.
+- **So the clean statement is: what species 2's state *changes* in the average of species 1's two-point function looks the same to every observer.** In symbols, E*(Y) - <0|E*(Y)|0> transforms like Y, for Y = phi_1(x) phi_1(y).
+- *Nothing is assumed about kicks,* joint or not. Nor is the noise in the empty vacuum assumed to look the same in every frame: that's the part we subtract. For bosons, though, the *extra* noise that matter causes must be bounded as in 3'.
 
-**If assumption 3 fails, how badly?** From (2), nu_k >= r²/(S + H_k). For the number made per unit volume to stay finite, H must grow faster than about gamma³, on average over packets. For the energy, faster than about gamma⁴.
+**What we got wrong.** We first wrote that the average itself, not just its change, looks the same to every observer, and also that nothing is assumed about noise. Those can't both hold. The average with species 2 in its vacuum *is* the glow. If that looks the same to everyone, the noise is relativistic by assumption, and "nothing or infinite" follows in the old way. The other reading, where only the change is relativistic, doesn't give assumption 3, because H contains the vacuum's own noise. Assumption 3' mends it.
+
+**If assumption 3' fails, how badly?** As above, m_k (S + h_k + m_k) >= r², with h_k the excess heat. For the number made per unit volume to stay finite, h_k must grow faster than about gamma³, on average over packets. For the energy, faster than about gamma⁴.
 
 **If relativity is only known up to a boost Gamma,** (4) is a finite floor, and the average rate over a time Gamma t_0 is at least of order (r²/(S + h)) Gamma²/(C l³ t_0).
 
@@ -177,22 +206,24 @@ This needs no entangling condition. **It's also weak.** Ordinary forces that are
 
 Slow matter comes in fixed numbers, so no operator in these models turns a vacuum into a pair. **Then r = 0 and the glow is 0. The inequality says 0 <= 0.** The pull on matter is real, but it's a different matrix element. `other_models.py`, part 3, shows a joint flash with a real pull on matter and no response of the vacuum at all. So these models don't contradict the theorem, and they don't test it.
 
-**Three ways to make them relativistic.** These are sketches, not models.
+**A relativistic one without gravity.** Piccione's flash model for quantum fields, [2610.10980](https://arxiv.org/abs/2610.10980), keeps the vacuum stable by "dynamical vacuum subtraction". By its abstract, the map is then "linear and trace-preserving but not positive on the full set of standard density operators". That's outside our assumptions, so there's no conflict. It has no pull: section IX says the proposal "would likely require further modifications" to couple matter to classical gravity.
+
+**Some ways to give such models a relativistic pull.** These are sketches, not models, and the list isn't complete.
 
 | Way | What happens |
 | --- | --- |
 | Flashes measure only particles already there, so no mass means no flash | r = 0 and dark. By section 6 the operators can't be local. The parent's 5.1 leaks over about a Compton wavelength |
-| Flashes measure a local density, such as smeared T_2 | They must sometimes fire in the vacuum (Reeh and Schlieder). If the average response of species 1's two-point function is relativistic, section 4 gives a glow without limit. For fermions the response of ab is enough |
-| Flashes that are rarer but more violent for faster matter (section 3) | A finite number of bosons, a relativistic pair response, and heat in matter that picks a frame |
+| Flashes measure a local density, such as smeared T_2 | They must sometimes fire in the vacuum (Reeh and Schlieder). If what species 2 changes in species 1's two-point function is relativistic and reaches pairs (r ≠ 0), section 4 gives a glow without limit. For fermions the change in ab is enough |
+| Flashes that are rarer but more violent for faster matter (section 3) | A finite number of bosons, a relativistic pair response, and extra heat from matter that picks a frame. Not shown to be causal |
 
-So **"no mass, no field" and "local and relativistic" pull against each other.** A flash model has to say which it gives up.
+So **"no mass, no field" and "local" pull against each other.** If a flash model is linear, positive and can't entangle, and its exact response reaches pairs, it has to give up something: local kicks, a finite glow, or an average law that looks the same to every observer, heat included.
 
 ## 8. Weakest steps
 
 1. **Assumption 2 is about the exact response.** That a lowest-order relativistic law carries over at every boost isn't proved. Drag with a frame shows that it can fail.
-2. **Assumption 3, for bosons.** Without it the result is false in the mode model. Light is a boson, and section 4 also asks for a mass.
+2. **Assumption 3 or 3', for bosons.** Without one of them the result is false in the mode model. The version with 3' has had no second referee. Section 4 also asks for a mass, so light isn't covered.
 3. **The helper.** Nature might not entangle products, yet swap them.
 4. **The floor is tiny:** second order in Newton's constant at fixed packet size.
-5. The packet count is ours alone, and nobody has read it.
+5. The packet count has been read by one AI referee, who found it right, and by no specialist.
 
 Scripts: `small_systems.py`, `rare_flashes.py`, `other_models.py`, `packets.py`. Together they take under a minute. `scripts/outputs.txt` has the last run.

@@ -5,6 +5,8 @@ What failed or had to change, kept so that nobody repeats it. 27 December 2026.
 ## Wordings that are FALSE
 
 - **"The same average pair response at every boost means infinitely many particles."** FALSE for bosons, in a model of separate modes ([section 3](PROOF.md#3-the-idea-as-first-put-is-false-for-bosons)). The exact inequality bounds pairs of particles, about N², not N.
+- **"It's enough that the average of species 1's two-point function looks the same to every observer, and nothing is assumed about noise."** FALSE. The average with species 2 empty *is* the glow, so this assumes the noise is relativistic. If only the change is meant, the bound on total heat doesn't follow. The referee found it. The repair is to bound only the extra heat ([section 4](PROOF.md#only-the-extra-heat-matters)).
+- **"A relativistic flash model has only three ways out."** FALSE. We'd listed some, not all. It can also give up positivity, as [Piccione's](https://arxiv.org/abs/2610.10980) does, or have an empty space that doesn't respond.
 - **"The parent's theorem holds for joint kicks too, with only pull and drag relativistic."** FALSE in the same model, at first order as well.
 - **"Σ X⁺X is at most the number of pairs made."** FALSE. It's at most N(N-1)/2.
 - **"A relativistic pull means the exact response is relativistic."** FALSE. Drag with a frame wipes out the response of fast packets and leaves the pull alone.

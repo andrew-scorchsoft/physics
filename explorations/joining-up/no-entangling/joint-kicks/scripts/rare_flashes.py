@@ -28,11 +28,13 @@ def exact(d, R, N, m=3):
     na = a.T@a
     return Es(X), Es(na).real, Es(X.T@X).real
 
+mu = lambda r, h: (np.sqrt((1+h)**2 + 4*r*r) - (1+h))/2        # S = 1
+
 print("Small system, exact (Fock space cut at 60 a mode). R = 0.1")
-print("   d      response   vacuum->pair |<0|Es(X)|1>|   glow <n>   <X+X>    heat with matter   bound R^2/(1+heat)")
+print("   d      response   vacuum->pair |<0|Es(X)|1>|   glow <n>   <X+X>    heat with matter   bound R^2/(1+heat)   bound with excess heat, eq (5)")
 for d in (1., .5, .2, .1, .05):
     r, n, xx = exact(d, .1, 60)
-    print(f" {d:5.2f}   {abs(r[0,1]):.6f}   (other entry {abs(r[1,0]):.1e})   {n[0,0]:.6f}   {xx[0,0]:.6f}   {n[1,1]:.4f}   {.01/(1+n[1,1]):.6f}")
+    print(f" {d:5.2f}   {abs(r[0,1]):.6f}   (other entry {abs(r[1,0]):.1e})   {n[0,0]:.6f}   {xx[0,0]:.6f}   {n[1,1]:.4f}   {.01/(1+n[1,1]):.6f}               {mu(.1, n[1,1]-n[0,0]):.6f}")
 
 print("\nPackets at boost g, about g^3 cells per unit volume in each doubling of g, d = 0.5/g^5. Closed form: n = (sqrt(1+4x^2)-1)/2, <X+X> = n(2n+1)")
 print("   boost    response    glow <n>    <X+X>     glow x cells(g^3)")
