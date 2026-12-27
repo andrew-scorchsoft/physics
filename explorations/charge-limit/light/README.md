@@ -62,7 +62,7 @@ The referee wrote a new code that uses the 2017 paper's own coordinates and meth
 - **The published curvature at strength 8.5 is still unexplained.** All three of our codes give about 765, and the paper's figure reads 407. The referee tried coarse grids, other definitions and slips in the units, and none of them fits.
 - **A static solution isn't the whole story.** Turning the field up slowly at 0.97 still runs into the gap between 8.83 and 11.30. So the paper's main worry, that something goes wrong below the limit, still holds there. We haven't tested stability, or followed anything through time.
 - **A turning point isn't a singularity.** The curvature is finite where our solutions turn back. What happens after that is unknown.
-- **Hovering black holes** might form and keep things hidden, as the 2017 paper itself says.
+- **Hovering black holes** might form and keep things hidden, as the 2017 paper itself says. For this particle at the weak gravity charge, [every bare one tested is unstable](../hover/curve/REPORT.md#test-charged-scalar), so it would have to be one with particles around it. Nobody has built those for light particles here.
 - **Very strong fields.** That the charge keeps falling is ARGUED. We've followed the turning points to strength 12 on several codes, and 14 on one.
 - **Our first idea for the cause failed.** We thought that extending a straight line to infinite curvature might explain it. With our numbers it gives an answer that's too low.
 

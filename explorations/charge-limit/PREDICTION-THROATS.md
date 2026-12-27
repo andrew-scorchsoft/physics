@@ -185,3 +185,26 @@ NUMERICAL. The agent wasn't told what we expected. Nobody has refereed this part
 All but the last stretch of the 1.20 run were done on three grids.
 
 **The miss at 1.12 is now undecided, not explained away.** The agent worked out which radius the stability test really sees in a throat that isn't round, and wrote its method down before it looked. In the longest throat that's 2.05 and still growing, below our 2.137. The average radius, 2.26, isn't the right thing to compare. By the same measure the throat at 1.10 is at 1.417, just short of our 1.434. So neither has reached its predicted size yet, and neither has passed it.
+
+## The shared curve is the bare black hole's, 27 December 2026
+
+NUMERICAL, not refereed. Above, we guessed that all the 1/r⁸ endings lie on one curve because each one looks, from outside, like a black hole hovering above the edge with no particle around it. A new agent built that curve from scratch, with different code and no particle in it. We gave it the sizes but not the strengths, and it says it didn't open our notes. [Its report](hover/curve/REPORT.md).
+
+| Δ | Charge ÷ weak gravity charge | Throat size | Strength where the full solutions end | Strength of the bare black hole of that size |
+| --- | --- | --- | --- | --- |
+| 8 | 1 (separate family) | 0.6215 | 9.137 | 9.1374 |
+| 8 | 1.005 | 0.6420 | 9.264 ± 0.001 | 9.2640 |
+| 8 | 1.01 | 0.6629 | 9.396 ± 0.002 | 9.3953 |
+| 8 | 1.02 | 0.7067 | 9.677 ± 0.001 | 9.6772 |
+| 8 | 1.05 | 0.8621 | 10.739 ± 0.003 | 10.7393 |
+| 10 | 1.02 | 0.5489 | 8.7073 ± 0.0005 | 8.7074 |
+| 6 | 1 | 1.284 | about 13.95, by extrapolation | 13.947 |
+
+**So for heavy particles, two simple calculations give the ending without the full one.** The round problem gives the size, and the bare curve turns that size into a strength. For now that's shown for this edge field only.
+
+**It makes the miss at 1.10 and 1.12 sharper, and it leans against us.**
+- At 1.12 our size, 2.1365, would mean an ending at strength 21.09. The solutions had already reached 22.17 and were still rising. On the bare curve that strength belongs to a size of 2.261, and the longest throat's average radius is 2.262.
+- At 1.10 our size, 1.4344, would mean 15.162. They had reached 15.174, on the coarse grid.
+- So either those two throats end bigger than we predicted, or the strength peaks and comes back down as the throat gets even longer.
+- The second could happen (ARGUED, after the fact, so it doesn't count until tested). A throat this big takes an enormous length to become round, and an out-of-round one has to be bigger to be stable. As it rounds off, the size it needs would fall back to ours.
+- Either way, the solutions at 1.12 seem to end, and those at 1.15 don't. The switch near 1.139 doesn't depend on this.
