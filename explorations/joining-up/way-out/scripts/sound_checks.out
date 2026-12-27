@@ -1,0 +1,19 @@
+==== CHECKS OF THE REFEREE'S NUMBERS
+1. |g|/[1+(1-cs^2)a^2 max(k,w)^2]^-4: largest of 10^7 points 1.0000 (must not pass 1)
+2. two spacelike kicks: largest s/(4 k1 k2) = 0.9903 (must not pass 1);  electrons, c_s = 0.1: |g1 g2| <= 3e-52
+3. star sin(x)/x, R = 10000 m: next term equals the first at L = 0.82 cm, a tenth at 0.38 cm
+3. star sin(x)/x, R = 12000 m: next term equals the first at L = 0.92 cm, a tenth at 0.43 cm
+4. drag rate, c_s = 0.01, v = 0.05: direct 1.670e-07, referee's formula 1.684e-07 per second
+4. drag rate, c_s = 0.03, v = 0.05: direct 3.031e-08, referee's formula 3.056e-08 per second
+4. drag rate, c_s = 0.1, v = 0.3: direct 1.489e-08, referee's formula 1.501e-08 per second
+5. drag rate Gam looks like a line-of-sight pull A/c = 1.846 to 1.846 Gam (phase of the drag integrated twice by hand)
+6. strip.  Star speed at 23 Hz 0.050 c.  A/c < 2.2e-6 per second (2302.09651, 90%);  Newton cap a < 44 nm (68%)
+   c_s = 0.003: least a 0.019 nm, largest 2.0 nm (GW170817), room 105.4;  neutron star at speed 1.3 c_s halves in about 7.4 years
+   c_s = 0.01: least a 0.066 nm, largest 7.1 nm (GW170817), room 107.3;  neutron star at speed 1.3 c_s halves in about 7.1 years
+   c_s = 0.03: least a 0.206 nm, largest 39.4 nm (GW170817), room 191.1;  neutron star at speed 1.3 c_s halves in about 6.9 years
+   c_s = 0.1: least a 0.654 nm, largest 44.2 nm (Newton), room 67.6;  neutron star at speed 1.3 c_s halves in about 7.2 years
+   c_s = 0.5: least a 2.649 nm, largest 44.2 nm (Newton), room 16.7;  neutron star at speed 1.3 c_s halves in about 8.9 years
+   c_s = 0.99: least a 10.386 nm, largest 44.2 nm (Newton), room 4.3;  neutron star at speed 1.3 c_s halves in about inf years
+   c_s = 0.9999: least a 29.971 nm, largest 44.2 nm (Newton), room 1.5;  neutron star at speed 1.3 c_s halves in about inf years
+   c_s = 0.99998: least a 43.118 nm, largest 44.2 nm (Newton), room 1.0;  neutron star at speed 1.3 c_s halves in about inf years
+   c_s = 0.999999: least a 90.294 nm, largest 44.2 nm (Newton), room 0.5;  neutron star at speed 1.3 c_s halves in about inf years

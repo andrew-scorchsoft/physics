@@ -1,0 +1,17 @@
+1. One flash, one mode of each species, full matrices
+   ||B|0>|| = 0.025 (= eta/2), B + B+ - C: 2e-16
+   d=0.5: change in <aa> and <a+a> minus lambda(C + d + B+B/d): 2e-16, 1e-16; vacuum glow 0.0251, with one particle 0.1202
+   d=0.3: change in <aa> and <a+a> minus lambda(C + d + B+B/d): 4e-16, 3e-16; vacuum glow 0.0151, with one particle 0.1736
+   species 2 alone: flash + H = 'measure E, then push by C' to 2e-15
+   excited receiver, pusher tied to a helper: least partial-transpose eigenvalue -4e-16
+2. All speeds together.  Flash frames u on the mass hyperboloid; d(u) = 0.3/gamma(u)^4; ||B0|| set equal to d
+   speed of the matter   pull on the pair   drag on the pusher   heat it causes, own frame   glow from vacuum at p, per mode
+   gamma =  1.000        0.109621           0.554936                   0.9933                 5.951e-02
+   gamma =  1.255        0.109621           0.554936                    3.213                 2.390e-02
+   gamma =  2.151        0.109621           0.554936                    35.35                 4.077e-03
+   gamma =  4.144        0.109621           0.554936                      528                 3.677e-04
+   gamma =  8.253        0.109621           0.554936                     8481                 2.509e-05
+   number made per unit 4-volume up to flash rapidity 3, 6, 9, 12: receiver [0.12381 0.12566 0.12566 0.12566]  pusher [0.08617 0.08617 0.08617 0.08617]
+   energy made per unit 4-volume up to flash rapidity 3, 6, 9, 12: receiver [0.2587  0.29422 0.296   0.29608]  pusher [0.11103 0.11103 0.11103 0.11103]
+   Monte Carlo at gamma = 1.000: pull 0.10946 +- 0.00013, heat 0.9925
+   Monte Carlo at gamma = 4.144: pull 0.10968 +- 0.00013, heat 528.3

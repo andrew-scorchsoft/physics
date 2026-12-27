@@ -17,6 +17,8 @@ $$
 $$
 In particular at any fixed offset from the homogeneous unit-noise crossing one can still centre at the original mean. The limiting recovery probability there is unchanged. Far below the crossing the mean estimate alone need not be small in units of noise. In the score convention of [D78](DENSITY.md), the sufficient range here is $|a|=o(L^3 X^{-3/4})$ because $\sqrt\rho=L^3X^2$. It includes every relative change $O(L^{-\delta})$ for fixed $\delta>0$. The power $11/4$ is a bound from the proof. It does **not** locate the first effect.
 
+**Follow-up.** The conjecture at the end of this note is now treated in [the joint response proof](RESPONSE.md), including its dependence on the receiver gain. This earlier argument records the intermediate range.
+
 ## 1. Cancel the zero-frequency term before bounding the inverse
 
 Work in boosted smearing units as in [REDUCTION](REDUCTION.md), writing $y,v$ for the whole earlier and later events. Extend $Q$ with a smooth cutoff in all four coordinates. More precisely choose a smooth compactly supported $\chi$ equal to one on a neighbourhood of the rescaled hull. Set

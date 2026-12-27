@@ -1,10 +1,14 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61, D62, D71, D72, D73, D77 and D78 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78 and D80 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
-**After version 5.** [D80 working proof](QUADRUPOLE.md) extends the cube stability range for a transverse density quadrupole. The candidate response at amplitude $1/X$ remains open. [Search record](PRIOR80.md).
+**Version 6.** A transverse density change of relative order $1/X$ changes the noise seen by the cube detector. For a quadrupole, the unweighted scalar is exactly blind to the denser axis. The [joint law](RESPONSE.md) gives a [sign test from mirrored parts of the receiver](READOUT.md).
+
+1. The [earlier bound](QUADRUPOLE.md) cancels the diagonal terms. The [local estimate](COLUMNS.md) controls the change in each visit and in the counts at both ends.
+2. The [path calculation](RESPONSE.md) retains the overlap with the receiver. The [normal comparison](NORMAL_RESPONSE.md) transfers the law using two readings on the same changed sample.
+3. The [readout proof](READOUT.md) gives the scope and cost of the ideal test. The [numerical checks](check_response.py) evaluate the limiting formulae by independent methods. [Search record](PRIOR_RESPONSE.md).
 
 ## Experiment and result
 
@@ -142,4 +146,4 @@ The [pattern check](check_patterns.py) enumerates 177,138 patterns through order
 
 ## What remains open
 
-How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations? How large must a transverse quadrupole be to move the scalar transition? See [D80](../../DIRECTIONS.md#d80).
+How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations? How accurately can a finite receiver distinguish the two axes under an explicit precision constraint? See [D87](../../DIRECTIONS.md#d87).

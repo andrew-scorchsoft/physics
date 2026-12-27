@@ -52,7 +52,7 @@ Agents noticed these while working on something else, so they come with context 
 | 57 | [T06-102 · Does any real correction to Einstein-Maxwell theory survive aligned tides of every strength?](explorations/thousand-directions/territories/T06.md#t06-102) | explorations/wave-1/t06-07 | Not started |
 | 57 | [T05-127 · Does the Galaxy turn classical gravity's noise into light?](explorations/thousand-directions/territories/T05.md#t05-127) | T05-112 | Not started |
 | 56 | [T19-101 · Prove that fast twin stars can't hide 1.4 suns when sound stays below 1/3](explorations/thousand-directions/territories/T19.md#t19-101) | D04 | Not started |
-| 55 | [T17-107 · Can SL(n,C) hold three families if every multiplet has the right kind of spin?](explorations/thousand-directions/territories/T17.md#t17-107) | explorations/wave-2/t17-101 | Not started |
+| 55 | [T17-107 · Can SL(n,C) hold three families if every multiplet has the right kind of spin?](explorations/thousand-directions/territories/T17.md#t17-107) | explorations/wave-2/t17-101 | Done |
 | 55 | [T02-108 · Can a fully crossing-symmetric amplitude hide a divergence at exactly zero deflection?](explorations/thousand-directions/territories/T02.md#t02-108) | explorations/wave-2/t02-102 | Not started |
 | 55 | [T12-102 · One classical field that copies every three-point function of an interacting vacuum](explorations/thousand-directions/territories/T12.md#t12-102) | explorations/wave-1/t18-01 | Not started |
 | 55 | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
@@ -1048,7 +1048,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 787 | 55 | [T10-10 · Does Gu and Wen's second qubit model really contain gravitons?](explorations/thousand-directions/territories/T10.md#t10-10) | Core bet | Not started |
 | 788 | 55 | [T12-41 · Does a collapsing shell really tunnel into a horizonless state?](explorations/thousand-directions/territories/T12.md#t12-41) | Core bet | Not started |
 | 789 | 55 | [T13-03 · Every single-scalar route to a phantom crossing already breaks a published bound](explorations/thousand-directions/territories/T13.md#t13-03) | Core bet | Not started |
-| 790 | 55 | [T17-107 · Can SL(n,C) hold three families if every multiplet has the right kind of spin?](explorations/thousand-directions/territories/T17.md#t17-107) | Core bet | Not started |
+| 790 | 55 | [T17-107 · Can SL(n,C) hold three families if every multiplet has the right kind of spin?](explorations/thousand-directions/territories/T17.md#t17-107) | Core bet | Done |
 | 791 | 55 | [T20-09 · The string landscape has small vacuum energies that no local process can reach](explorations/thousand-directions/territories/T20.md#t20-09) | Core bet | Not started |
 | 792 | 55 | [T20-26 · No algorithm can tell which lattices grow a graviton](explorations/thousand-directions/territories/T20.md#t20-26) | Core bet | Not started |
 | 793 | 55 | [T20-38 · A proof-grade particle mass from the most famous hidden shape](explorations/thousand-directions/territories/T20.md#t20-38) | Core bet | Not started |

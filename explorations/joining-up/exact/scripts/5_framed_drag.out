@@ -1,0 +1,21 @@
+A. |r(gamma)| = max over start times of |int exp(-D(t-t_i)) A(t) dt|, A = the cell's response per unit lab time,
+   A(t) = (1/gamma) A_0(t/gamma), A_0 a unit Gaussian of width 1/m.
+   gamma    no drag   relativistic drag .5/gamma   framed .5   framed .5 gamma     |r|^2 power of gamma (last two)
+       1   1.0000      0.4753                  0.47528     0.475278            
+       4   1.0000      0.4753                  0.18201     0.049499            1.38   3.26
+      16   1.0000      0.4753                  0.04950     0.003117            1.88   3.99
+      64   1.0000      0.4753                  0.01247     0.000195            1.99   4.00
+     256   1.0000      0.4753                  0.00312     0.000012            2.00   4.00
+   A finite rate needs a power of at least d-1: 0, 1, 2 in 1, 2, 3 space dimensions (Theorem 3).
+   A constant framed drag gives 2: enough in 1 and 2 dimensions, on the edge in 3.
+
+B. Model 5C, per momentum: n(vac) >= |a2 -> a1|^2 (needs PPT) and >= |a2^+ -> a1|^2, at time t
+     k      t     n(vac)      |a2->a1|^2   |a2+->a1|^2   |a2->a1| E^(1)
+      0      2   5.3078e-02   1.8069e-02   1.1732e-03   1.3442e-01   ok
+      3      2   7.9214e-03   3.2134e-03   2.5901e-05   1.7926e-01   ok
+     30      2   9.4997e-05   3.9859e-05   4.1244e-09   1.8951e-01   ok
+    300      2   9.5191e-07   3.9957e-07   2.7892e-13   1.8963e-01   ok
+      0     20   6.0110e-01   1.7885e-02   1.7555e-03   1.3374e-01   ok
+      3     20   1.3098e-01   6.2195e-03   4.6947e-05   2.4939e-01   ok
+     30     20   1.8175e-03   9.9383e-05   6.9138e-09   2.9924e-01   ok
+    300     20   1.8249e-05   9.9985e-07   6.9437e-13   2.9998e-01   ok

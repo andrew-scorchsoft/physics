@@ -1,0 +1,67 @@
+== bounded.py H
+(H): k=1/x in [3.00000 +/- 1.01e-6] k0 1.00000 | centre box ok, corner cells proved 627 failed 0 | smallest cell 0.0039 | 70 s
+== bounded.py H 3.333332 3.333334 1 (x=0.3)
+(H): k=1/x in [3.33333 +/- 4.01e-6] k0 1.00000 | centre box ok, corner cells proved 507 failed 0 | smallest cell 0.0039 | 61 s
+== bounded.py C
+  smallest cores and the linear star at p1: C [0.286 +/- 7.18e-4] F [-0.6 +/- 0.0667]
+sup C over F<=0 is below [0.31259000 +/- 3e-13] | cells 3577 (C small: 2597, F>0: 980) failed 0 | 305 s
+== bounded.py neg
+true conditions                            cells passed 44 of 44
+T1/(b+n^2)>0.30 (true minimum 0.381)       cells passed 44 of 44
+T1/(b+n^2)>0.42                            cells passed 23 of 44
+1-L P/n>0.55 (true minimum 0.640)          cells passed 44 of 44
+1-L P/n>0.70                               cells passed 37 of 44
+== bounded.py test
+containment test: 3470 comparisons, 0 outside, largest radius 0.046
+== ident.py
+dP/dtau - (2aP-4nN): 0
+largest mismatch in the equations for c, h and H1: 1.66e-170 1.66e-170 5.18e-172
+== search.py, seeds 1-3 (summary)
+two-piece candidate: eps0/pc 1.060222 C 0.3125827
+n=14 start -1.23058 -> C=0.3125798 dN=1.72e-05 xi=-0.060 p/eps=0.3333
+n=14 start 0.23206 -> C=0.3125794 dN=1.80e-05 xi=-0.060 p/eps=0.3333
+n=20 start 0.22239 -> C=0.3125691 dN=1.64e-05 xi=-0.060 p/eps=0.3333
+two-piece candidate: eps0/pc 1.060222 C 0.3125827
+n=20 start 0.19016 -> C=0.3125732 dN=1.95e-05 xi=-0.060 p/eps=0.3333
+n=8 start 0.22749 -> C=0.3125688 dN=1.47e-05 xi=-0.060 p/eps=0.3333
+n=14 start 0.19909 -> C=0.3125665 dN=1.73e-05 xi=-0.060 p/eps=0.3333
+two-piece candidate: eps0/pc 1.060222 C 0.3125827
+n=20 start 0.19926 -> C=0.3125626 dN=1.85e-05 xi=-0.060 p/eps=0.3333
+n=8 start 0.28259 -> C=0.3125817 dN=1.26e-05 xi=-0.060 p/eps=0.3333
+n=14 start 0.21264 -> C=0.3125778 dN=1.70e-05 xi=-0.060 p/eps=0.3333
+== twobranch.py
+stable stars 119652 most compact 0.31244 | of which on a second branch 57975 most compact 0.31177
+== spin.py
+pc 0.001 C 0.00199: flattening per Omega^2R^3/GM 1.2472 (Newtonian 1.25; fit 0.786), I/MR^2 0.4006 (Newtonian 0.4) | first law off by 0.0e+00 | Ibar 101123.611, I-Q relation (Yagi-Yunes fit, recalled) gives 7.606
+pc 0.01 C 0.01908: flattening per Omega^2R^3/GM 1.2178 (Newtonian 1.25; fit 0.768), I/MR^2 0.4062 (Newtonian 0.4) | first law off by 0.0e+00 | Ibar 1115.624, I-Q relation (Yagi-Yunes fit, recalled) gives 379.259
+pc 0.05 C 0.08052: flattening per Omega^2R^3/GM 1.1109 (Newtonian 1.25; fit 0.705), I/MR^2 0.4284 (Newtonian 0.4) | first law off by 3.4e-14 | Ibar 66.076, I-Q relation (Yagi-Yunes fit, recalled) gives 62.657
+pc 0.3 C 0.24139: flattening per Omega^2R^3/GM 0.8048 (Newtonian 1.25; fit 0.539), I/MR^2 0.5081 (Newtonian 0.4) | first law off by -1.6e-12 | Ibar 8.720, I-Q relation (Yagi-Yunes fit, recalled) gives 8.620
+pc 0.9432 C 0.31258: flattening per Omega^2R^3/GM 0.6326 (Newtonian 1.25; fit 0.466), I/MR^2 0.5530 (Newtonian 0.4) | first law off by -2.8e-12 | Ibar 5.659, I-Q relation (Yagi-Yunes fit, recalled) gives 5.603
+p<=eps/3: pc 0.9432 C 0.31258 flattening 0.633 (fit 0.466). Per unit w=Omega^2R^3/GM: dM/M 0.311, dReq/R 0.260, C_eq at fixed pc +0.050, shift of the marginal pc (relative) -0.173, so C_eq limit +0.040
+   1.400 suns at 205 Hz: w 0.00258, line moves from C 0.31258 to 0.31262, R from 6.614 to 6.613 km
+   1.440 suns at 205 Hz: w 0.00273, line moves from C 0.31258 to 0.31262, R from 6.802 to 6.802 km
+   2.000 suns at 205 Hz: w 0.00527, line moves from C 0.31258 to 0.31265, R from 9.448 to 9.446 km
+   1.400 suns at 346 Hz: w 0.00736, line moves from C 0.31258 to 0.31267, R from 6.614 to 6.612 km
+   2.000 suns at 346 Hz: w 0.01502, line moves from C 0.31258 to 0.31277, R from 9.448 to 9.442 km
+   2.073 suns at 346 Hz: w 0.01613, line moves from C 0.31258 to 0.31278, R from 9.793 to 9.786 km
+sound^2<=1/3: pc 1.2709 C 0.27073 flattening 0.620 (fit 0.509). Per unit w=Omega^2R^3/GM: dM/M 0.309, dReq/R 0.275, C_eq at fixed pc +0.035, shift of the marginal pc (relative) -0.227, so C_eq limit +0.015
+   1.400 suns at 205 Hz: w 0.00398, line moves from C 0.27073 to 0.27075, R from 7.636 to 7.635 km
+   1.440 suns at 205 Hz: w 0.00421, line moves from C 0.27073 to 0.27075, R from 7.854 to 7.853 km
+   2.000 suns at 205 Hz: w 0.00811, line moves from C 0.27073 to 0.27077, R from 10.908 to 10.907 km
+   1.400 suns at 346 Hz: w 0.01133, line moves from C 0.27073 to 0.27078, R from 7.636 to 7.634 km
+   2.000 suns at 346 Hz: w 0.02311, line moves from C 0.27073 to 0.27083, R from 10.908 to 10.904 km
+   2.073 suns at 346 Hz: w 0.02483, line moves from C 0.27073 to 0.27084, R from 11.306 to 11.302 km
+causal: pc 2.0291 C 0.35404 flattening 0.544 (fit 0.423). Per unit w=Omega^2R^3/GM: dM/M 0.243, dReq/R 0.195, C_eq at fixed pc +0.048, shift of the marginal pc (relative) -0.343, so C_eq limit +0.026
+   1.400 suns at 205 Hz: w 0.00178, line moves from C 0.35404 to 0.35406, R from 5.839 to 5.839 km
+   1.440 suns at 205 Hz: w 0.00188, line moves from C 0.35404 to 0.35406, R from 6.006 to 6.006 km
+   2.000 suns at 205 Hz: w 0.00363, line moves from C 0.35404 to 0.35408, R from 8.342 to 8.341 km
+   1.400 suns at 346 Hz: w 0.00506, line moves from C 0.35404 to 0.35409, R from 5.839 to 5.838 km
+   2.000 suns at 346 Hz: w 0.01033, line moves from C 0.35404 to 0.35414, R from 8.342 to 8.339 km
+   2.073 suns at 346 Hz: w 0.01110, line moves from C 0.35404 to 0.35414, R from 8.646 to 8.644 km
+== radii.py free search (crust cut at 1e9 g/cm3; one-jump family then 9.8651 and 11.4922)
+nt 1 s 1.000 cap 3 M 2.000: one jump then stiffest: R 9.8651 km (jump 0.610, pc 0.828, C 0.2994)
+   free search, 8 layers: R 9.9303 M 2.0000 dN 1.2e-03 nodes 0 p/eps 0.333
+   free search, 8 layers: R 9.9397 M 2.0000 dN 9.1e-04 nodes 0 p/eps 0.327
+nt 1 s 0.333 cap 0 M 2.000: one jump then stiffest: R 11.4922 km (jump 0.153, pc 0.524, C 0.2570)
+   free search, 8 layers: R 11.5623 M 1.9999 dN 3.7e-04 nodes 0 p/eps 0.258
+   free search, 8 layers: R 11.5915 M 2.0000 dN 6.6e-05 nodes 0 p/eps 0.255

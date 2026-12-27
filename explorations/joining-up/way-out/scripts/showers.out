@@ -1,0 +1,24 @@
+A. Poisson kernel
+   integral of the kernel (should be 1): 1.000000
+   reproduces 1/(2+p^2-2iw) at w = 0.7i: 0.257069, exact 0.257069
+   drag D ~ k^4 rho(s): least Re Z/|Z| for real k = 8.72e-03 (never negative: total energy is fine)
+                        least Re Z/|Z| in the whole tube = -1.00 (negative: not locally passive)
+
+B1. Soft emission by brute force: quanta per ln k from a 2->2 collision, over (G |t|), against (4/pi)(ln(S/|t|)+1)
+   S/|t| =    4e+02: massless   8.90, light quantum   8.90, formula   8.90
+   S/|t| =    4e+03: massless  11.70, light quantum  11.70, formula  11.70
+   S/|t| =    4e+04: massless  14.77, light quantum  14.77, formula  14.77
+   S/|t| =    4e+05: massless  17.56, light quantum  17.56, formula  17.56
+
+B2. int |g1| ds = 4.76 kap^2 with overshoot, 3.14 with g1 capped at 1; sharp cut-off: 1
+   Air shower of energy E: nucleon target, |t| = (0.5 GeV)^2.  Energy share lost to the medium per collision = N_s B <= f
+     E (eV)   length    B         N_s allowed   least glow energy (eV/cm^3)   over the 5.8e-7 budget by
+    1e+18     10 um   5.1e-38   2.0e+37       1.5e-04                      3e+02
+    1e+18     40 um   5.1e-38   2.0e+37       6.0e-07                      1e+00
+    1e+19     10 um   5.6e-38   1.8e+37       1.7e-01                      3e+05
+    1e+19     40 um   5.6e-38   1.8e+37       6.6e-04                      1e+03
+    1e+20     10 um   6.1e-38   1.7e+37       1.8e+02                      3e+08
+    1e+20     40 um   6.1e-38   1.7e+37       7.2e-01                      1e+06
+   length at which 1e20 eV showers stop closing it: 1.3e-03 m
+   same with 1e19 eV showers: 2.3e-04 m
+   time for such a pair to form, 2K/kap^2, K = 1e20 eV, 10 um: 3.4e+08 s

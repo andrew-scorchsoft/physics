@@ -1,0 +1,14 @@
+A. highest pair energy (eV), boost, and with a sky ten times brighter
+    5.2e-05 m: 7.05e+05  2e+08  1.36e+06
+    1.0e-03 m: 2.23e+07  1e+11  4.48e+07
+    1.0e-01 m: 5.09e+09  3e+15  1.02e+10
+    1.0e+00 m: 7.81e+10  4e+17  1.49e+11
+B. 100 Mpc, vacuum: 69 m (write-up: 69)
+   q^2=0.030: worst mix 5.31e-08 at f2 = [ 0.02 -0.22]; Einstein 2.53e-06; trace only 6.82e-08; same at Q/5: 5.32e-08
+   q^2=0.243: worst mix 1.23e-04 at f2 = [ 0.02 -0.21]; Einstein 7.73e-03; trace only 1.58e-04; same at Q/5: 1.23e-04
+   q^2=0.854: worst mix 4.81e-03 at f2 = [ 0.02 -0.11]; Einstein 5.57e-01; trace only 6.02e-03; same at Q/5: 4.81e-03
+   q^2=3.000: worst mix 4.25e-02 at f2 = [ 0.   -0.09]; Einstein 1.96e+01; trace only 5.29e-02; same at Q/5: 4.26e-02
+C. eV/cm^3 made by 0.3 GeV; energy where the two budgets are passed; log10 of the excess if forming time < age, 100 Mpc, 10 kpc
+   full      : 1e+04;  0.270, 0.270 GeV;   [43.5, 38.6, 26.6]
+   nocontact : 4e+01;  0.272, 0.271 GeV;   [43.2, 38.3, 26.3]
+   mix       : 3e-02;  0.282, 0.276 GeV;   [42.0, 37.1, 25.1]

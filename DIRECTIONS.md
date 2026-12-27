@@ -13,17 +13,16 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
-- [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
-- [D80 · When does a transverse quadrupole move the wave threshold?](#d80)
+- [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87)
 
 ## All candidates
 
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
-| 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
+| 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Done | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Idea | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
@@ -42,7 +41,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
-| 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Idea | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
+| 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
@@ -86,6 +85,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Done | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
+| Not yet | [D65 · Can causal flashes keep empty space quiet if gravity can't entangle?](#d65) | Done | If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it? |
+| Not yet | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](#d66) | Idea | Brandes and Weise report Bayes factors of 5.6 to 10.9 for a negative trace anomaly inside heavy neutron stars. Do those survive a flat prior on the squared speed of sound, and what do the best fits on each side say? |
 | Not yet | [D67 · How low can the common charge response be with the coupled mode test?](#d67) | Done | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
 | Not yet | [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](#d68) | Idea | Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur? |
 | Not yet | [D69 · Can a marginal charged brane pass the full longitudinal energy test?](#d69) | Idea | At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum? |
@@ -99,13 +100,16 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
 | Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Done | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
-| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Next | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Done | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
 | Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
 | Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
 | Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
 | Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
 | Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
 | Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
+| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
+| Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
+| Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Idea | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 
 ## How scoring works
 
@@ -164,13 +168,14 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 <a id="d03"></a>
 ### D03 · Use one star to test the speed of sound in dense matter
 
-**28 out of 35 · Next**
+**28 out of 35 · Done**
 
 What mass and radius would prove that sound beats the 1/3 limit inside a neutron star?
 
 - **Why it matters:** It's a central question about dense matter. If the limit holds, a stable star of 2 suns under about 10.9 km would settle it.
 - **First step:** The limit is now proved in [G08](PAPERS.md#g08). PSR J0740+6620 gives about 0.245, well below 0.271. Next, use the full uncertainties for several stars, and allow for rotation.
 - **What would kill it:** D01 failing, or a published bound that already does better.
+- **How it ended:** With no model of dense matter, a non-spinning stable star proves it if its radius is under 5.454 km per solar mass (R25, R72). That is 10.9 km at 2 Suns. Trusting one nuclear model up to normal density raises it to about 11.5 km. No star settles it yet. J1614-2230 has 68% of its probability past the line, from one team and a faint source (explorations/joining-up/stars).
 - **Grows from:** [D01](DIRECTIONS.md#d01), [C02](CLAIMS.md#c02)
 
 <a id="d01"></a>
@@ -429,13 +434,14 @@ If spacetime is a random web of points, is there a rule for how a field moves on
 <a id="d21"></a>
 ### D21 · How badly must non-quantum gravity break relativity to drag space around a planet?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Done**
 
 A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter?
 
 - **Why it matters:** A preferred state of rest is the main escape left for theories where gravity isn't quantum. Atomic clocks and cosmic rays limit such a preference very tightly. If the needed amount is above those limits, the escape closes. If it's far below, supporters have a number to aim for.
 - **First step:** Take the proof behind R82 and let the noise rule depend weakly on a chosen rest frame. Find the smallest dependence that gives Einstein's frame dragging with finite noise. Only then estimate the leak into matter.
 - **What would kill it:** The needed dependence can be made as small as you like by turning up some harmless noise. Or the leak depends on unknown short-distance physics, so no number follows.
+- **How it ended:** Answered in part, and the question changed. A slightly preferred frame in the noise isn't enough: the average law itself must have one, or empty space glows without limit (R164, R165). For a trace-only pull at Newton's strength, the average must stop being relativistic by a boost of about 4 x 10^10. If gravity can't entangle, the same holds for pull and drag together (R176). We didn't work out the leak into matter for frame dragging itself.
 - **Grows from:** [R31](RESULTS.md#r31), [R82](RESULTS.md#r82)
 - **What we saw:** explorations/wave-1/t05-34 and explorations/wave-2/break-t05-34: the proof uses only that one quantity vanishes exactly, and that's a continuous condition, so a nearly relativistic theory should have a nearly zero response. R82 lists a preferred frame and noise that depends on matter as the ways out.
 - **Closest published work:** arXiv 2605.12172 (introduction read) builds a slow-motion model of classical gravity that couples to moving mass, without asking what it costs relativity. arXiv 2605.05375 (abstract read here) studies the relativistic theory's wave noise. Searched: 27 December 2026, a light search. The web and arXiv for classical gravity with frame dragging, magnetic-type gravity and broken Lorentz symmetry, plus Zenodo. No lower limit on the breaking found.
@@ -1110,6 +1116,38 @@ With finite errors in angular diameter distance and redshift drift over a finite
 - **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
 
+<a id="d65"></a>
+### D65 · Can causal flashes keep empty space quiet if gravity can't entangle?
+
+**Not scored yet · Done**
+
+If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it?
+
+- **Why it matters:** It's the largest gap in R176. The newest models of classical gravity use exactly such kicks. A proof that causality forbids it would leave non-entangling gravity with no quiet, relativistic version. An example would show how to build one.
+- **First step:** Take the flash model behind R177 and ask whether its rare, violent flashes can be made from local field operators. Test whether causality limits how much heat fast matter can cause, since that is the condition the flashes break.
+- **What would kill it:** A causal local flash model with a finite glow answers it one way. A bound on the heating from causality answers it the other.
+- **How it ended:** It depends on what the average law includes. If only the pull and the drag have to be relativistic, yes, at first order: there's an explicit causal model with a finite average glow (R220). If heat and loss of coherence have to be relativistic too, no. The model is a toy with scalar fields, and its mean square is infinite.
+- **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177)
+- **What we saw:** Section 3 of joint-kicks/PROOF.md: flashes that get rarer and more violent with boost beat the theorem, but only as whole wave packets. The second referee called a causality proof the next thing to try.
+- **Closest published work:** Tilloy (1709.03809) and Carney and Taylor (2301.08378) have joint kicks for slow matter. Piccione and Bassi (2502.04996) call theirs a promising candidate for a relativistic version. Searched: 27 December 2026, in no-entangling/SEARCH-FINAL.md and the joint-kicks folder. The relativistic case is described as open.
+- **Published problems it would move:** [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) (narrow it: It would settle whether any relativistic rule that can't entangle keeps empty space quiet, at least in flat space.); [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) (narrow it: Flashes are a collapse law, so a proof either way tells people whether that route to relativity is open.)
+- **Working notes:** [explorations/joining-up/no-entangling/joint-kicks](explorations/joining-up/no-entangling/joint-kicks)
+
+<a id="d66"></a>
+### D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?
+
+**Not scored yet · Idea**
+
+Brandes and Weise report Bayes factors of 5.6 to 10.9 for a negative trace anomaly inside heavy neutron stars. Do those survive a flat prior on the squared speed of sound, and what do the best fits on each side say?
+
+- **Why it matters:** The sign of the trace anomaly is argued over as a clue to what dense matter is made of. If the evidence comes from the prior, the star data don't yet say anything about it.
+- **First step:** Rerun their own method with the prior changed and nothing else, and report the best fit on each side next to the Bayes factor.
+- **What would kill it:** The factor stays above 5 under several reasonable priors.
+- **Grows from:** [R169](RESULTS.md#r169), [R170](RESULTS.md#r170)
+- **What we saw:** CHECK.md: in an imitation of their method, changing only the prior moved the factor from 1.4 to 2.6 while the best fits stayed level. It never reached their 5.6, so it doesn't settle the matter.
+- **Closest published work:** Essick and others (2305.07411) give the general warning about priors. We found no best-fit test of the sign. Searched: 27 December 2026, in stars/CHECK.md.
+- **Working notes:** [explorations/joining-up/stars](explorations/joining-up/stars)
+
 <a id="d67"></a>
 ### D67 · How low can the common charge response be with the coupled mode test?
 
@@ -1319,18 +1357,18 @@ Given calibrated scalar field amplitudes and the radial metric, what precision i
 <a id="d80"></a>
 ### D80 · When does a transverse quadrupole move the wave threshold?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
 
 - **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
 - **First step:** At s = b/X test the proposed cube variance ratio in QUADRUPOLE.md. Freeze the density along visits and keep a long homogeneous stretch to bound the endpoint overlap.
 - **What would kill it:** Require an error small relative to the overlap. A step estimate in total variation alone cannot establish the proposed response.
-- **How it ended:** R216 gives stability for cube density amplitudes o(X^(-11/4)). The scale 1/X and the proposed transverse average of the local variance factor remain open.
+- **How it ended:** R216 gave a stability window. R217 locates the cube variance response at relative order 1/X. R218 extracts its sign using mirrored gains even though the original reading cannot.
 - **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
 - **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
 - **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
-- **Working notes:** [explorations/detector-threshold/QUADRUPOLE.md](explorations/detector-threshold/QUADRUPOLE.md)
+- **Working notes:** [explorations/detector-threshold/RESPONSE.md](explorations/detector-threshold/RESPONSE.md)
 
 <a id="d81"></a>
 ### D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?
@@ -1421,6 +1459,53 @@ For the exact history in Gravity 26, how does a fixed upper bound on the absolut
 - **What we saw:** The smoothing argument in Gravity 26 leaves the derivative of the influx uncontrolled even when the influx itself is capped.
 - **Closest published work:** The positive-vacuum Vaidya construction compared in manuscripts/records/search.md allows a freely chosen influx. Gravity 26 bounds its height. Searched: 27 December 2026. Checked the same Vaidya and horizon continuation literature as D85 for a rate-of-change constraint. A wider optimal-control search is needed before pursuing a priority claim.
 - **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+
+<a id="d87"></a>
+### D87 · When can the mirrored sign test work on a finite sprinkling?
+
+**Not scored yet · Next**
+
+Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?
+
+- **Why it matters:** The asymptotic test uses weak parts of the pulse and exact arithmetic. Its limiting accuracy may be misleading at finite density.
+- **First step:** Start with a single odd pair. Separate support occupancy from propagation error. Bound ties and the error of comparing squared outputs, then test the same gains on paired finite simulations with a fixed noise model.
+- **What would kill it:** If empty supports or the necessary gain swamp the contrast at feasible densities, rule out that design in the tested regime. A Gaussian-limit calculation alone is insufficient.
+- **Grows from:** [G21](PAPERS.md#g21), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
+- **What we saw:** The ideal eight-pair example gives a 95.3% limiting guarantee, but the positive region carries just 0.33% of the transverse fourth-power weight.
+- **Closest published work:** Gaussian variance tests compare idealised channels. G21 v6 proves only fixed-gain weak convergence for this spatial comparison. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and the follow-up search on finite density, spatial resolution, normal approximation and quadrupole sign tests.
+- **Working notes:** [explorations/detector-threshold/READOUT.md](explorations/detector-threshold/READOUT.md)
+
+<a id="d88"></a>
+### D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?
+
+**Not scored yet · Idea**
+
+Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it?
+
+- **Why it matters:** It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know.
+- **First step:** Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter.
+- **What would kill it:** The medium has runaway solutions for every choice of sound speed, or the leak into matter beats the published limits.
+- **Grows from:** [R222](RESULTS.md#r222), [R223](RESULTS.md#r223)
+- **What we saw:** The sound-cone referee found that the filter gives energy to some sources and takes it from others, and couldn't tell whether matter plus medium is stable.
+- **Closest published work:** Pospelov and Shang (1010.5249) work out the leak into matter when only quantum gravity breaks relativity. Pearle (0804.3427) has collapse noise that carries energy, but with no equation of motion. Einstein-aether and superfluid models are real media, but none is joined to a classical-record theory. Searched: 27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No example and no no-go found.
+- **Published problems it would move:** [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) (narrow it: It would add a working classical theory to the list, or cross one route off it.)
+- **Working notes:** [explorations/joining-up/way-out](explorations/joining-up/way-out)
+
+<a id="d89"></a>
+### D89 · How much entangling must gravity be capable of if empty space is to stay dark?
+
+**Not scored yet · Idea**
+
+Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?
+
+- **Why it matters:** Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one.
+- **First step:** Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts.
+- **What would kill it:** An arbitrarily small amount of entangling already allows a perfectly dark vacuum with the full pull.
+- **Grows from:** [R219](RESULTS.md#r219), [R176](RESULTS.md#r176)
+- **What we saw:** Lemma 1 of Gravity 23 uses the test for no entangling as a yes or no. The one-oscillator example meets its bound exactly, so any slack must come from entangling.
+- **Closest published work:** Fabiano and others (2603.26075) and Panwar and Chaturvedi (2611.21546) trade entangling against noise for slow masses. Namiki (1511.03321) bounds how good a channel can be if it carries only a few levels of coherence. Searched: 27 December 2026, in joining-up/paper/SEARCH.md, claim J. Partly answered for slow masses. We found nobody who asks it for relativistic fields and the vacuum.
+- **Published problems it would move:** [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) (narrow it: It would say how close to classical gravity can be, not only whether it's classical.)
+- **Working notes:** [explorations/joining-up/exact](explorations/joining-up/exact)
 
 ## Add a direction
 

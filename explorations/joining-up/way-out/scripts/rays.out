@@ -1,0 +1,12 @@
+LEAST T, |g(w,k)| <= 1 at timelike momenta, |g| <= M once the pair mass passes hbar c/L.  Three grids, same weights.
+   L = 4e-05 m, M =    1: T >= 1.802e-22, 1.803e-22, 1.798e-22 s   over 1e-28 s: 1.8e+06   typical gamma 4.6e+08
+   L = 4e-05 m, M =    3: T >= 5.047e-23, 4.978e-23, 5.003e-23 s   over 1e-28 s: 5.0e+05   typical gamma 5.4e+09
+   L = 4e-05 m, M =   10: T >= 1.213e-23, 1.214e-23, 1.214e-23 s   over 1e-28 s: 1.2e+05   typical gamma 6.0e+10
+   L = 1e-05 m, M =    1: T >= 8.726e-22, 8.733e-22, 8.706e-22 s   over 1e-28 s: 8.7e+06   typical gamma 2.5e+07
+   L = 1e-05 m, M =    3: T >= 2.483e-22, 2.460e-22, 2.469e-22 s   over 1e-28 s: 2.5e+06   typical gamma 2.9e+08
+   L = 1e-05 m, M =   10: T >= 6.242e-23, 6.240e-23, 6.239e-23 s   over 1e-28 s: 6.2e+05   typical gamma 3.1e+09
+   L = 1e+00 m, M =    1: T >= 1.224e-27, 1.225e-27, 1.221e-27 s   over 1e-28 s: 1.2e+01   typical gamma 1.8e+18
+   L = 1e+00 m, M =    3: T >= 4.102e-28, 4.043e-28, 4.063e-28 s   over 1e-28 s: 4.1e+00   typical gamma 2.2e+19
+   L = 1e+00 m, M =   10: T >= 1.770e-28, 1.767e-28, 1.767e-28 s   over 1e-28 s: 1.8e+00   typical gamma 2.7e+20
+   |g| <= 1 at every timelike momentum, no length assumed (grid centred on 2.0 eV): T >= 1.06e-17, 7.93e-18, 8.56e-18 s, over 1e-28 s: 9e+10
+   |g| <= 1 at every timelike momentum, no length assumed (grid centred on 6.0 eV): T >= 1.13e-17, 8.68e-18, 9.34e-18 s, over 1e-28 s: 9e+10

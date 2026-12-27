@@ -1,0 +1,17 @@
+1. f=1 up to 1/52um: sky passed at pair energy 7.07e+05 eV, boost 1.9e+08
+2. Prop 3, 40um, grid 250x40: least T = 5.905e-22 s (tail beyond grid adds <= 2.3e-25)
+2. Prop 3, 40um, grid 500x60: least T = 5.913e-22 s (tail beyond grid adds <= 2.3e-25)
+2. Prop 3, 10um, grid 250x40: least T = 2.835e-21 s (tail beyond grid adds <= 1.1e-24)
+2. Prop 3, 10um, grid 500x60: least T = 2.836e-21 s (tail beyond grid adds <= 1.1e-24)
+4. 1/M=1mm: share of the average beyond pair mass 1/40um (untouched by the sky) = 0.0255
+   window gam ~ 1e+06 (factor 3.5 each way): g(iM gam, iM gam v) can be 1.0000 for all gam there, at most
+   window gam ~ 1e+08 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.9900 for all gam there, at most
+   window gam ~ 1e+09 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.9230 for all gam there, at most
+   window gam ~ 1e+10 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.7493 for all gam there, at most
+   window gam ~ 1e+11 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.4434 for all gam there, at most
+   window gam ~ 1e+12 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.1884 for all gam there, at most
+   window gam ~ 1e+13 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.0841 for all gam there, at most
+   window gam ~ 1e+14 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.0461 for all gam there, at most
+   window gam ~ 1e+15 (factor 3.5 each way): g(iM gam, iM gam v) can be 0.0327 for all gam there, at most
+3. g(w,k), 40um, grid 60x45x22: least T = 1.776e-22 s
+3. g(w,k), 40um, grid 90x70x30: least T = 1.844e-22 s

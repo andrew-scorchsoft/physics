@@ -1,0 +1,15 @@
+tuned hbar/tau=30 eV: ionises H at 6.51e-23/s
+tuned hbar/tau=100 eV: ionises H at 4.92e-22/s
+tuned hbar/tau=300 eV: ionises H at 1.76e-21/s
+tuned hbar/tau=1000 eV: ionises H at 6.17e-21/s
+tuned hbar/tau=3000 eV: ionises H at 1.87e-20/s
+tuned hbar/tau=10000 eV: ionises H at 6.27e-20/s
+tuned hbar/tau=30000 eV: ionises H at 1.88e-19/s
+   14 km 1-x2 drift 370000: drag rate 1.6e-21/s against the limit 6e-21; edge hbar/tau = 1.3e-04 eV
+   14 km 1-x2 drift 0: drag rate 4.1e-22/s against the limit 6e-21; edge hbar/tau = 8.2e-05 eV
+   14 km sin drift 370000: drag rate 1.7e-21/s against the limit 6e-21; edge hbar/tau = 1.3e-04 eV
+   14 km sin drift 0: drag rate 4.4e-22/s against the limit 6e-21; edge hbar/tau = 8.4e-05 eV
+   12 km 1-x2 drift 370000: drag rate 3.4e-21/s against the limit 6e-21; edge hbar/tau = 1.7e-04 eV
+   12 km 1-x2 drift 0: drag rate 8.8e-22/s against the limit 6e-21; edge hbar/tau = 1.1e-04 eV
+   12 km sin drift 370000: drag rate 3.7e-21/s against the limit 6e-21; edge hbar/tau = 1.7e-04 eV
+   12 km sin drift 0: drag rate 9.5e-22/s against the limit 6e-21; edge hbar/tau = 1.1e-04 eV
