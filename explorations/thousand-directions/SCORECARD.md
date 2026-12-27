@@ -5,14 +5,14 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **39 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **40 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
 | Held up | 11 | 61.8 | 4.3 | 2.6 |
 | Wrong as written, but a corrected version holds | 10 | 69.4 | 3.7 | 2.9 |
 | False | 12 | 57.8 | 4.2 | 2.0 |
-| Already published | 5 | 64.0 | 3.6 | 2.8 |
+| Already published | 6 | 64.3 | 3.5 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
 ## What to look for
@@ -41,6 +41,7 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](../../explorations/thousand-directions/territories/T18.md#t18-25) | 69 | 4 | 3 | Held up |
 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](../../explorations/thousand-directions/territories/T17.md#t17-101) | 68 | 3 | 3 | False |
 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](../../explorations/thousand-directions/territories/T02.md#t02-02) | 67 | 2 | 3 | Already published |
+| [T05-31 · Gravity cannot be half quantum](../../explorations/thousand-directions/territories/T05.md#t05-31) | 66 | 3 | 3 | Already published |
 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](../../explorations/thousand-directions/territories/T05.md#t05-34) | 65 | 2 | 3 | Wrong as written, but a corrected version holds |
 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](../../explorations/thousand-directions/territories/T05.md#t05-107) | 65 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T05-119 · If the universe had a beginning, could a classical metric feel spin after all?](../../explorations/thousand-directions/territories/T05.md#t05-119) | 65 | 5 | 1 | False |

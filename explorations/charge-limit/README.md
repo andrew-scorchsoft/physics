@@ -1,0 +1,167 @@
+# Does hiding singularities really need gravity to be the weakest force?
+
+**Started 27 December 2026. Nothing here meets the bar yet.** Problems [Q0976](../open-problems/areas/black-holes.md#q0976), [Q0885](../open-problems/areas/black-holes.md#q0885) and [Q0891](../open-problems/areas/black-holes.md#q0891) on our list.
+
+## The question
+
+Two of the big conjectures about gravity seem to be linked, and nobody knows why.
+
+- **Singularities are always hidden.** Where gravity becomes endlessly strong, a black hole's horizon hides it. This is cosmic censorship.
+- **Gravity is always the weakest force.** Some particle must feel its electric push more than its own gravity. This is the weak gravity conjecture, and it's used to decide which theories could ever come from quantum gravity.
+
+In 2017, [1702.05490](https://arxiv.org/abs/1702.05490) found a way to make an unhidden singularity in a box-like universe, by turning up an electric field at its edge. Then [1709.07880](https://arxiv.org/abs/1709.07880) found that adding a charged particle removes it, and that the charge needed seems to be exactly the one the weak gravity conjecture asks for. People quote that match as evidence for the conjecture. [1901.11096](https://arxiv.org/abs/1901.11096) says nobody has explained it.
+
+## What sparked this
+
+Agents checking [our front-runners](../open-problems/SCREEN.md) ran a quick test. The match was only tested for edge fields that fade faster than 1/r. For fields that fade as 1/r, which is where the first counterexample came from, the hard equations become much easier. **In the quick test, the match failed:**
+
+- A light charged particle (Δ = 2) kept everything smooth at only 0.65 to 0.8 of the weak gravity charge.
+- A heavy one (Δ above about 5) at exactly the weak gravity charge didn't upset the bare solution before that solution stopped existing, though smooth solutions with the particle present do exist beyond that point.
+
+**This was NUMERICAL: one agent, one method, no referee.** The scripts are in [first-test](first-test). Later tests, below, back the mismatch but not the first number: 0.65 to 0.8 was too low, because the easy equations miss a blow-up. The figure is about 0.89.
+
+## What would kill it
+
+We wrote these down before running any of them.
+
+1. **It's published already.** A separate agent does a full search.
+2. **The equations or the units are wrong.** A second agent, who isn't told our answer, solves the same question by another method. It has to reproduce the published numbers first: 0.678 for the largest field with no particle, and the published match for a faster-fading field.
+3. **The easy case isn't a fair test.** The easy equations describe a field that is infinitely strong at the centre. A real edge field is smooth there. A full two-dimensional solution with a smooth centre has to agree.
+4. **The smooth solutions aren't stable,** or something else, such as a different kind of black hole, takes over first.
+5. **It isn't surprising.** The 2017 paper may already say its match only holds for faster-fading fields, or give a reason why 1/r is special. We need its exact wording.
+
+## Where the tests stand
+
+| Test | Result |
+| --- | --- |
+| 1. Already published? | **Mostly no.** We found nobody who had put a charged particle in a 1/r field with gravity included. A 2019 thesis says this gap exists. [Full search](PRIOR-WORK.md) |
+| 2. A blind second solution | **Agrees, with a different method.** For 1/r fields the weak gravity charge isn't special: too much for light particles, too little for heavy ones. [Report](blind/REPORT.md) |
+| 3. The full calculation with a smooth centre | **The mismatch survives, but it's smaller.** With a light particle (Δ = 2), the charge that matters peaks at about 0.89 of the weak gravity charge, not 0.65 to 0.8. At lower charge the curvature blows up far from the centre, which the easy equations can't see. For heavy particles it agrees with the first test: at Δ = 6 the bare solution is only just stable, by 1.4%. [Report](full/REPORT.md) |
+| 4. Is it stable, and is the horizon really smooth? | **Not smooth in the strict sense.** With the particle present, tidal forces grow without limit at the horizon at zero temperature, whatever the charge. The usual curvature measures stay finite, and a small temperature should cap the forces. That needs saying plainly, but it treats every charge alike. Stability hasn't been tested |
+| 5. Is it surprising? | **Partly.** The 2017 paper calls the limit "both necessary and sufficient", but only "for this class of examples", which means fields that fade faster than 1/r. Two later reviews quote the match as exact. A mismatch for light particles would bear on those, but most papers only use the other half: that enough charge fixes the problem. Our result leaves that half alone |
+
+**Dropped:** the idea that a small correction to electromagnetism makes things worse (Q0891). That's KNOWN in a closely related form, for fields that fade faster ([1906.00235](https://arxiv.org/abs/1906.00235), Table 1).
+
+**Two loose ends in test 3.** Its solver ran past a published maximum for one faster-fading field (2.76 against 2.64), and its peak curvature for another was 1.6 to 1.8 times the published figure's. The agent didn't find out why. Until someone does, the 0.89 is provisional.
+
+## A prediction, written down before testing it
+
+**27 December 2026, committed before anyone ran the test.** The blind solver gave a reason for the mismatch. When the field is strong, each patch of the edge acts like a large, flat black hole. A large one with charge has its own condition for shedding it, which is known ([0901.1160](https://arxiv.org/abs/0901.1160), eq. 15). In our units it is
+
+> q² ≥ 2Δ(Δ − 3) + 3
+
+The weak gravity charge, q = Δ, comes from *small* black holes instead. The two cross at Δ = 3 + √6, about 5.45. Below that, small black holes ask for more. Above it, large ones do, by up to √2 times more.
+
+Nothing in that argument needs the field to fade as 1/r. Any smooth edge field has a nearly flat patch in the middle, and turning the field up makes that patch act more like a large black hole. So:
+
+**Prediction.** For fields that fade *faster* than 1/r, the 2017 paper's own case, a particle with Δ above 5.45 and exactly the weak gravity charge will *not* remove the problem at every strength. The smooth solutions will end at some finite strength, with an endlessly long throat opening in the middle. With charge above √(2Δ(Δ − 3) + 3), they won't end. For Δ = 8 that's 1.14 times the weak gravity charge.
+
+**Why it would matter.** Most papers rely on "enough charge fixes the problem", with the weak gravity charge as enough. This says it isn't enough for heavy particles. The condition that really protects against exposed singularities would be the larger of the two.
+
+**What the paper tested.** It checked particles up to about Δ = 7 at one strength only, the point where solutions without the particle run out. It showed solutions beyond that point for Δ = 2, and says other cases gave similar conclusions. So the prediction doesn't contradict anything it shows, as far as we can tell.
+
+**Corrections after a second search, 27 December 2026.** The prediction above stays as we wrote it. [The search](PRIOR-WORK-HEAVY.md) found that we'd overstated what's ours, and got one detail wrong.
+
+- **Most of the pieces are KNOWN.** The large black hole condition is in 0901.1160. That it's stricter for heavy particles is in [1509.01647](https://arxiv.org/abs/1509.01647), section IV.C. The crossing at 3 + √6 and the factor of √2 are in [2503.05862](https://arxiv.org/abs/2503.05862).
+- **What we found nobody saying:** that this larger condition is the one that decides whether singularities stay hidden.
+- **It isn't a strike against weak gravity as such.** In a universe with an edge, physicists haven't agreed on one version of the conjecture, and the large black hole condition is one of the published versions. So the prediction is about *which version* protects against exposed singularities.
+- **The paper's test of heavier particles stops at Δ = 6,** not 7.
+
+**What would kill it**
+- Smooth solutions at Δ = 8 and the weak gravity charge that keep going to very high strength.
+- The throat isn't the end: a black hole forms there, hidden as usual, and solutions carry on with it inside. Then nothing is exposed, and the rule survives in a weaker form.
+- Someone has already pointed this out.
+
+## How the prediction did
+
+**Tested 27 December 2026 by an agent that wasn't told the prediction.** NUMERICAL, one agent, one code. [Report](heavy/REPORT.md). All of this is for the field that fades fastest (n = 8), at exactly the weak gravity charge unless it says otherwise.
+
+| What we said | What happened |
+| --- | --- |
+| Above Δ = 5.45, smooth solutions end at some finite strength | **Right for Δ = 8 and 10.** They end at strengths of 7.245 and 7.169. **Not seen at Δ = 6,** which was followed to 7.73 without ending. Light particles (Δ = 2) carry on past 14 |
+| They end with an endless throat | **FALSE.** The solutions turn back on themselves, with finite curvature |
+| With enough extra charge, they don't end | **Holds as far as we looked.** At Δ = 8, 15% and 20% extra got past strengths of 10 and 11.8 |
+| At Δ = 8 the dividing line is 1.14 times the weak gravity charge | **Not settled.** The early ending is already gone by 1.02. The agent argues that solutions between about 1.02 and 1.12 end later, at higher strength than it could reach |
+
+**It differs from what the 2017 paper says in passing.** That paper shows full solutions for Δ = 2 and says "other values of n and Delta have similar conclusions". At Δ = 8 and 10 our runs don't agree.
+
+**The strongest objection.** Ending isn't the same as exposing a singularity. Without the particle, small black holes that hover above the edge are known to exist at strengths above 6.99 ([1412.1830](https://arxiv.org/abs/1412.1830)). So at 7.245 an ordinary black hole could form and hide everything, and the rule would survive after all. The agent thinks that's the likely outcome, but it couldn't build such a solution. **Until that's settled, we can't say the weak gravity charge isn't enough.** We can only say that it doesn't guarantee a smooth ending.
+
+**One loose end is half tied.** This second code also runs past the published maximum strengths for two fields, as the first did. So the published table may be a little low, though we haven't shown that.
+
+## Can a hidden black hole take over?
+
+**27 December 2026. NUMERICAL, one agent, one code, not checked independently.** [Report](hover/REPORT.md). This tests the strongest objection above.
+
+- **One can exist there.** The agent built static black holes hovering above the edge just past the point where the smooth solutions end, with and without the particle around them. The ones with the particle were followed from strength 7.256 to 7.87. The coldest ones are rough.
+- **Whether one forms isn't known.** By the agent's energy estimate, the smooth solution at its end already has slightly less energy than every black hole without the particle, so it shouldn't be able to turn into one of those (ARGUED). Only a small black hole with the particle around it might be reachable, and the energy gap there is no bigger than the error.
+- **Its check against a published curve** is close but not exact: the same shape, shifted by about 0.3% in strength. The cause wasn't found.
+
+**So this isn't evidence against censorship.** What we can say, if the ending at Δ = 8 survives the repeat, is that the weak gravity charge doesn't guarantee a *smooth* solution with no black hole. We can't say that it fails to hide singularities, or that it's enough to. Only following the real thing through time would settle that.
+
+**Next:** the repeat of the Δ = 8 ending with the other code is running, by an agent that hasn't been told the answer. If the ending holds, the next step is a calculation that follows the field through time as it's slowly turned up.
+
+**Also running, 27 December 2026:**
+- **Time:** finished, see below.
+- **Light particles at strong fields:** where do smooth solutions exist? This tests the prediction about Δ = 2 below, and the agent hasn't been told it.
+- **Why:** finished, see below.
+- **Fermions:** the first test is finished, see below. A second agent is now working it out from scratch, without the answer.
+
+## Why that charge? A partial answer
+
+**27 December 2026. One agent, not refereed.** [Report](why/REPORT.md), and [its prediction](why/PREDICTION.frozen.md), written before it opened our numbers. It wasn't fully blind, because its instructions listed the possible conditions.
+
+Two different things have to hold for smooth solutions to carry on at any strength (CONJECTURE):
+
+1. **A small charged lump has to hold together.** For matter treated as charged dust, that needs more electric push than gravity: a short proof, PROVED for dust only and possibly known already. The edge of the universe adds a little trapping energy, which turns the condition into roughly the weak gravity charge (ARGUED). It's only sharp for heavy particles.
+2. **A wide, even middle has to hold together** once the field is very strong. That needs the stricter large black hole condition from our first prediction. In quick one-dimensional runs, nothing weaker was enough (NUMERICAL, one method).
+
+**What it would mean.** For light particles the second condition asks for less, so only the first matters, and it happens to sit close to the weak gravity charge. The 2017 paper showed full solutions only for a light particle. So the match would be partly explained and partly an accident of which case was tested.
+
+**How its prediction did against our earlier runs**
+
+| It said | Our runs |
+| --- | --- |
+| Δ = 8 and Δ = 10 stop at the weak gravity charge | Right |
+| Δ = 8 stops near strength 9 | **Wrong.** It stops at 7.245 |
+| Δ = 6 stops at the weak gravity charge | **Not seen** up to 7.73 |
+| Δ = 8 at 1.05 and 1.10 times that charge also stops | Not seen up to 8.27 and 9.18, so undecided |
+
+**What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
+- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test.
+- Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
+
+We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.
+
+## Could we follow it through time?
+
+**27 December 2026. One agent, not checked by another.** [Report](time/REPORT.md).
+
+- **We found nobody who has done it.** The one similar simulation, in 1702.05490, had no charged particle. The authors of the 2017 match say in print that they hadn't done this one. Most of the papers searched were judged by title.
+- **Their method won't work here.** It uses light rays as its grid lines, and the charged lump bends light so much that the rays cross inside it (NUMERICAL, two checks on the same saved solutions).
+- **Another method might, but it's a long shot.** The agent puts our chance of a convincing answer at 10% to 15%. The hard part is writing code that stays stable, not computer time.
+- **Do this first:** check whether the smooth solutions are stable, by looking for small wobbles that grow. It needs only a few hours of computing. If they're unstable *before* the point where they end, our claim changes.
+
+**A limit on our wording.** Only solutions connected to the starting point have been followed. A separate smooth family at stronger fields hasn't been ruled out.
+
+## Do particles like electrons protect too?
+
+**27 December 2026. NUMERICAL, one agent, one set of equations, not refereed.** [Report](fermions/REPORT.md), and [what we said would kill it](fermions/KILL.md), written first. This is [Q0885](../open-problems/areas/black-holes.md#q0885).
+
+Every particle above is the kind that can pile into one state without limit. Electrons can't: each needs its own. The 2017 paper says in a footnote that such particles need "a more complicated analysis". We found nobody who had done it. The agent did the simplest case, a 1/r field, treating the particles as a charged fluid.
+
+- **Enough charge isn't enough.** To remove the limit smoothly, the particles also need enough combined weight. That depends on how many types there are, how strong the electric force is, and how big the box-like universe is compared with the smallest possible length.
+- **The charge needed is higher too:** √2 times the point where electric push matches gravity. That number was already known for uniform clouds, and heavy particles of the other kind need the same.
+- **With too little weight,** the smooth solutions stop, as if the particles weren't there. That doesn't show a singularity is exposed: another solution or a hidden black hole might take over.
+
+**Why it might matter.** The conjecture talks about charge and mass. It says nothing about this weight condition. So the published link could depend on the kind of particle it was tested with.
+
+**Why it might not.** An expert may say it's expected, because too few particles don't weigh enough to matter. For real electrons in anything large, the weight condition is easily met. And the published match was for fields that fade faster, which we haven't tried with these particles.
+
+**Next:** the independent repeat. If the thresholds agree, try the faster-fading field.
+
+## What each outcome would mean
+
+- **The match fails for 1/r fields.** The agreement isn't a general law, and it's weaker evidence for the weak gravity conjecture than people say. That wouldn't show the conjecture is false.
+- **A smooth centre or an instability restores the match.** Then we've learnt what enforces it, which is the question physicists asked.
+- **Nothing here could be observed.** It's about a universe with an edge, which isn't ours. It bears on which theories of quantum gravity to take seriously.

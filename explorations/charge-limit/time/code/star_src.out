@@ -1,0 +1,9 @@
+v8hi_k5.pkl a=7.2410 source Z=1.862
+  rays back to axis: [] | neighbour crossings (angle,t,r,Z): [] 0
+  reach boundary: 2 of 61, times 4.28 to 6.14; first angles [(np.float64(177.0), np.float64(6.14), np.float64(2.099)), (np.float64(180.0), np.float64(4.28), np.float64(0.038))]
+v8lo2_last.pkl a=7.2253 source Z=1.877
+  rays back to axis: [] | neighbour crossings (angle,t,r,Z): [] 0
+  reach boundary: 2 of 61, times 5.56 to 6.84; first angles [(np.float64(177.0), np.float64(6.84), np.float64(1.524)), (np.float64(180.0), np.float64(5.56), np.float64(0.038))]
+bare_A_n8_a7.2500.pkl a=7.2500 source Z=1.860
+  rays back to axis: [] | neighbour crossings (angle,t,r,Z): [] 0
+  reach boundary: 1 of 61, times 1.9 to 1.9; first angles [(np.float64(180.0), np.float64(1.9), np.float64(0.099))]

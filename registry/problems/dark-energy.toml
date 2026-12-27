@@ -1,0 +1,523 @@
+[area]
+name = "Dark energy and modified gravity"
+
+[[problem]]
+id = "Q0009"
+title = "Can randomly varying dark energy ease two cosmic mismatches at once?"
+question = "Causal set theory suggests that dark energy fluctuates randomly over cosmic history. Can such a model reduce both the disagreement over the expansion rate (the Hubble tension) and the disagreement over how clumpy matter is (the S8 tension) without worsening either?"
+quote = "Therefore it would be very interesting to see if Everpresent $\\Lambda$ can alleviate both at the same time"
+paper = "2311.14881"
+where = "The S_8 (or _8) Tension"
+year = 2023
+cites = 5
+settled_by = "A full statistical fit of fluctuating dark energy histories to microwave background, supernova, galaxy and lensing data."
+also = []
+state = "partly"
+state_note = "2307.13743 fits supernova and microwave background data. Some variation before recombination reduces the Hubble tension, but the fluctuations favoured are smaller than typical in current models. No joint test of the S8 tension found."
+looked = "2026-12-26"
+context = "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other"
+latest = ["2307.13743"]
+scores = [3, 3, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: generate fluctuating dark energy histories and fit supernova, background and clustering data together."
+
+[[problem]]
+id = "Q0035"
+title = "Can randomly fluctuating dark energy vary from place to place consistently?"
+question = "Causal set theory predicts a dark energy that varies randomly in time with about the observed size. A realistic model must also let it vary in space without spoiling the smooth microwave background. How can that be built in systematically?"
+quote = "incorporating inhomogeneities into the dynamics in a systematic way remains an important open question"
+paper = "1903.11544"
+where = "The 1987 prediction for"
+year = 2019
+cites = 284
+settled_by = "A covariant model of dark energy that fluctuates in space and time, with predictions compatible with microwave background data."
+also = []
+state = "open"
+state_note = "Searched fluctuating dark energy with spatial variation. 2307.13743 and 2304.03819 study fluctuations in time only, as far as their abstracts say. No covariant spatial model found."
+looked = "2026-12-26"
+latest = ["2307.13743", "2304.03819"]
+scores = [3, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: add spatial correlations to the random model and compare with microwave background data. Covariance is the obstacle."
+
+[[problem]]
+id = "Q0181"
+title = "Does everything fall at the same rate in the dark bubble universe?"
+question = "In the dark bubble model our universe is the skin of an expanding bubble in five dimensions, which gives a positive dark energy. Its gravity depends on a chosen condition at the edge of the larger space. Does string theory force that choice, and does it make gravity act equally on all kinds of matter?"
+quote = "it remains to be understood whether this particular choice of mixed boundary conditions follows from the underlying ten-dimensional theory and whether it ensures a universal gravitational coupling to all matter sectors"
+paper = "2612.31519"
+where = "Localising gravity"
+year = 2026
+cites = 0
+settled_by = "A ten-dimensional derivation of the edge condition, with the strength of gravity compared for matter, radiation and gauge fields."
+also = []
+state = "partly"
+state_note = "2507.03748 finds protons in the model would badly break the equivalence principle, while the electroweak sector behaves. We found no ten-dimensional derivation of the edge condition. This comes from papers on the model itself."
+looked = "2026-12-26"
+latest = ["2507.03748", "2606.16547", "2612.31519"]
+scores = [3, 2, 4, 1, 3, 3, 2]
+scorers = 1
+score_note = "Tests one dark energy model from string theory; the ten-dimensional derivation is demanding."
+
+[[problem]]
+id = "Q0520"
+title = "Is there a natural theory in which dark energy crosses the forbidden line?"
+question = "New galaxy maps hint that dark energy once grew denser as space expanded and now thins out. Simple theories cannot make that switch without going unstable. Is there one that can, without many extra ingredients?"
+quote = "can be constructed to cross the phantom divide in the way suggested by data remains an open question"
+paper = "2503.14743"
+where = "Is there evidence for phantom crossing?"
+year = 2025
+cites = 633
+settled_by = "A stable theory with few free numbers that makes the switch and fits the public galaxy, supernova and early-universe data better than constant dark energy, or a proof that none exists."
+also = []
+state = "partly"
+state_note = "Several models give an apparent crossing without a sick field, such as 2607.28721. 2610.14354 rules out one class. None is agreed to be natural and clearly preferred by data."
+looked = "2026-12-26"
+latest = ["2607.28721", "2612.35494", "2612.17194", "2609.10133", "2610.14354"]
+flag = "Mostly recent preprints"
+scores = [3, 2.5, 2.5, 5, 3.5, 3, 4]
+scorers = 2
+score_note = "Very topical, but natural is a matter of taste and many groups with better tools are working on it."
+
+[[problem]]
+id = "Q0521"
+title = "Why would early dark energy show up at exactly the right moment?"
+question = "A short burst of extra energy before the first atoms formed could ease the clash over how fast the universe expands. It must peak just when matter overtook radiation. What would set that timing?"
+quote = "why does the EDE contribution become significant precisely close to matter-radiation equality, when it is most impactful on the CMB?"
+paper = "2302.09032"
+where = "A second cosmic coincidence problem"
+year = 2023
+cites = 367
+settled_by = "A theory in which matter or neutrinos trigger the burst, and which then fits early-universe and galaxy data with fewer free numbers than a hand-set burst."
+also = []
+state = "partly"
+state_note = "2212.08098 uses dark matter as the trigger and 2305.08895 a second field. 2612.07982 finds the neutrino-triggered version is held to about one percent, too little to help. No trigger is confirmed."
+looked = "2026-12-26"
+latest = ["2212.08098", "2305.08895", "2612.07982"]
+scores = [2, 2, 3, 5, 3, 3, 3]
+scorers = 1
+score_note = "Model building on a crowded topic; triggers found so far are tightly limited by data."
+
+[[problem]]
+id = "Q0522"
+title = "Can twisted-space gravity start the universe with ordinary, smooth ripples?"
+question = "Some theories describe gravity by the twisting of space instead of its curving. To be tested against the Big Bang's afterglow they need sensible starting ripples that stay finite at early times. Do such ripples exist in the nonlinear versions?"
+quote = "the existence of a nontrivial regular adiabatic mode has not been established by these conditions"
+paper = "2612.35398"
+where = "Primordial modes and observables"
+year = 2026
+cites = 0
+settled_by = "Solving the full ripple equations at early times to find a finite solution, or a proof that none exists."
+also = []
+state = "open"
+state_note = "Searched twisted-space (teleparallel) ripples at early times. 2403.13708 builds a code for one model, but its abstract does not derive finite starting ripples. We found no general solution or proof."
+looked = "2026-12-26"
+context_after = "It requires solving the full finite-wavelength system with consistent primordial data"
+latest = ["2612.35398", "2403.13708"]
+scores = [2, 4, 4, 1, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: expand the ripple equations at early times and look for a finite series. Only one paper asks."
+
+[[problem]]
+id = "Q0523"
+title = "If dark matter and dark energy trade energy, which one gains?"
+question = "The two dark parts of the universe might exchange energy. Does dark energy turn into dark matter, or the other way round, and is there any sign of either in the data?"
+quote = "An important open question in interacting DM/DE models is in which direction is transferred the energy"
+paper = "1603.08299"
+where = "On the direction of the interaction."
+year = 2016
+cites = 772
+settled_by = "A joint fit to public expansion and galaxy growth data that lets the flow run either way or change sign, with a check from heat and entropy arguments."
+also = ["2509.04495"]
+state = "partly"
+state_note = "2506.18477 lets the flow change sign without a set formula and finds hints up to about 2 sigma. Results depend on the supernova set, so there is no settled direction."
+looked = "2026-12-26"
+latest = ["2506.18477", "2612.08161", "2612.13793"]
+scores = [2, 3.5, 2.5, 4.5, 2, 3, 3.5]
+scorers = 2
+score_note = "First calculation: a joint fit with sign-changing exchange. Many groups do this and the answer depends on data choices."
+
+[[problem]]
+id = "Q0524"
+title = "Can two linked dark energy fields explain why we live at a special time?"
+question = "Dark energy and matter are about equal today, though they change very differently. Models with two linked fields have been solved only for one simple kind of energy curve. Does any other curve lead naturally to today's balance?"
+quote = "For the case of arbitrary coupled potentials beyond the exponential case, this problem remains open"
+paper = "1712.03107"
+where = "Interacting potentials"
+year = 2017
+cites = 553
+settled_by = "A general map of where these equations settle for any linked energy curve, showing whether any end state keeps matter and dark energy in balance."
+also = []
+state = "partly"
+state_note = "0910.1934 and 1702.04720 map the end states for some linked fields and find little or no help with the balance. We found no general map for every energy curve."
+looked = "2026-12-26"
+latest = ["0910.1934", "1702.04720", "2101.04496"]
+flag = "0910.1934 and 1702.04720 are older than the source"
+scores = [2, 4, 2, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: fixed points of the two-field system with general potentials. Earlier maps already suggest little help, and 'natural' is vague."
+
+[[problem]]
+id = "Q0525"
+title = "Does dark energy set by the size of the horizon ripple during inflation?"
+question = "Holographic dark energy says the energy of empty space is fixed by how far we can ever see. During the early burst of expansion its amount should jitter. How large are those ripples, and would they spoil the observed pattern in the sky?"
+quote = "the quantum fluctuation of HDE during inflation is not yet known"
+paper = "1612.00345"
+where = "Inflation"
+year = 2016
+cites = 546
+settled_by = "A definition of the theory that allows quantum ripples, followed by a calculation of their size for comparison with early-universe data."
+also = []
+state = "partly"
+state_note = "astro-ph/0611623 works out how this energy tilts the ripples, but it corrects the usual inflation ripples and does not treat jitter in the energy itself. We found no such calculation."
+looked = "2026-12-26"
+context = "It is assumed that HDE does not have density fluctuations"
+latest = ["astro-ph/0611623"]
+flag = "The partial answer is older than the source"
+scores = [2, 2, 2, 2, 3, 3, 2]
+scorers = 1
+score_note = "The model has no agreed definition for its own fluctuations, so any answer depends on the choice."
+
+[[problem]]
+id = "Q0528"
+title = "Do tiny ripples in spacetime add up to a huge push on the universe?"
+question = "Even if the average energy of empty space were cancelled, its fluctuations and gravity's own would feed back through Einstein's equations. The terms have opposite signs. Do they cancel, or do they spoil any solution to the dark energy puzzle?"
+quote = "a first test is to calculate these terms together in a concrete model and determine how much survives their cancellation"
+paper = "2612.09813"
+where = "Conclusions and discussions"
+year = 2026
+cites = 0
+settled_by = "A calculation of all the terms in one explicit model with a treatment that respects relativity, showing what is left over."
+also = []
+state = "open"
+state_note = "2612.09813 only estimates sizes. 1703.00543 and 1809.08277 argue that fluctuations could hide a large vacuum energy, but assume much. We found no complete relativistic calculation of every term."
+looked = "2026-12-26"
+latest = ["2612.09813", "1703.00543", "1809.08277"]
+scores = [3, 3, 3, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: sum each term for a free scalar with covariant regularisation. Results may depend on the scheme."
+
+[[problem]]
+id = "Q0529"
+title = "Does a new cure for the vacuum energy problem hide an unstable particle?"
+question = "A recent proposal uses an extra dimension with its own preferred slices to stop vacuum energy from bending our universe. It is healthy for weak ripples. Does an unwanted, negative-energy particle appear once ripples affect each other?"
+quote = "We leave such an analysis for future work"
+paper = "2608.12460"
+where = "Linearised perturbations and massive gravitons"
+year = 2026
+cites = 0
+settled_by = "A full count of the theory's independent motions at the nonlinear level, showing whether the extra one is always removed."
+also = []
+state = "open"
+state_note = "Searched work on this 2026 mechanism. 2608.12460 shows only that weak ripples can be healthy. We found no count of the motions at the nonlinear level."
+looked = "2026-12-26"
+context = "non-linear interactions do not reintroduce the additional scalar degree of freedom, analogous to the"
+latest = ["2608.12460", "2604.08659"]
+scores = [3, 3.5, 4.5, 1.5, 4.5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: a Hamiltonian constraint count at nonlinear order. Finite algebra, though only one new paper asks for it."
+
+[[problem]]
+id = "Q0531"
+title = "Is there a loophole in the proof that vacuum energy cannot tune itself away?"
+question = "Theorems say no simple field can adjust itself to cancel the energy of empty space and leave gravity as we see it. They do not cover theories that hide new forces near matter through strong self-interaction. Do those escape, or can the theorems be extended?"
+quote = "Whether the no-go arguments can be generalised to this case remains to be seen"
+paper = "2210.06810"
+where = "Loopholes"
+year = 2022
+cites = 31
+settled_by = "A wider proof that covers such hidden forces, or a working model that cancels vacuum energy and still passes Solar System tests."
+also = []
+state = "partly"
+state_note = "2009.01720 gives models that cancel vacuum energy with a normal cosmic history, and 2502.07321 argues nonlocal gravity escapes the theorem. We found no model shown to pass Solar System tests as well."
+looked = "2026-12-26"
+context_after = "screening comes with its own set of problems pertaining to its UV sensitivity in the non-linear regime"
+latest = ["2009.01720", "2012.03965", "2502.07321"]
+scores = [3.5, 3, 3, 4, 3.5, 3, 4]
+scorers = 2
+score_note = "First calculation: extend the no-go algebra to screened scalar theories. A wider proof would close a major escape route."
+
+[[problem]]
+id = "Q0532"
+title = "Can a self-adjusting theory of gravity reproduce the whole history of the universe?"
+question = "The theory called Fab Four can cancel vacuum energy, and can copy the eras ruled by radiation, by matter and by acceleration one at a time. Is there one version that passes through all three in order?"
+quote = "Fab-4 can reproduce individual cosmological epochs, but it remains to be seen if they can be stitched together"
+paper = "2210.06810"
+where = "Conclusions - You can't always get what you want, or can you?"
+year = 2022
+cites = 31
+settled_by = "One choice of the theory's functions whose solution runs through all the eras and is stable, or a proof that the self-adjustment forbids it."
+also = []
+state = "partly"
+state_note = "1208.3373 finds a long matter-like era and stability conditions. 2306.14855 treats the eras as separate scenarios. We found no single stable version run through all three in order."
+looked = "2026-12-26"
+latest = ["1208.3373", "1502.05878", "1507.05942", "2306.14855"]
+flag = "1208.3373 is older than the source"
+scores = [2, 4, 3, 1, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: scan the theory's functions for one trajectory through all eras. The theory is already strongly limited by gravitational-wave speed."
+
+[[problem]]
+id = "Q0533"
+title = "Can an extra dimension absorb vacuum energy and still match our world?"
+question = "If our universe is a sheet in a larger space, vacuum energy might bend the extra dimension and leave our space flat. One holographic version avoids earlier infinities. Does it also give normal gravity, normal particles and a sensible expansion?"
+quote = "it remains to be seen if it can provide a viable phenomenology in the presence of self-tuning"
+paper = "2210.06810"
+where = "Outlook"
+year = 2022
+cites = 31
+settled_by = "A solution with ordinary gravity at tested distances, a stable extra dimension and a cosmic history that fits data, or a proof that these conflict."
+also = ["hep-th/0603057"]
+state = "partly"
+state_note = "Flat, stable-looking solutions with ordinary matter on the sheet exist, and 2003.05767 studies cosmic expansion only for a light sheet. We found no version with normal gravity and a history fitted to data."
+looked = "2026-12-26"
+context = "It avoids problems with naked bulk singularities, which plagued earlier co-dimension one self-tuning models"
+latest = ["1904.02727", "2003.05767", "1807.09794", "2001.05510", "2203.16322"]
+scores = [3, 2.5, 3, 4, 3, 3.5, 3]
+scorers = 2
+score_note = "Equations can be scanned numerically, but experts have tried for years and must meet gravity, stability and cosmic history together."
+
+[[problem]]
+id = "Q0534"
+title = "Can one early change and one late change fix both cosmic mismatches?"
+question = "The universe seems to expand faster than early data predict, and to be less clumpy. New physics before the first atoms may help with the first, and friction between dark matter and dark energy with the second. Do the two fixes work together or undo each other?"
+quote = "It would be interesting to further combine this model with a decoupled successful early-time model"
+paper = "2308.16628"
+where = "Reflections on promising scenarios moving forward"
+year = 2023
+cites = 452
+settled_by = "A full joint fit of the combined model to current public early-universe, galaxy, lensing and supernova data, compared fairly with the standard model."
+also = []
+state = "partly"
+state_note = "2410.21459 finds early dark energy with friction can ease both, if the friction acts late. 2610.37836 finds an energy-swapping version gets squeezed out by the data. We found no full fit of late friction with the newest data."
+looked = "2026-12-26"
+context = "proposed DM-DE scattering as a potential solution to the"
+latest = ["2410.21459", "2610.37836", "2305.08895"]
+scores = [2, 3, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: joint chain with an early and late component in a public Boltzmann code. Phenomenology with contested data."
+
+[[problem]]
+id = "Q0535"
+title = "Can it be proved that early new physics alone cannot fix the expansion mismatch?"
+question = "Seven separate hints suggest that no change to the universe before the first atoms can fully explain why nearby measurements give a faster expansion. Can the hints be turned into a firm rule, and what would it assume?"
+quote = "will ultimately require more than just early-time new physics alone"
+paper = "2308.16628"
+where = "Conclusions"
+year = 2023
+cites = 452
+settled_by = "A model-independent bound on the expansion rate for any change made only before atoms formed, using public data, or an early model that beats every hint."
+also = []
+state = "partly"
+state_note = "2010.04158 shows that only shrinking the sound horizon cannot fully work. 2604.25813 finds that early changes satisfying the basic distance limits do exist. So there is no general proof yet."
+looked = "2026-12-26"
+context_after = "My claim is not based on a proof in a strict sense, but rather on a number of independent hints"
+latest = ["2010.04158", "2604.25813", "2105.10421"]
+flag = "2010.04158 is older than the source"
+scores = [2, 3, 3, 5, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: fit expansion and age data with a free early universe. Many groups work on it, and general proofs need assumptions."
+
+[[problem]]
+id = "Q0536"
+title = "Do our cosmic distance markers change behaviour in the nearby universe?"
+question = "Some analyses find a jump in the properties of the pulsing stars and exploding stars used to measure distance, at a certain distance from us. If it is real, the clash over the expansion rate might vanish. Is it new physics, a data problem or chance?"
+quote = "The reasons for the transition of the Cepheid parameters and the"
+paper = "2302.05709"
+where = "Evidence of New Physics Beyond the CDM"
+year = 2023
+cites = 353
+settled_by = "A blind reanalysis of the public distance data that tests for a jump, allows for having looked in many places and tries different dust and calibration choices."
+also = []
+state = "partly"
+state_note = "2612.12937 finds no significant jump in supernova brightness once it allows for having looked in many places. 2208.11169 and 2604.12587 find that a jump near 20 megaparsecs improves the fit, and 2610.04048 rules out a matching jump in gravity at 3 to 4 sigma. We found no blind test."
+looked = "2026-12-26"
+context = "there is also some evidence supporting the existence of the local void model"
+latest = ["2612.12937", "2610.04048", "2604.12587"]
+scores = [2, 4, 3, 4, 3.5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: a blinded change-point test on the public SH0ES data, corrected for having looked in many places."
+
+[[problem]]
+id = "Q0537"
+title = "What simple law would give dark energy that rises and falls?"
+question = "Reconstructions that assume no formula suggest that the expansion history may wiggle in a way that no steady trend can copy. Is there a simple dark energy law with this shape, and do the data truly prefer it?"
+quote = "We defer these issues to future work"
+paper = "2408.02365"
+where = "Conclusions"
+year = 2024
+cites = 249
+settled_by = "A model with few free numbers fitted to the latest public data, and mock data tests showing how often chance would make similar wiggles."
+also = []
+state = "partly"
+state_note = "2606.17550 fits a simple damped wiggle. Whether data prefer it depends on the dataset, and the evidence is inconclusive. We found no agreed law."
+looked = "2026-12-26"
+context = "Presumably, once fitted back to DESI data, such models should perform significantly better than both"
+latest = ["2606.17550"]
+scores = [2, 3, 2, 2, 3, 1, 3]
+scorers = 1
+score_note = "First calculation: fit a wiggle model to public supernova and distance data. Crowded field and inconclusive data."
+
+[[problem]]
+id = "Q0538"
+title = "What would fill a hidden mirror world with the right amount of matter?"
+question = "A mirror copy of our particles could change the early universe's clock and explain the faster expansion measured nearby. The data need this mirror world to hold a precise amount of ordinary-like matter. What process would make that amount?"
+quote = "The requirement that we cannot meet is the mirror baryon content"
+paper = "2611.38373"
+where = "The open problem: mirror baryons"
+year = 2026
+cites = 0
+settled_by = "A mechanism that makes the needed mirror matter after the first nuclei formed, without spoiling the light elements, or a proof that none can."
+also = []
+state = "open"
+state_note = "2611.38373 states it has no mechanism for the mirror matter if made after the light elements formed. 2502.14981 makes mirror matter much earlier, for another purpose. We found no late mechanism."
+looked = "2026-12-26"
+context_after = "The symmetry needs the baryon loading of the mirror plasma to equal the visible one"
+latest = ["2611.38373", "2502.14981"]
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "Model-building repair for one dark-energy idea, raised only by its source."
+
+[[problem]]
+id = "Q0539"
+title = "How is mass spread out in the galaxies that act as cosmic lenses?"
+question = "When a galaxy bends a quasar's light into several images, the delays between them give the expansion rate of the universe. The answer shifts with how the lens galaxy's mass is assumed to be arranged. What is the right arrangement?"
+quote = "The mass distribution problem is not settled and has a significant role in the inference of"
+paper = "2103.01183"
+where = "(Astrophysical) Model-Dependent:"
+year = 2021
+cites = 2663
+settled_by = "A joint model of star motions, lensing and nearby galaxies for public lens samples that removes the ambiguity and gives one expansion rate with full errors."
+also = []
+state = "partly"
+state_note = "The 2026 joint analysis of 11 lenses with space telescope star motions gives an expansion rate of 71.1 to about 3.3 percent, including the known ambiguity. The data now limit the mass arrangement, but do not fix it uniquely."
+looked = "2026-12-26"
+context = "knowledge of the foreground and lens mass distributions"
+latest = ["2610.14781", "2610.14881"]
+flag = "Recent preprints from one collaboration"
+scores = [2, 2, 2, 5, 3, 2, 3]
+scorers = 1
+score_note = "Data limited, and large lensing teams own the modelling."
+
+[[problem]]
+id = "Q0540"
+title = "Is a small hint of modified gravity in galaxy maps real?"
+question = "When dark energy may change, new galaxy maps mildly prefer gravity that differs from Einstein's. The size of the hint depends on which data are included. Is it a sign of new physics, or of a flaw in the data or the fitting method?"
+quote = "More work is needed to explore the origin of such departure from GR and whether it is due to unknown systematic effects or new physics"
+paper = "2411.12026"
+where = "Conclusions"
+year = 2024
+cites = 119
+settled_by = "A reanalysis of public data that swaps early-universe and lensing sets one at a time and tests the method on fake universes that obey Einstein's gravity."
+also = []
+state = "partly"
+state_note = "The source itself shows that one lensing-related hint vanishes with newer Planck data. 2606.23936 shows how fitting choices can shift results. We found no full swap-and-test study of the changing dark energy case."
+looked = "2026-12-26"
+context = "This preference is more pronounced in the absence of lensing constraints"
+latest = ["2411.12026", "2609.21912", "2606.23936", "2612.35347"]
+scores = [2.5, 3, 3, 4, 2.5, 3.5, 4]
+scorers = 6
+score_note = "Swap public data sets and run mock universes through the fit. Slow chains, crowded field, and the hint may be noise."
+
+[[problem]]
+id = "Q0545"
+title = "What underlying principle gives a gravity theory whose memory drives cosmic acceleration?"
+question = "One theory speeds up the universe by giving gravity a long memory and a tiny mass scale. Its equations of motion are simple, but nobody knows the single master formula, or action, from which they should come. Does one exist?"
+quote = "massive gravity has simple equations of motion and a possibly complicated non-linear action, which is still unknown"
+paper = "2105.12582"
+where = "IR Nonlocal Gravity"
+year = 2021
+cites = 517
+settled_by = "An explicit action whose variation gives exactly these equations, ideally derived from quantum effects in Einstein's theory, or a proof that there is none."
+also = []
+state = "open"
+state_note = "2001.07619 states that no nonlocal action is known that gives this model's equation. We searched for a later one and found none."
+looked = "2026-12-26"
+context = "The Deser--Woodard model does not contain any extra scale"
+latest = ["2001.07619"]
+scores = [2, 2, 4, 3, 4, 3, 2]
+scorers = 1
+score_note = "First step would be an integrability test for an action; experts suspect only an effective equation exists."
+
+[[problem]]
+id = "Q0548"
+title = "Can conformal gravity explain the spots in the Big Bang's afterglow?"
+question = "Conformal gravity looks the same after any local stretching of space, and claims to need no dark matter or dark energy. It has not been shown to give the right size on the sky for the spots in the afterglow. Can it?"
+quote = "it is unclear how the correct angular diameter distance for the CMB can be obtained"
+paper = "1106.2476"
+where = "Other topics"
+year = 2011
+cites = 4769
+settled_by = "A full calculation of ripples in this theory from the early universe to today, compared with the measured pattern of spots."
+also = []
+state = "open"
+state_note = "Searched conformal gravity and the microwave background. 2009.06841 solves the ripples exactly around the time atoms formed, and 2212.13942 estimates scales. We found no full predicted spectrum compared with data."
+looked = "2026-12-26"
+context = "a fully consistent and complete analysis of their cosmology is still lacking"
+latest = ["2212.13942", "2009.06841", "recid1993537"]
+scores = [2, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: evolve the published ripple equations from recombination to today and compare peak positions with Planck data."
+
+[[problem]]
+id = "Q0550"
+title = "Does a hidden force hide around lumpy objects as around one point?"
+question = "Some gravity theories add a force that switches itself off near heavy objects. The effect does not simply add up, so many small bodies may not act like one big one. How large is the shielded region around a real, lumpy object such as a galaxy?"
+quote = "The answer is not known and given the role of non-linearities in the Vainshtein mechanism the problem may well be very complicated"
+paper = "1106.2476"
+where = "From strong coupling to  the Vainshtein mechanism"
+year = 2011
+cites = 4769
+settled_by = "A proof or simulation that gives the shielded region of many bodies in terms of their masses and spacing, including the full theory's corrections."
+also = ["1905.09687"]
+state = "partly"
+state_note = "1209.3364 and 1905.07340 solve two bodies and find the shielding does not simply add. 1408.4759 shows shape matters. We found no general rule for many bodies."
+looked = "2026-12-26"
+context = "How does one account for such many particle systems?"
+latest = ["1905.07340", "1209.3364", "1408.4759", "1306.3219", "2003.02648"]
+flag = "Two-body results of 2012 are in part a repeat of the question"
+scores = [2, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: solve cubic Galileon screening for many point masses on a grid. Useful only for one theory family."
+
+[[problem]]
+id = "Q0551"
+title = "Can a changing cone angle in extra dimensions cancel vacuum energy?"
+question = "If our world is a thin sheet in a space with two extra dimensions, its energy can pull that space into a cone and leave our own space flat. The cone's angle was assumed to be fixed. If the angle can change from place to place, does the trick work better?"
+quote = "it would be very interesting to study the role varying"
+paper = "1106.2476"
+where = "Co-dimension two branes in EGB gravity"
+year = 2011
+cites = 4769
+settled_by = "Solutions with a changing angle that show whether our space stays flat when vacuum energy shifts, and whether gravity then varies too much."
+also = []
+state = "partly"
+state_note = "hep-th/0501098 allowed warping and shapes beyond simple cones and still found no self-adjustment. 1512.03800 finds either our space curves too much or the extra dimensions are too large. Other set-ups are not excluded."
+looked = "2026-12-26"
+context = "energy between bulk and brane, and an effective four dimensional Newton's"
+latest = ["hep-th/0406158", "hep-th/0501098", "1508.01124", "1512.03800"]
+flag = "Much of the answer is older than the source; mostly negative"
+scores = [3, 2, 4, 3, 2, 4, 4]
+scorers = 1
+score_note = "Earlier work already gives mostly negative answers; closing the remaining set-ups could make a modest no-go."
+
+[[problem]]
+id = "Q1032"
+title = "Are any theories of dark energy secretly a 'square' of simpler ones?"
+question = "The double copy builds gravity from two copies of a simpler theory, and it links a growing web of theories. Some dark energy models add a field to gravity to speed up the expansion of the universe. Do any of these models belong to the web?"
+quote = "Whether these theories are within the web of theories related through double-copy relations is an open question."
+paper = "2204.06547"
+where = "Double Copy and Cosmology"
+year = 2022
+cites = 196
+settled_by = "Collision formulas for the leading dark energy models tested for whether they split into two simpler halves."
+also = []
+state = "open"
+state_note = "Searched double copy with dark energy, Horndeski and scalar-tensor theories. Found nothing testing leading dark energy models. Known members of the web such as the special Galileon and Born-Infeld are not established dark energy models."
+looked = "2026-12-26"
+context = "those that drive the accelerated expansion at late times"
+latest = ["2204.06547"]
+flag = "Little literature either way."
+scores = [2, 4, 4, 2, 4, 3, 4]
+scorers = 1
+score_note = "Compute four- and five-point amplitudes for leading Horndeski models and test the double-copy relations. Expected answer is mostly no."

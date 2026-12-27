@@ -1,0 +1,11 @@
+onset q/qW at a=6.4: 0.97605
+seed a=6.4000 q/qW=0.9913 ok=True xi2=1.0e-07 Kmax=65.4562 (s=0.40 w=1.000) K_IR=24 F2max=4.1597 phimax=0.15036 phiIRax=0.00098 N,M_IRax=0.9997,0.9998
+n8 a=6.5000 q/qW=1.0000 ok=True xi2=9.1e-08 Kmax=76.1976 (s=0.30 w=1.000) K_IR=24 F2max=4.2088 phimax=0.24563 phiIRax=0.00154 N,M_IRax=0.9997,0.9998
+n8 a=7.0000 q/qW=1.0000 ok=True xi2=9.6e-08 Kmax=141.161 (s=0.30 w=1.000) K_IR=24 F2max=4.7926 phimax=0.44078 phiIRax=0.00262 N,M_IRax=0.9997,0.9998
+n8 a=8.0000 q/qW=1.0000 ok=True xi2=1.5e-04 Kmax=433.311 (s=0.50 w=1.000) K_IR=24 F2max=5.6076 phimax=0.69544 phiIRax=0.00344 N,M_IRax=0.9997,0.9998
+n8 a=8.5000 q/qW=1.0000 ok=True xi2=2.9e-02 Kmax=742.231 (s=0.60 w=1.000) K_IR=24 F2max=5.8367 phimax=0.79750 phiIRax=0.00346 N,M_IRax=0.9997,0.9998
+n8 a=8.5000 q/qW=0.9800 ok=True xi2=3.8e-01 Kmax=1110.7 (s=0.79 w=1.000) K_IR=24 F2max=6.6896 phimax=0.83339 phiIRax=0.00368 N,M_IRax=0.9997,0.9998
+n8 a=8.5000 q/qW=0.9700 ok=True xi2=1.9e+00 Kmax=1523.78 (s=1.20 w=1.000) K_IR=24 F2max=7.2502 phimax=0.86121 phiIRax=0.00377 N,M_IRax=0.9996,0.9998
+n8 a=8.5000 q/qW=0.9650 ok=True xi2=3.9e+00 Kmax=2383.09 (s=1.20 w=1.000) K_IR=24 F2max=7.593 phimax=0.87543 phiIRax=0.00383 N,M_IRax=0.9996,0.9997
+n8 a=8.5000 q/qW=0.9600 ok=True xi2=6.0e+00 Kmax=3704.23 (s=1.31 w=1.000) K_IR=24 F2max=7.9626 phimax=0.88905 phiIRax=0.00392 N,M_IRax=0.9996,0.9997
+n8 a=8.5000 q/qW=0.9560 ok=True xi2=1.1e+01 Kmax=5287.88 (s=1.31 w=1.000) K_IR=24 F2max=8.3273 phimax=0.89998 phiIRax=0.00401 N,M_IRax=0.9996,0.9997

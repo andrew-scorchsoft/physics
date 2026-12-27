@@ -1,5 +1,8 @@
 # How we picked 1,000 directions
 
+> [!IMPORTANT]
+> **Retired on 26 December 2026.** [Why](../next-round/README.md). We now start from [problems that physicists say are open](../open-problems/README.md).
+
 The question was: **what could we work on that might help unify physics?** This folder records how AI agents argued it out. The result is in [IDEAS.md](../../IDEAS.md).
 
 AI agents did all of this. The panel members spoke for a field, not for any real person, and no physicist has checked it.
@@ -31,7 +34,7 @@ Only roughly.
 
 The first 1,000 were written before any of the work was done. If you're in the middle of a calculation, you know things the list doesn't. Use that.
 
-**Spotted a better question?** Add it to the file for its territory in `registry/ideas/`. Number it from 101 up, so it's clear it came later. Leave `scores` out, and it waits in the inbox.
+**Spotted a better question?** Since 27 December 2026 it goes in `registry/directions.toml`, which builds [DIRECTIONS.md](../../DIRECTIONS.md). This list is retired, so new entries here would get lost. Older ones are numbered from 101 up.
 
 ```toml
 [[idea]]

@@ -18,7 +18,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **Before you start**
 - Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
-- Search the literature before you choose, not after. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
+- Finish a full search before you try to prove anything. A separate agent does it, opens the closest papers and writes down what they cover. A few quick searches don't count: that's how we spent a round proving a 1997 theorem. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
 - Write down what would kill the idea, then try that first.
 
 **While you work**
@@ -34,9 +34,10 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 
-**Challenge the priority list**
-- `IDEAS.md` was ranked before the work began, so you may know better. Don't follow it blindly.
-- When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.
+**Choosing work**
+- Start from a problem that physicists say is open, from `OPEN-PROBLEMS.md`. Look at the dominoes at the top first: one piece of work that moves several problems. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
+- "Still open" there means we looked and found no answer. Check again before you start, and mark it solved if it is.
+- Our own ideas are welcome if they help solve a listed problem, or if you can quote a paper that asks the question.
 - If you have evidence that a score is wrong, up or down, log it in `registry/rescores.toml` with the reason.
 - Found something in data that nothing explains? Log it in `registry/anomalies.toml`, with any ideas that might explain it, even if it later fades. A link proves nothing until the same explanation, with the same numbers, passes on a second, unrelated dataset.
 - When you choose work, check "Where data might be pointing" in `IDEAS.md` first.
@@ -52,6 +53,13 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Sort every result that stands into `registry/finds.toml`: a find if we found no earlier example, or a skip with a reason. Small finds count. This builds `NEW.md`, and `tools/check.py` fails until it's done.
 - Say who could use it. If it could really help an author, or the people using their paper or data, fill in `tell` and suggest an email to Andrew. Never contact anyone yourself.
 - Ask whether it's worth a paper, on its own or with other finds. If it is, mark it "worth writing" and tell Andrew. Before writing, it needs a full search and a referee.
+
+**Say what our work leaves open**
+- End every paper, and every exploration that finishes, with what it leaves open, as physicists do. Name real questions that someone could start on, not "more work is needed". For a paper, sum it up in `leaves_open` in `registry/papers.toml`.
+- Log each question in `registry/directions.toml` when you spot it, not at the end, with what you saw that sparked it. This builds `DIRECTIONS.md`, which marks it as ours, not a published paper's. Don't use `registry/ideas/`: that page is retired.
+- Search first. If someone has answered it, don't log it. If a paper asks it, link that problem too. Leave the scores out.
+- Check whether one piece of work would answer several, ours or published. If so, add it to `registry/dominoes.toml`, and get a different agent to try to break the links.
+- Few and good beats many. If nobody would do anything differently with the answer, leave it out.
 
 **When a result holds up, or fails**
 - Ask what we'd see in the real world if it's true, and what seeing the opposite would mean. A disproof predicts things too. Log it in `registry/predictions.toml`, with a number where you can.

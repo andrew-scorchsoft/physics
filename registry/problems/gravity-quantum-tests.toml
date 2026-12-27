@@ -1,0 +1,593 @@
+[area]
+name = "Is gravity quantum?"
+
+[[problem]]
+id = "Q0015"
+title = "At what energy, if any, would Einstein's relativity start to fail?"
+question = "Some approaches to quantum gravity suggest that high-energy light travels at a slightly different speed. Would such an effect set in only at the Planck scale, the natural energy of quantum gravity, or at a lower energy that is easier to reach?"
+quote = "Whether this happens effectively at an intermediate length/energy scale or at the fundamental QG scale is unclear and depends on the theoretical approach under consideration"
+paper = "2312.00409"
+where = "Theoretical challenges"
+year = 2023
+cites = 127
+settled_by = "A derivation of the scale from a definite quantum gravity theory, checked against arrival times from distant bursts at different redshifts."
+also = []
+state = "open"
+state_note = "Searched recent time-delay limits. Found data searches but no derivation of the scale from a definite quantum gravity theory."
+looked = "2026-12-26"
+context = "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry"
+latest = []
+flag = "Two questions in one: a theory derivation and a data test"
+scores = [4, 1, 2, 3, 3, 2, 2]
+scorers = 1
+score_note = "Important if answerable, but no quantum gravity theory gives a firm scale to derive."
+
+[[problem]]
+id = "Q0025"
+title = "Would spacetime having fewer dimensions at tiny scales leave a visible trace?"
+question = "Several approaches to quantum gravity find that spacetime behaves as if it had about two dimensions, not four, at the smallest scales. Does this lead to any effect we could observe, for example in the early universe?"
+quote = "the phenomenological consequences of the dimensional reduction at the Planck scale are currently not known"
+paper = "2604.05641"
+where = "text"
+year = 2026
+cites = 5
+settled_by = "A derived, numerical prediction for an observable quantity that depends on the shrinking dimension, then a comparison with data."
+also = ["2111.05659"]
+state = "partly"
+state_note = "1305.3153 derives a scale-invariant primordial spectrum from two dimensions at small scales. 1503.08794 tests a CDT-inspired version and finds it contradicts Planck and BICEP2 data. Both rely on assumed dispersion relations."
+looked = "2026-12-26"
+latest = ["1305.3153", "1503.08794"]
+flag = "The partial answers are older than the source"
+scores = [4, 2, 2, 3, 3, 3, 4]
+scorers = 1
+score_note = "Links quantum gravity to observation, but predictions so far rest on assumed dispersion relations."
+
+[[problem]]
+id = "Q0277"
+title = "Is there one formula for the Casimir force between a ball and a wall?"
+question = "Quantum effects pull a small ball towards a nearby metal wall. This pull can swamp the tiny gravity signal in planned tests of quantum gravity. Good formulas exist only when the ball is very close or very far, so is there one accurate formula for every distance in between?"
+quote = "Closed-form expressions for this potential across all distances are not known, however approximations in the two limiting regimes for small and large distances exists"
+paper = "2604.22593"
+where = "Casimir interactions"
+year = 2026
+cites = 8
+settled_by = "A formula, exact or with a proven error bound, that matches full numerical results at every distance for realistic materials."
+also = []
+state = "partly"
+state_note = "1802.01326 gives a semi-analytic formula for real metals said to hold at all separations. It needs the ball to be much larger than about a micrometre, so tiny balls are not covered, and no error bound is proved."
+looked = "2026-12-26"
+latest = ["1802.01326", "2205.10819"]
+scores = [1.5, 3.5, 3.5, 2.5, 3.5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: fit an interpolating formula to multipole scattering numerics. Practical, though numerics already do the job."
+
+[[problem]]
+id = "Q0278"
+title = "Can a gravity entanglement test be designed to put up with wobbles?"
+question = "A leading idea for testing whether gravity is quantum is to see if two small masses become entangled through gravity alone. Stray forces from a shield between them mean positions must repeat to within a few millionths of a billionth of a metre. Is there a layout or sequence of steps that cancels this sensitivity?"
+quote = "Geometric stability remains a major challenge, with tolerable variations of at least"
+paper = "2604.22593"
+where = "Experimental implications"
+year = 2026
+cites = 8
+settled_by = "A design whose calculated signal survives position errors that present-day equipment can reach, with all known stray forces included."
+also = []
+state = "open"
+state_note = "Searched for shielded entanglement designs that tolerate placement errors and found only the source. 2611.05044 uses local error correction against noise, not position errors."
+looked = "2026-12-26"
+context = "the dominant non-gravitational couplings arise from Casimir interactions of the particles with the shield"
+latest = ["2611.05044"]
+scores = [3, 4, 3.5, 2, 4.5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: optimise layouts and echo sequences numerically against position errors and Casimir forces. Would make a flagship test easier."
+
+[[problem]]
+id = "Q0279"
+title = "Which atomic nucleus would make the best clock for testing quantum gravity?"
+question = "One proposed test uses a mass in two places at once and clocks made from atomic nuclei, to see whether gravity can entangle them. The nucleus must have a state that lasts for months, can be driven by a steady signal and is not disturbed by its surroundings. Which nuclei, if any, qualify?"
+quote = "While it is not yet known which system meets all requirements, notably, there exist sufficiently long-lived isomers, such as"
+paper = "2611.08313"
+where = "Abstract or front matter"
+year = 2026
+cites = 0
+settled_by = "A search of nuclear data tables against all the requirements, with calculated coherence times for the best few."
+also = []
+state = "open"
+state_note = "Searched nuclear clocks and gravity tests. 2610.38832 studies thorium clocks and 2508.17538 measures a long-lived scandium state in solids. We found no survey of nuclei against all the requirements."
+looked = "2026-12-26"
+context = "Table compares this requirement for candidate nuclear clock systems"
+latest = ["2610.38832", "2508.17538", "2606.11048"]
+scores = [2, 5, 4, 1.5, 4.5, 5, 4]
+scorers = 2
+score_note = "First calculation: filter public nuclear data tables by lifetime, linewidth and transition type. Most likely shows few or none qualify."
+
+[[problem]]
+id = "Q0285"
+title = "Which theories with classical gravity and quantum matter make sense?"
+question = "Perhaps gravity is not quantum at all, and only responds to some average of quantum matter. Most ways of defining that average break general relativity or give the wrong everyday limit. Is there a complete list of the ways that work?"
+quote = "Whether any other consistent models of this type can be defined is unclear"
+paper = "2201.10452"
+where = "Examples for semiclassical gravity models"
+year = 2022
+cites = 33
+settled_by = "A classification theorem that lists every allowed rule linking quantum matter to classical gravity, or a proof that only the known ones survive."
+also = ["1804.01394", "2512.18617"]
+state = "partly"
+state_note = "2203.01332 classifies every memoryless rule linking classical and quantum systems into two types. 2301.10261 shows consistent classical gravity must be irreversible. Neither lists the rules that also keep full general relativity."
+looked = "2026-12-26"
+context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
+latest = ["2203.01332", "2301.10261"]
+scores = [4.5, 2, 3.5, 4, 3, 3.5, 4]
+scorers = 7
+score_note = "A complete classification with full relativity is hard. Applying the known two types to the constraint algebra is a possible start."
+
+[[problem]]
+id = "Q0286"
+title = "Can quantum states collapse in a way that respects relativity and keeps gravity classical?"
+question = "If gravity is classical while matter is quantum, measuring a particle must not make its gravity jump in a way that sends signals faster than light. One way out is for quantum states to collapse by a definite physical law. Is there such a law that fits both relativity and Einstein's equations?"
+quote = "Whether a consistent, fully relativistic model compatible with general relativity and the semiclassical coupling exists, remains an open problem"
+paper = "2201.10452"
+where = "Summary and discussion"
+year = 2022
+cites = 33
+settled_by = "An explicit relativistic collapse law shown to conserve energy in the way Einstein's equations need, without faster-than-light signals, or a proof that none exists."
+also = ["2307.10136", "2509.02051"]
+state = "partly"
+state_note = "2611.31247 and 2611.24227 propose causal collapse rules with classical gravity, one claiming to conserve energy and momentum. Both are November 2026 preprints, developed mainly for weak gravity, and we found no independent check."
+looked = "2026-12-26"
+context = "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations"
+latest = ["2611.31247", "2611.24227", "2402.17024"]
+scores = [4, 2.5, 4, 4, 2.5, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: independently check whether the November 2026 collapse rules conserve energy and avoid signalling beyond weak gravity."
+
+[[problem]]
+id = "Q0290"
+title = "Do the laws of physics forbid detecting a single graviton?"
+question = "Gravitational waves should come in tiny packets called gravitons. Freeman Dyson argued that every detector he could think of would fail, for example by collapsing into a black hole. Is there a general principle that rules out detection, or a scheme that would work and could not be explained without gravitons?"
+quote = "One of the long-standing questions in fundamental physics is whether the graviton can be detected"
+paper = "2507.01609"
+where = "Introduction"
+year = 2025
+cites = 14
+settled_by = "A theorem that limits all detectors, or a full design with a signal that no theory of classical gravity can copy."
+also = []
+state = "partly"
+state_note = "2611.07447 says single gravitons could be detected, but 2308.12988 finds such a signal can be explained without quantum gravity. 2607.27313 argues that weak coupling suppresses truly quantum effects. No theorem covering all detectors found."
+looked = "2026-12-26"
+context_after = "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable"
+latest = ["2611.07447", "2308.12988", "2607.27313", "2608.08803"]
+scores = [4, 1, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Deep test of quantum gravity's observability, but a theorem covering all detectors has no clear starting point."
+
+[[problem]]
+id = "Q0291"
+title = "Could vibrations or magnets detect a graviton better than light can?"
+question = "A graviton passing through a magnetic field can turn into a particle of light while keeping its quantum properties. Gravitons might also turn into tiny packets of sound or of magnetism inside a solid. Would those routes be more sensitive, and would they keep the quantum properties?"
+quote = "We leave these extensions to future work"
+paper = "2507.01609"
+where = "Conclusion"
+year = 2025
+cites = 14
+settled_by = "A calculation of the conversion rate and loss of quantum information for sound and magnetic packets, compared with light under the same conditions."
+also = []
+state = "partly"
+state_note = "2607.20107 solves graviton to sound conversion in a resonant bar, and 1903.04843 estimates magnet sensitivity to high-frequency waves. We found no comparison with light under the same conditions, including quantum information lost."
+looked = "2026-12-26"
+context = "It would also be intriguing to explore analogous processes involving magnons or phonons"
+latest = ["2607.20107", "1903.04843"]
+scores = [2, 3.5, 3.5, 2, 2.5, 3, 3]
+scorers = 6
+score_note = "Calculate magnon and phonon conversion rates beside the photon rate under equal conditions. Mostly standard estimates."
+
+[[problem]]
+id = "Q0292"
+title = "Can certain gravitational waves make a quantum system less fuzzy for a while?"
+question = "Background gravitational waves should slowly spoil the quantum state of a spinning particle. If the waves are 'squeezed', with quantum noise moved from one part of the wave to another, the calculated rate changes sign at some angles. Is that a real return of quantum behaviour or a flaw in the approximation?"
+quote = "Positive decoherence rate is observed for certain squeezing angles, which warrants deeper investigation in future studies"
+paper = "2309.07236"
+where = "Behavior of decaying solution"
+year = 2023
+cites = 27
+settled_by = "An exact or higher-order calculation of the particle's state over time for squeezed waves at those angles."
+also = []
+state = "partly"
+state_note = "2607.20867 gives an exact squeezed-wave result for a mass in two places. Its loss of coherence is never negative, so squeezing only weakens or strengthens it. The source's spinning particle was not redone."
+looked = "2026-12-26"
+context = "the squeezing angle of the gravitational wave affects the decoherence rate"
+latest = ["2607.20867"]
+scores = [1, 4, 3, 1, 2, 3, 2]
+scorers = 1
+score_note = "First calculation: numerically exact spin state under squeezed waves. Likely just a failure of the approximation, as a related case shows."
+
+[[problem]]
+id = "Q0293"
+title = "Do gravitational waves disturb all quantum objects in the same way?"
+question = "The equivalence principle says gravity acts on all things alike, including things held together by gravity. It is unclear how this carries over to quantum objects. Would two different quantum systems lose their quantum behaviour at matching rates in the same gravitational waves?"
+quote = "The detailed comparison of the differences in induced decoherence will serve as a means to confirm the validity of SEP. We leave the investigation of this possibility to future work"
+paper = "2309.07236"
+where = "Conclusions"
+year = 2023
+cites = 27
+settled_by = "A calculation of the rate for two different systems that shows either a common law or a definite difference to look for."
+also = []
+state = "open"
+state_note = "Searched the equivalence principle together with decoherence by gravitational waves. 2108.08438 tests the principle through a phase, not a rate. We found no calculation comparing two different quantum systems."
+looked = "2026-12-26"
+latest = ["2108.08438"]
+scores = [2, 3, 3, 2, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: apply the standard influence functional to two systems, such as a mass pair and an atom."
+
+[[problem]]
+id = "Q0294"
+title = "What size and speed should quantum ripples in spacetime have?"
+question = "Many experiments look for tiny random jitters in space and time. Models usually assume the jitters happen at the smallest possible time, but nothing proves that. Can any theory of quantum gravity predict how big and how fast they are?"
+quote = "the physical origin of metric fluctuations is not known and thus they might originate from processes at energy scales much lower than the Planck scale"
+paper = "2411.13523"
+where = "Abstract or front matter"
+year = 2024
+cites = 14
+settled_by = "A derivation of the strength and timing of the jitters from a definite theory, with a number that existing experiments can test."
+also = ["1706.05677"]
+state = "partly"
+state_note = "1911.02018 and 2205.01799 argue that jitters grow with the length measured and give an estimated size. The argument is heuristic and debated. We found no accepted derivation of both strength and timing."
+looked = "2026-12-26"
+latest = ["1911.02018", "2205.01799", "2411.13523"]
+scores = [4, 2, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "A firm predicted number would focus experiments, but no theory gives one without heuristic guesses."
+
+[[problem]]
+id = "Q0295"
+title = "How does very cold gravity noise blur a quantum object over time?"
+question = "Random gravitational waves should make a mass that is in two places at once settle into one. The simple formula works when the waves are hot. In cold surroundings the noise has a memory, so how does the blurring grow with time there?"
+quote = "It would be interesting to explore the time evolution of the reduced density matrix element in other temperature regimes"
+paper = "2504.11991"
+where = "Main Features"
+year = 2025
+cites = 8
+settled_by = "Solutions of the paper's equation at low and middling temperatures, checked by a separate numerical method."
+also = []
+state = "open"
+state_note = "2608.06121 derives a master equation to leading order in gravity and 2512.01590 gives a way to compute the state directly. We found no solution of the source equation at low temperature."
+looked = "2026-12-26"
+context = "in the high temperature Markovian case"
+latest = ["2608.06121", "2512.01590"]
+scores = [2, 4, 4, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: integrate the memory equation numerically at low temperature and check with a second method."
+
+[[problem]]
+id = "Q0296"
+title = "Can ordinary surroundings make gravity destroy quantum behaviour faster?"
+question = "Gravitational waves should make quantum objects act classically, but the effect is usually tiny. Internal moving parts can boost it a great deal. Could an ordinary environment, such as light or air around the object, act as a booster too?"
+quote = "We leave the question of non-gravitational environments being used to mediate and amplify gravitational decoherence, just as the internal structure of the system, for future investigation"
+paper = "2602.22517"
+where = "Conclusions"
+year = 2026
+cites = 2
+settled_by = "A solvable model with both kinds of surroundings that gives the combined rate and shows whether it exceeds the sum of the two."
+also = []
+state = "open"
+state_note = "Searched gravitational decoherence with internal parts and a second environment. 2609.08584 treats the gravitational bath alone. We found no solvable model with both kinds of surroundings."
+looked = "2026-12-26"
+latest = ["2609.08584", "2602.22517"]
+scores = [2, 4, 4, 1, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: solve a linear model with both baths and compare rates. Easy, asked in passing."
+
+[[problem]]
+id = "Q0297"
+title = "Does an expanding universe or a black hole protect quantum objects from gravity's noise?"
+question = "Gravity's quantum noise should slowly make composite objects act classically. Nearby masses slow this down a little, according to a simple calculation. What happens near a black hole or in an expanding universe, where gravity is strong or changes with time?"
+quote = "It is a matter for future investigation to determine if other classical backgrounds beyond the Newtonian approximation, such as the Schwarzschild solution or the Robertson-Walker expanding universe, will have a significant impact"
+paper = "2602.22517"
+where = "Conclusions"
+year = 2026
+cites = 2
+settled_by = "The rate worked out for a composite object near a black hole and in an expanding universe, compared with the simple case."
+also = []
+state = "partly"
+state_note = "Horizons, including expanding-universe ones, destroy superpositions (2301.00026, 2501.00213). 2607.18407 finds the rate in anti-de Sitter space, with some coherence returning. None treats the source's composite object in both settings."
+looked = "2026-12-26"
+latest = ["2301.00026", "2501.00213", "2607.18407"]
+scores = [2, 4, 4, 1, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: put the known noise formula into Schwarzschild and expanding backgrounds. Routine and asked in passing."
+
+[[problem]]
+id = "Q0298"
+title = "Does quantum gravity noise affect neutrinos on their way to Earth?"
+question = "Neutrinos change type as they travel, and this depends on delicate quantum behaviour. Random gravitational waves should disturb it, and internal structure can boost the disturbance. How large is the effect for particles moving close to the speed of light?"
+quote = "it would be interesting to see how these extend to relativistic particles and quantum fields"
+paper = "2602.22517"
+where = "Conclusions"
+year = 2026
+cites = 2
+settled_by = "A calculated rate for neutrinos of known energy and distance, compared with data from neutrino telescopes."
+also = []
+state = "partly"
+state_note = "2403.03106 derives neutrino decoherence from a gravitational wave bath, and 2610.14144 sets strong IceCube limits on related models. Neither includes the internal-structure boost asked about here."
+looked = "2026-12-26"
+context_after = "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations"
+latest = ["2403.03106", "2610.14144", "2405.05000"]
+scores = [2.5, 3.5, 3.5, 2, 3, 3.5, 2.5]
+scorers = 2
+score_note = "First calculation: extend the internal-structure decoherence rate to relativistic neutrinos and compare with IceCube. Likely far too small."
+
+[[problem]]
+id = "Q0299"
+title = "How quickly do low-energy gravitons erase quantum superpositions?"
+question = "A new calculation says that background gravitational waves from the early universe erase a quantum superposition at a rate that rises with the fourth power of the time you wait. It relies on a sharp cut in the maths that ties the lowest energy to the waiting time. Does a proper finite-time calculation give the same law?"
+quote = "is not established here as a universal finite-time law"
+paper = "2609.08584"
+where = "Frequency integral and infrared scaling"
+year = 2026
+cites = 1
+settled_by = "A calculation for a real start and stop time, with no sharp cut, that confirms the fourth power or replaces it."
+also = []
+state = "partly"
+state_note = "2607.20867 already does a finite-time calculation with a smooth path. For inflation's gravitational waves its exponent has no fourth-power growth. 2609.08584 says its own fourth power is not an established law. Other time histories were not checked."
+looked = "2026-12-26"
+context_after = "Its applicability requires the phase coarse graining to remain valid near"
+latest = ["2607.20867", "2609.08584"]
+scores = [2, 4, 4, 1, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: redo the finite-time rate for other time histories. A recent paper did the main case."
+
+[[problem]]
+id = "Q0305"
+title = "Does gravity make large objects pick one place in a many-particle theory?"
+question = "If each quantum object feels its own gravity, one calculation says a spread-out state becomes unstable above a certain mass and settles in one spot. That was shown for a single particle with a simple shape. Does it happen for a real object made of many particles?"
+quote = "A detailed treatment of such extensions is left for future work"
+paper = "2604.16144"
+where = "Discussion and conclusions"
+year = 2026
+cites = 1
+settled_by = "A many-particle calculation that gives the critical mass and settling time, or shows that the instability goes away."
+also = []
+state = "partly"
+state_note = "1404.0624 derives the centre-of-mass equation for many particles, including when the single-particle form holds. We found no many-particle critical mass and settling time using the source's version of self-gravity."
+looked = "2026-12-26"
+context = "providing a natural route toward classical localization in many-body contexts"
+latest = ["1404.0624"]
+scores = [3, 3.5, 4, 2.5, 3.5, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: mean-field critical mass for a many-particle solid sphere under the source's self-gravity rule."
+
+[[problem]]
+id = "Q0310"
+title = "How does a warm bath of gravitons look to a moving observer?"
+question = "A bath of random gravitational waves at some temperature should make quantum objects act classically. The usual way to describe quantum gravitational waves picks a special frame, so it is unclear how the bath looks when you move. What is the rule, and does the predicted effect depend on your speed?"
+quote = "There is no physical representation of the Lorentz group in the Hilbert space of the quantized gravitational perturbations, so we do not know"
+paper = "1305.5231"
+where = "The initial state of the gravitational field"
+year = 2013
+cites = 158
+settled_by = "A description of the bath that states how it changes with speed, and a rate for the effect that all observers agree on."
+also = []
+state = "open"
+state_note = "Searched thermal graviton baths, moving frames and decoherence. 1911.10207 treats thermal gravitons in cosmology and 2606.09344 describes linear gravity relationally. We found no rule for how the bath changes with speed, and no agreed rate."
+looked = "2026-12-26"
+context = "Lorentz invariance has been broken by gauge-fixing prior to quantization"
+latest = ["1911.10207", "2606.09344"]
+scores = [3, 4, 4, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: boost a thermal graviton spectrum and recompute the noise rate for a moving mass."
+
+[[problem]]
+id = "Q0311"
+title = "How does gravity's quantum noise act on electrons and other matter particles?"
+question = "There is a general equation for how quantum gravitational noise spoils the quantum behaviour of light and similar fields. Electrons, quarks and neutrinos feel gravity in a more complicated way, which the equation leaves out. What is the version that includes them?"
+quote = "An extended description to accommodate fermions without this simplifying restriction is a subject for future work"
+paper = "1511.06678"
+where = "Derivation of the general gravitational master equation"
+year = 2015
+cites = 92
+settled_by = "A derived equation for such particles that gives the right answer in the slow-moving limit and a definite rate for electrons."
+also = []
+state = "partly"
+state_note = "2605.12955 derives a decoherence rate for spin-half particles emitting gravitons, using a quantum Boltzmann equation. It covers one process and is a recent preprint. We found no general version for all matter particles."
+looked = "2026-12-26"
+context = "their gravitational interactions do not involve derivatives of the metric"
+latest = ["2605.12955"]
+scores = [2.5, 3, 4, 2.5, 3, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: trace out weak gravitational noise for a Dirac field and check the slow limit. Effects are unmeasurably small."
+
+[[problem]]
+id = "Q0935"
+title = "Could gravity act directly between objects, with no field in between?"
+question = "Electromagnetism can be rewritten so that charges act on each other directly, with no field carrying the force. If full general relativity could be rewritten that way, seeing gravity entangle two objects would not prove that gravity has quantum carriers. Does such a direct-action version exist beyond weak gravity?"
+quote = "It is currently not known if a classical absorber theory for gravity can exist at all."
+paper = "2206.00558"
+where = "No mediators: Weak-field quantum gravity as absorber theory"
+year = 2022
+cites = 59
+settled_by = "A direct-action theory that reproduces full general relativity, including gravitational waves, or a proof that none can."
+also = []
+state = "open"
+state_note = "Searched for direct-action forms of general relativity. 2607.21649 reviews the Hoyle-Narlikar theory and 2607.08134 discusses the idea conceptually. Neither gives a full direct-action version of general relativity with waves, or a no-go."
+looked = "2026-12-26"
+latest = ["2607.21649", "2607.08134"]
+scores = [3.5, 2.5, 4, 2, 4, 3, 3]
+scorers = 2
+score_note = "Would weaken a flagship test of quantum gravity. A second-order direct-action expansion is possible, but the full theory is hard."
+
+[[problem]]
+id = "Q0936"
+title = "How many starting facts fix the future when quantum matter bends space?"
+question = "Equations that let quantum matter bend classical spacetime contain up to four time derivatives, so they seem to need too much starting data and allow runaway solutions. If you keep only solutions that vary smoothly as Planck's constant goes to zero, does the starting data shrink to the usual amount?"
+quote = "We conjecture that for these solutions the second and third time derivatives of the metric will be determined once the first and second time derivatives are specified."
+paper = "2205.11671"
+where = "Abstract or front matter"
+year = 2022
+cites = 17
+settled_by = "A proof of the conjecture for a simple quantum field, or an example where the extra data stays free."
+also = []
+state = "partly"
+state_note = "2412.08402 proves a well-posed starting problem for a special class, and 2604.01047 studies linear instability. The conjecture of 2205.11671 for an ordinary quantum field without extra symmetry still has no proof that we found."
+looked = "2026-12-26"
+latest = ["2412.08402", "2604.01047", "2205.11671"]
+scores = [3, 3, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Test the conjecture for perturbations of flat space with one massive field, then a cosmology. Matters for semiclassical gravity's predictive power."
+
+[[problem]]
+id = "Q0937"
+title = "What starting data make quantum matter and classical gravity give finite answers?"
+question = "If quantum matter bends classical spacetime, the quantum state must have finite energy density at every point, which is a condition on short-distance behaviour called the Hadamard property. How can you tell from data at one moment that the state will have this property once spacetime itself is evolving?"
+quote = "for which the expectation value of the stress-energy tensor exists is an important open question in semiclassical gravity"
+paper = "2011.05947"
+where = "Introduction"
+year = 2020
+cites = 16
+settled_by = "A general construction of starting data that provably lead to finite energy density, or a proof that some spacetimes allow none."
+also = ["2110.01719", "2205.11671"]
+state = "partly"
+state_note = "2406.01498 gives a condition on a single surface meant to capture the Hadamard property, and 2412.08402 proves well-posedness for a special class. No general construction of suitable starting data found."
+looked = "2026-12-26"
+context_after = "The upcoming work shows that it is in principle possible to prescribe initial data for a Klein-Gordon field"
+latest = ["2406.01498", "2412.08402", "2205.11671"]
+scores = [3, 2, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "Repeatedly named gap in semiclassical gravity, but needs hard analysis on changing spacetimes, not computation."
+
+[[problem]]
+id = "Q0938"
+title = "Can runaway quantum corrections be removed without losing the real physics?"
+question = "The energy of quantum empty space around a star adds high-derivative terms to Einstein's equations, which produce fake runaway solutions. The full cure throws away every new solution, including ones that may be real. Is there a halfway cure that keeps the equations simple and the physical new solutions?"
+quote = "a window remains open for the construction of partially order-reduced RSETs that, while yielding second-order equations of motion"
+paper = "2212.09375"
+where = "Conclusions and further discussion"
+year = 2022
+cites = 16
+settled_by = "An explicit reduced energy formula with second-order equations and sensible new solutions, or a proof that none is consistent."
+also = []
+state = "open"
+state_note = "Searched order reduction and runaway solutions in semiclassical stars. 2607.11737 was the closest recent paper opened. No halfway reduction with second-order equations, or proof against one, was found."
+looked = "2026-12-26"
+latest = ["2607.11737"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Write the general partially reduced tensor and impose conservation and second order. Algebra fits well, but interest is specialised."
+
+[[problem]]
+id = "Q0939"
+title = "For which quantum states can gravity be treated as classical?"
+question = "A common shortcut treats gravity as classical and feeds it only the average energy of quantum matter. That should fail when the energy is very uncertain, as for an object in two places at once. Exactly which quantum states can the shortcut be trusted with?"
+quote = "a question remains open on what is the class of Hadamard states for which semiclassical gravity is reliable."
+paper = "2509.02051"
+where = "Introduction"
+year = 2025
+cites = 2
+settled_by = "A precise test on the state, such as a bound on its energy fluctuations, shown to control the error against a full quantum treatment."
+also = []
+state = "partly"
+state_note = "2512.17789 renormalises stress-energy fluctuations and gives a criterion that some squeezed states fail. 2605.24103 proposes a test where the shortcut breaks. Neither proves a bound on the error against full quantum gravity."
+looked = "2026-12-26"
+latest = ["2512.17789", "2605.24103", "2509.02051"]
+scores = [3, 3, 3, 3, 3, 3, 4]
+scorers = 2
+score_note = "First calculation: compare mean-field gravity with a full treatment in a solvable model across squeezed and superposed states."
+
+[[problem]]
+id = "Q0940"
+title = "Do Planck-scale changes to quantum rules fade for big objects?"
+question = "Some quantum gravity ideas slightly change the uncertainty rule linking position and momentum, and labs test this with heavy pendulums. But the effect may shrink as the number of particles grows, or else footballs would behave absurdly. How exactly does it scale with particle number?"
+quote = "but the exact expression for this suppression is not known and therefore needs to be bounded by experiment."
+paper = "1908.11164"
+where = "Introduction"
+year = 2019
+cites = 55
+settled_by = "A derivation of the scaling for a many-particle body from one consistent deformed theory, which would show what existing pendulum limits really mean."
+also = ["1203.6191"]
+state = "open"
+state_note = "1912.07093 proposes a different uncertainty rule that avoids the many-particle problem. We found no agreed derivation of the scaling from one deformed theory. 2510.00057 still proposes tests with kilogram-scale oscillators."
+looked = "2026-12-26"
+context = "have been derived for point particles and not for centre of mass (COM) modes of multi-particle objects"
+latest = ["1912.07093", "1908.11164", "2510.00057"]
+scores = [3, 3, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "Derive centre-of-mass scaling for one deformed many-particle theory. It decides what pendulum limits mean, though deformations differ."
+
+[[problem]]
+id = "Q0941"
+title = "Do rival quantum gravity theories predict different entanglement in tabletop tests?"
+question = "Planned experiments would see whether gravity alone can entangle two small masses. Different quantum gravity theories may link the masses to the gravitational field in different ways. Do any of them predict a size or timing of entanglement that differs from the standard weak-gravity answer?"
+quote = "It would be interesting to analyse the phenomenon that leads to the generation of entanglement between the masses and the field comparing different quantum gravity models"
+paper = "1707.06036"
+where = "Supplementary information"
+year = 2017
+cites = 916
+settled_by = "The same two-mass calculation done in several quantum gravity theories, showing whether any difference from the standard answer survives."
+also = []
+state = "open"
+state_note = "No side-by-side calculation across theories found. 2511.02683 argues that some classical gravity models can entangle too, and 2401.14342 uses a string-inspired potential for one case only."
+looked = "2026-12-26"
+latest = ["2511.02683", "2401.14342", "2612.39828"]
+scores = [3.5, 3, 3, 4, 4, 3.5, 3.5]
+scorers = 3
+score_note = "First calculation: put each theory's weak-field potential into the two-mass setup. Differences will probably be far too small to see."
+
+[[problem]]
+id = "Q0942"
+title = "Which two properties of gravity can't be known at once?"
+question = "If gravity entangles two masses, a general argument says the gravitational field must have at least two properties that cannot both be sharp at the same time. The argument does not say which properties. What are they, in terms that don't depend on the choice of coordinates?"
+quote = "What these observables are remains an open question"
+paper = "1707.06036"
+where = "Abstract or front matter"
+year = 2017
+cites = 916
+settled_by = "An explicit pair of coordinate-independent gravitational quantities whose clash is needed for the entanglement."
+also = []
+state = "partly"
+state_note = "2610.35253 proposes a phase witness that isolates the commutator of the gravitational field, and 2606.03671 studies light-cone shifts as noncommuting observables. We found no agreed coordinate-free pair shown to be needed for the entanglement."
+looked = "2026-12-26"
+context = "the conclusion is that the field must have at least two non-commuting observables"
+latest = ["2610.35253", "2606.03671"]
+scores = [3, 3, 2, 3, 2, 3, 3]
+scorers = 1
+score_note = "First step: commutators of gauge-invariant linearised fields between two masses. Useful, but several pairs could qualify."
+
+[[problem]]
+id = "Q0943"
+title = "Does pilot-wave quantum gravity give a better way to couple classical gravity?"
+question = "In pilot-wave theory, particles and fields have definite values guided by a wave. That suggests feeding gravity the actual matter values and not a quantum average, which may avoid known problems for objects in two places at once. Can this be derived consistently from a pilot-wave theory of quantum gravity?"
+quote = "it is still an open question how to develop a consistent semiclassical approximation scheme for the dBB version of canonical quantum gravity"
+paper = "1804.01394"
+where = "Introduction"
+year = 2017
+cites = 4
+settled_by = "A derived set of equations that obeys Einstein's consistency conditions, or a proof that energy conservation always fails."
+also = []
+state = "open"
+state_note = "No consistent covariant derivation or no-go proof found. 1910.06473 discusses failure of energy conservation in semiclassical schemes, and 2302.10235 gives a related set of semiclassical equations without a full covariant derivation."
+looked = "2026-12-26"
+latest = ["2302.10235", "1910.06473", "1902.02188"]
+scores = [3, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "Derive the guided equations in a symmetric model and check energy conservation. A no-go would close one route to classical gravity."
+
+[[problem]]
+id = "Q1018"
+title = "Could the same trick that keeps gravity classical also keep electricity classical?"
+question = "Some theories keep gravity classical by letting quantum states collapse at random and using the result as gravity's source. Nothing obvious stops the same trick being used for electric forces, which we know are quantum. Does the electric version work on paper, and which experiment kills it?"
+quote = "has a linear master equation evolution ), but this remains to be shown"
+paper = "1804.01394"
+where = "Comparison to non-hidden-variable approaches"
+year = 2017
+cites = 4
+settled_by = "The electric version written out in full, with its extra noise compared with existing atomic and charged-particle data."
+also = []
+state = "open"
+state_note = "Searched for classical electromagnetism with collapse or hybrid noise. 2203.01982 proves a decoherence and diffusion trade-off for any hybrid theory but applies it to gravity. No electric version with experimental limits found."
+looked = "2026-12-26"
+context = "we might consider a straightforward electrostatic analogue of TD's equation"
+latest = ["2203.01982"]
+flag = "The general trade-off in 2203.01982 may make this a short calculation."
+scores = [3, 4, 3.5, 2, 4, 4, 4]
+scorers = 2
+score_note = "First calculation: apply the known decoherence and diffusion trade-off to electric charges, then compare with atomic and trapped-ion limits."

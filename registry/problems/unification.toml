@@ -1,0 +1,845 @@
+[area]
+name = "Unifying the forces"
+
+[[problem]]
+id = "Q0020"
+title = "Does quantum gravity strengthen or weaken the Higgs field's couplings?"
+question = "If gravity stays well behaved at the highest energies (asymptotic safety), it should shift how the Yukawa couplings, which give fermions their masses, and the Higgs and other scalar self-couplings change with energy. Neither the sign nor the size of these shifts is agreed. What are they?"
+quote = "while the sign and size of $f_y$ and $f_\\lam$ are not settled"
+paper = "2612.31072"
+where = "One-loop fixed points in asymptotically safe gravitysec:fp"
+year = 2026
+cites = 0
+settled_by = "Calculations of these shifts that agree across methods, gauges and approximations with the full Standard Model matter content."
+also = ["0912.0208"]
+state = "partly"
+state_note = "2510.09572 reports that gravity anti-screens Yukawa couplings at next-to-leading order, resolving earlier unclear results. 2612.31072 still uses a heuristic parametrisation of the shifts. No cross-method agreement found, especially for scalar couplings."
+looked = "2026-12-26"
+context = "those for the Yukawa couplings only moderately, unless they arise from a fine-tuned cancellation"
+latest = ["2510.09572", "2612.31072"]
+scores = [3.5, 2, 3, 3.5, 2.5, 3.5, 4]
+scorers = 2
+score_note = "Would let gravity predict particle couplings, but the numbers shift with gauge and truncation, so agreement is unlikely soon."
+
+[[problem]]
+id = "Q0040"
+title = "Must every consistent theory with gravity come from string theory?"
+question = "Only some low-energy theories can be joined to a consistent quantum theory of gravity. Is the allowed set exactly what string theory produces, or do other approaches allow more?"
+quote = "consistent QG theory is an open question"
+paper = "2405.08860"
+where = "Introduction"
+year = 2024
+cites = 44
+settled_by = "A proof that general consistency rules leave only string theory's set, or a consistent quantum gravity whose low-energy theory lies outside it."
+also = ["2107.06897", "2102.01111", "2502.12290"]
+state = "partly"
+state_note = "Agreement with string theory has been tested in some highly supersymmetric or high-dimensional cases, for example bounds in six dimensions (2411.19155). 2612.25350 finds asymptotic safety breaks a swampland rule. No general proof found."
+looked = "2026-12-26"
+context_after = "According to the String Lamppost Principle, all such"
+latest = ["2411.19155", "2612.25350"]
+scores = [5, 1, 3, 5, 4, 2, 4.5]
+scorers = 2
+score_note = "The central question of the swampland programme. Any general proof or outside example is far beyond a few days."
+
+[[problem]]
+id = "Q0045"
+title = "Can gravity rescue electromagnetism from breaking down at extreme energies?"
+question = "On its own, electromagnetism's coupling grows with energy. The authors use conservation of probability to restrict how such a theory could level off at a safe fixed point. Does a similar restriction hold when gravity is included, or can gravity allow a safe or vanishing coupling?"
+quote = "Whether a counterpart of our argument exists in the presence of dynamical gravity is an interesting open question"
+paper = "2612.09887"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A version of the argument built from observables that are well defined with gravity, or an example where gravity evades it."
+also = []
+state = "partly"
+state_note = "2508.03563 finds that gravity can complete the abelian gauge coupling at high energy for some gauge and regulator choices. The unitarity argument has not been extended to include gravity, as far as I found."
+looked = "2026-12-26"
+context = "its two-point function computed in a fixed gauge for the metric fluctuations is not required to have a positive spectral function"
+latest = ["2508.03563", "2612.09887"]
+scores = [3, 2, 3, 2, 3, 2, 3]
+scorers = 1
+score_note = "Links gauge couplings with quantum gravity, but good observables with gravity are missing."
+
+[[problem]]
+id = "Q0068"
+title = "Can quantum gravity set a tighter limit on the axion?"
+question = "Requiring sensible probabilities in quantum gravity limits an axion's decay constant, which controls how weakly it interacts. For the axion of the strong force, the limit depends on the energy at which gluon tunnelling is evaluated. Can that be taken up to the grand unification energy, making the limit about ten times tighter?"
+quote = "It would be interesting to understand whether this scale can be pushed all the way up to the GUT scale"
+paper = "2605.05305"
+where = "Discussion"
+year = 2026
+cites = 39
+settled_by = "Building wormhole solutions with Standard Model fields switched on and checking whether the positivity problem persists at that scale."
+also = []
+state = "open"
+state_note = "Searched axion wormholes and the QCD axion among papers citing the source. No wormhole solutions with Standard Model fields switched on were found."
+looked = "2026-12-26"
+context = "The relevant Yang-Mills instantons would then be small and weakly coupled"
+latest = []
+scores = [3, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: solve the radial wormhole equations with one added gauge or Higgs field."
+
+[[problem]]
+id = "Q0143"
+title = "Do quantum gravity's links between large and small scales explain the light Higgs?"
+question = "The Higgs boson is far lighter than simple estimates suggest. Quantum gravity appears to tie very high energies to very low ones, which ordinary field theory does not do. Can that link give a definite reason for the Higgs mass being small?"
+quote = "In what way this UV/IR mixing concretely addresses the electroweak hierarchy problem remains to be explored"
+paper = "2401.01939"
+where = "THE STANDARD MODEL AND QUANTUM GRAVITY"
+year = 2024
+cites = 65
+settled_by = "A calculation in a string model showing the Higgs mass held down by this link, with a stated numerical relation."
+also = []
+state = "partly"
+state_note = "2106.04622 and 2407.11160 build a string framework that ties the Higgs mass to modular symmetry linking high and low energies. We found no numerical relation that explains why the mass is small."
+looked = "2026-12-26"
+latest = ["2407.11160", "2106.04622"]
+scores = [4, 2, 2, 4, 3, 2, 3]
+scorers = 1
+score_note = "Links gravity to the Higgs mass, but the idea is a framework with no definite relation to test."
+
+[[problem]]
+id = "Q0180"
+title = "Does a consistent theory of everything need supersymmetry?"
+question = "Supersymmetry pairs every particle of matter with a force-like partner, and most controlled string calculations use it. No partners have been found. Can string theory be fully consistent and stable without supersymmetry at any energy, or is it needed at some scale?"
+quote = "whether it is ultimately required for consistency remains unclear"
+paper = "2612.31519"
+where = "Non-supersymmetric strings and the type 0'B model"
+year = 2026
+cites = 0
+settled_by = "A string vacuum with no supersymmetry anywhere and proven stability, or an argument that every consistent theory restores it."
+also = []
+state = "open"
+state_note = "Searched for stable strings without supersymmetry. 2602.07113 finds models with vanishing one-loop energy, and the review 2509.24703 lists unsolved instabilities. We found no proven stable vacuum or general argument."
+looked = "2026-12-26"
+context_after = "if present, SUSY must be broken at some higher scale"
+latest = ["2602.07113", "2509.24703"]
+scores = [5, 1, 3, 5, 5, 2, 4]
+scorers = 1
+score_note = "Central to unification, but proving stability or a general necessity is far beyond present methods."
+
+[[problem]]
+id = "Q0184"
+title = "Does quantum gravity predict the energy at which supersymmetry breaks?"
+question = "If supersymmetry exists, it is broken at some unknown energy. Consistency rules for quantum gravity already link several quantities in particle physics. Do they also fix or limit this energy, for instance through the mass of the graviton's partner, the gravitino?"
+quote = "can tell us something about whether quantum gravity predicts some scale, but nothing concrete has been put forward yet"
+paper = "2107.00087"
+where = "Supersymmetry breaking and towers of states"
+year = 2021
+cites = 249
+settled_by = "An argument from tested quantum gravity rules giving a numerical bound on the supersymmetry breaking energy."
+also = []
+state = "partly"
+state_note = "2301.07719 estimates a scale near a TeV by combining the dark dimension idea with a gravitino conjecture. This depends on unproven conjectures and is not a firm bound."
+looked = "2026-12-26"
+context = "Nonetheless, these arguments are independent from the scale of supersymmetry breaking"
+latest = ["2301.07719"]
+scores = [4, 2, 2, 4, 3, 2, 2]
+scorers = 1
+score_note = "A predicted breaking scale would matter greatly, but it rests on stacked conjectures with no reliable bound."
+
+[[problem]]
+id = "Q0315"
+title = "What stops protons decaying at once if supersymmetry is real?"
+question = "Supersymmetry pairs every known particle with a heavier partner. In its general form these partners would make protons vanish in a flash, so physicists add a rule, R-parity, by hand to forbid it. Does a deeper theory, such as string theory or unified forces, force that rule or an equally good one on us?"
+quote = "we have selected a number of open questions that pertain to the MSSM itself"
+paper = "hep-ph/9712322"
+where = "text"
+year = 1997
+cites = 27
+settled_by = "A consistent high-energy theory in which the protecting rule follows automatically and survives gravity, or a proof that it cannot."
+also = []
+state = "partly"
+state_note = "1009.0905 finds one suitable symmetry that fits SO(10), and 0708.2691 and 2103.14084 obtain such protection in heterotic string models. It is possible in these models but not forced on every theory."
+looked = "2026-12-26"
+context_after = "Why doesn't the proton decay in"
+latest = ["2607.07921", "2103.14084", "1810.10796", "1111.2481", "1009.0905", "0708.2691"]
+scores = [3, 2, 3, 4, 3, 4, 3]
+scorers = 1
+score_note = "Known in some models but not forced; a proof covering every theory isn't in reach."
+
+[[problem]]
+id = "Q0333"
+title = "Can merging quark colours with quark families solve the strong force's symmetry puzzle?"
+question = "The strong force shows no preference between matter and mirror-reversed antimatter, and nobody knows why. One idea merges the three colours of quarks with their three families, so that the troublesome number is wiped out at high energy. Can a complete model do this and still give the right quark masses?"
+quote = "This is a lofty and important goal, but for now we will attempt to factorize issues, and return to the task of flowing precisely to the SM in future work"
+paper = "2402.12453"
+where = "Non-Invertible Symmetry Breaking from Color-Flavor Unification"
+year = 2024
+cites = 70
+settled_by = "An explicit model that ends up with all measured quark masses and mixings, with the leftover effect calculated and below the experimental limit."
+also = []
+state = "partly"
+state_note = "2605.30413 builds a unified model joining quark colour and family that removes the unwanted phase and generates the bottom mass. We found no full fit of quark masses and mixings with the leftover effect."
+looked = "2026-12-26"
+context = "writing down a fully realistic model requires writing a predictive theory of the entire quark yukawa sector"
+latest = ["2605.30413", "2402.12453"]
+scores = [3, 3, 4, 3, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: fit all quark masses in the colour-family model and compute leftover phases. Model building with many choices."
+
+[[problem]]
+id = "Q0334"
+title = "Can three copies of the strong force come from one unified force?"
+question = "A known solution to the strong force's symmetry puzzle gives each family of quarks its own copy of the strong force at high energy, and fits the quark masses. It does so with symmetries chosen by hand. Can the three copies come from a single larger force that explains those choices?"
+quote = "it would be interesting to think more about a unified model embedding"
+paper = "2402.12453"
+where = "Further Issues and Directions"
+year = 2024
+cites = 70
+settled_by = "A worked-out unified model that produces those symmetries and the measured quark masses, or a proof that the larger force forbids them."
+also = []
+state = "open"
+state_note = "Searched for unified origins of three copies of the strong force. 1712.05803 and hep-ph/0204074 are related product models. We found none that derives both the hand-picked symmetries and the masses."
+looked = "2026-12-26"
+context = "it seems non-trivial for such a PQ to appear starting with a flavor-unified theory"
+latest = ["2612.23135", "2605.30413", "1712.05803", "hep-ph/0204074"]
+scores = [3, 3, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: scan larger gauge groups containing three colour copies for allowed symmetries and quark mass textures."
+
+[[problem]]
+id = "Q0337"
+title = "Can new non-reversible symmetries survive when matter and Higgs fields are unified?"
+question = "Some rules in quantum theory act like symmetries that cannot be undone. Such rules can solve the strong force's symmetry puzzle without an axion, and in one model matter and Higgs particles follow the same pattern. Can they be parts of one object in a larger unified theory that still breaks down to our world?"
+quote = "It would be interesting to study the unification of the matter sector, the Higgs sector, and the"
+paper = "2508.12287"
+where = "Conclusions"
+year = 2025
+cites = 34
+settled_by = "An explicit unified model, or string construction, with these rules and a working breaking pattern, or an argument that none works."
+also = []
+state = "partly"
+state_note = "2612.32955 uses non-reversible rules inside an SU(5) unified model, and 2606.24571 does so in SO(10). We found no model that places matter and Higgs fields in one object."
+looked = "2026-12-26"
+context_after = "it may be very difficult to generate the desired breaking of such a unification model down to the SM"
+latest = ["2612.32955", "2606.24571", "2510.01680"]
+scores = [3, 3, 3, 3, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: enumerate fusion rules on a single unified multiplet and check the allowed couplings. Neighbouring models already exist."
+
+[[problem]]
+id = "Q0355"
+title = "Do protons decay too fast in M-theory unification with a very light axion?"
+question = "In eleven-dimensional M-theory, lowering the fundamental energy scale makes the axion (a proposed light particle) easier to fit. But that scale can then drop below the energy where the forces would merge, and no reliable description is known there. What happens to proton decay and to the merging of the forces?"
+quote = "where 11d supergravity and string theory do not provide an accurate description, and what this implies for proton decay rates and gauge unification"
+paper = "2505.15884"
+where = "QCD axion in a 5D orbifold GUT"
+year = 2025
+cites = 40
+settled_by = "A calculation of proton decay and of the running forces in an M-theory model with its fundamental scale below the unification energy."
+also = []
+state = "open"
+state_note = "Searched for M-theory unification with a low fundamental scale. 2510.25832 is related, but we found no calculation of proton decay in this regime."
+looked = "2026-12-26"
+latest = ["2510.25832", "2505.15884"]
+scores = [3, 2, 3, 2, 4, 2, 3]
+scorers = 1
+score_note = "No description exists at the energies where the forces would merge, so the calculation cannot be set up cleanly."
+
+[[problem]]
+id = "Q0356"
+title = "How strongly does basic probability limit axions from extra dimensions?"
+question = "An axion from extra dimensions interacts more weakly the larger its decay constant, but probabilities must never exceed one. That gives an upper limit on the decay constant, so far worked out only at the energy where the extra dimensions show up. How much tighter is the limit at the higher string energy, once all the heavy copies of the gluon are counted?"
+quote = "We leave such investigations to future work"
+paper = "2505.15884"
+where = "Axion from p-form field"
+year = 2025
+cites = 40
+settled_by = "A calculation of gluon scattering at the string energy that includes every heavy copy and the faster change of the force strengths."
+also = []
+state = "open"
+state_note = "Searched for unitarity limits on extra-dimensional axions. We found no scattering calculation at the string energy that includes all heavy gluon copies."
+looked = "2026-12-26"
+context = "we may scatter in and out states in the KK-number singlet state"
+latest = ["2505.15884"]
+scores = [2, 4, 4, 2, 4.5, 4, 2.5]
+scorers = 2
+score_note = "First calculation: a coupled-channel unitarity bound including the tower of heavy gluons with running couplings."
+
+[[problem]]
+id = "Q0358"
+title = "Can string theory give an axion that interacts more weakly than expected?"
+question = "Surveys of string models suggest a ceiling on the decay constant of the axion that would explain why the strong force treats matter and antimatter alike. One example with lopsided extra dimensions breaks the ceiling, but its extra dimensions are so small that the usual formulas may fail. Does the ceiling survive a reliable calculation?"
+quote = "we emphasize that the corrections to the Kähler metric are likely not under control in this example"
+paper = "2505.15884"
+where = "Simple non-factorizable examples"
+year = 2025
+cites = 40
+settled_by = "Working out the main corrections for such lopsided shapes, or finding a larger, well-controlled example above the ceiling, or proving the ceiling."
+also = []
+state = "partly"
+state_note = "2605.04142 surveys heterotic models and finds the lightest axion mass near 0.5 neV or above, with a handful of exceptions. We found neither a proof of the ceiling nor a controlled exception."
+looked = "2026-12-26"
+latest = ["2605.04142", "2505.15884"]
+scores = [3, 2.5, 3.5, 3, 3, 4, 4]
+scorers = 2
+score_note = "Known model surveys can be extended, but controlling corrections for lopsided shapes is the hard part and has no ready method."
+
+[[problem]]
+id = "Q0359"
+title = "How can an axion from extra dimensions end up with several equal resting points?"
+question = "The energy of an axion field can have one lowest point or several equal ones, and that number decides whether troublesome walls form in the early universe. Axions from extra dimensions usually have just one, and the known way to get more can bring back the very strong-force puzzle the axion should solve. Which other constructions work?"
+quote = "We leave a more detailed study on other possible mechanisms to generate a non-trivial DW number for future work"
+paper = "2505.15884"
+where = "Non-trivial N_DW"
+year = 2025
+cites = 40
+settled_by = "A classification of the ways to get more than one lowest point in extra-dimensional models, with the unwanted high-energy effects calculated for each."
+also = []
+state = "open"
+state_note = "Searched for axion domain walls in extra dimensions. 2604.26010 and 2603.26867 treat four-dimensional models, and 2604.08700 studies unwanted effects in warped space. We found no classification of constructions."
+looked = "2026-12-26"
+latest = ["2604.26010", "2604.08700", "2603.26867"]
+scores = [2, 3, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: list fluxes, windings and orbifold options that change the wall number, then estimate extra effects."
+
+[[problem]]
+id = "Q0363"
+title = "Must the three forces merge into one for quantum gravity to make sense?"
+question = "Grand unification says the electromagnetic, weak and strong forces are one force at very high energy. Known particles fit that pattern neatly, but some string models seem to give the same particles with no merging. Does a consistent theory of quantum gravity require it?"
+quote = "Indeed there is no proof that this is the case, and there exist models in string theory with a SM-like spectrum which at least superficially do not seem to unify"
+paper = "2409.01405"
+where = "Grand Unification and the Dark Dimension"
+year = 2024
+cites = 24
+settled_by = "A proof from general principles that the forces must merge, or a fully consistent string model with our particles and no merging at any energy."
+also = []
+state = "open"
+state_note = "Searched for quantum gravity arguments that require unification. We found no general proof, and no fully consistent string model shown to avoid merging at every energy."
+looked = "2026-12-26"
+context = "whether or not grand unification of forces is necessary for a consistent realization of the SM in quantum gravity"
+latest = ["2409.01405", "1903.00009"]
+scores = [5, 2, 4, 3, 4, 3.5, 3.5]
+scorers = 2
+score_note = "Goes straight to whether the forces must merge. Auditing claimed non-unifying string models is possible, but proof is not."
+
+[[problem]]
+id = "Q0364"
+title = "Can string theory build unified forces alongside a micron-sized extra dimension?"
+question = "The dark dimension idea links dark energy to one extra dimension about a thousandth of a millimetre wide. Merging the forces there needs a brane (a surface that holds particles) far thicker than the smallest length, and it predicts heavy copies of the known force carriers at 1 to 10 TeV. Does any string theory construction produce such a brane?"
+quote = "it would be interesting to try and find pathways within string theory where we can realize this scenario"
+paper = "2409.01405"
+where = "Experimental Consequences"
+year = 2024
+cites = 24
+settled_by = "An explicit string construction with this thick brane and the known particles, or an argument that rules it out."
+also = []
+state = "open"
+state_note = "Searched for dark dimension models with unified forces and thick branes. 2611.27602 and 2510.25832 discuss the setting, but we found no explicit string construction."
+looked = "2026-12-26"
+context_after = "the GUT-like representations of matter can emerge without any grand unification of forces"
+latest = ["2611.27602", "2510.25832", "2409.01405"]
+scores = [3, 2, 3, 2, 4, 3, 2]
+scorers = 1
+score_note = "An explicit thick-brane string construction is hard, and the scenario is speculative."
+
+[[problem]]
+id = "Q0367"
+title = "Would the ways a proton decays tell us which unified theory is right?"
+question = "Unified theories of the forces predict that protons eventually fall apart, but different theories favour different leftovers. Searches cover many possibilities because nobody knows which is commonest. Which set of measured decay types would single out one unified theory, once uncertainties in the calculations are included?"
+quote = "it is not known which proton decay mode is dominant and since the observation of multiple modes can be used to determine the GUT gauge group"
+paper = "2409.19633"
+where = "sec:intro"
+year = 2024
+cites = 23
+settled_by = "A systematic comparison of predicted decay ratios across the main unified theories, using up-to-date nuclear inputs, showing which ones can be told apart."
+also = []
+state = "partly"
+state_note = "2612.19036 compares proton decay across five minimal unified theories and shows one ratio, eta to neutral pion, separates two mechanisms. It covers minimal models, not a full set of decays with nuclear uncertainties."
+looked = "2026-12-26"
+latest = ["2612.19036", "2409.19633"]
+scores = [3.5, 3.5, 3.5, 3.5, 2.5, 4, 4]
+scorers = 2
+score_note = "First calculation: decay ratios for the main unified theories with current lattice inputs, asking which can be told apart."
+
+[[problem]]
+id = "Q0368"
+title = "Can a unified theory with a composite axion match every known particle mass?"
+question = "One proposal builds the axion from smaller parts and protects it from gravity's disturbing effects, then merges the forces in a theory called SO(10). In its simplest form the predicted links between quark and lepton masses are wrong. Do the suggested repairs fit all measured masses and mixings while keeping the axion protected?"
+quote = "It would be interesting to perform a fit as considered in"
+paper = "2505.08866"
+where = "(10) Grand Unification"
+year = 2025
+cites = 21
+settled_by = "A numerical fit of the repaired model to all measured masses and mixings, checked against limits on proton decay and axions."
+also = []
+state = "open"
+state_note = "Searched for composite axion models with SO(10) mass fits. 2604.26010 and 2508.21813 study related models, but we found no numerical fit of the repaired version."
+looked = "2026-12-26"
+context = "altering the mass relations via mixing the Standard Model generations with extra"
+latest = ["2604.26010", "2508.21813", "2505.08866"]
+scores = [3, 4, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: least-squares fit of the repaired mass matrices to measured masses and mixings. Tests a single unified model."
+
+[[problem]]
+id = "Q0369"
+title = "What principle fixes the masses and mixings of quarks and leptons?"
+question = "The masses of quarks and leptons, and how they change into one another, have to be measured because no theory predicts them. Models based on modular symmetry, borrowed from the geometry of extra dimensions, cut down the number of free choices. Can any principle fit all the data with clearly fewer adjustable numbers than there are measurements?"
+quote = "are all determined from experiments, while the organizing principle behind them is a longstanding open question in particle physics"
+paper = "2404.06520"
+where = "sec:introduction"
+year = 2024
+cites = 11
+settled_by = "A model with fewer free numbers than data points that fits every known mass and mixing and correctly predicts one measured later."
+also = []
+state = "open"
+state_note = "Searched for low-parameter flavour models. 2606.24571 fits nine quantities with seven numbers in an SO(10) model. We found no model covering everything with a prediction later confirmed."
+looked = "2026-12-26"
+latest = ["2606.24571", "2404.06520"]
+scores = [4.5, 1.5, 3, 5, 4, 3, 3.5]
+scorers = 2
+score_note = "The flavour puzzle itself. Fits are easy to produce, but a confirmed prediction needs future measurements."
+
+[[problem]]
+id = "Q0372"
+title = "Could our spacetime descend from an 18-dimensional one built on exotic numbers?"
+question = "Spacetimes of 3, 4, 6 and 10 dimensions match four number systems: the real numbers, complex numbers, quaternions and octonions. The sedenions, the next system up, have been used to explain three families of matter. Do they define an 18-dimensional spacetime with proper rotations and boosts that can shrink to our four dimensions?"
+quote = "It would be interesting to see whether"
+paper = "2306.13098"
+where = "Outlook"
+year = 2023
+cites = 10
+settled_by = "An explicit definition of the 18-dimensional symmetry and its breaking down to four dimensions, or a proof that the sedenions' odd multiplication prevents it."
+also = []
+state = "open"
+state_note = "Searched for sedenion spacetimes in 18 dimensions. 2609.10569 uses sedenions for families only. We found no definition of the higher symmetry and no proof against it."
+looked = "2026-12-26"
+context = "the ten dimensional spacetime described by"
+latest = ["2609.10569", "2306.13098"]
+scores = [2, 4, 4, 2, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: test closure and Clifford relations of sedenion matrices by computer algebra. Most likely a negative result."
+
+[[problem]]
+id = "Q0373"
+title = "Are two algebraic explanations for three particle families really the same?"
+question = "One proposal traces matter's three families to the symmetries of the sedenions, a 16-dimensional number system. Another takes it from triality, a three-way symmetry of rotations in eight dimensions. Both share a symmetry pattern called S3, so is one the other in disguise?"
+quote = "One additional direction for future work is to clarify the relationship between the"
+paper = "2601.07857"
+where = "Discussion"
+year = 2026
+cites = 6
+settled_by = "An explicit map between the two symmetries that carries one set of three families onto the other, or a proof that none exists."
+also = []
+state = "partly"
+state_note = "2609.10569 argues that the sedenion symmetry is distinct from triality. It comes from a group close to the source, and we found no formal proof that no map exists."
+looked = "2026-12-26"
+latest = ["2609.10569", "2601.07857"]
+scores = [1, 4, 4, 3, 3, 5, 2]
+scorers = 1
+score_note = "First calculation: build both S3 actions as matrices and test for an equivalence on the family spaces. Speculative programme."
+
+[[problem]]
+id = "Q0374"
+title = "Can an algebra that explains three particle families also explain their masses?"
+question = "A model built from one algebra gives three families of matter and a Higgs field, but its simplest form treats the families alike, unlike nature. Breaking the symmetry between families should give different masses. Does the algebra itself force a breaking pattern that matches the measured masses and mixings?"
+quote = "These questions, together with the scalar potential, will be studied in future work"
+paper = "2604.24795"
+where = "Introduction"
+year = 2026
+cites = 3
+settled_by = "Working out every Higgs energy function the algebra allows, finding its lowest points, and comparing the masses they give with measurement."
+also = []
+state = "partly"
+state_note = "2608.29259 shows the original form cannot fit the masses, while a second allowed form fits leptons and down-type quarks with a chosen breaking term. Up-type quarks and quark mixing remain open."
+looked = "2026-12-26"
+context = "Realistic masses, mixing angles, and CP-violating phases are expected to require departures from this cyclically averaged Higgs limit"
+latest = ["2608.29259", "2605.24866", "2604.24795"]
+scores = [3, 3, 4, 2, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: list the allowed Higgs potentials by algebra, minimise and compare masses. One research line."
+
+[[problem]]
+id = "Q0375"
+title = "Can the shape of extra dimensions fix particle masses with no free choices?"
+question = "In F-theory, a form of string theory, particle masses come from how waves overlap on curves inside hidden dimensions. One unified model fits all the masses, but only because its coefficients were chosen freely. Can those coefficients be calculated from the geometry, and does the model still fit?"
+quote = "The realisation of a model with fewer parameters within the framework presented in this paper is left to future work, as well as the computation of the superpotential coefficients"
+paper = "2407.06618"
+where = "Numerical studysec:numerics"
+year = 2024
+cites = 5
+settled_by = "An explicit geometry in which every coefficient is calculated and the resulting masses are compared with measurement."
+also = []
+state = "open"
+state_note = "Searched for F-theory Yukawa coefficients calculated from geometry. We found no explicit geometry in which every coefficient is computed and compared with the masses."
+looked = "2026-12-26"
+latest = ["2407.06618"]
+scores = [3.5, 1.5, 4, 2.5, 4, 3, 2.5]
+scorers = 6
+score_note = "Requires an explicit compact geometry with wavefunction normalisations, which nobody can yet calculate."
+
+[[problem]]
+id = "Q0376"
+title = "What do half-step symmetries from string theory predict for particle masses?"
+question = "Modular symmetries tie particle masses to the shape of hidden dimensions, and each particle carries a number called its weight. Unified models of this kind have used whole-number weights, but many string constructions give half-whole ones, which need a larger symmetry. Can such models fit the measured masses?"
+quote = "We leave these constructions for future work"
+paper = "2407.06618"
+where = "Fluxed GUTs and Finite Discrete Modular Symmetrysec:modular-f-gut"
+year = 2024
+cites = 5
+settled_by = "A unified model with half-whole weights drawn from a string construction, fitted to all known masses and mixings."
+also = []
+state = "open"
+state_note = "Searched for half-whole modular weights in unified models. 2102.11286 and 2305.19155 derive the larger symmetries from string-like settings. We found no unified model fitted to all masses."
+looked = "2026-12-26"
+context = "Many explicit string constructions lead to half-integer modular weights, which would need the extension to the metaplectic group"
+latest = ["2305.19155", "2102.11286"]
+scores = [2, 3, 4, 1, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: scan half-whole weight assignments and fit masses. Doable, but many such fits exist and few people asked."
+
+[[problem]]
+id = "Q0377"
+title = "If the Higgs is part of a unified force, how would protons decay?"
+question = "In some theories with extra dimensions, the Higgs field is a hidden piece of a single unified force. Left alone, one such model makes protons decay so quickly that it is already ruled out, so an extra symmetry must block the process. With that symmetry in place, how do protons decay and how long do they last?"
+quote = "It would be also interesting to study the main mode of the proton decay in our model"
+paper = "2405.07463"
+where = "Conclusion"
+year = 2024
+cites = 9
+settled_by = "A model with an explicit protecting symmetry, a list of the decays it still allows, and lifetimes to compare with proton decay searches."
+also = ["2304.05701"]
+state = "open"
+state_note = "Searched for proton decay in gauge-Higgs unification. 1608.04065 estimates one decay in a related model. We found no protected version with a full list of decays and lifetimes."
+looked = "2026-12-26"
+context = "the dangerous baryon number violating interactions have to be forbidden by some symmetry"
+latest = ["2503.04090", "1608.04065"]
+scores = [2, 3, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: list operators allowed by a protecting symmetry and estimate lifetimes. Tied to one class of models."
+
+[[problem]]
+id = "Q0838"
+title = "How can a gravity-uniting theory tell its four particle families apart?"
+question = "One proposal puts gravity and the other forces into a single symmetry group called SO(2,16), and it naturally gives four families of matter particles. But the four come out as identical copies, while real families have different masses. What mechanism separates them, and what happens to the fourth family that nobody has seen?"
+quote = "Separating the four families into distinct flavours therefore remains an open problem"
+paper = "2608.24165"
+where = "Fuzzy Gravity"
+year = 2026
+cites = 1
+settled_by = "A worked-out symmetry breaking in this model that gives the known families different masses and makes the fourth heavy enough to have escaped detection, or a proof that none exists."
+also = ["2511.19645"]
+state = "open"
+state_note = "Searched all recent papers on SO(2,16) unification. They work on the symmetry breaking for gravity (2611.19338, 2609.29590), not on separating the families."
+looked = "2026-12-26"
+latest = ["2611.19338", "2609.29590", "2606.13820"]
+scores = [2, 2, 3, 1, 5, 3, 3]
+scorers = 1
+score_note = "One little-cited model, open-ended model building, and a fourth family is already strongly disfavoured by Higgs data."
+
+[[problem]]
+id = "Q0839"
+title = "Which geometric shape attached to every point of space could produce all the forces?"
+question = "The forces can be described as geometry, with a small abstract space (a fibre) attached to every point of spacetime. In the Standard Model the symmetries of that fibre are put in by hand to match experiment. Is there a natural choice of fibre, such as spacetime's own tangent space, whose symmetries give exactly the known forces?"
+quote = "which specific fibre manifold could be the basis for a unified theory of the fundamental forces?"
+paper = "2207.14557"
+where = "Abstract or front matter"
+year = 2022
+cites = 2
+settled_by = "A geometric construction whose fibre symmetries give the Standard Model's forces and particle charges without assuming them, or a no-go proof for the tangent-space version."
+also = []
+state = "open"
+state_note = "Searched for fibres that give the Standard Model forces. 2610.35778, by the source's author, extends the tangent-space idea but puts the threefold structure in by hand."
+looked = "2026-12-26"
+latest = ["2610.35778"]
+scores = [3, 3, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: list the symmetry groups a tangent-space fibre allows and check known charges. A no-go looks feasible, though few follow this proposal."
+
+[[problem]]
+id = "Q0842"
+title = "Why does the weak force act only on left-handed particles?"
+question = "Causal fermion systems are a proposed theory of everything in which spacetime and forces come from minimising one quantity, the causal action. At present the left-right lopsidedness of the weak force is put in by hand. Does the minimising rule itself force that lopsidedness?"
+quote = "it would be desirable to explain the chiral symmetry breaking from the interactions as described by the causal action principle"
+paper = "2403.00360"
+where = "Chiral Symmetry Breaking"
+year = 2024
+cites = 12
+settled_by = "A demonstration that minimisers of the causal action with the right particle content are lopsided, or a left-right symmetric state with an equal or lower action."
+also = []
+state = "open"
+state_note = "Searched for a derivation of left-handedness from the causal action. 2609.24888 limits the allowed gauge groups but starts from separate left and right parts."
+looked = "2026-12-26"
+latest = ["2609.24888", "2403.00360"]
+scores = [2, 2, 4, 1, 4, 2, 3]
+scorers = 1
+score_note = "Only matters within one little-used framework. Minimising the causal action with realistic particle content is too hard numerically so far."
+
+[[problem]]
+id = "Q0856"
+title = "Does a Higgs that shapes the expanding universe survive in quantum theory?"
+question = "In one model, gravity isn't basic: the graviton is built from ordinary fields, and the Higgs field's value shifts as the universe expands and pushes back on it. That was found with classical equations. Does the same pattern appear when the fields are treated as quantum?"
+quote = "the long-distance limit of the present model contains a composite graviton; whether the classical backreaction pattern found here survives quantization is an open question"
+paper = "2608.23891"
+where = "Conclusions and outlook"
+year = 2026
+cites = 0
+settled_by = "A quantum calculation of the Higgs value and its effect on the expansion in this emergent gravity model."
+also = []
+state = "open"
+state_note = "The source is an August 2026 preprint with no citing papers found. Our searches for a quantum version of the calculation gave nothing."
+looked = "2026-12-26"
+latest = ["2608.23891"]
+scores = [2, 2, 2, 1, 5, 3, 2]
+scorers = 1
+score_note = "A follow-up to one uncited preprint. The quantum version of the model isn't clearly defined."
+
+[[problem]]
+id = "Q0859"
+title = "Can a sea of tangled quantum bits produce the left-handed weak force?"
+question = "Light and electron-like particles can both emerge from a network of entangled quantum bits, known as a string-net. The weak force is harder because it acts only on left-handed particles, and that is hard to build on any grid. Can the full Standard Model emerge this way?"
+quote = "Chiral degrees of freedom remain a more open issue here, perhaps related to issues of how to include chiral fermions on the lattice."
+paper = "2110.00241"
+where = "String-net condensation"
+year = 2021
+cites = 11
+settled_by = "An explicit grid of quantum bits whose low-energy behaviour includes left-handed particles coupled to a weak-type force with no unwanted mirror partners."
+also = []
+state = "partly"
+state_note = "2612.33953 claims a grid model of one-sided matter with SU(5) forces, and says it also works for the Standard Model's, with mirror partners made heavy. Forces and particles are put in, not emerging from quantum bits."
+looked = "2026-12-26"
+latest = ["2612.33953", "2601.04304", "2505.20436", "2603.15985"]
+flag = "Would be close to solved if it holds, but it's a five-day-old unchecked preprint whose long proofs were mostly written by AI"
+scores = [4, 1.5, 4, 5, 2, 2, 4]
+scorers = 2
+score_note = "Chiral matter on a lattice is a deep problem. A long new preprint claims much of it and needs expert checking."
+
+[[problem]]
+id = "Q0866"
+title = "What is the stable resting state of a universe with a hidden extra dimension?"
+question = "The oldest way to unify gravity and electromagnetism adds a tiny curled-up dimension. For it to describe our world, that arrangement must settle back after any small disturbance. Which shapes of large and hidden space are truly stable under Einstein's equations?"
+quote = "Identifying the ground state of Kaluza-Klein theory has been a long-standing open problem, which may be considered in different contexts."
+paper = "1804.04934"
+where = "Kaluza-Klein Spacetimes"
+year = 2018
+cites = 27
+settled_by = "A proof of stability, or a growing disturbance, for each class of large space combined with each hidden shape."
+also = []
+state = "partly"
+state_note = "Stability is proved for flat space with supersymmetric hidden shapes in high dimensions (2006.00824) and for four flat dimensions plus a circle (2307.15267). Other shapes remain open."
+looked = "2026-12-26"
+latest = ["2006.00824", "2307.15267", "1901.07271"]
+flag = "Really a list of problems, one per shape"
+scores = [3, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: linear vibration spectra for each large and hidden shape. Full nonlinear proofs are out of reach, and it's many problems in one."
+
+[[problem]]
+id = "Q0874"
+title = "Can all kinds of matter come from the shape of extra dimensions?"
+question = "In one theory with extra dimensions, empty higher-dimensional space looks to us like space containing matter. So far this trick only makes light-like matter, whose pressures exactly balance its energy. Can pure geometry also produce ordinary matter with mass?"
+quote = "creation of other matter, especially with non-zero trace remains a very important open problem"
+paper = "hep-th/0611188"
+where = "discussions and conclusion"
+year = 2006
+cites = 65
+settled_by = "An exact empty solution in higher dimensions that looks to us like massive matter, or a proof that the trick can't give it."
+also = []
+state = "partly"
+state_note = "An older theorem says any four-dimensional spacetime, with any matter, fits locally into an empty five-dimensional one (gr-qc/0302015). That uses a large extra dimension, not the source's compact ones."
+looked = "2026-12-26"
+latest = ["gr-qc/0302015"]
+flag = "True almost trivially if any extra dimension is allowed; needs restating for compact ones"
+scores = [2, 3, 2, 2, 2, 3, 3]
+scorers = 1
+score_note = "True almost trivially with large extra dimensions. First calculation: a trace condition on compact Gauss-Bonnet reductions, but the wording needs fixing."
+
+[[problem]]
+id = "Q0875"
+title = "What deeper theory lies behind extra dimensions that all particles can enter?"
+question = "In 'universal extra dimensions' every known particle can move in a tiny extra dimension, which gives a natural dark matter candidate. But the model stops making sense at energies not far above today's colliders. What complete theory, such as string theory, could it come from, and would that theory keep the dark matter stable?"
+quote = "It would be highly desirable to encompass the UED framework in a theoretically motivated high-energy completion"
+paper = "hep-ph/0701197"
+where = "Conclusions"
+year = 2007
+cites = 540
+settled_by = "A consistent high-energy model that reduces to universal extra dimensions, with its predicted dark matter mass and decay rate."
+also = []
+state = "open"
+state_note = "Searched for string or other complete versions of universal extra dimensions and found none. Recent work studies its high-energy behaviour at one loop (2612.00123)."
+looked = "2026-12-26"
+latest = ["2612.00123"]
+scores = [2, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "One extra-dimensional model seeking a completion. Building one is open-ended and interest has faded with collider limits."
+
+[[problem]]
+id = "Q0887"
+title = "Is it a coincidence that forces and gravity break down at the same energy?"
+question = "If a weak force comes with a tower of charged particles, both that force and gravity stop being simple at the same high energy. That hints that both might emerge from one strongly interacting theory. The same energy turned up in an unrelated study of photons with a tiny mass, so is there one reason behind it all?"
+quote = "It would be very interesting to understand whether this is a coincidence or something deeper."
+paper = "2201.08380"
+where = "Emergence"
+year = 2022
+cites = 325
+settled_by = "A single argument that gives the shared energy scale in both settings, or an example in which the scales come apart."
+also = []
+state = "open"
+state_note = "1712.01868 shows why the scales agree when there is a tower of charged particles. We searched for one argument that also covers a photon with tiny mass and found none."
+looked = "2026-12-26"
+context = "the UV cutoffs for gauge theory and gravity are at parametrically the same energy scale"
+latest = ["1712.01868"]
+flag = "The first half was known before the source"
+scores = [4, 3, 3, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: test one species-counting argument on both charged towers and massive photons. Could suggest forces and gravity share an origin."
+
+[[problem]]
+id = "Q0908"
+title = "What fixes the hidden number that sets particle masses in unified theories?"
+question = "In some unified theories, all quark and lepton masses depend on one number that describes the shape of a hidden space. Today that number is simply adjusted until the masses fit. Is there a mechanism that forces it to the value needed?"
+quote = "The mechanism of moduli stabilization is still an open question at present, consequently we treat the modulus"
+paper = "2108.09655"
+where = "Numerical analysis"
+year = 2021
+cites = 55
+settled_by = "An energy function for the hidden shape, derived from a specific theory, whose lowest point falls at the value the masses need."
+also = ["2206.14675"]
+state = "partly"
+state_note = "2201.02020 and later work find energy functions whose lowest points sit near useful special values. We found none derived from a specific theory that also fits all the masses."
+looked = "2026-12-26"
+latest = ["2201.02020", "2304.14437", "2601.09542", "2512.24804", "2611.23381"]
+scores = [3, 2.5, 3.5, 4, 3, 3.5, 3.5]
+scorers = 3
+score_note = "Potentials can be scanned easily, but deriving one from a specific string model that also fits every mass is much harder."
+
+[[problem]]
+id = "Q0909"
+title = "Does quantum gravity disturb the mass patterns that unified theories predict?"
+question = "Unified theories predict simple links between the masses of quarks and electron-like particles. Extra terms from quantum gravity could spoil those links by about one part in a hundred, which is far bigger than the electron's own tiny coupling. Are such terms present, and if not, what forbids them?"
+quote = "It is an open question if quantum gravity introduces GUT non-singlets at the Planck scale which couple to ordinary matter."
+paper = "1811.02895"
+where = "Yukawa Couplings in SO(10) GUTs"
+year = 2018
+cites = 20
+settled_by = "A calculation of these extra terms in a string or other quantum gravity model that contains an SO(10) unified force."
+also = []
+state = "open"
+state_note = "Searched for these extra mass terms in string models with SO(10). 2607.18382 studies predicted mass links without computing string corrections."
+looked = "2026-12-26"
+latest = ["2607.18382"]
+scores = [3, 2, 3, 3, 4, 3, 3]
+scorers = 1
+score_note = "Would tell us if unified mass links can be trusted, but computing these terms needs a realistic SO(10) string model."
+
+[[problem]]
+id = "Q0913"
+title = "Which matter patterns are allowed if the weak force is part of a superalgebra?"
+question = "The left-right lopsided quarks and leptons fit neatly into a structure called SU(2/1), which joins the weak force and the Higgs. Quantum consistency then demands four balance conditions, and the known particles satisfy them. What other sets of particles, for any such structure, satisfy all four?"
+quote = "the general classification of all the chiral representations of the simple superalgebras satisfying the four equations"
+paper = "2005.04754"
+where = "The chiral scalar-Fermion minimal coupling"
+year = 2020
+cites = 8
+settled_by = "A complete list from the algebra, which a computer search could begin."
+also = []
+state = "partly"
+state_note = "2612.12244 shows that, for the simplest case, all four balance conditions reduce to one: the hypercharges must add up to zero. We found no list for other structures."
+looked = "2026-12-26"
+latest = ["2612.12244", "2404.08641"]
+flag = "Six-page December 2026 preprint by the source's author"
+scores = [2, 4.5, 4.5, 1, 3, 5, 3.5]
+scorers = 3
+score_note = "First calculation: enumerate superalgebra representations and test the four trace conditions. Easy to do, but few physicists use this framework."
+
+[[problem]]
+id = "Q0914"
+title = "Does a theory joining Higgs and weak force fail at the second quantum step?"
+question = "A structure called SU(2/1) fits the Higgs, the weak force and three particle families together, and its quantum flaws cancel between quarks and leptons at first order. At the next order the strong force acts only on the quarks and seems to upset the balance. Is that fatal, or can something restore it?"
+quote = "An open problem is to see if this is a genuine obstruction, and if so, can the symmetry can be restored"
+paper = "2005.04754"
+where = "Limitations of the model"
+year = 2020
+cites = 8
+settled_by = "A two-loop calculation of the leftover imbalance, with a check of whether any of the proposed additions removes it."
+also = []
+state = "open"
+state_note = "Searched for a two-loop calculation in this theory and found none. The author's later papers stay with anomalies and structure (2404.08641, 2612.12244)."
+looked = "2026-12-26"
+context = "the balance between the leptons and the quarks necessary to cancel the scalar anomalies does not seem to be preserved at the 2-loop level"
+latest = ["2404.08641", "2612.12244"]
+scores = [2, 3, 5, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: two-loop group factors for quark and lepton loops. Clean test that could end one little-used theory."
+
+[[problem]]
+id = "Q0945"
+title = "Can realistic string models without supersymmetry avoid particles with odd fractional charges?"
+question = "Many string models that unify quarks and leptons also contain unwanted particles with fractional electric charge, which nobody has seen. In supersymmetric models of the Pati-Salam type, some choices remove them all from the light particles. Can that also be done without supersymmetry?"
+quote = "it remains an open question whether this scenario can be also realised in the case of non-supersymmetric theories"
+paper = "2110.06752"
+where = "Specific Models"
+year = 2021
+cites = 23
+settled_by = "A computer scan of these string models that finds an example with no light fractional charges, or rules them out in the class."
+also = []
+state = "solved"
+state_note = "2604.07950 scans asymmetric Pati-Salam string models and finds non-supersymmetric examples with no light fractional charges, 138 in one class. This is a 2026 preprint, and we did not check its spectra independently."
+looked = "2026-12-26"
+context = "are expected to become super-heavy"
+latest = ["2604.07950", "2011.04113"]
+flag = "An existence answer; most scanned classes have none or few."
+
+[[problem]]
+id = "Q0952"
+title = "Could quantum gravity predict the mass scale of the weak force?"
+question = "The Higgs field sets a scale about 17 powers of ten below that of gravity, and nobody knows why. If gravity becomes well behaved at tiny distances and strongly affects matter, this scale might stop being a free number. Does it come out at the measured value?"
+quote = "Whether or not this may lead to a scenario in which the electroweak scale is predicted at the right value is currently an open question."
+paper = "2212.07456"
+where = "Higgs quartic coupling in the Standard Model"
+year = 2022
+cites = 86
+settled_by = "A calculation with the known particles that gives a unique value for the weak scale, or shows that it stays free."
+also = []
+state = "partly"
+state_note = "2601.16731 proposes that the weak scale could be predicted from a scaling solution of quantum gravity. It depends on assumptions and is not an established calculation with a unique value."
+looked = "2026-12-26"
+latest = ["2601.16731", "2212.07456"]
+scores = [5, 2, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "A predicted weak scale would link gravity and particle physics directly, but flow calculations depend on disputed approximations."
+
+[[problem]]
+id = "Q0953"
+title = "Does quantum gravity keep our universe's Higgs field stable?"
+question = "With today's measured masses, the Higgs field may be only partly stable, so empty space could one day decay. Gravity's effects at very high energy could change that. In asymptotically safe gravity with all known forces included, is empty space stable?"
+quote = "therefore we leave the question of vacuum stability, as well as a comparison with the corresponding cosmological bounds on"
+paper = "2009.13543"
+where = "Comparison to the case without non-minimal coupling: Impact on predictions of th"
+year = 2020
+cites = 85
+settled_by = "A calculation of the full Higgs energy curve with gravity and all the known forces included."
+also = []
+state = "partly"
+state_note = "2207.09817 follows the Standard Model with asymptotically safe gravity across all scales, and 2107.07949 finds the predicted Higgs mass depends on the top mass and dark fields. No full stability verdict from the complete energy curve found."
+looked = "2026-12-26"
+context = "it is not clear whether or not the SM Higgs potential remains stable when coupled to asymptotically safe gravity"
+latest = ["2207.09817", "2107.07949"]
+scores = [3, 3, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Run published gravity-corrected flows for the full Higgs potential. Links gravity to collider numbers, though truncations are contested."
+
+[[problem]]
+id = "Q1013"
+title = "Can compact hidden shapes in M-theory carry matter like ours?"
+question = "M-theory can give realistic particles if its seven hidden dimensions form a so-called G2 shape with sharp points of a special type, where left-handed matter lives. Finite shapes with this property have been hard to build. Does a finite G2 shape with the right points exist?"
+quote = "it would be interesting to study deformations of these spaces and to see if they can develop the kinds of isolated singularities of interest to physics"
+paper = "hep-th/0409191"
+where = "Compact Manifolds"
+year = 2004
+cites = 167
+settled_by = "A construction with proof of a compact G2 space with at least one conical point of the matter-carrying type."
+also = []
+state = "open"
+state_note = "2506.15482 says no compact G2 space with isolated conical singularities is known. No later construction with the matter-carrying type of point was found."
+looked = "2026-12-26"
+context = "This construction is very elegant, but like Joyce's construction produces smooth"
+latest = ["2506.15482"]
+scores = [3, 1, 5, 4, 5, 2, 2]
+scorers = 1
+score_note = "Essential for realistic particles from M-theory, but it needs a hard existence proof that geometers have chased for decades."

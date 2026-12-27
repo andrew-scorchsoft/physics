@@ -129,6 +129,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R103](#r103) | If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | 🔗 Conditional | 👀 Read only | [notes](explorations/named-problems/q0214/anomaly) |
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
 | [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
+| [R106](#r106) | In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density. | ✅ Proved | ⚪ No separate check | [notes](explorations/open-problems) |
 
 ## Details
 
@@ -1159,3 +1160,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Not proved at the two couplings where terms tie. The typical one-two-one shape is still open. Kaneko (zenodo.23128024) published the main point first.
 - **Used in:** [C20](CLAIMS.md#c20)
 - **Source:** [notes](explorations/named-problems/q0059/solve)
+
+<a id="r106"></a>
+### R106 · ✅ Proved
+
+**In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density.**
+
+- **Why:** Add evenly spaced points along one straight path to a random sprinkling. Few enough land in any region to pass the counting rule, but the longest chain follows them. A referee repaired the first version.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
+- **Source:** [notes](explorations/open-problems)

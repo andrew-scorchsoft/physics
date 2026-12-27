@@ -1,0 +1,1363 @@
+[area]
+name = "Quantum field theory"
+
+[[problem]]
+id = "Q0036"
+title = "Is there truly no space of states for gravitational scattering?"
+question = "Collisions in gravity give off endless very soft gravitons, which break the usual mathematical space of incoming and outgoing states. The authors argue that no satisfactory replacement exists, but they have not proved it. Can the claim be proved, or is there a space that works?"
+quote = "We certainly have not proven that no such choice could work"
+paper = "2203.14334"
+where = "Non-Faddeev-Kulish representations"
+year = 2022
+cites = 118
+settled_by = "A no-go theorem covering all choices of measure and memory space, or an explicit construction that meets the requirements."
+also = []
+state = "partly"
+state_note = "2402.00102 builds many finite-energy states with memory. 2612.31500 builds a separable space for gravitational modes where memory is not split into sectors. No no-go theorem or full scattering space found."
+looked = "2026-12-26"
+context_after = "Hilbert spaces with the desired properties for scattering theory"
+latest = ["2402.00102", "2612.31500", "2402.18637"]
+scores = [3, 2, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "A real gap in quantum gravity scattering, but it's a hard functional-analysis theorem over all measures."
+
+[[problem]]
+id = "Q0037"
+title = "What are the odds of each result when measuring a quantum field's energy?"
+question = "For simple measurements of a free quantum field, knowing all the averages fixes the probability of each result. For quantities such as energy density the averages grow too fast for the usual theorem to apply. How are the probabilities then determined?"
+quote = "Determining the probability distribution for general, nonlinear observables remains an open problem"
+paper = "2203.14334"
+where = "Algebraic scattering theory"
+year = 2022
+cites = 118
+settled_by = "A method that fixes a unique distribution for smeared nonlinear quantities such as the stress tensor, or an example where it is truly ambiguous."
+also = []
+state = "partly"
+state_note = "1711.09477 finds the distribution by expanding the vacuum in eigenstates of the averaged operator, avoiding the moments. 1805.04281 gives explicit answers in two dimensions. No general four-dimensional uniqueness result found."
+looked = "2026-12-26"
+latest = ["1711.09477", "1805.04281", "1204.3570"]
+flag = "The partial answers are older than the source"
+scores = [2, 3, 4, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: diagonalise smeared energy density for a cut-off mode set. The main route is already published."
+
+[[problem]]
+id = "Q0044"
+title = "In four dimensions, does scale symmetry always bring conformal symmetry?"
+question = "A theory that looks the same at every zoom level often has a larger symmetry, called conformal symmetry, which preserves angles. In two dimensions this is proved under standard conditions. Is it always true in four dimensions for theories with sensible probabilities, even when interactions are strong?"
+quote = "it has not been established nonperturbatively that scale invariance implies conformal invariance in a unitary theory"
+paper = "2612.09887"
+where = "Spectral representation and the main theorem"
+year = 2026
+cites = 0
+settled_by = "A proof that does not rely on weak coupling, or a unitary four-dimensional theory with scale but not conformal symmetry."
+also = []
+state = "partly"
+state_note = "1402.6322 closes one loophole in the 4D argument, but a claimed full proof (1309.4095) was withdrawn by its authors. The December 2026 source 2612.09887 says it is still not established beyond perturbation theory."
+looked = "2026-12-26"
+latest = ["1402.6322", "1309.4095", "2612.09887"]
+flag = "INSPIRE lists 1309.4095 without showing it was withdrawn"
+scores = [3, 1, 5, 4, 3, 2, 2]
+scorers = 1
+score_note = "Famous problem with a withdrawn proof by strong authors."
+
+[[problem]]
+id = "Q0060"
+title = "What is the right way to compute interactions on discrete spacetime?"
+question = "On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?"
+quote = "Let us leave the question of which object is the correct one for future investigations"
+paper = "2306.12484"
+where = "Interacting 2-point function"
+year = 2023
+cites = 5
+settled_by = "Computing both on large causal sets and comparing them with the known continuum result at the same order."
+also = []
+state = "open"
+state_note = "2611.38386 proves several causal set field theory approaches are equivalent on a fixed causal set. No comparison of the two formulas with the continuum result at the same order was found."
+looked = "2026-12-26"
+context = "one sees that the series does not terminate, unlike the finite series of"
+latest = ["2611.38386"]
+scores = [2, 3.5, 4, 1.5, 4, 4, 3]
+scorers = 6
+score_note = "Sum both formulas on sprinkled causal sets and compare with the known continuum result. Fits the machine."
+
+[[problem]]
+id = "Q0099"
+title = "How entangled is a quantum theory once its smallest scales are deformed?"
+question = "The TTbar deformation changes a two-dimensional quantum theory so that it no longer looks like points at short distances, while its energies stay exactly solvable. Finite results for entanglement are missing in general. What is the entropy of an interval at any size of deformation?"
+quote = "there is still an open question to calculate the correlation function and entanglement entropy in"
+paper = "2301.04435"
+where = "Introduction"
+year = 2023
+cites = 21
+settled_by = "An exact field theory calculation of the entropy at finite deformation, compared with the gravity prediction."
+also = []
+state = "partly"
+state_note = "2507.15220 calculates related Renyi entropies for one interval at finite deformation using a string description. We did not find an exact entropy at every deformation size, agreed and compared with gravity."
+looked = "2026-12-26"
+latest = ["2507.15220"]
+scores = [2, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Finite-deformation entropy lacks an agreed definition in field theory, though a string route gives related results."
+
+[[problem]]
+id = "Q0153"
+title = "Is the strong nuclear force secretly a theory of strings?"
+question = "The field between a quark and an antiquark forms a thin tube that behaves much like a string. Is there an exact string theory whose fundamental strings are those tubes, reproducing the theory of quarks and gluons in four dimensions?"
+quote = "thereby leading to a string formulation of four-dimensional non-supersymmetric QCD, remains a long-standing challenge in theoretical physics"
+paper = "2612.17330"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "A string theory defined precisely enough to compute known particle masses or string tensions of the strong force at a large number of colours."
+also = []
+state = "open"
+state_note = "Exact string duals are proposed for two-dimensional Yang-Mills only (2506.21663, 2512.00861). We found no such theory for four dimensions that computes masses or string tensions."
+looked = "2026-12-26"
+latest = ["2506.21663", "2512.00861"]
+scores = [4, 1, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Decades-old grand goal with no candidate theory to calculate from."
+
+[[problem]]
+id = "Q0172"
+title = "Why can a troublesome phase be ignored when simulating black holes on computers?"
+question = "Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?"
+quote = "This has been confirmed only numerically; it should be related to supersymmetry, although the actual mechanism has not been understood yet"
+paper = "1604.05421"
+where = "Dynamical fermion, sign problem and RHMC"
+year = 2016
+cites = 43
+settled_by = "A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters."
+also = []
+state = "partly"
+state_note = "2606.18396 explains the small effect at high temperature: symmetry delays the phase to tenth order, with a tiny coefficient. It argues the phase matters in the continuum and may grow at low temperature. Not a full proof there."
+looked = "2026-12-26"
+context = "The reason behind it is the absence of the correlation between the phase and observables"
+latest = ["2606.18396"]
+scores = [2, 2, 4, 2, 2, 2, 3]
+scorers = 1
+score_note = "Partly explained already, and a proof at low temperature needs strong-coupling control."
+
+[[problem]]
+id = "Q0222"
+title = "What overall shape is formed by all versions of certain scale-free theories?"
+question = "Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?"
+quote = "Another interesting open question concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime"
+paper = "2612.31479"
+where = "Conclusion"
+year = 2026
+cites = 1
+settled_by = "A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities."
+also = []
+state = "open"
+state_note = "The source is a December 2026 paper, the second of a pair. Searches for conformal manifolds of N=1 orbifolds found no later work and no strong-coupling description of the whole space."
+looked = "2026-12-26"
+latest = ["2612.31479"]
+scores = [2, 1, 2, 1, 4, 2, 3]
+scorers = 1
+score_note = "Strong-coupling geometry of a new family with no exact tools and no clear end."
+
+[[problem]]
+id = "Q0283"
+title = "Which measures of entanglement can only shrink as you zoom out?"
+question = "Some numbers that describe a quantum theory can only go down as you look at larger and larger scales, which makes zooming out a one-way trip. One term in the entanglement of a ball-shaped region is known to do this in three dimensions of spacetime. Does it in five, seven and higher odd dimensions?"
+quote = "this entropy coefficient is not known to obey irreversibility theorems, except for"
+paper = "2610.38713"
+where = "Higher dimensions"
+year = 2026
+cites = 0
+settled_by = "A proof for higher odd dimensions, or a theory in which the term goes up."
+also = []
+state = "open"
+state_note = "2612.28557 finds the usual entropy argument constrains only a subleading term in five or more dimensions. 2512.18392 proves an anti-de Sitter version in two dimensions only. No proof or counterexample found."
+looked = "2026-12-26"
+context = "the resulting constraint on the parameter space is essentially the same in any odd dimension"
+latest = ["2612.28557", "2512.18392"]
+scores = [2, 2, 5, 3, 4, 3, 3]
+scorers = 1
+score_note = "Strong experts tried the known entropy proof and it falls short above four dimensions."
+
+[[problem]]
+id = "Q0289"
+title = "Can a whole box be filled with as much negative energy as you like?"
+question = "Quantum fields can have negative energy density at a point, with no limit on how negative. Take a box at one instant and look at its least negative spot. The authors guess that this value cannot be pushed down without limit, so is that true?"
+quote = "is bounded below, when the maximum is taken over a box in flat spacetime on a particular timeslice"
+paper = "gr-qc/9602052"
+where = "ACKNOWLEDGMENTS"
+year = 1996
+cites = 349
+settled_by = "A proof of the lower bound, or a sequence of states whose energy density goes to minus infinity everywhere in the box at once."
+also = []
+state = "solved"
+state_note = "The guess is false for a free massless scalar field. gr-qc/0208045 builds states whose energy density is uniformly negative throughout the chosen region at one instant, and as negative as you like."
+looked = "2026-12-26"
+context_after = "The corresponding object when one instead averages over all points"
+latest = ["gr-qc/0208045", "gr-qc/9602052"]
+flag = "Answered in 2002; the guess is a footnote in the source"
+
+[[problem]]
+id = "Q0302"
+title = "How do you write coordinate-free laws for fluids with large random kicks?"
+question = "Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?"
+quote = "also unsolved problem of keeping this \"general covariance\" in hydrodynamics in a regime where fluctuations are not negligible"
+paper = "2210.08586"
+where = "Quantum field theory and general covariance qft"
+year = 2022
+cites = 13
+settled_by = "A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow."
+also = []
+state = "partly"
+state_note = "2504.17152 gives Gaussian fluctuating fluid equations that keep full coordinate freedom, and 2604.14110 goes beyond Gaussian noise. We found no simple flow solved with large fluctuations. The covariant work comes mostly from the source's own group."
+looked = "2026-12-26"
+latest = ["2504.17152", "2604.14110", "2307.07021"]
+scores = [2, 2, 3, 2, 2, 3, 3]
+scorers = 1
+score_note = "Main equations are recently published, and a solvable strongly fluctuating flow is unclear."
+
+[[problem]]
+id = "Q0316"
+title = "How do magnetic monopoles affect axions once electrons are included?"
+question = "Short-lived quantum monopoles, particles with a single magnetic pole, can give an axion some energy and mass. If charged particles such as electrons had no mass, that effect should vanish completely. How does the calculation produce this, and how large is the effect for charged particles with real masses?"
+quote = "It still remains to be shown how to incorporate the fermions in the computation of dyonic loops, which could reproduce this special limit"
+paper = "2203.08026"
+where = "Axion potential from virtual magnetic-monopole loops"
+year = 2022
+cites = 21
+settled_by = "A calculation of the axion's energy that includes charged particles and falls smoothly to zero as their mass goes to zero."
+also = []
+state = "partly"
+state_note = "2105.09950 argues the effect vanishes with a massless charged fermion. 2506.14867 says it must be suppressed by the light fermion mass but leaves the calculation for later work. No full calculation at real masses found."
+looked = "2026-12-26"
+latest = ["2105.09950", "2506.14867", "2612.27336"]
+scores = [2, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: worldline determinant of light charged fermions in a dyon background, checked for vanishing as mass goes to zero."
+
+[[problem]]
+id = "Q0332"
+title = "Can confinement in extra dimensions trap light on a surface we live on?"
+question = "Gravity may look weak because it spreads into extra dimensions while light and matter stay on a surface. One way to trap light is for the space outside to confine, as the strong force confines quarks. Does that kind of confinement happen in five or six dimensions, and does it leave ordinary light on the surface?"
+quote = "we do not know how confinement works in a higher dimensional theory"
+paper = "hep-ph/9803315"
+where = "Localization of Gauge Fields"
+year = 1998
+cites = 7933
+settled_by = "Computer simulations or an exact argument for such a theory in five or six dimensions, showing confinement outside and a massless photon inside."
+also = []
+state = "partly"
+state_note = "Lattice work supports trapping by outside confinement in three dimensions (hep-ph/0404058, hep-ph/0211149), but 0404058 finds no ordinary low-energy gauge theory there. We found no simulation in five or six dimensions."
+looked = "2026-12-26"
+context_after = "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap"
+latest = ["hep-ph/0404058", "hep-ph/0211149"]
+scores = [2.5, 1.5, 4, 2, 3.5, 2, 3]
+scorers = 2
+score_note = "Needs large lattice runs in five or six dimensions, and gauge theories there have no known continuum limit."
+
+[[problem]]
+id = "Q0340"
+title = "Does anything measurable depend on the strong force's overall twists?"
+question = "The puzzle of the strong force's hidden angle rests on sorting its fields by how many times they wind around space as a whole. Some physicists argue that local fluctuations explain all the data, so the sorting may be an extra assumption. Is there any quantity that truly needs it?"
+quote = "It would be particularly valuable to identify an observable, if one exists, whose description genuinely requires the global topological classification"
+paper = "2601.07165"
+where = "Open questions and outlook"
+year = 2026
+cites = 5
+settled_by = "A calculable, measurable quantity that comes out differently with and without the sorting, or a proof that no such quantity exists."
+also = []
+state = "unclear"
+state_note = "Actively disputed. 2403.13508 and 2404.19400 argue there is no strong CP violation. 2601.18248 says the order-of-limits argument fails in solvable models. The 2026 review 2609.00620 still treats the problem as open."
+looked = "2026-12-26"
+latest = ["2601.18248", "2403.13508", "2404.19400", "2609.00620"]
+scores = [3, 2, 3, 3, 3, 1, 4]
+scorers = 1
+score_note = "Bears on the strong CP puzzle, but the dispute is conceptual and solvable models already push one way."
+
+[[problem]]
+id = "Q0344"
+title = "Can every measurable quantity be written using only label-free combinations?"
+question = "Particle theories contain arbitrary choices of labels that no experiment can see. Certain combinations of their numbers, called basis invariants, do not depend on those choices. Is there a general recipe that writes any measurable rate in terms of them alone?"
+quote = "presently it is unclear how basis invariants can, in general, be related to all possible physical observables of a theory"
+paper = "2308.00019"
+where = "Discussion and Comments"
+year = 2023
+cites = 16
+settled_by = "A recipe with a proof that it covers all scattering rates and decays, tested on quark mixing and on models with two Higgs fields."
+also = []
+state = "open"
+state_note = "Searched flavour invariants and basis invariants for two-Higgs models. 2406.00094 classifies invariants for charge-parity violation in one theory. We found no recipe proved to cover all rates."
+looked = "2026-12-26"
+latest = ["2406.00094"]
+scores = [2, 3, 3, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: express two-Higgs scattering rates in known invariant generators by computer algebra. Mostly a matter of tidier bookkeeping."
+
+[[problem]]
+id = "Q0393"
+title = "Can light scattering off electrons stay finite if space is fuzzy?"
+question = "If coordinates of space do not commute, photons interact with each other directly. This makes light scattering straight ahead off an electron come out infinite, and the electron mass does not cure it as it does in ordinary theory. Is there a natural cure inside the theory?"
+quote = "how this singularity, due to the t-channel photon propagator generated by the triple photon coupling, could be naturally regularized within NCQED"
+paper = "2209.06636"
+where = "Collinear divergences of Compton scattering"
+year = 2022
+cites = 5
+settled_by = "A finite forward scattering rate derived from the theory itself, for example by summing soft emission, or a proof that none exists."
+also = []
+state = "open"
+state_note = "2301.06343 still calls the forward singularity unresolved and only models a cut-off. We found no cure derived from the theory."
+looked = "2026-12-26"
+latest = ["2301.06343"]
+scores = [1, 3, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: resum soft photon emission in the noncommutative theory. Niche, with little physical reach."
+
+[[problem]]
+id = "Q0412"
+title = "Can interacting photons have a still larger hidden symmetry?"
+question = "Each step up in a family of hidden symmetries forces more special interactions among photon-like fields. The first step has been worked out, and no interacting theory is known for the later ones. Do any exist?"
+quote = "It would be interesting to extend our algebraic analysis beyond level one of the vector tree"
+paper = "2611.38141"
+where = "Conclusions and Future Directionssec:Conclusions"
+year = 2026
+cites = 0
+settled_by = "An explicit interacting theory with a higher symmetry of this family, or a proof that the algebra allows only free photons."
+also = []
+state = "open"
+state_note = "The source is from November 2026 with no citing papers yet. We searched for interacting theories with higher symmetry in this family and found none."
+looked = "2026-12-26"
+context_after = "there are no known interacting theories of gauge fields with such symmetries"
+latest = []
+scores = [2, 3.5, 4, 1, 5, 4.5, 3]
+scorers = 6
+score_note = "Extend the algebra by computer to level two and solve for invariant interactions. Very new and of narrow interest."
+
+[[problem]]
+id = "Q0416"
+title = "What real systems lie behind a set of mystery scattering formulas?"
+question = "Searching for all collision rules that obey an unusual symmetry gives pairs of extreme solutions that differ by a sign. One of each pair is a known two-dimensional theory. What theory, if any, is the other?"
+quote = "The physical models for their minus sign counterparts are not known"
+paper = "2408.13132"
+where = "A_n category"
+year = 2024
+cites = 70
+settled_by = "A concrete two-dimensional model whose particle collisions match the unidentified formulas, or a proof that they break another rule."
+also = []
+state = "open"
+state_note = "We opened newer papers that map similar scattering solutions. None identifies the unknown partner theories."
+looked = "2026-12-26"
+context = "these amplitudes describe known theories"
+latest = ["2605.13961", "2506.04096", "2606.28783", "2605.06613"]
+scores = [1, 2, 4, 2, 4, 4, 2]
+scorers = 1
+score_note = "Integrable two-dimensional puzzle; guessing a model from its scattering formula has no clear method."
+
+[[problem]]
+id = "Q0417"
+title = "Is there a physical theory with the exotic Haagerup symmetry?"
+question = "The Haagerup symmetry is a strange pattern from pure mathematics that comes from no ordinary group. Computer studies of particle chains hint at a critical system that has it. What is that system, and what are its exact properties?"
+quote = "the detailed properties of these CFTs remain unknown"
+paper = "2408.13132"
+where = "Conclusion and future directions"
+year = 2024
+cites = 70
+settled_by = "An exact construction of the critical theory, or precise bootstrap limits that match the lattice data."
+also = []
+state = "partly"
+state_note = "2610.14441 builds an explicit theory with this symmetry at central charge eight. The lattice system near two, measured as 2.137(27) in 2611.26257, is still not identified."
+looked = "2026-12-26"
+context = "CFTs with Haagerup fusion category may arise from the continuum limit of lattice models"
+latest = ["2610.14441", "2611.26257", "2612.01059", "2410.19040", "2612.02358"]
+flag = "The existence half is answered by a recent preprint. The lattice half is open"
+scores = [2, 2, 4, 5, 3, 3, 4]
+scorers = 1
+score_note = "Lattice side is unidentified; large tensor-network runs are already under way elsewhere."
+
+[[problem]]
+id = "Q0431"
+title = "What limits does causality set on metals and superconductors?"
+question = "Because no signal can outrun light, the electric and magnetic response of insulating materials must obey strict inequalities. Metals and superconductors have extra slow motions that break the argument. What inequalities replace them?"
+quote = "where at low energies there is no other dynamical degree of freedom than photons and leave other"
+paper = "2405.09614"
+where = "Bounds on the low-energy behavior"
+year = 2024
+cites = 37
+settled_by = "A derivation of the limits with the low-energy singular terms included, tested on standard models of metals and superconductors."
+also = []
+state = "open"
+state_note = "2612.26691 finds that a simple metal model breaks a causality limit unless some sources are excluded. 2611.38176 and 2502.04215 derive related limits. We found no replacement inequalities for metals or superconductors."
+looked = "2026-12-26"
+context = "In this paper, we restrict ourselves to cases in which there is no singularity at the origin"
+latest = ["2612.26691", "2611.38176", "2502.04215", "2509.18255"]
+scores = [2, 3, 4, 3, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: derive sum rules with the singular terms kept, then test on Drude and London response models."
+
+[[problem]]
+id = "Q0454"
+title = "When do pairs of quantum tunnelling events cancel out exactly?"
+question = "Tunnelling events can bind into pairs that explain how quarks are trapped in simplified theories. In several supersymmetric examples a pattern decides if the pair counts or vanishes, depending only on how many special zero-energy modes each has. Is the pattern a general law?"
+quote = "we conjecture that whenever the constituents of a molecule are complementary BPS objects, which preserve complementary halves of the supersymmetry"
+paper = "2612.23800"
+where = "Conclusions"
+year = 2026
+cites = 1
+settled_by = "A general proof using supersymmetry, or an example with matching properties that breaks the pattern."
+also = []
+state = "open"
+state_note = "2612.23800 is the source and is recent. 2611.13554 shows one more cancellation in a related supersymmetric model. We found no general proof and no exception."
+looked = "2026-12-26"
+latest = ["2612.23800", "2611.13554"]
+scores = [2, 3, 4, 1, 5, 3, 2]
+scorers = 1
+score_note = "First calculation: test more supersymmetric quantum mechanics examples for a failed cancellation. The general proof is less certain."
+
+[[problem]]
+id = "Q0458"
+title = "How does the force between quarks depend on their total charge?"
+question = "In theories with many colours, different bundles of quarks pull on each other through tubes of different strength. Two simple formulas compete, one based on charge squared and one shaped like a sine. Which one, if either, is exact?"
+quote = "While the precise form of the N-ality dependence is not known there are several models widely used in the literature"
+paper = "2109.07600"
+where = "Fundamental properties of the string tension"
+year = 2021
+cites = 19
+settled_by = "Lattice results precise enough to separate the two formulas for several numbers of colours, or a derivation of the law."
+also = []
+state = "partly"
+state_note = "In four dimensions, 2106.00364 finds the two-quark ratio slightly above the charge-squared formula for most numbers of colours. In three dimensions, 1609.03873 also disfavours sine-like behaviour at many colours. No exact law was found."
+looked = "2026-12-26"
+latest = ["2106.00364", "1609.03873"]
+flag = "Both lattice papers are older than the source"
+scores = [2, 1, 4, 3, 2, 1, 3]
+scorers = 1
+score_note = "Needs precise lattice runs at several colour numbers."
+
+[[problem]]
+id = "Q0459"
+title = "How do you count each gluon configuration exactly once?"
+question = "Calculations with gluons must pick one description from many equivalent ones. The usual rule accidentally keeps several copies of the same configuration, which matters most at low energy, where quarks are trapped. Is there a practical rule that keeps exactly one?"
+quote = "relates to the Gribov copy problem which remains an open problem to date"
+paper = "2404.06118"
+where = "Lattice Results"
+year = 2024
+cites = 8
+settled_by = "A gauge-fixing rule in ordinary spacetime with no copies, usable in calculations and tested against lattice simulations."
+also = []
+state = "open"
+state_note = "A November 2026 review, 2611.10303, still lists open questions. 2611.32690 claims to avoid the problem by using loops with a finite number of modes, not in full spacetime, and is unchecked."
+looked = "2026-12-26"
+latest = ["2611.10303", "2611.32690"]
+scores = [2, 1, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Decades-old problem with no practical rule in sight."
+
+[[problem]]
+id = "Q0460"
+title = "Does a solvable tiny-circle version of quark trapping match the real thing?"
+question = "If one direction of space is curled into a tiny circle, some gluon theories trap quarks in a way that can be worked out by hand. It is hoped that nothing sudden happens as the circle grows to full size. Can this be proved without supersymmetry?"
+quote = "continuity in most of the theories we discuss, apart from SYM, is not known"
+paper = "2111.10423"
+where = "Why   study small-L theories? In lieu of conclusion."
+year = 2021
+cites = 55
+settled_by = "A proof that no phase transition occurs as the circle grows in one non-supersymmetric theory, or a proof that one must."
+also = []
+state = "open"
+state_note = "2604.17848 and 2507.20123 give numerical support for smooth change as the circle grows. We found no proof either way without supersymmetry."
+looked = "2026-12-26"
+context = "is largely conjectural, with evidence based on comparisons with lattice data or on other expectations, such as consistency with anomalies"
+latest = ["2604.17848", "2507.20123"]
+scores = [2, 1, 4, 3, 4, 1, 3]
+scorers = 1
+score_note = "A rigorous proof about confinement without supersymmetry is out of reach."
+
+[[problem]]
+id = "Q0461"
+title = "Is quark release sudden or gradual in a solvable gluon theory?"
+question = "On a tiny circle, the melting that frees quarks can be described by a flat gas of electric and magnetic charges. With two colours the change is gradual, as in the full theory. Does the gas give a sudden change with three or more colours, as the full theory does?"
+quote = "the order of the transition in the 2d electric-magnetic Coulomb gas describing dYM for"
+paper = "2111.10423"
+where = "Qualitative picture of the small-L, finite-T deconfinement transition on R^2  S^"
+year = 2021
+cites = 55
+settled_by = "A numerical simulation or exact analysis of the charge gas with three and four colours."
+also = []
+state = "partly"
+state_note = "For three colours, simulations in 1211.2824 of the equivalent spin model find signs of a sudden change. Four colours is not covered, and the study uses a theory with extra quarks."
+looked = "2026-12-26"
+context = "deconfinement transition is smoothly connected to the pure-YM one"
+latest = ["1211.2824", "1506.02110"]
+flag = "Three-colour answer dates from 2012, older than the source"
+scores = [1, 3, 4, 2, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: Monte Carlo of the four-colour charge gas. Three colours is done."
+
+[[problem]]
+id = "Q0462"
+title = "Can a solvable model of quark trapping include realistic quarks?"
+question = "A clever twist makes quark trapping solvable by hand when the number of quark types is a multiple of the number of colours and all have equal mass. The real world has three colours and very unequal quarks. Can the method be extended?"
+quote = "At the moment, it is not known how to generalize this to"
+paper = "2111.10423"
+where = "QCD(F) and ``colour-flavour-center'' symmetry."
+year = 2021
+cites = 55
+settled_by = "A version of the construction with two light quarks and one heavier one that stays calculable and gives the expected pattern of pions."
+also = []
+state = "open"
+state_note = "2610.27072 works with fewer massless quark types than colours. We found no solvable version with two light quarks and one heavier one."
+looked = "2026-12-26"
+context_after = "is part of a general framework called"
+latest = ["2610.27072"]
+scores = [2, 3, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: minimise the centre-vortex vacuum energy for unequal quark masses with modified flux choices."
+
+[[problem]]
+id = "Q0463"
+title = "What traps quarks when single magnetic tunnelling events cancel out?"
+question = "In a solvable gluon theory, quarks are trapped by a gas of magnetic tunnelling events. At one special value of a hidden angle these cancel, and doubly charged composites must take over. What exactly are they, and how strong is their effect?"
+quote = "The nature of these objects is very interesting and is not understood in complete detail"
+paper = "2111.10423"
+where = "=: spontaneous breaking of parity."
+year = 2021
+cites = 55
+settled_by = "A direct calculation of the leading doubly charged contribution at that angle, including its size and sign."
+also = []
+state = "open"
+state_note = "1212.1238 gives the general angle dependence for all simple groups. We found no direct calculation of the leading doubly charged term where the single events cancel."
+looked = "2026-12-26"
+latest = ["1212.1238"]
+scores = [2, 3, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "First calculation: quasi-zero-mode integral for doubly charged pairs at the special angle, checked against lattice values."
+
+[[problem]]
+id = "Q0464"
+title = "Can pure consistency rules show how gluons become trapped?"
+question = "Putting a gluon theory in a curved box called anti-de Sitter space turns quark trapping into a question about the theory on the box walls. As the box grows, one type of wall must stop being possible, and there are a few ways this can happen. Can consistency rules pick one?"
+quote = "it would be extremely interesting to see if the conformal bootstrap might be used to rigorously assess which scenarios are consistent"
+paper = "2407.06268"
+where = "Conclusion"
+year = 2024
+cites = 41
+settled_by = "Numerical bootstrap bounds for conserved currents in three dimensions that exclude all but one scenario."
+also = []
+state = "partly"
+state_note = "2512.00150 uses consistency rules to exclude one of three scenarios and finds evidence for a second, where a neutral operator becomes marginal. It does not strictly rule out the third."
+looked = "2026-12-26"
+context_after = "Recent progress in the study of four-point functions of non-abelian conserved currents in 3d make this direction feasible in the near future"
+latest = ["2512.00150", "2511.04752"]
+flag = "Close to solved. Unpublished preprint when checked"
+scores = [2, 2, 4, 4, 1, 3, 3]
+scorers = 1
+score_note = "A preprint already excludes one scenario and favours another. Finishing needs a heavy bootstrap run."
+
+[[problem]]
+id = "Q0465"
+title = "What does it mean for quarks to be 'trapped' in a curved box?"
+question = "In flat space, trapped quarks feel a force that never fades with distance. In a curved box all distances behave differently and that test fails. A new test says that trapping starts when one kind of wall can no longer exist: is it the same thing as the modern symmetry test?"
+quote = "It would be important to understand how this definition is related to the usual one in terms of one-form symmetries"
+paper = "2407.06268"
+where = "Conclusion"
+year = 2024
+cites = 41
+settled_by = "A proof that the two definitions agree, or a theory in which one says trapped and the other does not."
+also = []
+state = "open"
+state_note = "2601.04321 and 2607.19464 are related work in curved boxes. We found no proof that the two tests agree and no theory where they differ."
+looked = "2026-12-26"
+context = "the one conjectured in our paper is one of these: confinement in AdS is characterized by the absence of the"
+latest = ["2601.04321", "2607.19464"]
+scores = [2, 2, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "Conceptual link in confinement; a counterexample theory might exist, but wall spectra at strong coupling are hard."
+
+[[problem]]
+id = "Q0466"
+title = "Why do two opposite kinds of wall give equal and opposite quantum shifts?"
+question = "For a gluon theory in a curved box with electric-type or magnetic-type walls, the first quantum shift of a key wall operator has the same size and opposite sign. Is this an accident of the first step or a sign of a hidden relation?"
+quote = "We do not know if this is a mere coincidence of the leading contribution or if there is some mechanism explaining this relation"
+paper = "2407.06268"
+where = "Application to YM"
+year = 2024
+cites = 41
+settled_by = "A calculation of the second-order shift for both walls, or a symmetry argument that links them."
+also = []
+state = "open"
+state_note = "2511.04752 finds the same equal and opposite pattern with quarks added, at one loop, and calls for a two-loop result. We found neither a second-order calculation nor a symmetry reason."
+looked = "2026-12-26"
+context = "Interestingly enough, the leading corrections and are equal and opposite"
+latest = ["2511.04752"]
+scores = [2, 2, 4, 3, 5, 3, 3]
+scorers = 1
+score_note = "A symmetry reason could be neat, but the two-loop boundary calculation in curved space is heavy."
+
+[[problem]]
+id = "Q0469"
+title = "Is one kind of wound-up gluon loop always lighter than its partner?"
+question = "In a small twisted box, loops of gluon field wrapped around the box come in two types whose masses split at the first quantum correction. The split is proved positive for seven grid sizes up to 16. Is it positive for every size?"
+quote = "Motivated by this numerical pattern, we conjecture that"
+paper = "2612.00849"
+where = "Polarization splitting and physical observables"
+year = 2026
+cites = 0
+settled_by = "A proof from the explicit sum that the coefficient is positive for all sizes and in the limit of an infinitely fine grid."
+also = []
+state = "open"
+state_note = "The source is weeks old. We searched for proofs of this sign and found none."
+looked = "2026-12-26"
+context = "over the evaluated sizes and the last two are close to"
+latest = []
+flag = "Narrow, technical question"
+scores = [1, 4, 5, 1, 5, 5, 2]
+scorers = 1
+score_note = "First calculation: evaluate the explicit sum to large sizes and bound its tail. Narrow technical sign question."
+race = true
+
+[[problem]]
+id = "Q0470"
+title = "Do glueballs start life as pairs of wrapped-up gluon loops?"
+question = "A glueball is a particle made only of gluons. In a small twisted box, a similar particle can be shown to be two wrapped gluon loops weakly bound together. Does it turn into a real glueball as the box grows?"
+quote = "The effect of center vortices on the binding remains to be determined"
+paper = "2612.00849"
+where = "Summary and outlook"
+year = 2026
+cites = 0
+settled_by = "A lattice calculation that follows this state from small to large box size and finds a smooth match, or a level crossing."
+also = []
+state = "open"
+state_note = "The source is weeks old. We searched for lattice work following this state as the box grows and found none."
+looked = "2026-12-26"
+context_after = "persists toward large volume and connects to an ordinary four-dimensional glueball is a further spectral question"
+latest = []
+scores = [1, 1, 5, 1, 4, 1, 2]
+scorers = 1
+score_note = "Needs lattice simulations of weak glueball signals over many box sizes."
+
+[[problem]]
+id = "Q0471"
+title = "How do massless quarks gain mass as a curled-up dimension grows?"
+question = "In a gluon theory with special quarks, a small curled-up dimension leaves the quarks massless and a large one gives them mass. The switch happens at zero temperature and without freeing the quarks. Is it sudden or gradual?"
+quote = "We do not know the order of the phase transition"
+paper = "0709.3269"
+where = "Chiral symmetry realizations"
+year = 2007
+cites = 265
+settled_by = "Lattice simulations of the theory at several circle sizes that measure how the quark condensate switches on."
+also = []
+state = "open"
+state_note = "0904.1353 saw quark mass generation persist through several circle sizes on a small lattice. 2604.17848 studies a related reduced model. We found no lattice result showing how the switch happens."
+looked = "2026-12-26"
+context = "quantum phase transition at absolute zero temperature, induced solely due to quantum fluctuations"
+latest = ["0904.1353", "2604.17848", "2601.11136"]
+scores = [2, 1, 4, 4, 4, 1, 3]
+scorers = 1
+score_note = "Needs large lattice simulations with adjoint quarks."
+
+[[problem]]
+id = "Q0473"
+title = "How many kinds of electron keep two-dimensional light the same at every scale?"
+question = "In two space dimensions, light coupled to many kinds of massless electron looks the same at every scale. With few kinds, the electrons may gain mass instead. What is the smallest number that keeps the scale-free state?"
+quote = "Determining the precise extent of the conformal window of these theories"
+paper = "2311.15844"
+where = "Bootstrapping critical gauge theories"
+year = 2023
+cites = 111
+settled_by = "A numerical bootstrap or lattice result that brackets the critical number, starting with whether it is above or below four two-component electrons."
+also = ["1805.04405", "2509.02779"]
+state = "partly"
+state_note = "2107.09020 uses consistency rules to argue that two electron types do not give the scale-free state. 2410.05366 and 2612.19013 describe how the symmetry breaks. No rigorous bracket on the critical number was found."
+looked = "2026-12-26"
+context = "it is believed that the theories will flow to an IR CFT at large"
+latest = ["2107.09020", "2410.05366", "2612.19013"]
+flag = "2107.09020 is older than the source"
+scores = [2, 2, 3, 5, 4, 4, 4]
+scorers = 1
+score_note = "Wanted by lattice, bootstrap and materials groups; strong teams have pushed the numerics with only partial brackets."
+
+[[problem]]
+id = "Q0474"
+title = "Can it be proved that a three-way magnet must switch suddenly?"
+question = "In a magnet whose atoms choose among three states, the change to order is gradual on a flat sheet but sudden in a solid block, according to simulations. Can pure consistency rules prove that no gradual version exists in three dimensions?"
+quote = "It would be interesting to get a bootstrap proof of this fact, ruling out the existence of"
+paper = "2311.15844"
+where = "3-state Potts model: toward the upper critical dimension"
+year = 2023
+cites = 111
+settled_by = "Bootstrap bounds that exclude every scale-free theory with this symmetry and the right number of tunable parameters."
+also = ["2509.02779"]
+state = "partly"
+state_note = "2210.09091 finds the gradual version disappears near 2.5 dimensions, but not by proof. 2407.15497 finds a scale-free state with this symmetry in three dimensions, though not the magnet's transition."
+looked = "2026-12-26"
+context = "The 3-state Potts model has a second-order phase transition in"
+latest = ["2210.09091", "2407.15497", "2501.14320"]
+flag = "2210.09091 is older than the source. 2407.15497 means a full exclusion may be impossible"
+scores = [2, 1, 5, 3, 2, 3, 2]
+scorers = 1
+score_note = "A bootstrap exclusion may be impossible, since a scale-free state with this symmetry has been found."
+
+[[problem]]
+id = "Q0475"
+title = "What is the mystery theory found by a search for cubic magnets?"
+question = "A numerical search for scale-free theories with the symmetry of a cube shows a sharp corner that does not match the known cubic magnet. It has been named the 'Platonic' theory. Does it exist, and what fields is it made of?"
+quote = "It would be interesting to clarify this issue"
+paper = "2311.15844"
+where = "Multiscalar CFTs"
+year = 2023
+cites = 111
+settled_by = "A field theory whose computed properties match the corner, or stronger bounds that make the corner disappear."
+also = []
+state = "open"
+state_note = "1911.00522 isolates the candidate numerically but does not identify it. We found no field theory that matches and no stronger bounds that remove it."
+looked = "2026-12-26"
+context = "the Platonic CFT might have a larger symmetry and its Lagrangian description may involve more than five scalar fields"
+latest = ["1911.00522"]
+scores = [1, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: compare the corner's exponents with epsilon-expansion fixed points of larger cubic multiplets."
+
+[[problem]]
+id = "Q0476"
+title = "Why does a space-based helium experiment disagree with exact theory?"
+question = "Superfluid helium was measured in orbit to find how its heat capacity spikes at the transition. Simulations and rigorous bounds agree with each other and disagree with the result by many error bars. Was the data analysis at fault, or is something physical missing?"
+quote = "It would be interesting to perform a new statistical analysis of the experimental data to understand if the experimental error was perhaps underestimated"
+paper = "2311.15844"
+where = "Application to the O(2) model: the  controversy resolved"
+year = 2023
+cites = 111
+settled_by = "A fresh fit of the published helium data with modern models of the corrections and errors, giving the exponent and its true uncertainty."
+also = []
+state = "open"
+state_note = "2507.19265 sharpens the simulation side. 2005.12714 gets a value close to the experiment from a resummed series. We found no fresh fit of the helium data."
+looked = "2026-12-26"
+context = "decisively rules out the experimental measurement"
+latest = ["2507.19265", "2005.12714"]
+scores = [1.5, 3.5, 3, 4.5, 4, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: refit the published flight data with modern correction exponents. Useful, but far from gravity."
+
+[[problem]]
+id = "Q0478"
+title = "Can consistency rules be applied to lines of force as well as points?"
+question = "A powerful method finds the properties of scale-free theories from consistency of point-like measurements. In theories with a force like electromagnetism, the natural objects are lines or loops of force. What are the equivalent consistency rules for loops?"
+quote = "consider correlators involving open or closed Wilson lines, although formulating a conformal bootstrap program for these observables is a wide open problem"
+paper = "2311.15844"
+where = "Bootstrapping the flavor currents"
+year = 2023
+cites = 111
+settled_by = "A closed set of consistency equations for loops, tested in a theory where the loop values are known exactly."
+also = []
+state = "partly"
+state_note = "2609.04041 derives consistency limits for lines of force with corners. We found no closed set of equations for loops tested in an exactly known theory."
+looked = "2026-12-26"
+latest = ["2609.04041"]
+flag = "2609.04041 is a recent preprint"
+scores = [3, 2, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "Closed loop equations with positivity exist on lattices, but the conformal version lacks a convergent expansion."
+
+[[problem]]
+id = "Q0482"
+title = "Do new critical states exist that approximation methods cannot see?"
+question = "One approximate method predicts extra scale-free states of magnets with many spin directions, just below three dimensions. They do not show up in the standard step-by-step expansion. Are they real?"
+quote = "It would be very interesting to study these putative non-perturbative CFTs with the bootstrap"
+paper = "2501.18711"
+where = "Tricritical O(n)"
+year = 2025
+cites = 24
+settled_by = "Bootstrap bounds or another independent method that finds the predicted states near 2.8 dimensions and about 19 spin directions, or excludes them."
+also = []
+state = "open"
+state_note = "1707.04383 and 2104.02744 predict these states with one approximate method. We searched citing papers and found no independent check for or against them."
+looked = "2026-12-26"
+context = "one reaches another new non-perturbative fixed-point"
+latest = ["1707.04383", "2104.02744", "2301.01021"]
+scores = [2, 3, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: repeat the approximate flow equation at the next order and check whether the states persist. Full bootstrap is heavy."
+
+[[problem]]
+id = "Q0483"
+title = "Which exactly solved flat systems have higher-dimensional relatives?"
+question = "Hundreds of critical systems are solved exactly on a flat sheet. Some, like the Ising magnet, are members of a family that continues into higher dimensions. Which of the others are, and which exist only in two?"
+quote = "is increased, and likewise which two-dimensional CFTs belong to families of CFTs extending above"
+paper = "2501.18711"
+where = "Multicritical models"
+year = 2025
+cites = 24
+settled_by = "A criterion or a set of matched calculations near three dimensions that assigns or denies each solved system a family."
+also = []
+state = "partly"
+state_note = "2410.11714, 2510.19085 and 2611.39085 give field descriptions for several more families of flat systems. 2603.27031 finds the pattern fails for some. We found no general criterion."
+looked = "2026-12-26"
+context = "A collection of perturbative fixed-points of this class, based on discrete subgroups of"
+latest = ["2410.11714", "2510.19085", "2611.39085", "2609.10972", "2603.27031"]
+scores = [2, 2.5, 2, 3.5, 3, 3.5, 4]
+scorers = 6
+score_note = "Match multicritical field descriptions near three dimensions for more minimal models. No single agreed criterion is likely."
+
+[[problem]]
+id = "Q0484"
+title = "How exactly do real magnets with cubic crystals behave at their critical point?"
+question = "Most magnets sit on a cubic crystal, which nudges them towards a cubic type of critical behaviour. It is almost identical to the perfectly symmetric type, and precise numbers for it are missing. Can consistency rules pin it down?"
+quote = "It would be desirable to isolate the cubic theory in an island for high-precision study with the numerical conformal bootstrap"
+paper = "2507.05338"
+where = "Introduction"
+year = 2025
+cites = 14
+settled_by = "A small allowed region for the cubic theory with error bars fine enough to separate it from the fully symmetric one."
+also = ["2203.08117"]
+state = "partly"
+state_note = "2604.24840 isolates the cubic state in a small quantum simulation and gives its scaling numbers. We found no small allowed region with strict error bars."
+looked = "2026-12-26"
+latest = ["2604.24840"]
+scores = [2, 2, 5, 3, 2, 2, 2]
+scorers = 1
+score_note = "Needs very large bootstrap runs beyond four cores."
+
+[[problem]]
+id = "Q0487"
+title = "Why do real critical systems sit at the very edge of what is allowed?"
+question = "Consistency rules allow a region of possible scale-free theories. The magnet model in three dimensions sits right at a corner of that region, as if nature were optimising something. Which theories do this, and why?"
+quote = "which CFTs are described by spectra which are extremal with respect to some extremization condition"
+paper = "1805.04405"
+where = "Spectrum extraction"
+year = 2018
+cites = 1013
+settled_by = "A proof that some interacting theory exactly saturates a bound, or a general criterion for which theories can."
+also = ["2202.11012"]
+state = "open"
+state_note = "2612.37258 proposes an optimising principle that picks out the magnet model in two and three dimensions, tested numerically. It offers no proof, and we found no general criterion."
+looked = "2026-12-26"
+context_after = "empirically this seems to be the case for a variety of interesting CFTs including the 3d Ising and"
+latest = ["2612.37258", "2604.15420", "2603.18140"]
+scores = [2, 2, 2, 4, 4, 3, 3]
+scorers = 1
+score_note = "Asks for a general reason behind numerical saturation. An optimising principle was just proposed, without proof."
+
+[[problem]]
+id = "Q0489"
+title = "What causes sudden jumps in the limits on critical electron systems?"
+question = "Numerical limits on scale-free theories with electron-like particles jump abruptly in places with no known theory nearby. Do unknown theories sit at the jumps, or is it a mathematical effect in which many operators rearrange at once?"
+quote = "Understanding the mechanism behind these jumps is an important open problem"
+paper = "1805.04405"
+where = "Gross-Neveu-Yukawa models"
+year = 2018
+cites = 1013
+settled_by = "Solutions of the consistency equations on both sides of a jump that show what changes, and whether a full theory exists there."
+also = []
+state = "partly"
+state_note = "1902.05969 traces many jumps to a mathematical effect in which one operator mimics another. 2011.01959 rechecks the three-dimensional electron jump and finds this cannot fully explain it, so an unknown theory is still possible."
+looked = "2026-12-26"
+context = "reaches marginality and at smaller values of"
+latest = ["1902.05969", "2011.01959"]
+flag = "Main explanation dates from 2019. Only the leftover jump is still open"
+scores = [1.5, 2.5, 2.5, 3, 2.5, 3, 3]
+scorers = 2
+score_note = "Only one leftover jump is unexplained, and it needs heavy numerical bootstrap runs with no gravity link."
+
+[[problem]]
+id = "Q0491"
+title = "Is there only one theory with the most supersymmetry in four dimensions?"
+question = "The best-understood gluon theory has the largest amount of supersymmetry possible without gravity. Every known theory with that much symmetry is a version of it. Can it be proved that no others exist, including ones without a usual formula?"
+quote = "SYM is believed to be, even if it is not yet proved, the unique theory with the maximal possible amount of supersymmetry in four dimensions"
+paper = "2107.10097"
+where = "Operators and~Spectrum"
+year = 2021
+cites = 6
+settled_by = "A classification from symmetry and consistency alone that gives only the known gluon theories, or a consistent candidate outside the list."
+also = []
+state = "open"
+state_note = "We searched for classifications of theories with this much supersymmetry, including ones without a usual formula. We found no proof and no outside candidate."
+looked = "2026-12-26"
+latest = []
+scores = [2.5, 1.5, 5, 3.5, 3.5, 3.5, 3]
+scorers = 3
+score_note = "A clean and widely believed claim, but no known method handles theories without a formula, so a general proof looks out of reach."
+
+[[problem]]
+id = "Q0494"
+title = "What are the rules for combining energy detectors in collisions?"
+question = "The energy flowing into a distant detector is described by an operator stretched along a light ray. When two detectors are brought close, their product should be replaceable by a sum of single ones. Which operators appear, and does the order of combining matter?"
+quote = "Developing a better understanding of the space of light-ray operators and associativity of the light-ray OPE is an important open problem"
+paper = "2202.11012"
+where = "Energy conditions, light-ray operators, and event shapes"
+year = 2022
+cites = 100
+settled_by = "A proof that the combination rule gives the same answer in any order for three detectors, checked in a solvable theory."
+also = []
+state = "open"
+state_note = "Work on detectors is active, such as 2512.10796 and 2609.16114. We found no proof that three detectors combine to the same answer in any order."
+looked = "2026-12-26"
+latest = ["2512.10796", "2609.16114"]
+scores = [2, 2, 4, 4, 4, 3, 3]
+scorers = 1
+score_note = "Associativity of detector products is a hard conformal theory proof with few checkable steps."
+
+[[problem]]
+id = "Q0496"
+title = "Which quantum theories cannot be given an edge?"
+question = "Some quantum theories refuse to end at a wall, because certain hidden mismatches called anomalies have nowhere to go. No anomaly means that one known obstruction is gone, but a wall may still be impossible. What is the exact condition?"
+quote = "It is an open problem to determine when a quantum field theory can be placed on a manifold with a boundary"
+paper = "2306.07318"
+where = "text"
+year = 2023
+cites = 108
+settled_by = "A theorem listing all obstructions to a boundary, or an anomaly-free theory proved to have none."
+also = []
+state = "partly"
+state_note = "2512.23976 gives a test, in two-dimensional scale-free theories, for when a wall that respects a symmetry is impossible even without an anomaly. The list of obstructions in general is unknown."
+looked = "2026-12-26"
+latest = ["2512.23976", "2012.15861"]
+scores = [3, 1, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "A complete list of obstructions is a sweeping theorem with no definite first step."
+
+[[problem]]
+id = "Q0498"
+title = "What comes out when an electron hits a magnetic monopole that can change state?"
+question = "Massless electrons scattering off a magnetic monopole seem to come out as strange fractional states, which new symmetry ideas explain. This assumes that the monopole is infinitely heavy and has no low-energy inner states. What happens for a more realistic one?"
+quote = "It would be interesting to reconsider the problem when this is not true, for instance, if there are normalizable zero modes"
+paper = "2306.07318"
+where = "Additional Open Questions"
+year = 2023
+cites = 108
+settled_by = "The outgoing states computed for a monopole with inner states in a complete theory, such as the simplest supersymmetric one."
+also = []
+state = "partly"
+state_note = "2612.04487, 2611.07001 and 2309.00680 treat realistic monopoles with a smooth core and inner charge states. We found no full calculation in the simplest supersymmetric theory."
+looked = "2026-12-26"
+context = "the monopole is infinitely heavy and has an internal gap"
+latest = ["2612.04487", "2611.07001", "2309.00680", "2611.17416"]
+flag = "Fast-moving area, so check again before starting"
+scores = [3, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: partial-wave scattering of massless fermions off a monopole with a rotor and zero modes. Fast-moving field."
+
+[[problem]]
+id = "Q0500"
+title = "Does every symmetry of a quantum theory have a conserved current?"
+question = "Noether's theorem says that each continuous symmetry gives something conserved that flows from place to place. In quantum theory this can fail, for example when lines of force also carry the symmetry's charge. What are the exact conditions for it to hold?"
+quote = "It is a long-standing question to determine to what extent, or under what conditions, this theorem holds in Quantum Field Theory"
+paper = "2205.03412"
+where = "Introduction"
+year = 2022
+cites = 57
+settled_by = "A proof that the theorem holds for all theories without this kind of line charge, or a counterexample."
+also = ["1602.07982"]
+state = "open"
+state_note = "2309.03264 links missing currents to charged line-like objects in one known case. We found no general proof and no counterexample."
+looked = "2026-12-26"
+latest = ["2309.03264"]
+flag = "2309.03264 is by the same authors as the source"
+scores = [3, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "A general proof needs axiomatic field theory. No obvious first calculation beyond hunting for a counterexample among free fields."
+
+[[problem]]
+id = "Q0501"
+title = "How do quantum effects spoil symmetries that cannot be undone?"
+question = "Ordinary symmetries can suffer 'anomalies', and each one is fully described by a simple theory in one higher dimension. Newer symmetries that cannot be undone also have anomalies, but the matching description is missing. What replaces it?"
+quote = "because the notion of background fields for non-invertible symmetries is still poorly understood, a systematic understanding of this AnomTFT is lacking"
+paper = "2301.07112"
+where = "Anomalies of non-invertible symmetries"
+year = 2023
+cites = 218
+settled_by = "A general definition of anomaly for these symmetries that reduces to the known one and predicts allowed low-energy behaviour."
+also = ["2308.11707"]
+state = "partly"
+state_note = "2308.11706 defines two levels of anomaly for one class of these symmetries in four dimensions, and 2612.39100 limits the low-energy behaviour of another class. We found no general definition."
+looked = "2026-12-26"
+latest = ["2308.11706", "2612.39100"]
+scores = [3, 1, 2, 5, 3, 3, 4]
+scorers = 1
+score_note = "Many groups want it, but a general mathematical definition is a long programme."
+
+[[problem]]
+id = "Q0515"
+title = "Is the standard formula for the decay of empty space complete?"
+question = "The rate at which an unstable vacuum decays is found from one special solution called the bounce. In a chain of weakly linked quantum systems this gives a wrong answer unless solutions with complex-valued time are added. Do they also matter in the smooth limit used for our universe?"
+quote = "whether additional contributions arise there is an open question"
+paper = "2612.17589"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "The decay rate of the chain followed numerically towards the smooth limit and compared with the bounce formula."
+also = []
+state = "open"
+state_note = "2612.17589 shows complex-time solutions matter in one tilted double well. We found no numerical study that follows the chain to the smooth limit. 2612.28300 and 2512.00542 simulate decay by other methods."
+looked = "2026-12-26"
+context = "This example shows that the bounce alone need not determine the decay rate"
+latest = ["2612.17589", "2612.28300", "2512.00542"]
+scores = [3, 3, 4, 2, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: tunnelling rate of a few coupled double wells by exact diagonalisation, refined towards the smooth limit, against the bounce formula."
+
+[[problem]]
+id = "Q0518"
+title = "Is a particle's mass hidden in a series that seems to miss it?"
+question = "In some theories, massless ingredients produce a massive particle, an effect invisible in the usual step-by-step series. An idea called resurgence says that the way the series diverges encodes the missing mass. Is this true for a simple two-dimensional cousin of the strong force?"
+quote = "We conjecture that the mass gap is a resurgent function, at least in the small"
+paper = "1210.2423"
+where = "Conclusion: Towards a non-perturbative continuum  definition of QFT"
+year = 2012
+cites = 293
+settled_by = "An exact or high-order calculation that rebuilds the mass from the series on a small circle, then without the circle."
+also = []
+state = "partly"
+state_note = "Without a circle, 2011.12254 rebuilds the energy from the series in one model, matching the exact result. In a close cousin, 2112.11741 finds that the leading hidden term is missing from the series, so the idea can fail."
+looked = "2026-12-26"
+latest = ["2011.12254", "2112.11741", "2205.04495", "2603.17943"]
+scores = [2, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Later results already show success in one model and failure in a cousin, so the claim is splintering."
+
+[[problem]]
+id = "Q0546"
+title = "Does relabelling the fields change the physics when spacetime is curved?"
+question = "In flat space it is proved that rewriting a theory in new variables leaves every collision result unchanged. Theories of modified gravity rely on the same trick in curved space, where even the idea of a collision is harder to define. Does the result still hold?"
+quote = "there is no proof that field re-definitions leave the S-matrix invariant in curved spacetimes"
+paper = "2105.12582"
+where = "Small-scale Effects in f() Theories"
+year = 2021
+cites = 517
+settled_by = "A theorem for a stated class of curved spacetimes, or a clear example in which a measurable prediction changes."
+also = []
+state = "partly"
+state_note = "2404.05712 and 2412.12247 show that suitable quantities in expanding space survive relabelling in perturbation theory. 2606.06282 shows measured patterns can change through edge terms at the end of inflation. No general theorem was found."
+looked = "2026-12-26"
+context = "both frames should be equivalent at least where the field re-definition is well defined"
+latest = ["2404.05712", "2412.12247", "2606.06282", "2508.12856"]
+scores = [3, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: hunt for a counterexample using boundary terms and horizons in a solvable curved background."
+
+[[problem]]
+id = "Q0792"
+title = "Can a measure of spreading tell chaotic quantum fields from orderly ones?"
+question = "Krylov complexity tracks how far a simple operation spreads through a quantum system as time passes. In small systems it helps to separate chaotic from exactly solvable behaviour, but in quantum field theory the usual signal can look the same for both. Is there a finer version that works?"
+quote = "Whether and how precisely Krylov complexity distinguishes chaotic from integrable QFTs remains an open question"
+paper = "2503.10753"
+where = "Epilogue"
+year = 2025
+cites = 165
+settled_by = "A quantity computed in one chaotic and one solvable field theory that differs clearly, with a reason why."
+also = []
+state = "partly"
+state_note = "2609.02228 and 2603.19359 give refined Krylov measures that remove false signs of chaos, but in small or simple many-body systems. No clean comparison of a chaotic and a solvable field theory was found."
+looked = "2026-12-26"
+latest = ["2609.02228", "2603.19359", "2503.10753"]
+scores = [2, 3, 2, 4, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: compare Lanczos coefficients in truncated chaotic and solvable two-dimensional field theories. The measure remains loosely defined."
+
+[[problem]]
+id = "Q0794"
+title = "How hard is it to build a general state of an interacting quantum field?"
+question = "Complexity counts the simple steps needed to make one quantum state from another. In theories that look the same at every scale, it can be calculated only for states linked by the symmetry itself. How do you define and calculate it for states that aren't?"
+quote = "live within the same conformal family; the extension to a larger family of CFT states is still an open question"
+paper = "2503.10753"
+where = "Circuits in the conformal group in d 2 sec.cft"
+year = 2025
+cites = 165
+settled_by = "A finite definition with a worked calculation linking states from different symmetry families."
+also = []
+state = "open"
+state_note = "Searched for complexity between different conformal families and in interacting field theories. No finite definition with a worked example was found; nothing goes beyond the source review 2503.10753."
+looked = "2026-12-26"
+latest = ["2503.10753"]
+scores = [2, 2, 2, 4, 4, 3, 3]
+scorers = 1
+score_note = "Depends on which definition of complexity is chosen."
+
+[[problem]]
+id = "Q0844"
+title = "How do you calculate collisions that make magnetic monopoles?"
+question = "Many unified theories predict monopoles, particles with a single magnetic pole. Their force is so strong that the usual step-by-step method of particle physics fails, so searches rely on rough guesses for how often colliders would make them. Is there a consistent way to calculate this?"
+quote = "It has not yet proved possible to develop generally consistent schemes for calculating processes involving real or virtual magnetically charged particles."
+paper = "hep-ex/0602040"
+where = "Eikonal approximation"
+year = 2006
+cites = 211
+settled_by = "A consistent calculation of monopole pair production in particle collisions with a controlled error, for example on a lattice."
+also = ["1510.07125"]
+state = "partly"
+state_note = "Production in heavy-ion magnetic fields can be calculated without assuming a weak force (1902.04388). 2603.24200 argues that resummation justifies collider estimates, using a simplified model. We found no lattice calculation."
+looked = "2026-12-26"
+latest = ["1902.04388", "2603.24200"]
+scores = [2, 2, 4, 4, 3, 2, 4]
+scorers = 1
+score_note = "No controlled method exists for such a strong force, and lattice pair production in real collisions is beyond our machine."
+
+[[problem]]
+id = "Q0904"
+title = "What rules govern the soft particles left by broken supersymmetry on a grid?"
+question = "When supersymmetry breaks, it must leave behind a matter particle that costs almost no energy to excite. Grid models of electrons with exact supersymmetry show such particles, but their energies are only known roughly, model by model. Is there one general theory that predicts how their energy depends on momentum?"
+quote = "It would be a very interesting open problem to pursue this direction and construct a systematic theory for low-energy"
+paper = "2308.03346"
+where = "Dispersion of NG fermions"
+year = 2023
+cites = 5
+settled_by = "A low-energy theory that gives the correct energy curve for several known models, checked by exact numerics."
+also = []
+state = "open"
+state_note = "Searched for a general low-energy theory of these particles on a grid. Papers work model by model and find cubic energy curves (1612.02285, 1712.01148); 2502.20815 explains one odd counting."
+looked = "2026-12-26"
+latest = ["1612.02285", "1606.03947", "1712.01148", "2502.20815"]
+scores = [1, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: exact diagonalisation of several grid models to fit one low-energy form. Useful to lattice supersymmetry only."
+
+[[problem]]
+id = "Q0907"
+title = "Can five-dimensional quantum theories stay self-similar without supersymmetry?"
+question = "In five dimensions, forces like those of the Standard Model normally stop making sense at high energy. With supersymmetry, special theories exist that look the same at every scale and avoid the problem. Are there any without supersymmetry?"
+quote = "A still open question is whether non-supersymmetric ones exist."
+paper = "2109.02662"
+where = "Introduction and summary of results"
+year = 2021
+cites = 25
+settled_by = "A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can."
+also = ["2201.02190"]
+state = "open"
+state_note = "Evidence but no proof: a phase transition in deformed SU(2) theory (2001.00023), a large-N study (2207.11162) and an expansion method (2107.00342). No lattice or bootstrap confirmation was found."
+looked = "2026-12-26"
+context_after = "Investigations in this direction have been done mostly using the"
+latest = ["2001.00023", "2207.11162", "2107.00342"]
+scores = [2, 2, 5, 5, 4, 2, 4]
+scorers = 1
+score_note = "A clean yes or no, but it needs large lattice runs or a hard bootstrap. Matters mainly for field theory in five dimensions."
+
+[[problem]]
+id = "Q0950"
+title = "Is the simplest theory of fermions extreme in a wider sense?"
+question = "In one-dimensional quantum theories, consistency rules limit the gap to the first new state, and non-interacting fermions hold the record. The authors guess this still holds when the two ways of splitting a collision may contain different states. Is that right?"
+quote = "We conjecture that the s-channel gap in this more general problem is still maximized by the fermionic mean field theory"
+paper = "1905.01319"
+where = "Functionals for a generalized crossing equation"
+year = 2019
+cites = 123
+settled_by = "A proof using an explicit extremal functional, or a numerical search that finds a larger gap."
+also = []
+state = "open"
+state_note = "Searched for mixed one-dimensional fermion bounds. 2307.01257 finds mixed-correlator bounds saturated by free bosonic fields, not the fermion statement asked here. No proof or counterexample found."
+looked = "2026-12-26"
+latest = ["2307.01257"]
+scores = [1, 3, 5, 2, 4, 4, 2]
+scorers = 1
+score_note = "Run a one-dimensional numerical bootstrap with unequal channels and look for larger gaps. Clean but purely internal to the subject."
+
+[[problem]]
+id = "Q1003"
+title = "Must every adjustable four-dimensional theory have a strong-weak mirror symmetry?"
+question = "Some supersymmetric theories have a dial for the strength of their force and look the same at every scale. In famous cases, turning the dial to very strong gives back a weak theory, a symmetry called S-duality. Must that happen for all such theories?"
+quote = "it is an open question whether 4d SCFTs with conformal manifolds must admit a generalized S-duality group action"
+paper = "2201.05093"
+where = "Non-perturbative corrections to the variance"
+year = 2022
+cites = 88
+settled_by = "A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry."
+also = []
+state = "open"
+state_note = "Searched S-duality with conformal manifolds, cusps and counterexamples, in INSPIRE and on the web. No general argument or theory without a dual weak point found. No recent paper naming the question was found."
+looked = "2026-12-26"
+latest = []
+scores = [2, 2, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "Interesting structural question within supersymmetric theories. A counterexample search has no obvious finite scope."
+
+[[problem]]
+id = "Q1033"
+title = "Is there a critical state of matter that needs no tuning at all?"
+question = "Most critical points need a knob, such as temperature, set exactly right. Consistency rules for electron-like particles in three dimensions show an unexplained jump that could be a 'dead-end' theory, where nothing can push the system away. Is it a real theory, or a quirk of the method?"
+quote = "CFT remains open and merits further study"
+paper = "2203.08117"
+where = "3d Fermionic Models"
+year = 2022
+cites = 90
+settled_by = "A higher-precision or multi-quantity calculation that either isolates the theory in a small region or makes the jump disappear."
+also = []
+state = "open"
+state_note = "No study isolating or removing the jump found. 2602.13383 finds many strong unexplained features in three-dimensional stress-tensor bounds, which leaves room for unknown theories but does not identify this one."
+looked = "2026-12-26"
+context = "effect couldn't fully explain the feature"
+latest = ["2602.13383", "2609.13370"]
+scores = [2, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Needs high-precision bootstrap with several correlators, beyond four cores for a decisive answer."
+
+[[problem]]
+id = "Q1034"
+title = "What is the simplest supersymmetric scale-free theory in four dimensions?"
+question = "Consistency rules for supersymmetric theories in four dimensions show a mysterious kink in their limits. In other cases kinks like this mark a real theory. Which theory, if any, sits here, and is it the simplest one?"
+quote = "Another intriguing target is a mysterious kink which appears in the bootstrap bound on the leading non-chiral operator appearing in the chiral-antichiral OPE."
+paper = "2203.08117"
+where = "4d Gauge Theories"
+year = 2022
+cites = 90
+settled_by = "A known construction whose properties match the kink, or sharper calculations that show the kink isn't a real theory."
+also = []
+state = "partly"
+state_note = "2408.02953 finds a supersymmetric gauge-theory fixed point with smaller central charges than the earlier minimal candidate in 1602.04817. Neither has been shown to match the kink, whose predicted central charge is much lower."
+looked = "2026-12-26"
+latest = ["2408.02953", "1602.04817"]
+scores = [2, 3, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Match central charges and dimensions of known gauge fixed points to the kink. Earlier candidates have failed."
+
+[[problem]]
+id = "Q1035"
+title = "Can we pin down a flat critical system that has no hidden regularity?"
+question = "Nearly all exactly solved two-dimensional critical systems are 'rational', meaning they are built from finitely many blocks. Three linked copies of a simple magnet, the three-state Potts model, seem to flow to one that isn't. Can this be proved?"
+quote = "It seems likely that this IR CFT is irrational, although this has not been proven yet."
+paper = "2509.02779"
+where = "1984 - Belavin, Polyakov, Zamolodchikov"
+year = 2025
+cites = 13
+settled_by = "A proof that the final state has infinitely many basic blocks and no larger hidden symmetry, or the discovery of such a symmetry."
+also = []
+state = "partly"
+state_note = "2611.03565 confines three coupled three-state Potts models to a small allowed region that excludes the decoupled theory, using Virasoro blocks. This is numerical support, not a proof of irrationality or of no hidden symmetry. 2405.19416 found a similar region."
+looked = "2026-12-26"
+context_after = "without the rationality assumption, i.e. for infinitely many Virasoro primaries"
+latest = ["2611.03565", "2405.19416", "2512.23664"]
+scores = [2, 2, 4, 3, 3, 3, 2]
+scorers = 1
+score_note = "No method proves irrationality. More numerical bootstrap would only add support."
+race = true
+
+[[problem]]
+id = "Q1036"
+title = "In six dimensions, is zooming out always a one-way trip?"
+question = "In two and four dimensions, a number called a always falls as you look at a quantum theory at larger scales, so the trip can't be undone. The same is expected in six dimensions, where some of the strangest theories from string theory live. There is strong evidence for some special supersymmetric theories. Can it be proved in general?"
+quote = "it is still an open problem to establish the"
+paper = "1912.09479"
+where = "Supersymmetry and the a-theorem"
+year = 2019
+cites = 11
+settled_by = "A general proof in six dimensions, or an explicit flow between two sound theories where the number goes up."
+also = ["1506.03807"]
+state = "partly"
+state_note = "2312.17178 proves the inequality for Higgs-branch flows between the A-type orbi-instanton supersymmetric theories. No general six-dimensional proof or counterexample was found."
+looked = "2026-12-26"
+context = "The classification of 6d SCFTs has provided strong evidence for the"
+latest = ["2312.17178"]
+flag = "General case still open."
+scores = [3, 2, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "The dilaton argument fails to fix the sign in six dimensions. Only checks of more supersymmetric flows look feasible."
+race = true
+
+[[problem]]
+id = "Q1038"
+title = "In three dimensions, when does scale symmetry guarantee the larger conformal symmetry?"
+question = "Critical points look the same at every zoom level. Most also have conformal symmetry, a larger one that preserves angles, and precise predictions for real magnets rely on it. In three dimensions, which conditions guarantee that the larger symmetry comes too?"
+quote = "the appropriate conditions are not known, but conformal invariance appears in many examples"
+paper = "1602.07982"
+where = "Landmarks in the Space of QFTs"
+year = 2016
+cites = 509
+settled_by = "A proof from a stated list of conditions, together with examples that show what goes wrong when one is dropped."
+also = []
+state = "open"
+state_note = "No three-dimensional proof found. 2309.02514 studies the dipolar magnet fixed point, which is scale but not conformal invariant, and argues that a shift symmetry protects the virial current in all known local examples. That maps failures but proves no sufficient conditions."
+looked = "2026-12-26"
+context = "it has been proven that Lorentz-invariance and unitarity are sufficient conditions"
+latest = ["2309.02514"]
+scores = [3, 2, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Finding counterexamples is possible, but a sufficient list of conditions has resisted strong people for decades."
+
+[[problem]]
+id = "Q1041"
+title = "Does an ordinary calculation secretly know when a material will superconduct?"
+question = "Step-by-step calculations for electrons in a metal never show the energy gap that makes a superconductor, however far they go. The conjecture is that the gap sets how fast the series blows up. This works in solvable one-dimensional models. Is it true in general, including in three dimensions?"
+quote = "we conjectured that this gap determines the large order behavior of conventional many-body perturbation theory"
+paper = "2006.05131"
+where = "text"
+year = 2020
+cites = 24
+settled_by = "High-order series for models that aren't exactly solvable, compared with their known gap."
+also = ["2209.15386"]
+state = "open"
+state_note = "Searched superconducting gap with Borel, renormalon and large-order terms. Found only solvable one-dimensional models (2006.05131, 2010.16174). No high-order series for non-solvable or three-dimensional cases found."
+looked = "2026-12-26"
+latest = ["2006.05131", "2010.16174"]
+scores = [2, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "Compute high-order diagrams for a small non-solvable model and compare growth with its gap. Three dimensions is far harder."
+
+[[problem]]
+id = "Q1042"
+title = "How do you calculate effects that step-by-step methods always miss, from scratch?"
+question = "In theories like that of the strong force, the usual series diverges, and extra tiny terms must be added to get exact answers. We can sometimes guess these from the way the series fails, or read them from exact solutions. Is there a direct rule for calculating them?"
+quote = "a crucial open question will be to find a generalization of perturbation theory which makes it possible to calculate the trans-series from first principles"
+paper = "2108.02647"
+where = "Conclusions"
+year = 2021
+cites = 61
+settled_by = "A general recipe that reproduces the known extra terms in solvable models without using their exact solutions, and then works in one that isn't solvable."
+also = ["2006.05131", "2209.15386", "2112.13999"]
+state = "partly"
+state_note = "2609.28638 derives the leading renormalon ambiguity from a contour and the large-N path integral in the Gross-Neveu model, without fixing it by matching. 2504.12044 studies a simple superrenormalizable renormalon. No general recipe that works in non-solvable theories was found."
+looked = "2026-12-26"
+latest = ["2609.28638", "2504.12044"]
+scores = [3, 2, 2, 4, 3, 2, 4]
+scorers = 1
+score_note = "A general recipe is a programme rather than a problem, and strong groups are working on it."
+
+[[problem]]
+id = "Q1043"
+title = "Why does decoding a runaway series work in one theory but not its twin?"
+question = "Resurgence is a way to recover hidden physics from a series that never settles down. In two similar solvable two-dimensional theories, it succeeds in one and fails in the other when the number of fields is large. What makes the difference?"
+quote = "It would be also important to understand why resurgence seems to be so successful in the PCF model"
+paper = "2108.02647"
+where = "Conclusions"
+year = 2021
+cites = 61
+settled_by = "A stated mathematical property that holds in the first model, fails in the second and correctly predicts the outcome in a third."
+also = []
+state = "open"
+state_note = "Searched median resummation, large N, sigma models and Gross-Neveu. 2204.13365 finds resurgence fails for the O(3) model but works for the related disk capacitor. No stated property with predictive power found."
+looked = "2026-12-26"
+latest = ["2204.13365"]
+scores = [2, 3, 2, 3, 3, 3, 3]
+scorers = 1
+score_note = "Compare large-order data for solvable models and guess the property. A convincing third test is unclear."
+
+[[problem]]
+id = "Q1047"
+title = "Is there an exact test for whether quarks are trapped when matter is hot?"
+question = "Ordinary tests for trapped quarks fail once pairs of quarks can pop out of empty space. A newer test asks whether pulling charges apart always costs more energy with distance. It should fail in very hot matter, but nobody has found the quantity that shows this. Does one exist?"
+quote = "thereby demonstrating a sharp separation between the confinement and high temperature phases of QCD, is at present an open problem"
+paper = "1708.08979"
+where = "Finite temperature"
+year = 2017
+cites = 46
+settled_by = "A calculable quantity that simulations show changing sharply between cold and very hot matter."
+also = []
+state = "open"
+state_note = "Searched separation-of-charge confinement, order parameters with dynamical quarks and later work by the same authors. 2604.01166 studies charged states in gauge Higgs theory. No calculable quantity showing the thermal change was found."
+looked = "2026-12-26"
+latest = ["2604.01166"]
+scores = [2, 2, 2, 4, 4, 2, 2]
+scorers = 1
+score_note = "No candidate quantity exists, so there is no first calculation. Testing one would need lattice runs with quarks."
+
+[[problem]]
+id = "Q1048"
+title = "How strongly do quark-like masses run at the edge of scale-free behaviour?"
+question = "With enough kinds of quark, a strong force stops trapping them and looks the same at every scale. One number, the mass anomalous dimension, says how fast masses change with scale. Its value just before trapping sets in decides whether some theories of a composite Higgs can work. What is it?"
+quote = "An open question relating to the loss of conformality in the CBZ fixed points is the anomalous mass dimension"
+paper = "2005.01721"
+where = "Bounds near the critical flavor number"
+year = 2020
+cites = 57
+settled_by = "Agreement between grid simulations, consistency bounds and series methods on its value for one theory at the edge."
+also = []
+state = "open"
+state_note = "Lattice groups report fixed points for ten flavours (2306.07236) and twelve (2402.18038), but the edge itself is still disputed: 2611.30669 puts it at seven to eight flavours and 2608.23674 near 8.5. No agreed edge value found."
+looked = "2026-12-26"
+latest = ["2306.07236", "2402.18038", "2611.30669", "2608.23674"]
+scores = [2, 1, 3, 3, 4, 1, 4]
+scorers = 1
+score_note = "The edge value needs large lattice simulations, and even the location of the edge is disputed."
