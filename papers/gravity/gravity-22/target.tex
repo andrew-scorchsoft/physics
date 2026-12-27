@@ -1,0 +1,95 @@
+\newpage
+\section{An auxiliary exterior specified by an integral equation}\label{target}
+Work in $x=b/h\in(0,1]$ and use $\dot{\ }=x\partial_x$. At a smooth step take $0<k\ll1$, $\delta=\Lambda k$ and $\eta=\Lambda\sqrt k$. All small-$k$ estimates are uniform on each fixed compact interval of $\Lambda>\Lambda_*=8c(4+t)/[9t^2(2+t)]$. We want a segment with an exponential potential and a slowly varying electric slope. Its lower end will be joined to the old solution. The following integral construction defines the segment all the way down to $x=0$ for calculation only.
+
+\subsection{Electric law}
+For a continuous trial $1\le G\le B=2+c$ on $[0,1]$, let
+\begin{align}
+ L_x&=\sqrt k\int_x^1 G(s)\,\D\log s,\qquad
+ S=\sigma+\eta(\sin L_x-c_\circ),\qquad H=G(G+S),\label{S}\\
+ J(x)&=N\exp\!\left(k\int_x^1 H(s)\,\D\log s\right),\qquad
+ \int_0^1 J\,\D x=1,\qquad c_\circ=\int_0^1 J(x)\sin L_x\,\D x .\label{J}
+\end{align}
+The notation $L_x$ denotes a phase, distinct from the limiting constant $L$. Here $N$ normalises the integral for a given $c_\circ$, then the last equation fixes $c_\circ$. In particular
+\begin{equation}\label{centering}
+ \int_0^1 SJ\,\D x=\sigma,\qquad \sigma=4c/(3t)-2>-2/3 .
+\end{equation}
+Set $C_p(x)=c-t\int_0^x J(s)\,\D s$, $A_p=txJ$, $u=kG^2$ and define
+\begin{align}
+ r(x)&=x^3\exp\!\left(\int_x^1 u\,\D\log s\right),&
+ m(x)&=\int_x^1 r(s)C_p(s)\,\D\log s,\nonumber\\
+ n&=m/r,& I(x)&=t\int_x^1 (2+S)J\,\D s/8,\qquad
+ G=1+I/n .\label{fixed}
+\end{align}
+Arguments inside integrals are the dummy variable. The last equation is the fixed point. The ratio extends by continuity at both ends. Notice $I(0)=c/6$ exactly.
+
+\subsection{The purpose of centring}
+On this segment $e=2\sqrt k\,G$ and $L_x=(\psi-\phi)/2$ where $\psi$ is the horizon field. Since $\dot J=-kHJ$, the reconstructed $K=gtqJ/(Q^2h)$ satisfies
+\begin{equation}\label{ell}
+ (\log K)_\phi=-\sqrt k\,S/2,\qquad
+ (\log K)_{\phi\phi}=\delta\cos L_x/4 .
+\end{equation}
+Every fixed positive derivative of $\log K$ is therefore small. For the main theorem, positive curvature on part of the segment provides an energy margin. The exact integral~\eqref{centering} fixes the incoming scalar condition, which is sensitive even to a small error accumulated over the whole segment.
+
+\newpage
+\section{Existence and uniform estimates}\label{contraction}
+For $|c_\circ|\le1$ and $\eta<1/12$, $|S-\sigma|<1/6$. Fix $M>B(B+|\sigma|+1)$. Then $0<H<M$ and
+\[
+ 1-Mk\le N\le1,\qquad 1-Mk\le J(x)\le x^{-Mk}.
+\]
+Write $\ell=|\log x|$, $d=\|\Delta G\|_\infty$ for a difference of two trials. Then $|\Delta L_x|\le\sqrt k\,\ell d$. The mean value theorem in the exponential, followed by normalisation, gives
+\[
+ |\Delta J|\le C k(1+\ell)^2x^{-Mk}(d+\eta|\Delta c_\circ|).
+\]
+Indeed the integral in its exponent changes by at most $Ck[(\ell+\ell^2)d+\eta\ell|\Delta c_\circ|]$. The displayed bound has integrable weight uniform for small $k$. Consequently the last map in~\eqref{J} takes $[-1,1]$ into itself with Lipschitz constant $O(k\eta)$ at fixed $G$. Its unique fixed value obeys $|\Delta c_\circ|=O(\sqrt k\,d)$ between trials.
+
+\subsection{Contraction for the slope}
+$J$ decreases and averages one. Thus $I\le t(2+\sigma+1/6)(1-x)/8$ and
+\[
+ n\ge\int_x^1 (s/x)^{3-Mk}\,\D\log s\ge1-x .
+\]
+So the new slope belongs to $[1,B]$. We have
+\[
+ \|\Delta C_p\|_\infty\lesssim kd,\quad
+ |\Delta r|\lesssim k\ell x^{3-Mk}d,\quad
+ \left|\frac{\Delta m}{1-x}\right|\lesssim kd,\quad
+ \left|\frac{\Delta I}{1-x}\right|\lesssim(k+\delta)d .
+\]
+For the last two estimates integrate over the full interval when $x\le1/2$. For $x\ge1/2$ bound each integrand in supremum norm. Since $m/(1-x)\ge1/3$, the map $1+r[I/(1-x)]/[m/(1-x)]$ contracts for small $k$. This proves existence and uniqueness in this trial class.
+
+\subsection{Endpoint control}
+Near one, continuous $G$ gives $C^1$ functions $r,C_p,S,J$ and hence $C^1$ integrands for $m,I$. Dividing by $1-x$ amounts to averaging. Iteration gives smoothness with bounds for every fixed order on $[1/2,1]$, uniformly as $k\to0$. Near zero, $G-1=O(r)$, and each fixed positive log derivative of $G$ is $O_j(r)$. To see this differentiate $rI/m$, using $m$ bounded below and the equations for the other factors. The log derivatives of $L_x$ of positive order are bounded, those of $A_p$ are $O_j(A_p)$, and $\dot r=(3-u)r$. These bounds propagate inductively even though the phase itself can grow without bound.
+
+\newpage
+\section{The exact exponential reference}\label{reference}
+On an interval ending at the horizon use $C=C_p$, $A=A_p$, $e=2\sqrt k\,G$, $R=\lambda r$ and $f=\lambda m$ for any $\lambda=gh^3/q_h>0$. In particular $n=f/R$. The equations on this interval include
+\begin{equation}\label{system}
+ \dot n=-(3-u)n-C,\qquad
+ \dot A=(1-kH)A,\qquad
+ \dot{[n(G-1)]}=-(2+S)A/8 .
+\end{equation}
+The last identity is the first integral that makes the construction work. The derivative of the exponential factor below will hold exactly even when the join changes the normalisation $\lambda$.
+
+Define
+\begin{equation}\label{ystar}
+ y_*^2=\frac{(3-u)f+R(C+A/4)}{3-k},\quad y_*>0,\qquad W_*=qy_* .
+\end{equation}
+The inverse formula in Section~\ref{setup} yields $U=-2(3-k)W_*^2$. We claim
+\begin{equation}\label{exact}
+ \dot{\log y_*}=kG(1-G),\qquad (W_*)_\phi=\sqrt k\, W_*/2,\qquad
+ U=8(W_*)_\phi^2-6W_*^2 .
+\end{equation}
+Indeed write $D_0=(3-u)f+R(C+A/4)$. Then
+\[
+ \dot D_0=-\dot u f-kRA(G^2+H)/4,\qquad
+ n\dot G=[(3-u)n+C](G-1)-(2+S)A/8 .
+\]
+Substitution gives $\dot D_0=2kG(1-G)D_0$. Now use $\dot q=uq$ and $\dot\phi=2\sqrt kG$. Thus an exact reference superpotential exists throughout the segment, with all field derivatives explicit. It may differ from the superpotential arriving from the original boundary. That discrepancy is the main matching issue.
+
+\subsection{What happens in the small slope limit?}
+By dominated convergence $J\to1$ in $L^1$, $C_p\to C_*=c-tx$, $r\to x^3$ and $m\to m_0$ with $m_0(0)=(4+t)/12$. At fixed $x>0$,
+\[
+ m_0(x)=\frac{c(1-x^3)}3-\frac{t(1-x^4)}4,\qquad
+ G_0(x)=1+\frac{c x^3(1-x)}{6m_0(x)} .
+\]
+This convergence holds in $C^1$ on each $[\epsilon,1]$ by the endpoint bounds and compactness. The endpoint averages give $G_0(1)=1+c/6$ while $c_\circ=O(\sqrt k)$ follows from $|\sin L_x|\le B\sqrt k|\log x|$. Retaining the full integral equation at positive $k$ avoids differentiating a truncated small-$k$ expansion with respect to the field. Each such derivative could otherwise lose a power of $1/\sqrt k$.

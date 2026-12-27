@@ -404,6 +404,21 @@ checks = "Separate readings of root positivity, derivative estimates, the energy
 leaves_open = "Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?"
 
 [[paper]]
+id = "G22"
+title = "Charged horizons with identical response"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-22"
+pdf = "charged-horizons-with-identical-response.pdf"
+summary = "One analytic action can realise infinitely many charged planar areas with the same energy, flux, chemical potential and charge response. The full open interval of responses is attainable, with integrable coupling derivatives of every positive order."
+verdict = "Version 2 answers D57 and D67 conditionally. The sharp range at unit inputs is (1/4, 1). Temperature distinguishes the areas. The all-wavelength mode conclusion assumes the G16 physical reduction and boundary conditions. No external specialist review."
+builds_on = ["G15", "G16", "G19", "G20"]
+ai = "OpenAI Codex with parallel derivations and critical readings"
+checks = "Independent derivations of the necessary bounds, critical readings of shooting, coupled inequalities and analytic correction, exact SymPy checks and 13 numerical cases on the auxiliary profile with a collapsed boundary interval. The full proof has no formal verification."
+leaves_open = "At a singular Hessian can the longitudinal energy stay nonnegative at every momentum? Does bounded continuation to a fixed complex strip force finitely many areas?"
+
+[[paper]]
 id = "F01"
 title = "The price of a conspiracy"
 date = "2026-12-26"

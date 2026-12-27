@@ -1112,11 +1112,11 @@ result = "R136"
 why = "A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result."
 
 [[find]]
-id = "N82"
+id = "N100"
 title = "Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas."
 use = "Researchers modelling charged horizons can distinguish pointwise control of the action and its first derivatives from control of the number of admissible states."
 size = "useful"
-results = ["R150"]
+results = ["R178"]
 closest = "G17 needs a divergent force and reciprocal coupling. Mohsenvand (2612.01537v2, Section XXIII) gives a neutral two-field family with radial instability. Promsiri et al. (2302.04654, Section III) study charged planar scalarisation with a bounded reciprocal coefficient."
 ours = "We found no earlier fixed-action example with a prescribed positive-limit list, these global bounds and the same three inputs passing both local tests and the stated mode exclusion."
 search = "full"
@@ -1144,7 +1144,7 @@ id = "N86"
 title = "An infinite charged area list survives even when three derivatives of the couplings vanish at infinity."
 use = "Researchers testing gravity inverse problems can exclude divergent second derivatives in the linearised equations as a necessary source of the ambiguity."
 size = "useful"
-results = ["R157"]
+results = ["R179"]
 closest = "G19 loses second-derivative control. Cadoni and Pani (1102.3820, Section 5) consider quadratic couplings outside the global bounds. Mohsenvand (2612.01537v2, Section XXIII) has a neutral two-field family with radial instability."
 ours = "We found no earlier single-action example prescribing such a list with a potential floor, bounded positive gauge coefficient and reciprocal, decay through third order, the local tests and the stated mode exclusion."
 search = "full"
@@ -1152,3 +1152,30 @@ searched = "27 December 2026. Web and full-text arXiv searches, recent papers, r
 paper = "G20"
 paper_note = "A mathematical construction relying on earlier research drafts. The theory may depend on the prescribed sequence."
 notes = "papers/gravity/gravity-20"
+
+[[find]]
+id = "N101"
+title = "Even a shared local charge response and integrable coupling derivatives of all orders leave infinitely many charged areas."
+use = "Researchers inferring horizon areas can distinguish information supplied by static electric response from the temperature and absolute entropy. A proposed finiteness theorem can be tested against a single analytic action with bounded total variation at every fixed derivative order."
+size = "useful"
+results = ["R180", "R181"]
+closest = "G20 has an unbounded fourth derivative. Mohsenvand (2612.01537v2, Sections XXIII and XXV) has a neutral two-scalar family with radial instability. Promsiri et al. (2302.04654, Section III) read off mass and chemical potential from the planar solutions."
+ours = "We found no earlier example combining the prescribed positive-limit areas, one analytic action with these global bounds, the local tests and the same adjustable charge response. The all-momentum conclusion relies on G16."
+search = "full"
+searched = "27 December 2026. Web and arXiv, related references and citations, recent material and indexed GitHub and Zenodo. Repeated for integrability, fixed-entropy permittivity and identical thermodynamic responses. See G22."
+paper = "G22"
+paper_note = "G22 v2 Sections 13–22 treat the static limit, the coupled energy and the fifth matching direction. Sections 23–27 pass to one action. No specialist review."
+notes = "papers/gravity/gravity-22"
+[[find]]
+id = "N102"
+title = "The exact charge response interval and the limits of a spatially uniform test"
+use = "Researchers testing charged brane stability can compare a fixed-area derivative and the horizon slope with necessary inequalities, and test proposed converses on examples with opposing long-wavelength signs."
+size = "useful"
+results = ["R182", "R183"]
+closest = "G15 already gives the thermodynamic determinant and the monotone charge variation. Gladden et al. (2507.21346, 2.41) predict the leading diffusion sign. Maeda et al. (0809.4074, IV.15) have a critical point in another model."
+ours = "We found no earlier example with the full independent signed list under one analytic law, or the same strict two-trial bound including scalar turns. For monotone profiles a bulk trial recovers the thermodynamic threshold directly."
+search = "full"
+searched = "27 December 2026. Isentropic response, scalar turns, correlated stability, canonical energy, charge diffusion, finite momentum and signed susceptibility. Web, arXiv, citations, recent material, indexed GitHub and Zenodo. See G22."
+paper = "G22"
+paper_note = "Sections 3–5, 17 and 28–29 of v2. Physical interpretation depends on the master system and endpoint assumptions. No observational prediction."
+notes = "papers/gravity/gravity-22"

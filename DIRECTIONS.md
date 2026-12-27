@@ -53,7 +53,10 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
-| Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Idea | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Done | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | [D67 · How low can the common charge response be with the coupled mode test?](#d67) | Done | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
+| Not yet | [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](#d68) | Idea | Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur? |
+| Not yet | [D69 · Can a marginal charged brane pass the full longitudinal energy test?](#d69) | Idea | At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum? |
 
 ## How scoring works
 
@@ -685,7 +688,7 @@ Under D37 assumptions with a potential floor, do uniform real-line bounds on bot
 - **Why it matters:** G17 keeps the potential finite but needs steep field dependence and a gauge coupling that approaches zero. This question tests whether those features are essential.
 - **First step:** Use the G17 neutral limit to constrain the regularity of the far-field potential. Check whether a smoother replacement for the square-root charge profile can retain the superpotential barrier and mode inequalities.
 - **What would kill it:** A finiteness theorem under the two additional bounds, or one action realising infinitely many distinct areas while meeting them.
-- **How it ended:** No, conditionally. R150 realises an infinite list even with bounded couplings and first derivatives tending to zero. R151 constrains the limiting area on an escaping ray.
+- **How it ended:** No, conditionally. R178 realises an infinite list even with bounded couplings and first derivatives tending to zero. R151 constrains the limiting area on an escaping ray.
 - **Grows from:** [G17](PAPERS.md#g17), [R128](RESULTS.md#r128), [R129](RESULTS.md#r129)
 - **What we saw:** Section 8 gives separate divergences of the horizon potential derivative and the inverse gauge coupling at the inner end of the join.
 - **Closest published work:** Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion. Searched: 27 December 2026. G19 prior work includes prescribed lists, bounded gauge derivatives and limiting electric profiles.
@@ -716,8 +719,8 @@ Under D42 with the Maxwell coefficient bounded above and away from zero, do glob
 - **Why it matters:** The scalar force and gauge slope can both vanish at infinity in G19. The rapid change in slope, which affects the linearised equations, remains uncontrolled.
 - **First step:** Try a fixed small pivot with electric curvature proportional to k and a longer logarithmic ramp for the scalar slope. Control two field derivatives on both joins and collars before analytic matching.
 - **What would kill it:** A finiteness theorem under these bounds, or one analytic law with infinitely many distinct areas satisfying all the bounds and the homogeneous test.
-- **How it ended:** No, conditionally. R157 gives an infinite list with all derivatives of orders one through three tending to zero, retaining the earlier local tests and conditional mode exclusion.
-- **Grows from:** [G19](PAPERS.md#g19), [R150](RESULTS.md#r150), [R151](RESULTS.md#r151)
+- **How it ended:** No, conditionally. R179 gives an infinite list with all derivatives of orders one through three tending to zero, retaining the earlier local tests and conditional mode exclusion.
+- **Grows from:** [G19](PAPERS.md#g19), [R178](RESULTS.md#r178), [R151](RESULTS.md#r151)
 - **What we saw:** Section 16 shows that the reciprocal Maxwell coefficient has unbounded second derivative at the matched horizons. Reducing the quadratic correction loses the sign estimate at the shrinking pivot.
 - **Closest published work:** Promsiri et al. (2302.04654, Section III) use a growing Maxwell coefficient. The extremal limiting analysis of Goldstein et al. (0911.3586, Section 2.2) has different horizon data. Searched: 27 December 2026. G20 search included bounded curvature, vanishing derivatives through third order and higher regularity conditions.
 - **Working notes:** [papers/gravity/gravity-20](papers/gravity/gravity-20)
@@ -725,17 +728,64 @@ Under D42 with the Maxwell coefficient bounded above and away from zero, do glob
 <a id="d57"></a>
 ### D57 · Can the fourth derivatives stay bounded in the charged horizon problem?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas?
 
 - **Why it matters:** The same electric correction that restores the energy margin in G20 drives the fourth derivative of the gauge coefficient out of bounds. A higher-order calculation could distinguish a limitation of this estimate from a genuine restriction on the action.
 - **First step:** Retain the next term in both the radial background and the wave energy. Test whether a correction proportional to k still gives a positive margin and whether the joins can keep four field derivatives bounded.
 - **What would kill it:** A finiteness theorem under these hypotheses, or one matched infinite family satisfying all of them and the homogeneous test.
-- **Grows from:** [G20](PAPERS.md#g20), [R157](RESULTS.md#r157)
+- **How it ended:** No, conditional on the earlier construction. R180 gives decay and absolute integrability at every positive derivative order in one action. R181 also prescribes the local fixed-area response at each label.
+- **Grows from:** [G20](PAPERS.md#g20), [R179](RESULTS.md#r179)
 - **What we saw:** G20 Sections 12 and 14 give a fourth derivative of log K proportional to k to the power −1/3 at the smooth horizon and preserve divergence at the exact matches.
 - **Closest published work:** Cadoni and Pani (1102.3820, Section 5) use quadratic laws outside the global bounds. Brihaye et al. (2504.01255, Section 2) use a bounded potential with a charged complex scalar and spherical horizon. Searched: 27 December 2026. G20 prior-work record covers fourth derivatives, Lipschitz control of third derivatives and bounds at every finite order.
-- **Working notes:** [papers/gravity/gravity-20](papers/gravity/gravity-20)
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d67"></a>
+### D67 · How low can the common charge response be with the coupled mode test?
+
+**Not scored yet · Done**
+
+Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum?
+
+- **Why it matters:** The homogeneous form and the positive Hessian permit this range. A higher threshold from a true growing mode would reveal a restriction missed by those two tests.
+- **First step:** Keep the electric and gravitational squares together in G22 v1 Sections 14–16. Test momenta comparable to the shrinking scalar stiffness, then check the mode assumptions.
+- **What would kill it:** Cover the entire interval by a valid coupled estimate, or exhibit a genuine instability and distinguish a restriction of the chosen profile from a universal one.
+- **How it ended:** Yes under G16. R181 realises the full open interval for arbitrary nonextremal positive inputs. R182 gives necessary bounds and R183 separates the homogeneous and long-wavelength tests. Formerly D61 on this branch, renumbered to avoid the independent G21 entry.
+- **Grows from:** [G22](PAPERS.md#g22), [R181](RESULTS.md#r181)
+- **What we saw:** The bound 67/92 came from a sufficient inequality in G22 v1. Its Section 23 reached 1/4 with the static tests alone.
+- **Closest published work:** Donos and Gauntlett (1303.4398, discussion after 2.19) find finite-momentum instabilities despite a zero-momentum test, in a different setting. Searched: 27 December 2026. G22 search covered local thermodynamics, stability at nonzero momentum, equal responses and isentropic permittivity.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d68"></a>
+### D68 · Does bounded analytic continuation to a fixed strip restore finiteness?
+
+**Not scored yet · Idea**
+
+Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur?
+
+- **Why it matters:** An estimate coupling all derivative orders could restrict the repeated adjustments that separate the areas. Real-line integrability at every fixed order does not give such an estimate.
+- **First step:** Estimate the norm on the strip of each analytic matching correction, including the fifth direction. Compare exponential decay from moving the support with growth from shrinking Gaussian width.
+- **What would kill it:** Construct a single such bounded-strip theory meeting the same independent response tests, or prove compactness of the escaping sequence under the additional bound.
+- **Grows from:** [G22](PAPERS.md#g22), [R180](RESULTS.md#r180)
+- **What we saw:** G22 v2 Section 26 controls changes on growing compact discs. It gives no strip bound near the moving support of a correction.
+- **Closest published work:** Hoischen approximation in Burke (2016, Theorem 1.2) controls increasing real derivative orders and interpolation. This does not give the required uniform strip bound or the integrated gravitational matches. Searched: 27 December 2026. G22 approximation and black-brane searches plus bounded holomorphic strip, nonuniqueness, charged scalar couplings and susceptibility.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d69"></a>
+### D69 · Can a marginal charged brane pass the full longitudinal energy test?
+
+**Not scored yet · Idea**
+
+At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum?
+
+- **Why it matters:** The Hessian then has a zero eigenvalue. The leading diffusive sign vanishes and the strict margin used in the construction disappears. A marginal example would separate positivity of the wave energy from strict local convexity.
+- **First step:** Compute the first nonzero momentum correction after minimising the coupled energy about the static charge variation. Control the boundary interval b of order momentum squared and check the other two channels before drawing a sign conclusion.
+- **What would kill it:** Exhibit a regular exterior with the exact response and a valid completion at every momentum, or prove a negative direction for every such exterior.
+- **Grows from:** [G22](PAPERS.md#g22), [R182](RESULTS.md#r182), [R183](RESULTS.md#r183)
+- **What we saw:** G22 v2 Sections 17 and 28 realise the equality for the homogeneous test and identify the vanishing term in the longitudinal trial.
+- **Closest published work:** Maeda et al. (0809.4074, IV.15) have zero diffusion on a critical line with a different gauge coupling. Gladden et al. (2507.21346, 2.41) fix the leading sign. Neither decides this full form. Searched: 27 December 2026. AdS critical dynamics, marginal stability, diffusion and correlated stability. See G22 signed-response literature note.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
 
 ## Add a direction
 

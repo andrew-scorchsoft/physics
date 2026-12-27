@@ -39,6 +39,7 @@ flowchart TD
     G18["G18<br/>Finite Bethe correction"]
     G19["G19<br/>Bounded forces"]
     G20["G20<br/>Vanishing derivatives"]
+    G22["G22<br/>Identical response"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -86,6 +87,10 @@ flowchart TD
   G16 --> G20
   G17 --> G20
   G19 --> G20
+  G15 --> G22
+  G16 --> G22
+  G19 --> G22
+  G20 --> G22
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -157,9 +162,13 @@ Red outline: failed. Dashed outline: superseded.
 | [R129](RESULTS.md#r129) For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction. | None | [D42](DIRECTIONS.md#d42) |
 | [R135](RESULTS.md#r135) For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
 | [R136](RESULTS.md#r136) Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
-| [R150](RESULTS.md#r150) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
+| [R178](RESULTS.md#r178) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
 | [R151](RESULTS.md#r151) For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | None | [D53](DIRECTIONS.md#d53) |
-| [R157](RESULTS.md#r157) The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | None | [D57](DIRECTIONS.md#d57) |
+| [R179](RESULTS.md#r179) The prescribed positive-limit area lists of R178 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | None | [D57](DIRECTIONS.md#d57) |
+| [R180](RESULTS.md#r180) For any fixed E,Q,μ with Q,μ>0 and g=3E/2−Qμ>0, one pair of even entire couplings per prescribed list realises the planar areas in G22 Section 2. Every positive derivative of the potential, Maxwell coefficient and reciprocal vanishes at infinity and is absolutely integrable. The homogeneous form and local Hessian pass. All-momentum mode exclusion assumes G16. | None | [D68](DIRECTIONS.md#d68) |
+| [R181](RESULTS.md#r181) Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1). | None | [D67](DIRECTIONS.md#d67) |
+| [R182](RESULTS.md#r182) The interval in R181 is necessary for a nonconstant scalar on a regular differentiable branch with nonnegative homogeneous form and a positive definite local energy Hessian. This includes turning profiles. Writing u_h=(h φ_b(h))²/4 gives the further necessary bound u_h<t(2+t)/(4c). | None | [D69](DIRECTIONS.md#d69) |
+| [R183](RESULTS.md#r183) With only the homogeneous form required, every finite D_Q<t can be prescribed independently on the same allowed area list in one action. At D_Q<t²/(2c) a monotone exterior with a regular charge variation has a negative longitudinal master eigenvalue at every sufficiently small positive momentum. Labels strictly above the threshold can simultaneously pass the full tests. | None | [D69](DIRECTIONS.md#d69) |
 
 ## The thread running through it
 

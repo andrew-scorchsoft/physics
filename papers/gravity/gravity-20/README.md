@@ -30,3 +30,5 @@ The script tests the two algebraic cancellations, derivative formulae and inheri
 ## Open question
 
 Do bounded fourth derivatives restore finiteness? The fourth derivative of the logarithm of the reciprocal coefficient is unbounded in this example. [Section 14](context.tex) identifies where the present energy estimate loses the precision needed to reduce it.
+
+**Follow-up.** [Gravity 22](../gravity-22/) gives a conditional answer to D57. All positive derivatives can be absolutely integrable and vanish at both real infinities, with the same fixed-area electric response across the list.
