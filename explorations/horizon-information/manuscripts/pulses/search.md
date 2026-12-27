@@ -40,3 +40,9 @@ Run from this directory with Python 3, NumPy and SciPy.
 ~~~sh
 OPENBLAS_NUM_THREADS=1 python inverse_check.py
 ~~~
+
+## Version 2 · 27 December 2026
+
+These notes were written for version 1. The independent review then found the closest source, which our first search missed: [De Cesare and Oliveri](https://arxiv.org/abs/2305.04970). Their equations (3.12) and (4.2) give the mass gained from a slowly varying weak pulse. All four long-pulse constants follow formally from it. Version 2 credits them. [The search behind this](../../independent-review/literature/G27-G28.md) lists what was opened.
+
+Version 1's interior result is now [a separate note](../delay/early-pulse-and-delay.pdf). The script `individual_pulse.py` here reproduces the example of a pulse that self-gravity makes bounce slightly more.
