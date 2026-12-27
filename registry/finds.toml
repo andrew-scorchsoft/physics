@@ -1128,3 +1128,7 @@ searched = "27 December 2026. See typical-values/weak/wprior.md for full text an
 paper = "G13"
 paper_note = "Version 8, Theorem 15 and Appendix J. The linked D49 and D51 working proofs are dependencies. No specialist review."
 tell = "Relevant to Kaneko and others simulating the two kernels. This concerns the magnitude of a point response, with no conclusion on the onset in a finite tube."
+
+[[skip]]
+result = "R157"
+why = "A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own."

@@ -165,6 +165,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R150](#r150) | At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R155](#r155) | For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R156](#r156) | Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R157](#r157) | For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
 
 ## Details
 
@@ -1155,7 +1156,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. We have no simulation testing the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
@@ -1166,7 +1167,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
 - **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
@@ -1583,4 +1584,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The bound is uniform in the failure probabilities at prescribed times. It does not give simultaneous success along an entire ray. It neither predicts the onset for finite detectors nor rules out a gap at fixed noise. No specialist review.
 - **Used in:** [D56](DIRECTIONS.md#d56)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r157"></a>
+### R157 · 🔢 Numerical
+
+**For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε.**
+
+- **Why:** 120 sprinklings at each noise level, with errors from resampling them. A second program that shares no code gives the same RMS at two settings within the errors, and the mean follows the exact averaged response.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates.
 - **Source:** [G13](PAPERS.md#g13)

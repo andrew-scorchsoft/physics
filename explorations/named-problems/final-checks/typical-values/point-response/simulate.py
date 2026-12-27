@@ -1,4 +1,5 @@
-# point response, count weights, along the axis; independent of the project's code
+# 4D point response with count weights, read at inserted receivers on the axis every 0.5 smearing lengths.
+# Matrix method: interval counts are C@C, then forward substitution. use: simulate.py eps T runs seed OUT.npz
 import numpy as np,sys,time
 from math import comb,pi
 A={'K5':[1,-11.162625,34.121125,-54.2645,47.01,-16.704],'K7':[1,-9.4855703125,23.463140625,-27.0155703125,13.553,-7.028,15.844,-10.331]}

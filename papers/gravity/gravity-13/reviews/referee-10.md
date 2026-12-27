@@ -25,6 +25,10 @@ Andrew asked whether the paper is correct and credible. Five fresh AI referees t
 5. **Table 1.** Separate programs reproduce its pattern, but not its digits. Late values at m = 1.1 differ by a factor of about 2.
 6. **Loose limits.** The ceilings in Theorem 14 are about seven times the exact rates with volumes. The proof of Theorem 13 only takes effect at astronomically large times. Both are now stated.
 
+## What we added
+
+[A simulation of the point response](../../../../explorations/named-problems/final-checks/typical-values/point-response/README.md) at four noise levels, which version 8 said it lacked. Typical and RMS responses grow together. But the rate rises about 2.5 times from ε = 0.1 to 0.3, not the 1.73 times that √ε gives. So Theorem 15 doesn't describe the range Kaneko simulated, and the paper now says so.
+
 ## Changes to proofs
 
 These are clarifications the referees asked for. No argument changed.

@@ -39,7 +39,8 @@ Appendix J uses the linked D49 and D51 estimates. The mean-square argument does 
 
 All are from 27 December 2026. No theorem's statement has been withdrawn.
 
-- **Version 8, this one.** [Appendix J](weak.tex) gives the sharp leading weak-noise rate for both count rules. [Proof and certificates](../../../explorations/named-problems/final-checks/typical-values/weak/README.md) · [Review](reviews/referee-9.md).
+- **Version 9, this one.** Five fresh referees read the whole of version 8 and [found no error in a theorem](reviews/referee-10.md). This version corrects claims that went too far, above all that noise breaks up every bound state. It adds [a simulation of the point response](../../../explorations/named-problems/final-checks/typical-values/point-response/README.md) and our weakest comparison with Kaneko's runs, and keeps [the notes that Theorem 15 needs](supplement/README.md) with the paper.
+- **[Version 8](https://github.com/andrew-scorchsoft/physics/blob/445a945/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix J](weak.tex) gives the sharp leading weak-noise rate for both count rules. [Proof and certificates](../../../explorations/named-problems/final-checks/typical-values/weak/README.md) · [Review](reviews/referee-9.md).
 - **[Version 7](https://github.com/andrew-scorchsoft/physics/blob/0bda971092217a16ab93fcbd55636435d38bf6a7/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix I](signed.tex) keeps cancellations in the mean and accounts for shared points between intervals. [Certificates and limits](../../../explorations/named-problems/final-checks/typical-values/d48.md) · [Review](reviews/referee-8.md).
 - **[Version 6](https://github.com/andrew-scorchsoft/physics/blob/d2c138b19a08a9a396eb5bb5d239da213886c84e/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix H](limit.tex) proves Theorem 13 and gives a formula and [upper bounds](../../../explorations/named-problems/final-checks/typical-values/bounds.md). [Matched fits](../../../explorations/named-problems/final-checks/typical-values/comparison.md) show how signs affect Kaneko’s finite-time statistic. See the [review and corrections](reviews/referee-7.md).
 - **[Version 5](https://github.com/andrew-scorchsoft/physics/blob/5688867d22191612dc70b026f0e71640331d1578/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 gives Theorem 12. [Appendix G](rate.tex) treats signed weights by splitting the interval and retaining the effects of paths that jump over boundary points. See the [review](reviews/referee-6.md) and the [separate limiting-rate proof for nonnegative weights](../../../explorations/named-problems/final-checks/typical-values/NONNEGATIVE.md).
@@ -52,8 +53,8 @@ All are from 27 December 2026. No theorem's statement has been withdrawn.
 
 - Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.
 - At fixed positive noise we have no tight numerical value for the signed rate, onset time or prediction for the median signal in Kaneko’s tube. The proof concerns convergence in probability. Only the regularised log rate has a moment convergence statement.
-- Theorem 15 establishes the leading square-root law for two lists. A matching upper bound for arbitrary lists in Theorem 4 remains open. No simulation here tests the weak-noise limit.
-- **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. A force that binds seems to make the noise grow, very slowly.
+- Theorem 15 establishes the leading square-root law for two lists. A matching upper bound for arbitrary lists in Theorem 4 remains open. Between ε = 0.05 and 0.3 our simulated rates rise faster than that law, as Kaneko's do.
+- **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. In a well that binds, the mean square grows, but rare sprinklings drive it. The median hardly moves.
 
 ## Check it
 
@@ -77,6 +78,7 @@ python3 figure.py figure.pdf         # the figure
 | Folder or file | What it holds |
 | --- | --- |
 | `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `signed.tex`, `weak.tex`, `*.pdf`, `build.sh` | The paper |
+| [supplement](supplement) | Five working notes that the proof of Theorem 15 needs |
 | [reviews](reviews) | What the AI referees and the source check found in this paper, and what we changed |
 | [final-checks](../../../explorations/named-problems/final-checks) | The checks made before writing: searches, referees and second calculations |
 

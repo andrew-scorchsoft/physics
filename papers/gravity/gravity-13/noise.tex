@@ -198,7 +198,23 @@ Kaneko found two operators, with 6 and 8 layers, whose averages are stable numer
 
 This orders the actual rates for sufficiently weak noise. It also tells us why averaging each edge weight at its true volume gives the right leading RMS rate. In the expansion by inserted points, paths that pass through every inserted point set the leading scale. The changes to the weights of paths that skip those points are smaller in a weighted integral. Appendix~J converts that integral bound to a bound at one receiver. For typical values it takes a further step. Randomly placed pairs of points inside the interval transmit a large fluctuation to the prescribed receiver, despite cancellation. The proof also needs five working notes, which are kept with the paper as a \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-13/supplement}{supplement}.
 
-\textbf{Limits.} This gives the leading term as $\eps$ tends to zero. We do not know how small $\eps$ needs to be for a useful approximation. The two rates could differ at a fixed $\eps$. No simulation here tests this weak-noise law. Kaneko found a roughly linear rise with $\eps$ above onset for a different signal.
+\textbf{Limits.} This gives the leading term as $\eps$ tends to zero. We do not know how small $\eps$ needs to be for a useful approximation. The two rates could differ at a fixed $\eps$. The proof's margins are only powers of $\log(1/\eps)$, so it says nothing about $\eps$ near 0.01 to 0.3, the range that has been simulated. Our own runs show that the law isn't a good guide there (Table~1).
+
+\noindent\begin{minipage}{\linewidth}
+\tabcap{1}{Growth of a unit point response in $D=4$ with count weights: slope of the log against proper time from $\tau=4$ to 7, per $\ell_k$, over 120 sprinklings at each $\eps$. The errors come from resampling the sprinklings. These are short-run slopes, not late-time rates. \lab{NUMERICAL}}
+\begin{center}\small
+\begin{tabular}{@{}lcccccc@{}}\toprule
+ & \multicolumn{3}{c}{Six layers} & \multicolumn{3}{c}{Eight layers}\\
+$\eps$ & RMS & Median & $\frac12s_*\sqrt\eps$ & RMS & Median & $\frac12s_*\sqrt\eps$\\\midrule
+0.05 & $0.22\pm0.02$ & $0.17\pm0.04$ & 0.28 & $0.17\pm0.02$ & $0.18\pm0.04$ & 0.23\\
+0.1 & $0.32\pm0.03$ & $0.37\pm0.05$ & 0.40 & $0.27\pm0.02$ & $0.33\pm0.04$ & 0.33\\
+0.2 & $0.53\pm0.02$ & $0.56\pm0.04$ & 0.56 & $0.41\pm0.02$ & $0.43\pm0.04$ & 0.47\\
+0.3 & $0.81\pm0.03$ & $0.80\pm0.04$ & 0.69 & $0.66\pm0.03$ & $0.65\pm0.04$ & 0.57\\\bottomrule
+\end{tabular}\end{center}
+\end{minipage}
+
+\medskip
+The median and the root mean square grow together in these runs, and the median stays near two-thirds of the root mean square, as it would for a Gaussian. So rare samples aren't what drives the growth over these times. But from $\eps=0.1$ to 0.3 the slope rises about 2.5 times, where $\sqrt\eps$ would give 1.73. Kaneko's rates rise 2.4 and 2.7 times over the same range, and they described the rise as roughly linear. So that behaviour isn't special to their signal, and Theorem~15 doesn't explain it. \lab{NUMERICAL}
 
 \sub{Is there a threshold? Kaneko's simulations}
 Kaneko~\cite{kaneko} started a field at 1 on an early layer of a sprinkled region and stepped it forward. For the two stable operators the signal grew when $\eps\ge0.1$ and fell when $\eps\le0.03$, with an onset at about 0.03 to 0.05. They were careful to add that whether the decay lasts ``is not settled by these simulations''. By Theorem~2 and Corollary~3, the mean square of the response to a source grows at every $\eps$ in the end. (Their starting layer isn't literally such a source.) The two don't conflict: the runs are finite, and their signal isn't a mean square. But we don't explain why the onset falls where it does.
@@ -255,7 +271,7 @@ A mass is the case $\lambda=-m^2/\rho$. Examples:
 \end{itemize}
 
 \noindent\begin{minipage}{\linewidth}
-\tabcap{1}{Root mean square of the last example in $D=2$, $\rho=1$, from a unit source. New runs with fresh random numbers: 60 sprinklings up to $\tau=500$, then 8 up to $\tau=1500$. Separate programs give the same pattern, but not the same digits: at $m=1.1$ their late values differ from these by a factor of about 2. The last two columns rest on 8 sprinklings. \lab{NUMERICAL}}
+\tabcap{2}{Root mean square of the last example in $D=2$, $\rho=1$, from a unit source. New runs with fresh random numbers: 60 sprinklings up to $\tau=500$, then 8 up to $\tau=1500$. Separate programs give the same pattern, but not the same digits: at $m=1.1$ their late values differ from these by a factor of about 2. The last two columns rest on 8 sprinklings. \lab{NUMERICAL}}
 \begin{center}\small
 \begin{tabular}{@{}lcccc@{}}\toprule
 Mass & $\tau=230$ & 490 & 990 & 1470\\\midrule
@@ -300,7 +316,7 @@ In fact there's evidence the other way. A bound state never leaves the well, so 
 \item The growth rate of the mean square is about $0.03/\rho$. Fitted rates times $\rho$ are 0.025, 0.024, 0.032 and 0.033 at $\rho=1,2,4,8$. Heavy tails make each uncertain by perhaps 20\%. The referee found 0.023 at $\rho=1$ and 2. \lab{NUMERICAL}
 \item A leading-order estimate gives $0.029/\rho$. It must include the noise in the kernel as well as in the potential. Leaving that out gives half as much. \lab{CONJECTURE}
 \end{itemize}
-So with a force that binds, even a mass that's built in doesn't seem to keep the \emph{mean square} bounded. That isn't the same as saying that a typical sprinkling breaks up the bound state. In these runs most didn't. The median rises slowly, and we can't say whether it goes on rising.
+So with a force that binds, even a mass that's built in doesn't seem to keep the \emph{mean square} bounded. That isn't the same as saying that a typical sprinkling breaks up the bound state. In these runs the typical field hardly grew. The median does rise slowly, and we can't say whether it goes on rising.
 
 \section{Can rare samples explain the growth?}
 A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. Theorem~10 gives quantitative bounds on small values. Theorem~12 then rules out anything that extreme for the four-dimensional rules below. Rare samples might still make the mean square grow faster than the square of a typical magnitude.
@@ -375,7 +391,8 @@ These are ceilings at $\eps=0.03$, and probably very loose ones. With volumes in
 \item \textbf{Proofs.} AI reviewers found a gap and later an incorrect angle bound in the proof of Theorem~4. Both were fixed. Other corrections concerned Theorem~6(b), a false side claim about escape and a remark on binding potentials. A separate argument recovered Theorem~2 and Corollary~3 for four-dimensional smeared operators.
 \item \textbf{Typical values.} Independent AI readers checked the conditioning and jumps over marks in Appendices~F and G. Exact finite calculations checked the four-edge identity in 512 cases and the product in (G5) in 24. These test local algebra only. The review of Appendix~H found a missing margin at one tip and an angle condition that needed a frame specified. Both have been corrected.
 \item \textbf{Rates.} Separate AI readers checked Appendix~I, the use of the linked estimates in Appendix~J, the jumps over the selected points, and the accumulation of errors. Integer interval calculations enclose the two coefficients. The four-point identity passed 768 exact tests.
-\item \textbf{Simulations.} Theorem~1 agrees with simulations at five times. Separate programs reproduce the pattern in Table~1, though late values at $m=1.1$ differ by a factor of about 2. They agree on the binding well within the errors quoted. A separate simulation matched Proposition~B4 within about $1\%$.
+\item \textbf{Simulations.} Theorem~1 agrees with simulations at five times. Separate programs reproduce the pattern in Table~2, though late values at $m=1.1$ differ by a factor of about 2. They agree on the binding well within the errors quoted. A separate simulation matched Proposition~B4 within about $1\%$. Two programs that share no code agree on the point responses behind Table~1.
+\item \textbf{The whole of version 8.} Five fresh AI referees took one block of proofs each, and found no error in a theorem. They did find claims that went further than the evidence, above all about bound states. Version 9 corrects those.
 \item \textbf{Earlier work.} The source checks led to 17 requested corrections. Some later sources could be checked only from the abstract. Details are in the review records.
 \item \textbf{Nobody outside this project, and no specialist, has checked anything here.}
 \end{itemize}
@@ -390,7 +407,7 @@ These are ceilings at $\eps=0.03$, and probably very loose ones. With volumes in
 \end{enumerate}
 
 \sub{What would change our mind}
-A rule in the class of Section~2, with an average that isn't identically zero, whose mean square can be shown to stay bounded would refute Theorem~2. (A long run that stays quiet isn't enough, as Table~1 shows.) Either half of Theorem~1 can be tested in an afternoon: at $m=\rho=1$ and $\tau=24$, it predicts mean squares of 0.00395 and 3.91 for two fields with the same average. An earlier paper with any of these results would change what we claim as ours.
+A rule in the class of Section~2, with an average that isn't identically zero, whose mean square can be shown to stay bounded would refute Theorem~2. (A long run that stays quiet isn't enough, as Table~2 shows.) Either half of Theorem~1 can be tested in an afternoon: at $m=\rho=1$ and $\tau=24$, it predicts mean squares of 0.00395 and 3.91 for two fields with the same average. An earlier paper with any of these results would change what we claim as ours.
 
 \sub{Code and records}
 See the \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-13}{paper and review records} and the \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/named-problems/final-checks/typical-values}{typical-value checks and non-negative case}.
