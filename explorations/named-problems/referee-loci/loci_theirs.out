@@ -1,0 +1,37 @@
+lift 21 generic (7, 0)
+    e4 (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '0', 'k': '2'} | left-moving direction(s) in I: 2 norm ['4', '12']
+    a (n_V,n_H)= (7, 3) {'-1': '1', 'i': '2', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '20']
+    b (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '2', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '12']
+    P1 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '4', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+    P2 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '4', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+lift 22 generic (7, 0)
+    e4 (n_V,n_H)= (7, 3) {'-1': '1', 'i': '2', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 2 norm ['4', '12']
+    a (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '2', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '20']
+    b (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '0', 'k': '2'} | left-moving direction(s) in I: 2 norm ['0', '12']
+    P1 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '4', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+    P2 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '0', 'k': '4'} | left-moving direction(s) in I: 1 norm ['4']
+lift 25 generic (7, 0)
+    e4 (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '2', 'k': '0'} | left-moving direction(s) in I: 2 norm ['4', '12']
+    a (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '0', 'k': '2'} | left-moving direction(s) in I: 2 norm ['0', '20']
+    b (n_V,n_H)= (7, 3) {'-1': '1', 'i': '2', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '12']
+    P1 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '0', 'k': '4'} | left-moving direction(s) in I: 1 norm ['4']
+    P2 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '4', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+lift 27 generic (7, 0)
+    e4 (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '2', 'k': '0'} | left-moving direction(s) in I: 2 norm ['4', '12']
+    a (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '0', 'k': '2'} | left-moving direction(s) in I: 2 norm ['0', '20']
+    b (n_V,n_H)= (7, 3) {'-1': '1', 'i': '2', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '12']
+    P1 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '0', 'k': '4'} | left-moving direction(s) in I: 1 norm ['4']
+    P2 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '4', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+lift 30 generic (7, 0)
+    e4 (n_V,n_H)= (7, 3) {'-1': '1', 'i': '2', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 2 norm ['4', '12']
+    a (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '2', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '20']
+    b (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '0', 'k': '2'} | left-moving direction(s) in I: 2 norm ['0', '12']
+    P1 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '4', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+    P2 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '0', 'k': '4'} | left-moving direction(s) in I: 1 norm ['4']
+lift 31 generic (7, 0)
+    e4 (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '0', 'k': '2'} | left-moving direction(s) in I: 2 norm ['4', '12']
+    a (n_V,n_H)= (7, 3) {'-1': '1', 'i': '2', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '20']
+    b (n_V,n_H)= (7, 3) {'-1': '1', 'i': '0', 'j': '2', 'k': '0'} | left-moving direction(s) in I: 2 norm ['0', '12']
+    P1 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '4', 'j': '0', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+    P2 (n_V,n_H)= (7, 7) {'-1': '3', 'i': '0', 'j': '4', 'k': '0'} | left-moving direction(s) in I: 1 norm ['4']
+control loci (norm,n_V,n_H): {(-1, 7, 3): 5, (-3, 7, 0): 3, (-4, 7, 2): 3, (-4, 7, 3): 2, (-5, 7, 0): 1}

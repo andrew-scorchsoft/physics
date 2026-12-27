@@ -1,0 +1,6 @@
+P1 pair with h=(1,-1): order of generated group 128 ; elements trivial on lattice, l and r: [('S', np.float64(-1.0), 'shift', [])] ; S1^2,S2^2 = [np.float64(1.0), np.float64(1.0)]
+   reflection pair closes; its own wall has (n_V,n_H)= (7, 3) ; at the point: physical half-hyper states in -1 sector 6 c on scalars Counter({'{(1+0j): 6}': 16}) p=0 commutator {(1+0j)}
+   order {64} level matching passes for 8 of 16 phase choices; strict sections {8}
+P2 pair with h=(1,-1): order of generated group 128 ; elements trivial on lattice, l and r: [('S', np.float64(-1.0), 'shift', [])] ; S1^2,S2^2 = [np.float64(1.0), np.float64(1.0)]
+   reflection pair closes; its own wall has (n_V,n_H)= (7, 3) ; at the point: physical half-hyper states in -1 sector 6 c on scalars Counter({'{(1+0j): 6}': 16}) p=0 commutator {(1+0j)}
+   order {64} level matching passes for 8 of 16 phase choices; strict sections {8}

@@ -22,7 +22,9 @@ least one of A2, A3, A4.
 
 ## 1. Answer
 
-26-27 December 2026. One agent. **No referee has checked this file.**
+26-27 December 2026. One agent, then [checked by another](../../referee-loci/REPORT.md) with separate counting code. No specialist has checked it.
+
+> **What the referee found.** Every total here is right, including the four that changed from odd to even. The central element is +1 on the lone hyper of lift 21, computed directly. **One claim is FALSE:** the R-symmetry we named at the (7,7) loci fails on the fermions. A different Q8, of the kind used at the (7,3) loci, does close there. So those loci are special points on (7,3)-type walls, not a separate test. The referee checked lift 21 only (plus the count for lift 30).
 
 **The parity rule survives model B, and model B turns out to be a test of it.** The rule is not weakened, but one sentence of `REPORT.md` was wrong and the frame-pattern was not a general rule.
 
@@ -64,18 +66,18 @@ The rule counts every massless multiplet at the fixed point, charged ones includ
 | Lifts | R-symmetric loci | (n_V, n_H) there | Total |
 |---|---|---|---|
 | 111p class 0: 21, 22, 25, 27, 30, 31 | 18 | (7,3) | even |
-| 111p class 0: 21, 30, wider search | 4 more | (7,7) | even |
+| 111p class 0: 21, 30, wider search | 4 more (**not a separate test**, see the top) | (7,7) | even |
 | 222a class 0: 8, 16, 32 | 9 | n_V 7 or 11, n_H odd | even |
 
 **Controls** (`control.py`). On model B loci chosen without asking for a symmetry, totals are often odd: (7,0) on four of 14 loci and (7,2) on three. So evenness is not automatic.
 
 **Two false starts, kept on record.**
 - The first count on the locus gave (7,0). It used the buggy counting code and is void.
-- The four (7,7) loci first came out as (7,0), which would have refuted the rule. That run stepped momenta in eighths, but those loci need fifths. We replaced the grid by an exact enumeration (`loci_grid_void.log` keeps the old output). We changed the method after an unwelcome result, so a referee should check this first. The change left every other locus the same.
+- The four (7,7) loci first came out as (7,0), which would have refuted the rule. That run stepped momenta in eighths, but those loci need fifths. We replaced the grid by an exact enumeration (`loci_grid_void.log` keeps the old output). We changed the method after an unwelcome result, so a referee should check this first. The change left every other locus the same. (Checked: the referee's own exact count also gives (7,7).)
 
 **Limits.**
 - Many of the loci are related by dualities, so these are far fewer than 31 independent tests. For 222a we checked closure on the lattice only.
-- Each hyper only counts if the central element c acts trivially on its scalars. We computed c in frame 111, lift 0. We carried it to lift 21 by argument, since c times the orbifold's -1 has no translation part in either case. It matters for the one hyper from the -1 sector. A referee should recompute it directly.
+- Each hyper only counts if the central element c acts trivially on its scalars. We computed c in frame 111, lift 0. We carried it to lift 21 by argument. The referee has since computed it there directly: c = +1, for all 16 phase choices.
 
 ## 4. Is the frame pattern an independent confirmation?
 
