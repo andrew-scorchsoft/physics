@@ -1,5 +1,56 @@
-# What can a growing horizon tell us about the inside?
+# Can falling into a black hole look like cosmic expansion?
 
-Research notes for D60. Andrew asked if maximum information density implies a force and if a smaller black hole must leave a pattern on a larger one. Test first what classical geometry can distinguish.
+**D60 · Research notes, 27 December 2026 · Classical gravity, with a separate discussion of evaporation**
 
-Discard any nested construction with a shell crossing in the region used, a visible change in the exterior or a wrong stability sign. For an event horizon, check the global endpoint. For an angular response, keep the slicing explicit. None of these tests by itself establishes how a quantum state encodes a bulk region.
+Suppose two people falling through a black hole exchange light signals. Could their clocks, the redshift and even how large they appear to each other tell exactly the same story as two people moving apart in an expanding universe?
+
+**Yes, with one important restriction.** In a model built for this question we can reproduce any chosen finite experiment along a single radial line in a universe expanding at a constant fractional rate. Both observers can already be inside the hole. A third clock placed just to one side reveals the difference. In the expanding universe the sideways separation grows too. In our black hole it shrinks.
+
+[Read the construction](radial.md) · [Check the converse](rigidity.md) · [Follow the fading clock](redshift.md)
+
+> [!IMPORTANT]
+> The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. We have not established that such matter can form from realistic initial conditions or remain stable. No specialist has checked this work.
+
+## The two experiments
+
+Set the expansion rate to one in the chosen time units. The receiver and emitter have fixed radial labels 1.2 and 1.8. The emitter sends light at time zero. In both geometries it arrives at about 0.9163. The receiver measures 40% of the emitted frequency and an angular diameter distance of 0.6. The [numerical check](radial_check.py) obtains these by intersecting worldlines in a separate coordinate system.
+
+Follow the same clocks from time zero to two. Their separation along the chosen line increases by a factor of 7.39. In one example the deeper clock's sphere meanwhile falls from a radius of 0.444 to 0.084. Both measurements are meaningful. Radial distance between neighbours and the radius inferred from the area of a surrounding sphere are different quantities.
+
+Now ask about eternity. In this example every falling clock has a finite lifetime. To imitate a longer and longer record we must change the model. Even in ordinary Schwarzschild geometry a receiver outside can spend forever watching light emitted over a finite stretch of the falling clock's life.
+
+## What changes when information enters?
+
+In Einstein gravity the equilibrium entropy in bits is $A/(4\ell_P^2\ln 2)$. This is a thermodynamic count of states compatible with macroscopic conditions. A quantum system in one pure state can still have an enormous number of possible states. There is no instruction here to fill up cells on a material surface before gravity can respond.
+
+For a nonrotating uncharged hole, $A=16\pi G^2 M^2/c^4$. Add 1% to its settled mass and the new area is larger by 2.01%. The same change in mass from two different objects need not leave two distinguishable settled areas. A dynamical record can contain much more information than one number. Even that record has limits.
+
+| What is measured | What the calculation establishes | What it cannot decide |
+| --- | --- | --- |
+| [An event horizon's full sequence of round cuts over a finite interval](events.md) | Even with affine labels and matter stress along the surface, an expanding cosmology and a growing black hole can agree below a sharp size limit. [The peak rate needed to complete the match](events_optimum.md) can be calculated. | Which way the other light rays are travelling. Their expansion has opposite signs. |
+| [Nested marginal spheres on a spatial slice](nesting.md) | A fixed vacuum exterior can coexist with infinitely many strictly stable spheres at an exceptional instant. The sum of areas weighted by dimensionless stability is at most half the outer area for non-increasing density. | Separate black holes, separately countable entropies or a quantum map of the interior. |
+| [How unevenly a round surface starts growing](angular.md) | A positive effective source influences the whole solution. In this model the smallest local fractional rate is at least 41.18% of the mean. | The direction of infall unless one also knows how the neighbouring surfaces were selected. |
+| [A fading clock](redshift.md) | Ordinary Schwarzschild infall and cosmic expansion can agree to leading order. The next shape of the frequency curve separates those restricted models. | Evaporation or destruction of information. The constructed example defeats general identification. |
+
+A **global event horizon** is a causal boundary defined using the future. An outgoing **marginal surface** is a sphere on which an outward light front has zero instantaneous expansion. The latter can fold through a time slice more than once. They answer different questions.
+
+## Density, computation and evaporation
+
+* For a spherical isolated mass the nominal mean density inside its Schwarzschild radius goes as $1/M^2$. It uses Euclidean volume as a comparison. There is no unique interior volume in relativity. For a flat expanding universe including the total density, $2Gm/(Rc^2)=H^2R^2/c^2$. The equality at $R=c/H$ follows from the Friedmann equation. Farther out both radial future light fronts grow in areal radius. Inside a future trapped sphere both shrink. The Hubble radius, the particle horizon delimiting what we have seen and the future event horizon delimiting what we can ever receive need not agree.
+* There is a serious precedent for deriving gravity from horizon thermodynamics. [Jacobson](https://arxiv.org/abs/gr-qc/9504004) recovered Einstein's equation by imposing an entropy and heat relation on local causal horizons. An area law alone does not supply a universal computational rate or a rule that slows clocks when more information enters. A [covariant entropy bound](https://arxiv.org/abs/hep-th/9905177) concerns particular light sheets. A quantum holographic boundary need not sit on the horizon. [Outer entropy](https://arxiv.org/abs/1806.01281) gives a precise but restricted interpretation in terms of holding an exterior fixed.
+* For quantum radiation, a large hole can lose mass while an observer in exact de Sitter space can register a temperature with constant horizon area. Losing causal access, missing an ever dimmer source and erasing a distinction in the global quantum state are three separate claims. See the [evaporation and time discussion](redshift.md). This project studies the first two. It supplies no microscopic theory of the third.
+
+## Reproduction and review
+
+From the repository root, with Python 3, NumPy, SciPy, mpmath and SymPy installed, run
+
+```bash
+for check in explorations/horizon-information/*_check.py
+do
+    python "$check" || exit 1
+done
+```
+
+[Prior work](PRIOR.md) · [Failed interpretations](DEAD-ENDS.md) · [What was checked](LOG.md) · [D60 in the register](../../DIRECTIONS.md#d60)
+
+The most useful next tests are to realise the geometry in a physical matter theory and to bound what survives finite precision in the optical data. The central contribution, if it withstands scrutiny, is a limit on what one direction of observation can establish about spacetime.
