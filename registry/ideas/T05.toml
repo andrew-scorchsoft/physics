@@ -1311,26 +1311,6 @@ descendant = true
 helps = ["T16", "T11"]
 
 [[idea]]
-<<<<<<< HEAD
-id = "T05-133"
-status = "done"
-title = "If gravity obeys relativity and empty space doesn't glow, must its pull create quantum links?"
-claim = "Suppose gravity is linear, causal and exactly relativistic, chances are linear in the quantum state, and empty space gives out only a finite amount of energy. If it reproduces Newton's pull between slow masses on average, then that pull can entangle them, by a stated minimum amount."
-why = "Then a bench test that found no links would mean that relativity or a core rule of quantum theory fails. That's a far bigger statement than 'gravity is classical', and it would change how a null result is read."
-first = "Do a full search. Then attack it: write what each assumption forbids for one jostled particle, and look for a relativistic theory with no links and finite glow, including ones with memory."
-kill = "One linear, causal, exactly relativistic theory with Newton's pull, no entanglement between slow masses, and finite glow. Or a paper that already proves it."
-closest = "explorations/quiet-vacuum (T05-120) covers lasting records only, not every link-free theory. 2108.06320, 2112.10798 and 2207.03138 (opened by the T05-31 searcher) assume no noise or no loss. A full search comes first."
-spotted_in = "explorations/half-quantum"
-spotted_by = "attack agent, T05-31"
-spark = "In the attack on T05-31, noise that hides the links was cheap in one frame. When it had to look the same to every observer, it gave an infinite glow at second order in a toy model."
-descendant = true
-helps = ["T16", "T11", "T17"]
-notes = "explorations/next-round/t05-133"
-verdict = "known"
-outcome = "A short step from published work, and false as worded. The law can obey relativity while the state of the world still picks a frame. Once empty space must look the same to everyone, finite glow means no glow at all, which nearly assumes the answer. Pearle published our toy model in 1999. Nobody tried to prove it. A sharper version about light and spin is sketched in the folder, with no referee."
-prior_check = "Searched on 26 December 2026 by a separate agent before any proof. Closest: quant-ph/9902046, 1709.03219, 1311.4558, 2603.26075 and a December 2026 note by Caponi. Four older sources weren't opened."
-no_prediction = "No planned experiment could test the sharper version."
-=======
 id = "T05-130"
 status = "done"
 title = "Can any gravity that isn't quantum avoid heating matter?"
@@ -1419,4 +1399,23 @@ helps = ["T17"]
 spotted_in = "T05-16"
 spotted_by = "fifth referee, logged by the orchestrating agent"
 spark = "The fifth referee rebuilt the kernel and found that its matter term carries an extra 3 psi. With the usual coupling the constant comes out right."
->>>>>>> origin/main
+
+[[idea]]
+id = "T05-136"
+status = "done"
+title = "If gravity obeys relativity and empty space doesn't glow, must its pull create quantum links?"
+claim = "Suppose gravity is linear, causal and exactly relativistic, chances are linear in the quantum state, and empty space gives out only a finite amount of energy. If it reproduces Newton's pull between slow masses on average, then that pull can entangle them, by a stated minimum amount."
+why = "Then a bench test that found no links would mean that relativity or a core rule of quantum theory fails. That's a far bigger statement than 'gravity is classical', and it would change how a null result is read."
+first = "Do a full search. Then attack it: write what each assumption forbids for one jostled particle, and look for a relativistic theory with no links and finite glow, including ones with memory."
+kill = "One linear, causal, exactly relativistic theory with Newton's pull, no entanglement between slow masses, and finite glow. Or a paper that already proves it."
+closest = "explorations/quiet-vacuum (T05-120) covers lasting records only, not every link-free theory. 2108.06320, 2112.10798 and 2207.03138 (opened by the T05-31 searcher) assume no noise or no loss. A full search comes first."
+spotted_in = "explorations/half-quantum"
+spotted_by = "attack agent, T05-31"
+spark = "In the attack on T05-31, noise that hides the links was cheap in one frame. When it had to look the same to every observer, it gave an infinite glow at second order in a toy model."
+descendant = true
+helps = ["T16", "T11", "T17"]
+notes = "explorations/next-round/t05-136"
+verdict = "known"
+outcome = "A short step from published work, and false as worded. The law can obey relativity while the state of the world still picks a frame. Once empty space must look the same to everyone, finite glow means no glow at all, which nearly assumes the answer. Pearle published our toy model in 1999. Nobody tried to prove it. A sharper version about light and spin is sketched in the folder, with no referee."
+prior_check = "Searched on 26 December 2026 by a separate agent before any proof. Closest: quant-ph/9902046, 1709.03219, 1311.4558, 2603.26075 and a December 2026 note by Caponi. Four older sources weren't opened."
+no_prediction = "No planned experiment could test the sharper version."

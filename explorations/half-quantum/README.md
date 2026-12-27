@@ -22,6 +22,6 @@ The [search report](PRIOR-WORK.md) lists what we opened and what we couldn't.
 
 ## What it points to
 
-Both agents pointed away from gravitons and towards noise. The question logged as T05-133 asks: if gravity obeys relativity exactly and empty space doesn't glow without limit, must its pull create quantum links?
+Both agents pointed away from gravitons and towards noise. The question logged as T05-136 asks: if gravity obeys relativity exactly and empty space doesn't glow without limit, must its pull create quantum links?
 
 **What worked.** Searching and attacking first cost two agents and no proof. The idea before this one cost a proof, a referee and a blind repeat before we learned it was known.

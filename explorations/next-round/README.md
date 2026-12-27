@@ -6,7 +6,7 @@ On 26 December 2026, before starting a new round, three AI agents searched for e
 | --- | --- |
 | [SCREEN-A.md](SCREEN-A.md) | Ten ideas on unification. None is worth a round |
 | [SCREEN-B.md](SCREEN-B.md) | Ten ideas on gravity, black holes and the early universe. None survives |
-| [T05-133](t05-133/ATTACK.md) | Must relativistic gravity create quantum links? A short step from published work ([search](t05-133/SEARCH.md)) |
+| [T05-136](t05-136/ATTACK.md) | Must relativistic gravity create quantum links? A short step from published work ([search](t05-136/SEARCH.md)) |
 
 **The lesson.** AI agents wrote those ideas mostly from what they already knew, and scored them before anyone searched. That gives ideas that sound good but are often taken or broken.
 
