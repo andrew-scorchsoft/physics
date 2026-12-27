@@ -160,6 +160,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R192](#r192) | In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R193](#r193) | For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R194](#r194) | Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R201](#r201) | For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R202](#r202) | For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R203](#r203) | A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R204](#r204) | Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -1537,5 +1541,48 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Distinct fixed orientations decorrelate. The mixed signed covariance at intermediate separation is asymptotic in correlation units to Cₐ/(rθ). Summing it gives the logarithm, the finite-grid correction and the crossing shift. Group projection gives exact minimum variance in the linear class at every density.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only.
-- **Used in:** [D71](DIRECTIONS.md#d71), [D73](DIRECTIONS.md#d73)
+- **Used in:** [D71](DIRECTIONS.md#d71), [D73](DIRECTIONS.md#d73), [D77](DIRECTIONS.md#d77)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r201"></a>
+### R201 · 🔢 Numerical
+
+**For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run.**
+
+- **Why:** Matched draws reuse the full inverse. A nested comparison attributes 98% of the measured sixteen-angle gain to the perpendicular pair. A box repeat, 576 reference readings and block replays check the 6,864,896 draws including repeats.
+- **Weak point:** Unseen tails could affect variance. The bounded score weights nonzero draws equally. At equal cost against fresh draws two changed sides of break-even across runs and eight lost. These densities are far from the transition.
+- **Used in:** [D77](DIRECTIONS.md#d77)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r202"></a>
+### R202 · ✅ Proved
+
+**For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015.**
+
+- **Why:** An alternating sequence of long near-null steps gives a lower bound on one ordered variance term. Factoring runs between visits controls cancellation for arbitrary length. Norm bounds for all orders give the other side.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Wide interval. Neither the first T admitting a crossing nor the crossing at T = 100 is known. Uses the earlier ordered expansion and rate enclosure. AI review only.
+- **Used in:** [D77](DIRECTIONS.md#d77)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r203"></a>
+### R203 · ✅ Proved
+
+**A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm.**
+
+- **Why:** The gain vanishes to second order after subtracting the baseline. The two weighted receiver factors change the long-angle decay of the correlation from inverse first power to inverse fifth power. A ball calculation excludes zero response.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only.
+- **Used in:** [D78](DIRECTIONS.md#d78)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r204"></a>
+### R204 · ✅ Proved
+
+**Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing.**
+
+- **Why:** Recompensate the last integral, control its mixed drift and use a change of intensity on the ordered remainder. An auxiliary density comparison gives an absolute mean shift Oη(L^(−1+η)) for every η > 0.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only.
+- **Used in:** [D78](DIRECTIONS.md#d78)
 - **Source:** [G21](PAPERS.md#g21)

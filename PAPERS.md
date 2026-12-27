@@ -376,13 +376,13 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
 
-For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare counts and exact volumes.
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. Co-rotating a quadrupole delays its loss, and weak changes visible in the points can leave the detector threshold law intact.
 
 **Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
 
 - **Builds on:** [G13](PAPERS.md#g13)
-- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194)
-- **What it leaves open:** How large is the finite angular gain? Can the full crossing be enclosed beyond T = 2.5? What if the underlying problem lacks exact rotation symmetry?
-- **Questions it raised:** [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72), [D73](DIRECTIONS.md#d73)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204)
+- **What it leaves open:** Can one control the tails of the measured angular gain? Where does the first cube crossing occur? Which stronger changes of point density alter the wave law?
+- **Questions it raised:** [D77](DIRECTIONS.md#d77), [D78](DIRECTIONS.md#d78)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
-- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft.
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change.

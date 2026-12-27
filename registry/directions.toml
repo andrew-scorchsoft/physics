@@ -952,7 +952,7 @@ verdict = "G21 v3 gives the angular correlation scale, coefficient and optimal a
 [[direction]]
 id = "D71"
 title = "How much does turning the two pulses together help at finite density?"
-status = "active"
+status = "done"
 question = "For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?"
 why = "First priority after G21 v3. A usable gain at feasible densities would turn the recovery theorem into a practical tool."
 first = "Use the exact variance drop as half a mean squared difference between two orientations, with the same counts. Integrate over the two-endpoint configurations first. Bound the omitted tail independently before running a matched trial."
@@ -961,11 +961,14 @@ from = ["G21", "R190", "R191", "R194"]
 spark = "The limiting per-reading covariance falls as the inverse scaled angle, but that angular scale moves very slowly with density. A strict finite reduction need not be large."
 closest = "G21 v3 proves the asymptotic grid law and a strict projection inequality. The cube simulation measures another effect."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md and AVERAGE.md."
+notes = "explorations/detector-threshold"
+outcome = "NUMERICAL. R201. The primary 9.050% variance drop missed 10%, with a box repeat of 9.021%. Two angles captured about 98% of the observed gain of sixteen. The conditional bounded statistic passed at 52.23%."
+verdict = "The cost comparison favours a small grid on one fixed sample. Fresh samples beat eight at equal cost in these runs. D77 retains the question of unseen tails."
 
 [[direction]]
 id = "D72"
 title = "Can one bracket the actual full crossing beyond the excluded scales?"
-status = "active"
+status = "done"
 question = "At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?"
 why = "Second priority after G21 v3. The finite exclusion and the eventual crossing leave a gap that an extrapolation cannot close."
 first = "Track exact signed contributions for small shared interior posets. Use weighted chain bounds only on the remaining paths. Check whether the gap narrows faster than the enumeration cost grows."
@@ -974,11 +977,14 @@ from = ["G21", "R162", "R163", "R190", "R191"]
 spark = "A count-aware path bound excludes every unit crossing up to T = 2.5. An antichain event supplies a finite lower bound but does not yet reach one."
 closest = "G21 v3, Sections 12 and 13. The proof of eventual existence does not locate a finite crossing."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md, ABSOLUTE.md and SEPARATION.md."
+notes = "explorations/detector-threshold"
+outcome = "R202. At every T ≥ 100,000 there is a full unit crossing, with explicit endpoints in X. Summing runs between visits avoids exponential loss from subtracting all changed-count contributions at once."
+verdict = "Finite existence established with a very wide bracket. The onset between the small-T exclusion and sufficient large-T scale and accurate location within that range remain open."
 
 [[direction]]
 id = "D73"
 title = "How sensitive is angular averaging to a weak preferred direction?"
-status = "active"
+status = "done"
 question = "If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?"
 why = "This checks which symmetry assumptions are essential before adapting the same-sample construction."
 first = "Prescribe a quadrupolar perturbation of the source or the response with a known first variation. Compare the uniform grid to a weighted grid preserving that harmonic."
@@ -987,3 +993,32 @@ from = ["G21", "R194"]
 spark = "Co-rotation preserves the target exactly in the symmetric model. A preferred direction may cause an orientation average to estimate a different quantity."
 closest = "Group averaging and approximate symmetry are established. The signed causal inverse also has a rapidly changing variance near the threshold."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and inverse searches. Additional searches for angular averaging of causal-set waves with anisotropic density found no earlier example for this detector."
+notes = "explorations/detector-threshold"
+outcome = "R203 and R204. A fixed lab quadrupole creates a bias. Signed weights or a second readout recover the target. The quadrupole alone loses the angular logarithm. Some changes detectable from the complete point pattern leave the normalised scalar threshold law unchanged."
+verdict = "G21 v4 distinguishes anisotropic response from a perturbation of point intensity. D78 asks where this robustness stops."
+
+[[direction]]
+id = "D77"
+title = "Can the finite angular saving be bounded including unseen tails?"
+status = "next"
+question = "For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two?"
+why = "First priority after G21 v4. This would turn a reproducible empirical comparison into a reliable design rule."
+first = "Bound the signed difference of the dispersion and 0.1 times the second moment on the same configurations. Use the positive phase increments to isolate the extra cost of higher harmonics, keeping the mean correction."
+kill = "If the residual tail bound exceeds the measured margin of about one percentage point, report the resulting interval and identify the event class preventing a decision."
+from = ["G21", "R194", "R201", "R202"]
+spark = "The two samplers agree on a gain near 9%, yet the bounded conditional score exceeds 52%. A sufficiently small number of high-amplitude events could change the variance verdict."
+closest = "G21 v4 measures the full variance empirically. R202 bounds a different geometry and scale. The ultrasound coherence factor alone does not control this variance."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on finite angular tests and signed paths."
+
+[[direction]]
+id = "D78"
+title = "Which intensity changes move the wave transition?"
+status = "idea"
+question = "For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band?"
+why = "Second priority after G21 v4. Locate the boundary between a geometry detectable only by a richer observation and a change that matters to the scalar wave threshold itself."
+first = "Test a proportional to √log L. Retain explicit constants in the two remainder exponents and compare with a direct calculation using the perturbed compensator."
+kill = "A loss of a likelihood bound alone is no evidence of a change of law. Require a controlled response or a wider interval of stability."
+from = ["G21", "R203", "R204"]
+spark = "With a growing more slowly than √log L the full point-pattern score can separate the laws while all scalar thresholds have vanishing power above size."
+closest = "G21 v4 controls sublogarithmic score energy. General Poisson perturbation and affine composition estimates by themselves do not give the response scale."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on changing intensity and growing scores."

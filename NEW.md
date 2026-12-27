@@ -63,6 +63,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N106](#n106) | An interval-count penalty is visible even on small samples of the full wave detector | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N107](#n107) | A quarter turn can reverse detector recovery at fixed longest proper time | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N108](#n108) | Many orientations on one sprinkling recover the same signal when a single orientation fails | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N113](#n113) | A directional component stays measurable after the ordinary angular mean fails | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N114](#n114) | A change visible in the points can leave wave thresholds unchanged | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -96,6 +98,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N54](#n54) | If hot gluons lose energy the way simple gravity models do, published computer simulations limit how sticky they can be, but only loosely. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N55](#n55) | A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it. | 📊 Possible fault in published work | ⚠️ Not searched yet | Too small for a paper |
 | [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N112](#n112) | A finite scale where the full cube noise must cross one | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Papers worth writing next
 
@@ -1052,6 +1055,48 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Of possible use to researchers testing fluctuations on individual causal sets. Seek independent assessment before considering a separate follow-up to M04.
 - **The full record:** [R194](RESULTS.md#r194)
 
+<a id="n112"></a>
+### N112 · A finite scale where the full cube noise must cross one
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Separates an explicit existence statement from extrapolation of the limiting curve. Run ratios allow many insertions without accumulating a prohibitive absolute cancellation error.
+- **Closest earlier work:** D49 used alternating paths asymptotically. Polymer partition estimates already control signed runs by ratios.
+- **What we add:** We found no earlier example of this explicit sufficient T and bound in X for the complete count inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR4.md on near-null paths and signed runs.
+- **Weak point:** Wide interval. Neither the first T admitting a crossing nor the crossing at T = 100 is known. Uses the earlier ordered expansion and rate enclosure. AI review only.
+- **Paper:** Version 4, Section 15. The interval is much too wide to calibrate a simulation.
+- **Who might want to know:** For work on finite causal-set fluctuations. No separate contact planned.
+- **The full record:** [R202](RESULTS.md#r202)
+
+<a id="n113"></a>
+### N113 · A directional component stays measurable after the ordinary angular mean fails
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Recover a specified lab response without discarding directional information. A second receiver weighting uses already computed fields and avoids the leading variance penalty of scalar demodulation.
+- **Closest earlier work:** Fourier demodulation, group averages and constrained linear estimators are established. The unweighted co-rotation in R194 incurs a logarithmic cost.
+- **What we add:** We found no earlier example of this noise coefficient, removal of the logarithm and later crossing for a co-rotating quadrupole of the same inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR4.md on directional response and angular localisation.
+- **Weak point:** Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only.
+- **Paper:** Version 4, Section 16. The delayed loss concerns the quadrupole itself.
+- **Who might want to know:** For researchers choosing detector responses. Include in a review of the combined paper.
+- **The full record:** [R203](RESULTS.md#r203)
+
+<a id="n114"></a>
+### N114 · A change visible in the points can leave wave thresholds unchanged
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Distinguishes a change in the measurement from weak inhomogeneity of the point process. Identifies a range where the whole geometry and a scalar wave threshold have different detection power.
+- **Closest earlier work:** Poisson perturbation, affine composition bounds and tests losing power under alternatives are known. The nominal detector result alone gives no moment transfer.
+- **What we add:** We found no earlier example for the full inverse of the variance, normal and absolute mean bounds for these growing scores.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR4.md on local alternatives, composition norms and growing scores.
+- **Weak point:** This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only.
+- **Paper:** Version 4, Section 17. The statement concerns threshold tests on the standardised scalar.
+- **Who might want to know:** For researchers modelling inhomogeneous sprinklings. No separate contact planned.
+- **The full record:** [R204](RESULTS.md#r204)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -1069,6 +1114,7 @@ Every result that still stands is either above or here.
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
+| [R201](RESULTS.md#r201) | Finite benchmark of R194. The bounded coherence statistic is established and the empirical variance ratio has no bound on unseen tails. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |

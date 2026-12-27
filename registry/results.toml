@@ -1190,3 +1190,42 @@ checked = "read"
 claim = "Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval."
 why = "Distinct fixed orientations decorrelate. The mixed signed covariance at intermediate separation is asymptotic in correlation units to Cₐ/(rθ). Summing it gives the logarithm, the finite-grid correction and the crossing shift. Group projection gives exact minimum variance in the linear class at every density."
 weak = "The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only."
+
+[[result]]
+id = "R201"
+paper = "G21"
+exploration = "explorations/detector-threshold/ANGLE_SAMPLES.md"
+status = "numerical"
+claim = "For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run."
+why = "Matched draws reuse the full inverse. A nested comparison attributes 98% of the measured sixteen-angle gain to the perpendicular pair. A box repeat, 576 reference readings and block replays check the 6,864,896 draws including repeats."
+weak = "Unseen tails could affect variance. The bounded score weights nonzero draws equally. At equal cost against fresh draws two changed sides of break-even across runs and eight lost. These densities are far from the transition."
+
+[[result]]
+id = "R202"
+paper = "G21"
+exploration = "explorations/detector-threshold/BRACKET.md"
+status = "proved"
+checked = "read"
+claim = "For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015."
+why = "An alternating sequence of long near-null steps gives a lower bound on one ordered variance term. Factoring runs between visits controls cancellation for arbitrary length. Norm bounds for all orders give the other side."
+weak = "Wide interval. Neither the first T admitting a crossing nor the crossing at T = 100 is known. Uses the earlier ordered expansion and rate enclosure. AI review only."
+
+[[result]]
+id = "R203"
+paper = "G21"
+exploration = "explorations/detector-threshold/ANISOTROPY.md"
+status = "proved"
+checked = "read"
+claim = "A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm."
+why = "The gain vanishes to second order after subtracting the baseline. The two weighted receiver factors change the long-angle decay of the correlation from inverse first power to inverse fifth power. A ball calculation excludes zero response."
+weak = "Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only."
+
+[[result]]
+id = "R204"
+paper = "G21"
+exploration = "explorations/detector-threshold/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing."
+why = "Recompensate the last integral, control its mixed drift and use a change of intensity on the ordered remainder. An auxiliary density comparison gives an absolute mean shift Oη(L^(−1+η)) for every η > 0."
+weak = "This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only."
