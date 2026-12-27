@@ -1,0 +1,3 @@
+{'U': <class 'numpy.ndarray'>, 'a': np.float64(7.244541434916709), 'y': <class 'numpy.ndarray'>, 'nt': 42, 'al': 3.9, 'De': 8.0, 'q': 8.0, 'tan': <class 'tuple'>, 'Ur': <class 'numpy.ndarray'>}
+residual 2.1361285025366629e-10 0.23111248016357422
+grid 155 42 one Newton/shift-invert solve 16s peak MB 788.636

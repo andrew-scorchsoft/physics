@@ -102,7 +102,8 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 **Next:** the repeat of the Δ = 8 ending with the other code is running, by an agent that hasn't been told the answer. If the ending holds, the next step is a calculation that follows the field through time as it's slowly turned up.
 
 **Also running, 27 December 2026:**
-- **Time:** has anyone followed this through time already, and could we?
+- **Time:** finished, see below.
+- **Light particles at strong fields:** where do smooth solutions exist? This tests the prediction about Δ = 2 below, and the agent hasn't been told it.
 - **Why:** finished, see below.
 - **Fermions:** do charged particles like electrons, which can't pile into one state, protect as well as the ones tested so far?
 
@@ -131,6 +132,17 @@ Two different things have to hold for smooth solutions to carry on at any streng
 - Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
 
 We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.
+
+## Could we follow it through time?
+
+**27 December 2026. One agent, not checked by another.** [Report](time/REPORT.md).
+
+- **We found nobody who has done it.** The one similar simulation, in 1702.05490, had no charged particle. The authors of the 2017 match say in print that they hadn't done this one. Most of the papers searched were judged by title.
+- **Their method won't work here.** It uses light rays as its grid lines, and the charged lump bends light so much that the rays cross inside it (NUMERICAL, two checks on the same saved solutions).
+- **Another method might, but it's a long shot.** The agent puts our chance of a convincing answer at 10% to 15%. The hard part is writing code that stays stable, not computer time.
+- **Do this first:** check whether the smooth solutions are stable, by looking for small wobbles that grow. It needs only a few hours of computing. If they're unstable *before* the point where they end, our claim changes.
+
+**A limit on our wording.** Only solutions connected to the starting point have been followed. A separate smooth family at stronger fields hasn't been ruled out.
 
 ## What each outcome would mean
 
