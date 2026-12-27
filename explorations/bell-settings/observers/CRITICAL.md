@@ -1,8 +1,18 @@
 # Is there a finite critical constant for a noisy counter?
 
-D122 · Working proof · 27 December 2026. AI-assisted, no specialist review. No independent referee has read this file yet.
+D122 · Working proof · 27 December 2026. AI-assisted, no specialist review. An independent referee agent has checked it. See Status.
 
 This continues [SPIN.md](../counts/SPIN.md) and [BLIND.md](../counts/BLIND.md). Alice holds one half of each of $n$ Bell pairs. For a chosen axis $a$ she reads $J_a+N(0,s^2)$ once. Bob may measure all his halves together in any way. Put $s=c\,n^{1/4}$. Run [check_critical.py](check_critical.py) for the main numbers. The $n=160000$ run and the random-start searches were separate scratch runs and are not in that script.
+
+## Status
+
+The referee report is [REVIEW-CRITICAL.md](REVIEW-CRITICAL.md), with its own script [check_critical_bounds.py](check_critical_bounds.py).
+
+- It found no fatal error. It asked for three repairs to Theorem 1(d). They are made below. The repaired text has not been refereed again.
+- It gave better bounds on both sides. They are the referee's results, not ours. We reread the proofs and recomputed the numbers with separate code. A third party has not refereed them.
+- Theorem 2 as first written gave $0.62$, or $0.67$ by hand. It is correct and is kept below because it is simpler.
+
+Rigorous interval now: $0.288\le c_*\le0.55$, where the numbers come from ordinary double-precision computation.
 
 ## Answer in brief
 
@@ -10,16 +20,20 @@ This continues [SPIN.md](../counts/SPIN.md) and [BLIND.md](../counts/BLIND.md). 
 
 | Statement | Status |
 |---|---|
-| For $c\ge0.67$ (hand estimate) or $c\ge0.62$ (one-dimensional integrals evaluated by computer) every two-setting CHSH value is at most $2+o(1)$, uniformly over all rules. | PROVED |
-| In that range one local model reproduces, up to $o(1)$, all of Bob's collective measurements at once for the chosen pair of rules. The relative-entropy evidence goes to zero. | PROVED |
-| For $c\le0.1$ a written-out test has limiting value above 2. This doubles the 0.05 in Foundations 05. | PROVED, with a computed series |
-| Square waves with long periods violate CHSH in the limit for every $c<0.2909$. | NUMERICAL, two methods |
+| For $c\ge0.55$ every two-setting CHSH value is at most $2+o(1)$, uniformly over all rules. By hand: $c\ge0.585$. | PROVED by the referee, one-dimensional integrals by computer, not yet refereed. We checked it. |
+| The same for $c\ge0.62$, or $c\ge0.67$ by hand. | PROVED here, refereed |
+| In those ranges one local model reproduces, up to $o(1)$, all of Bob's collective measurements at once for the chosen pair of rules. The relative-entropy evidence goes to zero. | PROVED, refereed |
+| For $c\le0.288$ one square wave per axis has limiting CHSH above 2. Foundations 05 had $0.05$. | PROVED by the referee, double-precision eigenvalues, not interval arithmetic, not yet refereed. We checked the proof, LOWCHECK |
+| For $c\le0.1$ a written-out test does so. | PROVED here, with a computed series, refereed |
+| Square waves with long periods violate CHSH in the limit for every $c<0.2909$. | NUMERICAL, three codes |
 | The two-setting critical constant is exactly this $c_*\approx0.2909$, set by a single sign corner. | CONJECTURE |
-| For every finite $c$ Alice's two unbinned readings are not jointly measurable. | PROVED |
+| In the limit model Alice's two unbinned readings are not jointly measurable at any finite $c$. | PROVED. The sector statement is KNOWN |
 | There is a finite critical constant for each fixed number $m\ge3$ of binned settings. | CONJECTURE |
 | With unboundedly many settings a violation survives at every $c$. | OPEN. The expected argument does not work, see below. |
 
 So incompatibility never disappears at fixed $c$, but two-setting CHSH violation does. "Evidence disappears" here is about this restricted readout. It does not mean the pairs became classical.
+
+That incompatible measurements can fail to give any Bell violation is KNOWN in general. See E. Bene and T. Vértesi, [arXiv:1705.10069](https://arxiv.org/abs/1705.10069), and F. Hirsch, M. T. Quintino and N. Brunner, [arXiv:1707.06960](https://arxiv.org/abs/1707.06960). Those results cover every shared state. Ours is about one fixed state, an average over sectors, and an explicit scale.
 
 ## The limit model
 
@@ -56,11 +70,21 @@ and patch trace norms may be computed with $F^\circ,G^\circ$.
 $$(\tau_j|F-TF|)^2\le2(\|F\|_2^2-\langle F,TF\rangle)=\int\|[F,\sqrt{\rho_u}]\|_2^2\,du .$$
 By (b) replace $F$ by $F^\circ$, a function with Lipschitz constant at most one of $r\hat q+$ constant, where $\hat q$ is a unit quadrature and $r\le(\sqrt\eta c)^{-1}$. In the $\hat q$ representation the kernel of the commutator is $(F(x)-F(y))\sqrt{\rho}(x,y)$. So its square norm is at most $r^2\|[\hat q,\sqrt\rho]\|_2^2\le r^2\varepsilon$ for $\varepsilon\le1$. Therefore $S_n$ rises by at most $O(r\sqrt\varepsilon)+o(1)$ above the patch average.
 
-(d) *Averaging.* The vector $(j/\sqrt n)u$ tends in law to $N(0,I/4)$, by the block formula in BLIND.md and Riemann sums in $j$. The operators $X^\circ,Z^\circ$ are the centres $(ju_x/s,ju_z/s)$ plus linear forms with coefficients continuous in $(j/\sqrt n)u$ and independent of $n$. Divide the plane of centres into squares of side $R$. A square is macroscopically small, so all coefficients except $k$ are constant on it up to $o(1)$, and $k$ has conditional law tending to $N(0,1/(4c^4))$. Split $k$ into short bins and freeze it at any point of each bin. By the estimate in (b) this changes patch norms by a uniformly small amount. Replace $f,g$ by the $R$-periodic extensions $f_W,g_W$ of their restrictions to the square. This matters only for centres within $\Lambda$ of the edge, a fraction $O(\Lambda/R)$. Only now use $\|\sqrt\rho A\sqrt\rho\|_1\le\operatorname{Tr}\rho|A|$. The average over centres in the square of $\operatorname{Tr}\rho|F^\circ\pm G^\circ|$ is exactly $\tau_k|F\pm G|$, since translation over a full period leaves just the zero frequency. Choose in each bin the $k$ that makes $S_k(f_W,g_W)$ no larger than its bin average. The result is at most $\mathbb E_kS_k(f_W,g_W)+$ error $\le S_*(c)+$ error. Send $n\to\infty$, then $R,\Lambda,M\to\infty$, the bin width to zero, then $\varepsilon\to0$, then $\eta\to0$. ∎
+(d) *Averaging.* Convergence in law is not enough here, because the squares below have relative size $n^{-1/4}$. We need local densities. For each $j$ the direction $u$ is exactly uniform on the sphere. The block weights satisfy $\sqrt n\,p_j\to8\sqrt{2/\pi}\,x^2e^{-2x^2}$ uniformly on compact sets of $x=j/\sqrt n$, by BLIND.md.
+
+Fix $j$ first. Divide the plane of centres $(ju_x/s,ju_z/s)$ into squares of side $R$. Where $|u_y|\ge\eta$ each of the two sheets $\pm u_y$ has a smooth density of centres, constant on a square up to a factor $1+o(1)$. On one sheet over one square, $k=ju_y/s^2$ varies by only $O(Rn^{-1/4})$. Now sum over $j$. This is a Riemann sum with a smooth density. It gives, on each square at coarse position $(L_x,L_z)$, a conditional law of $k$ that converges uniformly over squares in compact sets.
+
+For the full Gaussian vector $(L_x,L_y,L_z)$ that conditional law is exactly $N(0,1/(4c^4))$, because $a\times b$ is orthogonal to $a$ and $b$. We have cut to $x\in[\eta,1/\eta]$ and $|u_y|\ge\eta$. After the cuts independence and the normal law hold only approximately. The total variation error, averaged over squares, is $o_\eta(1)$. Since $0\le S_k\le2\sqrt2$, this costs $o_\eta(1)$ in the CHSH value.
+
+The operators $X^\circ,Z^\circ$ are the centres plus linear forms in $(Q,P)$. The coefficients of these forms are continuous functions of $(j/\sqrt n)u$ and do not depend on $n$ otherwise. On a square $L_x$ and $L_z$ are constant up to $o(1)$. The coefficients still depend on $L_y$, so they change with $k$. Split $k$ into short bins. In each bin freeze $k$ *and* all the coefficients of the linear forms, at any one point of the bin. By the estimate in (b) the patch norms are uniformly continuous in these coefficients, so this costs a uniformly small amount. This is done before any absolute value is taken inside the trace. The opposite order would fail, because $\operatorname{Tr}\rho|A|$ has no such uniform continuity.
+
+Replace $f,g$ by the $R$-periodic extensions $f_W,g_W$ of their restrictions to the square. This matters only for centres within $\Lambda$ of the edge, a fraction $O(\Lambda/R)$. Only now use $\|\sqrt\rho A\sqrt\rho\|_1\le\operatorname{Tr}\rho|A|$. At frozen $k$ and frozen coefficients, the average over centres in the square of $\operatorname{Tr}\rho|F^\circ\pm G^\circ|$ is exactly $\tau_k|F\pm G|$, since translation over a full period leaves just the zero frequency. Choose in each bin the $k$ that makes $S_k(f_W,g_W)$ no larger than its bin average. The result is at most $\mathbb E_kS_k(f_W,g_W)+$ error $\le S_*(c)+$ error. Send $n\to\infty$, then $R,\Lambda,M\to\infty$, the bin width to zero, then $\varepsilon\to0$, then $\eta\to0$. ∎
 
 For axes $a_n,b_n$ varying with $n$ pass to a convergent subsequence. If the limiting angle is not $0$ or $\pi$ the proof applies. Otherwise the two local operators commute in the limit, each patch contributes at most $2+o(1)$, and there is no violation.
 
 ## Theorem 2: a finite critical constant. PROVED
+
+This is the first, simpler proof. The referee's sharper version follows it.
 
 *For $c\ge0.67$ and all periodic $f,g$, $\ \mathbb E_kS_k(f,g)\le2$. With the integrals (6) evaluated numerically this holds for $c\ge0.62$. Hence for $s\ge0.62\,n^{1/4}$ every limiting two-setting violation is zero.*
 
@@ -92,11 +116,21 @@ $$\tfrac a2\,\mathbb E\big[\bar{\mathcal N}(|k|/a);|k|>2\big]\le2\,\mathbb E\big
 
 *By hand.* Take $a=0.7$, $b=0.3$, $v=0.6$, $c=0.67$, so $k$ has standard deviation $1.114$. After multiplying by $D^2=4/(0.3e)=4.905$ the left side is at most $2.243\,\mathbb E[k^2;|k|>2]\le1.00$. The right side is at least $2\Pr(|k|\le0.8)\ge1.05$. *By computer.* With $a=0.66$ inequality (6) holds down to $c=0.6183$. At $c=0.62$ the ratio of the two sides is $0.974$. Monotonicity in $c$ covers all larger values. ∎
 
-This bound is not sharp. In a single corner the true $S_k-2$ stays negative until $k\approx5.49$, while Step 2 allows a gain from $k=2$.
+### The referee's sharper bound: $c\ge0.55$
+
+Status: PROVED by the referee, with one-dimensional integrals by computer. Not yet refereed. Full proofs are in [REVIEW-CRITICAL.md](REVIEW-CRITICAL.md). By convexity it is enough to take rules with values $\pm1$. Three changes are made.
+
+1. *Step 4 is replaced by an averaged bound.* For $b\ge v/2$, $\ \overline{|f_b'|}\le\sqrt{\pi/4v}\;\overline{1-f_v^2}$. For smaller $b$ there is an explicit extra factor $R(b/v)$. The proof uses subadditivity of $\overline{|f(y+d)-f(y)|}$ in $d$. Isolated sign changes give equality.
+2. *Loss is kept in every sector.* $S_k\le2-\frac12\overline{\min(1-f_1^2,1-g_1^2)}+\frac12\tau_k|[F,G]|$, where the bar averages $x$ and $z$ independently.
+3. *Balance.* With $a=0.65$ gain equals loss at $c=0.5455$. At $c=0.55$ the ratio is $0.950$. By hand with $a=b=\frac12$ and $c=0.585$ the two sides are $0.703<0.713$.
+
+**Our check.** We followed each line of the lemma, of the sector bound and of the balance, and found no error. One step is used there without comment: the constant for general $v\le1$ is taken at $R(b)$ instead of $R(b/v)$. It is justified, because $\overline{|f_b'|}\le\overline{|f_{bv}'|}$ and the lemma at $(bv,v)$ has factor $R(b)$. With our own code we reproduced $R(0.3)=1.141$, $R(0.35)=1.037$, the ratios at $0.5455$ and $0.55$, and the hand values. On 60 random rules the lemma held up to $10^{-5}$ discretisation error, and on 25 random pairs the sector bound held. Our verdict: correct, awaiting an independent referee.
+
+Neither bound is sharp. In a single corner the true $S_k-2$ stays negative until $k\approx5.49$, while Step 2 allows a gain from $k=2$. The referee has a stronger sector inequality whose single-corner constant is $0.332$ (NUMERICAL), but no version for all rules.
 
 ## Theorem 3: one local model for all of Bob's measurements. PROVED
 
-*Let $s_n\ge0.62\,n^{1/4}$ and fix any two-valued rules $f_n,g_n$. There is one local model per $n$ whose joint laws are within $o(1)$ in total variation of the quantum ones, uniformly over both of Alice's settings and every finite collective measurement by Bob. It can be chosen so that the relative entropy also tends to zero uniformly.*
+*Let $s_n\ge0.62\,n^{1/4}$, or $0.55\,n^{1/4}$ with the referee's bound, and fix any two-valued rules $f_n,g_n$. There is one local model per $n$ whose joint laws are within $o(1)$ in total variation of the quantum ones, uniformly over both of Alice's settings and every finite collective measurement by Bob. It can be chosen so that the relative entropy also tends to zero uniformly.*
 
 *Proof.* A deterministic strategy for Alice is a pair of signs. Its law $\rho$ has fixed single marginals, so it has just one free number $\pi=\rho(--)$. Take a Bob measurement $y$ with outcome probabilities $P_b$, and let $p_b,q_b$ be Alice's conditional probabilities of minus. A coupling of the two conditional laws with total $\pi$ exists exactly when
 $$\pi\in I_y=\Big[\sum_bP_b\max(0,p_b+q_b-1),\ \sum_bP_b\min(p_b,q_b)\Big].$$
@@ -104,11 +138,17 @@ Given such couplings, Bob draws $b$ conditionally on Alice's shared pair of sign
 
 For relative entropy mix this model with weight $\sqrt{\delta_n}$ of the product of the true marginals. Terms where the likelihood ratio is at most $1+\delta_n^{1/4}$ contribute at most $\delta_n^{1/4}$. The others have total probability $O(\delta_n^{1/4})$. There the ratio is at most $1/(\sqrt{\delta_n}P(a))$, and $m\log(1/P(a))\le m\log(1/m)$ for the part $m\le P(a)$ of the probability. So their contribution also vanishes. ∎
 
-KNOWN: the exact finite statement behind this proof is Theorem 1 of S. Pironio, "All CHSH polytopes", [arXiv:1402.6914](https://arxiv.org/abs/1402.6914). It says CHSH is the only non-trivial facet when one side has two two-valued measurements.
+KNOWN: the exact finite statement behind this proof is Theorem 1 of S. Pironio, "All CHSH polytopes", [arXiv:1402.6914](https://arxiv.org/abs/1402.6914). It says that all non-trivial facets are CHSH inequalities when one side has two two-valued measurements and the other has any finite number of settings with any finite numbers of outcomes. The interval argument above also covers infinitely many Bob settings at once, which a polytope theorem does not.
+
+**The constant belongs to the readout and the Bell state together.** M. M. Wolf, D. Perez-Garcia and C. Fernandez, [arXiv:0905.2998](https://arxiv.org/abs/0905.2998), show that every incompatible pair can violate a Bell inequality for some state. At large $c$ Alice's binned pair may still be incompatible in rare sectors. A different shared state, concentrated in those sectors, would then violate CHSH.
 
 This theorem fixes Alice's two rules. It does not give a local model for her full unbinned readings, nor for several rules per axis at once.
 
 ## Where violation is certain, and the best numerical witness
+
+**PROVED by the referee, $c\le0.288$. Double-precision eigenvalues, not interval arithmetic. Not yet refereed.** One square wave per axis is enough. The proof has two ideas. First, $S_k$ at noise variance $v$ is at least $S_{k+\delta}$ at variance $v+\delta/2$, by adding a vacuum oscillator with the opposite commutator. So finitely many sectors bound the whole average from below. Second, at rational sectors averaging over phases inside the trace norm gives one finite matrix and a lower bound with no discretisation error. The referee's values are $2.0016$ at $c=0.28$ (period 34), $2.0004$ at $0.285$ (period 34) and $2.00002$ at $0.288$ (period 42).
+
+**Our check.** We followed the proof and found no error. The margin at $0.288$ is only $2\times10^{-5}$, far above rounding error but not certified by intervals. LOWDETAIL
 
 **PROVED (computed series), $c\le0.1$.** Use the cubic Bob observables of SPIN.md with $t=1.87\,n^{-1/4}$. With $w_k=8/(\pi^2k^2)$ on positive odd $k$ and $d=1.87c$, the same Fourier calculation gives
 $$\liminf S_n\ge\frac14\Big(9\sum_kw_ke^{-d^2k^2/2}-\sum_{k,l}w_kw_le^{-d^2k^2/2}e^{-1.87^4k^2l^2/8}\Big).$$
@@ -120,13 +160,15 @@ At $c=0.1$ this is at least $2.0009$, tails included. Smaller $c$ is easier beca
 |---|---:|---:|---:|---:|---:|
 | $G(k)$ | $-8$ | $-6.749$ | $-1.215$ | $13.87$ | $55.80$ |
 
-The entry at zero is exact. Two methods agree to about three decimals at $k=2,5,10$: a finite rotation algebra, and an oscillator number basis with no periodic images. $\mathbb E_kG(k)$ changes sign at $c=0.2909$. Below that value long periods give a limiting violation, of size about $4\,\mathbb E G/L^2$ at period $L$. Typical limiting values from the periods tried are $2.270$ at $c=0.1$, $2.168$ at $0.15$, $2.080$ at $0.2$ and $2.024$ at $0.25$.
+The entry at zero is exact. The referee's own code gives the same threshold. Two methods agree to about three decimals at $k=2,5,10$: a finite rotation algebra, and an oscillator number basis with no periodic images. $\mathbb E_kG(k)$ changes sign at $c=0.2909$. Below that value long periods give a limiting violation, of size about $4\,\mathbb E G/L^2$ at period $L$. Typical limiting values from the periods tried are $2.270$ at $c=0.1$, $2.168$ at $0.15$, $2.080$ at $0.2$ and $2.024$ at $0.25$.
 
-Exact spin calculations at finite $n$ are consistent with this. At $c=0.2$, period 20, they give $2.089$ for both $n=1000$ and $5000$, and $2.0876$ at $n=160000$, against a limit of $2.085$. Convergence is slow here, slower than we expected, and we have not explained the rate. At $c=0.3$ they give $1.984$ against $1.984$.
+Exact spin calculations at finite $n$ are consistent with this. At $c=0.2$, period 20, they give $2.089$ for both $n=1000$ and $5000$, and $2.0876$ at $n=160000$, against a limit of $2.085$. Convergence is slow. The referee finds that even moments of $F+G$ already agree well, and that the lag sits in eigenvalues near zero, where the absolute value is not smooth. The cause of that is still a guess. At $c=0.3$ they give $1.984$ against $1.984$.
 
-**Why we conjecture $c_*=0.2909$.** Alternating improvement of both rules from 25 random starts found no positive value at $c=0.3$. At $c=0.25$, from 15 random starts, every violating pattern was a set of separated corners. Shorter periods, unequal periods and unequal duty cycles all had lower thresholds. None of this is a proof. The rigorous interval is $0.1\le c_*\le0.62$.
+**Why we conjecture $c_*=0.2909$.** Alternating improvement of both rules from 25 random starts found no positive value at $c=0.3$. At $c=0.25$, from 15 random starts, every violating pattern was a set of separated corners. Shorter periods, unequal periods and unequal duty cycles all had lower thresholds. The referee tried 40 more random starts at $c=0.2909$, and paired, grouped and unequal steps. Every interaction between neighbouring steps lowered the value. None of this is a proof. The rigorous interval is $0.288\le c_*\le0.55$.
 
-## Incompatibility survives at every $c$. PROVED
+## Incompatibility survives at every $c$. PROVED in the limit model
+
+The statement for one sector is KNOWN. C. Carmeli, T. Heinonen and A. Toigo, "On the coexistence of position and momentum observables", [quant-ph/0504168](https://arxiv.org/abs/quant-ph/0504168), Proposition 7, show that if a position and a momentum observable have a joint observable then they have a covariant one. Their Corollary 8 says that the two noise laws must then come from one state, so the uncertainty relation is necessary. The short argument is repeated here. We have not written the compactness step that would carry it to spins at finite $n$.
 
 Suppose the two noisy readings in sector $k$ had a joint measurement. Average it over phase-space translations. It becomes covariant with the same marginals. A covariant measurement is a displaced copy of one density operator $\rho_0$, and its two added noises have the $X$ and $Z$ laws of $\rho_0$. So $1=\operatorname{var}X\operatorname{var}Z\ge k^2/4$. Hence for $|k|>2$ the readings are not jointly measurable. These sectors have $|h|>2c^2$ and probability $\operatorname{erfc}(2\sqrt2c^2)$, which is positive for every $c$ and of order $e^{-8c^4}$ up to a power. A parent measurement for the whole limit model would give one in almost every sector. So if Bob's device is trusted, two unbinned settings can still in principle show steering at any $c$. The rarity $e^{-8c^4}$ in BLIND.md is the right scale for incompatibility. Theorem 2 shows it is not the right scale for CHSH.
 
@@ -142,13 +184,14 @@ Suppose the two noisy readings in sector $k$ had a joint measurement. Average it
 
 ## What could be wrong
 
-- Theorem 1 is the longest argument and has had no independent check. Its weakest step is (d), where the sector label is frozen before the absolute value is taken.
-- The value $0.62$ relies on ordinary double-precision quadrature of smooth one-dimensional integrals. The value $0.67$ needs just a calculator.
+- Theorem 1 is the longest argument. The referee accepted it subject to three repairs in (d). The repaired text has not been read again. It has no explicit rate in $n$.
+- The bounds $0.55$ and $0.288$ have been checked by us but by no third party.
+- The values $0.55$ and $0.62$ rely on ordinary double-precision quadrature of smooth one-dimensional integrals. The values $0.585$ and $0.67$ need just a calculator.
 - The value $0.2909$ is a numerical lower estimate for $c_*$, with no rigorous error bound.
 
 ## What remains open
 
-- Is $c_*=0.2909$? One route is a bound that keeps the loss as well as the gain in sectors with $2<k<5.5$.
+- Is $c_*=0.2909$? It would follow if neighbouring sign changes always repel at that value and a corner is the only unit. Can the referee's $0.332$ inequality be made local?
 - Is $c_*(m)$ finite for three binned settings, and does it grow with $m$?
 - Is there a complete local model for two unbinned axes at large $c$? Alice's Gaussian tails are the obstacle we met.
 - With unlimited settings, is there a finite critical constant or a violation at every $c$?

@@ -175,7 +175,7 @@ The two-halves threshold for this family lies in $[0.074,0.23]$. The uncertainty
 
 ## Scripts (scratch folder, not in the repository)
 
-All are under `/tmp/claude-0/s/167247724229/scratchpad/frac/`. Each uses one core and needs numpy and scipy.
+All are under [fraction-code/](fraction-code/). Each uses one core and needs numpy and scipy.
 
 * `lim2.py`: limit-model values at the proof's parameters (about 60 s).
 * `clock.py`, `clock2.py`: matrix check of $(9r-u)/4$.

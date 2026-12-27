@@ -131,7 +131,7 @@ I found no counterexample. **Conjecture 6 stays a conjecture.** SHALLOW's heuris
 
 ## 10. Numerical checks (mine, scratch code, not in the repository)
 
-NUMERICAL. Single-threaded Python. Scripts are in `/tmp/claude-0/s/167247724229/scratchpad/shallowref/`.
+NUMERICAL. Single-threaded Python. Scripts are in [shallow-code/](shallow-code/).
 
 - **Theorem A, steps 1–5, $n=10$.** Layout: layers $\{(2,3),(4,5),(6,7)\}$ then $\{(1,2),(3,4),(5,6),(7,8)\}$, $I'=\{0,1\}$, $I=\{0,\dots,5\}$, $e=\{5,6\}$, $e^*=\{3,\dots,8\}$, $Z=\{0,1,2\}$. Cases: Haar gates with $|\xi|=0.6$, and near-identity gates with $|\xi|=0.4$. Over all 1024 values of $b$: (2) held, $\rho_e$ depended only on $b_{e^*}$ to $10^{-10}$, $\|[T,C]\|\le7\times10^{-16}$, pointwise (5) had no violations, identity (3) held to $10^{-8}$, and $\mathbb E_Z\langle T\rangle=0$. The averaged inequality $|q||\tau(he^{i\gamma J})|\le33\,\mathbb E_Z\delta+\frac12\mathbb E_Z(\eta^2+\eta'^2)$ held with slack at least 7.4. $\mathbb E_Z\eta^2\le0.17<|\xi|^2$. $\gamma$ matched the formula to $10^{-15}$.
 - **$Z\cap e^*=\emptyset$:** no exception in 5000 random layouts on 8 wires.

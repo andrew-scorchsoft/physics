@@ -144,7 +144,7 @@ Sources opened at the abstract or the stated place:
 
 ## Reproducibility
 
-My scripts are in the session scratch folder `/tmp/claude-0/s/167247724229/scratchpad/ref/` (not in the repo): `fourth.py` (ZKGG formula and A2), `a3.py`, `bankston.py`, `val.py` and `heur2.py` (game values), `es.py` (Efron–Stein and assembly checks), `cpsat.py`, `chsh.py`. Each runs in under five minutes on one core. The lead should copy them into `code/` if they are wanted permanently.
+My scripts are in [review-code/](review-code/): `fourth.py` (ZKGG formula and A2), `a3.py`, `bankston.py`, `val.py` and `heur2.py` (game values), `es.py` (Efron–Stein and assembly checks), `cpsat.py`, `chsh.py`. Each runs in under five minutes on one core. The lead should copy them into `code/` if they are wanted permanently.
 
 ## What remains open
 
