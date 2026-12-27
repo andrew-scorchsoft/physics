@@ -44,7 +44,9 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
-| Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Active | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
+| Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
+| Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Idea | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
+| Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 
 ## How scoring works
 
@@ -574,17 +576,48 @@ Can one fixed analytic action realise the noisy shear lower bounds at arbitraril
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality?
 
 - **Why it matters:** This would extend exact identification with a known list to a class defined by stability rather than a sufficient test for it.
-- **First step:** Use the translated trials to bound the shooting data. Try first to exclude a sequence with unbounded scalar slope at the boundary while the field stays in a bounded range.
+- **First step:** G15 exploits unbounded boundary slopes and field ranges, then restores every prescribed match in one analytic theory.
 - **What would kill it:** A stable fixed-action sequence of distinct areas accumulating at the same thermodynamic data, or an existing compactness theorem settling the problem.
+- **How it ended:** No under the stated hypotheses. R121 gives infinitely many areas in one law even with a positive local thermodynamic Hessian. R122 gives indistinguishable low-frequency records. The pointwise G14 inequality is violated.
 - **Grows from:** [G14](PAPERS.md#g14), [R118](RESULTS.md#r118), [R120](RESULTS.md#r120)
 - **What we saw:** The scalar form controls optical distance in G14, Section 8. The matching proof uses a stronger local bound to keep the shooting data compact.
 - **Closest published work:** Promsiri et al. (2302.04654) find several branches by numerical shooting. The analytic matching result in G14 still needs the radial inequality. Searched: 27 December 2026. Searches for fixed-action finiteness, scalar stability, analytic shooting and scalarised branches in the G14 prior work record.
-- **Working notes:** [papers/gravity/gravity-14](papers/gravity/gravity-14)
+- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
+<a id="d36"></a>
+### D36 · Test the charged sequence at nonzero momentum
+
+**Not scored yet · Idea**
+
+Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum?
+
+- **Why it matters:** Stability against uniform changes misses waves that redistribute energy or charge. Those waves might rule out the G15 mechanism.
+- **First step:** Test the coupled longitudinal equations on the smooth G15 tail, starting near the join. Look for a growing mode that persists through the analytic corrections.
+- **What would kill it:** A theorem forcing compact shooting data from full stability, or a proof of all-momentum stability for one fixed-law sequence.
+- **Grows from:** [G12](PAPERS.md#g12), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
+- **What we saw:** The G15 homogeneous form and local Hessian pass even though one pointwise condition in the G12 longitudinal test fails.
+- **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about charged stable profiles. His common smooth family is neutral and radially unstable. Searched: 27 December 2026. Searches for charged brane multiplicity, dynamical stability and fixed thermodynamic data in the G15 review.
+- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
+<a id="d37"></a>
+### D37 · Bound the potential below in the finite-area question
+
+**Not scored yet · Idea**
+
+If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions?
+
+- **Why it matters:** A potential floor excludes the G15 runaway. It bounds the horizon coordinate but could leave accumulation at positive area.
+- **First step:** Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data.
+- **What would kill it:** Compactness of all shooting data under this hypothesis, or a fixed bounded-below law with a sequence accumulating at positive area.
+- **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121)
+- **What we saw:** Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary.
+- **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searches for potential floors, designer-gravity bounds, analytic shooting and fixed-action finiteness in the G15 review.
+- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
 
 ## Add a direction
 

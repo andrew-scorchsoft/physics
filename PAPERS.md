@@ -291,6 +291,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
+- **Questions it raised:** [D36](DIRECTIONS.md#d36)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -319,9 +320,25 @@ Real oscillations and Laplace probes have different precision limits for recover
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
 - **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
 - **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
-- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D35](DIRECTIONS.md#d35)
+- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
+
+<a id="g15"></a>
+## G15 · Infinitely many horizon areas
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-15/infinitely-many-horizon-areas.pdf) · [Source and files](papers/gravity/gravity-15)
+
+Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian.
+
+**Verdict:** A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review.
+
+- **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
+- **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
+- **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
+- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **AI used:** OpenAI Codex with parallel derivation, literature and review agents
+- **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

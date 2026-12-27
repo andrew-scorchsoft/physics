@@ -48,6 +48,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
 | [N63](#n63) | A fixed gravity law can turn noisy area recovery into a choice from a finite list. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
+| [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
 
 ## Small, but we found nobody who'd done it
 
@@ -833,6 +834,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Theorem 2 and the several-field corollary require a radial inequality and analytic extension through the closed field range. No outside specialist review.
 - **The full record:** [R120](RESULTS.md#r120)
 - **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
+<a id="n64"></a>
+### N64 · One charged theory can hide infinitely many areas from noisy low-frequency shear.
+
+🔗 Conditional · 🔎 Full search · In [G15](PAPERS.md#g15)
+
+- **Who could use it:** Researchers studying horizon reconstruction can test which stability or potential assumptions are essential before treating a fixed law as a finite catalogue.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) already embeds a countable neutral family in a smooth two-field theory, with radial instability. Kleihaus et al. (1007.1630) find nonuniqueness in charged boson shells. Herdeiro et al. (1806.05190) find a hot zero-area limit at varying charge-to-mass ratio.
+- **What we add:** We found no earlier example combining one analytic law and one neutral scalar with fixed mass, charge and chemical potential, infinitely many distinct areas, a nonnegative homogeneous scalar form and a positive local energy Hessian.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample.
+- **Paper:** A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537.
+- **The full record:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
+- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
 
 ## What we left out, and why
 

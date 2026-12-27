@@ -134,6 +134,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R118](#r118) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
 | [R119](#r119) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [G14](PAPERS.md#g14) |
 | [R120](#r120) | In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
+| [R121](#r121) | One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
+| [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 
 ## Details
 
@@ -1232,5 +1234,26 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One radial inequality bounds the endpoint data. Analytic matching near any proposed accumulation gives a family along which a fixed-charge variation forces constant area. A finite local partition of the matching set extends this to several active fields.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap.
-- **Used in:** [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35)
+- **Used in:** [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35), [D37](DIRECTIONS.md#d37)
 - **Source:** [G14](PAPERS.md#g14)
+
+<a id="r121"></a>
+### R121 · 🔗 Conditional
+
+**One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member.**
+
+- **Why:** Prescribe a new charged tail after crossing the earlier field range. Correct all finite shooting equations after analytic approximation. A sum of small corrections preserves every match and both local tests in one limiting action.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The construction requires an unbounded field range, a potential unbounded below and temperature growing without bound. It leaves nonzero momenta open. A higher-entropy competitor at fixed mass and charge has a different chemical potential. No outside specialist review.
+- **Used in:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Source:** [G15](PAPERS.md#g15)
+
+<a id="r122"></a>
+### R122 · 🔗 Conditional
+
+**On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known.**
+
+- **Why:** The even-part estimate behind R118 bounds the dissipative response by 16 times frequency times area divided by 15. All sufficiently small areas fit. A nonzero estimate on that record has unbounded relative error, while always returning zero attains one.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only dissipative data in the stated band, correlated adversarial errors before division by frequency and no temperature reading. The absolute area error still has a linear upper bound in the noise on this sequence.
+- **Source:** [G15](PAPERS.md#g15)

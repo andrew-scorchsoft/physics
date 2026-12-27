@@ -860,3 +860,17 @@ searched = "27 December 2026. Web, arXiv including full text, indexed GitHub and
 paper = "G14"
 paper_note = "Theorem 2 and the several-field corollary require a radial inequality and analytic extension through the closed field range. No outside specialist review."
 notes = "explorations/noisy-shear"
+
+[[find]]
+id = "N64"
+title = "One charged theory can hide infinitely many areas from noisy low-frequency shear."
+use = "Researchers studying horizon reconstruction can test which stability or potential assumptions are essential before treating a fixed law as a finite catalogue."
+size = "useful"
+results = ["R121", "R122"]
+closest = "Mohsenvand (2612.01537v2, Section XXIII) already embeds a countable neutral family in a smooth two-field theory, with radial instability. Kleihaus et al. (1007.1630) find nonuniqueness in charged boson shells. Herdeiro et al. (1806.05190) find a hot zero-area limit at varying charge-to-mass ratio."
+ours = "We found no earlier example combining one analytic law and one neutral scalar with fixed mass, charge and chemical potential, infinitely many distinct areas, a nonnegative homogeneous scalar form and a positive local energy Hessian."
+search = "full"
+searched = "27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample."
+paper = "G15"
+paper_note = "A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537."
+notes = "papers/gravity/gravity-15"
