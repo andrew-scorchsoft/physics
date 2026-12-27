@@ -4,7 +4,9 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **What we're aiming for**
 - A real step forward in physics, ideally towards unification. That's the bar. Don't call a correction, a side result or a tidy proof a breakthrough.
-- Before you pick work, ask: if this comes out as hoped, would physicists change what they think or do next? If not, pick something bigger. Don't drift into small, safe wins because they're easier to finish.
+- Before you pick work, ask: if this comes out as hoped, who would think or do something differently? The more physicists, the better. If it's nobody, pick something else.
+- A meaningful step in a narrow field is worth doing, because steps add up. It counts if specialists in that field would use it, or if it moves a bigger question. Say which.
+- Keep most of the effort on the big questions. Don't drift into small, safe wins because they're easier to finish, and don't drop good narrow work just because it isn't a breakthrough.
 - Failed ideas count when they rule something out. Write down what they rule out and what that points to next.
 - When you report, say plainly whether anything has met the bar. So far nothing has.
 
