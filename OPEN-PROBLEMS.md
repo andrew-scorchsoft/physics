@@ -184,13 +184,15 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
 | [D31 · Does noise break up a bound state on a typical random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
-| [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
 | [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](DIRECTIONS.md#d64) 🌱 Ours | Not linked to one yet |
 | [D76 · How much mass remains between two pulses sent from one exterior?](DIRECTIONS.md#d76) 🌱 Ours | Not linked to one yet |
+| [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
+| [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
+| [D80 · When does a transverse quadrupole move the wave threshold?](DIRECTIONS.md#d80) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

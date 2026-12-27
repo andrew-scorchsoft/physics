@@ -9,6 +9,18 @@ Good papers end by saying what they leave open. These are the questions that cam
 
 Scores are judgement calls, so argue with them. **Not yet** means no separate agent has scored it.
 
+## Next to explore
+
+These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
+
+- [D03 · Use one star to test the speed of sound in dense matter](#d03)
+- [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
+- [D46 · Can a horizon change state before shear reveals its area?](#d46)
+- [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
+- [D80 · When does a transverse quadrupole move the wave threshold?](#d80)
+
+## All candidates
+
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
@@ -20,10 +32,12 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Done | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 | 22 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](#d19) | Idea | The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer? |
+| 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Next | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
@@ -39,29 +53,46 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D23 · How much of the entanglement can a fair Bell test turn into evidence?](#d23) | Idea | In a Bell test where the two sides choose their settings independently, how much evidence against ordinary local causes can each entangled pair give at best? We know the answer lies between a sixth and a half of the entanglement. |
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
+| 19 | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
-| Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Idea | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
+| Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
+| Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
+| Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
+| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
+| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
+| Not yet | [D58 · Can the detector crossing be tested at a feasible density?](#d58) | Done | For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation? |
+| Not yet | [D59 · How much does detector shape change the threshold?](#d59) | Done | Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre? |
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
+| Not yet | [D61 · How accurate is the paired comparison before the limiting regime?](#d61) | Done | At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit? |
+| Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Done | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
+| Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Done | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
+| Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Done | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
+| Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Done | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
 | Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Done | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
 | Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Done | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
 | Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Idea | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
+| Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
+| Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Next | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
 
 ## How scoring works
 
@@ -91,10 +122,12 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D15](#d15) | 3 | 4 | 4 | 1 | 4 | 5 | **24** |
 | [D22](#d22) | 2 | 4 | 5 | 3 | 3 | 5 | **24** |
 | [D11](#d11) | 2 | 4 | 5 | 2 | 3 | 5 | **23** |
+| [D49](#d49) | 3 | 3 | 4 | 1 | 4 | 5 | **23** |
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
 | [D10](#d10) | 3 | 2 | 4 | 5 | 3 | 2 | **22** |
 | [D19](#d19) | 3 | 3 | 4 | 1 | 3 | 5 | **22** |
+| [D50](#d50) | 3 | 2 | 4 | 2 | 4 | 4 | **22** |
 | [D05](#d05) | 2 | 3 | 4 | 1 | 4 | 5 | **21** |
 | [D07](#d07) | 2 | 3 | 5 | 1 | 4 | 4 | **21** |
 | [D16](#d16) | 4 | 2 | 3 | 1 | 4 | 3 | **21** |
@@ -110,6 +143,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D23](#d23) | 2 | 2 | 4 | 2 | 3 | 4 | **19** |
 | [D26](#d26) | 2 | 3 | 3 | 3 | 3 | 3 | **19** |
 | [D28](#d28) | 2 | 3 | 4 | 1 | 3 | 4 | **19** |
+| [D46](#d46) | 3 | 2 | 3 | 1 | 4 | 3 | **19** |
 | [D18](#d18) | 3 | 1 | 2 | 1 | 4 | 3 | **17** |
 
 ## Details
@@ -238,6 +272,22 @@ If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the
 - **Grows from:** [G08](PAPERS.md#g08), [R28](RESULTS.md#r28)
 - **Working notes:** [explorations/critical-cloud](explorations/critical-cloud)
 
+<a id="d49"></a>
+### D49 · Can changing the smearing recover a reliable wave?
+
+**23 out of 35 · Done**
+
+For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows?
+
+- **Why it matters:** First priority from the detector and Bell review. Fixed coefficients fail on this apparatus, while direct links work. Changing the coefficients with density is the main escape still to test.
+- **First step:** Fix the G13 six-layer family and normalisation. With point spacing ℓ and nonlocality length ℓ_k, test ε = (ℓ/ℓ_k)^4 as both lengths shrink. Bound the bias of the mean and the probability of absolute error separately on the FIXED pulse.
+- **What would kill it:** If the mean alone fails on the proposed path, reject that path before analysing noise. A sharp existing single-sprinkling convergence theorem would settle the covered cases.
+- **How it ended:** R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. D51 covers the full remaining power range.
+- **Grows from:** [G13](PAPERS.md#g13), [R142](RESULTS.md#r142), [R145](RESULTS.md#r145)
+- **What we saw:** FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε.
+- **Closest published work:** Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate. Searched: 27 December 2026. See smearing-limit/PRIOR.md, including its follow-up searches and access limits.
+- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
+
 <a id="d02"></a>
 ### D02 · Repair the 'heaviest is most compact' rule
 
@@ -292,6 +342,21 @@ The smallest known string models with eight supersymmetries have two photon-like
 - **Closest published work:** arXiv 2309.15152 (Table 3 and sections 4 and 5 read) finds a five-dimensional model with two vector multiplets and no hypermultiplets, and a minimum of three in four dimensions, using cyclic groups. It couldn't build smaller ones or rule them out. arXiv 2602.22354 (section 4.3.3) has a five-dimensional model with two as well. arXiv 2607.15349 (parts read) classifies non-cyclic groups, including the quaternion group, but for models with no supersymmetry. Searched: 27 December 2026, a light search. arXiv abstracts and the web for non-abelian asymmetric orbifolds in five dimensions with eight supercharges, plus Zenodo. None with a smaller total found. An earlier version of this entry wrongly gave three as the five-dimensional minimum.
 - **Published problems it would move:** [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) (narrow it: A smaller model settles it. A scan with no hit only narrows it, because other constructions exist.)
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d50"></a>
+### D50 · Can short Bell questions extract nearly one bit per pair?
+
+**22 out of 35 · Next**
+
+Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?
+
+- **Why it matters:** Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target.
+- **First step:** Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly.
+- **What would kill it:** A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively.
+- **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R146](RESULTS.md#r146)
+- **What we saw:** BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction.
+- **Closest published work:** Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings. Searched: 27 December 2026. See bell-settings/PRIOR.md.
+- **Working notes:** [explorations/bell-settings](explorations/bell-settings)
 
 <a id="d05"></a>
 ### D05 · The true minimum speed of chaos with charge
@@ -511,6 +576,20 @@ We built pairs of charged horizons with different sizes that give identical answ
 - **Closest published work:** arXiv 2612.01537 (section XXV read) asks what limits remain in a charged theory with stable varying states, without choosing a string-derived one. arXiv 2004.12112 (abstract only) trains a neural network to rebuild a black hole from frequency-dependent shear data. Searched: 27 December 2026, a light search. The web for rebuilding black holes from shear data in string-derived theories. No study of this ambiguity in a derived theory found.
 - **Working notes:** [explorations/stable-shear](explorations/stable-shear)
 
+<a id="d46"></a>
+### D46 · Can a horizon change state before shear reveals its area?
+
+**19 out of 35 · Next**
+
+On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state?
+
+- **Why it matters:** Third in this review and next for horizons. A mode test alone cannot show that an observer has time to measure a metastable state.
+- **First step:** Find a model with two preparable branches, a common ensemble and a computable decay channel. Compare 95% discrimination at equal priors with 5% decay under the same finite drive and noise budget. Withhold independent temperature measurements.
+- **What would kill it:** No shared accessible sector, a competing thermometer allowed by the protocol, or a lower bound on the lifetime much longer than a feasible distinguishing measurement.
+- **Grows from:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
+- **What we saw:** G12 separates a pair by a longer ramp. G15 explicitly leaves global thermodynamic preference open. At fixed energy and charge, different entropies cannot both maximise entropy in one sector.
+- **Closest published work:** Hoyos et al. (2601.09787) compute critical bubbles in a different holographic model. Their lifetimes cannot be assigned to G15. Searched: 27 December 2026. Holographic nucleation, work thermometry, shear and metastability on arXiv and the web.
+
 <a id="d18"></a>
 ### D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?
 
@@ -607,7 +686,7 @@ In a fixed analytic theory with the boundary conditions of G14, does nonnegativi
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum?
 
@@ -699,6 +778,54 @@ Under R126 does the logarithm of the magnitude divided by proper time converge i
 - **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
+<a id="d43"></a>
+### D43 · Can a finite detector average away the growth of a causal-set wave?
+
+**Not scored yet · Done**
+
+At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay?
+
+- **Why it matters:** A point reading could grow while every useful finite recording stays quiet.
+- **First step:** Use the earliest emitter and latest receiver in retarded time. Try to isolate their contribution in the presence of every other sampled endpoint.
+- **What would kill it:** A bypass through another endpoint, a conditioning error, or cancellation leaving a tight signal with positive probability despite a strictly timelike pair.
+- **How it ended:** R142 and R143. Even a fixed smooth apparatus can fail as density rises. R144 gives the fixed-density rate conditional on G13 v6.
+- **Grows from:** [G02](PAPERS.md#g02), [G12](PAPERS.md#g12), [G13](PAPERS.md#g13), [R124](RESULTS.md#r124)
+- **What we saw:** G13 Appendix F.9 treats a sampled source but a single receiver. The boost no longer tends to the identity for an outgoing signal.
+- **Closest published work:** Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson and Sorkin (1009.3058) use direct links. Searched: 27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web.
+- **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+
+<a id="d44"></a>
+### D44 · When does a direct signal run out of links?
+
+**Not scored yet · Done**
+
+For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration?
+
+- **Why it matters:** A quiet direct rule may give no signal at all. The probability of missing a pulse matters alongside its mean.
+- **First step:** Test factorial moments with shared endpoints and overlapping causal intervals.
+- **What would kill it:** A surviving correlation term at the critical scale, or the same law already derived for these windows.
+- **How it ended:** R145 gives the threshold, marked Poisson limit and concentration by forcing one link and bounding the other links that change.
+- **Grows from:** [G13](PAPERS.md#g13), [R101](RESULTS.md#r101)
+- **What we saw:** G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone.
+- **Closest published work:** Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source. Searched: 27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web.
+- **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+
+<a id="d45"></a>
+### D45 · How much randomness do the two Bell settings need?
+
+**Not scored yet · Done**
+
+For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other?
+
+- **Why it matters:** The two extremes in F01 and F02 leave the cost of partially correlated questions unclear.
+- **First step:** Combine a fixed mixture of the F02 models with a shared table of outcomes. Try perfectly matched, skew and independent questions first.
+- **What would kill it:** A local simulation that secretly depends on the settings, a distribution violating the proposed entropy cost, or an existing bound that subsumes it.
+- **How it ended:** R146 bounds the mutual information and both conditional entropies, also for mixed states.
+- **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R76](RESULTS.md#r76)
+- **What we saw:** F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step.
+- **Closest published work:** Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games. Searched: 27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web.
+- **Working notes:** [explorations/bell-settings](explorations/bell-settings)
+
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?
 
@@ -729,6 +856,54 @@ For the six-layer count rule at ε = 0.03, can finite calculations give upper an
 - **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
 - **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d51"></a>
+### D51 · Can a typical detector still be right when the variance diverges?
+
+**Not scored yet · Done**
+
+For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?
+
+- **Why it matters:** First priority after D49. A few very large readings can dominate a variance. The answer decides whether the mean-square threshold is too pessimistic for a detector on one spacetime.
+- **First step:** At ε = ℓ compare the typical size and the second moment of a block of order log(D/h) inserted points. Seek either a probability bound for a large mixed coefficient after conditioning, or a fractional-moment estimate for the error on the complement of rare events.
+- **What would kill it:** A variance bound alone cannot decide this. A fractional-moment bound tending to zero would rule out typical escape at that power. A lower bound on the probability of fixed absolute error would rule out recovery.
+- **How it ended:** R152 to R154. At h = ℓ^(3/4) the reading escapes every polynomial interval in probability. This holds for every fixed power above 2/3 up to 1, and the probability transition agrees with the mean-square order even at logarithmic scale.
+- **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
+- **What we saw:** LOWER uses averaged mixed differences. ESCAPE uses actual coefficients after revealing points, losing a factor ε⁴ in the four-edge estimate.
+- **Closest published work:** Kim and Yi (2009.09658) separate probability and variance thresholds in a different stochastic equation. G13 treats fixed weights. Searched: 27 December 2026. See typical-smearing/PRIOR.md on weak noise, growth, fluctuations and probability.
+- **Working notes:** [explorations/typical-smearing](explorations/typical-smearing)
+
+<a id="d52"></a>
+### D52 · Where is the centre of the mean-square transition?
+
+**Not scored yet · Done**
+
+With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?
+
+- **Why it matters:** First priority after D51. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test.
+- **First step:** Use the sharp all-visited comparison in D51 COUNTS at orders proportional to log T. Determine how averaging over the two ends changes the leading power, including cancellations from changing counts at the ends.
+- **What would kill it:** Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION.
+- **How it ended:** R158. The limit in the stated apparatus convention is (R+1)/(2√R λ*), with λ* about 1.259324. G21 also gives the centre to additive o(1) using the signed endpoint integral.
+- **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
+- **What we saw:** TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T.
+- **Closest published work:** G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows. Searched: 27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d54"></a>
+### D54 · Does the typical detector fail at the mean-square critical constant?
+
+**Not scored yet · Done**
+
+In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?
+
+- **Why it matters:** The first priority is D52, locating the variance transition. This comparison would decide whether that location predicts reliability on a single random spacetime.
+- **First step:** Compare the exponential rate supplied by the weighted point estimate with the growth needed to overcome the cost of selecting six individual points. Try to recover the contribution of whole angular patches rather than one tuple in each.
+- **What would kill it:** A uniform interval bound covering every divergent-variance sequence would exclude a gap. A single sequence with diverging variance and convergence in probability would establish one.
+- **How it ended:** R159. There is no such gap. Across the logarithmic band the standardised whole detector has a normal limit. Recovery in probability and in mean square are equivalent for every allowed schedule.
+- **Grows from:** [G13](PAPERS.md#g13), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
+- **What we saw:** LOG pays a polynomial price to keep six specified bits. TRANSITION constrains the width in variance but gives no lower bound for a typical sample in that band.
+- **Closest published work:** Kim and Yi (2009.09658) separate the probability and variance thresholds of a different stochastic equation. D51 controls only the order of the two thresholds here. Searched: 27 December 2026. See the final logarithmic-scale search in typical-smearing/PRIOR.md and the comparison in smearing-limit/PRIOR.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
 <a id="d55"></a>
 ### D55 · What is the leading weak-noise point rate with signed count weights?
@@ -761,6 +936,38 @@ For the two lists in G13 Theorem 15, does the liminf equal the limsup for every 
 - **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
 
+<a id="d58"></a>
+### D58 · Can the detector crossing be tested at a feasible density?
+
+**Not scored yet · Done**
+
+For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation?
+
+- **Why it matters:** First priority after G21. The asymptotic centre gives a simulation target, but no error bar at accessible densities.
+- **First step:** First enclose the step integral using the damped rest-frame bounds in PROFILE. Then compare the projected renewal sum with its limiting gamma series using explicit tails.
+- **What would kill it:** If the first certified density makes the full apparatus computationally infeasible, give that bound and identify which remainder prevents a useful test. A leading exponential alone cannot count as a successful prediction.
+- **How it ended:** PARTIAL. R160 encloses the signed mass between 5.23 and 5.46 and gives the paired law. R162 rules out simultaneous one-log-unit accuracy of the two predictions over a long finite range. R163 bounds the finite radial error.
+- **Grows from:** [G21](PAPERS.md#g21), [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
+- **What we saw:** The limiting coefficient λ* is enclosed in an interval of width 2 × 10⁻⁹, but the factor m includes a signed count change that survives even at low frequency.
+- **Closest published work:** G13 Appendix J and its interval calculation concern point growth. They do not enclose a sampled detector prefactor. Searched: 27 December 2026. See detector-threshold/PRIOR.md and PRIOR2.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d59"></a>
+### D59 · How much does detector shape change the threshold?
+
+**Not scored yet · Done**
+
+Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre?
+
+- **Why it matters:** Second priority after G21. It distinguishes what comes from propagation from what the chosen profile imposes.
+- **First step:** Keep the exponential of minus log squared distance to a face, first on two balls. Compare the transverse width of the tilted mass with the L times square root of X scale of the central steps.
+- **What would kill it:** If the two transverse scales coincide or their order reverses, a replacement by the local fourth moment of the transverse pulse must be justified afresh.
+- **How it ended:** R161. The transition stays Gaussian in the logarithmic band for balls and the stated class of positively curved tips. The proper separation and boundary cost change.
+- **Grows from:** [G21](PAPERS.md#g21), [R158](RESULTS.md#r158)
+- **What we saw:** In LOCATION the fourth power of the transverse pulse appears because the central displacement is much narrower than a flat face.
+- **Closest published work:** Known lognormal saddle estimates control scalar integrals. G21 uses two flat faces and two unscaled transverse profiles at each end. Searched: 27 December 2026. See detector-threshold/PRIOR2.md and ROUNDED.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
 <a id="d60"></a>
 ### D60 · How much can a growing horizon tell us about the inside?
 
@@ -776,6 +983,38 @@ Does a fixed exterior bound the number or total area of stable nested marginal s
 - **What we saw:** Andrew asked what happens when a black hole grows around another one. G12 asks what a finite measurement can recover. Here the measurement and spacetime are different.
 - **Closest published work:** Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons. Searched: 27 December 2026. See the D60 search record and individual proofs.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d61"></a>
+### D61 · How accurate is the paired comparison before the limiting regime?
+
+**Not scored yet · Done**
+
+At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit?
+
+- **Why it matters:** First priority after G21 v2. A ratio may cancel the shared geometry and be cheaper to validate than an absolute crossing. It would make the comparison useful for choosing a simulation.
+- **First step:** Condition on both null sums as in BRIDGE. Integrate the resulting bounded transverse expectation with the finite signed endpoints. Use a common denominator to bound the ratio and separately bound the discarded patterns.
+- **What would kill it:** If the ends or discarded terms dominate, isolate the first one, bound its size and stop treating the central estimate as an error bar for the detector.
+- **How it ended:** PARTIAL. R190–R192. For R = 4 the full ratio exceeds 2.03 on 1 ≤ T,L ≤ 1.01. The unit crossing is impossible for 1 ≤ T ≤ 2.5. The three small-sample comparisons were run and reproduced.
+- **Grows from:** [G21](PAPERS.md#g21), [R160](RESULTS.md#r160), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
+- **What we saw:** At separation 32L and L = 10 the radial cutoff alone removes over 72% of the ideal central density, while both weights use that same central kernel.
+- **Closest published work:** G21 v2 bounds the inversion and radial errors separately. The exact finite detector crossing and covariance remain unknown. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and BRIDGE.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d62"></a>
+### D62 · What happens at a smooth detector tip with a flat direction?
+
+**Not scored yet · Done**
+
+If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change?
+
+- **Why it matters:** Second priority after G21 v2. This would separate the general role of proper time from the restrictions needed for a curvature formula.
+- **First step:** Keep the two flat directions aligned across the tips. Rescale the quartic coordinate by T X^(−1/4) and keep propagation at L √X. Prove a relative bound for the resulting small overlap.
+- **What would kill it:** If a second saddle or a Fourier tail is comparable with the proposed overlap, the local quartic formula is insufficient.
+- **How it ended:** R193 and R194. A relative quarter turn can reverse the answer at fixed longest proper time. Joint rotations preserve the continuum signal and let a grid recover it where an individual orientation fails.
+- **Grows from:** [G21](PAPERS.md#g21), [R161](RESULTS.md#r161)
+- **What we saw:** Positive curvature makes the three spatial widths match those of propagation. Smooth strict convexity allows a broader width, so a bounded absolute error may swamp the signal.
+- **Closest published work:** G21 v2 and ROUNDED cover the nondegenerate case. Classical convex overlap asymptotics do not give the signed propagated detector. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and ROUNDED.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
 <a id="d63"></a>
 ### D63 · Can a stable matter theory reproduce the radial clock construction?
@@ -824,6 +1063,54 @@ In R189, what incident amplitude as a function of λ separates perturbative tran
 - **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon. Searched: 27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family.
 - **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
 
+<a id="d71"></a>
+### D71 · How much does turning the two pulses together help at finite density?
+
+**Not scored yet · Done**
+
+For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?
+
+- **Why it matters:** First priority after G21 v3. A usable gain at feasible densities would turn the recovery theorem into a practical tool.
+- **First step:** Use the exact variance drop as half a mean squared difference between two orientations, with the same counts. Integrate over the two-endpoint configurations first. Bound the omitted tail independently before running a matched trial.
+- **What would kill it:** If the gain is smaller than the sampling or tail uncertainty, give that limit. If total compute dominates, compare at equal cost with independent samples where those are available.
+- **How it ended:** NUMERICAL. R201. The primary 9.050% variance drop missed 10%, with a box repeat of 9.021%. Two angles captured about 98% of the observed gain of sixteen. The conditional bounded statistic passed at 52.23%.
+- **Grows from:** [G21](PAPERS.md#g21), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R194](RESULTS.md#r194)
+- **What we saw:** The limiting per-reading covariance falls as the inverse scaled angle, but that angular scale moves very slowly with density. A strict finite reduction need not be large.
+- **Closest published work:** G21 v3 proves the asymptotic grid law and a strict projection inequality. The cube simulation measures another effect. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md and AVERAGE.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d72"></a>
+### D72 · Can one bracket the actual full crossing beyond the excluded scales?
+
+**Not scored yet · Done**
+
+At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?
+
+- **Why it matters:** Second priority after G21 v3. The finite exclusion and the eventual crossing leave a gap that an extrapolation cannot close.
+- **First step:** Track exact signed contributions for small shared interior posets. Use weighted chain bounds only on the remaining paths. Check whether the gap narrows faster than the enumeration cost grows.
+- **What would kill it:** If absolute chain majorants grow faster than the included signed sum can control, quantify the obstruction and stop using this route.
+- **How it ended:** R202. At every T ≥ 100,000 there is a full unit crossing, with explicit endpoints in X. Summing runs between visits avoids exponential loss from subtracting all changed-count contributions at once.
+- **Grows from:** [G21](PAPERS.md#g21), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191)
+- **What we saw:** A count-aware path bound excludes every unit crossing up to T = 2.5. An antichain event supplies a finite lower bound but does not yet reach one.
+- **Closest published work:** G21 v3, Sections 12 and 13. The proof of eventual existence does not locate a finite crossing. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md, ABSOLUTE.md and SEPARATION.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d73"></a>
+### D73 · How sensitive is angular averaging to a weak preferred direction?
+
+**Not scored yet · Done**
+
+If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?
+
+- **Why it matters:** This checks which symmetry assumptions are essential before adapting the same-sample construction.
+- **First step:** Prescribe a quadrupolar perturbation of the source or the response with a known first variation. Compare the uniform grid to a weighted grid preserving that harmonic.
+- **What would kill it:** If the variation changes the leading growth rate, repeat the comparison in the shifted band before claiming a gain.
+- **How it ended:** R203 and R204. A fixed lab quadrupole creates a bias. Signed weights or a second readout recover the target. The quadrupole alone loses the angular logarithm. Some changes detectable from the complete point pattern leave the normalised scalar threshold law unchanged.
+- **Grows from:** [G21](PAPERS.md#g21), [R194](RESULTS.md#r194)
+- **What we saw:** Co-rotation preserves the target exactly in the symmetric model. A preferred direction may cause an orientation average to estimate a different quantity.
+- **Closest published work:** Group averaging and approximate symmetry are established. The signed causal inverse also has a rapidly changing variance near the threshold. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and inverse searches. Additional searches for angular averaging of causal-set waves with anisotropic density found no earlier example for this detector.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
 <a id="d74"></a>
 ### D74 · What has to change for a shrinking sphere to start expanding again?
 
@@ -870,6 +1157,54 @@ For the nonlinear one-exterior version of R189, can an early pulse seed an oppos
 - **What we saw:** The collision calculation needs an undisturbed gap. The delay bound with ongoing flux gives a quantitative way to test that assumption.
 - **Closest published work:** The linear scattering in R189 and the crossing-shell and Cauchy-horizon calculations compared in collision.md each leave out one part of the test. Searched: 27 December 2026. See D70 in PRIOR.md on smooth scalar crossflow, interior scattering and mass changes. We found no answer for this angular theory in the sources checked.
 - **Working notes:** [explorations/horizon-information/timing.md](explorations/horizon-information/timing.md)
+
+<a id="d77"></a>
+### D77 · Can the finite angular saving be bounded including unseen tails?
+
+**Not scored yet · Done**
+
+For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two?
+
+- **Why it matters:** First priority after G21 v4. This would turn a reproducible empirical comparison into a reliable design rule.
+- **First step:** Bound the signed difference of the dispersion and 0.1 times the second moment on the same configurations. Use the positive phase increments to isolate the extra cost of higher harmonics, keeping the mean correction.
+- **What would kill it:** If the residual tail bound exceeds the measured margin of about one percentage point, report the resulting interval and identify the event class preventing a decision.
+- **How it ended:** R205 and R206. The 99% interval for eight orientations is 8.91–9.08%. Two capture 97.34–98.65% of that reduction. Continuous averaging adds less than 0.002 percentage points deterministically.
+- **Grows from:** [G21](PAPERS.md#g21), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202)
+- **What we saw:** The two samplers agree on a gain near 9%, yet the bounded conditional score exceeds 52%. A sufficiently small number of high-amplitude events could change the variance verdict.
+- **Closest published work:** G21 v4 measures the full variance empirically. R202 bounds a different geometry and scale. The ultrasound coherence factor alone does not control this variance. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on finite angular tests and signed paths.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d78"></a>
+### D78 · Which intensity changes move the wave transition?
+
+**Not scored yet · Done**
+
+For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band?
+
+- **Why it matters:** Second priority after G21 v4. Locate the boundary between a geometry detectable only by a richer observation and a change that matters to the scalar wave threshold itself.
+- **First step:** Test a proportional to √log L. Retain explicit constants in the two remainder exponents and compare with a direct calculation using the perturbed compensator.
+- **What would kill it:** A loss of a likelihood bound alone is no evidence of a change of law. Require a controlled response or a wider interval of stability.
+- **How it ended:** R207. Stability through a ≤ L^(1−δ) in absolute value for smooth profiles. A uniform multiplier 1+b/X changes the limiting spread by exp(γb/4).
+- **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204)
+- **What we saw:** With a growing more slowly than √log L the full point-pattern score can separate the laws while all scalar thresholds have vanishing power above size.
+- **Closest published work:** G21 v4 controls sublogarithmic score energy. General Poisson perturbation and affine composition estimates by themselves do not give the response scale. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on changing intensity and growing scores.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d80"></a>
+### D80 · When does a transverse quadrupole move the wave threshold?
+
+**Not scored yet · Next**
+
+For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
+
+- **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
+- **First step:** At s = b/X test the proposed cube variance ratio in QUADRUPOLE.md. Freeze the density along visits and keep a long homogeneous stretch to bound the endpoint overlap.
+- **What would kill it:** Require an error small relative to the overlap. A step estimate in total variation alone cannot establish the proposed response.
+- **How it ended:** R216 gives stability for cube density amplitudes o(X^(-11/4)). The scale 1/X and the proposed transverse average of the local variance factor remain open.
+- **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
+- **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
+- **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
+- **Working notes:** [explorations/detector-threshold/QUADRUPOLE.md](explorations/detector-threshold/QUADRUPOLE.md)
 
 ## Add a direction
 

@@ -291,7 +291,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D36](DIRECTIONS.md#d36)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -322,7 +322,7 @@ Real oscillations and Laplace probes have different precision limits for recover
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
 - **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
 - **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
-- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37)
+- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
 
@@ -338,7 +338,7 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
-- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Questions it raised:** [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
@@ -383,6 +383,7 @@ How many bits hidden variables must know about the settings to fake quantum enta
 **Verdict:** For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs.
 
 - **What it leaves open:** The paper doesn't know whether its game is as strong as it could be, or whether a perfect game can give close to one bit of evidence per pair at a size someone could build. The price of a conspiracy that works only through ordinary common causes is unknown. So is the limit for impure, noisy entangled states.
+- **Questions it raised:** [D50](DIRECTIONS.md#d50)
 - **AI used:** Claude
 - **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.
 
@@ -397,6 +398,22 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 - **Builds on:** [F01](PAPERS.md#f01)
 - **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
-- **Questions it raised:** [D23](DIRECTIONS.md#d23)
+- **Questions it raised:** [D23](DIRECTIONS.md#d23), [D50](DIRECTIONS.md#d50)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
+
+<a id="g21"></a>
+## G21 · When a wave survives on a random spacetime
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
+
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. Co-rotating a quadrupole delays its loss, and weak changes visible in the points can leave the detector threshold law intact.
+
+**Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
+
+- **Builds on:** [G13](PAPERS.md#g13)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207)
+- **What it leaves open:** Where does the first cube crossing occur? When does a transverse quadrupole in the point intensity change the wave law? How do finite rotation gains evolve towards the transition?
+- **Questions it raised:** [D80](DIRECTIONS.md#d80)
+- **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling.

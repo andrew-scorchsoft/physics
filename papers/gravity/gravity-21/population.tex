@@ -1,0 +1,100 @@
+\subsection{Can rare configurations reverse the verdict?}\label{sec:population}
+For the primary setting we can now answer the $10\%$ question with
+a statistical bound that accounts for arbitrarily large readings.
+Write $V$ for the single variance, $V_N$ for the variance on a grid,
+$V_\infty$ for continuous rotation and $D_N=V-V_N$. Here these are
+population quantities. We used a separate, deliberately biased sampler
+with a likelihood correction and 32 million fresh draws. A pilot of
+200,000 draws determined the allocation and sample size and is excluded.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity at $R=4,T=1,L=2$ & Estimate & Joint 99\% bounds\\
+\midrule
+Eight-angle saving $D_8/V$ & 8.993\% & 8.91--9.08\%\\
+Two-angle saving $D_2/V$ & 8.813\% & 8.73--8.90\%\\
+Fraction captured $D_2/D_8$ & 97.999\% & 97.34--98.65\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\sffamily\color{ink}\textbf{Population comparison.} Coverage assumes
+independent draws and exact arithmetic. The bounds include sampling error.
+They cannot enclose errors of the generator or floating-point implementation.\par}
+
+A separate computer-assisted calculation gives
+\begin{equation}\label{eq:finitegrid}
+ 0\le V_8-V_\infty<1.22\,10^{-15},\qquad V>6.18\,10^{-11}.
+\end{equation}
+Thus continuous rotation can save less than $0.002$ additional
+percentage points of the single variance. By the projection identity
+of Section~\ref{sec:average}, no deterministic signed angular average
+of finite total variation and mass one has smaller variance than the
+continuous mean.
+
+\take{\textbf{There is a ceiling at this density.}
+With joint 99\% confidence the best saving in this class lies between
+$8.91\%$ and $9.082\%$. The perpendicular pair captures over $97.3\%$
+of it. Even infinitely many orientations cannot reach the proposed
+$10\%$ on this confidence event. The asymptotic recovery theorem
+concerns a different regime.}
+
+\subsection{How to sample the tails without truncating the reading}
+Expand each covariance over two source--receiver pairs. Insert their
+distinct tips by Poisson integration, allowing either or both tips to
+be shared. For the square of the mean use a fifth case with independent
+processes. For each pair let $B$ be the entire signed chain sum between
+its tips and put $C=\sum_{\rm paths} z^{\#\rm internal\ points}$ with
+$z=0.515$ on the background before inserting the other pair.
+Every absolute edge weight is below $z$ at $\eps=1/4$. Deleting the
+$m$ extra tips on a path shows $|B|\le z(1+z)^m C$.
+
+For volume $v$ write $\E C^2=\sum_j g_jv^j$, where $j$ counts the
+union of the internal vertices on two paths. Set $w_j=(2j)!(2j+1)!$,
+$c_j=(48z)^j/w_j$ and $a_j=\sum_{i=0}^j c_i c_{j-i}$. Splitting at
+the first shared vertex gives
+\[
+ g_j=a_j+\sum_{i=0}^{j-1}
+  48z^2a_i g_{j-i-1}\frac{w_i w_{j-i-1}}{w_j}.
+\]
+The split has a precedent for directed polymers \cite{polymer}. Here
+the cone convolution evaluates each term and gives a way to draw the
+two paths. Insert them into independent Poisson rain, a form of
+size-biased sampling \cite{plant}. On half the draws omit the extra
+paths. In either case recompute every count and the complete signed
+inverse. The degree-32 cutoff applies only to the proposal. Its omitted
+positive mass is below $10^{-48}$ throughout the support, by erasing
+shared vertices from the second path and summing the resulting two
+private chains.
+
+Interchanging the two endpoint pairs makes the likelihood denominator
+proportional to $C_1^2+C_2^2$ plus two nonnegative normalisers, up to
+the controlled cutoff error. The inequality $2C_1 C_2\le C_1^2+C_2^2$
+then bounds the weighted product independently of the realised number
+of paths. The \src{TILT}{sampling proof} also controls the endpoint
+proposal. The result is a bounded observation of $D_N-tV$ for any
+trial fraction $t$ in the tested range. At a true ratio the two
+nonnegative product tests \cite{bet} have expectation at most one
+after a truncation allowance. Invert both signs, using concavity of
+the log products in $t$. For the upper null of $10\%$ the eight-angle
+log product exceeds 89 against a rejection threshold $\log 700<6.56$.
+The \prooflink{detector-threshold/check_tilt.py}{reproduction script}
+checks the constants and all intervals. We reserved six of seven equal error allowances for the ratio bounds. A supplemental mixture test on the same draws bounds $V$ from below. The ceiling above uses only the first six tests and the deterministic bound. A full replay matched all eight output blocks byte for byte.
+
+\subsection{How to bound what the grid misses}
+Give the grid a uniform starting phase. The law is unchanged. For
+Fourier coefficients $s_k$ of the random reading in $e^{2ik\phi}$,
+Parseval gives
+\[
+ V_N-V_\infty=\E\sum_{\substack{k\ne0\\N\mid k}}|s_k|^2 .
+\]
+For $N=8$ majorise the indicator by
+$\prod_{i=0}^5\big((k^2-i^2)/(64-i^2)\big)$. This polynomial is nonnegative at integer frequencies and
+at least one on every retained nonzero mode. Its expectation against
+the spectral energy uses angular derivatives through order six.
+The \src{HARMONICS}{all-count certificate} bounds the conditional
+second moment by splitting each path at its last interior vertex.
+It uses exact subdiamond count moments through 159 interior points
+and a positive chain sum above that count. A separate restricted
+event gives the lower bound in \eqref{eq:finitegrid}. No sampled
+moment enters either inequality.
