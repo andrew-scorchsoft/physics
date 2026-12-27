@@ -1,0 +1,112 @@
+\clearpage
+\section{Beyond the segment average}\label{sec:moments}
+
+When the segment average vanishes everywhere, can a receiver still tell which change came first? A cross covariance can retain a first moment in time.
+
+\defn{What reversal removes.}
+Keep the cube assumptions of Theorem~7. Let $G$ be supported in lab time strictly inside $(1/2,R-1/2)$ and write $\zeta=(y,z)$. Use $\rho(1+bG/X)$ with fixed $b$. Suppose
+\[
+ G(R-t,R-x,\zeta)=-G(t,x,\zeta).
+\]
+This reflection reverses every causal order and preserves every open interval count. It transposes the sampled edge matrix up to relabelling, hence also the inverse of identity minus that matrix. It exchanges the two pulses and takes one intensity to the other. The unweighted reading therefore has the \emph{same law} at $b$ and $-b$ at every admissible density. A gain at the receiver would move to the source under this argument.
+
+\defn{Theorem 8 (the first moment in time).}
+Let $C_b(f,h)$ be the covariance on one sample with ordinary source and smooth receiver gains $f,h$. Use the homogeneous variance $\sigma_0^2$ with gain one. On the segment $P_\zeta(a)$ of Theorem~7 set
+\[
+ J(\zeta)=\int_0^1(a-1/2)G(P_\zeta(a))\,da .
+\]
+In the logarithmic band,
+\begin{equation}\label{eq:odd91}
+ \lim \frac{X}{\sigma_0^2}\big[C_b(f,h)-C_{-b}(f,h)\big]
+   =bR\int \nabla(fh)\cdot\nabla J\,d\nu .
+\end{equation}
+Gradients are transverse in window units. With $b$ known and nonzero, the ordinary-to-weighted contrasts determine $J$ up to a constant. If two such functions give the same contrasts, use their difference as the second gain. The squared gradient integrates to zero with strictly positive weight in the open square.
+
+\defn{Proof outline.}
+For a variance, put the gain first on one end and then the other. Take half the difference of this contrast at the two signs. Reversal makes the answer exactly the variance difference in \eqref{eq:odd91}. End durations beyond $L(\log X)^3$ in boosted smearing units cost less than any power of $1/X$ by halving the damping. Both end kernels on the remaining paths are homogeneous since the perturbation is confined to the gap.
+
+The \src{ODD91}{full proof} keeps the two signed end kernels until two small factors have been extracted. One is the difference of the squared gains at the transverse endpoints. The other comes from variation about the segment. Constant insertion products cancel at odd orders by reflection of the insertion grid. Both differences cost $O(X^{-1/2})$ in the projected moment bounds. A column remainder of accumulated size $O(X^{-1})$ now has a second small factor. Theorem~7 alone gives no such precision.
+
+Only a transverse increment common to the two linear variations contributes. Earlier increments enter in proportion to the insertion fraction $a$. Terms with more than one insertion lose their leading coefficient because the unweighted segment integral vanishes. The remaining coefficient is $b\gamma^2/(4\lambda_*^2)=bR$. Polarisation gives \eqref{eq:odd91}.
+
+\take{\small\textbf{A nonzero contrast.} Take $G=\psi'(t)Q$ with $\psi$ smooth, symmetric about $R/2$, compactly supported in the gap and of integral one. For $Q=4(z^2-y^2)$, $J=-Q/(R+1)^2$. At $R=4$ the right side of \eqref{eq:odd91} with $f=1,h=Q$ is approximately $-0.190139\,b$. This is a population covariance difference. Measuring it requires replication.}
+
+\clearpage
+\subsection{Three numbers survive, but location can still be lost}
+
+\defn{Theorem 9 (the part common to both signs).}
+Use $G=H(t)Q(\zeta)$ with $H$ smooth, supported strictly inside the gap and of integral zero. For this average $H$ need not be antisymmetric. Write $v=(R-1)/(R+1)$ and
+\[
+ F(a)=H\big(-1/2+(R+1)a\big),\quad
+ A=\int_0^1 F(a)^2\,da,\quad
+ B=\int_0^1\left(\int_0^a F(c)\,dc\right)^2da.
+\]
+For fixed smooth transverse $Q$, the limit in the same band is
+\[
+ \lim\frac{X}{\sigma_0^2}
+ \left[\frac{C_b(f,h)+C_{-b}(f,h)}{2}-C_0(f,h)\right]
+ =\frac{b^2\gamma}{16}\int fh\left[D^2B|\nabla Q|^2-(3-v^2)A Q^2\right]d\nu .
+\]
+Here $C_0$ must use the actual homogeneous experiment at the same parameters.
+
+\defn{Why two terms appear.}
+The \src{EVEN91}{even correction proof} controls the second variation of a damped visit. Integrating its frozen square in transverse radius gives the homogeneous projected step times $\sqrt m$ up to a negligible integrated error. A residual linear freezing error acquires an extra small factor in the average over signs. Writing $G_i$ for the profile along the central chain, the first even terms in the product of square roots are
+\[
+ \frac{b^2}{8X^2}\left(\sum_i G_i\right)^2-\frac{b^2}{4X^2}\sum_i G_i^2 .
+\]
+Conditioning on the longitudinal projection constrains time and axial sums. Their centred partial sums give the kernel $\min(a,c)-ac$ by exchangeability. The transverse sum is free, giving $\min(a,c)$. The two kernels yield different integrals after the zero-average cancellation. The \src{REF91}{separate check} recovers these weights using exponential spacings with fixed totals.
+
+\defn{What can be reconstructed.}
+Take $Q=4(z^2-y^2)$, known nonzero $b$ and $H$ odd about $R/2$. Then $J=IQ$ with $I=\int_0^1(a-1/2)F(a)\,da$. To compare one sign with the homogeneous covariance, add half of \eqref{eq:odd91} to Theorem~9 for the positive sign, or subtract half for the negative sign. Use the ordinary reading with each of three gains, $Q$, $|\nabla Q|^2$ and $Q^2$. Axis exchange separates $I$ from $A,B$. The last two gains give an invertible Gram matrix because the two polynomials are linearly independent on the square. Thus \src{MOMENTS91}{three population cross covariances} suffice to recover all three coefficients in the limit.
+
+\begin{center}
+\begin{tikzpicture}[x=1.8cm,y=.55cm,font=\sffamily\small]
+\foreach \d/\col/\y in {.50/teal/1.6,1.11/rust/0}{
+ \draw[ink!40] (-1.5,\y)--(1.5,\y);
+ \foreach \s in {-1,1}{
+  \draw[very thick,\col,domain=-.99:.99,samples=81,smooth,variable=\u]
+    plot ({\s*\d+.22*\u},{\y-.85*\u*exp(1-1/(1-\u*\u))/(1-\u*\u)^2});
+ }
+}
+\draw[ink!60,dashed] (0,-.95)--(0,2.55);
+\node[ink,anchor=west] at (1.6,1.6) {closer to the midpoint};
+\node[ink,anchor=west] at (1.6,0) {further from the midpoint};
+\end{tikzpicture}
+\end{center}
+{\small\sffamily\color{ink}\textbf{Figure 6.} Two time profiles at $R=4$, each the derivative of two identical disjoint smooth bumps symmetrically placed in the gap. Translating the bumps apart preserves $I$, $A$ and $B$. Even with disjoint time supports these profiles agree through the first covariance correction for every fixed gain pair.\par}
+
+\medskip
+The \src{PRIOR91}{literature review} describes related first moments in background-field propagation and squared primitives in diffusion. The coefficients above concern this sampled inverse and both signed endpoint operations.
+
+\clearpage
+\subsection{A finite experiment with identical endpoint samples}
+
+Can the wave alone carry useful information at a feasible density? For this experiment keep the original cube source and $R=4,L=1$. Use fixed contrast, with $T=\rho^{1/4}$. Theorems~7--9 use a different limiting sequence. Choose the \src{PLAN90}{smooth ramp} $w(t)$ equal to one on $[0.75,3.25]$ and zero outside $(0.55,3.45)$. Test the two equally likely signs of
+\[
+ m=1\pm 0.9\,w(t)\tanh(12Q),\qquad Q=4(z^2-y^2).
+\]
+This saturates at high transverse contrast and keeps $m$ between 0.1 and 1.9. Even an observer given every source and receiver point scores exactly 50\% at best. The ordinary wave reading has the same limitation by exchange. Give the receiver labelled spatial channels and independent Gaussian output errors of standard deviation $\tau=10^{-10}$, in units of the physical sums. Each decision sees one sample.
+
+\defn{The initial test.}
+At $\rho=12$ the predeclared wider-band count comparison scored $51.03\%$ on 32,768 held-out pairs. It missed our 55\% criterion. At $\rho=24$ the broad-pair energy comparison reached $53.22\%$. A separate question was easier. For the uniform transverse contrast $m=1\pm0.25w(t)$, a trained threshold on the absolute ordinary reading scored $59.74\%$ at density 24 and $59.59\%$ on independent replication. These controls test overall density, not axis choice.
+
+\defn{Higher density.}
+We then \src{HIGH90}{specified a fresh comparison} at $\rho=64$. Each band has an odd gain as on page~39 with smooth tapers over the outer 5\% of its width on either side, and its exchanged partner. For equal bands divide $0<Q<1$ into eight equal intervals. Compare the two sums of $\log(1+|s_i|/\tau)$, with $s_i$ the noisy signed readings. The logarithm reduces the influence of a single large reading.
+
+\begin{center}
+{\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Directional rule & 16,384 pairs (\%) & Replication, 8,192 pairs (\%)\\
+\midrule
+Broad pair, energy (primary) & 55.08 [54.02, 56.14] & 54.77 [53.22, 56.33]\\
+Unequal bands of Section~19, energy & 56.10 [55.22, 56.98] & 55.88 [54.55, 57.20]\\
+Equal bands, energy & 53.73 [52.76, 54.71] & 53.93 [52.48, 55.38]\\
+Equal bands, logarithms & \textbf{57.48 [56.69, 58.28]} & \textbf{57.03 [55.85, 58.21]}\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+The primary interval straddled 55\%. The equal-band logarithmic comparison was secondary and cleared 55\% twice. Intervals are simultaneous at 99\% within each experiment separately. The \src{FINITE90}{complete analysis} keeps ties, uses independent training and test sets for the initial thresholds, and includes all planned comparisons. The \src{REPLICATE90}{replication} uses new seeds, a different proposal box and a separate solver. Intervals cover sampling uncertainty only.
+
+\take{\textbf{The noise floor can erase the effect.} At $\tau=0.0096$ the upper confidence limit for any decision using disjoint peak-one gains in this density-64 test is $50.28\%$. Couple the two geometries on identical endpoints. If $\Delta_j$ is the difference of the two unweighted contributions at receiver point $j$, the distance between the two output vectors before noise is at most $\sum_j|\Delta_j|$. The \src{PRIOR90}{Gaussian comparison} bounds success by $\E\Phi(\sum_j|\Delta_j|/(2\tau))$. This finite example assumes ideal smooth weights and an artificial noise scale.}

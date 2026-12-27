@@ -1,0 +1,17 @@
+\section{Applying the sign test}
+
+\paragraph{Expansion in the radial direction.}
+Take a reference radial metric $-dT^2+e^{2HT}dX^2$ with $H>0$, and a marked radius $R_0=e^{HT}X$ at $X>0$. Suppose the alternative is a future trapped region with the same radial metric and the same normalised Hessian, as in the finite-width comparison of \cite{companions}. At the target normalise the two future null directions to $k_\pm=\partial_T\pm e^{-HT}\partial_X$. In the reference,
+\[
+       k_+\log R_0+k_-\log R_0=2H,
+\]
+whereas in the trapped region the sum is strictly negative. Choose local double-null coordinates with these tangent vectors at the target. The two predictions for $z$ have maximum-norm separation at least $H$. With common bounds and exactly matched coefficients, the two-output linear map in Section~3 is the same. The predicted output pairs are therefore separated by at least $hH/C_B$ for sufficiently small fixed $h$. This uses the \emph{marked} angular congruences even if both ambient metrics are locally de Sitter.
+
+\paragraph{One horizon record.}
+In an expanding dust cosmology and in an accreting black hole one may prescribe matching round cuts and affine area growth on a null interval \cite{companions}. If the tangent is $k$, the other null normal $n$ is fixed by $k\cdot n=-1$. In the Vaidya example, $n=-\partial_r/v'$ and $n\log R=-1/(Rv')<0$ with $v'>0$. On the cosmological side $n=(a/2)(\partial_t+a^{-1}\partial_\chi)$ and $n\log R=a(HR+1)/(2R)>0$. In a chart with these directions at the target, the missing component is precisely one of our unknowns. This application requires access to a surrounding diamond and its radial metric. A horizon area record alone does not supply them. The lower construction in Section~4 is local and uses a different null sheet.
+
+\paragraph{Matter and preparation.}
+A bound obtained from magnetic field equations in a particular static family need not constrain the larger local class \eqref{class}. Conversely the hard pairs do not establish a lower bound within a prescribed magnetic action. The delay obstruction for a reflected gravitating pulse \cite{companions} is a further reason to separate local control from exterior accessibility. Our probes have no backreaction. The fact that two queries suffice in this class is no guarantee that one exterior can supply them.
+
+\paragraph{Numerical cross-check.}
+For $s=0$ and $R=\exp(-0.30u-0.42v)$ at $h=0.3$, the script \texttt{probe\_check.py} integrates the physical equation by centred differences and separately solves the reduced integral equation by repeated trapezoidal integration. On grids of 32, 64, 128 and 256 steps per side, the largest difference in an output is about $5.10\cdot10^{-7}$, $1.27\cdot10^{-7}$, $3.19\cdot10^{-8}$ and $7.97\cdot10^{-9}$. This is a numerical test of the change of variables. This exponential profile need not obey a matter energy condition. The script also tests the affine inversion with incompatible noisy coefficients and the compact lower examples. The uniform rate and the stress checks rely on the proofs.

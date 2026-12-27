@@ -741,7 +741,7 @@ status = "proved"
 checked = "rerun"
 claim = "A single group, SL(12,C), can hold Lorentz symmetry, the Standard Model forces and exactly three clean, anomaly-free families of matter."
 why = "Exact branching finds three families and nothing left over. A referee's own code agrees."
-weak = "It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works."
+weak = "It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works. Later work rules out three families there at every rank (explorations/joining-up/one-group)."
 
 [[result]]
 id = "R88"
@@ -855,7 +855,7 @@ status = "proved"
 checked = "read"
 claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength."
 why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way."
-weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
+weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
 
 [[result]]
 id = "R101"
@@ -864,7 +864,7 @@ status = "proved"
 checked = "read"
 claim = "On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most."
 why = "Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap."
-weak = "Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations."
+weak = "Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved."
 
 [[result]]
 id = "R102"
@@ -981,4 +981,1132 @@ status = "proved"
 checked = "read"
 claim = "Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent."
 why = "Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F."
-weak = "The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review."
+weak = "The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review."
+
+[[result]]
+id = "R107"
+exploration = "explorations/dominoes/k02"
+status = "proved"
+checked = "again"
+claim = "Close to the high-temperature limit, the equations used to count a supersymmetric black hole's states have exactly one relevant solution near the origin, for every gauge group of any fixed size."
+why = "The solutions sit next to a lattice. A counting fact about Lie algebras leaves one that isn't on a mirror line, and those on mirror lines contribute nothing."
+weak = "How close you must be to the limit depends on the size of the group. It doesn't show that this solution dominates the count. The three-dimensional version was known."
+
+[[result]]
+id = "R108"
+exploration = "explorations/dominoes/k02"
+status = "proved"
+checked = "again"
+claim = "The bound assumed in 2612.35637 holds for large groups at every coupling outside a fixed set of isolated points, given by small explicit determinants. The set is empty for the maximally supersymmetric theory with orthogonal and symplectic groups and for Laufer's theory, but not for every theory in the class."
+why = "At large size the matrix turns into a small block for each frequency, and the bound fails only where a block is singular."
+weak = "The example where it fails is probably a free theory at low energies, and the paper's leading result survives there. We have no interacting example with a known gravity twin."
+
+[[result]]
+id = "R109"
+exploration = "explorations/dominoes/k02"
+status = "proved"
+checked = "again"
+claim = "For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows."
+why = "One piece cancels through a known product of sines. The other cancels through the equation that the solution itself obeys."
+weak = "It covers small coupling, or large N wherever R108's bound holds. The cancellation was already known for chains of equal SU(N) groups (2007.12604). The leading entropy doesn't change."
+
+[[result]]
+id = "R110"
+exploration = "explorations/dominoes/k01"
+status = "proved"
+checked = "blind"
+claim = "Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength."
+why = "For each frequency the total is minus the square of one number. The paper's own last appendix agrees, but the formula in its main text doesn't match it."
+weak = "It covers the paper's own model, not the spinning particle's full motion. We read the arXiv versions, not the journal's pages. The rate at a single moment can still change sign."
+
+[[result]]
+id = "R111"
+exploration = "explorations/dominoes/k01"
+status = "proved"
+checked = "again"
+claim = "With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer."
+why = "Both follow from a published general formula: one by rescaling time, the other because every piece of it looks the same to all observers."
+weak = "The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure."
+
+[[result]]
+id = "R112"
+exploration = "explorations/dominoes/k10"
+status = "proved"
+checked = "again"
+claim = "In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop."
+why = "The levels only change how likely each size of universe is, and that weight can't be negative. The growth happens at any fixed size, so nothing cancels it."
+weak = "It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory."
+
+[[result]]
+id = "R113"
+exploration = "explorations/dominoes/k08"
+status = "proved"
+checked = "again"
+claim = "We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B."
+why = "Where they're true, they are sums of rules already proved. Where they're false, a simple star-shaped network breaks them."
+weak = "None gives a new independent rule. We first said a 2020 theorem already implied that for most of them, but 2611.21726 has refuted that theorem. Balanced members with no group of one, and most with four or more groups, are still undecided."
+
+[[result]]
+id = "R114"
+exploration = "explorations/dominoes/k08"
+status = "proved"
+checked = "blind"
+claim = "The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise."
+why = "A star-shaped network with one region of weight 3 gives 31 on the side that should be larger, against 33. At t = 0 the rule is a sum of three known ones."
+weak = "It's one small member with four groups. An earlier search missed the counterexample because it only tried weights up to 2."
+
+[[result]]
+id = "R115"
+exploration = "explorations/dominoes/k06"
+status = "proved"
+checked = "blind"
+claim = "On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick."
+why = "The slowest rate at which such a region stops inflating can't exceed a simple limit set only by the distance from the bottom of the dip to the top of the next hump. Steep-sided dips reach that limit."
+weak = "It uses the usual simplified equation for quantum kicks, which may fail for very rare paths. It isn't proved once the field's momentum is included. The limit was already published for one shape of dip."
+
+[[result]]
+id = "R116"
+exploration = "explorations/dominoes/k06"
+status = "numerical"
+claim = "Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30."
+why = "Its slope never gets small enough for quantum kicks to win. Two sets of code agree on the rate, and theirs matches the published spectrum."
+weak = "It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known."
+
+[[result]]
+id = "R137"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled."
+why = "Four large exact simulations agree, and the method matched brute force on every point tested. With three dimensions, anything from about 0.15 to 0.22 fits."
+weak = "The same power was measured in 2003 for a square-shaped cone. A referee refitted the data but didn't rerun the program."
+
+[[result]]
+id = "R138"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran."
+why = "Intervals of up to 280 million points' worth, and a referee's separate code, give the same widths. The ends are more pointed than an ellipsoid's."
+weak = "The power still drifts with size when there are three space dimensions. The shape may change at sizes nobody has reached."
+
+[[result]]
+id = "R139"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one."
+why = "Joining chains end to end shows that average length per unit time can only rise towards its limit. With two space dimensions it's already past the one-dimensional value, in two separate codes."
+weak = "The bound comes from a simulated average, so it carries a small statistical error. Older published numbers already pointed this way."
+
+[[result]]
+id = "R125"
+paper = "G16"
+status = "conditional"
+checked = "read"
+claim = "The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122."
+why = "Two exact total derivatives give complementary lower bounds on the coupled longitudinal energy. A logarithmic transition between them has a controlled cost. Strict inequalities independent of momentum survive the analytic corrections. G12 and G15 cover the transverse and homogeneous sectors."
+weak = "Assumes the G12 reconstruction modulo gauge and endpoint conditions and the G15 existence argument. The potential is unbounded below. Mode exclusion gives no uniform decay, nonlinear stability or global thermodynamic preference. No outside specialist review."
+
+[[result]]
+id = "R128"
+paper = "G17"
+status = "conditional"
+checked = "read"
+claim = "For any increasing sequence above one with finite limit L, one even analytic action can realise all the corresponding cubed horizon coordinates (21/8 times each number). The area densities approach a positive limit at fixed mass, charge and chemical potential with −6L² ≤ U ≤ −2 everywhere. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at all real momenta."
+why = "Vary the boundary slope exponentially in the reciprocal tail exponent to hit each fixed horizon. The scalar range grows while the warp factor remains bounded. A weighted real-line estimate preserves both global potential bounds through analytic approximation and exact matching."
+weak = "Uses the G15 shooting and matching argument and G16 physical mode reduction. Potential derivatives and the inverse gauge coupling can diverge. The law depends on the sequence. No global preference, nonlinear stability or specialist review."
+
+[[result]]
+id = "R129"
+paper = "G17"
+status = "conditional"
+checked = "read"
+claim = "For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction."
+why = "An infinite list forces boundary slopes to escape. A zero-crossing test makes the limiting neutral scalar monotone. Comparing the bounded superpotentials orders the possible finite endpoints, each isolated from the left. At most one parameter per ray can reach infinite field."
+weak = "One particular line through potential space. Uses the analytic continuation argument in G14 and the constrained homogeneous form, not just a tangent trial inequality for turning profiles. Finiteness allows empty sets and does not imply uniqueness."
+
+[[result]]
+id = "R130"
+paper = "G17"
+status = "conditional"
+checked = "read"
+claim = "A selected R128 catalogue admits a common noisy dissipative shear record for infinitely many states on every fixed bounded frequency band of positive length. Almost every single frequency controls area error linearly. With geometric gaps, the best worst-case area error is proportional to the noise even with the full band."
+why = "The unit-flux boundary amplitudes converge to a universal function of frequency times area. Keep approximation errors smaller than each local area gap. Analyticity excludes only countably many tones from the separation estimate. Midpoints between consecutive curves supply the geometric lower bound."
+weak = "The observer knows the selected list. Errors are bounded before division by frequency, can be correlated across the band and exclude a temperature reading. No uniform rate over all theories or extra solutions of the same theory."
+
+[[result]]
+id = "R131"
+exploration = "explorations/bethe-cardy/origin.md"
+status = "proved"
+checked = "read"
+claim = "In the interior Cardy regime of K02, at every finite rank exactly one physical Bethe orbit approaches the origin. The small-parameter threshold can be chosen uniformly in the stated classical families."
+why = "Invert the full correction on a strip containing every branch over the origin. The inverse preserves affine root walls exactly. Wall targets contribute zero, and the level-zero alcove contains just one regular target."
+weak = "Requires the specified anomaly conditions and a positive distance from chiral walls. This local count cannot compare the orbit with other saddles. Only AI has checked it."
+
+[[result]]
+id = "R132"
+exploration = "explorations/bethe-cardy/inverse.md"
+status = "proved"
+checked = "read"
+claim = "At fixed interior chemical potentials, Assumption (A) of arXiv:2612.35637 holds at sufficiently large rank in all four classical series of maximally supersymmetric Yang–Mills theory and in Laufer’s unequal-rank example."
+why = "The low frequencies give bounded projections with summable inverse corrections. The remaining terms are small in maximum row norm. For Laufer the determinant of each two-node block factors independently of the baryonic potential. Independent derivations recovered the main inverse bounds and a separate product calculation tested the matrices."
+weak = "The constants depend on the parameters. This gives no uniform estimate up to a wall or at every small rank. Only AI review."
+
+[[result]]
+id = "R133"
+exploration = "explorations/bethe-cardy/quivers.md"
+status = "proved"
+checked = "read"
+claim = "For fixed special-unitary quivers with adjoints, oriented bifundamentals and comparable node sizes, Assumption (A) is equivalent to nonsingularity of one node-sized matrix per positive Fourier frequency."
+why = "Lift a singular block to an approximate null vector, or sum the inverses of the retained blocks and absorb the tail. An exact graded path resolution with polynomial growth suffices for nonsingularity."
+weak = "The path-algebra hypotheses are extra. The test does not cover all tensor matter or mixed classical groups. AI review only."
+
+[[result]]
+id = "R134"
+exploration = "explorations/bethe-cardy/cancellation.md"
+status = "conditional"
+checked = "read"
+claim = "For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source."
+why = "Use the exact Bethe equations to remove the linear displacement, bound relative changes of neighbouring positions, and combine the level-zero sine product with the lattice Jacobian. Character estimates keep the residual determinant and all other terms bounded."
+weak = "The inverse condition remains open for unrestricted matter. The result concerns one orbit at fixed interior parameters with a separate small-parameter estimate. It does not establish dominance."
+
+[[result]]
+id = "R135"
+paper = "G18"
+exploration = "explorations/bethe-cardy/exponential.md"
+status = "proved"
+checked = "read"
+claim = "For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters."
+why = "The Jacobian diagonal cancels the diagonal correction in the doubled sine product. Analytic quadrature on the resulting periodic grid leaves no further inverse powers of rank. A separate derivation of the limiting series and an independent check of the exponential estimate agree."
+weak = "This is a statement about a single contribution at equal angular fugacities. It leaves the leading exponential rate and the full index open. No outside specialist has checked the proofs."
+
+[[result]]
+id = "R136"
+paper = "G18"
+exploration = "explorations/bethe-cardy"
+status = "numerical"
+checked = "again"
+claim = "Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit."
+why = "Direct elliptic products and a modular calculation agree across 48 cases. The difference in the real parts cannot come from the choice of logarithm. At rank 32 the same two cases agree to ten decimal places. Recomputing the ranks in Figure 4b gives a magnitude about 2.06% lower at B3 than at B200, C200 and D200."
+weak = "Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder."
+
+[[result]]
+id = "R178"
+paper = "G19"
+status = "conditional"
+checked = "read"
+claim = "Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum."
+why = "An almost linear electric profile cancels the steep force term. A smaller quadratic correction keeps the increasing superpotential root and the scalar energy positive. A third total derivative joins the G16 estimates. Real-line derivative control survives exact analytic matching."
+weak = "The action depends on the list. Uses the G15 and G17 existence arguments and the G16 physical mode assumptions. The gauge coefficient has unbounded second derivative. No nonlinear stability, global preference or outside specialist review."
+
+[[result]]
+id = "R151"
+paper = "G19"
+status = "conditional"
+checked = "read"
+claim = "For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5."
+why = "A return near the boundary would cost too much increase of the warp factor. Summed variation bounds then keep the field large on fixed interior intervals. Integrating the squared scalar momentum gives the limiting electric and metric profiles without assuming convergence of the derivatives of the couplings."
+weak = "Relies on G14 and G17 for the neutral limiting solution. The relation applies on the selected escaping ray. Finite stationary endpoints and a reciprocal coefficient without a limit require separate arguments. The necessary condition alone does not give existence."
+
+[[result]]
+id = "R179"
+paper = "G20"
+status = "conditional"
+checked = "read"
+claim = "The prescribed positive-limit area lists of R178 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units."
+why = "A varying scalar slope cancels both the leading change of force and the leading scalar term in the wave estimate. A smaller electric correction restores strict positivity. An estimate weighted by the cubed radius controls the reconstruction, and subtracting the electric tangent before joining the old law prevents derivative loss."
+weak = "Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review."
+
+[[result]]
+id = "R180"
+paper = "G22"
+status = "conditional"
+checked = "read"
+claim = "For any fixed E,Q,μ with Q,μ>0 and g=3E/2−Qμ>0, one pair of even entire couplings per prescribed list realises the planar areas in G22 Section 2. Every positive derivative of the potential, Maxwell coefficient and reciprocal vanishes at infinity and is absolutely integrable. The homogeneous form and local Hessian pass. All-momentum mode exclusion assumes G16."
+why = "Centring the electric slope matches the incoming superpotential to an exponential reference up to errors smaller than every power. Moving the gauge limit at each finite step makes the costs in absolute integral summable even for slowly converging lists."
+weak = "Uses G15 shooting and the G16 physical reduction for the coupled test. The field range escapes and the derivative bounds depend on order. There is no claim of nonlinear stability or an observational prediction."
+
+[[result]]
+id = "R181"
+paper = "G22"
+status = "conditional"
+checked = "read"
+claim = "Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1)."
+why = "The limiting electric cost equals the scalar stiffness at the thermodynamic threshold. Retaining the electric derivative square and redistributing the scalar energy gives strict estimates above it. A variation preserving the mass integral supplies a fifth independent matching condition."
+weak = "The temperature still distinguishes areas. Equal isothermal susceptibility and equal heat capacity per entropy follow from the same derivative. The numerical check replaces the boundary segment by a jump. Earlier draft dependencies and no outside specialist review."
+
+[[result]]
+id = "R182"
+paper = "G22"
+status = "conditional"
+checked = "read"
+claim = "The interval in R181 is necessary for a nonconstant scalar on a regular differentiable branch with nonnegative homogeneous form and a positive definite local energy Hessian. This includes turning profiles. Writing u_h=(h φ_b(h))²/4 gives the further necessary bound u_h<t(2+t)/(4c)."
+why = "The first law gives the determinant. Pairing the charge variation and the dilation in the constrained scalar form gives a strict determinant inequality without dividing by the scalar slope."
+weak = "Requires the fixed-action branch and undeformed source condition. The constant solution, if compatible with the data, attains the upper endpoint. Sharpness of the separate horizon slope bound is unknown."
+
+[[result]]
+id = "R183"
+paper = "G22"
+status = "conditional"
+checked = "read"
+claim = "With only the homogeneous form required, every finite D_Q<t can be prescribed independently on the same allowed area list in one action. At D_Q<t²/(2c) a monotone exterior with a regular charge variation has a negative longitudinal master eigenvalue at every sufficiently small positive momentum. Labels strictly above the threshold can simultaneously pass the full tests."
+why = "A signed curvature adjustment keeps scalar stiffness positive. A constrained electric and gravitational trial has energy D_Q−t²/(2c) plus an integrated error of order momentum squared. The half-line Robin variational principle gives a negative eigenvalue."
+weak = "The trial uses the G16 master form with strictly positive scalar slope. Physical reconstruction of negative master eigenmodes is separate. At equality the leading wave test is inconclusive."
+
+[[result]]
+id = "R126"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability."
+why = "Take mixed differences at a guarded midpoint. Preserve jumps over boundary marks in each child. Dropping a selection indicator before Poisson insertion gives a comparison with independent children conditional on their geometry. For the capped logarithm the second moment of a shortfall contracts by 5/6. Separate AI readers checked the proof and the quantitative refinement."
+weak = "An exponential lower bound in probability. R140 establishes convergence for signed weights. No practical onset time, conclusion about a median over a tube, or uniform estimate as smearing varies. No specialist review."
+
+[[result]]
+id = "R127"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one."
+why = "Use actual sprinkled points with good forward connections. Apply the subadditive ergodic theorem to minus the log between successive such points. A second moment bound on pairs with nearly fixed proper separation transfers the upper estimate to prescribed endpoints."
+weak = "Joining paths this way fails with signs. This result does not identify the exponent numerically or prove almost sure convergence along the entire observation ray. A separate AI reader checked the proof."
+
+[[result]]
+id = "R140"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively."
+why = "Transfer a large interior response to boundary differences using a backwards stopping rule and separated paths. Repeated splitting then compares long intervals with averages of independent copies at a shorter scale. Fresh AI readers rechecked the proof after a correction to the neighbour test. Integer and decimal bounds agree."
+weak = "Theorem 13 gives a limit of finite integrals without a usable estimate of the error. The upper bounds discard cancellations. No almost sure limit, initial-layer or detector result, observational prediction or specialist review."
+
+[[result]]
+id = "R141"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "numerical"
+checked = "again"
+claim = "For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight."
+why = "Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits."
+weak = "A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth."
+
+[[result]]
+id = "R150"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively."
+why = "Separate ordinary vertices, visited marks and skipped marks in the Poisson differences. Keep the mean convolution signed and integrate the volume common to two causal intervals. Poisson mass comparison and Mecke convert the integrated estimate to point and ray bounds. Separate readers audited the argument and the integer certificates. Independent numerical quadrature checked the sums."
+weak = "These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review."
+
+[[result]]
+id = "R155"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values/weak"
+status = "proved"
+checked = "read"
+claim = "For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units."
+why = "The visited-step norm in D51 tends to s*/(2λ) under a time discount of λ√ε. The all-order estimate on changes in counts gives an integrable second moment just above that threshold. A Poisson mass comparison controls every fixed time. Theorem 4 supplies the lower bound. A reverse norm inequality gives a quantitative remainder for the limsup. Separate readers audited the link and the integer enclosures for both kernels."
+weak = "The proof depends on the D49 and D51 working estimates linked in Appendix J. The quantitative error is for the limsup only. It does not establish equality of the fixed-noise RMS exponents. No specialist review."
+
+[[result]]
+id = "R156"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values/weak"
+status = "proved"
+checked = "read"
+claim = "Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate."
+why = "Two sets of empty pairs transfer D51's Gaussian estimate from a random displacement to prescribed endpoints. Time discounting makes every skipped-point error smaller than the retained scale. The midpoint comparison accumulates the errors on a geometrically shrinking branch. Independent readers tested the insertion law, shifts, overlaps, anti-concentration and accumulated loss. The four-point identity passed 768 exact finite tests."
+weak = "The bound is uniform in the failure probabilities at prescribed times. It does not give simultaneous success along an entire ray. It neither predicts the onset for finite detectors nor rules out a gap at fixed noise. No specialist review."
+
+[[result]]
+id = "R157"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values/point-response"
+status = "numerical"
+checked = "again"
+claim = "For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε."
+why = "120 sprinklings at each noise level, with errors from resampling them. A second program that shares no code gives the same RMS at two settings within the errors, and the mean follows the exact averaged response."
+weak = "Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates."
+
+[[result]]
+id = "R164"
+exploration = "explorations/joining-up/glow"
+status = "proved"
+checked = "blind"
+claim = "If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help."
+why = "The average pull sets the least noise. A relativistic average sets the same least noise at every boost, and there's no top boost. Three referees read it, and an agent given only the question found the same rate."
+weak = "Flat space, weak gravity and lowest order only. Any other noise must be independent of the record, and a pull that's pure friction is an exception. If the noise is relativistic too, the infinite rate was already known."
+
+[[result]]
+id = "R165"
+exploration = "explorations/joining-up/glow"
+status = "proved"
+checked = "again"
+claim = "The same holds for electrons, massive scalars and light whatever the mix of pulls, at second order at worst, if the noise is Gaussian and the same everywhere. Pure friction is no longer an exception."
+why = "Two noise kicks can make a pair even when one can't. The pull of a particle on its twin fixes a term in the pair rate that can't cancel. Separate referees derived the key formula again for scalars and for electrons."
+weak = "Lowest order, minimal coupling and independent noise only. A few steps that referees supplied have been read by us but by no second referee. Strongly non-Gaussian noise isn't covered. Massless electrons with a trace-only pull are an exception."
+
+[[result]]
+id = "R166"
+exploration = "explorations/joining-up/glow"
+status = "numerical"
+claim = "If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV."
+why = "Two agents' separate codes agree, and a blind solver got 0.35 to 1 MeV."
+weak = "It takes two leaps: from the tested pull between masses to the pull on light, and from static fields to changing ones."
+
+[[result]]
+id = "R167"
+exploration = "explorations/joining-up/one-group"
+status = "proved"
+checked = "blind"
+claim = "If one group of type SL(n) holds gravity's Lorentz symmetry, the forces and clean families, and every force carrier has whole-number spin, then an odd number of families needs an odd cubic index. With that index at zero, three families fit only in Spin(3,11) or Spin(7,7)."
+why = "Half the trace of a half turn on right-handed spinors, mod 2, counts families and is fixed by the cubic index. An agent given only the question reached the same two groups by a different proof."
+weak = "It's about lists of particles, not a working theory. 'Index zero' is a rule about the big group, which a group broken from the start needn't obey. The rotation-group half rests on R29 and R88. Mirror families made heavy by strong forces escape."
+
+[[result]]
+id = "R168"
+exploration = "explorations/joining-up/wildcard"
+status = "proved"
+checked = "again"
+claim = "In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8)."
+why = "A positive solution of that equation can't have a peak or change too fast. Two referees checked it."
+weak = "It's about the cutoff defined by that correction, not proof that light particles appear. Both inputs, and the mathematics of the slope limit, were already published. Our world doesn't have this much supersymmetry."
+
+[[result]]
+id = "R169"
+exploration = "explorations/joining-up/stars"
+status = "proved"
+checked = "rerun"
+claim = "If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside."
+why = "A computer-assisted proof with every rounding error bounded, checked by two separate programs. A stable star with 0.3125826 exists."
+weak = "Bondi published 0.319 for nearly the same case in 1964, so this is a 2 to 3% refinement. It rests on R72 and leaves out rotation, which raises the limit slightly, and slow phase changes."
+
+[[result]]
+id = "R170"
+exploration = "explorations/joining-up/stars"
+status = "numerical"
+claim = "Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly."
+why = "Two agents' separate codes agree on the pattern. In 4,000 fake data sets where the 1/3 limit is true, a gap of 7 to 8 turned up about once in 30 to 80 tries."
+weak = "The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most."
+
+[[result]]
+id = "R176"
+exploration = "explorations/joining-up/no-entangling"
+status = "proved"
+checked = "blind"
+claim = "If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength."
+why = "Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it."
+weak = "Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems."
+
+[[result]]
+id = "R177"
+exploration = "explorations/joining-up/no-entangling/joint-kicks"
+status = "proved"
+checked = "again"
+claim = "If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds."
+why = "The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets."
+weak = "The flashes here are built from whole wave packets. R220 has causal ones. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating."
+
+[[result]]
+id = "R219"
+exploration = "explorations/joining-up/exact"
+status = "proved"
+checked = "again"
+claim = "At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T."
+why = "Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code."
+weak = "Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005)."
+
+[[result]]
+id = "R220"
+exploration = "explorations/joining-up/causal-flashes"
+status = "proved"
+checked = "again"
+claim = "Rare, violent flashes that hit two kinds of matter at once can respect cause and effect, entangle nothing, have a relativistic pull and drag, and still make particles from empty space at a finite average rate. The price is that heat plus loss of coherence must grow faster than the square of the boost."
+why = "The model is written down and its algebra was checked with explicit matrices. It looks far into the past, which makes false alarms rare if the pushing matter has mass. A referee checked it, and an agent given only the question reached the same answer."
+weak = "A first-order toy model with scalar fields, not gravity. The mean square of the glow is infinite. The price assumes that the pull comes from kicks in a region that doesn't grow. That looking back makes false alarms rare was known."
+
+[[result]]
+id = "R221"
+exploration = "explorations/joining-up/way-out"
+status = "numerical"
+claim = "Suppose that gravity is a classical field with independent noise, and that a causal filter on a cosmic clock acts on its pull and never makes it stronger than Einstein's. Then keeping the night sky dark needs an average delay of at least 5.9 x 10^-22 seconds. The double pulsar allows about 1 x 10^-28."
+why = "Less glow means more delay, by a sum rule, and a late pull brakes neutron stars. Several agents got the number with separate code, one from the question alone."
+weak = "It trusts Einstein's pull on light down to 40 micrometres, which nobody has tested, and uses a weak-field formula for neutron stars. A clock that falls with the star escapes, and so do filters that depend on wavelength in a rough way. The braking and the need for no average delay were known (Yang and others, Caponi)."
+
+[[result]]
+id = "R222"
+exploration = "explorations/joining-up/way-out"
+status = "numerical"
+claim = "A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law."
+why = "The response is written down. It's causal and never stronger than Einstein's. Two referees tried to break it. One found that our earlier length, 0.65 nanometres, would ionise hydrogen too fast, and we corrected it."
+weak = "It's a formula written by hand, not a theory. It needs a preferred frame, and nobody knows if it's stable once matter reacts back, or how much of the broken relativity leaks into matter."
+
+[[result]]
+id = "R223"
+exploration = "explorations/joining-up/way-out/slow-branch"
+status = "numerical"
+claim = "If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked."
+why = "A known dispersion relation ties the braking to the difference between the pull at rest and the pull that the sky allows for fast pairs of light. Three agents and our own code checked the relation."
+weak = "The braking can hide at 0.99998 of light speed, where nothing dense moves, so no measurement has to see it. The sky part is a numerical bound and trusts the pull on light down to 40 micrometres."
+
+[[result]]
+id = "R171"
+exploration = "explorations/horizon-information/radial.md"
+status = "proved"
+checked = "read"
+claim = "Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ."
+why = "The two radial metrics agree in freely falling coordinates. Radial pencils have zero tidal focusing. The separate static converse in rigidity.md shows what exact de Sitter distance and drift force under null convergence."
+weak = "Only direct radial signals, clock times and infinitesimal beam distances match. The stress is engineered, the lifetime is finite and the hole does not evaporate. No specialist review."
+
+[[result]]
+id = "R172"
+exploration = "explorations/horizon-information/redshift.md"
+status = "proved"
+checked = "read"
+claim = "The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive."
+why = "Exact light travel derivatives give opposite curvature signs despite possible agreement of the leading exponential. The note gives a three-epoch error test."
+weak = "Requires known types of motion and geometry. R171 defeats a general inference. It does not measure Hawking radiation."
+
+[[result]]
+id = "R173"
+exploration = "explorations/horizon-information/nesting.md"
+status = "proved"
+checked = "read"
+claim = "Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units."
+why = "The spacing and time constants are sharp in their separate classes. The first follows by comparing shell density to its mean. The second counts downward crossings of the horizon time curve."
+weak = "Uses the specified spherical slicing and dust proper time. Stability concerns variations on a slice. These spheres are not independent black holes or additive entropy reservoirs."
+
+[[result]]
+id = "R174"
+exploration = "explorations/horizon-information/events.md"
+status = "proved"
+checked = "read"
+claim = "A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum."
+why = "The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test."
+weak = "Specific matter models, smooth continuous record, same Λ and chosen future completion class. The rate needs ingoing light to be converging at the first cut, which the record doesn't show. Without that, and with no limit on the starting mass, the infimum can fall to zero. The radius limit is the known area bound. No identification of the two spacetimes."
+
+[[result]]
+id = "R175"
+exploration = "explorations/horizon-information/angular.md"
+status = "proved"
+checked = "read"
+claim = "In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%."
+why = "The screened spherical Green function has positive Taylor coefficients. Two projected moments give an error-tolerant test."
+weak = "The outgoing lapse matters. Even uniform infall gives uneven growth under changed slicing. These are local variations, not finite-time evolution."
+
+[[result]]
+id = "R184"
+exploration = "explorations/horizon-information/scalar.md"
+status = "proved"
+checked = "read"
+claim = "In spherical four-dimensional Einstein gravity with one real scalar and one Maxwell field of positive kinetic coupling, |R−2U| ≤ 2√(Rkk Rll) for opposite radial null vectors with k·l = −1 in the stated normalisation. The quadratic clock region of R171 is impossible in that class."
+why = "The trace-free angular Einstein equation controls the scalar's angular gradient by the two mixed electromagnetic components. A displaced polar origin in an Einstein static solution realises equality."
+weak = "Does not require field symmetry. Does require the specified matter content. The finite-error test needs curvature as well as beam data."
+
+[[result]]
+id = "R185"
+exploration = "explorations/horizon-information/matter.md"
+status = "proved"
+checked = "read"
+claim = "For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws."
+why = "Transverse pressure is strictly increasing with field magnitude. A per-law gap excludes the threshold. A smooth Maxwell completion with a self-dual action supplies the examples."
+weak = "Sharpness at zero vacuum energy uses different laws. The long positive-vacuum family varies classical flux, has two horizons and uses separate minimally coupled light signals. No collapse result."
+
+[[result]]
+id = "R186"
+exploration = "explorations/horizon-information/perturbations.md"
+status = "conditional"
+checked = "read"
+claim = "For one R185 family, the two radiative master systems have a positive static operator and an interior energy bound proportional to exp(−T) in comoving measure, uniform over harmonics and interval length on the specified shrinking range of parameters."
+why = "Both shifted mass matrices have a gap uniform in angular momentum near the limiting geometry. A time rescaling controls their integrated variation. The dipole variables are checked separately against the constraints."
+weak = "Conditional on the master reduction. The estimate controls its variables for prescribed data in the clock coordinates. It does not give uniform metric reconstruction, exterior preparation or nonlinear stability."
+
+[[result]]
+id = "R187"
+exploration = "explorations/horizon-information/infall.md"
+status = "proved"
+checked = "read"
+claim = "For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H."
+why = "The forced geodesic equation bounds all pulse shapes. A smooth sequence attains the limit even as the peak dust tide vanishes. Thin shell quadrature and proper-time evolution check it."
+weak = "A bound relative to a specific initial geodesic and family of spacetimes with classical null dust. It makes no evaporation or generic accretion claim."
+
+[[result]]
+id = "R188"
+exploration = "explorations/horizon-information/hedgehog.md"
+status = "proved"
+checked = "read"
+claim = "One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point."
+why = "A sequence of scalar minima sets the radial scale. A shear invariant controls both angular speeds while leaving the stress on the background unchanged."
+weak = "The asymptotic scalar changes along the family. The action is defined for positive X and degenerates at the vacuum limit. No formation or coupled mode stability claim."
+
+[[result]]
+id = "R189"
+exploration = "explorations/horizon-information/incoming.md"
+status = "proved"
+checked = "read"
+claim = "In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required."
+why = "Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data."
+weak = "A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open."
+
+[[result]]
+id = "R195"
+exploration = "explorations/horizon-information/collision.md"
+status = "proved"
+checked = "read"
+claim = "For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero."
+why = "Evolve the metric and scalar together from constrained trapped data. Control propagation over a long interval and the leading flux coefficients in both directions. Refining the grid checks the mass law."
+weak = "The pulses start inside. This proves neither access from the single exterior in R189 nor a singularity in a fixed hole."
+
+[[result]]
+id = "R196"
+exploration = "explorations/horizon-information/timing.md"
+status = "proved"
+checked = "read"
+claim = "At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass."
+why = "Compare the remaining conformal travel time with the imposed separation. On a dynamical collar a test-function estimate bounds the delay."
+weak = "Specific synchronisation and geometry. Incident energy alone does not yet give the needed bound on the corrected mass."
+
+[[result]]
+id = "R197"
+exploration = "explorations/horizon-information/tides.md"
+status = "proved"
+checked = "read"
+claim = "At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P."
+why = "The scalar interference enters radial geodesic deviation with its sign. Integrating on the central geodesic gives the transfer per unit separation. Two grid sizes and both signs test the limiting values."
+weak = "An infinitesimal laboratory, a fixed sample of the collision and a family of backgrounds. It is not an escape criterion for a finite system."
+
+[[result]]
+id = "R198"
+exploration = "explorations/horizon-information/reversal.md"
+status = "proved"
+checked = "read"
+claim = "On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem."
+why = "Split at minima, control the logarithmic derivative on each half, sum over unknown lengths and smooth limiting profiles. The capped half problem is known from rocket optimisation."
+weak = "An estimate along one ray before a caustic. It does not count horizons or construct stable matter."
+
+[[result]]
+id = "R199"
+exploration = "explorations/horizon-information/equivalence.md"
+status = "proved"
+checked = "read"
+claim = "With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H."
+why = "The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result."
+weak = "Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width is the diameter of one de Sitter observer's event horizon and the radii are known two-dimensional dilaton solutions. Without a cosmological constant the matter must break the strong energy condition. The width bound puts no universal ceiling on the expansion rate."
+
+[[result]]
+id = "R200"
+exploration = "explorations/horizon-information/quantum.md"
+status = "conditional"
+checked = "read"
+claim = "For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states."
+why = "The radial wave functions are complex conjugates. Coordinate integrals check the first 32 number probabilities and a smooth prescribed pulse tests convergence to the limiting shear."
+weak = "Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics."
+
+[[result]]
+id = "R142"
+exploration = "explorations/finite-detectors/FIXED.md"
+status = "proved"
+checked = "read"
+claim = "In flat 3+1 dimensional spacetime one fixed pair of smooth compact pulses defeats every fixed nonzero exponentially count-decaying recursive rule. As Poisson density increases, the signed reading escapes intervals of every polynomial radius in probability, uniformly for null translations of at least four box widths. A direct massless link kernel recovers the continuum reading at fixed separation."
+why = "Rank the two samples using different null directions. Only the two extreme points can see a switch near a transverse bend. The G13 point estimate makes many switch slopes large, even allowing the pulse to vanish smoothly at the boundary. See FIXED and UNIFORM."
+weak = "Uses R124 and fixed coefficients in spacing units. The amplitude may be rescaled by factors with at most polynomial reciprocal. This result gives no useful onset density and no exclusion of changing smearing or quantum sums. AI review only."
+
+[[result]]
+id = "R143"
+exploration = "explorations/finite-detectors/RECURSIVE.md"
+status = "proved"
+checked = "read"
+claim = "At fixed Poisson density the signed response of two bounded sampled windows under the R142 recursion beats every power of distance in probability on the event of a positive retarded gap. With no positive gap the response vanishes almost surely."
+why = "A transverse chain in the extreme pair's rest frame isolates its highest mixed coefficient. Every other endpoint is excluded at one of the two ends. The two-point insertion integral keeps the conditioning cost finite."
+weak = "The delay and profiles are fixed. The probability of a connection can be less than one. This is a linear reading, not a median over an initial layer."
+
+[[result]]
+id = "R144"
+exploration = "explorations/finite-detectors/RATE.md"
+status = "conditional"
+checked = "read"
+claim = "Assuming the signed point-rate limit in Gravity 13 v6, the log of one plus the absolute fixed-density detector reading divided by the square root of distance approaches the point rate times the square root of twice the largest positive sampled retarded gap, with zero for no gap."
+why = "The insertion formula controls errors simultaneously for all pairs since the expected pair count stays bounded. The unique largest positive gap then dominates the signed sum."
+weak = "Conditional on Theorem 13 at the commit pinned in RATE.md. The proxy is random. This argument does not give the rate in an increasing-density experiment."
+
+[[result]]
+id = "R145"
+exploration = "explorations/finite-detectors/DIRECT.md"
+status = "proved"
+checked = "read"
+claim = "For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum."
+why = "Forcing a link changes few other links. Bound the effects of common endpoints, blocking and overlapping empty intervals separately. Thinning interpolation gives a total variation estimate against the current mean measure."
+weak = "A single flat Poisson spacetime with the full intervening intervals. A worldline source changes the problem. Two quadratures test the mean only. Earlier authors predicted signal loss and obtained the shell factor for a single observer."
+
+[[result]]
+id = "R146"
+exploration = "explorations/bell-settings/BOUNDS.md"
+status = "proved"
+checked = "read"
+claim = "With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive."
+why = "The relative entropy comparison pays for changing the distribution of an advance setting on the target side. A separate local table that always returns answers gives the conditional bound. Joint convexity extends both inequalities to mixed states."
+weak = "The state is independent of the settings, measurements are local and all trials count. The bounds are necessary and need not be sharp. The synthetic tests do not compute entanglement of formation."
+
+[[result]]
+id = "R147"
+exploration = "explorations/smearing-limit/PROOF.md"
+status = "proved"
+checked = "read"
+claim = "The G13 six-layer sampled inverse with the stated exact rational coefficients recovers the retarded wave in mean square on fixed smooth windows in flat 3+1 dimensions. With spacing ℓ, smearing h tending to zero and fixed duration D it suffices that Dℓ²/h³ ≤ c log(D/h) for a sufficiently small positive c. This includes h = (Dℓ²)^(1/3)."
+why = "MEAN certifies the mean and its tail. PROOF sums the Poisson differences over all orders, with a signed angular integral inside the inverse and an overlap bound at the detector. KERNEL gives simultaneous convergence for bounded smooth test classes and an almost sure version on geometric sequences."
+weak = "Only AI readers checked the analytic estimates. The interval certificate and the finite contact tests are rerunnable. This is weak convergence on smooth probes, with no estimate of practical onset or pointwise recovery."
+
+[[result]]
+id = "R148"
+exploration = "explorations/smearing-limit/LOWER.md"
+status = "proved"
+checked = "read"
+claim = "For the two D43 pulses the variance diverges if x = Dℓ²/h³ ≥ C log(D/h) eventually for sufficiently large C. At fixed h the transition between any two positive fixed variance levels has width of order one in x. For pure powers of ℓ in window units the mean-square boundary is exactly 2/3."
+why = "Use about log(D/h) inserted points with alternating directions. Placing the first and last near time faces controls paths that bypass either one. The signed contribution survives all subdivisions. TRANSITION uses log convexity of the exact variance series and R147 to control the width."
+weak = "No leading constant for the transition location. A divergent second moment can be carried by rare samples. AI review only."
+
+[[result]]
+id = "R149"
+exploration = "explorations/smearing-limit/ESCAPE.md"
+status = "proved"
+checked = "read"
+claim = "With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave."
+why = "Track the loss of ε⁴ in the G13 v4 four-edge argument, then use a sequence of alternating bends directly between two extreme sampled endpoints. The full mixed coefficient forces both endpoints despite summing over both windows."
+weak = "Only a sufficient range for typical escape. R153 covers the remaining probability interval 2/3 < α < 79/80. The construction is asymptotic and depends on G13 Appendix F. AI review only."
+
+[[result]]
+id = "R152"
+exploration = "explorations/typical-smearing/POINT.md"
+status = "proved"
+checked = "read"
+claim = "For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works."
+why = "COUNTS compares all orders of the actual inverse with a predictable stochastic integral on the same Poisson process. POINT shows that its conditional variance concentrates. The comparison and the variance estimates are integrated over spacetime."
+weak = "The law is averaged over a stated range of displacements. The conclusion does not establish a Gaussian detector or a pointwise limit for every fixed displacement. The mathematical arguments have only AI review."
+
+[[result]]
+id = "R153"
+exploration = "explorations/typical-smearing/GEOMETRY.md"
+status = "proved"
+checked = "read"
+claim = "For the fixed D43 pulses and G13 six-layer rule with h = ℓ^α in window units, every 2/3 < α < 1 gives escape in probability from intervals of any polynomial radius in density, uniformly in their centre. In particular a typical reading fails at α = 3/4 even though its mean tends to the correct wave."
+why = "Expose positions before hidden presence bits. The random point pair in R152 supplies a large contribution between two pairs of near-null empty links. Estimate every path that skips either central mark before selecting a group. Control the signed detector by anti-concentration."
+weak = "The growth bound is asymptotic for a fixed separation and specific smooth pulses. It does not give a practical onset density. AI review only."
+
+[[result]]
+id = "R154"
+exploration = "explorations/typical-smearing/README.md"
+status = "proved"
+checked = "read"
+claim = "The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T."
+why = "Use six switches near the logarithmic scale, including two inside the windows. A short evolution controls the fields arriving at the outside switches. The degree-six coefficient survives count changes and interference from other groups. Combine with the four-switch estimates and R149."
+weak = "The constants in the sufficient conditions differ. The proof does not decide whether the variance and probability thresholds coincide to leading constant, or imply a physical observation. AI review only."
+
+[[result]]
+id = "R158"
+paper = "G21"
+exploration = "explorations/detector-threshold/LOCATION.md"
+status = "proved"
+checked = "read"
+claim = "For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*)."
+why = "Retain the signed changes of counts on both ends. Low frequencies of the tilted pulses determine their norms, and a projected renewal density determines their transverse overlap."
+weak = "One linear inverse on one pulse family. R160 now encloses the integral in K. The remainder is asymptotic. The spectral estimate is computer-assisted. AI review only."
+
+[[result]]
+id = "R159"
+paper = "G21"
+exploration = "explorations/detector-threshold/GAUSSIAN.md"
+status = "proved"
+checked = "read"
+claim = "In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery."
+why = "Estimate weighted squares of the causal integrals on one Poisson process to prove concentration of the conditional variance. Transfer to the full reading by the all-order estimate. R154 supplies escape far above the band."
+weak = "The Gaussian assertion is local to the stated band. This is convergence in probability over sprinklings, with no assertion about almost sure convergence along a coupled refinement or a real-world observation. AI review only."
+
+[[result]]
+id = "R160"
+paper = "G21"
+exploration = "explorations/detector-threshold/PAIRED.md"
+status = "proved"
+checked = "read"
+claim = "Interpolate the six-layer weights between volume and count on one sample. The mean stays fixed. In the logarithmic band the centred readings scaled by the volume standard deviation converge as a curve to one Gaussian quadratic. The limiting count-to-volume standard deviation ratio lies between 5.23 and 5.46. At the volume tolerance crossing, 57.5–58.4% of samples pass only with volume in the limit."
+why = "A changed edge contributes the interpolation factor once. The two ends give the square of a mixed inner product in the covariance. A spectral calculation encloses both inner products. Real-space integration checks the result independently."
+weak = "Computer-assisted. True volume requires the embedding. The variance floor covers mean-preserving linear combinations in this family. No finite-density accuracy claim or observation. AI review only."
+
+[[result]]
+id = "R161"
+paper = "G21"
+exploration = "explorations/detector-threshold/ROUNDED.md"
+status = "proved"
+checked = "read"
+claim = "The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample."
+why = "Boost to the longest proper separation. A quadratic tip localises on the same spatial scale as propagation. The two curvature matrices enter through a Gaussian overlap in three dimensions."
+weak = "The pulse averages differ. This result covers the logarithmic band and positive curvature at the tips. Strict convexity alone is insufficient for the proof. AI review only."
+
+[[result]]
+id = "R162"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE.md"
+status = "proved"
+checked = "read"
+claim = "At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points."
+why = "Concavity of the face cost bounds the error of the first inversion step over whole ranges. Validated integration and a lower volume sum give the resource bound."
+weak = "These are constraints on two approximations, with no lower bound for alternative algorithms or location of the actual finite crossing. Computer-assisted. AI review only."
+
+[[result]]
+id = "R163"
+paper = "G21"
+exploration = "explorations/detector-threshold/BRIDGE.md"
+status = "proved"
+checked = "read"
+claim = "Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient."
+why = "Two independent simplex laws condition the steps. A Bessel sum mixes their number. A Hankel norm controls the mean radial cost and monotonicity bounds simultaneous success."
+weak = "Computer-assisted. The estimate is for the projected central kernel. The original signed ends and the error of the reduction must still be included for a finite-density guarantee. AI review only."
+
+[[result]]
+id = "R190"
+paper = "G21"
+exploration = "explorations/detector-threshold/SEPARATION.md"
+status = "proved"
+checked = "read"
+claim = "On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean."
+why = "For the volume inverse bound the exact ordered variance by radial convolutions. For counts retain disjoint realisations with two endpoints and an antichain in their diamond. Enclose both integrals by interval arithmetic."
+weak = "A small finite square outside the transition. The bound is one-sided and does not estimate the ratio closely. AI review only."
+
+[[result]]
+id = "R191"
+paper = "G21"
+exploration = "explorations/detector-threshold/ABSOLUTE.md"
+status = "proved"
+checked = "read"
+claim = "At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here."
+why = "Monotonicity in the variance series reduces the problem to ε = 1. Weighted chain sums bound the second moment including both window occupancies and the point counts on each edge."
+weak = "Absolute normalisation only. It need not be small relative to the signal. The location of the crossing at larger T remains open. Computer-assisted, with AI review only."
+
+[[result]]
+id = "R192"
+paper = "G21"
+exploration = "explorations/detector-threshold/SAMPLES.md"
+status = "numerical"
+claim = "In a matched finite simulation at R = 4 and T = 1, count readings exceeded volume readings in magnitude on 98.790%, 87.396% and 64.703% of connected primary samples at L = 1, 2 and 4. The empirical standard deviation ratios over all draws were 22.462, 2.274 and 1.274."
+why = "The predeclared test used one Poisson process per pair of readings, with full chain recursion. The 9,060,352 configurations include repeats and an initially outlying check. A new run reproduced all saved blocks."
+weak = "Magnitude is not an accuracy score. The ratio estimates are sensitive to rare configurations. This is a simulation outside the logarithmic band, with no observation of a physical signal or of the angular effect."
+
+[[result]]
+id = "R193"
+paper = "G21"
+exploration = "explorations/detector-threshold/FLAT.md"
+status = "proved"
+checked = "read"
+claim = "For the specified quartic pulse a quarter turn of the receiver can switch escape to recovery even with the same maximum proper time. The standard deviation has denominator power 25/8 for aligned tips and 13/4 at fixed nonzero relative angle. The transition angle is of order X^(−1/4)."
+why = "When the tilted pulse is broader than the central displacement, select three independent spatial columns to control endpoint errors relative to the small overlap. The remaining integral gives the crossover."
+weak = "These two relative angles generally have different continuum signals. The example concerns asymptotic schedules and finite-order tips. AI review only."
+
+[[result]]
+id = "R194"
+paper = "G21"
+exploration = "explorations/detector-threshold/AVERAGE.md"
+status = "proved"
+checked = "read"
+claim = "Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval."
+why = "Distinct fixed orientations decorrelate. The mixed signed covariance at intermediate separation is asymptotic in correlation units to Cₐ/(rθ). Summing it gives the logarithm, the finite-grid correction and the crossing shift. Group projection gives exact minimum variance in the linear class at every density."
+weak = "The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only."
+
+[[result]]
+id = "R201"
+paper = "G21"
+exploration = "explorations/detector-threshold/ANGLE_SAMPLES.md"
+status = "numerical"
+claim = "For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run."
+why = "Matched draws reuse the full inverse. A nested comparison attributes 98% of the measured sixteen-angle gain to the perpendicular pair. A box repeat, 576 reference readings and block replays check the 6,864,896 draws including repeats."
+weak = "Unseen tails could affect variance. The bounded score weights nonzero draws equally. At equal cost against fresh draws two changed sides of break-even across runs and eight lost. These densities are far from the transition."
+
+[[result]]
+id = "R202"
+paper = "G21"
+exploration = "explorations/detector-threshold/BRACKET.md"
+status = "proved"
+checked = "read"
+claim = "For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015."
+why = "An alternating sequence of long near-null steps gives a lower bound on one ordered variance term. Factoring runs between visits controls cancellation for arbitrary length. Norm bounds for all orders give the other side."
+weak = "Wide interval. Neither the first T admitting a crossing nor the crossing at T = 100 is known. Uses the earlier ordered expansion and rate enclosure. AI review only."
+
+[[result]]
+id = "R203"
+paper = "G21"
+exploration = "explorations/detector-threshold/ANISOTROPY.md"
+status = "proved"
+checked = "read"
+claim = "A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm."
+why = "The gain vanishes to second order after subtracting the baseline. The two weighted receiver factors change the long-angle decay of the correlation from inverse first power to inverse fifth power. A ball calculation excludes zero response."
+weak = "Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only."
+
+[[result]]
+id = "R204"
+paper = "G21"
+exploration = "explorations/detector-threshold/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing."
+why = "Recompensate the last integral, control its mixed drift and use a change of intensity on the ordered remainder. An auxiliary density comparison gives an absolute mean shift Oη(L^(−1+η)) for every η > 0."
+weak = "This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only."
+
+[[result]]
+id = "R205"
+paper = "G21"
+exploration = "explorations/detector-threshold/TILT.md"
+status = "numerical"
+claim = "At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving."
+why = "A bounded estimator inserts one or two endpoint pairs and sometimes two positive paths. The signed solver still counts all paths. An analytic cutoff allowance and product tests applied to 32 million fresh draws include rare amplitudes. Recompilation reproduced all blocks."
+weak = "Sampling inference under independent draws and exact arithmetic. Computational checks do not enclose floating-point error or protect against generator defects. This is one finite geometry away from the logarithmic band."
+
+[[result]]
+id = "R206"
+paper = "G21"
+exploration = "explorations/detector-threshold/HARMONICS.md"
+status = "proved"
+checked = "read"
+claim = "At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts."
+why = "A polynomial bounds the surviving Fourier modes. Conditional last-vertex moments and a tail bound control the signed response, and a restricted event bounds the single variance below. Together with R205 even the best deterministic unit-mass angular average misses 10% at 99% confidence."
+weak = "The incremental bound is deterministic and computer assisted. The absolute percentage saving still uses R205. The result concerns deterministic linear weights and a specific density. AI review only."
+
+[[result]]
+id = "R207"
+paper = "G21"
+exploration = "explorations/detector-threshold/DENSITY.md"
+status = "proved"
+checked = "read"
+claim = "For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4)."
+why = "Couple the two point sets, compare their damped resolvents and sum the differences of all ordered operations. The first two radial cancellations control the mean. The constant-density comparison follows by exact rescaling."
+weak = "The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only."
+
+[[result]]
+id = "R216"
+exploration = "explorations/detector-threshold/QUADRUPOLE.md"
+status = "proved"
+checked = "read"
+claim = "For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged."
+why = "The zero-frequency parts of the diamond and vertex changes cancel exactly. A weighted sum over orders and a shared Poisson coupling control the complete signed reading."
+weak = "Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X."
+
+[[result]]
+id = "R208"
+exploration = "explorations/horizon-information/precision.md"
+status = "proved"
+checked = "read"
+claim = "In the static receiver problem a lower drift envelope and a last frequency bound give a sharp lower limit on the optical slope at an earlier distance."
+why = "Integrate the lapse derivative and use concavity on each side of the cut. Smooth nearly broken lines realise the infimum. An independent distance-grid linear programme checks it."
+weak = "Requires an envelope from the vertex, ordered cuts, radial null convergence and freely receding emitters. This is not a pointwise curvature estimate from isolated drift samples."
+
+[[result]]
+id = "R209"
+paper = "G25"
+status = "proved"
+checked = "read"
+claim = "For 0 ≤ λ < 1 the supremum of the separation factor over the specified magnetic laws is (3−λ)/(1−λ). At λ = 1 varying laws allow unbounded growth though each fixed law has a finite limit."
+why = "Tangential pressure bounds the radius. Moving the exact join towards that radius gives a sequence of smooth Maxwell completions. Direct integration checks the pressure."
+weak = "The law may vary. The fixed-clock and background restrictions of R185 apply. The upper bound is one line from the known strong energy condition for causal laws, and other clocks in the same region reach 3+2√2."
+
+[[result]]
+id = "R210"
+paper = "G26"
+status = "proved"
+checked = "read"
+claim = "With x = 1−ΛR_b² and A = √Λ Jp, the sharp future peak rate in R174 is A²/(4x) + Ax/10 + O(x²) as x tends to zero with the starting cut fixed."
+why = "A comparison equation bounds the square root integral uniformly. Rescaled numerical integration checks the coefficient without subtracting large rates."
+weak = "A is evaluated at the moving endpoint. The formula is for the infimum over smooth completions of the specified exact records, with ingoing light converging at the first cut, and for the advanced time normalised by the static future."
+
+[[result]]
+id = "R211"
+exploration = "explorations/horizon-information/manuscripts/delay/body.tex"
+status = "proved"
+checked = "read"
+claim = "In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ)."
+why = "Redshift control and a weighted strip integral bound the return flux by outer marginal mass plus cutoff terms. A radial constraint bounds the travel time in exterior advanced coordinates."
+weak = "An initially undisturbed cone, smooth development and small incident energy are assumed. It does not bound gradients at a retimed meeting or time spent above the entry sphere."
+
+[[result]]
+id = "R212"
+paper = "G27"
+status = "proved"
+checked = "read"
+claim = "For a spherical self-gravitating massless scalar sent at an initially undisturbed Schwarzschild exterior, the fraction absorbed by advanced time d is at least cos²θ with θ tan θ = d/(2r_h), hence at least (1+d/(πr_h))⁻², and at least exp(−d/(4r_h)). This holds at every incident energy."
+why = "A comparison along outgoing rays bounds the incident field by the horizon flux. A one-dimensional variational problem gives the angle. Three nonlinear codes failed to beat the bound."
+weak = "Smooth solutions in the chart up to the reading time and spherical symmetry. It bounds the smallest fraction and doesn't compare each pulse with its weak-field version."
+
+[[result]]
+id = "R213"
+paper = "G28"
+status = "proved"
+checked = "read"
+claim = "For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients."
+why = "Transport three trial columns and solve the wave equation. Flat radial pairs with the dominant energy condition, identical null records and the same reduced potential give matching error orders."
+weak = "δ bounds each amplitude error, η the supplied Hessian error and h₀ the minimum side of a square ending at the target. Exact query control and marked spheres are assumed. The result is local. The upper rate is that of optimal numerical differentiation (2106.05320, Theorem 1), and anyone able to run the experiment could measure the sphere areas instead."
+
+[[result]]
+id = "R214"
+paper = "G28"
+status = "proved"
+checked = "read"
+claim = "Bounding each trace derivative in L^q changes the middle term of R213 to δ^(1/(2+σ)) η^((1+σ)/(2+σ)) with σ = 1−1/q."
+why = "Rescale the two ramps. The exact corner formula and Hölder inequality bound the information in every allowed input for a compact perturbation."
+weak = "A coordinate derivative constraint on test fields. The construction does not charge for gravitational backreaction or the cost of synchronising a sphere."
+
+[[result]]
+id = "R215"
+paper = "G27"
+status = "proved"
+checked = "read"
+claim = "At every duration the infimum in R212 equals the linear value, the reciprocal squared norm of an inverse operator. If the hole is weighed at the instant the window ends, (d/r_h)² times the least fraction tends to π² if the radiation may continue and to 4k² ≈ 80.76 if the field has returned to zero, where tan k = k."
+why = "A positive comparison and small-amplitude limit give the operator identity. The constants follow formally from the low-frequency mass-gain formula of De Cesare and Oliveri, 2305.04970. The proof shows that they survive self-gravity."
+weak = "These readings stop before the hole has swallowed the end of the pulse. R232 gives the values for finished pulses. The infima are approached by weak pulses."
+
+[[result]]
+id = "R233"
+paper = "G29"
+status = "proved"
+checked = "blind"
+claim = "At any prescribed positive energy the long-duration infimum of the marginal mass fraction times (d/r_h)² tends to the lowest Rayleigh quotient with derivative cost 4, zero initial value and terminal penalty ds/r_h² in the limit. Returning radiation adds zero mean. At zero delay the values are π² and 4k² with tan k = k. At fixed positive delay they are 4π² and 16π²."
+why = "Transfer the flux to the rescaled horizon primitive. Invert on a fixed sphere, restart forward near the end and tune the actual energy and return constraint. A separate derivation used the moving sphere."
+weak = "Initially Schwarzschild spherical massless scalar, smooth exterior and bounded delays. The minimising sequence may vary. Neither the final fraction nor a per-waveform comparison follows."
+
+[[result]]
+id = "R234"
+exploration = "explorations/horizon-information/follow-up/probes.md"
+status = "proved"
+checked = "again"
+claim = "In a fixed Schwarzschild interior two compact spherical probes entering from one past infinity give uniformly independent gradients on compact target radius ranges. For squares of side h the optimal smallest singular value of the calibrated two-row response is of order h² under a unit incident energy budget."
+why = "Prepare traces on finite slabs and control the reflected derivative uniformly even for arbitrarily early starts. Two fixed illuminations give the lower bound."
+weak = "Known geometry, fixed test fields and induced edge traces supplied. No uncalibrated exterior reconstruction or return signal from a trapped region."
+
+[[result]]
+id = "R235"
+paper = "G30"
+status = "proved"
+checked = "read"
+claim = "In one angular Einstein matter theory two separated fixed-width inputs of sizes ε and A√ε from one past infinity, spaced by order 1/ε, give −(∇χ)² of order ε⁻¹ᐟ² at r=b and Ricci scalar tending to minus infinity. Incident energy is of order ε and mass excess is O(ε)."
+why = "Prepare a reflected seed, control the tail using a square-integral bound, and drive the ray through b within a plateau of the late pulse. The early mass gain sets the shorter delay."
+weak = "A family of pre-existing spherical interiors with discrete background parameter 0<λ≤ε. Each crossing is regular. No fixed-spacetime singularity, optimal exponent or detector effect follows."
+
+[[result]]
+id = "R236"
+exploration = "explorations/horizon-information/follow-up/matter.md"
+status = "proved"
+checked = "again"
+claim = "In one positive-target Einstein wave-map action the same angular degree and identical radial metric, optical coefficients, reduced potential and intrinsic sheet record allow opposite transverse signs. For a radial massless scalar with zero cosmological constant the exact neighbourhood data fix the sign, even at stationarity."
+why = "Two critical latitudes support distinct affine radii. The scalar instead obeys a mixed constraint and its differentiated form. A separate sigma model with positive cosmological constant also pairs an expanding de Sitter patch with a trapped one in different sectors."
+weak = "Local data omit the matter fields, angular sectional curvature and mixed stress. No common exterior. The optional full noise examples use a different constrained theory."
+
+[[result]]
+id = "R237"
+exploration = "explorations/horizon-information/follow-up/records.md"
+status = "proved"
+checked = "read"
+claim = "For feasible closed affine-radius boxes below the limiting radius, a positive infimum of peak Vaidya influx after the last cut requires and suffices that an earlier upper endpoint touch a positive-slope chord between two lower endpoints ending at the final cut. Otherwise zero is attainable. An envelope optimisation gives the value."
+why = "Optimise radii and slopes together, round the upper tangent envelope and apply the G26 barrier. Tilting the terminal straight run gives the three-cut test in recordref.md."
+weak = "One regular positive-C chart, smooth subextreme static completion, free unobserved pre-cut rates. A compulsory continuous dust history has a different optimisation."
+
+[[result]]
+id = "R238"
+exploration = "explorations/horizon-information/follow-up/records.md"
+status = "proved"
+checked = "again"
+claim = "For G26 dust imitation, a bound A on the absolute derivative of future influx moves the last feasible radius below N by B₀^(3/2)/(N√A) plus a strictly positive term of order 1/A as A grows. Two strict backward ray tests and smooth matching decide joint peak and derivative feasibility."
+why = "Compare cumulative masses for fastest braking and fastest allowed early delivery. Smooth within the controls, interpolate and expand the ray at the double root. Two shooting schemes check the expansion."
+weak = "Same positive-C chart, advanced-time normalisation, exact dust segment and smooth subextreme static future. The gap concerns a supremum. No astrophysical rate cap inferred."
+
+[[result]]
+id = "R217"
+paper = "G21"
+exploration = "explorations/detector-threshold/RESPONSE.md"
+status = "proved"
+checked = "read"
+claim = "For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one."
+why = "The first variation of the squared mass per visit tends to one half. A projected local limit keeps the small probability of reaching the receiver as the changes accumulate. All leading paths sample one transverse position on the pulse scale. A mixed second moment transfers the Gaussian law."
+weak = "Conditional on the homogeneous results and their coefficient bounds. Fixed b, nominal calibration, smooth cube pulses and a fixed finite set of gains. No finite-density rate or uniqueness of the perturbed crossing. Separate AI checks only."
+
+[[result]]
+id = "R218"
+paper = "G21"
+exploration = "explorations/detector-threshold/READOUT.md"
+status = "proved"
+checked = "read"
+claim = "The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability."
+why = "Disjoint gains become independent in the Gaussian limit. The gain pairs see opposite changes in noise. A comparison with independent chi-squares gives the guarantee, and adding Gaussian noise to extreme pairs gives the upper bound."
+weak = "The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only."
+
+[[result]]
+id = "R224"
+paper = "G21"
+exploration = "explorations/detector-threshold/BULK.md"
+status = "proved"
+checked = "blind"
+claim = "For the G21 cube wave law, a fixed smooth space-time density change bG/X enters the leading covariance through the average of G on each timelike segment joining the extreme tips at fixed transverse position. A change strictly between the two windows can reproduce the full limiting quadrupole signal with identical endpoint point processes in law."
+why = "A Fourier representation extends the diamond average smoothly through null gaps. Centring four coordinates in the two-list estimate makes the ordered insertion times into a Riemann sum on each segment. A separate derivation recovered the same formula."
+weak = "Conditional on the original estimates for this inverse, in the logarithmic band with fixed smooth gains. No localisation along one segment from leading covariances or usable finite rate. AI checks only."
+
+[[result]]
+id = "R225"
+paper = "G21"
+exploration = "explorations/detector-threshold/NOISE87.md"
+status = "numerical"
+claim = "At the limiting unit crossing for R=4 and |b|=1, the largest independent Gaussian output noise SD allowing 95% success with eight peak-one disjoint odd mirrored pairs is estimated between 0.00963 and 0.00970. Unequal bands tolerate about 27 times the SD of the original discs."
+why = "Weight squared outputs by the likelihood ratio. Smooth cutoffs approach a band partition. A pointwise maximum bounds the angular error integral for every fixed admissible design. Independent integrations agree."
+weak = "The inequalities are analytic but the decimals are not interval certified. Take the wave limit before optimising. No finite spatial resolution, correlated noise, overlapping gains or errors before weighting."
+
+[[result]]
+id = "R226"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE87.md"
+status = "numerical"
+claim = "At R=4, density 4, L=1 and contrast ±0.04Q the finite disc test scored 50.0969 ± 0.0159% and its outside-only control 50.0007 ± 0.0073%. The 20 full-readout tests missed 55% and all outside-only intervals included chance, at simultaneous 99% confidence."
+why = "A predeclared paired experiment used 1,589,248 draws, matched endpoint controls and half credit for ties. Block moments replayed exactly. A second solver checked selected traces and a log-domain receiver tested underflow."
+weak = "Sampling uncertainty only. The finite contrast differs from the |b|=1 limit, which needs at least 390,625 expected points per unit window just for positivity with the original profile. The abrupt control differs from the smooth profile in R224."
+
+[[result]]
+id = "R232"
+paper = "G27"
+status = "proved"
+checked = "read"
+claim = "Fix an energy ceiling and weigh the hole any fixed time after a spherical pulse of duration d has ended. With full self-gravity, (d/r_h)² times the least absorbed fraction tends to 4π² ≈ 39.5 if only the energy flux must stop, and to 16π² ≈ 157.9 if the field must also return to zero."
+why = "Near the hole the field follows twice the incident derivative, uniformly in time. Once the input stops, any field left behind would be swallowed too fast, so it must vanish in the limit. Slowly varying linear pulses attain the values. A linear solver gives 41 and 167 at d = 400 r_h."
+weak = "Infima over pulses with energy anywhere below the ceiling, approached by weak pulses. Spherical massless scalar, smooth in the chart. The values follow formally from 2305.04970."
+
+[[result]]
+id = "R244"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE90.md"
+status = "numerical"
+claim = "A smooth interior intensity contrast can be detected at finite density from a single G21 evolution with unchanged windows. At density 64 and noise SD 1e-10 the equal-band log comparison scored 57.48% and 57.03% on a separate implementation. At noise SD 0.0096 the upper confidence limit for all disjoint peak-one designs was 50.28%."
+why = "The two simulations use different sampling boxes, seeds and solvers. The secondary log comparison cleared 55% in both families of simultaneous 99% intervals. A coupling of the pre-gain receiver contributions bounds all Gaussian-noise decisions."
+weak = "Specific large directional contrast, ideal smooth weights and labelled axes. The primary broad energy intervals include 55%. The numerical bounds cover sampling error only, with separate coverage per experiment. No minimum density or physical noise calibration."
+
+[[result]]
+id = "R245"
+paper = "G21"
+exploration = "explorations/detector-threshold/ODD91.md"
+status = "proved"
+checked = "again"
+claim = "For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units."
+why = "Transposition moves the receiver gain to the source. The difference of the two gain placements and cancellation of the line integral supply two small factors. Only a common transverse increment survives. A separate derivation reproduced the factor for separable profiles and a referee checked the generalisation."
+weak = "Depends on the earlier G21 operator and density estimates. Fixed smooth gains and logarithmic band. Population covariance, without a finite error bound. AI review only."
+
+[[result]]
+id = "R246"
+paper = "G21"
+exploration = "explorations/detector-threshold/EVEN91.md"
+status = "proved"
+checked = "read"
+claim = "For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order."
+why = "After transverse integration the frozen square contributes the square root of the intensity multiplier. The linear freezing error cancels to sufficient precision on averaging. Projected and free displacements have different partial-sum covariances. A separate check uses conditional simplex spacings."
+weak = "Uses the earlier G21 estimates and the exact homogeneous covariance at the same parameters. The average over signs differs from the covariance of a mixture. No finite convergence rate. AI review only."
+
+[[result]]
+id = "R247"
+paper = "G21"
+exploration = "explorations/detector-threshold/MOMENTS91.md"
+status = "proved"
+checked = "read"
+claim = "For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair."
+why = "Axis exchange separates a first time moment. Two remaining gain products form a positive definite Gram matrix for the two quadratic statistics. Moving disjoint symmetric bumps preserves all three numbers."
+weak = "A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information."

@@ -1,0 +1,15 @@
+1. Pusher particle at rest. Integrals over all flash frames u of |g(u^-1 k)|^2 times a weight (scaled to weight 1)
+   bump size 0.25: 'heat' weight gamma^4: 81;  heat in energy, gamma^5: 308;  99% of it from gamma < 10.3;  rest from gamma > 200: 0e+00
+   bump size  0.5: 'heat' weight gamma^4: 8.83;  heat in energy, gamma^5: 17.6;  99% of it from gamma < 5.1;  rest from gamma > 200: 0e+00
+   bump size  1.0: 'heat' weight gamma^4: 2.08;  heat in energy, gamma^5: 2.65;  99% of it from gamma < 2.7;  rest from gamma > 200: 0e+00
+   bump size  2.0: 'heat' weight gamma^4: 1.55;  heat in energy, gamma^5: 1.75;  99% of it from gamma < 1.7;  rest from gamma > 200: 0e+00
+   So |heat| = lambda |g|^2 x (these)/d0. Finite, as bumps' transforms beat every power.
+2. The other part of the heat: the left-over b, only known through its norm <= d.
+   packet with bounded momentum density: sum over frames of d^2/d = 1.2566  and in energy 2.9584
+   one exact momentum: |b(u^-1 k)|^2/d is NOT bounded by the norm. A left-over with a spike of width w at the wrong momentum:
+      norm^2 = d^2, spike width 0.1: value there 2.4e+02 d^2
+      norm^2 = d^2, spike width 0.01: value there 2.4e+05 d^2
+      norm^2 = d^2, spike width 0.001: value there 2.4e+08 d^2
+3. Is a sum over VELOCITIES unchanged by boosts when g isn't round? (Theorem 1, item 4)
+   round     : at rest, boosted along x, along z: 0.2889 +- 0.0004  0.2870 +- 0.0019  0.2885 +- 0.0019
+   not round : at rest, boosted along x, along z: 0.0366 +- 0.0001  0.0392 +- 0.0003  0.0400 +- 0.0003

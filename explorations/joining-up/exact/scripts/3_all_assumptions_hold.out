@@ -1,0 +1,38 @@
+1. n(k) E/T should settle at pi c^2 rho(m^2) = 0.104015
+  T=  20  k=0: 0.09604  k=1: 0.09159  k=5: 0.05816  k=2: 0.08376  k=10: 0.03749  k=60: 0.00745
+  T= 100  k=0: 0.10242  k=1: 0.10153  k=5: 0.09476  k=10: 0.08592  k=50: 0.03768  k=300: 0.00745
+  T= 500  k=0: 0.10370  k=1: 0.10352  k=5: 0.10218  k=50: 0.08601  k=250: 0.03768  k=1500: 0.00745
+   (modes with E well above T don't fit in the slab and see only the edges)
+
+2. Response r of one cell, boosted by gamma, in a slab of duration T (cell in the middle). Rows: T/gamma
+  T/gamma  gamma=1     gamma=3     gamma=10    gamma=30    gamma=100 
+       1      0.081811    0.055302    0.054241    0.054152    0.054142
+       2      0.163252    0.110492    0.108376    0.108199    0.108178
+       4      0.323581    0.220092    0.215910    0.215559    0.215519
+       8      0.624819    0.433183    0.425209    0.424539    0.424463
+      16      1.099068    0.814494    0.801297    0.800184    0.800058
+      32      1.510978    1.316149    1.303411    1.302321    1.302198
+   At high boost the table depends only on T/gamma: this is what 'covariant for cells that fit' means.
+   (At gamma = 1 the slab cuts the cell at a different angle in space-time, so the first column differs while it doesn't fit.)
+
+3a. One space dimension, density from this law against the floor r^2 sqrt(G^2-1)/(2 pi <1/E>), one direction, G=T/16, r=0.80
+   T=  32  density of right-movers (k<2T) 1.5759   floor 0.1973
+   T=  64  density of right-movers (k<2T) 3.9085   floor 0.4412
+   T= 128  density of right-movers (k<2T) 9.3850   floor 0.9043
+   T= 256  density of right-movers (k<2T) 22.1156   floor 1.8193
+   T= 512  density of right-movers (k<2T) 51.8149   floor 3.6439
+3b. Three space dimensions: density of particles with |k|<T grows as T^3
+  T=   32   2.7501e+01   /T^3 = 8.3928e-04
+  T=   64   2.2154e+02   /T^3 = 8.4512e-04
+  T=  128   1.7761e+03   /T^3 = 8.4692e-04
+  T=  256   1.4218e+04   /T^3 = 8.4745e-04
+  T=  512   1.1376e+05   /T^3 = 8.4761e-04
+
+4. At fixed T=32 the sharp slab has no top boost at all, so the total has no limit as the momentum cut K rises:
+   K=32: 2.750e+01  K=320: 3.616e+02  K=3200: 3.724e+03
+
+5. One space dimension, one-point response: density/T against log T (Proposition 5)
+   T=   20: 0.07856
+   T=  200: 0.15447
+   T= 2000: 0.23069
+   slope per decade should be about c^2 rho(m^2) ln10 = 0.07624

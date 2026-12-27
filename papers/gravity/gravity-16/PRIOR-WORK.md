@@ -1,0 +1,41 @@
+# D36 · Spatial stability of the charged sequence
+
+**Prior-work check, 27 December 2026.** We looked for an all-wavelength stability theorem or a finite-wavelength obstruction for four-dimensional, nonextremal, electrically charged planar branes with one neutral canonical scalar. The construction in Gravity 15 holds the analytic law, boundary condition, mass density, electric flux and chemical potential fixed across infinitely many areas. D36 asks whether such a sequence can be stable against every linear mode. Finding an instability in one choice of construction would leave this existence question open.
+
+## Spatially modulated instabilities in related theories
+
+- [Donos and Gauntlett, *Holographic charge density waves*](https://arxiv.org/pdf/1303.4398), §2, equations (2.15)–(2.19) and the example just below. This is a close field-content precedent. Even a single neutral scalar and one electric Maxwell field, preserving parity and time reversal, can allow an instability confined to a range of nonzero wave numbers. The three coupled modes live on an AdS₂ × ℝ² throat with constant background scalar. For their exponential example the mass eigenvalues at zero momentum are 0, 0 and 2. The lowest eigenvalue can violate the AdS₂ Breitenlohner–Freedman bound at finite wave number. The G15 horizons have a simple zero and a running scalar. Their stability needs a radial test with the actual endpoint conditions.
+- [Cremonini, *Spatially Modulated Instabilities for Scaling Solutions at Finite Charge Density*](https://arxiv.org/pdf/1310.3279), §§III–V. The paper relates finite-momentum instability windows to intermediate scaling exponents. The argument uses an AdS₂ infrared completion and discusses the limits of the small-momentum expansion. A scaling interval alone would not justify applying that instability test.
+- [Donos and Gauntlett, *Holographic striped phases*](https://arxiv.org/pdf/1106.2004), §§2.1–2.2. Here an additional pseudoscalar interaction with the electromagnetic field drives striped instabilities. Their finite-temperature search and the near-horizon test are distinct steps. G15 lacks the parity-odd coupling.
+
+## What the available stability tests cover
+
+- [Jansen, Rostworowski and Rutkowski, *Master equations and stability of Einstein-Maxwell-scalar black holes*](https://arxiv.org/pdf/1909.04049), §§3.3, 4 and 4.1, especially (4.3)–(4.6), and [the accompanying code](https://github.com/APJansen/MasterEquations). Their symmetric coupled equations and matrix deformation are the basis of the G12 reduction. Pointwise positivity is sufficient. A negative eigenvalue of a local matrix alone does not prove instability. Their integration suppresses boundary terms under falloff assumptions. G12 explicitly treats a different Robin condition for the longitudinal variables. Any instability argument needs the correct form domain and a link back to physical modes.
+- [Promsiri et al., *Scalarization of planar anti de Sitter charged black holes in Einstein-Maxwell-Scalar theory*](https://arxiv.org/pdf/2302.04654), §III and equation (42). Numerical scalar perturbations and thermodynamic branches test related charged planar solutions. They do not establish the three-field result for the G15 backgrounds at every spatial momentum.
+- [Friess, Gubser and Mitra, *Counter-examples to the correlated stability conjecture*](https://arxiv.org/pdf/hep-th/0508220), §§2–3 and 5, and [Buchel and Pagnutti, *Correlated stability conjecture revisited*](https://arxiv.org/pdf/1010.5748), Figs. 3–4. A positive thermodynamic susceptibility test does not in general exclude growing modes. The latter examples include unstable homogeneous perturbations, a channel separately controlled in G15.
+- [Hollands and Wald, *Stability of Black Holes and Black Branes*](https://arxiv.org/pdf/1201.0463), introduction and the black-brane instability argument. Their long-wavelength construction for a thermodynamically unstable seed in vacuum gravity is not a converse proving stability of a charged AdS solution from the Hessian.
+- [Mohsenvand, *Gravitational Camera*, v2](https://arxiv.org/html/2612.01537v2), §§XXIII and XXV. The neutral family has a radial instability. The author asks what restrictions persist for charged stable profiles. The fixed-law area multiplicity problem is our narrower question. G15 deals with homogeneous scalar stability and a local energy Hessian, leaving nonzero momentum open.
+
+## Search scope
+
+We screened over twenty candidates from web searches, full-text arXiv searches, references, follow-ups and indexed GitHub and Zenodo pages, including a recent-preprint check. Terms included finite-wave-number modes, scalarisation, holographic charge density waves, striped phases, scaling and hyperscaling-violating geometries, gravitational master systems, matrix S-deformation, Robin data, correlated stability, Gregory–Laflamme thresholds, and fixed-data black-brane multiplicity. We found no earlier result settling D36 under the combined assumptions. This is a targeted search and cannot establish priority.
+
+## Follow-up on the all-momentum claim, 27 December 2026
+
+We repeated the search for one fixed law with infinitely many horizon areas at identical conserved densities and chemical potential, positive local energy Hessian and absence of exponentially growing Fourier modes for every real wave number. We also searched for analytic matrix S-deformations of the coupled JRR system, Riccati methods, AdS Robin data and relevant papers citing the original methods. We checked recent preprints and indexed GitHub and Zenodo results again.
+
+- [Kimura and Tanaka, *Stability analysis of black holes by the S-deformation method for coupled systems*](https://arxiv.org/pdf/1809.00795), §II, equations (4)–(7). The matrix completion and its Riccati special case are established methods. Their integrated identity assumes a vanishing surface term. The specific deformation, its compatibility with the AdS boundary and preservation of the estimates when iterating a single law are the steps to check here.
+- [Kleihaus et al., *Boson Shells Harbouring Charged Black Holes*](https://arxiv.org/pdf/1007.1630), p. 15, discussion of Fig. 7(b). A continuous set at fixed global mass and charge with varying horizon radius already occurs for asymptotically flat configurations. Charged complex scalar shells allow charge to reside outside the horizon. This differs from fixed electric flux with neutral scalar hair in planar AdS.
+- [Herdeiro et al., *Spontaneous scalarisation of charged black holes*](https://arxiv.org/pdf/1806.05190), p. 3, Figs. 1–2 and 4. The spherical asymptotically flat scalarised branches coexist with Reissner–Nordström at the same global charges. The spherical perturbation calculation there does not test every spatial mode of an infinite planar sequence.
+
+We found no earlier example with the combined properties. This search provides no independent verification of the proposed inequalities or the analytic iteration.
+
+## Boundary assumptions checked against the repository
+
+The [direct reconstruction check](https://github.com/andrew-scorchsoft/physics/blob/448fe382ff9369c801987e124ec709ad76d18183/explorations/stable-shear/jrr/README.md) applies to a putative mode with real \(k>0\) and \(\operatorname{Re}\nu>0\). The tangential gauge fixes five parameters. The local inverse and constraint count require an ordinary exterior slice and nonvanishing coefficients. Gravity 15 has \(p=\phi_b>0\), \(t=Q/\sqrt Z>0\), \(v>0\) and \(k^2+bqC>0\) inside. The check's Maxwell normalisation to flux two leaves \(t\) invariant.
+
+The background expansions of the scalar and gauge coupling give \(p_b(0)=t_b(0)=0\). A flat source-free boundary metric, fixed Maxwell source and dimension-one scalar quantisation without cubic deformation give the necessary longitudinal condition
+\[
+ x_b(0)=-\begin{pmatrix}0&0&\alpha/2\\0&0&1/k\\\alpha/2&1/k&2/k^2\end{pmatrix}x(0).
+\]
+The transverse fields have Dirichlet data. At a simple horizon ingoing regularity gives decaying masters and optical derivatives for a growing mode. A further integration by parts must retain or cancel both endpoint terms for each fixed positive wave number. Zero momentum needs its own equations. Excluding growing modes in this domain supplies neither a uniform decay estimate nor nonlinear stability.

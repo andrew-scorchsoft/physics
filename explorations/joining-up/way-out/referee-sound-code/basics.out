@@ -1,0 +1,15 @@
+A. CAUCHY.  p = p0 + z*eta, p0 real, eta timelike or lightlike future vector, Im z > 0. int g(z)/(z-z0)... = g(z0), int g/(z-z0*) = 0
+   80 lines: worst |rebuilt - g| = 1.3e-08, worst leak = 1.3e-08
+B. SIZE.  2 million real momenta, a = 1, c_s from 0.001 to 0.998: largest |g|/bound = 1.000000, largest |g| = 1.000000
+C. SUM RULE along rays, and D. the drag formula
+   c_s = 0.1, v = 0.0: exact 88.00000, sum rule 88.00000, from T(0) and drag 88.00000
+   c_s = 0.1, v = 0.6: exact 86.25587, sum rule 86.25587, from T(0) and drag 86.25587
+   c_s = 0.1, v = 0.99: exact 80.73553, sum rule 80.73553, from T(0) and drag 80.73553
+   c_s = 0.5, v = 0.0: exact 24.00000, sum rule 24.00000, from T(0) and drag 24.00000
+   c_s = 0.5, v = 0.6: exact 21.66303, sum rule 21.66303, from T(0) and drag 21.66303
+   c_s = 0.5, v = 0.99: exact 15.03083, sum rule 15.03083, from T(0) and drag 15.03083
+   c_s = 0.95, v = 0.0: exact 16.42105, sum rule 16.42105, from T(0) and drag 16.42105
+   c_s = 0.95, v = 0.6: exact 13.31911, sum rule 13.31911, from T(0) and drag 13.31911
+   c_s = 0.95, v = 0.99: exact 3.98996, sum rule 3.98996, from T(0) and drag 3.98996
+   parallel sum of a delay and a relativistic branch, v = 0.3: exact 0.97643, formula 0.97643
+   parallel sum of a delay and a relativistic branch, v = 0.9: exact 0.60714, formula 0.60714

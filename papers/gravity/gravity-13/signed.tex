@@ -1,0 +1,155 @@
+\section{A signed upper bound at fixed smearing}
+\thm{Theorem 14.} \emph{For the point response of Section~8 with the two rules of Section~5 at $\eps=0.03$, take $s=1.38$ for six layers and $s=1.28$ for eight, in units $\ell_k=1$. Both the limit superior of $\log(\E |F_T|^2)/(2T)$ and, almost surely on one fixed ray, the limit superior of $\log|F_T|/T$ are strictly below $s$. In particular $0<g<s$.}
+
+The gain comes from keeping the sign of the mean kernel and measuring how much of two intervals is shared. The second-moment and almost sure upper bounds do not require Theorem~13. We use that theorem only to identify a deterministic typical rate. This proof uses the exact decimal coefficients listed in J.2 with $b_j=a_j/(3\sum_i a_i H_i)$, where $H_i$ is the $i$th harmonic number.
+
+\sub{I.1. The expansion and the norm}
+
+Write $V(x)=\pi(x^2)^2/24$ on the future cone, with signature $(+---)$. All the kernels vanish outside that cone. Let
+
+\[
+f(v)=e^{-v}\sum_j b_j v^j/j!,\quad f_m=f^{(m)},\quad
+P_m(x)=|f_m(v)|\sqrt{(\eps v)^m/m!},\quad v=\pi x^4/24
+\]
+
+where $x$ in $P_m$ is a scalar proper time. For vector arguments below, write $f*$ for convolution with $f(V(\cdot))$. Write $F(x)$ for the response between the inserted source and $x$ and $D_z H=H(\eta+\delta_z)-H(\eta)$ for adding a point at $z$ to the cloud $\eta$. For marks ordered by increasing coordinate time define
+
+\[
+X_n(z_1,\ldots,z_n;x)=\eps^{-1-n/2}\mathbb E D_{z_1}\cdots D_{z_n}F(x).
+\]
+
+Include $n=0$. Take the weighted norm $a_n$ in all marks and the endpoint, using Lebesgue measure on the ordered domain and weight $e^{-2s x^0}$ in the squared norm. We can first restrict the endpoint to $x^0\le T$, extending inputs by zero. All contributing marks lie in the endpoint diamond. On bounded intervals these differences are square integrable since the number of possible paths and their weights are bounded by an exponential in the Poisson count plus the number of inserted marks. The Poisson chaos identity~\cite{lp}, with the factorial removed by time ordering and the density absorbed into $X_n$, gives
+
+\[
+\sum_{n\ge0}a_n^2=\eps^{-2}\int_{x^0\le T}e^{-2s x^0}\mathbb E|F(x)|^2\,d^4x. \tag{I1}
+\]
+
+A retained chain in the difference expansion visits each mark as a vertex or skips it inside a unique open edge. Otherwise its term cancels. On a selected edge with $m$ skipped marks the averaged difference is $\eps^{1+m}f_m(V)$ by Poisson differentiation. Indeed the mean of the weight at Poisson parameter $\lambda$ is $\eps f(\eps\lambda)$. Along a fixed chain the open edge diamonds are disjoint. The multivariate Mecke identity~\cite{mecke} inserts each ordinary internal vertex with density $1/\eps$. Each visited mark therefore costs an additional factor $\eps$ compared with an integrated vertex, and each skipped mark contributes the same extra power before normalisation. All partitions along the chain are consecutive in coordinate time. Marks skipped in a single edge need not be causally ordered.
+
+Split at the last edge using
+\[
+F(x)=U(0,x)+\sum_{0\prec y\prec x}F(y)U(y,x).
+\]
+Its initial point is one of the following.
+
+\begin{enumerate}
+\item \textbf{Source.} All $n$ marks lie inside the edge. Its kernel is $\eps^{n/2} f_n(V(x))$ times the containment indicators. Its norm is $D_n$, where
+   \[
+   D_m^2=\int e^{-2s x^0} P_m(\sqrt{x^2})^2\,d^4x .
+   \]
+\item \textbf{Ordinary point $y$.} The term skipping no marks is $f*X_n$. With $m\ge1$ final marks skipped, integrate $X_{n-m}(\cdot;y)$ times $\eps^{m/2} f_m(V(x-y))$ over $y$, requiring those marks to lie in $I(y,x)$. Denote an upper bound for this operator norm by $C_m$.
+\item \textbf{Visited mark $y=z_{n-m}$.} The prefix is $X_{n-m-1}(\cdot;y)$, with that mark now the prefix endpoint. Multiply by $\eps^{(m+1)/2} f_m(V(x-y))$ and the final $m$ containment indicators for $0\le m<n$. The norm costs at most $\sqrt\eps D_m$ by integrating the displacement and the ordered new marks. Their volume is $V(x-y)^m/m!$.
+
+\end{enumerate}
+
+In item 2 the prefix only uses earlier marks. Its endpoint is after them, and the new marks are later than the endpoint of the prefix. This allows extending the mark integrations independently, subject only to order within each group. No independence between different chains has been assumed.
+
+\sub{I.2. Keeping the mean signed}
+
+Let $A$ bound the real part of the Laplace transform of the mean kernel on the line $s+i\mathbb R$, at zero spatial frequency. It then bounds the real part of every Fourier multiplier of $e^{-s x^0}f(V(x))$. In fact at real temporal and spatial frequencies $(u,k)$ the transform is the scalar transform at
+
+\[
+q=\sqrt{(s+iu)^2+|k|^2},\qquad \Re q\ge s.
+\]
+
+For real future timelike Laplace variables this is a change of Lorentz frame. Analytic continuation in the tube of future timelike real parts gives the formula for Fourier frequencies. The square root has positive real part there, as seen by moving the real part to its rest frame. Squaring the real and imaginary parts of $q$ gives the inequality. The scalar transform is bounded and analytic in the right half-plane beyond the line, with continuous boundary values. The bounded harmonic maximum principle there gives the assertion (equivalently use the Poisson integral for the real part).
+
+Pair the last-edge identity with $X_n$ in the weighted space. By Plancherel the real part of the convolution term is at most $A a_n^2$, also with the finite time restriction because the input vanishes outside it. Cauchy--Schwarz for the rest gives
+
+\[
+(1-A)a_n\le D_n+\sum_{m=1}^n C_m a_{n-m}
+ +\sqrt\eps\sum_{m=0}^{n-1}D_m a_{n-m-1}. \tag{I2}
+\]
+
+The case $a_n=0$ is automatic. Consequently it suffices to show
+
+\[
+A+\sum_{m\ge1} C_m+\sqrt\eps\sum_{m\ge0}D_m<1. \tag{I3}
+\]
+
+Sum (I2) through any finite order and absorb the last two sums using nonnegativity. The resulting bound on $\sum a_n$ is independent of order and $T$. Monotone convergence in (I1) gives the stated integrated second moment.
+
+\sub{I.3. Two overlapping intervals}
+
+For the norm upper bound in item 2 extend the prefix by zero and drop the endpoint time restriction on the output. Translate the final marks to displacements backwards from the endpoint. Fourier transform in that endpoint, holding those displacements and earlier marks fixed. The multiplier is the integral over future steps $u$ of
+$\eps^{m/2}e^{-s u^0-i\xi\cdot u} f_m(V(u))$ times the indicators that the displaced marks lie in $I(0,u)$. Reversing time reverses their order. Taking absolute values inside this integral gives a bound uniform in frequency. The squared norm integrates the square over the ordered displacements. For two steps $u,v$ the indicators then give $|I(0,u)\cap I(0,v)|^m/m!$. This argument applies first to compactly supported kernels, with limits by the same positive bounds.
+
+Use Minkowski's integral inequality over the scalar proper time $x$ \textbf{after} doing the directional integral. Thus the squared norm for a single shell uses only pairs $u=xU,v=xW$ on the same shell. The invariant measure is $d^4u=x^3 dx\,d\mu(U)$ with $d\mu(U)=d^3\mathbf U/U^0$ on the future unit hyperboloid. If $U\cdot W=\cosh\theta$ and $q=e^{-\theta}$ then the volume shared as a fraction of either interval is
+
+\[
+h= q^2(3-q)/(1+q).
+\]
+
+To check this set $x=1$ and use null coordinates for the two tips $(1,1)$ and $(1/q,q)$, both at transverse position zero. The intersection projects to $0<a<1,0<b<q$. On $b\le qa$ the first tip imposes the tighter constraint, leaving a transverse disc of squared radius $ab-(a+b-1)_+$. The map $(a,b)\mapsto(b/q,qa)$ exchanges the halves and the tips. Including the coordinate Jacobian $1/2$ gives volume $\pi\int_0^1 [a^3q^2/2-((1+q)a-1)_+^2/2]da=\pi h/24$.
+
+At fixed relative rapidity the measure on the second direction is $\sinh^2\theta\,d\theta\,d\Omega$ in the rest frame of the first. Under the joint angular integration the midpoint direction $(U+W)/(2\cosh(\theta/2))$ has invariant measure $4\pi d\mu$ after integration over relative orientation. Indeed the pair is a point and a unit tangent direction on the hyperboloid, and moving along that direction by $\theta/2$ preserves the product of invariant volume and angular measure. Equivalently, lift to Haar measure on the proper orthochronous Lorentz group, boost along a fixed axis on the right, and quotient by the rotations fixing that axis. The group is unimodular. The angular factor is the area of the unit two-sphere.
+
+Put $J_0(b)=b^2\int_1^\infty e^{-bt}\sqrt{t^2-1}\,dt$ and $J(b)=\min(1,e^{-b}\sqrt{\pi(b+3/4)/2})$. Then $J_0\le J$ by bounding the root by $t$ or applying Jensen after changing variables to $b(t-1)$ as in Appendix~H.8. The integral of $e^{-bU^0}$ over $d\mu(U)$ is $4\pi J_0(b)/b^2$. Hence the squared angular factor integrating $e^{-sx(U^0+W^0)}h^m$ against both invariant measures is at most $(4\pi/(sx))^2 Y_m(sx)$, with $z=e^{-\theta/2}$ giving
+
+\[
+Y_m(b)=\int_0^1\frac{(1-z^2)^2}{2z^3}
+\left(\frac{z^4(3-z^2)}{1+z^2}\right)^m J(b(z+1/z))\,dz .
+\]
+
+We can therefore use
+
+\[
+ C_m=\frac{4\pi}{s}\int_0^\infty x^2 P_m(x)\sqrt{Y_m(sx)}\,dx,\qquad
+ \eps D_m^2\le\frac{\eps\pi}{s^2}\int_0^\infty x P_m(x)^2 J(2sx)\,dx . \tag{I4}
+\]
+
+\sub{I.4. From the integral to the point rate}
+
+All estimates in (I3) vary continuously near the test value of $s$. For the mean use the uniform change bounded by the weighted $L^1$ difference of the kernels. For (I4) use the summable bounds below. Thus strict inequality persists for a slightly smaller $s'$.
+
+Write $M(t)=\mathbb E |F_t|^2$. Conditional on the number of points in a diamond, rescaling leaves the order, counts and hence the response law unchanged. Thus $M$ is a mixture of fixed nonnegative numbers with Poisson weights of parameter $\lambda(t)=\rho\pi t^4/24$. For $T\ge1$, $T\le t\le T+T^{-3}$ we have $0\le\lambda(t)-\lambda(T)\le C$. Every Poisson mass at $t$ is at least $e^{-C}$ times the corresponding mass at $T$, so $M(t)\ge e^{-C}M(T)$. Restrict the spacetime integral to that shell and $|\mathbf U|\le T^{-1/2}$. There $tU^0\le T+O(1)$, $\int t^3 dt\ge1$, and the angular measure is at least $cT^{-3/2}$. By Lorentz invariance,
+\[
+ M(T)\le C' T^{3/2} e^{2s'T}.
+\]
+Markov's inequality gives an exponentially small upper tail above $e^{bT}$ for each $b>s'$. In particular Theorem 13 gives $g\le s'<s$.
+
+\textbf{One fixed ray.} In the same cloud along the time axis, the response is constant between arrivals of points $u$ in the source's future cone ($0\prec u$) at times $t=u^0+|\mathbf u|$. This uses the count-only rule. The times are almost surely distinct and locally finite. With strict order the value at an arrival equals the value just before it. With the other consistent convention use the value just after it. The supremum of $|F|^2$ over $[n,n+1]$ is bounded by $|F_{n+1}|^2$ plus the sum of squared pre-arrival values there. Inserting an arriving point leaves the pre-arrival value unchanged. Mecke~\cite{mecke} therefore bounds the expected supremum by
+\[
+ M(n+1)+\int_n^{n+1} M(t)\lambda'(t)\,dt .
+\]
+This is at most a polynomial in $n$ times $e^{2s'n}$. Markov and Borel--Cantelli, taking $b\downarrow s'$ through a countable sequence, give
+\[
+ \limsup_{T\to\infty} T^{-1}\log |F_T|\le s'<s\quad\text{almost surely}.
+\]
+This is an upper bound for the whole ray. We have no matching almost sure lower estimate.
+
+\sub{I.5. Certificates and a limitation of the test}
+
+Use the \textbf{specific sufficient test} obtained by substituting the right side of (I4) for $\eps D_m^2$ throughout (I3) and using $A=\sup_{u\in\mathbb R}\Re L(s+iu)$ from the signed transform calculation below. Call the resulting left side $B(s)$. The numerical columns below use outward bounds in the indicated direction.
+
+\begin{center}\small
+\begin{tabular}{lllr rr}\toprule
+Rule & $s$ & Direction & $A$ & Sum of noise terms & $B(s)$ \\
+K5 & 1.38 & upper & 0.485574 & 0.500493 & 0.986067 \\
+K7 & 1.28 & upper & 0.497323 & 0.490737 & 0.988060 \\
+K5 & 1.35 & lower & 0.496927 & 0.510773 & 1.007700 \\
+K7 & 1.25 & lower & 0.509499 & 0.506003 & 1.015502 \\
+\bottomrule\end{tabular}
+\end{center}
+
+Since $J$ is decreasing, the noise terms decrease with $s$. The maximum principle in I.2 gives the same monotonicity for $A$. Thus the last two rows exclude every smaller discount from \textbf{this sufficient test}. They do not bound $g$ from below. Refining just these quadratures can save at most 0.03 for either rule.
+
+The companion files \texttt{d48mean.py}, \texttt{d48noise.py} and \texttt{d48floor.py} give integer interval certificates. Their derivations and code are in the \href{https://github.com/andrew-scorchsoft/physics/blob/2a779cc72d4a8dfcc28703512dc5b40f0300a332/explorations/named-problems/final-checks/typical-values/d48.md}{calculation record}. To check the signed mean, set $L(q)=\int e^{-qu^0} f(V(u))\,d^4u$. At the four tabulated discounts the maximum real part occurs at zero frequency. The code checks a neighbourhood of zero by Taylor's theorem, frequencies up to 12 by linear interpolation with bounded second derivative, and larger frequencies by decay. For the interpolation values it integrates the power and logarithm series of the radial kernel with an absolute error bound.
+
+Upper and lower sums use integer fixed-point arithmetic. Machin's formula and alternating arctangent sums enclose $\pi$. At nonnegative $u$ and $H=2^{100}$ use $(1-u/H)^H\le e^{-u}\le(1+u/H)^{-H}$ for $u\le H$, rounding each squaring in the required direction. A lookup table for $J$ uses the bounding grid point at spacing $1/2048$. Beyond 50 use the upper endpoint value $J(50)$ as an upper bound and zero below. Square roots use integer floors or the next integer.
+
+For the angular integral use 512 bins on $[0,1]$ and 256 proper-time bins per unit for the argument. Combine the apparent singularity with one power of $h$ to obtain $z(1-z^2)^2(3-z^2)/(2(1+z^2))$. Bound each positive factor at the appropriate end. Use $h\le1$ to bound orders above six by order six. For the remaining integrals, split proper time at spacing $1/2048$. Compute the polynomial multiplying $e^{-v}$ in $f_m$ by repeated forward differences of $b_j$. Use interval Horner evaluation, then integrate the factors $x$ or $x^2$ exactly. For lower sums keep only $m\le6$ and $x\le4$ and omit the initial angular bin. The lower sums use the same Jensen majorant as the upper sums.
+
+For the omitted upper tails, $Y_m\le3/4$ follows from $h\le3z^4$. The coefficients in the derivative polynomial are bounded in the exponential basis by $55\cdot 2^m$. Since the degree is at most seven and $v^m/m!\le2^m e^{v/2}$,
+\[
+ P_m(x)\le7040\,2^{-m}e^{-v/4}.
+\]
+Indeed the polynomial sum without the coefficient bound is at most $128e^{v/2}$, and $2\sqrt{2\eps}<1/2$. For $m\ge48$ use $v\ge x$ above 2 to bound the sum of both types of omitted terms for $s\ge1$ by
+\[
+ 7040\,2^{-47}\big[4\pi(8/3+128)+\sqrt{6\eps\pi}\big]<8.3\times10^{-8}.
+\]
+Above $x=6$, $v\ge28x$ and summing over all $m$ gives at most
+\[
+ 14080e^{-42}\left[4\pi(36/7+12/49+2/343)+\sqrt{\eps\pi(6/14+1/196)}\right]<6\times10^{-13}.
+\]
+The triangle inequality permits splitting the square-root integrals this way. The script adds $10^{-6}$ to the total upper bound. \qed

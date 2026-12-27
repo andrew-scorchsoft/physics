@@ -1,0 +1,21 @@
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small\sffamily]
+\foreach \shift/\lab/\val in {0/{First input}/{1-hy},7.35/{Second input}/{1-hx}}{
+\begin{scope}[shift={(\shift,0)}]
+\fill[mist] (0,0)--(1.35,1.35)--(0,2.7)--(-1.35,1.35)--cycle;
+\draw[ink,line width=.7pt] (0,0)--(1.35,1.35)--(0,2.7)--(-1.35,1.35)--cycle;
+\fill[ink] (0,2.7) circle (2pt);
+\node[above,text=ink] at (0,2.8) {Reading at $p$\quad$\val$};
+\node[below,text=ink] at (0,-.14) {\bfseries\lab};
+\node[left,text=ink] at (-1.4,1.35) {\footnotesize $(-h,0)$};
+\node[right,text=ink] at (1.4,1.35) {\footnotesize $(0,-h)$};
+\end{scope}}
+\draw[teal,line width=2pt,->] (0,0)--(1.35,1.35) node[midway,below right,text=teal] {ramp};
+\draw[rust,line width=2pt,->] (7.35,0)--(6,1.35) node[midway,below left,text=rust] {ramp};
+\node[below left,text=ink] at (-.68,.68) {zero};
+\node[below right,text=ink] at (8.03,.68) {zero};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} The inputs occupy the two lower edges. The upper vertex is the only receiver. For $R=1+xu+yv$, the reduced potential vanishes and the two readings give the logarithmic derivatives at $p$ without differentiating the signals. The plots show two repetitions on the same geometry.\par}
+
+For example set $h=0.2$, $y=-1/8$ and $x=\pm0.05$. The first instrument reports $1.025$ in both cases. The second reports $0.99$ or $1.01$. With an absolute error of $0.01$ a reading of $1.00$ is consistent with either sign in this experiment.

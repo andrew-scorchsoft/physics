@@ -1,0 +1,45 @@
+== direct small
+small cores: corners with R<=9.1e-13: first run ok, trapping box up to R=8.09e-06 ok, run to the end ok
+== direct H
+corner curve: 921 pieces, ends with P<0 at R=0.208197, largest radius of the last box 2.1e-06
+(H) direct, part 0 of 1, k in [3-2^-20,3]: cells proved 921 (boxes show J>0 as well in 885), failed 0, smallest cell 0.0157, steps 200820, 285 s
+== direct C
+small cores and the linear star at p1: trap ok, C in [0.28550,0.28591], A at the surface > 0, verdict ok
+C<3125900/10^7 or A<0 at the surface, part 0 of 1: cells 1296 (C small 1210, A<0 86), failed 0, 93 s
+== direct C 0 1 3125830
+small cores and the linear star at p1: trap ok, C in [0.28550,0.28591], A at the surface > 0, verdict ok
+C<3125830/10^7 or A<0 at the surface, part 0 of 1: cells 1451 (C small 1351, A<0 100), failed 0, 97 s
+== direct C 0 1 3125820
+small cores and the linear star at p1: trap ok, C in [0.28550,0.28591], A at the surface > 0, verdict ok
+FAILED near 13.4240970994 C [0.31258198 0.31258201] G [6.07e-05 6.68e-05]
+FAILED near 13.4240970994 C [0.31258198 0.31258201] G [6.07e-05 6.68e-05]
+FAILED near 13.4240970995 C [0.31258198 0.31258201] G [6.07e-05 6.68e-05]
+FAILED near 13.4240970996 C [0.31258198 0.31258201] G [6.07e-05 6.68e-05]
+FAILED near 13.4240970996 C [0.31258198 0.31258201] G [6.07e-05 6.68e-05]
+FAILED near 13.4240970997 C [0.31258198 0.31258201] G [6.07e-05 6.68e-05]
+== direct sharp
+a candidate at x=1/3 with A>0 from centre to surface (verdict 3): corner R in [0.187342294,0.187342294], C in [0.312582641,0.312582661]
+== direct neg
+true equations                     cells passed 30 of 30
+phi margin 0.2 of its scale        cells passed 30 of 30
+phi margin 0.4                     cells passed 27 of 30
+phi margin 0.6                     cells passed 24 of 30
+phi margin 0.8                     cells passed 9 of 30
+wrong sign for the effect of rho   cells passed 0 of 30
+wrong damping of F                 cells passed 30 of 30
+== python3 test.py direct
+interval arithmetic: 4000 operand pairs, 0 errors
+enclosures: 2856 comparisons, 0 outside, widest enclosure 0.00227
+H1 against R nu^2 phi/J, same finite differences in both: largest relative mismatch 4.54e-30
+== python3 test.py direct 1
+interval arithmetic: 4000 operand pairs, 0 errors
+enclosures: 2856 comparisons, 1352 outside, widest enclosure 0.00227
+H1 against R nu^2 phi/J, same finite differences in both: largest relative mismatch 4.54e-30
+== python3 test.py direct 2
+interval arithmetic: 4000 operand pairs, 0 errors
+enclosures: 2856 comparisons, 337 outside, widest enclosure 0.00227
+H1 against R nu^2 phi/J, same finite differences in both: largest relative mismatch 4.54e-30
+== python3 -B step_control.py
+order 3, h=1/16, exact start: outside (np.int64(0), 180)
+  with the remainder sabotaged: (np.int64(225), 225)
+order 3, start box corners 0.01: outside (np.int64(0), 35)

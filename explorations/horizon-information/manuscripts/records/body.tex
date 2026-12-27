@@ -1,0 +1,303 @@
+\begin{abstract}
+We prescribe a finite stretch of a cosmological event horizon in a spatially flat universe with dust and a positive cosmological constant $\Lambda$. The data include affine labels, the round metric and the pullback of the matter stress. An ingoing Vaidya black hole with the same $\Lambda$, positive mass, nonnegative influx and a subextreme static future can reproduce the record precisely when its last radius is below $1/\sqrt{\Lambda}$. That limit is a known area bound, and any smooth, rising, concave radius history below it can be copied in the same way. Our main result is the price. Assume that the whole record lies in one ingoing chart, so ingoing light is already converging at the first cut. We then find the least peak rate of mass increase that any continuation must reach after the record ends. The infimum is never attained. With the starting cut fixed it diverges inversely with the remaining area gap, in the advanced time normalised by the static future. The sign condition at the first cut can't be read from the record. Without it, and with no limit on the starting mass, the least rate can be made as small as we like.
+\end{abstract}
+
+\section{A record on a null surface}
+
+Suppose a record contains the areas of all round sections of a growing event horizon over a finite interval. It also marks equal steps of an affine parameter along the generators. Could a black hole gaining mass produce exactly the history of a cosmological horizon?
+
+Work in four dimensions, signature $(-+++)$, $G=c=1$. Write $\lambda$ for a future affine parameter common to the generators, up to a common positive affine change. Use round cuts with $0\le\lambda\le b$, $b>0$. The record comprises the degenerate metric $R(\lambda)^2d\Omega^2$, where $d\Omega^2$ is the unit sphere metric, and the covariant pullback of the matter stress to the same hypersurface. A prime denotes $d/d\lambda$. We exclude transverse derivatives, off-surface clocks and any prior label distinguishing the two sides of the surface.
+
+The answer has two parts. Whether a black hole can copy the record is settled by a known area bound. How hard the hole must then be fed is a small optimal control problem, which we solve exactly.
+
+\take{The question concerns continuous data over finite time. The rate bound prices the \emph{future} accretion needed after the record ends. A high rate need not occur during the measured interval.}
+
+A null expansion is a fractional rate of change of area along the corresponding light rays. The measured expansion here is $2R'/R$. In spherical symmetry the shear vanishes, so the focusing equation already fixes the generator component of the stress. We retain the full pullback to make clear which further data coincide.
+
+
+\section{The two candidate horizons}
+
+\subsection{Dust and vacuum energy}
+
+Use the expanding flat Friedmann--Lema\^{\i}tre--Robertson--Walker metric
+\[
+ ds^2=-dt^2+a(t)^2(d\chi^2+\chi^2d\Omega^2),\qquad
+ H=\dot a/a,\qquad H_\Lambda=\sqrt{\Lambda/3}.
+\]
+Here $\Lambda>0$, dust density $\rho>0$ and $t$ is cosmic proper time. The future event horizon of the central comoving observer is the limiting incoming ray \cite[eqs.~(48)--(52)]{faraoni},
+\begin{equation}\label{cosmic}
+ R(t)=a(t)\int_t^\infty \frac{ds}{a(s)},\qquad
+ \dot R=HR-1,\qquad d\lambda=a\,dt .
+\end{equation}
+Indeed $d\chi/dt=-1/a$ and $t''+H(t')^2=0$. The horizon separates events that can signal this observer from those that cannot. It generally differs from the apparent horizon $R=1/H$.
+
+The field equations give $H^2=H_\Lambda^2+8\pi\rho/3$ and $\dot H=-4\pi\rho$. The Hubble rate decreases strictly to $H_\Lambda$. For $u>0$, the ratio $a(t)/a(t+u)$ lies strictly between $e^{-H(t)u}$ and $e^{-H_\Lambda u}$. Integrating and differentiating \eqref{cosmic} gives
+\begin{equation}\label{monotone}
+ \frac1H<R<\frac1{H_\Lambda},\qquad
+ R'=\frac{HR-1}{a}>0,\qquad R''=\frac{R\dot H}{a^2}<0.
+\end{equation}
+The only nonzero component of the dust pullback in the generator and angular basis is $T_{kk}=\rho/a^2=-R''/(4\pi R)$ with $k=d/d\lambda$. We begin at a strictly positive cosmic time.
+
+\subsection{Accretion with a static future}
+
+Use the ingoing Vaidya--de Sitter solution with the same $\Lambda$,
+\begin{equation}\label{vaidya}
+ ds^2=-f\,dv^2+2\,dv\,dr+r^2d\Omega^2,\qquad
+ f=1-\frac{2m(v)}r-\frac{\Lambda r^2}{3},\qquad
+ T=\frac{m_v}{4\pi r^2}\,dv\otimes dv .
+\end{equation}
+Here $m_v=dm/dv$. We require the whole closed record, and everything after it, to lie in one such chart with $v$ increasing to the future. This is a physical restriction and part of the hypotheses below. It means that the ingoing null expansion is negative at the first cut, a fact that the record itself doesn't contain. The mass is smooth and positive, $m_v\ge0$, and $m$ becomes constant at a finite advanced time with $9\Lambda m^2<1$. A hole can predate the recording. Use the black-hole event horizon relative to the expanding future component adjoining the final static exterior. See \cite[\S III D]{abk} for the positive-$\Lambda$ geometry with finite influx. The event horizon must be located by its future behaviour, as illustrated for Vaidya in \cite[Fig.~4]{ak}. An instantaneous root of $f$ alone does not suffice.
+
+
+\section{Reconstruction and the radius threshold}
+
+Define $R_N=1/\sqrt\Lambda$, $g(r)=r-\Lambda r^3/3$ and $h(r)=1-\Lambda r^2$. Thus $dg/dr=h$. Write $R_b=R(b)$.
+
+\begin{theorem}\label{thrad}
+Let the class be the Vaidya--de Sitter solutions just described. The cosmological record occurs on a black-hole event horizon of the stated class if and only if $R_b<R_N$.
+\end{theorem}
+
+\begin{proof}
+An outgoing radial null generator satisfies
+\[
+ R'=v'f/2,\qquad v''=-\tfrac12 f_r(v')^2,\qquad v'>0.
+\]
+For $S=2R/v'$ one obtains $S'=f+Rf_r=h(R)$. Hence the general reconstruction, up to a shift of $v$, is
+\begin{equation}\label{inverse}
+ S=C+\int_0^\lambda h(R(s))\,ds,\quad
+ v'=\frac{2R}{S},\quad 2m=g(R)-SR',\quad C>0.
+\end{equation}
+Here $C=S(0)=2R(0)/v'(0)$, so $C>0$ says exactly that $v$ increases to the future at the first cut. In terms of the ingoing expansion defined below, $C=-R(0)^2\,\theta_n(0)$.
+Conversely these formulas imply both null and affine equations wherever $R,S>0$. Differentiation gives
+\begin{equation}\label{stress}
+ m'=-\tfrac12 S R'',\qquad m_v=-\frac{S^2R''}{4R},\qquad
+ \frac{m_v(v')^2}{4\pi R^2}=-\frac{R''}{4\pi R}.
+\end{equation}
+Thus the generator stress agrees, and all components with an angular slot vanish in both pullbacks. Including vacuum energy adds the same multiple of the induced metric. Both sources satisfy the dominant energy condition.
+
+The final static black-hole radius $R_f$ is the smaller positive root of $g(r)=2m_f$, so $R_f<R_N$. The slope there is zero. Equation \eqref{stress} implies concavity along the horizon and hence $R_b\le R_f$. This recovers the necessary restriction in the stated class. Hayward, Shiromizu and Nakao \cite[Theorem~4]{hsn} give a much broader $4\pi/\Lambda$ bound on connected sections under their predictability, asymptotic and energy hypotheses.
+
+For sufficiency take $R_b<R_N$. Extend the cosmic slope beyond $b$ by multiplying it by a smooth non-increasing cutoff, initially one and eventually zero. Use a short enough transition that the radius, obtained by integrating the slope, ends at $R_f<R_N$. It is non-decreasing and concave. Along it $S$ stays positive and
+\[
+                  0<C<\frac{g(R(0))}{R'(0)}
+\]
+ensures positive mass from the start. By \eqref{stress} the mass increases until it becomes constant. Extend a short distance to the past by the original equations, then turn off $m_v$ smoothly towards the past on a sufficiently short interval to preserve positive mass.
+
+
+On the final plateau $S$ grows linearly and $v$ runs to infinity. Since $f_r(R_f)=h(R_f)/R_f>0$, the ray lies on the smaller root. We verify that it separates the correct futures. In the final static region outgoing rays just outside $R_f$ escape through the future cosmological horizon in the outgoing extension and reach the expanding end. Inner rays run towards the singularity.
+
+Trace the separating ray back through the finite interval. At any recorded point, outgoing rays started sufficiently close to it reach the final epoch, by continuous dependence on a compact interval of positive radii. Uniqueness keeps them on their respective sides. A future causal curve with $dv>0$ obeys $dr/dv\le f/2$, while a future causal curve with $dv=0$ goes inward. Thus the inner side has no faster route to the exterior. This proves the event-horizon statement, including on the measured segment.
+\end{proof}
+
+\paragraph{The cosmology does no special work.} The proof uses only that $R>0$ is smooth with $R'>0$, $R''<0$ and $R_b<R_N$. The generator stress $-R''/(4\pi R)$ is then positive and is copied automatically. So every history of this kind can be copied, and the dust universe is one example. The threshold itself is the area bound of \cite{hsn} in this class. We claim no more for Theorem~\ref{thrad} than this explicit converse.
+
+\subsection{Which measurement distinguishes them?}
+
+Choose the other future radial null normal $n$ with $k\cdot n=-1$. Its expansion is $2n(R)/R$. The two values are
+\[
+\begin{array}{lll}
+\text{Black hole} & n=-\partial_r/v' &
+       \theta_n=-S/R^2<0,\\[3pt]
+\text{Cosmology} & n=(a/2)(\partial_t+a^{-1}\partial_\chi) &
+       \theta_n=a(HR+1)/R>0 .
+\end{array}
+\]
+A common affine change preserves the signs. The two spacetimes can also be distinguished by their Ricci scalars, since the four-dimensional dust stress has nonzero trace and null dust has zero trace. The intrinsic match requires neither local isometry nor a common matter theory.
+
+\section{The price of a prescribed history}
+
+For $R_b<R_N$ write
+\[
+ p=R'(b)>0,\qquad J=\int_0^b h(R(s))\,ds>0,\qquad
+ x_b=1-\Lambda R_b^2,\qquad A=\sqrt{\Lambda}\,Jp .
+\]
+The number $x_b$ is the fractional gap to the limiting area. Under $\lambda\mapsto a_0\lambda$ with $a_0>0$, $J$ scales by $a_0$ and $p$ by $a_0^{-1}$. In particular $A$ is independent of this convention.
+
+Put a cap $0\le m_v\le F$ from $v(b)$ onwards, including the last cut. Take $F>0$. The choice in \eqref{vaidya} fixes the advanced-time scale. Equivalently the Kodama vector $K$ is the radial curl of $r$ \cite[Appendix B]{hay}, here $\partial_v$ up to sign, and $m_v=4\pi R^2 T(K,K)$ for the null dust. This mass rate differs from $T_{kk}$ and from a freely falling observer's energy density. No bound on the derivative of the rate is imposed. The size of the rate, and how it grows near the limit, depend on this choice of clock. For example, in the proper time of the static observer with the largest lapse in the final region, the leading rate is about $2A^2/x_b^2$ instead of the $A^2/(4x_b)$ found below. We derived that only to leading order and checked it numerically.
+
+
+\subsection{One scalar initial-value problem}
+
+For a constant trial rate $F$, define $Y_F$ on $0\le x\le x_b$ by
+\begin{equation}\label{barrier}
+ \frac{dY_F}{dx}=4F-\frac{x\sqrt{Y_F}}{\sqrt{1-x}},\qquad Y_F(0)=0 .
+\end{equation}
+Define the two critical rates by
+\begin{equation}\label{rates}
+             Y_{F_*}(x_b)=A^2,\qquad F_b=-\frac{J^2 R''(b)}{4R_b} .
+\end{equation}
+Both are invariant under a common positive affine change, including a shift of the origin if the integration limits are shifted with it.
+
+\begin{theorem}\label{thrate}
+Let $R_b<R_N$. Consider the solutions of Theorem~\ref{thrad}, in which the whole record lies in one ingoing chart with $v$ increasing to the future. Equivalently $\theta_n<0$ at the first cut, or $C>0$. A smooth continuation with the stated cap exists precisely when
+\[
+                         F>\max\{F_*,F_b\}.
+\]
+The infimum of the future peak rate is therefore never attained. If the same cap also covers the recorded interval, replace $F_b$ by
+\[
+ \max_{0\le s\le b}\left\{-\frac{R''(s)}{4R(s)}
+                 \left(\int_0^s h(R(t))\,dt\right)^2\right\}.
+\]
+\end{theorem}
+
+\begin{proof}
+First, \eqref{barrier} has a unique nonnegative solution. Extend the square root by zero for negative inputs to apply local existence for continuous right sides. At any zero the derivative is $4F>0$. The solution is positive on $0<x\le x_b$, and $Y_F(x)\le 4Fx$ ensures continuation. For the same $F$ the squared difference of two solutions cannot increase, since the right side is non-increasing in $Y$. This proves uniqueness even at the initial zero.
+
+For $F_2>F_1>0$ the difference starts increasing and has strictly positive derivative at any zero. Thus
+\[
+        0< Y_{F_2}(x)-Y_{F_1}(x)\le4(F_2-F_1)x,\qquad x>0.
+\]
+The subtracted term in \eqref{barrier} integrates to at most a constant times $\sqrt F$ on the fixed interval by $Y_F\le4Fx$. Hence $Y_F(x_b)$ increases continuously from zero to infinity with the trial rate, defining $F_*$ uniquely.
+
+\paragraph{Why the comparison works.}
+Along any continuation let $P=g(R)-2m=SR'$. In advanced time
+\begin{equation}\label{motion}
+        \frac{dR}{dv}=\frac{P}{2R},\qquad
+        \frac{dP}{dv}=\frac{h(R)}{2R}P-2m_v.
+\end{equation}
+Before the first plateau $P>0$ by concavity and future stationarity. Hence $d(P^2)/dR=2h(R)P-8R m_v$. For $x=1-\Lambda R^2$ and $Y=\Lambda P^2$, this is exactly \eqref{barrier} with $F$ replaced by $m_v$. Time runs towards \emph{smaller} $x$.
+
+
+\paragraph{Necessity.}
+At $b$, $P_b=(J+C)p$ and \eqref{stress} implies $m_v(b)>F_b$, where the argument denotes the cut. The same strict comparison at a maximising cut gives the version covering the whole record. If $Y(x_b)\ge Y_F(x_b)$, then $Y-Y_F$ cannot decrease as time advances while the difference is nonnegative. Indeed
+\begin{equation}\label{difference}
+ -\frac{d}{dx}(Y-Y_F)=
+ \frac{x(Y-Y_F)}{\sqrt{1-x}\,(\sqrt Y+\sqrt{Y_F})}+4(F-m_v).
+\end{equation}
+An integrating factor preserves nonnegativity to any proposed stopping radius $R_f<R_N$, where $Y$ would vanish but $Y_F$ would be positive. This is impossible. Thus $Y_F(x_b)>\Lambda(J+C)^2p^2>A^2$, giving $F>F_*$.
+
+\paragraph{Sufficiency.}
+Choose $C>0$ sufficiently small that the initial mass is positive, the endpoint rate is strictly below $F$ and $Y(x_b)<Y_F(x_b)$. If the cap covers the whole record, use uniform continuity on the compact interval to keep that strict inequality on the rate there. Continue the smooth reconstructed rate just beyond the record, then smoothly blend it into $F$ using a step flat at both ends. On a short enough interval $P>0$, $R<R_N$, the rate stays below or at $F$, and $Y-Y_F$ stays strictly negative by continuity.
+
+Hold the rate at $F$. Equation \eqref{difference} keeps the difference at least as far below zero as it was after the blend. Thus $R$ cannot reach $R_N$ with $P>0$, since $Y_F$ vanishes there. Nor can this continue forever, since $m$ would grow without bound while $g(R)$ stays bounded. The first zero of $P$ occurs at some finite $v_z$ with $R<R_N$ and $dP/dv=-2F$.
+
+\paragraph{Smooth stopping.}
+Taper the rate from $F$ to zero over a width $w$ starting at $\tau$, with a fixed smooth decreasing step flat at its ends and positive throughout its interior. For $w$ sufficiently small and $\tau\in[v_z-2w,v_z]$, all trials stay at positive radii below $R_N$ near the stop. With the earliest start the final $P$ is positive. Indeed the endpoint precedes $v_z$, the mass lies below the constant-rate trial and scalar comparison in the first equation of \eqref{motion} keeps the radius at least as large. Then use that $g$ increases there.
+
+With the latest start the taper begins at $P=0$ and ends with $P<0$ by the second equation of \eqref{motion}. Continuous dependence supplies a start time with final $P=0$. Integrating that linear equation backwards gives $P>0$ throughout the open taper. Thereafter the ray stays on the smaller static root. The past extension and the causal separation argument of Theorem~\ref{thrad} apply unchanged.
+\end{proof}
+
+\subsection{Why the sign at the first cut matters}\label{sec:sign}
+
+The record fixes $J$ and $p$ but not $C$, and the bound comes from $C>0$. Suppose the condition is dropped. The solutions with $C\le0$ remain regular along the horizon. To see this put $r=R-Su/(2R)$, with $u=0$ on the horizon. The metric becomes $-2\,d\lambda\,du+\mathcal G\,d\lambda^2+r^2d\Omega^2$, with $\mathcal G$ smooth where $S=0$, and the stress is still nonnegative null dust. The early cuts then lie in or on the edge of a white-hole region and have $\theta_n\ge0$, the cosmological sign.
+
+The formulas above hold with $J$ replaced by $S(b)=J+C$, which is now smaller. For the example $y_b=2.8$ below, $C=0$ gives the tabulated $0.32905$. Lowering $C$ until the hole at the first cut is the largest that $\Lambda$ allows gives $0.12006$. If the starting mass isn't restricted either, letting $C\downarrow-J$ sends the least later rate to zero.
+
+There is a natural way to earn the condition instead of assuming it. Suppose that all the matter is ingoing null dust and that the horizon generators start at a regular centre, before the dust arrives. Then $S=0$ there. Since $S'=h(R)>0$ below $R_N$, one finds $C>0$ at every later cut. The initial mass must then be allowed to vanish. Every small $C>0$ is still reached, so the infimum is unchanged.
+
+\subsection{Other matter}
+
+The bound also needs matter with no mixed stress $T_{kn}$ on the record. In general spherical symmetry gives $S'=h(R)-8\pi R^2T_{kn}$, with $T$ excluding the vacuum term. The dominant energy condition only requires $T_{kn}\ge0$. For an example take $2m(v,r)=2M(v)+2\mu(v)r$ near the record, with $\mu\ge0$. This adds a radial tension equal to its energy density and no sideways pressure. It gives $S^{\prime}=h-2\mu$. Matter with $T_{kn}>0$ can carry the same pullback and still make $S(b)$, and with it the required later rate, as small as we like. An observer who holds the record alone can't exclude this.
+
+
+\section{An explicit bracket and the first correction}
+
+The critical rate has an elementary approximation which becomes precise as the final area approaches its limit. Define
+\[
+ L_b=\frac{A^2}{4x_b}=\frac{(Jp)^2}{4(R_N^2-R_b^2)},\qquad
+ d_b=\frac{x_b^{3/2}}{5\sqrt{1-x_b}}.
+\]
+\begin{proposition}\label{asym}
+For the entire allowed range of endpoints,
+\begin{equation}\label{bracket}
+ L_b<F_*\le\left(\frac{d_b+\sqrt{d_b^2+4L_b}}{2}\right)^2.
+\end{equation}
+Hold the starting cut fixed and follow the same cosmic record towards its crossing of $R_N$. Then $A$ tends to a positive finite limit and
+\begin{equation}\label{twoterm}
+ \inf\sup_{v\ge v(b)}m_v
+    =F_*=\frac{A^2}{4x_b}+\frac{A x_b}{10}+O(x_b^2)
+ \qquad (x_b\downarrow0).
+\end{equation}
+Here $A$ in both terms is evaluated at the current endpoint.
+\end{proposition}
+
+\begin{proof}
+For $0<x\le x_b$ integrate \eqref{barrier} and use $0<Y_F(t)\le4Ft$ for positive $t$:
+\begin{equation}\label{remainder}
+ 0<4Fx-Y_F(x)
+    =\int_0^x\frac{t\sqrt{Y_F(t)}}{\sqrt{1-t}}\,dt
+    \le \frac{4\sqrt F\,x^{5/2}}{5\sqrt{1-x}} .
+\end{equation}
+At $F=F_*$ and $x=x_b$ division by $4x_b$ gives $0<F_*-L_b\le d_b\sqrt{F_*}$. Solving the quadratic proves \eqref{bracket}.
+
+The crossing occurs at a finite positive time, verified below. With the first cut fixed strictly before it, $J$ and $p$ approach finite positive numbers by \eqref{monotone}. Thus $F_b$ stays bounded and $F_*>L_b$ diverges. Equation \eqref{bracket} gives $\sqrt{F_*}=A/(2\sqrt{x_b})\,[1+O(x_b^2)]$. By \eqref{remainder}, uniformly on $0<t\le x_b$,
+\[
+        Y_{F_*}(t)=4F_*t\,[1+O(x_b^2)].
+\]
+Substitute into the integral in \eqref{remainder} and use $(1-t)^{-1/2}=1+O(x_b)$. The integral at $x_b$ is $(4/5)\sqrt{F_*}\,x_b^{5/2}[1+O(x_b)]$. Dividing by $4x_b$ gives \eqref{twoterm}.
+\end{proof}
+
+The limiting final mass is finite, since $m_f=g(R_f)/2<R_N/3$. The divergence concerns a rate. Allowing the start of the record to move up to its endpoint could make $J$ small and would remove this conclusion.
+
+
+\section{A dust example and reproducible checks}
+
+Let $y=(\rho/\rho_\Lambda)^{1/3}$, with $\rho_\Lambda=\Lambda/(8\pi)$. Since dust conservation gives $y\propto1/a$ and $H=H_\Lambda\sqrt{1+y^3}$, equation \eqref{cosmic} becomes
+\[
+   H_\Lambda R=\frac1y\int_0^y\frac{du}{\sqrt{1+u^3}}.
+\]
+This mean decreases strictly from one to zero as $y$ increases. In an expanding universe $y$ decreases from infinity to zero. Thus the horizon radius crosses $R_N$ once, at $H_\Lambda R=1/\sqrt3$. Numerically $y=2.79014969144\ldots$ there and $\rho/\rho_\Lambda=21.7211348269\ldots$. This is a threshold in the chosen pair of theoretical models.
+
+Choose $H_\Lambda=1$ and $a=1/y$. Start at $y_0=8$ and end at $y_b$. For this normalisation,
+\[
+ p=y_b\bigl(\sqrt{1+y_b^3}\,R_b-1\bigr),\qquad
+ J=\int_{y_b}^{8}\frac{1-3R(y)^2}{y^2\sqrt{1+y^3}}\,dy,\qquad
+ F_b=3J^2y_b^5/8 .
+\]
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$y_b$ & $L_b$ & $F_b$ & $F_*$ & $L_b+A x_b/10$\\
+\midrule
+4     & 0.00723881 & \textbf{0.01293151} & 0.01271456 & 0.01136409\\
+3     & 0.02130297 & 0.00702287 & \textbf{0.02211749} & 0.02208531\\
+2.8   & 0.32901623 & 0.00522509 & \textbf{0.32905070} & 0.32905064\\
+2.791 & 3.74610659 & 0.00514232 & \textbf{3.74610955} & 3.74610955\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The larger critical value in each row is bold. For the first endpoint, smooth attachment costs more than the constant-rate comparison alone. Near the limiting radius, the latter dominates. The last column approximates $F_*$ only.
+
+From \texttt{explorations/horizon-information} run
+\begin{verbatim}
+python events_check.py
+python events_optimum_check.py
+python manuscripts/records/bracket_check.py
+\end{verbatim}
+The scripts use Python, SciPy, NumPy, SymPy and mpmath. They check the identities, compute the crossing both by the density integral and by cosmic time, and propagate a final static generator backwards to recover the affine record. For the critical rate, one route solves the squared comparison equation in radius. Another integrates \eqref{motion} forwards with initial $P_b=Jp$ and varies the constant rate until the first zero occurs at $R_N$. These limiting trials set $C=0$ algebraically. They lie on the edge of the class and don't represent admissible completions. The two numerical rates agree within $4\cdot10^{-11}$ for the four examples. The third script rescales \eqref{barrier} directly to compute the small excess over $L_b$ without subtracting two large rates. At $y_b=2.79015$, it gives $(F_*-L_b)/(A x_b)\simeq 0.100000005$, compared with the limit $1/10$. Numerical checks do not certify the inequalities.
+
+
+\section{Incomplete records and scope}
+
+\subsection{A conservative bound from discrete cuts}
+
+The exact criterion uses derivatives at the final cut. A one-sided exclusion test survives weaker information. At known affine cuts $0=\lambda_0<\cdots<\lambda_j$, suppose $0<l_k\le R_k\le u_k<R_N$. For $0<i<j$, monotonicity and concavity give
+\[
+ J_i\ge J_i^-=\sum_{k=1}^{i}(\lambda_k-\lambda_{k-1})(1-\Lambda u_k^2),
+ \qquad p_i\ge p_i^-=\frac{\max(0,l_j-u_i)}{\lambda_j-\lambda_i}.
+\]
+The first bound uses right endpoints, the second a forward secant. Thus every admissible completion obeys
+\[
+           \sup_{v\ge v(\lambda_i)}m_v>
+           \frac{(J_i^-p_i^-)^2}{4(R_N^2-l_i^2)} .
+\]
+The peak after cut $i$ can still lie before the last observation. This test alone does not force a peak beyond cut $j$.
+
+\subsection{Scope and open questions}
+
+The inverse construction fixes the cosmological constant and permits a variable starting mass. It compares dust and null dust. The rate bound assumes converging ingoing light at the first cut and no mixed stress on the record. Both are extra to the measured data. The bound limits a rate in one clock and nobody can observe it directly. The radius threshold follows from the smaller final root in the chosen future completion. The additional restriction on the rate comes from having to stop the outgoing generator at that root while preserving smoothness. No microscopic identification of horizon states or actual observation of an entire null hypersurface is assumed.
+
+Two questions remain. What is the optimal cap from a finite collection of uncertain cuts if the cosmological history between them is also uncertain? How does a uniform bound on $|d^2m/dv^2|$ change the cost of the taper? The present proof permits arbitrarily short smooth transitions and does not estimate this additional cost.
+
+\begin{thebibliography}{9}
+\small
+\setlength{\itemsep}{3pt}
+\bibitem{faraoni} V. Faraoni, \emph{Cosmological apparent and trapping horizons}, \arx{1106.4427}.
+\bibitem{abk} A. Ashtekar, B. Bonga and A. Kesavan, \emph{Asymptotics with a positive cosmological constant: I. Basic framework}, \arx{1409.3816}.
+\bibitem{ak} A. Ashtekar and B. Krishnan, \emph{Isolated and dynamical horizons and their applications}, \arx{gr-qc/0407042}.
+\bibitem{hsn} S. A. Hayward, T. Shiromizu and K. Nakao, \emph{A cosmological constant limits the size of black holes}, \arx{gr-qc/9309004}.
+\bibitem{hay} S. A. Hayward, \emph{Gravitational energy in spherical symmetry}, \arx{gr-qc/9408002}.
+\end{thebibliography}

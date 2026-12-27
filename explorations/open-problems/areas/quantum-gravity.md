@@ -188,6 +188,7 @@
 - **In the authors' words:** "approaches to deriving quantum dynamics, etc.), there remain many details still to be clarified" ... "it would be extremely interesting to conduct far more systematic numerical stability and convergence comparisons" [2011.12174](https://arxiv.org/abs/2011.12174) (2020), Concluding Remarks.
 - **What would settle it:** A common set of test webs, with known answers where possible, on which all the published recipes are run and compared.
 - **Is it still open?** 2612.06899 compares distance estimators on a suite of test spacetimes, 2610.36695 proves convergence for one curvature recipe, and 2610.03247 shows link-based measures can stay biased. No common benchmark of all recipes found. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](../../../DIRECTIONS.md#d97) 🌱 Ours
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 5, worth it even if we fall short 5. First calculation: run published recipes for dimension, distance and curvature on common test webs. Useful to one community.
 - **Later papers opened:** [2612.06899](https://arxiv.org/abs/2612.06899), [2610.36695](https://arxiv.org/abs/2610.36695), [2610.03247](https://arxiv.org/abs/2610.03247)
 
@@ -211,11 +212,11 @@
 - **The question:** At lowest order, graviton emission obeys an infinite set of symmetries. Quantum corrections add logarithms that change the low-energy laws behind them. Is the symmetry broken, deformed into a new one, or kept in a hidden form?
 - **In the authors' words:** "The fate of this infinite-dimensional algebra at loop-level remains an open question" ... "only the leading soft theorem in QED and gravity is all-loop exact while" [2403.13053](https://arxiv.org/abs/2403.13053) (2024), Introduction.
 - **What would settle it:** The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure.
-- **Is it still open?** 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14)
+- **Is it still open?** 2211.06417 (2022) shows the one-loop holomorphic collinear singularities don't form a consistent chiral algebra near self-dual gravity, though certain matter or an extra axion restores it. 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14) (ruled out)
 - **Also named in:** [1405.1410](https://arxiv.org/abs/1405.1410)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: commutators of the known one-loop corrected soft operators, checking whether they close.
-- **Later papers opened:** [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
+- **Later papers opened:** [2211.06417](https://arxiv.org/abs/2211.06417), [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
 - **Note from the check:** Part of the answer is older than the source..
 
 <a id="q0317"></a>
@@ -265,8 +266,8 @@
 - **The question:** In a simple two-dimensional closed universe that ends in a crunch, what an observer measures grows without limit near the end. Do very small effects from spacetimes with extra handles or wormholes make the answer finite?
 - **In the authors' words:** "whether this accumulation of divergences can be resolved by non-perturbative corrections remains to be seen" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Discussion.
 - **What would settle it:** Computing the observer's two-point function to all orders, or exactly from the dual matrix model, close to the crunch.
-- **Is it still open?** Searched JT closed universes, crunches and matrix models. 2505.20390 and 2611.03789 study non-perturbative or exact closed-universe states, but no all-orders two-point function near the crunch was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (up for grabs, small gain)
+- **Is it still open?** 2505.20390 and 2611.03789 study exact closed-universe states, but no all-orders two-point function near the crunch was found. We showed that exact energy statistics can't stop the growth for paths round one loop (R112). What's left is paths that thread through handles in other ways, which the source doesn't fully define. [Our notes](../../dominoes/k10/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (ruled out)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2.5. First calculation: evaluate the exact matrix-model two-point function at late times near the crunch. One toy model.
 - **Later papers opened:** [2505.20390](https://arxiv.org/abs/2505.20390), [2611.03789](https://arxiv.org/abs/2611.03789)
 
@@ -381,7 +382,7 @@
 - **In the authors' words:** "determine the precise dimension of the Hilbert space" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Observers in de-Sitter space.
 - **What would settle it:** An exact calculation of the rank of the matrix of state overlaps with the observer included.
 - **Is it still open?** The source 2501.02632 estimates order exp(2 S0) for de Sitter JT gravity and leaves the exact size open. 2511.09624 recovers the area law for de Sitter by counting. No exact rank found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (up for grabs, small gain)
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (ruled out)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 3. Says how finite an expanding universe is, in one toy model. The exact rank needs a non-perturbative definition first.
 - **Later papers opened:** [2501.02632](https://arxiv.org/abs/2501.02632), [2511.09624](https://arxiv.org/abs/2511.09624)
 
@@ -675,16 +676,17 @@
 <a id="q0061"></a>
 ### Q0061 · What shape do the straightest paths trace out in discrete spacetime?
 
-**63 out of 100 · rank 273 · Still open · Not started**
+**63 out of 100 · rank 273 · Partly solved · Done**
 
 - **The question:** In a random discrete spacetime many longest paths can join the same two events, and together they fill a tube. In small simulations the tube is widest in the middle, like an ellipsoid. Does the shape hold for very long time spans, and how does the width grow?
 - **In the authors' words:** "The question of whether this result holds for large intervals is still open" ... "Our results come from simulations; for example, in" [2611.09056](https://arxiv.org/abs/2611.09056) (2026), Shape of the tube and long-term behavior of the thickness.
 - **What would settle it:** Larger simulations or a scaling argument that give the tube's shape and width as the interval grows.
-- **Is it still open?** Searched causal set geodesics and longest-path fluctuations. Nothing found beyond the November 2026 source, 2611.09056. Looked on 2026-12-26.
-- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (already published)
+- **Is it still open?** 2611.09056 measured the width up to about a million points. Our larger runs support the surface-growth powers and rule out an exact ellipsoid at the sizes tested. Very large sizes are still open. Looked on 2026-12-26.
+- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (done)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: longest-chain simulations over growing intervals and a fitted width exponent, helped by known percolation results.
 - **Later papers opened:** [2611.09056](https://arxiv.org/abs/2611.09056)
 - **Note from the check:** Closely linked to Q0058: both concern longest paths among random points.
+- **What happened:** Answered in part by us (R138). The width grows as surface-growth theory predicts, and the ends are more pointed than an ellipsoid's. Much of the width is the whole bundle wandering. [Full account](../../dominoes/k03/BUNDLE.md)
 
 <a id="q1019"></a>
 ### Q1019 · Which discrete universes go through repeated Big Bangs?

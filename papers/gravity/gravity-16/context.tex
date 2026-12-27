@@ -1,0 +1,71 @@
+\newpage
+\section{From the form to physical modes}\label{modes}
+We use the coupled master equations of Jansen, Rostworowski and Rutkowski~\cite{jrr} as specialised in G12. Its \repo{explorations/stable-shear/jrr}{reconstruction supplement} gives a local inverse on ordinary exterior slices. The five constraints and five residual gauge parameters leave at most ten radial data. The three longitudinal and two transverse masters supply ten. For a putative growing mode $\nu\ne0$, and at $K>0$ the factors $p,t,v,K^2+bqC$ in the reduction do not vanish inside our exterior. The supplement rescales the Maxwell field to flux two, preserving $Q/\sqrt Z$.
+
+\subsection{The necessary endpoint conditions}
+In the longitudinal sector the boundary expansions give $p_b(0)=t_b(0)=0$. Vanishing metric, electric and scalar sources require
+\[
+ \Psi_b(0)=-\begin{pmatrix}0&0&\alpha/2\\0&0&1/K\\
+                    \alpha/2&1/K&2/K^2\end{pmatrix}\Psi(0).
+\]
+This is exactly $-L(0)\Psi(0)$. At the simple horizon put $\D z_*=\D b/v$. For an ingoing perturbation the radial master fields and their optical derivatives $v\Psi_b$ are $O(e^{-\operatorname{Re}\nu\,z_*})=O((h-b)^{\operatorname{Re}\nu/h^2})$. This removes the horizon surface term and makes both integrals in~\eqref{energy} finite. The estimates in Sections~\ref{test}--\ref{analytic} therefore exclude growth in this sector.
+
+\subsection{Transverse and uniform disturbances}
+For $K>0$ the transverse masters have Dirichlet data at zero. Their potential in $z_*$ is the sum of $\operatorname{diag}((\sqrt Z)''/\sqrt Z,b''/b)$ and
+\[
+ f\begin{pmatrix}K^2+b^2t^2&-Kbt\\-Kbt&K^2\end{pmatrix},
+\]
+where primes mean optical derivatives. For each weight $w=\sqrt Z,b$, subtracting $w'/w$ from the derivative completes the square. The surface term vanishes even for $w=b$ since the field is $O(b)$. The displayed matrix before multiplication by $f$ has positive trace and determinant $K^4$.
+
+At $K=0$ use the separate homogeneous equations. Growth forces the conserved charge variation to vanish. With $\delta\phi=bpY$ the constrained scalar form is
+\[
+ \int_0^h\left[vp^2 |Y_b|^2-P_b |Y|^2\right]\D b\ge0
+\]
+by G15, Sections 2 and 6, with $Y_b(0)=0$. A growing mode thus has $\delta\phi=0$. The areal gauge constraints $\delta(\log q)_b=bp(\delta\phi)_b/2$ and $\delta(qv)=qvbp\,\delta\phi/2$ fix the remaining scalar-sector metric variation to zero with the boundary lapse fixed. Gauss's law fixes the radial electric field.
+
+Homogeneous trace-free perturbations have the massless shear equation. Its optical derivative weight is $b^{-2}$. Each electric polarisation has derivative weight $Z$ and extra nonnegative potential $Q^2 b^2 f$ after eliminating the metric constraint. Zero sources and ingoing decay again exclude growth. There is no spectator field. This completes the mode argument. \hfill$\square$
+
+\newpage
+\section{What follows for a shear measurement}\label{consequence}
+Why require every wave number? A spatially uniform disturbance cannot test whether charge collects in alternating regions. Donos and Gauntlett~\cite{dg} exhibit instabilities confined to nonzero wave numbers in a related one-scalar system with an $\mathrm{AdS}_2$ throat. In other models local thermodynamic stability can coexist with classical growth~\cite{bp}. Neither a homogeneous calculation nor a positive Hessian settles this question.
+
+\subsection{The ambiguity survives the stronger selection}
+Use the dissipative shear observable $y_j^{\rm sh}=3\operatorname{Im}B_\omega$ of G14~\cite{g14}, where $B_\omega$ is the cubic optical-distance coefficient of the unit-source homogeneous ingoing shear wave. G15, Section 12 uses only the homogeneous form and background monotonicities for the following bound. With $\rho=[8(4.5+2)2^{2/3}(2/3)^{2/3}]^{-1}$,
+\[
+ \left|y_j^{\rm sh}(\omega)/\omega-H_j\right|\le H_j/15,\qquad
+ 0<\omega\le\rho .
+\]
+Thus for any absolute error allowance $\delta>0$, every $H_j\le15\delta/(16\rho)$ permits the same zero record on the whole band. On that record a nonzero area estimate has unbounded relative error as $j\to\infty$. Returning zero always achieves worst-case relative error one. This concerns errors bounded before division by frequency, with arbitrary correlations. Exact readings, a temperature measurement and absolute area loss are different questions.
+
+\subsection{Relation to the motivating problem}
+Mohsenvand~\cite[Sections XXIII and XXV]{moh} constructs a neutral family in a common smooth potential with radial instability and asks about stable charged profiles. Here the area ambiguity occurs within one analytic theory at three fixed inputs, subject to the specific linear mode conditions above. Matrix completion itself is a standard technique~\cite{jrr,kt}. The steps particular to this example are the two choices of total derivative, the sign of the transition cost and the simultaneous preservation of their tests for infinitely many exteriors. Our search found no earlier example with this combination of properties.
+
+\subsection{Limitations and the next question}
+The conclusion supplies no uniform decay rate or nonlinear control. At equal mass and charge the scalar-free branch has greater entropy than late members, at different chemical potential. Moreover $q_h\ge h^3/3$ and the horizon constraint gives
+\[
+ U_{\rm pot}(\phi(h))=-2q_hh^3-h^4/(2Z(\phi(h)))<-2h^6/3 .
+\]
+A lower bound on the potential would stop this escape to zero area. Could infinitely many distinct areas then accumulate at \emph{positive} area? Controlling the boundary slope remains a concrete obstacle. The finiteness argument of G14 uses an extra pointwise assumption that fails here.
+
+\newpage
+\section*{Checks and dependencies}
+The accompanying \texttt{check\_completion.py} runs the G12 tensor calculation and uses its matrices directly. With the three master values and their first derivatives independent, it checks the passage from the wave potential to the completed form, the derivative squares and both identities in Sections~\ref{identities} and~\ref{inner}. The check clears the strictly positive denominator $(2-r)^2$ algebraically. It does not verify the functional domain, inequalities or limiting existence argument.
+
+An exploratory finite-element search found no failed Cholesky factorisation in 707 discretised forms on a limiting power segment. It imposed zero trial values at the left cut and omitted the join and boundary region. The scan is documented in \texttt{tail-scan}. Its scope is narrower than the theorem and the proof is independent of it.
+
+Parallel AI agents contributed to the search, derivation, algebra checks and critical readings. Separate readers examined the inequalities and their compatibility with the G15 iteration. No outside specialist has reviewed this work. The physical completeness of the master description with these sources and the infinite analytic construction merit particular scrutiny. We make no observational prediction for astrophysical black holes.
+
+\begingroup
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{6pt}
+\bibitem{g12} A. Ward, \repo{papers/gravity/gravity-12}{\emph{How much horizon entropy can shear measurements reveal?}} Gravity 12, version 2, research draft (2026). See also the \repo{explorations/stable-shear/jrr}{field equations and reconstruction supplement}.
+\bibitem{g14} A. Ward, \repo{papers/gravity/gravity-14}{\emph{What noise hides about a horizon}}, Gravity 14, version 1, research draft (2026).
+\bibitem{g15} A. Ward, \repo{papers/gravity/gravity-15}{\emph{Infinitely many horizon areas}}, Gravity 15, version 1, research draft (2026). Sections 3--9 give the construction, Sections 10--13 the consequences.
+\bibitem{jrr} A. Jansen, A. Rostworowski and M. Rutkowski, \emph{Master equations and stability of Einstein-Maxwell-scalar black holes}, \arx{1909.04049}, Sections 3--4 and Appendix C.
+\bibitem{kt} M. Kimura and T. Tanaka, \emph{Stability analysis of black holes by the S-deformation method for coupled systems}, \arx{1809.00795}, Section II.
+\bibitem{dg} A. Donos and J. P. Gauntlett, \emph{Holographic charge density waves}, \arx{1303.4398}, Section 2.
+\bibitem{bp} A. Buchel and C. Pagnutti, \emph{Correlated stability conjecture revisited}, \arx{1010.5748}, Figures 3--4.
+\bibitem{moh} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XXIII and XXV.
+\end{thebibliography}
+\endgroup

@@ -1,0 +1,240 @@
+\begin{abstract}
+A spherical wave experiment can conceal a change in the sign of a null expansion if the measured quantity is replaced by a radius-weighted field. We ask how well two calibrated measurements of the physical field can recover both expansions at a marked sphere. The radial metric is known. Characteristic inputs have magnitude at most one and each scalar output has deterministic error at most $\delta$. Suppose the normalised Hessian of the radius is supplied within $\eta$ in the fixed chart. On a bounded local class we obtain matching worst-case error orders
+\[
+                    \delta+\sqrt{\delta\eta}+\eta h_0
+\]
+where $h_0$ is the minimum permitted side of a square characteristic experiment. For the upper bound two linear ramps and two numbers suffice. For the lower bound we construct pairs satisfying the dominant energy condition. They have identical reduced spherical wave equations and identical intrinsic geometry and pulled-back stress on a common null sheet. Even allowing arbitrary bounded input profiles and adaptive repetitions in the specified protocol does not improve the order. These are local results. We also give the changed orders for bounded input gradients. The experiments do not locate a global event horizon.
+\end{abstract}
+
+\section{What is missing from a radial experiment?}
+
+In spherical symmetry a future trapped sphere has the following property. Start two radial light fronts from the sphere, one in either direction. The area decreases initially on both. A record of the area along just one front leaves the derivative in the other direction unspecified. A second possible source of information is a spherical wave, but its usual reduction absorbs the radius into the field. We shall exploit the difference between a field measured in physical units and the same field multiplied by an unknown radius.
+
+Consider the metric
+\begin{equation}\label{metric}
+ g=g_2+R^2d\omega^2,\qquad g_2=-2e^{2s}\,du\,dv,\qquad R>0 .
+\end{equation}
+The symmetry spheres and the coordinates are marked. Both coordinate null vectors point to the future. Write $p=(0,0)$ for the radial coordinates of the target. Our unknown is
+\[
+ z=(z_u,z_v)=(\partial_u\log R,\partial_v\log R)(p).
+\]
+The two expansions are $2z_u,2z_v$ in this normalisation. Their signs are insensitive to positive rescaling. A statement about magnitudes or errors needs the normalisation. We work in fixed dimensionless units. A negative pair means future trapping. Opposite signs mean the sphere is untrapped. We do not decide whether any signal from it will eventually reach infinity. See Hayward \cite{hay} for the mass criterion in spherical symmetry.
+
+\subsection{Three observations that can agree}
+
+Let $M=\nabla_2^2 R/R$. In the chosen chart,
+\begin{equation}\label{M}
+ M_{uu}=(R_{uu}-2s_uR_u)/R,\qquad M_{uv}=R_{uv}/R=:V,\qquad
+ M_{vv}=(R_{vv}-2s_vR_v)/R .
+\end{equation}
+Along a radial affinely parametrised null ray with tangent $k$, an infinitesimal circular pencil has distance equation $D''=M(k,k)D$. Indeed the mixed sectional curvature components with orthonormal sphere indices are $R_{aA bB}=-M_{ab}\delta_{AB}$, by the warped metric connection $\Gamma^A_{aB}=R_a\delta^A_B/R$. The connection along the ray calibrates $k$ relative to the coordinates. Thus optical coefficients in both directions and $V$ together specify $M$. We distinguish access to those coefficients from the much harder task of estimating them from raw light signals.
+
+For a minimally coupled massless test field constant on each sphere, the four-dimensional wave equation reduces to
+\begin{equation}\label{physical}
+ \phi_{uv}+\frac{R_u}{R}\phi_v+\frac{R_v}{R}\phi_u=0,\qquad
+ \psi=R\phi,\qquad \psi_{uv}=V\psi .
+\end{equation}
+The divergence formula uses the volume density $e^{2s}R^2\sin\theta$. This is the usual radial equation, for instance \cite[eq.~(16)]{daf}. Even with the metric $g_2$, both focusing coefficients and the reduced wave equation fixed exactly, the sign of $z_u$ can vary. On $[-1,0]^2$ take $s=0$ and
+\[
+                     R_\pm=1-\tfrac18 v\pm t u,\qquad 0<t<1/8 .
+\]
+Then $M=0$ in both, the radius agrees along $u=0$, and the $u$ derivatives at $p$ have opposite signs. We verify the stress conditions below. This is one pair satisfying the three agreements simultaneously.
+
+Two independent physical fields with known local first and mixed second derivatives would already give two linear equations for $z$ by \eqref{physical}. We instead permit just one scalar value per experiment, without direct derivative measurements.
+
+\section{Observation model and result}
+
+Work on $Q=[-1,0]^2$, with smooth metrics extending to a neighbourhood, and a fixed $B\ge 10$. For definiteness impose
+\begin{equation}\label{class}
+ \tfrac12\le R\le2,\qquad
+ \max(|s|,|s_u|,|s_v|,|R_u|,|R_v|,\|M\|_{\max})\le B .
+\end{equation}
+All bounds on functions are uniform. We may require the Einstein tensor divided by $8\pi$ to obey the dominant energy condition. We do not fix its matter action. The metric $g_2$ is known exactly. An auxiliary continuous matrix field $\widehat M$ obeys
+\[
+                    \|\widehat M-M\|_{\max}\le\eta,\qquad 0\le\eta\le1 .
+\]
+It need not be the Hessian of any radius. Exact $V$ is allowed for the lower bounds. No radius value or slope is supplied.
+
+\paragraph{A query.}
+Choose $h_0\le h\le1$, $h>0$. Prescribe smooth characteristic traces of $\phi$ on the two past sides $v=-h$ and $u=-h$ of $Q_h=[-h,0]^2$. They agree at $(-h,-h)$ and each has absolute value at most one. The answer is $\phi(p)$ up to an additive error of magnitude at most $\delta$. Each experiment starts afresh on the same geometry. One may choose queries using earlier answers. Errors may be correlated or adversarial. There is no access to interior readouts or to a nonspherical mode. The scale $h_0$ limits the approach of the input sides to $p$. It is not a temporal frequency cutoff. In particular a bound on the amplitude is not an energy bound.
+
+\paragraph{What is assumed experimentally.}
+The data are spherical wave profiles synchronised along two null segments, not two point sources. Preparing them could require an array spread over the symmetry spheres. The target instrument and the input array share field units. Arbitrary independent gains that absorb a factor of radius would invalidate the comparison. The test-field approximation neglects gravity generated by the probes. The noise level is relative to the maximum permitted amplitude.
+
+\begin{theorem}\label{main}
+There are constants $c,C,h_*,\delta_*>0$ depending only on $B$. For $0\le h_0\le h_*$, $0<\delta\le\delta_*$, $0\le\eta\le1$, the smallest possible worst-case error in $z$ in the maximum norm satisfies
+\begin{equation}\label{rate}
+ c\,\mathcal E\le \inf_{\text{protocols}}\ \sup_{\text{allowed data}}
+       \|\widehat z-z\|_\infty \le C\,\mathcal E,\qquad
+ \mathcal E=\delta+\sqrt{\delta\eta}+\eta h_0 .
+\end{equation}
+The upper bound uses two queries. The lower bound holds even when the entire radius and the pulled-back stress along $u=0$ are also available. There are indistinguishable examples with $z_v=-1/8$ and $z_u$ on opposite sides of zero at distance at least $c\mathcal E$ from zero. The same order holds if the class is restricted by the dominant energy condition.
+\end{theorem}
+
+\take{If the estimated components are both below $-C\mathcal E$, the sphere is certified future trapped. A component above $C\mathcal E$ rules this out. A protocol must allow an inconclusive answer near zero. The constants in the theorem are uniform order bounds, not optimal calibration constants.}
+
+\input{figure}
+
+\section{Recovering both derivatives with two readings}
+
+A useful feature of this problem is that one can run the entire prediction in units of the unknown target radius. Set $r=R/R(p)$, so $r(p)=1$ and $(r_u,r_v)(p)=z$. We first reconstruct a trial $r$ for an arbitrary trial $z$. All the systems used to do so are linear in the three numbers $(1,z_u,z_v)$.
+
+\subsection{Transporting a trial radius}
+
+Transport the column $Y=(r,r_u,r_v)^t$ from $p$ along coordinate segments. In the $u$ direction and $v$ direction the respective systems are
+\[
+ \partial_uY=
+ \begin{pmatrix}0&1&0\\M_{uu}&2s_u&0\\V&0&0\end{pmatrix}Y,\qquad
+ \partial_vY=
+ \begin{pmatrix}0&0&1\\V&0&0\\M_{vv}&0&2s_v\end{pmatrix}Y .
+\]
+For the measured coefficients use $\widehat M$ in these matrices, taking the same mixed entry in both. At each point use the path first in $u$, then in $v$. The two paths one could use need not agree for noisy data. This prescription assigns a single value $\widehat r$ also at the common past corner.
+
+The matrix norms are bounded by a constant depending only on $B$. Transport over length at most $2h$ therefore gives
+\begin{align}
+ \widehat r(u,v)&=1+uz_u+vz_v+O_B\big(h^2(1+|z|)\big), \label{affine}\\
+ \|\widehat r-r\|_{Q_h}&\le C_B\eta h^2\quad\text{at the true }z. \label{transport}
+\end{align}
+For \eqref{affine}, the last two entries change by $O_B(h(1+|z|))$ and one integrates them once. For \eqref{transport}, subtract the systems with the same true initial column. The coefficient error is $O(\eta)$, so the integral equation or Gronwall's inequality gives a difference $O_B(\eta h)$ in the column. Its first row has no coefficient error. Integration there supplies another factor $h$. All norms on fixed size columns may be interchanged at constant cost.
+
+\subsection{Predicting the outputs}
+
+In the first experiment set $\phi(u,-h)=1+u/h$ and $\phi(-h,v)=0$. In the second interchange $u,v$. The common corner value is zero. Let $P=r\phi$. For the first experiment,
+\begin{equation}\label{volterra}
+ P(u,v)=r(u,-h)(1+u/h)
+       +\int_{-h}^u\!\int_{-h}^v V(a,b)P(a,b)\,db\,da .
+\end{equation}
+The second uses the other trace. The past radius appears only in the forward calculation. The actual prescribed ramps use no geometry beyond the chart. At $p$ the predicted $P$ is the physical field itself.
+
+Solve \eqref{volterra} with $\widehat r,\widehat V$ to predict both outputs. For $h\le h_*$ sufficiently small, the double integral has sup norm at most $(B+1)h^2\le1/2$ as an operator. The predicted pair is an affine function $a_h+L_h z$. By \eqref{affine} it satisfies
+\[
+ a_h=\binom11+O_B(h^2),\qquad
+ L_h=-h\begin{pmatrix}0&1\\1&0\end{pmatrix}+O_B(h^2).
+\]
+Indeed the integral term is $O_B(h^2(1+|z|))$, and evaluating the affine expression on zero and the two coordinate columns bounds its coefficients. Reducing $h_*$ if needed gives $\|L_h^{-1}\|\le C_B/h$. One computes $a_h,L_h$ from these same three forward predictions, without dropping the integral term.
+
+At the true $z$, subtract the two integral equations. The trace discrepancy is $O_B(\eta h^2)$ by \eqref{transport}, the true solution is uniformly bounded and the integral kernel error contributes $O_B(\eta h^2)$. Absorbing the term in the solution difference proves the same output error bound. If $d$ is the observed pair, set
+\begin{equation}\label{estimate}
+  \widehat z=L_h^{-1}(d-a_h),\qquad
+  \|\widehat z-z\|_\infty\le C_B\big(\delta/h+\eta h\big).
+\end{equation}
+For $\eta>0$ take $h=\min(h_*,\max(h_0,\sqrt{\delta/\eta}))$ and for $\eta=0$ take $h=h_*$. The three possible regimes in \eqref{estimate} give the upper bound in \eqref{rate}. This is an exact inversion at zero errors for any sufficiently small fixed positive $h$. Numerical implementation requires its own error budget.
+
+\section{Pairs that no bounded input can separate at the stated noise}
+
+The following lower bounds all use the \emph{same} radial metric $s=0$ and radii
+\begin{equation}\label{family}
+                 R=1-\beta v+f(u),\quad \beta=1/8,\quad f(0)=0 .
+\end{equation}
+We always take $|f|,|f'|\le1/4$ and $f''\le0$. The reduced potential vanishes exactly. For traces $A(u)=\phi(u,-h)$ and $B_0(v)=\phi(-h,v)$ with common corner value $d_0$, the output is
+\begin{equation}\label{corner}
+       (1+\beta h)A(0)+(1+f(-h))B_0(0)
+             -(1+\beta h+f(-h))d_0 .
+\end{equation}
+This follows by integrating $\psi_{uv}=0$ with its two traces. In particular the discrepancy of two outputs is at most $2|f_+(-h)-f_-(-h)|$ for \emph{every} allowed profile. If it is at most $2\delta$, a common reply halfway between the two is admissible. Adaptive choices then receive identical histories. The same midpoint argument applies to $\widehat M$. The errors in this argument are bounded deterministic errors, not independent random draws. For worst-case expected error, coupling the two histories with the same random seed gives the same lower order for randomised protocols.
+
+\paragraph{Energy condition and null record.}
+The nonzero possible components of the Einstein tensor are
+\[
+ G_{uu}=-2f''/R,\qquad
+ G_{uv}=G_{vu}=(1-2\beta f')/R^2.
+\]
+Indeed the radial block is $-2\nabla_2^2R/R+
+[2\Box_2 R/R-(1-|\nabla R|^2)/R^2]g_2$ and the angular block vanishes for this flat base with $R_{uv}=0$. Both entries displayed are nonnegative. Raising an index and reversing sign maps a future causal vector to a vector with nonnegative $u,v$ components and zero angular components. Thus the dominant energy condition holds. Along $u=0$ the induced metric, affine labelling by $v$ and pulled-back stress (zero) coincide. We make no claim that this decreasing null sheet is a global black-hole event horizon.
+
+\subsection{Three limits on accuracy}
+
+Below $a>0$ is an absolute constant sufficiently small to meet all displayed requirements. Take $\delta\le1$.
+
+\paragraph{Absolute calibration.}
+Set $f_\pm=\pm a\delta u$. Both Hessians vanish. Equation \eqref{corner} gives discrepancy at most $4a\delta$. The target $u$ components are $\pm a\delta$.
+
+\paragraph{Uncertain focusing.}
+For $0<\delta\le\eta$ put $\ell=\sqrt{\delta/\eta}$ and
+\[
+ f_\pm=-a\eta u^2\ \pm a\delta\big(e^{u/\ell}-1\big).
+\]
+Here $-3a\eta\le f_\pm''\le-a\eta$ and $|f_\pm'|\le3a$. The sole possible nonzero coefficient is $M_{uu}=f''/R$, of magnitude at most $6a\eta$. Thus zero is a common auxiliary observation. The output discrepancy is at most $4a\delta$ while $z_u=\pm a\sqrt{\delta\eta}$. When $\eta<\delta$, the first construction already suffices.
+
+\paragraph{Minimum size of the experiment.}
+For $h_0>0,\eta>0$ choose a smooth $g$ on $(-\infty,0]$ vanishing for $t\le-1$, with $g(0)=0,\ g'(0)=1$, for example $t$ times a smooth step equal to one near zero. Take $K\ge1$ bounding $g,g',g''$ in absolute value. Put
+\[
+ f_\pm=-aK\eta u^2\ \pm a\eta h_0^2 g(u/h_0).
+\]
+Then $f_\pm''\le-aK\eta$ and $|M_{uu}|\le6aK\eta$. Taking $a\le1/(16K)$ suffices. Now $f_+(-h)=f_-(-h)$ for every permitted $h$, even at $h=h_0$. The scalar answers agree \emph{exactly}, yet $z_u=\pm a\eta h_0$. No sharper waveform within the same experiment removes this error. The restriction to a single output point and a common minimum setback of both initial sides is essential.
+
+Choose whichever construction gives the largest relevant term. The maximum is at least one third of the sum. In each construction $z_v=-\beta$ and the two target spheres differ in trapping. Any estimate using the common answers must make at least half the separation as an error on one of the examples. This completes the proof of Theorem~\ref{main}.
+
+\subsection{Is one reading enough in the ideal limit?}
+
+Even when $M=0$ is known exactly, a single scalar value from one experiment cannot classify all spheres if no null sheet is supplied. Take $R=1+xu+yv$ for $|x|,|y|<1/8$ and the flat radial metric. The same energy check applies with $G_{uv}=(1+2xy)/R^2$. For fixed input, the answer is affine in $(x,y)$, with linear part
+\[
+            -h\{x[B_0(0)-d_0]+y[A(0)-d_0]\}.
+\]
+Pick any nonzero kernel direction and a coordinate in which it is nonzero. Start on the axis where that coordinate vanishes and the other is strictly negative. Small opposite displacements in the kernel give a trapped and an untrapped sphere with exactly the same reading. This proves a one-versus-two distinction for real scalar outputs at one target, not a lower bound on the number of observations in arbitrary experimental designs.
+
+\section{What changes if the instruments are different?}
+
+\subsection{Without supplied curvature coefficients}
+
+Using zero for the auxiliary coefficients in the upper proof gives \eqref{estimate} with $\eta$ replaced by $B$. Together with the examples at $\eta=1$, the order is $\sqrt{\delta}+h_0$ for small $\delta$. The following dimensionless orders illustrate the competition between the three terms. They are not absolute uncertainty bars.
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+$\delta$ & $\eta$ & $h_0$ & Largest term in $\mathcal E$\\
+\midrule
+$10^{-6}$ & $1$ & $0$ & $10^{-3}$ from uncertain focusing\\
+$10^{-6}$ & $10^{-2}$ & $0$ & $10^{-4}$ from uncertain focusing\\
+$10^{-6}$ & $0$ & $0$ & $10^{-6}$ from calibration\\
+$10^{-6}$ & $10^{-2}$ & $0.05$ & $5\cdot10^{-4}$ from minimum size\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{An independent way to read the radius}
+
+If very narrow profiles are feasible, apply a smooth unit ramp only on the final width $w\le h$ of the first input edge, zero before it. For $h\le h_*$, \eqref{volterra} gives zero before the ramp, then a bounded solution. The double integral at $p$ is $O_B(wh)$. The answer therefore gives $R(0,-h)/R(p)$ with error $O_B(wh+\delta)$. The second experiment gives the other ratio. Along each edge from $p$ to one of these points, solve $r_{ii}=2s_i r_i+M_{ii}r$ with initial data $(1,z_i)$, where $i$ is $u$ or $v$. The coefficient of $z_i$ at the far end is $-h+O_B(h^2)$ and the same transport estimate applies. Choosing $wh\le\delta$ recovers the upper order with only the two directional optical coefficients supplied. This variant does not require an estimate of $V$ but can require substantially steeper signals.
+
+\subsection{A budget on the input gradients}
+
+The ramps so far can grow arbitrarily steep. A useful alternative charges for the derivative of each physical trace in the chosen chart. Retain the unit amplitude constraint and impose $\|A'\|_{L^q},\|B_0'\|_{L^q}\le1$, for fixed $1\le q\le\infty$. Write $\sigma=1-1/q$. This is an input norm. It omits the area weighting and gravitational backreaction of an actual energy budget.
+
+\begin{corollary}
+Under this additional constraint the minimax order in Theorem~\ref{main} becomes
+\[
+   \mathcal E_q=\delta+
+   \delta^{1/(2+\sigma)}\eta^{(1+\sigma)/(2+\sigma)}+\eta h_0 .
+\]
+For an integrated squared derivative budget the middle term is $\delta^{2/5}\eta^{3/5}$. A pointwise slew limit gives $\delta^{1/3}\eta^{2/3}$.
+\end{corollary}
+\begin{proof}
+Scale both ramps by $h^\sigma$. Their derivative norms are one. Dividing the outputs by this known amplitude changes the error in \eqref{estimate} to $C_B(\delta/h^{1+\sigma}+\eta h)$. Use $(\delta/\eta)^{1/(2+\sigma)}$ clipped to $[h_0,h_*]$ if $\eta>0$, and $h_*$ otherwise. This proves the upper estimate.
+
+The affine and the minimum-size lower examples still apply. For $0<\delta\le\eta$ take the compactly supported perturbation in the minimum-size example with $h_0$ there replaced by $\ell=(\delta/\eta)^{1/(2+\sigma)}$. All queries with $h\ge\ell$ agree exactly. For $h<\ell$ the factor multiplying the radius discrepancy in \eqref{corner} is $B_0(0)-B_0(-h)$, bounded by $h^\sigma$ by H\"older's inequality. The measurement discrepancy is at most $2aK\eta\ell^{2+\sigma}\le2\delta$. The two $u$ slopes are $\pm a\eta\ell$ as needed.
+\end{proof}
+
+This calculation makes the order of the limits consequential. With fixed focusing uncertainty and arbitrarily fine access, improving amplitude precision by a factor of one hundred reduces the leading uncertainty by a factor of ten with only an amplitude cap. With a squared derivative budget the corresponding factor is about $6.3$. These are ratios of the rate terms. The inequalities do not fix exact performance constants for a device.
+
+\subsection{What if the calibration is unknown?}
+
+Suppose a gain $G(u,v)>0$ converts the true field into instrument units both when imposing the input and when reading the result. If $G=R/R(p)$, the instrument controls and observes $\psi/R(p)$ directly. For the family \eqref{family}, any two radii then agree on all such readings at zero noise, since $V=0$. In particular no number of these queries distinguishes the two affine examples with opposite slopes and the same null record. A single common unknown constant gain would cancel instead. This distinction is why physical calibration is part of the theorem.
+
+\input{comparison}
+
+\section{Interpretation and open problems}
+
+Three inverse questions motivate this experiment. Can radial travel times and optics identify trapping? Can one null record fix the other expansion? How much information does a wave actually add? For the examples here the base metric, an entire null sheet and the reduced wave equation can agree \emph{together}. Exact optical coefficients can agree too in the affine pair. In this common class the two calibrated physical measurements recover a quantity that the other observations miss. The argument needs neither a comparison of two different matter branches nor an extrapolation from a local sheet to the entire future of a spacetime.
+
+There are important precedents. Recovery from Lorentzian boundary maps \cite{stef} concerns a different set of source and detector operations and has its own gauge freedoms. Recovery of a potential from a single wave observation \cite{fk} uses a restriction of a solution to a region, not one real number. The square-root noise cost in differentiation and the use of extremal pairs are well established \cite{haim,see}. Here the data are physical wave values rather than samples of the unknown function. The content specific to this problem is the transfer from characteristic measurements and a matched lower construction with controlled stress and a common null record. We make no claim of priority for the noise exponent.
+
+The most consequential restriction is control of both past characteristic traces. A laboratory receiving waves from one exterior cannot assume it can set these traces independently. The next tests are to replace this control by a specified source world tube, to control the full energy of the probes, and to propagate uncertainty in the radial metric into the sign test. The lower examples also allow the matter model to vary. It is open here whether a comparable pair can be built within a single prescribed matter theory with a fixed exterior. The calculation contains no microscopic model for horizon entropy.
+
+\begin{thebibliography}{9}
+\bibitem{hay} S. A. Hayward, \emph{Gravitational energy in spherical symmetry}, \arx{gr-qc/9408002}.
+\bibitem{daf} M. Dafermos, \emph{Stability and instability of the Cauchy horizon for the spherically symmetric Einstein--Maxwell--scalar field equations}, \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v158-n3-p03.pdf}{Annals of Mathematics 158 (2003)}, eq.~(16).
+\bibitem{stef} P. Stefanov and Y. Yang, \emph{The inverse problem for the Dirichlet-to-Neumann map on Lorentzian manifolds}, \arx{1607.08690}.
+\bibitem{fk} A. Feizmohammadi and Y. Kian, \emph{Global recovery of a time-dependent coefficient for the wave equation from a single measurement}, \arx{2002.11598}.
+\bibitem{haim} H. Haimovich, R. Seeber, R. Aldana-L\'opez and D. G\'omez-Guti\'errez, \emph{Differentiator for noisy sampled signals with best worst-case accuracy}, \arx{2106.05320}.
+\bibitem{see} R. Seeber and H. Haimovich, \emph{Optimal robust exact differentiation via linear adaptive techniques}, \arx{2111.12638}.
+\bibitem{companions} A. Ward, \emph{Horizon measurements}, companion research drafts on clocks, magnetic matter, event horizons and pulse timing (Gravity 24--27), \href{https://github.com/andrew-scorchsoft/physics/tree/research/horizon-observables/explorations/horizon-information/manuscripts}{research repository}. Used for examples only.
+\end{thebibliography}

@@ -1,0 +1,119 @@
+\clearpage
+\section{Reading a density change from the wave}\label{sec:response}
+
+Return to cubes with $\gamma=2\sqrt R\,\lambda_*$. Suppose the sprinkling is denser towards one transverse axis and thinner towards the other. Which axis is which? The ordinary receiver gives exactly the same distribution for both possibilities, even at finite density. The wave still carries the information. We show how to recover it by keeping several weighted sums at the same receiver.
+
+\subsection{A response law for a fixed family of readings}
+Write $\zeta=(y,z)$ in transverse window units. Use one Poisson process of intensity $\rho m$ on the causal hull, with
+\[
+ m=1+bQ(\zeta)/X,\qquad
+ d\nu(\zeta)=\frac{p(\zeta)^4\,d^2\zeta}{\int p^4},\qquad
+ p(\zeta)=\phi(y+1/2)\phi(z+1/2).
+\]
+Here $Q$ is a fixed real polynomial of degree at most two, $b$ is fixed and $m$ is eventually positive. Keep all nominal weights and normalisation. Write $S_b(f)$ for the result of multiplying $W$ by a fixed smooth transverse gain $f$, possibly signed. Write $\sigma_0=\sigma_T(X)$ for the original homogeneous standard deviation with gain one.
+
+\defn{Theorem 6 (joint response).}
+In the band of Theorem~1, $\E S_b(f)-\E S_{b=0}(f)=O(|b|/X)$. For any fixed finite family of gains the centred readings divided by $\sigma_0$ converge jointly to a centred Gaussian vector with covariance
+\begin{equation}\label{eq:response}
+ \Sigma_b(f,g)=\int f(\zeta)g(\zeta)\exp\{\gamma b Q(\zeta)/2\}\,d\nu(\zeta).
+\end{equation}
+The covariances also converge. The same holds along $b_T\to b$, with $b_T$ in the mean bound. For a fixed profile, a relative perturbation $o(1/X)$ preserves the centred limit. The constant $Q=1$ gives the previous calibration check.
+
+\subsection{The scale of the change}
+Put $Q=4(z^2-y^2)$. Swapping $y,z$ reverses $b$ and preserves both original pulses. Thus $\Sigma_b(1,1)=\int\cosh(\gamma bQ/2)\,d\nu>1$ for $b\ne0$. At $X=X_*(T)+u+o(1)$ the limiting variance is $e^{2\gamma u}\Sigma_b(1,1)$, with the same limiting mean as before. Unit limiting variance occurs at offset $-\log\Sigma_b(1,1)/(2\gamma)$. We do not assume a unique crossing for the perturbed experiment.
+
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$b$ & Variance ratio & Unit offset & $\Sigma_b(1,Q)$\\
+\midrule
+$-2$ & 1.06343 & $-0.00610$ & $-0.02682$\\
+$-1$ & 1.01512 & $-0.00149$ & $-0.01219$\\
+0 & 1.00000 & 0 & 0\\
+1 & 1.01512 & $-0.00149$ & 0.01219\\
+2 & 1.06343 & $-0.00610$ & 0.02682\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\sffamily\color{ink}At $R=4$ the variance records the magnitude. The cross covariance changes sign. The \prooflink{detector-threshold/check_response.py}{calculation} evaluates the limiting integrals by two quadratures.\par}
+
+\paragraph{An unknown axis.}
+Take $Q_1=4(z^2-y^2)$ and $Q_2=8yz$. For a relative change $(\theta_1Q_1+\theta_2Q_2)/X$, the two cross covariances of gains $Q_1,Q_2$ with gain one, divided by the latter's variance, give the gradient of $\log\int e^{t_1Q_1+t_2Q_2}\,d\nu$ at $t=\gamma\theta/2$. Its Hessian is positive definite since no nonzero linear combination is constant on the open square. Thus the limiting population ratios identify both coefficients.
+
+\clearpage
+\subsection{Why the exponential is inside the transverse integral}
+We give the main steps of the proof. The linked estimates include the contact terms at both windows and the uniform bounds needed to sum the series.
+
+\paragraph{Cancellation at an ordinary vertex.}
+In smearing coordinates let $A(v,y)$ be the average of $Q$ over the diamond from $y$ to $v$, with the arguments of $Q$ scaled to window units. This is a polynomial in the two tips. Use smooth cutoffs equal to one on the hull, preserving $A(y,y)=Q(y_\perp/T)$ there. With $s=b/X$ the new edge uses $k(V(1+sA))$. The radial coefficient of order $j$ in $k(V(1+r))$ has multiplier
+\[
+ [r^j](1+r)^{-1}F(Z/\sqrt{1+r}),
+\]
+where $F$ is the transformed step and $Z$ the damped wave symbol. Its value at zero is $(-1)^j$. The corresponding identity operators sum on the diagonal to $m(y)/(1+sA(y,y))=1$. After subtracting these identities the homogeneous inverse cancels the remaining small-frequency zero. The \src{QUADRUPOLE}{multiplier estimate} gives an $O(|s|)$ correction to the inverse relative to the homogeneous one. With damping length $T$ this proves the mean bound.
+
+\paragraph{One visit.}
+Use damping length $L$ for the variance. A typical damped step moves a distance of order $L$, while the density varies on scale $T$. The \src{COLUMNS}{column estimate} freezes the density at the starting visit. In the squared step measure, the error integrated over displacement after taking a supremum over the start is $O(|s|/X+s^2)$. With density frozen at $m$, the squared step mass is exactly
+\[
+ \eps m\int e^{-2\lambda_L w^0/L}r(m^{1/4}w)^2\,d^4w
+ =\beta^2(\lambda_L m^{-1/4}) .
+\]
+Here $\beta(\lambda)$ is the damped visit norm at rate $\lambda$. The mass derivative at one tends to $1/2$. Keeping the nominal kernel and multiplying by $m^{-1/4}$ per visit gives the same limiting derivative, as does the mixed product of the two kernels. Their shapes can differ.
+
+\paragraph{The sum over paths.}
+The spatial frequency bounds in the column estimate keep the discarded count patterns negligible. Among the remaining steps, expand around the homogeneous squared measure. At $j$ changed steps the projected density, summed over central lengths, costs at most $C L^{-2}X^{-1/2} C_1^j/j!$ in the central range. This retains the small longitudinal overlap that a total mass estimate loses. For each fixed $j$ the path length divided by $X$ tends to $\gamma$ on the contributing terms. Splitting the homogeneous steps into two lists allows one list to supply the projected density bound while a maximal inequality controls transverse motion in the other. Transverse displacements divided by $T$ vanish. The $j$ insertions consequently sample one common $\zeta$, giving $(\gamma b Q(\zeta)/2)^j/j!$.
+
+\paragraph{From variances to readings.}
+The \src{RESPONSE}{path calculation} gives the same equivalent for the true square, the comparison square and their mixed product on the changed sample. The two centred readings therefore differ by $o(\sigma_0)$ in root mean square. The \src{NORMAL_RESPONSE}{normal comparison} increases the damping by $O(1/X)$ to retain contraction in the fourth moment and bracket estimates. Undoing it gives the Gaussian limit. Linear combinations of gains give the joint law.
+
+\clearpage
+\subsection{A sign test on one sample}
+Return to $Q=4(z^2-y^2)$. Fix $0<q<1$. Choose $n$ smooth gains in $Q>q$ with disjoint supports, each odd under $(y,z)\mapsto(-y,-z)$ and normalised to $\int f_i^2\,d\nu=1$. Use their reflected partners $g_i(y,z)=f_i(z,y)$ in $Q<-q$. All $2n$ readings have exactly zero mean by transverse inversion for every admissible $b$ in this family. Keep the same source and all the same points. Choose the sign of
+\[
+ \sum_{i=1}^n S_b(f_i)^2-\sum_{i=1}^n S_b(g_i)^2.
+\]
+Randomise ties. No estimate of the noise scale is needed. The limiting readings after common scaling are independent by disjoint support and Theorem~6. For $b>0$ the first variances are at least $e^{\gamma bq/2}$ and the second at most $e^{-\gamma bq/2}$. For $b<0$ exchange the two groups. Comparing with independent chi-squares $U,V$ of $n$ degrees of freedom gives
+\begin{equation}\label{eq:readout}
+ \lim_{T\to\infty}\Pr(\text{correct sign})
+ \ \ge\ \Pr\big(V/U<e^{\gamma |b|q}\big),\qquad b\ne0 .
+\end{equation}
+
+\begin{center}
+\begin{minipage}{.46\linewidth}\centering
+\begin{tikzpicture}[x=5.1cm,y=5.1cm,font=\footnotesize\sffamily]
+\fill[mist] (-.5,-.5) rectangle (.5,.5);
+\draw[ink!60] (-.5,-.5) rectangle (.5,.5);
+\draw[ink!40,dashed] (-.5,0)--(.5,0) (0,-.5)--(0,.5);
+\foreach \x in {-.105,-.035,.035,.105}{
+ \foreach \y in {.31,.365}{
+ \fill[teal] (\x,\y) circle[radius=.02];
+ \draw[teal,thick,fill=white] (-\x,-\y) circle[radius=.02];
+ \fill[rust] (\y,\x) circle[radius=.02];
+ \draw[rust,thick,fill=white] (-\y,-\x) circle[radius=.02];}}
+\node[above] at (0,.5) {$z$};
+\node[right] at (.5,0) {$y$};
+\node[below] at (0,-.51) {One receiver, 16 signed sums};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.51\linewidth}\centering
+{\small\sffamily\bfseries\color{ink}Limiting success, lower bound\par}
+\medskip
+\begin{tabular}{@{}rr@{}}
+\toprule
+Pairs & Correct sign\\
+\midrule
+1 & 68.84\%\\
+2 & 77.89\%\\
+4 & 87.50\%\\
+8 & 95.31\%\\
+\bottomrule
+\end{tabular}
+\par\medskip
+{\small $R=4,\ |b|=1,\ q=1/4$\\Rounded values of \eqref{eq:readout}}
+\end{minipage}
+\end{center}
+{\small\sffamily\color{ink}\textbf{Figure 4.} Each filled disc is paired with its antipodal outline to form one signed gain. Exchange the axes to move from teal to rust. The table uses the limiting Gaussian law. It gives no finite-density accuracy guarantee.\par}
+
+\medskip
+The \src{READOUT}{design proof} gives the disc coordinates and a sharp comparison. In the centred Gaussian limit for equal prior probabilities of $\pm b_0$, $b_0>0$, the supremum over $2n$ gains linearly independent in $L^2(\nu)$ whose span is invariant under axis exchange and over all decisions is the right side of \eqref{eq:readout} at $q=1$. Reciprocal pairs of variance ratios allow each design to be simulated by adding Gaussian noise to the extreme pairs.
+
+\take{\textbf{The measurement has a cost.} The pulse is faint where the directional contrast is large. At $q=1/4$ the selected positive region contains only about $0.33\%$ of the $p^4$ mass. For eight pairs at least one unit-normalised gain must exceed 49 somewhere. The design assumes ideal spatial resolution and no additional detector noise. Choose the gains before taking the limit.}

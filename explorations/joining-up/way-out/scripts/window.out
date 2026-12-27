@@ -1,0 +1,31 @@
+1. NEWTON.  Share of the potential missing at separation r (g2 = 1 at rest), against a Yukawa term of strength 1 and range 38.6 um (Lee et al. 2020)
+   1/kap = 10 um   52 um: +6.9e-02 (2.6e-01)  100 um: -2.0e-03 (7.5e-02)  200 um: -4.3e-03 (5.6e-03)  1000 um: -6.9e-05 (5.6e-12)  3000 um: +nan (1.8e-34)
+   1/kap = 15 um   52 um: +1.8e-01 (2.6e-01)  100 um: +2.8e-02 (7.5e-02)  200 um: -6.2e-03 (5.6e-03)  1000 um: -2.2e-04 (5.6e-12)  3000 um: +nan (1.8e-34)
+   long-range tail, share = C (1/(kap r))^3 with C = 62.8
+2. MOVING LAB / STARS / WAVES.  g2 - 1 = 10 (w tau)^2 at 1/tau = 2.8e+04 eV
+   lab at 52 um, w = v/r          w = 4.7e-06 eV: change 2.9e-19;  1% change if 1/tau = 1.5e-04 eV
+   neutron star, w = v/R          w = 2.0e-14 eV: change 5.4e-36;  1% change if 1/tau = 6.4e-13 eV
+   light past the Sun, w = v/R    w = 3.5e-19 eV: change 1.6e-45;  1% change if 1/tau = 1.1e-17 eV
+   gravitational wave, 1 kHz      w = 4.1e-12 eV: change 2.2e-31;  1% change if 1/tau = 1.3e-10 eV
+   The massless pole stays at p^2 = 0 in every case, so waves travel at exactly the speed of light.
+3. HEATING of slow matter, N = 4 pi G g1/k^2:  power per particle = hbar G m kap^3 c3/pi
+   c3 = 0.33.  DP form hbar G m/(8 sqrt(pi) r^3) (Tilloy and Stace, eq 11) matches at r = 0.87/kap
+   1/kap = 1.0e-05 m: 1.3e-57 W per nucleon, 1.3e+00 W per neutron star (coldest seen radiates about 1e26 W)
+   1/kap = 2.5e-10 m: 8.0e-44 W per nucleon, 8.0e+13 W per neutron star (coldest seen radiates about 1e26 W)
+   1/kap = 1.0e-13 m: 1.3e-33 W per nucleon, 1.3e+24 W per neutron star (coldest seen radiates about 1e26 W)
+   1/kap at which a neutron star would shine at 1e26 W: 2.3e-14 m
+4. FAST PARTICLES.  Kicks at spacelike p from the least frame-bound noise, N = |g| (8 pi G/p^2) sum|T_ab|^2
+   rate = (4/pi) G E^2 ln(kap^2 E^2/m^2 w^2) int |g2| dw
+   proton 1e20 eV, 100 Mpc                   : 3.0e+05 kicks/s, energy spread 2.0e+15 eV (2e-05 of E), turn 1e-11 rad
+   proton 1e20 eV, checked with 1/tau = 1 eV : 2.1e+01 kicks/s, energy spread 6.1e+08 eV (6e-12 of E), turn 9e-14 rad
+   LHC proton, one day                       : 1.3e-10 kicks/s, energy spread 1.2e+02 eV (2e-11 of E), turn 1e-17 rad
+   photon 1e13 eV, 1 Gpc                     : 6.1e-09 kicks/s, energy spread 9.1e+08 eV (9e-05 of E), turn 5e-11 rad
+5. ANY FILTER THAT ONLY DELAYS (kernel h >= 0, mean delay T).  For w < 1/(4T): Re g2 >= 3/4, |Im g2| <= 1/4, so |g2| + Im g2 >= 0.54.
+   sharp softening at  40 um: pairs up to 6.3e+05 eV allowed, so T >= 2.6e-22 s; neutron star at 370 km/s: a >= 1.3e-08 m/s^2, stops in 8.7e+05 yr
+   sharp softening at  10 um: pairs up to 1.3e+05 eV allowed, so T >= 1.2e-21 s; neutron star at 370 km/s: a >= 6.4e-08 m/s^2, stops in 1.8e+05 yr
+   sharp softening at   1 um: pairs up to 5.3e+03 eV allowed, so T >= 3.1e-20 s; neutron star at 370 km/s: a >= 1.6e-06 m/s^2, stops in 7.3e+03 yr
+6. PULSAR DATA.  J1713+0747 (1802.09206): alpha3 < 4e-20, a = (alpha3/3)s_p 2 pi nu v (their eqs 16, 19); de/dt = 3 a/(2 V_O)
+   from alpha3: a < 1.1e-12 m/s^2 at 370 km/s;  from |de/dt| < 2.5e-17 /s: a < 1.0e-12 m/s^2
+   so T < 2.1e-26 s, hbar/T > 3.1e+10 eV
+   Double pulsar: self-drag shrinks the orbit at dP/dt = -3 Gamma P.  Decay agrees to 0.00013: Gamma < 6.1e-21 /s, T < 4.4e-29 s, hbar/T > 1.5e+13 eV
+7. LORENTZ VIOLATION FED INTO MATTER by one-graviton loops, of order G/tau^2: 5e-48 at 1/tau = 2.8e+04 eV

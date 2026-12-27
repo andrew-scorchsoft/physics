@@ -1,0 +1,19 @@
+one mode: n_T(k), kap = 0.5.  Limit pi c^2 rho/kap ~ 0.208
+  k=1 [0.1318, 0.1421, 0.1421, 0.1421]   no loss: [0.555, 7.179, 73.375]
+  k=10 [0.0165, 0.1385, 0.1407, 0.1407]   no loss: [0.021, 0.855, 10.17]
+one space dimension, N/T, all momenta:
+  T=    30  no loss 0.09912   kap=.5 0.02616
+  T=   300  no loss 0.17518   kap=.5 0.02620
+  T=  3000  no loss 0.25140   kap=.5 0.02620
+  T= 30000  no loss 0.32764   kap=.5 0.02620
+response of a cell centred a time 6 gamma before the end, kap=.5:   T/gamma = 12, 100
+  gamma=     1  0.3015  0.3131
+  gamma=     3  0.2783  0.3094
+  gamma=    10  0.2762  0.3086
+  gamma=    30  0.2761  0.3085
+  gamma=   100  0.2761  0.3085
+  gamma=   300  0.2761  0.3085
+and deep inside the run (centred 60 gamma before the end):  [0.001007, 0.001197, 0.001199]
+
+Three space dimensions, no loss, SMOOTH switching (a sin^2 window of length T=32): density with |k|<K
+   [(32, 7.63), (320, 91.51), (3200, 932.53), (32000, 9345.01)]   grows as K: not caused by sharp edges

@@ -1,0 +1,12 @@
+brute DIM=1 T=60 cut=0 seeds=40 points=72334 wrong f or b: 0 wrong L (patience): 0 wrong bundle (fast way): 0 window misses: 0
+brute DIM=1 T=60 cut=8 seeds=40 points=44531 wrong f or b: 0 wrong L (patience): 0 wrong bundle (fast way): 0 window misses: 0
+brute DIM=2 T=24 cut=0 seeds=20 points=72586 wrong f or b: 0 wrong L (patience): 0 wrong bundle (fast way): 0 window misses: 0
+brute DIM=2 T=24 cut=6 seeds=20 points=39095 wrong f or b: 0 wrong L (patience): 0 wrong bundle (fast way): 0 window misses: 0
+brute DIM=3 T=14 cut=0 seeds=8 points=40371 wrong f or b: 0 wrong L (patience): 0 wrong bundle (fast way): 0 window misses: 0
+brute DIM=3 T=16 cut=5 seeds=10 points=38755 wrong f or b: 0 wrong L (patience): 0 wrong bundle (fast way): 0 window misses: 0
+patience sorting DIM=1 T=1024 cut=50.4 seeds=10 points 208082 each: wrong L 0, bundle membership differs for 0 points
+patience sorting DIM=1 T=8192 cut=100.8 seeds=1 points 6867245 each: wrong L 0, bundle membership differs for 0 points
+Cuts against the whole diamond on the same points (cut 0 = whole diamond):
+cut DIM=1 T=256 cuts 31.7 0 points 19538 32676 seeds=200 L differs: 0 bundle differs: 0 mean r2 88.7000 88.7000 largest loss in bundle 14.30
+cut DIM=2 T=32 cuts 9 0 points 5067 8691 seeds=1000 L differs: 0 bundle differs: 0 mean r2 6.4168 6.4168 largest loss in bundle 6.71
+cut DIM=3 T=16 cuts 6.2 0 points 4829 8453 seeds=500 L differs: 0 bundle differs: 0 mean r2 3.1280 3.1280 largest loss in bundle 5.10

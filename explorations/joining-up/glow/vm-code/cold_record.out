@@ -1,0 +1,5 @@
+Record's average pull held at K = 1. Floor for independent noise is K/2 = 0.5
+  strength  0.5: read x directly: glow 0.5000, pull -1.000 | read with lowering operator: glow 0.5000 (K^2/4g = 0.5000), pull -1.000
+  strength    4: read x directly: glow 2.0312, pull -1.000 | read with lowering operator: glow 0.0625 (K^2/4g = 0.0625), pull -1.000
+  strength   16: read x directly: glow 8.0073, pull -1.000 | read with lowering operator: glow 0.0156 (K^2/4g = 0.0156), pull -1.000
+  strength   64: read x directly: glow 31.9943, pull -1.001 | read with lowering operator: glow 0.0039 (K^2/4g = 0.0039), pull -1.000

@@ -1,0 +1,6 @@
+gamma    best response of a cell placed near the start  (T = 80 gamma, then T = 800 gamma)
+      1   0.1670  0.1531
+      3   0.1198  0.1198
+     10   0.1168  0.1168
+    100   0.1165  0.1166
+   1000   0.1165  0.1166

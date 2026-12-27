@@ -1,0 +1,13 @@
+1. positive kernel, 40 um: least mean delay (discretised, so a rough guide) 4.0462499182823434e-21 Optimization terminated successfully. (HiGHS Status 7: Optim
+   coarser 4.050831539802904e-21 Optimization terminated successfully. (HiGHS Status 7: Optim
+2. boosts 5e+10 to 2e+13: some boost there has g(iM gam, iM gam v) <= 0.100
+2. boosts 5e+11 to 2e+14: some boost there has g(iM gam, iM gam v) <= 0.052
+2. boosts 5e+12 to 2e+15: some boost there has g(iM gam, iM gam v) <= 0.035
+2. boosts 7e+11 to 1e+16: some boost there has g(iM gam, iM gam v) <= 0.029
+2. boosts 1e+14 to 6e+16: some boost there has g(iM gam, iM gam v) <= 0.027
+3. T=20 k=0.60: n_T(k)=773.7841, right side of (rate) 17.8470, ratio 0.023; n E/T=99.470 vs pi rho(m^2)=120.276
+3. T=20 k=1.00: n_T(k)=731.7394, right side of (rate) 6.4305, ratio 0.009; n E/T=98.513 vs pi rho(m^2)=120.276
+3. T=60 k=0.60: n_T(k)=2639.2955, right side of (rate) 64.3002, ratio 0.024; n E/T=113.093 vs pi rho(m^2)=120.276
+3. T=60 k=1.00: n_T(k)=2513.0428, right side of (rate) 23.4148, ratio 0.009; n E/T=112.776 vs pi rho(m^2)=120.276
+3. T=150 k=0.60: n_T(k)=6815.4884, right side of (rate) 168.8288, ratio 0.025; n E/T=116.817 vs pi rho(m^2)=120.276
+3. T=150 k=1.00: n_T(k)=6502.1017, right side of (rate) 61.6307, ratio 0.009; n E/T=116.716 vs pi rho(m^2)=120.276

@@ -1,0 +1,7 @@
+1. Time domain, 12 random laws with memory: largest miss in the 10 entries used by (2) and (4): 0.3% (finite packets, so not zero)
+2. 4000 random steps made of local operations and messages (trace kept to 2e-13): |F21| / [sqrt(G2)(sqrt(A1)+sqrt(G1))] never above 1.0000
+   watch 1, kick 2: ratio [0.5, 0.6667, 1.0, 0.3333] (1 means that the rule is reached)
+   plain exchange force: (G1, A1, G2, |F21|) = 0.0 0.0 0.0 1.0
+3. Equation (6), 150 random cases: largest relative miss 1.6e-10
+   Sharper (5), G1+G2 >= sqrt(D1^2+|F21|^2) - D1: two-way laws never below 1.0000 of it; one-way pull, D2 = 0: at most 1.000000 of it (so it's sharp)
+   The proof's (5) is too low by a factor between 2.01 and 10.67

@@ -1,0 +1,56 @@
+\input{style}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 16\quad / \quad RESEARCH DRAFT}
+\vspace{9mm}
+
+{\sffamily\bfseries\fontsize{26}{31}\selectfont\color{ink}Mode stability at every wavelength\par}
+\vspace{2mm}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}Infinitely many charged horizons at fixed thermodynamic inputs\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\subsection*{Abstract}
+Can spatially varying disturbances eliminate the ambiguity in horizon area left by exact knowledge of mass density, charge density and chemical potential? We give a conditional counterexample in planar four-dimensional anti-de Sitter gravity. A single analytic action with one Maxwell field and one neutral scalar admits a sequence of nonextremal exteriors with the same three inputs and horizon area densities tending to zero. Each can have a positive definite local energy Hessian and admit no exponentially growing source-free ingoing Fourier mode at any real spatial momentum.
+
+Gravity 15 supplied the construction and controlled uniform perturbations. At nonzero momentum, a disturbance can mix scalar, electric and gravitational fields. The pointwise test previously used for this system fails along the sequence. We give two identities for the same integrated energy, one controlling the rapidly varying region near the boundary, the other effective near the horizon. They differ by an explicit derivative. We bound the cost of passing between them on a common interval, uniformly in the wave number.
+
+The resulting strict background inequalities survive the successive analytic corrections that put all the exteriors in one theory. The proof uses the master-field reduction and endpoint conditions of Gravity 12 and the existence argument of Gravity 15. We spell out those dependencies and provide an exact symbolic check of the two identities.
+
+\take{\textbf{A consequence for measurement.}\quad Even after excluding growing modes, every positive absolute error allowance in a common low-frequency band of dissipative shear lets infinitely many of these states fit the same zero record. Their temperatures differ and would distinguish them.}
+
+\subsection*{Scope}
+This is an existence result for specially chosen couplings. The scalar potential is unbounded below. We establish neither nonlinear stability nor global thermodynamic preference. No independent specialist has reviewed this draft.
+
+\newpage
+\section{The statement and its inputs}\label{setup}
+Use $A_G=16\pi G_4$, unit AdS radius, two planar spatial coordinates and a canonical neutral scalar. The action and exterior metric are
+\begin{align*}
+ I&=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}
+ \left[R_{\rm sc}-\tfrac12(\partial\phi)^2-U_{\rm pot}(\phi)
+                  -\tfrac14 Z(\phi)\mathcal F^2\right]\D^4x,\\
+ \D s^2&=b^{-2}\left[-f\D t_{\rm time}^2+\frac{\D b^2}{q^2f}+\D{\bf x}^2\right].
+\end{align*}
+The scalar has $U_{\rm pot}=-6-\phi^2+O(\phi^4)$ and $Z=1+O(\phi^2)$. Use dimension-one quantisation with vanishing quadratic source, no cubic boundary deformation, a flat boundary metric and fixed electric source. Thus $\phi=\alpha b+O(b^3)$ and $q(0)=f(0)=1$. Write $p=\phi_b$, $s=b^2p^2/4$, $v=qf$. A dot denotes $b\,\D/\D b$. The background equations of Gravity 15 (G15)~\cite{g15} give
+\[
+ \dot q=sq,\qquad \dot f=-b^3 C/q,\qquad C_b=-Q^2/(qZ),\qquad
+ A_t=(C-g)/Q,\quad g=C(h).
+\]
+Fix $C(0)=2$, $Q=g=1$. Require smooth endpoints, $p,q>0$ on $[0,h]$, $f>0$ for $0\le b<h$, $f(h)=0$, hence $v_b(h)=-h^2$.
+
+\take{\textbf{Theorem under the mode assumptions below.}\quad One pair of entire couplings $U_{\rm pot},Z$, real on the real line with $Z>0$ there, admits such exteriors with $h_{j+1}>2h_j$. On each, the local Hessian of the energy in entropy and charge densities is positive definite. There is no physical source-free ingoing mode proportional to $e^{\nu t_{\rm time}+iK x^1}$ with $\operatorname{Re}\nu>0$ for any real $K$. The data are
+\[
+ A_G\varepsilon=4/3,\qquad A_G\rho_{\rm charge}=1,\qquad
+ \mu=1,\qquad H_j=h_j^{-2},\qquad 4\pi T_j=h_j^2 .
+\]
+Here $H_j$ is area density and $A_G$ times entropy density equals $4\pi H_j$.}
+
+\subsection{Dependencies}
+We use G15's smooth extension, regular shooting, analytic matching and local Hessian argument with tighter parameter choices. We assume the physical mode reduction of Gravity 12 (G12)~\cite{g12}, including completeness modulo gauge and the necessary endpoint conditions reviewed in Section~\ref{modes}. Isotropy reduces nonzero momenta to $K>0$. Here $K$ always means a wave number. G15 used that letter for the inverse gauge coupling.
+
+The extra step is to control the coupled longitudinal form. Sections~\ref{input}--\ref{test} give a sufficient test independent of $K$. Sections~\ref{extend}--\ref{analytic} show how to meet it. This selects a sequence within the G15 construction, with no assertion for arbitrary choices of its parameters.
+\input{proof}
+\input{extension}
+\input{context}
+\end{document}

@@ -1,0 +1,7 @@
+1. Coordinate-shift identity: X(shift xi, h2) + T(P).L_xi h2 = 0 on shell (relative error)
+  Dirac leg 1: 7.3e-16   no spin connection: 0.16
+  Dirac leg 2: 6.0e-16   no spin connection: 1.25
+  light leg 1: 5.2e-16
+  light leg 2: 1.2e-15
+  Proca leg 1: 1.7e-15
+  Proca leg 2: 6.2e-15

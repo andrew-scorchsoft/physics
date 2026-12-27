@@ -1,0 +1,113 @@
+\newpage
+\section{Fix the next horizon before extending the law}\label{smooth}
+Use the G15 representation of the law by two even real functions $A,B$,
+\begin{equation}\label{law}
+ W(0)=1,\qquad W_\phi=\tfrac14\phi e^{\phi^2 A(\phi)},\quad
+ U=8W_\phi^2-6W^2,\quad Z=e^{-\phi^2 B(\phi)} .
+\end{equation}
+At every finite analytic stage let $A=-a$ plus a finite sum of Gaussian convolutions of compactly supported smooth functions, with $a>0$ fixed. Thus $A\to-a$ at either real end and $W_\phi$ is integrable there. Start with $A=-a,B=0$. Then $W=1+(1-e^{-a\phi^2})/(8a)$. Choose $a$ large enough that $\sup_{\R}W<L_1$ and $\sup_{\R}U<-2$.
+
+\subsection{Induction hypothesis}
+Suppose the current entire law has matched the first $n-1$ exteriors and
+\[
+ \sup_{\R}W<L_n,\qquad \sup_{\R}U<-2 .
+\]
+We must add one exterior at the \emph{prescribed} $h^3=21 L_n/8$, keeping all earlier matches. First make smooth changes above a positive field cutoff $S_0$ beyond all protected intervals. Reflect them evenly on the negative ray. Every shot uses only positive fields away from the boundary. The analytic step is in Section~\ref{analytic}.
+
+Follow G15, Sections 3--4, with $\xi=\alpha b$. On finite $\xi$ intervals the old charged shot tends as $\alpha\to\infty$ to the neutral flow
+\[
+ f=1,\qquad q=W,\qquad
+ \frac{\D\phi}{\D\log\xi}=4W_\phi/W,\qquad \phi=\xi+O(\xi^3).
+\]
+Indeed the boundary chart has mass and squared flux proportional to $\alpha^{-3}$ and $\alpha^{-4}$ in these units. The limiting flow reaches every finite positive field since $W_\phi>0$ there. Choose fixed $0<\xi_0<\xi_1$ with $\phi(\xi_0)>S_0$ and $u_{\rm wall}=4(W_\phi/W)^2<1/2$ over the join. We may move $S_0$ arbitrarily far out before these choices, since $W_\phi\to0$ for this finite-stage law.
+
+\subsection{The join}
+Put $b_i=\xi_i/\alpha$ and $x=b/h$. On $[b_0,b_1]$ blend the old $u,C$ to
+\[
+ u=k,\qquad C=2-\sqrt{x},
+\]
+using a fixed smooth nondecreasing switch $\chi(\xi)$ from zero to one, constant in end collars. Use those final formulae up to $h$. Integrate $\dot q=uq$ from $q(0)=1$. As $k\downarrow0$ and $\alpha\to\infty$,
+\[
+ q_1=q(b_1)\longrightarrow \bar q
+ =W(\phi(\xi_0))\exp\!\int_{\xi_0}^{\xi_1}(1-\chi)u_{\rm wall}\,\D\log\xi
+ \le W(\phi(\xi_1))<L_n .
+\]
+Both field values on the right are on the limiting wall. This strict room below $L_n$ is essential.
+
+\newpage
+\section{Tuning a finite horizon exactly}\label{tune}
+Write $d=3-k$, $J(k)=2/d-1/(d+1/2)$ and $R=b^3/q$. G15 first fixed $k>0$ and then increased $\alpha$ until the horizon was far away. Instead fix a compact interval
+\[
+ 0<\tau_-<\log(L_n/\bar q)<\tau_+,\qquad
+ \alpha=\exp(\tau/k),\qquad \tau\in[\tau_-,\tau_+] .
+\]
+All limits on this page hold uniformly in that interval at this fixed step. On the power segment $x\ge x_1=b_1/h$,
+\begin{align}
+ q&=q_1(b/b_1)^k,\qquad q_h=q_1(h/\xi_1)^k e^\tau,\qquad
+ R=\lambda x^d,\quad \lambda=h^3/q_h ,\nonumber\\
+ F:=1-f&=R\left(\frac2d-\frac{\sqrt x}{d+1/2}\right)+E_0,\qquad
+ |E_0|=O(b_1^3).\label{F}
+\end{align}
+Indeed $\dot F=RC$ and $0\le F(b_1)\le2b_1^3/3$. Both $C$ profiles decrease on the join and $\sqrt x$ dominates the old drop $2-C_{\rm old}=O(1/\alpha)$. The switch thus keeps $C_b<0$.
+
+Since $J(0)=8/21$, evaluating at $h$ gives
+\[
+ F(h)=h^3 J(k)/q_h+E_0\longrightarrow L_n e^{-\tau}/\bar q .
+\]
+This limit is above one at the left endpoint and below one at the right. The finite-$k$ map is continuous. Choose a root $F(h)=1$ for each sufficiently small $k$. Positivity of $RC$ gives $f>0$ before $h$. The horizon is simple, $C(h)=1$, and at any such root
+\begin{equation}\label{qh}
+ q_h=\frac{h^3J(k)}{1-E_0}\longrightarrow L_n,\qquad
+ \lambda\longrightarrow21/8 .
+\end{equation}
+
+\take{\textbf{Two different costs of radial length.}\quad On the power segment,
+\[
+ \log(q_h/q_1)=k\log(h/b_1)=\tau+O(k),\qquad
+ \phi(h)-\phi(b_1)=2\sqrt k\log(h/b_1)=2\tau/\sqrt k+O(\sqrt k).
+\]
+The first quantity remains finite as the second diverges. The long interval fits near the AdS boundary even though the horizon coordinate is fixed.}
+
+\subsection{Recovering the law}
+Integrate $\dot\phi=2\sqrt u$ and use the G15 inverse equations for $Q=1$,
+\begin{equation}\label{reconstruct}
+ 1/Z=-q C_b,\qquad U=-2q^2[(3-u)f+R(C-\dot C/4)].
+\end{equation}
+The positive scalar slope makes these functions single-valued on the segment. We next check the continuation of $W$ and the stability estimates for the simultaneous limit in this section.
+
+\newpage
+\section{Keeping the superpotential bounded}\label{barrier}
+Let $y=W/q$. The increasing branch of~\eqref{law} under~\eqref{reconstruct} requires
+\begin{equation}\label{ode}
+ \dot y=\sqrt{u[3y^2-(3-u)f-R(C-\dot C/4)]}-uy .
+\end{equation}
+Constants may depend on the old law and the fixed bracket for $\tau$. Put $b_*=kh$. The error $b_1^3$ decays faster than every power of $k$. On the old prefix $u\asymp(\alpha b)^2$ and on the join $k\le u\le1$ for small $k$. Consequently
+\begin{equation}\label{budget}
+ \int_0^{b_*}\frac R u\,\D\log b
+ \le O(\alpha^{-3}/k)+\frac{\lambda k^{d-1}}{d}=O(k^2),
+ \qquad \sup_{b\le b_*}R/u=O(k^2).
+\end{equation}
+Here $k^{-k}$ stays bounded. Also $F/R$ stays bounded by $2q_h/3$ and $C,\dot C$ stay bounded throughout.
+
+\subsection{Rechecking the positive branch}
+For clarity, the cancellation from G15, Section 5 uses
+\[
+ B_0=\frac{y-1+F/2}{R}-\frac C6,\qquad
+ V=3(y^2-1)+(3-u)F-R(C-\dot C/4).
+\]
+For each fixed shot $B_0\to0$ at the boundary by the absent cubic terms in $W,q$. While $|B_0|\le1$, both $y-1$ and $V$ are $O(R)$. The root in~\eqref{ode} is $u+V/2+O(V^2/u)$ by~\eqref{budget}. Using $\dot R=(3-u)R$ gives $\dot B_0=-\dot C/24+O(R/u)$, hence $B_0=(2-C)/24+O(k^2)$. This precludes exit and keeps the root positive through $b_*$. By~\eqref{F} there,
+\[
+ \frac{y-1}{R}=-\frac{k}{3d}+\sqrt k
+ \left(\frac1{2(d+1/2)}-\frac18\right)+O(k^2)>0 .
+\]
+The bracket tends to $1/56$. On $k\le x\le1$ the radicand divided by $u$ at $y=1$ exceeds $k$ by
+\[
+ R\sqrt x\left(\frac78-\frac d{d+1/2}\right)+d E_0>0 .
+\]
+Again the coefficient tends to $1/56$, and $E_0=o(k^{d+1/2})$. Thus $y$ cannot cross down through one.
+
+\subsection{The upper estimate}
+On just this last interval~\eqref{ode} gives $\dot y\le\sqrt{3k}\,y$. It follows that
+\[
+ 1<y(h)\le(1+O(k^d))\exp(\sqrt{3k}\,|\log k|)=1+o(1).
+\]
+By~\eqref{qh}, $W(\psi)\to L_n$ at $\psi=\phi(h)$. Applying this crude bound over the entire power segment would lose control, since its logarithmic length is of order $1/k$.

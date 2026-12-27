@@ -1,0 +1,13 @@
+1. One body on its own (K = 0). Uncorrelated device: least noise 2 Ks = 2.6
+   Correlated device: choose Szf = -Ks Szz, then the noise is 1/Szz: [1.0, 0.01, 0.0001]
+   So a record's noise CAN be cancelled if other noise is tied to it.
+   That is why the glow theorem has to assume that other noise is independent.
+
+2. Two bodies. Least value of det S / (4 K^2): 0.9999999999998375
+   Least value of max(S_AA, S_BB) / (2 K):      1.0033956877737114
+   A quiet A needs a loud B: least S_BB given S_AA (S_AA S_BB / 4K^2 >= 1):
+   S_AA <= 0.1:  S_BB >= 19.5999   (4K^2/S_AA = 19.6000)
+   S_AA <= 0.01:  S_BB >= 199.5653   (4K^2/S_AA = 196.0000)
+
+The trick darkens one body, never both. The no-entangling theorem makes no independence
+assumption, so it still covers this. The paper itself treats massive bodies, not fields.

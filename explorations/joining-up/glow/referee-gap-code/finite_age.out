@@ -1,0 +1,29 @@
+brute force / formula at M=2.6m: 0.9958405198169235
+budget 1e-17 J/m^3 = 6.24e-05 eV/cm^3
+  electron mass  budget 6.2e-05 eV/cm^3, M<4 m: K=5.72e+09 eV, K/m=11201.0, kick boost (K/2)/Q = 7.5e+11 (52 um)  1.5e+16 (1 m)
+  electron mass  budget 6.2e-05 eV/cm^3, M<1e+09 m: K=1.78e+08 eV, K/m=348.7, kick boost (K/2)/Q = 2.3e+10 (52 um)  4.5e+14 (1 m)
+  electron mass  budget 5.8e-07 eV/cm^3, M<4 m: K=1.20e+09 eV, K/m=2354.9, kick boost (K/2)/Q = 1.6e+11 (52 um)  3.0e+15 (1 m)
+  electron mass  budget 5.8e-07 eV/cm^3, M<1e+09 m: K=7.03e+07 eV, K/m=137.5, kick boost (K/2)/Q = 9.3e+09 (52 um)  1.8e+14 (1 m)
+  electron mass  budget 6.2e-03 eV/cm^3, M<4 m: K=2.66e+10 eV, K/m=51990.4, kick boost (K/2)/Q = 3.5e+12 (52 um)  6.7e+16 (1 m)
+  electron mass  budget 6.2e-03 eV/cm^3, M<1e+09 m: K=4.47e+08 eV, K/m=874.9, kick boost (K/2)/Q = 5.9e+10 (52 um)  1.1e+15 (1 m)
+  neutral pion   budget 6.2e-05 eV/cm^3, M<4 m: K=2.70e+08 eV, K/m=2.0, kick boost (K/2)/Q = 3.6e+10 (52 um)  6.8e+14 (1 m)
+  neutral pion   budget 6.2e-05 eV/cm^3, M<1e+09 m: K=2.70e+08 eV, K/m=2.0, kick boost (K/2)/Q = 3.6e+10 (52 um)  6.8e+14 (1 m)
+  neutral pion   budget 5.8e-07 eV/cm^3, M<4 m: K=2.70e+08 eV, K/m=2.0, kick boost (K/2)/Q = 3.6e+10 (52 um)  6.8e+14 (1 m)
+  neutral pion   budget 5.8e-07 eV/cm^3, M<1e+09 m: K=2.70e+08 eV, K/m=2.0, kick boost (K/2)/Q = 3.6e+10 (52 um)  6.8e+14 (1 m)
+  neutral pion   budget 6.2e-03 eV/cm^3, M<4 m: K=2.70e+08 eV, K/m=2.0, kick boost (K/2)/Q = 3.6e+10 (52 um)  6.8e+14 (1 m)
+  neutral pion   budget 6.2e-03 eV/cm^3, M<1e+09 m: K=2.70e+08 eV, K/m=2.0, kick boost (K/2)/Q = 3.6e+10 (52 um)  6.8e+14 (1 m)
+electron pairs: energy density at K = 40 MeV .. 10 GeV (eV/cm^3) ['3.3e-08', '3.4e-06', '8.5e-04', '3.5e-01', '3.5e+04']
+formation time K/Q^2 at K=0.3 GeV: 52 um 1.4e-02 s, 1 m 5.1e+06 s; age 4.4e17 s
+exactly relativistic, finite age only (need K/Q^2 < T): overshoot of budget, M < 4 m only
+  coherent for age      kicks 52um-0.001 m  Kmax=2.6e+25 eV  electron log10(overshoot)=46; vs critical density 5e3 eV/cm^3: 38
+  coherent for age      kicks 52um-0.001 m  Kmax=2.6e+25 eV  pion     log10(overshoot)=60; vs critical density 5e3 eV/cm^3: 53
+  coherent for age      kicks 52um-1 m  Kmax=2.6e+19 eV  electron log10(overshoot)=29; vs critical density 5e3 eV/cm^3: 21
+  coherent for age      kicks 52um-1 m  Kmax=2.6e+19 eV  pion     log10(overshoot)=43; vs critical density 5e3 eV/cm^3: 36
+  coherent for 100 Mpc  kicks 52um-0.001 m  Kmax=6.1e+23 eV  electron log10(overshoot)=41; vs critical density 5e3 eV/cm^3: 33
+  coherent for 100 Mpc  kicks 52um-0.001 m  Kmax=6.1e+23 eV  pion     log10(overshoot)=56; vs critical density 5e3 eV/cm^3: 48
+  coherent for 100 Mpc  kicks 52um-1 m  Kmax=6.1e+17 eV  electron log10(overshoot)=24; vs critical density 5e3 eV/cm^3: 16
+  coherent for 100 Mpc  kicks 52um-1 m  Kmax=6.1e+17 eV  pion     log10(overshoot)=39; vs critical density 5e3 eV/cm^3: 31
+  coherent for 10 kpc   kicks 52um-0.001 m  Kmax=6.1e+19 eV  electron log10(overshoot)=29; vs critical density 5e3 eV/cm^3: 21
+  coherent for 10 kpc   kicks 52um-0.001 m  Kmax=6.1e+19 eV  pion     log10(overshoot)=44; vs critical density 5e3 eV/cm^3: 36
+  coherent for 10 kpc   kicks 52um-1 m  Kmax=6.1e+13 eV  electron log10(overshoot)=12; vs critical density 5e3 eV/cm^3: 4
+  coherent for 10 kpc   kicks 52um-1 m  Kmax=6.1e+13 eV  pion     log10(overshoot)=27; vs critical density 5e3 eV/cm^3: 19

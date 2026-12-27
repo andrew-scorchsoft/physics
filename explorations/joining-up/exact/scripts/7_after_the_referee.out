@@ -1,0 +1,25 @@
+A. leaky bosons, kap = 0.5: n_T(k) at k = 1, 10 for T = 10, 100, 1000: [[0.1307, 0.141, 0.141], [0.0165, 0.1385, 0.1407]]
+   T=   30: N/T with the leak 0.0261,  without 0.0987
+   T=  300: N/T with the leak 0.0262,  without 0.1748
+   T= 3000: N/T with the leak 0.0262,  without 0.2510
+B. cell centred 6 gamma before the end, T = 100 gamma: [0.3131, 0.3094, 0.3085, 0.3085]   60 gamma before the end: [0.001, 0.0012]
+
+C. M packets h_i and M packets g_j. Each pair (i,j) meets once, in cell psi_ij. Kicks |0><v_ij| x squeeze(i,j; u),
+   v_ij = sqrt(q) O + e^{iu} sqrt(p) psi_ij, p = M q, burst size n. Exact: r = sqrt(pq n(n+1)), n_h = n_g = M q n, heat of psi_ij in each = p n.
+     M     burst n     chance of any kick   n_h      n_h/(r sqrt(M))   excess heat   n_h(1+n_h) >= M r^2
+      4        4.33       0.50             0.5407    0.9012           0.0e+00       True
+     16        37.9       0.50             1.1845    0.9871           0.0e+00       True
+     64         307       0.50             2.3961    0.9984           0.0e+00       True
+    256    2.46e+03       0.50             4.7990    0.9998           0.0e+00       True
+   1024    1.97e+04       0.50             9.5998    1.0000           0.0e+00       True
+
+   Direct check for M = 2, small burst, by building the output in Fock space (4 modes, cut-off 9):
+   n_h, r, excess = [0.025, 0.03953, 0.0] ; formulas: [0.025, np.float64(0.03953), 0.0]
+
+D. rk4 on covariances (vacuum = 1/2). The field gets -lam*(record of q1+q2). Least disturbance G = lam^2/(4 sig).
+    shared loss of coherence   least symplectic value (legal if >= 0.5): 0.5000;  after partial transpose (entangled if < 0.5): 0.4728
+    each species on its own    least symplectic value (legal if >= 0.5): 1.0068;  after partial transpose (entangled if < 0.5): 0.8722
+
+real	0m15.741s
+user	0m16.025s
+sys	0m0.012s

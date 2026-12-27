@@ -1,0 +1,21 @@
+1. single-step CP test, chi=1.3,N=0.4; threshold K=chi^2/4N
+   K/K_thr=0.80  min eig=-1.63e-01
+   K/K_thr=0.95  min eig=-3.79e-02
+   K/K_thr=1.00  min eig=-2.44e-16
+   K/K_thr=1.05  min eig=-2.47e-16
+   K/K_thr=1.20  min eig= 9.91e-16
+1b. min of v(N+K)v/|v chi v| over random matrices = 1.5766 (must be >=1)
+1b. polar choice: tr(N+K)=16.320395, sum of singular values=16.320395 (bound attained)
+2. sum_pol |T|^2/m^4 (frame-independent?), trace, conservation
+   2.000000  1.6e-14 4.0e-14
+   2.000000  2.7e-14 1.3e-13
+   2.000000  8.9e-16 2.0e-15
+   2.000000  2.2e-15 5.3e-15
+   TrW/m^4 = 0.039789 ; 1/(8pi)=0.039789
+3. MC rate / [G mu^4 L^2/32pi^3]; exact finite-ratio integral alongside
+   L/mu=   1  MC 0.6155 +- 0.0008   quad 0.6156
+   L/mu=   5  MC 0.9478 +- 0.0007   quad 0.9472
+   L/mu=  30  MC 0.9973 +- 0.0006   quad 0.9972
+4. oscillating |chi|=1.4389 Im=-1.3855 : excite/de-excite rates 2.8245 0.0534 ; |chi|-+|Im| = 0.0534 2.8245
+4. delta-like  |chi|=0.2902 Im=-0.0691 : excite/de-excite rates 0.3593 0.2211 ; |chi|-+|Im| = 0.2211 0.3593
+4. decaying    |chi|=0.7741 Im=-0.6978 : excite/de-excite rates 1.4720 0.0763 ; |chi|-+|Im| = 0.0763 1.4720

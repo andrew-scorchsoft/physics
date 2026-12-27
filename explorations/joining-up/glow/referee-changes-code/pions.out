@@ -1,0 +1,24 @@
+kick integral at q^2 = 0.05: exact 1.0592e-01, log formula 1.0592e-01, ratio 1.0000
+kick integral at q^2 = 0.5: exact 4.6136e+00, log formula 4.6137e+00, ratio 1.0000
+kick integral at q^2 = 5.0: exact 1.4560e+01, log formula 1.4560e+01, ratio 1.0000
+q^2, worst mix, trace only, Einstein, f2 at each kick, conservation error
+[[ 3.000e-03  5.850e-12  7.448e-12  2.656e-10  2.500e-02 -2.750e-01
+   1.736e-09]
+ [ 3.000e-02  5.365e-08  6.826e-08  2.529e-06 -2.750e-01  2.500e-02
+   2.098e-11]
+ [ 1.000e-01  5.357e-06  6.783e-06  2.766e-04 -2.250e-01  2.500e-02
+   2.625e-12]
+ [ 3.000e-01  2.494e-04  3.139e-04  1.645e-02 -1.500e-01  2.500e-02
+   3.542e-13]
+ [ 1.000e+00  7.107e-03  8.638e-03  9.075e-01 -1.000e-01  2.500e-02
+   1.130e-13]
+ [ 3.000e+00  4.447e-02  5.292e-02  1.964e+01  0.000e+00 -1.500e-01
+   5.308e-14]
+ [ 1.000e+01  9.310e-02  1.080e-01  3.388e+02 -5.000e-02  0.000e+00
+   4.718e-14]
+ [ 1.000e+02  4.138e-02  4.138e-02  4.162e+04  0.000e+00  0.000e+00
+   4.783e-14]]
+no pair spin 0       by 0.3 GeV 4.0e+01 eV/cm3; passed at ['0.2720', '0.2708'] GeV; excess [43.2 38.3 26.3] ; kicks 52 to 104 um only: 2.0e-01
+everything           by 0.3 GeV 1.2e+04 eV/cm3; passed at ['0.2700', '0.2700'] GeV; excess [43.5 38.6 26.6] ; kicks 52 to 104 um only: 5.9e+01
+any mix, spin 4 up   by 0.3 GeV 3.3e-02 eV/cm3; passed at ['0.2823', '0.2761'] GeV; excess [41.9 37.1 25.1] ; kicks 52 to 104 um only: 1.6e-04
+boost at 52 um: 3.6e+10, at 104 um 7.1e+10

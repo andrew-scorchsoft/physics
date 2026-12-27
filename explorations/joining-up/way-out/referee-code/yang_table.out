@@ -1,0 +1,4 @@
+J0737 table tau 1.14e-32  their(4.1)->1.05e-32  correct(observed Pdot) 8.46e-27  ratio correct/table 7.4e+05; force*v / printed = v = 2.08e-03; quad ratio 288
+B1534 table tau 2.44e-34  their(4.1)->5.58e-34  correct(observed Pdot) 1.09e-27  ratio correct/table 4.4e+06; force*v / printed = v = 1.32e-03; quad ratio 288
+B1913 table tau 1.06e-35  their(4.1)->5.21e-35  correct(observed Pdot) 6.72e-28  ratio correct/table 6.3e+07; force*v / printed = v = 1.46e-03; quad ratio 288
+B2127 table tau 7.28e-34  their(4.1)->6.70e-34  correct(observed Pdot) 1.66e-26  ratio correct/table 2.3e+07; force*v / printed = v = 1.43e-03; quad ratio 288

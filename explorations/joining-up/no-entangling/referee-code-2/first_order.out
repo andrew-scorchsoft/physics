@@ -1,0 +1,22 @@
+1. Patches. Spiky, framed noise that obeys (2) point by point, summed over patches of 1 to 40 points
+   (4') broken 0 times, least ratio 1.0148; (5) on patches broken 0 times, least ratio 1.0002
+   split with smoothing 1e-01: max(|phi1|^2-|psi|) = +0.0e+00, max||phi2|^2-|psi|| = 3.7e-02
+   split with smoothing 1e-03: max(|phi1|^2-|psi|) = +0.0e+00, max||phi2|^2-|psi|| = 3.7e-04
+   split with smoothing 1e-05: max(|phi1|^2-|psi|) = +0.0e+00, max||phi2|^2-|psi|| = 3.7e-06
+2. Is the chance of a packet a number of particles, or of its square? One-species kicks, however violent
+   <ab> =     0.1: amplitude of exactly one pair 0.0985 (never over 1/2), its chance 0.0097 <= chance of any pair 0.0098 <= pairs 0.009902
+   <ab> =     1.0: amplitude of exactly one pair 0.4859 (never over 1/2), its chance 0.2361 <= chance of any pair 0.3820 <= pairs 0.618
+   <ab> =    10.0: amplitude of exactly one pair 0.2934 (never over 1/2), its chance 0.0861 <= chance of any pair 0.9049 <= pairs 9.512
+   <ab> =  1000.0: amplitude of exactly one pair 0.0316 (never over 1/2), its chance 0.0010 <= chance of any pair 0.9990 <= pairs 999.5
+   So with one-species kicks a violent kick can't fake a big response. With joint kicks the response is <ab> itself.
+3. Section 5.2 totals, integrated over (k, s) by nested adaptive quadrature
+   s = 5, k < 10: 0.4319   s = 5, k < 100: 0.4396   s = 5, k < 300: 0.4396
+   c w^5             : total over s > 4 = 123.2
+   c w^1.5 (1+k^2)^2 : total over s > 4 = 1015.1
+   zeros of p^2 + e p^1.5 + 1 with Re p > 0, by the argument principle: 0 0 0 0 0 
+4. Cut-off formula: integral of d3k/(2w) over w < E
+   117.47603613  117.47603613
+   10.23022803  10.23022803
+5. Section 5.1: energy times the order-dependent energy shift, 1+1 dimensions, by principal values
+   p = 0, 1, 3, 10: [0.279, 0.452, 0.278, 0.05]   (a scalar shift would give a constant)
+6. Stress tensors: least of |boosted T|^2 / |T|^2 for spatial symmetric T, 20000 random boosts: 1.0000

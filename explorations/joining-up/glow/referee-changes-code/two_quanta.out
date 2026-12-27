@@ -1,0 +1,11 @@
+A. kicks (w1, k) and (w2, -k), pair energy w1+w2.  Amplitude over exact X, or X + 2 m^2 for two decoherence kicks
+   cos 0.00: X =  -1.0279;  ff  -1.0279   fx  -1.0279   xx   0.9721 (X+2 = 0.9721)
+   cos 0.45: X =  -0.9462;  ff  -0.9461   fx  -0.9461   xx   1.0539 (X+2 = 1.0538)
+   cos 0.95: X =  -0.5140;  ff  -0.5139   fx  -0.5139   xx   1.4861 (X+2 = 1.4860)
+B. overlap matrix G = [[M,-iF/2],[iF/2,D]]: positive exactly when the weight of (histories, record) is
+   disagreements in 400: 0
+   without spin 0: chance = N1 N2 sum|X'|^2 to 8e-16;  least chance/floor = 1.0114 (theorem: >= 1)
+   with spin 0 kept: least chance/(|F1 F2| sum|X|^2) = 0.0294   (below 1 means the old bound is false)
+C. floor for F = 1/Q^2 and F = 1/Q (pure friction): (1/2) int d4p1 |F1 F2| <|X'|^2>, kicks with Q > 0.1 m, pair mass 3 m
+   1/Q^2: rapidity 0: 10.88 +- 0.02   rapidity 1: 10.88 +- 0.02   rapidity 3: 10.88 +- 0.02
+   1/Q^1: rapidity 0: 14.08 +- 0.02   rapidity 1: 14.08 +- 0.02   rapidity 3: 14.08 +- 0.02

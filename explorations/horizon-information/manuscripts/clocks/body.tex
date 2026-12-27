@@ -1,0 +1,191 @@
+\begin{abstract}
+Two falling clocks can move apart exactly as they would in an expanding universe while every sphere around them shrinks. Which measurements along a radial line can tell the two apart? In spherical symmetry the answer is short. Fix the radial metric. Matching the focusing of light in both radial directions, and the reduced equation for spherical waves, matches every component of the stress except one combination, the energy density minus the radial pressure. That component, together with the size of the sphere, decides whether the sphere is trapped or the time-reverse of trapped. Whether spheres shrink or grow is a further reading. For a radial metric of de Sitter type, all the ambiguous geometries are the known dilaton solutions of two-dimensional de Sitter gravity, shifted by a constant. This gives in one stroke the extra matter tension they need, and the size of the largest laboratory that can be fooled. If the wave test is dropped and $\Lambda<H^2$, the strong energy condition still limits how far one family of clocks can separate. Comparing sphere sizes along two independent radial directions breaks the ambiguity. So do calibrated field readings across an interval in each radial direction. Most ingredients are known, and we say which. The note is a caution for arguments that read cosmic expansion off radial clocks.
+\end{abstract}
+
+\section{Two clocks and a shrinking sphere}
+
+Two people fall side by side along one radial line. They exchange light signals and find that they move apart as $e^{HT}$. They might conclude that they live in an expanding universe. But their signals measure lengths \emph{along} the line. They say nothing about the area of the spheres that the two pass through, and inside a black hole those spheres shrink.
+
+How much more must they measure? We add two stronger tests. One is the focusing of narrow light beams sent along the line both ways. The other is the equation obeyed by spherical waves, in the form usually used in calculations. Even with all of this, a shrinking region can pass. The point of this note is to say exactly why, and what it costs.
+
+\take{Clocks, beams and reduced waves on a radial line fix the pull of gravity along the line and the sideways pressure. They leave out one number, the energy density minus the radial pressure. That number, together with the size of the sphere, decides whether the sphere is trapped \emph{or the time-reverse of trapped}. Whether the sphere is shrinking or growing is a separate reading.}
+
+This version replaces three longer drafts, Gravity 24 (version 1), 25 and 28. They remain available for detailed constructions \cite{drafts}. We found on review that they share the lemma below.
+
+\section{What radial measurements determine}
+
+Use $G=c=1$ and write a spherical spacetime as
+\begin{equation}\label{eq:metric}
+ g=h+R^2d\Omega^2,\qquad M_{ab}=\frac{\nabla_a\nabla_bR}{R},\qquad U=\frac{\Box_hR}{R},
+\end{equation}
+where $h$ is the two-dimensional radial metric, with Gauss curvature $K$, and $R>0$ is the areal radius. De Sitter space with expansion rate $H$ has $K=H^2$. All derivatives belong to $h$. Let $\ell_\pm$ be the two future radial null directions. A sphere is trapped, or its time-reverse, when $|\nabla R|^2<0$. It is future trapped when in addition $R$ decreases to the future.
+
+What do the three tests measure?
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item Clocks and light signals on the line measure $h$.
+\item A narrow radial beam with affine tangent $l$ has angular diameter distance obeying $D''=M(l,l)D$. The beams measure $N_\pm=M(\ell_\pm,\ell_\pm)$.
+\item A spherical massless test field $\phi$ obeys $(\Box_h-U)\psi=0$ for $\psi=R\phi$. This reduced equation contains $U$.
+\end{itemize}
+
+Let $T$ be the total stress, with any cosmological constant counted in it. Let $\rho$, $p_r$ and $p_\perp$ be its energy density, radial pressure and sideways pressure, so that $\rho-p_r$ is minus the trace of $T$ over the radial plane.
+
+\begin{proposition}\label{prop:stress}
+In any spherical spacetime
+\begin{equation}\label{eq:stress}
+ N_\pm=-4\pi T(\ell_\pm,\ell_\pm),\qquad U=K+8\pi p_\perp,
+\end{equation}
+\begin{equation}\label{eq:sign}
+ |\nabla R|^2=1-R^2\bigl[\,U+4\pi(\rho-p_r)\,\bigr].
+\end{equation}
+\end{proposition}
+\begin{proof}
+The Ricci tensor of \eqref{eq:metric} is $Kh_{ab}-2M_{ab}$ on the radial plane and $k-U$ on each unit direction along the sphere, where $k=(1-|\nabla R|^2)/R^2$. The scalar curvature is $2K-4U+2k$. So the Einstein tensor has null components $-2N_\pm$, sideways pressure $U-K$ and radial trace $2U-2k$.
+\end{proof}
+
+Matching $h$, $N_\pm$ and $U$ therefore matches the radial momentum fluxes and the sideways pressure exactly. Only $\rho-p_r$ is left, and by \eqref{eq:sign} it fixes the sign of $|\nabla R|^2$ once the radius is known. That sign doesn't separate a shrinking trapped sphere from its time-reverse. For example $h=-dT^2+dX^2$ with $R=1+\epsilon T$ or $1-\epsilon T$ gives the same data at $T=0$. The missing quantity is also the sectional curvature $k=2m/R^3$ of the sphere directions, with $m$ the Misner--Sharp mass.
+
+\subsection{How much freedom is left?}
+
+Suppose we know $h$ and all of $M$, but not $R$.
+
+\begin{proposition}\label{prop:freedom}
+On a connected region the solutions $R$ of $\nabla\nabla R=MR$ form a linear space of dimension at most three. If $R>0$ and $S$ are two of them, $R\,\nabla S-S\,\nabla R$ is a Killing field of $h$, and it vanishes identically only if $S/R$ is constant. The dimension is three on every small disc exactly when $h$ has constant curvature $K$ and $M=-Kh$.
+\end{proposition}
+\begin{proof}
+Along any curve the equation is a linear system for $(R,\nabla R)$, which gives the first claim. For $\omega=R\,dS-S\,dR$ one finds $\nabla_a\omega_b=\nabla_aR\nabla_bS-\nabla_aS\nabla_bR$, which is antisymmetric. If all initial values of $(R,\nabla R)$ are allowed, the integrability condition from commuting derivatives must hold identically. Its $\nabla R$ part gives $M=-Kh$, and its $R$ part then gives $\nabla K=0$. The converse is the same calculation.
+\end{proof}
+
+The Killing identity is Lemma~3.1 of He, Petersen and Wylie \cite{hpw}. It has a useful reading here. \emph{If the radial metric has no symmetry, there is no ambiguity.} The matched data fix $R$ up to a constant factor, and hence the sign of both expansions. The examples below all rely on a symmetry of $h$.
+
+\begin{corollary}\label{cor:rigid}
+Let the reference be an expanding Friedmann universe with scale factor $a(T)$, rate $\mathcal H=\dot a/a>0$ and spatial curvature $k_0$. If a future trapped region matches its $h$, $N_\pm$ and $U$, then $\dot{\mathcal H}=k_0/a^2$. The reference has constant curvature.
+\end{corollary}
+\begin{proof}
+Let $h=-dT^2+a^2dX^2$ and $W=aR_T-\dot aR$. The matching equations give $W_T=W_X=0$ and $P_{XX}+k_0P=\mathcal HW$ for $P=R/a$. Since $P_T=W/a^2$, a time derivative gives $W(\dot{\mathcal H}-k_0/a^2)=0$. Trapping forces $R_T<0$, hence $W<0$.
+\end{proof}
+
+A flat universe containing ordinary matter has $\dot{\mathcal H}<0$. No trapped region can imitate it in all three tests.
+
+\section{The de Sitter case}
+
+Now let $h$ have constant curvature $H^2$. The expanding reference in flat slicing is $h=-dT^2+e^{2HT}dX^2$ with $R_0=e^{HT}X$, and it has $N_\pm=0$.
+
+\begin{proposition}\label{prop:ds}
+Clocks and beams match this reference on a connected region if and only if
+\begin{equation}\label{eq:shift}
+  R=b+\varphi,\qquad \nabla_a\nabla_b\varphi=-H^2\varphi\,h_{ab},
+\end{equation}
+for a constant $b$. Then $\rho+p_r=0$ and
+\begin{equation}\label{eq:tension}
+  8\pi p_\perp=H^2\Bigl(\frac{2b}{R}-3\Bigr),\qquad |\nabla R|^2+H^2(R-b)^2=\text{constant}.
+\end{equation}
+The wave coefficient also matches if and only if $b=0$.
+\end{proposition}
+\begin{proof}
+$N_\pm=0$ means $\nabla\nabla R=\lambda h$ for a function $\lambda$. Taking a divergence and commuting derivatives gives $\nabla\lambda=2\nabla\lambda+H^2\nabla R$, so $\lambda=-H^2(R-b)$. The rest follows from Proposition~\ref{prop:stress} with $U=2\lambda/R$.
+\end{proof}
+
+The functions $\varphi$ are the dilaton solutions of Jackiw--Teitelboim gravity on two-dimensional de Sitter space. See Maldacena, Turiaci and Yang \cite[eqs.~(2.2)--(2.4)]{mty} and \cite[eq.~(2.13)]{second}. In that theory too, the sphere size is a separate field that radial clocks don't feel. The solutions and the first integral aren't ours. The shift $b$ is what an observer who skips the wave test cannot see.
+
+\subsection{Passing every test needs sideways tension}
+
+Let the matter sit beside an explicit cosmological constant $\Lambda$, and write $\lambda=\Lambda/H^2$. The matter's own sideways pressure is $H^2(2b/R-3+\lambda)/8\pi$. Since $\rho+p_r=0$, the strong energy condition asks for this to be nonnegative, that is
+\begin{equation}\label{eq:sec}
+   \frac{2b}{R}\ \ge\ 3-\lambda .
+\end{equation}
+Two consequences follow at once.
+
+\emph{The full test.} With $b=0$ and $\lambda<3$ condition \eqref{eq:sec} fails everywhere. A region that passes all three tests must be held up by sideways tension, and the matter breaks the strong energy condition. Without a cosmological constant the tension is $8\pi p_\perp=-3H^2$. The dominant energy condition can still hold.
+
+\emph{Clocks and beams alone.} Take $R=b-\alpha Xe^{HT}$ with $\alpha,X>0$, and follow clocks at fixed $X$. While the region is matched the separation of neighbouring clocks grows by the factor $(b-R_f)/(b-R_i)$, where $R_i>R_f>0$ are the first and last radii. If $\lambda<1$ and the matter obeys \eqref{eq:sec}, then $R_i\le2b/(3-\lambda)$ and
+\begin{equation}\label{eq:three}
+   \frac{b-R_f}{b-R_i}<\frac{3-\lambda}{1-\lambda}.
+\end{equation}
+Without a cosmological constant this is a factor of three. The number belongs to this family of clocks. With $\Lambda=0$ and $\alpha=b/(3H)$, another flat slicing of the same geometry approaches $3+2\sqrt2\simeq5.8$. For magnetic matter with causal laws, Gravity 25 constructs explicit laws that approach \eqref{eq:three}, and shows that for $\lambda>1$ one law allows any factor \cite{drafts}. That threshold matches charged Nariai solutions, where $H^2=\Lambda-Q^2/R^4<\Lambda$.
+
+\subsection{The largest laboratory that can be fooled}
+
+\begin{theorem}\label{th:width}
+In flat slicing, take a closed laboratory with ends at fixed $X$ over a finite time. Some future trapped region matches its clocks, beams and reduced waves if and only if its final proper width is less than $2/H$. The matching region can be placed inside a black hole that is asymptotically flat, has a smooth exterior and obeys the dominant energy condition.
+\end{theorem}
+
+In ordinary units the limit is $2c/H$. It has a simple meaning. The points within proper distance $1/H$ of one comoving observer are those inside that observer's event horizon. The limit is the diameter of this horizon. A laboratory can be fooled exactly when it fits, at its final time, inside the event horizon of a single de Sitter observer. The number depends on the slicing. On a static slice through the observer the corresponding proper width is $\pi c/H$.
+
+\begin{proof}
+By Proposition~\ref{prop:ds} with $b=0$ the matching radii with $W<0$ are
+\[
+ HR=\frac Aa+a(B-Ax^2),\quad a=e^{HT},\quad x=H(X-X_c),\quad A>0 .
+\]
+With $Z=a|x|$, positivity and strict trapping together read $Z^2-1<Ba^2/A<(1-Z)^2$. This is possible only if $Z<1$. At the final time both ends must therefore lie within $1/H$ of the same $X_c$, which proves necessity. If the width is below $2/H$, put $X_c$ at the midpoint and $B=0$. Both inequalities then hold throughout.
+
+It remains to add an exterior. With $B=0$ the first integral is $|\nabla R|^2=f(R)=-H^2R^2$. For fixed $R>0$ and every $x$ the trapped branch is $a=2A/\bigl(HR+\sqrt{H^2R^2+4A^2x^2}\bigr)$, so $(R,X)$ are coordinates on a product of intervals. There $h=-f\,dt^2+dR^2/f$ for the closed form $dt=(a^{-1}R_X\,dT+aR_T\,dX)/f$, and one such chart covers the laboratory. For any lapse $f$ set $q=1-(Rf)'$. Then $8\pi\rho=q/R^2=-8\pi p_r$ and $8\pi p_\perp=-q'/(2R)$. The dominant energy condition is $2q\ge|Rq'|$, and holds for $q=1+3H^2R^2$. Beyond the largest sampled radius change the slope $Rq'/q$ smoothly from its value there, which is below $2$, to $-2$, over an interval short enough to keep $q>1$ on it. Continue with slope $-2$. The condition is preserved. $Rf$ starts negative, decreases while $q>1$, then increases without bound once $q<1$. So $f$ has one simple zero $R_h$. The mass has a finite limit, and the end is asymptotically flat. In ingoing coordinates future causal curves have $dR/dv\le f/2$ or point inwards, so nothing from the laboratory crosses $R_h$ outwards. The centre is singular.
+\end{proof}
+
+If the wave test is dropped, no width limit survives. With $R=b-\alpha Xe^{HT}$ and $\alpha$ small enough, any finite laboratory with its labels suitably shifted fits inside a trapped region. Version 1 supplies an exterior for this case, more general matches with $B\ne0$, and a bound that tolerates small errors \cite{drafts}. That bound is weak in practice.
+
+\section{What would settle the question?}
+
+Suppose $h$, $N_\pm$ and $U$ are known. What is missing is the gradient of $\log R$, which has two components. Its sign in each null direction is what we want.
+
+\emph{Look sideways.} Two neighbouring clocks at different angles move together or apart at the rate at which $R$ changes along their path. If such a pair separates, the sphere isn't future trapped. If the pair approaches, one pair isn't enough, because clocks falling towards a hole from outside approach too. Two pairs with known, different radial velocities give the whole gradient of $\log R$, and so both expansions, without the radius. The curvature $k=2m/R^3$ also appears in the tides felt by an observer who moves across the radial line. With the radius it gives $|\nabla R|^2=1-kR^2$. That tells trapped from untrapped, but not shrinking from growing.
+
+\emph{Compare two spheres.} An observer who can measure the area of nearby spheres in both radial directions reads the signs off directly. Visser makes a closely related point about which horizons are locally observable \cite{visser}.
+
+\emph{Read a physical field.} The reduced wave $\psi=R\phi$ hides $R$, but the field $\phi$ doesn't. In effect a calibrated field sent along one side of a small region and read at the target gives the ratio of $R$ at two points. Two such readings, one for each radial direction, determine both expansions. This is the experiment of Gravity 28. If each reading has error $\delta$, the supplied coefficients have error $\eta$ and the region has side $s$ with $h_0\le s\le1$ in fixed units, the best worst-case error is of order
+\begin{equation}\label{eq:rate}
+  \delta+\sqrt{\delta\eta}+\eta h_0 .
+\end{equation}
+This is the least value of $\delta/s+\eta s$. All three terms are those of the classical problem of differentiating a noisy function with a bounded second derivative. They appear in Theorem~1 of Haimovich et al.\ \cite{haim}. What Gravity 28 adds is that this simple reduction can't be beaten by cleverer incoming waves, even for pairs that obey the dominant energy condition and share a null record. The experiment needs instruments all over the spheres and control of waves from both sides. Someone with that access could measure the areas instead.
+
+\emph{A concrete pair.} On a small region with $h=-2\,du\,dv$ take
+\[
+   R_\pm=1-\tfrac18v\pm tu,\qquad 0<t<\tfrac18 .
+\]
+Both have $M=0$, so clocks, beams and reduced waves agree exactly. At $u=v=0$ one sphere is trapped and the other isn't. Their sideways curvatures there are $1\mp t/4$ for the two signs. The dominant energy condition holds for both.
+
+\section{What is known, and what this note adds}
+
+Most of the ingredients are known.
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item The equations behind Proposition~\ref{prop:stress} are the spherical Einstein equations, as in Hayward \cite[eqs.~(10a)--(10c)]{hayward}. An and Wong give the Hessian form \cite[eq.~(1.6a)]{anwong}.
+\item Proposition~\ref{prop:freedom} is the local Lorentzian version of results by He, Petersen and Wylie \cite[Prop.~1.1, Lemmas~1.4, 1.5 and~3.1]{hpw}. Their Theorem~C answers a closely related question for complete Riemannian bases.
+\item The radii in \eqref{eq:shift} are known dilatons \cite{mty,second}. The sideways pressure in \eqref{eq:tension} is that of Grumiller's model of gravity at large distances \cite[eqs.~(8), (13)--(15)]{grumiller}, with his Rindler acceleration equal to $H^2b$. Halilsoy, Gurtug and Mazharimousavi derive a limit on the radius from the energy conditions, there nonnegative density, for the same form of lapse \cite[eq.~(24)]{halilsoy}.
+\item The strong energy condition for causal electrodynamics \cite{energy}, optimal differentiation \cite{haim} and trapped surfaces in de Sitter space \cite{ellis} are established too.
+\item That observations along the light cone can fit very different universes is shown by Mustapha, Hellaby and Ellis \cite{mhe}.
+\end{itemize}
+
+We searched arXiv, INSPIRE, Zenodo and the web on 27 December 2026. We found no earlier example of three things. One is the reading of these equations as a list of what clocks, beams and waves leave out. Another is Corollary~\ref{cor:rigid}. The last is Theorem~\ref{th:width}, with its link to one observer's event horizon. Each is a short step from the results above. Parts of the search failed or stopped early, and the record says which \cite{review}.
+
+\subsection{Limits}
+
+Everything here is spherically symmetric and classical. The matter is described by its stress, not by a fixed theory, and nothing is said about stability or formation. The results concern local patches. They don't suggest that our Universe is the inside of a black hole. An ordinary interior would look very uneven, with spheres shrinking while radial distances grow.
+
+\subsection{What is left open}
+
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item For which matter theories does the theory itself fix $\rho-p_r$, and so the sign?
+\item Can one source and one receiver, both outside, supply the missing reading?
+\item In quantum Jackiw--Teitelboim gravity, can an observer inside tell a growing dilaton from a shrinking one?
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{hpw} C. He, P. Petersen and W. Wylie, \emph{Warped product rigidity}, \arx{1110.2455}.
+\bibitem{mty} J. Maldacena, G.~J. Turiaci and Z. Yang, \emph{Two dimensional Nearly de Sitter gravity}, \arx{1904.01911}.
+\bibitem{second} U. Moitra, S.~K. Sake and S.~P. Trivedi, \emph{Aspects of Jackiw--Teitelboim Gravity in Anti-de Sitter and de Sitter spacetime}, \arx{2202.03130}.
+\bibitem{energy} J. G. Russo and P. K. Townsend,
+\emph{Causality and Energy Conditions in Nonlinear Electrodynamics}, \arx{2404.09994}.
+\bibitem{haim} H. Haimovich, R. Seeber, R. Aldana-L\'opez and D. G\'omez-Guti\'errez, \emph{Differentiator for noisy sampled signals with best worst-case accuracy}, \arx{2106.05320}.
+\bibitem{visser} M. Visser, \emph{Physical observability of horizons}, \arx{1407.7295}.
+\bibitem{ellis} G.~F.~R. Ellis, \emph{Closed trapped surfaces in cosmology}, \arx{gr-qc/0304039}.
+\bibitem{hayward} S.~A. Hayward, \emph{Gravitational Energy in Spherical Symmetry}, \arx{gr-qc/9408002}.
+\bibitem{anwong} X. An and W.~W.~Y. Wong, \emph{Warped Product Space-times}, \arx{1707.01483}.
+\bibitem{grumiller} D. Grumiller, \emph{Model for gravity at large distances}, \arx{1011.3625}.
+\bibitem{halilsoy} M. Halilsoy, O. Gurtug and S.~H. Mazharimousavi, \emph{Modified Rindler acceleration as a nonlinear electromagnetic effect}, \arx{1212.2159}.
+\bibitem{mhe} N. Mustapha, C. Hellaby and G.~F.~R. Ellis, \emph{Large Scale Inhomogeneity Versus Source Evolution -- Can We Distinguish Them Observationally?}, \arx{gr-qc/9808079}.
+\bibitem{review} A. Ward, \emph{Independent AI review of Gravity 24--28}, in the same repository: \texttt{independent-review/literature}.
+\bibitem{drafts} A. Ward, Gravity 24 (version 1), Gravity 25 and Gravity 28, in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/horizon-information/manuscripts}{the research repository}: folders \texttt{clocks/v1}, \texttt{magnetic} and \texttt{signals}. AI-assisted drafts. No specialist has reviewed them.
+\end{thebibliography}

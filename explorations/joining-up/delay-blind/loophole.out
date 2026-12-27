@@ -1,0 +1,8 @@
+L=4e-05 m: signed kernel needs tau = 2.66e-21 s; left-over drag acts like a delay 20 tau^3 w^2 ~ 4e-58 s in a neutron star at 370 km/s
+          smoothing needs ell = 5.67e-13 m (against a trusted length 4e-05 m)
+L=1e-05 m: signed kernel needs tau = 1.27e-20 s; left-over drag acts like a delay 20 tau^3 w^2 ~ 4e-56 s in a neutron star at 370 km/s
+          smoothing needs ell = 2.72e-12 m (against a trusted length 1e-05 m)
+L=1 m: signed kernel needs tau = 1.78e-26 s; left-over drag acts like a delay 20 tau^3 w^2 ~ 1e-73 s in a neutron star at 370 km/s
+          smoothing needs ell = 3.79e-18 m (against a trusted length 1 m)
+low-frequency check: Im hh/x^3 = [19.999916   19.99160216]  (Re hh-1)/x^2 = [5.999955  5.9955014]
+time kernel: total 1.000000, mean 4.5e-16, first sign change at 4.00 tau

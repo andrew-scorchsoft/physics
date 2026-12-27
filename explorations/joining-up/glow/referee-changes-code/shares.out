@@ -1,0 +1,10 @@
+1. positivity <=> S >= |F|^2/(4M) + |Im(C F/M)|: 0 disagreements with explicit matrices in 1500
+2. one direction, F and C complex: least N/(|1+C/M||F| + |Im(C F/M)|) = 1.000000
+3. five directions, share operator K = 1 + C/M: least v.N.v/(|v.KF.v| + |Im v.g.v|) = 1.2388
+4. step 5: rate/(2|F2|R2) - 1 is at most 6e-14
+   one direction of the pair on its own, tuned: |v.F.v| = |F2 R2 + F0 R0| = 0, so step 5 must average over directions first
+5. mean square of phi when M = |F| exp(-(k^2+w^2)), D = |F| exp(+(k^2+w^2))/4, F = 1/p^2, p^2 > 0.01, momenta up to L
+   L =  3: int M = 0.01257   int |F| = 0.261
+   L =  6: int M = 0.01257   int |F| = 1.299
+   L = 12: int M = 0.01257   int |F| = 5.642
+   L = 24: int M = 0.01257   int |F| = 23.018

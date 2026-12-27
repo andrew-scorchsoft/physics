@@ -900,10 +900,11 @@ spark = "The exact count for the 832 gives minus one family of 16, plus one net 
 
 [[idea]]
 id = "T17-107"
+status = "done"
 title = "Can SL(n,C) hold three families if every multiplet has the right kind of spin?"
 claim = "Let the vector of SL(n,C) contain only half-integer-spin pieces, so that all gauge bosons have whole-number spin. Then no anomaly-free set of fermion multiplets of rank five or less leaves exactly three standard families and nothing else unpaired."
 why = "The spin rule kills every rank-two SL example. SL(n,C) is the main type not yet excluded, so this decides whether SL-type gravity-plus-forces unification can give three families without mixing bosons and fermions."
-first = "For V = (2,1)A + (1,2)B, find all odd-rank multiplets whose unpaired part vanishes on Lorentz x Standard Model, and take the greatest common divisor of their cubic sums. Three families need that number to divide the cubic sum of the family-carrying part. At rank three with A = 16 it is 3584."
+first = "For V = (2,1)A + (1,2)B, find all odd-rank multiplets whose unpaired part vanishes on Lorentz x Standard Model, and take the greatest common divisor of their cubic sums. Three families need that number to divide the cubic sum of the family-carrying part. At rank three with A = 16 we said it is 3584. That was wrong: an exact set has 512."
 kill = "One explicit anomaly-free set of odd-rank multiplets with such a V and exactly three net families. Exact branching decides each case."
 closest = "explorations/wave-2/t17-101 Theorem 9 and rank3.py. arXiv 2511.19210 section 7 (opened) notes wrong spins for antisymmetric SL(2N,C) multiplets and turns to composites. T17 already has a broad SL(N,C) antisymmetric-tensor idea without the spin rule."
 descendant = true
@@ -912,5 +913,9 @@ scores = [3, 2, 3, 4, 3, 2, 3, 2]
 scorer_notes = ["The first step checks odd rank only. It must cover even rank too, or say that fermion multiplets have half-integer spin."]
 spotted_in = "explorations/wave-2/t17-101"
 spotted_by = "T17-101 team, wave 2"
-spark = "At rank three SL(32,C) with V = (2,1) x 16 does cancel its anomaly, using a multiplet that is self-dual on the unbroken group, but only for 3584 families = 4n(n-4). A = 5, 10, 15 and (4,2,1) gave nothing."
+spark = "At rank three SL(32,C) with V = (2,1) x 16 does cancel its anomaly, using a multiplet that is self-dual on the unbroken group, but for 3584 families = 4n(n-4). (Corrected on 27 December 2026: 3584 isn't the smallest. An exact set has 512.) A = 5, 10, 15 and (4,2,1) gave nothing."
 scored_by = "independent scorer, wave 2"
+verdict = "held"
+outcome = "True at every rank, not just five or less. If every gauge boson has whole-number spin and the cubic index is zero, SL(n,C) holds an even number of families. A referee checked the proof line by line, and a blind solver reached the same answer another way. See explorations/joining-up/one-group. No specialist has checked it."
+prior_check = "Searched on 27 December 2026 by a separate agent, listed in explorations/joining-up/SEARCH.md. A 1987 rule gives a weaker version in two lines if nothing neutral is left over. We found no earlier version that allows right-handed neutrinos."
+no_prediction = "It lists which particles fit in a group. It gives no masses or strengths to measure."

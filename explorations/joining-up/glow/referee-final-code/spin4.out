@@ -1,0 +1,12 @@
+1. Conservation on each leg (largest |p.X|/|X|), curvature coupling a = 1-4 xi:
+   a= 1.00: full X 6.2e+00 6.2e+00;  spin>=4 only 1.1e-13 1.2e-13
+   a= 0.33: full X 2.2e+00 2.0e+00;  spin>=4 only 1.7e-12 2.6e-12
+   a=-2.00: full X 6.3e-01 7.4e-01;  spin>=4 only 8.9e-13 3.7e-12
+2. d1+d2 = p1^2+p2^2+s, and the double pole by a contour integral, against A(p1)A(p2):
+   w= 3.96 a= 1.77: -1.461891e+03  -1.461891e+03   ratio-1 3e-14
+   w= 1.07 a=-2.69: -5.036434e+01  -5.036434e+01   ratio-1 6e-15
+   w= 1.04 a= 0.54:  2.232711e+01   2.232711e+01   ratio-1 2e-16
+   w= 1.95 a=-1.42: -5.036873e+02  -5.036873e+02   ratio-1 2e-15
+   w= 2.07 a=-0.07: -3.365616e+00  -3.365616e+00   ratio-1 1e-15
+3. Smallest direction-average of |t|/(|f(p1)||f(p2)|) over ALL real mixes at each kick (angles free and different), relative to the largest:
+   least five: [('1.6e-06', 'a=0.33', 'w=2.43'), ('7.0e-05', 'a=1.00', 'w=1.04'), ('7.2e-05', 'a=1.00', 'w=1.06'), ('2.2e-04', 'a=1.00', 'w=1.08'), ('8.2e-04', 'a=0.33', 'w=1.39')]

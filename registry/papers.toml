@@ -292,11 +292,11 @@ status = "current"
 folder = "papers/gravity/gravity-13"
 pdf = "why-noise-blows-up.pdf"
 summary = "On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves gets noisier without limit. Building the mass in from the start, instead of adding it bit by bit, stops it for a free wave."
-verdict = "A useful specialist result, not a breakthrough. It answers part of a question that Kaneko asked in print, after Kaneko and Gupta had seen fields grow in simulations. Version 4 also shows that typical point responses beat every fixed power of time for exponentially decaying count weights in four dimensions. It doesn't show that real forces are safe. No specialist has checked it."
+verdict = "A useful specialist result, not a breakthrough. It bears on a question that Kaneko asked in print, without settling it, after Kaneko and Gupta had seen fields grow in simulations. Versions 6 and 7 give a deterministic limiting log rate in probability for signed point responses in four dimensions with exponentially decaying count weights, and sharper upper bounds for two rules. Version 8 gives their exact leading weak-noise rate for both typical magnitudes and the root mean square, though simulations show that this law isn't a good guide at the noise levels tried so far. It doesn't show that real forces are safe. No specialist has checked it."
 builds_on = []
 ai = "Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing"
-checks = "Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F."
-leaves_open = "Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical growth is exponential (D40), what survives detector averaging, and whether the weak-noise rate is exact when the weights use counts."
+checks = "Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states."
+leaves_open = "Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up a bound state on a typical random spacetime, or only on rare ones (D31). Whether a quantum sum over many of them cancels the growth. How tightly we can bound the signed point rate (D48), whether an RMS limit exists at fixed smearing (D56), whether the two rates differ there, and how detector averaging changes them."
 
 [[paper]]
 id = "G14"
@@ -322,11 +322,101 @@ status = "current"
 folder = "papers/gravity/gravity-15"
 pdf = "infinitely-many-horizon-areas.pdf"
 summary = "Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian."
-verdict = "A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review."
+verdict = "A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. G16 subsequently treats finite wavelengths with tighter parameter choices. The earlier finiteness theorem uses an extra inequality. No specialist review."
 builds_on = ["G05", "G12", "G14"]
 ai = "OpenAI Codex with parallel derivation, literature and review agents"
 checks = "Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument."
 leaves_open = "Would stability at every spatial momentum or a lower bound on the potential restore finiteness?"
+
+[[paper]]
+id = "G16"
+title = "Mode stability at every wavelength"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-16"
+pdf = "mode-stability-at-every-wavelength.pdf"
+summary = "Can waves that redistribute charge eliminate the infinite choice of horizon areas? Two estimates for the coupled perturbation energy exclude exponentially growing modes at every real spatial momentum on a carefully chosen G15 sequence."
+verdict = "Conditional answer to D36 using the G12 physical mode reduction and G15 analytic matching. No nonlinear stability or global preference claim. No outside specialist review."
+builds_on = ["G12", "G14", "G15"]
+ai = "OpenAI Codex with parallel derivation, numerical, literature and review agents"
+checks = "Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment."
+leaves_open = "With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?"
+
+[[paper]]
+id = "G17"
+title = "Infinitely many areas with a bounded potential"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-17"
+pdf = "infinitely-many-areas-with-a-bounded-potential.pdf"
+summary = "A bounded scalar potential permits infinitely many charged horizon areas approaching a positive limit at the same mass, charge and chemical potential. A specified small perturbation restores finiteness. We also quantify what a single noisy shear tone can measure."
+verdict = "Conditional answer to D37. The potential derivative and inverse gauge coupling are unbounded. The mode statement assumes G16. No nonlinear stability claim or outside specialist review."
+builds_on = ["G14", "G15", "G16"]
+ai = "OpenAI Codex with parallel construction, obstruction, search and review agents"
+checks = "Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments."
+leaves_open = "Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?"
+
+[[paper]]
+id = "G18"
+title = "The finite Bethe–Cardy correction for orthogonal and symplectic groups"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-18"
+pdf = "finite-bethe-cardy-correction.pdf"
+summary = "Why do three different families of black hole index calculations look identical? After removing the dimension and centre terms, one contribution approaches an explicit common series exponentially quickly with rank."
+verdict = "A proposed proof for one orbit at equal angular fugacities. A finite-rank calculation separates B and D. The leading entropy formula stays unchanged. No outside specialist review."
+builds_on = []
+ai = "OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review"
+checks = "Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation."
+leaves_open = "Do B and C agree on this orbit at every finite rank? What sets the leading exponentially small discrepancy with D? Can another sector cancel or dominate this contribution?"
+
+[[paper]]
+id = "G19"
+title = "Bounded forces and charged horizons"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-19"
+pdf = "bounded-forces-and-charged-horizons.pdf"
+summary = "One analytic action permits infinitely many charged horizon areas at the same mass, charge and chemical potential even when the potential, Maxwell coefficient and its reciprocal are bounded and all three slopes tend to zero. The limiting couplings determine the limiting area on an escaping scalar ray."
+verdict = "Conditional answer to D42. Uses G15 and G17 shooting arguments and G16 mode assumptions. The scalar range and gauge curvature remain unbounded. No nonlinear stability claim or outside specialist review."
+builds_on = ["G14", "G15", "G16", "G17"]
+ai = "OpenAI Codex with parallel construction, obstruction, literature and review agents"
+checks = "Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny."
+leaves_open = "Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?"
+
+[[paper]]
+id = "G20"
+title = "Charged horizons with vanishing derivatives"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-20"
+pdf = "charged-horizons-with-vanishing-derivatives.pdf"
+summary = "One analytic action still permits infinitely many charged horizon areas at the same mass, charge and chemical potential when the first three derivatives of the potential, Maxwell coefficient and its reciprocal all tend to zero at large field magnitude."
+verdict = "Conditional answer to D53. Uses earlier construction and mode arguments. The fourth derivative of the Maxwell coefficient is unbounded. No nonlinear stability claim or outside specialist review."
+builds_on = ["G15", "G16", "G17", "G19"]
+ai = "OpenAI Codex with parallel derivation, obstruction, prior-work and review agents"
+checks = "Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments."
+leaves_open = "Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?"
+
+[[paper]]
+id = "G22"
+title = "Charged horizons with identical response"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-22"
+pdf = "charged-horizons-with-identical-response.pdf"
+summary = "One analytic action can realise infinitely many charged planar areas with the same energy, flux, chemical potential and charge response. The full open interval of responses is attainable, with integrable coupling derivatives of every positive order."
+verdict = "Version 2 answers D57 and D67 conditionally. The sharp range at unit inputs is (1/4, 1). Temperature distinguishes the areas. The all-wavelength mode conclusion assumes the G16 physical reduction and boundary conditions. No external specialist review."
+builds_on = ["G15", "G16", "G19", "G20"]
+ai = "OpenAI Codex with parallel derivations and critical readings"
+checks = "Independent derivations of the necessary bounds, critical readings of shooting, coupled inequalities and analytic correction, exact SymPy checks and 13 numerical cases on the auxiliary profile with a collapsed boundary interval. The full proof has no formal verification."
+leaves_open = "At a singular Hessian can the longitudinal energy stay nonnegative at every momentum? Does bounded continuation to a fixed complex strip force finitely many areas?"
 
 [[paper]]
 id = "F01"
@@ -357,3 +447,138 @@ leaves_open = "With independent settings, the most evidence per run lies somewhe
 builds_on = ["F01"]
 ai = "Claude"
 checks = "Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read."
+
+[[paper]]
+id = "G21"
+title = "When a wave survives on a random spacetime"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-21"
+pdf = "when-a-wave-survives.pdf"
+summary = "For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three."
+verdict = "A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only."
+leaves_open = "Where does the first cube crossing occur? What contrast survives pixelation and calibrated noise? Can a second geometry separate time profiles with matching statistics? How do finite rotation gains evolve towards the transition?"
+builds_on = ["G13"]
+ai = "OpenAI Codex with parallel derivations, searches and separate proof readers"
+checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs."
+
+[[paper]]
+id = "G23"
+title = "A quiet vacuum or a relativistic average"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-23"
+pdf = "quiet-vacuum-or-relativistic-average.pdf"
+summary = "If gravity isn't quantum it has to jostle matter at random. This asks whether a preferred state of rest can hide in that jostling, and finds that for two wide kinds of theory it can't: either gravity's average effects show it too, or empty space fills with particles."
+verdict = "Three theorems in flat space, two of them at lowest order. They narrow what a non-quantum gravity can look like, and list the ways out, some of which survive every test we tried. They don't show that gravity is quantum. No specialist has checked the proofs."
+leaves_open = "Can a real medium, and not just a formula, keep space dark without braking slow stars? Is there a full theory whose pull is Einstein's and whose drag has a rest frame? Can flashes driven by energy keep slow matter cool? For pairs of particles, does a steady response force a steady glow? And how much entangling does gravity need, for a given pull, if space is to stay dark?"
+builds_on = []
+ai = "Claude, with parallel agents for proofs, searches and checks"
+checks = "Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search."
+
+[[paper]]
+id = "G24"
+title = "What can radial clocks, light and waves say about expansion?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/clocks"
+pdf = "radial-clocks-and-waves.pdf"
+summary = "Which measurements along one radial line can tell an expanding universe from a trapped region where the spheres shrink?"
+verdict = "Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it."
+leaves_open = "Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?"
+builds_on = []
+ai = "OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2"
+checks = "AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md."
+
+[[paper]]
+id = "G25"
+title = "How long can a magnetic black hole imitate expansion?"
+date = "2026-12-27"
+line = "gravity"
+status = "superseded"
+folder = "explorations/horizon-information/manuscripts/magnetic"
+pdf = "magnetic-expansion-limits.pdf"
+summary = "Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum support?"
+verdict = "Correct as stated, but the bound and the threshold follow quickly from known energy conditions and the charged Nariai relation. The main point is now in Gravity 24 version 2. This draft keeps the explicit magnetic laws, which reach the bound (3−λ)/(1−λ), and the bound on clock time lost under infall."
+leaves_open = "Do the long examples survive general disturbances or formation by collapse? The separate conditional master-equation calculation is excluded."
+builds_on = ["G24"]
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "AI rereading of the law extension and infall proof. Three scripts check the threshold, pressure, characteristics and proper time numerically."
+
+[[paper]]
+id = "G26"
+title = "When can a growing black hole copy a cosmological event horizon?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/records"
+pdf = "matching-horizon-histories.pdf"
+summary = "Can the round metric, affine history and pulled-back stress agree on two different event horizons?"
+verdict = "The radius limit is a known area bound plus an explicit converse. The new part is an exact least peak feeding rate. Version 2 states a condition that version 1 left inside the proofs: ingoing light must already be converging when the record starts. Without it, and with no limit on the starting mass, the least rate can be made as small as we like. A small technical result."
+leaves_open = "Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?"
+builds_on = []
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "AI checks of the affine reconstruction, comparison and smoothing argument, then an AI review that derived the rate blind and found the missing condition. Two directions of numerical shooting and a rescaled calculation of the next term."
+
+[[paper]]
+id = "G27"
+title = "How much must a black hole absorb from a pulse of fixed duration?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/pulses"
+pdf = "black-hole-pulse-absorption.pdf"
+summary = "Long waves mostly bounce off a black hole. How little of a pulse can it get away with absorbing, once the pulse's own gravity is included?"
+verdict = "Self-gravity never lowers the least absorbed fraction, at any duration or strength. For a long finished pulse the least fraction is 4π²(r_h/d)², or 16π²(r_h/d)² if the field returns to zero. The constants follow formally from work by De Cesare and Oliveri, which version 1 didn't credit. The proof with self-gravity is ours. A useful specialist result, not a breakthrough. Version 2 also corrects the emphasis on 80.76, which holds only at the instant the pulse stops, and moves the interior problem to a separate note. No specialist has checked it."
+leaves_open = "Does self-gravity ever lower the absorbed fraction of a particular finished pulse? What changes at a prescribed positive energy? How do charge and a cosmological constant change the constants?"
+builds_on = []
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review for version 1. Claude review agents and rewrite for version 2"
+checks = "A fresh AI referee rederived every step of version 2, found no error in the theorems and asked for wording fixes, which were made. Two earlier AI readers derived the constants from the question alone. Several separate codes agree on the values tested. Two pages of standard existence argument were followed but not rewritten."
+
+[[paper]]
+id = "G28"
+title = "Which measurements determine trapping in spherical spacetime?"
+date = "2026-12-27"
+line = "gravity"
+status = "superseded"
+folder = "explorations/horizon-information/manuscripts/signals"
+pdf = "measuring-trapping.pdf"
+summary = "Can two calibrated physical fields recover the two null expansions of a marked sphere?"
+verdict = "Correct as stated, but the error rate is that of optimal numerical differentiation, and measuring the spheres directly would be easier. It isn't a parent paper: its proof uses none of the others. The main point is now in Gravity 24 version 2. This draft keeps the matching lower examples."
+leaves_open = "Can one exterior supply the needed probes? Do the lower examples survive with a single fixed matter theory, an energy budget and uncertain radial geometry?"
+builds_on = ["G24","G25","G26","G27"]
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "A second AI derivation recovered the principal noise balance by edge transport. A separate reading covered the lower examples and derivative budgets. Two numerical wave solvers test the inversion."
+
+[[paper]]
+id = "G29"
+title = "Black-hole absorption at fixed incident energy"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/follow-up/absorption"
+pdf = "fixed-energy-absorption.pdf"
+summary = "How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadline when its incident energy is prescribed exactly?"
+verdict = "The four limiting coefficients survive at every fixed positive energy. A terminal penalty gives the entire transition for bounded delays."
+leaves_open = "Does the same upper bound hold through settling or under a bandwidth constraint? How does the final gain of a given waveform compare with its linear prediction?"
+builds_on = ["G27"]
+ai = "OpenAI Codex with parallel AI derivation, searches and critical review"
+checks = "Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform."
+
+[[paper]]
+id = "G30"
+title = "Retiming two scalar pulses inside a black hole"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/follow-up/collision-paper"
+pdf = "retimed-pulses.pdf"
+summary = "Can a second pulse reach a reflected ray after the first one changes the mass and cuts the waiting time short?"
+verdict = "Two separated pulses from one infinity can produce arbitrarily large timelike gradient magnitude and Ricci scalar magnitude at a regular sphere across a family of backgrounds, while their energy and local excess mass vanish."
+leaves_open = "Is the growth rate optimal for fixed widths? Do equal amplitudes suffice? Does any large response survive a finite detector window or nonspherical perturbations?"
+builds_on = ["G27"]
+ai = "OpenAI Codex with parallel AI derivation, searches and critical review"
+checks = "A separate AI construction with tails found the growth mechanism. Adversarial readers checked the separated-packet proof, including long-time estimates and the crossing. Symbolic curvature and transport checks only. No simulation of the full encounter."
