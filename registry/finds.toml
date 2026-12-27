@@ -1528,3 +1528,17 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for 
 paper = "G21"
 paper_note = "Version 5, Section 17. The sharp scale of a spatially varying response remains open."
 tell = "For work on inhomogeneous sprinklings. No separate contact planned."
+
+[[find]]
+id = "N121"
+title = "A wider stability range for a directional density change"
+size = "useful"
+results = ["R216"]
+use = "Check how much spatial nonuniformity a cube wave detector can tolerate near its noise transition while keeping its nominal calibration."
+closest = "R207 gives a smaller range for general smooth profiles. Quadratic diamond moments and Poisson perturbation formulae are established."
+ours = "We found no earlier example of this inverse-logarithmic stability range for a transverse quadrupole in the sampled full inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR80.md."
+paper = "G21"
+paper_note = "Candidate extension after version 5. The first nonzero quadrupole response remains open."
+tell = "Potential use in nonuniform sprinkling simulations. Await the response calculation and specialist review."

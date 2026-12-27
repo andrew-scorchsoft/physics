@@ -1668,3 +1668,12 @@ checked = "read"
 claim = "For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4)."
 why = "Couple the two point sets, compare their damped resolvents and sum the differences of all ordered operations. The first two radial cancellations control the mean. The constant-density comparison follows by exact rescaling."
 weak = "The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only."
+
+[[result]]
+id = "R216"
+exploration = "explorations/detector-threshold/QUADRUPOLE.md"
+status = "proved"
+checked = "read"
+claim = "For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged."
+why = "The zero-frequency parts of the diamond and vertex changes cancel exactly. A weighted sum over orders and a shared Poisson coupling control the complete signed reading."
+weak = "Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X."
