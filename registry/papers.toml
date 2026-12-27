@@ -387,3 +387,78 @@ leaves_open = "With independent settings, the most evidence per run lies somewhe
 builds_on = ["F01"]
 ai = "Claude"
 checks = "Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read."
+
+[[paper]]
+id = "G24"
+title = "Can radial clocks and waves distinguish trapping from cosmic expansion?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/clocks"
+pdf = "radial-clocks-and-waves.pdf"
+summary = "How much of an expanding universe can a radial laboratory reproduce inside a black hole?"
+verdict = "Matching both optical coefficients and the reduced wave equation forces constant reference curvature. The sharp final width in flat exponential slicing is below 2c/H. Physical wave amplitudes can differ."
+leaves_open = "Can a collapse in a fixed matter theory produce the required trapped patch? How much of the metric can be recovered from finitely many noisy readings?"
+builds_on = []
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "Independent AI reading, integration of clock and beam trajectories and symbolic checks of the Hessian and error estimates. The static inverse companion makes different assumptions."
+
+[[paper]]
+id = "G25"
+title = "How long can a magnetic black hole imitate expansion?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/magnetic"
+pdf = "magnetic-expansion-limits.pdf"
+summary = "Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum support?"
+verdict = "The separation supremum over laws is (3−λ)/(1−λ) for λ below one, where λ is the nonnegative scaled vacuum term. At one, varying the law matters. Above one a single law suffices. There is a separate sharp bound on proper time lost under infall."
+leaves_open = "Do the long examples survive general disturbances or formation by collapse? The separate conditional master-equation calculation is excluded."
+builds_on = ["G24"]
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "AI rereading of the law extension and infall proof. Three scripts check the threshold, pressure, characteristics and proper time numerically."
+
+[[paper]]
+id = "G26"
+title = "When can a growing black hole copy a cosmological event horizon?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/records"
+pdf = "matching-horizon-histories.pdf"
+summary = "Can the round metric, affine history and pulled-back stress agree on two different event horizons?"
+verdict = "A sharp radius threshold and an exact least upper rate requirement govern the match in the dust and Vaidya models. The other null expansion distinguishes the histories."
+leaves_open = "Can one give the optimal flux bound from finite noisy cuts, or when the rate of change of the influx is bounded?"
+builds_on = []
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "AI checks of the affine reconstruction, comparison and smoothing argument. Two directions of numerical shooting, a rescaled calculation of the next term and a check of the null generator."
+
+[[paper]]
+id = "G27"
+title = "How much must a black hole absorb from a pulse of fixed duration?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/pulses"
+pdf = "black-hole-pulse-absorption.pdf"
+summary = "How much energy reaches a spherical black hole by a specified advanced time, and can a reflected pulse still wait inside for a second signal?"
+verdict = "Under a fixed energy ceiling the least fraction absorbed by a long-time cutoff in the initially Schwarzschild problem has leading constant π² or 80.7629 depending on whether the incident field must return to zero. In a different geometry mass gain limits the interior delay."
+leaves_open = "What changes at fixed positive incident energy? In the interior example how large a gradient can a retimed encounter produce?"
+builds_on = []
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "Independent AI checks of the mass equations, delay, integrated exterior estimate and small-amplitude construction. A characteristic simulation checks example fractions at two resolutions against the tube flux. A separate linear solver tests both constants and the endpoint constraint."
+
+[[paper]]
+id = "G28"
+title = "Which measurements determine trapping in spherical spacetime?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "explorations/horizon-information/manuscripts/signals"
+pdf = "measuring-trapping.pdf"
+summary = "Can two calibrated physical fields recover the two null expansions of a marked sphere?"
+verdict = "Two controlled characteristic experiments suffice with exact supporting data. In a bounded local class, matching upper and lower error orders account for noise, uncertain focusing and the minimum experiment size."
+leaves_open = "Can one exterior supply the needed probes? Do the lower examples survive with a single fixed matter theory, an energy budget and uncertain radial geometry?"
+builds_on = ["G24","G25","G26","G27"]
+ai = "OpenAI Codex with parallel AI derivation, literature search and critical review"
+checks = "A second AI derivation recovered the principal noise balance by edge transport. A separate reading covered the lower examples and derivative budgets. Two numerical wave solvers test the inversion."

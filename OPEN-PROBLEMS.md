@@ -189,9 +189,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
-| [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](DIRECTIONS.md#d64) 🌱 Ours | Not linked to one yet |
-| [D76 · How much mass remains between two pulses sent from one exterior?](DIRECTIONS.md#d76) 🌱 Ours | Not linked to one yet |
-| [D79 · Can noisy physical wave readings certify that a sphere is trapped?](DIRECTIONS.md#d79) 🌱 Ours | Not linked to one yet |
+| [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](DIRECTIONS.md#d81) 🌱 Ours | Not linked to one yet |
+| [D82 · Can one exterior supply the two independent probes for a trapping test?](DIRECTIONS.md#d82) 🌱 Ours | Not linked to one yet |
+| [D83 · Can a retimed pulse still produce a large interior gradient?](DIRECTIONS.md#d83) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

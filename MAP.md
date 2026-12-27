@@ -36,6 +36,11 @@ flowchart TD
     G15["G15<br/>Infinite area list"]
     G16["G16<br/>All wavelengths"]
     G18["G18<br/>Finite Bethe correction"]
+    G24["G24<br/>Radial clocks and waves"]
+    G25["G25<br/>Magnetic expansion limits"]
+    G26["G26<br/>Matching horizon histories"]
+    G27["G27<br/>Finite-time absorption"]
+    G28["G28<br/>Measuring trapping"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -73,6 +78,11 @@ flowchart TD
   G14 --> G16
   G15 --> G16
   F01 --> F02
+  G24 --> G25
+  G24 --> G28
+  G25 --> G28
+  G26 --> G28
+  G27 --> G28
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -153,10 +163,14 @@ Red outline: failed. Dashed outline: superseded.
 | [R174](RESULTS.md#r174) A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum. | None | [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79) |
 | [R185](RESULTS.md#r185) For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws. | None | [D75](DIRECTIONS.md#d75) |
 | [R188](RESULTS.md#r188) One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point. | None | [D70](DIRECTIONS.md#d70) |
-| [R189](RESULTS.md#r189) In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | None | [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76) |
-| [R195](RESULTS.md#r195) For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | None | [D76](DIRECTIONS.md#d76) |
-| [R196](RESULTS.md#r196) At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | None | [D76](DIRECTIONS.md#d76) |
+| [R189](RESULTS.md#r189) In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | None | [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76), [D82](DIRECTIONS.md#d82) |
+| [R195](RESULTS.md#r195) For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | None | [D76](DIRECTIONS.md#d76), [D83](DIRECTIONS.md#d83) |
+| [R196](RESULTS.md#r196) At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | None | [D76](DIRECTIONS.md#d76), [D83](DIRECTIONS.md#d83) |
 | [R199](RESULTS.md#r199) With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | None | [D79](DIRECTIONS.md#d79) |
+| [R211](RESULTS.md#r211) In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ). | None | [D82](DIRECTIONS.md#d82), [D83](DIRECTIONS.md#d83) |
+| [R212](RESULTS.md#r212) For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling. | None | [D81](DIRECTIONS.md#d81) |
+| [R213](RESULTS.md#r213) For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients. | None | [D82](DIRECTIONS.md#d82) |
+| [R215](RESULTS.md#r215) In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units. | None | [D81](DIRECTIONS.md#d81) |
 
 ## The thread running through it
 

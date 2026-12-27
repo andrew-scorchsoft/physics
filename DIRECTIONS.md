@@ -57,12 +57,15 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
-| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Active | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
+| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Done | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Done | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
 | Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Done | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
 | Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Done | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
-| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Active | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
-| Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Active | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
+| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Done | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
+| Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Done | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
+| Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
+| Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
+| Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
 
 ## How scoring works
 
@@ -797,13 +800,14 @@ Can a fixed matter model with a well-posed evolution and controlled perturbation
 <a id="d64"></a>
 ### D64 · Do imperfect clock data still constrain a black hole's radial geometry?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?
 
 - **Why it matters:** This would tell simulation users when differentiating an observed clock record is worthwhile and when an apparent distinction is just noise.
 - **First step:** Replace each distance and drift by an interval, propagate the error in the integrated deficit in rigidity.md, and test sharpness against positive concave distance functions.
 - **What would kill it:** Two smooth null-convergent examples with arbitrarily close data but a fixed large difference in focusing would rule out uniform recovery in that regime.
+- **How it ended:** R208. Integrated drift inequalities and a final frequency bound give a sharp lower envelope on the earlier optical slope in the static model.
 - **Grows from:** [R171](RESULTS.md#r171), [R172](RESULTS.md#r172)
 - **What we saw:** The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies.
 - **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
@@ -860,13 +864,14 @@ What limits the size of a radial laboratory that agrees with exponential expansi
 <a id="d76"></a>
 ### D76 · How much mass remains between two pulses sent from one exterior?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ?
 
 - **Why it matters:** This decides whether large interior gradients in R195 can actually be prepared from the outside or whether the geometry changes too soon.
 - **First step:** Propagate one pulse first. Fix the exterior time normalisation, measure both directional fluxes on the entry sphere, and use their signed balance to estimate the weighted mass on the long collar before scheduling a second pulse.
 - **What would kill it:** A uniform positive lower bound proportional to ε² on the weighted mass for every admissible preparation with that scattered flux would exclude this route. A bound on unsigned incident energy alone is insufficient.
+- **How it ended:** R211. An earlier reflected flux of order ε² with ε much larger than λ excludes the proposed delay for the specified one-exterior preparation. R212 and R215 give separate finite-time absorption limits.
 - **Grows from:** [R189](RESULTS.md#r189), [R195](RESULTS.md#r195), [R196](RESULTS.md#r196)
 - **What we saw:** The collision calculation needs an undisturbed gap. The delay bound with ongoing flux gives a quantitative way to test that assumption.
 - **Closest published work:** The linear scattering in R189 and the crossing-shell and Cauchy-horizon calculations compared in collision.md each leave out one part of the test. Searched: 27 December 2026. See D70 in PRIOR.md on smooth scalar crossflow, interior scattering and mass changes. We found no answer for this angular theory in the sources checked.
@@ -875,17 +880,63 @@ For the nonlinear one-exterior version of R189, can an early pulse seed an oppos
 <a id="d79"></a>
 ### D79 · Can noisy physical wave readings certify that a sphere is trapped?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate?
 
 - **Why it matters:** Matching reduced operators in R199 omits the radius that relates a measured field to its reduced variable. This could leave a practical way to detect a difference.
 - **First step:** Consider two characteristic input profiles on a finite diamond. Compare the radius information in the two output amplitudes with indistinguishable pairs satisfying the same energy condition.
 - **What would kill it:** A protocol using the unknown radius in its source calibration is circular. Equal output for one pair of probes does not rule out every protocol.
+- **How it ended:** R213 and R214. Two calibrated readings suffice with the specified supporting data. Explicit pairs give matching worst-case error orders for bounded signals and for derivative constraints.
 - **Grows from:** [R199](RESULTS.md#r199), [R174](RESULTS.md#r174)
 - **What we saw:** The proposed synthesis needs one common observation model. Matching a single horizon and matching radial waves were different experiments.
 - **Closest published work:** Dafermos equation (16) gives the physical scalar equation. See the measurement notes for the distinction from boundary inverse problems. Searched: 27 December 2026. Searched spherical scalar waves, trapped surface reconstruction, null expansions, characteristic inverse problems and optical distances.
-- **Working notes:** [explorations/horizon-information/PAPER-PLAN.md](explorations/horizon-information/PAPER-PLAN.md)
+- **Working notes:** [explorations/horizon-information/manuscripts/signals/search.md](explorations/horizon-information/manuscripts/signals/search.md)
+
+<a id="d81"></a>
+### D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?
+
+**Not scored yet · Idea**
+
+Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows?
+
+- **Why it matters:** The lower estimates apply but the matching sequences can have vanishing energy. A fixed load would test whether the self-gravity of the scalar adds an unavoidable cost.
+- **First step:** Rescale the linear trial profiles to the required incident energy. Bound the change of the exterior lapse uniformly through the far region and compare the marginal flux with the linear one.
+- **What would kill it:** A bound that needs the energy to vanish with duration cannot settle the question. A sequence of finite-amplitude solutions attaining the constants would exclude an extra leading cost.
+- **Grows from:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
+- **What we saw:** Both matching limits in Gravity 27 use arbitrarily small input at each duration.
+- **Closest published work:** Guzmán and Lora-Clavijo 1201.3598 compare nonlinear profiles. Das, Gibbons and Mathur hep-th/9609052 treat low-energy absorption. Searched: 27 December 2026. See the finite-time and nonlinear absorption comparisons in the pulse search notes.
+- **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
+
+<a id="d82"></a>
+### D82 · Can one exterior supply the two independent probes for a trapping test?
+
+**Not scored yet · Idea**
+
+In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value?
+
+- **Why it matters:** Gravity 28 assumes control of both past edges. Real sources might be unable to excite the second independent profile before the geometry changes.
+- **First step:** In a fixed background compute the direct and reflected profiles of two timed signals at the local diamond. Test rank and conditioning under an energy budget before adding mass evolution.
+- **What would kill it:** Identical or nearly proportional responses across all admissible inputs rule out uniform control. Using freely prescribed interior data evades the question.
+- **Grows from:** [R189](RESULTS.md#r189), [R211](RESULTS.md#r211), [R213](RESULTS.md#r213)
+- **What we saw:** A reflected pulse supplies a second direction in the earlier model, while its effect on the long delay constrains the experiment.
+- **Closest published work:** Kehle and Shlapentokh-Rothman 1804.05438 consider linear interior scattering. Stefanov and Yang 1607.08690 use boundary data. Searched: 27 December 2026. See the comparisons on characteristic inverse measurements and interior scattering in the signals and pulses notes.
+- **Working notes:** [explorations/horizon-information/manuscripts/signals/search.md](explorations/horizon-information/manuscripts/signals/search.md)
+
+<a id="d83"></a>
+### D83 · Can a retimed pulse still produce a large interior gradient?
+
+**Not scored yet · Idea**
+
+In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass?
+
+- **Why it matters:** The original meeting delay fails. A shorter delay could still allow large gradients from a single exterior.
+- **First step:** Track a reflected ray using the corrected mass after the first pulse. Put a second bounded profile on the corresponding interval of advanced time and estimate both null derivatives where they meet.
+- **What would kill it:** A uniform bound on the product of the derivatives in the perturbed geometry would exclude the route. The linear profile on the unperturbed geometry does not settle it.
+- **Grows from:** [R195](RESULTS.md#r195), [R196](RESULTS.md#r196), [R211](RESULTS.md#r211)
+- **What we saw:** The delay obstruction only excludes the original timing. The location and curvature of a new encounter remain unknown.
+- **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift on Kerr. The gravity and boundary preparation here differ. Searched: 27 December 2026. See the inner scattering and mass feedback discussion in the pulse manuscript search.
+- **Working notes:** [explorations/horizon-information/manuscripts/pulses/search.md](explorations/horizon-information/manuscripts/pulses/search.md)
 
 ## Add a direction
 

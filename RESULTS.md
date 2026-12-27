@@ -183,6 +183,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R198](#r198) | On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/reversal.md) |
 | [R199](#r199) | With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/equivalence.md) |
 | [R200](#r200) | For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/quantum.md) |
+| [R208](#r208) | In the static receiver problem a lower drift envelope and a last frequency bound give a sharp lower limit on the optical slope at an earlier distance. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/precision.md) |
+| [R209](#r209) | For 0 ≤ λ < 1 the supremum of the separation factor over the specified magnetic laws is (3−λ)/(1−λ). At λ = 1 varying laws allow unbounded growth though each fixed law has a finite limit. | ✅ Proved | 👀 Read only | [G25](PAPERS.md#g25) |
+| [R210](#r210) | With x = 1−ΛR_b² and A = √Λ Jp, the sharp future peak rate in R174 is A²/(4x) + Ax/10 + O(x²) as x tends to zero with the starting cut fixed. | ✅ Proved | 👀 Read only | [G26](PAPERS.md#g26) |
+| [R211](#r211) | In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ). | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R212](#r212) | For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
+| [R213](#r213) | For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients. | ✅ Proved | 👀 Read only | [G28](PAPERS.md#g28) |
+| [R214](#r214) | Bounding each trace derivative in L^q changes the middle term of R213 to δ^(1/(2+σ)) η^((1+σ)/(2+σ)) with σ = 1−1/q. | ✅ Proved | 👀 Read only | [G28](PAPERS.md#g28) |
+| [R215](#r215) | In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units. | ✅ Proved | 👀 Read only | [G27](PAPERS.md#g27) |
 
 ## Details
 
@@ -1727,7 +1735,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open.
-- **Used in:** [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76)
+- **Used in:** [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76), [D82](DIRECTIONS.md#d82)
 - **Source:** [notes](explorations/horizon-information/incoming.md)
 
 <a id="r195"></a>
@@ -1738,7 +1746,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Evolve the metric and scalar together from constrained trapped data. Control propagation over a long interval and the leading flux coefficients in both directions. Refining the grid checks the mass law.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The pulses start inside. This proves neither access from the single exterior in R189 nor a singularity in a fixed hole.
-- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Used in:** [D76](DIRECTIONS.md#d76), [D83](DIRECTIONS.md#d83)
 - **Source:** [notes](explorations/horizon-information/collision.md)
 
 <a id="r196"></a>
@@ -1749,7 +1757,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Compare the remaining conformal travel time with the imposed separation. On a dynamical collar a test-function estimate bounds the delay.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Specific synchronisation and geometry. Incident energy alone does not yet give the needed bound on the corrected mass.
-- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Used in:** [D76](DIRECTIONS.md#d76), [D83](DIRECTIONS.md#d83)
 - **Source:** [notes](explorations/horizon-information/timing.md)
 
 <a id="r197"></a>
@@ -1792,3 +1800,87 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics.
 - **Source:** [notes](explorations/horizon-information/quantum.md)
+
+<a id="r208"></a>
+### R208 · ✅ Proved
+
+**In the static receiver problem a lower drift envelope and a last frequency bound give a sharp lower limit on the optical slope at an earlier distance.**
+
+- **Why:** Integrate the lapse derivative and use concavity on each side of the cut. Smooth nearly broken lines realise the infimum. An independent distance-grid linear programme checks it.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires an envelope from the vertex, ordered cuts, radial null convergence and freely receding emitters. This is not a pointwise curvature estimate from isolated drift samples.
+- **Source:** [notes](explorations/horizon-information/precision.md)
+
+<a id="r209"></a>
+### R209 · ✅ Proved
+
+**For 0 ≤ λ < 1 the supremum of the separation factor over the specified magnetic laws is (3−λ)/(1−λ). At λ = 1 varying laws allow unbounded growth though each fixed law has a finite limit.**
+
+- **Why:** Tangential pressure bounds the radius. Moving the exact join towards that radius gives a sequence of smooth Maxwell completions. Direct integration checks the pressure.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The law may vary. The fixed-clock and background restrictions of R185 apply.
+- **Source:** [G25](PAPERS.md#g25)
+
+<a id="r210"></a>
+### R210 · ✅ Proved
+
+**With x = 1−ΛR_b² and A = √Λ Jp, the sharp future peak rate in R174 is A²/(4x) + Ax/10 + O(x²) as x tends to zero with the starting cut fixed.**
+
+- **Why:** A comparison equation bounds the square root integral uniformly. Rescaled numerical integration checks the coefficient without subtracting large rates.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A is evaluated at the moving endpoint. The formula is for the infimum over smooth completions of the specified exact records.
+- **Source:** [G26](PAPERS.md#g26)
+
+<a id="r211"></a>
+### R211 · ✅ Proved
+
+**In the spherical angular model, a subsequent delay of order 1/λ above the interior minimum requires earlier outgoing flux O(λ²) at the fixed entry sphere for preparation lasting O(1/λ).**
+
+- **Why:** Redshift control and a weighted strip integral bound the return flux by outer marginal mass plus cutoff terms. A radial constraint bounds the travel time in exterior advanced coordinates.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An initially undisturbed cone, smooth development and small incident energy are assumed. It does not bound gradients at a retimed meeting or time spent above the entry sphere.
+- **Used in:** [D82](DIRECTIONS.md#d82), [D83](DIRECTIONS.md#d83)
+- **Source:** [G27](PAPERS.md#g27)
+
+<a id="r212"></a>
+### R212 · ✅ Proved
+
+**For a spherical massless scalar incident on an initially Schwarzschild exterior, the marginal mass gain by advanced time d is at least exp(−d/(4r_h)) times the incident energy. For d ≥ r_h the infimum fraction has order (r_h/d)² under any positive energy ceiling.**
+
+- **Why:** Integrate a radial flux inequality at fixed radius and estimate the exterior tail. A linear inverse construction and a finite-time small-amplitude limit give the matching power. Two-resolution evolution checks examples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Smooth characteristic data and normalisation at infinity. The sharp power concerns an infimum allowing arbitrarily small energies, not a fixed energy or the eventual absorbed fraction.
+- **Used in:** [D81](DIRECTIONS.md#d81)
+- **Source:** [G27](PAPERS.md#g27)
+
+<a id="r213"></a>
+### R213 · ✅ Proved
+
+**For bounded physical inputs and a known radial metric, two characteristic queries attain worst-case error of order δ + √(δη) + ηh₀ in the two null logarithmic radius derivatives. One real output cannot classify every sphere even with exact coefficients.**
+
+- **Why:** Transport three trial columns and solve the wave equation. Flat radial pairs with the dominant energy condition, identical null records and the same reduced potential give matching error orders.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** δ bounds each amplitude error, η the supplied Hessian error and h₀ the minimum side of a square ending at the target. Exact query control and marked spheres are assumed. The result is local.
+- **Used in:** [D82](DIRECTIONS.md#d82)
+- **Source:** [G28](PAPERS.md#g28)
+
+<a id="r214"></a>
+### R214 · ✅ Proved
+
+**Bounding each trace derivative in L^q changes the middle term of R213 to δ^(1/(2+σ)) η^((1+σ)/(2+σ)) with σ = 1−1/q.**
+
+- **Why:** Rescale the two ramps. The exact corner formula and Hölder inequality bound the information in every allowed input for a compact perturbation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A coordinate derivative constraint on test fields. The construction does not charge for gravitational backreaction or the cost of synchronising a sphere.
+- **Source:** [G28](PAPERS.md#g28)
+
+<a id="r215"></a>
+### R215 · ✅ Proved
+
+**In R212 the leading constant for long windows is π² if the incident radiation may continue, and 4k² if the smooth radiation field is supported strictly inside the window. Here k is the first positive root of tan k = k. At every duration the first infimum equals the reciprocal squared norm of the linear inverse operator in scaled units.**
+
+- **Why:** A positive comparison and small-amplitude limit give the operator identity. For compact support, transfer the endpoint constraint to a mean constraint and solve the resulting Rayleigh problem. A separate linear solver tests both constants.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The energy has a fixed finite positive ceiling with no positive lower limit. The compact condition concerns the incident field itself. Both energies refer to the same advanced-time window.
+- **Used in:** [D81](DIRECTIONS.md#d81)
+- **Source:** [G27](PAPERS.md#g27)

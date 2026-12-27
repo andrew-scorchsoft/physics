@@ -1143,15 +1143,9 @@ closest = "Generalised Kiselev lapses, the Nariai radial geometry, affine null o
 ours = "We found no earlier example in the sources checked combining this asymptotically flat completion, finite interior matching, static converse and wave obstruction."
 search = "light"
 searched = "27 December 2026. D60 PRIOR.md covers arXiv, recent web results and indexed GitHub and Zenodo material. No exhaustive citation census."
-paper = "worth writing"
-paper_note = "A short classical inverse-problem paper could lead with the exact imitation and its limits. The claims concern one radial line and an engineered stress. No claim of a cosmological model or evaporation."
+paper = "G24"
+paper_note = "Gravity 24 develops the finite experiments and static converse. R172 remains a separate illustrative note."
 notes = "explorations/horizon-information"
-
-[[write]]
-title = "What radial clocks can and cannot tell us about a horizon"
-finds = ["N96", "N104", "N111"]
-why = "A construction, a partial converse and a failure test through transverse tides and scalar waves address one question."
-needs = "A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Include the two-direction width test, the magnetic duration and the pulse results. Separate the conditional radiative estimates from the main theorem."
 
 [[find]]
 id = "N97"
@@ -1172,13 +1166,13 @@ id = "N98"
 title = "A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole."
 use = "Researchers testing characteristic reconstruction can compare exact affine data with a controlled completion cost."
 size = "small"
-results = ["R174"]
+results = ["R174", "R210"]
 closest = "The positive-Λ area bound and the Vaidya metric are established. A single null metric is generally insufficient."
 ours = "We found no earlier example in the sources checked with the same prescribed record and exact mass-rate infimum."
 search = "light"
 searched = "27 December 2026. See D60 events.md on Vaidya, area bounds and flux."
-paper = "maybe"
-paper_note = "An idealised classical reconstruction with an exact threshold. No observational claim."
+paper = "G26"
+paper_note = "Gravity 26 includes the exact rate criterion, finite bracket and next term."
 notes = "explorations/horizon-information/events_optimum.md"
 
 [[skip]]
@@ -1204,13 +1198,13 @@ id = "N104"
 title = "Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small."
 use = "Relativists can distinguish a local clock match from a match supported by one magnetic theory, then test which observations change under infall."
 size = "useful"
-results = ["R185", "R186", "R187"]
+results = ["R185", "R186", "R187", "R209"]
 closest = "Halilsoy et al. have the lapse. Russo and Townsend supply the causal completion machinery. Wang and Wu give the generalised Vaidya class. See PRIOR.md for the wave results."
 ours = "We found no earlier example in the sources checked combining the sharp clock and vacuum thresholds, the fixed-law realisation and a sharp proper-time loss under infall."
 search = "light"
 searched = "27 December 2026. See D63 in PRIOR.md and the individual notes on magnetic models, Nariai and null pulses."
-paper = "worth writing"
-paper_note = "Use the duration bound and the infall calculation with R171. Keep the longer radiative analysis separate until the reduction and the dipole comparison are checked."
+paper = "G25"
+paper_note = "Gravity 25 uses the magnetic duration and infall calculations. The conditional radiative result R186 stays separate."
 notes = "explorations/horizon-information/matter.md"
 
 [[find]]
@@ -1224,7 +1218,7 @@ ours = "We found no earlier example in the sources checked of this fixed action,
 search = "light"
 searched = "27 December 2026. See PRIOR.md, hedgehog.md and incoming.md on angular fields, scattering and blueshift."
 paper = "maybe"
-paper_note = "Keep separate from the magnetic model. Test whether the geometry changes before the large-gradient regime can be reached."
+paper_note = "Gravity 27 tests backreaction for the original long delay. It leaves the retimed gradient open."
 notes = "explorations/horizon-information/incoming.md"
 
 [[find]]
@@ -1238,7 +1232,7 @@ ours = "We found no earlier example in the sources checked that controls the two
 search = "light"
 searched = "27 December 2026. See PRIOR.md and the D70 notes on crossflow, mass inflation, geodesic deviation and shock heating."
 paper = "maybe"
-paper_note = "First establish which gap masses arise from a single exterior. A prescribed interior collision cannot answer that question."
+paper_note = "Gravity 27 controls the long delay from one exterior. These interior pulse data remain a separate comparison."
 notes = "explorations/horizon-information/collision.md"
 
 [[find]]
@@ -1265,10 +1259,66 @@ closest = "Aldrovandi et al. and the Killing field identity of He et al. imply t
 ours = "We found no earlier example in the sources checked combining this restricted experiment with a sharp final laboratory width, a finite-error obstruction and an exterior completion."
 search = "light"
 searched = "27 December 2026. See PRIOR.md and equivalence.md on conformal frames, warps, de Sitter regions, optical degeneracy and wave propagation."
-paper = "worth writing"
-paper_note = "Use with R171 as a stronger test. Make the distinction between the reduced operator and physical signals explicit."
+paper = "G24"
+paper_note = "Gravity 24 treats the width test together with R171. Gravity 28 examines calibrated physical signals."
 notes = "explorations/horizon-information/equivalence.md"
 
 [[skip]]
 result = "R200"
 why = "The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find."
+
+[[find]]
+id = "N117"
+title = "A sharp static bound survives uncertainty in drift and frequency."
+use = "Optical reconstruction researchers can bound accumulated focusing without differentiating the distance data."
+size = "small"
+results = ["R208"]
+closest = "Uzan et al. and Araújo and Stoeger study drift reconstruction in cosmology. The affine optical identity is standard."
+ours = "We found no earlier example in the sources checked of this sharp static lower envelope with unknown affine cut positions."
+search = "light"
+searched = "27 December 2026. See manuscripts/signals/search.md and precision.md in the horizon exploration for comparisons and limits."
+paper = "no"
+paper_note = "A companion to Gravity 24. It assumes continuous control of the drift envelope."
+notes = "explorations/horizon-information/precision.md"
+
+[[find]]
+id = "N118"
+title = "The mass generated by an earlier signal limits how long a later one can wait in a trapped region."
+use = "Researchers studying the breakdown of linear blueshift predictions can test whether the assumed meeting time is dynamically accessible."
+size = "useful"
+results = ["R211"]
+closest = "Dafermos and Rodnianski give redshift and flux estimates. Related linear reflection and scalar crossflow calculations are compared in the paper."
+ours = "We found no earlier example in the sources checked of the return-flux estimate and the resulting advanced-time bound in the single-horizon angular family."
+search = "light"
+searched = "27 December 2026. See manuscripts/pulses/search.md in the horizon exploration for comparisons and limits."
+paper = "G27"
+paper_note = "The timing obstruction is conditional on the preparation and region. Retimed encounters remain open."
+notes = "explorations/horizon-information/manuscripts/pulses/search.md"
+
+[[find]]
+id = "N119"
+title = "The minimum scalar fraction absorbed by a Schwarzschild hole has two different long-window constants."
+use = "Researchers comparing dynamical accretion with scattering can test an energy fraction at a common advanced-time cutoff and distinguish two incident endpoint conditions."
+size = "useful"
+results = ["R212","R215"]
+closest = "Das et al. study low-frequency absorption and Boonserm and Visser bound frequency transmission. Guzmán and Lora-Clavijo simulate spherical accretion."
+ours = "We found no earlier example in the sources checked of the nonlinear same-cutoff comparison with a linear inverse operator and the two sharp constants under an incident energy ceiling."
+search = "light"
+searched = "27 December 2026. See manuscripts/pulses/search.md in the horizon exploration for comparisons and limits."
+paper = "G27"
+paper_note = "The infima allow arbitrarily small inputs. The two endpoint conventions and the fixed-energy question must remain separate."
+notes = "explorations/horizon-information/manuscripts/pulses/search.md"
+
+[[find]]
+id = "N120"
+title = "Two calibrated readings recover both null expansions with matching worst-case noise orders."
+use = "Inverse-problem researchers can test exactly what physical wave values add to optical and reduced wave coefficients at a marked sphere."
+size = "useful"
+results = ["R213","R214"]
+closest = "Dafermos gives the radial scalar equation. Stefanov and Yang treat boundary maps. Seeber and Haimovich study optimal differentiation."
+ours = "We found no earlier example in the sources checked of the two-input recovery estimates together with adaptive lower examples obeying dominant energy and a common null record."
+search = "light"
+searched = "27 December 2026. See manuscripts/signals/search.md in the horizon exploration for comparisons and limits."
+paper = "G28"
+paper_note = "The synthesis supplies its own result for a common local class. Source preparation from a single exterior remains open."
+notes = "explorations/horizon-information/manuscripts/signals/search.md"
