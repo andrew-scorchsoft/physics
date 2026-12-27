@@ -28,7 +28,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Idea | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
 | 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
-| 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
+| 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Done | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
 | 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Done | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
@@ -56,6 +56,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D113 · Is there a sharp limit on the charge that any edge field can demand?](#d113) | Idea | In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -259,13 +260,14 @@ What's the smallest tidal deformability a stable star can have?
 <a id="d15"></a>
 ### D15 · Which charge rule keeps space smooth: small black holes or large ones?
 
-**24 out of 35 · Active**
+**24 out of 35 · Done**
 
 Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two?
 
 - **Why it matters:** Physicists haven't agreed what 'gravity is the weakest force' means in a universe with an edge. If the larger condition is the one that keeps solutions smooth, that favours one version of the rule over another and shows that the famous match was tested only where the two can't be told apart.
 - **First step:** Two runs that the two rules predict differently. A light particle (lowest energy 2) with 0.97 of the weak gravity charge should fail at moderate strength and then come back at high strength. A heavy one (lowest energy 8) with 1.05 and 1.10 times the charge should end, but later than 7.245. Check first which of these runs are already under way.
 - **What would kill it:** A heavy particle between the two charges carries on to very high strength, or the light particle never comes back.
+- **How it ended:** Both, at different points. Near the first peak the charge needed is close to the weak gravity value: 0.987 of it at most for lowest energy 2, and 1.0018 at 6 (R270 to R272). For heavy particles at stronger fields, solutions end in endless throats up to about the large black hole charge (R273). The light particle does come back at 0.97, as predicted.
 - **What we saw:** explorations/charge-limit/why/REPORT.md, questions 2 and 3: the smallest charge that works has two bumps, one near the weak gravity value and, for heavy particles only, a later climb towards the large black hole value. Smooth solutions for the heavy particle ended at strength 7.245 (explorations/charge-limit/README.md, 'How the prediction did').
 - **Closest published work:** arXiv 1709.07880 (opened) tests a light particle (2) in full and a heavier one (4) at one strength, and says other values 'have similar conclusions'. It doesn't test the range above about 5.45, where the two rules swap order. Searched: 27 December 2026, a light search. arXiv abstracts for weak gravity with cosmic censorship, and holographic versions. 2612.08194 (abstract only) ties one version of the rule to the stability of charged stars in the same kind of universe, without the edge field. 2607.16216 was seen by title only. The two conditions themselves are already published, as the folder says. Nobody was found asking which one decides smoothness.
 - **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It would replace 'exactly the same limit' with a statement of where the two limits agree and where they come apart.); [Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?](explorations/open-problems/areas/holography.md#q0882) (narrow it: It gives one physical reason to prefer one of the competing versions of the rule in a universe with an edge.)
@@ -663,6 +665,22 @@ Can a second source and receiver geometry separate the disjoint time profiles of
 - **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
 - **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
 - **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
+
+<a id="d113"></a>
+### D113 · Is there a sharp limit on the charge that any edge field can demand?
+
+**Not scored yet · Idea**
+
+In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it?
+
+- **Why it matters:** The match between hidden singularities and weak gravity is a claim about every edge field, but it has only been tested one shape at a time. A proof that the largest charge isn't the weak gravity one would settle whether the match can ever be exact.
+- **First step:** Repeat the best shape found for lowest energy 2 (0.98704) with a second program. Then look at what the best shapes share close to the star, to see if they approach one local problem that doesn't know about the edge.
+- **What would kill it:** A shape that reaches the weak gravity charge for lowest energy 2. Or the best shapes have nothing in common, so there's no single limit to find.
+- **Grows from:** [G32](PAPERS.md#g32), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272)
+- **What we saw:** explorations/charge-limit/light/README.md: three searches over shapes, from very different starts, stalled at 0.98688, 0.98699 and 0.98704.
+- **Closest published work:** 1709.07880 (opened) treats several rates of fading and says that others have similar conclusions. 1901.11096 (opened) says that a couple of fall-offs leave its results unchanged. Neither searches over shapes. Searched: 27 December 2026. The full search in explorations/charge-limit/light/PRIOR-WORK.md found nobody who says that the match depends on the profile.
+- **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It would turn 'exactly the same limit' into a number that can be compared with a theory.)
+- **Working notes:** [explorations/charge-limit](explorations/charge-limit)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

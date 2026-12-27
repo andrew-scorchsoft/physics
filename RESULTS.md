@@ -261,6 +261,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R245](#r245) | For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | ✅ Proved | ✍️ Worked out again | [G21](PAPERS.md#g21) |
 | [R246](#r246) | For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R247](#r247) | For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R270](#r270) | For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R271](#r271) | For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R272](#r272) | The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R273](#r273) | For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R274](#r274) | A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R275](#r275) | The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R276](#r276) | In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
 
 ## Details
 
@@ -2695,3 +2702,70 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information.
 - **Used in:** [D103](DIRECTIONS.md#d103)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r270"></a>
+### R270 · 🔢 Numerical
+
+**For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12.**
+
+- **Why:** Three programs agree to about one part in ten thousand, and all go round the turning point. Smooth static solutions exist at 0.985 of the weak gravity charge at every strength tried from 6.4 to 18.
+- **Weak point:** Static solutions on one family. Three published curves disagree, probably because of their coordinates. The published peak curvature at strength 8.5 is still unexplained.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r271"></a>
+### R271 · 🔢 Numerical
+
+**For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge.**
+
+- **Why:** Three climbs from very different starts, with up to 18 bumps, stalled at 0.98688, 0.98699 and 0.98704.
+- **Weak point:** One program, local searches, and only fields that are the same all the way round. A ceiling is a conjecture.
+- **Used in:** [D113](DIRECTIONS.md#d113)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r272"></a>
+### R272 · 🔢 Numerical
+
+**The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field.**
+
+- **Why:** Two programs give 1.002178 and 1.002184, and 1.001785 and 1.001784. The second agent wasn't given the first one's numbers.
+- **Weak point:** Static solutions on the family joined to the onset. The second agent already knew that the branch turns back at lowest energy 7.
+- **Used in:** [C24](CLAIMS.md#c24), [D113](DIRECTIONS.md#d113)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r273"></a>
+### R273 · 🔢 Numerical
+
+**For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35.**
+
+- **Why:** The throats were followed to redshifts of 1e-7 to 1e-16, and settle onto the space inside an extremal charged black hole. A 1/r^3 field gives the same radii at 1.02 and 1.05.
+- **Weak point:** The full throats come from one program, and the end points are extrapolated. Curvature scalars stay finite, so no singularity is shown.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r274"></a>
+### R274 · 🔢 Numerical
+
+**A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge.**
+
+- **Why:** Numbers were committed before the full solutions were measured: 0.6215, 0.642, 0.663, 0.863 and, at lowest energy 10, 0.549. A referee's own code gives the same radii.
+- **Weak point:** Fails for the largest throats, above about 1.09 times the weak gravity charge, where the space outside also matters.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r275"></a>
+### R275 · 🔢 Numerical
+
+**The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings.**
+
+- **Why:** Predicted first. Two methods agree on the radii to four figures. The branch should start at 0.5576, and the paper plots it from 0.558.
+- **Weak point:** Not refereed as a whole. The plotted masses are 1% to 5% below the endings.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r276"></a>
+### R276 · 🔢 Numerical
+
+**In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348.**
+
+- **Why:** Two programs, the second a referee's with a different method. Throats exist up to e²/α = 13/6, the large black hole condition, and none was found just above it.
+- **Weak point:** Our predicted radius, 6.00, was wrong. With a stronger self-interaction the throats stop at a lower charge, so the condition isn't general.
+- **Source:** [G32](PAPERS.md#g32)

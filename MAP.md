@@ -49,6 +49,7 @@ flowchart TD
     G28["G28<br/>Measuring trapping"]
     G29["G29<br/>Fixed-energy absorption"]
     G30["G30<br/>Retimed pulses"]
+    G32["G32<br/>Charge that keeps space smooth"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -249,6 +250,10 @@ Red outline: failed. Dashed outline: superseded.
 | [R245](RESULTS.md#r245) For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | None | [D103](DIRECTIONS.md#d103) |
 | [R246](RESULTS.md#r246) For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | None | [D103](DIRECTIONS.md#d103) |
 | [R247](RESULTS.md#r247) For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | None | [D103](DIRECTIONS.md#d103) |
+| [R270](RESULTS.md#r270) For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | [C24](CLAIMS.md#c24) | None |
+| [R271](RESULTS.md#r271) For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | None | [D113](DIRECTIONS.md#d113) |
+| [R272](RESULTS.md#r272) The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | [C24](CLAIMS.md#c24) | [D113](DIRECTIONS.md#d113) |
+| [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
 
 ## The thread running through it
 

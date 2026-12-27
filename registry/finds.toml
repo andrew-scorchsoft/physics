@@ -1964,3 +1964,44 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md and
 paper = "G21"
 paper_note = "Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91."
 tell = "A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny."
+
+[[find]]
+id = "N152"
+title = "The charge needed to keep space smooth misses the weak gravity value"
+size = "main"
+results = ["R270", "R271", "R272"]
+use = "People who quote the match as evidence for the weak gravity conjecture. They'd have to explain a near miss, not an equality."
+closest = "Crisford, Horowitz and Santos (1709.07880) found the match. Horowitz and Santos (1901.11096) see solutions turn back only when a dilaton is added."
+ours = "We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md."
+paper = "G32"
+paper_note = "Results 1 and 2."
+tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
+
+[[find]]
+id = "N153"
+title = "Heavy particles run into an endless throat, up to the large black hole charge"
+size = "main"
+results = ["R273", "R274"]
+use = "People deciding which version of the weak gravity rule makes sense in a universe with an edge, and anyone solving for charged stars there."
+closest = "The two charge conditions and their crossing are published (0901.1160, 1509.01647, 2503.05862). Stars that end in a throat are known in other models (1301.2452, 1309.2911, 2610.27246)."
+ours = "We found no earlier example of this range of charges for heavy particles, of what sets the throat's size, or of either under a localised edge field."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md."
+paper = "G32"
+paper_note = "Result 3 and Section 4."
+
+[[find]]
+id = "N154"
+title = "Two published families of charged stars end in endless throats"
+size = "small"
+results = ["R275", "R276"]
+use = "Authors who map charged stars. It says where a curve goes after it seems to stop."
+closest = "2007.15017 has a branch with a finite largest mass in another model. 2209.07978 shows throat-like stars at a smaller charge."
+ours = "We found no earlier explanation of these two curves."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md."
+paper = "G32"
+paper_note = "Section 5."
+tell = "The authors of 1209.2378 and 2209.07978. Neither paper calls its curve a puzzle, so it isn't worth an email on its own."

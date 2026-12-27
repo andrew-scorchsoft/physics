@@ -2110,3 +2110,66 @@ checked = "read"
 claim = "For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair."
 why = "Axis exchange separates a first time moment. Two remaining gain products form a positive definite Gram matrix for the two quadratic statistics. Moving disjoint symmetric bumps preserves all three numbers."
 weak = "A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information."
+
+[[result]]
+id = "R270"
+paper = "G32"
+exploration = "explorations/charge-limit/light/README.md"
+status = "numerical"
+claim = "For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12."
+why = "Three programs agree to about one part in ten thousand, and all go round the turning point. Smooth static solutions exist at 0.985 of the weak gravity charge at every strength tried from 6.4 to 18."
+weak = "Static solutions on one family. Three published curves disagree, probably because of their coordinates. The published peak curvature at strength 8.5 is still unexplained."
+
+[[result]]
+id = "R271"
+paper = "G32"
+exploration = "explorations/charge-limit/light/README.md"
+status = "numerical"
+claim = "For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge."
+why = "Three climbs from very different starts, with up to 18 bumps, stalled at 0.98688, 0.98699 and 0.98704."
+weak = "One program, local searches, and only fields that are the same all the way round. A ceiling is a conjecture."
+
+[[result]]
+id = "R272"
+paper = "G32"
+exploration = "explorations/charge-limit/light/README.md"
+status = "numerical"
+claim = "The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field."
+why = "Two programs give 1.002178 and 1.002184, and 1.001785 and 1.001784. The second agent wasn't given the first one's numbers."
+weak = "Static solutions on the family joined to the onset. The second agent already knew that the branch turns back at lowest energy 7."
+
+[[result]]
+id = "R273"
+paper = "G32"
+exploration = "explorations/charge-limit/heavy/repeat/REPORT.md"
+status = "numerical"
+claim = "For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35."
+why = "The throats were followed to redshifts of 1e-7 to 1e-16, and settle onto the space inside an extremal charged black hole. A 1/r^3 field gives the same radii at 1.02 and 1.05."
+weak = "The full throats come from one program, and the end points are extrapolated. Curvature scalars stay finite, so no singularity is shown."
+
+[[result]]
+id = "R274"
+paper = "G32"
+exploration = "explorations/charge-limit/PREDICTION-THROATS.md"
+status = "numerical"
+claim = "A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge."
+why = "Numbers were committed before the full solutions were measured: 0.6215, 0.642, 0.663, 0.863 and, at lowest energy 10, 0.549. A referee's own code gives the same radii."
+weak = "Fails for the largest throats, above about 1.09 times the weak gravity charge, where the space outside also matters."
+
+[[result]]
+id = "R275"
+paper = "G32"
+exploration = "explorations/charge-limit/paper-2012/REPORT.md"
+status = "numerical"
+claim = "The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings."
+why = "Predicted first. Two methods agree on the radii to four figures. The branch should start at 0.5576, and the paper plots it from 0.558."
+weak = "Not refereed as a whole. The plotted masses are 1% to 5% below the endings."
+
+[[result]]
+id = "R276"
+paper = "G32"
+exploration = "explorations/charge-limit/star-curve-2022/REPORT.md"
+status = "numerical"
+claim = "In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348."
+why = "Two programs, the second a referee's with a different method. Throats exist up to e²/α = 13/6, the large black hole condition, and none was found just above it."
+weak = "Our predicted radius, 6.00, was wrong. With a stronger self-interaction the throats stop at a lower charge, so the condition isn't general."

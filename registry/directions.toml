@@ -232,7 +232,7 @@ helps = [
 [[direction]]
 id = "D15"
 title = "Which charge rule keeps space smooth: small black holes or large ones?"
-status = "active"
+status = "done"
 importance = 3
 tractable = 4
 checkable = 4
@@ -248,6 +248,8 @@ notes = "explorations/charge-limit"
 spark = "explorations/charge-limit/why/REPORT.md, questions 2 and 3: the smallest charge that works has two bumps, one near the weak gravity value and, for heavy particles only, a later climb towards the large black hole value. Smooth solutions for the heavy particle ended at strength 7.245 (explorations/charge-limit/README.md, 'How the prediction did')."
 closest = "arXiv 1709.07880 (opened) tests a light particle (2) in full and a heavier one (4) at one strength, and says other values 'have similar conclusions'. It doesn't test the range above about 5.45, where the two rules swap order."
 searched = "27 December 2026, a light search. arXiv abstracts for weak gravity with cosmic censorship, and holographic versions. 2612.08194 (abstract only) ties one version of the rule to the stability of charged stars in the same kind of universe, without the edge field. 2607.16216 was seen by title only. The two conditions themselves are already published, as the folder says. Nobody was found asking which one decides smoothness."
+outcome = "Both, at different points. Near the first peak the charge needed is close to the weak gravity value: 0.987 of it at most for lowest energy 2, and 1.0018 at 6 (R270 to R272). For heavy particles at stronger fields, solutions end in endless throats up to about the large black hole charge (R273). The light particle does come back at 0.97, as predicted."
+verdict = "Answered for static solutions, numerically, in [G32](PAPERS.md#g32). For lowest energy 8 the exact charge is only known to lie between 1.126 and 1.139, and that is a conjecture. A strong enough self-interaction breaks the large black hole rule (R276)."
 helps = [
   { id = "Q0976", how = "narrows", why = "It would replace 'exactly the same limit' with a statement of where the two limits agree and where they come apart." },
   { id = "Q0882", how = "narrows", why = "It gives one physical reason to prefer one of the competing versions of the rule in a universe with an edge." },
@@ -1661,3 +1663,20 @@ spark = "Two disjoint pairs of smooth bumps have identical first corrections for
 closest = "R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof."
 notes = "explorations/detector-threshold/MOMENTS91.md"
+
+[[direction]]
+id = "D113"
+title = "Is there a sharp limit on the charge that any edge field can demand?"
+status = "idea"
+question = "In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it?"
+why = "The match between hidden singularities and weak gravity is a claim about every edge field, but it has only been tested one shape at a time. A proof that the largest charge isn't the weak gravity one would settle whether the match can ever be exact."
+first = "Repeat the best shape found for lowest energy 2 (0.98704) with a second program. Then look at what the best shapes share close to the star, to see if they approach one local problem that doesn't know about the edge."
+kill = "A shape that reaches the weak gravity charge for lowest energy 2. Or the best shapes have nothing in common, so there's no single limit to find."
+from = ["G32", "R271", "R272"]
+notes = "explorations/charge-limit"
+spark = "explorations/charge-limit/light/README.md: three searches over shapes, from very different starts, stalled at 0.98688, 0.98699 and 0.98704."
+closest = "1709.07880 (opened) treats several rates of fading and says that others have similar conclusions. 1901.11096 (opened) says that a couple of fall-offs leave its results unchanged. Neither searches over shapes."
+searched = "27 December 2026. The full search in explorations/charge-limit/light/PRIOR-WORK.md found nobody who says that the match depends on the profile."
+helps = [
+  { id = "Q0976", how = "narrows", why = "It would turn 'exactly the same limit' into a number that can be compared with a theory." },
+]
