@@ -1,0 +1,36 @@
+L4 minimal b_k = [1.0, -9.0, 16.0, -8.0]
+  tau 0.00 rhat +1.000000e+00 tau^6*rhat +0
+  tau 0.50 rhat +9.274692e-01 tau^6*rhat +0.01449
+  tau 1.00 rhat +7.680880e-02 tau^6*rhat +0.07681
+  tau 1.50 rhat -6.111854e-01 tau^6*rhat -6.962
+  tau 2.00 rhat +6.834424e-01 tau^6*rhat +43.74
+  tau 2.50 rhat -5.257542e-01 tau^6*rhat -128.4
+  tau 3.00 rhat +2.309066e-01 tau^6*rhat +168.3
+  tau 3.50 rhat +6.622672e-02 tau^6*rhat +121.7
+  tau 4.00 rhat -3.136389e-01 tau^6*rhat -1285
+  tau 4.50 rhat +4.473177e-01 tau^6*rhat +3714
+  tau 5.00 rhat -4.269783e-01 tau^6*rhat -6672
+  int tau rhat^2 to 1..: ['0.000000', '0.258478', '0.629303', '0.990580', '1.394045', '1.787266']
+  I = 1.787266  0.5*sqrt(4 pi I) = 2.36957
+  int tau rhat dtau / a * 4 pi = -3.63414 (1 if continuum normalised, a=-1.0)
+0.8255796432495117
+L5 certify.py b_k = [1.050420168067227, -12.647058823529411, 42.18487394957983, -70.92436974789916, 61.84873949579832, -21.51260504201681]
+  tau 0.00 rhat +1.050420e+00 tau^6*rhat +0
+  tau 0.50 rhat +9.495649e-01 tau^6*rhat +0.01484
+  tau 1.00 rhat -1.139826e-01 tau^6*rhat -0.114
+  tau 1.50 rhat -2.324695e-01 tau^6*rhat -2.648
+  tau 2.00 rhat +8.493213e-02 tau^6*rhat +5.436
+  tau 2.50 rhat +3.990548e-02 tau^6*rhat +9.743
+  tau 3.00 rhat +1.836690e-02 tau^6*rhat +13.39
+  tau 3.50 rhat -2.010612e-02 tau^6*rhat -36.96
+  tau 4.00 rhat -5.391976e-03 tau^6*rhat -22.09
+  tau 4.50 rhat +1.833086e-02 tau^6*rhat +152.2
+  tau 5.00 rhat -1.035201e-02 tau^6*rhat -161.8
+  tau 5.50 rhat -5.637469e-03 tau^6*rhat -156
+  tau 6.00 rhat +1.165505e-02 tau^6*rhat +543.8
+  tau 6.50 rhat -9.058827e-03 tau^6*rhat -683.2
+  tau 7.00 rhat +4.312670e-03 tau^6*rhat +507.4
+  int tau rhat^2 to 1..: ['0.000000', '0.248306', '0.495095', '0.522593', '0.523984', '0.525962', '0.526787', '0.527095']
+  I = 0.527095  0.5*sqrt(4 pi I) = 1.28682
+  int tau rhat dtau / a * 4 pi = -0.40314 (1 if continuum normalised, a=-3.71875)
+3.234179735183716

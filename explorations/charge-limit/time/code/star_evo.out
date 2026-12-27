@@ -1,0 +1,46 @@
+v8lo_last.pkl a=7.2445 T=6 amp=0
+ grid 60x24 min d(lnR) 0.0319, dtheta 0.0171, dt 1.62e-03 at lnR=-2.30 th=0.01, steps 3708, initial static residual 1.29e-02 (phi max 0.4445)
+   t=0.60 max|phi| 0.43941  max|phi-phi0| 5.29e-03  wall 1s
+   t=1.20 max|phi| 0.44136  max|phi-phi0| 6.34e-03  wall 1s
+   t=1.80 max|phi| 0.44242  max|phi-phi0| 9.54e-03  wall 2s
+   t=2.39 max|phi| 0.44165  max|phi-phi0| 1.31e-02  wall 3s
+   t=2.99 max|phi| 0.44227  max|phi-phi0| 1.31e-02  wall 3s
+   t=3.59 max|phi| 0.44549  max|phi-phi0| 1.30e-02  wall 4s
+   t=4.19 max|phi| 0.44866  max|phi-phi0| 1.54e-02  wall 5s
+   t=4.79 max|phi| 0.44951  max|phi-phi0| 1.77e-02  wall 5s
+   t=5.39 max|phi| 0.44933  max|phi-phi0| 1.78e-02  wall 6s
+   t=5.99 max|phi| 0.44992  max|phi-phi0| 1.71e-02  wall 7s
+ grid 90x36 min d(lnR) 0.0211, dtheta 0.0114, dt 1.08e-03 at lnR=-2.30 th=0.01, steps 5566, initial static residual 5.16e-03 (phi max 0.4530)
+   t=0.60 max|phi| 0.45113  max|phi-phi0| 1.85e-03  wall 2s
+   t=1.20 max|phi| 0.45279  max|phi-phi0| 2.54e-03  wall 3s
+   t=1.80 max|phi| 0.45360  max|phi-phi0| 5.20e-03  wall 5s
+   t=2.40 max|phi| 0.45381  max|phi-phi0| 5.83e-03  wall 6s
+   t=3.00 max|phi| 0.45516  max|phi-phi0| 5.43e-03  wall 8s
+   t=3.60 max|phi| 0.45706  max|phi-phi0| 6.22e-03  wall 9s
+   t=4.20 max|phi| 0.45803  max|phi-phi0| 7.09e-03  wall 11s
+   t=4.79 max|phi| 0.45799  max|phi-phi0| 7.04e-03  wall 12s
+   t=5.39 max|phi| 0.45778  max|phi-phi0| 6.47e-03  wall 14s
+   t=5.99 max|phi| 0.45805  max|phi-phi0| 6.27e-03  wall 15s
+ grid 120x48 min d(lnR) 0.0158, dtheta 0.0086, dt 8.08e-04 at lnR=-2.30 th=0.00, steps 7423, initial static residual 6.94e-03 (phi max 0.4559)
+   t=0.60 max|phi| 0.45526  max|phi-phi0| 8.37e-04  wall 3s
+   t=1.20 max|phi| 0.45631  max|phi-phi0| 1.44e-03  wall 6s
+   t=1.80 max|phi| 0.45675  max|phi-phi0| 2.55e-03  wall 9s
+   t=2.40 max|phi| 0.45711  max|phi-phi0| 2.37e-03  wall 14s
+   t=3.00 max|phi| 0.45795  max|phi-phi0| 2.46e-03  wall 17s
+   t=3.60 max|phi| 0.45847  max|phi-phi0| 2.81e-03  wall 21s
+   t=4.20 max|phi| 0.45842  max|phi-phi0| 2.71e-03  wall 25s
+   t=4.80 max|phi| 0.45825  max|phi-phi0| 2.52e-03  wall 30s
+   t=5.40 max|phi| 0.45813  max|phi-phi0| 2.41e-03  wall 34s
+   t=6.00 max|phi| 0.45816  max|phi-phi0| 2.45e-03  wall 39s
+v8lo_last.pkl a=7.2445 T=60 amp=0.01
+ grid 90x36 min d(lnR) 0.0211, dtheta 0.0114, dt 1.08e-03 at lnR=-2.30 th=0.01, steps 55654, initial static residual 5.21e-03 (phi max 0.4575)
+   t=6.00 max|phi| 0.46264  max|phi-phi0| 6.34e-03  wall 23s
+   t=12.00 max|phi| 0.46322  max|phi-phi0| 7.11e-03  wall 45s
+   t=18.00 max|phi| 0.46129  max|phi-phi0| 7.70e-03  wall 66s
+   t=24.00 max|phi| 0.46598  max|phi-phi0| 1.36e-02  wall 86s
+   t=30.00 max|phi| 0.46902  max|phi-phi0| 1.64e-02  wall 104s
+   t=36.00 max|phi| 0.46556  max|phi-phi0| 1.52e-02  wall 124s
+   t=42.00 max|phi| 0.46811  max|phi-phi0| 2.08e-02  wall 142s
+   t=48.00 max|phi| 0.47184  max|phi-phi0| 2.32e-02  wall 160s
+   t=54.00 max|phi| 0.46943  max|phi-phi0| 2.15e-02  wall 177s
+   t=60.00 max|phi| 0.47103  max|phi-phi0| 2.60e-02  wall 191s

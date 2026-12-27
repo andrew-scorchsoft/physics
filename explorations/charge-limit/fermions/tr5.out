@@ -1,0 +1,28 @@
+## h 0.5 B 0.1 n 47 ok False
+   turn a 0.67840 b0 0.73654 y0 0.91966 K0 49.77 Kmax 49.77 xedge 1.12
+   turn a 0.26682 b0 0.22892 y0 1.14296 K0 5566 Kmax 5566 xedge 2.32
+   last a 0.27394 b0 0.22527 y0 1.14456 K0 5971 Kmax 5971 xedge 4.15
+## h 0.5 B 0.3 n 44 ok False
+   turn a 0.68061 b0 0.73661 y0 0.91973 K0 50.15 Kmax 50.15 xedge 1.12
+   turn a 0.27738 b0 0.22901 y0 1.14731 K0 5683 Kmax 5683 xedge 2.45
+   last a 0.28811 b0 0.22581 y0 1.14859 K0 6040 Kmax 6040 xedge 3.84
+## h 0.5 B 1 n 65 ok False
+   turn a 0.68839 b0 0.73688 y0 0.91999 K0 51.52 Kmax 51.52 xedge 1.13
+   turn a 0.30290 b0 0.23517 y0 1.15675 K0 5404 Kmax 5404 xedge 2.24
+   last a 0.34163 b0 0.23438 y0 1.13407 K0 4948 Kmax 4948 xedge 7.22
+## h 0.5 B 3 n 141 ok False
+   turn a 0.71266 b0 0.71117 y0 0.95479 K0 67.33 Kmax 67.33 xedge 1.19
+   turn a 0.36113 b0 0.26121 y0 1.17535 K0 4082 Kmax 4082 xedge 1.87
+   last a 0.55608 b0 0.23941 y0 1.17401 K0 5642 Kmax 5642 xedge 14.62
+## h 0.5 B 10 n 36 ok False
+   turn a 0.80535 b0 0.68940 y0 0.99293 K0 128.9 Kmax 128.9 xedge 1.33
+   turn a 0.58958 b0 0.34380 y0 1.23338 K0 2583 Kmax 2583 xedge 2.47
+   last a 0.73055 b0 0.32151 y0 1.23681 K0 3227 Kmax 3227 xedge 4.93
+## h 0.5 B 15 n 29 ok False
+   turn a 0.88560 b0 0.69443 y0 0.99886 K0 179.8 Kmax 179.8 xedge 1.47
+   turn a 0.84297 b0 0.52155 y0 1.19778 K0 1017 Kmax 1017 xedge 2.23
+   last a 1.09632 b0 0.47367 y0 1.24041 K0 1558 Kmax 1558 xedge 4.59
+## h 0.5 B 20 n 23 ok False
+   last a 1.44557 b0 0.61504 y0 1.14887 K0 803.4 Kmax 803.4 xedge 4.31
+## h 0.5 B 30 n 44 ok False
+   last a 8.86461 b0 0.74772 y0 0.98686 K0 333.7 Kmax 333.7 xedge 10.55

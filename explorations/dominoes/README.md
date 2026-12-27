@@ -28,3 +28,5 @@
 - **K08:** three-group members with no group of one, using the same averaging trick.
 
 We left K09 alone, because it's already claimed, and stayed away from the live branch on causal set noise (T04-24).
+
+**K02 was done twice.** Another session claimed it later the same morning, on the branch `research/k02-bethe-cardy`, after our proofs were on this branch. It reports the same answers as ours for the uniqueness step and for the bound in the paper's two examples. We compared the stated results, not the proofs line by line. It adds an explicit limit for three families of groups. We haven't refereed that work, and whoever merges second should join the two.

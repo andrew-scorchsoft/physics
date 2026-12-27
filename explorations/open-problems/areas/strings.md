@@ -13,6 +13,7 @@
 - **In the authors' words:** "constraining the index of the sublattice is one of the most important open questions of research in the WGC" [2102.01111](https://arxiv.org/abs/2102.01111) (2021), Phenomenological Implications.
 - **What would settle it:** A proof of a limit on the spacing, or a family of string universes where it grows without end.
 - **Is it still open?** 2502.14951 and 2603.04494 relate the spacing to magnetic charges and symmetry structure. We found no universal limit and no family of examples where it grows without end. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Look for missing light particles in unfolded hidden spaces](../DOMINOES.md#k16) (up for grabs, small gain)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3, clear finish line 4.5, do physicists want it? 4.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: scan string orbifolds for growing sublattice spacing. A runaway family would weaken a main swampland tool.
 - **Later papers opened:** [2603.04494](https://arxiv.org/abs/2603.04494), [2502.14951](https://arxiv.org/abs/2502.14951)
 
@@ -38,6 +39,7 @@
 - **In the authors' words:** "we speculate that violations of the LWGC are somehow linked to orbifolding" [2108.08309](https://arxiv.org/abs/2108.08309) (2021), Conclusions and Future Directions.
 - **What would settle it:** A proof for hidden spaces where every loop can be shrunk, or one such space that breaks the rule, found by counting its wrapped membranes.
 - **Is it still open?** 2502.14951 links the known failures to fractional monopoles, and 2603.04494 suggests a limit on how badly the rule can fail. Neither proves the case with no folds. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Look for missing light particles in unfolded hidden spaces](../DOMINOES.md#k16) (up for grabs, small gain)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 3.5, suits ai agents 5, worth it even if we fall short 3.5. First calculation: membrane counts on many simply connected Calabi-Yau spaces, looking for charge directions that break the rule.
 - **Later papers opened:** [2502.14951](https://arxiv.org/abs/2502.14951), [2603.04494](https://arxiv.org/abs/2603.04494)
 
@@ -87,7 +89,7 @@
 - **In the authors' words:** "there are subtleties in applying the electric WGC to these compactifications" ... "all have more than one axion; secondly, it is unclear whether bare contributions to the instanton potential should be accounted for in the discussion" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Axion from p-form field.
 - **What would settle it:** A precise many-axion version of the rule, tested against the known list of string models, that either holds in all of them or fails in a controlled one.
 - **Is it still open?** 2609.32063 discusses the rule for several axion pairs, and 2605.22912 sharpens the single-axion bound. We found no many-axion rule tested against the list of string models. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11)
+- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11), [Test the many-axion rules on a public database of hidden shapes](../DOMINOES.md#k17) (up for grabs, small gain)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4. First calculation: test candidate many-axion rules across the public Calabi-Yau database. A clean failure would be informative.
 - **Later papers opened:** [2609.32063](https://arxiv.org/abs/2609.32063), [2605.22912](https://arxiv.org/abs/2605.22912), [2605.05305](https://arxiv.org/abs/2605.05305)
 
@@ -105,16 +107,17 @@
 - **Later papers opened:** [2610.27058](https://arxiv.org/abs/2610.27058), [2507.17802](https://arxiv.org/abs/2507.17802)
 
 <a id="q0215"></a>
-### Q0215 · What is the smallest possible string theory in five dimensions with eight supersymmetries?
+### Q0215 · What is the smallest possible string theory with eight supersymmetries?
 
 **73 out of 100 · rank 18 · Still open · Not started**
 
-- **The question:** In known five-dimensional string models with this amount of supersymmetry, the number of photon-like fields plus the number of neutral matter multiplets is at least three. Can it be two, one or zero?
+- **The question:** Count the photon-like fields and the neutral matter multiplets in known string models with this amount of supersymmetry. The smallest total is two in five dimensions and three in four dimensions. Can it be smaller?
 - **In the authors' words:** "with the two choices describing whether we are compactifying IIA or IIB on the corresponding manifold" ... "It would be interesting to understand if examples with" [2309.15152](https://arxiv.org/abs/2309.15152) (2023), 5d freely acting  Z.
-- **What would settle it:** A model with a total below three, or a proof that three is the minimum.
-- **Is it still open?** Searched for minimal five-dimensional models. The source reports a minimum total of three. We found no smaller example and no proof. 2511.09613 bounds discrete symmetries only. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3.5. First calculation: scan asymmetric orbifolds and geometric models for a total below three. A smaller model settles it.
-- **Later papers opened:** [2511.09613](https://arxiv.org/abs/2511.09613), [2309.15152](https://arxiv.org/abs/2309.15152)
+- **What would settle it:** A model with a smaller total, or a proof that there is none.
+- **Is it still open?** The source (Table 3 and sections 4 and 5) has a five-dimensional model with a total of two, and a four-dimensional minimum of three. It says it couldn't build smaller ones or rule them out. 2602.22354 also has a five-dimensional model with two. We found no smaller example and no proof. Corrected on 27 December 2026: we first said three was the five-dimensional minimum. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D19 · Can less familiar symmetry groups give an even smaller string theory?](../../../DIRECTIONS.md#d19) 🌱 Ours
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3.5. First calculation: scan asymmetric orbifolds and geometric models for a smaller total. A smaller model settles it.
+- **Later papers opened:** [2602.22354](https://arxiv.org/abs/2602.22354), [2511.09613](https://arxiv.org/abs/2511.09613), [2309.15152](https://arxiv.org/abs/2309.15152)
 
 <a id="q0903"></a>
 ### Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?
@@ -125,7 +128,7 @@
 - **In the authors' words:** "the potential cannot be put in a symmetric form with the techniques used in the other cases" ... "together with a final statement on the stability region allowed by this sector" [2511.04367](https://arxiv.org/abs/2511.04367) (2025), Comments on Low--Lying Modes and the Issue of Stability.
 - **What would settle it:** A numerical solution of the three linked vibration equations with the correct boundary conditions, showing whether any mode grows.
 - **Is it still open?** Searched for a numerical solution of the three linked equations. 2309.04026 covers most of the other vibrations, and we found nothing later than the source. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 2.5. First calculation: solve the three linked radial equations as an eigenvalue problem. Small, clear and checkable, but concerns one special vacuum.
 - **Later papers opened:** [2309.04026](https://arxiv.org/abs/2309.04026), [2511.04367](https://arxiv.org/abs/2511.04367)
 - **Note from the check:** Small numerical job.

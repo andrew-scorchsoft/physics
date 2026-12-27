@@ -1,0 +1,602 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage{needspace}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Why noise blows up on a random spacetime, and how to stop it},pdfauthor={Andrew Ward},pdfsubject={Growth of fluctuations of linear fields on causal set sprinklings}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Discrete spacetime}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 13}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 4\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tabcap}[2]{{\small\color{ink}\textbf{\sffamily Table #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\zen}[1]{\href{https://doi.org/10.5281/zenodo.#1}{zenodo.#1}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\thm}[1]{\textbf{\color{ink}#1}}
+\newcommand{\lab}[1]{\textsf{\small\color{teal}#1}}
+\newcommand{\qed}{\hfill$\blacksquare$}
+\newcommand{\kk}{\kappa}
+\newcommand{\Ub}{\bar U}
+\newcommand{\re}{\operatorname{Re}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V4 / \quad DECEMBER 2026}
+
+\vspace{8mm}
+{\sffamily\bfseries\fontsize{27}{32}\selectfont\color{ink}Why noise blows up on a\\random spacetime, and how to stop it\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}Linear fields on causal set sprinklings\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+\vspace{4mm}
+\textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Each step jostles the wave a little. Could a handful of extreme cases account for all the growth in the mean square? In four dimensions, for the smeared rules we study, even the median size of the response to a point source eventually beats every fixed power of time.
+
+\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions we also bound the probability of a small response for non-zero, exponentially decaying count weights. See Section~8. \lab{PROVED} The typical exponential rate remains open.
+
+\textbf{2. The average doesn't tell you.} In $1+1$ dimensions we give two fields of mass $m$ with exactly the same average. In one, the mass is built into a bounded kernel, and the mean square dies away. In the other it's added by repeated insertion, and the mean square grows. Its rate is close to $m^3/4\rho$ when $m^2$ is much smaller than the density of points, $\rho$. \lab{PROVED}
+
+\textbf{3. Escape is rare, and we can say when.} Suppose the response is a power series in one such weight, the weight isn't zero when nothing lies between, and the series has a non-zero radius of convergence. If that radius is infinite, the noise stays below every exponential. If it's finite, the noise outgrows some exponential, again and again. So for a wide class of quiet kernels, adding a uniform mass by insertion spoils them at every value of the mass, with at most one exception. \lab{PROVED}
+
+\tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. \textbf{No specialist has checked any of it.} The growth isn't our discovery: Gupta~\cite{gupta} and Kaneko~\cite{kaneko} saw fields grow in simulations in September and October 2026, and Kaneko asked for the reason. The results concern classical fields in flat spacetime. The typical bound concerns a single observation point. Kaneko measured a different signal.}
+
+\newpage
+\section{Who asked, and what we add}
+In causal set theory, spacetime is a set of elements with a causal order. The usual stand-in for flat spacetime is a \emph{sprinkling}: elements scattered by a Poisson process with density $\rho$. A field on it can't use nearest neighbours, because each element has infinitely many, spread over all boosts. So rules for waves add up contributions from many earlier elements, with weights that depend on the order~\cite{sorkin}.
+
+Averaged over sprinklings, several of these rules agree with ordinary wave equations~\cite{sorkin,bd,johnston,asl}. Whether the noise on a sprinkling stays small has been an open question for as long as the rules have existed.
+
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Sorkin}~\cite{sorkin} posed it for the discrete wave operator, and smeared the operator to tame the noise. Averaging over many Planck lengths might keep the noise in the field small, Sorkin wrote, but ``if this is true, it remains to be demonstrated.''
+\item \textbf{Johnston}~\cite{johnston,thesis} built massive propagators by summing over chains in $D=2$, and over chains of links in $D=4$. Small runs suggested that the noise falls as the density rises in $D=2$, and is small at high density in $D=4$. For $D=4$, ``further work is needed to check whether this behaviour holds for large density sprinklings into large spacetime volumes''.
+\item \textbf{X, Dowker and Surya}~\cite{xds} studied the average of Green functions of this kind. They wrote that ``we have not analysed the fluctuations'', and that they hoped to.
+\item \textbf{Kaneko}~\cite{kaneko} is the closest work to ours. They stepped a field forward with smeared operators in $D=4$ whose averages are stable. They saw growth at strong noise and decay at weak noise. Their comparison ``points to'' noise in the interval counts as ``the main contributor'', but ``does not identify the mechanism''. They listed amplification by the random weights as one of three possible causes, and asked for the causes to be separated, and for the rate and the onset, as an open problem. \textbf{So the effect isn't ours. What we add is a proof, a mechanism, and the finding that in mean square there is no onset.} Section~5 compares the two.
+\item \textbf{Gupta}~\cite{gupta} had stepped a field forward in $D=2$ with the unsmeared operator, and saw it grow ``exponentially (from $O(1)$ to $O(10^{25})$)''. The report suggests that ``noise is amplified multiplicatively across the many `generations' of causal depth in the set'', and cures it by changing the rule. We haven't tested whether this is the same effect.
+\item \textbf{Tsilioukas and others}~\cite{tsil} stepped a wave forward in $D=2$ with a smeared operator. The correlated part of the variance of its phase grew ``faster than linearly''. Their region was too small to tell whether that was ``a transient, a diffusion or an instability''. \textbf{Canli}~\cite{canli} lists as open what can be proved about a stable operator ``on a single sprinkled causal set''.
+\item \textbf{Kastrati}~\cite{kastrati} suggested ``a systematic comparison of variance'' between propagators of this kind as a next step. Hinrichsen and Kastrati~\cite{hk} had added mass to one by repeated insertion, and studied its average.
+\item \textbf{Bhatt}~\cite{bhatt} built a massive spin-$\frac12$ propagator on a sprinkling with the right average, and showed that every term in it after the first has infinite variance. The cause there is a weight that is unbounded near the light cone. Our weights are bounded and every variance is finite. The question is how it grows.
+\end{itemize}
+
+Others have worked out the noise from applying such an operator once, to a given field (\cite{khedayr,agnese}, for example). Here the noise feeds back into the field.
+
+\sub{Neighbours in other fields}
+The method isn't ours either. For the wave equation in $1+1$ dimensions with noise built from a Poisson process, Balan and Ndongo~\cite{bn} proved exponential growth of the mean square at every noise strength, for a field that starts at rest with a positive value everywhere. Their argument is the renewal equation we use in Appendix~A and in Proposition~B4. The form of the exact rate in Proposition~B4 is standard too. Foondun and Khoshnevisan~\cite{fk} found the same one, from the Laplace transform of the squared kernel, for heat equations with white noise. The same sum over squares gives the second moment in models of polymers~\cite{csz}. What we add there is the use for sprinklings, and that the rate is never zero. Dalang and Mueller~\cite{dm} proved growth with no threshold in three space dimensions, for Gaussian noise that picks out a frame. Lifschitz and Pittel (1981), as stated in~\cite{hs}, found how the second moment of the number of increasing subsequences of a random permutation grows. Those are chains in a $D=2$ interval, and the algebra of Appendix~A with weight $+1$ at each step gives their rate. There the average grows too. Pearle~\cite{pearle} and Myrvold~\cite{myrvold} used the infinite range of boosts to show that a Lorentz-invariant collapse model can't create any particles from empty space. If it did, the rate of energy production would be infinite at once. (Models that avoid this exist, Pearle's among them.) Bogu\~n\'a and Krioukov~\cite{bk} describe the same infinite space of boosts for the links of a sprinkling. Here everything is finite, and the same freedom drives a feedback. A noisy mass is known to speed up the growth of fields after inflation~\cite{zanchin}, and calm averages with growing energy are known for waves in media that vary at random in time (\cite{pierrat}, and earlier work cited there).
+
+\sub{What we add}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item A proof of growth for every $D\ge2$ and a wide class of weights that depend on order alone (Theorem~2). The main step is that noise in the \emph{counts} of elements can't cancel noise in their \emph{positions}, because the steps on either side of an element can be boosted apart.
+\item A lower bound on how fast it grows for smeared operators in $D=4$, in the limit of weak noise (Theorem~4), and the exact rate, in mean square, when true volumes replace counts (Proposition~B4).
+\item An exact pair of fields with the same average and opposite behaviour (Theorem~1), and a test for which functions of a weight are safe (Theorems 6 to 8).
+\item A bound on the chance of a small field in four dimensions, even for weights of changing sign (Theorem~10). It applies to every fixed smearing in (4).
+\end{enumerate}
+We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
+
+\section{The setting}
+The sprinkling has density $\rho$ in $D$-dimensional Minkowski space, so $\ell=\rho^{-1/D}$ is the typical spacing. An interval of proper time $\tau$ has volume $V=c_D\tau^D$, with $c_2=\frac12$ and $c_4=\frac\pi{24}$. We write $y\prec x$ if $y$ is in the past of $x$, and $\zeta\cdot\zeta'$ for the Minkowski product, which is positive for two future-pointing timelike vectors. A star means convolution: $(f*g)(x)=\int f(x-y)g(y)\,d^Dy$.
+
+A \emph{forward-stepping rule} is
+\begin{equation}\label{rule}
+ \phi(x)=J(x)+\sum_{y\prec x}U(y,x)\,\phi(y),
+\end{equation}
+with a source $J$. The weight $U(y,x)$ is a fixed real function of the causal order of the elements strictly between $y$ and $x$. A wave operator $B\phi=a\phi+\sum w\phi$ gives a rule of this kind, with $U=-w/a$. We study the response to a unit source at one element, called 0, and its mean square $\E\,\phi(x)^2$. By Lorentz invariance, that depends only on the proper time $\tau$ from 0 to $x$. The average is over all sprinklings that contain 0 and $x$.
+
+\sub{The class of weights}
+We take $U=\tilde U+k(n)$, where
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item $\tilde U$ is \emph{local}: $|\tilde U|\le Ae^{-\gamma\lambda}$, where $\lambda$ is the length of the longest chain between $y$ and $x$. This must hold for every order, not just on average;
+\item $k(n)$ is any bounded function of the number $n$ of elements in between.
+\end{itemize}
+Every d'Alembertian of the layered kind introduced by Sorkin is covered, if it has finitely many layers before smearing, whether it's sharp or smeared~\cite{sorkin,asl}. Johnston's sums over chains ($U$ constant) and over links ($U$ is zero unless nothing lies between) are covered too. The local d'Alembertian of Bogu\~n\'a and Krioukov~\cite{bk2} is built differently and isn't.
+
+\sub{Averages are easy}
+In a chain $0\prec y_1\prec\dots\prec x$, the intervals between neighbours don't overlap, so what they contain is independent. So $\E\phi$ is obtained by replacing $U$ with its average $\Ub(\tau)$ and adding up repeated convolutions:
+\begin{equation}\label{avg}
+ g=\E\phi=\Ub+\rho\,\Ub*\Ub+\rho^2\,\Ub*\Ub*\Ub+\cdots
+\end{equation}
+The average can therefore be made to look right. It can't warn us about the noise.
+
+\sub{The main tool}
+Let $D_zF$ be the change in $F$ when an element is added at $z$. For any square-integrable function of a Poisson process, Last and Penrose~\cite{lp} prove
+\begin{equation}\label{chaos}
+ \E F^2=(\E F)^2+\sum_{n\ge1}\frac{\rho^n}{n!}\int\big(\E D_{z_1}\!\cdots D_{z_n}F\big)^2\,dz_1\cdots dz_n .
+\end{equation}
+The sum over $n\ge1$ is exactly $\operatorname{Var}F$. Each term is non-negative, so any subset gives a lower bound on both the variance and the mean square.
+
+\section{Same average, opposite noise}
+This is the simplest case, and everything in it is exact. In $D=2$, summing over all chains with weight $\frac12$ for each step and $-m^2/\rho$ for each stop gives Johnston's massive propagator
+\[
+ G=\tfrac12\sum_{j\ge0}(-\mu)^jN_j,\qquad \mu=\frac{m^2}{2\rho},
+\]
+where $N_j$ is the number of chains from 0 to $x$ with $j$ elements in between~\cite{johnston}. This is mass by repeated insertion. The alternative is to write the answer down directly as a function of the number $n$ of elements between 0 and $x$: $K(n)=\frac12L_n(\mu)$, with $L_n$ the Laguerre polynomial.
+
+\needspace{5cm}
+\thm{Theorem 1.} \lab{PROVED} \emph{In $D=2$, for every density and every $m>0$:}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(i)] $\E G=\E K=\frac12J_0(m\tau)$\emph{, the exact continuum propagator inside the light cone. In fact $K(n)$ is the average of $G$ over orders with $n$ elements in between.}
+\item[(ii)] $|K|\le\frac12e^{\mu/2}$, \emph{and} $\displaystyle\E K^2=\frac14\sum_{j\ge0}\frac{\mu^j}{j!}J_j(m\tau)^2=\frac{e^{\mu}}{4\pi m\tau}\big(1+e^{-2\mu}\sin2m\tau+o(1)\big)\to0.$
+\item[(iii)] $\displaystyle\E G^2=\frac{c}{4\sqrt{4m^4+c^2}}\,I_0(\sigma\tau)+O(1),\quad c=\frac{m^4}{2\rho},\quad \boxed{\sigma^2=2m^2\Big(\sqrt{1+\tfrac{m^4}{16\rho^2}}-1\Big).}$
+\end{enumerate}
+$I_0(\sigma\tau)$ grows like $e^{\sigma\tau}/\sqrt{\tau}$. For small $m^2/\rho$, $\sigma\approx m^3/4\rho$. The proof is in Appendix~A.
+
+\noindent\begin{minipage}{\linewidth}
+\begin{center}\includegraphics[width=.93\linewidth]{same-average.pdf}\end{center}
+\figcap{1}{Two fields with $m=1$ and $\rho=1$ on the same sprinklings. Lines: the exact root mean square from Theorem~1. Dots: our simulations of 300 to 20,000 sprinklings, with nothing fitted. (Error bars are smaller than the dots, except at $\tau=60$ on the upper line, where the error is about 12\%.) Grey: the size of the average, which is the same for both.}
+\end{minipage}
+
+For small $m\ell$, the leading variance of $K$ is $\mu J_1(m\tau)^2/4$. Its standard deviation can exceed the absolute mean near a zero of $J_0$. The other field, $G$, also starts out quiet, until $\tau$ is of order $\rho/m^3$. That's why short runs look fine.
+
+You can also mix the two. Put $m_0^2$ in the kernel, $K=\frac12L_n(m_0^2/2\rho)$, and insert the remaining $m^2-m_0^2$. The average is still exactly $\frac12J_0(m\tau)$. By Theorem~2 the noise grows exponentially for \emph{any} non-zero amount inserted. In our runs at $\tau=40$, with $m=1$, inserting a quarter of $m^2$ multiplied the root mean square by about 4.6. Inserting all of it multiplied it by about 280. \lab{NUMERICAL}
+
+\section{Why the noise always wins}
+\thm{Theorem 2.} \lab{PROVED} \emph{Let $D\ge2$ and let $U=\tilde U+k(n)$ be in the class above, whose average $\Ub$ isn't identically zero. Then there are $\sigma,C>0$ with}
+\[
+ \E\,\phi(x)^2\ge \operatorname{Var}\phi(x)\ge C\,e^{\sigma\tau}\qquad\text{\emph{for all large }}\tau.
+\]
+
+The proof is in Appendix~B. The idea fits in a few lines.
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item \textbf{Stop or jump.} Add one element at $z$. The field can stop there and carry on, which changes $\phi(x)$ by $g(z)\,g(x-z)$ on average. Or a single weight can jump over $z$, and change because the order it spans has changed. The noise can only stay small if the two cancel.
+\item \textbf{Boost them apart.} Let the step into $z$ and the step out of it have a fixed length but very different velocities. Any weight that jumps over $z$ then spans a huge interval. If the weight is local, it's almost zero there. For count weights the \emph{averaged change} tends to zero as the interval grows. For example, $(-1)^n$ flips sign every time, yet its expected change is $-2e^{-2\rho V}$.
+\item \textbf{There's always room.} The steps of a given length fill a hyperboloid of infinite volume, one point for each boost. However small $g^2$ is, the total over all boosts is as large as you like. Once it exceeds 1 per step, the noise multiplies at each step.
+\end{enumerate}
+Step 3 is the only place where the strength of the noise could matter, and it doesn't. In a theory with a largest boost, or in a small enough region, the argument fails.
+
+\sub{Smooth sources}
+A point source is an idealisation. The result doesn't depend on it.
+
+\thm{Corollary 3.} \lab{PROVED} \emph{Let $U$ be as in Theorem~2. Let $J$ be bounded and measurable, with compact support, and non-zero on a set of positive volume, and let $J$ act on every element in its support. Then for each point $y_0$ and each future-pointing timelike unit vector $\hat n$, $\operatorname{Var}\phi(y_0+\tau\hat n)\ge Ce^{\sigma\tau}$ for large $\tau$. Here $\sigma$ doesn't depend on $J$, and also works in Theorem~2.}
+
+\sub{What it doesn't say}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Variance and mean square describe an ensemble.} In our runs typical values grow too, but more slowly. In the 2D pair at $\tau=40$, the root mean square of $G$ is 12.6 and the median size is 5.0. Section~8 treats typical values for a narrower class in four dimensions. The question for this 2D example remains open.
+\item \textbf{It gives no useful size for $\sigma$.} The constants in the proof are far from the truth.
+\item \textbf{Rules outside the class aren't covered.} These include weights that depend on more than the interval between $y$ and $x$, or that fall slowly without being functions of the count.
+\end{itemize}
+
+\section{How fast? The case of smeared operators}
+Smeared operators spread each layer over a longer length $\ell_k>\ell$. Sorkin~\cite{sorkin} introduced them, and the general form is in~\cite[Appendix~D]{asl}. Let $\eps=(\ell/\ell_k)^4$. In units where $\ell_k=1$ the density is $1/\eps$, and for fixed numbers $b_0,\dots,b_{L-1}$, not all zero, the weights are
+\begin{equation}\label{smeared}
+ U_\eps(n)=\eps\sum_{k<L}b_k\binom nk\eps^k(1-\eps)^{n-k}.
+\end{equation}
+Their average is $\eps\bar f(V)$ with $\bar f=\sum_kb_ke^{-V}V^k/k!$. Let $\hat r=\bar f+\bar f*\bar f+\cdots$. (This is $aG$, where $G$ is the averaged Green function without its delta-function part.)
+
+\needspace{4.5cm}
+\thm{Theorem 4.} \lab{PROVED, as a lower bound for weak noise} \emph{Let $D=4$ and $s_*=\big(4\pi\int_0^\infty\tau\,\hat r^2\,d\tau\big)^{1/2}$, which may be infinite. For every $0<s<s_*$ there is an $\eps_0$ such that, for each $\eps\le\eps_0$, $\E\phi^2\ge Ce^{s\sqrt\eps\,\tau}$ for all large $\tau$. So}
+\[
+ \boxed{\;\liminf_{\eps\to0}\frac1{\sqrt\eps}\,\liminf_{\tau\to\infty}\frac{\ln\E\phi^2}{2\tau}\ \ge\ \frac{s_*}2\;}
+\]
+\emph{where $\tau$ is in units of $\ell_k$.}
+
+The proof (Appendix~C) starts from an exact scaling: every averaged difference $\E D^n\phi$ is $\eps^{n+1}$ times something that doesn't depend on $\eps$.
+
+Kaneko found two operators, with 6 and 8 layers, whose averages are stable numerically. Khedayr~\cite{khedayr} has since proved it for the first. For these, $s_*/2$ is 1.259 and 1.040. We got the same values by three numerical routes. \lab{NUMERICAL}
+
+\textbf{Limits.} We don't know how small $\eps_0$ is, and it's likely to be very small. So the theorem gives no bound at any particular $\eps$. That the true rate equals $\frac12s_*\sqrt\eps$ in the limit is a \lab{CONJECTURE}. (With volumes in place of counts it's proved, in Appendix~B7.) No simulation has tested the square-root law for the mean square at weak noise. For a different signal, above its onset, Kaneko found a rate that rises ``roughly linearly'' with $\eps$ (see below).
+
+\sub{Is there a threshold? Kaneko's simulations}
+Kaneko~\cite{kaneko} started a field at 1 on an early layer of a sprinkled region and stepped it forward. For the two stable operators the signal grew when $\eps\ge0.1$ and fell when $\eps\le0.03$, with an onset at about 0.03 to 0.05. They were careful to add that whether the decay lasts ``is not settled by these simulations''. By Theorem~2 and Corollary~3, the mean square of the response to a source grows at every $\eps$ in the end. (Their starting layer isn't literally such a source.) The two don't conflict: the runs are finite, and their signal isn't a mean square. But we don't explain why the onset falls where it does.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{The choice of window matters.} Kaneko's signal is the median of $\phi$ over the elements in a central tube and a short time bin, averaged over sprinklings. In their published run, with count weights at $\eps=0.03$, fitting just the last four windows gives positive rates even for this signal ($+0.22$, $+0.16$). But that leans on the last window. Kaneko had already pointed out the rise there, and put it down to the narrowing region. Without it, windows 4 to 6 give $+0.10$ and $0.00$. With volume weights the signal falls over the last four windows ($-0.35$, $-0.09$). \lab{NUMERICAL}
+\item \textbf{Element RMS rises late.} They published one raw run, with $\eps=0.03$ and three sprinklings. Over all seven windows we recover their signal rates, $-0.08$ and $-0.12$ per $\ell_k$ for 6 and 8 layers. Over the last four windows, the root mean square of single elements in the same tube \emph{rises} in all three sprinklings, at $+0.11$ to $+0.15$ and $+0.06$ to $+0.10$. Over all seven windows the element rates are $+0.04$ to $+0.06$ and about zero. Kaneko notes that the last window is noisier because the tube narrows. Without it, windows 4 to 6 give $+0.10$ to $+0.11$ and $+0.05$ to $+0.08$. \lab{NUMERICAL}
+\item \textbf{Volumes instead of counts.} Kaneko also replaced each count weight by its average for the true volume. That leaves only noise in the elements' positions. Single elements still rise in all three sprinklings, at $+0.07$ to $+0.09$ and $+0.04$ to $+0.05$ over the same four windows. (Without the last window it's $+0.06$ to $+0.08$ and $+0.02$ to $+0.05$. Over all seven it's $+0.02$ to $+0.04$, and about zero.) So counts make the noise stronger, as Kaneko suggested. \lab{NUMERICAL} But for a unit source, position noise is enough on its own to make the mean square grow in the end. \lab{PROVED} With volume weights nothing can cancel the noise, and the proof of Theorem~2 gets shorter (Appendix~B7).
+\item \textbf{With volumes the rate is exact.} Proposition~B4 gives it at every $\eps$. \lab{PROVED} For 6 layers the root mean square grows at 0.120, 0.198, 0.334 and 0.520 per $\ell_k$ at $\eps=0.01$, 0.03, 0.1 and 0.3. For 8 layers it's 0.100, 0.168, 0.287 and 0.452. \lab{NUMERICAL} As $\eps\to0$ the rate approaches $\frac12s_*\sqrt\eps$, so with volumes the bound in Theorem~4 is the true rate. These are late-time rates for a unit source. Rates fitted over a short run are lower: from $\tau=2.5$ to 11.25 at $\eps=0.1$, the exact root mean square gives 0.23 and 0.19. Kaneko's signal, over a finite run, gave at most 0.12 there with volumes.
+\item \textbf{Their run can't show that the growth is exponential.} An AI agent who hadn't seen our result analysed it again. The rise survived a fixed tube, wider and narrower tubes, dropping the largest values, and using the whole region instead of a tube. But at late times a power of proper time fits nearly as well as an exponential. And with very narrow tubes, if the last window is left out too, the rise is lost in one or two sprinklings. \lab{NUMERICAL}
+\item \textbf{We get the same signal from our own program.} With Kaneko's definitions, a separately written simulation gives $+0.37\pm0.04$ and $+0.25\pm0.05$ at $\eps=0.1$ (Kaneko: $+0.38$ and $+0.29$), and $+0.96\pm0.07$ and $+0.82\pm0.06$ at $\eps=0.3$ ($+0.91$ and $+0.78$). For the smaller region at $\eps=0.03$ it gives $-0.17\pm0.03$ and $-0.18\pm0.07$ ($-0.24$ and $-0.30$), about two errors higher than Kaneko's. Each error is the scatter of three or four batches of Kaneko's size. \lab{NUMERICAL}
+\item \textbf{Single elements rise in our own runs too, but not at the weakest noise.} At $\eps=0.03$ in the larger region we ran six new sprinklings. Over the last four windows single elements rise in all six, at $+0.13$ and $+0.09$ on average with counts, and at $+0.10$ and $+0.07$ with volumes. In the smaller region the rates are $+0.05$ and $+0.02$ with counts, and $+0.01$ and $-0.02$ with volumes. At $\eps=0.01$, in the smaller region, they still fall in all three sprinklings, at $-0.10$ and $-0.14$ with counts. The theorem says that they must turn up later, in mean square, for a compact source. No run has shown that. \lab{NUMERICAL}
+\end{itemize}
+This answers part of Kaneko's open problem. Of the three causes they suggested, amplification by random weights is enough on its own, in mean square, with no unstable average and no edge effects needed: the averages here are stable, and the field at $x$ uses only elements between the source and $x$. We don't have their other quantities: the onset of their signal, the exact rate at a given $\eps$ when the weights use counts, or how it depends on the size of the region.
+
+\needspace{8\baselineskip}
+\section{How to stop it}
+\sub{Don't iterate}
+The simplest cure is to define the field directly from its source.
+
+\thm{Proposition 5.} \lab{PROVED} \emph{Let $\phi(x)=\sum_{y\prec x}K(y,x)J(y)$ with $|K|\le k_0$ and $|J|\le J_0$, where $J=0$ before some time. If $V$ is the volume of the past of $x$ back to that time, then $\E\phi^2\le k_0^2J_0^2(\rho V+\rho^2V^2)$. If $J$ is zero outside a compact set $S$, then $|\phi(x)|\le k_0J_0N(S)$ for every $x$, where $N(S)$ is the number of elements in $S$.}
+
+\emph{Proof.} $|\phi(x)|\le k_0J_0N$, where $N$ counts the elements in the past of $x$ where $J$ isn't zero. $N$ is at most a Poisson variable of mean $\rho V$. \qed
+
+So the noise can't grow exponentially, whatever $K$ is, as long as it's bounded. Order alone isn't the problem. Stepping forward with weights like these is.
+
+In $D=2$, $K=\frac12L_n(\mu)$ gives a free massive field with exactly the right average. In $D=4$ a similar kernel is the link term plus a function of the count:
+\begin{equation}\label{k4}
+ K_m=\frac{\sqrt\rho}{2\pi\sqrt6}\,[\,n=0\,]-\frac{m\,J_1(m\tau_n)}{4\pi\tau_n},\qquad \tau_n=\Big(\frac{24n}{\pi\rho}\Big)^{1/4}.
+\end{equation}
+The first term is Johnston's massless propagator~\cite{johnston}. $K_m$ is bounded, so Proposition~5 applies. But in $D=4$ its average is only \emph{approximately} the continuum one. The largest error in the second term, compared with its size at $\tau=0$, which is $m^2/8\pi$, is 0.009 at $m\ell=0.3$ and 0.09 at $m\ell=1$. \lab{NUMERICAL} No bounded weight that depends on order alone can make it exact. The average of such a weight is analytic in $V$ at $V=0$, and the continuum function contains $\tau^2\propto\sqrt V$.
+
+\sub{When is a stepped rule safe?}
+Many rules can be written as a power series in one weight. Repeated insertion is the geometric series. The exponential of the link matrix, studied by Hinrichsen and Kastrati~\cite{hk}, is another. There's a clean test. For a matrix $U$ of weights, let $F(U)=\sum_kF_kU^k$. Between two given elements this is a finite sum.
+
+\thm{Theorem 6.} \lab{PROVED} \emph{Let $U$ be in the class of Section~2, with $U\ne0$ when nothing lies between. Let $F(s)=\sum F_ks^k$ have radius of convergence $R>0$.}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(a)] \emph{If $R=\infty$, then for every $\sigma>0$, $\E|F(U)(0,x)|^2\le C_\sigma e^{\sigma\tau}$.}
+\item[(b)] \emph{If $R<\infty$, it grows exponentially, in the sense that} $\displaystyle\limsup_{\tau\to\infty}\tfrac1\tau\ln\E|F(U)(0,x)|^2>0.$
+\end{enumerate}
+
+Part (a) is the kind of statement one expects from operator theory. Part (b) is the surprise: \emph{any} singularity of $F$ will do, wherever it lies and of whatever type. Two cautions. ``Safe'' in (a) means slower than every exponential, not bounded. ``Grows'' in (b) is weaker than in Theorem~2: it allows quiet stretches between ever larger values.
+
+\sub{At most one mass escapes}
+\thm{Theorem 7.} \lab{PROVED} \emph{Let $U$ be as in Theorem~6 and $K=f(U)$ with $f$ entire and not constant. For $\lambda\ne0$ with $\lambda f(0)\ne1$, the response with a uniform coupling, $K(1-\lambda K)^{-1}$, grows exponentially in the sense of Theorem~6(b), for every such $\lambda$ with at most one exception. If $f$ is a polynomial there is no exception.}
+
+\emph{Proof.} The response is $F(U)$ with $F=f/(1-\lambda f)$, which is analytic near 0. If $f(s_0)=1/\lambda$ for some $s_0$, then $F$ has a pole there, because $f(s_0)\neq0$. So $R<\infty$ and Theorem~6(b) applies. By Picard's little theorem, a non-constant entire function takes every value except at most one, and a polynomial takes them all. (If $\lambda f(0)=1$ the rule isn't defined at all, so that value isn't a safe one.) \qed
+
+A mass is the case $\lambda=-m^2/\rho$. Examples:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Johnston's massive propagator in $D=4$.} $K$ is a multiple of the link matrix $L$, so every mass grows. Theorem~2 gives more here: growth at every large $\tau$. (At fixed density the average grows as well. Its rate is close to $\frac{\sqrt6}4m^3\ell^2$ for small $m\ell$. We found that from the pole of its transform and by stepping it forward, \lab{NUMERICAL}. Johnston's claim is for the limit of infinite density, so this doesn't contradict it.)
+\item \textbf{The published massive propagator built on $\frac12e^{\gamma_{\rm E}}\exp(L)$ in $D=2$}~\cite[eq.~46]{hk}. The exponential never takes the value 0, which corresponds to no finite mass. So every mass grows. The authors studied averages, and their massive run has $m^2/\rho=0.005$ and $m\tau\le10$, where the growth is far too small to see.
+\item \textbf{The same with the identity removed, $K=C(e^L-1)$ with $C=\frac12e^{\gamma_{\rm E}}$.} The missing value is $-C$, so the one safe mass is $m^2=\rho/C=1.1229\,\rho$. There the response is $C(1-e^{-L})$.
+\end{itemize}
+
+\noindent\begin{minipage}{\linewidth}
+\tabcap{1}{Root mean square of the last example in $D=2$, $\rho=1$, from a unit source. New runs with fresh random numbers: 60 sprinklings up to $\tau=500$, then 8 up to $\tau=1500$. An earlier program written by a different AI agent gives the same pattern. \lab{NUMERICAL}}
+\begin{center}\small
+\begin{tabular}{@{}lcccc@{}}\toprule
+Mass & $\tau=230$ & 490 & 990 & 1470\\\midrule
+$m=1$ & 0.031 & 0.038 & 0.066 & 0.13\\
+$m=1.0597$ (the exception) & 0.019 & 0.0099 & 0.0052 & 0.0037\\
+$m=1.1$ & $1.0\times10^3$ & $1.3\times10^7$ & $4.6\times10^{15}$ & $7.6\times10^{22}$\\\bottomrule
+\end{tabular}\end{center}
+\end{minipage}
+
+At $m=1$, close to the exception, the noise falls until $\tau\approx200$ before it turns up. A shorter run would have looked safe. Ours did, at first.
+
+\sub{The exception isn't a particle}
+\thm{Theorem 8.} \lab{PROVED} \emph{Let $L$ be the link matrix, let $\bar L(p)$ be $\rho$ times the Laplace transform of its average, and let $F$ have $R>0$. If $F(\bar L(p))$, continued analytically, has a pole at some $p^2\ne0$, then $F(L)$ grows in the sense of Theorem~6(b).}
+
+\emph{Proof.} Up to a constant, $\bar L(p)=\int_0^\infty\tau^{D-1}(p\tau)^{1-D/2}K_{D/2-1}(p\tau)\,e^{-\rho c_D\tau^D}d\tau$. The Bessel function grows no faster than $e^{|p|\tau}$ (up to powers), on every sheet, and the last factor beats that because $D\ge2$. So $\bar L$ continues along every path that avoids $p=0$, and is finite there. If $F$ were entire, $F(\bar L(p))$ would be finite too. So $F$ isn't entire, and Theorem~6(b) applies. \qed
+
+A massive particle shows up as a pole at $p^2=-m^2$ (in our convention). So no power series in the link matrix with a non-zero radius of convergence can both be quiet and have an exact mass shell. A massless pole sits at $p=0$, where $\bar L$ is infinite, and an entire function is allowed a singularity there. This is why $\exp(L)$ can describe a massless field quietly.
+
+\section{Forces are harder}
+A force can be added in the same way as a mass, with a potential $P(x)$ that depends on position: $\phi=K(J-P\phi/\rho)$. If $P$ is uniform, Theorem~2 says that it's unsafe for the kernels it covers, and Theorem~7 says the same with at most one exception. Two things can be proved for other potentials. We take $K$ to be strictly retarded, with $|K|\le k_*(n)$ for a non-increasing function $k_*$. Let $h(\tau)=(\E\,k_*(N)^2)^{1/2}$, with $N$ Poisson of mean $\rho V(\tau)$. Here and below, $h$ is zero outside the light cone.
+
+\thm{Theorem 9.} \lab{PROVED} \emph{Let $\phi$ be the response to a unit source at 0.}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(a)] \emph{If $|P|\le v$, and $P=0$ outside a bounded region $\Omega$ of spacetime, then $|\phi(x)|\le k_0(1+k_0v/\rho)^{N(\Omega)}$ for all $x$, with $k_0=k_*(0)$. Every moment is finite and bounded in $x$.}
+\item[(b)] \emph{Let} $\displaystyle S=\sup_x\int h(x-y)|P(y)|\,d^Dy$ \emph{and} $\displaystyle Q^2=\frac1\rho\sup_x\int h(x-y)^2P(y)^2\,d^Dy.$ \emph{If $S+Q<1$, then $\E\,\phi(x)^2\le\sup h^2/[(1-S)^2-Q^2]$ for all $x$.}
+\end{enumerate}
+
+The proof is in Appendix~E. Part (a) says only that growth stops when the force does. The bound itself is astronomically large for any real force.
+
+\textbf{Part (b) covers very weak forces only.} For the link kernel in $D=4$ and a static $P$,
+\[
+ S\le\frac{\sqrt2}{4\pi}\sup_x\int\frac{|P(y)|}{|x-y|}d^3y,\qquad Q^2\le0.0052\,\ell^2\sup_x\int\frac{P(y)^2}{|x-y|}d^3y .
+\]
+At the Planck scale $Q$ is tiny, but $S$ has nothing to do with the discreteness. Any potential that binds, in the sense that $-\nabla^2+P$ has a bound state, has $S>1$, as long as it's nowhere stronger than $0.07/\ell^2$ (Appendix~E). If $\ell$ is the Planck length, that covers any smooth potential met in a laboratory. One equal to the electron's mass squared throughout a ball of radius one metre has $S$ of about $5\times10^{24}$. \textbf{This theorem says nothing about atoms or laboratory forces, and we make no claim that they are safe.}
+
+\sub{A well that binds can make the noise grow}
+In fact there's evidence the other way. A bound state never leaves the well, so noise keeps feeding it. We ran $D=2$ with the mass built in, $K=\frac12L_n(m^2/2\rho)$, with $m=0.6$ and a static well of depth 0.25 and half-width 2. The averaged field is stable, and its bound state has $\omega^2=0.247$. \lab{NUMERICAL}
+
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item At $\rho=1$ the mean square in the well rises from 0.095 to $12.8\pm4.4$ by $t=228$. The bound state's average alone would keep it near 0.07. Two runs of a separate program, written by a referee, gave $13.9\pm3.1$ and $15.7\pm3.5$. \lab{NUMERICAL}
+\item The growth rate is about $0.03/\rho$. Fitted rates times $\rho$ are 0.025, 0.024, 0.032 and 0.033 at $\rho=1,2,4,8$. Heavy tails make each uncertain by perhaps 20\%. The referee found 0.023 at $\rho=1$ and 2. \lab{NUMERICAL}
+\item A leading-order estimate gives $0.029/\rho$. It must include the noise in the kernel as well as in the potential. Leaving that out gives half as much. \lab{CONJECTURE}
+\end{itemize}
+So with a force that binds, even a mass that's built in doesn't seem to keep the noise bounded.
+
+\section{Can rare samples explain the growth?}
+A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. The next result rules out even polynomially bounded typical magnitudes for a class of four-dimensional rules. Rare samples could still explain the exponential \emph{rate} of the mean square.
+
+\thm{Theorem 10 (a point source).} \lab{PROVED} \emph{Fix $D=4$, a Poisson density $\rho>0$ and units of time and field. Use rule~(\ref{rule}) with real weights depending only on the interval count, $U\not\equiv0$ and $|U(j)|\le Bq^j$ for $B\ge1$, $0<q<1$. Insert a unit source at 0 and observe at $x=(T,\mathbf0)$. Write $F_T=\phi(x)$. For all sufficiently large $T$ and all $L\ge0$,}
+\begin{align}
+ \sup_{a\in\mathbb R}\Pr\{|F_T-a|\le L\}&\le C(1+L)T^{-2/3},\label{small}\\
+ \sup_{a\in\mathbb R}\Pr\{|F_T-a|\le \exp(0.1\,T^{1/100}\log T)\}
+ &\le C T^{-1/200}.\label{serial}
+\end{align}
+The constants can depend on the rule and density. The first estimate is better for a fixed interval. The second allows the interval to grow faster than any power. Its exponents come from one choice of geometry and give no practical onset time. The centre can even be the ensemble mean.
+
+For (4) with fixed $0<\eps<1$ the weight is a polynomial times $(1-\eps)^j$, so take $q=1-\eps/2$ and increase $B$. At the first non-zero layer $k$, $U_\eps(k)=\eps^{k+1} b_k$. The finite sequence at $\eps=1$ qualifies too. We take the late-time limit at fixed parameters.
+
+\thm{Corollary 11 (a sampled source).} \lab{PROVED} \emph{Use the weights of Theorem~10 and the source and ray of Corollary~3. Write $A=\{J\ne0\}$ and measure proper time $t$ along the ray. For any $0\le L(t)\le\exp(0.09\,t^{1/100}\log t)$ at large times,}
+\[
+ \lim_{t\to\infty}\Pr\{|\phi(y_0+t\hat n)|\le L(t)\}=e^{-\rho|A|}.
+\]
+This is precisely the probability of missing the source altogether. Conditional on at least one active point, the limit is zero.
+
+\sub{Why the signs matter}
+One large path tells us little. Other paths can cancel it, and adding one point changes the weights of paths that jump over it. Appendix~F first finds many groups of three points where the joint effect survives every such cancellation. Then it arranges many changes of direction in succession. At each bend we can vary which points are present. The joint effect across all bends factors into a product of shorter responses. A counting argument turns that product into a bound on the probability of a small field.
+
+This concerns one late observation on a random sprinkling. It gives neither eventual growth at every time on one sample nor a bound for Kaneko's median over a tube with early-layer data.
+
+\section{Limits, checks and open questions}
+\sub{What this doesn't cover}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Flat spacetime only.} The growth uses steps with enormous boosts. Curvature, a finite age, or any failure of Lorentz symmetry at extreme boosts could cut it off.
+\item \textbf{A classical field on a fixed sprinkling.} In a quantum theory of causal sets one sums over orders, and the noise might cancel. At any finite order in a mass or coupling, nothing here grows exponentially. The growth belongs to the full sum.
+\item \textbf{Typical growth.} Section~8 needs a decaying count weight in four dimensions. The variance result has wider scope.
+\item \textbf{A uniform background.} Most known elementary masses come from a uniform Higgs field. Our cure needs that mass inside the kernel, and we know no rule for changing the kernel when the background changes.
+\item \textbf{Other kernels.} That \emph{every} quiet kernel that depends on order alone is spoiled by some uniform mass is a \lab{CONJECTURE}. We cover bounded functions of the count and entire functions of one weight.
+\end{itemize}
+
+\sub{How it was checked}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Proofs.} AI agents that hadn't seen our reasoning tried to break earlier versions. They found that the first proof of Theorem~4 had a gap, and that a side claim about escape was false. The proof here is a new one. Two more agents then read this paper cold, half each. They found no error in a theorem. They found one constant with too wide a range, in the proof of Theorem~6(b), and one false remark, about potentials that bind. They also asked for missing conditions and more careful wording. A further agent checked the changes made after that, including Proposition~B3, and found no error in the mathematics. Proposition~B4 was added later. Another fresh agent found no error in it, and its own simulation matched the formula for $\E\,\phi^2$ within about 1\%. One more agent was given only the question, for smeared operators in $D=4$. It reached the conclusions of Theorem~2 and Corollary~3 with its own proof. A later review found a false inequality in the proof of Theorem~4, for obtuse angles, that all of these had missed. The theorem stands. A further agent checked that correction, and the others made with it, and found no error in the mathematics.
+\item \textbf{Typical values.} Separate AI checks examined the angular packing, conditioning, possible jumps over several bends and the accumulation of errors in Appendix~F. Two ways of evaluating the four-edge identity agree in 512 finite cases. That calculation checks the algebra only.
+\item \textbf{Exact formulas.} We compared Theorem~1 with direct simulation at five times, from $\tau=6$ to 60. All ten numbers agree within their errors.
+\item \textbf{Simulations.} AI agents wrote separate programs for Table~1 and for the binding well. For Table~1 they agree on the pattern. For the well they agree on the numbers within their errors, where both were run.
+\item \textbf{Earlier work.} Two AI agents searched, one for each half of the paper. A third opened every source then in the list, except the one marked, and asked for 17 corrections. Sources added after that were checked by other agents, some of them from the abstract only.
+\item \textbf{Nobody outside this project, and no specialist, has checked anything here.}
+\end{itemize}
+
+\sub{What this leaves open}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item \textbf{Is there a quiet rule for a mass that changes from place to place?} That's what a Higgs field would need. We have one only for a mass that never changes.
+\item \textbf{Does noise break up every bound state on a fixed sprinkling?} One simulated well suggests so, very slowly. A proof would use the averaged response with the well included, in place of $h$.
+\item \textbf{Does a sum over causal sets cancel the growth?}
+\item \textbf{Does $|\phi|$ exceed $e^{cT}$ with probability tending to one for some $c>0$ in Theorem~10? What survives averaging over a detector?}
+\item \textbf{Is $\frac12s_*\sqrt\eps$ the true rate at weak noise when the weights use counts?} It is when they use volumes.
+\end{enumerate}
+
+\sub{What would change our mind}
+A rule in the class of Section~2, with an average that isn't identically zero, whose mean square can be shown to stay bounded would refute Theorem~2. (A long run that stays quiet isn't enough, as Table~1 shows.) Either half of Theorem~1 can be tested in an afternoon: at $m=\rho=1$ and $\tau=24$, it predicts mean squares of 0.00395 and 3.91 for two fields with the same average. An earlier paper with any of these results would change what we claim as ours.
+
+\sub{Code and records}
+The code, referee reports, search records and failed attempts are in the public repository, in \texttt{explorations/named-problems/}. The final checks are in \texttt{final-checks/} there.
+
+\newpage
+\appendix
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\section{Proof of Theorem 1}
+Let $v=\rho V=\rho\tau^2/2$, the mean of $n$. Then $\mu v=m^2\tau^2/4$, so $2\sqrt{\mu v}=m\tau$.
+
+\emph{(i)} In light-cone coordinates, $j$ independent uniform points in an interval form a chain with probability $1/j!$. So, given $n$, $N_j$ has mean $\binom nj/j!$, and $\E[G|n]=\frac12\sum_j\binom nj\frac{(-\mu)^j}{j!}=\frac12L_n(\mu)$. Averaging over the Poisson variable $n$ gives $\frac12\sum_j(-\mu v)^j/j!^2=\frac12J_0(2\sqrt{\mu v})$.
+
+\emph{(ii)} $|L_n(\mu)|\le e^{\mu/2}$ is classical~\cite[18.14.8]{dlmf}. Apply (\ref{chaos}) to $K$, a function of a Poisson variable $n$. Adding $j$ points shifts $n$ by $j$, so $\E D^jK=\frac{d^j}{dv^j}\frac12J_0(2\sqrt{\mu v})=\frac12(-1)^j(\mu/v)^{j/2}J_j(2\sqrt{\mu v})$, and
+\[
+ \E K^2=\sum_j\frac{v^j}{j!}\cdot\frac14\Big(\frac\mu v\Big)^jJ_j(m\tau)^2 .
+\]
+For large $\tau$, $J_j(m\tau)^2=\frac1{\pi m\tau}\big(1+(-1)^j\sin2m\tau\big)+o(1/\tau)$. Since $\sup_\tau\tau J_j(m\tau)^2$ grows at most as a power of $j$, the sum can be taken term by term.
+
+\emph{(iii)} Each weight in $G$ is constant. So an added element changes only the chains that pass through it, and $\E D^nG$ is a product of averages: $(-m^2/\rho)^n\,g(z_1)g(z_2-z_1)\cdots g(x-z_n)$ for $z_1\prec\dots\prec z_n$, and zero if the $z_i$ aren't a chain. Here $g=\frac12J_0(m\tau)$. The $n!$ orderings cancel the $1/n!$, so (\ref{chaos}) sums to
+\begin{equation}\label{renew}
+ M=g^2+\frac{m^4}\rho\,g^2*M,\qquad M=\E G^2 .
+\end{equation}
+For a function $f(\tau)$ inside the light cone, $\int f e^{-\lambda t}d^2x=2\int_0^\infty\tau K_0(\lambda\tau)f\,d\tau$. With $p=\lambda^2$ and $\int_0^\infty\tau K_0(\lambda\tau)J_0(m\tau)^2d\tau=\big(\lambda\sqrt{\lambda^2+4m^2}\big)^{-1}$, (\ref{renew}) gives
+\[
+ \hat M(p)=\frac{1}{2\big(\sqrt{p(p+4m^2)}-c\big)}.
+\]
+This is analytic apart from a cut on $[-4m^2,0]$ and a simple pole at $p=\sigma^2$, where $p(p+4m^2)=c^2$. The residue is $c/2\sqrt{4m^4+c^2}$. The transforms of $I_0(\sigma\tau)$ and $J_0(\sqrt\nu\,\tau)$ are $2/(p-\sigma^2)$ and $2/(p+\nu)$. Hence
+\[
+ M=\frac{c}{4\sqrt{4m^4+c^2}}I_0(\sigma\tau)+\frac1{4\pi}\int_0^{4m^2}\frac{s\,J_0(\sqrt\nu\,\tau)}{s^2+c^2}\,d\nu,\qquad s^2=\nu(4m^2-\nu).
+\]
+The last term is at most $\frac1{4\pi}\int d\nu/s=\frac14$ in size. \qed
+
+\section{Proof of Theorem 2 and Corollary 3}
+Take $\rho=1$. Let $M$ bound both $|U|$ and $|k|$. $\phi(x)$ is a sum over chains, and $|\phi(x)|\le M(1+M)^N$ with $N$ Poisson, so all moments are finite. $\Ub$ and $g$ are analytic functions of $V$. Since $\Ub=g-g*\Ub$, $g$ isn't identically zero. Fix $0<\alpha<\beta$ and $0<\kk\le1$ with $|g(\tau)|\ge\kk$ for $\alpha\le\tau\le\beta$.
+
+\sub{B1. A weight that spans many points}
+Let $A$ be a chain of $m\ge1$ points strictly between $y$ and $x$, at proper time $\tau$, and let $K_A=\E D_AU(y,x)$.
+
+\thm{Lemma B1.} \emph{There are functions $\kk_m(\tau)$, non-increasing in $\tau$, with $|K_A|\le\kk_m(\tau)\le C_0^m$, $\kk_m(\tau)\to0$ as $\tau\to\infty$, and $\sum_{m\ge3}b^m\kk_m(amE)\to0$ as $E\to\infty$ for all $a,b>0$.}
+
+\emph{Proof.} It's enough to treat the two parts of $U$ separately. \emph{Local part.} Adding points can only lengthen the longest chain, so $|\E D_A\tilde U|\le2^mA_0\,\E e^{-\gamma\lambda}$. (We write $A_0$ for the constant $A$ of Section~2.) Along the axis of the interval there are at least $a_1\tau-1$ disjoint intervals of volume 1. Each is occupied with probability $1-e^{-1}$, independently, and $\lambda$ is at least the number occupied. So $\E e^{-\gamma\lambda}\le A_1e^{-\gamma_1\tau}$. \emph{Count part.} Adding $j$ of the points raises $n$ by $j$, so $K_A=\E\Delta^mk(n)=\bar k^{(m)}(v)$, where $v=V(\tau)$ and $\bar k(v)$ is the mean of $k(n)$ for $n$ Poisson of mean $v$. Now (\ref{chaos}), applied to $k(n)$, reads $\sum_m\frac{v^m}{m!}\bar k^{(m)}(v)^2=\E k(n)^2\le M^2$. So $|K_A|\le M\sqrt{m!/v^m}$. Also $|K_A|\le2^mM$. For $\tau=amE$ we have $v\ge a_2m^2E^2$ once $amE\geq1$, because $D\ge2$. So $|K_A|\le M(a_2E^2)^{-m/2}$, and the sum over $m$ vanishes as $E\to\infty$. \qed
+
+\sub{B2. Which chains contribute}
+Fix $0=z_0\prec z_1\prec\dots\prec z_{n+1}=x$ and let $\zeta_i=z_i-z_{i-1}$. Consider $\E D_{z_1}\!\cdots D_{z_n}\phi(x)$. The weight of a chain changes when $z_i$ is added only if $z_i$ is a member of the chain or lies inside one of its links. So all other chains drop out, and in the rest every member is comparable to every $z_i$. Let \emph{region} $i$ be the set of points at or after $z_{i-1}$ and before $z_i$. Every member of a contributing chain except $x$ lies in exactly one region. A link that jumps over a set $A$ of the $z$'s carries $K_A$, and one that jumps over none carries $\Ub$. The intervals of a chain are disjoint, so averages of products factorise.
+
+On region $i$ use $H_i=L^2(\mu_i)$, where $\mu_i$ is volume plus a unit mass at the point $z_{i-1}$. Let $X_i(u)$ be the sum of all averaged chain pieces from 0 to $u$, where $u$ is the first member in region $i$. Inside a region, chain pieces with ordinary links add up to $G_i=1+g*$. So
+\begin{align}
+ X_i(z_{i-1})&=c_i+\sum_{m\ge1}\big(K_A\,G_{i-1-m}X_{i-1-m}\big)(z_{i-1}),\qquad c_i=\int g(z_{i-1}-u)X_{i-1}(u)\,d\mu_{i-1}(u),\notag\\
+ X_i(v)&=\sum_{m\ge1}\big(K_A\,G_{i-m}X_{i-m}\big)(v)\qquad(v\ne z_{i-1}).\label{rec}
+\end{align}
+In each term $m=|A|$ is the number of points jumped. We start from $X_1=e_1$ and $c_1=1$, where $e_i$ is the function equal to 1 at $z_{i-1}$ and 0 elsewhere. The quantity we want is the value at the point $x$ of $X_{n+2}$.
+
+\sub{B3. Boosting neighbours apart}
+Fix a direction $\hat e$. Let $C_\pm$ be the steps with $\alpha\le\tau\le\beta$, energy in $[E,E^2]$ and direction within $30^\circ$ of $\pm\hat e$. (In $D=2$ the only directions are $\pm\hat e$.) We always take $E>\max(1,\beta)$. Take $\zeta_i\in C_+$ for odd $i$ and in $C_-$ for even $i$. If $i$ and $j$ have opposite parity, the angle between the two is at least $120^\circ$, so $\zeta_i\cdot\zeta_j\ge E^2$. All constants $\Gamma$ below depend on $\beta$ but not on $E$, by Lorentz invariance: each region has volume at most $V(\beta)$. In particular $\norm{G_i}\le\Gamma$, and $|\int g(z_i-u)X(u)d\mu_i(u)|\le\Gamma\norm X$.
+
+\thm{Lemma B2.} \emph{Let $\eta_m$ be the largest Hilbert--Schmidt norm of the kernels $K_A$ with $|A|=m$ in (\ref{rec}), over all such steps. Then $\sum_m\eta_mb^m\to0$ as $E\to\infty$, for every $b$.}
+
+\emph{Proof.} The total mass of each region is bounded, so it's enough to bound $K_A(u,v)$ outside sets of small measure.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item $m=1$. Let $u=z_i-p$ and $v=z_i+q$, with $0\prec p\preceq\zeta_i$ and $0\prec q\preceq\zeta_{i+1}$. The points with $\tau(p)<\delta$ or $\tau(q)<\delta$ have a measure that depends only on $\tau(\zeta)$, and tends to 0 with $\delta$, uniformly. For $\delta<\alpha$ they don't include the end points. Elsewhere $p\cdot\zeta_i\le\zeta_i^2\le\beta^2$, because $\zeta_i-p$ is causal. So the rapidity between $p$ and $\zeta_i$ is at most some $R(\delta)$, and the same holds for $q$ and $\zeta_{i+1}$. The rapidity between $\zeta_i$ and $\zeta_{i+1}$ is at least $\operatorname{arccosh}(E^2/\beta^2)$, which tends to infinity. So $p\cdot q\to\infty$ uniformly, and $\tau(u,v)^2\ge2p\cdot q$. By Lemma~B1, $K_A\to0$ there, and it's bounded by $C_0$ on the small set. Let $E\to\infty$, then $\delta\to0$.
+\item $m=2$. Now $\tau(u,v)^2\ge2p\cdot\zeta_{i+1}$, and the same argument works.
+\item $m\ge3$. The link spans at least $m-1$ whole steps. Among these there are at least $(m-1)^2/5$ pairs of opposite parity, so $\tau(u,v)^2\ge\frac25(m-1)^2E^2$, and $\tau(u,v)\ge mE/3$. Lemma~B1 finishes the proof. \qed
+\end{itemize}
+
+\sub{B4. The jumps can't cancel the stops}
+Write $X_i=c_i(e_i+r_i)$. Let $\theta=\min(\frac12,\kk/2\Gamma)$. We claim that for large $E$, $\norm{r_i}\le\theta$ and $|c_{i+1}|\ge\frac\kk2|c_i|$ for every $i$. It holds at the start, since $r_1=0$. If it holds up to $i$, then $c_{i+1}/c_i=g(\zeta_i)+\int g\,r_i\,d\mu_i$. The last term is at most $\Gamma\theta\le\kk/2$. By (\ref{rec}),
+\[
+ \norm{r_{i+1}}\le\sum_m2\Gamma\eta_m\Big[\Big(\frac2\kk\Big)^m+\Big(\frac2\kk\Big)^{m+1}\Big],
+\]
+which is at most $\theta$ once $E$ is large, by Lemma~B2. At the last point, $|r_{n+2}(x)|\le\theta\le\frac12$. So
+\begin{equation}\label{lower}
+ |\E D_{z_1}\!\cdots D_{z_n}\phi(x)|\ge\tfrac12\Big(\frac\kk2\Big)^{n+1}
+\end{equation}
+for all $n$ and all such steps, with one fixed $E$.
+
+\sub{B5. Counting}
+Let $\chi_\pm$ be the indicator functions of $C_\pm$, and $W$ the volume of each. $W$ tends to infinity with $E$: like $\ln E$ in $D=2$, and like $E^{2(D-2)}$ for $D>2$. Take $n=2N-1\ge1$, so the whole contribution belongs to the variance. In (\ref{chaos}) the $n!$ orderings of a chain cancel the $1/n!$. So (\ref{lower}) gives
+\[
+ \operatorname{Var}\phi(x)\ge\tfrac14\Big(\frac\kk2\Big)^{4N}(\chi_+*\chi_-)^{*N}(x).
+\]
+$(\chi_+*\chi_-)/W^2$ is a bounded probability density with compact support. By symmetry its mean is $(m_0,\vec0)$. By the local limit theorem its $N$-fold convolution is at least $CN^{-D/2}$ at $x=(\tau,\vec0)$, with $N=\lfloor\tau/m_0\rfloor$. So $\operatorname{Var}\phi(x)\ge C'N^{-D/2}(\kk^2W/4)^{2N}$. Choose $E$ with $\kk^2W/4>1$. \qed
+
+\sub{B6. Smooth sources (Corollary 3)}
+Let $\bar\phi=\E\phi$. If $\bar\phi$ were zero almost everywhere, then so would be $J=\bar\phi-\Ub*\bar\phi$. So there is a compact set of positive volume on which $|\bar\phi|\ge\kk'>0$. Take $z_1$ in it. A chain that starts at a point of $\operatorname{supp}J$ not at or before $z_1$ doesn't contribute to $D_{z_1}$. So region~1 becomes the part of the past of $z_1$ that is at or after $\operatorname{supp}J$, whose volume is bounded. The sum of averaged pieces that reach $u$ there is $\bar\phi(u)$, which is bounded, and $c_2=\bar\phi(z_1)$.
+
+Work in the frame of $\hat n$. Take $\zeta_2\in C_+$ but with energy in $[E_1,E_1^2]$, and later steps alternately in $C_-$ and $C_+$ as before, with $E$ chosen so that their own jump terms add up to at most $\theta/2$. For jumps out of region~1, let $u=z_1-p$. The points with $\tau(p)<\delta$ have small measure. The rest lie in a compact set inside the open light cone, so $p\cdot\zeta\ge a_\delta\zeta^0$ for every causal $\zeta$. As in Lemma~B2, the norms of these jumps satisfy $\sum_mb^m\eta^{(1)}_m\to0$ as $E_1\to\infty$ with $E$ fixed. (For $m=1$ use $p\cdot q$. For $m\ge2$ use $\tau^2\ge2p\cdot\zeta_2$, and for $m\ge3$ also $\tau\ge a_3mE$, so that Lemma~B1 bounds the tail of the sum.) Choose $E_1$ so that they add at most $\theta/2$. Then B4 runs from $c_2$, and in B5 the first two steps shift $x$ by a bounded amount. The added point $z_1$ ensures positive order in (\ref{chaos}), so this again bounds the variance. \qed
+
+\sub{B7. Weights that depend on the true volume}
+\thm{Proposition B3.} \lab{PROVED} \emph{Let $U(y,x)=w(V)$, where $V$ is the volume of the interval from $y$ to $x$, and $w$ is bounded, measurable and non-zero on a set of positive measure. Then the mean square of the response to a unit source grows exponentially, as in Theorem~2.}
+
+This isn't a case of Theorem~2, because $w(V)$ depends on more than the causal order.
+
+\emph{Proof.} Now $U$ isn't random, and adding an element doesn't change it. So an added element changes only the chains that pass through it, and $\E D_{z_1}\!\cdots D_{z_n}\phi(x)=\prod_ig(\zeta_i)$ exactly, with $g=w+w*w+\cdots$. If $g$ were zero almost everywhere, so would be $w=g-g*w$. So for some $\kk>0$ and $0<\alpha<\beta$, $|g|\ge\kk$ on a set of proper times in $[\alpha,\beta]$ of positive measure. Let $C_\pm$ be the steps defined under ``Boosting neighbours apart'' above, but only those whose proper time lies in that set. Their volume $W$ still tends to infinity with $E$. B5 now applies with $\kk^{4N}$ in place of $\frac14(\kk/2)^{4N}$, and $E$ chosen so that $\kk^2W>1$. \qed
+
+\thm{Proposition B4.} \lab{PROVED} \emph{Let $U$ be as in Proposition~B3, at any density $\rho$, so that $g=w+\rho\,w*w+\rho^2\,w*w*w+\cdots$. Let $G(s)=\int g^2e^{-sx^0}d^Dx$ over the forward light cone. Then $M=\E\,\phi^2$ obeys $M=g^2+\rho\,g^2*M$ exactly, and}
+\[
+ \lim_{\tau\to\infty}\frac{\ln M}\tau=s_1,\qquad s_1=\inf\{s>0:\rho\,G(s)\le1\},\qquad 0<s_1<\infty .
+\]
+
+\emph{Proof.} Put the product formula above into (\ref{chaos}). The $n!$ orderings cancel the $1/n!$, so $M=\sum_{m\ge1}\rho^{m-1}(g^2)^{*m}$, which gives the equation.
+
+\emph{Range of $s_1$.} $w$ is bounded, so $\int|w|e^{-sx^0}d^Dx$ is finite for $s>0$ and tends to 0 as $s$ grows. Choose $s_0$ so that $\rho\int|w|e^{-s_0x^0}d^Dx<1$. Summing the series gives $|g|\le Ce^{s_0\tau}$. So $G$ is finite for large $s$ and tends to 0. $G$ decreases strictly where it's finite. As $s\to0$ it tends to $\int g^2d^Dx$, which is infinite, because $g$ isn't zero on a set of proper times of positive measure and the boosts at each proper time have infinite volume.
+
+\emph{Upper bound.} Let $s>s_1$, so that $\rho\,G(s)<1$. Then $g^2e^{-sx^0}$ is bounded: $w^2$ is, and by Cauchy--Schwarz $(w*g)^2e^{-sx^0}\le\int w^2e^{-sy^0}d^Dy\;G(s)$, while $g=w+\rho\,w*g$. So $(g^2)^{*m}\le C\,G(s)^{m-1}e^{s\tau}$ at $x=(\tau,\vec0)$, and $M\le C'e^{s\tau}$.
+
+\emph{Lower bound.} Let $0<s<s_1$, so that $\rho\,G(s)>1$, and it may be infinite. Restrict $\rho\,g^2e^{-sx^0}$ to the set where $x^0\le L$ and $|g|\le L$, with $L$ so large that its integral $q$ is still above 1. Divided by $q$, it's a bounded probability density with compact support and mean $(a,\vec0)$. By the local limit theorem its $N$-fold convolution at $(\tau,\vec0)$, with $N=\lfloor\tau/a\rfloor$, is at least $CN^{-D/2}$. So $M\ge C''e^{s\tau}q^NN^{-D/2}\ge C''e^{s\tau}$ for large $\tau$. \qed
+
+\emph{Smeared operators.} In $D=4$, take $w=\eps\bar f(V)$ and $\rho=1/\eps$. Then $\rho\,g^2=\eps\,\hat r^2$, and $s_1$ solves
+\[
+ \eps\,\frac{4\pi}{s}\int_0^\infty\tau^2K_1(s\tau)\,\hat r(\tau)^2d\tau=1
+\]
+if $\hat r$ grows more slowly than any exponential. In every case $s_1/\sqrt\eps\to s_*$ as $\eps\to0$. To see this, put $s=c\sqrt\eps$. The left side is $c^{-2}\,4\pi\int_0^\infty\tau\,zK_1(z)\,\hat r^2d\tau$ with $z=s\tau$. As $z$ falls to 0, $zK_1(z)$ rises to 1, so the left side rises to $s_*^2/c^2$. That's above 1 if $c<s_*$ and below 1 if $c>s_*$. We found the root for the rates in Section~5, and checked them by stepping $M$ forward in time. \lab{NUMERICAL}
+
+\section{Proof of Theorem 4}
+We use units with $\ell_k=1$, so $\rho=1/\eps$, and write $V=\pi\tau^4/24$.
+
+\sub{C1. Exact scaling}
+\thm{Lemma C1.} $\E D_{z_1}\!\cdots D_{z_n}\phi(x)=\eps^{n+1}\mathcal D_n(z_1,\dots,z_n;x)$\emph{, where $\mathcal D_n$ doesn't depend on $\eps$.}
+
+\emph{Proof.} $n$ is Poisson of mean $V/\eps$, and $U_\eps(n)=\eps\,\E\,b_\nu$ where $\nu$ is binomial with parameters $n$ and $\eps$ (and $b_k=0$ for $k\ge L$). Keeping each element with chance $\eps$ leaves a Poisson number of mean $V$, so $\E U_\eps=\eps\bar f(V)$. Adding $m$ points gives $K_A=\frac{d^m}{dv^m}\eps\bar f(\eps v)=\eps^{1+m}\bar f^{(m)}(V)$, at $v=V/\eps$. Take a chain that contains $s$ of the $z$'s and $k$ other elements. It has $k+s+1$ links, which jump over $n-s$ of the $z$'s in all. The links give $\eps^{(k+s+1)+(n-s)}$, and integrating over the $k$ elements at density $1/\eps$ gives $\eps^{-k}$. \qed
+
+So all estimates can be made at $\eps=1$, where $g=\hat r$. Also $\bar f^{(m)}=\sum_k(\Delta^mb)_ke^{-V}V^k/k!$, where only $k<L$ appear, so
+\begin{equation}\label{fm}
+ |\bar f^{(m)}(V)|\le B\,2^me^{-V/2}.
+\end{equation}
+
+\sub{C2. Neighbours far apart are enough}
+\thm{Lemma C2.} \emph{Fix $0<\alpha<\beta$, $0<\kk<1$ and $0<\theta<\frac12$. Let $\mathcal S$ be the set of steps with $\alpha\le\tau\le\beta$ and $|\hat r(\tau)|\ge\kk$. There is an $\Omega$ such that, if every $\zeta_i\in\mathcal S$ and $\zeta_i\cdot\zeta_{i+1}\ge\Omega$ for all $i$, then for every $n$, $|\mathcal D_n|\ge(1-\theta)^{n+2}\prod_{i=1}^{n+1}|\hat r(\zeta_i)|$.}
+
+\emph{Proof.} We follow B2 to B4 with $\eps=1$. The norms $\eta_m$ of the jump terms are now taken over steps that satisfy the new condition. For $m=1,2$ the proof of Lemma~B2 is unchanged, since the rapidity between neighbours is at least $\operatorname{arccosh}(\Omega/\beta^2)$. For $m\ge3$, the link spans $m-1$ whole steps, with $m-2$ neighbouring pairs, and all other products are positive. So $\tau(u,v)^2\ge2(m-2)\Omega\ge\frac23m\Omega$ and $V\ge a_4m^2\Omega^2$. By (\ref{fm}), $\sum_m\eta_mb^m\to0$ as $\Omega\to\infty$. Now let $\theta_1=\min(\theta,\theta\kk/\Gamma)$ and suppose $\norm{r_j}\le\theta_1$ for $j\le i$. Then $|c_{i+1}/c_i-\hat r(\zeta_i)|\le\Gamma\theta_1\le\theta\kk$, so $|c_{i+1}/c_i|\ge(1-\theta)|\hat r(\zeta_i)|\ge(1-\theta)\kk$. As in B4, $\norm{r_{i+1}}\le\theta_1$ for large $\Omega$. The last point costs one more factor $1-\theta$. \qed
+
+\sub{C3. Counting with a weight for time}
+Let $w(\zeta)=\eps(1-\theta)^2\hat r(\zeta)^2$ on $\mathcal S$ and 0 elsewhere. By (\ref{chaos}) and the two lemmas,
+\begin{equation}\label{blocksum}
+ \E\phi(x)^2\ge\eps(1-\theta)^2\sum_n\int_{\zeta_1+\dots+\zeta_{n+1}=x}\prod_iw(\zeta_i)\prod_i1(\zeta_i\cdot\zeta_{i+1}\ge\Omega).
+\end{equation}
+For $\sigma,\Lambda>0$ let $\mathcal S_\Lambda$ be the steps in $\mathcal S$ with energy $\zeta^0\le\Lambda$. Let $\mathcal N=\int_{\mathcal S_\Lambda}\hat r^2e^{-\sigma\zeta^0}d^4\zeta$, and let $P$ be the probability measure with density $\hat r^2e^{-\sigma\zeta^0}/\mathcal N$. On $L^2(P)$ let $T$ have the kernel $1(\zeta\cdot\zeta'\ge\Omega)$. It's bounded and symmetric. Let $\delta$ be the probability that $\zeta\cdot\zeta'<\Omega$ for independent $\zeta,\zeta'$ drawn from $P$. For even $j$, $\lambda^j$ is convex, so Jensen's inequality for the spectral measure of $T$ at the constant function 1 gives
+\begin{equation}\label{jensen}
+ \langle1,T^j1\rangle\ge\langle1,T1\rangle^j=(1-\delta)^j .
+\end{equation}
+
+\emph{Limits.} Let $\Lambda=\sigma^{-2}$ and $\sigma\to0$. Since $d^4\zeta=\tau^3\sinh^2\!\eta\,d\tau\,d\eta\,d\omega$, we get $\sigma^2\mathcal N\to4\pi\int_{\rm cut}\tau\hat r^2d\tau$, over the $\tau$ allowed in $\mathcal S$. Under $P$ the direction is uniform and independent of the energy, and $\sigma\zeta^0$ tends in law to the density $we^{-w}$. For angle $\chi$ between the spatial directions, $|\vec\zeta|\le\zeta^0$ gives $\zeta\cdot\zeta'\ge\zeta^0\zeta'^0[1-\max(0,\cos\chi)]$. The bracket is positive almost surely and its law is fixed. Both energies diverge in probability, so $\delta\to0$.
+
+\emph{Blocks.} Let $C_\pm$ now be the steps in $\mathcal S_\Lambda$ with energy in $[\Lambda/2,\Lambda]$ and direction within $30^\circ$ of $\pm\hat e$, and let $\Lambda\ge\max(2\sqrt\Omega,60\,\Omega/\alpha)$. A step in $C_-$ followed by one in $C_+$ always satisfies the condition, because their product is at least $\Lambda^2/4$. For any $\zeta\in\mathcal S_\Lambda$, consider the $\zeta'\in C_+$ whose direction is at least $15^\circ$ from that of $\zeta$. They satisfy $\zeta\cdot\zeta'\ge(1-\cos15^\circ)\alpha\Lambda/2\ge\Omega$, and their measure is bounded below. So $T1_{C_+}\ge c_0>0$ on $\mathcal S_\Lambda$, and the same holds for $C_-$. Let $h_K(y)$ be the integral in (\ref{blocksum}) over blocks of $K$ steps in $\mathcal S_\Lambda$ with sum $y$, the first in $C_+$ and the last in $C_-$. For odd $K\ge3$, (\ref{jensen}) gives
+\[
+ Z:=\int h_K(y)e^{-\sigma y^0}d^4y\ge c_0^2\,\varrho^K,\qquad\varrho=\eps(1-\theta)^2(1-\delta)\,\mathcal N .
+\]
+\emph{Growth.} Suppose $\varrho>1$. Choose an odd $K$ so that $Z>1$. Then $q=h_Ke^{-\sigma y^0}/Z$ is a bounded probability density with compact support. Reversing the order of the steps and reflecting $\hat e$ maps blocks to blocks, so its mean is $(m_0,\vec0)$. Blocks can be joined freely. So with $N=\lfloor\tau/m_0\rfloor$ blocks and $x=(\tau,\vec0)$,
+\[
+ \E\phi(x)^2\ge\eps(1-\theta)^2e^{\sigma\tau}Z^Nq^{*N}(x)\ge C\,e^{\sigma\tau}
+\]
+for all large $\tau$, by the local limit theorem.
+
+\emph{End.} Let $0<s<s_*$. Choose the cut-offs and $\theta$ so that $(1-\theta)^2\,4\pi\int_{\rm cut}\tau\hat r^2d\tau>s^2$. This fixes $\Omega$, whatever $\eps$ is. Put $\sigma=s\sqrt\eps$ and $\Lambda=\sigma^{-2}$. As $\eps\to0$, $\varrho\to(1-\theta)^2\,4\pi\int_{\rm cut}\tau\hat r^2d\tau/s^2>1$. So $\varrho>1$ for all small enough $\eps$. \qed
+
+\section{Proof of Theorem 6}
+Take $\rho=1$ and $|U|\le M$, and let $u\neq0$ be the value of $U$ when nothing lies between.
+
+\sub{D1. Entire functions are safe}
+For every $\eps>0$ there is a $C_\eps$ with $|F_k|\le C_\eps\eps^k$. So $|F(U)(0,x)|\le C_\eps S_a$ with $a=\eps M$, where $S_a=\sum_ka^k\cdot(\text{number of chains from 0 to $x$ with $k$ links})$. This is the response with constant weight $a$. Let $\bar g=\E S_a$. As in Appendix~A(iii), $M_a=\E S_a^2$ obeys $M_a=\bar g^2+\bar g^2*M_a$. Both $\bar g$ and $M_a$ increase with $\tau$, since replacing $x$ by a later point only adds chains.
+
+Let $\int e^{-\lambda t}d^Dx=C_D\lambda^{-D}$ over the forward light cone. If $f\geq0$ increases with $\tau$ and has a finite transform $\hat f(\lambda)$, then integrating over the future of $(\tau,\vec0)$ gives $f(\tau)\le e^{\lambda\tau}\lambda^D\hat f(\lambda)/C_D$. Now $\hat{\bar g}(\lambda)=\sum_k(aC_D\lambda^{-D})^k$. At $\lambda=2(aC_D)^{1/D}$ it's at most $\frac{1}{2^D-1}$, so $\bar g\le2ae^{\lambda\tau}$. Since $\tau\le t$, the transform of $\bar g^2$ at $4\lambda$ is at most $4a^2C_D(2\lambda)^{-D}=4a/4^D<1$ for $a\le1$. So $M_a$ has a finite transform at $4\lambda$, and $M_a\le Ce^{4\lambda\tau}$. As $\eps\to0$, $\lambda\to0$. \qed
+
+\sub{D2. Any singularity gives growth: the test amplitudes}
+Let $R<\infty$ and $R_t=\sum_{k\ge1}t^kU^k$, the response with weight $tU$, for complex $t$. Fix $\delta\in(0,\frac1{10})$. Let $S_+$ be the steps with volume in $[v_0/2,v_0]$, energy in $[E,E^2]$ and direction within $30^\circ$ of $\hat e$, let $S_-$ be its mirror image, and $W$ the volume of each. Draw $\zeta_1,\dots,\zeta_{n+1}$ independently and uniformly from $S_+,S_-,S_+,\dots$, and let $x$ be their sum. Let $\Phi_n(t)$ be the average of $\E D_{z_1}\!\cdots D_{z_n}R_t(0,x)$, which is an entire function of $t$ with $\Phi_n(0)=0$. Let
+\[
+ a_n=\sum_kF_k\,[t^k]\Phi_n(t),
+\]
+the average of $\E D^nF(U)$. By Cauchy--Schwarz and (\ref{chaos}), applied to real and imaginary parts if $F$ is complex, and with the $n!$ orderings cancelling the $1/n!$,
+\begin{equation}\label{cs}
+ \int_{\mathcal X_n}\E|F(U)(0,x)|^2dx\ge W^{n+1}|a_n|^2,
+\end{equation}
+where $\mathcal X_n$ is the set that $n+1$ such steps can reach. There $\tau\le(n+1)E^2$, and the volume of $\mathcal X_n$ is at most a constant times $n^D$.
+
+\sub{D3. Renewal}
+A contributing chain either stops at $z_i$ or jumps over it, and its average factorises at each stop. Count 0 and $x$ as stops. Let $B_j(t)$ be the averaged amplitude to go from one stop to the next while jumping the $j-1$ points in between. It doesn't depend on which cone comes first, by mirror symmetry. So
+\begin{equation}\label{gen}
+ \sum_{n\ge0}\Phi_n(t)w^{n+1}=\frac1{1-B(w,t)}-1,\qquad B(w,t)=\sum_{j\ge1}B_j(t)w^j .
+\end{equation}
+$B_1(t)$ is the average of $\sum_kt^k\Ub^{*k}$ over $S_+$. The term with $k$ factors is at most $|t|^kM^kv_0^{k-1}$, and $\Ub\to u$ as the volume goes to 0. So $B_1(t)=ut(1+o(1))$ as $v_0\to0$, uniformly for $|t|\le2/R$. For $j\ge2$ the path makes $r\ge1$ jumps, over $m_1+\dots+m_r=j-1$ points in all. In the notation of Appendix~B, with $U$ replaced by $tU$, this gives $|B_j(t)|\le2\Gamma\sum_r\sum_{m_1+\dots+m_r=j-1}\prod_i\Gamma\eta_{m_i}$. So by Lemma~B2, $\sum_{j\ge2}|B_j(t)|b^j\to0$ as $E\to\infty$ for every $b$, uniformly for $|t|\le2/R$. (Lemma~B2 doesn't use the lower bound on $g$.)
+
+\sub{D4. Moving the singularity from $F$ to the amplitudes}
+Given $\delta$, choose $v_0$ small and then $E$ large, so that for $|t|\le2/R$ and $|w|\le3R/|u|$
+\begin{equation}\label{near}
+ B(w,t)=uwt\,(1+\epsilon_1)+\epsilon_2,
+\end{equation}
+with $\epsilon_1,\epsilon_2$ analytic in $w$ and $t$ and as small as we like compared with $\delta$.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{The generating function.} Let $A(w)=\sum_na_nw^{n+1}$ and
+\[
+ A_r(w)=\frac1{2\pi i}\oint_{|t|=r}F(1/t)\Big[\frac1{1-B(w,t)}-1\Big]\frac{dt}t .
+\]
+$F(1/t)$ is analytic for $|t|>1/R$. With $r_1=(1+\delta)/R$, (\ref{gen}) gives $A=A_{r_1}$ for small $w$. By (\ref{near}), $|B|<1$ on $|t|=r_1$ as long as $|w|<(1-2\delta)R/|u|$. So $A=A_{r_1}$ there too.
+\item \emph{A larger circle.} Let $\tilde A=A_{r_2}$ with $r_2=2/R$. For $\frac{(1+\delta)R}{2|u|}<|w|<\frac{2R}{|u|}$ we have $|uwt|>1+\delta$ on this circle, so $1-B\ne0$ and $\tilde A$ is analytic. By Rouch\'e's theorem $1-B$ has exactly one zero $t=\tau(w)$ inside it. Let $s(w)=1/\tau(w)$. By (\ref{near}), $s(w)-uw$ is small compared with $\delta|uw|$.
+\item \emph{The difference.} For $\frac{(1+\delta)R}{2|u|}<|w|<\frac{(1-2\delta)R}{|u|}$ the zero lies between the two circles. The residue there gives
+\begin{equation}\label{transfer}
+ F(s(w))=c(w)\,\big[A(w)-\tilde A(w)\big],\qquad c=\tau(w)\,\partial_tB(w,\tau(w)),
+\end{equation}
+where $c$ is analytic on the whole ring where $\tau(w)$ is defined.
+\item \emph{Contradiction.} Suppose $\limsup|a_n|^{1/n}<(1-2\delta)|u|/R$. Then $A$ is analytic for $|w|<(1+2\delta)R/|u|$, and the right side of (\ref{transfer}) is analytic on a ring that contains $|w|=R/|u|$ and reaches $(1+2\delta)R/|u|$. Put $z=uw/R$ and $T(z)=s(w)/R$. Take $|T(z)-z|<\delta/4$ on $0.65\le|z|\le1+2\delta$. For $0.70<|\xi|<1+\delta$, the functions $T(z)-\xi$ and $z-\xi$ have the same winding numbers on both boundary circles. The argument principle gives exactly one simple preimage in the annulus. Put this analytic inverse into the right side of (\ref{transfer}). The result is analytic for $0.70<|\xi|<1+\delta$ and equals $F(R\xi)$ near $|\xi|=0.72$, so it extends $F$ across the entire circle of convergence. This contradicts the definition of $R$.
+\end{itemize}
+So $\limsup|a_n|^{1/n}\ge(1-2\delta)|u|/R$ for all large enough $E$. $W$ tends to infinity with $E$ while $v_0$ stays fixed, so we can also have $W\big((1-2\delta)|u|/R\big)^2>4$. Then for infinitely many $n$ the right side of (\ref{cs}) exceeds $2^n$. If $\E|F(U)|^2\le C_\sigma e^{\sigma\tau}$ held for every $\sigma>0$, the left side would be at most $Cn^De^{\sigma(n+1)E^2}$, which is a contradiction for small $\sigma$. On $\mathcal X_n$, $\tau$ is also at least a constant times $n$, so it's growth at large $\tau$ that this shows. \qed
+
+\section{Proof of Theorem 9}
+\emph{(a)} List the elements of $\Omega$ in time order as $y_1,y_2,\dots$. Let $\Sigma_j=1+\frac v\rho\sum_{i\le j}|\phi(y_i)|$. Since $|\phi(y_j)|\le k_0\Sigma_{j-1}$, we get $\Sigma_j\le(1+k_0v/\rho)\Sigma_{j-1}$. And $|\phi(x)|\le k_0\Sigma_{N(\Omega)}$ for every $x$. $N(\Omega)$ is Poisson, so $\E(1+k_0v/\rho)^{pN(\Omega)}<\infty$ for every $p$. \qed
+
+\emph{(b)} $\phi(x)$ is at most the sum, over chains from 0 to $x$, of $|P|/\rho$ at each stop and $k_*$ on each link. So $\phi^2$ is at most a sum over pairs of chains. The elements that both chains share cut the pair into blocks. Different blocks use disjoint intervals, so they're independent.
+
+Inside a block the two chains share only the end points. Points of one chain may lie inside links of the other. Leaving them out of the count can only increase $k_*$. After that, Cauchy--Schwarz separates the two chains, and along each one the links are independent. So the average is at most a product of factors $h$, one for each link of each chain. Elements that aren't shared are integrated with weight $\rho\cdot|P|/\rho$, and shared ones with $\rho\cdot(P/\rho)^2$. Summing over each block, with $H=h+h|P|H$ (a composition of kernels, while $H^2$ and $P^2$ below are squares of values),
+\[
+ \E\phi(x)^2\le M(x),\qquad M=H^2+\frac1\rho\,H^2P^2M .
+\]
+From its series, $\sup H\le\sup h/(1-S)$. By Minkowski's inequality, \[ \sup_x\Big(\frac1\rho\int H(x,y)^2P(y)^2dy\Big)^{1/2}\le\frac Q{1-S}. \] So $M\le\frac{\sup h^2}{(1-S)^2}\sum_j\big(\frac{Q^2}{(1-S)^2}\big)^j$, which is the bound claimed. \qed
+
+\emph{Numbers for $D=4$ links.} Here $h=\frac{\sqrt\rho}{2\pi\sqrt6}e^{-\rho V/2}$. At distance $r$, $V=\frac\pi{24}(t^2-r^2)^2\ge\frac\pi6r^2(t-r)^2$. So $\int h\,dt\le\sqrt2/4\pi r$ and $\frac1\rho\int h^2dt\le\frac{\sqrt6}{48\pi^2}\,\ell^2/r$.
+
+\emph{Potentials that bind.} If $-\nabla^2+P$ has a bound state $\psi$, then $|\psi(x)|\le\int\frac{|P\psi|}{4\pi|x-y|}d^3y$, which forces $\sup_x\int\frac{|P|}{4\pi|x-y|}d^3y\ge1$. Let $w(r)=4\pi r\int h\,dt$. With $s=t^2-r^2$,
+\[
+ w(r)=\sqrt{\frac\rho6}\int_0^\infty e^{-\pi\rho s^2/48}\Big(1+\frac s{r^2}\Big)^{-1/2}ds .
+\]
+This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|\le p_0$, the part of $\int\frac{|P|}{4\pi r}d^3y$ from $r<2\ell$ is at most $2p_0\ell^2$. So $S\ge1.1635\,(1-2p_0\ell^2)$, which exceeds 1 if $p_0\le0.07/\ell^2$. A very narrow, very deep well can bind with $S<1$.
+
+\newpage
+\input{typical.tex}
+\newpage
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
+\bibitem{kaneko} S. Kaneko, \emph{Renewal structure and critical dimension of causal set d'Alembertians} (2 October 2026, not peer reviewed), Sections 6 and 7. \zen{23091783}.
+\bibitem{gupta} S. Gupta, \emph{Discrete d'Alembertian and wave propagation on a causal set: a first numerical study} (25 September 2026, not peer reviewed), Section 2.4. \href{https://github.com/pikaism/Causal-set-wave}{GitHub}.
+\bibitem{sorkin} R. D. Sorkin, \emph{Does locality fail at intermediate length-scales?} In D. Oriti (ed.), \emph{Approaches to Quantum Gravity} (Cambridge University Press, 2009), 26--43. \arx{gr-qc/0703099}, p.~10 of the arXiv version.
+\bibitem{johnston} S. Johnston, \emph{Particle propagators on discrete spacetime}, Class. Quantum Grav. \textbf{25}, 202001 (2008). \arx{0806.3083}, Section 3.3.
+\bibitem{thesis} S. P. Johnston, \emph{Quantum fields on causal sets}, PhD thesis, Imperial College London (2010). \arx{1010.5514}, Sections 3.8 and 7.2.
+\bibitem{xds} N. X, F. Dowker and S. Surya, \emph{Scalar field Green functions on causal sets}, Class. Quantum Grav. \textbf{34}, 124002 (2017). \arx{1701.07212}.
+\bibitem{tsil} S. A. Tsilioukas, E. N. Saridakis, S. Basilakos and A. Paliathanasis, \emph{Can gravitational waves probe causal set discreteness? From particle swerves to motional narrowing}. \arx{2612.35925}, Section IV A.
+\bibitem{canli} A. Canli, \emph{Stable averaged causal set d'Alembertians in every dimension, and a bounded Green function in four dimensions}, version 2.3 (25 December 2026, not peer reviewed), open question 1. \href{https://github.com/arhancanli/quantavane-stable-causal-set-dalembertian}{GitHub}.
+\bibitem{khedayr} A. M. Khedayr, \emph{A stable smeared causal-set d'Alembertian in four dimensions: computer-assisted proofs, curvature coupling and fluctuations}, version 3 (10 December 2026, not peer reviewed). \zen{25056533}.
+\bibitem{agnese} S. Agnese, \emph{Local fluctuations of the Benincasa--Dowker operator in four-dimensional Minkowski spacetime} (25 December 2026, not peer reviewed). \zen{25634202}.
+\bibitem{kastrati} A. Kastrati, \emph{Effective curvature coupling of link-based causal set propagators in 1+1 dimensions}. \arx{2608.18753}, Section VI.
+\bibitem{hk} H. Hinrichsen and A. Kastrati, \emph{Link-based causal set propagators in 1+1 dimensions}, Phys. Rev. D \textbf{114}, 036016 (2026). \arx{2604.24812}.
+\bibitem{bhatt} A. Bhatt, \emph{The retarded Dirac propagator as a sprinkling mean: spinor chains on causal sets in 1+1 dimensions} (29 September 2026, not peer reviewed), Proposition 10.1. \zen{23029357}.
+\bibitem{bn} R. M. Balan and C. B. Ndongo, \emph{Intermittency for the wave equation with L\'evy white noise}, Stat. Probab. Lett. \textbf{109}, 214 (2016). \arx{1505.04167}, Theorem 1.1(c).
+\bibitem{hs} S. Hossein and S. Starr, \emph{About the moments of the generalized Ulam problem}. \arx{2404.05860}, Section 2.3. The result is from V. Lifschitz and B. Pittel, J. Combin. Theory A \textbf{31}, 1 (1981), which we couldn't open.
+\bibitem{pearle} P. Pearle, \emph{Relativistic dynamical collapse model}, Phys. Rev. D \textbf{91}, 105012 (2015). \arx{1412.6723}, Section I.
+\bibitem{myrvold} W. C. Myrvold, \emph{Relativistic Markovian dynamical collapse theories must employ nonstandard degrees of freedom}, Phys. Rev. A \textbf{96}, 062116 (2017). \arx{1709.03219}, Section III.
+\bibitem{zanchin} V. Zanchin, A. Maia Jr., W. Craig and R. Brandenberger, \emph{Reheating in the presence of noise}, Phys. Rev. D \textbf{57}, 4651 (1998). \arx{hep-ph/9709273}, eq. (12).
+\bibitem{pierrat} R. Pierrat, J. Rocha and R. Carminati, \emph{Causality and instability in wave propagation in random time-varying media}, Phys. Rev. Lett. \textbf{134}, 233801 (2025). \arx{2410.18576}.
+\bibitem{dm} R. C. Dalang and C. Mueller, \emph{Intermittency properties in a hyperbolic Anderson problem}, Ann. Inst. H. Poincar\'e Probab. Statist. \textbf{45}, 1150 (2009), Theorem 4.1 (read in the authors' preprint).
+\bibitem{bk} M. Bogu\~n\'a and D. Krioukov, \emph{Sampling biases in sprinkled causal sets}. \arx{2610.03247}.
+\bibitem{fk} M. Foondun and D. Khoshnevisan, \emph{Intermittence and nonlinear parabolic stochastic partial differential equations}, Electron. J. Probab. \textbf{14}, 548 (2009). \arx{0805.0557}, Corollary 2.8.
+\bibitem{csz} F. Caravenna, R. Sun and N. Zygouras, \emph{The Dickman subordinator, renewal theorems, and disordered systems}, Electron. J. Probab. \textbf{24}, 1 (2019). \arx{1805.01465}, eq. (3.5).
+\bibitem{bk2} M. Bogu\~n\'a and D. Krioukov, \emph{Local d'Alembertian for causal sets}, Phys. Rev. D \textbf{113}, 024046 (2026). \arx{2506.18745}.
+\bibitem{bd} D. M. T. Benincasa and F. Dowker, \emph{The scalar curvature of a causal set}, Phys. Rev. Lett. \textbf{104}, 181301 (2010). \arx{1001.2725}.
+\bibitem{asl} S. Aslanbeigi, M. Saravani and R. D. Sorkin, \emph{Generalized causal set d'Alembertians}, JHEP 06 (2014) 024. \arx{1403.1622}.
+\bibitem{lp} G. Last and M. D. Penrose, \emph{Poisson process Fock space representation, chaos expansion and covariance inequalities}, Probab. Theory Relat. Fields \textbf{150}, 663 (2011). \arx{0909.3205}, Theorem 1.1.
+\bibitem{dlmf} \emph{NIST Digital Library of Mathematical Functions}, \href{https://dlmf.nist.gov/18.14.E8}{eq. 18.14.8}.
+\bibitem{mecke} G. Last and M. Penrose, \emph{Lectures on the Poisson Process}, \href{https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf}{Theorem 4.4 and Corollary 5.9}.
+\end{thebibliography}
+\end{document}

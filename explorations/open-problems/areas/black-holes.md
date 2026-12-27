@@ -13,6 +13,8 @@
 - **In the authors' words:** "understand why there is such a close connection between cosmic censorship and weak gravity, two conjectures that appear totally unrelated" [1901.11096](https://arxiv.org/abs/1901.11096) (2019), Introduction and Summary.
 - **What would settle it:** A proof that links the two conditions for any such field, or an example where the limits come apart.
 - **Is it still open?** 2612.08194 and 2607.16216 explore holographic links between the two conditions, and 2401.07866 tests excited scalar fields. None proves why the limits agree for a general field profile. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Which charge rule keeps a strongly driven universe smooth?](../DOMINOES.md#k18) (we're on it)
+- **Our own questions that would move it:** [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](../../../DIRECTIONS.md#d14) 🌱 Ours, [D15 · Which charge rule keeps space smooth: small black holes or large ones?](../../../DIRECTIONS.md#d15) 🌱 Ours, [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](../../../DIRECTIONS.md#d16) 🌱 Ours
 - **Scores:** step towards unification 4, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 4. First calculation: vary the field profile and matter content numerically, looking for a case where the two limits separate.
 - **Later papers opened:** [2612.08194](https://arxiv.org/abs/2612.08194), [2607.16216](https://arxiv.org/abs/2607.16216), [2401.07866](https://arxiv.org/abs/2401.07866)
 
@@ -87,7 +89,7 @@
 - **In the authors' words:** "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case" ... "Whether or not generic spherically-symmetric solutions decay sufficiently fast on the event horizon for this scenario to materialize remains open, however" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Non-vanishing cosmological constant.
 - **What would settle it:** A theorem giving the fading rate for typical data in the full equations, or a simulation precise enough to show which side of the threshold it falls.
 - **Is it still open?** 1810.00886 simulated the full round equations and found no mass inflation near the maximum charge. 2506.08075 proves rough data can restore the instability. We found no theorem on decay for typical data. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12)
+- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12) (up for grabs, small gain)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 3. First calculation: double-null evolution of charged round collapse with a cosmological constant, reading off the decay rate. Tests whether physics stays predictable.
 - **Later papers opened:** [1810.00886](https://arxiv.org/abs/1810.00886), [2506.08075](https://arxiv.org/abs/2506.08075), [2309.14420](https://arxiv.org/abs/2309.14420)
 - **Note from the check:** Overlaps with Q0262; the simulation predates the source.
@@ -139,6 +141,7 @@
 - **What would settle it:** Numerical solutions with a charged spinning field in place of the spinless one, showing whether singularities still appear.
 - **Is it still open?** 2207.11703 finds that a charged spin-one field, like the W boson, removes the known counterexamples above a minimum charge. We found no version with charged matter particles of spin one half. Looked on 2026-12-26.
 - **Dominoes that would move it:** [Can charged fermions or tiny corrections hide an exposed singularity?](../DOMINOES.md#k09) (we're on it)
+- **Our own questions that would move it:** [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](../../../DIRECTIONS.md#d14) 🌱 Ours
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: add a charged fermion to the known static counterexample. Links hidden singularities to weak gravity, though quantum fermions complicate it.
 - **Later papers opened:** [2207.11703](https://arxiv.org/abs/2207.11703), [2401.07866](https://arxiv.org/abs/2401.07866)
 
@@ -569,7 +572,7 @@
 - **In the authors' words:** "proving such a statement is indeed key to a complete resolution of the spherically-symmetric version of Strong Cosmic Censorship for the (massive)" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), The Klein--Gordon equation for massive scalar fields.
 - **What would settle it:** A proof of the predicted fading rate for the full equations with round symmetry.
 - **Is it still open?** Searched decay of massive fields on dynamical black holes. 2412.17927 proves tails for massless uncharged fields, and 2511.23242 treats massless waves settling to Schwarzschild. No massive result for the full round equations found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12)
+- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12) (up for grabs, small gain)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 1, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 5, suits ai agents 2, worth it even if we fall short 3. A hard proof in mathematical relativity. Numerics can support the rate but would not settle it.
 - **Later papers opened:** [2412.17927](https://arxiv.org/abs/2412.17927), [2511.23242](https://arxiv.org/abs/2511.23242)
 

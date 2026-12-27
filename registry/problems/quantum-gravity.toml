@@ -274,7 +274,7 @@ scores = [2.5, 4, 4.5, 3, 3.5, 4.5, 4]
 scorers = 2
 score_note = "First calculation: scan the known operator family for growing roots of its Laplace transform. A clear numerical job."
 status = "done"
-outcome = "Answered in part by another session (R100 and R101). On average a wave can stay bounded, though others published that first. What we add is a proof that the noise grows without limit for a wide class of step-by-step rules, and that building the mass in from the start avoids it. [Full account](../../named-problems/README.md)"
+outcome = "Answered in part by another session (R100 and R101). On average a wave can stay bounded, though others published that first. What we add is a proof that the noise grows without limit for a wide class of step-by-step rules, and that building the mass in from the start avoids it. The paper is [G13](../../../PAPERS.md#g13). [Full account](../../named-problems/README.md)"
 
 [[problem]]
 id = "Q0032"
@@ -532,7 +532,7 @@ flag = "Closely linked to Q0058: both concern longest paths among random points"
 scores = [2, 4, 4, 1, 4, 4, 4]
 scorers = 1
 score_note = "First calculation: longest-chain simulations over growing intervals and a fitted width exponent, helped by known percolation results."
-outcome = "Answered in part by us (R118). The width grows as surface-growth theory predicts, and the ends are more pointed than an ellipsoid's. Much of the width is the whole bundle wandering. [Full account](../../dominoes/k03/BUNDLE.md)"
+outcome = "Answered in part by us (R138). The width grows as surface-growth theory predicts, and the ends are more pointed than an ellipsoid's. Much of the width is the whole bundle wandering. [Full account](../../dominoes/k03/BUNDLE.md)"
 
 [[problem]]
 id = "Q0064"

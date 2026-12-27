@@ -11,6 +11,7 @@ claims, dirs = load("claims")["claim"], load("directions")["direction"]
 data = load("data")["data"]
 P = {p["id"]: p for p in papers}; R = {r["id"]: r for r in results}
 C = {c["id"]: c for c in claims}; D = {d["id"]: d for d in dirs}
+PRE, ANO = ({r["id"] for r in load(n)[n[:-1] if n != "anomalies" else "anomaly"]} for n in ("predictions", "anomalies"))
 
 STATUS = {"current": "🟢 Current", "superseded": "🟡 Superseded", "failed": "🔴 Failed"}
 RES = {"proved": "✅ Proved", "numerical": "🔢 Numerical", "conditional": "🔗 Conditional", "conjecture": "❓ Conjecture", "false": "❌ False"}
@@ -26,10 +27,11 @@ STR = {"algebra": "algebra you can check by hand", "proof": "a written proof", "
 DST = {"active": "Active", "next": "Next", "parked": "Parked", "idea": "Idea", "done": "Done", "dropped": "Dropped"}
 AXES = ["importance", "tractable", "checkable", "data", "novel", "fit"]
 
-def score(d): return 2 * d["importance"] + sum(d[a] for a in AXES[1:])
+def score(d): return 2 * d["importance"] + sum(d[a] for a in AXES[1:]) if "importance" in d else 0   # 0 means nobody has scored it yet
+def shown(d): return score(d) or "Not yet"
 def anchor(i): return f'<a id="{i.lower()}"></a>'
 def ref(i):
-    page = "PAPERS" if i in P else "RESULTS" if i in R else "CLAIMS" if i in C else "DIRECTIONS" if i in D else None
+    page = "PAPERS" if i in P else "RESULTS" if i in R else "CLAIMS" if i in C else "DIRECTIONS" if i in D else "PREDICTIONS" if i in PRE else "ANOMALIES" if i in ANO else None
     if not page: raise SystemExit(f"unknown id {i}")
     return f"[{i}]({page}.md#{i.lower()})"
 refs = lambda ids: ", ".join(ref(i) for i in ids)
@@ -49,6 +51,9 @@ def page_papers():
         mine = [r["id"] for r in results if r.get("paper") == p["id"]]
         bits = [("Builds on", p.get("builds_on")), ("Corrects", p.get("corrects")), ("Corrected by", [q["id"] for q in papers if p["id"] in q.get("corrects", [])]), ("Results", mine)]
         o += [f"- **{k}:** {refs(v)}" for k, v in bits if v]
+        if p.get("leaves_open"): o.append(f'- **What it leaves open:** {p["leaves_open"]}')
+        asks = [d["id"] for d in dirs if p["id"] in d["from"] and d["status"] not in ("done", "dropped")]
+        if asks: o.append(f'- **Questions it raised:** {refs(asks)}')
         o += [f'- **AI used:** {p["ai"]}', f'- **Checks so far:** {p["checks"]}\n']
     return "\n".join(o)
 
@@ -89,10 +94,12 @@ def page_claims():
     return "\n".join(o)
 
 def direction_rows(n=None, page=""):
-    return "\n".join(["| Score | Direction | Status | The question |", "| ---: | --- | --- | --- |"] + [f'| {score(d)} | [{d["id"]} · {d["title"]}]({page}#{d["id"].lower()}) | {DST[d["status"]]} | {d["question"]} |' for d in rank[:n]])
+    return "\n".join(["| Score | Direction | Status | The question |", "| ---: | --- | --- | --- |"] + [f'| {shown(d)} | [{d["id"]} · {d["title"]}]({page}#{d["id"].lower()}) | {DST[d["status"]]} | {d["question"]} |' for d in (rank if n is None else [d for d in rank if d["status"] not in ("done", "dropped")][:n])])
 
 def page_directions():
-    o = [NOTE.format("directions") + "# Where to go next\n", "Possible research directions, scored so we work on the best ones first. Scores are judgement calls, so argue with them.\n",
+    o = [NOTE.format("directions") + "# Questions our own work raised\n", "Good papers end by saying what they leave open. These are the questions that came up while we did our own work. Anyone is welcome to take one.\n",
+         f"> [!NOTE]\n> {problems.OURS} **means the question came from us, not from a published paper.** So there's less reason to think anyone else is waiting for the answer. The problems that physicists name themselves are in [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md).\n",
+         "Scores are judgement calls, so argue with them. **Not yet** means no separate agent has scored it.\n",
          direction_rows(), "\n## How scoring works\n", "Each question gets 1 to 5. Importance counts twice, so the maximum is 35.\n",
          "| Question | 1 | 3 | 5 |", "| --- | --- | --- | --- |",
          "| **Importance:** if it works, who cares? | A footnote | Specialists | People across physics |",
@@ -103,18 +110,23 @@ def page_directions():
          "| **Fit:** do we have the tools? | New field for us | Some overlap | Reuses our code or proofs |",
          "\n**A high score never overrides the kill test.** Each direction says what would end it. Look for that first, because finding it early saves the most time.\n",
          "## Scores\n", "| ID | Importance ×2 | Tractable | Checkable | Data | Novel | Fit | Total |", "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
-    o += [f'| {ref(d["id"]).replace("DIRECTIONS.md","")} | ' + " | ".join(str(d[a]) for a in AXES) + f" | **{score(d)}** |" for d in rank]
+    o += [f'| {ref(d["id"]).replace("DIRECTIONS.md","")} | ' + " | ".join(str(d[a]) for a in AXES) + f" | **{score(d)}** |" for d in rank if score(d)]
     o.append("\n## Details\n")
     for d in rank:
-        o += [anchor(d["id"]), f'### {d["id"]} · {d["title"]}\n', f'**{score(d)} out of 35 · {DST[d["status"]]}**\n', f'{d["question"]}\n', f'- **Why it matters:** {d["why"]}', f'- **First step:** {d["first"]}', f'- **What would kill it:** {d["kill"]}', f'- **Grows from:** {refs(d["from"])}']
+        o += [anchor(d["id"]), f'### {d["id"]} · {d["title"]}\n', f'**{f"{score(d)} out of 35" if score(d) else "Not scored yet"} · {DST[d["status"]]}**\n', f'{d["question"]}\n', f'- **Why it matters:** {d["why"]}', f'- **First step:** {d["first"]}', f'- **What would kill it:** {d["kill"]}']
+        if d.get("outcome"): o.append(f'- **How it ended:** {d["outcome"]}')
+        if d["from"]: o.append(f'- **Grows from:** {refs(d["from"])}')
+        if "spark" in d: o.append(f'- **What we saw:** {d["spark"]}')
+        if "closest" in d: o.append(f'- **Closest published work:** {d["closest"]} Searched: {d["searched"]}')
+        if d.get("helps"): o.append("- **Published problems it would move:** " + "; ".join(f'{problems.link(problems.BY[h["id"]])} ({problems.HOW[h["how"]].lower()}: {h["why"]})' for h in d["helps"]))
         if "notes" in d: o.append(f'- **Working notes:** [{d["notes"]}]({d["notes"]})')
         o.append("")
-    o += ["## Add a direction\n", "Copy this into `registry/directions.toml`, fill it in and run `python tools/build.py`. You can also [open an issue](../../issues/new/choose).\n", "```toml", '[[direction]]', 'id = "D11"', 'title = ""', 'status = "idea"', *[f"{a} = 1" for a in AXES], 'question = ""', 'why = ""', 'first = ""', 'kill = ""', 'from = []', "```", ""]
+    o += ["## Add a direction\n", "Copy this into `registry/directions.toml`, fill it in and run `python tools/build.py`. You can also [open an issue](../../issues/new/choose).\n", "```toml", '[[direction]]', 'id = "D99"         # tools/active.py shows the next free number', 'title = ""', 'status = "idea"', 'question = ""', 'why = ""', 'first = ""', 'kill = ""', 'from = []          # the papers, results or claims it grew from', 'spark = ""         # exactly what you saw that raised it, and where', 'closest = ""       # closest published work, and what it lacks', 'searched = ""      # where and when', 'helps = []         # published problems it would move: { id = "Q0001", how = "settles", why = "" }. how is settles, narrows or tool', "```", "\nLeave the scores out. A separate agent adds them.", ""]
     return "\n".join(o)
 
 def page_map():
     short = {"ORIGINAL": "2024 experiment", "DS09": "v9 entanglement field", "DS10": "v10 audit", "DS11": "v11 sky tests", "DS12": "v12 quantum model", "G01": "Spheres and gravity", "G02": "Energy of a signal",
-             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "G09": "Finite shear readings", "G10": "Every sound limit", "G11": "Gas clouds", "G12": "Horizon entropy from shear", "F01": "Price of a conspiracy", "F02": "Independent settings"}
+             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "G09": "Finite shear readings", "G10": "Every sound limit", "G11": "Gas clouds", "G12": "Horizon entropy from shear", "G13": "Noise on causal sets", "G14": "Noisy shear", "G15": "Infinite area list", "F01": "Price of a conspiracy", "F02": "Independent settings"}
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity"), ("foundations", "Quantum foundations")):

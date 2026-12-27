@@ -1,0 +1,27 @@
+Delta 8.0 weak 8.0 scale-inv 8.94427190999916 horizon 9.1104335791443 N 80
+reached mu 1.406787518136481
+mu 1.030 qfold -16.0486 (past-fold steps 0) psi0 -0.000 N0 1.0000 Gmin 1.000 ratio 1.030
+mu 1.040 qfold 7.9068 (past-fold steps 2) psi0 0.385 N0 0.3400 Gmin 0.500 ratio 1.159
+mu 1.050 qfold 8.0272 (past-fold steps 2) psi0 0.447 N0 0.2307 Gmin 0.388 ratio 1.191
+mu 1.060 qfold 8.0736 (past-fold steps 1) psi0 0.520 N0 0.1417 Gmin 0.289 ratio 1.277
+mu 1.070 qfold 8.0873 (past-fold steps 2) psi0 0.530 N0 0.1227 Gmin 0.259 ratio 1.272
+mu 1.080 qfold 8.0754 (past-fold steps 1) psi0 0.672 N0 0.0432 Gmin 0.155 ratio 1.617
+mu 1.090 qfold 8.0381 (past-fold steps 1) psi0 0.730 N0 0.0251 Gmin 0.123 ratio 1.828
+Delta 12.0 weak 12.0 scale-inv 14.696938456699069 horizon 14.798648586948742 N 90
+reached mu 1.361415105085976
+mu 1.020 qfold -11.8497 (past-fold steps 0) psi0 -0.000 N0 1.0000 Gmin 1.000 ratio 1.020
+mu 1.030 qfold 11.9917 (past-fold steps 1) psi0 0.340 N0 0.2857 Gmin 0.400 ratio 1.104
+mu 1.040 qfold 12.0648 (past-fold steps 2) psi0 0.431 N0 0.1408 Gmin 0.241 ratio 1.179
+mu 1.050 qfold 12.0626 (past-fold steps 3) psi0 0.561 N0 0.0446 Gmin 0.121 ratio 1.400
+mu 1.060 qfold 11.9906 (past-fold steps 2) psi0 0.580 N0 0.0264 Gmin 0.083 ratio 1.436
+Delta 8.0 weak 8.0 scale-inv 8.94427190999916 horizon 9.1104335791443 N 150
+reached mu 3.3109770592713472
+mu 1.500 qfold 8.2654 (past-fold steps 1) psi0 0.285 N0 0.0110 Gmin 0.015 ratio 0.812
+mu 2.000 qfold 8.8138 (past-fold steps 1) psi0 0.207 N0 0.0048 Gmin 0.009 ratio 0.769
+mu 3.000 qfold 9.1031 (past-fold steps 4) psi0 0.175 N0 0.0006 Gmin 0.008 ratio 0.778
+Delta 6.0 weak 6.0 scale-inv 6.0 horizon 6.244997998398398 N 150
+reached mu 5.300898919892953
+mu 1.500 qfold 5.8522 (past-fold steps 2) psi0 0.433 N0 0.0059 Gmin 0.011 ratio 0.856
+mu 2.000 qfold 6.1292 (past-fold steps 1) psi0 0.312 N0 0.0032 Gmin 0.010 ratio 0.788
+mu 3.000 qfold 6.4961 (past-fold steps 3) psi0 0.248 N0 0.0026 Gmin 0.012 ratio 0.724
+mu 5.000 qfold 6.6189 (past-fold steps 48) psi0 0.197 N0 0.0001 Gmin 0.013 ratio 0.936

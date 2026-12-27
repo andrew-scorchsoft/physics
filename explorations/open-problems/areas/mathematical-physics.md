@@ -30,7 +30,7 @@
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 5, clear finish line 4.5, do physicists want it? 2, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4.5. First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power.
 - **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840)
 - **Note from the check:** Maths literature on random partial orders was only lightly searched.
-- **What happened:** Answered in part by us (R117). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)
+- **What happened:** Answered in part by us (R137). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)
 
 <a id="q0511"></a>
 ### Q0511 · Do all building blocks of two-dimensional theories hide the same pattern?
@@ -1205,7 +1205,7 @@
 - **In the authors' words:** "It would be interesting to show either analytically or numerically that there is a single unstable tensor mode in the geometry" [2504.00900](https://arxiv.org/abs/2504.00900) (2025), Rotating black holes and the Page metric.
 - **What would settle it:** A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof.
 - **Is it still open?** Exactly one. 2504.00900 asked for it, and a computer-assisted proof was posted on GitHub and Zenodo in November 2026 (10.5281/zenodo.24638248), after a numerical answer in October. No outside referee. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 2. First calculation: separate the Lichnerowicz operator by symmetry sector and solve the radial eigenvalue problems. Finite, but only one saddle.
 
 <a id="q0174"></a>

@@ -1,5 +1,7 @@
 # Proofs
 
+> **Superseded on 27 December 2026.** Use the proofs in [Gravity 13](../../../../papers/gravity/gravity-13/README.md). [A second referee](../../final-checks/referee-growth/REPORT.md) found that Theorem A holds, that **the proof of Theorem B below has a gap** (the theorem is true, with a new proof), and that the last remark of Proposition C is **FALSE**. We've kept the text below as it was and marked the faults.
+
 [A separate AI agent](../../referee-nogo/REPORT.md) checked these line by line. Theorem A survived unchanged. We've corrected Theorem B and the extensions as it asked, and nobody has re-read those corrections. No specialist has checked anything here.
 
 ## Setting
@@ -76,6 +78,8 @@ It starts with r₁ = 0. So **|E D^n φ(x)| ≥ ½ (κ/2)^{n+1} for all n and al
 
 ## Theorem B. The √ε law is a true lower bound for the full operator in 4D
 
+> **Not proved as written below, though true.** [The second referee's report](../../final-checks/referee-growth/REPORT.md) lists the faults and gives a complete replacement, which also shows growth at every large τ. Appendix C of the paper has the new proof.
+
 D = 4 only. In 2D the mean square is far below the volume-only value.
 
 Let the weights be the smeared finite-layer ones, with averaged operator stable and G_reg the averaged Green function without its δ/a part. Then in units of ℓ_k = ℓε^{−1/4}, the rate of ln rms φ satisfies
@@ -94,9 +98,9 @@ Let the weights be the smeared finite-layer ones, with averaged operator stable 
 
 ## Proposition C. Lorentz-invariant discreteness alone does not force growth
 
-Define the field straight from the source by φ(x) = Σ_{y≺x} k(n(y,x)) J(y), with k bounded and J bounded and starting at a finite time. Then |φ(x)| ≤ sup|k| sup|J| N(x), and N(x) grows as a power of time almost surely. So **no exponential growth is possible, for any bounded k.**
+Define the field straight from the source by φ(x) = Σ_{y≺x} k(n(y,x)) J(y), with k bounded and J bounded and starting at a finite time. Then |φ(x)| ≤ sup|k| sup|J| N(x), and the mean square of N(x) grows as a power of the time since the source began. (Corrected: we first said "almost surely", which is false over a whole slice of time.) So **no exponential growth is possible, for any bounded k.**
 
 - Massless, D = 4: k = 1/(2π√6) on links, 0 otherwise. This is Johnston's propagator, and its average tends to the retarded Green function (KNOWN, [0806.3083](https://arxiv.org/abs/0806.3083)).
 - Massive, D = 4: add f(n) = −m J₁(mτ_n)/(4πτ_n) with τ_n = (24n/π)^{1/4}, the light-cone interior part of the continuum function. For mℓ ≪ 1 its average tends to the continuum one. ∎
 
-If k(0) ≠ 0 or a diagonal is added, φ also obeys a field equation, K⁻¹φ = J. Its weights depend on the order only, but they do not satisfy (H).
+**FALSE as first written:** "If k(0) ≠ 0 or a diagonal is added, φ also obeys a field equation, K⁻¹φ = J." With no diagonal, K has no inverse: two unrelated elements above one element always have equal φ. It holds only if a non-zero diagonal is added. Its weights depend on the order only, but they do not satisfy (H).

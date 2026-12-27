@@ -1,0 +1,89 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec,tikz}
+\usepackage[margin=24mm,top=24mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{ink}{HTML}{153348}
+\definecolor{teal}{HTML}{006967}
+\definecolor{rust}{HTML}{A14226}
+\definecolor{mist}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={What noise hides about a horizon},pdfauthor={Andrew Ward},pdfsubject={Sharp shear measurement bounds and finite area sets in a fixed theory}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace What noise hides about a horizon}
+\fancyhead[R]{\small\sffamily\bfseries\color{teal}GRAVITY\enspace / \enspace 14}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Version 1\enspace $\cdot$\enspace 27 December 2026\quad / \quad Research draft for review}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.6pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.7em}
+\renewcommand{\arraystretch}{1.19}
+\setcounter{secnumdepth}{1}\setcounter{tocdepth}{1}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titleformat{\paragraph}[runin]{\color{ink}\sffamily\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{5pt}{5pt}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\take}[1]{\par\medskip\noindent\begingroup\setlength{\fboxsep}{8pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-16pt\relax}{\sffamily\color{ink}#1}}\par\endgroup}
+\newcommand{\D}{\mathrm d}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\cstar}{c_{\star}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\repo}[2]{\href{https://github.com/andrew-scorchsoft/physics/tree/5650c692138b33ee8c342a533f5ce07a05707ad2/#1}{#2}}
+\widowpenalty=8000 \clubpenalty=8000
+\linespread{1.055}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 14\quad / \quad RESEARCH DRAFT}
+\vspace{8mm}
+
+{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{ink}What noise hides about a horizon\par}
+\vspace{1mm}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}Sharp limits on shear measurements and the role of a fixed theory\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$ \enspace AI-assisted mathematical research\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+How accurately can an observer infer a horizon's entropy from noisy measurements of a fluid? In a class of charged planar black holes, the area density is the zero-frequency slope of a shear response. We allow arbitrarily many nonzero frequencies, each with absolute error at most $\delta$ in the response itself. We hold mass, charge and chemical potential fixed and withhold temperature.
+
+For the example class specified below, the best worst-case area error has order $\delta\log(1/\delta)$ with oscillatory probes and $\delta\log^2(1/\delta)$ with positive imaginary frequencies alone. We bound a common complex neighbourhood of zero, give explicit sampling rules and construct pairs of horizons that attain the obstruction in order. The two geometries in each pair solve the same analytic theory. That theory can change with the noise level.
+
+We also prove a different result when the theory stays fixed. For a finite number of canonical scalar fields with the stated boundary conditions, a radial inequality and analytic couplings through the closed field range, only finitely many areas occur at the given thermodynamic data. Given that catalogue, one sufficiently accurate measurement can identify the area exactly. The threshold depends on the theory.
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[x=5.35cm,y=1cm,font=\sffamily\small]
+\foreach \y/\co in {0/teal,-1.05/rust} {
+ \draw[ink!45](-1,\y)--(1,\y);
+ \draw[ink!50](0,\y-.09)--(0,\y+.09);
+}
+\draw[ink!40,dashed](0,.18)--(0,-1.3);
+\foreach \i in {0,...,4}{
+ \pgfmathsetmacro{\realx}{cos(20*\i)}
+ \pgfmathsetmacro{\lapx}{cos(18*\i)^2}
+ \fill[teal](\realx,0) circle(2.8pt);
+ \draw[teal,fill=white](-\realx,0) circle(2.6pt);
+ \fill[rust](\lapx,-1.05) circle(2.8pt);
+}
+\node[above,anchor=south west,teal] at (-1,.12){\textbf{Real tones}\quad zero lies inside the reflected interval};
+\node[above,anchor=south west,rust] at (-1,-.92){\textbf{Laplace probes}\quad zero is an endpoint};
+\node[below] at (0,-1.22){$0$};
+\node[below] at (-1,-1.22){$-1$};
+\node[below] at (1,-1.22){$1$};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{\sffamily\color{ink}Figure 1.}\enspace Five readings in each design, divided in frequency by the largest setting. Filled dots are measured. Open dots follow from odd symmetry. The lowest positive settings are $0.174$ and $0.095$ respectively, to three decimals.}
+
+\take{\textbf{Scope.} Classical four-dimensional Einstein--Maxwell gravity with neutral scalars. The physical stability interpretation uses the mode and boundary assumptions of Gravity 12. No outside specialist has reviewed this paper.}
+\input{model}
+\input{fixed}
+\input{upper}
+\input{lower}
+\input{tests}
+\input{references}
+\end{document}

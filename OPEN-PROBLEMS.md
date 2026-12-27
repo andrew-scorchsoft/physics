@@ -11,15 +11,17 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 10 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 11 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
-| 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs |
-| 0.4 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
-| 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs |
-| 0.1 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. | Up for grabs |
-| 0.1 | [Hunt for a two-person Bell inequality that quantum theory cannot break](explorations/open-problems/DOMINOES.md#k13) | 3 | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. | Up for grabs |
+| 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs, not fully searched |
+| 0.4 | [Which charge rule keeps a strongly driven universe smooth?](explorations/open-problems/DOMINOES.md#k18) | 2 | 3 | If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed. | We're on it |
+| 0.3 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
+| 0.2 | [Test the many-axion rules on a public database of hidden shapes](explorations/open-problems/DOMINOES.md#k17) | 2 | 2 | A rule that failed in a trusted example would be out. The likely result is that the answer depends on which effects you count. | Up for grabs, small gain |
+| 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs, small gain |
+| 0.2 | [Look for missing light particles in unfolded hidden spaces](explorations/open-problems/DOMINOES.md#k16) | 2 | 1 | One example would show that the strongest form of the weak gravity rule can fail without folding. The likely result is another list with no exceptions. | Up for grabs, small gain |
+| 0.1 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. | Up for grabs, not fully searched |
 
 ## Top 100
 
@@ -44,7 +46,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 15 | 73 | [Q0357 · What does the rule 'gravity is weakest' say when there are many axions?](explorations/open-problems/areas/strings.md#q0357) | [2505.15884](https://arxiv.org/abs/2505.15884) (2025) | Not started |
 | 16 | 73 | [Q0206 · Are string universes with tiny extra dimensions stable without supersymmetry?](explorations/open-problems/areas/strings.md#q0206) | [2107.00019](https://arxiv.org/abs/2107.00019) (2021) | Not started |
 | 17 | 73 | [Q0506 · Is the strength of electromagnetism slightly different across the sky?](explorations/open-problems/areas/early-universe.md#q0506) | [2203.06142](https://arxiv.org/abs/2203.06142) (2022) | Not started |
-| 18 | 73 | [Q0215 · What is the smallest possible string theory in five dimensions with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) | [2309.15152](https://arxiv.org/abs/2309.15152) (2023) | Not started |
+| 18 | 73 | [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) | [2309.15152](https://arxiv.org/abs/2309.15152) (2023) | Not started |
 | 19 | 73 | [Q0541 · What are the extra moving parts in twisted-space gravity?](explorations/open-problems/areas/quantum-gravity.md#q0541) | [2105.12582](https://arxiv.org/abs/2105.12582) (2021) | Not started |
 | 20 | 72 | [Q0209 · Does black hole formation close the gap between consistency limits and string theory?](explorations/open-problems/areas/amplitudes.md#q0209) | [2212.00151](https://arxiv.org/abs/2212.00151) (2022) | Not started |
 | 21 | 72 | [Q1027 · Does 'gravity must not let you beat light' guarantee tame high-energy collisions?](explorations/open-problems/areas/quantum-gravity.md#q1027) | [2412.08634](https://arxiv.org/abs/2412.08634) (2024) | Not started |
@@ -154,6 +156,37 @@ A big payoff, but little chance for AI agents alone. Scores here leave out the c
 | 62 | [Q0153 · Is the strong nuclear force secretly a theory of strings?](explorations/open-problems/areas/field-theory.md#q0153) | [2612.17330](https://arxiv.org/abs/2612.17330) (2026) |
 | 62 | [Q0200 · How do you build a quantum theory of vibrating membranes?](explorations/open-problems/areas/strings.md#q0200) | [2309.11554](https://arxiv.org/abs/2309.11554) (2023) |
 | 62 | [Q0397 · Does the gluon-gravity link hold beyond step-by-step approximations?](explorations/open-problems/areas/amplitudes.md#q0397) | [1507.01869](https://arxiv.org/abs/1507.01869) (2015) |
+
+## Questions we've added
+
+These came up in our own work, not from a published paper, so they're kept out of the ranking above and marked 🌱 Ours. [What sparked each one, and the full list](DIRECTIONS.md).
+
+| Question | Published problems it would move |
+| --- | --- |
+| [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) 🌱 Ours | Not linked to one yet |
+| [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) 🌱 Ours | Not linked to one yet |
+| [D07 · Make the instability count watertight](DIRECTIONS.md#d07) 🌱 Ours | Not linked to one yet |
+| [D08 · Get direction from entanglement alone](DIRECTIONS.md#d08) 🌱 Ours | Not linked to one yet |
+| [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
+| [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](DIRECTIONS.md#d14) 🌱 Ours | [Q0885 · Can spinning charged particles stop naked singularities from forming?](explorations/open-problems/areas/black-holes.md#q0885), [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D15 · Which charge rule keeps space smooth: small black holes or large ones?](DIRECTIONS.md#d15) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976), [Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?](explorations/open-problems/areas/holography.md#q0882) |
+| [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](DIRECTIONS.md#d16) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](DIRECTIONS.md#d17) 🌱 Ours | Not linked to one yet |
+| [D19 · Can less familiar symmetry groups give an even smaller string theory?](DIRECTIONS.md#d19) 🌱 Ours | [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) |
+| [D20 · Which published models of particle families break the quaternion counting rule?](DIRECTIONS.md#d20) 🌱 Ours | Not linked to one yet |
+| [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](DIRECTIONS.md#d21) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285), [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) |
+| [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](DIRECTIONS.md#d22) 🌱 Ours | Not linked to one yet |
+| [D23 · How much of the entanglement can a fair Bell test turn into evidence?](DIRECTIONS.md#d23) 🌱 Ours | Not linked to one yet |
+| [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](DIRECTIONS.md#d24) 🌱 Ours | Not linked to one yet |
+| [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](DIRECTIONS.md#d26) 🌱 Ours | Not linked to one yet |
+| [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](DIRECTIONS.md#d27) 🌱 Ours | [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](explorations/open-problems/areas/amplitudes.md#q0148) |
+| [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](DIRECTIONS.md#d29) 🌱 Ours | [Q0027 · Do lattice models of quantum spacetime recover Einstein's full symmetry?](explorations/open-problems/areas/quantum-gravity.md#q0027) |
+| [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
+| [D31 · Does noise slowly break up every bound state on a random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
+| [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
+| [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
+| [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
+| [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

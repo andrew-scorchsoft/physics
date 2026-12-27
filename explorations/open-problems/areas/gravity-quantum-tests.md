@@ -25,7 +25,8 @@
 - **In the authors' words:** "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors" ... "Whether any other consistent models of this type can be defined is unclear" [2201.10452](https://arxiv.org/abs/2201.10452) (2022), Examples for semiclassical gravity models.
 - **What would settle it:** A classification theorem that lists every allowed rule linking quantum matter to classical gravity, or a proof that only the known ones survive.
 - **Is it still open?** 2203.01332 classifies every memoryless rule linking classical and quantum systems into two types. 2301.10261 shows consistent classical gravity must be irreversible. Neither lists the rules that also keep full general relativity. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (ruled out)
+- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (already published)
+- **Our own questions that would move it:** [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](../../../DIRECTIONS.md#d21) 🌱 Ours
 - **Also named in:** [1804.01394](https://arxiv.org/abs/1804.01394), [2512.18617](https://arxiv.org/abs/2512.18617)
 - **Scores:** step towards unification 4.5, chance of real progress by ai agents 2, clear finish line 3.5, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 4. A complete classification with full relativity is hard. Applying the known two types to the constraint algebra is a possible start.
 - **Later papers opened:** [2203.01332](https://arxiv.org/abs/2203.01332), [2301.10261](https://arxiv.org/abs/2301.10261)
@@ -39,7 +40,8 @@
 - **In the authors' words:** "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations" ... "Whether a consistent, fully relativistic model compatible with general relativity and the semiclassical coupling exists, remains an open problem" [2201.10452](https://arxiv.org/abs/2201.10452) (2022), Summary and discussion.
 - **What would settle it:** An explicit relativistic collapse law shown to conserve energy in the way Einstein's equations need, without faster-than-light signals, or a proof that none exists.
 - **Is it still open?** 2611.31247 and 2611.24227 propose causal collapse rules with classical gravity, one claiming to conserve energy and momentum. Both are November 2026 preprints, developed mainly for weak gravity, and we found no independent check. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (ruled out)
+- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04) (already published)
+- **Our own questions that would move it:** [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](../../../DIRECTIONS.md#d21) 🌱 Ours
 - **Also named in:** [2307.10136](https://arxiv.org/abs/2307.10136), [2509.02051](https://arxiv.org/abs/2509.02051)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 2.5, suits ai agents 3.5, worth it even if we fall short 3.5. First calculation: independently check whether the November 2026 collapse rules conserve energy and avoid signalling beyond weak gravity.
 - **Later papers opened:** [2611.31247](https://arxiv.org/abs/2611.31247), [2611.24227](https://arxiv.org/abs/2611.24227), [2402.17024](https://arxiv.org/abs/2402.17024)

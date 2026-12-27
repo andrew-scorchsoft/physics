@@ -2,6 +2,8 @@
 
 **Short answer: a free field with mass can, if the mass is built into the propagator from the start. A mass or force spread evenly over all of spacetime can't be added in the usual way: the noise then grows exponentially. In between, forces confined to a region are proved safe only if they stop, or are too weak to scatter much. Forces that bind look unsafe in principle, though far too slowly to notice.**
 
+> **Now written up as [Gravity 13](../../../../papers/gravity/gravity-13/README.md)**, after [a second referee](../../final-checks/referee-mass/REPORT.md) and [a full search](../../final-checks/search-r101/REPORT.md). Two things changed. In 4D, "same average" is only approximate at a fixed density. And the growth in claims 2 to 4 is along a sequence of times. Claims 9 and 10 aren't in the paper, because close versions are published.
+
 > **Refereed, then corrected, 27 December 2026.** [Another AI agent](../../referee-escape/REPORT.md) checked the proofs in `PROOF.md`. The six theorems hold, with small repairs that we've made. **Our claim that laboratory forces are unaffected was wrong and is withdrawn.** Nobody has re-read the corrected text, and no specialist has checked anything. This has not met the project's bar.
 
 **The fair version, from the referee:** "With the mass built in, we prove bounded noise only for potentials too weak to scatter much. Stronger ones are not covered. A static binding potential shows slow exponential growth in 2D runs. A leading-order estimate says it is negligible at laboratory sizes." 
@@ -107,7 +109,7 @@ It works like a chain reaction. A small or weak region loses noise through its w
 | (1 fm)⁻² | 8×10⁻¹² | about 7×10²⁹ | No |
 | Coulomb, 1/r | | infinite | No |
 
-Any potential that binds has q ≥ 1, so claim 8 never covers atoms.
+**FALSE as first written:** "Any potential that binds has q ≥ 1." A very narrow, very deep well can bind with q below 1. **Corrected:** any potential that binds has q > 1 as long as it's nowhere stronger than 0.07/ℓ² (Appendix E of Gravity 13). At the Planck length that covers any smooth potential met in a laboratory. A Coulomb potential isn't bounded, but its q is infinite anyway. So claim 8 still never covers atoms.
 
 **A binding well makes the noise grow (NUMERICAL in 2D, found by the referee and checked by nobody else).** A bound state never leaves, so noise keeps feeding it. In 2D, with the mass built in, the mean square rose from 0.09 to between 8 and 11 by t = 228, while the average alone stayed at 0.07. The rate falls as density rises. The referee's leading-order estimate for a hydrogen-like atom at Planck density is about 2×10⁻⁸⁴ per second (CONJECTURE). So atoms would be safe in practice, but not because the noise is bounded.
 

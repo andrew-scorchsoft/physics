@@ -1,10 +1,13 @@
-# standing: open (the default) | active | done | out. Anything but open needs a standing_note saying why.
+# standing: open (the default) | small (open, but little would change) | active | done | taken (already published) | out. Anything but open needs a standing_note saying why.
+# opportunity: where the opening is, in plain words. who: who would use the answer.
 # One piece of work that would move several open problems. Agents proposed these; a different agent tried to cut every link.
 
 [[domino]]
 id = "K01"
 standing = "out"
-standing_note = "The general formula was already published ([1808.01372](https://arxiv.org/abs/1808.01372), [2607.20867](https://arxiv.org/abs/2607.20867)), and the effect is far too small to measure. Along the way we found that one paper's hint of returning quantum behaviour comes from a slip in an integral (R110). [Our notes](../dominoes/k01/REPORT.md)."
+standing_note = "The general formula was already published ([2407.02567](https://arxiv.org/abs/2407.02567), [1808.01372](https://arxiv.org/abs/1808.01372), [2607.20867](https://arxiv.org/abs/2607.20867)), and the effect is far too small to measure. Along the way we found that one paper's hint of returning quantum behaviour comes from a slip in an integral (R110). [Our notes](../dominoes/k01/REPORT.md)."
+opportunity = "Little is left. The general formula is in print, and the effect is far too small to measure."
+who = "A few theorists could use it to settle small disagreements. No experiment could see the effect, which is about 3e-27 at most."
 title = "One formula for how graviton noise blurs any quantum object"
 work = "Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases."
 chance = 5
@@ -23,7 +26,9 @@ helps = [
 [[domino]]
 id = "K02"
 standing = "done"
-standing_note = "All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md)."
+standing_note = "All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. Another session worked on the same steps separately and reached matching answers for the two examples in the paper (branch `research/k02-bethe-cardy`). [Our proofs](../dominoes/k02/PROOFS.md)."
+opportunity = "The three listed steps are done for the cases stated. The big question left is whether this one solution dominates the count."
+who = "Mathematical physicists who count black hole states. They can cite a proof instead of a numerical check, though they still have to assume that this solution dominates."
 title = "Prove the missing steps in a black hole count, for every gauge group"
 work = "A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them."
 chance = 5
@@ -39,7 +44,9 @@ helps = [
 [[domino]]
 id = "K03"
 standing = "done"
-standing_note = "Two space dimensions are settled as far as simulation can: chains vary and spread as surface-growth theory predicts. Three aren't (R117 to R119). An earlier note here said nobody had measured the length power above one space dimension. That was wrong: a 2003 thesis had. [Our report](../dominoes/k03/REPORT.md)."
+standing_note = "Two space dimensions are settled as far as simulation can: chains vary and spread as surface-growth theory predicts. Three aren't (R137 to R139). An earlier note here said nobody had measured the length power above one space dimension. That was wrong: a 2003 thesis had. [Our report](../dominoes/k03/REPORT.md)."
+opportunity = "With three space dimensions the length power still isn't pinned down. That needs runs many times longer. A proof is missing in every case above one space dimension."
+who = "The small causal set community. They could quote the known numbers instead of running new simulations."
 title = "How longest chains through random spacetime points vary and spread"
 work = "Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows."
 chance = 4
@@ -53,7 +60,7 @@ helps = [
 
 [[domino]]
 id = "K04"
-standing = "out"
+standing = "taken"
 standing_note = "A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV)."
 title = "Prove memoryless noise can't obey relativity in any local quantum field theory"
 work = "Some theories add random noise to quantum physics, to explain why big objects are never blurred or to keep gravity classical. If the noise has no memory and treats all observers alike, it seems to pour endless energy into empty space. Prove this for quantum fields that interact, not just free ones. Then list exactly which assumption each surviving theory gives up."
@@ -88,6 +95,8 @@ helps = [
 id = "K06"
 standing = "done"
 standing_note = "Yes for curves that always slope downhill, no for curves with a real dip (R115, R116). Parts of this were already published, and it rests on a simplified equation for quantum noise. [Our report](../dominoes/k06/REPORT.md)."
+opportunity = "The answer rests on a simplified equation for quantum noise. Working out the real noise along the rare paths that inflate for ever could change it."
+who = "People who build models where early black holes are the dark matter. They could stop worrying about runaway inflation, or learn which shapes to avoid."
 title = "One number for both runaway inflation and rare black holes in the early universe"
 work = "In a flat spot during inflation, random kicks decide how long each patch keeps expanding. The slowest-fading pattern in that motion has a single decay rate. It sets how common very large ripples are, and so black holes, and also whether some patches inflate for ever. Map both across many shapes of flat spot."
 chance = 4
@@ -102,7 +111,7 @@ helps = [
 
 [[domino]]
 id = "K07"
-standing = "out"
+standing = "taken"
 standing_note = "Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count."
 title = "One solver for how curved spaces with a single special direction vibrate"
 work = "Some important curved spaces are symmetric in every direction but one. Their vibrations reduce to a few linked equations along that direction, with awkward end points. The simplest patterns are known, but the ones that spin around the space are not. Build one tested solver, finish the Page space from quantum gravity first, then reuse it on two problems from string theory."
@@ -120,6 +129,8 @@ helps = [
 id = "K08"
 standing = "done"
 standing_note = "The tool had already been published ([zenodo.24752793](https://zenodo.org/records/24752793)), so we wrote our own and used it on the doubtful family. We now know exactly when many three-group members are true (R113, R114). None is a new independent rule. [Our report](../dominoes/k08/REPORT.md)."
+opportunity = "Three-group rules where no group has just one member are still undecided. The averaging trick that settled the others may work there."
+who = "The groups listing these rules. Some of the cases rejected in 2024 rested on a claim now known to be wrong, so they need a second look."
 title = "An exact computer judge for holographic entropy rules"
 work = "Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families."
 chance = 4
@@ -143,7 +154,7 @@ matters = "It would show whether the weak gravity rule protects hidden singulari
 first_step = "Reproduce the published maximum field strength of 0.678 (1702.05490) with a static solver, then add the leading four-field term."
 checked = "One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Two real gaps with one solver, and a result either way says something. Hard two-dimensional numerics near a singularity. I would do this second. Already out there: Searched the text of 1702.05490. Abstracts opened: 1709.07880 (spinless cure, matching the weak gravity charge), 2207.11703 (spin-one cure), 2401.07866, 1912.11161, 2612.08194. INSPIRE searches found no fermion or correction version."
 helps = [
-  { id = "Q0885", how = "settles", why = "A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question." },
+  { id = "Q0885", how = "narrows", why = "A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It can't settle it: the solutions don't change with time, and the paper asks about spinning particles of the other kind. It treats the particles in bulk, which a critic may question." },
   { id = "Q0891", how = "settles", why = "Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first." },
 ]
 
@@ -151,6 +162,8 @@ helps = [
 id = "K10"
 standing = "out"
 standing_note = "Exact energy statistics can't stop the growth at the crunch, and they make it faster (R112). They only change how likely each size of universe is, and the growth happens at any size. Q0064 stays open, because paths that thread through handles weren't covered. [Our notes](../dominoes/k10/REPORT.md)."
+opportunity = "Paths that thread through handles weren't covered, and nobody has defined them properly yet."
+who = "Specialists in toy models of quantum gravity. They would learn whether the toy crunch is softened by quantum effects."
 title = "Exact numbers for closed two-dimensional universes with an observer"
 work = "Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach."
 chance = 2
@@ -178,6 +191,10 @@ helps = [
 
 [[domino]]
 id = "K12"
+standing = "small"
+standing_note = "The likely answer is that full simulations agree with the simpler sums. Our quick test wasn't run, because it takes too long."
+opportunity = "Charged black holes have an inner edge where Einstein's equations might stop predicting the future. Whether they do depends on how fast ripples die away outside. Full simulations exist, but nobody has cleanly surveyed the hardest cases near the maximum charge."
+who = "People working on whether general relativity always predicts the future. They mostly rely on simplified ripple calculations and would learn whether those can be trusted."
 title = "Open code to follow round charged black holes from outside to inner edge"
 work = "Whether physics stays predictable inside a charged black hole depends on how fast waves outside it fade. Write an open program that follows both the outside and the inside of a round black hole, with gravity reacting. Use it to measure the fading rate for many starting waves, with and without mass, and with and without cosmic expansion."
 chance = 3
@@ -191,6 +208,10 @@ helps = [
 
 [[domino]]
 id = "K13"
+standing = "taken"
+standing_note = "A Zenodo record from October 2026 (23538697) reports that quantum theory breaks every one of about 4.4 million listed inequalities. We read its page but didn't check its files."
+opportunity = "Bell tests show nature is not ruled by hidden everyday causes. Is there a test for two people that even quantum physics cannot win? The proposed search has been done on millions of cases, and quantum physics won every one."
+who = "Quantum foundations researchers, but they already have the result."
 title = "Hunt for a two-person Bell inequality that quantum theory cannot break"
 work = "The limits of ordinary cause and effect form many-sided shapes, and each face is a basic inequality. In every two-person case tried, quantum theory crosses every face, but nobody has proved it must. List faces for the next few cases, search each for a quantum violation, and compute firm upper limits for the stubborn ones."
 chance = 2
@@ -229,4 +250,49 @@ checked = "One agent proposed it. A different agent then tried to break it: 3 li
 helps = [
   { id = "Q0148", how = "narrows", why = "It would show which wider bespoke formulas still fail when several particles share a mass. An empty list would leave higher numbers and wider families." },
   { id = "Q0440", how = "narrows", why = "The formula whose masses pile up can be given the same test. Its known many-particle version breaks at five particles in that range (2311.04130), so the question is whether another version works." },
+]
+
+[[domino]]
+id = "K16"
+title = "Look for missing light particles in unfolded hidden spaces"
+standing = "small"
+standing_note = "Suggested on 27 December 2026. Nobody has tried to break its links yet. The easy cases show nothing missing, so finding one is a long shot, about 10%."
+work = "One form of the weak gravity rule says every possible charge has a light enough particle. All known failures use a hidden space folded onto itself. Look for a failure without folds, by counting membranes on hidden spaces layered from doughnut shapes with no consistent marked starting point."
+chance = 1
+matters = "One example would show that the strongest form of the weak gravity rule can fail without folding. The likely result is another list with no exceptions."
+first_step = "Go beyond the simplest cases we tried, which had no missing charge, to spaces with more than four size settings."
+checked = "One agent proposed it and cut one of its own links. No second agent has tested the links. Closest: 2212.10573 (opened in part) tested spaces with up to four size settings and found no failures. 2502.14951 (opened in part) links failures to missing charges."
+helps = [
+  { id = "Q0894", how = "settles", why = "One such space with a missing charge breaks the rule without folds, which is what the problem asks for. Finding none only narrows it, and a zero count might hide a particle that this method can't see." },
+  { id = "Q0996", how = "narrows", why = "Each failure comes with a measured gap between allowed charges, so the scan shows how big the gap gets in this class. It can't prove a universal limit." },
+]
+
+[[domino]]
+id = "K17"
+title = "Test the many-axion rules on a public database of hidden shapes"
+standing = "small"
+standing_note = "Suggested on 27 December 2026. Nobody has tried to break its links yet, and its quick test hasn't been run."
+work = "Axions are light particles that string theory predicts in large numbers. The weak gravity rule is clear for one axion and disputed for many. Take the public database of hidden shapes, work out each one's axion data, and test each proposed rule."
+chance = 2
+matters = "A rule that failed in a trusted example would be out. The likely result is that the answer depends on which effects you count."
+first_step = "Try it on shapes with two axions. If every proposed rule agrees there, it can't choose between them."
+checked = "One agent proposed it. No second agent has tested the links. Closest: 1603.01259 (abstract read, text searched) already has the longest roll for shapes with up to four size settings. 2606.21650 (text searched) scans a related bound. 2611.25026 (abstract only) says a simple scan would miss some effects."
+helps = [
+  { id = "Q0357", how = "narrows", why = "A rule that fails in a trusted example is out. Passing doesn't prove a rule." },
+  { id = "Q0318", how = "narrows", why = "The same data gives the longest distance the axions can roll, which is what many-axion inflation needs. It says nothing about models outside the database." },
+]
+
+[[domino]]
+id = "K18"
+standing = "active"
+standing_note = "We're on it now: [the notes](../charge-limit/README.md) and [what we predict](../charge-limit/PREDICTION-THROATS.md)."
+title = "Which charge rule keeps a strongly driven universe smooth?"
+work = "Find where static solutions stop for heavy and light particles, and decide whether the rule for small black holes or the rule for large flat ones sets the end point. Then check whether those solutions are stable."
+chance = 3
+matters = "If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed."
+first_step = "Look for a wobble that goes unstable before the solutions end, at lowest energy 8 and the weak gravity charge. If there is one, the end points don't matter."
+checked = "One agent proposed it and a different one tried to break it. Cut Q0885: how spinless particles end says nothing about particles with spin. That needs a separate calculation with different matter, so only the solver is shared, and it's already listed under K09. Q0882 survives only if you accept hidden singularities as the judge between versions of the rule. Q0976 can't go above 'narrows' while the calculation is static. Read our notes on 1709.07880, 1509.01647, 2503.05862 and 2201.08380, not the papers again. A light arXiv search found no rival."
+helps = [
+  { id = "Q0976", how = "narrows", why = "It gives cases where the solutions stop although the weak gravity charge is met, so the two limits don't match exactly for heavy particles in static solutions. Settling it needs to show what happens over time." },
+  { id = "Q0882", how = "narrows", why = "Several versions of the rule compete in a universe with an edge. If smoothness follows the large black hole version, that's one physical reason to prefer it. One simple model can't show that it holds in every theory." },
 ]

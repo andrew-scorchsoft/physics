@@ -852,19 +852,19 @@ weak = "Regions that aren't definite are a possible way out. So is symmetry that
 id = "R100"
 exploration = "explorations/named-problems/q0031/no-go"
 status = "proved"
-checked = "blind"
-claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise."
-why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved the same theorem, and a referee checked every step."
-weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
+checked = "read"
+claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength."
+why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way."
+weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
 
 [[result]]
 id = "R101"
 exploration = "explorations/named-problems/q0031/escape"
 status = "proved"
 checked = "read"
-claim = "On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most."
-why = "Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point."
-weak = "Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light."
+claim = "On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most."
+why = "Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap."
+weak = "Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations."
 
 [[result]]
 id = "R102"
@@ -909,6 +909,79 @@ checked = "author"
 claim = "In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density."
 why = "Add evenly spaced points along one straight path to a random sprinkling. Few enough land in any region to pass the counting rule, but the longest chain follows them. A referee repaired the first version."
 weak = "Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly."
+
+[[result]]
+id = "R117"
+paper = "G14"
+status = "conditional"
+checked = "read"
+claim = "In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units."
+why = "A common disc free of poles controls interpolation. Two horizon constructions match the error rates even with the entire noisy response on the allowed frequencies. A separate agent given the question alone recovered both orders."
+weak = "The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The sampling design counts readings and places no limit on time. It assumes the G12 wave and stability framework."
+
+[[result]]
+id = "R118"
+paper = "G14"
+status = "conditional"
+checked = "read"
+claim = "Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed."
+why = "A scalar trial starting at any depth bounds the optical distance to an exponential tail. A weighted radial flow estimate controls the response there. This also gives finite-pulse error bounds."
+weak = "Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates."
+
+[[result]]
+id = "R119"
+paper = "G14"
+status = "numerical"
+claim = "A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast."
+why = "Time-domain propagation on three grids and a separate frequency integration agree on both sides of the decision threshold."
+weak = "Two input splines before analytic transfer. The harmonic was selected on these examples. No rigorous global minimum duration or laboratory test."
+
+[[result]]
+id = "R120"
+paper = "G14"
+status = "conditional"
+checked = "read"
+claim = "In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area."
+why = "One radial inequality bounds the endpoint data. Analytic matching near any proposed accumulation gives a family along which a fixed-charge variation forces constant area. A finite local partition of the matching set extends this to several active fields."
+weak = "Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap."
+
+[[result]]
+id = "R121"
+paper = "G15"
+status = "conditional"
+checked = "read"
+claim = "One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member."
+why = "Prescribe a new charged tail after crossing the earlier field range. Correct all finite shooting equations after analytic approximation. A sum of small corrections preserves every match and both local tests in one limiting action."
+weak = "The construction requires an unbounded field range, a potential unbounded below and temperature growing without bound. It leaves nonzero momenta open. A higher-entropy competitor at fixed mass and charge has a different chemical potential. No outside specialist review."
+
+[[result]]
+id = "R122"
+paper = "G15"
+status = "conditional"
+checked = "read"
+claim = "On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known."
+why = "The even-part estimate behind R118 bounds the dissipative response by 16 times frequency times area divided by 15. All sufficiently small areas fit. A nonzero estimate on that record has unbounded relative error, while always returning zero attains one."
+weak = "Only dissipative data in the stated band, correlated adversarial errors before division by frequency and no temperature reading. The absolute area error still has a linear upper bound in the noise on this sequence."
+
+[[result]]
+id = "R123"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point."
+why = "Thin independent groups of points with fair coins. With many separated groups the effect of changing three points together survives any signs of the weights. A fresh reader checked the proof. Two exact calculations also agree on 512 finite configurations."
+weak = "The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration."
+
+[[result]]
+id = "R124"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent."
+why = "Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F."
+weak = "The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review."
 
 [[result]]
 id = "R107"
@@ -1000,7 +1073,7 @@ why = "Its slope never gets small enough for quantum kicks to win. Two sets of c
 weak = "It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known."
 
 [[result]]
-id = "R117"
+id = "R137"
 exploration = "explorations/dominoes/k03"
 status = "numerical"
 claim = "In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled."
@@ -1008,7 +1081,7 @@ why = "Four large exact simulations agree, and the method matched brute force on
 weak = "The same power was measured in 2003 for a square-shaped cone. A referee refitted the data but didn't rerun the program."
 
 [[result]]
-id = "R118"
+id = "R138"
 exploration = "explorations/dominoes/k03"
 status = "numerical"
 claim = "The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran."
@@ -1016,7 +1089,7 @@ why = "Intervals of up to 280 million points' worth, and a referee's separate co
 weak = "The power still drifts with size when there are three space dimensions. The shape may change at sizes nobody has reached."
 
 [[result]]
-id = "R119"
+id = "R139"
 exploration = "explorations/dominoes/k03"
 status = "numerical"
 claim = "The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one."

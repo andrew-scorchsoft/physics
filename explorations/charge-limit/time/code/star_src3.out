@@ -1,0 +1,8 @@
+r8b_k5.pkl a=7.1590 Z0 1.771 axis returns [] neighbour crossings (angle,t) [] 0
+   boundary hits 6 of 81: [(168.6, 4.0, 1.61), (179.9, 2.64, 0.0)]
+r8b_k10.pkl a=7.2379 Z0 1.857 axis returns [] neighbour crossings (angle,t) [] 0
+   boundary hits 7 of 81: [(166.4, 13.58, 9.73), (177.6, 4.12, 0.09)]
+v8lo_last.pkl a=7.2445 Z0 1.867 axis returns [] neighbour crossings (angle,t) [] 0
+   boundary hits 7 of 81: [(166.4, 12.53, 8.13), (177.6, 4.67, 0.09)]
+v8lo2_last.pkl a=7.2253 Z0 1.877 axis returns [] neighbour crossings (angle,t) [] 0
+   boundary hits 7 of 81: [(166.4, 9.14, 3.84), (177.6, 5.57, 0.08)]

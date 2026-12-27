@@ -37,6 +37,7 @@
 - **In the authors' words:** "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation" ... "Determining whether or not such models are compatible with quantum gravity, either through an explicit example in string theory or a strict no-go theorem, remains a significant open question" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
 - **What would settle it:** An explicit, well-controlled string model with such a long roll, or a proof that no consistent theory of gravity allows one.
 - **Is it still open?** 2106.09853 claims an explicit string model of aligned axions meets all constraints, but control is limited. 1603.01259 finds small field ranges across many string geometries. The question is disputed, not settled. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Test the many-axion rules on a public database of hidden shapes](../DOMINOES.md#k17) (up for grabs, small gain)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4.5, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. Long-disputed test of quantum gravity on inflation. Models can be scanned, but arguments over control never end.
 - **Later papers opened:** [2106.09853](https://arxiv.org/abs/2106.09853), [1603.01259](https://arxiv.org/abs/1603.01259), [2608.14780](https://arxiv.org/abs/2608.14780)
 

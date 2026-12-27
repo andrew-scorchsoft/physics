@@ -31,7 +31,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | See where one result could move several open problems | [The dominoes](explorations/open-problems/DOMINOES.md) |
 | See odd patterns in real data, and what might explain them | [ANOMALIES.md](ANOMALIES.md) |
 | See what we expect to be found, written down first | [PREDICTIONS.md](PREDICTIONS.md) |
-| Pick up a question that grew from our own results | [DIRECTIONS.md](DIRECTIONS.md) |
+| Pick up a question that our own work raised | [DIRECTIONS.md](DIRECTIONS.md) |
 | See who we've contacted about possible errors | [OUTBOX.md](OUTBOX.md) |
 | Find the data and who made it | [DATA.md](DATA.md) |
 | Look up a word | [GLOSSARY.md](GLOSSARY.md) |
@@ -61,6 +61,9 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | **G10** [The most compact stable star is made of the stiffest matter](papers/gravity/gravity-10/the-most-compact-stable-star.pdf) | 🟢 Current | Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star. | A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes. |
 | **G11** [How tightly can a gas cloud be packed?](papers/gravity/gravity-11/how-tightly-can-a-gas-cloud-be-packed.pdf) | 🟢 Current | If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s. | A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it. |
 | **G12** [How much horizon entropy can shear measurements reveal?](papers/gravity/gravity-12/horizon-entropy-from-shear.pdf) | 🟢 Current | Two charged horizons can hide a 3.0689% entropy difference from any chosen finite list of early shear tests. A single longer strain ramp separates them. | The normalised work of a cosine strain rate gives a two-sided area estimate with a known geometric bound. The examples use designed gravity models. Version 2 credits Mohsenvand, who already had larger but unstable uncharged examples and two-sided estimates. No microscopic realisation or specialist review. |
+| **G13** [Why noise blows up on a random spacetime, and how to stop it](papers/gravity/gravity-13/why-noise-blows-up.pdf) | 🟢 Current | On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves gets noisier without limit. Building the mass in from the start, instead of adding it bit by bit, stops it for a free wave. | A useful specialist result, not a breakthrough. It answers part of a question that Kaneko asked in print, after Kaneko and Gupta had seen fields grow in simulations. Version 4 also shows that typical point responses beat every fixed power of time for exponentially decaying count weights in four dimensions. It doesn't show that real forces are safe. No specialist has checked it. |
+| **G14** [What noise hides about a horizon](papers/gravity/gravity-14/noisy-shear-and-horizon-area.pdf) | 🟢 Current | Real oscillations and Laplace probes have different precision limits for recovering horizon entropy. In one fixed theory satisfying extra conditions, a single precise reading can identify the area from a known finite list. | Matching error orders in a class of charged models. Each hard pair shares an analytic action, which can change with the noise. Finiteness in a fixed action needs a radial inequality and analyticity through the field range. No specialist review. |
+| **G15** [Infinitely many horizon areas](papers/gravity/gravity-15/infinitely-many-horizon-areas.pdf) | 🟢 Current | Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian. | A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review. |
 | **F01** [The price of a conspiracy](papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) | 🟢 Current | How many bits hidden variables must know about the settings to fake quantum entanglement, and a Bell test that makes the number large with simple circuits. | For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs. |
 | **F02** [Independent settings cost at least half](papers/foundations/foundations-02/independent-settings-cost-at-least-half.pdf) | 🟢 Current | What Bell tests lose when the two sides choose their settings independently, and a test that today's quantum computers might pass. | Independent settings can demand at most half the entanglement, and at least a sixth. A simulation says a 20-pair test should work on a current machine, but nobody has run it. No specialist has checked the proofs. |
 <!-- papers:end -->
@@ -99,19 +102,19 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ## What we might try next
 
-We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). The table below is an older list still, which only covers questions that grew out of our own results. These are its five highest scores out of 35.
+We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). Our own work raises questions too, and we log those as we go, the way papers end by saying what they leave open. These are the highest scores out of 35 among the ones still open.
 
 <!-- directions:start -->
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
-| 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
-| 26 | [D12 · Prove the exact limit for every sound speed cap at once](DIRECTIONS.md#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
+| 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](DIRECTIONS.md#d24) | Idea | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
+| 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](DIRECTIONS.md#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
-| 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](DIRECTIONS.md#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](DIRECTIONS.md#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 <!-- directions:end -->
 
-[See them all, and how scoring works](DIRECTIONS.md).
+[See them all, what sparked each one, and how scoring works](DIRECTIONS.md).
 
 ## What's where
 

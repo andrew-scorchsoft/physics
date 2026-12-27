@@ -1,0 +1,18 @@
+## h 0.75 B 100
+start failed
+## h 0.75 B 1000
+  a 0.67535 b0 0.840791 y0 0.776660 K0 57.048 Kmax 57.048 xedge 0.29 xfar 1.45 n 3253 xx 6e-07
+  a 0.72432 b0 0.852697 y0 0.785012 K0 88.247 Kmax 88.247 xedge 0.38 xfar 1.49 n 1616 xx 6e-07
+  a 0.79889 b0 0.873139 y0 0.791449 K0 125.41 Kmax 125.41 xedge 0.48 xfar 1.60 n 1595 xx 7e-07
+  a 0.91638 b0 0.907011 y0 0.796283 K0 162.29 Kmax 162.29 xedge 0.62 xfar 1.84 n 3173 xx 7e-07
+  a 1.11044 b0 0.966294 y0 0.799293 K0 189.03 Kmax 189.03 xedge 0.90 xfar 2.64 n 3622 xx 7e-07
+  a 1.14840 b0 0.979409 y0 0.799575 K0 191.57 Kmax 191.57 xedge 0.98 xfar 3.06 n 2168 xx 7e-07
+  a 1.17574 b0 0.990515 y0 0.799757 K0 193.19 Kmax 193.19 xedge 1.05 xfar 4.19 n 11207 xx 7e-07
+  a 1.17695 b0 0.991110 y0 0.799766 K0 193.26 Kmax 193.26 xedge 1.06 xfar 4.44 n 6573 xx 7e-07
+stop a 1.177 st 1.4e-03 t 46
+## h 0.85 B 100
+start failed
+## h 1 B 100
+start failed
+## h 1 B 10000
+start failed

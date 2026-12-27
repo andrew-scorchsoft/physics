@@ -13,7 +13,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 
 | ID | What we found | How solid | Search | Paper |
 | --- | --- | --- | --- | --- |
-| [N01](#n01) | On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N01](#n01) | On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N02](#n02) | Measure many copies of an entangled pair together, and the most evidence a Bell test can give per copy against hidden instructions is exactly the pair's entanglement, for pure states. | ✅ Proved | 🔎 Full search | In [F01](PAPERS.md#f01) |
 | [N03](#n03) | Whatever limit you put on the speed of sound inside a star, up to the speed of light, the most compact stable star is made of the stiffest matter that limit allows. | ✅ Proved | 🔎 Full search | In [G10](PAPERS.md#g10) |
 | [N04](#n04) | If gravity isn't quantum, obeys relativity exactly and doesn't completely wipe out quantum superpositions, then under our assumptions it can't sense which way a planet spins. | ✅ Proved | 🔎 Full search | Worth a paper |
@@ -24,7 +24,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 
 | ID | What we found | How solid | Search | Paper |
 | --- | --- | --- | --- | --- |
-| [N07](#n07) | On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows. | ✅ Proved | 🔍 Light search | Worth a paper |
+| [N07](#n07) | On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N08](#n08) | A theory with a single particle of one simple kind, carrying a certain eight-element symmetry called Q8, is inconsistent by our proof, although a published paper says such theories are all fine. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N09](#n09) | A pattern seen in some five-dimensional string theories, an even count of force-carrying particle families when there's no neutral matter, isn't a law: we built one with seven. | 🔢 Numerical | 🔎 Full search | Worth a paper |
 | [N10](#n10) | Six of ten published rules for when a Higgs model is stable give wrong answers as printed on arXiv, and three other papers print couplings that give no stable floor. | ✅ Proved | 🔎 Full search | Worth a paper |
@@ -49,7 +49,12 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N57](#n57) | Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N60](#n60) | For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N61](#n61) | Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
-| [N62](#n62) | How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N76](#n76) | How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N62](#n62) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
+| [N63](#n63) | A fixed gravity law can turn noisy area recovery into a choice from a finite list. | 🔗 Conditional | 🔎 Full search | In [G14](PAPERS.md#g14) |
+| [N64](#n64) | One charged theory can hide infinitely many areas from noisy low-frequency shear. | 🔗 Conditional | 🔎 Full search | In [G15](PAPERS.md#g15) |
+| [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 
 ## Small, but we found nobody who'd done it
 
@@ -92,7 +97,6 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
-| **Why noise blows up on a random spacetime, and how to stop it** | [N01](#n01), [N07](#n07) | One result says what goes wrong and the other says how to avoid it. It answers part of a question asked in print. | A full search for the second half, and a fresh referee for the parts of its proofs that were corrected late. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -104,15 +108,15 @@ The strongest case comes first. None of these is ready yet.
 <a id="n01"></a>
 ### N01 · On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts.
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
 
 - **Who could use it:** People building discrete spacetime theories, called causal sets, can see which wave equations to avoid.
-- **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in simulations first and asked for the mechanism. Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
-- **What we add:** A proof for flat spacetime of any dimension from two up, for weights that depend only on causal order and are constant or die off exponentially. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value.
-- **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. No MathSciNet, and we can't claim to have covered the large literature on random wave equations.
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Paper:** A blind agent proved it too, and it answers part of a question asked in print. Needs R101 beside it to say what escapes.
-- **Who might want to know:** Kaneko, who asked for the reason behind the growth. Worth considering once the paper's last checks are done.
+- **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
+- **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It isolates a mechanism for mean-square growth in a different source model. See N65 and N66 for typical values.
+- **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Paper:** It's the paper's main theorem.
+- **Who might want to know:** Kaneko received version 2. See M04 in OUTBOX.md.
 - **The full record:** [R100](RESULTS.md#r100)
 
 <a id="n02"></a>
@@ -180,14 +184,14 @@ The strongest case comes first. None of these is ready yet.
 <a id="n07"></a>
 ### N07 · On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows.
 
-✅ Proved · 🔍 Light search · Worth a paper
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
 
 - **Who could use it:** People working on causal sets get a recipe for a free field with mass, and a warning about the usual way of adding one.
-- **Closest earlier work:** https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'.
-- **What we add:** Proofs of when the noise grows and when it doesn't, for weights that count the elements in between and for functions of one local weight. Other kinds are a conjecture. Realistic forces aren't covered.
-- **What we searched:** 27 December 2026: three web searches, plus the text of five papers. Work on random scatterers is a large field that we didn't search properly.
-- **Weak point:** Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light.
-- **Paper:** It belongs with R100 in one paper. It needs a proper search first.
+- **Closest earlier work:** https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. Kastrati (https://arxiv.org/abs/2608.18753) suggests comparing the variance of such propagators as a next step. Bhatt (https://doi.org/10.5281/zenodo.23029357, not peer reviewed) shows infinite variance for a massive spin one-half field, for a different reason. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'.
+- **What we add:** An exact pair of fields with the same average and opposite noise, and proofs of when the noise grows, for weights that count the elements in between and for functions of one weight. Other kinds are a conjecture. Realistic forces aren't covered.
+- **What we searched:** 27 December 2026: a full search by a separate agent, of arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web, with the closest papers opened. No MathSciNet. Work on random scatterers is a large field that we can't claim to have covered.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Paper:** It's the half of the paper that says how to stop the noise.
 - **The full record:** [R101](RESULTS.md#r101)
 
 <a id="n08"></a>
@@ -879,8 +883,8 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them.
 - **The full record:** [R115](RESULTS.md#r115), [R116](RESULTS.md#r116)
 
-<a id="n62"></a>
-### N62 · How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make.
+<a id="n76"></a>
+### N76 · How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make.
 
 🔢 Numerical · 🔎 Full search · Maybe a paper
 
@@ -890,7 +894,75 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the runs. Several arXiv abstract searches came back empty, so a miss is possible.
 - **Paper:** A short numerical note. It confirms expected powers, and three space dimensions would need much longer runs.
 - **Who might want to know:** The authors of 2611.09056, whose question it partly answers. No email planned: their conclusions stand.
-- **The full record:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119)
+- **The full record:** [R137](RESULTS.md#r137), [R138](RESULTS.md#r138), [R139](RESULTS.md#r139)
+
+<a id="n62"></a>
+### N62 · The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use.
+
+🔗 Conditional · 🔎 Full search · In [G14](PAPERS.md#g14)
+
+- **Who could use it:** Researchers extracting viscosity or entropy from gravity models can choose a set of frequencies and calculate the worst error before collecting data.
+- **Closest earlier work:** Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz and Chebyshev give the weights. Osipenko and Stesin (1993) and Osipenko (1994) give analytic precedents for both noise orders.
+- **What we add:** We found no earlier example matching both error rates with charged horizon pairs in one analytic action per pair. A scalar stability test can replace a supplied radial cap. The action can vary with the noise level.
+- **What we searched:** 27 December 2026. Web, arXiv including full-text search, indexed GitHub and Zenodo, citing papers and references on spectral inversion, viscosity, pole exclusion and optimal differentiation. Scope and limitations in the working notes.
+- **Paper:** The time and trial costs in Mohsenvand remain open. No outside specialist review.
+- **The full record:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118)
+- **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
+<a id="n63"></a>
+### N63 · A fixed gravity law can turn noisy area recovery into a choice from a finite list.
+
+🔗 Conditional · 🔎 Full search · In [G14](PAPERS.md#g14)
+
+- **Who could use it:** Researchers comparing branches of charged scalar black branes can separate ambiguity in a single model from bounds that vary the action.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) has finite-time ambiguity in one smooth theory. Promsiri et al. (2302.04654, Section III) find coexisting branches by shooting. Bierstone and Milman (1988, Proposition 2.10) supply local stratification.
+- **What we add:** We found no earlier example proving finiteness of the possible areas under the stated hypotheses. The proof controls accumulation even at limits that lose a strict inequality. It allows several fields to vary simultaneously.
+- **What we searched:** 27 December 2026. Web, arXiv including full text, indexed GitHub and Zenodo for fixed-action ambiguity, shooting, analytic dependence, scalar hair, coupled fields, first laws and area finiteness. See the paper and prior work notes.
+- **Weak point:** Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap.
+- **Paper:** Theorem 2 and the several-field corollary require a radial inequality and analytic extension through the closed field range. No outside specialist review.
+- **The full record:** [R120](RESULTS.md#r120)
+- **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
+<a id="n64"></a>
+### N64 · One charged theory can hide infinitely many areas from noisy low-frequency shear.
+
+🔗 Conditional · 🔎 Full search · In [G15](PAPERS.md#g15)
+
+- **Who could use it:** Researchers studying horizon reconstruction can test which stability or potential assumptions are essential before treating a fixed law as a finite catalogue.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Section XXIII) already embeds a countable neutral family in a smooth two-field theory, with radial instability. Kleihaus et al. (1007.1630) find nonuniqueness in charged boson shells. Herdeiro et al. (1806.05190) find a hot zero-area limit at varying charge-to-mass ratio.
+- **What we add:** We found no earlier example combining one analytic law and one neutral scalar with fixed mass, charge and chemical potential, infinitely many distinct areas, a nonnegative homogeneous scalar form and a positive local energy Hessian.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references and recent preprints. Searches included fixed-action multiplicity, charged scalar hair, analytic shooting, neutral walls, hot vanishing-area limits and reconstruction. Repeated for the final counterexample.
+- **Paper:** A narrow negative result about two local stability tests. Full finite-momentum stability is unknown. This does not settle the general stability question in 2612.01537.
+- **The full record:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
+- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
+<a id="n65"></a>
+### N65 · With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers simulating causal-set waves can distinguish a typical instability from rare events that inflate a variance.
+- **Closest earlier work:** Gravity 13 established a variance bound. Section 7 of its independent check proposed divergence in probability. Kaneko (Zenodo 23091783, open problem 4) studied finite windows with a different signal and initial layer.
+- **What we add:** An independent proof with an interval-probability bound and an exact limiting probability for compact sources. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. Separate searches of arXiv, GitHub, indexed Zenodo records and the web for typical growth, random waves and concentration bounds. The closest articles and limitations are listed in the working note. No exhaustive priority claim.
+- **Weak point:** The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration.
+- **Paper:** Version 4, Section 8 and Appendix F.1–F.5 and F.9.
+- **Who might want to know:** Relevant to Kaneko’s open problem 4, with different observables. No additional outreach.
+- **The full record:** [R123](RESULTS.md#r123)
+
+<a id="n66"></a>
+### N66 · For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers testing the stability of a causal-set inverse can rule out polynomial amplification as the entire long-time effect, even with signed weights.
+- **Closest earlier work:** N65 controls polynomial intervals. Grebennikov (arXiv 2610.08708, Theorem 1.2) gives interval bounds with exponential dependence on polynomial degree. Kaneko’s finite tube signal is a different observable.
+- **What we add:** The product argument for many bends gives a stretched exponential lower scale with a polynomial bound on the failure probability. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. See typical-values/PRIOR.md for searches of causal-set inverse operators, signed path sums, random waves and polynomial concentration, including the access limits.
+- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
+- **Paper:** Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9.
+- **Who might want to know:** Relevant to Kaneko’s problem 4. M04 is awaiting a reply.
+- **The full record:** [R124](RESULTS.md#r124)
 
 ## What we left out, and why
 
@@ -906,6 +978,7 @@ Every result that still stands is either above or here.
 | [R08](RESULTS.md#r08) | The small-sphere result rederives established work by Jacobson and others, and the paper says its own examples are there so each step can be checked. |
 | [R09](RESULTS.md#r09) | It's a conditional reworking of well-studied links between energy and gravity. The paper claims no priority and records no search. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |

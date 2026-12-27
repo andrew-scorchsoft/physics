@@ -1,0 +1,24 @@
+rhat(1.3) rhat(1.5) = 0.14860
+(2) jump part / (rhat rhat):
+  gap  0.0 zeta.zeta'       1.95  jump -0.352565 +- 0.000353  ratio -2.37259
+  gap  1.0 zeta.zeta'       3.01  jump -0.069226 +- 0.000279  ratio -0.46585
+  gap  2.0 zeta.zeta'       7.34  jump -0.027087 +- 0.000172  ratio -0.18229
+  gap  3.0 zeta.zeta'      19.63  jump -0.006607 +- 0.000090  ratio -0.04446
+  gap  4.0 zeta.zeta'      53.25  jump -0.001334 +- 0.000042  ratio -0.00898
+  gap  5.0 zeta.zeta'     144.71  jump -0.000238 +- 0.000018  ratio -0.00160
+  gap  6.0 zeta.zeta'     393.35  jump -0.000041 +- 0.000008  ratio -0.00027
+  gap  8.0 zeta.zeta'    2906.43  jump -0.000000 +- 0.000001  ratio -0.00000
+  gap 10.0 zeta.zeta'   21475.80  jump 0.000000 +- 0.000000  ratio +0.00000
+(1) direct simulation of E D_z phi_eps / eps^2, against rhat rhat + jump:
+  gap 0.0 integral -0.20392 +- 0.00035
+     eps 1.00  simulated -0.3243 +- 0.2693
+     eps 0.50  simulated -0.2125 +- 0.0281
+     eps 0.25  simulated -0.2227 +- 0.0075
+  gap 1.0 integral 0.07906 +- 0.00028
+     eps 1.00  simulated 0.4652 +- 0.3910
+     eps 0.50  simulated 0.0863 +- 0.0376
+     eps 0.25  simulated 0.0755 +- 0.0094
+
+real	1m48.396s
+user	1m48.145s
+sys	0m0.104s

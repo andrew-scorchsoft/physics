@@ -63,6 +63,8 @@
 - **In the authors' words:** "so the proper formulation of the WGC in AdS remains an open problem" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), WGC in asymptotically AdS spacetimes.
 - **What would settle it:** A single inequality on charges and energies that holds in every known holographic theory, ideally with a proof.
 - **Is it still open?** 2503.05862 and 2511.21809 propose one form of the rule, and 2301.08262 disproves the general quantum-theory version. 2612.08194 links it to stability of the matching theory. No proven common rule was found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Which charge rule keeps a strongly driven universe smooth?](../DOMINOES.md#k18) (we're on it)
+- **Our own questions that would move it:** [D15 · Which charge rule keeps space smooth: small black holes or large ones?](../../../DIRECTIONS.md#d15) 🌱 Ours
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 4. Needed to test weak gravity with holography, but rival forms persist and one general version is already disproved.
 - **Later papers opened:** [2503.05862](https://arxiv.org/abs/2503.05862), [2511.21809](https://arxiv.org/abs/2511.21809), [2301.08262](https://arxiv.org/abs/2301.08262), [2206.06703](https://arxiv.org/abs/2206.06703), [2612.08194](https://arxiv.org/abs/2612.08194)
 - **Note from the check:** The disproof has no known gravity twin.
@@ -165,7 +167,7 @@
 - **In the authors' words:** "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), Discussion.
 - **What would settle it:** A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities.
 - **Is it still open?** 1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4550 the protected list. We found no complete table including unprotected vibrations. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (already published)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 4.5, worth it even if we fall short 4. First calculation: numerically solve the coupled vibration equations on one Y(p,q) space. Useful, but stays inside one model family.
 - **Later papers opened:** [1201.5394](https://arxiv.org/abs/1201.5394), [1311.4550](https://arxiv.org/abs/1311.4550)
 - **Note from the check:** Both partial answers are older than the source.

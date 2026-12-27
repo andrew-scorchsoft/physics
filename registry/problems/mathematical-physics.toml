@@ -100,7 +100,7 @@ scores = [1.5, 5, 4.5, 2, 3.5, 4.5, 4.5]
 scorers = 2
 score_note = "First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power."
 race = true
-outcome = "Answered in part by us (R117). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)"
+outcome = "Answered in part by us (R137). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)"
 
 [[problem]]
 id = "Q0062"
