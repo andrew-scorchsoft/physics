@@ -389,6 +389,21 @@ checks = "Independent approaches and critical readings of the profile, wave ener
 leaves_open = "Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?"
 
 [[paper]]
+id = "G20"
+title = "Charged horizons with vanishing derivatives"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-20"
+pdf = "charged-horizons-with-vanishing-derivatives.pdf"
+summary = "One analytic action still permits infinitely many charged horizon areas at the same mass, charge and chemical potential when the first three derivatives of the potential, Maxwell coefficient and its reciprocal all tend to zero at large field magnitude."
+verdict = "Conditional answer to D53. Uses earlier construction and mode arguments. The fourth derivative of the Maxwell coefficient is unbounded. No nonlinear stability claim or outside specialist review."
+builds_on = ["G15", "G16", "G17", "G19"]
+ai = "OpenAI Codex with parallel derivation, obstruction, prior-work and review agents"
+checks = "Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments."
+leaves_open = "Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?"
+
+[[paper]]
 id = "F01"
 title = "The price of a conspiracy"
 date = "2026-12-26"

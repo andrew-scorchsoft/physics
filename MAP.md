@@ -38,6 +38,7 @@ flowchart TD
     G17["G17<br/>Bounded potential"]
     G18["G18<br/>Finite Bethe correction"]
     G19["G19<br/>Bounded forces"]
+    G20["G20<br/>Vanishing derivatives"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -81,6 +82,10 @@ flowchart TD
   G15 --> G19
   G16 --> G19
   G17 --> G19
+  G15 --> G20
+  G16 --> G20
+  G17 --> G20
+  G19 --> G20
   F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
@@ -154,6 +159,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R136](RESULTS.md#r136) Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
 | [R150](RESULTS.md#r150) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
 | [R151](RESULTS.md#r151) For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | None | [D53](DIRECTIONS.md#d53) |
+| [R157](RESULTS.md#r157) The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | None | [D57](DIRECTIONS.md#d57) |
 
 ## The thread running through it
 

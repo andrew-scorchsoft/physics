@@ -163,6 +163,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [G18](PAPERS.md#g18) |
 | [R150](#r150) | Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
 | [R151](#r151) | For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
+| [R157](#r157) | The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | 🔗 Conditional | 👀 Read only | [G20](PAPERS.md#g20) |
 
 ## Details
 
@@ -1560,3 +1561,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Relies on G14 and G17 for the neutral limiting solution. The relation applies on the selected escaping ray. Finite stationary endpoints and a reciprocal coefficient without a limit require separate arguments. The necessary condition alone does not give existence.
 - **Used in:** [D53](DIRECTIONS.md#d53)
 - **Source:** [G19](PAPERS.md#g19)
+
+<a id="r157"></a>
+### R157 · 🔗 Conditional
+
+**The prescribed positive-limit area lists of R150 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units.**
+
+- **Why:** A varying scalar slope cancels both the leading change of force and the leading scalar term in the wave estimate. A smaller electric correction restores strict positivity. An estimate weighted by the cubed radius controls the reconstruction, and subtracting the electric tangent before joining the old law prevents derivative loss.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review.
+- **Used in:** [D57](DIRECTIONS.md#d57)
+- **Source:** [G20](PAPERS.md#g20)

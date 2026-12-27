@@ -1138,3 +1138,17 @@ searched = "27 December 2026. G19 prior work and separate searches for limiting 
 paper = "G19"
 paper_note = "The endpoint restriction is conditional on the G17 neutral limit. The proof does not treat a finite stationary endpoint."
 notes = "papers/gravity/gravity-19"
+
+[[find]]
+id = "N86"
+title = "An infinite charged area list survives even when three derivatives of the couplings vanish at infinity."
+use = "Researchers testing gravity inverse problems can exclude divergent second derivatives in the linearised equations as a necessary source of the ambiguity."
+size = "useful"
+results = ["R157"]
+closest = "G19 loses second-derivative control. Cadoni and Pani (1102.3820, Section 5) consider quadratic couplings outside the global bounds. Mohsenvand (2612.01537v2, Section XXIII) has a neutral two-field family with radial instability."
+ours = "We found no earlier single-action example prescribing such a list with a potential floor, bounded positive gauge coefficient and reciprocal, decay through third order, the local tests and the stated mode exclusion."
+search = "full"
+searched = "27 December 2026. Web and full-text arXiv searches, recent papers, references, indexed GitHub and Zenodo. Repeated for derivative decay through third order, bounded fourth derivatives and all-orders conditions. See G20."
+paper = "G20"
+paper_note = "A mathematical construction relying on earlier research drafts. The theory may depend on the prescribed sequence."
+notes = "papers/gravity/gravity-20"

@@ -765,7 +765,7 @@ searched = "27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-dua
 [[direction]]
 id = "D53"
 title = "Bound the second derivatives in the charged horizon problem"
-status = "idea"
+status = "done"
 question = "Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas?"
 why = "The scalar force and gauge slope can both vanish at infinity in G19. The rapid change in slope, which affects the linearised equations, remains uncontrolled."
 first = "Try a fixed small pivot with electric curvature proportional to k and a longer logarithmic ramp for the scalar slope. Control two field derivatives on both joins and collars before analytic matching."
@@ -773,5 +773,21 @@ kill = "A finiteness theorem under these bounds, or one analytic law with infini
 from = ["G19", "R150", "R151"]
 spark = "Section 16 shows that the reciprocal Maxwell coefficient has unbounded second derivative at the matched horizons. Reducing the quadratic correction loses the sign estimate at the shrinking pivot."
 closest = "Promsiri et al. (2302.04654, Section III) use a growing Maxwell coefficient. The extremal limiting analysis of Goldstein et al. (0911.3586, Section 2.2) has different horizon data."
-searched = "27 December 2026. G19 search included global bounds on the second derivatives of both couplings and on the derivatives of the reciprocal."
-notes = "papers/gravity/gravity-19"
+searched = "27 December 2026. G20 search included bounded curvature, vanishing derivatives through third order and higher regularity conditions."
+notes = "papers/gravity/gravity-20"
+outcome = "No, conditionally. R157 gives an infinite list with all derivatives of orders one through three tending to zero, retaining the earlier local tests and conditional mode exclusion."
+verdict = "conditional"
+
+[[direction]]
+id = "D57"
+title = "Can the fourth derivatives stay bounded in the charged horizon problem?"
+status = "idea"
+question = "With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas?"
+why = "The same electric correction that restores the energy margin in G20 drives the fourth derivative of the gauge coefficient out of bounds. A higher-order calculation could distinguish a limitation of this estimate from a genuine restriction on the action."
+first = "Retain the next term in both the radial background and the wave energy. Test whether a correction proportional to k still gives a positive margin and whether the joins can keep four field derivatives bounded."
+kill = "A finiteness theorem under these hypotheses, or one matched infinite family satisfying all of them and the homogeneous test."
+from = ["G20", "R157"]
+spark = "G20 Sections 12 and 14 give a fourth derivative of log K proportional to k to the power −1/3 at the smooth horizon and preserve divergence at the exact matches."
+closest = "Cadoni and Pani (1102.3820, Section 5) use quadratic laws outside the global bounds. Brihaye et al. (2504.01255, Section 2) use a bounded potential with a charged complex scalar and spherical horizon."
+searched = "27 December 2026. G20 prior-work record covers fourth derivatives, Lipschitz control of third derivatives and bounds at every finite order."
+notes = "papers/gravity/gravity-20"
