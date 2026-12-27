@@ -888,7 +888,7 @@ verdict = "Combined in G21. This answers the single-sample question for one line
 [[direction]]
 id = "D58"
 title = "Can the detector crossing be tested at a feasible density?"
-status = "idea"
+status = "active"
 question = "For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation?"
 why = "First priority after G21. The asymptotic centre gives a simulation target, but no error bar at accessible densities."
 first = "First enclose the step integral using the damped rest-frame bounds in PROFILE. Then compare the projected renewal sum with its limiting gamma series using explicit tails."
@@ -901,7 +901,7 @@ searched = "27 December 2026. See detector-threshold/PRIOR.md including the expl
 [[direction]]
 id = "D59"
 title = "How much does detector shape change the threshold?"
-status = "idea"
+status = "active"
 question = "Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre?"
 why = "Second priority after G21. It distinguishes what comes from propagation from what the chosen profile imposes."
 first = "Keep the exponential of minus log squared distance to a face, first on two balls. Compare the transverse width of the tilted mass with the L times square root of X scale of the central steps."
