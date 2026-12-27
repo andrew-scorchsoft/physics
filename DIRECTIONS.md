@@ -49,7 +49,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
-| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Active | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 
 ## How scoring works
 
@@ -657,7 +657,7 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?
 

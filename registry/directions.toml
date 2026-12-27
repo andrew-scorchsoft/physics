@@ -717,7 +717,7 @@ verdict = "A stronger specialist result. The sign cancellations can be controlle
 [[direction]]
 id = "D40"
 title = "Is the typical exponential rate positive for signed count weights?"
-status = "idea"
+status = "active"
 question = "Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?"
 why = "This separates growth on the exponential scale of the variance from slower amplification in most samples."
 first = "Try a recursion that controls jumps over a fixed-size block without discarding all long edges globally. Test a finite signed layer rule before general smearing."
