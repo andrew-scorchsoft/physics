@@ -46,6 +46,24 @@ A second readout changes the class of estimators. [Shintani et al., (7)–(9)](h
 
 A follow-up search on 27 December 2026 included high-order Poisson chaos lower bounds, near-null zigzags, wave intermittency, alternating sign restrictions, conical paths, signed polymer sums, hard rods, weighted tube intersections, vanishing amplitudes, circular prediction, quadrupole response, symmetry corrections, Poisson intensity perturbations, contiguity, joint score limits and local alternatives. We found no earlier example in the accessible sources of a finite crossing certificate from such a chain for these cubes, the signed quadrupole noise law for the quartic pair, or the joint local score comparison for this inverse.
 
+### Growing scores and the second moment under a change of intensity
+
+**The norm estimate is known in a more general form.** The bound [LOCAL §3, (2)](LOCAL.md#3-why-the-second-moment-also-transfers) follows from [Le, Theorem 1.3 and Proposition 2.1](https://jot.theta.ro/jot/archive/2017-078-001/2017-078-001-007.pdf#page=3) on affine composition operators between Segal–Bargmann spaces. Here is the identification, with the factorials included. Write $c=1+\|u\|_\infty+b$, $\nu'=(1+u)\nu$, and represent the real kernels by the polynomial
+$$
+ G(z)=\sum_n\frac{c^{n/2}}{n!}\int f_n z^{\otimes n}\,d\nu^n
+$$
+on the complexification of $L^2(\nu)$. Its squared norm is the weighted sum in (2). The kernels after changing intensity correspond to $G((u+(1+u)z)/\sqrt c)$ on $L^2(\nu')$. The linear part $A$ of this affine map satisfies $AA^*=(1+u)/c$ as a multiplication operator on $L^2(\nu)$, with norm strictly below one. For the translation $h=u/\sqrt c$, Le’s squared operator norm is
+$$
+ \exp\langle h,(I-AA^*)^{-1}h\rangle
+ =\exp\int\frac{u^2}{c-1-u}\,d\nu
+ \le \exp(\|g\|_2^2/b).
+$$
+As a check, the kernels $f_n=v^{\otimes n}$ with $v=u/(c-1-u)$ attain the middle factor. The ratio of squared norms is $\exp\int[2uv-(c-1-u)v^2]d\nu$ by the exponential series. For the detector, the crucial additional property is that the weighted remainder sum is a homogeneous variance at a different smearing parameter.
+
+**A particular statistic can miss alternatives visible in a full sample.** For example [Bhattacharya, Theorem 4.2(a)](https://arxiv.org/pdf/1512.00384#page=15) shows under its regularity conditions in dimension at most eight that a nearest-neighbour two-sample test has limiting power equal to its size for parameter shifts $o(N^{-1/4})$. This includes some shifts larger than the usual $N^{-1/2}$ scale. [LOCAL §5](LOCAL.md#5-even-when-the-full-sample-can-separate-the-laws) instead compares a specified scalar inverse and a known-profile score on one point pattern. Once the score norm diverges the fixed local change of law alone is insufficient. The relevant work is to transfer the variance of the remainder, the martingale bracket and the jump bound while controlling the compensator drift. Agreement for scalar thresholds leaves the power of arbitrary tests of the scalar open.
+
+A further search on 27 December 2026 covered translated Poisson chaos kernels, intensity changes, affine composition norms, weighted Fock spaces, tests of spatial point patterns, vanishing local power, noncontiguous alternatives and detection thresholds. It included indexed arXiv full text, web searches for recent results and searches of GitHub and Zenodo for inhomogeneous sprinklings. We found no earlier example of the growing-score result for this inverse in the accessible material.
+
 ## Coverage and limits
 
 We followed the [previous search](PRIOR3.md), references within the closest papers and later work found by searching their titles, authors and observables. Checks covered the web, indexed arXiv full text, GitHub, Zenodo, [Quantavane’s recent list](https://quantavane.com/results/new/) and Evidence Press, including searches restricted to the last few weeks. Terms included causal-set inverse and propagator fluctuations, wave phase correlations, thinning, conditional antichains, overlapping interval counts, signed chain moments, finite-density response, variance reduction on one configuration, random shifts, angular coherence, Fourier demodulation, imperfect group invariance and constrained moments. [CausalSetCurvature](https://github.com/cdPfeiffer/CausalSetCurvature) illustrates the difference between applying an operator to a field and inverting it for a random detector.
