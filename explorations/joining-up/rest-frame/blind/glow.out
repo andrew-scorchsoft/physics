@@ -1,0 +1,25 @@
+G mu^4 check, t0=4.354e+17 s, c t0=1.305e+28 cm
+mu=3.7947e-03 eV
+(d1) Lambda_max [keV]:
+   full background, LCDM            705 keV  (1/Lambda=2.80e-13 m)
+   full background, static age t0   430 keV  (1/Lambda=4.59e-13 m)
+   10% of background                367 keV  (1/Lambda=5.38e-13 m)
+   3x background                    965 keV  (1/Lambda=2.04e-13 m)
+   half the emission                859 keV  (1/Lambda=2.30e-13 m)
+   Gamma at that Lambda = 1.379e-28 pairs/cm3/s ; formation length 2L/mu^2=1.9e+04 m
+   naive full Planck-range Lambda needed? Lambda/mu=1.9e+08
+(d2) invariant case, cascade ceiling: label, mu[eV], 1/mu[m], kmax[eV]
+   Fermi IGRB energy density 1.11e-06 eV/cm3
+   L=Hubble age u=1.1e-06  8.51e-10    232.0  2.4e+14
+   L=Hubble age u=8.3e-08  6.56e-10    300.8  1.4e+14
+   L=100 Mpc    u=1.1e-06  2.62e-09     75.4  5.4e+13
+   L=100 Mpc    u=8.3e-08  2.02e-09     97.8  3.2e+13
+   L=10 Mpc     u=1.1e-06  5.22e-09     37.8  2.1e+13
+   L=10 Mpc     u=8.3e-08  4.03e-09     49.0  1.3e+13
+   L=10 kpc     u=1.1e-06  4.15e-08      4.8  1.3e+12
+   L=10 kpc     u=8.3e-08  3.20e-08      6.2  8.0e+11
+   CMB light-by-light n-1 = 5.10e-43
+   refraction cap u=1.1e-06 mu=9.10e-09 eV 1/mu=21.7 m kmax=9.0e+12 ; formation cap there 2.7e+16
+   refraction cap u=8.3e-08 mu=6.28e-09 eV 1/mu=31.4 m kmax=6.2e+12 ; formation cap there 1.3e+16
+   direct photons at 100 GeV only: mu=4.26e-09 eV 1/mu=46 m
+   overshoot at 52um: energy density = 3.5e+60 eV/cm3
