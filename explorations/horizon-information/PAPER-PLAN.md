@@ -1,10 +1,12 @@
 # What can an observer infer about a horizon?
 
-**Proposed publication plan · 27 December 2026 · For discussion**
+**Original publication plan · 27 December 2026**
+
+[The five manuscripts and calculations are now available](manuscripts/README.md). A, B and C became Gravity 24, 25 and 26. The timing obstruction in D76 and a separate absorption result support D as Gravity 27. The synthesis became Gravity 28 with its own two-probe theorem and matching noise bounds. The plan below preserves the original decisions and criteria. Specialist review remains open.
 
 Prepare **two manuscripts first**. Assess a third on horizon records separately. Keep a fourth on nonlinear pulses conditional on the next calculation. Write a synthesis only if it earns its place with a distinct result. The letters below describe roles in the plan and reserve no paper numbers. Page estimates refer to main text, excluding references and technical appendices.
 
-The [current writing register](../../registry/finds.toml) groups N96, N104 and N111. This proposal keeps N96 and N111 together in A and gives N104 a separate question in B. No proposed title is a claim of priority or readiness to submit. The existing checks are AI and numerical checks. Each manuscript needs a focused literature comparison and specialist criticism.
+The [writing register](../../registry/finds.toml) originally grouped N96, N104 and N111. This proposal keeps N96 and N111 together in A and gives N104 a separate question in B. No proposed title is a claim of priority or readiness to submit. The existing checks are AI and numerical checks. Each manuscript needs a focused literature comparison and specialist criticism.
 
 ## The common question
 
