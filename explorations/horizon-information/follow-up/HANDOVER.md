@@ -22,3 +22,6 @@ The [independent AI findings at f85eb4b](https://github.com/andrew-scorchsoft/ph
 | D86 | Find an earlier obstruction at bounded rate of change | Give an exact control test. Include the cost of stopping, matching the initial jet and smooth, subextreme final stationarity. |
 
 Search records, final status and further checkpoints follow below.
+## Checkpoint 2 · Independent calculations
+
+The pre-proof searches are in [scalar pulses](prior81.md), [matter and sources](prior84.md), [finite cuts and caps](prior85.md). Read [the extra programme questions](connections.md) as proposals only. D81 has a [fixed-sphere construction](absorption/proof.tex) at 0f3fcfe and an [independent moving-sphere calculation](second-route.md) with the same terminal penalty. Use the former for review. For the latter, treat the moving-coordinate existence details as supporting notes only. D84 includes the ordinary positive-target example, a separate constrained extension and an expanding reference. D82's response matrix holds the induced incoming traces fixed during prediction. D85–86 start with the explicit sign assumption above. The files on this branch are working arguments pending the checks recorded below. D83 is testing unequal pulse sizes using a controlled near-horizon trace and an actual one-exterior preparation.
