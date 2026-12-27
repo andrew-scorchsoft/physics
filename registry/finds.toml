@@ -2271,7 +2271,7 @@ closest = "Becker, Datta, Lami and Rouzé 1912.06129 Lemma 16 and Miao 2611.1429
 ours = "We found no earlier example of a block-size requirement linear in n for a Bell test, of the single local model for PPT blocks, or of the matching construction."
 search = "full"
 searched = "27 December 2026. observers/PRIOR.md and observers/FINAL-SEARCH.md: arXiv including November–December 2026, web, Zenodo and GitHub; citing works of the closest papers. Coverage is incomplete."
-paper = "worth writing"
+paper = "F06"
 paper_note = "Main result of a draft Foundations 06."
 notes = "explorations/bell-settings/observers/JOINT.md"
 

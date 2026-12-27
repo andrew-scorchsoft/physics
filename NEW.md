@@ -124,7 +124,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N161](#n161) | A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
-| [N166](#n166) | Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N166](#n166) | Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs | ✅ Proved | 🔎 Full search | In [F06](PAPERS.md#f06) |
 | [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
 
@@ -2229,7 +2229,7 @@ The strongest case comes first. None of these is ready yet.
 <a id="n166"></a>
 ### N166 · Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [F06](PAPERS.md#f06)
 
 - **Who could use it:** Designers of many-pair Bell tests with collective readout learn that small quantum processors joined only by classical links cannot see the signal, while a fixed fraction measured jointly can.
 - **Closest earlier work:** Becker, Datta, Lami and Rouzé 1912.06129 Lemma 16 and Miao 2611.14295 Theorem 2 use partial transposes for other tasks. Jiang (Zenodo 25137730) bounds measurement entanglement depth as a fraction for a work meter. Subag et al. 1210.6023 give the rotor identity.

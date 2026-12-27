@@ -1,0 +1,362 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}\ifPDFTeX\usepackage[T1]{fontenc}\fi
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={How much of a Bell experiment must be measured together?},pdfauthor={Andrew Ward},pdfsubject={Block measurements against one noisy collective counter}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Quantum foundations}
+\fancyhead[R]{\small\sffamily\color{teal}FOUNDATIONS\enspace / \enspace 06}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\ifXeTeX
+\DeclareFontFamily{TU}{dtext}{}
+\DeclareFontShape{TU}{dtext}{m}{n}{<->"[lmroman10-regular]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{b}{n}{<->"[lmroman10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{bx}{n}{<->"[lmroman10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{m}{it}{<->"[lmroman10-italic]:mapping=tex-text;"}{}
+\DeclareFontFamily{TU}{dhead}{}
+\DeclareFontShape{TU}{dhead}{m}{n}{<->"[lmsans10-regular]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dhead}{b}{n}{<->"[lmsans10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dhead}{bx}{n}{<->"[lmsans10-bold]:mapping=tex-text;"}{}
+\renewcommand\rmdefault{dtext}\renewcommand\sfdefault{dhead}
+\fi
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newcommand{\st}[1]{\par\smallskip\textbf{\sffamily\color{ink}#1}\enspace}
+\newcommand{\pf}{\textit{Proof.}\enspace}
+\newcommand{\qed}{\hfill$\square$}
+\newcommand{\tr}{\operatorname{tr}}
+\setcounter{secnumdepth}{1}
+\begin{document}
+\raggedbottom
+{\sffamily\small\bfseries\color{teal}RESEARCH DRAFT\enspace / \enspace QUANTUM FOUNDATIONS 06}
+\par\vspace{6mm}
+{\sffamily\fontsize{26}{30}\selectfont\bfseries\color{ink}How much of a Bell experiment\\ must be measured together?\par}
+\vspace{3mm}
+{\sffamily\large Andrew Ward\hfill 27 December 2026\par}
+\tagline{RESEARCH DRAFT\quad / \quad BLOCK SIZE AGAINST ONE NOISY COUNTER}
+
+\textbf{Abstract.} Alice holds one half of each of $n$ Bell pairs and reports only a noisy total count along a chosen axis, with Gaussian error of standard deviation $s$ counts. Foundations~05 showed that $s$ of order $n^{1/4}$ is the boundary: above it every Bell signal vanishes, below it a collective measurement by Bob gives a persistent violation. Here we ask how much of Bob's side that collective measurement must join. Suppose Bob splits his qubits into blocks of at most $k$ qubits and uses any measurement whose effects stay positive under partial transposition across the blocks, which includes adaptive local operations with classical communication. We prove that the evidence against all local models is at most $C(\sqrt n/s^2)[e^{-cn/k}+n^{-1/6}\ln^2n]$ for $s\le n^{1/4}$. So at $s=c_0n^{1/4}$ a persistent violation needs a block holding a fixed fraction of the pairs. A second proof by a different route reaches the same conclusion for product measurements. Conversely, blocks of $n/m$ qubits suffice for every fixed $m$ if the noise constant is below $m^{-m/2}e^{-6m}$, although the convergence is far too slow to describe any feasible experiment. A parity construction with blocks of two qubits shows that some lower bound on the noise is essential. For circuits without feedback the same mechanism gives depth lower bounds: of order $n/\ln^2n$ on a line, $\sqrt n/\ln n$ on a square grid and $\tfrac1{20}\log_2n$ with arbitrary two-qubit gates.
+
+\tagline{AI-assisted working paper. Each proof was checked by one independent AI referee. No specialist has reviewed it. The limits concern one coarse readout and one class of measurements. They do not say that anything becomes classical, and they are not device-independent.}
+
+\section{Introduction}
+
+Foundations~05 studied the following experiment~[1]. A source emits $n$ ideal Bell pairs. Alice chooses an axis $a$, counts how many of her qubits point up and adds Gaussian error of standard deviation $s$ counts. Bob may measure his halves in any way. If $s/n^{1/4}\to\infty$ a single local model reproduces every joint law, uniformly in the settings and in relative entropy. If $s\le0.05\,n^{1/4}$ two band observables on Alice's side and a collective binary measurement on Bob's side give a persistent violation of the Clauser--Horne--Shimony--Holt (CHSH) inequality. That measurement acts on all of Bob's qubits at once. Foundations~05 asked whether this is necessary (registered here as question D120): \emph{can Bob keep a fixed violation at fourth-root noise using separate blocks of size $o(n)$?}
+
+\st{Answer.} No. If every block holds a vanishing fraction of the pairs, all evidence disappears at $s=c_0n^{1/4}$ for every fixed $c_0>0$, uniformly over Bob's measurements, partitions and questions (Theorem~1). This holds for every measurement that is positive under partial transposition (PPT) across the blocks, a class that contains separate block measurements, adaptive local operations with classical communication in any number of rounds, and all separable measurements. The bound is explicit: the leftover is exponentially small in the number $n/k$ of blocks, plus a term $n^{-1/6}\ln^2n$. A fixed fraction is also sufficient at small enough noise (Theorem~3). So the block size that matters is linear in $n$.
+
+\st{What this does and does not mean.} The result says that, against this one coarse counter, a Bell signal certifies that Bob's measurement coherently joins a macroscopic fraction of his qubits. It does \emph{not} say that Bob's qubits, the state or the devices become classical when Bob's blocks are small. Losing evidence in one restricted experiment is a statement about accessible correlations, not about decoherence. The certification is also not device-independent. Bierhorst has shown that no black-box test certifies an entangled measurement, because the joint part of a measurement can be moved into a shared state~[8]. Our statements assume a trusted source of $n$ Bell pairs arriving one per site, a trusted Gaussian model of Alice's counter, and trusted block labels on Bob's side.
+
+\st{Plan.} Section~2 fixes the setting. Section~3 states and proves the main theorem and sketches a second, independent proof. Section~4 gives the matching construction for a fixed fraction, with its very slow convergence. Section~5 shows that a noise condition is necessary. Section~6 derives depth bounds for circuits. Sections~7 to~10 cover numerical checks, related work, how the results were checked, and what is left open.
+
+\section{Setting}
+
+Alice's question is a unit vector $a$. She reports $Y_a=J_a+sZ$, where $J_a=\frac12\sum_{i=1}^n a\cdot\sigma^{(i)}$ is the sharp collective count (number of up results minus $n/2$) and $Z\sim N(0,1)$ is independent. Bob's question $y$ comes from any finite list, and his answer $b$ from a finite set. The questions have any joint law independent of the source and the noise. As in [1],
+\[
+ K=\inf_{Q\ \rm local}\ \mathbb E_{a,y}\,D_2(P_{ay}\Vert Q_{ay}),
+\]
+the relative entropy in bits on complete answers, minimised over single local models (one shared variable, independent of the questions, and a response at each site depending only on it and the local question). Foundations~05 proves $K\le\sqrt{3n}/(12s^2\ln2)$ for every Bob. Extra independent noise is local processing by Alice, so $K$ does not increase with $s$.
+
+\st{Bob's measurements.} For each question Bob chooses a partition of his qubits into blocks of at most $k$ qubits, at random if he wishes (the choice then counts as part of $b$). Given the partition his effects $F_b$ satisfy $F_b^{T_S}\ge0$ for every union $S$ of blocks. Ancillas within a block are allowed; entanglement supplied between blocks is not. We move Bob's effects to Alice's side: with $E_b=F_b^T$, $\Pr(m,b)=2^{-n}\tr(\Pi^a_mE_b)$, where $\Pi^a_m$ is the spectral projection of $J_a$, $\sum_bE_b=I$ and each $E_b$ is PPT across the partition.
+
+\section{Blocks of a vanishing fraction lose all evidence}
+
+\st{Theorem 1.} There are absolute constants $C,c>0$ such that for all $n\ge2$, $1\le k\le n$, $0<s\le n^{1/4}$ and all question lists and laws,
+\begin{equation}
+ K\le C\,\frac{\sqrt n}{s^2}\Big[e^{-cn/k}+n^{-1/6}\ln^2n\Big].
+\end{equation}
+For $s>n^{1/4}$, $K$ is at most the same bound at $s=n^{1/4}$. Also, for any Bob and any $s>0$, $K\le\frac12\log_2(1+2\sqrt{3n}/s^2)+0.21$.
+
+\st{Consequences.}
+\begin{enumerate}\tightlist
+\item At $s=c_0n^{1/4}$ with $c_0$ fixed, $K\to0$ whenever $k=o(n)$, uniformly over Bob's measurements, partitions and questions.
+\item At $s=c_0n^{1/4}$, if $K\ge\delta$ for all large $n$, then for $n\ge n_1(\delta,c_0)$ the largest block has $k\ge c'n/\ln\!\big(C'/(\delta\min(c_0^2,1))\big)$. The fraction needed falls at most logarithmically in $1/\delta$.
+\item If $k\le c''n/\ln n$ then $K\le Cn^{1/3}\ln^2n/s^2$, so such blocks lose everything once $s/(n^{1/6}\ln n)\to\infty$.
+\item Since $e^{-cn/k}\le C\sqrt{k/n}$, also $K\le C(\sqrt k+n^{1/3}\ln^2n)/s^2$ for $s\le n^{1/4}$.
+\end{enumerate}
+The bound says something about small blocks only when $s\gtrsim n^{1/6}$; Section~5 shows that some such condition is unavoidable.
+
+\subsection{Idea}
+Bob's effects stay positive if all spins in any union of blocks are reversed, $J\to-J$. A simulator computing Bob's conditional answers may therefore reverse some of the blocks of Alice's virtual state, choosing which ones after a gentle look at the block directions, so that the reversed block spins nearly cancel. Alice's total spin then becomes a difference $D=J^+-J^-$ of two nearly opposite large spins. Its components commute up to $J^++J^-$, which is now small, so all three can be read at once with small error. That joint reading is a three-vector whose law can be made the same for every question of Bob's, so it can be shared in advance. The signs are found among $2^M$ choices for $M\approx n/k$ blocks, which is why the leftover is exponentially small in $n/k$. The reversal device is known: Becker, Datta, Lami and Rouz\'e use it for two blocks~[3, Lemma~16], and Miao averages over partial transposes on all subsets~[4, Theorem~2]. We choose one subset after the look instead of averaging.
+
+\subsection{Proof}
+\st{Conventions.} $C,c$ are positive absolute constants that may change between lines; numbered constants stay fixed. For subprobability laws $H^2(P,Q)=\int(\sqrt P-\sqrt Q)^2$, with no factor $\frac12$; it is jointly convex, contracts under processing, is at most the sum of the masses, and its root obeys the triangle inequality. Shifting $N(0,s^2)$ by $\delta$ gives $H^2=2(1-e^{-\delta^2/8s^2})\le\delta^2/4s^2$, so if $X,X'$ are coupled with the same $b$ then $H^2(\mathcal L(X+sZ,b),\mathcal L(X'+sZ,b))\le\mathbb E\min\{2,(X-X')^2/4s^2\}$. Fix one $a$, one $y$ and one partition until Step~6; all estimates are uniform in them.
+
+\st{Reductions.} The bound $K\le C\sqrt n/s^2$ of [1] proves the theorem when $n\le n_0$ or $k\ge n/C$. So take $n$ and $n/k$ large. Put $\varepsilon=e^{-cn/k}+n^{-1/6}\ln n$ and $z=\sqrt n/s^2\ge1$. Steps~0 to~6 assume $z\varepsilon\le1$, hence $n^{1/3}\le s^2\le n^{1/2}$; Step~7 removes this.
+
+\st{Step 0: groups and sectors.} Let $h=\max(k,\lceil n/(A\ln n)\rceil)$ with $A$ fixed in Step~5. Merge blocks greedily into groups $i=1,\dots,M$ of sizes $n_i\in[h,3h]$, so $n/(3h)\le M\le n/h\le A\ln n$, and $M$ exceeds any fixed constant. Effects remain PPT across unions of groups. Record each group's total spin $j_i$, which commutes with all of Alice's counts, and trace out the multiplicity spaces. The total-spin projectors are real in the computational basis and partial traces commute with partial transposes, so PPT survives. Given $\vec\jmath$ we have positive $E_b$ on $\bigotimes_iV_{j_i}$, PPT across groups, summing to $I$, and $\Pr(\cdot,b\mid\vec\jmath)=d^{-1}\tr(\cdot\,E_b)$ with $d=\prod_i(2j_i+1)$. The $j_i$ are independent with the law of the total spin of $n_i$ maximally mixed qubits. For $\nu$ qubits: (J1) $\Pr(j=l)\le2(2l+1)^2\nu^{-3/2}$; (J2) $\mathbb Ej(j+1)=3\nu/4$, and since a count along an axis is uniform on its $2j+1$ levels given $j$, Hoeffding gives $\Pr(j\ge t)\le6e^{-t^2/2\nu}$ and $\mathbb Ee^{j^2/4\nu}\le7$.
+
+\st{Step 1: a gentle look.} Let $0<\lambda\le1$. On $V_j$ put $M_u=c_je^{\lambda u\cdot J/2}$ with $c_j^2=(2j+1)/\tr e^{\lambda J_z}$, so that $\int M_u^2\,du=I$ (Schur) for the uniform probability $du$ on the sphere. Define a law of $(\vec u,\vec m',b)$ with density $d^{-1}\tr(E_bM_{\vec u}\Pi^a_{\vec m'}M_{\vec u})$, products over groups. By covariance $\int M_u\Pi^a_{m'}M_u\,du=\sum_mK(m'|m)\Pi^a_m$ with $K$ doubly stochastic. So $(\vec m',b)$ arises from the true $(\vec m,b)$ by passing each $m_i$ through $K$, which couples the sharp count $X_0=\sum m_i$ to $X_1=\sum m'_i$ with the same $b$. Ignoring $b$ the $m'_i-m_i$ are independent and centred. By rotation invariance the integral over $u$ at fixed $a$ may be replaced by an average over $a$ at fixed $u$, and with $M_m$ the eigenvalues of $M_z$,
+\[
+ \mathbb E(m'-m)^2=\tfrac{1}{3(2j+1)}\textstyle\sum_m(M_{m+1}-M_m)^2(j-m)(j+m+1)\le\tfrac{2j}3\tanh(\lambda/4)\le\lambda j/6,
+\]
+using a truncated geometric law for $j-m$. The shift bound and (J2) give $H_1^2\le\lambda\,\mathbb E\sum_ij_i/(24s^2)\le C\lambda\sqrt{nM}/s^2$.
+
+\st{Step 2: reversing groups.} Under the new law $\vec\jmath$ and $\vec u$ are independent, each $u_i$ uniform. Fix these \emph{labels}. Let $\rho_v=e^{\lambda v\cdot J}/\tr e^{\lambda v\cdot J}$ and $\mu_i=\tr(\rho_{u_i}u_i\cdot J)\in[0,j_i]$. Let $\eta\in\{\pm1\}^M$ minimise $|\sum_i\eta_i\mu_iu_i|$, ties broken lexicographically (this rule uses only inner products, so it commutes with joint rotations). Put $v_i=\eta_iu_i$, $\vec\kappa=\sum\mu_iv_i$, $\kappa=|\vec\kappa|$, $V=\sum\mu_iu_i$ and $S=\{i:\eta_i=-1\}$. Let $\Theta$ be time reversal on $V_j$ (transposition followed by a unitary, with $\Theta(J_c)=-J_c$) and $\Theta_S$ its action on the factors in $S$. Then $\Theta_S(E_b)\ge0$ by the PPT property, $\tr XY=\tr\Theta_S(X)\Theta_S(Y)$, and $\Theta_S(AXA)=\Theta_S(A)\Theta_S(X)\Theta_S(A)$ for product $A$ and any $X$. Since $\Theta_S(M_{\vec u})=M_{\vec v}$ and $\Theta_S$ maps spectral projections of $\sum_ia\cdot J^i$ to those of $\sum_i\eta_ia\cdot J^i$, given the labels
+\begin{gather*}
+ \Pr(X_1\in\cdot,b)=\tr(\omega_b\mathbf1(D_a\in\cdot)),\quad D=J^+-J^-,\\ \omega_b=d^{-1}M_{\vec v}\Theta_S(E_b)M_{\vec v}\ge0,\quad\textstyle\sum_b\omega_b=\omega=\bigotimes_i\rho_{v_i},
+\end{gather*}
+with $J^+=\sum_{i\notin S}J^i$, $J^-=\sum_{i\in S}J^i$. From now on $J=J^++J^-$ denotes the total spin in this reversed picture, and $\omega_{\rm old}=\bigotimes_i\rho_{u_i}$ the old one. Both pictures give the same law to the total spins $j_\pm$ of $J^\pm$, which commute with $D$ and $J$; we pinch to their sectors and treat $N=j_++j_-+1$ and $q=j_+-j_-$ as further labels.
+
+\emph{Moments.} With $\delta=J-\vec\kappa$, $m_2(\psi)^2=\sum_c\|\delta_c\psi\|^2$, $m_4(\psi)^2=\sum_{c,d}\|\delta_c\delta_d\psi\|^2$, $\mathbb E_\omega$ the average over eigenvectors of $\omega$, and $W=1+\lambda^{-1}\sum_ij_i$,
+\begin{equation}
+ \mathbb E_\omega m_2^2\le3W,\qquad\mathbb E_\omega m_4^2\le59W^2.
+\end{equation}
+\pf $\delta=\sum_iX^i$ with $X^i=J^i-\mu_iv_i$ independent and centred. With $\nu=j-v\cdot J$, truncated geometric in $\rho_v$, $\bar\nu=\mathbb E\nu\le1/\lambda$, $\mathbb E\nu^2\le2/\lambda^2$ and $\mu=j-\bar\nu$. For one spin $X\cdot X=\bar\nu^2+j+2\mu\nu$, with mean at most $3j/\lambda$. For the fourth moment only fully equal or paired indices survive. Pairings give at most $3(\sum_i\mathbb E|X^i|^2)^2$. Equal indices give $\mathbb E(X\cdot X)^2+2\mu^2\le32j^2/\lambda^2$, using $ABA=\frac12(A^2B+BA^2)-\frac12[A,[A,B]]$ and $\sum_d[J_d,[J_d,v\cdot J]]=2v\cdot J$. \qed
+
+The same bounds hold in $\omega_{\rm old}$ for $J^{\rm old}-V$ and for $\delta'=D^{\rm old}-\vec\kappa$, where $D^{\rm old}=\sum_i\eta_iJ^i$.
+
+\st{Step 3: two spins as a charged rotor.} The following identity is a restatement of classical results: it compares the matrix elements of the $\mathfrak{so}(4)$ generator $J^+-J^-$ in the coupled basis with those of the translations in a helicity representation of $\mathfrak{iso}(3)$, set out side by side by Subag, Baruch, Birman and Mann~[5, \S\S2--3 and Theorem~1] (see also Varlamov~[6, \S2.3]); the realisation on monopole harmonics is the MICZ--Kepler structure~[7, Theorem~1]. We include a short proof.
+
+\textbf{Lemma 1.} Fix $j_\pm$. There is a space $\mathcal K_q$ carrying $\bigoplus_{l\ge|q|}V_l$ (each once) with generators $J$, and commuting self-adjoint $n=(n_1,n_2,n_3)$ forming a vector operator with $n\cdot n=1$ and $J\cdot n=q$, and an equivariant isometry $\Upsilon:V_{j_+}\otimes V_{j_-}\to\mathcal K_q$ with $\Upsilon D_a=A_a\Upsilon$, where $P_l$ projects on $V_l$, $n_a=a\cdot n$ and
+\[
+ A_a=N\textstyle\sum_lP_ln_aP_l+\sum_l\sqrt{(N^2-l^2)_+}\,(P_{l-1}n_aP_l+P_ln_aP_{l-1}).
+\]
+\pf Take the functions on $SU(2)$ of right weight $q$ about $z$, $J$ the left generators and $n(g)=R_g\hat z$ by multiplication; Peter--Weyl gives the decomposition and $J\cdot n=q$. On $V_{j_+}\otimes V_{j_-}$ the spins $l=|q|,\dots,N-1$ occur once. By Wigner--Eckart a vector operator $T$ there is fixed by $P_lTP_l=J(J\cdot T)/l(l+1)$ and by $\alpha_l\ge0$ with $\sum_cP_lT_cP_{l-1}T_cP_l=\alpha_lP_l$, which satisfy $\alpha_l+\frac{2l+3}{2l+1}\alpha_{l+1}=T\cdot T|_l-(J\cdot T)^2/l(l+1)$ and $\alpha_{|q|}=0$. Using $J\cdot D=qN$ and $D\cdot D=N^2+q^2-1-l(l+1)$ one finds $\alpha^n_l=(l^2-q^2)/(l(2l+1))$ and $\alpha^D_l=(N^2-l^2)\alpha^n_l$, while $P_lDP_l=NP_lnP_l$. Phases between neighbouring $l$ are absorbed in $\Upsilon$. The coefficient between $N-1$ and $N$ vanishes, so the range of $\Upsilon$ is invariant under $A_a$. \qed
+
+\emph{Joint reading.} Measure the commuting triple $n$ after $\Upsilon$; this does not involve $a$. For $\kappa\le N/2$ put $c(t)=N-\sqrt{(N^2-t^2)_+}$ and $T_{\rm lin}=Nn-c(\kappa)n_\perp$ with $n_\perp=n-(\hat\kappa\cdot n)\hat\kappa$ ($\hat\kappa$ arbitrary if $\kappa=0$).
+
+\textbf{Lemma 2.} If $\kappa\le N/2$, then for unit $\varphi$ in the domain of $J^2$, $R_a=A_a-a\cdot T_{\rm lin}$ obeys $\|R_a\varphi\|\le\frac{10}N[m_4+\kappa m_2+m_2+\kappa+1]$.
+
+\pf With $G_a=\sum_lP_ln_aP_l=qJ_aJ^{-2}$,
+$R_a=c(\kappa)[G_a-(a\cdot\hat\kappa)(\hat\kappa\cdot n)]+\sum_l(c(\kappa)-c(l))(P_{l-1}n_aP_l+P_ln_aP_{l-1})$.
+For the sum, $|c(t)-c(\kappa)|\le\frac4{3N}|t^2-\kappa^2|$ for all $t\ge0$. Writing $J^2=\hat l(\hat l+1)$, both $\hat l^2$ and $(\hat l+1)^2$ differ from $J^2$ by at most $\hat l+1$, $\|(\hat l+1)\varphi\|\le1+\kappa+m_2$, and $J^2-\kappa^2=\delta\cdot\delta+2\vec\kappa\cdot\delta$. This gives $\frac8{3N}[\sqrt3m_4+2\kappa m_2+\kappa+m_2+1]$. For the first term $c(\kappa)\le\kappa^2/N$, and from $n\cdot J=q$, on $l>0$,
+$\kappa^2[G_a-(a\cdot\hat\kappa)(\hat\kappa\cdot n)]=qJ_aJ^{-2}(\kappa^2-J^2)+q\delta_a+(a\cdot\vec\kappa)\,n\cdot\delta$,
+which vanishes on $l=0$ apart from the last term. Since $\|qJ_aJ^{-2}\|\le1$ and $q=\vec\kappa\cdot n+n\cdot\delta$, this is at most $\frac1N[(\sqrt3+1)m_4+4\kappa m_2]$. \qed
+
+\emph{Kicks.} For $\varphi=e^{i\tau a\cdot T_{\rm lin}}\psi$, $a\cdot T_{\rm lin}=t\cdot n$ with $|t|\le N$, and $e^{-i\tau t\cdot n}Je^{i\tau t\cdot n}=J-\tau t\times n$ exactly. Hence
+\begin{equation}
+ m_2(\varphi)\le m_2(\psi)+|\tau|N,\qquad m_4(\varphi)\le m_4(\psi)+2|\tau|Nm_2(\psi)+\sqrt2|\tau|N+\tau^2N^2.
+\end{equation}
+
+\textbf{Lemma 3.} Let $\omega_b\ge0$, $\sum_b\omega_b=\omega$, $X,X'$ bounded self-adjoint, and $p,p'$ the laws of (outcome $+sZ$, $b$). Then, with $\theta\sim N(0,1/4s^2)$,
+$H^2(p,p')\le\mathbb E_\theta\,\theta^2\sup_{|\tau|\le|\theta|}\tr\big(\omega e^{-i\tau X'}(X-X')^2e^{i\tau X'}\big)$.
+
+\pf With $g^2$ the $N(0,s^2)$ density, $\sqrt{p(y,b)}=\|g(y-X)\omega_b^{1/2}\|_2$, so $(\sqrt p-\sqrt{p'})^2\le\|(g(y-X)-g(y-X'))\omega_b^{1/2}\|_2^2$. Integrate over $y$ with Plancherel to get $\mathbb E_\theta\|(e^{i\theta X}-e^{i\theta X'})\omega_b^{1/2}\|_2^2$. Write the difference by Duhamel, apply Cauchy--Schwarz in $\tau$ for each $b$, and only then sum over $b$ and take the supremum. \qed
+
+\emph{Comparison.} Apply Lemma~3 with $X=A_a$, $X'=a\cdot T_{\rm lin}$ in each sector $(N,q)$. Call a sector \emph{bad} if $N<|V|/2$ or $\kappa>|V|/4$; on good ones $\kappa\le N/2$. Bad sectors cost at most twice their probability. On good ones combine Lemma~2, (3), (2), $N^{-2}\le4|V|^{-2}$ and $\mathbb E\theta^{2p}=C_ps^{-2p}$:
+\begin{equation}
+ H_2^2\le2\Pr({\rm bad})+C\Big[\frac{W^2+\kappa^2W+\kappa^2}{|V|^2s^2}+\frac{W+\kappa^2}{s^4}+\frac{\mathbb EN^2}{s^6}\Big].
+\end{equation}
+
+\st{Step 4: one law for every question.} On good sectors put $\varrho=\sqrt{N^2+q^2-\kappa^2}$ and $T=\varrho\,T_{\rm lin}/|T_{\rm lin}|$; on bad ones $\hat T=n$ and $\varrho=\sqrt{(N^2+q^2-\kappa^2)_+}$. As $|T_{\rm lin}|^2=N^2-\kappa^2+(\vec\kappa\cdot n)^2$ and both lengths are at least $\frac{\sqrt3}2N$, $|T-T_{\rm lin}|\le|q^2-(\vec\kappa\cdot n)^2|/(\sqrt3N)$. With $f=q-\vec\kappa\cdot n$, $f\psi=n\cdot\delta\psi$, one checks $\|(q^2-(\vec\kappa\cdot n)^2)\psi\|\le m_4+2\kappa m_2+m_2+\kappa$, so this replacement costs $H_3^2$ bounded by the right side of (4).
+
+\emph{Isotropy.} Rotating all $u_i$ together leaves the label law, $\eta$, $N$, $q$, $\varrho$ unchanged and rotates $\vec\kappa$, $n$, $T$. So, averaged over labels, $\hat T$ is uniform and independent of $\varrho$.
+
+\emph{Gluing the length to the total spin.} In $\omega_{\rm old}$ the operators $(J^\pm)^2$ and $(J^{\rm old})^2=L(L+1)$ commute, so $(N,q,L)$ has a joint law given the labels, with the $(N,q)$ marginal already in use. Averaged over labels the old state is maximally mixed on all $n$ qubits, and $L$ does not involve $S$, so \emph{$L$ has the law of the total spin of $n$ maximally mixed qubits for every partition}. With $\chi=(D^{\rm old})^2=N^2+q^2-1-L(L+1)$ we have $\varrho^2-(L+\frac12)^2=\chi-\kappa^2+\frac34$ and $\chi-\kappa^2=\delta'\cdot\delta'+2\vec\kappa\cdot\delta'$, so $\mathbb E(\chi-\kappa^2+\frac34)^2\le C(W^2+\kappa^2W+1)$ and on good sectors $|\varrho-L-\frac12|\le\frac2{\sqrt3N}|\chi-\kappa^2+\frac34|$. Draw $L$ from its conditional law given $\varrho$ (labels averaged), conditionally independent of everything else given $\varrho$, and set $T_0=(L+\frac12)\hat T$. Then $T_0$ is a uniform direction times $L+\frac12$, \emph{a law that depends only on $n$}. Replacing $a\cdot T$ by $a\cdot T_0$ costs $H_4^2$ at most the label average of the right side of (4).
+
+\emph{The local model.} Share $T_0$. Alice outputs $a\cdot T_0+sZ$. Bob, knowing $y$, draws his partition if it is random and samples $b$ from the conditional law given $T_0$ constructed above, which never involved $a$. Then $H^2(P_{ay},Q_{ay})\le4(H_1^2+H_2^2+H_3^2+H_4^2)$.
+
+\emph{Two quantities in (4).} $L$ is at least the count along $V/|V|$ in $\omega_{\rm old}$, whose mean is $|V|$, and $N\ge L+1$, so $\Pr(N<|V|/2)\le\min\{1,12W/|V|^2\}$. Also $N^2+q^2=(J^{\rm old})^2+\chi+1$ gives $\mathbb EN^2\le\mathbb EL(L+1)+\kappa^2+3W+1$.
+
+\st{Step 5: the labels.} The next lemma is a variant of fixed-dimension random vector balancing, where Costello found the rate $\sqrt n\,2^{-n/m}$ in dimension $m$; we know his result through Turner, Meka and Rigollet~[9, \S\S1--2]. Our version allows random lengths and needs a tenth moment.
+
+\textbf{Lemma 4.} Let $\lambda\ge n^{-1/6}$, $M\ge M_0$, $n\ge n_0$. There are absolute $c_1,c_2,C$ and an event $\mathcal L$ on $\vec\jmath$ with $\Pr(\mathcal L^c)\le Ce^{-c_2M}$ such that on $\mathcal L$: (a) $\sum j_i^2\le36n$, so $\kappa\le6\sqrt n$ and $W\le C\sqrt{nM}/\lambda$; (b) $\mathbb E[\kappa^{10}|\vec\jmath]^{1/10}\le C\sqrt ne^{-c_1M}$; (c) $\Pr(|V|\le r|\vec\jmath)\le C(r/\sqrt n)^3$, so $\mathbb E[|V|^{-2}|\vec\jmath]\le C/n$.
+
+The constants are fixed in the order $c_0$, $C_0$ (hence $\epsilon,\theta_0$), then $c_1,c_2,c_6,M_0$, none depending on $A$; then $A$ with $Ac_6/4>1/6$; then $n_0$.
+
+\pf Call $i$ \emph{normal} if $c_0\sqrt h\le j_i\le C_0\sqrt h$ and \emph{large} if $j_i>C_0\sqrt h$. Let $\mathcal L$ require $\sum j_i^2/n_i\le12M$ (failure at most $(7e^{-3})^M$ by (J2)), at least $M/2$ normal indices (each fails with probability at most $1/16$ for suitable $c_0,C_0$ by (J1), (J2); union bound $2^{-M}$), and $\sum_{\rm large}j_i^2\le\epsilon^2Mh$ with $\epsilon^2=C'e^{-C_0^2/C'}$ (Chernoff with $\mathbb Ee^{j_i^2\mathbf1({\rm large})/16n_i}\le1+Ce^{-C_0^2/C}$). For normal $i$, $\lambda j_i\ge2$ for large $n$, so $\mu_i\ge j_i/2$. (a) follows from greedy signs, $\kappa^2\le\sum\mu_i^2$.
+
+(b) Choose the signs of large indices greedily; their sum $w$ has $|w|\le\epsilon\sqrt{Mh}$. Let $f=\chi_0*\chi_0$ with $\chi_0\ge0$ a smooth radial bump of radius $\frac12$, so $\hat f\ge0$. With uniform random signs on the other indices $G$,
+$\Psi=\mathbb E_\eta f(R^{-1}(w+\sum_G\eta_i\mu_iu_i))=\frac{R^3}{(2\pi)^3}\int\hat f(R\xi)\cos(\xi\cdot w)\prod_G\cos(\mu_i\xi\cdot u_i)\,d\xi$.
+If $\Psi>0$ then $\kappa\le R$. Split at $|\xi|=\rho_0=1/(C_0\sqrt h)$. On the low part all cosines are positive and $\cos t\ge e^{-t^2}$; with $\Gamma=\sum_G\mu_i^2u_iu_i^T$ the main piece is at least $c_3R^3C_0^{-3}(Mh)^{-3/2}$, and if $\Gamma\ge c_4c_0^2Mh$ (true except with probability $Ce^{-cM}$, by a net argument using $\mathbb Ee^{-4(u\cdot e)^2}\le\sqrt\pi/4$) the correction from $w$ is at most $C_5\epsilon^2R^3(Mh)^{-3/2}$, less than half for large $C_0$. On the high part, for normal $i$, $\mathbb E|\cos(\mu_i\xi\cdot u_i)|\le\theta_0<1$, so its expected modulus is at most $C\theta_0^{M/2}$. With $R=\sqrt{Mh}\,\theta_0^{M/12}$ Markov's inequality makes the high part harmless except with probability $C\theta_0^{M/4}$. So $\kappa\le\sqrt ne^{-cM}$ except with probability $Ce^{-cM}$, and $\kappa\le6\sqrt n$ always; this gives (b).
+
+(c) $\Pr(|V|\le r)\le\mathbb Ee^{1/2-|V|^2/2r^2}\le Cr^3\int\prod_i|{\rm sinc}(\mu_i|\xi|)|\,d\xi$. Keeping at least four normal indices and bounding each factor by $e^{-\alpha^2\xi^2/6}$ or $\min(e^{-1/6},1/\alpha|\xi|)$ with $\alpha=c_0\sqrt h/2$, the integral is $O((Mh)^{-3/2})=O(n^{-3/2})$. \qed
+
+\emph{Assembling.} Take $\lambda=\max(e^{-c_1M},n^{-1/6})$. Average (4), $H_3^2$, $H_4^2$ over labels, with $H^2\le2$ off $\mathcal L$. Hölder gives $\mathbb E[\kappa^2|V|^{-2};\mathcal L]\le Ce^{-2c_1M}$, which also bounds $\Pr(\kappa>|V|/4,\mathcal L)$, and $\mathbb E[N^2;\mathcal L]\le Cn$. With $H_1^2$,
+\[
+ H^2(P_{ay},Q_{ay})\le C\Big\{\tfrac{\lambda\sqrt{nM}}{s^2}+\tfrac{M}{\lambda^2s^2}+\tfrac{\sqrt{nM}e^{-2c_1M}}{\lambda s^2}+\tfrac{e^{-2c_1M}}{s^2}+\tfrac{\sqrt M}{\lambda\sqrt n}+e^{-cM}+\tfrac{\sqrt{nM}}{\lambda s^4}+\tfrac{ne^{-2c_1M}}{s^4}+\tfrac n{s^6}\Big\}.
+\]
+With $\varepsilon_M=Me^{-c_6M}+Mn^{-1/6}$, $c_6=\min(c,c_1)$, each term is at most $Cz\varepsilon_M$ when $z\varepsilon_M\le1$ (for instance $\lambda^{-2}\le n^{1/3}$ in the second, and $(zn^{-1/6})^3\le zn^{-1/6}$ in the last). If $h=k$ then $M\ge n/3k$; otherwise $M\ge\frac A4\ln n$ and $Me^{-c_6M}\le n^{-1/6}$. As $M\le A\ln n$, $\varepsilon_M\le C\varepsilon$ after decreasing $c$. Hence
+\begin{equation}
+ H^2(P_{ay},Q_{ay})\le C_7z\varepsilon\qquad\text{whenever }z\ge1,\ z\varepsilon\le1 .
+\end{equation}
+
+\st{Step 6: from Hellinger distance to relative entropy.} \textbf{Lemma 5.} If $H^2(P,Q)\le\gamma\le1$ and $\int P^2/R\le e^B$, $B\ge0$, then $Q'=(1-\gamma)Q+\gamma R$ satisfies $D(P\Vert Q')\le\gamma(10+4B+8\ln(1/\gamma))$ nats.
+
+\pf With $r=P/Q'=v^2$, $r\ln r-r+1\le(2+(\ln r)_+)(v-1)^2$. So for $t\ge1$, $D\le(2+t)H^2(P,Q')+\int_{r>e^t}P\ln r$, and the last term is at most $te^{-t}e^B/\gamma$ since $r\le P/\gamma R$. Take $t=1+B+2\ln(1/\gamma)$ and use $H^2(P,Q')\le3\gamma$. \qed
+
+\emph{Reference model.} Use the local model of [1] (shared $(j,u)$, Bob sampling his conditional state), but let Alice output $j(a\cdot u)$ plus noise of variance $s^2+4j$. In the coupling of [1], $P$ and $R$ are mixtures of $N(m,s^2)$ and $N(jz',s^2+4j)$ over the same latents; $\int P^2/R$ is jointly convex, $m-jz'$ is sub-Gaussian with proxy $j/2$, and $\mathbb Ej\le\sqrt{3n}/2$, so
+\begin{equation}
+ \textstyle\int P^2/R\le\frac2{\sqrt3}\sqrt{1+2\sqrt{3n}/s^2}=:e^B.
+\end{equation}
+
+\st{Step 7: conclusion.} $B\le C\ln(e+z)$, and $\varepsilon\le1$ for the $n,n/k$ in play. If $C_7z\varepsilon\le1$, Lemma~5 with $\gamma=C_7z\varepsilon$ and the single local model $Q'$ give $K\le Cz\varepsilon\ln(e/\varepsilon)$. Otherwise use $R$ alone: $D(P\Vert R)\le B$ by Jensen, which is the side bound, and $B\le Cz\varepsilon\ln(e/\varepsilon)$ because $\ln(e+z)/z$ decreases. Finally $\varepsilon\ln(e/\varepsilon)\le C(e^{-c'n/k}+n^{-1/6}\ln^2n)$. \hfill$\blacksquare$
+
+\subsection{A second route}
+An independent derivation, written without sight of the proof above, reaches the qualitative conclusion by a different mechanism.
+
+\st{Theorem 2.} Let $s\ge c\,n^{1/4}$ with $c>0$ fixed, and let Bob's effects be products over blocks of at most $k=o(n)$ qubits, with the partition fixed for each question (adaptation between blocks allowed). Then there are local models $Q$ with $\sup_{a,b}\|P_{ab}-Q_{ab}\|_1\to0$.
+
+\emph{Sketch.} Group the blocks into $\ell$ groups, localise each group's spin and the whole spin at resolution $\rho n^{1/4}$ (a small random rotation, cost $O(1/\rho c)$), and attach to each record the real quasi-density $W$ whose Fourier transform is $\tr(\sigma e^{i\xi\cdot J/n^{1/4}})e^{-c^2|\xi|^2/2}$. Its marginal along $a$ is exactly the law of Alice's answer, and its average over records is the same for every question, so its positive part defines a local model with error twice the negative mass. As $n\to\infty$ at fixed $\ell$ each group becomes a Weyl system with central charge $v_i\cdot(\xi\times\zeta)$. Uncertainty costs add over groups: two directions whose characteristic functions both stay large must be nearly parallel, $|\xi\times\zeta|\lesssim\ln\ell/\sqrt\ell$. A state sharp only along one line is made positive by a Gaussian comparison that respects the twisted positivity, and the negative mass is $O(\ell^{-1/8}{\rm polylog}\,\ell)$. Let $\ell\to\infty$. For a fixed finite number $d$ of joint outcomes, mixing $Q$ with the uniform law turns total variation $\epsilon$ into relative entropy at most $3\epsilon(1+\ln(1+d/\epsilon))$ nats.
+
+Theorem~2 covers product measurements and not general PPT ones, gives no rate, and measures error in total variation. Its value here is as a check: the conclusion that a vanishing fraction fails was reached twice, by a sign flip with a joint reading and by negativity of a quasi-density.
+
+\section{A fixed fraction suffices at small noise}
+
+\st{Theorem 3.} Let $m\ge2$ and $\beta=(2/\pi)^{3/2}$. Bob's blocks hold at most $\lceil n/m\rceil$ qubits and he measures them by adaptive local operations. For $H>0$, $0<\kappa_0<2$ and independent standard normals $g_i$ put
+\[
+ p_m=m\,\Pr\big(2\le H|g_1|\le2\pi-2\big)\,\Pr\Big(H\textstyle\sum_{i=2}^m|g_i|\le\kappa_0\Big).
+\]
+For every $\epsilon>0$ there is a protocol with, for all $0\le s\le c\,n^{1/4}$,
+\[
+ \liminf_n{\rm CHSH}\ge2+p_m\big(\tfrac14-\tfrac94\beta\sqrt{\kappa_0/2}\big)-\tfrac94\beta\,c\,m^{1/4}\sqrt{2H}-\epsilon .
+\]
+\textbf{Corollary.} If $s\le m^{-m/2}e^{-6m}n^{1/4}$ then $\liminf_n{\rm CHSH}\ge2+2m^{-m/2}e^{-6m}$.
+
+A weaker qualitative form was found in the second route above, and the quantitative form was derived by its referee and checked by a second referee. Optimising $H$ and $\kappa_0$ gives noise constants $1.5\cdot10^{-4}$, $2.7\cdot10^{-6}$ and $4.6\cdot10^{-8}$ for $m=2,3,4$, and $\ln c_m\approx-\frac12m\ln m-2.8m$ for large $m$.
+
+\st{Protocol.} Let $\bar n=n/m$ (rounding changes nothing), $t=\sqrt{2H}\,\bar n^{-1/4}$ and $\hbar_i=t^2J_y^{(i)}$, which tends to $Hg_i$ in law. Alice answers $f(tY_x)$ or $f(tY_z)$ with $f={\rm sign}\cos$, as in [1]. Bob first measures every block with a fine smooth partition of unity $\sum_\alpha G_\alpha^2=1$ in $J_y^{(i)}/\sqrt{\bar n}$, fixed as $n\to\infty$; write $k_i$ for the top of the bin of $|\hbar_i|$. \emph{Pass} means that one block (the kept one) has its bin inside $[2,2\pi-2]$ and the others have $\sum k_i\le\kappa_0$. These events are disjoint since $\kappa_0<2$, and their probability tends to $p_m$ as the bins shrink.
+\begin{itemize}\tightlist
+\item \emph{Fail:} measure $J_x$ sharply on all blocks and output $f$ of $t$ times the total, for both questions.
+\item \emph{Pass:} on each other block measure $tJ_x$ with Gaussian error of variance $k_i/2$, then $J_z$ sharply. On the kept block measure the cubic observables of [1] built from $A=f(tJ_x+\phi)$, $B=f(tJ_z+\phi')$, where $\phi,\phi'$ are $t$ times the partial sums just obtained.
+\end{itemize}
+
+\pf \emph{Filters commute.} For smooth $G$ acting on $J_y/\sqrt{\bar n}$ and $U=e^{itJ_x}$, $\|[G,U^k]\|_{2,\tau}\le{\rm Lip}(G)|k|t/2$ and $\|[G,tJ_x]\|_{2,\tau}\le\frac t2\int|\omega\hat G(\omega)|d\omega$, in normalised-trace norm. Both vanish. Product filters have norm at most one, so errors add over blocks, and the Fej\'er approximation of [1] passes from trigonometric polynomials to $f$. The fail branch therefore agrees with Alice's $x$ answer with probability $1-o(1)$ before her noise, and its $z$ terms cancel exactly, so it contributes $2r(\nu)$ with $\nu=ts\le c\,m^{1/4}\sqrt{2H}$ and $r$ defined below.
+
+\emph{Joint limit with a filter.} Let $V=e^{itJ_z}$. For fixed integers with $k+k'=l+l'=0$ and real $\omega$,
+\[
+ \tau\big(e^{i\omega J_y/\sqrt{\bar n}}\,U^kV^lU^{k'}V^{l'}\big)\to\mathbb E\,e^{i\omega g/2}e^{\pm iklHg},
+\]
+and otherwise the limit is zero. Indeed the group commutator of single-qubit turns by $kt$ about $x$ and $lt$ about $z$ is a turn by $klt^2$ about $y$. So after a filter at $|\hbar|=h$ the four-factor trace of the kept block is $\cos(klh)$. The kept block is untouched and maximally mixed given all other records, and the shifts $\phi,\phi'$ cancel because only terms with $k+k'=l+l'=0$ survive.
+
+\emph{Pass value.} With $f_k^2=4/(\pi^2k^2)$ for odd $k$, $T(\theta)=1-2|\theta|/\pi$ on $[-\pi,\pi]$ extended periodically, and a centred Gaussian (or Gaussian mixture) error of variance $\Sigma^2$ in Alice's effective answer, the identities of [1] give per axis $(9r-u)/8$ with
+\[
+ r(\Sigma)=\tfrac8{\pi^2}\textstyle\sum_{k\ {\rm odd}>0}\frac{e^{-\Sigma^2k^2/2}}{k^2}=\mathbb E\,T(\Sigma Z)\ge1-\beta\Sigma,\qquad u=\tfrac8{\pi^2}\sum_{k\ {\rm odd}>0}\frac{e^{-\Sigma^2k^2/2}}{k^2}T(kh).
+\]
+For $h\in[2,2\pi-2]$, $T(h)\le1-4/\pi=-0.273$ while $\sum_{k\ge3\ {\rm odd}}k^{-2}=\pi^2/8-1=0.234$, so $u<0$ and the pass value is at least $\frac94$ times the mean of the two $r$'s. Only the unconditional law of the error matters, because once the shifts cancel the value is linear in its characteristic function.
+
+\emph{Errors.} On the $x$ axis the error is the sum of the side readings, of variance $\sum k_i/2\le\kappa_0/2$. The $x$ reading of block $i$ is a random turn about $x$ with angle variance $t^2/(2k_i)$, which moves $tJ_z$ by an amount of variance $\hbar_i^2/(2k_i)\le k_i/2$, plus $o(1)$. Adding Alice's noise, $\Sigma\le\sqrt{\kappa_0/2}+\nu$.
+
+\emph{Assembly.} ${\rm CHSH}\ge p\cdot\frac94(1-\beta\Sigma)+(1-p)(2-2\beta\nu)\ge2+p(\frac14-\frac94\beta\sqrt{\kappa_0/2})-\frac94\beta\nu$, with $p\to p_m$ as the bins shrink.
+
+\emph{Corollary.} Take $H=2/\sqrt m$, $\kappa_0=0.04$. Then $\nu=2c$, the gain is $0.0884\,p_m$, and for $c\le0.0193\,p_m$ the noise costs at most half of it, leaving at least $2.29c$. For $p_m$ use $\Pr(\sqrt m\le|g|\le\sqrt m+1/\sqrt m)\ge0.797\,m^{-1/2}e^{-m/2-1-1/2m}$, the simplex bound $\Pr(\sum_{i\ge2}|g_i|\le a)\ge(2/\pi)^{(m-1)/2}a^{m-1}e^{-a^2/2}/(m-1)!$ with $a=0.02\sqrt m$, and $(m-1)!\le e^{2-m}m^{m-1/2}$. These give $\ln(0.0193p_m)\ge-\frac12m\ln m-6m$ for all $m\ge2$. \qed
+
+\st{Convergence is far too slow for any experiment.} Theorem~3 is a statement about $\liminf_n$. Its protocol refines its bins after $n\to\infty$, so it gives no rate. An exact spin simulation of the simpler qualitative protocol (one block always kept, two halves, $H=1.4$, $c=0.005$, limit value $2.012$) gave CHSH $1.620$, $1.711$, $1.813$, $1.873$ and $1.934$ at $100$, $400$, $1600$, $6400$ and $25{,}600$ qubits per block. The gap closes like $\bar n^{-1/4}$, as expected from the disturbance of the $J_y$ filter, but no simulated size exceeds 2; extrapolation puts the crossing near $10^7$ to $10^8$ qubits per block. For the protocol of Theorem~3 a rough estimate is $10^{14}$. The result shows that the block size needed is linear in $n$. It does not describe a feasible experiment.
+
+\st{Two halves.} In the scaling limit (each block a Weyl pair with random central charge), the best protocol of this type found numerically gives violations of about $0.066$, $0.009$ and $0.001$ at $c=0$ for two, three and four blocks, and stops winning at $c\approx0.074$, $0.0067$ and $0.0009$. In the other direction there is an exact symmetry.
+
+\textbf{Proposition 4.} If Alice's questions lie in one plane, say $x$--$z$, and Bob's measurement is separable across two halves, then partially transposing his effects on one half gives another separable measurement with identical joint laws. \pf For $a$ in the plane $J_a$ is real symmetric in the product basis, and Alice's effects are integrals of $e^{i\kappa J^1_a}\otimes e^{i\kappa J^2_a}$, fixed by the partial transpose $\Gamma$; then use $\tr(XY^\Gamma)=\tr(X^\Gamma Y)$. \qed
+
+On Alice's side this flips the sign of one half's $J_y$, which sets the commutator of her two in-plane spins. In the scaling limit (and only there) it gives a local model within $L^1$ distance $2\,{\rm erfc}(2\sqrt2c^2)^2$, so ${\rm CHSH}\le2+(2\sqrt2-2)\,{\rm erfc}(2\sqrt2c^2)^2$; the finite-$n$ version is a conjecture. For Alice's sign-cosine answers the same relaxation gives no violation for two halves above $c\approx0.23$, against $c\approx0.29$ with joint control (numerical, limit model, grid uncertainty about $\pm0.01$). So for these answers the two-halves threshold lies between about $0.074$ and $0.23$. None of these is a bound over all answer functions.
+
+\section{Why a noise condition is essential}
+
+\textbf{Proposition 5.} For every odd $n$ there is a one-way LOCC strategy for Bob using blocks of two qubits and one single qubit with ${\rm CHSH}=2\sqrt2$ at $s=0$, and
+\[
+ {\rm CHSH}=2\sqrt2\cdot\tfrac4\pi\textstyle\sum_{j\ge0}\frac{(-1)^j}{2j+1}e^{-(2j+1)^2\pi^2s^2/2}
+\]
+when Alice reports the parity of the integer nearest to her noisy count. This exceeds 2 for $s$ below about $0.344$, whatever $n$ is.
+
+\pf Alice's parity observables are proportional to $\sigma_x^{\otimes n}$ and $\sigma_z^{\otimes n}$. On two qubits $\sigma_x\otimes\sigma_x$ and $\sigma_z\otimes\sigma_z$ commute, so a Bell measurement on each of $(n-1)/2$ pairs reveals signs $\alpha,\beta$ of the products over those pairs. Bob measures the last qubit along $(\alpha\sigma_x\pm\beta\sigma_z)/\sqrt2$, which is the optimal CHSH strategy for one Bell pair. With noise, Alice's sign is $(-1)^{{\rm round}(n/2+J+sZ)}$, whose correlation with the sharp parity is the Fourier series of a square wave averaged over $sZ$, giving the displayed factor. \qed
+
+The last basis depends on earlier outcomes, so this needs adaptation; with a fixed basis the value is only $1.414$. Parity fails with single-qubit blocks, since $|\langle\sigma_x^{\otimes n}\rangle|+|\langle\sigma_z^{\otimes n}\rangle|\le1$ on product states for $n\ge2$. The example does not contradict Theorem~1, whose bound is large at $s$ of order one. It shows that ``blocks of size $o(n)$ lose all evidence'' is false for a nearly perfect counter. The range from $s\approx0.344$ to about $n^{1/6}$ is open.
+
+\section{Consequences for circuits}
+
+This section condenses separate notes. Its proofs are written out in the repository, and one independent referee found no error in them; three steps (T2 to T4 of the tube argument) are written at sketch level. In this section Bob, for each question, applies a unitary circuit of depth $d$ to his $n$ qubits and measures all of them in the computational basis, with any classical processing of all output bits and a random choice of circuit allowed. Unless stated, there are no ancillas, no mid-circuit measurements and no feedback. The noise is $s=c_0n^{1/4}$.
+
+An ordinary light-cone argument gives nothing here: every output bit is read, and depth one plus classical addition already gives the count modulo anything for one axis. The obstacle is needing two incompatible modular counts.
+
+\st{Theorem 6 (line).} On a line, if $d=o(\sqrt n)$ then $K\to0$.
+
+\pf Cut the line into $M$ groups separated by strips of $2d$ qubits and write Alice's count as $X_G+X_S$, with $X_S$ from the strips. Dropping $X_S$ costs $H^2\le\mathbb EX_S^2/4s^2=dM/(8s^2)$. The law without $X_S$ involves only $\tr_SE_b$, which is a product across groups because the backward light cones of different groups are disjoint and $|b\rangle$ is a product state. Theorem~1 applies with $M$ blocks; let $M\to\infty$ with $dM/\sqrt n\to0$ and use Lemma~5. \qed
+
+With ancillas in $|0\rangle$ this proof fails: a chain of ancilla Bell pairs with Bell measurements entangles the groups at constant depth.
+
+\st{Theorem 7 (depth bounds).} $K\to0$ uniformly over circuits and questions if (i) the layout is a $D$-dimensional cube with $D$ fixed and $d^D\ln^2n/n\to0$, or (ii) the layout is arbitrary with two-qubit gates and $2^{10d}\ln n/\sqrt n\to0$. The same holds with $o(\sqrt M)$ clean ancillas on the lattice, where $M\asymp n/\max(d^D,C)$, and with $o(\sqrt n/2^{10d})$ for arbitrary layouts.
+
+So a persistent violation without feedback needs depth at least of order $n/\ln^2n$ on a line, $\sqrt n/\ln n$ on a square grid and $\frac1{20}\log_2n-O(\log\log n)$ with arbitrary connectivity. The constants are not useful: the key estimate is vacuous unless each cluster holds about $8\times10^3$ qubits.
+
+\emph{Idea of the proof.} For $A_\xi=e^{i\xi\cdot J}$ let $\chi_b(\xi)=\langle b|UA_\xi U^\dagger|b\rangle$. Choose clusters of inputs whose five-fold light cones are disjoint. Each cluster must ``repair'' its edge using only nearby output bits, while the phase it would have to cancel, $\gamma\,\hat n\cdot J$ with $\gamma\approx|\xi\times\xi'|$, depends on the interior. This gives (Theorem~A of the notes) $\mathbb E_b|\chi_b(\xi)\chi_b(\xi')|^2\le\exp(-c_1\sum_it_i)$ with $t_i=\gamma\sqrt{|I'_i|}$ and $c_1=3.7\times10^{-4}$. Summing over clusters, two directions at the scale $n^{-1/4}$ cannot both stay sharp for typical $b$ (a tube property). A gentle look, a one-oscillator approximation of Alice's spin, and a Gaussian smoothing adapted to the tube then give nonnegative phase-space functions and a local model, as in Section~3.
+
+\st{Entanglement between blocks.} If Bob's measurement is PPT across $M$ blocks but uses a shared state $\psi\le(1+\epsilon)\sigma$ with $\sigma$ PPT across them, then ${\rm CHSH}\le2+6\epsilon+o(1)$ as $M\to\infty$. Conversely, at $s\le0.005\,n^{1/4}$, LOCC between $M$ blocks in a chain with $6\lceil\log_2(3200M)\rceil+3$ ebits per cut reaches $\liminf{\rm CHSH}\ge2.05$, by passing rounded partial phases along the chain.
+
+\st{Feedback.} With mid-circuit measurement, classical feedback and many ancillas, the coherent Hamming weight needed by the circuit of [1] is available at constant quantum depth on a two-dimensional grid: Zi, Yuan, Nie and Zhang~[11, Corollary~4.18] with $O(n^{1+\varepsilon}{\rm polylog}\,n)$ ancillas, and Buhrman, Folkertsma, Loff and Neumann~[12, \S3.3] in a related model with a logarithmic-depth classical controller. So feedback changes the answer completely; the depth bounds above are about circuits without it.
+
+\st{Lemma S.} Suppose that for questions $x$ and $z$ Bob applies a Clifford circuit of any depth to his qubits and any number of $|0\rangle$ ancillas, measures every qubit and processes the results, with no feedback. Then there is an exact local model for every $s\ge0$ and every processing of Alice's count.
+
+\pf For a fixed circuit Alice's conditional state given $b$ is a stabiliser state whose unsigned stabiliser group $G$ does not depend on $b$. Let $S_X=\{u:X(u)\in\pm G\}$ and $S_Z=\{v:Z(v)\in\pm G\}$, orthogonal over $\mathbb F_2$. Given $b$, Alice's $X$-basis string is uniform on a coset of $S_X^\perp$ fixed by the signs on $X(S_X)$, and similarly for $Z$. Couple the two strings conditionally independently given $b$. Since Alice's marginal is maximally mixed, every nontrivial sign character on $X(S_X)Z(S_Z)$ averages to zero over $b$, and a count shows the pair $(x,z)$ is uniform on $\{0,1\}^{2n}$. Share $(x,z)$; Alice outputs her count from $x$ or $z$ plus her own noise, and Bob draws $b$ from $\Pr(b)\Pr(x|b)\Pr(z|b)4^n$. \qed
+
+Lemma~S is of Gottesman--Knill type; we have not searched for it and expect it is known in some form. It rules out every deferred-frame strategy built from Clifford resources.
+
+\textbf{Conjecture 1.} The bounds of Theorem~7 hold with any number of clean ancillas, if there is no feedback. The obstacle is not long-range linear computation, which ancillas do provide in constant depth, but non-Clifford rotations after teleportation, which acquire random known signs of their angles.
+
+\section{Numerical checks}
+All checks use floating point and test steps or small cases, not the asymptotic statements.
+\begin{itemize}\tightlist
+\item \emph{Lemma 1} was checked for several pairs $(j_+,j_-)$ up to 7 to $10^{-12}$, and independently from Clebsch--Gordan coefficients and monopole harmonics to $2\times10^{-14}$. In Lemma~2 the observed error was at most $0.39$ of the bound; the length estimate of Step~4 at most $0.10$.
+\item \emph{Step 2.} With random separable effects the two pictures agreed to $10^{-14}$ and $\omega_b$ had no negative eigenvalue beyond $10^{-15}$. With an entangled effect the smallest eigenvalue was $-0.54$, so the restriction on Bob is really used.
+\item \emph{End to end.} The whole local model of Steps~1--4 was built for three groups of spin 2; one shared $T_0$ served four question pairs with $H^2(P,Q)\le0.0035$, against up to $0.115$ for the product of marginals.
+\item \emph{PPT optima} at $n$ between 13 and 24: with fixed spins per group, the best PPT CHSH value at $s=0$ fell from $2.630$ (one group) to $2.169$ (five groups).
+\item \emph{Sign-flip bound} in the scaling limit, sign-cosine answers, $c=0.05$: $2.368$, $2.272$, $2.110$, $2.029$, $2.007$, $2.002$ for $1,2,4,6,8,10$ equal blocks, consistent with exponential decay in the number of blocks.
+\item \emph{Lemma 4(b):} for $M$ Gaussian vectors the median of $\kappa/\sqrt n$ fell from $0.34$ at $M=4$ to $0.019$ at $M=16$, close to Costello's $2^{-M/3}$.
+\item \emph{Theorem 3:} the limit-model value at the proof's parameters exceeded the proved bound by factors of 4 to 3500 at $m=2,3$; the kept-block formula matched clock-and-shift matrices of dimension 199 and 401 to four decimals.
+\item \emph{Proposition 5} was confirmed with dense matrices: $2.8284$ at $n=3,5$ and $2.288$ at $s=0.30$, $n=5$.
+\item \emph{Circuits:} every step of Theorem~A held on all $2^{10}$ outputs of a ten-qubit two-layer circuit; Lemma~S held to $3\times10^{-16}$ on 100 random Clifford circuits, with a non-Clifford control deviating by $0.047$.
+\end{itemize}
+
+\section{Related work}
+The partial-transpose device is known. Becker, Datta, Lami and Rouz\'e~[3, Lemma~16] show that mixing two states on a balanced beam splitter gives a nonnegative Wigner function, by reflecting one state in phase space; this is the two-block, position--momentum case of our Step~2. Miao~[4, Theorem~2] averages effects that are PPT across every cut over partial transposes on all subsets, for a different task. Jiang~[10] bounds the entanglement depth of a work measurement below by a fixed fraction of the batch, so a macroscopic lower bound on measurement entanglement has a recent precedent in another task. Lemma~1 restates known $\mathfrak{so}(4)$ and $\mathfrak{iso}(3)$ matrix elements~[5--7], and Lemma~4(b) is a routine variant of Costello's vector balancing~[9]. Data hiding from measurements local to chosen groups~[13] and hierarchies of tasks needing ever larger joint measurements~[14] are related themes without a Bell test. The Gaussian limit of macroscopic locality is due to Navascu\'es and Wunderlich~[2], and periodic sign-of-cosine observables with collective spins appear in Roditi~[15]. Bierhorst~[8] is the reason we do not call any of this device-independent.
+
+We found no earlier example of a theorem that a Bell test with $n$ Bell pairs and a collective count with noise of order $n^{1/4}$ requires Bob to measure jointly a fixed fraction of the pairs, nor of the matching sufficiency statement. The searches, on 27 December 2026, covered arXiv listings (including date-limited queries for October to December 2026), citation lists of [2--4], [15] and others, Zenodo, GitHub and the web; they are documented with the paper. We did not search for Lemma~S.
+
+\section{How the results were checked}
+Every result marked as proved has a written proof. Each was checked by one independent AI referee: Theorem~1 by one referee who re-derived every step and asked for eight minor fixes, all applied afterwards and not re-read; Theorem~2 by another; the quantitative Theorem~3 was derived by that second referee and checked by a third. Lemma~S and the two-halves bound of Section~4 were written by referees and have not been checked by anyone else. The circuit results of Section~6 were checked by one referee, with three steps at sketch level. The main conclusion was derived twice by different routes. Small cases were checked numerically. This paper condenses those notes, and the condensation has not been refereed. No specialist has reviewed any of it, and no proof assistant was used.
+
+\section{What this leaves open}
+\begin{itemize}\tightlist
+\item \emph{Is the term $n^{-1/6}\ln^2n$ real?} It comes from trading the gentle look against the reading error. Between $s\approx0.344$, where blocks of two still violate, and $s\approx n^{1/6}$, can blocks of at most $n/\ln n$ qubits keep a violation that does not fade?
+\item \emph{The exact critical fraction.} At given $c$, what fraction of the pairs must Bob join? Is $e^{-cn/k}$ the right decay at fixed $s/n^{1/4}$? For sign-cosine answers the two-halves threshold lies between about $0.074$ and $0.23$; is there an exact threshold over all answer functions, for two halves or for joint control?
+\item \emph{Unlimited ancillas without feedback} (Conjecture~1). Does a shallow non-Clifford layer followed by any stabiliser-basis measurement ever violate at $s=c\,n^{1/4}$? Do circuits whose non-Clifford rotations carry independent random known signs keep the tube property?
+\item \emph{Overlapping blocks and shared entanglement.} The reversal step fails when blocks overlap or share entanglement of non-vanishing robustness. Is $O(1)$ ebit per cut enough as the number of blocks grows, or are $\Theta(\log M)$ needed?
+\item \emph{A test that does not read $J_y$.} Is there a fixed-fraction Bell test whose convergence beats $\bar n^{-1/4}$, so that the sufficiency side describes a feasible experiment?
+\end{itemize}
+
+\section*{Sources}
+{\small\raggedright
+[1] A. Ward, \emph{How precisely must one count to see a Bell violation?}, Foundations~05 (this repository, 27 December 2026).
+
+[2] M. Navascu\'es and H. Wunderlich, \emph{A glance beyond the quantum model}, \arx{0907.0372}.
+
+[3] S. Becker, N. Datta, L. Lami and C. Rouz\'e, \emph{Convergence rates for the quantum central limit theorem}, Lemma~16, \arx{1912.06129}.
+
+[4] Q. Miao, \emph{Reading long-range information from a separable quantum record requires entangled measurements}, Theorem~2, \arx{2611.14295}.
+
+[5] E. M. Subag, E. M. Baruch, J. L. Birman and A. Mann, \emph{On the contraction of so(4) to iso(3)}, \S\S2--3 and Theorem~1, \arx{1210.6023}.
+
+[6] V. V. Varlamov, \emph{Relativistic wave equations in the helicity basis}, \S2.3, \arx{math-ph/0211027}.
+
+[7] G. Meng, \emph{The MICZ-Kepler problems in all dimensions}, Theorem~1, \arx{math-ph/0507028}.
+
+[8] P. Bierhorst, \emph{Intractability of witnessing an entangled measurement device independently}, \arx{2602.15199}.
+
+[9] P. Turner, R. Meka and P. Rigollet, \emph{Balancing Gaussian vectors in high dimension}, \S\S1--2, \arx{1910.13972}, reporting K. Costello, Israel J. Math. 172 (2009), which we could not open.
+
+[10] W. Jiang, \emph{How many copies must a quantum work meter entangle?}, Zenodo, \href{https://zenodo.org/records/25137730}{record 25137730}, equation (3).
+
+[11] W. Zi, P. Yuan, J. Nie and S. Zhang, \emph{Efficient depth--ancilla tradeoffs for Hamming weight computation and symmetric Boolean functions}, Corollary~4.18, \arx{2608.04627}.
+
+[12] H. Buhrman, M. Folkertsma, B. Loff and N. M. P. Neumann, \emph{State preparation by shallow circuits using feed forward}, \S3.3, \arx{2307.14840}.
+
+[13] T. Eggeling and R. F. Werner, \emph{Hiding classical data in multi-partite quantum states}, \arx{quant-ph/0203004}.
+
+[14] S. Chen, J. Cotler, H.-Y. Huang and J. Li, \emph{A hierarchy for replica quantum advantage}, \arx{2111.05874}.
+
+[15] I. Roditi, \emph{Discrete quadrature spectrum of composite bosons: Weyl relation, intensity correlations, and binned homodyne detection}, \arx{2611.07776}.
+
+\textbf{Notes and code.} Full proofs, referee reports, literature searches and scripts are in the folder \texttt{explorations/}\allowbreak\texttt{bell-settings/}\allowbreak\texttt{observers/} of this repository: \texttt{JOINT.md}, \texttt{JOINT-BLIND.md}, \texttt{JOINT-NUMBERS.md}, \texttt{SHALLOW.md}, the \texttt{REVIEW-*.md} reports, \texttt{PRIOR.md} and \texttt{FINAL-SEARCH.md}.\par
+}
+\end{document}

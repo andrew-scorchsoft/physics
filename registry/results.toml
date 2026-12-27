@@ -2443,6 +2443,7 @@ weak = "Upper bound for each fixed positive c. Does not decide whether every sig
 
 [[result]]
 id = "R296"
+paper = "F06"
 exploration = "explorations/bell-settings/observers/JOINT.md"
 status = "proved"
 checked = "again"
@@ -2452,6 +2453,7 @@ weak = "Constants not evaluated. Needs noise of at least order n^(1/6): at almos
 
 [[result]]
 id = "R297"
+paper = "F06"
 exploration = "explorations/bell-settings/observers/JOINT-BLIND.md"
 status = "proved"
 checked = "again"

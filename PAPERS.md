@@ -653,3 +653,18 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 - **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
 - **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
 - **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
+
+<a id="f06"></a>
+## F06 · How much of a Bell experiment must be measured together?
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-06/joint.pdf) · [Source and files](papers/foundations/foundations-06)
+
+One lab sees a single noisy count from many perfect Bell pairs. If the other lab can only measure blocks of qubits jointly, how big must the blocks be?
+
+**Verdict:** At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review.
+
+- **Builds on:** [F05](PAPERS.md#f05)
+- **Results:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **What it leaves open:** Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?
+- **AI used:** Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees
+- **Checks so far:** Main theorem derived twice by different routes; each written proof read by one independent AI referee; small-case numerics by two methods. The condensed paper text is under separate review. No specialist or proof assistant.

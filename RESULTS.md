@@ -298,8 +298,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R289](#r289) | If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
 | [R290](#r290) | If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | ✅ Proved | 👀 Read only | [F05](PAPERS.md#f05) |
 | [R291](#r291) | At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/counts/BLIND.md) |
-| [R296](#r296) | On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/JOINT.md) |
-| [R297](#r297) | For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/JOINT-BLIND.md) |
+| [R296](#r296) | On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | ✅ Proved | ✍️ Worked out again | [F06](PAPERS.md#f06) |
+| [R297](#r297) | For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | ✅ Proved | ✍️ Worked out again | [F06](PAPERS.md#f06) |
 | [R298](#r298) | If each of n Bell pairs is depolarised with probability p, an observer reading only one total count, even a perfect one, gives at most √3/(p√n) bits of evidence against every local model, whatever the partner measures. So such an observer tolerates at most of order √n bad pairs. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
 | [R299](#r299) | For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
 | [R300](#r300) | Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals. | ❌ False |  | [notes](explorations/bell-settings/observers/GENERAL.md) |
@@ -3131,7 +3131,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Constants not evaluated. Needs noise of at least order n^(1/6): at almost zero noise, blocks of two qubits violate CHSH using parity. The rotor identity and the partial transpose step are known. No specialist review.
 - **Used in:** [D127](DIRECTIONS.md#d127), [D128](DIRECTIONS.md#d128), [D129](DIRECTIONS.md#d129)
-- **Source:** [notes](explorations/bell-settings/observers/JOINT.md)
+- **Source:** [F06](PAPERS.md#f06)
 
 <a id="r297"></a>
 ### R297 · ✅ Proved
@@ -3142,7 +3142,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Asymptotic only, and convergence is extremely slow: the explicit protocol stays below 2 at 25,600 qubits per block. Each extra block costs about a factor of ten in tolerable noise. Two halves at c=0.05 give only about 2.014 in the limit model.
 - **Used in:** [D127](DIRECTIONS.md#d127)
-- **Source:** [notes](explorations/bell-settings/observers/JOINT-BLIND.md)
+- **Source:** [F06](PAPERS.md#f06)
 
 <a id="r298"></a>
 ### R298 · ✅ Proved

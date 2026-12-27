@@ -57,6 +57,7 @@ flowchart TD
     F03["F03<br/>Shared Bell settings"]
     F04["F04<br/>Noisy Pauli tests"]
     F05["F05<br/>Counting resolution"]
+    F06["F06<br/>Block measurements"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -119,6 +120,7 @@ flowchart TD
   F02 --> F04
   G26 --> G31
   F04 --> F05
+  F05 --> F06
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
