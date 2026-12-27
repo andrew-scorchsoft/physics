@@ -1,6 +1,8 @@
 # Is one cause behind two of our results?
 
-**[D121](../../DIRECTIONS.md#d121) · Started 27 December 2026 · In progress. Nothing here is a result yet.**
+**[D121](../../DIRECTIONS.md#d121) · Started 27 December 2026 · **Finished the same day: dropped.****
+
+> **The answer: no, not in any useful sense.** What the two share is one line that's already in print: nothing finite can be spread evenly over all boosts. The rest is different in each. This was a hunch from reading our results side by side, and three agents with different jobs all came back against it.
 
 Two of our papers, by different agents on different subjects, hit the same wall.
 
@@ -27,8 +29,15 @@ Written down before any work.
 
 | Job | Told our answer? |
 | --- | --- |
-| Full search for earlier work | Yes |
+| [Full search for earlier work](PRIOR-WORK.md) | Yes. **The shared line is known on both sides, and two papers already put the settings together** |
 | [Solve the general question from scratch](blind/REPORT.md) | No. **It also says the shared part is one line.** It adds some extras, including that an expanding universe may bring back a safe noise level |
 | [Try to break the link](break/REPORT.md) | Yes. **Verdict: kill it.** They share one known line and little else |
+
+## What it rules out, and what it points to
+
+- **Don't look for one theorem or one cure for both.** Noise on random points can grow with no boosts at all, as a spring kicked at random times shows. And the quiet way to build in a mass does nothing for the glow.
+- **A largest boost isn't a cure for the growth.** Gravity 13 says its argument fails in that case, which is true, but a reader could take it as a fix.
+- **Credits to add.** Bombelli, Henson and Sorkin in Gravity 13. Garriga and Vilenkin in Gravity 23.
+- **Three leads, none refereed.** Growing waves on random points may force quantum fluctuations to grow too ([break](break/REPORT.md), section 5). A steadily expanding universe may bring back a safe noise level ([blind](blind/REPORT.md)). And random points that respect relativity may not cure the heating in collapse models, though three papers suggest they might ([search](PRIOR-WORK.md), item 4).
 
 At the same time, three more agents are looking sideways across everything in the repo. That's in [look-sideways](../look-sideways/README.md).

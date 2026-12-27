@@ -201,7 +201,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
-| [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](DIRECTIONS.md#d121) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
