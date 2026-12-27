@@ -4,6 +4,8 @@ D52, D54, D58, D59, D61, D62, D71, D72, D73, D77 and D78 · 27 December 2026 · 
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
+**After version 5.** [D80 working proof](QUADRUPOLE.md) extends the cube stability range for a transverse density quadrupole. The candidate response at amplitude $1/X$ remains open. [Search record](PRIOR80.md).
+
 ## Experiment and result
 
 Use precisely the [two pulses](../finite-detectors/FIXED.md) and the [six-layer reading](../smearing-limit/PROOF.md). One Poisson process in flat four-dimensional spacetime supplies all the sampled points and all the interval counts. Use the width of one window as the unit, fix the separation $R\ge4$, take $h\downarrow0$ with $0<\ell=\rho^{-1/4}\le h$ and set

@@ -212,6 +212,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R205](#r205) | At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R206](#r206) | At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R207](#r207) | For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R216](#r216) | For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/QUADRUPOLE.md) |
 
 ## Details
 
@@ -2129,3 +2130,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only.
 - **Used in:** [D80](DIRECTIONS.md#d80)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r216"></a>
+### R216 · ✅ Proved
+
+**For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged.**
+
+- **Why:** The zero-frequency parts of the diamond and vertex changes cancel exactly. A weighted sum over orders and a shared Poisson coupling control the complete signed reading.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X.
+- **Source:** [notes](explorations/detector-threshold/QUADRUPOLE.md)
