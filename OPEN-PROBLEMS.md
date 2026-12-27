@@ -199,6 +199,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
 | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
+| [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](DIRECTIONS.md#d110) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

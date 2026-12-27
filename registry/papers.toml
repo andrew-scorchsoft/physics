@@ -597,3 +597,18 @@ leaves_open = "Can the deficit be logarithmic, and can the shared cost then matc
 builds_on = ["F01", "F02"]
 ai = "OpenAI Codex with independent AI literature searches, derivations and critical reviews"
 checks = "Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review."
+
+[[paper]]
+id = "F04"
+title = "When a larger Bell experiment tells us less"
+date = "2026-12-27"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-04"
+pdf = "noisy-pauli.pdf"
+summary = "Can adding noisy pairs destroy all the statistical evidence in a Bell experiment while the same state still supports a growing signal?"
+verdict = "Yes. At 12% independent phase flips one collective test loses evidence exponentially while parallel CHSH retains a linear amount. Keeping individual error rates fixed and correlating the errors can reverse the first conclusion too. Ideal measurements, no specialist review."
+leaves_open = "Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?"
+builds_on = ["F01", "F02"]
+ai = "OpenAI Codex with independent AI search, derivation, numerical tests and critical review"
+checks = "Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist."

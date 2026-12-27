@@ -55,6 +55,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D106 · When does increasing the size of a Bell experiment wash out the evidence?](#d106) | Done | How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows? |
+| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Idea | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -664,6 +666,37 @@ Can a second source and receiver geometry separate the disjoint time profiles of
 - **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
 - **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
 - **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
+
+<a id="d106"></a>
+### D106 · When does increasing the size of a Bell experiment wash out the evidence?
+
+**Not scored yet · Done**
+
+How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows?
+
+- **Why it matters:** Andrew asked whether the cost in F03 implies a maximum size for quantum computers. Separate an obstruction to this test from decoherence and from a limit on useful computation.
+- **First step:** Search noise and parallel repetition results. Compare fixed local noise with noise growing with register size and with correlated phase errors at identical single-pair visibility.
+- **What would kill it:** A scalable family with positive evidence per pair rules out universal dilution. Equal local noise with different collective evidence rules out a threshold from that noise alone.
+- **How it ended:** R264–R267. The same noisy pairs give exponentially vanishing total evidence in one test and linear evidence in another. No universal size threshold follows. F04 treats the measurements, and CONTROL.md gives a separate restriction on circuit depth.
+- **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [F03](PAPERS.md#f03)
+- **What we saw:** D50 limits optimal evidence at fixed shared bits per pair. Does any realistic constraint force the rate to zero?
+- **Closest published work:** Bankston 2212.09933 gives the perfect game. Hayashi and Tan 1504.02536 give a transition against uniform output. Rao gives exponential concentration for repeated games. Searched: 27 December 2026. See bell-settings/scale/PRIOR-PHASE.md, PRIOR-CONTROL.md and FINAL-SEARCH.md, including Clifford games, noise, repetition, statistical strength and random maps.
+- **Working notes:** [explorations/bell-settings/scale](explorations/bell-settings/scale)
+
+<a id="d110"></a>
+### D110 · Can an efficient referee keep the evidence in a noisy Pauli test?
+
+**Not scored yet · Idea**
+
+For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?
+
+- **Why it matters:** It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract.
+- **First step:** Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law.
+- **What would kill it:** A proof in an explicit referee model that all efficient scores lose a positive fraction of the evidence. Slow evaluation of one proposed score alone does not settle it.
+- **Grows from:** [F04](PAPERS.md#f04), [R264](RESULTS.md#r264)
+- **What we saw:** The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms.
+- **Closest published work:** Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate. Searched: 27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review.
+- **Working notes:** [explorations/bell-settings/scale/SCORE.md](explorations/bell-settings/scale/SCORE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

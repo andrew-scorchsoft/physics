@@ -1681,7 +1681,7 @@ searched = "27 December 2026. See bell-settings/short/FINAL-SEARCH.md, including
 [[direction]]
 id = "D106"
 title = "When does increasing the size of a Bell experiment wash out the evidence?"
-status = "active"
+status = "done"
 question = "How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows?"
 why = "Andrew asked whether the cost in F03 implies a maximum size for quantum computers. Separate an obstruction to this test from decoherence and from a limit on useful computation."
 first = "Search noise and parallel repetition results. Compare fixed local noise with noise growing with register size and with correlated phase errors at identical single-pair visibility."
@@ -1689,3 +1689,21 @@ kill = "A scalable family with positive evidence per pair rules out universal di
 from = ["F01", "F02", "F03"]
 notes = "explorations/bell-settings/scale"
 spark = "D50 limits optimal evidence at fixed shared bits per pair. Does any realistic constraint force the rate to zero?"
+closest = "Bankston 2212.09933 gives the perfect game. Hayashi and Tan 1504.02536 give a transition against uniform output. Rao gives exponential concentration for repeated games."
+searched = "27 December 2026. See bell-settings/scale/PRIOR-PHASE.md, PRIOR-CONTROL.md and FINAL-SEARCH.md, including Clifford games, noise, repetition, statistical strength and random maps."
+outcome = "R264–R267. The same noisy pairs give exponentially vanishing total evidence in one test and linear evidence in another. No universal size threshold follows. F04 treats the measurements, and CONTROL.md gives a separate restriction on circuit depth."
+verdict = "Worth a specialist check for designing Bell experiments. This does not bound the size of a fault-tolerant computer."
+
+[[direction]]
+id = "D110"
+title = "Can an efficient referee keep the evidence in a noisy Pauli test?"
+status = "idea"
+question = "For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?"
+why = "It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract."
+first = "Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law."
+kill = "A proof in an explicit referee model that all efficient scores lose a positive fraction of the evidence. Slow evaluation of one proposed score alone does not settle it."
+from = ["F04", "R264"]
+notes = "explorations/bell-settings/scale/SCORE.md"
+spark = "The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms."
+closest = "Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate."
+searched = "27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review."

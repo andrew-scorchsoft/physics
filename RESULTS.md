@@ -268,6 +268,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R252](#r252) | For flat transitions between orthonormal bases on n Bell pairs and evidence E above one bit, each question has entropy at least (E−1)² divided by 2(n−E). | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/short/FLAT.md) |
 | [R253](#r253) | The exponential suppression of quantum wins in R249 would still follow if only the Shannon entropy of the questions were bounded by a linear function of n. | ❌ False |  | [notes](explorations/bell-settings/short/REVIEW.md) |
 | [R254](#r254) | If the deficit Δ between entanglement of formation S and average Bell evidence is sublinear in S, the questions must share at least order S²/(Δ+1) bits. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/short/REVIEW-STATES.md) |
+| [R264](#r264) | In the exact half-overlap game with any independent-of-settings Pauli error law, full statistical strength is within log₂ 6 bits of divergence from independent uniform answers. A fixed score reaches within log₂ 7 bits of optimum for known noise. | ✅ Proved | 👀 Read only | [F04](PAPERS.md#f04) |
+| [R265](#r265) | With independent phase flips at rate p up to 1/2 the half-overlap evidence per pair tends to max(0,1/2−h₂(p)). The total grows as the square root of size at the transition and vanishes exponentially above it. Just above the transition the proof matches even the inverse square-root prefactor in order. | ✅ Proved | 👀 Read only | [F04](PAPERS.md#f04) |
+| [R266](#r266) | On the same state with 12% independent phase flips, parallel CHSH retains more than 0.000184 bits per pair at every size. At 10,000 pairs this beats the entire half-overlap transcript by a factor over 100. | ✅ Proved | 👀 Read only | [F04](PAPERS.md#f04) |
+| [R267](#r267) | With at most cn program bits per noisy layer per arm, fixed final readout and all-site depolarisation of strength ε, the deficit from one bit of Bell evidence per pair is at least order √(ε log(1/ε)) uniformly over common depths as ε tends to zero, for fixed c and n at least four. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/scale/CONTROL.md) |
+| [R268](#r268) | The positive part of half the number of pairs minus total Pauli error entropy always gives full half-overlap evidence up to a bounded error. | ❌ False |  | [notes](explorations/bell-settings/scale/BLIND.md) |
 
 ## Details
 
@@ -2771,3 +2776,53 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Section 9 received a separate AI check. It is a necessary cost, with no matching construction.
 - **Source:** [notes](explorations/bell-settings/short/REVIEW-STATES.md)
+
+<a id="r264"></a>
+### R264 · ✅ Proved
+
+**In the exact half-overlap game with any independent-of-settings Pauli error law, full statistical strength is within log₂ 6 bits of divergence from independent uniform answers. A fixed score reaches within log₂ 7 bits of optimum for known noise.**
+
+- **Why:** The answers are uniform within each disagreement pattern. A fixed shift on Bob’s side preserves the classical game bound. Mixing shifts controls the mean score against every local strategy.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses F01 Corollary 7. Computing the score by direct summation can be expensive. D110.
+- **Used in:** [D110](DIRECTIONS.md#d110)
+- **Source:** [F04](PAPERS.md#f04)
+
+<a id="r265"></a>
+### R265 · ✅ Proved
+
+**With independent phase flips at rate p up to 1/2 the half-overlap evidence per pair tends to max(0,1/2−h₂(p)). The total grows as the square root of size at the transition and vanishes exponentially above it. Just above the transition the proof matches even the inverse square-root prefactor in order.**
+
+- **Why:** Random overlaps rarely confuse two errors. Collision averaging gives the upper bound. A list of heavy errors gives the matching lower order even against optimised local players.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Matching decay order only for roughly 0.110028 < p < 0.222604 with endpoints defined by the paper. Perfect measurement and noise independent of the questions.
+- **Source:** [F04](PAPERS.md#f04)
+
+<a id="r266"></a>
+### R266 · ✅ Proved
+
+**On the same state with 12% independent phase flips, parallel CHSH retains more than 0.000184 bits per pair at every size. At 10,000 pairs this beats the entire half-overlap transcript by a factor over 100.**
+
+- **Why:** A random sample of won coordinates leaves a bounded entropy deficit on the rest. A threshold bound and independent repetition of local competitors transfer the rate to every size.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The rate is a conservative lower bound. The finite comparison uses the numerically evaluated upper bound of R264. This compares tests, not algorithm speeds.
+- **Source:** [F04](PAPERS.md#f04)
+
+<a id="r267"></a>
+### R267 · ✅ Proved
+
+**With at most cn program bits per noisy layer per arm, fixed final readout and all-site depolarisation of strength ε, the deficit from one bit of Bell evidence per pair is at least order √(ε log(1/ε)) uniformly over common depths as ε tends to zero, for fixed c and n at least four.**
+
+- **Why:** F03 limits shallow programs. Applying the Beigi–Mehrabi entropy bound backwards on one arm and forwards on the other limits deep circuits.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the cited entropy theorem, unitaries between layers and no fresh ancillas, resets or error correction. No matching construction.
+- **Source:** [notes](explorations/bell-settings/scale/CONTROL.md)
+
+<a id="r268"></a>
+### R268 · ❌ False
+
+**The positive part of half the number of pairs minus total Pauli error entropy always gives full half-overlap evidence up to a bounded error.**
+
+- **Why:** Give half the mass to no error and spread the rest over all other Paulis. Evidence is then a quarter bit per pair to leading order although the formula gives zero.
+- **Weak point:** The independent identically distributed leading rate survives. The counterexample mixes sources.
+- **Source:** [notes](explorations/bell-settings/scale/BLIND.md)

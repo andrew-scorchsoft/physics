@@ -1992,3 +1992,31 @@ searched = "27 December 2026. Searches of positive games, bias versus value, dim
 paper = "F03"
 paper_note = "Section 6 gives the trade-off and its application. The bound is consistent with the published bias result."
 notes = "explorations/bell-settings/short/PROOF.md"
+
+[[find]]
+id = "N149"
+title = "A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount"
+size = "useful"
+results = ["R264", "R265", "R266"]
+use = "Bell experiment designers can estimate when the full disagreement pattern is informative and when changing measurements matters more than increasing size."
+closest = "Bankston 2212.09933 defines the game. Hayashi and Tan 1504.02536 give the transition against uniform output. Rao gives concentration for repeated games."
+ours = "We found no earlier example of the full noisy comparison against all local strategies for this game, including the matching decay order above the threshold."
+search = "full"
+searched = "27 December 2026. See bell-settings/scale/FINAL-SEARCH.md and the pre-proof reviews of games, random maps and measurement controls."
+paper = "F04"
+paper_note = "AI-reviewed research draft. No experimental data or universal size limit."
+notes = "explorations/bell-settings/scale"
+
+[[find]]
+id = "N150"
+title = "A necessary loss from finite control and noise in uncorrected Bell measurements"
+size = "small"
+results = ["R267"]
+use = "A restriction on programmable measurement circuits without resets."
+closest = "Beigi and Mehrabi 2610.28902 give the entropy inequality. F03 gives the cost of measurement choices."
+ours = "Combining both gives a deficit uniform over circuit depth. We found no earlier example in this restricted Bell model."
+search = "full"
+searched = "27 December 2026. See bell-settings/scale/PRIOR-CONTROL.md and FINAL-SEARCH.md."
+paper = "no"
+paper_note = "Short corollary under a different hardware model. Keep separate from F04."
+notes = "explorations/bell-settings/scale/CONTROL.md"
