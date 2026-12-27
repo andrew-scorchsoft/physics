@@ -1,0 +1,68 @@
+h 0 B 8 fold True a 1.3263 b0 0.6539 K0 196.9 xedge 14.36 | last a 2.0709 K0 2070
+h 0 B 16 fold False a 2.0090 b0 0.8398 K0 48.7 xedge 13.99 | last a 2.0090 K0 48.7
+h 0 B 11.314 fold False a 2.0106 b0 0.6549 K0 273.6 xedge 14.62 | last a 2.0106 K0 273.6
+h 0 B 9.5137 fold False a 2.1459 b0 0.4619 K0 1243 xedge 16.01 | last a 2.1459 K0 1243
+h 0 B 8.7241 fold True a 1.4377 b0 0.6034 K0 335.9 xedge 14.46 | last a 2.3705 K0 1685
+h 0 B 9.1103 fold False a 2.0096 b0 0.4393 K0 1417 xedge 16.12 | last a 2.0096 K0 1417
+h 0 B 8.9151 fold False a 2.1575 b0 0.4245 K0 1562 xedge 16.54 | last a 2.1575 K0 1562
+h 0 B 8.8191 fold False a 2.3144 b0 0.4179 K0 1631 xedge 16.89 | last a 2.3144 K0 1631
+## h=0 q/m=inf Bf in (8.724061861322062, 8.819060666462727)
+h 0.25 B 8 fold True a 1.0152 b0 0.6834 K0 143.1 xedge 2.45 | last a 1.5833 K0 2546
+h 0.25 B 16 fold False a 2.1563 b0 0.6888 K0 283.5 xedge 3.93 | last a 2.1563 K0 283.5
+h 0.25 B 11.314 fold False a 2.0844 b0 0.4979 K0 1100 xedge 5.62 | last a 2.0844 K0 1100
+h 0.25 B 9.5137 fold True a 1.1134 b0 0.6585 K0 209.1 xedge 2.67 | last a 1.9296 K0 1775
+h 0.25 B 10.375 fold False a 2.7484 b0 0.4512 K0 1427 xedge 7.55 | last a 2.7484 K0 1427
+h 0.25 B 9.9349 fold True a 1.1465 b0 0.6333 K0 276.5 xedge 2.81 | last a 2.0911 K0 1594
+h 0.25 B 10.152 fold True a 1.1655 b0 0.6083 K0 356.9 xedge 2.94 | last a 2.1307 K0 1506
+h 0.25 B 10.263 fold False a 2.2331 b0 0.4458 K0 1465 xedge 6.69 | last a 2.2331 K0 1465
+## h=0.25 q/m=4.000 Bf in (10.152407657533866, 10.262960128630226)
+h 0.4 B 8 fold True a 0.8494 b0 0.6866 K0 126.1 xedge 1.67 | last a 2.0010 K0 3390
+h 0.4 B 16 fold False a 2.0959 b0 0.5906 K0 765.5 xedge 5.36 | last a 2.0959 K0 765.5
+h 0.4 B 11.314 fold True a 0.9419 b0 0.6892 K0 163.1 xedge 1.82 | last a 1.2956 K0 1846
+h 0.4 B 13.454 fold False a 2.1016 b0 0.5041 K0 1210 xedge 6.67 | last a 2.1016 K0 1210
+h 0.4 B 12.338 fold True a 0.9769 b0 0.6649 K0 229.1 xedge 1.96 | last a 2.1006 K0 1511
+h 0.4 B 12.884 fold True a 0.9974 b0 0.6655 K0 239.5 xedge 2.00 | last a 1.5495 K0 1346
+h 0.4 B 13.166 fold True a 1.0095 b0 0.6408 K0 317.4 xedge 2.13 | last a 1.6528 K0 1275
+h 0.4 B 13.309 fold False a 1.7218 b0 0.4982 K0 1241 xedge 5.70 | last a 1.7218 K0 1241
+## h=0.4 q/m=2.500 Bf in (13.166043825231721, 13.309412642613893)
+h 0.5 B 8 fold True a 0.7769 b0 0.7141 K0 89.18 xedge 1.26 | last a 1.1039 K0 4144
+h 0.5 B 16 fold True a 0.9047 b0 0.6707 K0 255.4 xedge 1.58 | last a 2.0701 K0 1357
+h 0.5 B 32 fold False a 2.1446 b0 0.7618 K0 289.8 xedge 4.16 | last a 2.1446 K0 289.8
+h 0.5 B 22.627 fold False a 2.0033 b0 0.6631 K0 612.7 xedge 5.42 | last a 2.0033 K0 612.7
+h 0.5 B 19.027 fold False a 2.0466 b0 0.5946 K0 907.9 xedge 6.77 | last a 2.0466 K0 907.9
+h 0.5 B 17.448 fold False a 2.0540 b0 0.5542 K0 1109 xedge 7.59 | last a 2.0540 K0 1109
+h 0.5 B 16.708 fold True a 0.9195 b0 0.6718 K0 268.8 xedge 1.61 | last a 2.0355 K0 1226
+h 0.5 B 17.074 fold True a 0.9275 b0 0.6724 K0 275.9 xedge 1.63 | last a 1.2116 K0 1152
+h 0.5 B 17.26 fold True a 0.9320 b0 0.6484 K0 371.1 xedge 1.74 | last a 2.0293 K0 1137
+## h=0.5 q/m=2.000 Bf in (17.260172764113918, 17.448123722644123)
+h 0.6 B 8 fold True a 0.7284 b0 0.7142 K0 79.03 xedge 0.98 | last a 0.6053 K0 4864
+h 0.6 B 16 fold True a 0.7879 b0 0.6945 K0 152.2 xedge 1.08 | last a 0.6955 K0 2493
+h 0.6 B 32 fold False a 1.2033 b0 0.7013 K0 680.1 xedge 3.60 | last a 1.2033 K0 680.1
+h 0.6 B 22.627 fold True a 0.8460 b0 0.6785 K0 303 xedge 1.23 | last a 0.9504 K0 1286
+h 0.6 B 26.909 fold False a 1.9650 b0 0.6482 K0 939.2 xedge 10.09 | last a 1.9650 K0 939.2
+h 0.6 B 24.675 fold False a 1.7845 b0 0.6142 K0 1104 xedge 10.14 | last a 1.7845 K0 1104
+h 0.6 B 23.629 fold True a 0.8566 b0 0.6803 K0 322.3 xedge 1.26 | last a 1.7075 K0 1198
+h 0.6 B 24.147 fold True a 0.8623 b0 0.6813 K0 332.7 xedge 1.27 | last a 1.7412 K0 1150
+h 0.6 B 24.41 fold True a 0.8653 b0 0.6818 K0 338.2 xedge 1.28 | last a 0.9905 K0 1111
+## h=0.6 q/m=1.667 Bf in (24.40957041191262, 24.675373206527055)
+h 0.65 B 8 fold True a 0.7112 b0 0.7138 K0 74.34 xedge 0.86 | last a 0.3977 K0 4983
+h 0.65 B 16 fold True a 0.7502 b0 0.6931 K0 133.8 xedge 0.93 | last a 0.6496 K0 3345
+h 0.65 B 32 fold False a 1.2556 b0 0.6633 K0 1074 xedge 9.45 | last a 1.2556 K0 1074
+h 0.65 B 22.627 fold True a 0.7870 b0 0.6995 K0 183.2 xedge 0.97 | last a 0.9391 K0 1919
+h 0.65 B 26.909 fold True a 0.8134 b0 0.6816 K0 321.4 xedge 1.06 | last a 1.0989 K0 1426
+h 0.65 B 29.344 fold True a 0.8311 b0 0.6862 K0 368.2 xedge 1.09 | last a 1.1799 K0 1236
+h 0.65 B 30.643 fold False a 0.9190 b0 0.6439 K0 1143 xedge 3.29 | last a 0.9190 K0 1143
+h 0.65 B 29.987 fold True a 0.8360 b0 0.6875 K0 381.8 xedge 1.11 | last a 1.1953 K0 1193
+h 0.65 B 30.313 fold False a 0.9140 b0 0.6398 K0 1163 xedge 3.30 | last a 0.9140 K0 1163
+## h=0.65 q/m=1.538 Bf in (29.9866821457648, 30.31321570539145)
+h 0.69 B 8 fold True a 0.7004 b0 0.7132 K0 70.88 xedge 0.77 | last a 0.3783 K0 5254
+h 0.69 B 16 fold True a 0.7268 b0 0.6917 K0 120.3 xedge 0.83 | last a 0.4871 K0 3924
+h 0.69 B 32 fold True a 0.7928 b0 0.6849 K0 347.4 xedge 0.94 | last a 0.8433 K0 1531
+h 0.69 B 64 fold False a 1.1293 b0 0.8079 K0 601 xedge 8.44 | last a 1.1293 K0 601
+h 0.69 B 45.255 fold False a 0.9965 b0 0.7333 K0 941.3 xedge 8.96 | last a 0.9965 K0 941.3
+h 0.69 B 38.055 fold False a 0.8512 b0 0.6794 K0 1131 xedge 1.62 | last a 0.8512 K0 1131
+h 0.69 B 34.896 fold True a 0.8082 b0 0.6904 K0 402.8 xedge 0.97 | last a 0.8848 K0 1352
+h 0.69 B 36.441 fold False a 0.8539 b0 0.6667 K0 1268 xedge 3.26 | last a 0.8539 K0 1268
+h 0.69 B 35.66 fold False a 0.8944 b0 0.6602 K0 1311 xedge 9.08 | last a 0.8944 K0 1311
+h 0.69 B 35.276 fold False a 0.8897 b0 0.6563 K0 1331 xedge 9.11 | last a 0.8897 K0 1331
+## h=0.69 q/m=1.449 Bf in (34.896247445288246, 35.27624266585091)

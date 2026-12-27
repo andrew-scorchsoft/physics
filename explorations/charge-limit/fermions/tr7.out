@@ -1,0 +1,37 @@
+## h 0.75 B 10 n 54 ok False
+   turn a 0.69171 b0 0.71292 y0 0.95719 K0 68.89 Kmax 68.89 xedge 0.64
+   turn a 0.36421 b0 0.26302 y0 1.18931 K0 4540 Kmax 4540 xedge 0.70
+   turn a 0.37257 b0 0.25052 y0 1.18298 K0 5259 Kmax 5259 xedge 0.70
+   last a 0.37139 b0 0.25090 y0 1.17730 K0 5090 Kmax 5090 xedge 0.70
+## h 0.75 B 100 n 29 ok False
+   last a 0.96027 b0 0.85865 y0 1.01737 K0 745.2 Kmax 745.2 xedge 1.07
+## h 0.75 B 1000 n 12 ok False
+   last a 0.64372 b0 0.83615 y0 0.76484 K0 36.35 Kmax 36.35 xedge 0.19
+## h 0.75 B 10000 n 48 ok False
+   last a 1.23946 b0 1.00604 y0 0.75995 K0 133.6 Kmax 164.7 xedge 1.00
+## h 0.85 B 10 n 41 ok False
+   turn a 0.67897 b0 0.71072 y0 0.95462 K0 61.43 Kmax 61.43 xedge 0.42
+   turn a 0.32056 b0 0.24850 y0 1.16961 K0 4913 Kmax 4913 xedge 0.50
+   last a 0.33219 b0 0.23788 y0 1.17084 K0 5823 Kmax 5823 xedge 0.49
+## h 0.85 B 100 n 33 ok False
+   last a 0.81305 b0 0.82179 y0 1.16622 K0 2271 Kmax 2271 xedge 0.61
+## h 0.85 B 1000 n 15 ok False
+   last a 0.67743 b0 0.77939 y0 0.86815 K0 60.4 Kmax 60.4 xedge 0.19
+## h 0.85 B 10000 n 16 ok False
+   last a 0.66798 b0 0.78374 y0 0.85246 K0 44.98 Kmax 44.98 xedge 0.07
+## h 1 B 1 n 44 ok False
+   turn a 0.67730 b0 0.73650 y0 0.91962 K0 49.59 Kmax 49.59 xedge -1.00
+   turn a 0.26089 b0 0.22678 y0 1.14106 K0 5731 Kmax 5731 xedge 0.27
+   last a 0.26767 b0 0.22559 y0 1.14145 K0 5860 Kmax 5860 xedge 0.27
+## h 1 B 100 n 50 ok False
+   turn a 0.67730 b0 0.73650 y0 0.91962 K0 49.59 Kmax 49.59 xedge -1.00
+   turn a 0.52910 b0 0.48636 y0 1.23537 K0 2495 Kmax 2495 xedge 0.36
+   last a 0.64598 b0 0.66063 y0 1.37162 K0 8522 Kmax 8522 xedge 0.36
+## h 1 B 10000 n 77 ok False
+   turn a 0.67730 b0 0.73650 y0 0.91962 K0 49.59 Kmax 49.59 xedge -1.00
+   turn a 0.66582 b0 0.66549 y0 1.00409 K0 140.1 Kmax 140.1 xedge 0.07
+   last a 0.86746 b0 1.45201 y0 1.04303 K0 3.737e+04 Kmax 3.737e+04 xedge 0.17
+## h 1.1 B 100 n 42 ok False
+   turn a 0.67730 b0 0.73650 y0 0.91962 K0 49.59 Kmax 49.59 xedge -1.00
+   turn a 0.26914 b0 0.22906 y0 1.14551 K0 5849 Kmax 5849 xedge 0.14
+   last a 0.28253 b0 0.22694 y0 1.14432 K0 6020 Kmax 6020 xedge 0.14

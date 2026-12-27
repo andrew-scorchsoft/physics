@@ -105,7 +105,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 - **Time:** finished, see below.
 - **Light particles at strong fields:** where do smooth solutions exist? This tests the prediction about Δ = 2 below, and the agent hasn't been told it.
 - **Why:** finished, see below.
-- **Fermions:** do charged particles like electrons, which can't pile into one state, protect as well as the ones tested so far?
+- **Fermions:** the first test is finished, see below. A second agent is now working it out from scratch, without the answer.
 
 ## Why that charge? A partial answer
 
@@ -143,6 +143,22 @@ We found no earlier version of this explanation, after searching 201 papers that
 - **Do this first:** check whether the smooth solutions are stable, by looking for small wobbles that grow. It needs only a few hours of computing. If they're unstable *before* the point where they end, our claim changes.
 
 **A limit on our wording.** Only solutions connected to the starting point have been followed. A separate smooth family at stronger fields hasn't been ruled out.
+
+## Do particles like electrons protect too?
+
+**27 December 2026. NUMERICAL, one agent, one set of equations, not refereed.** [Report](fermions/REPORT.md), and [what we said would kill it](fermions/KILL.md), written first. This is [Q0885](../open-problems/areas/black-holes.md#q0885).
+
+Every particle above is the kind that can pile into one state without limit. Electrons can't: each needs its own. The 2017 paper says in a footnote that such particles need "a more complicated analysis". We found nobody who had done it. The agent did the simplest case, a 1/r field, treating the particles as a charged fluid.
+
+- **Enough charge isn't enough.** To remove the limit smoothly, the particles also need enough combined weight. That depends on how many types there are, how strong the electric force is, and how big the box-like universe is compared with the smallest possible length.
+- **The charge needed is higher too:** √2 times the point where electric push matches gravity. That number was already known for uniform clouds, and heavy particles of the other kind need the same.
+- **With too little weight,** the smooth solutions stop, as if the particles weren't there. That doesn't show a singularity is exposed: another solution or a hidden black hole might take over.
+
+**Why it might matter.** The conjecture talks about charge and mass. It says nothing about this weight condition. So the published link could depend on the kind of particle it was tested with.
+
+**Why it might not.** An expert may say it's expected, because too few particles don't weigh enough to matter. For real electrons in anything large, the weight condition is easily met. And the published match was for fields that fade faster, which we haven't tried with these particles.
+
+**Next:** the independent repeat. If the thresholds agree, try the faster-fading field.
 
 ## What each outcome would mean
 
