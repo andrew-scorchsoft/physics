@@ -111,8 +111,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Done | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
-| Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Idea | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
-| Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Idea | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
+| Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Active | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
+| Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Active | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
 
 ## How scoring works
 
@@ -1529,7 +1529,7 @@ Send a finished spherical pulse of a massless scalar field at a Schwarzschild bl
 <a id="d93"></a>
 ### D93 · When do separate field tests work simultaneously?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation?
 
@@ -1544,7 +1544,7 @@ For a local field interaction in a fixed run, does a dark vacuum and a nonzero v
 <a id="d94"></a>
 ### D94 · Does the vacuum–pair interference signal survive gravitational radiation?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit?
 

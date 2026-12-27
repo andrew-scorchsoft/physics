@@ -27,3 +27,7 @@ Web-indexed and arXiv full-text searches used combinations of radial optical equ
 | [Raytracing-Spherical](https://github.com/Xia-YuanLiu/Raytracing-Spherical) | An example of the numerical geodesic material surfaced by the repository search. No code was imported. |
 
 We found no earlier example in the sources checked combining the sharp comoving-laboratory width condition, a finite-error obstruction and smooth dominant-energy completion. The local lapse, Killing identity, qualitative compatibility condition and wave reduction are all known or immediate consequences. The remaining comparison should be reviewed by a specialist in geometric inverse problems before any submission.
+
+## Version 2 · 27 December 2026
+
+These notes were written for version 1, now in [v1](v1/radial-clocks-and-waves.pdf). The review found that the matching radii are the known dilaton solutions of two-dimensional de Sitter gravity, for instance in [Maldacena, Turiaci and Yang](https://arxiv.org/abs/1904.01911), equations (2.2) to (2.4). It also found that the error rate in Gravity 28 is that of [optimal differentiation](https://arxiv.org/abs/2106.05320). Version 2 says so. The searches are in [the review folder](../../independent-review/literature/G24-G26.md).
