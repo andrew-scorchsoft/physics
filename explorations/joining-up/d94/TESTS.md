@@ -1,0 +1,3 @@
+# D94. Kill tests before proof
+
+27 December 2026. Try to erase the coherent signal without changing the hard probability, and to protect it without changing the conversion. Test angular soft currents numerically for fully balanced histories. Check whether dressing, the reference, a forward set of measure zero, switching, the frame of the frequency band or the order of limits changes the answer. Require a comparison at fixed resolution and when duration sets the infrared scale. If an existing calculation already settles the question, credit it and stop. A result only for a specified model must identify what is missing from an actual finite-time detector.
