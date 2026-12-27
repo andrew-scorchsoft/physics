@@ -62,6 +62,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N82](#n82) | Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N85](#n85) | Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N91](#n91) | Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit. | 🔢 Numerical | 🔎 Full search | Worth a paper |
+| [N92](#n92) | One simple group can hold gravity, the forces and an odd number of families with ordinary spins only if its cubic index is odd, or it's Spin(3,11) or Spin(7,7). | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -99,6 +101,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N59](#n59) | Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N72](#n72) | Only one physical solution reaches the origin in the interior Cardy regime at each rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N75](#n75) | A cancellation argument for the wider class once the inverse is controlled. | 🔗 Conditional | 🔎 Full search | In [G18](PAPERS.md#g18) |
+| [N93](#n93) | With the most supersymmetry in ten dimensions, one equation plus positivity forces the space of vacua to go on forever, with a falling cutoff. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N94](#n94) | A stable star with GM/Rc² above 0.3126 must have pressure above a third of energy density somewhere inside. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N95](#n95) | The case that sound in neutron stars beats 1/3 rests mostly on which team's radius for one pulsar you use. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -106,6 +111,7 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
+| **What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum** | [N91](#n91) | It closes a repair that a 2026 paper sketched, and answers part of a question that a 2022 community paper asked. | A fresh reader for the last repairs, and the no-entangling version finished and refereed. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -1097,6 +1103,71 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 8, Theorem 15 and Appendix J. The linked D49 and D51 working proofs are dependencies. No specialist review.
 - **Who might want to know:** Relevant to Kaneko and others simulating the two kernels. This concerns the magnitude of a point response, with no conclusion on the onset in a finite tube.
 - **The full record:** [R155](RESULTS.md#r155), [R156](RESULTS.md#r156)
+
+<a id="n91"></a>
+### N91 · Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit.
+
+🔢 Numerical · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People building classical-quantum theories of gravity. One published repair puts the frame in the noise only, and this says that isn't enough.
+- **Closest earlier work:** Caponi (Zenodo 25095780) argues tentatively that such a theory must glow. Pearle, Myrvold, and Piccione and Bassi had the fully relativistic case. Oppenheim and Sajjad (2605.05375, Appendix C) sketch the repair.
+- **What we add:** Only the average has to be relativistic for the rate to be infinite, whatever frame the noise has. The second-order version covers electrons and any mix of pulls. We found no earlier example.
+- **What we searched:** 27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, with citing papers read by title. The electron version wasn't searched separately. See glow/SEARCH-FINAL.md.
+- **Paper:** Best joined with the no-entangling version.
+- **Who might want to know:** Answers part of open question 4 in Caponi's note of 11 December 2026. No email suggested until the paper is written and refereed.
+- **The full record:** [R164](RESULTS.md#r164), [R165](RESULTS.md#r165), [R166](RESULTS.md#r166)
+
+<a id="n92"></a>
+### N92 · One simple group can hold gravity, the forces and an odd number of families with ordinary spins only if its cubic index is odd, or it's Spin(3,11) or Spin(7,7).
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Anyone building models that put gravity and matter in one group. They can skip SL(n) for elementary quarks and leptons.
+- **Closest earlier work:** A 1987 rule about SU(N) gives a weaker version in two lines, if nothing neutral is left over. Chkareuli works with SL(2N,C) but has moved to composite particles.
+- **What we add:** It allows right-handed neutrinos and needs no rule about anomalies in its general form. We found no earlier example.
+- **What we searched:** 27 December 2026, by a separate agent. See joining-up/SEARCH.md.
+- **Weak point:** It's about lists of particles, not a working theory. 'Index zero' is a rule about the big group, which a group broken from the start needn't obey. The rotation-group half rests on R29 and R88. Mirror families made heavy by strong forces escape.
+- **Paper:** Best as one part of a classification paper with R29, R87 and R88.
+- **The full record:** [R167](RESULTS.md#r167)
+
+<a id="n93"></a>
+### N93 · With the most supersymmetry in ten dimensions, one equation plus positivity forces the space of vacua to go on forever, with a falling cutoff.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Specialists on the distance conjecture, who now assume the form that this partly derives.
+- **Closest earlier work:** Aoufia, Castellano and Ibáñez (2506.03253) have the far limits with an assumed form. Green and Sethi, and Wang and Yin, have the equation. Borbély has the slope limit as mathematics (1998).
+- **What we add:** Joining positivity to the equation. We found no earlier example.
+- **What we searched:** 27 December 2026, by a separate agent. See wildcard/SEARCH.md.
+- **Weak point:** It's about the cutoff defined by that correction, not proof that light particles appear. Both inputs, and the mathematics of the slope limit, were already published. Our world doesn't have this much supersymmetry.
+- **Paper:** Too narrow alone. Stronger if it reaches theories with less supersymmetry.
+- **The full record:** [R168](RESULTS.md#r168)
+
+<a id="n94"></a>
+### N94 · A stable star with GM/Rc² above 0.3126 must have pressure above a third of energy density somewhere inside.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Neutron star physicists who want a claim about dense matter that needs no model of it.
+- **Closest earlier work:** Bondi (Proc. R. Soc. A 282, 303, 1964) has 0.319 for nearly the same conditions. We read only the abstract.
+- **What we add:** The light-speed limit on sound, the sharp number and a computer-assisted proof. We found no earlier example of the number.
+- **What we searched:** 27 December 2026, by a separate agent. See stars/CHECK.md.
+- **Weak point:** Bondi published 0.319 for nearly the same case in 1964, so this is a 2 to 3% refinement. It rests on R72 and leaves out rotation, which raises the limit slightly, and slow phase changes.
+- **Paper:** Only as part of a paper with the data comparison, after someone reads Bondi's full paper.
+- **The full record:** [R169](RESULTS.md#r169)
+
+<a id="n95"></a>
+### N95 · The case that sound in neutron stars beats 1/3 rests mostly on which team's radius for one pulsar you use.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who combine neutron star radii. It shows which disagreement to settle first.
+- **Closest earlier work:** Legred and others (2106.05313, Table III) have best-likelihood ratios with two rival radii for another pulsar. Essick and others (2305.07411) give the warning about priors.
+- **What we add:** The same comparison across the rival J0437 radii, with fake data to calibrate it, and a best-fit test of the trace anomaly's sign. We found no earlier example.
+- **What we searched:** 27 December 2026, by a separate agent. See stars/CHECK.md.
+- **Weak point:** The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most.
+- **Paper:** See N94.
+- **The full record:** [R170](RESULTS.md#r170)
 
 ## What we left out, and why
 

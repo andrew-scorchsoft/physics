@@ -11,7 +11,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
-| 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
+| 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Done | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Idea | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
@@ -110,13 +110,14 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 <a id="d03"></a>
 ### D03 · Use one star to test the speed of sound in dense matter
 
-**28 out of 35 · Next**
+**28 out of 35 · Done**
 
 What mass and radius would prove that sound beats the 1/3 limit inside a neutron star?
 
 - **Why it matters:** It's a central question about dense matter. If the limit holds, a stable star of 2 suns under about 10.9 km would settle it.
 - **First step:** The limit is now proved in [G08](PAPERS.md#g08). PSR J0740+6620 gives about 0.245, well below 0.271. Next, use the full uncertainties for several stars, and allow for rotation.
 - **What would kill it:** D01 failing, or a published bound that already does better.
+- **How it ended:** With no model of dense matter, a non-spinning stable star proves it if its radius is under 5.454 km per solar mass (R25, R72). That is 10.9 km at 2 Suns. Trusting one nuclear model up to normal density raises it to about 11.5 km. No star settles it yet. J1614-2230 has 68% of its probability past the line, from one team and a faint source (explorations/joining-up/stars).
 - **Grows from:** [D01](DIRECTIONS.md#d01), [C02](CLAIMS.md#c02)
 
 <a id="d01"></a>

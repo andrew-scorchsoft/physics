@@ -39,7 +39,7 @@ notes = "explorations/star-compactness"
 [[direction]]
 id = "D03"
 title = "Use one star to test the speed of sound in dense matter"
-status = "next"
+status = "done"
 importance = 5
 tractable = 3
 checkable = 4
@@ -51,6 +51,8 @@ why = "It's a central question about dense matter. If the limit holds, a stable 
 first = "The limit is now proved in [G08](PAPERS.md#g08). PSR J0740+6620 gives about 0.245, well below 0.271. Next, use the full uncertainties for several stars, and allow for rotation."
 kill = "D01 failing, or a published bound that already does better."
 from = ["D01", "C02"]
+outcome = "With no model of dense matter, a non-spinning stable star proves it if its radius is under 5.454 km per solar mass (R25, R72). That is 10.9 km at 2 Suns. Trusting one nuclear model up to normal density raises it to about 11.5 km. No star settles it yet. J1614-2230 has 68% of its probability past the line, from one team and a faint source (explorations/joining-up/stars)."
+verdict = "Answered, but nature hasn't obliged yet. We didn't work out how rotation moves this line."
 
 [[direction]]
 id = "D04"

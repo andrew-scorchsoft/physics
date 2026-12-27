@@ -11,6 +11,12 @@
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
 [[write]]
+title = "What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum"
+finds = ["N91"]
+why = "It closes a repair that a 2026 paper sketched, and answers part of a question that a 2022 community paper asked."
+needs = "A fresh reader for the last repairs, and the no-entangling version finished and refereed."
+
+[[write]]
 title = "Checking published stability rules for Higgs models"
 finds = ["N10", "N11"]
 why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
@@ -1132,3 +1138,69 @@ tell = "Relevant to Kaneko and others simulating the two kernels. This concerns 
 [[skip]]
 result = "R157"
 why = "A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own."
+
+[[find]]
+id = "N91"
+title = "Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit."
+use = "People building classical-quantum theories of gravity. One published repair puts the frame in the noise only, and this says that isn't enough."
+size = "useful"
+results = ["R164", "R165", "R166"]
+closest = "Caponi (Zenodo 25095780) argues tentatively that such a theory must glow. Pearle, Myrvold, and Piccione and Bassi had the fully relativistic case. Oppenheim and Sajjad (2605.05375, Appendix C) sketch the repair."
+ours = "Only the average has to be relativistic for the rate to be infinite, whatever frame the noise has. The second-order version covers electrons and any mix of pulls. We found no earlier example."
+search = "full"
+searched = "27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, with citing papers read by title. The electron version wasn't searched separately. See glow/SEARCH-FINAL.md."
+paper = "worth writing"
+paper_note = "Best joined with the no-entangling version."
+tell = "Answers part of open question 4 in Caponi's note of 11 December 2026. No email suggested until the paper is written and refereed."
+
+[[find]]
+id = "N92"
+title = "One simple group can hold gravity, the forces and an odd number of families with ordinary spins only if its cubic index is odd, or it's Spin(3,11) or Spin(7,7)."
+use = "Anyone building models that put gravity and matter in one group. They can skip SL(n) for elementary quarks and leptons."
+size = "useful"
+results = ["R167"]
+closest = "A 1987 rule about SU(N) gives a weaker version in two lines, if nothing neutral is left over. Chkareuli works with SL(2N,C) but has moved to composite particles."
+ours = "It allows right-handed neutrinos and needs no rule about anomalies in its general form. We found no earlier example."
+search = "full"
+searched = "27 December 2026, by a separate agent. See joining-up/SEARCH.md."
+paper = "maybe"
+paper_note = "Best as one part of a classification paper with R29, R87 and R88."
+
+[[find]]
+id = "N93"
+title = "With the most supersymmetry in ten dimensions, one equation plus positivity forces the space of vacua to go on forever, with a falling cutoff."
+use = "Specialists on the distance conjecture, who now assume the form that this partly derives."
+size = "small"
+results = ["R168"]
+closest = "Aoufia, Castellano and Ibáñez (2506.03253) have the far limits with an assumed form. Green and Sethi, and Wang and Yin, have the equation. Borbély has the slope limit as mathematics (1998)."
+ours = "Joining positivity to the equation. We found no earlier example."
+search = "full"
+searched = "27 December 2026, by a separate agent. See wildcard/SEARCH.md."
+paper = "maybe"
+paper_note = "Too narrow alone. Stronger if it reaches theories with less supersymmetry."
+
+[[find]]
+id = "N94"
+title = "A stable star with GM/Rc² above 0.3126 must have pressure above a third of energy density somewhere inside."
+use = "Neutron star physicists who want a claim about dense matter that needs no model of it."
+size = "small"
+results = ["R169"]
+closest = "Bondi (Proc. R. Soc. A 282, 303, 1964) has 0.319 for nearly the same conditions. We read only the abstract."
+ours = "The light-speed limit on sound, the sharp number and a computer-assisted proof. We found no earlier example of the number."
+search = "full"
+searched = "27 December 2026, by a separate agent. See stars/CHECK.md."
+paper = "maybe"
+paper_note = "Only as part of a paper with the data comparison, after someone reads Bondi's full paper."
+
+[[find]]
+id = "N95"
+title = "The case that sound in neutron stars beats 1/3 rests mostly on which team's radius for one pulsar you use."
+use = "People who combine neutron star radii. It shows which disagreement to settle first."
+size = "small"
+results = ["R170"]
+closest = "Legred and others (2106.05313, Table III) have best-likelihood ratios with two rival radii for another pulsar. Essick and others (2305.07411) give the warning about priors."
+ours = "The same comparison across the rival J0437 radii, with fake data to calibrate it, and a best-fit test of the trace anomaly's sign. We found no earlier example."
+search = "full"
+searched = "27 December 2026, by a separate agent. See stars/CHECK.md."
+paper = "maybe"
+paper_note = "See N94."

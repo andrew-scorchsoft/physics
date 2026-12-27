@@ -166,6 +166,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R155](#r155) | For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R156](#r156) | Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R157](#r157) | For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R164](#r164) | If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help. | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/glow) |
+| [R165](#r165) | The same holds for electrons, massive scalars and light whatever the mix of pulls, at second order at worst, if the noise is Gaussian and the same everywhere. Pure friction is no longer an exception. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/glow) |
+| [R166](#r166) | If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV. | 🔢 Numerical |  | [notes](explorations/joining-up/glow) |
+| [R167](#r167) | If one group of type SL(n) holds gravity's Lorentz symmetry, the forces and clean families, and every force carrier has whole-number spin, then an odd number of families needs an odd cubic index. With that index at zero, three families fit only in Spin(3,11) or Spin(7,7). | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/one-group) |
+| [R168](#r168) | In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8). | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/wildcard) |
+| [R169](#r169) | If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/joining-up/stars) |
+| [R170](#r170) | Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly. | 🔢 Numerical |  | [notes](explorations/joining-up/stars) |
 
 ## Details
 
@@ -1595,3 +1602,71 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates.
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r164"></a>
+### R164 · ✅ Proved
+
+**If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help.**
+
+- **Why:** The average pull sets the least noise. A relativistic average sets the same least noise at every boost, and there's no top boost. Three referees read it, and an agent given only the question found the same rate.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat space, weak gravity and lowest order only. Any other noise must be independent of the record, and a pull that's pure friction is an exception. If the noise is relativistic too, the infinite rate was already known.
+- **Source:** [notes](explorations/joining-up/glow)
+
+<a id="r165"></a>
+### R165 · ✅ Proved
+
+**The same holds for electrons, massive scalars and light whatever the mix of pulls, at second order at worst, if the noise is Gaussian and the same everywhere. Pure friction is no longer an exception.**
+
+- **Why:** Two noise kicks can make a pair even when one can't. The pull of a particle on its twin fixes a term in the pair rate that can't cancel. Separate referees derived the key formula again for scalars and for electrons.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Lowest order, minimal coupling and independent noise only. A few steps that referees supplied have been read by us but by no second referee. Strongly non-Gaussian noise isn't covered. Massless electrons with a trace-only pull are an exception.
+- **Source:** [notes](explorations/joining-up/glow)
+
+<a id="r166"></a>
+### R166 · 🔢 Numerical
+
+**If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV.**
+
+- **Why:** Two agents' separate codes agree, and a blind solver got 0.35 to 1 MeV.
+- **Weak point:** It takes two leaps: from the tested pull between masses to the pull on light, and from static fields to changing ones.
+- **Source:** [notes](explorations/joining-up/glow)
+
+<a id="r167"></a>
+### R167 · ✅ Proved
+
+**If one group of type SL(n) holds gravity's Lorentz symmetry, the forces and clean families, and every force carrier has whole-number spin, then an odd number of families needs an odd cubic index. With that index at zero, three families fit only in Spin(3,11) or Spin(7,7).**
+
+- **Why:** Half the trace of a half turn on right-handed spinors, mod 2, counts families and is fixed by the cubic index. An agent given only the question reached the same two groups by a different proof.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It's about lists of particles, not a working theory. 'Index zero' is a rule about the big group, which a group broken from the start needn't obey. The rotation-group half rests on R29 and R88. Mirror families made heavy by strong forces escape.
+- **Source:** [notes](explorations/joining-up/one-group)
+
+<a id="r168"></a>
+### R168 · ✅ Proved
+
+**In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8).**
+
+- **Why:** A positive solution of that equation can't have a peak or change too fast. Two referees checked it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It's about the cutoff defined by that correction, not proof that light particles appear. Both inputs, and the mathematics of the slope limit, were already published. Our world doesn't have this much supersymmetry.
+- **Source:** [notes](explorations/joining-up/wildcard)
+
+<a id="r169"></a>
+### R169 · ✅ Proved
+
+**If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside.**
+
+- **Why:** A computer-assisted proof with every rounding error bounded, checked by two separate programs. A stable star with 0.3125826 exists.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Bondi published 0.319 for nearly the same case in 1964, so this is a 2 to 3% refinement. It rests on R72 and leaves out rotation, which raises the limit slightly, and slow phase changes.
+- **Source:** [notes](explorations/joining-up/stars)
+
+<a id="r170"></a>
+### R170 · 🔢 Numerical
+
+**Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly.**
+
+- **Why:** Two agents' separate codes agree on the pattern. In 4,000 fake data sets where the 1/3 limit is true, a gap of 7 to 8 turned up about once in 30 to 80 tries.
+- **Weak point:** The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most.
+- **Source:** [notes](explorations/joining-up/stars)

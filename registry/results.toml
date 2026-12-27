@@ -1239,3 +1239,64 @@ checked = "again"
 claim = "For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε."
 why = "120 sprinklings at each noise level, with errors from resampling them. A second program that shares no code gives the same RMS at two settings within the errors, and the mean follows the exact averaged response."
 weak = "Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates."
+
+[[result]]
+id = "R164"
+exploration = "explorations/joining-up/glow"
+status = "proved"
+checked = "blind"
+claim = "If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help."
+why = "The average pull sets the least noise. A relativistic average sets the same least noise at every boost, and there's no top boost. Three referees read it, and an agent given only the question found the same rate."
+weak = "Flat space, weak gravity and lowest order only. Any other noise must be independent of the record, and a pull that's pure friction is an exception. If the noise is relativistic too, the infinite rate was already known."
+
+[[result]]
+id = "R165"
+exploration = "explorations/joining-up/glow"
+status = "proved"
+checked = "again"
+claim = "The same holds for electrons, massive scalars and light whatever the mix of pulls, at second order at worst, if the noise is Gaussian and the same everywhere. Pure friction is no longer an exception."
+why = "Two noise kicks can make a pair even when one can't. The pull of a particle on its twin fixes a term in the pair rate that can't cancel. Separate referees derived the key formula again for scalars and for electrons."
+weak = "Lowest order, minimal coupling and independent noise only. A few steps that referees supplied have been read by us but by no second referee. Strongly non-Gaussian noise isn't covered. Massless electrons with a trace-only pull are an exception."
+
+[[result]]
+id = "R166"
+exploration = "explorations/joining-up/glow"
+status = "numerical"
+claim = "If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV."
+why = "Two agents' separate codes agree, and a blind solver got 0.35 to 1 MeV."
+weak = "It takes two leaps: from the tested pull between masses to the pull on light, and from static fields to changing ones."
+
+[[result]]
+id = "R167"
+exploration = "explorations/joining-up/one-group"
+status = "proved"
+checked = "blind"
+claim = "If one group of type SL(n) holds gravity's Lorentz symmetry, the forces and clean families, and every force carrier has whole-number spin, then an odd number of families needs an odd cubic index. With that index at zero, three families fit only in Spin(3,11) or Spin(7,7)."
+why = "Half the trace of a half turn on right-handed spinors, mod 2, counts families and is fixed by the cubic index. An agent given only the question reached the same two groups by a different proof."
+weak = "It's about lists of particles, not a working theory. 'Index zero' is a rule about the big group, which a group broken from the start needn't obey. The rotation-group half rests on R29 and R88. Mirror families made heavy by strong forces escape."
+
+[[result]]
+id = "R168"
+exploration = "explorations/joining-up/wildcard"
+status = "proved"
+checked = "again"
+claim = "In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8)."
+why = "A positive solution of that equation can't have a peak or change too fast. Two referees checked it."
+weak = "It's about the cutoff defined by that correction, not proof that light particles appear. Both inputs, and the mathematics of the slope limit, were already published. Our world doesn't have this much supersymmetry."
+
+[[result]]
+id = "R169"
+exploration = "explorations/joining-up/stars"
+status = "proved"
+checked = "rerun"
+claim = "If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside."
+why = "A computer-assisted proof with every rounding error bounded, checked by two separate programs. A stable star with 0.3125826 exists."
+weak = "Bondi published 0.319 for nearly the same case in 1964, so this is a 2 to 3% refinement. It rests on R72 and leaves out rotation, which raises the limit slightly, and slow phase changes."
+
+[[result]]
+id = "R170"
+exploration = "explorations/joining-up/stars"
+status = "numerical"
+claim = "Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly."
+why = "Two agents' separate codes agree on the pattern. In 4,000 fake data sets where the 1/3 limit is true, a gap of 7 to 8 turned up about once in 30 to 80 tries."
+weak = "The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most."
