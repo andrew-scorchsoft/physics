@@ -199,6 +199,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D85 · What do a few uncertain horizon areas tell us about future accretion?](DIRECTIONS.md#d85) 🌱 Ours | Not linked to one yet |
 | [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
 | [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
+| [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
