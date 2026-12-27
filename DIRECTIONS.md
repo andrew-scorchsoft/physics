@@ -17,7 +17,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
-- [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87)
 
 ## All candidates
 
@@ -106,7 +105,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
 | Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
 | Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
-| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
+| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Active | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 
 ## How scoring works
 
@@ -1426,7 +1425,7 @@ For the exact history in Gravity 26, how does a fixed upper bound on the absolut
 <a id="d87"></a>
 ### D87 · When can the mirrored sign test work on a finite sprinkling?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?
 

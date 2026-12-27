@@ -1434,7 +1434,7 @@ searched = "27 December 2026. Checked the same Vaidya and horizon continuation l
 [[direction]]
 id = "D87"
 title = "When can the mirrored sign test work on a finite sprinkling?"
-status = "next"
+status = "active"
 question = "Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?"
 why = "The asymptotic test uses weak parts of the pulse and exact arithmetic. Its limiting accuracy may be misleading at finite density."
 first = "Start with a single odd pair. Separate support occupancy from propagation error. Bound ties and the error of comparing squared outputs, then test the same gains on paired finite simulations with a fixed noise model."
