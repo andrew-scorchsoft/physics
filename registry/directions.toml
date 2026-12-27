@@ -657,7 +657,7 @@ verdict = "conditional"
 [[direction]]
 id = "D36"
 title = "Test the charged sequence at nonzero momentum"
-status = "idea"
+status = "active"
 question = "Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum?"
 why = "Stability against uniform changes misses waves that redistribute energy or charge. Those waves might rule out the G15 mechanism."
 first = "Test the coupled longitudinal equations on the smooth G15 tail, starting near the join. Look for a growing mode that persists through the analytic corrections."
