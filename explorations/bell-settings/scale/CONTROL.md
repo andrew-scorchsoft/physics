@@ -45,4 +45,3 @@ In the weak-noise limit $\epsilon=1-\lambda\downarrow0$ at fixed $c>0$, the guar
 ## What remains open
 
 How much can protected logical measurements improve the evidence per physical pair after accounting for the overhead?
-

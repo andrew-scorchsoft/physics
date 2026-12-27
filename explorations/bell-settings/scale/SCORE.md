@@ -33,7 +33,7 @@ Use independent flips with $p=0.12$. In the half-overlap test even total KL vani
 
 For any one coordinate, averaging over the unused independent inputs preserves locality. Projecting to that win flag alone gives $K_{\rm CHSH}\ge d_2(w\Vert 3/4)>0.0168$ bits for the **whole** experiment at every size, since local players can win at most three of four question pairs. This already exceeds the collective upper bound at 100,000 pairs.
 
-**Conditional stronger number.** Use the all-win bound $a^n$, $a=(1+\sqrt5)/4$, of [Ambainis](https://arxiv.org/abs/2608.16439), a preprint. Fixing the unused questions gives the same bound for every subset of coordinates, as in [Lemma 2 here](https://arxiv.org/pdf/2603.07930). Expanding the product gives $\mathbb E_L\prod_i(1+tW_i)\le(1+ta)^n$ for local strategies, win indicators $W_i$ and $t\ge0$. Use the product divided by this upper bound as a score. Taking $1+t=w(1-a)/(a(1-w))$ for $w>a$ gives
+**Alternative conditional estimate.** The [direct subset proof](SUBSET.md) gives a stronger result without this assumption. See the [source caveat](REVIEW.md) for why we keep the following calculation conditional. Use the all-win bound $a^n$, $a=(1+\sqrt5)/4$, of [Ambainis](https://arxiv.org/abs/2608.16439), a preprint. Fixing the unused questions gives the same bound for every subset of coordinates, as in [Lemma 2 here](https://arxiv.org/pdf/2603.07930). Expanding the product gives $\mathbb E_L\prod_i(1+tW_i)\le(1+ta)^n$ for local strategies, win indicators $W_i$ and $t\ge0$. Use the product divided by this upper bound as a score. Taking $1+t=w(1-a)/(a(1-w))$ for $w>a$ gives
 $$
  K_{\rm CHSH}\ge n\,d_2(w\Vert a)>0.0001170\,n.
 $$

@@ -1,6 +1,6 @@
 # A direct rate bound for parallel CHSH
 
-D106 · Written during the review of [SCORE](SCORE.md). This argument needs a separate referee. It adapts the random subset method of [Rao, §8, Lemma 31 and the proof of Theorem 7](https://homes.cs.washington.edu/~anuprao/pubs/parrep.pdf#page=20) to independent uniform CHSH questions. See also [Araújo, Hirsch and Quintino, §4](https://arxiv.org/pdf/2005.13418#page=8) for Bell tests based on a threshold. I make no priority claim. Logarithms are base two except for $\ln$.
+D106 · Written during the review of [SCORE](SCORE.md). See the [independent review](REVIEW-CONTROL.md). It adapts the random subset method of [Rao, §8, Lemma 31 and the proof of Theorem 7](https://homes.cs.washington.edu/~anuprao/pubs/parrep.pdf#page=20) to independent uniform CHSH questions. See also [Araújo, Hirsch and Quintino, §4](https://arxiv.org/pdf/2005.13418#page=8) for Bell tests based on a threshold. I make no priority claim. Logarithms are base two except for $\ln$.
 
 **Claim.** Give each player all $n$ of their independent uniform input bits at once. Each may use its entire string and any shared randomness independent of the inputs. They cannot communicate. They win position $i$ if $A_i\oplus B_i=X_iY_i$. For any fixed one-pair behaviour $P_1$ with win probability $w>0.813$, let $P_n=P_1^{\otimes n}$ include the inputs. For local laws $L_n$ with the prescribed inputs,
 $$

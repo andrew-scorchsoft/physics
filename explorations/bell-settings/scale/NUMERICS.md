@@ -21,7 +21,7 @@ At 5% and 1,000 pairs, keeping only the perfect agreement flag loses almost ever
 
 The CHSH axes in [SCORE](SCORE.md) give a mean win probability $u=0.814006369362\ldots$. Projecting the entire parallel test to one coordinate's win flag guarantees $d_2(u\Vert 3/4)=0.016815625800\ldots$ bits **in total**, for every size. This argument allows arbitrary dependence between a local player's answers.
 
-The table's last column is **conditional** on the classical all-win estimate used in [SCORE](SCORE.md). We have not independently established the multiplicativity step behind that estimate. Under that assumption the product score gives $n d_2(u\Vert (1+\sqrt5)/4)=0.00011700512806\ldots\,n$ bits. Direct evaluation of the two-qubit density matrix and numerical maximisation of the expected log score check the arithmetic for both comparisons.
+The paper uses the stronger [direct subset bound](SUBSET.md), over 0.000184 bits per pair at every size. The table’s last column here is **conditional** on the classical all-win estimate used in [SCORE](SCORE.md). We have not independently established the multiplicativity step behind that estimate. Under that assumption the product score gives $n d_2(u\Vert (1+\sqrt5)/4)=0.00011700512806\ldots\,n$ bits. Direct evaluation of the two-qubit density matrix and numerical maximisation of the expected log score check the arithmetic for both comparisons.
 
 The separate [random subset argument](SUBSET.md) proposes a stronger lower bound of $0.006n\log_2(0.807/0.79)\simeq0.000184296121n$ bits without using the all-win estimate. The script checks its numerical premises. We scanned even sizes from 2 through 10,200 and recalculated $B$ on both sides of each crossing at 55-digit precision.
 
@@ -29,7 +29,7 @@ The separate [random subset argument](SUBSET.md) proposes a stronger lower bound
 | --- | ---: | ---: | ---: | ---: |
 | One coordinate | 10,154 | 0.0168225715 | 10,156 | 0.0168044781 |
 | Conditional product score | 4,034 | 0.4722356465 | 4,036 | 0.4717141309 |
-| Proposed subset bound | 3,480 | 0.6414715383 | 3,482 | 0.6407630249 |
+| Direct subset bound | 3,480 | 0.6414715383 | 3,482 | 0.6407630249 |
 
 These are crossings of sufficient bounds. The optimal evidence could separate earlier.
 
