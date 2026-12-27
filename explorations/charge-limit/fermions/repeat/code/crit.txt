@@ -1,0 +1,15 @@
+1.5 1 Z 778.1043439243278
+   y,R,t,s,A (np.float64(17.1), 0.1746, np.float64(0.4989), np.float64(0.0006), np.float64(0.7067)) t/s 831.5
+   y,R,t,s,A (np.float64(130.9), 0.2265, np.float64(1.2503), np.float64(0.0016), np.float64(0.7067)) t/s 781.437
+   y,R,t,s,A (np.float64(231.4), 0.3342, np.float64(1.7278), np.float64(0.0022), np.float64(0.7067)) t/s 785.364
+   y,R,t,s,A (np.float64(326.2), 0.529, np.float64(2.0217), np.float64(0.0026), np.float64(0.7067)) t/s 777.577
+   y,R,t,s,A (np.float64(418.6), 0.8746, np.float64(2.1987), np.float64(0.0028), np.float64(0.7067)) t/s 785.25
+   y,R,t,s,A (np.float64(508.1), 1.4697, np.float64(2.3016), np.float64(0.003), np.float64(0.7067)) t/s 767.2
+   y,R,t,s,A (np.float64(596.0), 2.4896, np.float64(2.3613), np.float64(0.003), np.float64(0.7067)) t/s 787.1
+   y,R,t,s,A (np.float64(683.0), 4.2392, np.float64(2.3962), np.float64(0.0031), np.float64(0.7067)) t/s 772.968
+   y,R,t,s,A (np.float64(770.2), 7.2717, np.float64(2.4166), np.float64(0.0031), np.float64(0.7067)) t/s 779.548
+   y,R,t,s,A (np.float64(855.4), 12.3639, np.float64(2.4283), np.float64(0.0031), np.float64(0.7067)) t/s 783.323
+   y,R,t,s,A (np.float64(938.9), 20.8407, np.float64(2.4351), np.float64(0.0031), np.float64(0.7067)) t/s 785.516
+   y,R,t,s,A (np.float64(1022.7), 35.2283, np.float64(2.4391), np.float64(0.0031), np.float64(0.7067)) t/s 786.806
+   y,R,t,s,A (np.float64(1109.2), 60.6048, np.float64(2.4415), np.float64(0.0031), np.float64(0.7067)) t/s 787.581
+   y,R,t,s,A (np.float64(1128.6), 68.4562, np.float64(2.4419), np.float64(0.0031), np.float64(0.7067)) t/s 787.71
