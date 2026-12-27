@@ -284,6 +284,101 @@ I reached these charges at a = 7.7 to 8.9 by raising the charge from the 1.10 so
 
 **Process note.** One core throughout, one large job at a time; I paused the running job while measuring. Total time 1 hour 45 minutes.
 
+## Another edge field
+
+**Unfinished.** I paused this for the light scalar check. What follows is what I have so far. All NUMERICAL unless marked.
+
+**n = 3, onset.** A separate linear calculation on scalar-free solutions, on two grids, gives onsets at a = 3.5435 (1.02 q_W), 3.4618 (1.05) and 3.0869 (1.20). Putting those amplitudes into the finer grid returns the charges to 3e-6. The slower fall-off needed a larger box but no other change: at n = 3 the weak-field potential is known exactly and is smooth at infinity, and the code matches it to 9e-4.
+
+**n = 3 at 1.02 q_W: ends in a throat.** No fold. Last solution a = 5.0592 at redshift 3e-8, with r = 0.7063. Extrapolated end: a = 5.0606 +- 0.0005 and **r = 0.7067 +- 0.0001**, the same r as for n = 8. The star at the bottom also matches n = 8 (scalar 0.2837, K 314.0, q^2 A^2/h 44.93 in both). At n = 8 the end is at a = 9.677. This is the coarse grid; a middle-grid check at the last solution gives a = 5.05925 against 5.05922.
+
+**n = 3 at 1.05 q_W:** no fold so far, throat growing at a = 5.533. Not settled.
+
+**n = 3 at 1.20 q_W:** followed from onset to a = 6.06 with no fold. Not finished.
+
+**n = 8 at 1.15 q_W: carries on**, to a = 35.05 on three grids. No fold and no throat of fixed size. The redshift there is 2.0e-8 and its local power of a is -17.35. The flat Lifshitz state gives -17.24.
+
+**Is the area radius fair in the 1.12 throat? No.** I wrote the method down before looking at the number. I solve for the scalar's lowest mode on the actual out-of-round surface, using the local field strength, the local AdS2 radius and the surface's own shape. That gives nu^2, which I turn into the radius a round throat would need to have the same nu^2.
+
+| solution | area radius | nu^2 from the area radius | nu^2 on the true shape | nu^2 read off the scalar's own fall-off | radius the test sees |
+|---|---|---|---|---|---|
+| 1.12, a = 21.72 | 2.211 | +0.014 | -0.031 | -0.030 | 1.99 |
+| 1.12, a = 22.17 | 2.262 | +0.023 | -0.018 | -0.018 | 2.05 |
+| 1.10, a = 15.17 | 1.436 | +0.001 | -0.010 | -0.010 | 1.417 |
+| 1.02, a = 9.675 | 0.706 | +0.046 | +0.042 | +0.043 | 0.704 |
+
+- The first row agrees on three grids to 0.003 in the radius. The scalar gathers round the equator, where the test is least favourable, and that accounts for nearly all of the change.
+- **This corrects two statements above.** By this measure neither the 1.10 throat nor the 1.12 throat has yet passed the smallest allowed radius (1.4344 and 2.1365). I had said both had, using the area radius.
+- It also means the 1.12 end is less certain than I wrote. A better statement is a = 22.8 +- 0.5 and r = 2.32 +- 0.06. That is an estimate, not an ending I reached.
+
+## Light scalar check
+
+Added in a third follow-up. Delta = 2, n = 8, zero temperature, charge lowered at fixed a. All NUMERICAL. One agent, not refereed.
+
+**What I had already seen.** Before this task I had read published values of peak K for n = 8, Delta = 2 at a = 8.5 off a curve in the paper: 407, 618, 870 and 1547 at 1, 0.98, 0.97 and 0.96 q_W. They are in "The two known mismatches" below. That may well be the figure I was asked not to read, so part 3 is not blind. I had also seen 753 from the earlier code at a = 8.5. I had seen nothing about where the branch ends at a = 9 to 12, so parts 1 and 2 are blind.
+
+### 1. a = 10.0
+
+**The branch ends in a fold at 0.9818 q_W.** I went round it on three grids. K is about 30000 there and still smooth. Past the fold the charge rises again and K keeps climbing, to 1.2 million at 0.993 q_W. So the branch turns round before anything blows up.
+
+| q/q_W | coarse | middle | fine |
+|---|---|---|---|
+| 1 | 2570 | 2558 | 2553 |
+| 0.99 | 5074 | 5044 | 5036 |
+| 0.985 | 9325 | 9268 | 9252 |
+| 0.9822, before the fold | 19900 | 20100 | 19800 |
+| **fold** | **0.98177**, K 30200 | **0.98178**, K 30100 | **0.98179**, K 29700 |
+| 0.9819, after the fold | 40000 | 40600 | 39600 |
+
+- The two rows next to the fold are at slightly different charges on each grid (0.98217 to 0.98220, and 0.98191 to 0.98194), and K is steep there. The fold comes from fitting the charge along the branch between those two solutions. A second middle-grid run with steps a third of the size gives 0.98182. I quote 0.9818 +- 0.0001.
+- Grids at the fold are 25 x 72, 31 x 90 and 39 x 112 (angle by radius), rebuilt as the star shrinks.
+- Middle grid along the way: K = 2696, 2994, 3308, 3884, 5092, 7890 and 20130 at 0.9990, 0.9972, 0.9955, 0.9932, 0.9898, 0.9860 and 0.9822 q_W.
+
+### 2. Other amplitudes (middle grid)
+
+| a | K at q_W | fold at q/q_W | K at the fold |
+|---|---|---|---|
+| 9.0 | 1305 | 0.9747 | 11000 |
+| 9.5 | 2012 | 0.9814 | 19000 |
+| 10.0 | 2558 | 0.9818 | 30000 |
+| 11.0 | 2550 | 0.9736 | 64000 |
+| 12.0 | 1989 | 0.9601 | 94000 |
+
+- Every one is a fold, gone round, with K still rising afterwards.
+- The fold charge is highest near a = 10 and lower on both sides. So I would expect that, just below 0.98 q_W, a branch followed up in a from its onset stops short of a = 10, and that a separate family exists at larger a. I did not run that here.
+- At a = 8.5 I had not reached a fold by 0.9573 q_W, where K is 3300. I stopped there, as it was not asked for.
+- I followed only the branch connected to q_W at each a. I did not search for others below the fold.
+
+### 3. a = 8.5 at exactly q_W
+
+| grid | peak K | z of the peak |
+|---|---|---|
+| 21 x 49 | 777 | 1.493 |
+| 26 x 62 | 763.8 | 1.496 |
+| 33 x 77 | 762.9 | 1.496 |
+| 39 x 92 | 763.0 | 1.496 |
+
+**Peak K = 763, on the axis r = 0 at z = 1.496**, at the same place as the star of scalar. I read it from a smooth curve through the axis values. The earlier 757 to 761 in this report came from the largest value at a grid point.
+
+**Definition.** K = R_abcd R^abcd, the full Riemann tensor contracted with itself, in units where the AdS radius is 1. Empty AdS gives 24. Nothing is subtracted or rescaled.
+
+**Checks on exact metrics.** I fed two metrics into the same routine and compared with a separate symbolic calculation:
+- the extremal flat charged black hole, f = 1 - 4 z^3 + 3 z^4, for z up to 0.78: agrees to 7e-5 on a coarse grid and 7e-6 on a finer one, on and off the axis;
+- a made-up metric that depends on both z and r, with K from 24 to 31: agrees to 6e-7 and 4e-8.
+
+### 4. Are these true solutions?
+
+| check | result on the middle grid |
+|---|---|
+| squared DeTurck vector, largest anywhere | 1e-7 or less for a = 9 to 11; 3e-5 at worst at a = 12, near the fold |
+| largest leftover in the equations at the grid points | 2e-6 or less |
+| trace of Einstein's equations, using the true Ricci scalar with no gauge term, divided by sqrt(K) | 5e-4 or less for a = 9 to 11, 1e-3 at a = 12. At a = 10 it falls from 3e-3 to 3e-4 to 4e-5 over the three grids |
+| nodes | the scalar, with its boundary fall-off divided out, has one sign everywhere. Its smallest value is 1 to 2% of its largest |
+| source | the scalar is written as z^2 times a smooth function, so a source term proportional to z cannot appear. As a check, a fit near the boundary gives source over response of 4e-3, 4e-4 and 6e-5 on the three grids at a = 10 (in units of the AdS radius and the profile's width) |
+| other coordinates | I re-solved 0.985 q_W, a = 10 in the polar coordinates centred on the star: K = 9275 against 9252 |
+
+The second coordinate system shares the routine for the field equations with the first, so it tests the coordinates and grids but not the equations. The trace test and the exact-metric test cover part of that gap.
+
 ## Grids
 
 Folds at q_W (old coordinates, see Method). Points are angle by radius at the start of each run.

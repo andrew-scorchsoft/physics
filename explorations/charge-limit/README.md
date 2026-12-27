@@ -141,7 +141,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 **The deciding test, done on 27 December 2026.** NUMERICAL, not refereed. We committed [what we expected](PREDICTION-THROATS.md#the-deciding-test-27-december-2026) first, for Δ = 8, and the agent wasn't told it:
 - **Above the line, at 1.16 and 1.20 times the weak gravity charge, the solutions carry on.** They reach strengths of 48.4 and 49.8 without ending, more than three times the ending at 1.10. A small star at the bottom stops changing, while the space above it keeps growing at the rate the flat solution predicts, to about 2%.
 - **Below the line, at 1.12, a throat grows again,** and seems to end near strength 22.5.
-- **One number missed.** We predicted a throat radius of 2.137 at 1.12, and the longest throat has 2.26. It isn't round yet, which may be why. [All the scores](PREDICTION-THROATS.md#how-the-deciding-test-went-27-december-2026).
+- **One number missed.** We predicted a throat radius of 2.137 at 1.12, and the longest throat has an average radius of 2.26. It isn't round. The radius that its stability depends on is 2.05 and still growing, so this one is undecided. [All the scores](PREDICTION-THROATS.md#how-the-deciding-test-went-27-december-2026).
 
 **It explains somebody else's numbers.** A 2012 paper on heavy charged stars ([1209.2378](https://arxiv.org/abs/1209.2378)) has largest masses and a starting charge that aren't explained there. We predicted that the masses were throat endings. An agent who wasn't told found just that, and our round problem gives the same sizes to about four figures. It also gives the paper's starting charge: 0.5576 against 0.558. [Details](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026). NUMERICAL, not refereed.
 
@@ -156,7 +156,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **Also running, 27 December 2026:**
 - **Time:** finished, see below.
-- **Light particles at strong fields:** first map finished, and [it disagrees with the 2017 paper](light/README.md). Being checked by a second code.
+- **Light particles at strong fields:** [it disagrees with the 2017 paper](light/README.md), and a second code agrees with ours. A referee is finding out why.
 - **Why:** finished, see below.
 - **Fermions:** the first test is finished, see below. A second agent worked it out from scratch and agrees.
 
@@ -181,7 +181,7 @@ Two different things have to hold for smooth solutions to carry on at any streng
 | Δ = 8 at 1.05 and 1.10 times that charge also stops | **Right at 1.05,** near 10.73 in the repeat (one grid). At 1.10 it was still going at 14.45, so undecided |
 
 **What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
-- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test. **Result:** they come back at 11.30, in one code. [Details](light/README.md).
+- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test. **Result:** they come back at 11.30. Two codes agree on the curve behind this, and three published curves don't. [Details](light/README.md).
 - Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
 
 We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.
