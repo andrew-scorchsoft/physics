@@ -5,7 +5,8 @@
 # results: the R ids behind it. Use anomalies = ["A02"] or claims = ["C07"] for faults in published work
 # search:  full (citation lists read or several separate searches, and the closest papers opened) | light | none. Say what and when in searched
 # paper:   the ID of our paper it's in, or: worth writing | maybe | no. Anything "worth writing" goes in a [[write]] block
-# tell:    whose question it answers, or whose paper it affects, and whether Andrew has written to them. Leave it out if nobody
+# tell:    whose question it answers, or whose paper it affects, and whether Andrew has written to them. Leave it out if nobody.
+#          Most finds don't justify an email. The tests are in OUTBOX.md, under "Before we email anyone"
 #
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
@@ -51,7 +52,7 @@ search = "full"
 searched = "27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. No MathSciNet, and we can't claim to have covered the large literature on random wave equations."
 paper = "worth writing"
 paper_note = "A blind agent proved it too, and it answers part of a question asked in print. Needs R101 beside it to say what escapes."
-tell = "Kaneko, who asked for the reason behind the growth. Not sent."
+tell = "Kaneko, who asked for the reason behind the growth. Worth considering once the paper's last checks are done."
 
 [[find]]
 id = "N02"
@@ -65,7 +66,7 @@ search = "full"
 searched = "26 December 2026: arXiv, the web, GitHub and papers citing the closest ones, then a second search in different words. We couldn't get the papers citing 1012.5043. Low-degree tests and 2-to-2 games got only a light look."
 paper = "F01"
 paper_note = "It's the paper's main theorem."
-tell = "Van Dam, Gill and Grunwald, who raised the question in 2003. Not sent."
+tell = "Van Dam, Gill and Grunwald, who raised the question in 2003. No email planned: nothing they published needs correcting."
 
 [[find]]
 id = "N03"
@@ -174,7 +175,7 @@ search = "full"
 searched = "26 December 2026: arXiv listings, INSPIRE errata and citation lists for the failing papers, a pool of 396 related papers, and web searches for corrections. Not every citing paper was opened, and two journal versions couldn't be."
 paper = "worth writing"
 paper_note = "A short list of corrections with exact examples would be practical. The authors should be told first, and nobody has contacted them."
-tell = "The authors of each list, before any paper. Not sent."
+tell = "The authors of each list, before any paper. Worth considering one at a time, after the last checks."
 
 [[find]]
 id = "N11"
@@ -201,7 +202,7 @@ search = "full"
 searched = "26 December 2026: arXiv, the papers citing it on INSPIRE, Crossref and the web, plus two theses searched in full text. We found no earlier correction."
 paper = "worth writing"
 paper_note = "A short, narrow comment is drafted. The authors haven't been asked, so write to them first."
-tell = "Nie and co-authors, before any comment is published. Not sent."
+tell = "Nie and co-authors, before any comment is published. Worth considering after one more independent check."
 
 [[find]]
 id = "N13"
@@ -282,7 +283,7 @@ search = "light"
 searched = "26 December 2026: arXiv, indexed GitHub pages and the web, including charged stable planar branes, scalar hair, minimum work and horizon area."
 paper = "G06B"
 paper_note = "G06B has the older range of 73.45% to 75.40%. The tighter range is only in explorations/shear-gap, so G06B could have a new version."
-tell = "Mohsenvand, whose question it partly answers. Not sent."
+tell = "Mohsenvand, whose question it partly answers. No email planned: the exact limit is still unknown."
 
 [[find]]
 id = "N19"
@@ -661,7 +662,7 @@ search = "light"
 searched = "December 2026: we didn't find the shift described in the papers opened. No dedicated search is recorded."
 paper = "no"
 paper_note = "A line to the survey team would be enough."
-tell = "The Dark Energy Survey team. Not sent."
+tell = "The Dark Energy Survey team. No email planned: we saw no effect on distances, and they've described the likely cause."
 
 [[find]]
 id = "N48"
@@ -763,7 +764,7 @@ ours = "Differentiating their own Eq. (60) gives M/2r⁴ where the text has M/4r
 search = "none"
 paper = "no"
 paper_note = "A one-line correction. The authors haven't been told."
-tell = "Its authors. We haven't written to them."
+tell = "Its authors. No email planned: it's one sentence about one example."
 
 [[skip]]
 result = "R03"

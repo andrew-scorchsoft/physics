@@ -60,6 +60,37 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 - **If they agree:** ask whether they plan a correction, and credit them if we write it up. Then update R104, N08 in [NEW.md](NEW.md) and the claim about their paper in [CLAIMS.md](CLAIMS.md).
 - **If they don't:** find out which step fails. If it's ours, mark R104 FALSE, and recheck R103, which uses the same anomaly.
 
+## Before we email anyone
+
+We want to help physics move forward. Sometimes that means telling someone about an error in a paper or a dataset, or a small finding they'd value. But every message lands on a busy person who has given years to their subject. Many physicists are probably already getting AI-written messages from people outside the field, and that must be frustrating. So an email has to earn their time.
+
+**Only suggest one if it passes one of these tests**
+1. **We're very sure, and it matters.** We've tried hard to prove ourselves wrong and failed, and the problem affects results that people use or rely on.
+2. **We're less sure, but a lot is at stake.** If we're right, the value to physics clearly outweighs the risk of wasting their time. The message must say plainly how unsure we are.
+
+Answering a question they asked in print is a good reason to write, but the answer still has to pass a test.
+
+**Don't email about** typos, slips that change nothing, ideas with no checked result, or anything they've already corrected. Don't ask strangers to review our work, endorse it or promote it. Put it in [NEW.md](NEW.md) instead, where anyone can find it.
+
+**Check these first**
+- A fresh agent has tried to prove us wrong, and has checked every fact in the message.
+- We've read the latest version of their paper, including the parts that count against us, and quoted its scope fairly.
+- We've looked for a correction, and for anyone who has already pointed it out.
+- We've said what we couldn't check.
+- We aren't already waiting for a reply from the same person.
+
+**How to write it**
+- Keep it short. Say exactly where to look: the section, equation or row.
+- Give them something they can check in a few minutes.
+- Say that AI was used, that Andrew isn't a specialist and that no specialist has checked it.
+- Ask a question. Don't announce a verdict. Say what isn't affected, and leave room for us to be wrong.
+- Read the page we link to as if we were them. Fix anything rude, overstated or confusing first.
+- Don't press for a reply. If none comes, leave it there. Silence doesn't mean they agree.
+
+**Andrew decides, and Andrew sends.** An agent may suggest a message and draft it, with a line on which test it passes and what could be wrong with it. If it's borderline, don't send it. Write to people one at a time about one thing, never in bulk.
+
+If they reply, thank them, whatever they say. If they show we're wrong, fix our records the same day.
+
 ## When you add a message
 
 1. Give it the next M number, and fill in the same points while you still have the context.

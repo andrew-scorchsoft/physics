@@ -104,7 +104,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. No MathSciNet, and we can't claim to have covered the large literature on random wave equations.
 - **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Paper:** A blind agent proved it too, and it answers part of a question asked in print. Needs R101 beside it to say what escapes.
-- **Who we should tell:** Kaneko, who asked for the reason behind the growth. Not sent.
+- **Who might want to know:** Kaneko, who asked for the reason behind the growth. Worth considering once the paper's last checks are done.
 - **The full record:** [R100](RESULTS.md#r100)
 
 <a id="n02"></a>
@@ -117,7 +117,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** A proof that the known ceiling is reached, and the game that reaches it, which classical players win with chance at most d^(-1+o(1)). It needs the two settings to be correlated with each other. The sizes needed are far too big to test.
 - **What we searched:** 26 December 2026: arXiv, the web, GitHub and papers citing the closest ones, then a second search in different words. We couldn't get the papers citing 1012.5043. Low-degree tests and 2-to-2 games got only a light look.
 - **Paper:** It's the paper's main theorem.
-- **Who we should tell:** Van Dam, Gill and Grunwald, who raised the question in 2003. Not sent.
+- **Who might want to know:** Van Dam, Gill and Grunwald, who raised the question in 2003. No email planned: nothing they published needs correcting.
 - **The full record:** [R59](RESULTS.md#r59), [R60](RESULTS.md#r60)
 
 <a id="n03"></a>
@@ -166,7 +166,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We show that 34,045 listed distances follow the source ratio with a slope of about +5 where the source's formula gives -5, while the southern 6dF galaxies give -5. Raw galaxy sizes show the same reversal without using anyone's formula. A separate agent confirmed it from its own downloads, in the journal's table as well as VizieR's. The authors' own database may already be right, and we haven't seen it. A separate test using galaxy motions failed to confirm the fault, and one published comparison leans the other way.
 - **What we searched:** 26 December 2026: three web searches for an erratum, a sign error or a reversal, plus one for the database's notes. No correction notice found. We've written to an author and are waiting.
 - **Paper:** A short note would help users, but wait for the author's reply and a look at the original database first.
-- **Who we should tell:** Cullan Howlett. Sent on 26 December 2026, see [M02](OUTBOX.md#m02).
+- **Who might want to know:** Cullan Howlett. Sent on 26 December 2026, see [M02](OUTBOX.md#m02).
 - **The full record:** [A02](ANOMALIES.md#a02)
 
 <a id="n07"></a>
@@ -193,7 +193,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 27 December 2026: the text of 30 of the 33 papers citing 2207.10700, Crossref, arXiv, Zenodo and the web, with no correction found. We couldn't open the 1990s source that the published statement cites.
 - **Weak point:** The mathematics behind it is mostly known, and an even number was already an old rule of thumb. We couldn't open the 1990s source that the published opposite statement cites.
 - **Paper:** It disputes a line in a published paper. The authors should hear about it, once someone has opened the source they cite.
-- **Who we should tell:** Davighi, Gripaios and Lohitsiri. Sent on 27 December 2026, see [M03](OUTBOX.md#m03).
+- **Who might want to know:** Davighi, Gripaios and Lohitsiri. Sent on 27 December 2026, see [M03](OUTBOX.md#m03).
 - **The full record:** [R104](RESULTS.md#r104)
 
 <a id="n09"></a>
@@ -207,7 +207,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 26 and 27 December 2026: INSPIRE citing lists for the closest papers, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. We haven't read all the old scans of free-fermion and lattice models, the likeliest place for a miss.
 - **Weak point:** Perturbative only. A first model with 11 turned out to be a bug and is marked FALSE. We found no earlier string example, but a published six-dimensional theory with no known string origin would give the same content.
 - **Paper:** It answers a question in a published paper. Pair it with R103.
-- **Who we should tell:** Baykara, Hamada, Tarazi and Vafa, who asked whether a symmetry explains the even counts. Wait until the model is more than a computer result.
+- **Who might want to know:** Baykara, Hamada, Tarazi and Vafa, who asked whether a symmetry explains the even counts. Wait until the model is more than a computer result.
 - **The full record:** [R102](RESULTS.md#r102)
 
 <a id="n10"></a>
@@ -220,7 +220,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** Exact counterexamples to the lists in 2203.11462, 1907.07153, 2111.08582, 2606.26752, the 341 papers (2206.05024 and 2002.08758) and 2011.11262, where we find a fault left after the erratum. Exact falling directions for the couplings printed in 2612.12540, 1401.3345 and 2501.14669 (Appendix D). All at the simplest level of calculation. One of those papers calls its numbers somewhat arbitrary, and another says its appendix has little bearing on its results. Our reading of the erratum hasn't been refereed.
 - **What we searched:** 26 December 2026: arXiv listings, INSPIRE errata and citation lists for the failing papers, a pool of 396 related papers, and web searches for corrections. Not every citing paper was opened, and two journal versions couldn't be.
 - **Paper:** A short list of corrections with exact examples would be practical. The authors should be told first, and nobody has contacted them.
-- **Who we should tell:** The authors of each list, before any paper. Not sent.
+- **Who might want to know:** The authors of each list, before any paper. Worth considering one at a time, after the last checks.
 - **The full record:** [R33](RESULTS.md#r33), [R91](RESULTS.md#r91)
 
 <a id="n11"></a>
@@ -247,7 +247,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 26 December 2026: arXiv, the papers citing it on INSPIRE, Crossref and the web, plus two theses searched in full text. We found no earlier correction.
 - **Weak point:** The number depends strongly on gamma: at 0.99 it is 4.9e-6. No physicist has checked it, and the paper's authors haven't been asked.
 - **Paper:** A short, narrow comment is drafted. The authors haven't been asked, so write to them first.
-- **Who we should tell:** Nie and co-authors, before any comment is published. Not sent.
+- **Who might want to know:** Nie and co-authors, before any comment is published. Worth considering after one more independent check.
 - **The full record:** [R47](RESULTS.md#r47)
 
 <a id="n13"></a>
@@ -272,7 +272,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We spotted the mismatch, and a referee confirmed it. The likely cause is a missing 10^-2 when the result was rescaled, which fits the arithmetic exactly but is our best guess. The wrong value went into the average. By our estimate the average barely moves, from 4.20 to 4.16, but its error is nearly twice as big as it should be. A scan of the other averaged entries found no more slips of this kind.
 - **What we searched:** 26 December 2026: the Particle Data Group's live site and its list of corrections, where it didn't appear. We've written to them and are waiting.
 - **Paper:** A correction to the table is all it needs.
-- **Who we should tell:** The Particle Data Group. Sent on 26 December 2026, see [M01](OUTBOX.md#m01).
+- **Who might want to know:** The Particle Data Group. Sent on 26 December 2026, see [M01](OUTBOX.md#m01).
 
 <a id="n15"></a>
 ### N15 · If the two sides of a Bell test choose their settings independently, the evidence per run is at most half the entanglement, and we found a game that gets at least a sixth.
@@ -321,7 +321,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** A tighter limit from the stability test, and a family of examples showing that it can't be lowered much further. The electrical part of the energy must also exceed 10.14% of the thermal part. It covers one class of theories, one pair of invented readings, and uniform disturbances only. The exact best limit is still unknown.
 - **What we searched:** 26 December 2026: arXiv, indexed GitHub pages and the web, including charged stable planar branes, scalar hair, minimum work and horizon area.
 - **Paper:** G06B has the older range of 73.45% to 75.40%. The tighter range is only in explorations/shear-gap, so G06B could have a new version.
-- **Who we should tell:** Mohsenvand, whose question it partly answers. Not sent.
+- **Who might want to know:** Mohsenvand, whose question it partly answers. No email planned: the exact limit is still unknown.
 - **The full record:** [R56](RESULTS.md#r56), [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
 
 <a id="n19"></a>
@@ -692,7 +692,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** The size and pattern of the shift in the released positions. It's 0.13 arcseconds in the middle of the range, up to 0.96, and the same for each chip and season. A check on 175 hosts against Pan-STARRS suggests that the supernova positions are wrong and not the hosts.
 - **What we searched:** December 2026: we didn't find the shift described in the papers opened. No dedicated search is recorded.
 - **Paper:** A line to the survey team would be enough.
-- **Who we should tell:** The Dark Energy Survey team. Not sent.
+- **Who might want to know:** The Dark Energy Survey team. No email planned: we saw no effect on distances, and they've described the likely cause.
 - **The full record:** [A04](ANOMALIES.md#a04)
 
 <a id="n48"></a>
@@ -789,7 +789,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Amrahi, Asadi and Taghinavaz (arXiv:2305.00298, Eqs. 61 and 62) say the squared speed of chaos is at least 1/3 for every such black hole.
 - **What we add:** Differentiating their own Eq. (60) gives M/2r⁴ where the text has M/4r⁴. With that, the speed of chaos falls to zero at the highest charge. It concerns one sentence about one example, and we haven't tested their other results.
 - **Paper:** A one-line correction. The authors haven't been told.
-- **Who we should tell:** Its authors. We haven't written to them.
+- **Who might want to know:** Its authors. No email planned: it's one sentence about one example.
 - **The full record:** [C07](CLAIMS.md#c07)
 
 ## What we left out, and why
