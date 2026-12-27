@@ -89,7 +89,17 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **One loose end is half tied.** This second code also runs past the published maximum strengths for two fields, as the first did. So the published table may be a little low, though we haven't shown that.
 
-**Next:** repeat the Δ = 8 ending with the other code, without telling that agent the answer, and try to build the hovering black hole with the particle around it.
+## Can a hidden black hole take over?
+
+**27 December 2026. NUMERICAL, one agent, one code, not checked independently.** [Report](hover/REPORT.md). This tests the strongest objection above.
+
+- **One can exist there.** The agent built static black holes hovering above the edge just past the point where the smooth solutions end, with and without the particle around them. The ones with the particle were followed from strength 7.256 to 7.87. The coldest ones are rough.
+- **Whether one forms isn't known.** By the agent's energy estimate, the smooth solution at its end already has slightly less energy than every black hole without the particle, so it shouldn't be able to turn into one of those (ARGUED). Only a small black hole with the particle around it might be reachable, and the energy gap there is no bigger than the error.
+- **Its check against a published curve** is close but not exact: the same shape, shifted by about 0.3% in strength. The cause wasn't found.
+
+**So this isn't evidence against censorship.** What we can say, if the ending at Δ = 8 survives the repeat, is that the weak gravity charge doesn't guarantee a *smooth* solution with no black hole. We can't say that it fails to hide singularities, or that it's enough to. Only following the real thing through time would settle that.
+
+**Next:** the repeat of the Δ = 8 ending with the other code is running, by an agent that hasn't been told the answer. If the ending holds, the next step is a calculation that follows the field through time as it's slowly turned up.
 
 ## What each outcome would mean
 
