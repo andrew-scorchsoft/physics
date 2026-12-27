@@ -164,6 +164,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R202](#r202) | For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R203](#r203) | A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R204](#r204) | Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R205](#r205) | At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R206](#r206) | At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R207](#r207) | For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -1573,7 +1576,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The gain vanishes to second order after subtracting the baseline. The two weighted receiver factors change the long-angle decay of the correlation from inverse first power to inverse fifth power. A ball calculation excludes zero response.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only.
-- **Used in:** [D78](DIRECTIONS.md#d78)
+- **Used in:** [D78](DIRECTIONS.md#d78), [D80](DIRECTIONS.md#d80)
 - **Source:** [G21](PAPERS.md#g21)
 
 <a id="r204"></a>
@@ -1584,5 +1587,35 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Recompensate the last integral, control its mixed drift and use a change of intensity on the ordered remainder. An auxiliary density comparison gives an absolute mean shift Oη(L^(−1+η)) for every η > 0.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only.
-- **Used in:** [D78](DIRECTIONS.md#d78)
+- **Used in:** [D78](DIRECTIONS.md#d78), [D80](DIRECTIONS.md#d80)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r205"></a>
+### R205 · 🔢 Numerical
+
+**At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving.**
+
+- **Why:** A bounded estimator inserts one or two endpoint pairs and sometimes two positive paths. The signed solver still counts all paths. An analytic cutoff allowance and product tests applied to 32 million fresh draws include rare amplitudes. Recompilation reproduced all blocks.
+- **Weak point:** Sampling inference under independent draws and exact arithmetic. Computational checks do not enclose floating-point error or protect against generator defects. This is one finite geometry away from the logarithmic band.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r206"></a>
+### R206 · ✅ Proved
+
+**At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts.**
+
+- **Why:** A polynomial bounds the surviving Fourier modes. Conditional last-vertex moments and a tail bound control the signed response, and a restricted event bounds the single variance below. Together with R205 even the best deterministic unit-mass angular average misses 10% at 99% confidence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The incremental bound is deterministic and computer assisted. The absolute percentage saving still uses R205. The result concerns deterministic linear weights and a specific density. AI review only.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r207"></a>
+### R207 · ✅ Proved
+
+**For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4).**
+
+- **Why:** Couple the two point sets, compare their damped resolvents and sum the differences of all ordered operations. The first two radial cancellations control the mean. The constant-density comparison follows by exact rescaling.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only.
+- **Used in:** [D80](DIRECTIONS.md#d80)
 - **Source:** [G21](PAPERS.md#g21)

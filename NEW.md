@@ -65,6 +65,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N108](#n108) | Many orientations on one sprinkling recover the same signal when a single orientation fails | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N113](#n113) | A directional component stays measurable after the ordinary angular mean fails | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N114](#n114) | A change visible in the points can leave wave thresholds unchanged | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N115](#n115) | How much all the angles can save on a finite sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N116](#n116) | A stability range for smooth changes in sprinkling density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1096,6 +1098,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 4, Section 17. The statement concerns threshold tests on the standardised scalar.
 - **Who might want to know:** For researchers modelling inhomogeneous sprinklings. No separate contact planned.
 - **The full record:** [R204](RESULTS.md#r204)
+
+<a id="n115"></a>
+### N115 · How much all the angles can save on a finite sample
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** For one feasible detector setting, evaluate two perpendicular pairs before spending time on finer grids. The signed covariance sampler controls rare paths and can be compared with ordinary sampling.
+- **Closest earlier work:** Poisson insertion, shared-vertex decompositions of two polymer paths, group projection and bounded product tests all have precedents. R201 only estimated the variance ratio.
+- **What we add:** We found no earlier example of this bounded path-pair estimator for the complete count inverse or the all-count angular residual bound. Together they exclude the proposed 10% saving in this class at 99% confidence.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR5.md for signed path and sampling comparisons.
+- **Paper:** Version 5, Section 14. The computer-assisted residual bound is separate from the confidence calculation.
+- **Who might want to know:** For researchers simulating fluctuations of signed inverses on one point set. Retain for specialist review.
+- **The full record:** [R205](RESULTS.md#r205), [R206](RESULTS.md#r206)
+
+<a id="n116"></a>
+### N116 · A stability range for smooth changes in sprinkling density
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Separate the power of a point-pattern test from the robustness of the wave threshold, even when the full sample readily distinguishes the two intensities.
+- **Closest earlier work:** Thinning couplings and perturbations of Poisson expectations are established. R204 controls sublogarithmic score energy without fixed smoothness.
+- **What we add:** We found no earlier example of the polynomial stability range for this full causal-set inverse at fixed nominal calibration. The homogeneous rescaling is a direct control calculation.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR5.md for intensity and common-noise comparisons.
+- **Weak point:** The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only.
+- **Paper:** Version 5, Section 17. The sharp scale of a spatially varying response remains open.
+- **Who might want to know:** For work on inhomogeneous sprinklings. No separate contact planned.
+- **The full record:** [R207](RESULTS.md#r207)
 
 ## What we left out, and why
 

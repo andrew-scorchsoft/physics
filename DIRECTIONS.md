@@ -16,7 +16,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D77 · Can the finite angular saving be bounded including unseen tails?](#d77)
+- [D80 · When does a transverse quadrupole move the wave threshold?](#d80)
 
 ## All candidates
 
@@ -77,8 +77,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Done | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
 | Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Done | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
 | Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Done | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
-| Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Next | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
-| Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Idea | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
+| Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
+| Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Next | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
 
 ## How scoring works
 
@@ -957,30 +958,48 @@ If a small anisotropy changes the continuum signal, when does the bias of a rota
 <a id="d77"></a>
 ### D77 · Can the finite angular saving be bounded including unseen tails?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two?
 
 - **Why it matters:** First priority after G21 v4. This would turn a reproducible empirical comparison into a reliable design rule.
 - **First step:** Bound the signed difference of the dispersion and 0.1 times the second moment on the same configurations. Use the positive phase increments to isolate the extra cost of higher harmonics, keeping the mean correction.
 - **What would kill it:** If the residual tail bound exceeds the measured margin of about one percentage point, report the resulting interval and identify the event class preventing a decision.
+- **How it ended:** R205 and R206. The 99% interval for eight orientations is 8.91–9.08%. Two capture 97.34–98.65% of that reduction. Continuous averaging adds less than 0.002 percentage points deterministically.
 - **Grows from:** [G21](PAPERS.md#g21), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202)
 - **What we saw:** The two samplers agree on a gain near 9%, yet the bounded conditional score exceeds 52%. A sufficiently small number of high-amplitude events could change the variance verdict.
 - **Closest published work:** G21 v4 measures the full variance empirically. R202 bounds a different geometry and scale. The ultrasound coherence factor alone does not control this variance. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on finite angular tests and signed paths.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
 <a id="d78"></a>
 ### D78 · Which intensity changes move the wave transition?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band?
 
 - **Why it matters:** Second priority after G21 v4. Locate the boundary between a geometry detectable only by a richer observation and a change that matters to the scalar wave threshold itself.
 - **First step:** Test a proportional to √log L. Retain explicit constants in the two remainder exponents and compare with a direct calculation using the perturbed compensator.
 - **What would kill it:** A loss of a likelihood bound alone is no evidence of a change of law. Require a controlled response or a wider interval of stability.
+- **How it ended:** R207. Stability through a ≤ L^(1−δ) in absolute value for smooth profiles. A uniform multiplier 1+b/X changes the limiting spread by exp(γb/4).
 - **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204)
 - **What we saw:** With a growing more slowly than √log L the full point-pattern score can separate the laws while all scalar thresholds have vanishing power above size.
 - **Closest published work:** G21 v4 controls sublogarithmic score energy. General Poisson perturbation and affine composition estimates by themselves do not give the response scale. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on changing intensity and growing scores.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d80"></a>
+### D80 · When does a transverse quadrupole move the wave threshold?
+
+**Not scored yet · Next**
+
+For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
+
+- **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
+- **First step:** Differentiate the resolvent and the ordered isometry in the profile and project onto the angular harmonic before estimating. For the continuous mean the rotation by π/2 also exchanges the two signs of the profile, so start with the second variation there.
+- **What would kill it:** A diverging upper bound is insufficient. Require a nonzero coefficient with a controlled remainder or a wider rigorous stability interval.
+- **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
+- **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
+- **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR5.md for Poisson perturbations and common-noise comparisons.
 
 ## Add a direction
 

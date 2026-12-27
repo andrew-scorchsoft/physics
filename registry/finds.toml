@@ -1130,3 +1130,31 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on l
 paper = "G21"
 paper_note = "Version 4, Section 17. The statement concerns threshold tests on the standardised scalar."
 tell = "For researchers modelling inhomogeneous sprinklings. No separate contact planned."
+
+[[find]]
+id = "N115"
+title = "How much all the angles can save on a finite sample"
+size = "useful"
+results = ["R205", "R206"]
+use = "For one feasible detector setting, evaluate two perpendicular pairs before spending time on finer grids. The signed covariance sampler controls rare paths and can be compared with ordinary sampling."
+closest = "Poisson insertion, shared-vertex decompositions of two polymer paths, group projection and bounded product tests all have precedents. R201 only estimated the variance ratio."
+ours = "We found no earlier example of this bounded path-pair estimator for the complete count inverse or the all-count angular residual bound. Together they exclude the proposed 10% saving in this class at 99% confidence."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for signed path and sampling comparisons."
+paper = "G21"
+paper_note = "Version 5, Section 14. The computer-assisted residual bound is separate from the confidence calculation."
+tell = "For researchers simulating fluctuations of signed inverses on one point set. Retain for specialist review."
+
+[[find]]
+id = "N116"
+title = "A stability range for smooth changes in sprinkling density"
+size = "useful"
+results = ["R207"]
+use = "Separate the power of a point-pattern test from the robustness of the wave threshold, even when the full sample readily distinguishes the two intensities."
+closest = "Thinning couplings and perturbations of Poisson expectations are established. R204 controls sublogarithmic score energy without fixed smoothness."
+ours = "We found no earlier example of the polynomial stability range for this full causal-set inverse at fixed nominal calibration. The homogeneous rescaling is a direct control calculation."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for intensity and common-noise comparisons."
+paper = "G21"
+paper_note = "Version 5, Section 17. The sharp scale of a spatially varying response remains open."
+tell = "For work on inhomogeneous sprinklings. No separate contact planned."
