@@ -205,10 +205,41 @@ notes = "explorations/all-caps"
 [[direction]]
 id = "D13"
 title = "How accurately can noisy shear spectra reveal a horizon?"
-status = "active"
+status = "done"
 question = "Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair?"
 why = "G12 distinguishes exact uniqueness from finite ambiguity. A useful reconstruction also needs a guarantee for noisy data."
-first = "Test whether the geometry assumptions keep poles away from zero uniformly. Compare any bound with direct propagation on the input splines."
+first = "The matching worst-case rates are in R107. R108 gives a frequency scale from scalar stability. R109 finds a shorter ramp on the two input splines."
 kill = "A sequence of allowed geometries with poles approaching zero would defeat the analytic route. Inconsistent independent wave solvers would defeat the proposed pulse test."
 from = ["G12", "R78", "R79", "R80", "C08"]
 spark = "Section 7 of G12 leaves optimisation over other estimators open. Section 8 only gives a sufficient duration."
+closest = "Mohsenvand (2612.01537v2, Sections XX and XXII) studies work bounds and frequency combinations. Riesz and Chebyshev interpolation supply the classical sampling methods."
+searched = "27 December 2026, arXiv, web, GitHub and Zenodo, including queries for matching inverse bounds. See the prior work review in the notes."
+notes = "explorations/noisy-shear"
+outcome = "Matching real and Laplace error orders for a class containing the G12 example. A cosine at half-duration 12 separates the seed pair numerically at normalised error 0.010. No globally shortest duration established."
+verdict = "conditional"
+
+[[direction]]
+id = "D14"
+title = "Put a time budget on shear measurements"
+status = "idea"
+question = "How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work?"
+why = "A precise low-frequency value can require a long observation, while a longer ramp can amplify raw errors after normalisation."
+first = "Bound the difference in raw work over all admissible rates for the two long-tail constructions in D13. Compare with a multi-duration cosine design."
+kill = "An existing sharp result for these data, or an experiment with unbounded gain under the chosen resource constraints."
+from = ["R80", "R107", "R109"]
+spark = "The third harmonic improves the normalised gap but shrinks the raw one at the same duration and net strain."
+closest = "Mohsenvand (2612.01537v2, Section XXV) asks about trial counts and precision for optimised work in a finite band. These would be prescribed ramps."
+searched = "27 December 2026, arXiv, web, indexed GitHub and Zenodo. See the D13 search record."
+
+[[direction]]
+id = "D15"
+title = "Keep the gravity law fixed as precision improves"
+status = "idea"
+question = "Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential?"
+why = "It would separate the intrinsic difficulty of measuring a horizon in a single theory from the freedom to choose a theory."
+first = "Check whether the strict shooting tests force a finite set of branches on compact horizon data. Identify where accumulation could occur."
+kill = "Compactness and isolation at all admissible solutions, or a single action with an accumulating family meeting the spectral bounds."
+from = ["R78", "R107"]
+spark = "The paired solutions in D13 share couplings at each error level, but the construction changes those couplings when the error decreases."
+closest = "Mohsenvand (2612.01537v2, Section XXIII) uses a common smooth theory for work data. G12 fixes a common analytic theory within each pair."
+searched = "27 December 2026, arXiv, web, indexed GitHub and Zenodo for fixed-action ambiguity, noisy shear and inverse scattering."

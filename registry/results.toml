@@ -909,3 +909,29 @@ checked = "author"
 claim = "In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density."
 why = "Add evenly spaced points along one straight path to a random sprinkling. Few enough land in any region to pass the counting rule, but the longest chain follows them. A referee repaired the first version."
 weak = "Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly."
+
+[[result]]
+id = "R107"
+exploration = "explorations/noisy-shear"
+status = "conditional"
+checked = "read"
+claim = "In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units."
+why = "A common disc free of poles controls interpolation. Two horizon constructions match the error rates even with the entire noisy response on the allowed frequencies. A separate agent given the question alone recovered both orders."
+weak = "The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The bound counts readings and places no limit on time. It assumes the G12 wave and stability framework."
+
+[[result]]
+id = "R108"
+exploration = "explorations/noisy-shear/STABILITY.md"
+status = "conditional"
+checked = "read"
+claim = "Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed."
+why = "A scalar trial starting at any depth bounds the optical distance to an exponential tail. A weighted radial flow estimate controls the response there. This also gives finite-pulse error bounds."
+weak = "Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates."
+
+[[result]]
+id = "R109"
+exploration = "explorations/noisy-shear/PULSES.md"
+status = "numerical"
+claim = "A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast."
+why = "Time-domain propagation on three grids and a separate frequency integration agree on both sides of the decision threshold."
+weak = "Two input splines before analytic transfer. The harmonic was selected on these examples. No rigorous global minimum duration or laboratory test."

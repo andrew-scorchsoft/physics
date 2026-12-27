@@ -122,6 +122,7 @@ $$
 $$
 
 The integral is absolutely bounded by $4\int K/A\,dz\le4L^2$. Thus the even part differs from $H$ by at most $H(e^{4|\kappa|^2L^2}-1)\le H/15$ on the disc, using $e^x\le 1/(1-x)$ for $0\le x<1$. In the real-tone error guarantee we can therefore use $bH/120$ in place of $bH$ with this stability-based radius. The calculation uses the smaller disc determined here by stability. The Laplace design also samples the odd part, so it still needs the absolute allowance above.
+
 ## 4. A single tone and a single finite ramp
 
 The same optical estimate can replace the cap in two bounds in [G12's pulse argument](../../papers/gravity/gravity-12/pulse.tex). The integral bounds above imply

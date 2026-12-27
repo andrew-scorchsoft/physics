@@ -46,6 +46,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N26](#n26) | A recent argument that string theory is the only option breaks down with half the supersymmetry, but passes its first test with three quarters. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N27](#n27) | If a weakly coupled theory looks like supergravity in eleven dimensions at low energy, no massive particle in it can couple to two gravitons. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N28](#n28) | A slowly growing network with finite links can't obey relativity exactly, but one built by hand gives the right times over long distances. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N57](#n57) | The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use. | 🔗 Conditional | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -91,6 +92,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
+| **How accurately can noisy shear measurements reveal a horizon?** | [N57](#n57) | A measurement strategy and a matching limit in the same gravity class. Real and Laplace readings lose different amounts of precision. | Check the analytic transfer and stability assumptions independently, distinguish fixed laws from laws varying with the noise, and keep finite-time costs separate. |
 
 ## Details
 
@@ -806,6 +808,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** It's one short example, and the author no longer needs the condition.
 - **The full record:** [R106](RESULTS.md#r106)
 
+<a id="n57"></a>
+### N57 · The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use.
+
+🔗 Conditional · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers extracting viscosity or entropy from gravity models can choose a set of frequencies and calculate the worst error before collecting data.
+- **Closest earlier work:** Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz interpolation and Chebyshev differentiation already give the sampling weights.
+- **What we add:** We found no earlier example matching both error rates with charged horizon pairs in one analytic action per pair. A scalar stability test can replace a supplied radial cap. The action can vary with the noise level.
+- **What we searched:** 27 December 2026. Web, arXiv including full-text search, indexed GitHub and Zenodo, citing papers and references on spectral inversion, viscosity, pole exclusion and optimal differentiation. Scope and limitations in the working notes.
+- **Paper:** A potential follow-up to G12. The question of time and trial costs in Mohsenvand remains open. No outside specialist review.
+- **The full record:** [R107](RESULTS.md#r107), [R108](RESULTS.md#r108)
+- **Working notes:** [explorations/noisy-shear](explorations/noisy-shear)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -819,6 +834,7 @@ Every result that still stands is either above or here.
 | [R07](RESULTS.md#r07) | It's an energy test for our own toy model, using a known method (Dowling et al., quant-ph/0408086), and the paper itself gives a simpler test. |
 | [R08](RESULTS.md#r08) | The small-sphere result rederives established work by Jacobson and others, and the paper says its own examples are there so each step can be checked. |
 | [R09](RESULTS.md#r09) | It's a conditional reworking of well-studied links between energy and gravity. The paper claims no priority and records no search. |
+| [R109](RESULTS.md#r109) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
