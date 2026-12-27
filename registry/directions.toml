@@ -920,7 +920,7 @@ verdict = "G21 v2. Positive curvature is stronger than strict convexity. D62 iso
 [[direction]]
 id = "D61"
 title = "How accurate is the paired comparison before the limiting regime?"
-status = "next"
+status = "active"
 question = "At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit?"
 why = "First priority after G21 v2. A ratio may cancel the shared geometry and be cheaper to validate than an absolute crossing. It would make the comparison useful for choosing a simulation."
 first = "Condition on both null sums as in BRIDGE. Integrate the resulting bounded transverse expectation with the finite signed endpoints. Use a common denominator to bound the ratio and separately bound the discarded patterns."
@@ -933,7 +933,7 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and 
 [[direction]]
 id = "D62"
 title = "What happens at a smooth detector tip with a flat direction?"
-status = "idea"
+status = "active"
 question = "If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change?"
 why = "Second priority after G21 v2. This would separate the general role of proper time from the restrictions needed for a curvature formula."
 first = "Keep the two flat directions aligned across the tips. Rescale the quartic coordinate by T X^(−1/4) and keep propagation at L √X. Prove a relative bound for the resulting small overlap."
