@@ -1,0 +1,22 @@
+# D48 literature check
+
+27 December 2026 · Independent AI search
+
+We asked for certified bounds on the typical logarithmic growth per unit proper time of a signed point response on a four-dimensional Poisson sprinkling, specifically the six- and eight-layer count rules at fixed smearing 0.03. We found no earlier calculation giving tight brackets for these rates. This search cannot establish priority.
+
+## What the closest results cover
+
+- [Kaneko, §§6–7](https://doi.org/10.5281/zenodo.23091783) reports finite runs from an initial layer and asks about rates and onset. I used the [project’s previous full-text check](https://github.com/andrew-scorchsoft/physics/blob/d2c138b19a08a9a396eb5bb5d239da213886c84e/explorations/named-problems/final-checks/search-r100/REPORT.md#kaneko) because I could not reopen this record. [Johnston, §3.3](https://arxiv.org/pdf/0806.3083#page=10) varies density in a finite interval. [Shuman, §4](https://arxiv.org/pdf/2307.08864#page=6) tests continuum matching numerically. [Hinrichsen and Kastrati, §§III–IV](https://arxiv.org/pdf/2604.24812#page=8) study the average exponential of a link matrix in two dimensions.
+- [Canli, fluctuations preprint v4.0, Theorem 1](https://github.com/arhancanli/quantavane-causal-set-fluctuations/blob/main/paper/main.tex#L52-L56) estimates the variance for one application to a specified field. [His open questions](https://github.com/arhancanli/quantavane-stable-causal-set-dalembertian/blob/main/paper/main.tex#L454-L457) include stability on a single sprinkling. [Moradi, Yazdi and Zilhão](https://arxiv.org/pdf/2407.03395#page=5) account for correlations among overlapping intervals. For D48 the same points affect both edge counts and the field reaching each edge.
+- [Comets and Vargas, Theorem 3.3](https://arxiv.org/pdf/math/0510525#page=7) already group path contributions by blocks before taking fractional moments. [Lacoin, §§2–3](https://arxiv.org/pdf/0901.0699#page=5) combines fractional moments with a change of measure and coarse graining. Their positive lattice polymers visit each time layer. Here a path can jump across a boundary, and the jump weight can depend on points on either side.
+- [Medina-Espinosa and Moreno Flores, Theorem 1.1](https://arxiv.org/pdf/2310.02209#page=4) give a limiting log magnitude for complex weights on a tree with independent site weights and a regularity condition excluding atoms. [Aponte and Medina](https://arxiv.org/pdf/cond-mat/9902198#page=1) consider merging signed paths and moment recursions on hierarchical lattices. [Comets and Cosco, Theorem 2.3.1](https://arxiv.org/pdf/1805.10899#page=7) obtain a deterministic free energy in a Poisson environment with positive Brownian path weights. None of those models combines merging chains with these signed, discrete, dependent edge weights.
+
+## Tools and limits
+
+[Last and Penrose, Theorem 1.1 and (1.8)](https://arxiv.org/pdf/0909.3205#page=2) give the Poisson chaos identity and the add-one variance bound. Their [martingale formula, Theorem 1.1](https://arxiv.org/pdf/1001.3972#page=3) uses an order that compares almost all points. Coordinate time satisfies this condition here. Causal precedence alone fails it because of spacelike pairs. [Balan and Ndongo, Theorem 1.1](https://arxiv.org/pdf/1505.04167#page=4) bound moments for a wave equation with Lévy noise in one space dimension. A moment upper bound can control an upper tail without locating the typical exponent.
+
+Searches covered web and arXiv results, GitHub manuscripts and indexed Zenodo material, including December 2026 work. Terms included single-sprinkling stability, retarded inverse fluctuations, Poisson martingales, quenched free energy, signed directed paths, fractional moments and finite-size corrections. [Bai’s Zenodo description](https://zenodo.org/records/22810458) mentions thinning, conditional reconstruction and finite detectors. The files are embargoed until 7 March 2027. The description alone cannot settle overlap.
+
+## Parallel work in the repository
+
+The [D49 estimates](https://github.com/andrew-scorchsoft/physics/blob/101a609/explorations/smearing-limit/PROOF.md) also use ordered differences and angular integration. They concern a smooth source and detector in a simultaneous continuum limit, with unspecified constants. D48 fixes the smearing and certifies numbers for a point source and fixed endpoint. The bounds in either setting do not establish convergence in the other.

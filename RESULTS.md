@@ -158,6 +158,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R134](#r134) | For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source. | 🔗 Conditional | 👀 Read only | [notes](explorations/bethe-cardy/cancellation.md) |
 | [R135](#r135) | For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | ✅ Proved | 👀 Read only | [G18](PAPERS.md#g18) |
 | [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [G18](PAPERS.md#g18) |
+| [R126](#r126) | Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R127](#r127) | For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/final-checks/typical-values) |
+| [R140](#r140) | Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R141](#r141) | For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R150](#r150) | At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R155](#r155) | For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R156](#r156) | Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R157](#r157) | For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
 
 ## Details
 
@@ -1148,7 +1156,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
@@ -1159,7 +1167,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
 - **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
@@ -1298,7 +1306,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
+- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Used in:** [D40](DIRECTIONS.md#d40)
 - **Source:** [G13](PAPERS.md#g13)
 
@@ -1501,3 +1509,89 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder.
 - **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
 - **Source:** [G18](PAPERS.md#g18)
+
+<a id="r126"></a>
+### R126 · ✅ Proved
+
+**Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability.**
+
+- **Why:** Take mixed differences at a guarded midpoint. Preserve jumps over boundary marks in each child. Dropping a selection indicator before Poisson insertion gives a comparison with independent children conditional on their geometry. For the capped logarithm the second moment of a shortfall contracts by 5/6. Separate AI readers checked the proof and the quantitative refinement.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An exponential lower bound in probability. R140 establishes convergence for signed weights. No practical onset time, conclusion about a median over a tube, or uniform estimate as smearing varies. No specialist review.
+- **Used in:** [D41](DIRECTIONS.md#d41)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r127"></a>
+### R127 · ✅ Proved
+
+**For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one.**
+
+- **Why:** Use actual sprinkled points with good forward connections. Apply the subadditive ergodic theorem to minus the log between successive such points. A second moment bound on pairs with nearly fixed proper separation transfers the upper estimate to prescribed endpoints.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Joining paths this way fails with signs. This result does not identify the exponent numerically or prove almost sure convergence along the entire observation ray. A separate AI reader checked the proof.
+- **Used in:** [D41](DIRECTIONS.md#d41)
+- **Source:** [notes](explorations/named-problems/final-checks/typical-values)
+
+<a id="r140"></a>
+### R140 · ✅ Proved
+
+**Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively.**
+
+- **Why:** Transfer a large interior response to boundary differences using a backwards stopping rule and separated paths. Repeated splitting then compares long intervals with averages of independent copies at a shorter scale. Fresh AI readers rechecked the proof after a correction to the neighbour test. Integer and decimal bounds agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Theorem 13 gives a limit of finite integrals without a usable estimate of the error. The upper bounds discard cancellations. No almost sure limit, initial-layer or detector result, observational prediction or specialist review.
+- **Used in:** [D48](DIRECTIONS.md#d48)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r141"></a>
+### R141 · 🔢 Numerical
+
+**For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight.**
+
+- **Why:** Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth.
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r150"></a>
+### R150 · ✅ Proved
+
+**At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively.**
+
+- **Why:** Separate ordinary vertices, visited marks and skipped marks in the Poisson differences. Keep the mean convolution signed and integrate the volume common to two causal intervals. Poisson mass comparison and Mecke convert the integrated estimate to point and ray bounds. Separate readers audited the argument and the integer certificates. Independent numerical quadrature checked the sums.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review.
+- **Used in:** [D48](DIRECTIONS.md#d48), [D55](DIRECTIONS.md#d55)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r155"></a>
+### R155 · ✅ Proved
+
+**For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units.**
+
+- **Why:** The visited-step norm in D51 tends to s*/(2λ) under a time discount of λ√ε. The all-order estimate on changes in counts gives an integrable second moment just above that threshold. A Poisson mass comparison controls every fixed time. Theorem 4 supplies the lower bound. A reverse norm inequality gives a quantitative remainder for the limsup. Separate readers audited the link and the integer enclosures for both kernels.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The proof depends on the D49 and D51 working estimates linked in Appendix J. The quantitative error is for the limsup only. It does not establish equality of the fixed-noise RMS exponents. No specialist review.
+- **Used in:** [D56](DIRECTIONS.md#d56)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r156"></a>
+### R156 · ✅ Proved
+
+**Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate.**
+
+- **Why:** Two sets of empty pairs transfer D51's Gaussian estimate from a random displacement to prescribed endpoints. Time discounting makes every skipped-point error smaller than the retained scale. The midpoint comparison accumulates the errors on a geometrically shrinking branch. Independent readers tested the insertion law, shifts, overlaps, anti-concentration and accumulated loss. The four-point identity passed 768 exact finite tests.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The bound is uniform in the failure probabilities at prescribed times. It does not give simultaneous success along an entire ray. It neither predicts the onset for finite detectors nor rules out a gap at fixed noise. No specialist review.
+- **Used in:** [D56](DIRECTIONS.md#d56)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r157"></a>
+### R157 · 🔢 Numerical
+
+**For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε.**
+
+- **Why:** 120 sprinklings at each noise level, with errors from resampling them. A second program that shares no code gives the same RMS at two settings within the errors, and the mean follows the exact averaged response.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates.
+- **Source:** [G13](PAPERS.md#g13)

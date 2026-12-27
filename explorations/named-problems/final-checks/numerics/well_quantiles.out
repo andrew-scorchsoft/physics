@@ -1,0 +1,22 @@
+m 0.6 v 0.25 R 2 rho 1 T 240 runs 6000
+t   12.0  E G^2 9.5953e-02 +- 5.6e-04  median 8.6510e-02  90% 1.5156e-01  max 5.954e-01  share of top 1% 0.03
+t   36.0  E G^2 1.4772e-01 +- 2.8e-03  median 8.1032e-02  90% 3.3263e-01  max 4.907e+00  share of top 1% 0.11
+t   60.0  E G^2 2.6896e-01 +- 9.2e-03  median 8.4350e-02  90% 6.3929e-01  max 2.447e+01  share of top 1% 0.20
+t   84.0  E G^2 4.7863e-01 +- 2.2e-02  median 8.5094e-02  90% 1.0341e+00  max 5.472e+01  share of top 1% 0.27
+t  108.0  E G^2 8.4775e-01 +- 4.8e-02  median 8.8304e-02  90% 1.6166e+00  max 1.010e+02  share of top 1% 0.35
+t  132.0  E G^2 1.3999e+00 +- 9.7e-02  median 9.3418e-02  90% 2.3146e+00  max 2.682e+02  share of top 1% 0.41
+t  156.0  E G^2 2.2747e+00 +- 1.8e-01  median 9.6460e-02  90% 3.1281e+00  max 3.942e+02  share of top 1% 0.46
+t  180.0  E G^2 3.8939e+00 +- 3.5e-01  median 1.0298e-01  90% 4.3066e+00  max 1.154e+03  share of top 1% 0.52
+t  204.0  E G^2 6.5914e+00 +- 6.9e-01  median 1.1453e-01  90% 6.2273e+00  max 2.008e+03  share of top 1% 0.59
+t  228.0  E G^2 1.1196e+01 +- 1.3e+00  median 1.2391e-01  90% 8.4256e+00  max 3.492e+03  share of top 1% 0.64
+m 0.6 v 0.25 R 2 rho 1 T 480 runs 1500
+t   24.0  E G^2 1.1983e-01 +- 2.9e-03  median 8.5178e-02  90% 2.3148e-01  max 1.440e+00  share of top 1% 0.06
+t   72.0  E G^2 3.9399e-01 +- 5.7e-02  median 9.1323e-02  90% 7.7271e-01  max 7.358e+01  share of top 1% 0.31
+t  120.0  E G^2 1.5669e+00 +- 5.0e-01  median 8.8812e-02  90% 1.8857e+00  max 7.340e+02  share of top 1% 0.54
+t  168.0  E G^2 6.9467e+00 +- 3.4e+00  median 1.0572e-01  90% 4.3837e+00  max 5.077e+03  share of top 1% 0.74
+t  216.0  E G^2 4.8858e+01 +- 3.6e+01  median 1.3439e-01  90% 8.5275e+00  max 5.405e+04  share of top 1% 0.92
+t  264.0  E G^2 7.6313e+01 +- 4.5e+01  median 1.5022e-01  90% 1.4538e+01  max 6.674e+04  share of top 1% 0.89
+t  312.0  E G^2 2.1171e+02 +- 1.2e+02  median 1.5595e-01  90% 2.5293e+01  max 1.768e+05  share of top 1% 0.91
+t  360.0  E G^2 9.4998e+02 +- 5.5e+02  median 1.9558e-01  90% 4.2965e+01  max 7.914e+05  share of top 1% 0.96
+t  408.0  E G^2 1.8365e+03 +- 1.1e+03  median 2.5112e-01  90% 6.6051e+01  max 1.646e+06  share of top 1% 0.96
+t  456.0  E G^2 3.1009e+03 +- 1.4e+03  median 2.7419e-01  90% 1.1208e+02  max 1.645e+06  share of top 1% 0.95
