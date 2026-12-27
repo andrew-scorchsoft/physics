@@ -869,6 +869,7 @@ score_note = "First calculation: solve wall profiles and seeded bubbles in a two
 
 [[problem]]
 id = "Q0629"
+status = "active"
 title = "Can inflation make many black holes without going on forever somewhere?"
 question = "A flat spot in inflation's energy curve can produce black holes for dark matter. It may also make parts of space inflate without end, so that ordinary predictions lose their meaning. Can a flat spot give many black holes and avoid this?"
 quote = "Whether a non-eternal inflection point model can produce a high abundance of PBHs is an open question"

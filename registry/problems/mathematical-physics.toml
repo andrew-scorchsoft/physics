@@ -81,6 +81,7 @@ score_note = "First calculation: build the lowest tensor products of the modules
 
 [[problem]]
 id = "Q0058"
+status = "active"
 title = "How much does the longest chain through random spacetime points vary?"
 question = "Scatter points at random in flat spacetime; the longest chain of events, each able to influence the next, measures elapsed time. How fast do its random variations grow with point density? The exact power is known only for one space dimension."
 quote = "even though the exact value of $\\beta_d$ is unknown, by knowing that it is smaller than one"
@@ -534,6 +535,7 @@ score_note = "Needs new analytic number-theory style estimates. A counterexample
 
 [[problem]]
 id = "Q0242"
+status = "active"
 title = "Do the equations behind a black hole's count have only one relevant solution?"
 question = "A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?"
 quote = "We conjecture that the solution over the origin is unique, up to"
@@ -554,6 +556,7 @@ score_note = "First calculation: homotopy search for a second solution at higher
 
 [[problem]]
 id = "Q0243"
+status = "active"
 title = "Can a numerical bound behind a black hole entropy formula be proved?"
 question = "The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?"
 quote = "but we have not proved it"
@@ -576,6 +579,7 @@ race = true
 
 [[problem]]
 id = "Q0244"
+status = "active"
 title = "Does the large-size black hole formula hold for every gauge group?"
 question = "A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?"
 quote = "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order"

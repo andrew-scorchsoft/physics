@@ -56,13 +56,13 @@
 <a id="q0629"></a>
 ### Q0629 · Can inflation make many black holes without going on forever somewhere?
 
-**67 out of 100 · rank 95 · Still open · Not started**
+**67 out of 100 · rank 95 · Still open · Active**
 
 - **The question:** A flat spot in inflation's energy curve can produce black holes for dark matter. It may also make parts of space inflate without end, so that ordinary predictions lose their meaning. Can a flat spot give many black holes and avoid this?
 - **In the authors' words:** "If eternal inflation is a problem, this sets limits on model building" ... "Whether a non-eternal inflection point model can produce a high abundance of PBHs is an open question" [2507.15522](https://arxiv.org/abs/2507.15522) (2025), Conclusions.
 - **What would settle it:** A scan of the shape of the flat spot with the published test for endless inflation, giving an example or a proof that the two always come together.
 - **Is it still open?** 2512.04986 and 2606.30087 study black holes and relics from flat spots. We found no scan with the endless-inflation test and no proof that the two always come together. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One number for both runaway inflation and rare black holes in the early universe](../DOMINOES.md#k06)
+- **Dominoes that would move it:** [One number for both runaway inflation and rare black holes in the early universe](../DOMINOES.md#k06) (we're on it)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4.5, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 3. Scan the flat-spot shape, solve the stochastic inflation test, and compute black hole numbers. Cheap and decisive for a class.
 - **Later papers opened:** [2512.04986](https://arxiv.org/abs/2512.04986), [2606.30087](https://arxiv.org/abs/2606.30087), [2602.08338](https://arxiv.org/abs/2602.08338)
 
@@ -498,7 +498,7 @@
 - **In the authors' words:** "we have not taken the effect of non-Gaussianity (brought by the bump in the potential and non-canonical kinetic term) into account on the PBHs abundance" [2309.01239](https://arxiv.org/abs/2309.01239) (2023), PBHs mass spectrum.
 - **What would settle it:** A calculation of the full distribution of dense spots in these models, for example with stochastic or simulation methods, and the black hole count from it.
 - **Is it still open?** 2506.11795 gets the full distribution from lattice simulations for ordinary kinetic energy, and 2211.14900 treats unusual kinetic terms without it. We found no paper doing both. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One number for both runaway inflation and rare black holes in the early universe](../DOMINOES.md#k06)
+- **Dominoes that would move it:** [One number for both runaway inflation and rare black holes in the early universe](../DOMINOES.md#k06) (we're on it)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 4, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. First calculation: stochastic simulation of the bump model with an altered kinetic term, reading off the tail. One model family.
 - **Later papers opened:** [2506.11795](https://arxiv.org/abs/2506.11795), [2211.14900](https://arxiv.org/abs/2211.14900), [2609.29743](https://arxiv.org/abs/2609.29743)
 
@@ -585,7 +585,7 @@
 - **In the authors' words:** "It would be interesting to study the fractal structure of the eternally inflating PBH models in more detail" ... "of PBHs contains a baby universe, and what is the detailed space-time structure at the interface" [2507.15522](https://arxiv.org/abs/2507.15522) (2025), Conclusions.
 - **What would settle it:** A simulation of random inflation in many patches, joined to Einstein's equations at the edges, that counts both kinds of black hole.
 - **Is it still open?** 2512.04986 compares relic bubbles with ordinary collapse on a flat spot, and 2601.21878 simulates both types of collapse. We found no count that joins random inflation to Einstein's equations. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One number for both runaway inflation and rare black holes in the early universe](../DOMINOES.md#k06)
+- **Dominoes that would move it:** [One number for both runaway inflation and rare black holes in the early universe](../DOMINOES.md#k06) (we're on it)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 2, worth it even if we fall short 4. Needs random inflation joined to numerical relativity over a huge range of scales.
 - **Later papers opened:** [2512.04986](https://arxiv.org/abs/2512.04986), [2601.21878](https://arxiv.org/abs/2601.21878), [2606.30087](https://arxiv.org/abs/2606.30087)
 

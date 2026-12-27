@@ -13,15 +13,15 @@ What single piece of research would move the most problems at once? [How we work
 | [K01 · One formula for how graviton noise blurs any quantum object](#k01) | Up for grabs | 5 | Almost nothing would change in practice, because the effect is 1e-27 or smaller, but it would tidy a scattered set of claims about graviton decoherence. |
 | [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
 | [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
-| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Up for grabs | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
-| [K03 · How longest chains through random spacetime points vary and spread](#k03) | Up for grabs | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
-| [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | Up for grabs | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
+| [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | We're on it | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. |
+| [K03 · How longest chains through random spacetime points vary and spread](#k03) | We're on it | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
+| [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | We're on it | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
 | [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | Up for grabs | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Up for grabs | 2 | If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice. |
 | [K12 · Open code to follow round charged black holes from outside to inner edge](#k12) | Up for grabs | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. |
 | [K15 · Test deformed string formulas with more than four colliding particles](#k15) | Up for grabs | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. |
 | [K13 · Hunt for a two-person Bell inequality that quantum theory cannot break](#k13) | Up for grabs | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. |
-| [K08 · An exact computer judge for holographic entropy rules](#k08) | Up for grabs | 4 | It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain. |
+| [K08 · An exact computer judge for holographic entropy rules](#k08) | We're on it | 4 | It would replace trial and error with yes or no answers for which entropy rules a gravity twin must obey, a specialist gain. |
 
 **Ruled out or finished**
 
@@ -89,7 +89,9 @@ In a box-like universe, a strong enough electric field at the edge makes a singu
 <a id="k02"></a>
 ## K02 · Prove the missing steps in a black hole count, for every gauge group
 
-**Value 0.4 · reach 0.4 · our chance 5 out of 5 · up for grabs**
+**Value 0.4 · reach 0.4 · our chance 5 out of 5 · we're on it**
+
+Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
 
 A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them.
 
@@ -106,7 +108,9 @@ A black hole's entropy can be read from a special solution of some algebraic equ
 <a id="k03"></a>
 ## K03 · How longest chains through random spacetime points vary and spread
 
-**Value 0.3 · reach 0.4 · our chance 4 out of 5 · up for grabs**
+**Value 0.3 · reach 0.4 · our chance 4 out of 5 · we're on it**
+
+Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
 
 Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows.
 
@@ -122,7 +126,9 @@ Scatter points at random in spacetime and find the longest chain in which each e
 <a id="k06"></a>
 ## K06 · One number for both runaway inflation and rare black holes in the early universe
 
-**Value 0.3 · reach 0.4 · our chance 4 out of 5 · up for grabs**
+**Value 0.3 · reach 0.4 · our chance 4 out of 5 · we're on it**
+
+Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
 
 In a flat spot during inflation, random kicks decide how long each patch keeps expanding. The slowest-fading pattern in that motion has a single decay rate. It sets how common very large ripples are, and so black holes, and also whether some patches inflate for ever. Map both across many shapes of flat spot.
 
@@ -220,7 +226,9 @@ The limits of ordinary cause and effect form many-sided shapes, and each face is
 <a id="k08"></a>
 ## K08 · An exact computer judge for holographic entropy rules
 
-**Value 0.1 · reach 0.1 · our chance 4 out of 5 · up for grabs**
+**Value 0.1 · reach 0.1 · our chance 4 out of 5 · we're on it**
+
+Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
 
 Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families.
 

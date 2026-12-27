@@ -675,13 +675,13 @@
 <a id="q0061"></a>
 ### Q0061 · What shape do the straightest paths trace out in discrete spacetime?
 
-**63 out of 100 · rank 273 · Still open · Not started**
+**63 out of 100 · rank 273 · Still open · Active**
 
 - **The question:** In a random discrete spacetime many longest paths can join the same two events, and together they fill a tube. In small simulations the tube is widest in the middle, like an ellipsoid. Does the shape hold for very long time spans, and how does the width grow?
 - **In the authors' words:** "The question of whether this result holds for large intervals is still open" ... "Our results come from simulations; for example, in" [2611.09056](https://arxiv.org/abs/2611.09056) (2026), Shape of the tube and long-term behavior of the thickness.
 - **What would settle it:** Larger simulations or a scaling argument that give the tube's shape and width as the interval grows.
 - **Is it still open?** Searched causal set geodesics and longest-path fluctuations. Nothing found beyond the November 2026 source, 2611.09056. Looked on 2026-12-26.
-- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03)
+- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (we're on it)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: longest-chain simulations over growing intervals and a fitted width exponent, helped by known percolation results.
 - **Later papers opened:** [2611.09056](https://arxiv.org/abs/2611.09056)
 - **Note from the check:** Closely linked to Q0058: both concern longest paths among random points.

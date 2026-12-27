@@ -513,6 +513,7 @@ outcome = "Answered in part by another session (R105). The published threshold i
 
 [[problem]]
 id = "Q0061"
+status = "active"
 title = "What shape do the straightest paths trace out in discrete spacetime?"
 question = "In a random discrete spacetime many longest paths can join the same two events, and together they fill a tube. In small simulations the tube is widest in the middle, like an ellipsoid. Does the shape hold for very long time spans, and how does the width grow?"
 quote = "The question of whether this result holds for large intervals is still open"

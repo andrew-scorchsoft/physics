@@ -41,6 +41,7 @@ score_note = "First calculation: continue interval entropies of a small interact
 
 [[problem]]
 id = "Q0100"
+status = "active"
 title = "Can one class of checks be dropped when testing holographic entropy rules?"
 question = "A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?"
 quote = "We leave the proof of this statement for future work"
@@ -143,6 +144,7 @@ race = true
 
 [[problem]]
 id = "Q0109"
+status = "active"
 title = "Which of the generalised doughnut-shaped entropy inequalities are true?"
 question = "Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?"
 quote = "We conjecture a multi-parameter generalization of the toric inequalities of"

@@ -20,6 +20,8 @@ helps = [
 
 [[domino]]
 id = "K02"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "Prove the missing steps in a black hole count, for every gauge group"
 work = "A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them."
 chance = 5
@@ -34,6 +36,8 @@ helps = [
 
 [[domino]]
 id = "K03"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "How longest chains through random spacetime points vary and spread"
 work = "Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows."
 chance = 4
@@ -80,6 +84,8 @@ helps = [
 
 [[domino]]
 id = "K06"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "One number for both runaway inflation and rare black holes in the early universe"
 work = "In a flat spot during inflation, random kicks decide how long each patch keeps expanding. The slowest-fading pattern in that motion has a single decay rate. It sets how common very large ripples are, and so black holes, and also whether some patches inflate for ever. Map both across many shapes of flat spot."
 chance = 4
@@ -110,6 +116,8 @@ helps = [
 
 [[domino]]
 id = "K08"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "An exact computer judge for holographic entropy rules"
 work = "Rules about entanglement in universes with a gravity twin are proved by finding a table that never stretches distances. A December 2026 paper shows that if the table may hold fractions, one exists exactly when the rule is true, and finding it is a standard optimisation. Build a tool that returns either a checkable proof or an explicit breaking example, and run it on the doubtful families."
 chance = 4
