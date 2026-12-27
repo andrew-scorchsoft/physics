@@ -547,6 +547,7 @@ How much energy reaches a spherical black hole by a specified advanced time, and
 
 - **Results:** [R211](RESULTS.md#r211), [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
 - **What it leaves open:** What changes at fixed positive incident energy? In the interior example how large a gradient can a retimed encounter produce?
+- **Questions it raised:** [D92](DIRECTIONS.md#d92)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** Independent AI checks of the mass equations, delay, integrated exterior estimate and small-amplitude construction. A characteristic simulation checks example fractions at two resolutions against the tube flux. A separate linear solver tests both constants and the endpoint constraint.
 
