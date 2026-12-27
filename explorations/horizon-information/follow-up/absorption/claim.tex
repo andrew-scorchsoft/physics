@@ -1,0 +1,29 @@
+\begin{theorem}\label{main}
+In the exterior class below, prescribe the incident energy $E>0$ exactly.
+Let $\rho(d,s)$ be the infimum of $M(d+s)/E$ at this energy.
+The incident radiation derivative $f$ has smooth compact support in
+$(0,d)$. In the returning class its integral must also vanish.
+For $d\to\infty$, $0\le s\le S<\infty$ and $ds\to\gamma\in[0,\infty]$,
+\[
+ \lim d^2\rho(d,s)=
+ \min_{g}\frac{4\int_0^1 |g'|^2+\gamma g(1)^2}{\int_0^1 g^2}.
+\]
+Use nonzero real $H^1(0,1)$ functions with $g(0)=0$ and, for return,
+$\int_0^1g=0$. At $\gamma=\infty$ impose $g(1)=0$ and omit the penalty.
+\end{theorem}
+
+The minimum exists by compactness at unit norm. For zero lag a free
+endpoint gives $g'(1)=0$. Without the mean constraint the ground mode
+is $\sin(\pi t/2)$. With it the Euler equation is
+$-g''=k^2g+\mathrm{constant}$ and the solutions obeying the two endpoint
+conditions are multiples of $\cos(k(1-t))-\cos k$. Vanishing mean gives
+$\tan k=k$ and the smallest positive root minimises the quotient.
+With both endpoint values zero the lowest unconstrained mode is
+$\sin(\pi t)$. For zero mean use the periodic Poincar\'e inequality
+on length one, attained by $\sin(2\pi t)$. For finite $\gamma$ the
+natural terminal condition is $g'(1)+(\gamma/4)g(1)=0$.
+Compactness also gives convergence to the Dirichlet minima as the
+penalty tends to infinity. For $s=0$ allowing continued input through
+the deadline in the free class gives the same limit: the lower proof
+uses no terminal constraint there and the upper construction already
+stops the flux.
