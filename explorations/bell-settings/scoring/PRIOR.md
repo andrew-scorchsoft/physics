@@ -23,6 +23,21 @@
 * **K. Pietrzak, *Cryptography from Learning Parity with Noise*, SOFSEM 2012, LNCS 7147, 99–114.** Only the record and abstract were seen: LPN resists known quantum algorithms. This supports the remark on quantum referees.
 * **Public key from constant-noise LPN.** Secondary sources from our search say that basing public-key encryption on constant-noise LPN has been open since Alekhnovich (FOCS 2003), whose scheme uses noise about $n^{-1/2}$. Yu and Zhang (IACR ePrint 2016/514) treat related questions under stronger assumptions. We could not open those PDFs (403 errors). The abstract of D. Aggarwal et al., *Towards Worst-case Hardness for Low-Noise LPN*, [arXiv:2606.05834](https://arxiv.org/abs/2606.05834), confirms that $n^{-1/2}$ is the regime Alekhnovich's encryption needs. Our private-coin remark in §4.4 rests on this and is labelled as a reason, not a proof.
 
+## Information present but hard to compute (the family B belongs to)
+
+Each was opened at the abstract on 27 December 2026.
+
+* **R. Arnon, Z. Brakerski and T. Vidick, *Computational Entanglement Theory*, [arXiv:2310.02783](https://arxiv.org/abs/2310.02783)** (October 2023). The computational one-shot entanglement cost and distillable entanglement are "fundamentally different from their information-theoretic counterparts". Pseudo-entangled states are built from post-quantum cryptographic assumptions. The abstract does not say which assumptions underlie each gap.
+* **A. Gheorghiu and M. J. Hoban, *On estimating the entropy of shallow circuit outputs*, [arXiv:2002.12814](https://arxiv.org/abs/2002.12814)** (v2, August 2024). Estimating the entropy of outputs of log-depth circuits, and of constant-depth circuits with unbounded fan-out, is at least as hard as LWE.
+* **A. Gheorghiu, *Pseudoentanglement in constant depth*, [arXiv:2605.31448](https://arxiv.org/abs/2605.31448)** (v2, 1 October 2026). States from 2D-local constant-depth circuits whose entanglement entropy across a cut cannot be estimated in quantum polynomial time, under Dense-Sparse LPN.
+* **A. Gollakota and D. Liang, *On the Hardness of PAC-learning Stabilizer States with Noise*, [arXiv:2102.05174](https://arxiv.org/abs/2102.05174)**, Quantum 6, 640 (2022). Learning stabiliser states with noise from classical examples is in general as hard as LPN. This is the closest in technique to Theorem B.
+
+Theorem B is the Bell-evidence member of this family. It bounds the referee of a Bell test, with local models unbounded.
+
+**Bounded devices rather than referees.** Barooti, Gheorghiu, Głuch and Renou, *Nonlocality under Computational Assumptions*, [arXiv:2303.02080](https://arxiv.org/abs/2303.02080): polynomial-time local parties under LWE (opened by the referee, REVIEW.md §7). With Kahanamoku-Meyer et al. and Merkulov–Arnon below, these bound the devices, not the referee.
+
+**Hidden-code verification.** Shepherd and Bremner, [arXiv:0809.0847](https://arxiv.org/abs/0809.0847), and Kahanamoku-Meyer, [arXiv:1912.05547](https://arxiv.org/abs/1912.05547), were opened at the abstract by the referee (REVIEW.md §4), not by us. A private-coin IQP test was later broken by a classical prover recovering the hidden code.
+
 ## Coding analogues for A
 
 * **M. Hamada, *Concatenated Quantum Codes Constructible in Polynomial Time: Efficient Decoding and Error Correction*, IEEE Trans. Inf. Theory 54 (2008) 5689–5704, [quant-ph/0610195](https://arxiv.org/abs/quant-ph/0610195)** (abstract and secondary summary). Concatenated CSS codes reach high rates with polynomial-time decoding. A search summary gave the rate as $1-2h(p)$, which we did not verify in the body. This is the coding counterpart of A. The difference is that evidence is additive over blocks, so A needs no outer code. Forney's 1966 concatenated codes are the classical template (not reopened).
@@ -40,7 +55,7 @@
 Queries covered: efficient verification or scoring of Bell evidence; statistical–computational gaps in nonlocality; LPN and syndrome decoding at constant rate; trapdoors for constant-noise LPN; parallel repetition of pseudo-telepathy and Pauli or stabiliser games; tensorised fourth moments, or hypercontractivity, for product stabiliser ensembles and classical shadows; concatenated quantum codes. Sources were arXiv, IACR ePrint (mostly blocked), ECCC (unavailable during the search) and the general web.
 
 We found no earlier example of:
-1. a reduction from LPN to scoring a Bell transcript against local models;
+1. a reduction from LPN to scoring a Bell transcript against local models, although B is an expected member of the family above;
 2. a product (block) version of F01 Lemma 4 or of the half-overlap game bound;
 3. the observation that logarithmic blocks keep the F04 leading rate with efficient scoring.
 

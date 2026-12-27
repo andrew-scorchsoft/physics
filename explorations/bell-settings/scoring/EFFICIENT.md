@@ -1,6 +1,6 @@
 # Can a fast referee keep the evidence? (D110)
 
-27 December 2026 · AI-assisted, no specialist review · Proofs written by one agent and not yet refereed.
+27 December 2026 · AI-assisted, no specialist review · Checked line by line by one AI referee ([REVIEW.md](REVIEW.md)), which had the author's reasoning, so the check was not blind.
 
 [Foundations 04](../../../papers/foundations/foundations-04/noisy-pauli.tex) (F04) gives $n$ Bell pairs with independent phase flips at rate $p$ about $n[1/2-h_2(p)]_+$ bits of expected evidence against every local model. Its score sums the prior mass of every phase pattern consistent with an observed syndrome. This note asks whether a referee running in polynomial time can keep that leading rate.
 
@@ -8,11 +8,11 @@
 
 | | Statement | Status |
 |---|---|---|
-| **A** | Split the pairs into $k=n/b$ blocks of $b$ pairs and give each block an independent F04 half-overlap question. All questions are handed out at once. A block-by-block score computed in time $O(n\,2^b b)$ is valid against every local model and has expected log score at least $n(1/2-h_2(p))-(n/b)\log_2 C_b$, with $C_b=2+\sqrt{15}\,(2^b+1)/(2^b-1)<6$ for $b\ge6$. With $b\simeq\log_2 n$ this is the F04 rate minus $O(1/\log n)$ per pair, in polynomial time. | PROVED here (new product lemma, unrefereed) |
+| **A** | Split the pairs into $k=n/b$ blocks of $b$ pairs and give each block an independent F04 half-overlap question. All questions are handed out at once. A block-by-block score computed in time $O(n\,2^b b)$ is valid against every local model and has expected log score at least $n(1/2-h_2(p))-(n/b)\log_2 C_b$, with $C_b=2+\sqrt{15}\,(2^b+1)/(2^b-1)<6$ for $b\ge6$. With $b\simeq\log_2 n$ this is the F04 rate minus $O(1/\log n)$ per pair, in polynomial time. | PROVED; checked line by line by one referee ([REVIEW.md](REVIEW.md)); numerical checks only at sizes where the final bound is vacuous |
 | **A0** | The same with the blocks played one after another. | PROVED, immediate from F01 Corollary 7 and the F04 score (test supermartingale) |
 | **B** | For the **original** F04 setting law, any polynomial-time score computed from the transcript that is valid against independent uniform answers and keeps $f(n)$ expected bits gives a distinguisher for decisional syndrome decoding (equivalently decisional LPN with $n/2$ secret bits, $n$ samples, noise $p$) with advantage at least $(f/2-1/4)/(n/2+\log_2 n+3)-2^{-f/2}-2^{2-n/2}$. Under the standard LPN assumption no efficient public-coin referee keeps more than $3\log_2 n$ bits for large $n$. | PROVED (exact reduction, conditional on LPN for the conclusion) |
 | **B′** | Conversely, an efficient decoder for random rate-1/2 codes on a binary symmetric channel below capacity gives an efficient referee at the full rate. | PROVED (one line from the F04 score) |
-| **C** | "Pairwise near-independence" of the two questions is not the property the F04 local bound needs. What it needs is that neither player's own question reveals any part of the shared group $M$. A structured law in which $M$ can be read off from either question has local value one. | PROVED (elementary) |
+| **C** | "Pairwise near-independence" of the two questions is not the property the F04 local bound needs. The proved obstruction: if some part $K$ of the shared group $M$ can be computed from both questions, the players win on $K$ for free. In particular a law in which $M$ can be read off from both questions has local value one. Whether revealing $K$ to one player only can help is not settled. | PROVED (elementary) |
 
 So the gap between evidence that exists in the transcript and evidence a fast referee can compute is real for the F04 protocol, under LPN. It is not a limit on the leading rate. A modest change of setting law, blocks of logarithmic size, removes it at a cost of $O(1/\log n)$ bits per pair.
 
@@ -26,7 +26,7 @@ For phase flips $e=(0,\varepsilon)$ with $\varepsilon\sim\mathrm{Ber}(p)^{\otime
 
 **Score.** A score is a function $T\ge0$ of the transcript. It is *valid* if $\mathbb E_L T\le1$ for every local law $L$ with the same question law. Then $K\ge\mathbb E_P\log_2T$ by Jensen, as in F04. The target is $\mathbb E_P\log_2 T\ge n(1/2-h_2(p))-o(n)$, with $T$ computable in time polynomial in $n$.
 
-**Referee model for B.** The referee is a classical (or quantum) algorithm running in time polynomial in $n$. It receives $(x,y,a,b)$ in a fixed canonical encoding (reduced generator matrices, labels as signs on those generators) and may use fresh private randomness. It does **not** hold secret information correlated with the questions. Equivalently, the questions come from a public-coin or trusted source. Section 4.4 explains why this matters.
+**Referee model for B.** The referee is a classical (or quantum) algorithm running in time polynomial in $n$. It receives $(x,y,a,b)$ in a fixed canonical encoding (reduced generator matrices, labels as signs on those generators) and may use fresh private randomness. It does **not** hold secret information correlated with the questions. **Public coin** means precisely this: any coins of the setting generator that the referee sees can be resampled efficiently from $(x,y)$, with the correct conditional law. The canonical sampler of Section 4.2 has this property. Trusted external settings are a special case. Section 4.4 explains why this matters.
 
 **The identity behind every local bound here.** For deterministic labels with sign functions $s^A_x,s^B_y$ and any fixed $e$,
 $$
@@ -103,11 +103,11 @@ The $\Pi$ part contributes $9\mu^2$. The $\Pi Q$ part contributes $(4\sum m^4+20
 $$
 \mathbb EY^4\le\sum_{T\subseteq[s]}\Big(\frac{14}{d^2}\Big)^{s-|T|}d^{-|T|}\sum_{P_T}\Big(\sum_{P_{T^c}}b_P^2\Big)^2. \tag{3}
 $$
-*Proof.* We prove (3) together with its vector form (3V). For finitely many arrays $b_{j,P}$, (3V) states $\mathbb E(\sum_jY_j^2)^2\le\sum_T(14/d^2)^{s-|T|}d^{-|T|}\sum_{P_T}(\sum_j\sum_{P_{T^c}}b_{j,P}^2)^2$.
+*Proof.* The induction runs on the vector form (3V). Inequality (3) is its single-array case. For finitely many arrays $b_{j,P}$, (3V) states $\mathbb E(\sum_jY_j^2)^2\le\sum_T(14/d^2)^{s-|T|}d^{-|T|}\sum_{P_T}(\sum_j\sum_{P_{T^c}}b_{j,P}^2)^2$.
 
 (3) implies (3V) by a Gaussian average. Take $g_j$ i.i.d. standard normal. Then $(\sum_jY_j^2)^2=\tfrac13\mathbb E_g(\sum_jg_jY_j)^4$. Apply (3) to the coefficients $\sum_jg_jb_{j,P}$. Each inner sum becomes $g^{\mathsf T}\Gamma g$ with $\Gamma\succeq0$, and $\mathbb E(g^{\mathsf T}\Gamma g)^2=(\operatorname{tr}\Gamma)^2+2\operatorname{tr}\Gamma^2\le3(\operatorname{tr}\Gamma)^2$.
 
-For $s=1$, (3) is Lemma A2. For $s>1$ write $Y_j=\sum_{P_1}X^{(1)}_{P_1}B_{j,P_1}$, where $B_{j,P_1}$ depends only on blocks $2,\dots,s$. Condition on those blocks and apply (3V) for $s=1$ to block 1. This gives $(14/d^2)(\sum_{j,P_1}B_{j,P_1}^2)^2+d^{-1}\sum_{P_1}(\sum_jB_{j,P_1}^2)^2$. Average over blocks $2,\dots,s$ using (3V) for $s-1$ blocks, with index $(j,P_1)$ in the first term and $j$ in the second. The first gives the terms with $1\notin T$ and the second those with $1\in T$. $\square$
+For $s=1$, (3) is Lemma A2, and the Gaussian average gives (3V). For $s>1$ write $Y_j=\sum_{P_1}X^{(1)}_{P_1}B_{j,P_1}$, where $B_{j,P_1}$ depends only on blocks $2,\dots,s$. Condition on those blocks and apply (3V) for $s=1$ to block 1. This gives $(14/d^2)(\sum_{j,P_1}B_{j,P_1}^2)^2+d^{-1}\sum_{P_1}(\sum_jB_{j,P_1}^2)^2$. Average over blocks $2,\dots,s$ using (3V) for $s-1$ blocks, with index $(j,P_1)$ in the first term and $j$ in the second. The first gives the terms with $1\notin T$ and the second those with $1\in T$. $\square$
 
 *Check.* Exact enumeration for block pairs of sizes (1,1), (1,2), (2,2) and (2,3) qubits, with random, sparse and rank-one arrays. The ratio of the two sides stayed below 0.06.
 
@@ -117,7 +117,7 @@ G:=\sum_Pt_P^2\le\big(\sqrt{15}/\sqrt d\big)^r .
 $$
 For $r=1$ and $w=1$, $G=d\mu$ in F01's notation and this is F01 Lemma 4.
 
-*Proof.* Let $g_r$ be the supremum of $G$ over all rules and weights. Trivially $g_0\le1$ and $g_r\le1$. Put $D=d^r$ and $A=\sum_Pt_PP/D$. Then $G/D=\mathbb E_x[w\langle\phi_x|A|\phi_x\rangle]$. By Hölder, and then adding the other $D-1$ states of the product basis $x$,
+*Proof.* Let $g_r$ be the supremum of $G$ over all rules and weights. Trivially $g_0\le1$ and $g_r\le1$, because $|t_P|\le\Pr(P\in x)=(d+1)^{-r}$ and there are $(d^2-1)^r$ terms. The induction does not need the second bound. Put $D=d^r$ and $A=\sum_Pt_PP/D$. Then $G/D=\mathbb E_x[w\langle\phi_x|A|\phi_x\rangle]$. By Hölder, and then adding the other $D-1$ states of the product basis $x$,
 $$
 (G/D)^4\le\mathbb E_x\langle\phi_x|A|\phi_x\rangle^4\le D\,\mathbb E_\phi\langle\phi|A|\phi\rangle^4 ,
 $$
@@ -133,16 +133,24 @@ Induct on $r$ with $g_{r-t}\le\kappa^{r-t}d^{-(r-t)/2}$ and $\kappa=\sqrt{15}$. 
 
 *Proof of Lemma A1.* By (2), with $\pi=(2^{m_b}-1)/(4^b-1)=\Pr(P_i\in M_i)$, the left side is $\sum_P\pi^{|S(P)|}c_P$. Fix $P$ with support $S$. Condition on the blocks outside $S$, which carry no part of $P$ and are independent of the rest. Then $f(x_S)=s^A_x(P)$ and $g(y_S)=s^B_y(P)\chi_e(P)$ are functions on a product space with product coupling. Efron–Stein decomposition gives $|c_P|\le\sum_{U\subseteq S}\lambda^{|U|}\Vert\mathbb E[f\mid x_U]\Vert\,\Vert\mathbb E[g\mid y_U]\Vert$.
 
-For fixed $x_U$ and $P_U$, the quantity $\mathbb E[f\mid x_U]$ equals $(d+1)^{|S\setminus U|}t_{P_{S\setminus U}}$ for an instance of Lemma A4 on the blocks $S\setminus U$, with weight $s_x(P_U)$. Cauchy–Schwarz over $(P,\text{conditioning})$ and Lemma A4 give
+The assembly uses three facts.
+
+(a) *Conditional laws.* Given $P\in M$ and the outside blocks, each $x_j$ with $j\in S$ is uniform over Lagrangians of block $j$ containing $P_j$, independently over $j$. Also $\Pr(P_j\in x_j)=1/(d+1)$ for a uniform $x_j$. The same holds for $y_j$.
+
+(b) *The factor $(d+1)^{|S\setminus U|}$.* Fix $P_U$, $x_U\ni P_U$ and the outside blocks. Averaging $s^A_x(P)$ over $x_{S\setminus U}$ uniform among Lagrangians containing $P_{S\setminus U}$ is the same as averaging $\mathbf 1\{P_{S\setminus U}\in x_{S\setminus U}\}\,s^A_x(P)$ over uniform $x_{S\setminus U}$ and dividing by $(d+1)^{-|S\setminus U|}$. So $\mathbb E[f\mid x_U]=(d+1)^{|S\setminus U|}t_{P_{S\setminus U}}$. Here $t$ is an instance of Lemma A4 on the blocks $S\setminus U$, with weight $s_x(P_U)\in\{\pm1\}$ and parameters $(x_U,x_{S^c})$. Lemma A4 gives $\sum_{P_{S\setminus U}}\Vert\mathbb E[f\mid x_U]\Vert^2\le(d+1)^{2|S\setminus U|}(15/d)^{|S\setminus U|/2}$, uniformly in the fixed data.
+
+(c) *The factor $(d^2-1)^{|U|}$.* The sum over $P_U$ runs over $(d^2-1)^{|U|}$ choices of non-identity Paulis, each bounded uniformly by (b). No contextuality is used on the blocks in $U$, whose factor $\lambda^{|U|}$ already pays for them.
+
+Cauchy–Schwarz over the pair ($P$ with support $S$, outside blocks), applied to Alice's and Bob's factors separately, then gives
 $$
 \sum_{P:\,S(P)=S}\pi^{|S|}|c_P|\le\sum_{U\subseteq S}\big[\lambda\pi(d^2-1)\big]^{|U|}\Big[\pi(d+1)^2\sqrt{15/d}\Big]^{|S\setminus U|}
 \le\Big(1+\sqrt{15}\,\tfrac{d+1}{d-1}\Big)^{|S|}.
 $$
-Here $\lambda\pi(d^2-1)=1-2^{-m_b}<1$ and $\pi(d+1)^2/\sqrt d<(d+1)/(d-1)$. Summing over $S\subseteq[k]$ gives $(2+\sqrt{15}(d+1)/(d-1))^k=C_b^k$. $\square$
+Here $\lambda\pi(d^2-1)=1-2^{-m_b}<1$ and $\pi(d+1)^2/\sqrt d=(1-d^{-1/2})(d+1)/(d-1)<(d+1)/(d-1)$. Summing over $S\subseteq[k]$ gives $(2+\sqrt{15}(d+1)/(d-1))^k=C_b^k$. $\square$
 
 ### 3.3 Sequential version (A0)
 
-If the blocks are played one after another, each block's F04 score $T_i=(1+2^{m_b}q_i(z_i))/7$ satisfies $\mathbb E_L[T_i\mid\text{past}]\le1$ by F01 Corollary 7 alone. The product is a test supermartingale (Zhang, Glancy and Knill). Its expected log is at least $n(1/2-h_2(p))-(n/b)\log_27$. This needs no new lemma. It measures evidence in the sequential, test-supermartingale sense rather than F04's one-shot KL.
+If the blocks are played one after another, each block's F04 score $T_i=(1+2^{m_b}q_i(z_i))/7$ satisfies $\mathbb E_L[T_i\mid\text{past}]\le1$ by F01 Corollary 7 alone. The product is a test supermartingale (Zhang, Glancy and Knill). Its expected log is at least $n(1/2-h_2(p))-(n/b)\log_27$. This needs no new lemma. It measures evidence in the sequential, test-supermartingale sense rather than F04's one-shot KL. The two versions cover different local models. A0 allows memory between blocks, played in order. A allows each block's answer to depend on every block's question. A's constant $C_b<6$ is also slightly better than A0's 7.
 
 ### 3.4 Numbers
 
@@ -192,9 +200,26 @@ Hence $f\le f/2+\tau\Pr_P(\log_2T\ge f/2)+1/4$. Subtracting gives the theorem. F
 
 **B′ (converse).** Suppose an efficient algorithm returns, with probability $1-\eta$, some $\hat\varepsilon$ with $H\hat\varepsilon=z$ and weight at most $(p+\delta)n$. Then $T=(1+2^mr(\hat\varepsilon))/7$ is valid, since it is pointwise at most F04's $T_r$. Its expected log is at least $(1-\eta)\,[n(1/2-h_2(p))-n\delta\log_2\tfrac{1-p}p]-\log_27$. So full-rate efficient scoring of the original test is equivalent, up to the standard search-to-decision equivalence for LPN, to efficient decoding of random rate-1/2 codes.
 
-### 4.4 Scope of B and the private-coin loophole
+### 4.4 Tests and many runs
 
-* The referee may hold no secret correlated with the questions. A referee who samples the exact F04 law using a hidden trapdoor that makes $H\varepsilon$ easy to decode would escape the reduction. Such a sampler would give a statistically uniform $H$ together with an efficient distinguisher. Encrypting a bit as $H\varepsilon$ or as uniform, repeated to amplify, would then give public-key encryption whose security rests on constant-noise LPN at rate one half. We know of no such construction. Alekhnovich's scheme needs noise of order $n^{-1/2}$. The sources we opened treat the constant-noise case as open (PRIOR.md). This is a reason to doubt the loophole, not a proof that it is closed.
+**p-value tests.** Suppose a polynomial-time public-coin referee runs a test that rejects $U$ with false-alarm probability at most $\alpha$ and rejects under $P$ with probability at least $1-\beta$. Run the same simulation and output its decision. This distinguishes DSD with advantage at least $1-\beta-\alpha-2^{2-m}$. So under LPN no efficient test of the original F04 law has power bounded away from its false-alarm rate. This covers referees who report p-values rather than scores.
+
+**Many runs.** For $R$ independent runs with fresh questions, a hybrid argument replaces the runs one at a time by uniform answers. It loses a factor $R$ in the advantage. The conclusions survive for any polynomial number of runs. For example, total expected evidence over $R$ runs above $3R\log_2 n$ again contradicts LPN.
+
+### 4.5 Where B sits in the literature
+
+B belongs to a known family of results in which quantum information is present but hard to compute under a cryptographic assumption.
+
+* Arnon, Brakerski and Vidick separate computational from information-theoretic one-shot entanglement cost and distillable entanglement, using post-quantum assumptions.
+* Gheorghiu and Hoban show that estimating the entropy of outputs of log-depth (and certain constant-depth) circuits is at least as hard as LWE.
+* Gheorghiu shows that constant-depth 2D circuits can produce states whose entanglement entropy across a cut cannot be estimated in quantum polynomial time, under Dense-Sparse LPN.
+* Gollakota and Liang show that PAC-learning stabiliser states with noise is in general as hard as LPN.
+
+B is the Bell-evidence member of this family. Its proof is closest to Gollakota and Liang: a noisy stabiliser syndrome is LPN in disguise. It differs from computational Bell tests (Kahanamoku-Meyer et al.; Merkulov and Arnon; Barooti et al.), where the devices are computationally bounded. In B the local models are unbounded and only the referee is limited. Sources are in [PRIOR.md](PRIOR.md).
+
+### 4.6 Scope of B and the private-coin loophole
+
+* The referee may hold no secret correlated with the questions. A referee who samples the exact F04 law using a hidden trapdoor that makes $H\varepsilon$ easy to decode would escape the reduction. Such a sampler would give a statistically uniform $H$ together with an efficient distinguisher. Encrypting a bit as $H\varepsilon$ or as uniform, repeated to amplify, would then give public-key encryption whose security rests on constant-noise LPN at rate one half. We know of no such construction. Alekhnovich's scheme needs noise of order $n^{-1/2}$. The sources we opened treat the constant-noise case as open (PRIOR.md). This is a reason to doubt the loophole, not a proof that it is closed. The sampler must be statistically uniform, not just pseudorandom: the local guarantee holds against unbounded local models, which could exploit a hidden structure as in Result C. Hidden-code protocols have a fragile record. Shepherd and Bremner's IQP test hid a code from the prover, and Kahanamoku-Meyer later showed a classical prover could recover it (both cited from REVIEW.md, abstracts opened by the referee).
 * A quantum referee is covered if LPN is hard for quantum algorithms, as is widely conjectured.
 * The theorem uses validity only against independent uniform answers, a much weaker requirement than validity against every local model.
 * For $p=p(n)\to0$ fast enough, decoding becomes easy and Theorem B says nothing. It is a constant-$p$ statement.
@@ -213,18 +238,30 @@ A plain-language version: a referee who sees the full record of a large noisy Pa
 
 ## 6. Checks and weakest steps
 
-* Lemma A2 is read off F01's proof of Lemma 4, which quotes the fourth-moment formula of Zhu, Kueng, Grassl and Gross. We did not re-derive that formula. We confirmed Lemma A2 by exact enumeration up to 3 qubits.
+* Lemma A2 is read off F01's proof of Lemma 4, which uses the fourth-moment formula of Zhu, Kueng, Grassl and Gross. The referee re-derived the coefficients $\alpha,\beta$ from the commutant structure stated in that paper's abstract and confirmed the formula exactly for 1–3 qubits (relative error $10^{-15}$). Lemma A2 was confirmed by exact enumeration up to 3 qubits, independently by author and referee.
 * Lemma A3 was checked by exact enumeration on small block pairs. Lemma A4 has no non-vacuous numerical check, since the bound bites only for $b\ge4$, where exhaustive search is infeasible.
 * Bankston's Proposition 2 was opened and checked numerically for $b=2$ and $4$, where the second singular value is exactly $2^{-m_b}$. The unconditioned graph at $b=4$ also has $1/4$.
-* **Weakest step:** Lemma A4's induction and the Efron–Stein assembly in A1 are new and have not been seen by a referee. A fresh agent should try to break them, in particular the conditioning on blocks outside $S$ and the treatment of weights that depend on the whole input.
+* **Weakest step:** Lemma A4's induction and the Efron–Stein assembly in A1 are new. One referee re-derived them line by line and found no error. At $b=2$, $k=2$ the referee checked the Efron–Stein inequality for every $P$ and every outside conditioning, and found no cross-block gain in heuristic search: best value found $(8/9)^2$, not certified. The final constant $C_b^k2^{-m}$ cannot be tested at any searchable size, because it is vacuous for $b\le4$. No blind check has been done.
 * Theorem B is elementary but depends on the canonical-encoding, public-coin model.
 
 **What would falsify A.** A local strategy for the $k$-fold block game with $b\ge6$ that wins some fixed shift with probability above $6^k2^{-m}$. **What would falsify the corollary of B.** A polynomial-time algorithm for decisional LPN at constant rate and constant noise, or a statistically uniform trapdoor sampler.
+
+## Status
+
+* **A, A1–A4:** PROVED. Checked line by line by one referee who had the author's reasoning. Intermediate inequalities checked numerically; the final bound has no non-vacuous numerical test. No specialist review.
+* **A0:** PROVED, routine.
+* **B, B′:** PROVED reductions. The conclusion that efficient referees keep $O(\log n)$ bits is conditional on LPN and on the public-coin model.
+* **C:** PROVED in the weak form stated in the table.
+* **Novelty:** we found no earlier example of a product version of F01 Lemma 4, or of an LPN reduction for the referee of a Bell test (searches of 27 December 2026, PRIOR.md and REVIEW.md §7). Both use standard tools. B is an expected member of the family in §4.5. Neither meets the project's breakthrough bar. Together they could support a short note on efficient scoring for collective Bell tests, crediting that family.
 
 ## What remains open
 
 * **Second-order gap.** Can a polynomial-time referee reach $n(1/2-h_2(p))-o(n/\log n)$, or $-O(1)$ as in F04, under some setting law? Blocks give $\Theta(n/\log n)$. A matching lower bound would need an analogue of Theorem B for every law with the full local guarantee.
 * **Structured laws spanning blocks.** Does a secret permutation of a capacity-achieving code with near-binomial dual weights (Section 2) keep local value $2^{-m+o(n)}$? The F01 decoupling step fails for it, so a new argument is needed.
-* **The constant $C_b$.** Can it be improved towards 1, which would shrink the deficit at practical sizes?
+* **The constant $C_b$.** At $b=2$ the referee's exact single-block value gives a factor $16/9$ over guessing. Is the true factor at large $b$ near 2 (guessing plus one consistent element) or near F01's $2+\sqrt{15}$? A better constant in Lemma A4 would shrink the deficit at practical sizes.
+* **Exact two-block value at $b=2$.** Is it exactly $(8/9)^2$? Heuristics say yes, but there is no certificate. A symmetry-reduced exact search using the Clifford symmetry of the game could settle it.
+* **A non-vacuous test of A1.** The smallest informative case, $b=6$ and $k=2$, is beyond exhaustive search. A structured heuristic search, for example over rules built from stabiliser codes, is the next best test.
+* **Revealing part of $M$ to one player.** Result C covers only parts of $M$ computable from both questions. Can one-sided knowledge raise the local value?
+* **Inverse-samplable private coins.** Can Theorem B be extended to referees whose secret coins are efficiently inverse-samplable from the questions?
 * **Circuit faults.** Faults that depend on the settings (F04's last open question) interact with blocking. Small blocks need much shallower circuits, which may matter more in practice than the rate deficit.
 * **Private-coin referees.** Is there an exact sampler for the F04 law with a decoding trapdoor? Either answer would be informative for code-based cryptography as well.
