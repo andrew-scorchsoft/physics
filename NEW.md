@@ -193,7 +193,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 27 December 2026: the text of 30 of the 33 papers citing 2207.10700, Crossref, arXiv, Zenodo and the web, with no correction found. We couldn't open the 1990s source that the published statement cites.
 - **Weak point:** The mathematics behind it is mostly known, and an even number was already an old rule of thumb. We couldn't open the 1990s source that the published opposite statement cites.
 - **Paper:** It disputes a line in a published paper. The authors should hear about it, once someone has opened the source they cite.
-- **Who we should tell:** Davighi, Gripaios and Lohitsiri. A draft is ready for Andrew to send.
+- **Who we should tell:** Davighi, Gripaios and Lohitsiri. Sent on 27 December 2026, see [M03](OUTBOX.md#m03).
 - **The full record:** [R104](RESULTS.md#r104)
 
 <a id="n09"></a>
