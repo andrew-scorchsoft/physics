@@ -30,6 +30,8 @@
 
 While checking, agents came up with possible answers to some of these. They're saved as [leads](LEADS.md), and they're not results until a fresh agent has refereed them.
 
+Before choosing what to start, we also [screened the front-runners](SCREEN.md): agents opened the papers and looked for reasons to refuse them.
+
 ## Problems others may be racing for
 
 While checking for later answers, we found several well-known problems that had been settled within the last few weeks, some by AI or with a computer-checked proof. They had something in common: a clean yes-or-no question that needs no outside knowledge. That's also what our rubric likes best.

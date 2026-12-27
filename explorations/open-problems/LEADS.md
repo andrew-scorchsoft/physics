@@ -75,3 +75,7 @@ The original note, before those fixes:
 ## From checking "Can the stable-looking Casimir universe decay into nothing?"
 
 [Q0206](areas/strings.md#q0206) is settled for the Casimir family, including the 2026 example: M2-branes nucleate, very slowly (the exponent grows as the 11th power of the flux). 2610.27058 and 2507.17802 both say so. The orientifold relatives in 2107.00019 are not covered. The listed note that its final fate is open is wrong.
+
+## From screening "Can waves on a discrete spacetime evolve without blowing up?"
+
+[Q0031](areas/quantum-gravity.md#q0031) (NUMERICAL, unrefereed). A 2014 paper, [1403.1622](https://arxiv.org/abs/1403.1622), looked for a stable four-dimensional wave rule of this kind on random points and couldn't find one. A random search found one that uses six layers of points: a = -1.4875748 and b = (1.4389745, -15.694585, 48.047031, -78.745594, 70.79272, -25.838547), in that paper's notation. It has the right smooth limit and no growing waves, and a second way of calculating it agrees. Stable ones also turned up for every number of layers tried from 8 to 17. It isn't proved, and it only covers the average over many random sets of points, not a single one. The scripts are [here](leads), named Q0031.
