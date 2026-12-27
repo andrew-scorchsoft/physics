@@ -1530,3 +1530,17 @@ notes = "explorations/horizon-information/independent-review/editorial/SENIOR.md
 spark = "In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption."
 closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse."
 searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."
+
+[[direction]]
+id = "D99"
+title = "How much shared randomness is enough for near-maximal Bell evidence?"
+status = "idea"
+question = "Is there a test on n Bell pairs with n minus O(log n) bits of statistical strength and only O(n²/log n) bits of mutual information between questions?"
+why = "This would match the necessary shared cost up to constants and decide whether near-optimal evidence can be obtained with vastly less coordination than in F01."
+first = "First try to reach the logarithmic evidence deficit even with unrestricted questions. Then track the entropy of the questions themselves. Use the positive score bound in the D50 proof to reject proposed games early."
+kill = "A larger unavoidable deficit, or a shared information lower bound growing faster than n²/log n for every logarithmic deficit, rules out this target. Merely shortening the list of partners per question leaves the shared cost untouched."
+from = ["F01", "F03"]
+notes = "explorations/bell-settings/short/SHARED.md"
+spark = "D50 forces a shared cost of order at least n²/log n at this deficit, while edge sampling already lets each question given the other use at most n bits at a weaker deficit."
+closest = "Kotowski and Oszmaniec 2501.09339 give a logarithmic obstruction via a noisy local model. F01 reaches a sublinear deficit with much larger question budgets. Junge, Oikhberg and Palazuelos 1603.02581 preserve a bias ratio."
+searched = "27 December 2026. See bell-settings/short/FINAL-SEARCH.md, including game compression, classical success exponents, Pauli games, positive functionals and degree reduction."
