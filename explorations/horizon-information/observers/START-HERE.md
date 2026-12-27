@@ -35,3 +35,17 @@ A curvature peak is like an acceleration reading on a crash recorder. The height
 We have learnt where particular measurements stop being informative, and which extra measurements are worth trying. No result here shows that we live inside a black hole, that a horizon causes a Big Bang or that gravity emerges from information. Our examples use classical equations and strong symmetry assumptions. They give precise questions to put to those ideas.
 
 [Original thought experiments](../ORIGINS.md) · [Technical results and papers](../follow-up/README.md) · [Independent review](../independent-review/README.md)
+
+## What changed in the next round?
+
+**We followed the wave for longer.** An outgoing wave can scatter off the curved geometry and send some energy back. We have now bounded the whole return for a family of carefully chosen pulses. In the long-duration limit a fixed wait already gives the same leading minimum as waiting forever. Putting a limit on how abruptly the wave can stop costs extra if you read the mass immediately. The way to get closest to the limit involves a particular smooth taper. These are results about the best possible shape of wave, and a specific definition of the hole's mass.
+
+**We calculated what a falling observer would feel.** Imagine two tiny test particles side by side, initially at rest relative to one another. In our example, two identical waves sent from outside, with just the right gap, can leave the particles moving towards one another. A very tall, short squeeze gives a finite change of relative velocity. The effect remains visible on readings spaced a fixed time apart. We assume a quiet region extending a little farther inside the hole, and choose the falling path to meet the waves.
+
+**We found a way to make the missing measurement.** Imagine a cloud of events sprinkled at random through spacetime. For each pair you know whether a signal from one could reach the other. You also know which side of two marked surfaces each event lies on. You have no ruler, clock or coordinates. Count groups where an event has exactly two later events it can influence before the end of the experiment. If both are beyond the horizon, asking whether one could influence the other fails to reveal the missing measurement at the order studied. Put just the last event beyond the horizon and it works.
+
+With enough events, this lets us tell whether the other flash expands or contracts. For a spherical experiment it even tells us how much gravitational mass is packed into the sphere **relative to its radius**. The unknown overall spacing of the events cancels out. If that spacing can change arbitrarily from place to place and time to time, two opposite answers can produce exactly the same observations. This is an idealised way of testing what information the geometry contains. Nobody has measured a cloud of fundamental spacetime events this way.
+
+**We tested what a handful of frames can rule out.** Suppose a light front shrinks, then expands. Some proposed restrictions on gravity limit how strongly light rays can be pushed apart once we average along the ray. We can now test whether *any* smooth curve through a list of measurements satisfies one precise version of such a restriction. The test even allows extra squeezing between frames to compensate. It cannot tell us whether a real physical field could produce the curve.
+
+[The four calculations, evidence and remaining questions](README.md)

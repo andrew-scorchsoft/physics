@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 
 os.chdir(Path(__file__).resolve().parent)
 source = ('https://github.com/andrew-scorchsoft/physics/blob/'
-          'cb007c75dca9aacabfea4c283c9c25bc3649f19e/explorations/horizon-information/observers/')
+          'a5c1f83db38e968f073c257ee4eb92061c7be094/explorations/horizon-information/observers/')
 
 
 def note(name):
@@ -75,6 +75,9 @@ order = body('geometry').split('[Comparable pairs')[0]
 order += '\n\n## Counting comparable pairs\n\n' + body('orderproof')
 order += '\n\n## A two-scale estimator\n\n' + body('observer').split('[Exact moments]')[0]
 order += '\n\n## Matching the ordinary means\n\n' + note('reforder').split('## Can the ordinary means really coincide on the matched pair?')[1].replace('Yes, at','Consider a comparison at')
+order = order.replace('and a known sprinkling density', 'and initially a known sprinkling density').replace('We give a consistent estimator on one sample and an example where it separates two matched spherical records.', 'One sample suffices asymptotically. Even without a density calibration we recover spherical compactness if the unknown density is constant. We give an exact obstruction if it varies freely.')
+order += '\n\n## Unknown constant density\n\n' + note('nodensity').split('## A dimensionless measurement')[1].split('**Search after')[0]
+order += '\n\n## Spherical compactness\n\n' + body('compactness') + ' See the [mass normalisation and prior work](massprior.md).'
 emit('31','Measuring the second null expansion from causal order','The second expansion',
      'second-expansion', '', order,
-     'The [ladder experiment in two dimensions](https://arxiv.org/abs/2605.06813) addresses a related question. Our four-dimensional experiment requires a marked cut, complete caps and the sampling density. The estimates are asymptotic. Can we bound the density needed to resolve a given sign, optimise the weights using the full covariance, or do without one of the labels? [Exact moments](rank.py) and [mixed-chain calculation](mixed.py) are supplied for checking.')
+     'The [ladder experiment in two dimensions](https://arxiv.org/abs/2605.06813) addresses a related question. Our four-dimensional experiment requires a marked cut, complete caps and homogeneous sampling. The estimates are asymptotic. Can we bound the density needed to resolve a given sign, optimise the weights using the full covariance, or do without one of the labels? [Exact moments](rank.py) and [mixed-chain calculation](mixed.py) are supplied for checking.')
