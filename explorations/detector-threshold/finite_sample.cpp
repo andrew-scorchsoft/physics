@@ -165,6 +165,7 @@ struct Stats {
     }
 };
 
+#ifndef D61_NO_MAIN
 int main(int argc,char** argv){
     if(argc!=7){
         cerr<<"Arguments: L first_seed blocks samples_per_block force_box verification_file\n";
@@ -194,3 +195,4 @@ int main(int argc,char** argv){
         stats.print(L,seed,n);
     }
 }
+#endif
