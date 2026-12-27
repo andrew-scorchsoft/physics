@@ -55,7 +55,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
-| Not yet | [D65 · Can causal flashes keep empty space quiet if gravity can't entangle?](#d65) | Idea | If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it? |
+| Not yet | [D65 · Can causal flashes keep empty space quiet if gravity can't entangle?](#d65) | Active | If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it? |
 | Not yet | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](#d66) | Idea | Brandes and Weise report Bayes factors of 5.6 to 10.9 for a negative trace anomaly inside heavy neutron stars. Do those survive a flat prior on the squared speed of sound, and what do the best fits on each side say? |
 
 ## How scoring works
@@ -761,7 +761,7 @@ For the two lists in G13 Theorem 15, does the liminf equal the limsup for every 
 <a id="d65"></a>
 ### D65 · Can causal flashes keep empty space quiet if gravity can't entangle?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it?
 

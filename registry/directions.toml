@@ -815,7 +815,7 @@ searched = "27 December 2026. See weak/wprior.md and the earlier D48 search on s
 [[direction]]
 id = "D65"
 title = "Can causal flashes keep empty space quiet if gravity can't entangle?"
-status = "idea"
+status = "active"
 question = "If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it?"
 why = "It's the largest gap in R176. The newest models of classical gravity use exactly such kicks. A proof that causality forbids it would leave non-entangling gravity with no quiet, relativistic version. An example would show how to build one."
 first = "Take the flash model behind R177 and ask whether its rare, violent flashes can be made from local field operators. Test whether causality limits how much heat fast matter can cause, since that is the condition the flashes break."
