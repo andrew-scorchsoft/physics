@@ -77,3 +77,28 @@ A second agent solved the round problem without being told any of this. [Its rep
 | 10 | 1.02 | 0.549 | |
 
 A settled throat that's more than 1% from these would kill point 4.
+
+## How it did, 27 December 2026
+
+The measurements came in about 15 minutes after the numbers above were committed. NUMERICAL. The agent who made them hadn't seen the prediction. [Its report, under "Throat sizes"](heavy/repeat/REPORT.md).
+
+| Δ | Charge ÷ weak gravity charge | We predicted | Full calculation | |
+| --- | --- | --- | --- | --- |
+| 8 | 1 (separate family) | 0.6215 | 0.6215 ± 0.0002 | Right |
+| 8 | 1.005 | 0.642 | 0.6420 ± 0.0002 | Right |
+| 8 | 1.01 | 0.663 | 0.6629 ± 0.0003 | Right |
+| 8 | 1.02 | 0.7067 | 0.7067 ± 0.0001 | Right. We'd seen an unsettled value of 0.7045 |
+| 8 | 1.05 | 0.863 | 0.8621 ± 0.0004 | Right, 0.1% off |
+| 8 | 1.10 | 1.434 | 1.442 ± 0.003 | 0.6% off, and the throat had nearly settled |
+| 10 | 1.02 | 0.549 | 0.5489 ± 0.0001 | Right |
+| 6 | 1 | 1.284 | 1.284 ± 0.003 | Agrees, but it hadn't settled. The longest throat reached 1.257 |
+| 7 | 1.02 | 0.904 | not run | |
+
+- **Point 1** (no throat smaller than the stable size): held in all eight.
+- **Point 2** (the ending strength runs off as the charge nears the large black hole line): fits so far. The endings go 9.68, 10.74, 15.22 at 1.02, 1.05 and 1.10. Nothing closer to the line has been run.
+- **Point 3** (Δ = 6 ends above 12.1): looks right. It extrapolates to about 13.95, but the end hasn't been reached.
+- **Point 4** (the size doesn't depend on what's outside): held, for one shape of edge field. Other shapes haven't been tried.
+
+**Something we hadn't predicted:** the ending strength depends only on the throat's size. All the endings lie on one curve, whatever the particle. That's probably the curve for a black hole at zero temperature hovering above the edge with no particle around it. If so, the round problem and that one curve together give every ending, without the full calculation.
+
+**What's still missing:** a referee, a second code for the full throats, other edge fields, and whether any of this happens in time.

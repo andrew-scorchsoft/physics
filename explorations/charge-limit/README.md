@@ -101,7 +101,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 ## The independent repeat
 
-**27 December 2026. NUMERICAL. A second agent wrote its own code and wasn't told the answers.** [Report](heavy/repeat/REPORT.md).
+**27 December 2026. NUMERICAL. A second agent wrote its own code and wasn't told the answers.** It had read the code from test 3 first, but not the first heavy-particle agent's. [Report](heavy/repeat/REPORT.md).
 
 **The two agree.** At exactly the weak gravity charge:
 
@@ -120,7 +120,18 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **So our first prediction was partly right after all.** We'd marked "they end with an endless throat" as FALSE. That's still true of the first family at exactly the weak gravity charge, which turns back. But the throat endings are real, and at 1.05 times the charge the solutions do end, as the explanation below said they should.
 
-**A new prediction, committed before testing.** The throat endings may explain where the large black hole rule comes in: [what we predict, and what would kill it](PREDICTION-THROATS.md). Three agents are on it.
+## Why heavy particles run out: the prediction that worked
+
+**27 December 2026. NUMERICAL, not refereed yet.** [The prediction, its numbers and how it did](PREDICTION-THROATS.md), committed before testing. [The round problem](throats/REPORT.md). [Earlier work](PRIOR-WORK-THROATS.md).
+
+- **The idea.** At the end, a little star sits at the bottom of an endless throat, which looks from outside like a small charged black hole at zero temperature. Far down there, the star can't tell what's outside. So a much simpler, perfectly round problem should fix the throat's size.
+- **It does.** The round problem gave exact sizes, which we committed first. The full calculation then found the same sizes: within about 0.1% for the six that settled, and 0.6% for the two that hadn't quite.
+- **Where the large black hole rule comes in.** The size needed grows with charge and becomes infinite exactly at that rule, 1.139 times the weak gravity charge at Δ = 8. Above it, there's no throat to end in.
+- **Light particles are different.** For Δ = 2 the round problem has no throat endings at all. So the case that the 2017 paper showed in full couldn't have revealed any of this.
+
+**What it would mean, if it survives a referee.** For heavy particles, the weak gravity charge isn't what keeps space smooth at every strength: the larger, large black hole charge is. But the ending is a horizon, not a blow-up, so this isn't evidence that singularities get exposed. Nobody has followed it through time.
+
+**What's known already.** The stability formula, and stars that end this way in related settings, are published. We found nobody using them to say where heavy particles run out, or linking them to a localised edge field.
 
 **Still unexplained.** Both codes give a peak curvature about 1.9 times a published curve, and both run past a published maximum strength for one field. In the repeat, the solutions themselves match the paper to within about 1%, so the difference seems to be in how curvature is measured or drawn.
 

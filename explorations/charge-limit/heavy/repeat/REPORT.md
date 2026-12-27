@@ -8,13 +8,13 @@ Date: 27 December 2026. Everything here is NUMERICAL unless marked otherwise. On
 
 - The branch that starts at the onset (a = 6.930) stops. It turns back in a fold at **a = 7.247**, where K is about 9700. I went round it on three grids.
 - After the fold a falls while K climbs past 3 million at a = 6.908, close to a second turning point. This looks like the usual spiral of a boson star.
-- **There is a second, separate family of solutions with scalar at the same charge.** It runs from a fold at a = 7.366 (gone round, one grid) up to a = 9.137, where its throat becomes infinitely long. I found no static solution with scalar between 7.247 and 7.366, but I did not search that gap for further families.
+- **There is a second, separate family of solutions with scalar at the same charge.** It runs from a fold at a = 7.366 (gone round, three grids) up to a = 9.137, where its throat becomes infinitely long. I found no static solution with scalar between 7.247 and 7.366, but I did not search that gap for further families.
 
 **Other masses, exactly q_W**
 
 | Delta | onset a | the branch from the onset |
 |---|---|---|
-| 6 | 6.883 | no fold. K peaks near 16000 around a = 7.5, then falls. Followed to a = 12.11 with a throat of redshift 5e-5. a was still rising, so I claim no end point |
+| 6 | 6.883 | no fold. K peaks near 16000 around a = 7.5, then falls. Followed to a = 13.73, where the throat's redshift is 3e-16. a was still rising. It extrapolates to about 13.95 (see Throat sizes) |
 | 7 | 6.911 | stops: fold at a = 7.315 |
 | 8 | 6.930 | stops: fold at a = 7.247 |
 | 10 | 6.952 | stops: fold at a = 7.171 |
@@ -26,22 +26,110 @@ Date: 27 December 2026. Everything here is NUMERICAL unless marked otherwise. On
 | 1.0025 | stops: fold at 7.272 (coarse grid only) |
 | 1.003 | stops: fold at 7.294 (middle grid only) |
 | 1.005 | no fold. Passes 8. Throat ending at a = 9.264 |
-| 1.01 | no fold. Passes 8. Throat ending at a = 9.394 |
+| 1.01 | no fold. Passes 8. Throat ending at a = 9.396 |
 | 1.02 | no fold. Passes 8. Throat ending at **a = 9.677**, on three grids |
-| 1.05 | no fold. Passes 8. Throat ending near a = 10.73 |
-| 1.10 | no fold. Followed to a = 14.45, where the throat's redshift is 1.2e-7. a was still rising, so I claim no end point |
+| 1.05 | no fold. Passes 8. Throat ending at a = 10.739 |
+| 1.10 | no fold. Followed to a = 15.174, where the throat's redshift is 7e-16. a was still rising. It extrapolates to about 15.22 (see Throat sizes) |
 
 - So yes, there is a charge where stopping early changes to carrying on. It lies **between 1.003 and 1.005 q_W**. Below it the branch from the onset and the large-amplitude family are separate. Above it they are joined.
 - Yes, a branch that gets past amplitude 8 does stop later, at least from 1.005 to 1.05 q_W. It stops by growing an infinitely long throat, not at a fold and not in a curvature blow-up.
-- Only the endings at 1.02 q_W and the three folds in the first table meet the three-grid rule. The endings at 1.005, 1.01 and 1.05 are each followed to a redshift below 5e-7 on one grid, so treat them as provisional.
+- After the follow-up runs, the four folds at q_W (Delta = 7, 8, 10 and the one at 7.366) and the Delta = 8 throat solutions at 1.00 to 1.05 q_W have all been solved on three grids. The end points themselves are always extrapolated, because an infinite throat cannot be computed. The gap to the last solution is 0.001 to 0.01 in a for these. It is much larger at 1.10 q_W and for Delta = 6, so I give those as estimates, not as endings I have reached.
 
 ## What the throat ending is
 
 - As a approaches the end, the lapse at the bottom (relative to boundary time) falls as a power of the distance to the end point. The curvature at the bottom tends to a constant.
 - In between, the geometry settles to AdS2 times a round sphere. At 1.02 q_W and a = 9.662 the sphere's area radius is 0.7045 over a factor of 100 in redshift. F^2 there is 10.03, and the extremal charged black hole of that radius has 2/r^2 + 6 = 10.03.
 - So the end point is a small star of scalar sitting infinitely far down the throat of a hovering extremal black hole.
-- That size fits a simple stability condition (argument, not computed). The scalar is stable in the throat if 1/4 + m^2 L2^2 - q^2 E^2 L2^4 > 0, where L2^2 = 1/(6 + 1/r^2) and E^2 = 3 + 1/r^2. At 1.02 q_W this needs r > 0.685.
-- At 1.10 q_W it needs r > 1.434. The throat I reach has r of about 1.28 and is still growing. That would explain why the end is so slow to arrive. It would also put a limit on a, but I have not reached it.
+- That size fits a simple stability condition. See Throat sizes.
+
+## Throat sizes
+
+Added in a follow-up, using the saved solutions first and then new runs. All NUMERICAL unless marked. The same agent did the measuring, and nobody has refereed it.
+
+**How r is measured.** Around the star I take the ring of points at a fixed distance, work out the area A of the surface it sweeps, and set r = sqrt(A / 4 pi). I quote r where it changes least along the throat. As a second reading I use the field strength averaged over the surface, |F^2| = 2/r^2 + 6. In the settled runs the two agree to 0.001 or better.
+
+| Delta | q/q_W | last solution: a, r | its redshift | extrapolated r | extrapolated a | settled? |
+|---|---|---|---|---|---|---|
+| 8 | 1.00 (separate family) | 9.1329, 0.6209 | 3e-7 | 0.6215 +- 0.0002 | 9.137 +- 0.001 | yes |
+| 8 | 1.005 | 9.2599, 0.6414 | 3e-7 | 0.6420 +- 0.0002 | 9.264 +- 0.001 | yes |
+| 8 | 1.01 | 9.3892, 0.6621 | 5e-7 | 0.6629 +- 0.0003 | 9.396 +- 0.002 | yes |
+| 8 | 1.02 | 9.6762, 0.7066 | 8e-9 | 0.7067 +- 0.0001 | 9.677 +- 0.001 | yes |
+| 8 | 1.05 | 10.7310, 0.8610 | 5e-9 | 0.8621 +- 0.0004 | 10.739 +- 0.003 | yes |
+| 8 | 1.10 | 15.1742, 1.4361 | 8e-16 | 1.442 +- 0.003 | 15.22 +- 0.02 | nearly |
+| 10 | 1.02 | 8.7073, 0.5489 | 9e-8 | 0.5489 +- 0.0001 | 8.7073 +- 0.0005 | yes |
+| 6 | 1.00 | 13.730, 1.2572 | 4e-16 | 1.284 +- 0.003 | 13.95 +- 0.02 | **no** |
+
+The errors cover the change from grid to grid and the change between fits. They are my judgement, not statistical errors.
+
+**Grids.** Same throat length, coarse / middle / fine (36, 44, 54 angular points):
+
+| run | redshift | r | a |
+|---|---|---|---|
+| Delta 8, 1.00 | 9e-7 | 0.62054 / 0.62061 / 0.62061 | 9.1307 / 9.1312 / 9.1312 |
+| Delta 8, 1.005 | 8e-7 | not at this length / 0.64112 / 0.64113 | not at this length / 9.25781 / 9.25790 |
+| Delta 8, 1.01 | 1.1e-6 | 0.66172 / 0.66188 / 0.66190 | 9.3868 / 9.3880 / 9.3881 |
+| Delta 8, 1.02 | 4e-7 | 0.70573 / not at this length / 0.70583 | 9.6702 / not at this length / 9.6710 |
+| Delta 8, 1.05 | 1.4e-8 | 0.86034 / 0.86059 / 0.86062 | 10.7263 / 10.7283 / 10.7286 |
+| Delta 8, 1.10 | 2.3e-13 | 1.42866 / 1.42928 / 1.42937 | 15.1133 / 15.1190 / 15.1198 |
+| Delta 10, 1.02 | 2.2e-7 | 0.54884 / 0.54889 / 0.54890 | 8.70677 / 8.70718 / 8.70724 |
+| Delta 6, 1.00 | 2.1e-9 | 1.20475 / 1.20628 / 1.20650 | 13.3168 / 13.3296 / 13.3315 |
+
+The longest runs at 1.10 and at Delta = 6 are on the coarse grid only. The last column of the table above allows for that.
+
+**How flat.** In every settled run r stays within 1% over a factor of 700 or more in redshift (e^6.5). At 1.02 it does so over a factor of 60,000, and at 1.10 over 6 billion. At the flattest place r changes by less than 0.0006 of itself for each factor of e.
+
+**How round.** Pole-to-pole length and equator, each divided by the value for a round sphere of the same area, at the flattest place:
+
+| run | pole to pole | equator | spread of F^2 over the angle |
+|---|---|---|---|
+| Delta 10, 1.02 | 1.0000 | 1.0001 | 0.02% |
+| Delta 8, 1.00 | 0.9995 | 1.0011 | 0.1% |
+| Delta 8, 1.02 | 0.9990 | 1.0019 | 0.2% |
+| Delta 8, 1.05 | 0.9958 | 1.0085 | 0.7% |
+| Delta 8, 1.10 | 0.973 | 1.056 | 2.4% |
+| Delta 6, 1.00 | 0.986 | 1.029 | 1.5% |
+
+- The throat is slightly flattened and gets rounder further down in every case. The departure falls as a power of the redshift: about 0.57 for r = 0.55, 0.34 for r = 0.71, and only 0.07 for r = 1.44. So the big throats need enormous length to become round.
+- The area radius is steady long before the shape is round.
+
+**How r changes as the throat lengthens.** r always rises towards its limit. Two fits agree within the errors for the settled runs: a free power of the redshift, and a form whose rate is fixed by the scalar's exponent in the throat (below).
+
+**r and a at the ending go together.** All the settled endings lie on one smooth curve, whatever the scalar's mass or charge. A fit good to 0.0005 in a over r = 0.50 to 1.44 is
+
+a = 6.8625 + 0.2213 r + 7.3438 r^2 - 3.2958 r^3 + 0.6136 r^4.
+
+- I tested this by changing the charge at fixed throat length, at 0.97, 0.98, 0.99, 1.07, 1.08 and 1.09 q_W, to fill in the Delta = 8 curve.
+- Delta = 6 then lands on the Delta = 8 curve to 0.001 in a (0.0001 in r) once the throat is longer than a redshift of 1e-8. Delta = 10 lands on it to 0.0003 in a.
+- Short throats miss the curve: by 0.017 in a for Delta = 6 at redshift 6e-5.
+- The likely reason is simple (argument, not computed separately). Once the throat is long, the scalar is far down it and nothing is left outside. The outside is then the scalar-free solution with an extremal black hole hovering in it, and that has one free number. The scalar's mass and charge only choose the point on the curve. I did not build the scalar-free solution directly to check.
+
+**What picks r.** In AdS2 times a sphere the scalar's exponent is nu^2 = 1/4 + [m^2 (6 + x) - q^2 (3 + x)] / (6 + x)^2, with x = 1/r^2 and m^2 = Delta (Delta - 3). An infinite throat needs nu^2 of zero or more, which sets a smallest r.
+
+| Delta | q/q_W | smallest r allowed | extrapolated r | nu^2 there |
+|---|---|---|---|---|
+| 8 | 1.00 | 0.5967 | 0.6215 | 0.058 |
+| 8 | 1.005 | 0.6173 | 0.6420 | 0.057 |
+| 8 | 1.01 | 0.6386 | 0.6629 | 0.054 |
+| 8 | 1.02 | 0.6842 | 0.7067 | 0.047 |
+| 8 | 1.05 | 0.8540 | 0.8621 | 0.013 |
+| 8 | 1.10 | 1.4344 | 1.442 | 0.004 |
+| 10 | 1.02 | 0.5072 | 0.5489 | 0.191 |
+| 6 | 1.00 | 1.2845 | 1.284 | 0.000 |
+
+- Every ending is at or above the smallest allowed r. The margin shrinks as the charge rises or Delta falls.
+- At 1.10 the throat started below the limit and passed it, at r = 1.4344, in the last stage. That is why I call it nearly settled.
+- **At Delta = 6 and q_W, r has not settled.** It creeps up as one over the square of the throat's length in e-folds, as expected if it ends exactly at the limit. A fit made on throats down to 5e-13 predicted r = 1.2570 at 4e-16, and I then measured 1.2572. The fitted limit, 1.284, was free and came out at the smallest allowed value. That it ends exactly there is a CONJECTURE.
+- I cannot push Delta = 6 further. At a redshift of 7e-17 the star is too small for double precision and the solution was spoiled (squared DeTurck vector 0.09), so I dropped it.
+
+**The Delta = 10 run.** The early fold is there at q_W (a = 7.171) and gone at 1.005, 1.01 and 1.02 q_W (coarse grid, followed to a = 7.47, 7.58 and 7.91). So it goes away between 1.000 and 1.005 q_W. The throat start came from the 1.02 q_W, Delta = 8 solution by raising Delta, not by following the branch up from the onset. I then took it down in a to meet the run from the onset. At a = 7.728 the two give a scalar peak of 0.3438 and 0.3425, F^2 of 11.475 and 11.482, and K of 2913 and 2868. That fits one branch, given the coarse grid of the onset run.
+
+**What this leaves open**
+
+- Is the shared curve exactly the scalar-free hovering black hole at zero temperature? Building that solution directly would settle it.
+- At Delta = 6, is there a range of charge where the ending sits exactly at the stability limit, and how does that range end?
+- How do time-dependent modes behave near an infinite throat? I looked at static solutions only.
+
+**Process note.** At one point three of my jobs together used up the shared memory. The system log shows two processes killed, both mine. I ran the large ones one at a time after that. Short measuring scripts again took me above two cores for up to a minute at a time.
 
 ## Grids
 
@@ -67,12 +155,12 @@ Other last solutions:
 |---|---|---|---|
 | 1.00 (large family) | 9.1283 | 2e-6 | 9.137 |
 | 1.005 | 9.2596 | 3e-7 | 9.264 |
-| 1.01 | 9.3892 | 5e-7 | 9.394 |
-| 1.05 | 10.7235 | 6e-8 | about 10.73 |
+| 1.01 | 9.3892 | 5e-7 | 9.396 |
+| 1.05 | 10.7310 | 5e-9 | 10.739 |
 
 A second, coarser grid for the large family at q_W gives 9.1329 at redshift 4e-7. The coarse and fine grids give 9.0679 and 9.0682 at redshift 1.2e-4.
 
-For Delta = 6 at q_W, coarse and middle grids give a = 10.835 and 10.838 at redshift 2.3e-3.
+The fold at 7.366 (Delta = 8, q_W) is 7.3578, 7.3657 and 7.3658 on the coarse, middle and fine grids. K there is about 170000.
 
 The squared DeTurck vector, which must vanish, is below 1e-7 near the folds on the middle and fine grids and about 1e-6 or less on the coarse one. In the throat runs it is 6e-5, 2.5e-5 and 1.1e-5 on the three grids.
 
