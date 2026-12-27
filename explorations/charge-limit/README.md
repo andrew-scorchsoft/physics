@@ -143,9 +143,13 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 - **Below the line, at 1.12, a throat grows again,** and seems to end near strength 22.5.
 - **One number missed.** We predicted a throat radius of 2.137 at 1.12, and the longest throat has 2.26. It isn't round yet, which may be why. [All the scores](PREDICTION-THROATS.md#how-the-deciding-test-went-27-december-2026).
 
-**It explains somebody else's numbers.** A 2012 paper on heavy charged stars ([1209.2378](https://arxiv.org/abs/1209.2378)) found largest masses and a starting charge that it didn't explain. We predicted that the masses were throat endings. An agent who wasn't told found just that, and our round problem gives the same sizes to about four figures. It also gives the paper's starting charge: 0.5576 against 0.558. [Details](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026). NUMERICAL, not refereed.
+**It explains somebody else's numbers.** A 2012 paper on heavy charged stars ([1209.2378](https://arxiv.org/abs/1209.2378)) has largest masses and a starting charge that aren't explained there. We predicted that the masses were throat endings. An agent who wasn't told found just that, and our round problem gives the same sizes to about four figures. It also gives the paper's starting charge: 0.5576 against 0.558. [Details](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026). NUMERICAL, not refereed.
 
-**What's known already.** The stability formula, and stars that end this way in related settings, are published. We found nobody using them to say where heavy particles run out, or linking them to a localised edge field.
+**What's known already.** A second full search, on 27 December 2026, looked for the claim as it now stands. [What it found](PRIOR-WORK-FINAL.md):
+- **Known, so not ours:** the stability formula, the large black hole line, and stars that end inside a throat. That ending is in print for other set-ups, in universes like this one too ([1301.2452](https://arxiv.org/abs/1301.2452), [1309.2911](https://arxiv.org/abs/1309.2911), [2209.07978](https://arxiv.org/abs/2209.07978), [2610.27246](https://arxiv.org/abs/2610.27246)).
+- **Easy for a specialist to guess:** that no family of these solutions can go on for ever below the line.
+- **We found no earlier example of:** the range of charges where heavy particles end this way, what sets the throat's size, the match with the 2012 paper's masses, or any of this for a localised edge field.
+- **Not finished:** we haven't read 2610.27246 in full. It came out in October 2026 and is the closest recent paper. A 2019 thesis on a nearby set-up couldn't be opened.
 
 **Still unexplained.** Both codes give a peak curvature about 1.9 times a published curve, and both run past a published maximum strength for one field. In the repeat, the solutions themselves match the paper to within about 1%, so the difference seems to be in how curvature is measured or drawn.
 
