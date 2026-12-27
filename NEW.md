@@ -106,11 +106,18 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N133](#n133) | Even exact finite dust samples can allow zero future accretion. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N134](#n134) | A finite rate of change forces horizon imitation to fail earlier. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N122](#n122) | Wave fluctuations reveal which transverse axis is denser | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N127](#n127) | How a vacuum-noise inequality changes when the channel transmits a little entanglement | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N128](#n128) | A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N135](#n135) | How much locality makes many isolated entanglement tests work at once? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N136](#n136) | How many angular modes preserve a joint Maxwell-pair fringe after losing soft gravitons? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N141](#n141) | Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
 | [N149](#n149) | A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount | ✅ Proved | 🔎 Full search | In [F04](PAPERS.md#f04) |
+| [N158](#n158) | How much of a pair must a detector reach to recover its phase? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N159](#n159) | The energy distribution sets the best detection curve in a receding wedge | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N160](#n160) | Trading access to low-frequency radiation for fewer angular comparison modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -160,6 +167,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N117](#n117) | A sharp static bound survives uncertainty in drift and frequency. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N120](#n120) | Two calibrated readings recover both null expansions with matching worst-case noise orders. | ✅ Proved | 🔍 Light search | In [G28](PAPERS.md#g28) |
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
@@ -175,6 +183,9 @@ The strongest case comes first. None of these is ready yet.
 | **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
 | **How do fixed weights and direct links compare with the G21 detector?** | [N78](#n78), [N79](#n79) | G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
+| **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
+| **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
+| **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
 
 ## Details
 
@@ -1904,6 +1915,72 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation.
 - **The full record:** [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
 
+<a id="n127"></a>
+### N127 · How a vacuum-noise inequality changes when the channel transmits a little entanglement
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum optics and channel researchers can bound an interference response with ordinary Bell negativity and decide which occupation tails must be controlled.
+- **Closest earlier work:** Hillery and collaborators use projected and weighted witnesses. Pal and collaborators give the amplitude-damping spectrum.
+- **What we add:** We found no earlier example of these matching square-root and logarithmically corrected orders for unbounded annihilation probes. The minimum over all dark maps supplies the other endpoint.
+- **What we searched:** 27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md, including prior witness methods and loss formulas.
+- **Paper:** Combine with N128. The sharp orders concern classes of channels. The loss formula alone would not justify a paper.
+- **The full record:** [R227](RESULTS.md#r227), [R229](RESULTS.md#r229)
+- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
+
+<a id="n128"></a>
+### N128 · A dark vacuum forces a joint field test, but an arbitrarily faint background can defeat a density bound
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People modelling relativistic transfer can test which resource claims actually follow from one vacuum–pair response before assuming independent channels at different boosts.
+- **Closest earlier work:** Pal and Bandyopadhyay imply the finite-dimensional Kraus bound. Multirail amplification and the unrestricted Gaussian threshold are known. Gravity 23 counts boosted packets.
+- **What we add:** We found no earlier example of this joint packet bound with a positive-glow extension and a matching distinction between exact darkness and vanishing glow density.
+- **What we searched:** 27 December 2026. See d89/SEARCH.md and FINAL-SEARCH.md for earlier work and search gaps.
+- **Paper:** With N127. The examples are deliberately nonlocal. A steady rate of Bell pairs does not follow.
+- **The full record:** [R230](RESULTS.md#r230), [R231](RESULTS.md#r231)
+- **Working notes:** [explorations/joining-up/d89](explorations/joining-up/d89)
+
+<a id="n135"></a>
+### N135 · How much locality makes many isolated entanglement tests work at once?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Channel and field theorists can separate a causal guarantee from the much weaker statement that each distant input has a small effect. This identifies an additional hypothesis that excludes the D89 counterexamples.
+- **Closest earlier work:** Van Luijk and collaborators localise operations. Bostelmann and collaborators remove distant probes. Lami gives the product witness method. Kronenberg and Spinka count graph exclusions. Buys and collaborators obtain a related counting scale.
+- **What we add:** We found no earlier example of the sharp summability criterion with an all-input quantum obstruction and matching growth for the random exclusion channel. A second-moment refinement keeps the log-negativity quadratic per admitted dark test.
+- **What we searched:** 27 December 2026. See d93/SEARCH.md and FINAL-SEARCH.md for the two searches and gaps.
+- **Paper:** Include the sharp obstruction and local repair with N127 and N128. Keep spatial density at fixed time separate from steady rates.
+- **The full record:** [R239](RESULTS.md#r239), [R240](RESULTS.md#r240)
+- **Working notes:** [explorations/joining-up/d93](explorations/joining-up/d93)
+
+<a id="n136"></a>
+### N136 · How many angular modes preserve a joint Maxwell-pair fringe after losing soft gravitons?
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Anyone translating a scattering amplitude into an entanglement test needs to distinguish the full joint comparison, a fixed packet projection and transfer without access to the reference.
+- **Closest earlier work:** Addazi and collaborators and Matsui supply the soft exponent. Carney and collaborators separate incoming and outgoing coherence. Åberg gives rank-filtered interference. Caruso and collaborators give the one-excitation negativity.
+- **What we add:** We found no earlier example deriving the spin-two residual dressing factor and matching angular mode count for this kernel with the stated uniform control of the intersected radiation band.
+- **What we searched:** 27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches and inaccessible recent sources.
+- **Paper:** A model calculation. Establish what a finite quantum source and readout can actually implement before proposing a physics paper.
+- **The full record:** [R241](RESULTS.md#r241), [R242](RESULTS.md#r242)
+- **Working notes:** [explorations/joining-up/d94](explorations/joining-up/d94)
+
+<a id="n137"></a>
+### N137 · A reference delay can change the soft record even for a compact difference of stresses
+
+🔗 Conditional · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Tests of finite-time visibility can use these conserved examples to check switching, choice of frame and the order of limits.
+- **Closest earlier work:** Matsui treats closed histories. Bondarenco and Shul’ga obtain a related formation scale. Directional differences cancelling line sums are known in discrete tomography.
+- **What we add:** We found no earlier example with these uniform two-cutoff estimates for null-pair histories and the coefficient 18 from the compact construction.
+- **What we searched:** 27 December 2026. See d94/SEARCH.md and FINAL-SEARCH.md for both searches.
+- **Weak point:** A is the known single-event overlap coefficient at fixed distinct axes. These are prescribed linear sources. Only the stress difference has compact support. The cut does not model all switching or radiation in a finite Maxwell experiment.
+- **Paper:** A diagnostic for N136. The numerical coefficient depends on the chosen paths.
+- **The full record:** [R243](RESULTS.md#r243)
+- **Working notes:** [explorations/joining-up/d94](explorations/joining-up/d94)
+
 <a id="n126"></a>
 ### N126 · A wave can reveal a density change between two unchanged windows
 
@@ -1997,6 +2074,46 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Short corollary under a different hardware model. Keep separate from F04.
 - **The full record:** [R267](RESULTS.md#r267)
 - **Working notes:** [explorations/bell-settings/scale/CONTROL.md](explorations/bell-settings/scale/CONTROL.md)
+
+<a id="n158"></a>
+### N158 · How much of a pair must a detector reach to recover its phase?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Field measurement researchers can estimate the radius and error needed to transfer vacuum and pair coherences and check a coupling against an energy budget.
+- **Closest earlier work:** Jordan, Lee and Preskill crop field kernels. Ryen and collaborators use exterior probes. Manna gives the ideal distance optimisation after rescaling. Fewster rotates a region into a probe. The scalar electric energy logarithm is known.
+- **What we add:** We found no earlier example matching a general two-particle receiver lower bound with a local construction under the stated shell conditions, or giving these radius-dependent inhomogeneous energy estimates for the transfer pulse.
+- **What we searched:** 27 December 2026. See d100/SEARCH.md, FINAL-SEARCH.md and GENERAL-SEARCH.md for opened sources and retrieval gaps.
+- **Paper:** A specialist result on locality and transfer. A causal device satisfying a throughout energy budget in three dimensions remains open.
+- **The full record:** [R282](RESULTS.md#r282), [R283](RESULTS.md#r283), [R284](RESULTS.md#r284)
+- **Working notes:** [explorations/joining-up/d100](explorations/joining-up/d100)
+
+<a id="n159"></a>
+### N159 · The energy distribution sets the best detection curve in a receding wedge
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Relativistic measurement and quantum information researchers can translate a false-click exponent into an optimal probability of registering a fixed signal and an attainable coherent transfer amplitude.
+- **Closest earlier work:** Pautrat and Wang and Jakšić and collaborators give relative modular testing bounds. Bisognano–Wichmann and conformal geometry give the vacuum flows. Bekenstein bounds imply weaker exponential restrictions.
+- **What we add:** We found no earlier example deriving the limiting single-copy test from the physical energy distribution, including a common strong cut and a signal-specific qubit decoder.
+- **What we searched:** 27 December 2026. See d100/MODULAR-SEARCH.md and SEARCH.md, including the follow-up on bounded diamonds.
+- **Weak point:** Requires the stated vacuum representation and modular flow. The coherent construction assumes irreducible access and a signal orthogonal to vacuum. Arbitrary algebraic operations, with no energy or convergence rate guarantee. A bounded massive diamond inherits the wedge upper bound only.
+- **Paper:** The law for growing wedges and conformal diamonds is the strongest candidate. Do not assume the same constant for a massive bounded diamond.
+- **The full record:** [R285](RESULTS.md#r285)
+- **Working notes:** [explorations/joining-up/d100](explorations/joining-up/d100)
+
+<a id="n160"></a>
+### N160 · Trading access to low-frequency radiation for fewer angular comparison modes
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing models of interference can distinguish the cost of a joint measurement from the entanglement left after discarding all the radiation.
+- **Closest earlier work:** Åberg gives filtered interference. Buscemi and Datta, Theurer and collaborators and Gao and Adesso cover ensemble optimisation. Kalyanapuram gives the multipoles. Angular localisation and restricted sky coverage have precedents.
+- **What we add:** We found no earlier example giving the matching rank law for this kernel with arbitrary soft measurements, the subband penalty or the incident-mass threshold for two caps.
+- **What we searched:** 27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md for two searches, references and gaps.
+- **Paper:** With N136 as an information-recovery problem. Assess the phase reference, mode access and duration before proposing an experimental gravity paper.
+- **The full record:** [R286](RESULTS.md#r286), [R287](RESULTS.md#r287)
+- **Working notes:** [explorations/joining-up/d101](explorations/joining-up/d101)
 
 ## What we left out, and why
 
