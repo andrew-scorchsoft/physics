@@ -1,0 +1,12 @@
+1. POISSON KERNEL P_Y=(8/pi^3)Y^4/|k^2-(w+iY)^2|^4 must turn e^{-i(w t-k.x)} into e^{-Y t} for (t,x) in the past-cone's mirror (t>|x|)
+   t=1.0 r=0.5: 0.36788, exact 0.36788
+   t=2.0 r=0.3: 0.13534, exact 0.13534
+   t=1.5 r=1.2: 0.22313, exact 0.22313
+2. Is the 'escape' medium really unsound region by region?  1+1 dims: a free field Phi, mass 1, driven through its second space derivative:
+   H = -Phi phi'' , so Phi_tt-Phi_xx+Phi=phi''.  Energy the medium holds inside a past cone, against the two ways of booking the work
+   60 random drives. Work on the medium, source phi'': least 0.5686 (never negative). phi d/dt(chi*phi), the page's definition: least -1.90, negative in 11
+3. Odd 'contact terms' would let any drag through: D = c w^5 is itself a local contact term. Re(-iw * i c w^5)=Re(c w^6) at w=iY: -1
+4. Borderline of step 4: D=w^a at fixed s. a<1 passes step 3; pairs up to K then grow as K^(2-a)>=K
+   a=0.0: exponent 2.00
+   a=0.5: exponent 1.50
+   a=0.9: exponent 1.10
