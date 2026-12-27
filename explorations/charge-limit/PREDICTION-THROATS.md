@@ -52,3 +52,28 @@ The prediction above stays as we wrote it. No test results had come back when th
 - **We found nobody saying** that for heavy particles these endings fill the gap between the two charges, that the throat's size grows without limit at the larger one, or that this decides what happens under a localised edge field.
 - **An extra test, on somebody else's numbers.** [1209.2378](https://arxiv.org/abs/1209.2378) studied heavy charged stars in 2012 (Δ = 11.6) and found a largest mass it doesn't explain. If we're right, its largest masses are throat endings.
 - **"Hidden" is only a maybe.** Nobody has shown that hovering black holes actually form. The authors of the 2017 match raised that idea themselves, for charges below the weak gravity one.
+
+## The round problem, and exact numbers to test, 27 December 2026
+
+A second agent solved the round problem without being told any of this. [Its report](throats/REPORT.md). NUMERICAL, two methods, one agent, not refereed.
+
+- **Point 2 holds in the round problem.** Solutions exist only up to the large black hole line, 1.1388 times the weak gravity charge at Δ = 8, and the throat's size grows without limit there.
+- **Point 1 holds there too,** and near the top the throat is exactly the smallest stable size.
+- **The gap about tiny throats closes.** The round problem picks out one size, and it's never one of the tiny ones on the main branch.
+- **There's a lower limit as well,** which we didn't predict: no throat endings below 0.934 times the weak gravity charge at Δ = 8. For Δ = 2 there are none at all.
+
+**So point 4 now has exact numbers.** Another agent is measuring the throats in the full calculation, and hadn't reported when this was committed. If we're right, it should find:
+
+| Δ | Charge ÷ weak gravity charge | Throat radius | |
+| --- | --- | --- | --- |
+| 8 | 1 (separate family) | 0.6215 | |
+| 8 | 1.005 | 0.642 | read between computed points |
+| 8 | 1.01 | 0.663 | read between computed points |
+| 8 | 1.02 | 0.7067 | already compared: the full calculation gave 0.7045, 0.3% lower, before its throat had fully settled |
+| 8 | 1.05 | 0.863 | read between computed points |
+| 8 | 1.10 | 1.434 | may need a very long throat to settle |
+| 6 | 1 | 1.284 | may need a very long throat to settle |
+| 7 | 1.02 | 0.904 | |
+| 10 | 1.02 | 0.549 | |
+
+A settled throat that's more than 1% from these would kill point 4.
