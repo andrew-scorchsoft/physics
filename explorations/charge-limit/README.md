@@ -2,6 +2,12 @@
 
 **Started 27 December 2026. Nothing here meets the bar yet.** Problems [Q0976](../open-problems/areas/black-holes.md#q0976), [Q0885](../open-problems/areas/black-holes.md#q0885) and [Q0891](../open-problems/areas/black-holes.md#q0891) on our list.
 
+**Where it stands, 27 December 2026.** The match between the two ideas was reported as exact. In our calculations it isn't, on either side:
+- **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree.
+- **Heavy particles** (Δ above about 5.45) need *more*: at that charge the solutions run out, and we think the line is 1.139 for Δ = 8. [Details](#why-heavy-particles-run-out-two-calculations-agree).
+
+NUMERICAL, with no specialist's check. It's about static solutions, not about what happens in time. It doesn't show that either idea is wrong.
+
 ## The question
 
 Two of the big conjectures about gravity seem to be linked, and nobody knows why.
@@ -158,7 +164,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **Also running, 27 December 2026:**
 - **Time:** finished, see below.
-- **Light particles at strong fields:** [it disagrees with the 2017 paper](light/README.md), and a second code agrees with ours. A referee is finding out why.
+- **Light particles at strong fields:** finished. [Three codes agree that it disagrees with the 2017 paper](light/README.md), and a referee has found a likely cause.
 - **Why:** finished, see below.
 - **Fermions:** the first test is finished, see below. A second agent worked it out from scratch and agrees.
 
@@ -183,7 +189,7 @@ Two different things have to hold for smooth solutions to carry on at any streng
 | Δ = 8 at 1.05 and 1.10 times that charge also stops | **Right at 1.05,** near 10.73 in the repeat (one grid). At 1.10 it was still going at 14.45, so undecided |
 
 **What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
-- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test. **Result:** they come back at 11.30. Two codes agree on the curve behind this, and three published curves don't. [Details](light/README.md).
+- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test. **Result:** they come back at 11.30. Three codes agree on the curve behind this, and three published curves don't. [Details](light/README.md).
 - Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
 
 We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.

@@ -1,6 +1,8 @@
 # Light particles: does the charge that matters really head for the weak gravity charge?
 
-**27 December 2026. NUMERICAL. Two separately written codes agree to about four figures, and three published curves disagree with both.** A referee is now building a third code, using the 2017 paper's own method, to find out why. Until that's done, treat this as open. [First agent's report](REPORT.md). [The check](../heavy/repeat/REPORT.md#light-scalar-check).
+**27 December 2026. NUMERICAL. Three separately written codes agree to about four figures, and three published curves disagree with them.** The third code is a referee's, who was told both sides' numbers and asked to find out who's right. It backs ours and finds a likely cause for the published ones. No specialist has checked it. [First agent's report](REPORT.md). [The second code](../heavy/repeat/REPORT.md#light-scalar-check). [The referee](referee/REPORT.md).
+
+**In one sentence:** for this particle and this edge field, the family of static solutions with no hovering black hole ends at a charge that peaks at 0.982 of the weak gravity charge, near strength 9.8, and has fallen to 0.960 by strength 12.
 
 This is the 2017 paper's own case ([1709.07880](https://arxiv.org/abs/1709.07880)): a light particle (Δ = 2) and an edge field that fades as 1/r⁸. The agent wasn't told what we expected.
 
@@ -45,18 +47,30 @@ In the 2017 paper's curve, the last step up is about 0.0001, eight times smaller
 
 **The deciding test:** strength 11 with a charge of 0.985 times the weak gravity charge. We say a smooth solution exists. That paper says it doesn't.
 
-## What's wrong, or might be
+## Why the published curves differ: a likely cause
 
-- **We disagree with three published curves above strength 9.** At strength 10 they're 1.0% to 1.3% higher than ours, and close to each other. They come from two separate groups. We agree up to 9. We don't know why. Two separate codes of ours agree, but both use the same equations and similar methods, so it could still be us.
-- **Our peak curvature is about 1.8 times the published one** at strength 8.5. Both our codes agree: 763 against 758, where the published curve reads about 407. That's also unexplained.
-- **Our first idea for the cause fails.** They find the limit by extending a straight line to where the curvature would become infinite. Doing that with our numbers gives an answer that's too low, not too high.
-- **A static solution isn't the whole story.** Turning the field up slowly at 0.97 still runs into the gap between 8.83 and 11.30. So the paper's main worry, that something goes wrong below the limit, would still hold there. What changes is the size of the limit, and whether it's *exactly* the weak gravity charge.
+The referee wrote a new code that uses the 2017 paper's own coordinates and method. NUMERICAL.
 
-## What it would mean if it holds
+- **Those coordinates nearly break down.** From about strength 9, they squeeze a stretch of space into an ever thinner strip. Space itself stays smooth there. A solver that can't resolve the strip reports a curvature that runs away, which looks just like a singularity.
+- **The false runaway lands on a published curve.** It appears at charges of about 0.975, 0.985 and 0.992 for strengths 9, 9.5 and 10. The curve in 2008.02513 reads 0.976, 0.985 and 0.992. By strength 11 it appears at the weak gravity charge itself, so it also climbs towards 1.
+- **In better coordinates it goes away.** At strength 10 and 0.985 of the weak gravity charge, the solution is smooth, and the same on four grids and with two choices of coordinates.
+- **For the 2017 paper itself it's less certain.** Its method, copied on several grids, gives about 0.977 at strength 9, as published, and 0.994 at 9.5, where the paper has 0.991. None of the referee's grids worked at strength 10. We haven't seen anybody's code, so this stays "a likely cause".
 
-The charge that protects would be 0.982 times the weak gravity charge for this field. For a field fading as 1/r, [an earlier run](../full/REPORT.md) gave about 0.89. If the peak moves about like that as the field's shape changes, then the match with the weak gravity charge is close, but it isn't a law. Heavy particles miss on the other side. So this is what to test next.
+## What's still wrong, or weak
 
-**What would kill it:** an independent code that finds no smooth solution at strength 10 and 0.985 times the weak gravity charge. **The first try, 27 December 2026: it found one,** on three grids and in two coordinate systems. The referee's code will be the second try.
+- **One field shape and one particle.** The weak gravity charge might still be the right limit once every possible field shape is allowed. This is the biggest gap.
+- **The published curvature at strength 8.5 is still unexplained.** All three of our codes give about 765, and the paper's figure reads 407. The referee tried coarse grids, other definitions and slips in the units, and none of them fits.
+- **A static solution isn't the whole story.** Turning the field up slowly at 0.97 still runs into the gap between 8.83 and 11.30. So the paper's main worry, that something goes wrong below the limit, still holds there. We haven't tested stability, or followed anything through time.
+- **A turning point isn't a singularity.** The curvature is finite where our solutions turn back. What happens after that is unknown.
+- **Hovering black holes** might form and keep things hidden, as the 2017 paper itself says.
+- **Very strong fields.** That the charge keeps falling is ARGUED. We've followed the turning points to strength 12 on several codes, and 14 on one.
+- **Our first idea for the cause failed.** We thought that extending a straight line to infinite curvature might explain it. With our numbers it gives an answer that's too low.
+
+## What it means
+
+For this field, the charge that matters is 0.982 times the weak gravity charge. The published evidence for an exact match was this case, so that evidence goes away. It doesn't show that either idea about gravity is wrong. For a field fading as 1/r, [an earlier run](../full/REPORT.md) gave about 0.89. If the peak moves about like that as the field's shape changes, what's left is a question: is the weak gravity charge the highest peak that any shape can reach? For light particles that could still be true. Heavy particles miss on the other side.
+
+**What would kill it:** an independent code that finds no smooth solution at strength 10 and 0.985 times the weak gravity charge. **The first try, 27 December 2026: it found one,** on three grids and in two coordinate systems. **The second try, the same day: the referee's code found it too.**
 
 ## Prediction: other edge fields
 

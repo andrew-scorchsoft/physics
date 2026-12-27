@@ -1,0 +1,39 @@
+40x140 q_W a 8.2 O2 10.72545 maxK 548.9 y 0.707 xi2 5.0e-12
+40x140 q_W a 8.35 O2 11.40244 maxK 647.7 y 0.717 xi2 8.9e-12
+40x140 q_W a 8.5 O2 12.08848 maxK 763.9 y 0.717 xi2 4.6e-11
+40x140 q_W a 8.6 O2 12.55130 maxK 854.0 y 0.727 xi2 2.6e-10
+40x140 q_W a 8.7 O2 13.01878 maxK 951.1 y 0.737 xi2 1.3e-09
+40x140 q_W a 8.8 O2 13.49113 maxK 1060.4 y 0.737 xi2 5.2e-09
+40x140 q_W a 8.9 O2 13.96858 maxK 1176.9 y 0.747 xi2 1.4e-08
+40x140 q_W a 9.0 O2 14.45131 maxK 1304.9 y 0.747 xi2 6.1e-08
+40x140 q_W a 9.1 O2 14.93953 maxK 1437.6 y 0.756 xi2 7.7e-07
+40x140 q_W a 9.2 O2 15.43340 maxK 1579.8 y 0.756 xi2 1.5e-05
+40x140 q_W a 9.3 O2 15.93309 maxK 1723.2 y 0.766 xi2 1.7e-04
+40x140 q_W a 9.4 O2 16.43872 maxK 1883.2 y 0.766 xi2 8.4e-04
+40x140 q_W a 9.5 O2 16.95034 maxK 2042.3 y 0.766 xi2 1.9e-02
+40x140 q_W a 9.6 O2 17.46742 maxK 2159.8 y 0.766 xi2 6.9e-01
+40x140 q_W a 9.7 O2 17.98359 maxK 36524.1 y 0.707 xi2 5.8e+01
+40x140 q_W: NO CONVERGENCE at a=9.8
+--- 40x140 a=9.0: last converged q/qW 0.9790 fail at 0.9780 (nonconv); maxK first 1305 last 48170
+   xi2<0.01: down to q 0.9880 K 2062; linear 1/K extrap (last 4) q_min=0.9677
+   xi2<0.01: down to q 0.9880 K 2062; linear 1/K extrap (last 8) q_min=0.9675
+   xi2<1: down to q 0.9830 K 2811; linear 1/K extrap (last 4) q_min=0.9691
+   xi2<1: down to q 0.9830 K 2811; linear 1/K extrap (last 8) q_min=0.9690
+   xi2<1e+09: down to q 0.9790 K 48170; linear 1/K extrap (last 4) q_min=0.9792
+   xi2<1e+09: down to q 0.9790 K 48170; linear 1/K extrap (last 8) q_min=0.9782
+   t 174
+--- 40x140 a=9.5: last converged q/qW 0.9950 fail at 0.9940 (nonconv); maxK first 2042 last 7777
+   xi2<1e+09: down to q 0.9950 K 7777; linear 1/K extrap (last 4) q_min=0.9940
+   xi2<1e+09: down to q 0.9950 K 7777; linear 1/K extrap (last 8) q_min=0.9931
+   t 212
+EM a 6.25 Kaxis 56.0 y 0.660 Kmax 55.9 at 0.001,0.659 |Phi| 0.0e+00 xi2 3.4e-13
+EM a 6.5 Kaxis 67.8 y 0.686 Kmax 67.8 at 0.001,0.688 |Phi| 0.0e+00 xi2 7.0e-13
+EM a 6.75 Kaxis 85.1 y 0.719 Kmax 85.1 at 0.001,0.721 |Phi| 0.0e+00 xi2 1.7e-12
+EM a 7 Kaxis 111.7 y 0.763 Kmax 111.7 at 0.001,0.760 |Phi| 0.0e+00 xi2 5.2e-12
+EM a 7.2 Kaxis 144.2 y 0.806 Kmax 144.2 at 0.001,0.808 |Phi| 0.0e+00 xi2 3.5e-11
+EM a 7.4 Kaxis 194.2 y 0.858 Kmax 194.2 at 0.001,0.860 |Phi| 0.0e+00 xi2 4.2e-10
+EM a 7.5 Kaxis 229.5 y 0.885 Kmax 229.4 at 0.001,0.887 |Phi| 0.0e+00 xi2 2.0e-09
+EM a 7.6 Kaxis 274.8 y 0.914 Kmax 274.7 at 0.001,0.916 |Phi| 0.0e+00 xi2 1.2e-08
+EM a 7.7 Kaxis 333.3 y 0.939 Kmax 333.2 at 0.001,0.938 |Phi| 0.0e+00 xi2 1.0e-07
+FAIL 7.8
+ALLDONE
