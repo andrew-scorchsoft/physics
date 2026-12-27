@@ -28,7 +28,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
-| 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Active | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
+| 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
@@ -55,6 +55,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
+| Not yet | [D65 · Can causal flashes keep empty space quiet if gravity can't entangle?](#d65) | Idea | If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it? |
+| Not yet | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](#d66) | Idea | Brandes and Weise report Bayes factors of 5.6 to 10.9 for a negative trace anomaly inside heavy neutron stars. Do those survive a flat prior on the squared speed of sound, and what do the best fits on each side say? |
 
 ## How scoring works
 
@@ -345,13 +347,14 @@ If spacetime is a random web of points, is there a rule for how a field moves on
 <a id="d21"></a>
 ### D21 · How badly must non-quantum gravity break relativity to drag space around a planet?
 
-**21 out of 35 · Active**
+**21 out of 35 · Done**
 
 A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter?
 
 - **Why it matters:** A preferred state of rest is the main escape left for theories where gravity isn't quantum. Atomic clocks and cosmic rays limit such a preference very tightly. If the needed amount is above those limits, the escape closes. If it's far below, supporters have a number to aim for.
 - **First step:** Take the proof behind R82 and let the noise rule depend weakly on a chosen rest frame. Find the smallest dependence that gives Einstein's frame dragging with finite noise. Only then estimate the leak into matter.
 - **What would kill it:** The needed dependence can be made as small as you like by turning up some harmless noise. Or the leak depends on unknown short-distance physics, so no number follows.
+- **How it ended:** Answered in part, and the question changed. A slightly preferred frame in the noise isn't enough: the average law itself must have one, or empty space glows without limit (R164, R165). For a trace-only pull at Newton's strength, the average must stop being relativistic by a boost of about 4 x 10^10. If gravity can't entangle, the same holds for pull and drag together (R176). We didn't work out the leak into matter for frame dragging itself.
 - **Grows from:** [R31](RESULTS.md#r31), [R82](RESULTS.md#r82)
 - **What we saw:** explorations/wave-1/t05-34 and explorations/wave-2/break-t05-34: the proof uses only that one quantity vanishes exactly, and that's a continuous condition, so a nearly relativistic theory should have a nearly zero response. R82 lists a preferred frame and noise that depends on matter as the ways out.
 - **Closest published work:** arXiv 2605.12172 (introduction read) builds a slow-motion model of classical gravity that couples to moving mass, without asking what it costs relativity. arXiv 2605.05375 (abstract read here) studies the relativistic theory's wave noise. Searched: 27 December 2026, a light search. The web and arXiv for classical gravity with frame dragging, magnetic-type gravity and broken Lorentz symmetry, plus Zenodo. No lower limit on the breaking found.
@@ -754,6 +757,37 @@ For the two lists in G13 Theorem 15, does the liminf equal the limsup for every 
 - **What we saw:** In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions.
 - **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
+<a id="d65"></a>
+### D65 · Can causal flashes keep empty space quiet if gravity can't entangle?
+
+**Not scored yet · Idea**
+
+If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it?
+
+- **Why it matters:** It's the largest gap in R176. The newest models of classical gravity use exactly such kicks. A proof that causality forbids it would leave non-entangling gravity with no quiet, relativistic version. An example would show how to build one.
+- **First step:** Take the flash model behind R177 and ask whether its rare, violent flashes can be made from local field operators. Test whether causality limits how much heat fast matter can cause, since that is the condition the flashes break.
+- **What would kill it:** A causal local flash model with a finite glow answers it one way. A bound on the heating from causality answers it the other.
+- **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177)
+- **What we saw:** Section 3 of joint-kicks/PROOF.md: flashes that get rarer and more violent with boost beat the theorem, but only as whole wave packets. The second referee called a causality proof the next thing to try.
+- **Closest published work:** Tilloy (1709.03809) and Carney and Taylor (2301.08378) have joint kicks for slow matter. Piccione and Bassi (2502.04996) call theirs a promising candidate for a relativistic version. Searched: 27 December 2026, in no-entangling/SEARCH-FINAL.md and the joint-kicks folder. The relativistic case is described as open.
+- **Published problems it would move:** [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) (narrow it: It would settle whether any relativistic rule that can't entangle keeps empty space quiet, at least in flat space.); [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) (narrow it: Flashes are a collapse law, so a proof either way tells people whether that route to relativity is open.)
+- **Working notes:** [explorations/joining-up/no-entangling/joint-kicks](explorations/joining-up/no-entangling/joint-kicks)
+
+<a id="d66"></a>
+### D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?
+
+**Not scored yet · Idea**
+
+Brandes and Weise report Bayes factors of 5.6 to 10.9 for a negative trace anomaly inside heavy neutron stars. Do those survive a flat prior on the squared speed of sound, and what do the best fits on each side say?
+
+- **Why it matters:** The sign of the trace anomaly is argued over as a clue to what dense matter is made of. If the evidence comes from the prior, the star data don't yet say anything about it.
+- **First step:** Rerun their own method with the prior changed and nothing else, and report the best fit on each side next to the Bayes factor.
+- **What would kill it:** The factor stays above 5 under several reasonable priors.
+- **Grows from:** [R169](RESULTS.md#r169), [R170](RESULTS.md#r170)
+- **What we saw:** CHECK.md: in an imitation of their method, changing only the prior moved the factor from 1.4 to 2.6 while the best fits stayed level. It never reached their 5.6, so it doesn't settle the matter.
+- **Closest published work:** Essick and others (2305.07411) give the general warning about priors. We found no best-fit test of the sign. Searched: 27 December 2026, in stars/CHECK.md.
+- **Working notes:** [explorations/joining-up/stars](explorations/joining-up/stars)
 
 ## Add a direction
 

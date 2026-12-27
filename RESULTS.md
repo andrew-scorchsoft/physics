@@ -173,6 +173,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R168](#r168) | In ten flat dimensions with the most supersymmetry, the equation for the first correction to gravity, with positivity, makes the space of vacua non-compact. The cutoff set by that correction falls at least as fast as exp(-d/sqrt(72)) somewhere near every vacuum, and never changes faster than 1/sqrt(8). | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/wildcard) |
 | [R169](#r169) | If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/joining-up/stars) |
 | [R170](#r170) | Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly. | 🔢 Numerical |  | [notes](explorations/joining-up/stars) |
+| [R176](#r176) | If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength. | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/no-entangling) |
+| [R177](#r177) | If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/no-entangling/joint-kicks) |
 
 ## Details
 
@@ -1660,6 +1662,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A computer-assisted proof with every rounding error bounded, checked by two separate programs. A stable star with 0.3125826 exists.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
 - **Weak point:** Bondi published 0.319 for nearly the same case in 1964, so this is a 2 to 3% refinement. It rests on R72 and leaves out rotation, which raises the limit slightly, and slow phase changes.
+- **Used in:** [D66](DIRECTIONS.md#d66)
 - **Source:** [notes](explorations/joining-up/stars)
 
 <a id="r170"></a>
@@ -1669,4 +1672,27 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two agents' separate codes agree on the pattern. In 4,000 fake data sets where the 1/3 limit is true, a gap of 7 to 8 turned up about once in 30 to 80 tries.
 - **Weak point:** The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most.
+- **Used in:** [D66](DIRECTIONS.md#d66)
 - **Source:** [notes](explorations/joining-up/stars)
+
+<a id="r176"></a>
+### R176 · ✅ Proved
+
+**If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength.**
+
+- **Why:** Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems.
+- **Used in:** [D65](DIRECTIONS.md#d65)
+- **Source:** [notes](explorations/joining-up/no-entangling)
+
+<a id="r177"></a>
+### R177 · ✅ Proved
+
+**If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds.**
+
+- **Why:** The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The flashes are built from whole wave packets, and nobody has shown that they can be causal. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating.
+- **Used in:** [D65](DIRECTIONS.md#d65)
+- **Source:** [notes](explorations/joining-up/no-entangling/joint-kicks)

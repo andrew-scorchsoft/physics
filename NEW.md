@@ -64,6 +64,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N85](#n85) | Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N91](#n91) | Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit. | 🔢 Numerical | 🔎 Full search | Worth a paper |
 | [N92](#n92) | One simple group can hold gravity, the forces and an odd number of families with ordinary spins only if its cubic index is odd, or it's Spin(3,11) or Spin(7,7). | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N99](#n99) | Gravity that can't entangle matter has to give up a relativistic average law, exact causality, single kicks or a quiet vacuum. | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -111,7 +112,7 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
-| **What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum** | [N91](#n91) | It closes a repair that a 2026 paper sketched, and answers part of a question that a 2022 community paper asked. | A fresh reader for the last repairs, and the no-entangling version finished and refereed. |
+| **What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum** | [N91](#n91), [N99](#n99) | Two theorems make one point: a preferred frame in the noise isn't enough, it has to be in the average law. One closes a repair that a 2026 paper sketched. The other answers part of what a 2022 community paper asked for. | Write it, keep to lowest order in the title, and get a fresh referee for the merged text. The flash model and its exact floor get one section, not the headline. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -1168,6 +1169,19 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most.
 - **Paper:** See N94.
 - **The full record:** [R170](RESULTS.md#r170)
+
+<a id="n99"></a>
+### N99 · Gravity that can't entangle matter has to give up a relativistic average law, exact causality, single kicks or a quiet vacuum.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People who build models of gravity that can't entangle. They can say which way out they take, and write down the drag that most models leave out.
+- **Closest earlier work:** Fabiano and others (2603.26075) have the least noise for slow masses. Benatti, Gebbia and Pisoni (2305.05008) and Mari, Zippilli and Vitali (2504.05998) have the key inequality for simple systems. Carney (2108.06320) covers gravity that does entangle.
+- **What we add:** The step from 'can't entangle' and a relativistic average law to a runaway vacuum, in field theory and with drag included. Also the flash model that shows where it stops working. We found no earlier example.
+- **What we searched:** 27 December 2026, twice, by a separate agent: INSPIRE, arXiv, Zenodo, GitHub and the web. See no-entangling/SEARCH.md and SEARCH-FINAL.md.
+- **Paper:** One paper with N91. A referee would accept the pair as a regular specialist article after minor changes, not a letter.
+- **Who might want to know:** A 2022 community paper by Carney and others (2203.11846) asks for no-go theorems of this kind. No email suggested until the paper is written and refereed.
+- **The full record:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177)
 
 ## What we left out, and why
 

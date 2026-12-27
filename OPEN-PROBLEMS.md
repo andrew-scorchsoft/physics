@@ -173,7 +173,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](DIRECTIONS.md#d17) 🌱 Ours | Not linked to one yet |
 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](DIRECTIONS.md#d19) 🌱 Ours | [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) |
 | [D20 · Which published models of particle families break the quaternion counting rule?](DIRECTIONS.md#d20) 🌱 Ours | Not linked to one yet |
-| [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](DIRECTIONS.md#d21) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285), [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) |
 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](DIRECTIONS.md#d22) 🌱 Ours | Not linked to one yet |
 | [D23 · How much of the entanglement can a fair Bell test turn into evidence?](DIRECTIONS.md#d23) 🌱 Ours | Not linked to one yet |
 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](DIRECTIONS.md#d24) 🌱 Ours | Not linked to one yet |
@@ -188,6 +187,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
+| [D65 · Can causal flashes keep empty space quiet if gravity can't entangle?](DIRECTIONS.md#d65) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285), [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) |
+| [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

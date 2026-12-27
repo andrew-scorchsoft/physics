@@ -12,9 +12,9 @@
 
 [[write]]
 title = "What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum"
-finds = ["N91"]
-why = "It closes a repair that a 2026 paper sketched, and answers part of a question that a 2022 community paper asked."
-needs = "A fresh reader for the last repairs, and the no-entangling version finished and refereed."
+finds = ["N91", "N99"]
+why = "Two theorems make one point: a preferred frame in the noise isn't enough, it has to be in the average law. One closes a repair that a 2026 paper sketched. The other answers part of what a 2022 community paper asked for."
+needs = "Write it, keep to lowest order in the title, and get a fresh referee for the merged text. The flash model and its exact floor get one section, not the headline."
 
 [[write]]
 title = "Checking published stability rules for Higgs models"
@@ -1204,3 +1204,17 @@ search = "full"
 searched = "27 December 2026, by a separate agent. See stars/CHECK.md."
 paper = "maybe"
 paper_note = "See N94."
+
+[[find]]
+id = "N99"
+title = "Gravity that can't entangle matter has to give up a relativistic average law, exact causality, single kicks or a quiet vacuum."
+use = "People who build models of gravity that can't entangle. They can say which way out they take, and write down the drag that most models leave out."
+size = "useful"
+results = ["R176", "R177"]
+closest = "Fabiano and others (2603.26075) have the least noise for slow masses. Benatti, Gebbia and Pisoni (2305.05008) and Mari, Zippilli and Vitali (2504.05998) have the key inequality for simple systems. Carney (2108.06320) covers gravity that does entangle."
+ours = "The step from 'can't entangle' and a relativistic average law to a runaway vacuum, in field theory and with drag included. Also the flash model that shows where it stops working. We found no earlier example."
+search = "full"
+searched = "27 December 2026, twice, by a separate agent: INSPIRE, arXiv, Zenodo, GitHub and the web. See no-entangling/SEARCH.md and SEARCH-FINAL.md."
+paper = "worth writing"
+paper_note = "One paper with N91. A referee would accept the pair as a regular specialist article after minor changes, not a letter."
+tell = "A 2022 community paper by Carney and others (2203.11846) asks for no-go theorems of this kind. No email suggested until the paper is written and refereed."

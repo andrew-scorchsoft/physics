@@ -1300,3 +1300,21 @@ status = "numerical"
 claim = "Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly."
 why = "Two agents' separate codes agree on the pattern. In 4,000 fake data sets where the 1/3 limit is true, a gap of 7 to 8 turned up about once in 30 to 80 tries."
 weak = "The two codes differ by up to 1 in the gaps. It assumes fast phase changes and nuclear theory up to normal density. Overlapping data give the rival radii, so modelling errors matter most."
+
+[[result]]
+id = "R176"
+exploration = "explorations/joining-up/no-entangling"
+status = "proved"
+checked = "blind"
+claim = "If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength."
+why = "Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it."
+weak = "Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems."
+
+[[result]]
+id = "R177"
+exploration = "explorations/joining-up/no-entangling/joint-kicks"
+status = "proved"
+checked = "again"
+claim = "If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds."
+why = "The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets."
+weak = "The flashes are built from whole wave packets, and nobody has shown that they can be causal. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating."
