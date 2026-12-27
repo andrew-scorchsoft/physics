@@ -87,7 +87,7 @@ Answering a question they asked in print is a good reason to write, but the answ
 - Read the page we link to as if we were them. Fix anything rude, overstated or confusing first.
 - Don't press for a reply. If none comes, leave it there. Silence doesn't mean they agree.
 
-**Andrew decides, and Andrew sends.** An agent may suggest a message and draft it, with a line on which test it passes and what could be wrong with it. If it's borderline, don't send it. Write to people one at a time about one thing, never in bulk.
+**Andrew decides, and Andrew sends.** An agent may suggest a message and draft it, with a line on which test it passes and what could be wrong with it. How to write and save the draft is in the [draft-email skill](.claude/skills/draft-email/SKILL.md). If it's borderline, don't send it. Write to people one at a time about one thing, never in bulk.
 
 If they reply, thank them, whatever they say. If they show we're wrong, fix our records the same day.
 

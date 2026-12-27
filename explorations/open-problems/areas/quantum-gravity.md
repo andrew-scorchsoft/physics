@@ -114,7 +114,7 @@
 - **What would settle it:** Finding a causal set wave operator in four dimensions with no growing modes, or proving that every one in the known family has them.
 - **Is it still open?** On average yes: there is a stable example. On single random sets of points the waves still grow in every case tested, because of the randomness. One AI referee checked both. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4. First calculation: scan the known operator family for growing roots of its Laplace transform. A clear numerical job.
-- **What happened:** Answered in part by another session (R100 and R101). On average a wave can stay bounded, though others published that first. What we add is a proof that the noise grows without limit for a wide class of step-by-step rules, and that building the mass in from the start avoids it. [Full account](../../named-problems/README.md)
+- **What happened:** Answered in part by another session (R100 and R101). On average a wave can stay bounded, though others published that first. What we add is a proof that the noise grows without limit for a wide class of step-by-step rules, and that building the mass in from the start avoids it. The paper is [G13](../../../PAPERS.md#g13). [Full account](../../named-problems/README.md)
 
 <a id="q0919"></a>
 ### Q0919 · Can quantum gravity exist without making the Higgs particle enormously heavy?

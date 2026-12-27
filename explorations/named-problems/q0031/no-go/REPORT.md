@@ -4,6 +4,8 @@
 
 **The fair one-line version, in the referee's words:** "In flat space, take any linear field rule that steps forward on a Poisson sprinkling, with weights that depend only on the order in between and are constant, exponentially decaying, or a sum of the two. The mean square of its response, averaged over sprinklings, grows exponentially in proper time, however weak the noise. Fields defined directly by a bounded kernel don't."
 
+> **Now written up as [Gravity 13](../../../../papers/gravity/gravity-13/README.md)**, after [a second referee](../../final-checks/referee-growth/REPORT.md) and [a full search](../../final-checks/search-r100/REPORT.md). Claim B needed a new proof. The class of rules is wider than this page says: any bounded function of the count is covered too.
+
 > **Refereed, then corrected, 27 December 2026.** [A separate AI agent](../../referee-nogo/REPORT.md) checked every step of Theorem A's proof and couldn't break it. We've made its corrections below. Two matter most. Claim I is true but says nothing about growth. Claim G was wrong to leave out our own m = 1 run, where the noise **falls**. Nobody has re-read the corrected text.
 
 - Conjecture 7 of `../solve/REPORT.md` is true: the full operator grows for every ε > 0. This is now a theorem, and it covers far more than that family.
@@ -15,7 +17,7 @@
 | # | Claim | Label | How checked |
 | --- | --- | --- | --- |
 | A | If the weight between two elements depends only on the order between them and dies off exponentially with proper time (or is constant), the mean square grows exponentially. True for any number of layers, any weights, any ε, in every dimension ≥ 2 | PROVED | `PROOF.md`. Key step tested by two methods, `lemma.py` |
-| B | In 4D, for small ε, the rms rate of the full L=5 operator is at least 1.29√ε per ℓ_k, the volume-only value. This is a lim sup, not growth at every large time | PROVED as a lower bound. Equality is CONJECTURE | `PROOF.md`; data in `../solve` |
+| B | In 4D, for small ε, the rms rate of the full L=5 operator is at least 1.29√ε per ℓ_k, the volume-only value. | PROVED as a lower bound, by a new proof. Equality is CONJECTURE | [Second referee's report](../../final-checks/referee-growth/REPORT.md), and the paper |
 | C | Defining φ directly as (kernel) × (source), with any bounded order-only kernel, never grows exponentially | PROVED | One line, `PROOF.md` |
 | D | Johnston's massive propagators grow, in 2D and 4D | PROVED (case of A) | `mass2d.py`, `predict.py` |
 | E | At small mass the 4D rms rate is 0.127 m²ℓ | CONJECTURE (leading-order argument) | Runs agree at larger mass |

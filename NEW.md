@@ -13,7 +13,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 
 | ID | What we found | How solid | Search | Paper |
 | --- | --- | --- | --- | --- |
-| [N01](#n01) | On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N01](#n01) | On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N02](#n02) | Measure many copies of an entangled pair together, and the most evidence a Bell test can give per copy against hidden instructions is exactly the pair's entanglement, for pure states. | ✅ Proved | 🔎 Full search | In [F01](PAPERS.md#f01) |
 | [N03](#n03) | Whatever limit you put on the speed of sound inside a star, up to the speed of light, the most compact stable star is made of the stiffest matter that limit allows. | ✅ Proved | 🔎 Full search | In [G10](PAPERS.md#g10) |
 | [N04](#n04) | If gravity isn't quantum, obeys relativity exactly and doesn't completely wipe out quantum superpositions, then under our assumptions it can't sense which way a planet spins. | ✅ Proved | 🔎 Full search | Worth a paper |
@@ -24,7 +24,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 
 | ID | What we found | How solid | Search | Paper |
 | --- | --- | --- | --- | --- |
-| [N07](#n07) | On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows. | ✅ Proved | 🔍 Light search | Worth a paper |
+| [N07](#n07) | On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N08](#n08) | A theory with a single particle of one simple kind, carrying a certain eight-element symmetry called Q8, is inconsistent by our proof, although a published paper says such theories are all fine. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N09](#n09) | A pattern seen in some five-dimensional string theories, an even count of force-carrying particle families when there's no neutral matter, isn't a law: we built one with seven. | 🔢 Numerical | 🔎 Full search | Worth a paper |
 | [N10](#n10) | Six of ten published rules for when a Higgs model is stable give wrong answers as printed on arXiv, and three other papers print couplings that give no stable floor. | ✅ Proved | 🔎 Full search | Worth a paper |
@@ -88,7 +88,6 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
-| **Why noise blows up on a random spacetime, and how to stop it** | [N01](#n01), [N07](#n07) | One result says what goes wrong and the other says how to avoid it. It answers part of a question asked in print. | A full search for the second half, and a fresh referee for the parts of its proofs that were corrected late. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -99,15 +98,15 @@ The strongest case comes first. None of these is ready yet.
 <a id="n01"></a>
 ### N01 · On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves can't stay quiet: averaged over scatterings, the noise grows exponentially, however weak it starts.
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
 
 - **Who could use it:** People building discrete spacetime theories, called causal sets, can see which wave equations to avoid.
-- **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in simulations first and asked for the mechanism. Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
-- **What we add:** A proof for flat spacetime of any dimension from two up, for weights that depend only on causal order and are constant or die off exponentially. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value.
-- **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. No MathSciNet, and we can't claim to have covered the large literature on random wave equations.
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Paper:** A blind agent proved it too, and it answers part of a question asked in print. Needs R101 beside it to say what escapes.
-- **Who might want to know:** Kaneko, who asked for the reason behind the growth. Worth considering once the paper's last checks are done.
+- **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
+- **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value.
+- **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Paper:** It's the paper's main theorem.
+- **Who might want to know:** Kaneko, who asked for the reason behind the growth. A short email is drafted for Andrew to decide on.
 - **The full record:** [R100](RESULTS.md#r100)
 
 <a id="n02"></a>
@@ -175,14 +174,14 @@ The strongest case comes first. None of these is ready yet.
 <a id="n07"></a>
 ### N07 · On a spacetime of scattered points, how you give a wave its mass decides whether its noise stays bounded: build the mass in from the start and it does, add it step by step and it almost always grows.
 
-✅ Proved · 🔍 Light search · Worth a paper
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
 
 - **Who could use it:** People working on causal sets get a recipe for a free field with mass, and a warning about the usual way of adding one.
-- **Closest earlier work:** https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'.
-- **What we add:** Proofs of when the noise grows and when it doesn't, for weights that count the elements in between and for functions of one local weight. Other kinds are a conjecture. Realistic forces aren't covered.
-- **What we searched:** 27 December 2026: three web searches, plus the text of five papers. Work on random scatterers is a large field that we didn't search properly.
-- **Weak point:** Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light.
-- **Paper:** It belongs with R100 in one paper. It needs a proper search first.
+- **Closest earlier work:** https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. Kastrati (https://arxiv.org/abs/2608.18753) suggests comparing the variance of such propagators as a next step. Bhatt (https://doi.org/10.5281/zenodo.23029357, not peer reviewed) shows infinite variance for a massive spin one-half field, for a different reason. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'.
+- **What we add:** An exact pair of fields with the same average and opposite noise, and proofs of when the noise grows, for weights that count the elements in between and for functions of one weight. Other kinds are a conjecture. Realistic forces aren't covered.
+- **What we searched:** 27 December 2026: a full search by a separate agent, of arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web, with the closest papers opened. No MathSciNet. Work on random scatterers is a large field that we can't claim to have covered.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Paper:** It's the half of the paper that says how to stop the noise.
 - **The full record:** [R101](RESULTS.md#r101)
 
 <a id="n08"></a>

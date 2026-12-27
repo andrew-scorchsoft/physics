@@ -1,0 +1,8 @@
+c*Lbar(p)*p^2 at p=0.05: 0.99366383221689870267
+m=0.3: root p=0.01774+0.31386j, small-m formula Re p = 3 c pi m^3 = 0.01653, fitted growth of the averaged mode=0.01774
+m=0.5: root p=0.07616+0.52727j, small-m formula Re p = 3 c pi m^3 = 0.07655, fitted growth of the averaged mode=0.07619
+m=1.0: root p=0.33209+0.93036j, small-m formula Re p = 3 c pi m^3 = 0.61237, fitted growth of the averaged mode=0.33205
+m=0.1: max|E f - f|/(m^2/8pi)=0.0009, at tau=1.29; max |Ef-f|/k beyond tau=10: 0.00001; E f^2 tau^3 at tau=30 /(m/(16 pi^3))=1.084
+m=0.3: max|E f - f|/(m^2/8pi)=0.0085, at tau=1.29; max |Ef-f|/k beyond tau=10: 0.00009; E f^2 tau^3 at tau=30 /(m/(16 pi^3))=1.701
+m=1.0: max|E f - f|/(m^2/8pi)=0.0944, at tau=1.29; max |Ef-f|/k beyond tau=10: 0.00009; E f^2 tau^3 at tau=30 /(m/(16 pi^3))=1.329
+m=3.0: max|E f - f|/(m^2/8pi)=0.6795, at tau=1.19; max |Ef-f|/k beyond tau=10: 0.00020; E f^2 tau^3 at tau=30 /(m/(16 pi^3))=1.798

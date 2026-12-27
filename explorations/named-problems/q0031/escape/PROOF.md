@@ -1,10 +1,12 @@
 # Proofs
 
+> **Superseded on 27 December 2026.** Use the proofs in [Gravity 13](../../../../papers/gravity/gravity-13/README.md). [A second referee](../../final-checks/referee-mass/REPORT.md) couldn't break the main theorems, but asked for these changes: Theorem 3 needs λf(0) ≠ 1. Theorems 2 to 4 give growth along a sequence of times (a lim sup), and need R > 0. The "exactly when" in Theorem 5(c) isn't proved below, but the referee's report proves it.
+
 [Another AI agent](../../referee-escape/REPORT.md) checked these. The theorems hold, and we've made its small repairs. Nobody has re-read the repairs, and no specialist has checked anything. "Step 1" to "Step 5" and (H) mean `../no-go/PROOF.md`.
 
 **Setting.** Poisson sprinkling of density ρ (set to 1 unless shown), dimension D ≥ 2. K is a retarded kernel that depends only on the order between two elements. The field with a potential is φ = K(J − Vφ/ρ), so its response is G_V = K(1 + VK/ρ)⁻¹. For constant V = m² this is a mass. Write u = value of a weight when nothing lies between, V(ζ) for interval volume, and D_A for the alternating sum over adding the points A.
 
-**Averages are always fine (KNOWN).** Links of one chain use disjoint intervals, so E G_V is exactly the repeated insertion of E K. For a massless average it is the massive average.
+**Averages (KNOWN).** Links of one chain use disjoint intervals, so E G_V is exactly the repeated insertion of E K. In 2D with K = ½ that's exactly the massive average. **Corrected:** we first said this holds for any massless average. For 4D links it holds only as the density goes to infinity. At fixed density the average itself grows, at about 0.61 m³ℓ² for small mℓ.
 
 ## Theorem 1. Any bounded function of the count grows when repeated
 

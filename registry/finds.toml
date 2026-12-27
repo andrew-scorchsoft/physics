@@ -11,12 +11,6 @@
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
 [[write]]
-title = "Why noise blows up on a random spacetime, and how to stop it"
-finds = ["N01", "N07"]
-why = "One result says what goes wrong and the other says how to avoid it. It answers part of a question asked in print."
-needs = "A full search for the second half, and a fresh referee for the parts of its proofs that were corrected late."
-
-[[write]]
 title = "Checking published stability rules for Higgs models"
 finds = ["N10", "N11"]
 why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
@@ -46,13 +40,13 @@ title = "On a spacetime made of randomly scattered points, a wide class of step-
 use = "People building discrete spacetime theories, called causal sets, can see which wave equations to avoid."
 size = "main"
 results = ["R100"]
-closest = "Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in simulations first and asked for the mechanism. Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models."
-ours = "A proof for flat spacetime of any dimension from two up, for weights that depend only on causal order and are constant or die off exponentially. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value."
+closest = "Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models."
+ours = "A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value."
 search = "full"
-searched = "27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub. No MathSciNet, and we can't claim to have covered the large literature on random wave equations."
-paper = "worth writing"
-paper_note = "A blind agent proved it too, and it answers part of a question asked in print. Needs R101 beside it to say what escapes."
-tell = "Kaneko, who asked for the reason behind the growth. Worth considering once the paper's last checks are done."
+searched = "27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations."
+paper = "G13"
+paper_note = "It's the paper's main theorem."
+tell = "Kaneko, who asked for the reason behind the growth. A short email is drafted for Andrew to decide on."
 
 [[find]]
 id = "N02"
@@ -128,12 +122,12 @@ title = "On a spacetime of scattered points, how you give a wave its mass decide
 use = "People working on causal sets get a recipe for a free field with mass, and a warning about the usual way of adding one."
 size = "useful"
 results = ["R101"]
-closest = "https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'."
-ours = "Proofs of when the noise grows and when it doesn't, for weights that count the elements in between and for functions of one local weight. Other kinds are a conjecture. Realistic forces aren't covered."
-search = "light"
-searched = "27 December 2026: three web searches, plus the text of five papers. Work on random scatterers is a large field that we didn't search properly."
-paper = "worth writing"
-paper_note = "It belongs with R100 in one paper. It needs a proper search first."
+closest = "https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. Kastrati (https://arxiv.org/abs/2608.18753) suggests comparing the variance of such propagators as a next step. Bhatt (https://doi.org/10.5281/zenodo.23029357, not peer reviewed) shows infinite variance for a massive spin one-half field, for a different reason. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'."
+ours = "An exact pair of fields with the same average and opposite noise, and proofs of when the noise grows, for weights that count the elements in between and for functions of one weight. Other kinds are a conjecture. Realistic forces aren't covered."
+search = "full"
+searched = "27 December 2026: a full search by a separate agent, of arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web, with the closest papers opened. No MathSciNet. Work on random scatterers is a large field that we can't claim to have covered."
+paper = "G13"
+paper_note = "It's the half of the paper that says how to stop the noise."
 
 [[find]]
 id = "N08"

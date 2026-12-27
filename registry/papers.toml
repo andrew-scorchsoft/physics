@@ -284,6 +284,21 @@ ai = "OpenAI Codex with parallel research and review agents"
 checks = "Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument."
 
 [[paper]]
+id = "G13"
+title = "Why noise blows up on a random spacetime, and how to stop it"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-13"
+pdf = "why-noise-blows-up.pdf"
+summary = "On a spacetime made of randomly scattered points, a wide class of step-by-step rules for waves gets noisier without limit. Building the mass in from the start, instead of adding it bit by bit, stops it for a free wave."
+verdict = "A useful specialist result, not a breakthrough. It answers part of a question that Kaneko asked in print, after Kaneko and Gupta had seen fields grow in simulations. It covers flat space, a classical field and the mean square, not a typical value. It doesn't show that real forces are safe. No specialist has checked it."
+builds_on = []
+ai = "Claude, with separate agents for the proofs, code, searches and refereeing"
+checks = "Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it."
+leaves_open = "Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical values must grow, and whether the weak-noise rate is exact when the weights use counts."
+
+[[paper]]
 id = "G14"
 title = "What noise hides about a horizon"
 date = "2026-12-27"

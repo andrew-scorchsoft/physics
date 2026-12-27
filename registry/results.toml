@@ -852,19 +852,19 @@ weak = "Regions that aren't definite are a possible way out. So is symmetry that
 id = "R100"
 exploration = "explorations/named-problems/q0031/no-go"
 status = "proved"
-checked = "blind"
-claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are constant or die off exponentially with proper time, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise."
-why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved the same theorem, and a referee checked every step."
-weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
+checked = "read"
+claim = "Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength."
+why = "Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way."
+weak = "Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it."
 
 [[result]]
 id = "R101"
 exploration = "explorations/named-problems/q0031/escape"
 status = "proved"
 checked = "read"
-claim = "On a sprinkling, two massive fields can have the same average and very different noise. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one local weight at all masses but one at most."
-why = "Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point."
-weak = "Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light."
+claim = "On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most."
+why = "Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap."
+weak = "Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations."
 
 [[result]]
 id = "R102"

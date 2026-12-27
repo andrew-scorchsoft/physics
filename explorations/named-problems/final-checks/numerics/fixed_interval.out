@@ -1,0 +1,30 @@
+tau 6 runs 20000  mean should be 0.07532
+  inserted 0.00 mean   0.07593 +- 0.00075  E G^2 1.70909e-02 +- 9.7e-05  rms 1.3073e-01  median G^2 1.342e-02
+  inserted 0.10 mean   0.07597 +- 0.00078  E G^2 1.79970e-02 +- 1.2e-04  rms 1.3415e-01  median G^2 1.384e-02
+  inserted 0.25 mean   0.07600 +- 0.00092  E G^2 2.28543e-02 +- 2.2e-04  rms 1.5118e-01  median G^2 1.180e-02
+  inserted 0.50 mean   0.07601 +- 0.00133  E G^2 4.12728e-02 +- 5.4e-04  rms 2.0316e-01  median G^2 1.363e-02
+  inserted 1.00 mean   0.07608 +- 0.00206  E G^2 9.09107e-02 +- 1.4e-03  rms 3.0151e-01  median G^2 2.441e-02
+tau 12 runs 20000  mean should be 0.02384
+  inserted 0.00 mean   0.02366 +- 0.00058  E G^2 7.31332e-03 +- 4.8e-05  rms 8.5518e-02  median G^2 4.796e-03
+  inserted 0.10 mean   0.02358 +- 0.00063  E G^2 8.54219e-03 +- 7.3e-05  rms 9.2424e-02  median G^2 4.924e-03
+  inserted 0.25 mean   0.02361 +- 0.00089  E G^2 1.65213e-02 +- 2.1e-04  rms 1.2854e-01  median G^2 5.974e-03
+  inserted 0.50 mean   0.02417 +- 0.00179  E G^2 6.44129e-02 +- 1.0e-03  rms 2.5380e-01  median G^2 1.727e-02
+  inserted 1.00 mean   0.02495 +- 0.00380  E G^2 2.89515e-01 +- 5.5e-03  rms 5.3807e-01  median G^2 6.976e-02
+tau 24 runs 6000  mean should be -0.02812
+  inserted 0.00 mean  -0.02866 +- 0.00072  E G^2 3.94576e-03 +- 4.8e-05  rms 6.2815e-02  median G^2 2.938e-03
+  inserted 0.10 mean  -0.02855 +- 0.00092  E G^2 5.92045e-03 +- 1.2e-04  rms 7.6944e-02  median G^2 2.393e-03
+  inserted 0.25 mean  -0.02766 +- 0.00193  E G^2 2.31652e-02 +- 5.8e-04  rms 1.5220e-01  median G^2 7.411e-03
+  inserted 0.50 mean  -0.02826 +- 0.00613  E G^2 2.26431e-01 +- 7.8e-03  rms 4.7585e-01  median G^2 5.894e-02
+  inserted 1.00 mean  -0.04262 +- 0.02629  E G^2 4.14770e+00 +- 1.9e-01  rms 2.0366e+00  median G^2 8.067e-01
+tau 40 runs 1500  mean should be 0.00368
+  inserted 0.00 mean   0.00374 +- 0.00116  E G^2 2.02816e-03 +- 5.1e-05  rms 4.5035e-02  median G^2 1.248e-03
+  inserted 0.10 mean   0.00256 +- 0.00182  E G^2 4.98446e-03 +- 2.3e-04  rms 7.0601e-02  median G^2 1.742e-03
+  inserted 0.25 mean   0.00233 +- 0.00546  E G^2 4.47677e-02 +- 3.2e-03  rms 2.1158e-01  median G^2 1.313e-02
+  inserted 0.50 mean   0.03196 +- 0.03451  E G^2 1.78711e+00 +- 2.3e-01  rms 1.3368e+00  median G^2 3.681e-01
+  inserted 1.00 mean   0.24615 +- 0.33275  E G^2 1.66143e+02 +- 2.1e+01  rms 1.2890e+01  median G^2 2.492e+01
+tau 60 runs 300  mean should be -0.04574
+  inserted 0.00 mean  -0.04560 +- 0.00139  E G^2 2.66195e-03 +- 8.7e-05  rms 5.1594e-02  median G^2 3.171e-03
+  inserted 0.10 mean  -0.04717 +- 0.00384  E G^2 6.64033e-03 +- 6.4e-04  rms 8.1488e-02  median G^2 2.267e-03
+  inserted 0.25 mean  -0.08058 +- 0.02037  E G^2 1.30927e-01 +- 2.2e-02  rms 3.6184e-01  median G^2 3.870e-02
+  inserted 0.50 mean  -0.21133 +- 0.28967  E G^2 2.52166e+01 +- 7.9e+00  rms 5.0216e+00  median G^2 3.198e+00
+  inserted 1.00 mean  -0.40087 +- 7.98960  E G^2 1.91503e+04 +- 4.5e+03  rms 1.3838e+02  median G^2 2.607e+03

@@ -40,10 +40,11 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
+| Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
-| Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Idea | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
+| Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Active | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 
 ## How scoring works
 
@@ -509,6 +510,21 @@ On a single random web of points, waves that obey relativity exactly grow withou
 - **Closest published work:** arXiv 2306.04800 (parts read) says that a full sum over causal sets and fields 'is beyond our current understanding'. arXiv 2407.03395 (parts read) works out ordinary averages and variances over webs, not a quantum sum. Searched: 27 December 2026, a light search. The web, arXiv and Zenodo for causal sets with noise, sums over histories and averages over sprinklings. No calculation of this found.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
 
+<a id="d31"></a>
+### D31 · Does noise slowly break up every bound state on a random spacetime?
+
+**Not scored yet · Idea**
+
+If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own?
+
+- **Why it matters:** Atoms are bound states. If noise always wins, one fixed web can't hold an atom for ever, however fine it is, and only a quantum sum over webs could save it. The rate would be far too slow to see.
+- **First step:** Try to prove it in two dimensions. Use the averaged response with the well included, in place of the free one, in the equation for the mean square. Then check the predicted rate against simulations at three densities.
+- **What would kill it:** One well that binds where the mean square stays bounded, in a proof or in long runs.
+- **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
+- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density.
+- **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
+- **Working notes:** [explorations/named-problems](explorations/named-problems)
+
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?
 
@@ -558,7 +574,7 @@ Can one fixed analytic action realise the noisy shear lower bounds at arbitraril
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality?
 
