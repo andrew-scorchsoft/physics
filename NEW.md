@@ -112,6 +112,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N149](#n149) | How much of a pair must a detector reach to recover its phase? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N150](#n150) | The energy distribution sets the best detection curve in a receding wedge | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N151](#n151) | Trading access to low-frequency radiation for fewer angular comparison modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -177,6 +180,8 @@ The strongest case comes first. None of these is ready yet.
 | **How do fixed weights and direct links compare with the G21 detector?** | [N78](#n78), [N79](#n79) | G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
+| **The best vacuum test in a growing region** | [N150](#n150) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
+| **Recovering a pair from a local part of a quantum field** | [N149](#n149) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
 
 ## Details
 
@@ -2011,6 +2016,46 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91.
 - **Who might want to know:** A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny.
 - **The full record:** [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
+
+<a id="n149"></a>
+### N149 · How much of a pair must a detector reach to recover its phase?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Field measurement researchers can estimate the radius and error needed to transfer vacuum and pair coherences and check a coupling against an energy budget.
+- **Closest earlier work:** Jordan, Lee and Preskill crop field kernels. Ryen and collaborators use exterior probes. Manna gives the ideal distance optimisation after rescaling. Fewster rotates a region into a probe. The scalar electric energy logarithm is known.
+- **What we add:** We found no earlier example matching a general two-particle receiver lower bound with a local construction under the stated shell conditions, or giving these radius-dependent inhomogeneous energy estimates for the transfer pulse.
+- **What we searched:** 27 December 2026. See d100/SEARCH.md, FINAL-SEARCH.md and GENERAL-SEARCH.md for opened sources and retrieval gaps.
+- **Paper:** A specialist result on locality and transfer. A causal device satisfying a throughout energy budget in three dimensions remains open.
+- **The full record:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **Working notes:** [explorations/joining-up/d100](explorations/joining-up/d100)
+
+<a id="n150"></a>
+### N150 · The energy distribution sets the best detection curve in a receding wedge
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Relativistic measurement and quantum information researchers can translate a false-click exponent into an optimal probability of registering a fixed signal and an attainable coherent transfer amplitude.
+- **Closest earlier work:** Pautrat and Wang and Jakšić and collaborators give relative modular testing bounds. Bisognano–Wichmann and conformal geometry give the vacuum flows. Bekenstein bounds imply weaker exponential restrictions.
+- **What we add:** We found no earlier example deriving the limiting single-copy test from the physical energy distribution, including a common strong cut and a signal-specific qubit decoder.
+- **What we searched:** 27 December 2026. See d100/MODULAR-SEARCH.md and SEARCH.md, including the follow-up on bounded diamonds.
+- **Weak point:** Requires the stated vacuum representation and modular flow. The coherent construction assumes irreducible access and a signal orthogonal to vacuum. Arbitrary algebraic operations, with no energy or convergence rate guarantee. A bounded massive diamond inherits the wedge upper bound only.
+- **Paper:** The law for growing wedges and conformal diamonds is the strongest candidate. Do not assume the same constant for a massive bounded diamond.
+- **The full record:** [R267](RESULTS.md#r267)
+- **Working notes:** [explorations/joining-up/d100](explorations/joining-up/d100)
+
+<a id="n151"></a>
+### N151 · Trading access to low-frequency radiation for fewer angular comparison modes
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing models of interference can distinguish the cost of a joint measurement from the entanglement left after discarding all the radiation.
+- **Closest earlier work:** Åberg gives filtered interference. Buscemi and Datta, Theurer and collaborators and Gao and Adesso cover ensemble optimisation. Kalyanapuram gives the multipoles. Angular localisation and restricted sky coverage have precedents.
+- **What we add:** We found no earlier example giving the matching rank law for this kernel with arbitrary soft measurements, the subband penalty or the incident-mass threshold for two caps.
+- **What we searched:** 27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md for two searches, references and gaps.
+- **Paper:** With N136 as an information-recovery problem. Assess the phase reference, mode access and duration before proposing an experimental gravity paper.
+- **The full record:** [R268](RESULTS.md#r268), [R269](RESULTS.md#r269)
+- **Working notes:** [explorations/joining-up/d101](explorations/joining-up/d101)
 
 ## What we left out, and why
 

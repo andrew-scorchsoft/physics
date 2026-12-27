@@ -1671,30 +1671,34 @@ verdict = "Park the full finite-time Maxwell question. The leading-soft calculat
 [[direction]]
 id = "D100"
 title = "How large must a coherent vacuum and pair detector be?"
-status = "active"
+status = "done"
 question = "For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device?"
 why = "The simultaneous test needs errors of order t² for amplitude t. A growing detector radius can make the guaranteed density very small."
 first = "Fix a packet, an energy budget and a causal control window scaling with the radius. Compare a complementary-region false-click bound with a smooth probe construction. Test transfer on an entangled input and require bounds uniform as a short-distance cutoff is removed."
 kill = "A known detector theorem gives this cost, or the energy and control budget excludes arbitrarily accurate transfer at any radius."
 from = ["D93", "R239"]
-notes = "explorations/joining-up/d93/FINAL-SEARCH.md"
+notes = "explorations/joining-up/d100"
 spark = "LOCAL uses pointwise unitary approximation with no radius estimate. At fixed radius, taking false clicks to zero can erase the response."
 closest = "Falcone and Conti 2509.11599 and 2601.10354 bound clicks at fixed region. Fewster and collaborators 2203.09529 analyse asymptotic measurements. Neither gives this deterministic qubit cost."
-searched = "27 December 2026. See d93/FINAL-SEARCH.md on localised states, detector sensitivity, energy costs and causal control."
+searched = "27 December 2026. See d100/SEARCH.md and FINAL-SEARCH.md and the focused searches linked from its README."
+outcome = "R264–R267. Buffered bounds for general smooth pairs, with sharp error under the shell conditions. A compact field smear costs logarithmic radius. A causal field-copy pulse fails the three-dimensional free-energy budget during switching. A separate law gives the optimal detection curve in wedges and conformal diamonds."
+verdict = "Done for algebraic access and the specified pulse. Two specialist paper candidates, especially the spectral law. A collected memory with causal bounded-energy controls remains open. AI checks only."
 
 [[direction]]
 id = "D101"
 title = "How far can access to gravitational radiation reduce the number of angular modes needed?"
-status = "active"
+status = "done"
 question = "If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows?"
 why = "This distinguishes genuine recovery of a phase from keeping a tiny, unusually coherent subset of events."
 first = "In the matched cloud model trace the inaccessible modes. Let each measurement outcome on the accessible modes choose a different rank-r comparison and phase. Optimise the weighted sum with all outcomes counted, then restrict the aperture and duration."
 kill = "An existing recovery theorem gives the joint trade, or a bounded number of accessible modes already suffices for fixed r without discarding runs."
 from = ["D94", "R241"]
-notes = "explorations/joining-up/d94/FINAL-SEARCH.md"
+notes = "explorations/joining-up/d101"
 spark = "PACKET needs order a ln a comparison modes when all radiation is lost. The radiation records the angle even when it cannot distinguish the two species at that angle."
 closest = "Åberg quant-ph/0612146 treats filtered interference. Miatto and collaborators 1410.2313 optimise visibility with partial environment access. The two constraints act together here."
-searched = "27 December 2026. See d94/FINAL-SEARCH.md on environment recovery, dressing, feedback and restricted readouts."
+searched = "27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md and the focused searches linked from its README."
+outcome = "R268–R269. One complex mode lowers the comparison rank from order a ln a to ln a at full bandwidth. Fixed rank requires polynomially many accessible radiation modes. With two open caps their incident probability sets the threshold for bounded rank."
+verdict = "Done for the ideal matched cloud, with a subband and a directional restriction. A candidate with D94 for quantum information research. No unassisted or finite-apparatus gravity conclusion. AI checks only."
 
 [[direction]]
 id = "D102"
@@ -1723,3 +1727,45 @@ spark = "Two disjoint pairs of smooth bumps have identical first corrections for
 closest = "R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof."
 notes = "explorations/detector-threshold/MOMENTS91.md"
+
+[[direction]]
+id = "D110"
+title = "What energy distribution does a large bounded detector see in a massive field?"
+status = "idea"
+question = "For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)?"
+why = "A wedge gives an upper bound. The bounded conformal diamond has a different scale. An answer for massive matter would price a finite region directly."
+first = "In one space dimension test the rescaled vacuum modular flow on central packets using the interval kernel. Control frequencies of order mR before passing to the limit. Compare the two endpoints and the conformal scale."
+kill = "Existing work already supplies the strong rescaled flow limit, or different central packets exclude a single multiple of physical time translation."
+from = ["D100", "R267"]
+notes = "explorations/joining-up/d100/MODULAR-SEARCH.md"
+spark = "WEDGE converts a scaled modular flow limit into a detection law. The wedge and conformal diamond exponents differ by a factor of two."
+closest = "Arias and Fondevila 2611.21739 give the massive interval spectral representation. Their endpoint limit does not establish the required central scaling."
+searched = "27 December 2026. See d100/MODULAR-SEARCH.md on recent interval, modular energy and hypothesis testing results."
+
+[[direction]]
+id = "D111"
+title = "Can a causal three-dimensional receiver keep energy bounded while collecting a pair?"
+status = "idea"
+question = "Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?"
+why = "An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices."
+first = "Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff."
+kill = "A known finite-energy implementation or a general lower bound preventing every coupling in the specified class."
+from = ["D100", "R265", "R266"]
+notes = "explorations/joining-up/d100/FINAL-SEARCH.md"
+spark = "The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced."
+closest = "Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved."
+searched = "27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector collection and alternative couplings."
+
+[[direction]]
+id = "D112"
+title = "How much fringe can one angular mode recover with a fractional power of the radiation modes?"
+status = "idea"
+question = "In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover?"
+why = "The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent."
+first = "Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality."
+kill = "The existing ensemble optimisation yields the limiting fraction explicitly, or sequences with the same exponent give different limiting fractions for the same packet."
+from = ["D101", "R268", "R269"]
+notes = "explorations/joining-up/d101/FINAL-SEARCH.md"
+spark = "BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target."
+closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open."
+searched = "27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures."

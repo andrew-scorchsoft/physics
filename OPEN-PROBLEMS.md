@@ -196,10 +196,11 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](DIRECTIONS.md#d97) 🌱 Ours | [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) |
 | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](DIRECTIONS.md#d98) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
-| [D100 · How large must a coherent vacuum and pair detector be?](DIRECTIONS.md#d100) 🌱 Ours | Not linked to one yet |
-| [D101 · How far can access to gravitational radiation reduce the number of angular modes needed?](DIRECTIONS.md#d101) 🌱 Ours | Not linked to one yet |
 | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
 | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
+| [D110 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d110) 🌱 Ours | Not linked to one yet |
+| [D111 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](DIRECTIONS.md#d111) 🌱 Ours | Not linked to one yet |
+| [D112 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](DIRECTIONS.md#d112) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

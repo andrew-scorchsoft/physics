@@ -271,6 +271,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R245](#r245) | For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | ✅ Proved | ✍️ Worked out again | [G21](PAPERS.md#g21) |
 | [R246](#r246) | For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R247](#r247) | For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R264](#r264) | For a vacuum and same-mode pair made from a fixed nonnegative compact field smear in a massive free scalar theory, the minimum algebraic radius for trace error ε is of order ln(1/ε)/m. For the smooth stretched packet in BLIND the radius is instead asymptotic to ln³(1/ε)/(8m). | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d100/LOCAL.md) |
+| [R265](#r265) | For a fixed symmetric Schwartz pair in the three-dimensional massive free field let q and b be the annihilation-wavefunction probabilities of either and both particles outside the radius. If these tails are stable across the specified buffer, the optimal reference-assisted trace error is D(q,b)+o(q). It ranges from q/4+o(q) when b=o(q) to q+o(q) when b/q tends to one. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d100/GENERAL.md) |
+| [R266](#r266) | A smooth compact field-copy rotation transfers a ball of radius R with arbitrarily small fixed fractional enlargement. Mean free energy stays uniformly bounded throughout in one and two spatial dimensions, and after switch-off in three. During this pulse the three-dimensional vacuum free energy diverges logarithmically with the output momentum cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d100/CAUSAL.md) |
+| [R267](#r267) | For a wedge whose edge recedes by R, allow a vacuum click probability at most exp(−2πRE). At a continuity energy E>0 the optimal signal click probability tends to p=Pr(H>E) in the fixed signal state. The limiting best qubit coherence is √p. In conformal diamonds with geometric flow the budget giving the same law is exp(−πRE). | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d100/WEDGE.md) |
+| [R268](#r268) | Let a be the full soft logarithmic parameter and b the accessible part. For m≥1 optimally chosen complex radiation modes the least hard comparison rank retaining a fixed joint fringe fraction has order a ln a divided by 1+b ln(2+min(m,b)). With b=a a single mode reduces the order to ln a. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d101/TRADE.md) |
+| [R269](#r269) | For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d101/APERTURE.md) |
 
 ## Details
 
@@ -2806,3 +2812,68 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A consequence of R245 and R246 for the specified geometry. Requires population limits and a homogeneous comparison. It does not identify a full time history or rule out higher-order information.
 - **Used in:** [D103](DIRECTIONS.md#d103)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r264"></a>
+### R264 · ✅ Proved
+
+**For a vacuum and same-mode pair made from a fixed nonnegative compact field smear in a massive free scalar theory, the minimum algebraic radius for trace error ε is of order ln(1/ε)/m. For the smooth stretched packet in BLIND the radius is instead asymptotic to ln³(1/ε)/(8m).**
+
+- **Why:** An exterior Weyl observable bounds every receiver. A smooth local oscillator gives centred displacement noise, quadratic in the omitted amplitude after tracing out the field. In the slow-tail example a matching exterior count and one-survivor decoder give half the single-particle tail. The energy form and reference were checked separately.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Arbitrary controls in the local algebra with sufficiently large fixed mean free energy on the code. The compact-smear coefficient lies between 1/4 and 1/2 in units of 1/m. A distributed probe is different from a memory at one point.
+- **Source:** [notes](explorations/joining-up/d100/LOCAL.md)
+
+<a id="r265"></a>
+### R265 · ✅ Proved
+
+**For a fixed symmetric Schwartz pair in the three-dimensional massive free field let q and b be the annihilation-wavefunction probabilities of either and both particles outside the radius. If these tails are stable across the specified buffer, the optimal reference-assisted trace error is D(q,b)+o(q). It ranges from q/4+o(q) when b=o(q) to q+o(q) when b/q tends to one.**
+
+- **Why:** Use many approximately local oscillators on each side, with exact canonical relations. Exterior projections bound both coherence and population for any decoder. The matching receiver recognises one survivor. The proof gives buffered bounds for arbitrary Schwartz pairs. A separate review covered growing mode counts and the energy estimate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Mean free energy during the algebraic gate stays bounded. The number of controls may grow. The sharp equivalent needs the shell and exponential conditions of GENERAL. The distance formula for the ideal reduced channel follows from earlier work.
+- **Used in:** [D111](DIRECTIONS.md#d111)
+- **Source:** [notes](explorations/joining-up/d100/GENERAL.md)
+
+<a id="r266"></a>
+### R266 · ✅ Proved
+
+**A smooth compact field-copy rotation transfers a ball of radius R with arbitrarily small fixed fractional enlargement. Mean free energy stays uniformly bounded throughout in one and two spatial dimensions, and after switch-off in three. During this pulse the three-dimensional vacuum free energy diverges logarithmically with the output momentum cutoff.**
+
+- **Why:** Two integrations by parts separate a switching term from an energy-controlled remainder. Independent phase-space integration checked the known scalar electric logarithm and the factor 1/(48π²). The estimate is uniform in R for bounded-energy inputs.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fewster's distributed probe. Canonical vacuum-subtracted free energy, not a renormalised interacting energy. This particular coupling fails a throughout budget in three dimensions. No general prohibition or collection at a point follows.
+- **Used in:** [D111](DIRECTIONS.md#d111)
+- **Source:** [notes](explorations/joining-up/d100/CAUSAL.md)
+
+<a id="r267"></a>
+### R267 · ✅ Proved
+
+**For a wedge whose edge recedes by R, allow a vacuum click probability at most exp(−2πRE). At a continuity energy E>0 the optimal signal click probability tends to p=Pr(H>E) in the fixed signal state. The limiting best qubit coherence is √p. In conformal diamonds with geometric flow the budget giving the same law is exp(−πRE).**
+
+- **Why:** The scaled vacuum modular flow tends to physical time translation. Filtering operators on either side of the energy cut gives a uniform converse and attaining effects. A blind derivation recovers the wedge law and constructs amplitude damping on the code. Two separate reviews cover the spectral and coherent claims.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the stated vacuum representation and modular flow. The coherent construction assumes irreducible access and a signal orthogonal to vacuum. Arbitrary algebraic operations, with no energy or convergence rate guarantee. A bounded massive diamond inherits the wedge upper bound only.
+- **Used in:** [D110](DIRECTIONS.md#d110)
+- **Source:** [notes](explorations/joining-up/d100/WEDGE.md)
+
+<a id="r268"></a>
+### R268 · 🔗 Conditional
+
+**Let a be the full soft logarithmic parameter and b the accessible part. For m≥1 optimally chosen complex radiation modes the least hard comparison rank retaining a fixed joint fringe fraction has order a ln a divided by 1+b ln(2+min(m,b)). With b=a a single mode reduces the order to ln a.**
+
+- **Why:** A gradient estimate compresses the accessible coherent states into a finite-dimensional span to fixed error, bounding arbitrary measurements. A noisy estimate of the axis followed by an adaptive comparison matches it. A blind derivation recovers the full-band orders and proves rank one sufficient at sufficiently high polynomial access.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Matched leading-soft model. Counts all outcomes and charges the maximum rank per outcome. Assumes arbitrary measurements of selected global radiation modes and a phase reference. No rate of quantum transfer or achievable collection efficiency follows.
+- **Used in:** [D112](DIRECTIONS.md#d112)
+- **Source:** [notes](explorations/joining-up/d101/TRADE.md)
+
+<a id="r269"></a>
+### R269 · 🔗 Conditional
+
+**For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside.**
+
+- **Why:** Away from the caps the observed displacement is smooth, limiting the gain from any measurement. Inside, angular harmonics restricted to the caps retain the finer estimation scale. A separate check reproduced the increment estimates and numerical limits.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed opposite caps, full polarisations and the matched model of R268. The case of reaching w exactly at each finite a is open. A momentum-space aperture is an idealisation.
+- **Used in:** [D112](DIRECTIONS.md#d112)
+- **Source:** [notes](explorations/joining-up/d101/APERTURE.md)
