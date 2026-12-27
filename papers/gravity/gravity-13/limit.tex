@@ -1,0 +1,175 @@
+\section{A deterministic rate with signed weights}
+
+\thm{Theorem 13.} \emph{Under the point-source hypotheses of Theorem~10 there is a deterministic $0<g<\infty$ such that}
+\[
+ T^{-1}\log |F_T|\longrightarrow g\quad\text{in probability},\quad
+ T^{-1}\log(1+|F_T|)\longrightarrow g\quad\text{in every finite }L^p,\ p\ge1 .
+\]
+Use $\log0=-\infty$ in the first assertion. No integrability of that logarithm is assumed.
+
+The proof uses the comparison in Appendix~G. That comparison gives a lower bound for a long response in terms of \emph{boundary differences} on shorter intervals. To turn it into a limiting rate we must go the other way at the ends. If an ordinary response inside a slightly longer interval is large, can we transfer that size to the boundary differences, despite the signs? We show that the loss in log magnitude can be made sublinear in the sense of (H1) below.
+
+\sub{H.1. Transfer at one end}
+Use the geometry of G.1 with core $l=(0,\mathbf0)$, $r=(S,\mathbf0)$ and either choice at each end. Keep the right prescription, including its toggle if present. Write $H(p)$ for the response from $p$ to the right end with that prescription and no left extension. Use an ordinary inserted starting point $p$ when it is deterministic. For an actual point use the cloud as it stands. The inserted point below is auxiliary and never enters the full response $G$.
+
+Fix $0<\delta<1/2$, $a=(d,\mathbf0)$ with $\delta S\le d\le(1-\delta)S$. For any fixed $\eta>0$, uniformly over the prescribed geometries and $x\ge 2\eta$, we claim
+\[
+ \Pr\{|H(a)|>e^{xS},\ |G|\le e^{(x-\eta)S}\}=o(1).
+ \tag{H1}
+\]
+Both variables use the same cloud. In this proof impose a common proper-time cutoff $R=S^{0.27}$ and denote cut-off quantities by a subscript $R$. By (G1) each of $G,H(a)$ changes by at most one with probability $1-o(1)$. It suffices to handle $|H_R(a)|>\tfrac12 e^{xS}$ and $|G_R|\le 2e^{(x-\eta)S}$.
+
+Generate the whole core by thinning a Poisson process of intensity $2\rho$ with independent fair bits. Call its points candidates. Points in the remaining random part of the extended diamond are sampled normally. Except with probability $o(1)$ there are at most $S^5$ core candidates. In every expansion below the prescribed points in an added interval number at most $k$. Constants may depend on $\delta,\eta,\rho,U$.
+
+\sub{H.2. A first crossing gives many large entries}
+For a retained point $p$ in $I(a,r)$, put
+\[
+ W(p)=e^{-\kappa(S-p^0)}|H_R(p)|,\quad \kappa=\eta/4,\quad
+ L=e^{(x-\eta/2)S}.
+\]
+Read points in decreasing time order, stopping at the first retained $p_*$ with $W(p_*)\ge L$. This test uses only the bits strictly later than the point being tested and its own bit. Indeed the prescribed interval $I(r,v)$ is entirely later than the core. All counts for $H_R(p)$ are in the future of $p$, including counts in the extended diamond outside the core.
+
+For $p=a$ or any retained $p$ in this interval the first-edge expansion gives
+\[
+ |H_R(p)|\le C+C\sum_{s\in I(p,r)} |H_R(s)|, \tag{H2}
+\]
+summing over retained points. If the first vertex lies in the open core before $r$, the right toggle acts only on the suffix. Otherwise only a bounded number of fixed vertices is possible, since all vertices must be comparable with the right toggle when present. The same reasoning includes the unextended case. Thus the large value at $a$ forces a crossing, by (H2) and the candidate count bound.
+
+Set $m=\lfloor S^{0.001}\rfloor$ and $D=S^{0.005}$. Starting at $p_*$, repeatedly choose a future point in (H2) of largest absolute response. This produces $m$ distinct retained points $p$ satisfying
+\[
+ |H_R(p)|\ge |H_R(p_*)|S^{-7m},\qquad
+ 0\le p^0-p_*^0\le 7m\log S/\kappa=o(D).
+ \tag{H3}
+\]
+Indeed each step costs at most a factor $S^7$ while the current value remains exponentially large. Every strictly later retained point $s$ in $I(a,r)$ has $W(s)<L\le W(p_*)$. This proves the duration bound and also gives, for every retained $s\in I(p,r)$,
+\[
+ |H_R(s)|\le |H_R(p)| S^{7m} e^{-\kappa(s^0-p^0)}. \tag{H4}
+\]
+
+\sub{H.3. A local list and an order for exposing bits}
+Partition the core into unit coordinate cubes on an integer grid, intersected with the core. For each possible stopping cube let $t_0$ be its lower time face and $\mathbf c$ its spatial centre. Use the list of candidates in $I(a,r)$ with $t_0\le p^0\le t_0+D$ and $|\mathbf p-\mathbf c|\le 2D$. Enlarge this box to $t_0-1\le p^0\le t_0+3D$, $|\mathbf p-\mathbf c|\le 5D$ when checking neighbours, using all core candidates there. The points of (H3) lie in the list for the stopping cube. All these conventions are fixed before any bits are exposed.
+
+For each cube fix a common unit direction $\mathbf n$ for the incoming last step of a four-edge path from $l$ to a list point. Choose it so the first step $d_1$ satisfies $e\cdot d_1\ge c_\delta e^0 S$ for the incoming exterior step $e$ at $l$, when present. Here and below we specify the last direction in the core frame. Such a choice is uniform. Indeed $\tau(l,p)\ge\delta S$, so the boosts from the rest frames of $p-l$ are bounded in terms of $\delta$. In the rest frame for a deterministic reference location in the list region intersected with $I(a,r)$, chosen before seeing any candidates (skip empty regions), take opposite null directions for the first and last steps, with the first transverse to the exterior spatial direction there when nonzero. The null leg has energy comparable to $S$ there and the exterior energy is comparable to $e^0$ by the bounded boost. The boosts vary by $O_\delta(D/S)$ across the box. The maps on null directions and their inverses have uniformly bounded derivatives, by the boost formula on this compact set of velocities. Thus small perturbations of the last direction preserve a uniform lower bound $c_\delta S$ for the squared length of the sum of the exterior and first steps.
+
+Write $\lambda(p)=p^0-\mathbf n\cdot\mathbf p$. Discard from the list any point with another candidate in the enlarged box at projection distance below $S^{-0.06}$. With probability tending to one, simultaneously for all the $O(S^4)$ boxes, the enlarged box has at most $S^{0.025}$ candidates and fewer than $m/2$ list points are discarded. The count bound follows from the Poisson tail since the mean is $O(D^4)$. For the second bound join neighbouring projections by edges. If at least $m/2$ vertices are nonisolated, a spanning forest of their nontrivial components in the enlarged box has at least $m/4$ edges. In particular there is a forest of 300 edges without isolated vertices for sufficiently large $S$. For each fixed forest shape Mecke integration costs $O(D^4)$ per root and $O(D^3 S^{-0.06})$ per edge, integrating outwards. With at most 300 roots the total is $O(S^{300(0.020-0.045)})=O(S^{-7.5})$. There are only finitely many such shapes. This proves the simultaneous claim.
+
+\sub{H.4. Attaching paths without reading the list bits}
+For every surviving list point $p$ assign $\lceil S^{0.1}\rceil$ directions within $S^{-0.1}$ of $\mathbf n$. Use separation at least $S^{-0.4}$ across \emph{all} assignments for this cube. This is possible by area comparison, since the cap fits order $S^{0.6}$ directions. Use deterministic choices depending on candidate positions in the enlarged box only. Skip cubes violating the count bound.
+
+For each assigned unit vector $\mathbf u$ use F.2 with endpoints $l,p$, $h=\tau(l,p)^{1/3}$ and the rest-frame axis chosen to make the last null direction in the core frame $\mathbf u$. Denote the intermediate marks by $y,z,w$. The reference meeting point of the two null legs in the core frame is
+\[
+ c(p,\mathbf u)=p-b(1,\mathbf u),\qquad
+ b=\frac{(p-l)^2}{2((p-l)^0-(\mathbf p-\mathbf l)\cdot\mathbf u)}.
+\]
+Both null legs have coordinate lengths comparable to $S$, uniformly in the list. The triple windows are within $O(S^{1/3})$ of this meeting point, and the actual last and first spatial directions differ from the reference ones by $O(S^{-2/3})$. All triple vertices occur strictly before $t_0$. In the rest frame of one reference target the meeting points for that target are simultaneous with spatial separations at least $cS^{0.6}$ by the bounded boost and angular separation. Replacing the target by another list point shifts a meeting point by $O(D)$ by the displayed formula. Hence all distinct assigned windows are mutually spacelike at distance greater than $R$, including across different targets. For a single target the initial and terminal directions each have separations at least $c S^{-0.4}$.
+
+For each proposed triple require red candidate vertices, and exactly $k$ other candidates in each of the four open edges, all blue, retained and in its central third diamond. Here colours are auxiliary independent fair labels on core candidates, independent of thinning. The test reads no red bits. Read no bits in the enlarged box either. To justify this last stipulation, the only step that meets the box is the last. Write $\mathbf u'$ for its actual direction. For any point $b'$ in the closed last diamond,
+\[
+ 0\le p^0-b'^0-\mathbf u'\cdot(\mathbf p-\mathbf b')\le C/S .
+\]
+For $b'$ in the box this implies $|\lambda(p)-\lambda(b')|\le C/S+C D S^{-0.1}<S^{-0.06}$. No other box candidate lies there by the projection test. The central third of that step is outside the box.
+
+With probability tending to one there is a successful triple for every surviving list point simultaneously. Here are details to account for dependence. For a \emph{single} target cut the first and last diamonds at time distances $S^{-0.12}$ from their respective tips at $l,p$, ignoring those tips temporarily. All possible tests for different directions for this target now use disjoint regions outside the enlarged box. Indeed at elapsed time $t$ an initial diamond lies within spatial distance $C\sqrt{t/S}$ of the null ray in its actual direction by F.3. An overlap needs $t\le C S^{-0.2}$ by the angular gap. Reverse time for the terminal diamonds. Other intersections would order vertices of distinct triple windows. The cut tips at $p$ contain no other candidate by the projection test, and the entire short future cone at $l$ is empty with probability $1-O(S^{-0.48})$, simultaneously for every cube.
+
+Conditional on positions in the enlarged box, each cut test has success probability bounded below by a constant. Indeed the triple volume and all partial sections are as in F.2. In the insertion integral the four central thirds are unaffected by the cuts and the box, the colour and retention requirements cost fixed positive factors, and each required void has bounded volume. This gives a positive first moment and bounded second moment as in F.3. Conditional independence across directions for that target gives failure at most $\exp(-cS^{0.1})$. Sum over targets and cubes, then restore the tips. We never need independence between different targets. For each point choose one successful triple by a fixed deterministic order. For unsuccessful tests leave it unassigned. This selection uses no red bits and no enlarged-box bits, including on exceptional configurations (reject tests with extra box candidates).
+
+\sub{H.5. Two successive uses of differences}
+Use the same cutoff everywhere in the following identities. For a chosen path to $p$ put
+\[
+ D_p=\Delta_w H_R(z).
+\]
+Here $z$ is present as the starting point, and the difference toggles $w$. Let $j$ be 1 if the left extension is present and 0 otherwise. We have
+\[
+ \Delta_y\Delta_z\Delta_w G_R=U(k)^{2+j}D_p,\qquad
+ \Delta_p D_p=U(k)\Delta_p H_R(w). \tag{H5}
+\]
+For the first identity the bends at $y,z$ force visits, as does the bend at $l$ when extended. For the second, the bend at $w$ forces a visit. In each instance skipping a required vertex spans at least the last and first thirds of its adjoining steps. Their combined proper length exceeds $3R$ by F.2 and H.3. The steps ending at the forced visits cannot be subdivided by minimality of $k$. These observations also cover simultaneous skips. The right toggle, if present, stays in the suffix.
+
+For a surviving point from (H3), we claim
+\[
+ |\Delta_p H_R(w)-U(k)H_R(p)|=o(|H_R(p)|). \tag{H6}
+\]
+Chains visiting $p$ give exactly the subtracted term. Every other contributing chain jumps across $p$. Its initial portion before the jump uses only $w$ and a subset of the $k$ central points of the last step. If the first vertex after the jump is a free point $s$, it belongs to $I(p,r)$ and its suffix sums to $H_R(s)$. The total coefficient per $s$ is bounded by a constant, since only a bounded prefix and the jump weight difference are involved. If only fixed vertices follow, the contribution is bounded. These statements also follow by splitting off the right toggle as in (H2).
+
+No retained jump can land at a free $s$ with $s^0-p^0\le D$. Indeed then $s$ lies in the enlarged box and $\lambda(s)-\lambda(p)\ge S^{-0.06}$ by causality and isolation. Its projection along the actual last direction differs in this increment by at most $C D S^{-0.1}$. Thus $(p-w)\cdot(s-p)\ge c S^{0.94}$, and the jump spans at least $(p-w)/3+(s-p)$ in causal order. Its proper length exceeds $R$. For farther $s$, (H4) bounds the sum in absolute value by $C S^5 S^{7m} e^{-\kappa D}|H_R(p)|$, which proves (H6).
+
+\sub{H.6. Why the adaptive choice is allowed}
+Fix one deterministic cube for now. Its selected triples have mutually separated windows. Thus $G_R$ is a constant plus separate tables in their triples of red bits, as in F.4. In particular each $D_p$ ignores all selected triple bits by (H5). We next study the different bits at the targets $p$ themselves.
+
+Condition on all primitive randomness except the target bits on this cube's assigned list. No selection outcomes from other cubes are included. The assignments did not use those bits. Reveal them in decreasing order of $\lambda$. When the bit of $p$ is reached, the two possible values of $D_p$ are already determined. Indeed, for another target $p'$ of lower projection, $w$ and $p'$ are spacelike at distance greater than $R$. To see this expand
+\[
+ (p'-w)^2=(p-w)^2+2(p-w)\cdot(p'-p)+(p'-p)^2 .
+\]
+The middle term is at most $-c S^{0.94}$ by the projection gap, the $O(D S^{-0.1})$ directional error in the increment and the $O(1/S)$ time-minus-radius defect of $p-w$. The other terms are $O(1+D^2)$. A chain term depending on both $w,p'$ would order them or contain both in a single retained diamond. Neither is possible.
+
+Set $B_S=e^{(x-3\eta/4)S}$. Call a trial eligible if $|\Delta_p D_p|>2B_S$. Each eligible trial has conditional probability at least $1/2$ of $|D_p|>B_S$. The chance of at least $m/2$ eligible trials but fewer than $m/8$ successes is $\exp(-c m)$ or less up to a constant. For example, multiply by $e^{-1}$ for each eligible success and by $2/(1+e^{-1})$ for each eligible trial. The expected product is at most one by successive conditioning. This bound applies to each fixed cube, so it holds with vanishing total error over all cubes. We do not condition this argument on having found a large response.
+
+Now use the stopping cube. On a crossing, except on the preceding exceptional events, at least $m/2$ points from (H3) survive and have assigned triples. By (H5)--(H6) these are eligible since $L S^{-7m}/B_S\to\infty$. Consequently at least $m/8$ tables have full difference greater than $|U(k)|^{2+j} B_S$ in magnitude.
+
+For clarity, the last exposure is a separate probability estimate. For each possible stopping cube condition on all primitive randomness except its selected triple bits, again ignoring selections for other cubes. The event that the first crossing is in this cube is measurable, since these bits are all strictly earlier than $t_0$. The count of large tables is measurable too, by separation. Do not condition on the other good events above. On a crossing in this cube with at least $m/8$ such tables, F.5 bounds the conditional probability of $|G_R|\le2 e^{(x-\eta)S}$ by $C/\sqrt m$, since the table ranges exceed the interval length. Sum weighted by the probabilities of the disjoint stopping events. This costs $C/\sqrt m$ in total, without a factor for the number of cubes. Together with the exceptional probabilities and (G1) this proves (H1). \qed
+
+\sub{H.7. From transfer to the limiting rate}
+Write $X_S=S^{-1}\log\max(1,|G|)$ capped above at a fixed $K$ and $X_T^0$ for the corresponding ordinary response. Take $K$ larger than the absolute-weight exponential bound in F.1, so $\E |F_T|\le C e^{(K-1)T}$. All test functions below are nonincreasing and 1-Lipschitz on $[0,K]$.
+
+Fix $0<\epsilon<1/10$. For $S$ between $(1+\epsilon)T$ and $(1+3\epsilon)T$ put the ordinary interval of length $T$ centrally on the time axis of the core. Extend to the left and then to the right by the same amount, including the respective optional prescriptions. Apply (H1) twice, reversing time for the second application. Both buffers in coordinate time are a fixed positive fraction or more of the relevant duration. Explicitly, put $d=(S-T)/2$ and let $A,B$ be the axial points at times $d,S-d$. Evaluate the ordinary response on $(A,B)$, the response on $(l,B)$ with the left prescription only, and the full $G$ on $(l,r)$. Use restrictions of one cloud, inserting $A$ or $B$ only where it is an endpoint. The durations for (H1) are $S-d$ and $S$. These comparisons need only the correct marginal couplings, since we use a union bound.
+
+Taking $\eta=\epsilon$ in (H1) and a grid of thresholds spaced $\epsilon$ in units of current duration on $[0,K+1]$, each extension loses at most $3\epsilon$ times that duration in the capped log with probability $1-o_\epsilon(1)$. Indeed use a grid point strictly below the previous log divided by the new duration, or the trivial lower bound zero below $3\epsilon$. The absolute cap increases with duration. After division by $S$ this gives, uniformly in the allowed geometry and test $f$,
+\[
+ \E f(X_S)\le\E f(X_T^0)+C_K\epsilon+o_\epsilon(1). \tag{H7}
+\]
+Here the last term tends to zero as $T\to\infty$ with $\epsilon$ fixed.
+
+For a split at time $\theta S$, $1/3\le\theta\le 2/3$, centre the grid in G.3 at that time instead. The two durations are now $\theta S-O(S^{1/3})$ and $(1-\theta)S-O(S^{1/3})$ by the same spatial bound. All tests and estimates through (G7) are unchanged, uniformly in $\theta$. Repeating (G8) with cap $K$ gives
+\[
+ \E f(X_S)\le
+ \E_Q f(\theta X_{S_1}+(1-\theta)X_{S_2})+C_K S^{-1/8}. \tag{H8}
+\]
+Indeed for $0\le x<K$ use $L=e^{Sx}$ in (G7), add the small-child error from (G2), and shift the threshold by $O_K(S^{-2/3})$. Integrate the resulting distribution bound against $-f'(x)$, whose value lies in $[0,1]$ almost everywhere. The two children are independent conditional on geometry.
+
+Given a large duration $V$, put $n=\lfloor V/((1+2\epsilon)T)\rfloor$. Divide a node with $j\ge2$ leaves left to produce into children with $\lfloor j/2\rfloor$ and $\lceil j/2\rceil$ leaves, using their proportions in (H8). For fixed large $T$ and sufficiently large $V$, every leaf duration lies in the range of (H7). Indeed the duration per leaf starts at $V/n$ tending to $(1+2\epsilon)T$. It never increases. The loss at a node of $j$ leaves is at most $C T^{1/3}j^{-2/3}$ per descendant leaf in either child. The sum down a branch is $O(T^{1/3})$, since the leaf counts decrease by a factor at most $2/3$. This also verifies inductively that every split is at a sufficiently large duration.
+
+Replacing subtrees successively by independent averages of ordinary copies gives
+\[
+ \E f(X_V^0)\le
+ \E f\left(\frac1n\sum_{i=1}^n X_{T,i}^0\right)
+ + C_K T^{-1/8}+C_K\epsilon+o_\epsilon(1), \tag{H9}
+\]
+where the copies on the right are independent. To see this, fix the split geometry and condition on one summand. The test on the other has Lipschitz constant reduced by its proportion. Apply its subtree comparison multiplied by that proportion, then replace the second summand the same way using an independent copy. The replacement laws do not depend on geometry. Consequently every node error carries weight $j/n$. Their weighted sum is at most the largest sum along a branch, by averaging over a uniform leaf. The split errors sum to $O_K(T^{-1/8})$ by the same geometric series, and the leaf errors have total weight one. This proves (H9) by finite induction.
+
+Set $g=\limsup_{T\to\infty}\E X_T^0$. Theorem~12 gives $g>0$. Take $f(x)=(g-x)_+$, let $V\to\infty$ at fixed $T$ and use the law of large numbers for the bounded independent copies. Let $T$ tend to infinity along a subsequence realising the limsup and finally let $\epsilon\downarrow0$. We obtain $\E(g-X_V^0)_+\to0$. The definition of the limsup then gives $\E(X_V^0-g)_+\to0$ as well, by subtracting the two expectations.
+
+The cap is exceeded with exponentially small probability by the absolute-weight estimate, which also gives uniform integrability of every fixed power of the regularised log rate at durations at least one. The two regularisations $\log\max(1,|F_T|)$ and $\log(1+|F_T|)$ differ by at most $\log2$. Since $g>0$, removing the lower truncation affects an event of probability tending to zero. This proves Theorem~13. \qed
+
+\sub{H.8. A formula and computable upper bounds}
+Put $c_4=\pi/24$. For $n$ independent uniform points in a unit-duration diamond let $L_n$ be the expectation of $\log(1+|F|)$ between its two tips, using the same count weights. Conditioning on the Poisson count and rescaling gives
+\[
+ g=(\rho c_4)^{1/4}\lim_{m\to\infty}m^{-1/4}
+ \sum_{|n-m|\le m^{2/3}} e^{-m}\frac{m^n}{n!} L_n .
+ \tag{H10}
+\]
+Indeed $m=\rho c_4 T^4$. The omitted event has probability at most $m^{-1/3}$ by Chebyshev and the regularised log divided by $T$ is bounded in $L^2$ by Theorem~13. Hence the omitted contribution vanishes by Cauchy--Schwarz. This gives a limit of finite integrals, with no estimate here for the bias at finite $m$. At fixed weights it gives exact scaling as $\rho^{1/4}$. Changing $\eps$ in~(\ref{smeared}) also changes the weights.
+
+For $0<\alpha\le1$ let $V(z)=c_4(z^2)^2$ on the future cone. Define
+\[
+ K_\alpha(s)=\rho\int_{z^0>|\mathbf z|}e^{-s z^0}
+ \E |U(\operatorname{Pois}(\rho V(z)))|^\alpha\,d^4z .
+\]
+There is a unique positive $s_\alpha$ with $K_\alpha(s_\alpha)=1$. The integral is continuous and strictly decreasing for $s>0$, bounded above by $8\pi\rho B^\alpha/s^4$. It diverges at zero by restricting to a fixed proper-time band and integrating over all boosts. For $s>s_\alpha$,
+\[
+ \E |F_T|^\alpha \le \frac{B^\alpha e^{sT}}{1-K_\alpha(s)},
+ \qquad 0<g\le\inf_{0<\alpha\le1}s_\alpha/\alpha .
+ \tag{H11}
+\]
+Bound the power of the absolute sum by the sum of absolute powers. Apply Mecke to each chain and use independence on its disjoint open edges. Discount every increment by $e^{-s\Delta t}$, bound the final discounted term by $B^\alpha$, and extend the other increments to the entire future cone. The resulting series is geometric. Markov's inequality gives exponential decay of the upper tail beyond $s/\alpha$, proving the bound.
+
+\textbf{Numerical certificate.} In units $\ell_k=1$, $\rho=1/\eps$, let $a$ denote proper duration and $v=\pi a^4/24$. For $N$ Poisson of mean $v/\eps$, put $Y=\E[b_{\operatorname{Bin}(N,\eps)}\mid N]$. The factor $\rho\E|U(N)|$ is $\E|Y|$. Bound it by $\min(\sup_j |b_j|,\sqrt{\E Y^2})$. Two independent thinnings of the same points have a shared count of mean $\eps v$ and two exclusive counts of mean $(1-\eps)v$, all three independent Poisson. Thus
+\[
+ \E Y^2=e^{-(2-\eps)v}\sum_{k\ge0}\frac{(\eps v)^k}{k!}
+ \left(\sum_{j\ge0}b_{k+j}\frac{((1-\eps)v)^j}{j!}\right)^2 .
+\]
+Radial integration gives $K_1(s)=4\pi\int_0^\infty a\,\E|Y|\,J_s(a)\,da$ with
+\[
+ J_s(a)=\int_a^\infty e^{-st}\sqrt{t^2-a^2}\,dt
+ \le e^{-sa}s^{-2}\sqrt{\pi(sa+3/4)/2}.
+\]
+Substitute $u=s(t-a)$ and use concavity of the square root on $u+2sa$ under the gamma density proportional to $\sqrt u\,e^{-u}$. The companion script bounds this integral by intervals of width $1/256$ up to $a=8$ with outward rounding. Above 8 use $\sqrt{t^2-a^2}\le t$. At $\eps=0.03$ this gives $K_1(2.04)<0.986$ for six layers and $K_1(1.91)<0.986$ for eight, with the coefficients used in Section~5. These are conservative bounds that discard cancellations.

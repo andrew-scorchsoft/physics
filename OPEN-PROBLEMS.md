@@ -11,17 +11,13 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 7 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 11 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
 | 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs, not fully searched |
-| 0.4 | [Prove the missing steps in a black hole count, for every gauge group](explorations/open-problems/DOMINOES.md#k02) | 3 | 5 | It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed. | Up for grabs, small gain |
 | 0.4 | [Which charge rule keeps a strongly driven universe smooth?](explorations/open-problems/DOMINOES.md#k18) | 2 | 3 | If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed. | We're on it |
-| 0.3 | [One number for both runaway inflation and rare black holes in the early universe](explorations/open-problems/DOMINOES.md#k06) | 3 | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. | Up for grabs, small gain |
 | 0.3 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
-| 0.2 | [Exact numbers for closed two-dimensional universes with an observer](explorations/open-problems/DOMINOES.md#k10) | 2 | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. | Up for grabs, small gain |
-| 0.2 | [Does gravity's infinite symmetry survive one loop with both graviton spins?](explorations/open-problems/DOMINOES.md#k14) | 2 | 2 | If the rules broke with both spins, the celestial programme would have to drop the simple algebra for real gravity, but few people outside it would notice. | Up for grabs, not fully searched |
 | 0.2 | [Test the many-axion rules on a public database of hidden shapes](explorations/open-problems/DOMINOES.md#k17) | 2 | 2 | A rule that failed in a trusted example would be out. The likely result is that the answer depends on which effects you count. | Up for grabs, small gain |
 | 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs, small gain |
 | 0.2 | [Look for missing light particles in unfolded hidden spaces](explorations/open-problems/DOMINOES.md#k16) | 2 | 1 | One example would show that the strongest form of the weak gravity rule can fail without folding. The likely result is another list with no exceptions. | Up for grabs, small gain |
@@ -79,7 +75,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 44 | 70 | [Q0218 · What is the full list of six-dimensional string universes with sixteen supersymmetries?](explorations/open-problems/areas/strings.md#q0218) | [2502.19468](https://arxiv.org/abs/2502.19468) (2025) | Not started |
 | 45 | 70 | [Q0102 · Do holographic entropy rules still apply when spacetime is changing?](explorations/open-problems/areas/quantum-information.md#q0102) 🏁 | [2505.11059](https://arxiv.org/abs/2505.11059) (2025) | Not started |
 | 46 | 70 | [Q0986 · Does a proposed entanglement formula for our kind of universe obey quantum rules?](explorations/open-problems/areas/holography.md#q0986) | [2508.14478](https://arxiv.org/abs/2508.14478) (2025) | Not started |
-| 47 | 70 | [Q0058 · How much does the longest chain through random spacetime points vary?](explorations/open-problems/areas/mathematical-physics.md#q0058) 🏁 | [2401.17376](https://arxiv.org/abs/2401.17376) (2024) | Not started |
+| 47 | 70 | [Q0058 · How much does the longest chain through random spacetime points vary?](explorations/open-problems/areas/mathematical-physics.md#q0058) 🏁 | [2401.17376](https://arxiv.org/abs/2401.17376) (2024) | Done |
 | 48 | 69 | [Q0369 · What principle fixes the masses and mixings of quarks and leptons?](explorations/open-problems/areas/unification.md#q0369) | [2404.06520](https://arxiv.org/abs/2404.06520) (2024) | Not started |
 | 49 | 69 | [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) | [2201.10452](https://arxiv.org/abs/2201.10452) (2022) | Not started |
 | 50 | 69 | [Q0883 · Does quantum gravity limit how strongly charged a Higgs-like field can be?](explorations/open-problems/areas/quantum-gravity.md#q0883) | [2201.08380](https://arxiv.org/abs/2201.08380) (2022) | Not started |
@@ -113,7 +109,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 78 | 68 | [Q0552 · Are the odd large patterns in the Big Bang's afterglow real?](explorations/open-problems/areas/early-universe.md#q0552) | [1106.2476](https://arxiv.org/abs/1106.2476) (2011) | Not started |
 | 79 | 68 | [Q0423 · Can any theory reach the proven speed limit on how collisions grow?](explorations/open-problems/areas/amplitudes.md#q0423) | [2506.22546](https://arxiv.org/abs/2506.22546) (2025) | Not started |
 | 80 | 68 | [Q0511 · Do all building blocks of two-dimensional theories hide the same pattern?](explorations/open-problems/areas/mathematical-physics.md#q0511) | [2302.12851](https://arxiv.org/abs/2302.12851) (2023) | Not started |
-| 81 | 68 | [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](explorations/open-problems/areas/quantum-information.md#q0109) 🏁 | [2408.04741](https://arxiv.org/abs/2408.04741) (2024) | Not started |
+| 81 | 68 | [Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?](explorations/open-problems/areas/quantum-information.md#q0109) 🏁 | [2408.04741](https://arxiv.org/abs/2408.04741) (2024) | Done |
 | 82 | 68 | [Q0772 · Are there limits on cause and effect that even order-free quantum theory obeys?](explorations/open-problems/areas/quantum-foundations.md#q0772) 🏁 | [2403.02749](https://arxiv.org/abs/2403.02749) (2024) | Not started |
 | 83 | 68 | [Q0740 · Does quantum theory break every essential two-person Bell inequality?](explorations/open-problems/areas/quantum-foundations.md#q0740) 🏁 | [1303.2849](https://arxiv.org/abs/1303.2849) (2013) | Not started |
 | 84 | 68 | [Q0438 · How do determinants built from squared factorials grow?](explorations/open-problems/areas/mathematical-physics.md#q0438) 🏁 | [2211.12488](https://arxiv.org/abs/2211.12488) (2022) | Not started |
@@ -127,7 +123,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 92 | 67 | [Q0033 · Does a discrete spacetime give black holes the right entanglement entropy?](explorations/open-problems/areas/black-holes.md#q0033) | [1903.11544](https://arxiv.org/abs/1903.11544) (2019) | Not started |
 | 93 | 67 | [Q0194 · Which new gravity term exactly cancels a quantum flaw in N=4 supergravity?](explorations/open-problems/areas/amplitudes.md#q0194) | [2612.41288](https://arxiv.org/abs/2612.41288) (2026) | Not started |
 | 94 | 67 | [Q0237 · Do wrapped branes explain every term in the black hole state count?](explorations/open-problems/areas/holography.md#q0237) | [2308.05191](https://arxiv.org/abs/2308.05191) (2023) | Not started |
-| 95 | 67 | [Q0629 · Can inflation make many black holes without going on forever somewhere?](explorations/open-problems/areas/early-universe.md#q0629) | [2507.15522](https://arxiv.org/abs/2507.15522) (2025) | Not started |
+| 95 | 67 | [Q0629 · Can inflation make many black holes without going on forever somewhere?](explorations/open-problems/areas/early-universe.md#q0629) | [2507.15522](https://arxiv.org/abs/2507.15522) (2025) | Done |
 | 96 | 67 | [Q0098 · Can entanglement across time be defined and measured in a chain of spins?](explorations/open-problems/areas/quantum-information.md#q0098) | [2507.17847](https://arxiv.org/abs/2507.17847) (2025) | Not started |
 | 97 | 67 | [Q0536 · Do our cosmic distance markers change behaviour in the nearby universe?](explorations/open-problems/areas/dark-energy.md#q0536) | [2302.05709](https://arxiv.org/abs/2302.05709) (2023) | Not started |
 | 98 | 67 | [Q0771 · Can a universe where time comes from clocks contain a causal loop?](explorations/open-problems/areas/quantum-foundations.md#q0771) | [2105.02304](https://arxiv.org/abs/2105.02304) (2021) | Not started |
@@ -186,11 +182,15 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](DIRECTIONS.md#d27) 🌱 Ours | [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](explorations/open-problems/areas/amplitudes.md#q0148) |
 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](DIRECTIONS.md#d29) 🌱 Ours | [Q0027 · Do lattice models of quantum spacetime recover Einstein's full symmetry?](explorations/open-problems/areas/quantum-gravity.md#q0027) |
 | [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
-| [D31 · Does noise slowly break up every bound state on a random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
+| [D31 · Does noise break up a bound state on a typical random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
 | [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
 | [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
-| [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
+| [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
+| [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
+| [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
+| [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](DIRECTIONS.md#d64) 🌱 Ours | Not linked to one yet |
+| [D76 · How much mass remains between two pulses sent from one exterior?](DIRECTIONS.md#d76) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
 | [D80 · When does a transverse quadrupole move the wave threshold?](DIRECTIONS.md#d80) 🌱 Ours | Not linked to one yet |
