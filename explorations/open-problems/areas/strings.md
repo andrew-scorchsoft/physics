@@ -26,7 +26,6 @@
 - **In the authors' words:** "there can be reasonably good agreement between the dual and primal bounds" ... "we can test if the scalar-input islands somehow do not continue to shrink to include the string alone" [2406.03543](https://arxiv.org/abs/2406.03543) (2024), Discussion.
 - **What would settle it:** Explicit consistent formulas that sit inside the island away from the string, or an extrapolation or proof that it shrinks to a point.
 - **Is it still open?** Several papers derive the open string uniquely from added assumptions (2605.11084, 2609.29919, 2601.11705), and 2610.27084 gives examples against exact extremality. The basic rules alone remain undecided. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](../../../DIRECTIONS.md#d27) 🌱 Ours
 - **Scores:** step towards unification 4, chance of real progress by ai agents 3, clear finish line 4.5, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 4.5, worth it even if we fall short 4. First calculation: tighten islands with more constraints and test known amplitude families inside. Bears directly on whether strings are unique.
 - **Later papers opened:** [2605.11084](https://arxiv.org/abs/2605.11084), [2609.29919](https://arxiv.org/abs/2609.29919), [2601.11705](https://arxiv.org/abs/2601.11705), [2609.25025](https://arxiv.org/abs/2609.25025), [2610.02124](https://arxiv.org/abs/2610.02124), [2610.27084](https://arxiv.org/abs/2610.27084)
 - **Note from the check:** Overlaps with Q0413 and Q0419..
@@ -108,17 +107,17 @@
 - **Later papers opened:** [2610.27058](https://arxiv.org/abs/2610.27058), [2507.17802](https://arxiv.org/abs/2507.17802)
 
 <a id="q0215"></a>
-### Q0215 · What is the smallest possible string theory in five dimensions with eight supersymmetries?
+### Q0215 · What is the smallest possible string theory with eight supersymmetries?
 
 **73 out of 100 · rank 18 · Still open · Not started**
 
-- **The question:** In known five-dimensional string models with this amount of supersymmetry, the number of photon-like fields plus the number of neutral matter multiplets is at least three. Can it be two, one or zero?
+- **The question:** Count the photon-like fields and the neutral matter multiplets in known string models with this amount of supersymmetry. The smallest total is two in five dimensions and three in four dimensions. Can it be smaller?
 - **In the authors' words:** "with the two choices describing whether we are compactifying IIA or IIB on the corresponding manifold" ... "It would be interesting to understand if examples with" [2309.15152](https://arxiv.org/abs/2309.15152) (2023), 5d freely acting  Z.
-- **What would settle it:** A model with a total below three, or a proof that three is the minimum.
-- **Is it still open?** Searched for minimal five-dimensional models. The source reports a minimum total of three. We found no smaller example and no proof. 2511.09613 bounds discrete symmetries only. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D19 · Can less familiar symmetry groups give a smaller five-dimensional string theory?](../../../DIRECTIONS.md#d19) 🌱 Ours
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3.5. First calculation: scan asymmetric orbifolds and geometric models for a total below three. A smaller model settles it.
-- **Later papers opened:** [2511.09613](https://arxiv.org/abs/2511.09613), [2309.15152](https://arxiv.org/abs/2309.15152)
+- **What would settle it:** A model with a smaller total, or a proof that there is none.
+- **Is it still open?** The source (Table 3 and sections 4 and 5) has a five-dimensional model with a total of two, and a four-dimensional minimum of three. It says it couldn't build smaller ones or rule them out. 2602.22354 also has a five-dimensional model with two. We found no smaller example and no proof. Corrected on 27 December 2026: we first said three was the five-dimensional minimum. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D19 · Can less familiar symmetry groups give an even smaller string theory?](../../../DIRECTIONS.md#d19) 🌱 Ours
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3.5. First calculation: scan asymmetric orbifolds and geometric models for a smaller total. A smaller model settles it.
+- **Later papers opened:** [2602.22354](https://arxiv.org/abs/2602.22354), [2511.09613](https://arxiv.org/abs/2511.09613), [2309.15152](https://arxiv.org/abs/2309.15152)
 
 <a id="q0903"></a>
 ### Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?
@@ -143,7 +142,6 @@
 - **In the authors' words:** "It is not known how to obtain a non-supersymmetric theory from perturbative string theory that does not have either tachyons or rolling problems" [2212.06187](https://arxiv.org/abs/2212.06187) (2022), Model building.
 - **What would settle it:** An explicit model with no tachyon and vanishing vacuum energy at every loop order that can be tested, or a no-go theorem.
 - **Is it still open?** The one-loop reason for the zero fails at two loops, as hep-th/9807076 said in 1998. For that model our own rough sum gives a two-loop energy that isn't zero (one agent, one method, no referee, see LEADS.md). Nobody has done it for the 2026 models in 2602.07113 and 2607.15349, and a proof covering all string universes is out of reach. Looked on 2026-12-27.
-- **Our own questions that would move it:** [D19 · Can less familiar symmetry groups give a smaller five-dimensional string theory?](../../../DIRECTIONS.md#d19) 🌱 Ours
 - **Also named in:** [2406.00129](https://arxiv.org/abs/2406.00129)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 1.5, clear finish line 4.5, do physicists want it? 4.5, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3.5. Decades of model building have not controlled higher loops. A real answer would matter greatly, but days of computing will not reach it.
 - **Later papers opened:** [2602.07113](https://arxiv.org/abs/2602.07113), [2607.15349](https://arxiv.org/abs/2607.15349), [hep-th/0312181](https://arxiv.org/abs/hep-th/0312181)

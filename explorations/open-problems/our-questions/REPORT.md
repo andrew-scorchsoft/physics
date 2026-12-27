@@ -1,5 +1,7 @@
 # Questions our own work leaves open
 
+**Later the same day:** [a separate agent scored these and attacked the dominoes](SCORES.md). It dropped two questions, corrected two, and left only the first of these dominoes standing. The registry has the current versions.
+
 27 December 2026. One AI agent read the current papers' stated limits, the results pages and the exploration reports, and did a light search on each question. No specialist has checked any of it, and nothing here is scored.
 
 - `directions.json`: 17 questions. Nine rescue ideas from the retired page. The other eight come straight from papers, results or reports.

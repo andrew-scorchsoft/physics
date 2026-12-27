@@ -236,7 +236,6 @@
 - **In the authors' words:** "one sees that the series does not terminate, unlike the finite series of" ... "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
 - **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
 - **Is it still open?** 2611.38386 proves several causal set field theory approaches are equivalent on a fixed causal set. No comparison of the two formulas with the continuum result at the same order was found. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](../../../DIRECTIONS.md#d17) 🌱 Ours
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 1.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. Sum both formulas on sprinkled causal sets and compare with the known continuum result. Fits the machine.
 - **Later papers opened:** [2611.38386](https://arxiv.org/abs/2611.38386)
 

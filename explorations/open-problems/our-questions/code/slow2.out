@@ -1,0 +1,34 @@
+c2 0.5 one-phase limit M/R 0.30598 pc 1.5041
+   control (np.float64(0.30586692619269484), 1.0, 0.97, np.float64(0.995))
+   control (np.float64(0.30583862953724494), 1.0, 0.1, np.float64(0.995))
+   control (np.float64(0.3057590781126537), 1.0, 0.9, np.float64(0.991))
+   control (np.float64(0.3056043548435665), 1.0, 0.3, np.float64(0.985))
+   control (np.float64(0.30538463797831483), 1.0, 0.8, np.float64(0.976))
+   control (np.float64(0.3046928199964512), 1.0, 0.6, np.float64(0.949))
+   M/R 0.30594 ratio 0.9999  e1 1.1  pt/pm 0.97  pc/pm 1
+   M/R 0.30589 ratio 0.9997  e1 1.2  pt/pm 0.97  pc/pm 1
+   M/R 0.30587 ratio 0.9996  e1 1  pt/pm 0.97  pc/pm 0.995
+   M/R 0.30586 ratio 0.9996  e1 1.02  pt/pm 0.97  pc/pm 0.995
+   M/R 0.30585 ratio 0.9996  e1 1.5  pt/pm 0.97  pc/pm 1.007
+   M/R 0.30584 ratio 0.9996  e1 1.05  pt/pm 0.97  pc/pm 0.995
+   M/R 0.30584 ratio 0.9996  e1 1  pt/pm 0.1  pc/pm 0.995
+   M/R 0.30576 ratio 0.9993  e1 1  pt/pm 0.9  pc/pm 0.991
+   M/R 0.30574 ratio 0.9992  e1 1.2  pt/pm 0.9  pc/pm 1.01
+   M/R 0.30572 ratio 0.9992  e1 1.02  pt/pm 0.9  pc/pm 0.991
+c2 0.2 one-phase limit M/R 0.22088 pc 1.021
+   control (np.float64(0.22080118756935344), 1.0, 0.97, np.float64(0.995))
+   control (np.float64(0.2207543061014582), 1.0, 0.1, np.float64(0.995))
+   control (np.float64(0.22071289320008536), 1.0, 0.9, np.float64(0.991))
+   control (np.float64(0.2205745415460889), 1.0, 0.3, np.float64(0.985))
+   control (np.float64(0.22040791321008113), 1.0, 0.8, np.float64(0.976))
+   control (np.float64(0.21984376410927084), 1.0, 0.6, np.float64(0.949))
+   M/R 0.22083 ratio 0.9998  e1 1.2  pt/pm 0.97  pc/pm 1
+   M/R 0.22082 ratio 0.9997  e1 1.5  pt/pm 0.97  pc/pm 1.007
+   M/R 0.22080 ratio 0.9997  e1 1  pt/pm 0.97  pc/pm 0.995
+   M/R 0.22079 ratio 0.9996  e1 1.02  pt/pm 0.97  pc/pm 0.995
+   M/R 0.22079 ratio 0.9996  e1 1.05  pt/pm 0.97  pc/pm 0.995
+   M/R 0.22077 ratio 0.9995  e1 1.1  pt/pm 0.97  pc/pm 0.995
+   M/R 0.22075 ratio 0.9994  e1 1  pt/pm 0.1  pc/pm 0.995
+   M/R 0.22075 ratio 0.9994  e1 1.2  pt/pm 0.9  pc/pm 1.01
+   M/R 0.22073 ratio 0.9994  e1 1.1  pt/pm 0.8  pc/pm 1.013
+   M/R 0.22071 ratio 0.9993  e1 1  pt/pm 0.9  pc/pm 0.991

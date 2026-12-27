@@ -114,6 +114,7 @@ def page_directions():
     o.append("\n## Details\n")
     for d in rank:
         o += [anchor(d["id"]), f'### {d["id"]} · {d["title"]}\n', f'**{f"{score(d)} out of 35" if score(d) else "Not scored yet"} · {DST[d["status"]]}**\n', f'{d["question"]}\n', f'- **Why it matters:** {d["why"]}', f'- **First step:** {d["first"]}', f'- **What would kill it:** {d["kill"]}']
+        if d.get("outcome"): o.append(f'- **How it ended:** {d["outcome"]}')
         if d["from"]: o.append(f'- **Grows from:** {refs(d["from"])}')
         if "spark" in d: o.append(f'- **What we saw:** {d["spark"]}')
         if "closest" in d: o.append(f'- **Closest published work:** {d["closest"]} Searched: {d["searched"]}')

@@ -199,7 +199,7 @@ Two measurements limit both the size of a horizon and how much of its energy is 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
 - **What it leaves open:** The paper finds a stable state with 73.5% of the reference area, but doesn't prove that this is the largest possible. Its laws were chosen to fit and don't come from a deeper theory. Other fields, or disturbances that vary along the horizon, could still make it unstable.
-- **Questions it raised:** [D06](DIRECTIONS.md#d06), [D28](DIRECTIONS.md#d28)
+- **Questions it raised:** [D06](DIRECTIONS.md#d06)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra. Claude checked it and found the stable example
 - **Checks so far:** Re-derived by a second AI system.
 
@@ -291,7 +291,6 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D28](DIRECTIONS.md#d28)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
