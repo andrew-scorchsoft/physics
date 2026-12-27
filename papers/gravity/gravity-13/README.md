@@ -6,7 +6,7 @@ Andrew Lee Ward · 27 December 2026 · AI-assisted working paper for external re
 
 Some physicists suspect that space and time are made of separate points, scattered at random. A wave crossing such a spacetime gets jostled by the scatter. Does the jostling stay small?
 
-1. **For a wide class of rules it doesn't.** Take flat spacetime, and a wave rule that works out each value from earlier ones. Averaged over all the ways the points could fall, the noise grows exponentially, however gentle it is at first.
+1. **For a wide class of rules it doesn't.** Take flat spacetime, and a wave rule that works out each value from earlier ones. For the point and compact sources in Theorem 2 and Corollary 3, the variance across sprinklings grows at least exponentially at late times, however weak the noise.
 2. **The average field won't warn you.** We give two fields in one space dimension with exactly the same average. The noise dies away in one and explodes in the other. The only difference is how the mass was put in.
 3. **There's a way out, for a free field.** Build the mass into the rule from the start. Adding it one collision at a time almost always fails.
 
@@ -17,7 +17,7 @@ Some physicists suspect that space and time are made of separate points, scatter
 ## Limits to know about
 
 - Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.
-- It's about the mean square, not a typical value.
+- The bounds concern variance and mean square across sprinklings. Typical behaviour remains open.
 - The square-root law for weak noise is proved only as a lower bound, in the limit, when the weights use counts. With true volumes it's exact. No simulation has tested it.
 - **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. A force that binds seems to make the noise grow, very slowly.
 

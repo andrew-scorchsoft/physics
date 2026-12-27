@@ -24,4 +24,5 @@ for var,lab in (("pn","counts"),("pv","volumes")):
             el.append([np.sqrt((p[tube&(t>=a)&(t<a+1.25)]**2).mean()) for a in w])
         sig=np.nanmean(M,0); y=np.array([np.sqrt(np.nanmean(sig[(mid>=a)&(mid<a+1.25)]**2)) for a in w])
         print(nm,lab,"their signal %+.3f"%fit(y)," | single-element rms, last 4 windows, each sprinkling:"," ".join("%+.3f"%fit(np.array(x),4) for x in el)," all windows:"," ".join("%+.3f"%fit(np.array(x)) for x in el))
+        print("   signal, last 4 windows: %+.3f" % fit(y,4))
         print("   element rms by window, mean of 3:"," ".join("%.3f"%x for x in np.mean(el,0)))
