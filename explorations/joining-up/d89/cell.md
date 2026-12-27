@@ -88,4 +88,4 @@ For singles Z = x+t, so H is indeed 1. For pairs the formula counts 1 + Σ i q_i
 
 The script uses L = m+79 and takes the midpoint between the two link limits, whereas the proof sends the padding length to infinity to remove any dependence on rounding or an assumed tail.
 
-**Open here.** What is the best nonlinear penalty at the PPT threshold when one bounds a higher moment or specifies an exponential occupation tail?
+**Follow-up.** [Sharp orders](RATES.md) treats the first-moment and exponential-tail cases. The optimal constants at given response and heat remain open.
