@@ -1669,7 +1669,7 @@ verdict = "PROVED subject to the G21 estimates. Fixed spatial polynomial and smo
 [[direction]]
 id = "D104"
 title = "Can two views of the same random spacetime separate the matched histories?"
-status = "next"
+status = "active"
 question = "For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?"
 why = "First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement."
 first = "Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap."
@@ -1683,7 +1683,7 @@ notes = "explorations/detector-threshold/ALLVIEWS103.md"
 [[direction]]
 id = "D105"
 title = "How many independent samples would resolve the duration of an interior change?"
-status = "next"
+status = "active"
 question = "For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?"
 why = "First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply."
 first = "Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything."

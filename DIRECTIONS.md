@@ -15,8 +15,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D104 · Can two views of the same random spacetime separate the matched histories?](#d104)
-- [D105 · How many independent samples would resolve the duration of an interior change?](#d105)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -57,8 +55,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Done | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Done | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
-| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Next | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
-| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Next | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
+| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Active | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
+| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Active | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -672,7 +670,7 @@ Can a second source and receiver geometry separate the disjoint time profiles of
 <a id="d104"></a>
 ### D104 · Can two views of the same random spacetime separate the matched histories?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?
 
@@ -687,7 +685,7 @@ For the Figure 7 profiles of G21, does a mixed covariance across two overlapping
 <a id="d105"></a>
 ### D105 · How many independent samples would resolve the duration of an interior change?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?
 
