@@ -1962,6 +1962,60 @@ why = "A positive comparison and small-amplitude limit give the operator identit
 weak = "These readings stop before the hole has swallowed the end of the pulse. R232 gives the values for finished pulses. The infima are approached by weak pulses."
 
 [[result]]
+id = "R233"
+paper = "G29"
+status = "proved"
+checked = "blind"
+claim = "At any prescribed positive energy the long-duration infimum of the marginal mass fraction times (d/r_h)² tends to the lowest Rayleigh quotient with derivative cost 4, zero initial value and terminal penalty ds/r_h² in the limit. Returning radiation adds zero mean. At zero delay the values are π² and 4k² with tan k = k. At fixed positive delay they are 4π² and 16π²."
+why = "Transfer the flux to the rescaled horizon primitive. Invert on a fixed sphere, restart forward near the end and tune the actual energy and return constraint. A separate derivation used the moving sphere."
+weak = "Initially Schwarzschild spherical massless scalar, smooth exterior and bounded delays. The minimising sequence may vary. Neither the final fraction nor a per-waveform comparison follows."
+
+[[result]]
+id = "R234"
+exploration = "explorations/horizon-information/follow-up/probes.md"
+status = "proved"
+checked = "again"
+claim = "In a fixed Schwarzschild interior two compact spherical probes entering from one past infinity give uniformly independent gradients on compact target radius ranges. For squares of side h the optimal smallest singular value of the calibrated two-row response is of order h² under a unit incident energy budget."
+why = "Prepare traces on finite slabs and control the reflected derivative uniformly even for arbitrarily early starts. Two fixed illuminations give the lower bound."
+weak = "Known geometry, fixed test fields and induced edge traces supplied. No uncalibrated exterior reconstruction or return signal from a trapped region."
+
+[[result]]
+id = "R235"
+paper = "G30"
+status = "proved"
+checked = "read"
+claim = "In one angular Einstein matter theory two separated fixed-width inputs of sizes ε and A√ε from one past infinity, spaced by order 1/ε, give −(∇χ)² of order ε⁻¹ᐟ² at r=b and Ricci scalar tending to minus infinity. Incident energy is of order ε and mass excess is O(ε)."
+why = "Prepare a reflected seed, control the tail using a square-integral bound, and drive the ray through b within a plateau of the late pulse. The early mass gain sets the shorter delay."
+weak = "A family of pre-existing spherical interiors with discrete background parameter 0<λ≤ε. Each crossing is regular. No fixed-spacetime singularity, optimal exponent or detector effect follows."
+
+[[result]]
+id = "R236"
+exploration = "explorations/horizon-information/follow-up/matter.md"
+status = "proved"
+checked = "again"
+claim = "In one positive-target Einstein wave-map action the same angular degree and identical radial metric, optical coefficients, reduced potential and intrinsic sheet record allow opposite transverse signs. For a radial massless scalar with zero cosmological constant the exact neighbourhood data fix the sign, even at stationarity."
+why = "Two critical latitudes support distinct affine radii. The scalar instead obeys a mixed constraint and its differentiated form. A separate sigma model with positive cosmological constant also pairs an expanding de Sitter patch with a trapped one in different sectors."
+weak = "Local data omit the matter fields, angular sectional curvature and mixed stress. No common exterior. The optional full noise examples use a different constrained theory."
+
+[[result]]
+id = "R237"
+exploration = "explorations/horizon-information/follow-up/records.md"
+status = "proved"
+checked = "read"
+claim = "For feasible closed affine-radius boxes below the limiting radius, a positive infimum of peak Vaidya influx after the last cut requires and suffices that an earlier upper endpoint touch a positive-slope chord between two lower endpoints ending at the final cut. Otherwise zero is attainable. An envelope optimisation gives the value."
+why = "Optimise radii and slopes together, round the upper tangent envelope and apply the G26 barrier. Tilting the terminal straight run gives the three-cut test in recordref.md."
+weak = "One regular positive-C chart, smooth subextreme static completion, free unobserved pre-cut rates. A compulsory continuous dust history has a different optimisation."
+
+[[result]]
+id = "R238"
+exploration = "explorations/horizon-information/follow-up/records.md"
+status = "proved"
+checked = "again"
+claim = "For G26 dust imitation, a bound A on the absolute derivative of future influx moves the last feasible radius below N by B₀^(3/2)/(N√A) plus a strictly positive term of order 1/A as A grows. Two strict backward ray tests and smooth matching decide joint peak and derivative feasibility."
+why = "Compare cumulative masses for fastest braking and fastest allowed early delivery. Smooth within the controls, interpolate and expand the ray at the double root. Two shooting schemes check the expansion."
+weak = "Same positive-C chart, advanced-time normalisation, exact dust segment and smooth subextreme static future. The gap concerns a supremum. No astrophysical rate cap inferred."
+
+[[result]]
 id = "R217"
 paper = "G21"
 exploration = "explorations/detector-threshold/RESPONSE.md"
