@@ -521,7 +521,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 264 | 64 | [T01-58 · Is the graviton's Regge trajectory forced to be convex?](explorations/thousand-directions/territories/T01.md#t01-58) | Core bet | Not started |
 | 265 | 64 | [T02-37 · Does the new path-integral derivation of the magnetic weak gravity bound survive a dilaton?](explorations/thousand-directions/territories/T02.md#t02-37) | Core bet | Not started |
 | 266 | 64 | [T04-09 · Does Standard Model matter destroy the healthy corner of quadratic gravity?](explorations/thousand-directions/territories/T04.md#t04-09) | Core bet | Not started |
-| 267 | 64 | [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](explorations/thousand-directions/territories/T04.md#t04-24) | Core bet | Done |
+| 267 | 64 | [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](explorations/thousand-directions/territories/T04.md#t04-24) | Core bet | Active |
 | 268 | 64 | [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](explorations/thousand-directions/territories/T05.md#t05-22) | Core bet | Done |
 | 269 | 64 | [T14-21 · Are causality limits tighter in an expanding universe than in flat space?](explorations/thousand-directions/territories/T14.md#t14-21) | Core bet | Not started |
 | 270 | 64 | [T17-13 · Can four commuting symmetries produce Mercury's orbit?](explorations/thousand-directions/territories/T17.md#t17-13) | Quick win | Not started |
