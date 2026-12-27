@@ -55,6 +55,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
+| Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Active | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? |
 
 ## How scoring works
 
@@ -753,6 +754,21 @@ For the two lists in G13 Theorem 15, does the liminf equal the limsup for every 
 - **What we saw:** In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions.
 - **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
+<a id="d60"></a>
+### D60 · How much can a growing horizon tell us about the inside?
+
+**Not scored yet · Active**
+
+Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance?
+
+- **Why it matters:** A numerical horizon finder can report several surfaces. We need a test of what their areas, lifetimes and angular response can actually measure.
+- **First step:** Check collapse models against prior work on multiple marginal tubes. Test finite time resolution and distinguish an event horizon from a marginal surface on a slice.
+- **What would kill it:** Reject examples with shell crossings, changes visible in the common exterior, a wrong stability sign, or an identification of marginal surfaces with separate event horizons. Check global endpoints for event horizon matches.
+- **Grows from:** [G12](PAPERS.md#g12)
+- **What we saw:** Andrew asked what happens when a black hole grows around another one. G12 asks what a finite measurement can recover. Here the measurement and spacetime are different.
+- **Closest published work:** Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons. Searched: 27 December 2026. Literature and model checks in progress.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
 
 ## Add a direction
 

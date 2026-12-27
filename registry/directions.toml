@@ -807,3 +807,17 @@ notes = "explorations/named-problems/final-checks/typical-values/weak"
 spark = "In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions."
 closest = "Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign."
 searched = "27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals."
+
+[[direction]]
+id = "D60"
+title = "How much can a growing horizon tell us about the inside?"
+status = "active"
+question = "Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance?"
+why = "A numerical horizon finder can report several surfaces. We need a test of what their areas, lifetimes and angular response can actually measure."
+first = "Check collapse models against prior work on multiple marginal tubes. Test finite time resolution and distinguish an event horizon from a marginal surface on a slice."
+kill = "Reject examples with shell crossings, changes visible in the common exterior, a wrong stability sign, or an identification of marginal surfaces with separate event horizons. Check global endpoints for event horizon matches."
+from = ["G12"]
+notes = "explorations/horizon-information"
+spark = "Andrew asked what happens when a black hole grows around another one. G12 asks what a finite measurement can recover. Here the measurement and spacetime are different."
+closest = "Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons."
+searched = "27 December 2026. Literature and model checks in progress."
