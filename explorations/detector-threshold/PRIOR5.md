@@ -59,3 +59,7 @@ I searched the web and indexed arXiv full text, checked GitHub and Zenodo, and f
 * [Bai’s record](https://zenodo.org/records/22810458) describes source–detector quadratures, with empirical refinement checks and files embargoed until 7 March 2027. I could not open [Kaneko’s record](https://zenodo.org/records/23091783). The search cannot establish priority.
 
 A follow-up search covered the [smooth-profile comparison](DENSITY.md), including perturbations of nonlocal Green functions, common-noise coupling and growing score norms up to $L^{1-\delta}$ for fixed $0<\delta<1$. We found no earlier example in these sources of the proposed uniform comparison. Its distinctive estimate concerns the changed diamond volumes and ordinary vertex densities through all orders. Smoothness matters here. A result for a smooth quadrupole would leave rough bounded profiles open, as well as the scale at which the transition actually moves.
+
+### Product tests and the uniform control
+
+[Waudby-Smith and Ramdas](https://arxiv.org/pdf/2010.09686) give confidence methods for bounded means based on products of nonnegative bets. The elementary product test in [TILT](TILT.md) uses this established idea. The work here is to produce bounded observations and absorb the truncation error for an initially unbounded signed inverse. The constant-density comparison in [DENSITY §4](DENSITY.md) is a direct rescaling of the original smearing definition. We do not claim it as a separate discovery.

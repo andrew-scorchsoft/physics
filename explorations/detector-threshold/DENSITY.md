@@ -155,3 +155,25 @@ Now $H_u-H=P_u(K_u m-K)H$. The input to $P_u$ on the right has supremum norm $O(
 ## What remains open
 
 A fixed bounded profile with discontinuities inside the hull need not have an integrable Fourier transform or the smooth diamond averages used here. The power range above is for smooth profiles. At larger scores the ordinary inverse estimate (2) can cease to give a small perturbation. The actual response there requires further control. No change of crossing, monotonicity under the perturbed law or finite-density tolerance follows merely from a loss of these bounds.
+
+## 4. A control that really moves the transition
+
+There is a complementary exact check when the relative multiplier $m$ is constant throughout the hull. Keep all nominal count weights, $h,\rho$ and the nominal prefactor on the changed process. Put
+$$
+ \rho'=m\rho,\qquad h'=m^{-1/4}h,\qquad
+ T'=m^{1/4}T,\qquad X'=m^{1/4}X,\qquad L'=L .
+$$
+Then $\rho'(h')^4=\rho h^4$, so on the very same points the edge tables coincide. Comparing just the two prefactors $\kappa h^2/\rho$ gives the identity
+$$
+ S'=m^{3/2} S_{\rm hom}(T',L).
+$$
+Here the right side uses the usual homogeneous calibration at the primed parameters. This observation also holds for fixed angular combinations. It is specific to a constant density multiplier on the apparatus.
+
+In the logarithmic band let $m=1+b/X$ for fixed real $b$. Then $X'=X+b/4+O(1/X)$. By the [cube](LOCATION.md), [quartic](FLAT.md) and [angular](AVERAGE.md) equivalents, for a single reading or the corresponding angular mean
+$$
+ \frac{\sigma'}{\sigma}\longrightarrow e^{\gamma b/4},
+ \qquad \mu'-\mu=\frac{3b S_0}{2X}+O(X^{-2}+T^{-2}).
+$$
+Here $S_0$ denotes the respective continuum value. Each tilted integral $I(a,X)$ changes by a factor tending to one at bounded offsets, since its normalised mass concentrates at zero. The same holds for the explicit powers and the grid factors. Use the standard deviation rate $\gamma$ for the given geometry. The [centred normal limit](GAUSSIAN.md) transfers at the effective parameters with centring at the changed mean.
+
+For cubes at nominal $X=X_*(T)+s$ with fixed $s$, the unscaled limit is consequently normal with mean $S_0$ and variance $\exp(2\gamma(s+b/4))$. A positive $b$ moves the unit-noise location towards smaller nominal $X$. This is a bounded-offset statement. Below the crossing the absolute mean shift can exceed the small nominal standard deviation. The required score amplitude is $b\sqrt\rho/X=bL^3X$, far above (1). A uniform density change is a calibration control and gives no onset for the spatial quadrupole.
