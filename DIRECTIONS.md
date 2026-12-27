@@ -59,8 +59,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Active | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
-| Not yet | [D71 · What has to change for a shrinking sphere to start expanding again?](#d71) | Active | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
-| Not yet | [D72 · How much expanding space can be copied inside a trapped region if we also match waves?](#d72) | Active | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
+| Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Active | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
+| Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Active | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
 
 ## How scoring works
 
@@ -822,8 +822,8 @@ In R189, what incident amplitude as a function of λ separates perturbative tran
 - **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon. Searched: 27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family.
 - **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
 
-<a id="d71"></a>
-### D71 · What has to change for a shrinking sphere to start expanding again?
+<a id="d74"></a>
+### D74 · What has to change for a shrinking sphere to start expanding again?
 
 **Not scored yet · Active**
 
@@ -837,8 +837,8 @@ Can finite area readings bound the negative null convergence needed for repeated
 - **Closest published work:** Bronnikov and Zaslavskii 0710.5618 on a null beginning. Borissova et al. 2606.22404 on defocusing. Searched: 27 December 2026. See the horizon notes on repeated horizons, finite samples and integrated null convergence.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
 
-<a id="d72"></a>
-### D72 · How much expanding space can be copied inside a trapped region if we also match waves?
+<a id="d75"></a>
+### D75 · How much expanding space can be copied inside a trapped region if we also match waves?
 
 **Not scored yet · Active**
 

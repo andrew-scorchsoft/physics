@@ -1,6 +1,6 @@
 # Can an expanding laboratory and a trapped one agree even on waves?
 
-**D72 · 27 December 2026 · A sharp width and a finite-error test**
+**D75 · 27 December 2026 · A sharp width and a finite-error test**
 
 Yes. There is a stronger ambiguity than the one in [R171](radial.md). Keep the same radial metric and also match the focusing of narrow light beams travelling in **both** directions and the coefficient in the reduced spherical wave equation. Every radial free-fall observer then measures the same tidal accelerations as in the comparison cosmology.
 
