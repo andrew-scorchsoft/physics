@@ -1,6 +1,6 @@
 """One pulse whose reflected fraction, read as it stops, grows with its own gravity.
 Spectral evolution of the compact equations (appendix of Gravity 27 version 2), r_h = 1.
-Run: python individual_pulse.py (about 20 seconds)."""
+Run: python individual_pulse.py (about a second)."""
 import numpy as np
 from scipy.integrate import solve_ivp
 def cheb(N):

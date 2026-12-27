@@ -26,3 +26,7 @@ We found no earlier example in the sources checked of this paired affine inverse
 * [bracket_check.py](bracket_check.py) rescales the initial-value problem to compute the small difference between the threshold and its leading term. At the density parameter 2.79015 the scaled difference is about 0.100000005, close to the predicted 0.1. Reproduction from this directory uses Python, NumPy and SciPy, plus the SymPy and mpmath imports of the shared test module.
 
 The proofs concern exact data and allow arbitrarily fast changes in the accretion rate. No specialist has checked these arguments.
+
+## Version 2 · 27 December 2026
+
+Version 1 used one condition without stating it in the theorem: ingoing light must already be converging when the record starts. Version 2 states it and shows what goes wrong without it. It also says plainly that the size limit is a known area bound.
