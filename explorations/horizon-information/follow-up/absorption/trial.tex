@@ -1,0 +1,58 @@
+\section{A nonlinear check at twice the initial mass}
+
+How large is the error if the wave carries appreciable energy?
+We test one profile from the construction with $E=1$ and $s=4/d$.
+The initial mass is $1/2$. The test has a free final radiation value.
+It concerns the upper construction, not a numerical search for the
+optimal wave.
+
+Write $z=(t-0.1)/0.9$ and $h(t)=\exp(1-1/z)$ for $z>0$, with zero
+elsewhere. Set $B=\int_0^1 h^2$ and $C=\int_0^1 |h'|^2$.
+The substitution $u=1/z$ gives
+\[
+ B=0.9 e^2\int_1^\infty e^{-2u}u^{-2}\,du,\qquad C=5/(4\cdot0.9).
+\]
+The inverse data are $a(v)=b\sqrt{8/B}\,d^{-3/2}h'(v/d)$.
+A secant iteration on $b$ adjusts the incident energy including the
+terminal cutoff. The switch is at $v_0=d-d^{-3}$. We continue a copy
+of the inverse solution to obtain the incident derivative to taper
+before driving the forward solution. For this trial the two predicted
+contributions to the scaled fraction are $4C/B$ and $4h(1)^2/B$.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$d$ & $b$ & $d^2 M(d)/I$ & $d^2[M(d+4/d)-M(d)]/I$ & Mass discrepancy\\
+\midrule
+64 & 1.113953 & 28.3170 & 15.3512 & $3.7\,10^{-9}$\\
+128 & 1.065597 & 25.5600 & 15.9060 & $1.8\,10^{-8}$\\
+256 & 1.037435 & 24.0834 & 16.0578 & $5.8\,10^{-8}$\\
+512 & 1.021162 & 23.2697 & 16.0837 & $1.2\,10^{-7}$\\
+1024 & 1.011849 & 22.8170 & 16.0746 & $2.2\,10^{-7}$\\
+Limit & 1 & 22.2571 & 16.0251 & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The script \texttt{nonlinear\_check.py} evolves the compact transport
+system with fourth-order Runge--Kutta, Simpson quadrature and a radial
+grid uniform in $\log(1+d/r)$. It locates the marginal sphere by cubic
+interpolation. Here $I$ is the integrated flux, within $2\cdot10^{-9}$
+of the target in each run. The final column compares that flux integral
+with the radial mass at infinity, taking the larger absolute discrepancy
+at the two readouts. We show 192 panels. Repeating with 96 and a
+coarser time step changes each scaled contribution by less than $10^{-4}$.
+The discrepancy grows with duration at fixed grid size.
+
+At $d=1024$ the total is about $1.6\%$ above the predicted limit for
+this profile. Even its limiting coefficient $38.2822$ exceeds the
+optimum $16.4634$ at $\gamma=4$. Matching the energy accurately does
+not make a trial optimal. The calculations are synthetic checks with
+no certified discretisation error.
+
+\paragraph{Relationship to concurrent work.}
+The separate revision of Gravity 27 \cite{revision} also derives the
+two fixed-delay limits under a ceiling using the small-amplitude
+limit at each duration. This draft treats prescribed positive energy
+and the intermediate delay scale. The angular matter model for
+interior encounters is a different problem.
