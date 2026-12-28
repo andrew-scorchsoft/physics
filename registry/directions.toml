@@ -2695,3 +2695,17 @@ spark = "The full tabulated curve fails to supply the speed for 99 galaxies, but
 closest = "3D-Barolo fits cubes with instrumental effects. P19 did not use raw intensity, orientation changes or velocity extraction."
 searched = "28 December 2026. SPARC, beam smearing, inclination, mock neutral hydrogen rotation curves and forward modelling in SEARCH.md. No matching held-out bound found in this screen."
 notes = "explorations/galactic-inference/SPARC.md"
+
+[[direction]]
+id = "D175"
+title = "How much interference can an observer see while a measurement record survives?"
+status = "active"
+question = "Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared?"
+why = "A laboratory can check the record cost of a phase test. This tests the interpretation of R379–380 and the comparison question behind Q0756, without claiming the quantum frame problem."
+first = "Search record disturbance, many copies, observer changes, physical and processing bounds separately. Try erasure, phase parity and a correlated environment before seeking a bound."
+kill = "A known duality may subsume the optimum. A substitute record may pass a weak check. A cheap strategy or a single inaccessible copy can defeat a universal resource law."
+from = ["R379", "R380", "R359"]
+spark = "The late Bell label tests a saved stream. A friend experiment instead tests an off-diagonal term while the observer may itself be a record."
+closest = "See observer-budgets/CLASSICAL-PRIOR.md and Q0756 for the initial screen. Dedicated searches precede proofs."
+searched = "28 December 2026. Registry, open problems, observer-budgets and related failed tests screened. See record-survival/SEARCH.md for search assignments."
+notes = "explorations/record-survival"
