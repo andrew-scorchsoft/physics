@@ -106,7 +106,7 @@ A seventh checked what version~2 changed, and found the 2001 result we had misse
 
 In the README, replace "Version 2 makes those changes. Nobody has refereed the new wording." with:
 
-> - Version 2 makes those changes. [A second fresh reader](reviews/check-2.md) checked them and found a 2001 result we had missed. Nobody has checked the wording added after that.
+> - Version 2 makes those changes. [A second fresh reader](check-2.md) checked them and found a 2001 result we had missed. Nobody has checked the wording added after that.
 
 ## What I checked
 

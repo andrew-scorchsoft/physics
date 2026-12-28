@@ -614,15 +614,16 @@
 <a id="q0182"></a>
 ### Q0182 · Can small extra dimensions stay stable without supersymmetry until a bubble forms?
 
-**62 out of 100 · rank 293 · Partly solved · Active**
+**62 out of 100 · rank 293 · Partly solved · Done**
 
 - **The question:** The dark bubble picture needs a five-dimensional space with very small extra dimensions and no supersymmetry. It must decay by making bubbles, and not by some faster instability. The simplest controlled examples fail this test. Does any other pass?
 - **In the authors' words:** "The simplest fully controlled scale-separated examples are perturbatively unstable" ... "so it is an open question whether more elaborate ones can be stable enough for brane nucleation to remain the dominant decay channel" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Co-dimensionality.
 - **What would settle it:** An explicit solution with a full check of small vibrations showing none grow, and bubble formation as the fastest decay.
-- **Is it still open?** 2610.08939 gives a flag-space model that decays by five-brane bubbles, and its simplest vibrations are stable. The authors say the full vibration check has not been done. Looked on 2026-12-26.
+- **Is it still open?** 2610.08939 gives a flag-space model that decays by five-brane bubbles. Our Gravity 36 (R366) shows that every solution in that family has a growing vibration, so it fails. Whether any other example with very small extra dimensions passes is still open. Looked on 2026-12-26.
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 3. First calculation: vibration spectrum of the published October 2026 flag-space model, which its authors left undone.
 - **Later papers opened:** [2610.08939](https://arxiv.org/abs/2610.08939)
 - **Note from the check:** October 2026 preprint.
+- **What happened:** Answered in part by us (R366). Every solution in the October 2026 flag-space family has a growing vibration, so the best published M-theory candidate fails. Whether an example with very small extra dimensions can pass is still open. [Full account](../../unstable-worlds/README.md)
 
 <a id="q0177"></a>
 ### Q0177 · What physics lives on string theory's newly predicted reflection brane?

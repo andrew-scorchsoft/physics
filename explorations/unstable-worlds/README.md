@@ -1,6 +1,6 @@
 # Must every small universe without supersymmetry fall apart?
 
-**[Q0182](../../OPEN-PROBLEMS.md) and part of [Q0150](../../OPEN-PROBLEMS.md) · Started 28 December 2026 · In progress. Claimed by the session on `claude/cool-planck-if1vjo`.**
+**[Q0182](../../OPEN-PROBLEMS.md) and part of [Q0150](../../OPEN-PROBLEMS.md) · Started 28 December 2026 · Part 1 done, part 2 parked.**
 
 String theory and its cousin M-theory have solutions with a negative vacuum energy and no supersymmetry. A well-known conjecture (Ooguri and Vafa, [1610.01533](https://arxiv.org/abs/1610.01533)) says that all of them decay. If it's right, it limits how our own universe can come out of string theory. If one solution survives every test, the conjecture is in trouble.
 
@@ -55,3 +55,9 @@ Narrowed on 28 December 2026, after the search and before any new calculation. I
 
 - **The question:** for AdS4 solutions on the quadric and on CP3, how far from the point z = −1/3 does every vibration stay at or above the bound of −9/4? CP3 is expected to be stable close to that point, because stability there is inherited from supersymmetry. The quadric is the more interesting case, because the searcher knows of no bubble that destroys it.
 - **What counts as surviving:** every mode, for every representation, not just the kinds that are easy to compute.
+
+**Parked on 28 December 2026.** The search showed that survivors are already in print, so another one wouldn't change much. What would bring us back: a bubble or brane decay that might apply to the quadric, or someone asking for its full spectrum.
+
+## Outcome
+
+Written up as [Gravity 36](../../papers/gravity/gravity-36/README.md). Results R366 to R368, find N201. It's a useful step for people who work on these models. It hasn't met the project's bar.

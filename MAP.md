@@ -54,6 +54,7 @@ flowchart TD
     G32["G32<br/>Charge that keeps space smooth"]
     G34["G34<br/>Short pulses"]
     G35["G35<br/>The cost of reading a fast pair"]
+    G36["G36<br/>Unstable flag spaces"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]

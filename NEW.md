@@ -151,6 +151,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N194](#n194) | When a fast pair can carry a qubit through a weak field interaction | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
 | [N195](#n195) | Reciprocal forces obstruct a scaled local detector current | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N201](#n201) | The solutions behind M-theory dark bubbles are all unstable | 🔢 Numerical | 🔎 Full search | In [G36](PAPERS.md#g36) |
 
 ## Small, but we found nobody who'd done it
 
@@ -2754,6 +2755,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Corollary of the two estimates. Revisit if both mechanisms can be treated with the same regulator.
 - **The full record:** [R355](RESULTS.md#r355)
 - **Working notes:** [explorations/joining-up/d148/COMPARISON.md](explorations/joining-up/d148/COMPARISON.md)
+
+<a id="n201"></a>
+### N201 · The solutions behind M-theory dark bubbles are all unstable
+
+🔢 Numerical · 🔎 Full search · In [G36](PAPERS.md#g36)
+
+- **Who could use it:** People building dark bubble models, or testing the conjecture that anti-de Sitter solutions without supersymmetry always decay, can rule out this whole family.
+- **Closest earlier work:** 2610.08939 found the family, checked three uniform vibrations and asked for the full check. 0810.2707 has the test for the symmetric point, and a 1999 spectrum contains its number. 1703.03105 found a bubble that destroys that point.
+- **What we add:** We found no earlier example of a proof that covers the whole family, or of the unstable vibrations that vary over the space away from the symmetric point.
+- **What we searched:** 28 December 2026: arXiv, INSPIRE citation lists, the web, GitHub and Zenodo. Some Zenodo searches failed, and some 1980s papers couldn't be opened. See explorations/unstable-worlds/PRIOR-WORK.md.
+- **Paper:** Version 3. The theorem is in section 3, and section 7 says what was already known.
+- **Who might want to know:** Answers a question asked in 2610.08939 (Menet, Tomasiello and Van Hemelryck) and noted as unchecked in 2612.31519. Nobody has written to them.
+- **The full record:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367)
 
 ## What we left out, and why
 

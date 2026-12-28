@@ -369,6 +369,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R353](#r353) | For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R354](#r354) | Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R355](#r355) | At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/COMPARISON.md) |
+| [R366](#r366) | Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
+| [R367](#r367) | The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4. | 🔢 Numerical |  | [G36](PAPERS.md#g36) |
+| [R368](#r368) | Ordinary CP3 is the only symmetric space of this kind that passes the vibration test. | ❌ False |  | [notes](explorations/unstable-worlds) |
 
 ## Details
 
@@ -3932,3 +3935,30 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts.
 - **Source:** [notes](explorations/joining-up/d148/COMPARISON.md)
+
+<a id="r366"></a>
+### R366 · ✅ Proved
+
+**Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles.**
+
+- **Why:** The solutions form a rational curve, and an exact 12 x 12 determinant is negative all along it. A blind agent got the same masses with its own equations. A second agent redid the determinant with no fitting, and the paper's referee reran it.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Not a hand proof. The agents share one way of simplifying the equations. The bubble's wall isn't included. One solution was already known to decay by a bubble, and some others were already known to be unstable.
+- **Source:** [G36](PAPERS.md#g36)
+
+<a id="r367"></a>
+### R367 · 🔢 Numerical
+
+**The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4.**
+
+- **Why:** The same method, with a more general vibration than the breathing and squashing ones tested before. The paper's referee got the same mass with a separate program.
+- **Weak point:** Solutions of classical supergravity only.
+- **Source:** [G36](PAPERS.md#g36)
+
+<a id="r368"></a>
+### R368 · ❌ False
+
+**Ordinary CP3 is the only symmetric space of this kind that passes the vibration test.**
+
+- **Why:** A referee found two solutions with a flat torus that sit exactly on the limit too. CP3 itself was already known to decay by a bubble.
+- **Source:** [notes](explorations/unstable-worlds)
