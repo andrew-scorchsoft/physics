@@ -208,7 +208,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
 | [D159 · How fast must a physical form factor decay for the receiver bound?](DIRECTIONS.md#d159) 🌱 Ours | Not linked to one yet |
 | [D160 · How much do low light-front momenta cost in accurate transfer?](DIRECTIONS.md#d160) 🌱 Ours | Not linked to one yet |
-| [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
 | [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
 | [D168 · Can a small sequential quantum register approach the full Bell rate?](DIRECTIONS.md#d168) 🌱 Ours | Not linked to one yet |
 | [D169 · Can a local field probe implement the bounded one-history test?](DIRECTIONS.md#d169) 🌱 Ours | Not linked to one yet |
@@ -216,9 +215,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](DIRECTIONS.md#d172) 🌱 Ours | Not linked to one yet |
 | [D173 · How costly is the first departure from radial symmetry?](DIRECTIONS.md#d173) 🌱 Ours | Not linked to one yet |
 | [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
-| [D167 · Can two ordinary readings alone reveal the weak duration contrast?](DIRECTIONS.md#d167) 🌱 Ours | Not linked to one yet |
+| [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D180 · Does the ambiguity survive perturbations that change orbital planes?](DIRECTIONS.md#d180) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
+| [D184 · How much exchange time can a spin detector save near half a mirror transfer?](DIRECTIONS.md#d184) 🌱 Ours | Not linked to one yet |
+| [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](DIRECTIONS.md#d185) 🌱 Ours | Not linked to one yet |
+| [D186 · Can a finite quantum reference read a relative diamond size?](DIRECTIONS.md#d186) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -169,6 +169,10 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N214](#n214) | A finite error budget for checking radial gravity | ✅ Proved | 🔎 Full search | In [G40](PAPERS.md#g40) |
 | [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N216](#n216) | Smooth collisionless spheres can hide different mass profiles even with a radial stability margin | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N221](#n221) | How fast a chain can reveal an interference signal across one contact | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N222](#n222) | When two continuously coupled detectors lose sensitivity to fine phase structure | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N223](#n223) | Two radii can cancel a divergence that survives averaging over directions | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -261,6 +265,7 @@ The strongest case comes first. None of these is ready yet.
 | **A finite light-ray budget for a moving conserved field** | [N209](#n209) | Matching uniform costs give a precise inverse problem with a reproducible upper construction. | Check the full-field proof with an inverse-problems specialist if possible. Keep the single average and one-length companion separate from the sharp target. |
 | **A finite detector for the random web** | [N210](#n210) | The result addresses rare events, correlated sites and the cost of having only one history. | Compare with the existing unitary hierarchy, quantify geometric onset and examine causal measurement implementations. No natural-world prediction yet. |
 | **Stable radial dynamics and incomplete gravitational reconstruction** | [N216](#n216), [N212](#n212) | A single kinetic theory realises the exact optical ambiguity. The lapse bounds its size even without a separate mass cap. | Compare the full 1996 inversion, recheck the latest Lin and Wang text, then referee any manuscript independently. State the finite-norm restriction in the title or abstract. |
+| **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 
 ## Details
 
@@ -3116,6 +3121,60 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [C26](CLAIMS.md#c26)
 - **Working notes:** [explorations/galactic-inference/kinetic/PAIR-REVIEW.md](explorations/galactic-inference/kinetic/PAIR-REVIEW.md)
 
+<a id="n215"></a>
+### N215 · Two readings recover the weak wave signal, with a severe cost at finite precision
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulators can separate the minimum number of shared channels from their usable precision, and reject an almost touching design before investing in a large simulation.
+- **Closest earlier work:** R378 required 2,402 settings. Crossed-beam covariance, Poisson interpolation, threshold integration and dithering are known.
+- **What we add:** We found no earlier example of the two-pose signed test for the G21 count inverse, including a noise bound on the advantage of sharing valid for every decision rule.
+- **What we searched:** 28 December 2026. See PRIOR167.md and FINAL167.md in explorations/detector-threshold for propagation, shared points, crossed beams and thresholds. Some archives unavailable.
+- **Paper:** Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper.
+- **The full record:** [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
+- **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
+
+<a id="n221"></a>
+### N221 · How fast a chain can reveal an interference signal across one contact
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** A spin-chain experimenter can bound what even adaptive controls can gain by taking readings earlier, and can implement a matching leading-time protocol.
+- **Closest earlier work:** Moriya et al. give the uniform current and large deviations. Faupin et al. bound transport over distance. Mirror transfer and its static endpoint speed are known.
+- **What we add:** We found no earlier example combining the exclusion bound on many cuts for arbitrary bounded exchange blocks with a matching single-bit interference test. At any fixed positive fraction below threshold even the best contrast is exponentially suppressed in the squared length.
+- **What we searched:** 28 December 2026. See CHAIN-PRIOR and PRIOR in explorations/diamond-observers. Two recent full texts unavailable.
+- **Weak point:** Independent d-spin reference optimised, neutral processing unrestricted. The sharp coefficient excludes delivery of the final bit. Extra charged links or prior input access change the model.
+- **Paper:** The sharp clock, near-threshold converse and failed finite-size optimum form one specialist question. Keep collection latency separate.
+- **The full record:** [R420](RESULTS.md#r420)
+- **Working notes:** [explorations/diamond-observers/CHAIN.md](explorations/diamond-observers/CHAIN.md)
+
+<a id="n222"></a>
+### N222 · When two continuously coupled detectors lose sensitivity to fine phase structure
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum sensing groups can tell when a stronger phase standard is insufficient and how a paid rough estimate helps.
+- **Closest earlier work:** Known finite batteries, Jacobi-chain tails, discrete phase classification and amplifier extremisers supply important parts of the argument.
+- **What we add:** We found no earlier example of the full optimised vanishing criterion in both continuous experiments, or the reduction and attainment of the discrete response optimum at fixed continuous budgets between odd thresholds.
+- **What we searched:** 28 December 2026. See PHASE-PRIOR, PRIOR and PRIOR-FINAL in explorations/diamond-observers for sensor, transport and approximation searches and limits.
+- **Paper:** Review beside the discrete Bayes and extremal waveform literature. The exact critical response remains open.
+- **The full record:** [R421](RESULTS.md#r421), [R422](RESULTS.md#r422)
+- **Working notes:** [explorations/diamond-observers/SENSOR-BLIND.md](explorations/diamond-observers/SENSOR-BLIND.md)
+
+<a id="n223"></a>
+### N223 · Two radii can cancel a divergence that survives averaging over directions
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers defining quantum regions can test a relative edge observable before interpreting a fixed volume as a constraint on states.
+- **Closest earlier work:** G37 treats coordinate fluctuations. Prior work on geodesic measurements already identifies sensitivity to short wavelengths.
+- **What we add:** For the specified stationary edge we found no earlier example of both the exact zero-sum condition for radii and the angular regularity threshold on their difference.
+- **What we searched:** 28 December 2026. CHALLENGE and EDGE-BLIND in explorations/diamond-observers. Some recent work on quantum lengths and earlier Zenodo notes could not be reopened.
+- **Weak point:** Fixed external centre and frame, linearised gravity, stipulated radiative algebra. This concerns a different observable from G37’s coordinate position. A dynamical reference or nonlinear area projector requires separate work.
+- **Paper:** Check related dressing calculations and a dynamical reference before considering a separate paper. G37 itself has not been revised.
+- **The full record:** [R423](RESULTS.md#r423)
+- **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3155,4 +3214,6 @@ Every result that still stands is either above or here.
 | [R400](RESULTS.md#r400) | A deliberately restricted combination of the known Thue–Morse peak, power-sum collisions and binary testing. A local implementation would be a different question. |
 | [R401](RESULTS.md#r401) | The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point. |
 | [R410](RESULTS.md#r410) | Synthetic numerical checks on N216. The amplitudes have no rigorous finite-parameter certificate. |
+| [R424](RESULTS.md#r424) | Specific obstruction using known Hamiltonian and stationary-action arguments. No no-go for a count with independent evolution. |
+| [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

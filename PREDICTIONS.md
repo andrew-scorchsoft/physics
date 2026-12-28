@@ -24,6 +24,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
+| [P20](#p20) | A spin sensing a random field phase should lose high harmonics below a fixed interaction time | ✅ Came true | R421 |
+| [P22](#p22) | An engineered spin chain should turn a charge cat into a parity signal at half the mirror time | ✅ Came true | R420 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -286,3 +288,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Fewer than half have V minus 2 eV strictly above that maximum. Report the same count at radius fractions 1, 0.5 and 0, plus a sensitivity at 0.8 allowing the largest component-wise contributions over disc 0.3 to 0.8, bulge 0.5 to 1.0, gas 0.9 to 1.1 and distance up to 1.2 times nominal. No sensitivity decides the test.
 - **Who else would predict it:** Both a gravitating halo and modified dynamics can give an excess. The discrete support model assumes no faster hidden peak, exterior contaminant, inclination error or pipeline bias.
 - **What happened (2026-12-28):** 128 of 129 passed. The wider mass and distance allowance left 112. Using the whole tabulated curve at nominal calibration left 99. One nominal miss was within 0.012 km/s of a tie. The test uses processed, deprojected curves and excludes neither arbitrary beam effects nor inclination errors. See explorations/galactic-inference/SPARC.md.
+
+<a id="p20"></a>
+### P20 · A spin sensing a random field phase should lose high harmonics below a fixed interaction time
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** Simulation only. For d = 4, 8, 16, 32, two phase laws (1 ± cos(d phi))/(2 pi), one draw per run, the acceptance gap stays below exp[-d(acosh(2) - sqrt(3)/2)] at time d/4. The commuting control should give |J_d(d/2)| and recover at least 0.2 at d=8, time 4. Check a noncommuting control too.
+- **Why:** Test whether the nearest-sector bound motivated by D178 transfers from a quantum charge ladder to a classical random drive. Only first harmonics enter the Hamiltonian, with maximum derivative norm at most one. No parameters fitted.
+- **Follows from:** [R421](RESULTS.md#r421)
+- **Where to look:** Numerically evolve a spin prepared and read in +X, hbar=1. Use Z cos(phi) throughout, then in a separate experiment use Z cos(phi) for T/3 and X sin(phi) + Y cos(phi)/2 for the remaining 2T/3. Integrate the two laws independently over the circle. See FREEZE.md.
+- **We'd be wrong if:** Any ceiling exceeded or Bessel check missed by more than 1e-10, or the d=8 recovery gap below 0.2. Resolve numerical error first. A simulation tests the mathematical mapping, not a physical law.
+- **Who else would predict it:** Direct two-level dynamics must agree. Higher harmonics in the drive or a free phase estimate would defeat the stated premises.
+- **What happened (2026-12-28):** All eight ceilings passed. The d=8 recovery gap was 0.223454986351. The two numerical methods agreed within 1.1 × 10⁻¹⁵ on probabilities. See explorations/diamond-observers/TEST.md. Simulation only, frozen at 7001fc37.
+
+<a id="p22"></a>
+### P22 · An engineered spin chain should turn a charge cat into a parity signal at half the mirror time
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** Simulation only. For d=2,4,6 and times T/d=0.4,0.65,pi/4 predict absolute acceptance gap sin(2T/d)^(d²)/4. In particular the last gap should be 1/4 at every tested length.
+- **Why:** D178. A single charge step per contact gives a speed bound. Exclusion may slow an extended chain. Try to falsify the proposed matching parity protocol before interpreting the current coefficient.
+- **Follows from:** [R420](RESULTS.md#r420)
+- **Where to look:** Open XX chain on 2d spins with hopping matrix element sqrt(j(2d-j))/d between j and j+1, j from 1. First d spins in the positive superposition of all empty and all full, or their equal mixture. Last d independently in the same positive superposition. Read the parity of the sum of occupied site indices. No noise or postselection. Measure interaction time, collect bits afterwards.
+- **We'd be wrong if:** Any error exceeds 1e-10 after resolving numerical precision. Test without using a one-body determinant for at least one method. Also try dephasing the reference, which should give zero.
+- **Who else would predict it:** The mirror construction is based on known state transfer. Passing only checks this protocol, never optimality over all controls.
+- **What happened (2026-12-28):** All nine passed, maximum gap error below 1.72 × 10⁻¹⁵. The dephased reference gave zero to numerical accuracy. See explorations/diamond-observers/CHAIN-TEST.md. Simulation only, frozen at 1620fd58.

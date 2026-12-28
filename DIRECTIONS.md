@@ -15,9 +15,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
-- [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
+- [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
+- [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184)
+- [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185)
+- [D186 · Can a finite quantum reference read a relative diamond size?](#d186)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -113,13 +116,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D158 · Can a finite random sample of web measurements reveal the noise floor?](#d158) | Done | In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors? |
 | Not yet | [D159 · How fast must a physical form factor decay for the receiver bound?](#d159) | Idea | Does R360 survive a multiplier (1+|k/Λ|²)^(−α/2) down to the threshold for finite energy of the evolution? Keep the free dynamics unchanged. |
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
-| Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
+| Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Parked | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
 | Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Done | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
 | Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
 | Not yet | [D165 · What can a finite set of boundary balls check about gravity inside AdS?](#d165) | Done | How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state? |
 | Not yet | [D166 · Which features of a holographic model can two observers agree on?](#d166) | Done | Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary? |
-| Not yet | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167) | Next | Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision? |
+| Not yet | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167) | Done | Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision? |
 | Not yet | [D168 · Can a small sequential quantum register approach the full Bell rate?](#d168) | Idea | For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices? |
 | Not yet | [D169 · Can a local field probe implement the bounded one-history test?](#d169) | Idea | For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout? |
 | Not yet | [D170 · Can two stable collisionless halos hide the same optical difference?](#d170) | Done | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
@@ -127,8 +130,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172) | Next | In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling? |
 | Not yet | [D173 · How costly is the first departure from radial symmetry?](#d173) | Next | For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth? |
 | Not yet | [D174 · When do interactions reveal a compact direction?](#d174) | Idea | How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings? |
+| Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
+| Not yet | [D178 · How much phase reference can reach a coherence test in time?](#d178) | Done | Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
+| Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Next | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
+| Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Next | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
+| Not yet | [D186 · Can a finite quantum reference read a relative diamond size?](#d186) | Next | Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1612,13 +1620,14 @@ For a fixed double-occupation packet with longitudinal probability below z of or
 <a id="d161"></a>
 ### D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?
 
 - **Why it matters:** Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time.
 - **First step:** Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks.
 - **What would kill it:** The constraint has no consistent quantum version, or the saddle point gives something other than the area divided by 4G at leading order.
+- **How it ended:** R423–425. The direct Lorentzian history replacement changes the lapse equation. An angularly resolved relative radius survives the sharp-centre divergence. See explorations/diamond-observers/README.md and D186.
 - **Grows from:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370)
 - **What we saw:** Gravitons fit exactly at fixed spacetime volume and fail at fixed volume of space, but the one published count of a ball's states fixes the volume of space and argues against the other choice.
 - **Closest published work:** Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball. Searched: 28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball.
@@ -1708,17 +1717,18 @@ Can restricted probes distinguish state labels, compact dimensions and bulk reco
 <a id="d167"></a>
 ### D167 · Can two ordinary readings alone reveal the weak duration contrast?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?
 
 - **Why it matters:** A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan.
 - **First step:** Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator.
 - **What would kill it:** A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain.
+- **How it ended:** R402 and R403. Two ordinary scalar poses suffice, even after thresholding. Their regions of influence overlap away from the centre of the pulse. The resulting gain is negligible for this geometry at the stated read noise and finite budgets.
 - **Grows from:** [R375](RESULTS.md#r375), [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
 - **What we saw:** The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown.
-- **Closest published work:** Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast. Searched: 28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found.
-- **Working notes:** [explorations/detector-threshold/SIGN163.md](explorations/detector-threshold/SIGN163.md)
+- **Closest published work:** Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR167.md and FINAL167.md.
+- **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
 
 <a id="d168"></a>
 ### D168 · Can a small sequential quantum register approach the full Bell rate?
@@ -1826,6 +1836,37 @@ How many low-mode couplings at finite precision separate a local interacting cir
 - **Closest published work:** hep-th/0212144 addresses inverse compactification and 1112.5631 describes coupling corrections. A sharp cost must include a specified competitor. Searched: 28 December 2026. KK spectra, probes, deconstruction, dimensional reconstruction and corrected couplings in SEARCH.md and CIRCLE.md.
 - **Working notes:** [explorations/finite-ads/CIRCLE.md](explorations/finite-ads/CIRCLE.md)
 
+<a id="d177"></a>
+### D177 · Can two overlapping wave measurements give a usable advantage?
+
+**Not scored yet · Next**
+
+For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?
+
+- **Why it matters:** Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan.
+- **First step:** Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound.
+- **What would kill it:** Reject covariance at a single field, thresholds chosen on the evaluation draws or a nonzero derivative without a controlled finite-amplitude comparison. Check the total variation ceiling from NOISE167 before simulation.
+- **Grows from:** [R375](RESULTS.md#r375), [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
+- **What we saw:** At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent.
+- **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found.
+- **Working notes:** [explorations/detector-threshold/NOISE167.md](explorations/detector-threshold/NOISE167.md)
+
+<a id="d178"></a>
+### D178 · How much phase reference can reach a coherence test in time?
+
+**Not scored yet · Done**
+
+Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier?
+
+- **Why it matters:** A finite detector has to bring its phase standard as well as its evidence. This tests which observer limits have a physical cause and which depend on the encoding.
+- **First step:** Allow arbitrary prior apparatus states on a charged lattice, controls and neutral memory. Compare an absolute charge gap with a relational encoding and repeated preparations. Price the readout as well as the measurement.
+- **What would kill it:** A free external phase, a cheap joint or upstream comparison, a hidden record, or an existing theorem giving the full operational cost. Reject any transfer requiring a fitted exponent.
+- **How it ended:** R420–422. Single-step ladders and first-harmonic sensors share a sharp onset. Exclusion in a spin chain changes both time and suppression. P20 and P22 passed as simulations.
+- **Grows from:** [R380](RESULTS.md#r380), [R359](RESULTS.md#r359), [D166](DIRECTIONS.md#d166)
+- **What we saw:** The live D175 study allows a known phase reference. The earlier transfer theorem uses the response order as input. Can one predict a cost directly from transport and a symmetry?
+- **Closest published work:** Skotiniotis, Dür and Sekatski on macroscopic coherence and reference frames, and the observer and record-survival prior-work registers. Check optimal quantum references before claiming a gain. Searched: 28 December 2026. Registry, observer-budgets/CLASSICAL-PRIOR and live record-survival screen. Dedicated comparisons to precede derivations.
+- **Working notes:** [explorations/diamond-observers/README.md](explorations/diamond-observers/README.md)
+
 <a id="d179"></a>
 ### D179 · How large is the leading mass ambiguity at a fixed aperture?
 
@@ -1855,6 +1896,51 @@ Can the weak collisionless pair remain bounded under the coupled quadrupole evol
 - **What we saw:** The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof.
 - **Closest published work:** See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature. Searched: 28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found.
 - **Working notes:** [explorations/galactic-inference/kinetic/STABILITY.md](explorations/galactic-inference/kinetic/STABILITY.md)
+
+<a id="d184"></a>
+### D184 · How much exchange time can a spin detector save near half a mirror transfer?
+
+**Not scored yet · Next**
+
+At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)?
+
+- **Why it matters:** This tests whether the onset for a many-body detector follows the same law as the ladder.
+- **First step:** Fix the open 2d-site geometry. Optimise a terminal layer of bond controls and bound the singular values of the transmitted occupied subspace.
+- **What would kill it:** One tagged-particle velocity, an extra charged path or a protocol needing a phase read after time T misses the problem.
+- **Grows from:** [R420](RESULTS.md#r420), [R421](RESULTS.md#r421)
+- **What we saw:** A tapered bound permits a growing saving. The mirror saves only a constant and misses the finite-size optimum.
+- **Closest published work:** Uniform domain-wall current and mirror transfer are known. The open question optimises over controls. Searched: 28 December 2026. See CHAIN-PRIOR in explorations/diamond-observers.
+- **Working notes:** [explorations/diamond-observers/CHAIN.md](explorations/diamond-observers/CHAIN.md)
+
+<a id="d185"></a>
+### D185 · What can a continuous sensor resolve exactly at a harmonic threshold?
+
+**Not scored yet · Next**
+
+For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate?
+
+- **Why it matters:** This would turn the onset into a calibrated target at a finite deadline.
+- **First step:** Optimise the paid estimate and final rotation, then seek a matching bound on the Fourier coefficient.
+- **What would kill it:** An uncharged angle estimate, a refreshed drive or higher harmonics change the experiment.
+- **Grows from:** [R421](RESULTS.md#r421), [R422](RESULTS.md#r422)
+- **What we saw:** Two constructions retain a signal at the threshold. The optimal constant is missing even though both adjacent regimes are understood.
+- **Closest published work:** Discrete phase classification and ballistic transfer supply ingredients but price different resources. Searched: 28 December 2026. See PRIOR-FINAL in explorations/diamond-observers.
+- **Working notes:** [explorations/diamond-observers/SENSOR-BLIND.md](explorations/diamond-observers/SENSOR-BLIND.md)
+
+<a id="d186"></a>
+### D186 · Can a finite quantum reference read a relative diamond size?
+
+**Not scored yet · Next**
+
+Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size?
+
+- **Why it matters:** A count needs a region observable. Absolute proper radii already fail mode by mode for a sharp centre.
+- **First step:** Specify a smeared worldline and angular resolution independently of the wave. Compute the two-cut covariance including the dressing.
+- **What would kill it:** A residual divergence, assuming the target field equation or imposing a window on a mean instead of the operator.
+- **Grows from:** [D161](DIRECTIONS.md#d161), [R423](RESULTS.md#r423), [R424](RESULTS.md#r424), [R425](RESULTS.md#r425)
+- **What we saw:** The relative radius is an annular curvature measurement with fixed external frame. The history constraint changes the lapse equation.
+- **Closest published work:** Quantum time delays and proper-distance renormalisation address related ultraviolet problems. Some recent texts were inaccessible. Searched: 28 December 2026. See COUNT-PRIOR and CHALLENGE in explorations/diamond-observers.
+- **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

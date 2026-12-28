@@ -16,7 +16,7 @@ $$
 $$
 Indeed $H'=-|\mathrm{II}|^2-{}^{(3)}\!\mathrm{Ric}_{nn}$ and $\mathrm{II}^A{}_B=\delta^A_B/s$ at zeroth order. Regularity fixes the integration constant to zero. These radial geodesics coincide with the defining spacetime ones since each is contained in the slice and has vanishing spacetime acceleration. For a radial graph shift $d$ on the round sphere the extra mean curvature is $-(\Delta_{S^2}+2)d/R^2$. Therefore the change in proper distance is
 $$
-d_{lm}=\frac1\mu\int_0^R s^2\,[\delta{}^{(3)}\!\mathrm{Ric}_{nn}](s)_{lm}\,ds .
+d_{lm}=\frac1\mu\int_0^R s^2\,[\delta{}^{(3)}\!\mathrm{Ric}_{nn}]\,(s)_{lm}\,ds .
 $$
 At first order the Gauss equation identifies the integrand's curvature with the electric Weyl projection in vacuum, since the extrinsic terms are quadratic. It vanishes for magnetic-parity data. This expression makes the gauge test transparent. The background curvature vanishes, so even changing the paths, the initial frame or the slice by first-order amounts cannot change the answer. A direct check in spatial TT gauge gives $\delta H_{\rm coord}=\tfrac12\partial_r h_{nn}+2 h_{nn}/r$ by taking the divergence of the normal. Accordingly $d=-R^2\delta H_{\rm coord}/\mu+\tfrac12\int_0^R h_{nn} ds$ mode by mode. Keeping only the first term changes the question.
 

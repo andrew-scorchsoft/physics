@@ -2583,7 +2583,7 @@ notes = "explorations/joining-up/d153"
 [[direction]]
 id = "D161"
 title = "Can you count a ball's quantum states while holding its spacetime volume fixed?"
-status = "active"
+status = "parked"
 question = "Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?"
 why = "Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time."
 first = "Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks."
@@ -2594,6 +2594,8 @@ spark = "Gravitons fit exactly at fixed spacetime volume and fail at fixed volum
 closest = "Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball."
 searched = "28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball."
 helps = [{ id = "Q0855", how = "narrows", why = "It would say which volume is the right one to hold fixed." }]
+outcome = "R423–425. The direct Lorentzian history replacement changes the lapse equation. An angularly resolved relative radius survives the sharp-centre divergence. See explorations/diamond-observers/README.md and D186."
+verdict = "No state count obtained. The obstruction assumes a fixed field space and unchanged lapse constraint. A positive projector with independently supplied evolution remains open."
 
 [[direction]]
 id = "D162"
@@ -2777,7 +2779,7 @@ verdict = "PROVED in the model. The constants are impractical. Two individual sc
 [[direction]]
 id = "D167"
 title = "Can two ordinary readings alone reveal the weak duration contrast?"
-status = "next"
+status = "done"
 question = "Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?"
 why = "A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan."
 first = "Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator."
@@ -2785,13 +2787,29 @@ kill = "A reversal preserving both labelled outputs kills the linear signal. An 
 from = ["R375", "R377", "R378"]
 spark = "The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown."
 closest = "Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast."
-searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found."
-notes = "explorations/detector-threshold/SIGN163.md"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR167.md and FINAL167.md."
+notes = "explorations/detector-threshold/TWO167.md"
+outcome = "R402 and R403. Two ordinary scalar poses suffice, even after thresholding. Their regions of influence overlap away from the centre of the pulse. The resulting gain is negligible for this geometry at the stated read noise and finite budgets."
+verdict = "PROVED for the two-setting existence and the noise obstruction in this design. A useful pair remains open."
+
+[[direction]]
+id = "D177"
+title = "Can two overlapping wave measurements give a usable advantage?"
+status = "next"
+question = "For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?"
+why = "Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan."
+first = "Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound."
+kill = "Reject covariance at a single field, thresholds chosen on the evaluation draws or a nonzero derivative without a controlled finite-amplitude comparison. Check the total variation ceiling from NOISE167 before simulation."
+from = ["R375", "R402", "R403"]
+spark = "At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent."
+closest = "Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse."
+searched = "28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found."
+notes = "explorations/detector-threshold/NOISE167.md"
 
 [[direction]]
 id = "D178"
 title = "How much phase reference can reach a coherence test in time?"
-status = "active"
+status = "done"
 question = "Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier?"
 why = "A finite detector has to bring its phase standard as well as its evidence. This tests which observer limits have a physical cause and which depend on the encoding."
 first = "Allow arbitrary prior apparatus states on a charged lattice, controls and neutral memory. Compare an absolute charge gap with a relational encoding and repeated preparations. Price the readout as well as the measurement."
@@ -2801,6 +2819,8 @@ spark = "The live D175 study allows a known phase reference. The earlier transfe
 closest = "Skotiniotis, Dür and Sekatski on macroscopic coherence and reference frames, and the observer and record-survival prior-work registers. Check optimal quantum references before claiming a gain."
 searched = "28 December 2026. Registry, observer-budgets/CLASSICAL-PRIOR and live record-survival screen. Dedicated comparisons to precede derivations."
 notes = "explorations/diamond-observers/README.md"
+outcome = "R420–422. Single-step ladders and first-harmonic sensors share a sharp onset. Exclusion in a spin chain changes both time and suppression. P20 and P22 passed as simulations."
+verdict = "PROVED in the models. A general inference to objective classicality fails. D184 and D185 ask for the optimal finite windows."
 
 [[direction]]
 id = "D180"

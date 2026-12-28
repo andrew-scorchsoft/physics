@@ -3710,3 +3710,28 @@ checked = "again"
 claim = "At a marked flat four-dimensional round diamond the metric variation of volume includes a null-sheet weight r/3. Conservation fixes c=3/R² within A−cV₄. Infinitely many covariant size functionals nevertheless preserve G37’s tested balance."
 why = "Integrating the perturbed null travel time cancels the bulk divergence except at the edge. The area variation cancels the remainder. The shape test in CHALLENGE adds a variance of the product of null expansions, invisible at the stationary edge."
 weak = "Kinematic first variation and perturbative ambiguity only. No preferred ensemble, nonlinear junction, entropy coefficient or field equation follows."
+
+[[result]]
+id = "R402"
+exploration = "explorations/detector-threshold/TWO167.md"
+status = "proved"
+checked = "read"
+claim = "For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings."
+why = "The two causal hulls overlap off-centre. A common insertion usually adds a two-edge chain to each reading. Controlling the direct counts, extra vertices and changes in the private regions gives a clipped covariance derivative above 10⁻⁵⁰⁰⁴ a along the profile interpolation. Separate reviews checked geometry and the signed estimate."
+weak = "Known alternatives, amplitude and separation. The deterministic thresholds are existential. An explicit randomised test and the sample ceiling are impractical. No claim about general duration estimation, gravity or computational limits."
+
+[[result]]
+id = "R403"
+exploration = "explorations/detector-threshold/NOISE167.md"
+status = "proved"
+checked = "again"
+claim = "For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals."
+why = "Every shared insertion requires twelve pulse factors close to a face. Gaussian smoothing bounds the mixed change of any event by a product of reading changes. A separate resampling argument gives the same obstruction."
+weak = "Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs."
+
+[[result]]
+id = "R426"
+exploration = "explorations/diamond-observers/CHAIN-TEST.md"
+status = "false"
+claim = "The mirror profile giving the sharp leading threshold in R420 also maximises the finite-length acceptance gap at every earlier exchange time."
+why = "For d≥2 a short increase of the hopping next to the centre improves contrast at every strictly positive subthreshold time. A separate argument in CHAIN-REVIEW uses a constant perturbation. Optimality of the leading logarithmic rate remains open."
