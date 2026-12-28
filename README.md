@@ -25,6 +25,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | --- | --- |
 | See how everything connects | [MAP.md](MAP.md) |
 | See what we think is new, big or small, and who could use it | [NEW.md](NEW.md) |
+| See how far each paper has been checked | [READINESS.md](READINESS.md) |
 | Check what we claim, and what failed | [RESULTS.md](RESULTS.md) |
 | See which published claims we support or dispute | [CLAIMS.md](CLAIMS.md) |
 | See which open problems we're choosing from | [explorations/open-problems](explorations/open-problems/README.md) |
