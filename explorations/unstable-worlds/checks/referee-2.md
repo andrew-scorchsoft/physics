@@ -156,7 +156,7 @@ It never mentions the fourth singlet, and never calls the three-scalar model a c
 - "Not all solutions satisfy the BF-bound there" is right too. The true uniform mode is below −4 for u between 64.70 and 161.50.
 - When the lowest mode is negative, their method always puts it too low. So it exaggerates instability and can't hide it.
 
-**One sentence of theirs is too broad.** The discussion says "such zero-mode instabilities are absent in the flag manifold construction". By their own section 3, that can only mean the part of the boomerang near p1 and p2.
+**One sentence of theirs is too broad.** The discussion says "such zero-mode instabilities are absent in the flag manifold construction". By their own section 3, that can only mean the part of the boomerang near p1 and p2. *[Added 28 December 2026: this cuts the sentence short. It goes on "but a full KK analysis would of course be needed to establish this rigorously", so the authors were careful about it, and "too broad" is unfair to them.]*
 
 **Suggested wording for us:** "The paper's three-scalar potential doesn't include a fourth uniform mode, from the three-form, which mixes with the sizes. This changes the masses but not their signs, so the paper's conclusions near p1 and p2 stand. Used at (2, 2), which the paper doesn't do, it would give −12 instead of −4."
 

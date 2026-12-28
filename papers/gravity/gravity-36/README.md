@@ -1,0 +1,49 @@
+# The flag-space solutions behind M-theory dark bubbles are unstable
+
+**Gravity 36 · Version 1, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
+
+[Read the paper](flag-space-solutions-are-unstable.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/unstable-worlds/README.md)
+
+A "dark bubble" is a model in which our universe rides on the wall of a bubble, inside a larger space that's slowly decaying. In October 2026, Menet, Tomasiello and Van Hemelryck built one in M-theory, with six hidden dimensions shaped as a "flag space". They checked three ways the hidden dimensions could vibrate, and said the full check hadn't been done. We did it, for the one kind of vibration that settles the question.
+
+## What we show
+
+- **Every solution in their family has a vibration that grows.** In technical terms, a scalar in the 8 of SU(3) always has m²L² below −4.45, and the stability limit is −4. That includes the solutions near the two dark bubble points.
+- **Two exact values.** The lowest mass in the 8 is 30 − 6√33 at the most symmetric point, and 40 − 8√33 at (4, 4).
+- **Other symmetric spaces.** A table gives low modes for the other seven we know of, with a label for what's known and what's only numerical. Four are unstable everywhere we looked. CP3 and two families with a flat torus sit exactly on the limit, one of them only when the torus is small.
+
+The proof uses computer algebra for one large determinant. It isn't a hand proof.
+
+## What isn't ours
+
+- Martin and Reall asked the question in 2008 for the symmetric point, and found the test we use there. Ooguri and Spodyneiko showed in 2017 that this point decays another way, and that CP3 does too.
+- The family, its equations and the dark bubble points are from Menet, Tomasiello and Van Hemelryck.
+- The number behind the symmetric point can be read off a 1999 paper by Termonia, on our reading. The one behind the quadric is in a 2004 paper by Cao, Hamilton and Ilmanen, who credit Gasqui and Goldschmidt.
+
+For the rest of the family we found no earlier example. We searched arXiv, INSPIRE, Zenodo, GitHub and the web on 28 December 2026. [PRIOR-WORK.md](../../../explorations/unstable-worlds/PRIOR-WORK.md) has the details and the gaps.
+
+## How it was checked
+
+- One AI agent found the instability. [A second](../../../explorations/unstable-worlds/checks/blind.md), given only the question, got the same masses with its own equations and code.
+- [A third](../../../explorations/unstable-worlds/checks/referee-1.md) found the proof and showed that one of our earlier claims was false. [A fourth](../../../explorations/unstable-worlds/checks/referee-2.md) tried to break the proof, and closed its one weak step.
+- All of them share one choice of gauge, so they aren't fully independent.
+- The agent that drafted the paper [rechecked its numbers](reviews/drafter-numbers.py), with [this output](reviews/drafter-numbers.txt). Nobody has refereed the finished text yet.
+- No specialist has checked any of it.
+
+## What it doesn't show
+
+- It doesn't include the wall of the dark bubble. In the empty solution the vibration needs room for about two e-folds of warping. We haven't solved the full set-up.
+- It doesn't undo the authors' work on bubbles or uniform vibrations near their two points. Those conclusions stand.
+- It covers only solutions with the full SU(3) symmetry.
+- It doesn't prove the conjecture that all such spaces decay. It removes one set of possible counterexamples.
+
+## Check it yourself
+
+Run `bash build.sh` to rebuild the PDF. The scripts for the proof are in [explorations/unstable-worlds/checks](../../../explorations/unstable-worlds/checks). `referee-2-operator.py` and `referee-2-matrix.py` need only Python. `python3 -B referee-2-rho.py 1` and `python3 -B referee-2-rho.py 89/80` do the determinant. They need the library python-flint and take about two minutes each.
+
+## What it leaves open
+
+- Why does the 8 always fail? Is there one trial vibration that breaks the limit along the whole curve?
+- With the bubble's wall in place, does the vibration still grow, does it outrun the bubble, and where does it end?
+- Do quantum corrections push the two torus solutions below the limit, and can they decay through a bubble of nothing?
+- Is there an M-theory dark bubble whose parent space has no growing vibration?

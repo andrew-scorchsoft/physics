@@ -66,7 +66,7 @@ We ran the cheapest version of step 2 in [B_iia.py](B_iia.py): only the modes bu
 - **Quadric and CP3:** both pass this test for every z. The quadric's lowest value is −2.165. So here the answer isn't decided.
 - Check: at z = ±1/3, CP3 gives the round numbers (−2, 4, 18) and (0, 4, 10).
 
-**Who else is on it.** Menet and Tomasiello wrote all three recent papers (one with Van Hemelryck) and call the full check "a notoriously complicated task". They could do it quickly if they noticed how small the matrices are. Nobody has announced it, as far as we found.
+**Who else is on it.** Menet and Tomasiello wrote the three on stability, 2507.02787, 2512.09884 and 2610.08939 (the last with Van Hemelryck) and call the full check "a notoriously complicated task". They could do it quickly if they noticed how small the matrices are. Nobody has announced it, as far as we found.
 
 **If it comes out each way**
 
