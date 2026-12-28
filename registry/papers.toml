@@ -670,9 +670,10 @@ summary = "If spacetime is a random web of points that obeys relativity, can emp
 verdict = "Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe."
 leaves_open = "Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?"
 builds_on = []
-ai = "Claude, with parallel agents for proofs, searches, simulations and checks"
-read = "changed"
-checks = "A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it."
+ai = "Claude and OpenAI Codex"
+ai_work = ["Claude: initial arguments, searches, simulations, manuscript and earlier reviews", "OpenAI Codex: reviewed version 2, revised the compactness lemma and scope, rebuilt version 3 and separately checked the changes"]
+read = "final"
+checks = "Full manuscript review followed by separate inspection of version 3 repairs, including the corrected subsequence and weighted variance infimum. See D155. No rerun of large web simulations. Two 1988 notes were inaccessible. No specialist review."
 
 [[paper]]
 id = "F05"
@@ -687,6 +688,8 @@ verdict = "A fixed CHSH gap survives count uncertainty at a small multiple of th
 leaves_open = "How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?"
 builds_on = ["F04"]
 ai = "OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks"
+ai_work = ["OpenAI Codex: original proofs and checks, then a final read and replay of the finite examples and circuit effects"]
+read = "final"
 checks = "Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant."
 
 [[paper]]
@@ -701,9 +704,10 @@ summary = "One lab sees a single noisy count from many perfect Bell pairs. If th
 verdict = "At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review."
 leaves_open = "Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?"
 builds_on = ["F05"]
-ai = "Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees"
-read = "changed"
-checks = "Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant."
+ai = "Claude Code and OpenAI Codex"
+ai_work = ["Claude: original searches, derivations, manuscript and reviews", "OpenAI Codex: final read and revision 2 corrections with a separate check of changed steps"]
+read = "final"
+checks = "Theorem 1 had two independent checks. A fresh read found errors in secondary statements. Revision 2 corrects the block and noise hypotheses, filter conditioning, phase units and parity remarks. Changed steps checked separately. Earlier reservations about the two-halves model and large circuit proof remain. No specialist review."
 
 [[paper]]
 id = "G32"

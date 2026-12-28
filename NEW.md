@@ -218,6 +218,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N196](#n196) | Comparing two receivers on the same fast output packet | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N197](#n197) | One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Papers worth writing next
@@ -2761,6 +2762,20 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R355](RESULTS.md#r355)
 - **Working notes:** [explorations/joining-up/d148/COMPARISON.md](explorations/joining-up/d148/COMPARISON.md)
 
+<a id="n197"></a>
+### N197 · One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing a predicted geometric response can price finite resolution separately from the loss in recovering the trace.
+- **Closest earlier work:** R328 assumes pointwise data. Scalar two-window identities and trace control have clear precedents. Weighted tensor ray results in the prior comparison use different data.
+- **What we add:** We found no earlier example of this combined sharp-order guarantee for conserved tensors from translated, finite affine ramps with one fitted constant. No priority claim for the component methods.
+- **What we searched:** 28 December 2026. See records/PRIOR.md for the literature screen, limitations and follow-up on the final bound, including momentum transforms, local inversion, pressure and sampling.
+- **Weak point:** Uniformly controlled affine tangents, connection, inverse and required derivatives. Continuous coverage or an external interpolation budget. A separate calculation recovered the flat result. No inference of the cosmological constant or a microscopic law.
+- **Paper:** Join to R328 if the optical measurements can be justified for a physical response model. Keep as a research note meanwhile.
+- **The full record:** [R357](RESULTS.md#r357)
+- **Working notes:** [explorations/horizon-information/records/README.md](explorations/horizon-information/records/README.md)
+
 <a id="n198"></a>
 ### N198 · The pair threshold survives smooth resolution
 
@@ -2864,5 +2879,7 @@ Every result that still stands is either above or here.
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |
+| [R358](RESULTS.md#r358) | Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison. |
+| [R359](RESULTS.md#r359) | A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

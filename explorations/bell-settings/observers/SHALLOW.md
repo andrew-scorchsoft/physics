@@ -1,13 +1,15 @@
 # How deep must Bob's circuit be?
 
-27 December 2026. AI-assisted, no specialist review. Constants are absolute unless said otherwise, and most are not evaluated.
+Revision 2 · 28 December 2026. AI-assisted, no specialist review. Constants are absolute unless said otherwise, and most are not evaluated.
 
 ## Status
+
+- **Revision 2.** On 27 December we claimed that a growing number of blocks alone rules out a signal with vanishing entanglement. This is false. Section 4 now bounds the largest block and gives the missing relative entropy argument. The lattice proof keeps every output, including at the boundary.
 
 - One independent AI referee read the first version line by line and tried to break it ([REVIEW-SHALLOW.md](REVIEW-SHALLOW.md)). It found no error in any stated result.
 - This version applies the referee's fixes. The rewritten passages (the block count in Theorem B, steps T1 to T4 of Proposition T with "Labels kept" and (7), and the small-$\operatorname{tr}E_b$ step for ancillas) were re-read line by line by a second independent AI referee, who found no error ([REVIEW-SHALLOW-2.md](REVIEW-SHALLOW-2.md)). That referee recomputed (8), Lemma N, the T2 map and the block construction with separate code ([shallow-code/review2/](shallow-code/review2/)). It asked for three routine sentences (boundary cubes, cluster placement, grid order), which are now added and have not been re-read. Steps T5 to T7 were not re-read in that round.
 - Proposition T should be read as a written argument in which one referee found no error, not as a specialist-checked proof.
-- Lemma S is the referee's own. Its author is its only checker.
+- The referee of the condensed paper also checked Lemma S.
 - The bounds are asymptotic. The constants are far too large to say anything about devices of today's size.
 
 ## Setting
@@ -24,12 +26,12 @@ As in [SPIN.md](../counts/SPIN.md) and [JOINT.md](JOINT.md). There are $n$ Bell 
 | 2 | Theorem A: for shallow circuits, a modular $J_x$ and a modular $J_z$ cannot both be sharp | PROVED |
 | 3 | Theorem B: $D$-dimensional lattice, depth $d=o\big((n/\ln^2n)^{1/D}\big)$: $K\to0$ | PROVED |
 | 4 | Theorem B: any connectivity, two-qubit gates, $2^{10d}=o(\sqrt n/\ln n)$: $K\to0$. So depth at least about $\frac1{20}\log_2n$ is needed | PROVED |
-| 5 | Results 3 and 4 survive $o(\sqrt M)$ clean ancillas, with $M$ the block number below | PROVED (short extension) |
+| 5 | Results 3 and 4 survive $o(\sqrt M)$ clean ancillas on a lattice and $o(\sqrt n/2^{10d})$ with arbitrary layout | PROVED (short extension) |
 | 6 | The same limits with unlimited clean ancillas, still without feedback | CONJECTURE |
 | 6a | Lemma S: Clifford circuits of any depth, any ancillas, no feedback, Alice asking $x$ or $z$: exact local model for every $s\ge0$ | PROVED by the referee, probably KNOWN |
-| 7 | With $O(\log M)$ ebits per cut and LOCC between $M$ blocks, CHSH stays above $2.05$ | PROVED |
-| 8 | Entanglement of vanishing robustness between blocks does not help | PROVED, given JOINT |
-| 9 | With measurement and feedback, constant quantum depth is enough | KNOWN circuits + SPIN |
+| 7 | At $s\le0.005\,n^{1/4}$, $O(\log M)$ ebits per cut and LOCC between $M$ blocks give $\liminf\mathrm{CHSH}\ge2.05$ for fixed or slowly growing $M$ | PROVED |
+| 8 | Entanglement of vanishing robustness does not help if every block has size $o(n)$ | PROVED, given JOINT |
+| 9 | Constant quantum depth with measurement, fast feedback and many ancillas | KNOWN components, combined circuit still to check |
 | 10 | For any Bob, $\limsup_nK\le C(1+c_0^4)e^{-8c_0^4}$ | PROVED |
 
 "Proved" means that a complete written argument is below. See Status for who has read it. Results 2 to 5 do not use JOINT, apart from its Lemmas 3 and 5, which are short general inequalities.
@@ -42,7 +44,7 @@ As in [SPIN.md](../counts/SPIN.md) and [JOINT.md](JOINT.md). There are $n$ Bell 
 
 An ordinary light-cone argument does not give this. Every output bit may be read, and classical post-processing can add up all $n$ of them. For one axis, depth one plus classical addition already gives the count modulo anything. The obstacle is needing two incompatible modular counts.
 
-Feedback changes the answer completely. With mid-circuit measurement, fast nonlocal classical control and at least $n^{1+\varepsilon}$ ancillas, a nearest-neighbour grid can do it in constant quantum depth.
+Mid-circuit measurement, fast nonlocal classical control and many ancillas may allow constant quantum depth on a nearest-neighbour grid. Section 5 describes the proposed circuit.
 
 ## 1. The strip argument on a line
 
@@ -143,7 +145,7 @@ For general effects let $\chi_b(\xi)=\operatorname{tr}(E_bA_\xi)/\operatorname{t
 
 *Proof of B from T and A.* The function $\chi_b$ is $n$-Lipschitz. So check pairs on a grid of mesh $n^{-20}$, with $|\xi\times\xi'|\ge\rho/(2\sqrt n)$. There are $n^{O(1)}$ pairs. By Markov we need $c_1\sum_it_i\ge C\ln n$.
 
-*Lattice.* Drop incomplete boundary cubes; coarse-graining Bob's outputs can only lower $K$, so ignoring their qubits costs nothing. Use cubes of $\max\big((20Dd)^D,\,C(R_0^2/\rho)^2\big)$ qubits, up to a constant factor. So $M\asymp n/\max\big(d^D,C(R_0^2/\rho)^2\big)$, and $M/\ln^2n\to\infty$. Then $t_i\ge c\rho/\sqrt M$, so $\sum t_i\ge c\rho\sqrt M\gg\ln n$. Also $t_i\le CR_0^2/\sqrt M\le1$ for large $n$. The condition $|\xi|^2\le R_0^2/\sqrt n\le0.01t_i$ holds because each block has at least $C(R_0^2/\rho)^2$ qubits.
+*Lattice.* Choose clusters only in complete cubes and retain all output bits. The product bound (1) uses just the chosen clusters and holds for the full string $b$. Boundary cubes occupy a vanishing fraction since the cube side is $o(n^{1/D})$. Use cubes of $\max\big((20Dd)^D,\,C(R_0^2/\rho)^2\big)$ qubits, up to a constant factor. So $M\asymp n/\max\big(d^D,C(R_0^2/\rho)^2\big)$, and $M/\ln^2n\to\infty$. Then $t_i\ge c\rho/\sqrt M$, so $\sum t_i\ge c\rho\sqrt M\gg\ln n$. Also $t_i\le CR_0^2/\sqrt M\le1$ for large $n$. The condition $|\xi|^2\le R_0^2/\sqrt n\le0.01t_i$ holds because each block has at least $C(R_0^2/\rho)^2$ qubits.
 
 *Arbitrary.* Take clusters of a fixed size $k\ge C(R_0^2/\rho)^2$. Then $t_i\ge c\rho\sqrt{k/n}\ge100R_0^2/\sqrt n$ as needed. And $\sum t_i\ge cM\rho\sqrt{k/n}\ge c'(k,\rho)\sqrt n/2^{10d}\gg\ln n$. $\square$
 
@@ -251,11 +253,11 @@ This improves the $1/c_0^2$ of SPIN for large $c_0$. We do not know whether $K$ 
 
 ### A few clean ancillas
 
-**Extension (PROVED).** Add $a_0$ wires starting in $|0\rangle$. Theorem B still holds if $a_0=o(\sqrt M)$ on a lattice, where $M\sim n/d^D$. For arbitrary layout it needs $a_0=o(\sqrt n/2^{10d})$.
+**Extension (PROVED).** Add $a_0$ wires starting in $|0\rangle$. Theorem B still holds if $a_0=o(\sqrt M)$ on a lattice, where $M\asymp n/\max(1,d^D)$. For arbitrary layout it needs $a_0=o(\sqrt n/2^{10d})$.
 
 *Proof.* Now $\operatorname{tr}(E_bA_\xi)=\langle b|U(A_\xi\otimes|0\rangle\langle0|)U^\dagger|b\rangle$. This is the average over $z\in\{0,1\}^{a_0}$ of $\langle b|U(A_\xi\otimes Z^z)U^\dagger|b\rangle$. In the proof of Theorem A replace $A_\xi$ by $A_\xi\otimes Z^z$ and $A_{\xi'}$ by $A_{\xi'}\otimes Z^{z'}$. The strings are products over wires, commute with each other and with everything Alice's, and cancel from $C$. So the theorem holds for each $z,z'$. They also commute with $h(J)$, so the bound on $\eta$ is unchanged.
 
-*Normalisation.* Now $\operatorname{tr}E_b\le1$ may be small, and the true law of $b$ over the $2^{n+a_0}$ strings is $2^{-n}\operatorname{tr}E_b$, at most $2^{a_0}$ times uniform. Discard every $b$ with $\operatorname{tr}E_b\le n^{-20}2^{-a_0}$. Their total true weight is at most $2^{n+a_0}\cdot2^{-n}n^{-20}2^{-a_0}=n^{-20}$. Take the clusters $I'_i$ among Alice's wires, not the ancillas. Move $\xi,\xi'$ to the grid first, using the normalised $\chi_b$, and only then split over $z$; splitting first would need a mesh finer than $n^{-30}2^{-a_0}$ (refining the mesh instead also works, at a factor $2^{O(a_0)}$ that is absorbed below). For the others, $|\chi_b(\xi)|\ge n^{-10}$ forces $|\operatorname{tr}(E_bA_\xi)|\ge n^{-30}2^{-a_0}$, so some $z$ has $|\langle b|U(A_\xi\otimes Z^z)U^\dagger|b\rangle|\ge n^{-30}2^{-a_0}$. The same holds for $\xi'$. Apply Theorem A, Markov, and a union over the grid and the $4^{a_0}$ pairs $(z,z')$. The exceptional true weight is at most $2^{Ca_0}n^{C}e^{-c_1\sum t_i}$. This is below $n^{-10}$ when $a_0+\ln n\ll\sum_it_i$. So the tube property holds as stated, and Proposition T applies. Finally $\sum_it_i\ge c\rho\sqrt M$ on a lattice, with $M\asymp n/d^D$ up to a constant. $\square$
+*Normalisation.* Now $\operatorname{tr}E_b\le1$ may be small, and the true law of $b$ over the $2^{n+a_0}$ strings is $2^{-n}\operatorname{tr}E_b$, at most $2^{a_0}$ times uniform. Discard every $b$ with $\operatorname{tr}E_b\le n^{-20}2^{-a_0}$. Their total true weight is at most $2^{n+a_0}\cdot2^{-n}n^{-20}2^{-a_0}=n^{-20}$. Take the clusters $I'_i$ among Alice's wires, not the ancillas. Move $\xi,\xi'$ to the grid first, using the normalised $\chi_b$, and only then split over $z$; splitting first would need a mesh finer than $n^{-30}2^{-a_0}$ (refining the mesh instead also works, at a factor $2^{O(a_0)}$ that is absorbed below). For the others, $|\chi_b(\xi)|\ge n^{-10}$ forces $|\operatorname{tr}(E_bA_\xi)|\ge n^{-30}2^{-a_0}$, so some $z$ has $|\langle b|U(A_\xi\otimes Z^z)U^\dagger|b\rangle|\ge n^{-30}2^{-a_0}$. The same holds for $\xi'$. Apply Theorem A, Markov, and a union over the grid and the $4^{a_0}$ pairs $(z,z')$. The exceptional true weight is at most $2^{Ca_0}n^{C}e^{-c_1\sum t_i}$. This is below $n^{-10}$ when $a_0+\ln n\ll\sum_it_i$. So the tube property holds as stated, and Proposition T applies. Finally $\sum_it_i\ge c\rho\sqrt M$ on a lattice, with $M\asymp n/\max(1,d^D)$. $\square$
 
 ### Unlimited ancillas, no feedback
 
@@ -286,10 +288,22 @@ A proof of the conjecture must show that these random frames spoil the two modul
 
 ## 4. Entanglement between blocks
 
-**Not enough (PROVED, given JOINT).** Let Bob use a PPT measurement across $M$ blocks together with a shared state $\psi$. Suppose $\psi\le(1+\epsilon)\sigma$ with $\sigma$ PPT across the blocks. Replace $\psi$ by $\sigma$. The new effects are PPT, and the laws obey $P\le(1+\epsilon)P'$, so $\|P-P'\|_1\le2\epsilon$. Hence $K\to0$ if $\epsilon\to0$ and $M\to\infty$. A win probability is at most $1+\epsilon$ times its PPT value. So for $M\to\infty$ and a two-setting test,
+**Vanishing robustness (PROVED, given JOINT).** Let $s=c_0n^{1/4}$ for fixed $c_0>0$. For each setting partition Bob's qubits into $M$ blocks with largest size $k=o(n)$ uniformly over settings and random choices. The joint measurement on the qubits and a shared auxiliary state $\psi$ is PPT across all unions of the enlarged blocks. Suppose $\psi\le(1+\epsilon)\sigma$ with $\sigma$ PPT across the same cuts. Let $P'$ be the law with $\sigma$ in place of $\psi$. Its effective effects are PPT. Indeed, partial transposition of an effective effect replaces both the full effect and $\sigma$ by their partial transposes on the same blocks. Contracting a positive effect against a positive state gives a positive operator.
+
+Include the questions in both laws. Then $P\le(1+\epsilon)P'$. By JOINT we can choose one local $Q$ with $D(P'\Vert Q)\to0$. In nats, with $\mathrm{TV}=\tfrac12\|\cdot\|_1$,
+
+$$
+D(P\Vert Q)\le\ln(1+\epsilon)+(1+\epsilon)
+  \big[D(P'\Vert Q)+\mathrm{TV}(P',Q)\big].
+$$
+
+Indeed $\ln(P/Q)\le\ln(1+\epsilon)+\ln(P'/Q)$ on the support of $P$. Drop the negative part of the last logarithm before replacing the averaging law by $(1+\epsilon)P'$. The amount dropped under $P'$ is at most $\mathrm{TV}(P',Q)$ by $-u\ln u\le1-u$ for $0\le u\le1$, with $u=P'/Q$. Pinsker gives $\mathrm{TV}(P',Q)\to0$, so $K\to0$ if $\epsilon\to0$. For uniform independent CHSH questions the win probability is at most $(1+\epsilon)(3/4+o(1))$, giving for bounded $\epsilon$
+
 $$\mathrm{CHSH}\le2+6\epsilon+o(1).$$
 
-**What domination cannot do.** If $\psi$ has Schmidt rank $r$ across a cut, then $|\psi\rangle\langle\psi|\le r\sum_i\lambda_i|ii\rangle\langle ii|$. So $F_b\le r F'_b$ with $F'$ separable. This bounds the win rate by $\frac34r$, which says nothing once $r\ge2$. The next result shows that no argument of this kind can rule out constant entanglement for a fixed number of blocks.
+**FALSE without the size condition.** Take $\epsilon=0$, $r=\lfloor n^{1/4}\rfloor$, one block of $n-r$ qubits and $r$ singletons. At $s=0.04\,n^{1/4}$ use [SPIN](../counts/SPIN.md) on the large block at $t=2(n-r)^{-1/4}$, with Bob ignoring the singletons. Alice still counts all $n$ pairs. Their extra phase has variance $t^2r/4\to0$. The phase of the large block with the detector noise tends to uniform modulo $2\pi$. A change of sign needs an extra phase larger than a fixed $\delta>0$ or an original phase within $\delta$ of a band boundary. Taking $n\to\infty$ then $\delta\downarrow0$ makes this probability vanish. Thus $\liminf\mathrm{CHSH}>2.10$ even though $M=r+1\to\infty$.
+
+**What domination cannot do.** If $\psi$ has Schmidt rank $r$ across a cut, then $|\psi\rangle\langle\psi|\le r\sum_i\lambda_i|ii\rangle\langle ii|$. So $F_b\le r F'_b$ with $F'$ PPT across that cut. Even if the reference win rate were $3/4$, the bound $3r/4$ would say nothing once $r\ge2$. The next result shows that no argument of this kind can rule out constant entanglement for a fixed number of blocks.
 
 **Enough (PROVED).** Let $s\le0.005\,n^{1/4}$. Split Bob's qubits into $M$ blocks in a chain. With LOCC between blocks and at most $6\lceil\log_2(3200M)\rceil+3$ ebits across each cut, he reaches $\liminf\mathrm{CHSH}\ge2.05$. This holds for fixed $M$, and for $M\to\infty$ slowly.
 
@@ -297,25 +311,25 @@ $$\mathrm{CHSH}\le2+6\epsilon+o(1).$$
 
 For the cost, CIRCUIT uses three controlled reflections. For each one, pass a register of $\lceil\log_2q\rceil$ qubits along the chain adding rounded phases, apply the sign in the last block, and pass it back to uncompute. Sharing the selector qubit along the chain costs one more ebit per cut, undone by an $X$ measurement and a phase correction. $\square$
 
-So with $M\to\infty$ blocks, zero entanglement gives $K\to0$, and $O(\log M)$ ebits per cut give a fixed violation. Exact addition modulo the period needs only $\frac14\log_2n+O(1)$ qubits, so the need never exceeds $O(\min(\log M,\log n))$ per cut. We do not know whether $O(1)$ ebits per cut suffice as $M\to\infty$.
+At $s=c_0n^{1/4}$ with $0<c_0\le0.005$, take $M$ balanced blocks with $M\to\infty$ slowly. Then zero entanglement gives $K\to0$ and $O(\log M)$ ebits per cut give a fixed violation. Exact addition modulo the period needs only $\frac14\log_2n+O(1)$ qubits, so the need never exceeds $O(\min(\log M,\log n))$ per cut. We do not know whether $O(1)$ ebits per cut suffice as $M\to\infty$.
 
 ## 5. All-to-all gates, and feedback
 
 **No feedback.** The bound $2^d\ge cn$ is *not* immediate, and we do not claim it. Light-cone blocks overlap, and an output bit need not see most of the inputs, since the outputs are combined classically. What we prove is $2^{10d}\gtrsim\sqrt n/\ln n$, with few ancillas. This has the right order. CIRCUIT's reflections need only a coherent Hamming weight in a register, which has unitary depth $O(\log n)$ with $o(n)$ clean ancillas ([Zi, Yuan, Nie and Zhang, 2608.04627](https://arxiv.org/abs/2608.04627), Corollary 3.2). (The logarithmic-depth circuits of [Rethinasamy, LaBorde and Wilde, 2404.07151](https://arxiv.org/abs/2404.07151) are a different thing. They project onto a Hamming weight and use qubit resets.) The upper bound uses more ancillas than our lower bound allows. So the two do not strictly meet.
 
-**With feedback (KNOWN circuits).** Zi et al. compute the Hamming weight coherently in constant depth on a two-dimensional nearest-neighbour grid, given mid-circuit measurement, nonlocal classical feedback and $O(n^{1+\varepsilon}\,\mathrm{polylog}\,n)$ ancillas (their Cor. 4.18). [Buhrman, Folkertsma, Loff and Neumann, 2307.14840](https://arxiv.org/abs/2307.14840) place fan-out, Hamming weight and threshold gates in a similar constant-depth model. CIRCUIT uses a fixed number of reflections. Each one is a controlled basis change, a Hamming weight, a comparison of an $O(\log n)$-bit register, a sign, and the reverse. All of these are in that model. So constant quantum depth suffices for SPIN's violation, by combining known circuits. We have not written the combined circuit out.
+**With feedback (KNOWN circuits).** Zi et al. compute the Hamming weight coherently in constant depth on a two-dimensional nearest-neighbour grid, given mid-circuit measurement, nonlocal classical feedback and $O(n^{1+\varepsilon}\,\mathrm{polylog}\,n)$ ancillas (their Cor. 4.18). [Buhrman, Folkertsma, Loff and Neumann, 2307.14840](https://arxiv.org/abs/2307.14840) place fan-out, Hamming weight and threshold gates in a similar constant-depth model. CIRCUIT uses a fixed number of reflections. Each one is a controlled basis change, a Hamming weight, a comparison of an $O(\log n)$-bit register, a sign, and the reverse. All of these are in that model. We expect their combination to give constant quantum depth for SPIN's violation. We have yet to write out and check the combined circuit.
 
 Three costs are not in "constant quantum depth". The classical controller itself needs logarithmic depth (it is an NC¹ circuit) and must reach the whole device. There is a constant number of measurement rounds. The ancillas number at least $n^{1+\varepsilon}$.
 
-In that setting the scarce resource is entanglement across cuts, as in section 4, and not depth.
+Section 4 treats the separate question of entanglement across cuts.
 
 | Hardware | Can it do the collective measurement? |
 |---|---|
 | Line, no feedback, few ancillas | Not below depth of order $n/\ln^2n$ |
 | Square grid, no feedback, few ancillas | Not below $\sqrt n/\ln n$. With $O(\log^2n)$ ancillas, $O(\sqrt n)$ is enough, up to the counter arithmetic |
 | All-to-all, no feedback, few ancillas | Not below about $\frac1{20}\log_2n$ |
-| Square grid, $n^{1+\varepsilon}$ ancillas, nonlocal feedback | Yes, constant quantum depth |
-| Separate modules | Needs entanglement between modules. $O(\log M)$ ebits per cut is enough |
+| Square grid, $n^{1+\varepsilon}$ ancillas, nonlocal feedback | Proposed constant quantum depth |
+| Separate modules | With largest size $o(n)$ and fixed $c_0>0$, a persistent violation requires entanglement between modules. For balanced modules, $M\to\infty$ slowly and $0<c_0\le0.005$, $O(\log M)$ ebits per cut suffice. |
 
 For the grid upper bound, $O(\log^2n)$ ancillas is within our allowance $o(\sqrt M)$ until $d$ is close to $\sqrt n/\ln^2n$. So on a grid the upper and lower bounds differ only by logarithms.
 

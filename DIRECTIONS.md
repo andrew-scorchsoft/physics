@@ -101,6 +101,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D151 · Can a detector use several local matter observables to cancel its pair source?](#d151) | Idea | Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included? |
 | Not yet | [D152 · Can the moving-band threshold survive a regulator with no hard edge?](#d152) | Done | Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff? |
 | Not yet | [D153 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](#d153) | Done | At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls? |
+| Not yet | [D154 · What can finite stretches of a horizon test about Einstein's equation?](#d154) | Done | Can finite affine records, without access to pointwise null projections or shorter and shorter probes, control the averaged Einstein defect up to one constant? Which optical data and windows are sufficient? |
+| Not yet | [D155 · When do observer limits come from missing information and when from the cost of processing it?](#d155) | Done | Can one give a finite test that separates indistinguishability, sample budget and processing cost across finite horizon records, noisy Bell counts and random web fluctuations? |
+| Not yet | [D156 · How far past a target must a single ramp see?](#d156) | Idea | For conserved tensors bounded by Q and a single ramp of length L tested to ε through a strip of N extra lengths, what is the optimal decay of the boundary uncertainty in a fixed interior mean? |
+| Not yet | [D157 · How many finite light segments are needed for a time-dependent field?](#d157) | Idea | For unit-bounded Lipschitz conserved tensors on a flat laboratory, what deterministic query rate controls a fixed four-ball mean modulo the metric from two-length rays in nine fixed directions? |
+| Not yet | [D158 · Can a finite random sample of web measurements reveal the noise floor?](#d158) | Idea | In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors? |
 | Not yet | [D159 · How fast must a physical form factor decay for the receiver bound?](#d159) | Idea | Does R360 survive a multiplier (1+|k/Λ|²)^(−α/2) down to the threshold for finite energy of the evolution? Keep the free dynamics unchanged. |
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
 | Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
@@ -1106,11 +1111,11 @@ At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointl
 
 Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter?
 
-- **Why it matters:** Feedback makes constant depth possible, and Clifford strategies never work. The answer says whether real-time classical control is a genuine resource here.
+- **Why it matters:** Feedback may permit constant depth. F06 rules out Clifford measurements without feedback for the two perpendicular axes in Lemma S. The answer says whether real-time classical control is a genuine resource here.
 - **First step:** Study non-Clifford rotations whose signs are randomised by teleportation by-products. Try to prove a frame obstruction, or build a protocol that tolerates the random signs.
 - **What would kill it:** An explicit low-depth protocol, or a proof covering random-sign non-Clifford layers.
 - **Grows from:** [R296](RESULTS.md#r296)
-- **What we saw:** Without feedback a non-Clifford rotation after teleportation acquires a random, known sign of its angle. Every Clifford strategy has an exact local model.
+- **What we saw:** Without feedback a non-Clifford rotation after teleportation acquires a random, known sign of its angle. The exact local model for Clifford strategies requires the assumptions of F06 Lemma S.
 - **Closest published work:** Zi et al. on constant-depth Hamming weight circuits with feedback. Rethinasamy, LaBorde and Wilde 2404.07151 use resets. Searched: 27 December 2026, short search only.
 - **Working notes:** [explorations/bell-settings/observers/REVIEW-SHALLOW.md](explorations/bell-settings/observers/REVIEW-SHALLOW.md)
 
@@ -1340,7 +1345,7 @@ Scatter points at random in spacetime, with no preferred frame, and put a quantu
 - **Why it matters:** The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum.
 - **First step:** Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work.
 - **What would kill it:** It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions.
-- **How it ended:** In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand.
+- **How it ended:** In flat space, no. No state is finite at each point and the same everywhere and at all times, for any non-zero web-only rule of G33 (R308, R311). In four dimensions with the usual rule, the noise floor for a fixed smooth compact profile grows linearly in slab duration after averaging over position (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand.
 - **Grows from:** [R100](RESULTS.md#r100)
 - **What we saw:** The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps.
 - **Closest published work:** Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened.
@@ -1424,6 +1429,83 @@ At exp(y) proportional to √log Λ, can the reference-sensitive error tend to z
 - **What we saw:** The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance.
 - **Closest published work:** Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics. Searched: 28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases.
 - **Working notes:** [explorations/joining-up/d153](explorations/joining-up/d153)
+
+<a id="d154"></a>
+### D154 · What can finite stretches of a horizon test about Einstein's equation?
+
+**Not scored yet · Done**
+
+Can finite affine records, without access to pointwise null projections or shorter and shorter probes, control the averaged Einstein defect up to one constant? Which optical data and windows are sufficient?
+
+- **Why it matters:** An emergent dynamics model could pass an infinitesimal balance test yet give different answers at its physical resolution, or vice versa.
+- **First step:** Separate finite optical bias, loss in the affine average and conservation of the inferred tensor. Test signed travelling modes before claiming an inverse.
+- **What would kill it:** Find conserved invisible modes or unresolved optical terms. Reject estimates that need shrinking segments or unmeasured derivatives of the noise.
+- **How it ended:** R356–357. A single finite ramp can miss a conserved pressure exactly on a patch. With lengths L and 2L the averaged defect is controlled up to one constant with sharp order ε[1+log(R/r)+L/r].
+- **Grows from:** [D138](DIRECTIONS.md#d138), [R328](RESULTS.md#r328)
+- **What we saw:** R328 starts with pointwise leading coefficients and explicitly leaves their extraction and instrumental averaging separate.
+- **Closest published work:** R328 and its prior search cover trace drift, directional sampling and exact optical balance. The records search compares weighted ray transforms and local multi-window inversion. Searched: 28 December 2026. See records/PRIOR.md for the screen and follow-up search on the final guarantee.
+- **Working notes:** [explorations/horizon-information/records/README.md](explorations/horizon-information/records/README.md)
+
+<a id="d155"></a>
+### D155 · When do observer limits come from missing information and when from the cost of processing it?
+
+**Not scored yet · Done**
+
+Can one give a finite test that separates indistinguishability, sample budget and processing cost across finite horizon records, noisy Bell counts and random web fluctuations?
+
+- **Why it matters:** Predictions for a measurement are useful only if the observer can extract a distinction from the recorded data. A growing variance alone may not buy a detectable effect.
+- **First step:** Audit the source claims in F05, F06 and G33. Use G10 as a control for computational certification. Test finite observations in D154 against the limits that survive arbitrary post-processing.
+- **What would kill it:** Reject a common threshold if the targets, permitted measurement channels or available states differ. A variance bound by itself need not provide a finite test.
+- **How it ended:** R358–359. A stationary sampling problem has matching deterministic bounds. Two finite Bell protocols pass, including a separate-measurement control. The review found scope errors in G33 and F06, corrected in versions 3 and 2. The G10 main certificate reproduced.
+- **Grows from:** [D122](DIRECTIONS.md#d122), [G33](PAPERS.md#g33), [F05](PAPERS.md#f05), [F06](PAPERS.md#f06), [D154](DIRECTIONS.md#d154)
+- **What we saw:** Andrew suggested testing finite information and finite computation separately, and checking which source results can support the comparison.
+- **Closest published work:** D122 already breaks a universal commutator rule. Measurement-restricted bias and statistical testing are established tools, compared in records/PRIOR.md. Searched: 28 December 2026. Repository screen of D122, the Bell counter work, the random web proof, G10 and R328. Prior comparison and second search in records/PRIOR.md.
+- **Working notes:** [explorations/horizon-information/records/README.md](explorations/horizon-information/records/README.md)
+
+<a id="d156"></a>
+### D156 · How far past a target must a single ramp see?
+
+**Not scored yet · Idea**
+
+For conserved tensors bounded by Q and a single ramp of length L tested to ε through a strip of N extra lengths, what is the optimal decay of the boundary uncertainty in a fixed interior mean?
+
+- **Why it matters:** This would tell an observer when moving one instrument can replace changing its weighting.
+- **First step:** Compare the delay equation for homogeneous pressure to the Neumann tail in INDEPENDENT.md. Separate the zero-data exponent from amplification of measurement noise.
+- **What would kill it:** A bound for homogeneous pressure alone cannot settle the tensor upper estimate. Check existing renewal and finite convolution estimates before trying a new inverse.
+- **Grows from:** [R356](RESULTS.md#r356), [R357](RESULTS.md#r357)
+- **What we saw:** The invisible complex root and the factor 2^(-N) in the sufficient bound give different rates.
+- **Closest published work:** The local convolution literature in records/PRIOR.md. No assertion of a new scalar renewal problem. Searched: 28 December 2026. Targeted searches on weighted moving averages, finite strip renewal rates, transform inversion and the characteristic roots. Refresh the renewal comparison before proof.
+- **Working notes:** [explorations/horizon-information/records/INDEPENDENT.md](explorations/horizon-information/records/INDEPENDENT.md)
+
+<a id="d157"></a>
+### D157 · How many finite light segments are needed for a time-dependent field?
+
+**Not scored yet · Idea**
+
+For unit-bounded Lipschitz conserved tensors on a flat laboratory, what deterministic query rate controls a fixed four-ball mean modulo the metric from two-length rays in nine fixed directions?
+
+- **Why it matters:** A four-dimensional grid may be wasteful if a line measurement already integrates one coordinate.
+- **First step:** Compare direct integration along a foliation with a lower bound from divergence-free examples. Fix the noise and ball before optimising.
+- **What would kill it:** Reject examples where conservation forces the target integral to vanish, or where the estimator needs queries outside the laboratory.
+- **Grows from:** [R357](RESULTS.md#r357), [R358](RESULTS.md#r358)
+- **What we saw:** The stationary cube rate and the sufficient Lipschitz grid rate differ. The targets and regularity hypotheses also differ.
+- **Closest published work:** The adaptive integration precedents in records/PRIOR.md concern other measurement sets. Searched: 28 December 2026. Line queries, optimal integration of Lipschitz functions, ray measurements and quadrature. No matching tensor estimate located.
+- **Working notes:** [explorations/horizon-information/records/SAMPLES.md](explorations/horizon-information/records/SAMPLES.md)
+
+<a id="d158"></a>
+### D158 · Can a finite random sample of web measurements reveal the noise floor?
+
+**Not scored yet · Idea**
+
+In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors?
+
+- **Why it matters:** The growth of an average does not yet tell a finite observer what can be detected.
+- **First step:** Start with Gaussian states, a fixed compact real profile and independent preparations. Bound the fraction of useful centres before counting repetitions. Keep web and state randomness separate.
+- **What would kill it:** Test concentration of the full variance on rare centres, the finite-list construction in G33 and mixtures with rare displacements.
+- **Grows from:** [R314](RESULTS.md#r314), [D155](DIRECTIONS.md#d155)
+- **What we saw:** The G33 infimum grows while any one selected average can stay quiet. The order of state choice and random choice of position matters.
+- **Closest published work:** G33 Theorem 5 and Proposition 6, plus the finite displacement example in the D155 review. Searched: 28 December 2026. Causal set fields, smeared variance, finite detector statistics and local quantum field measurements. No such finite error guarantee found in that screen.
+- **Working notes:** [explorations/horizon-information/records/G33.md](explorations/horizon-information/records/G33.md)
 
 <a id="d159"></a>
 ### D159 · How fast must a physical form factor decay for the receiver bound?

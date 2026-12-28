@@ -2782,6 +2782,28 @@ paper_note = "Corollary of the two estimates. Revisit if both mechanisms can be 
 notes = "explorations/joining-up/d148/COMPARISON.md"
 
 [[find]]
+id = "N197"
+title = "One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation."
+use = "Researchers testing a predicted geometric response can price finite resolution separately from the loss in recovering the trace."
+size = "small"
+results = ["R357"]
+closest = "R328 assumes pointwise data. Scalar two-window identities and trace control have clear precedents. Weighted tensor ray results in the prior comparison use different data."
+ours = "We found no earlier example of this combined sharp-order guarantee for conserved tensors from translated, finite affine ramps with one fitted constant. No priority claim for the component methods."
+search = "full"
+searched = "28 December 2026. See records/PRIOR.md for the literature screen, limitations and follow-up on the final bound, including momentum transforms, local inversion, pressure and sampling."
+paper = "maybe"
+paper_note = "Join to R328 if the optical measurements can be justified for a physical response model. Keep as a research note meanwhile."
+notes = "explorations/horizon-information/records/README.md"
+
+[[skip]]
+result = "R358"
+why = "Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison."
+
+[[skip]]
+result = "R359"
+why = "A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate."
+
+[[find]]
 id = "N198"
 title = "The pair threshold survives smooth resolution"
 size = "useful"

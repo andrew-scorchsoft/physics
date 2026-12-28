@@ -653,9 +653,12 @@ If spacetime is a random web of points that obeys relativity, can empty space on
 
 **Verdict:** Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe.
 
+- **Results:** [R308](RESULTS.md#r308), [R309](RESULTS.md#r309), [R310](RESULTS.md#r310), [R311](RESULTS.md#r311), [R314](RESULTS.md#r314), [R315](RESULTS.md#r315)
 - **What it leaves open:** Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?
-- **AI used:** Claude, with parallel agents for proofs, searches, simulations and checks
-- **Checks so far:** A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it.
+- **AI used:** Claude and OpenAI Codex
+  - Claude: initial arguments, searches, simulations, manuscript and earlier reviews
+  - OpenAI Codex: reviewed version 2, revised the compactness lemma and scope, rebuilt version 3 and separately checked the changes
+- **Checks so far:** Full manuscript review followed by separate inspection of version 3 repairs, including the corrected subsequence and weighted variance infimum. See D155. No rerun of large web simulations. Two 1988 notes were inaccessible. No specialist review.
 
 <a id="f05"></a>
 ## F05 · How precisely must one count to see a Bell violation?
@@ -670,6 +673,7 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 - **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
 - **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
 - **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
+  - OpenAI Codex: original proofs and checks, then a final read and replay of the finite examples and circuit effects
 - **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
 
 <a id="f06"></a>
@@ -684,8 +688,10 @@ One lab sees a single noisy count from many perfect Bell pairs. If the other lab
 - **Builds on:** [F05](PAPERS.md#f05)
 - **Results:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
 - **What it leaves open:** Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?
-- **AI used:** Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees
-- **Checks so far:** Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant.
+- **AI used:** Claude Code and OpenAI Codex
+  - Claude: original searches, derivations, manuscript and reviews
+  - OpenAI Codex: final read and revision 2 corrections with a separate check of changed steps
+- **Checks so far:** Theorem 1 had two independent checks. A fresh read found errors in secondary statements. Revision 2 corrects the block and noise hypotheses, filter conditioning, phase units and parity remarks. Changed steps checked separately. Earlier reservations about the two-halves model and large circuit proof remain. No specialist review.
 
 <a id="g32"></a>
 ## G32 · How much charge keeps a driven universe smooth?
