@@ -1,0 +1,79 @@
+## Lowest charge that gets through, Delta = 6 and 7
+
+Added in a further follow-up, zero temperature. q_c(a) is the charge at the fold at fixed amplitude a. All NUMERICAL unless marked. The same agent and the same equations as before, and nobody has refereed it.
+
+### Short answer
+
+| case | maximum of q_c/q_W | at a | above 1? |
+|---|---|---|---|
+| Delta = 6, summed field from field.json | 1.001784, error 0.000005 | 1.0001, error 0.0005 | yes, by 0.0018 |
+| Delta = 7, mu = a (1+r^2)^(-4) | 1.002184, error 0.000005 | 7.375, error 0.001 | yes, by 0.0022 |
+
+- At exactly q_W with the Delta = 6 field, the branch from the onset (a = 0.91941) folds, at a = 0.99115, error 0.00003. It does not get past.
+- The errors are my judgement from the spread between grids, boxes and two coordinate systems. They are hundreds of times smaller than the distance from 1.
+
+### What I had already seen
+
+- I read field.json and nothing else in that folder. I had seen no numbers for that field.
+- For Delta = 6 with (1+r^2)^(-4) I already knew my own result that there is no fold at q_W. So the sign for the new field was not something I could guess from it.
+- For Delta = 7 I already knew my own result that the branch folds at q_W, at a = 7.315. That means the maximum had to be above 1, so only its size and position were blind.
+
+### Delta = 6, q_c/q_W by grid
+
+Size is angular by radial points. "Wide box" runs from ln r = -6 to 10. The others run from -5 to 8.
+
+| a | 35 to 38 by 110 to 124 | wide box, 41 to 44 by 133 to 151 | 49 to 54 by 156 to 177 | peak K at the fold |
+|---|---|---|---|---|
+| 0.9908 | | | 0.9998652 | 9.34e3 |
+| 0.99115 | | 1.0000056 | 1.0000029 | 9.55e3 |
+| 0.991161 | 0.9999981 | | | 9.53e3 |
+| 0.9915 | | | 1.0001354 | 9.76e3 |
+| 0.995 | 1.0011767 | | | 1.23e4 |
+| 0.997 | | | 1.0015540 | 1.46e4 |
+| 0.9985 | | 1.0017211 | 1.0017206 | 1.69e4 |
+| 1.000 | 1.0017841 | 1.0017842 | 1.0017842 | 2.02e4 |
+| 1.0015 | | | 1.0017349 | 2.50e4 |
+| 1.005 | 1.0011218 | | | 4.69e4 |
+
+- A parabola through the three finest points nearest the top gives 1.0017844 at a = 1.0001.
+- **Second coordinate system.** I solved a = 1 again on the hyperbolic disc centred on the core, and found the fold there: 1.0017775 on 75x44 and 1.0017841 on 100x60. The start came from the first solution, but the equations were solved again to convergence.
+- **Runs at fixed charge.** At 1.0015 the branch folds just above a = 0.9966. At 1.0021 it rises at every step, past the peak in K (about 1.4e4 near a = 1.00), to a = 1.322, where I stopped it with the redshift at 0.017 and still falling. So there is no second fold in between at that charge.
+- At exactly q_W, past the fold, a falls to 0.958 with K rising to 1.1e5. I stopped there.
+
+### Resolving the field
+
+- I used the coefficients as stored, in double precision. They cancel to about one part in 100 in the far tail, so rounding is harmless.
+- Spacing in ln r on the middle column is 0.18 at r = 0.18, 0.04 at 1, 0.12 at 8 and 0.28 at 64. The narrow terms are smooth on that scale.
+- The worst error in reading r mu back between grid points is 1e-3 on the coarse grid and 2e-4 on the fine one, against a peak of 1.74. It is in the tail, at r of about 50 to 80. That fivefold change moves q_c by less than 1e-6 at a = 1.
+
+### Delta = 7, q_c/q_W by grid
+
+Box from ln r = -4 to 7.
+
+| a | 35 to 42 by 104 to 133 | 55 to 56 by 173 to 177 | peak K at the fold |
+|---|---|---|---|
+| 7.314365 | 0.9999750 | | 9.7e3 |
+| 7.330 | 1.0009457 | | 1.15e4 |
+| 7.350 | 1.0017852 | | 1.49e4 |
+| 7.360 | 1.0020352 | | 1.76e4 |
+| 7.367 | | 1.0021416 | 2.01e4 |
+| 7.370 | 1.0021669 | | 2.14e4 |
+| 7.3725 | 1.0021797 | 1.0021801 | 2.28e4 |
+| 7.375 | 1.0021841 | 1.0021841 | 2.42e4 |
+| 7.3775 | 1.0021795 | 1.0021792 | 2.59e4 |
+| 7.380 | 1.0021655 | | 2.76e4 |
+| 7.390 | 1.0020105 | | 3.84e4 |
+| 7.400 | 1.0016840 | | 5.53e4 |
+
+- Parabolas give 1.0021841 on both grids, at a = 7.3750 and 7.3749.
+- The disc gives 1.0021846 at a = 7.375, on its 75x44 grid only.
+- At 1.0018 the branch folds near a = 7.350. At 1.0026 it rises at every step to a = 8.91, where I stopped it.
+
+### Checks and limits
+
+- The scalar has one sign at every fold listed. The gauge-condition error is 4e-6 or less on the first coordinate system. On the disc it is larger: 8e-4 on the fine grid, 3e-3 and 1e-2 on the coarse ones.
+- On the finest folds at the two maxima, the independent trace of Einstein's equations holds to about 1e-4 of the curvature.
+- "Maximum" means the highest q_c on the fold line joined to the onset, over the a I covered. The two runs just above it found no other fold up to a = 1.32 and 8.91. I have not shown that nothing happens beyond.
+- I did not follow either passing branch to its end.
+- Process note: I again picked out some of my own jobs by a search on their command line and then stopped the numbers that search returned, instead of using numbers I had written down. All were mine. One of my own jobs was killed when memory ran out, because I had left a paused one holding 4.6 GB. My fine runs used up to about 4.7 GB each, and short checks sometimes made a third process.
+

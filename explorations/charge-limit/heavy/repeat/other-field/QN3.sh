@@ -1,0 +1,1 @@
+for q in 1.05 1.02 1.20; do python3 run.py N3_$q 8 $q "kw={'n':3.,'s1':10.,'sc':1.2,'L':1.,'ns':80,'sP':.8},res=.8,nmax=16,amax=6.5,dlim=.8,cut=.4,knot=3.,K_max=2e5,av=[3.,3.4,3.6]" > N3_$q.log 2>&1; done

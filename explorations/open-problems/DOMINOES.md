@@ -56,7 +56,7 @@ Gravity's sum over histories should never give a negative probability. A recent 
 
 **Value 0.4 · reach 0.6 · our chance 3 out of 5 · we're on it**
 
-We're on it now: [the notes](../charge-limit/README.md) and [what we predict](../charge-limit/PREDICTION-THROATS.md).
+The first half is done for static solutions: [G32](../../papers/gravity/gravity-32/README.md) finds that both rules matter, at different field strengths. Stability is still untested, and it could change what the end points mean. [The notes](../charge-limit/README.md).
 
 Find where static solutions stop for heavy and light particles, and decide whether the rule for small black holes or the rule for large flat ones sets the end point. Then check whether those solutions are stable.
 

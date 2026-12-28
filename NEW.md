@@ -20,6 +20,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
+| [N152](#n152) | The charge needed to keep space smooth misses the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N153](#n153) | Heavy particles run into an endless throat, up to the large black hole charge | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Useful to people in the field
 
@@ -127,6 +129,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N166](#n166) | Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs | ✅ Proved | 🔎 Full search | In [F06](PAPERS.md#f06) |
 | [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N163](#n163) | Why the charge needed sits near the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Small, but we found nobody who'd done it
 
@@ -181,6 +184,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N162](#n162) | Independent measurements on small blocks cannot rescue a noisy counter | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
 | [N169](#n169) | Two-setting Bell tests through a noisy counter have a finite critical constant | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N170](#n170) | Blocking the noisy Pauli test makes its evidence efficiently computable | 🔗 Conditional | 🔍 Light search | Maybe a paper |
+| [N154](#n154) | Two published families of charged stars end in endless throats | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N164](#n164) | A published coincidence about charged stars isn't exact | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -2292,6 +2298,82 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short note at most.
 - **The full record:** [R303](RESULTS.md#r303), [R304](RESULTS.md#r304)
 - **Working notes:** [explorations/bell-settings/scoring/EFFICIENT.md](explorations/bell-settings/scoring/EFFICIENT.md)
+
+<a id="n152"></a>
+### N152 · The charge needed to keep space smooth misses the weak gravity value
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People who quote the match as evidence for the weak gravity conjecture. They'd have to explain a near miss, not an equality.
+- **Closest earlier work:** Crisford, Horowitz and Santos (1709.07880) found the match. Horowitz and Santos (1901.11096) see solutions turn back only when a dilaton is added.
+- **What we add:** We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md.
+- **Paper:** Results 1 and 2.
+- **Who might want to know:** The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids.
+- **The full record:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272)
+
+<a id="n153"></a>
+### N153 · Heavy particles run into an endless throat, up to the large black hole charge
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People deciding which version of the weak gravity rule makes sense in a universe with an edge, and anyone solving for charged stars there.
+- **Closest earlier work:** The two charge conditions and their crossing are published (0901.1160, 1509.01647, 2503.05862). Stars that end in a throat are known in other models (1301.2452, 1309.2911, 2610.27246).
+- **What we add:** We found no earlier example of this range of charges for heavy particles, of what sets the throat's size, or of either under a localised edge field.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md.
+- **Paper:** Result 3 and Section 4.
+- **The full record:** [R273](RESULTS.md#r273), [R274](RESULTS.md#r274)
+
+<a id="n154"></a>
+### N154 · Two published families of charged stars end in endless throats
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** Authors who map charged stars. It says where a curve goes after it seems to stop.
+- **Closest earlier work:** 2007.15017 has a branch with a finite largest mass in another model. 2209.07978 shows throat-like stars at a smaller charge.
+- **What we add:** We found no earlier explanation of these two curves.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md.
+- **Paper:** Section 5.
+- **Who might want to know:** The authors of 1209.2378 and 2209.07978. Neither paper calls its curve a puzzle, so it isn't worth an email on its own.
+- **The full record:** [R275](RESULTS.md#r275), [R276](RESULTS.md#r276)
+
+<a id="n163"></a>
+### N163 · Why the charge needed sits near the weak gravity value
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People asking why hidden singularities and weak gravity seem linked. It's a partial answer to the question that Horowitz and Santos call the main open problem of their paper.
+- **Closest earlier work:** 1709.07880 suggests small charged black holes as the reason, and 1412.1830 has the hovering condition. 1712.02668 has the equation with no cosmological constant.
+- **What we add:** We found no earlier example of the rule that the trap adds up to 3 for any edge field, or of an estimate of the gap.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/why-close/PRIOR-WORK.md. One 2018 set of talk slides wouldn't download, and three older papers weren't read.
+- **Paper:** Section 7.
+- **The full record:** [R292](RESULTS.md#r292), [R293](RESULTS.md#r293)
+
+<a id="n164"></a>
+### N164 · A published coincidence about charged stars isn't exact
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** Specialists in charged stars and hairy black holes in anti-de Sitter space. It settles whether 32/3 needs an explanation.
+- **Closest earlier work:** 1112.4447 reports the match and says that it may only be close. 1301.2452 has the true value in other units. 1112.3979 has both charges for four dimensions.
+- **What we add:** We found no earlier comparison showing that 32/3 fails, and no earlier heavy-particle law for the gap.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/why-close/star-coincidence/REPORT.md and its referee's report.
+- **Weak point:** What looks like the same value was already in print in other units (1301.2452), with a conversion we had to infer. The heavy expansion is formal, not rigorous.
+- **Paper:** Section 7. The 1 + c/Δ law could carry a short note of its own.
+- **The full record:** [R294](RESULTS.md#r294)
+
+<a id="n165"></a>
+### N165 · Steady gravity and electric fields can't hold a charge still, even with dark energy
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who study charged particles near black holes, and static solutions with a cosmological constant.
+- **Closest earlier work:** 1712.02668, equation 23, for charge equal to mass and no cosmological constant. Rauch 2014 for the instability step. 1809.04616 for round black holes.
+- **What we add:** We found no earlier example of the general statement or of the minimum drift rate.
+- **What we searched:** 27 December 2026. See explorations/no-levitation/REPORT.md. Bonnor 1993 and Stuchlik and Hledik 2001 weren't read in full.
+- **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
+- **Paper:** A short note at most, after reading the papers we couldn't open.
+- **The full record:** [R295](RESULTS.md#r295)
 
 ## What we left out, and why
 

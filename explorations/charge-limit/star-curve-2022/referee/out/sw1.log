@@ -1,0 +1,60 @@
+Traceback (most recent call last):
+  File "./code/t9.py", line 5, in <module>
+    trace(C,X,p0=p0,stop=lambda o:o['Nmin']<1e-14 or o['psi0']>float(sys.argv[3]),out=f'../out/g{e}_{n}.pkl',nmax=1500,tmax=float(sys.argv[2]),dsmax=.15,verb=10,hmax=1)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./code/btrace.py", line 8, in trace
+    if t is None: t=C.tangent(X,p0=p0)
+                    ~~~~~~~~~^^^^^^^^^
+  File "./code/cont.py", line 40, in tangent
+    F,J=S.P.res(X,True)
+        ~~~~~~~^^^^^^^^
+  File "./code/bs.py", line 38, in res
+    Y,L,e=S.split(X);n=S.n;ds=np.diff(S.s);h=L*ds
+          ~~~~~~~^^^
+  File "./code/bs.py", line 36, in split
+    def split(S,X): return X[:-2].reshape(S.n+1,7).T,X[-2],X[-1]
+                           ~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "./code/t9.py", line 5, in <module>
+    trace(C,X,p0=p0,stop=lambda o:o['Nmin']<1e-14 or o['psi0']>float(sys.argv[3]),out=f'../out/g{e}_{n}.pkl',nmax=1500,tmax=float(sys.argv[2]),dsmax=.15,verb=10,hmax=1)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./code/btrace.py", line 8, in trace
+    if t is None: t=C.tangent(X,p0=p0)
+                    ~~~~~~~~~^^^^^^^^^
+  File "./code/cont.py", line 40, in tangent
+    F,J=S.P.res(X,True)
+        ~~~~~~~^^^^^^^^
+  File "./code/bs.py", line 38, in res
+    Y,L,e=S.split(X);n=S.n;ds=np.diff(S.s);h=L*ds
+          ~~~~~~~^^^
+  File "./code/bs.py", line 36, in split
+    def split(S,X): return X[:-2].reshape(S.n+1,7).T,X[-2],X[-1]
+                           ~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "./code/t9.py", line 5, in <module>
+    trace(C,X,p0=p0,stop=lambda o:o['Nmin']<1e-14 or o['psi0']>float(sys.argv[3]),out=f'../out/g{e}_{n}.pkl',nmax=1500,tmax=float(sys.argv[2]),dsmax=.15,verb=10,hmax=1)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./code/btrace.py", line 8, in trace
+    if t is None: t=C.tangent(X,p0=p0)
+                    ~~~~~~~~~^^^^^^^^^
+  File "./code/cont.py", line 40, in tangent
+    F,J=S.P.res(X,True)
+        ~~~~~~~^^^^^^^^
+  File "./code/bs.py", line 38, in res
+    Y,L,e=S.split(X);n=S.n;ds=np.diff(S.s);h=L*ds
+          ~~~~~~~^^^
+  File "./code/bs.py", line 36, in split
+    def split(S,X): return X[:-2].reshape(S.n+1,7).T,X[-2],X[-1]
+                           ~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+0.417 0 psi0=0.5 b0=1.411358 Om=1.387519 QN=1.376407 M=0.1928325 Nmin=1 rmin=2.669671e-06 lnh0=-0.1339397 L=14.31205 nod=0 ds=0.05
+0.417 10 psi0=1.749402 b0=1.563008 Om=1.328621 QN=6.473507 M=0.8791729 Nmin=0.6083262 rmin=1.551139 lnh0=-1.185817 L=15.12751 nod=0 ds=0.15
+0.417 20 psi0=3.00033 b0=6.356417 Om=1.24369 QN=3.724577 M=0.531616 Nmin=0.4856378 rmin=0.5463069 lnh0=-2.638368 L=15.1843 nod=0 ds=0.15
+0.417 30 psi0=3.632709 b0=15.91993 Om=1.254807 QN=3.871364 M=0.5500688 Nmin=0.4992339 rmin=0.1554836 lnh0=-3.534028 L=15.18369 nod=0 ds=0.15
+0.417 40 psi0=3.955854 b0=26.27047 Om=1.256584 QN=4.061928 M=0.5740014 Nmin=0.4963077 rmin=0.0842386 lnh0=-4.071977 L=15.21734 nod=0 ds=0.15
+0.417 50 psi0=4.155119 b0=36.78185 Om=1.256251 QN=4.105829 M=0.5795177 Nmin=0.4937188 rmin=0.0569765 lnh0=-4.422332 L=15.23018 nod=0 ds=0.15
+0.417 60 psi0=4.296514 b0=47.34089 Om=1.255663 QN=4.104465 M=0.5793464 Nmin=0.4917614 rmin=0.04277576 lnh0=-4.678335 L=15.23411 nod=0 ds=0.15
+0.417 70 psi0=4.405527 b0=57.91933 Om=1.255167 QN=4.091388 M=0.5777049 Nmin=0.4902444 rmin=0.03409852 lnh0=-4.879891 L=15.23467 nod=0 ds=0.15
+END 0.417 {'psi0': np.float64(4.405527329858958), 'b0': np.float64(57.91932572946685), 'Om': np.float64(1.2551671053853661), 'QN': np.float64(4.091388431284238), 'M': np.float64(0.5777048598313358), 'Nmin': np.float64(0.49024440310546724), 'rmin': np.float64(0.034098524958603646), 'lnh0': np.float64(-4.879890966051866), 'L': np.float64(15.234669444760204), 'nod': 0, 'wmin': np.float64(0.700174551883648)}

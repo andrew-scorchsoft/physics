@@ -1,0 +1,10 @@
+h_R2.6_N14.pkl R=2.6 a=25.12893 D=8 x_BF=1.125847 lam(BF)=-0.8541 x_c=1.1230154671673158 nu2(x_c)=0.03394
+h_R3_N14.pkl R=3 a=28.65837 D=8 x_BF=1.128968 lam(BF)=-0.8929 x_c=1.1239153591100892 nu2(x_c)=0.06069
+Traceback (most recent call last):
+  File "./bare/thc.py", line 12, in <module>
+    G,qf,a,zh=load(fn)
+              ~~~~^^^^
+  File "./bare/hv.py", line 456, in load
+    d=pickle.load(open(fn,'rb')); return build(**d['par']),d['q'],d['a'],d['zh']
+                  ~~~~^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'h_R3.5_N14.pkl'

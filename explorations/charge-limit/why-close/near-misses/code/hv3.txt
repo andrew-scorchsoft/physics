@@ -1,0 +1,5 @@
+d3 D 11.000 R2 ratio 1.006846 | Phi0*sqrtD 1.5932 (a-1)D 2.6459 (x-1)D 0.0753 res 3e-08
+d3 D 12.000 R2 ratio 1.006078 | Phi0*sqrtD 1.5967 (a-1)D 2.6294 (x-1)D 0.0729 res 4e-08
+d3 D 13.000 R2 ratio 1.005460 | Phi0*sqrtD 1.5996 (a-1)D 2.6146 (x-1)D 0.0710 res 9e-06
+d3 D 14.000 R2 ratio 1.004952 | Phi0*sqrtD 1.6021 (a-1)D 2.6014 (x-1)D 0.0693 res 2e-05
+3 15 fail ode
