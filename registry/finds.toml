@@ -2452,3 +2452,45 @@ searched = "27–28 December 2026. Tests adapt.md, refadapt.md, adaptfinal.md. C
 paper = "maybe"
 paper_note = "Keep as a note until the sign-only question is better understood."
 notes = "explorations/horizon-information/tests/adapt.md"
+
+[[find]]
+id = "N181"
+title = "A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient."
+use = "Scattering calculations can check their sign and energy accounting against a bound valid at arbitrarily late times."
+size = "useful"
+results = ["R326"]
+closest = "Kehrberger (6.4) and (6.15) give the moments. G34 gives the limiting comparison. Sun and Shu give the polynomial energy identity in a numerical setting."
+ours = "We found no earlier example of this explicit finite comparison or the polynomial enclosure for this scattering problem."
+search = "full"
+searched = "28 December 2026. Earlier work, arXiv, web and indexed GitHub and Zenodo results in laws/d135.md and constantcheck.md."
+paper = "G34"
+paper_note = "A proposed quantitative addition to G34. The reviewed PDF is unchanged."
+notes = "explorations/horizon-information/laws/d135.md"
+
+[[find]]
+id = "N182"
+title = "Unlabelled events reduce the sufficient number of horizon side labels."
+use = "Causal set simulations can keep the whole order and use a sparse independent sample of side marks."
+size = "useful"
+results = ["R327"]
+closest = "Barton et al. assume known sides. Sampling weights and correction of predicted labels are established methods. G31 gives the marked contrast."
+ours = "We found no earlier example of the two-pilot passive label bound for this angularly integrated expansion."
+search = "full"
+searched = "28 December 2026. See laws/d136.md, tests/p108.md and tests/lower.md for arXiv, web, recent and indexed repository searches. Access to some recent records was limited."
+paper = "G31"
+paper_note = "Follow-up proof for the G31 supplement. Await sharper bounds before rewriting the paper."
+notes = "explorations/horizon-information/laws/d136.md"
+
+[[find]]
+id = "N183"
+title = "How precisely do local null tests determine a common cosmological term?"
+use = "Researchers testing approximate horizon balance can distinguish an averaged geometric prediction from an unjustified pointwise one."
+size = "small"
+results = ["R328"]
+closest = "Jacobson gives the exact inference. Dymnikova gives the radial identity. Constantin, Chae and Wolf and spherical plasticity precede the static integral calculation. Trace estimates already imply logarithmic order."
+ours = "We found no earlier example of the full two-centre sharp comparison under normalised null tests. The method is an adaptation of known stress identities."
+search = "full"
+searched = "28 December 2026. Horizon thermodynamics, pressure, trace control, anisotropic vacuum and sharp plasticity bounds, including arXiv, web and repository searches. See laws/prior.md, refemerge.md and balancecheck.md."
+paper = "maybe"
+paper_note = "Keep as a note until a microscopic model supplies a specific error and resolution scale."
+notes = "explorations/horizon-information/laws/balance.md"

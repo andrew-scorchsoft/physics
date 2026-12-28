@@ -1,5 +1,7 @@
 # Can falling into a black hole look like cosmic expansion?
 
+**[Could gravity come from information?](laws/README.md)** · What local horizon tests can establish, with new bounds for finite pulses and missing labels.
+
 **[Short pulses and the cost of measuring trapping](tests/README.md)** · Gravity 34 and Gravity 31 supplement
 
 **[Plain-language guide](observers/START-HERE.md)** · [Final absorption, falling particles and causal order](observers/README.md) · [Fixed-energy and fixed-matter results](follow-up/README.md)

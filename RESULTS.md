@@ -322,6 +322,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R323](#r323) | For the short inputs the limiting deficit divided by d³ tends to κ times the squared mass-weighted moment divided by the fifth power of the limiting switch-off radius. One unit-radius linear problem gives 0 < κ < 3/160. The final deficit equals the escaping-ray energy integral. Either strict fraction ordering is possible, including between two positive strengths. | ✅ Proved | 👀 Read only | [G34](PAPERS.md#g34) |
 | [R324](#r324) | In uniformly smooth spherical slabs with all side marks the minimax mean squared error for the complementary expansion is of order ρ^(-(s−1)/(s+1)) at integer regularity s≥3. For s=3 the density cost to resolve margin m has order m^-4 at fixed small error. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tests/lower.md) |
 | [R325](#r325) | Exact recovery of every side mark from order and adaptive queries on a conformal Einstein cylinder costs order √ρ in expectation on the full window. Stopping at the slice changes this to order ρ^(3/4) with an attainable leading coefficient. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tests/refadapt.md) |
+| [R326](#r326) | A specified smooth spherical scalar input at duration 0.1 reduces the fraction absorbed under self-gravity by more than 4.4 × 10^-12 relative to the test field. The universal short-pulse coefficient lies strictly between 0.00410 and 0.0058. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/laws/d135.md) |
+| [R327](#r327) | At fixed small sign error and expansion margin m, total density of order m^-4 and independently revealed horizon label density of order m^(-8/3) suffice for the past-only spherical experiment with three bounded derivatives. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/laws/d136.md) |
+| [R328](#r328) | Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε). | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/laws/balance.md) |
 
 ## Details
 
@@ -3382,3 +3385,34 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone.
 - **Source:** [notes](explorations/horizon-information/tests/refadapt.md)
+
+<a id="r326"></a>
+### R326 · ✅ Proved
+
+**A specified smooth spherical scalar input at duration 0.1 reduces the fraction absorbed under self-gravity by more than 4.4 × 10^-12 relative to the test field. The universal short-pulse coefficient lies strictly between 0.00410 and 0.0058.**
+
+- **Why:** Keep the radial derivative sign on an escaping family and bound the test-field error in energy. Apply a quadratic polynomial to the generator in the limiting energy form and bound the accumulated penalty with rational arithmetic.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** G34 assumptions. The example uses a smoothed three-slope input. The guaranteed effect is small. No instrumental or astrophysical claim.
+- **Source:** [notes](explorations/horizon-information/laws/d135.md)
+
+<a id="r327"></a>
+### R327 · ✅ Proved
+
+**At fixed small sign error and expansion margin m, total density of order m^-4 and independently revealed horizon label density of order m^(-8/3) suffice for the past-only spherical experiment with three bounded derivatives.**
+
+- **Why:** Use two disjoint pilot samples with a fourfold intensity ratio. Their signed combination cancels the leading integrated error. Past-cone overlap controls the correlation left in the inferred side marks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known slice, Poisson intensity and full transitive order. Sign guarantee only. No calibrated constants or matching lower bound on labels.
+- **Source:** [notes](explorations/horizon-information/laws/d136.md)
+
+<a id="r328"></a>
+### R328 · ✅ Proved
+
+**Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε).**
+
+- **Why:** Conservation gives a scale derivative of the mean trace controlled by the anisotropic part. Two separated smooth radial stresses saturate the stationary range. A regular static metric realises the scale obstruction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived.
+- **Used in:** [D139](DIRECTIONS.md#d139)
+- **Source:** [notes](explorations/horizon-information/laws/balance.md)

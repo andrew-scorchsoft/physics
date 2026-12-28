@@ -133,6 +133,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N178](#n178) | Self-gravity can lower the final absorbed share of the same pulse. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
 | [N179](#n179) | Matching precision bounds for the other light front on a marked sphere. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N180](#n180) | Stopping observations at the slice changes the cost of exact horizon labels. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N181](#n181) | A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
+| [N182](#n182) | Unlabelled events reduce the sufficient number of horizon side labels. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 
 ## Small, but we found nobody who'd done it
 
@@ -190,6 +192,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N154](#n154) | Two published families of charged stars end in endless throats | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N164](#n164) | A published coincidence about charged stars isn't exact | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -2418,6 +2421,48 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep as a note until the sign-only question is better understood.
 - **The full record:** [R325](RESULTS.md#r325)
 - **Working notes:** [explorations/horizon-information/tests/adapt.md](explorations/horizon-information/tests/adapt.md)
+
+<a id="n181"></a>
+### N181 · A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient.
+
+✅ Proved · 🔎 Full search · In [G34](PAPERS.md#g34)
+
+- **Who could use it:** Scattering calculations can check their sign and energy accounting against a bound valid at arbitrarily late times.
+- **Closest earlier work:** Kehrberger (6.4) and (6.15) give the moments. G34 gives the limiting comparison. Sun and Shu give the polynomial energy identity in a numerical setting.
+- **What we add:** We found no earlier example of this explicit finite comparison or the polynomial enclosure for this scattering problem.
+- **What we searched:** 28 December 2026. Earlier work, arXiv, web and indexed GitHub and Zenodo results in laws/d135.md and constantcheck.md.
+- **Weak point:** G34 assumptions. The example uses a smoothed three-slope input. The guaranteed effect is small. No instrumental or astrophysical claim.
+- **Paper:** A proposed quantitative addition to G34. The reviewed PDF is unchanged.
+- **The full record:** [R326](RESULTS.md#r326)
+- **Working notes:** [explorations/horizon-information/laws/d135.md](explorations/horizon-information/laws/d135.md)
+
+<a id="n182"></a>
+### N182 · Unlabelled events reduce the sufficient number of horizon side labels.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal set simulations can keep the whole order and use a sparse independent sample of side marks.
+- **Closest earlier work:** Barton et al. assume known sides. Sampling weights and correction of predicted labels are established methods. G31 gives the marked contrast.
+- **What we add:** We found no earlier example of the two-pilot passive label bound for this angularly integrated expansion.
+- **What we searched:** 28 December 2026. See laws/d136.md, tests/p108.md and tests/lower.md for arXiv, web, recent and indexed repository searches. Access to some recent records was limited.
+- **Weak point:** Known slice, Poisson intensity and full transitive order. Sign guarantee only. No calibrated constants or matching lower bound on labels.
+- **Paper:** Follow-up proof for the G31 supplement. Await sharper bounds before rewriting the paper.
+- **The full record:** [R327](RESULTS.md#r327)
+- **Working notes:** [explorations/horizon-information/laws/d136.md](explorations/horizon-information/laws/d136.md)
+
+<a id="n183"></a>
+### N183 · How precisely do local null tests determine a common cosmological term?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing approximate horizon balance can distinguish an averaged geometric prediction from an unjustified pointwise one.
+- **Closest earlier work:** Jacobson gives the exact inference. Dymnikova gives the radial identity. Constantin, Chae and Wolf and spherical plasticity precede the static integral calculation. Trace estimates already imply logarithmic order.
+- **What we add:** We found no earlier example of the full two-centre sharp comparison under normalised null tests. The method is an adaptation of known stress identities.
+- **What we searched:** 28 December 2026. Horizon thermodynamics, pressure, trace control, anisotropic vacuum and sharp plasticity bounds, including arXiv, web and repository searches. See laws/prior.md, refemerge.md and balancecheck.md.
+- **Weak point:** Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived.
+- **Paper:** Keep as a note until a microscopic model supplies a specific error and resolution scale.
+- **The full record:** [R328](RESULTS.md#r328)
+- **Working notes:** [explorations/horizon-information/laws/balance.md](explorations/horizon-information/laws/balance.md)
 
 ## What we left out, and why
 
