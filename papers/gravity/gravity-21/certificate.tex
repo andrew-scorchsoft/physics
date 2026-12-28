@@ -91,3 +91,53 @@ Theorem~17 gives ratio error below $\epsilon_r/4$ at some fixed $X$. At that den
 Choose $\eta>0$ with $K_0\eta<m/4$ and $(K_2+(A^2+\epsilon_r)K_0)\eta<\epsilon_r m/4$, where $K_j\ge\|L_j\|_1$. With $n\ge2\log(10/p)/\eta^2$ independent pairs per setting, Hoeffding's inequality puts all five sample means $\widehat d_i$ within $\eta$ of $d_i$ except with probability at most $p$. Then $L_0\widehat d>m/4$ and the ratio has error below $\epsilon_r$. Use the divisor $\max(m/4,L_0\widehat d)$ and clip to $[0,A^2]$. The \src{REFCERT115}{rounding check} gives precision requirements.
 
 \take{The finite test can certify a proposed design without knowing the asymptotic constants. Exhaustive integration may be prohibitive. We have not computed a practical density.}
+
+\clearpage
+\section{What the time gaps reveal}\label{sec:gaps}
+\subsection{The ordinary variance separates the rows of Figure 7}
+
+Each row has six pulses and hence fifteen unordered pairs. Add the distances between the centres in each pair. With $S(C)=\sum_{d<e}(e-d)$ for offsets in $C$, the difference is
+\[
+ \Delta S=1+3\sqrt5+5\sqrt6-\sqrt2-3\sqrt3-5\sqrt7
+          =0.1165301\ldots
+\]
+The two rows agree in their first five powers. The absolute difference of two offsets probes something else.
+
+\defn{Theorem 19 (third correction).}
+Use Figure~7 in the original $x$ direction at $R=4$, with ordinary cubes, no displacement and gain one. In the logarithmic band let $K_C$ denote the centred variance divided by the exact homogeneous variance. The relative intensity on the hull is $1+b Q H_C(t-2)/X$, with fixed $b\ne0$ and $Q=4(z^2-y^2)$. Write $H=R+1$, $v=(R-1)/H$, $D=2\sqrt R$, $\gamma=D\lambda_*$, $\omega=1/(2\lambda_*^2)$ and $h=\varphi'$ for the individual pulse. Put
+\[
+ C_h=\frac{\gamma}{16}\left[
+ \frac{D^2}{H^3}\int\!\varphi^2\,ds\,|\nabla Q|^2
+ -\frac{3-v^2}{H}\int\! h^2\,ds\, Q^2\right].
+\]
+With transverse derivatives and the aperture law $d\nu=p^4\,dy\,dz/\int p^4$, the earlier inverse estimates give
+\[
+ \lim_{X\to\infty}X^3(K_{C_1}-K_{C_2})=
+ -\frac{b^4\gamma\omega}{2H}\,\Delta S\int |\nabla C_h|^2\,d\nu <0.
+\]
+The quartic part of $C_h$ is nonzero. The first row eventually gives the smaller variance.
+
+\defn{How the separation enters.}
+The \src{MARKS133}{full calculation} extends Theorem~16. Interchanging $y,z$ removes odd degrees. Retain the changes inside a visit through cubic degree and the random shifts through seven derivatives. Integrated eighth moments and the extra saving on the fourth visit coefficient leave $O(X^{-4})$ before taking limits. A connected group of four factors uses the entire third-order budget. Only at this point can the actual segment be replaced by its limit.
+
+A single occupied interval contributes equally in both rows. For two intervals with two factors apiece the ordering signs do not measure distance. A three-label minimum can span both, but its distance term leaves singleton integrals that vanish. The four-label minimum cannot link both later factors internally. The surviving link is the term $-|a-c|/2$ between two labels. Its distance part is $-(e-d)/(2H)$. Removing that link leaves the one-pulse response $C_h$ on each side. Summing its possible attachments differentiates each response in the transverse position. The step sum supplies $\gamma\omega$. The \src{REF133}{separate check} uses the unsplit minimum to check the sign and multiplicity.
+
+\take{Theorem~16 bounds all supported mixed views. This fixed view attains that order. The result concerns population variances. We have no finite onset for the sign.}
+
+\clearpage
+\subsection{The price of keeping just one number per sample}
+
+Theorem~18 gives a finite search. For the specific profile $32s(1-s^2)^{37}$, even the positivity of the intensity requires $X>109.8$ on the displaced $x$ hull. At $s=-0.115$, $x=2+5s/3$, $y=0$ and lab $z=3.494$ the point lies strictly between the windows with displacement one. The negative perturbation there exceeds $109.8/X$ in magnitude. Integer $X$ and $T=2^X$ force $\rho>3.95\times10^{194}$.
+
+\defn{A smaller test.}
+Change to $T=X=\rho=1$ and the convex mixtures of $f_j(s)=s(1-s^2)^j/4$ on $[-1,1]$, zero elsewhere, for $j=37,50$. In the \src{FINITE134}{finite calculation}, express both signed cosine contrasts as expectations under homogeneous sampling. At each setting let $g$ denote the relative intensity change on a common region in detector coordinates. Its integral is zero. Reversing time and the axial coordinate interchanges the cubes and leaves the reading unchanged. It flips $g$, so only even terms of the likelihood $\prod_i(1+g_i)$ are needed on each independent copy.
+
+The degree-$k$ terms are orthogonal with squared norm $(\int g^2)^k/k!$, by taking coefficients in the Poisson product formula. Here $\int g^2<1.2$. Keeping degrees through 20 in each copy bounds the error in either population contrast by $1.4\times10^{-9}$ for every mixture and frequency. The noise factor cancels as in Theorem~18. In \src{TRIAL134}{two numerical batches} at the two endpoints and frequency $2^{28}$ the scatter was far larger. We could not certify a positive denominator. Even if the margins hold, the particular Hoeffding prescription of Theorem~18 would require over $3.9\times10^{12}$ readings at error $0.002$ and 95\% confidence in this test.
+
+\defn{Theorem 20 (information loss under reversal).}
+At this same unit density and scale consider just $a f_{37}$ and $a f_{50}$, for known $0<a\le1$. Their squared durations $1/51$ and $3/205$ differ by more than $0.004$. Any procedure with absolute error at most $0.002$ and success probability at least $0.95$ on each needs a budget of more than $3.36/a^4$ ordinary readings, choosing adaptively among the five settings on fresh independent samples. Observing all points in a fixed subregion of the potential hull instead suffices with $\lceil24(1+a)/(0.00196a^2)\rceil$ samples.
+
+\defn{Why the powers differ.}
+The \src{COST134}{testing argument} mixes the signs independently on each draw. The likelihood second moment becomes $\cosh(a^2\int g^2)$ for the unscaled $g$. Its excess over one is fourth order. The endpoint cubes also exclude a nonzero reading with probability at least $2/\exp(1)$. Conditioning on eligibility gives the stated bound by total variation. The raw point likelihood retains the linear change, and the squared difference of the two square-root intensities is of order $a^2$. See the \src{REFCOST134}{checks} and \src{PRIOR-G21-FOLLOWUP}{prior comparisons}.
+
+\take{The lower bound allows noiseless readings. It leaves open what several views of the same points can recover. The upper bound for raw points treats just two alternatives.}
