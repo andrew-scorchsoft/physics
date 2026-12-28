@@ -9,7 +9,7 @@ f = lambda x: 1 - L*x**2/3
 zero = lambda e: sp.simplify(sp.expand(e)) == 0
 p = sp.Function("phi")(u)
 
-print("== the proof of Theorem 5")
+print("== the proof of Theorem 1 (Theorem 5 in version 1)")
 print("slide of R^2/f:", zero(sp.diff(R**2/f(R), R)*(-f(R)/2) + R/f(R)))
 print("Lemma 1, background:", zero(-(1 - L*R**2) + 3*f(R) - lam + mu))
 th = (2/r)*f(r)/f(R)                                    # expansion of the lower sheet, before the tilt term

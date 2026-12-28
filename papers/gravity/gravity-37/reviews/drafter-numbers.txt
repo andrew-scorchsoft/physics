@@ -1,4 +1,4 @@
-== the proof of Theorem 5
+== the proof of Theorem 1 (Theorem 5 in version 1)
 slide of R^2/f: True
 Lemma 1, background: True
 Lemma 2, push along k: True

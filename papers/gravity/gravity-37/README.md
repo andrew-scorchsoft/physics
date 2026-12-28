@@ -1,6 +1,6 @@
 # Is the vacuum the most entangled state of a ball once gravitons count?
 
-**Gravity 37 · Version 1, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 37 · Version 2, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](most-entangled-ball-with-gravitons.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/most-entangled/README.md)
 
@@ -8,29 +8,32 @@ In 2015 Ted Jacobson showed that Einstein's equation follows from an idea about 
 
 ## What we show
 
-- **Hold the volume of space fixed, and the answer is no.** Some quantum states of gravity's waves have more entropy than empty space. At leading order there's no upper limit, though the effect is tiny.
-- **Hold the volume of spacetime fixed, and the answer is yes, in four dimensions.** This is the volume of the ball's "causal diamond", in space and time together. Empty space then has the most entropy at leading order, and no other state of the ball ties with it. That covers free gravitons and, in flat space, free matter whose stress tensor has no trace, such as free photons.
+- **Hold the volume of spacetime fixed, and the answer is yes, in four dimensions.** This is the volume of the ball's "causal diamond", in space and time together. A gravitational wave then shrinks the area of the ball's edge by exactly the amount that its entanglement calls for. The formula is the same whatever the cosmological constant.
+- **So empty space has the most entropy**, at leading order, among all states that differ smoothly from it. No other state of the ball in that group ties with it. In flat space this also covers free photons. This step assumes the usual formula for the entropy, and an edge that follows the wave as a quantum object.
 - **There's a reason.** A cosmological constant acts on light rays only through the area they sweep out. Changing the spacetime volume is also swept area. So fixing it does the job that a cosmological constant would.
+- **Hold the volume of space fixed, and the answer is no.** The mismatch behind this is mainly Iizumi's result. We add a version where the edge moves to its natural place, and states of gravity's waves that have more entropy than empty space. At leading order there's no upper limit, though the effect is tiny.
 
 **If you want to test this quickly:** the ball's edge has to follow the wave, as section 3 of the paper says. If you use the published formulas for a diamond fixed by its two tips, the electric part comes out with the wrong sign.
 
 ## What isn't ours
 
+- **Iizumi** wrote down the formula for the entanglement of gravitons in a flat ball earlier this month, and found that it doesn't match the area at fixed volume of space. Theirs came first. Our first search missed it, and we found it only after the first draft.
+- Huerta and van der Velde have the same formula for each wave pattern of a simpler field. Benedetti and Casini reduced gravitons in a sphere to such patterns. Sperzel put the two together in an online essay in June.
+- Van den Berg, Vi and Erices each held the spacetime volume fixed this month, at first order, and got Einstein's equation. None of them looked at gravitons or a maximum.
 - Jensen, Sorce and Speranza said in 2023 that empty space needn't be the maximum, and left gravitons to future work.
 - Longo and Morsella have the matching formula for an ordinary scalar field. Jacobson, Senovilla and Speranza have the calculation behind the mismatch for tiny balls.
-- Van den Berg and Vi each held the spacetime volume fixed this month, at first order, and got Einstein's equation. Neither looked at gravitons or a maximum.
 - Pellegrin corrected the published formula for the volume of a small diamond. We use the corrected one.
-- The reduction of gravitons in a sphere to simple modes is Benedetti and Casini's.
+- Chruściel and Paetz used our light-cone method before us, for a different question.
 
-For our theorems we found no earlier example. We searched INSPIRE, arXiv, Zenodo, GitHub and the web on 28 December 2026. Some searches failed. [PRIOR-WORK.md](../../../explorations/most-entangled/PRIOR-WORK.md) and [PRIOR-WORK-V4.md](../../../explorations/most-entangled/PRIOR-WORK-V4.md) have the details and the gaps.
+For the result at fixed spacetime volume, the maximum, and our additions at fixed volume of space, we found no earlier example. We searched arXiv, INSPIRE, Zenodo, GitHub and the web on 28 December 2026. The closest work was only on Zenodo, so there could be more like it. [PRIOR-WORK.md](../../../explorations/most-entangled/PRIOR-WORK.md) and [PRIOR-WORK-V4.md](../../../explorations/most-entangled/PRIOR-WORK-V4.md) have the details and the gaps.
 
 ## How it was checked
 
-- AI agents given only the question got the same answers by their own routes, for [fixed volume of space](../../../explorations/most-entangled/checks/blind.md) and [fixed volume of spacetime](../../../explorations/most-entangled/checks/blind-v4.md).
-- Separate agents refereed the proofs and repaired them. The last reports are [referee-5](../../../explorations/most-entangled/checks/referee-5.md) for space and [referee-4](../../../explorations/most-entangled/checks/referee-4.md) for spacetime.
-- Exact solutions of Einstein's equation agree with the main theorem: to 2 parts in a billion for flat plane waves, and 2 parts in 10 million for a wave in de Sitter space.
-- **Some parts of the main proof rest on one agent.** The last referee rewrote them, and nobody has refereed those parts. The paper marks each one.
-- The agent that drafted the paper [rechecked its algebra and numbers](reviews/drafter-numbers.py), with [this output](reviews/drafter-numbers.txt). Nobody has refereed the finished text yet.
+- **The main theorem** has been worked through by several AI agents. The [paper's referee](reviews/referee-1.md) redid every step and found no wrong equation. Their report uses version 1's numbers, where the main theorem was Theorem 5.
+- An agent given only the question [calculated it directly in curved space](../../../explorations/most-entangled/checks/blind-curved.md), and agreed to about 5 parts in 10 trillion, for either sign of the cosmological constant. Another did the same [in flat space](../../../explorations/most-entangled/checks/blind-v4.md).
+- Exact solutions of Einstein's equation also agree: to 2 parts in a billion for flat plane waves, and 2 parts in 10 million for a wave in de Sitter space.
+- **The proof of the maximum rests on one agent.** [A second referee](reviews/referee-2-maximum.md) wrote it, and no other referee has checked it. The paper marks this and two smaller parts.
+- The agent that drafted the paper rechecked its [algebra](reviews/drafter-numbers.py) and the [edge's jitter](reviews/drafter-jitter.py). Nobody has refereed version 2 as a whole.
 - No specialist has checked any of it.
 
 ## What it doesn't show
@@ -38,14 +41,15 @@ For our theorems we found no earlier example. We searched INSPIRE, arXiv, Zenodo
 - It says nothing against Jacobson's derivation, which works at first order and sets gravitons aside in tiny balls.
 - It fails in more than four dimensions, for at least one kind of wave.
 - It fails for matter with a trace, which is most matter. Holding the volume of space fixed does better there.
-- It's a maximum over states, not over shapes of the ball.
+- It doesn't cover every field without a trace. A "conformally coupled" scalar field beats empty space, unless the entropy gets an extra term at the edge.
+- It's a maximum over states, not over shapes of the ball. States that are singular at the edge aren't covered.
 - For a negative cosmological constant, the state that wins isn't the usual anti-de Sitter vacuum.
-- For electric waves the edge has infinite quantum jitter. A careful definition is still missing.
+- Each electric wave makes the edge jitter by a finite amount, but the total over all waves is infinite. A full definition of the edge as a quantum object is still missing.
 - Jacobson and Visser argue in print that a limit on size should apply at one time, so a spacetime volume is the wrong thing to fix. We don't have a full answer, and we know of no count of states with it fixed.
 
 ## Check it yourself
 
-Run `bash build.sh` to rebuild the PDF. The scripts are in [explorations/most-entangled/checks](../../../explorations/most-entangled/checks). `referee-4-planewave.py` and `referee-4-desitter.py` test the main theorem on exact solutions. `referee-5-forms.py` checks the mismatch for every pattern of wave. They need numpy, scipy and sympy, and take under a minute each.
+Run `bash build.sh` to rebuild the PDF. Most scripts are in [explorations/most-entangled/checks](../../../explorations/most-entangled/checks). `referee-4-planewave.py` and `referee-4-desitter.py` test the main theorem on exact solutions. `blind-curved-forms.py 1 2 odd` does it by direct calculation, for a cosmological constant of 1 and an odd wave with l = 2. `referee-5-forms.py` checks the mismatch for every pattern of wave. In [reviews](reviews), `referee-2-maximum-checks.py` tests the maximum on a lattice. They need numpy, scipy and sympy, and take under a minute each.
 
 ## What it leaves open
 
@@ -53,3 +57,4 @@ Run `bash build.sh` to rebuild the PDF. The scripts are in [explorations/most-en
 - What is the ball's edge as a quantum object, when it has to follow the wave?
 - Is there something natural to hold fixed in more than four dimensions?
 - Is there one rule that works for all matter and for gravitons?
+- Which rule should pick the region in the algebraic approach to gravity?
