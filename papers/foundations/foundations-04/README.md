@@ -12,4 +12,4 @@ Run `./build.sh` with Tectonic or pdfLaTeX. To regenerate the figure first, run 
 
 ## What remains open
 
-Can a referee score the collective test efficiently for phase noise? How much evidence survives realistic errors in performing the measurements?
+[Later work](../../../explorations/bell-settings/scoring/EFFICIENT.md) shows that a referee can score the test efficiently by splitting it into small blocks, but not with fully random settings if a standard hardness assumption holds. How much evidence survives realistic errors in performing the measurements?

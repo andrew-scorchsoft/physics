@@ -141,6 +141,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188) | Next | On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule? |
 | Not yet | [D189 · Can an oscillator continuum implement a classical record with finite stress?](#d189) | Idea | Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy? |
 | Not yet | [D190 · Can a hidden collisionless cloud develop an internal dipole?](#d190) | Idea | For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion? |
+| Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Active | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2007,6 +2008,21 @@ For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolu
 - **What we saw:** The translation profile saturates the limiting field inequality exactly in degree one. The angular gap and the vector mean argument in R427 both start at degree two.
 - **Closest published work:** Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test. Searched: 28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found.
 - **Working notes:** [explorations/galactic-inference/quadrupole/REVIEW.md](explorations/galactic-inference/quadrupole/REVIEW.md)
+
+<a id="d195"></a>
+### D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?
+
+**Not scored yet · Active**
+
+Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together?
+
+- **Why it matters:** Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs.
+- **First step:** Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them.
+- **What would kill it:** A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published.
+- **Grows from:** [R219](RESULTS.md#r219), [R308](RESULTS.md#r308), [R370](RESULTS.md#r370)
+- **What we saw:** Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two.
+- **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Being searched now. Searched: 28 December 2026: our own repo only so far. A full search is under way.
+- **Working notes:** [explorations/quiet-principle/README.md](explorations/quiet-principle/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

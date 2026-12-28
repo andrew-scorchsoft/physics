@@ -222,6 +222,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D190 · Can a hidden collisionless cloud develop an internal dipole?](DIRECTIONS.md#d190) 🌱 Ours | Not linked to one yet |
 | [D188 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
 | [D189 · Can an oscillator continuum implement a classical record with finite stress?](DIRECTIONS.md#d189) 🌱 Ours | Not linked to one yet |
+| [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](DIRECTIONS.md#d195) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

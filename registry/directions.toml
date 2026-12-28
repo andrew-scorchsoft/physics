@@ -2953,3 +2953,17 @@ closest = "G23, the sound-cone tests and the finite-band construction."
 searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
 notes = "explorations/quiet-tests/LOOPHOLES.md"
 from = ["R435", "R436", "R437"]
+
+[[direction]]
+id = "D195"
+title = "Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?"
+status = "active"
+question = "Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together?"
+why = "Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs."
+first = "Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them."
+kill = "A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published."
+spark = "Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two."
+closest = "Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Being searched now."
+searched = "28 December 2026: our own repo only so far. A full search is under way."
+from = ["R219", "R308", "R370"]
+notes = "explorations/quiet-principle/README.md"

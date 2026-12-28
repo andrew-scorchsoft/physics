@@ -184,4 +184,4 @@ Separate AI readers considered the arguments, including a final review of the as
 
 ## What remains open
 
-Can a turn distinguish [histories matching total distance](../../../DIRECTIONS.md#d162)? Can [joint readings](../../../DIRECTIONS.md#d163) avoid the independent reversal cost? [Practical duration certification](../../../DIRECTIONS.md#d134), the first cube crossing and finite rotation gains near it remain open. This model gives no direct astronomical prediction.
+Can a turn distinguish [histories matching total distance](../../../DIRECTIONS.md#d162)? [Shared readings](../../../DIRECTIONS.md#d163) can beat the independent reversal cost for two known profiles, but [not at a practical size](../../../explorations/detector-threshold/NOISE167.md). Can a practical design do it? [Practical duration certification](../../../DIRECTIONS.md#d134), the first cube crossing and finite rotation gains near it remain open. This model gives no direct astronomical prediction.
