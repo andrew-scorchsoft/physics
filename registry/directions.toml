@@ -2587,7 +2587,7 @@ notes = "explorations/joining-up/d153"
 [[direction]]
 id = "D161"
 title = "Can you count a ball's quantum states while holding its spacetime volume fixed?"
-status = "idea"
+status = "parked"
 question = "Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?"
 why = "Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time."
 first = "Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks."
@@ -2598,6 +2598,8 @@ spark = "Gravitons fit exactly at fixed spacetime volume and fail at fixed volum
 closest = "Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball."
 searched = "28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball."
 helps = [{ id = "Q0855", how = "narrows", why = "It would say which volume is the right one to hold fixed." }]
+outcome = "R423–425. The direct Lorentzian history replacement changes the lapse equation. An angularly resolved relative radius survives the sharp-centre divergence. See explorations/diamond-observers/README.md and D186."
+verdict = "No state count obtained. The obstruction assumes a fixed field space and unchanged lapse constraint. A positive projector with independently supplied evolution remains open."
 
 [[direction]]
 id = "D162"
@@ -2809,6 +2811,22 @@ searched = "28 December 2026. See explorations/detector-threshold/FINAL167.md. N
 notes = "explorations/detector-threshold/NOISE167.md"
 
 [[direction]]
+id = "D178"
+title = "How much phase reference can reach a coherence test in time?"
+status = "done"
+question = "Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier?"
+why = "A finite detector has to bring its phase standard as well as its evidence. This tests which observer limits have a physical cause and which depend on the encoding."
+first = "Allow arbitrary prior apparatus states on a charged lattice, controls and neutral memory. Compare an absolute charge gap with a relational encoding and repeated preparations. Price the readout as well as the measurement."
+kill = "A free external phase, a cheap joint or upstream comparison, a hidden record, or an existing theorem giving the full operational cost. Reject any transfer requiring a fitted exponent."
+from = ["R380", "R359", "D166"]
+spark = "The live D175 study allows a known phase reference. The earlier transfer theorem uses the response order as input. Can one predict a cost directly from transport and a symmetry?"
+closest = "Skotiniotis, Dür and Sekatski on macroscopic coherence and reference frames, and the observer and record-survival prior-work registers. Check optimal quantum references before claiming a gain."
+searched = "28 December 2026. Registry, observer-budgets/CLASSICAL-PRIOR and live record-survival screen. Dedicated comparisons to precede derivations."
+notes = "explorations/diamond-observers/README.md"
+outcome = "R420–422. Single-step ladders and first-harmonic sensors share a sharp onset. Exclusion in a spin chain changes both time and suppression. P20 and P22 passed as simulations."
+verdict = "PROVED in the models. A general inference to objective classicality fails. D184 and D185 ask for the optimal finite windows."
+
+[[direction]]
 id = "D180"
 title = "Does the ambiguity survive perturbations that change orbital planes?"
 status = "done"
@@ -2953,3 +2971,45 @@ closest = "G23, the sound-cone tests and the finite-band construction."
 searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
 notes = "explorations/quiet-tests/LOOPHOLES.md"
 from = ["R435", "R436", "R437"]
+
+[[direction]]
+id = "D184"
+title = "How much exchange time can a spin detector save near half a mirror transfer?"
+status = "next"
+question = "At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)?"
+why = "This tests whether the onset for a many-body detector follows the same law as the ladder."
+first = "Fix the open 2d-site geometry. Optimise a terminal layer of bond controls and bound the singular values of the transmitted occupied subspace."
+kill = "One tagged-particle velocity, an extra charged path or a protocol needing a phase read after time T misses the problem."
+from = ["R420","R421"]
+spark = "A tapered bound permits a growing saving. The mirror saves only a constant and misses the finite-size optimum."
+closest = "Uniform domain-wall current and mirror transfer are known. The open question optimises over controls."
+searched = "28 December 2026. See CHAIN-PRIOR in explorations/diamond-observers."
+notes = "explorations/diamond-observers/CHAIN.md"
+
+[[direction]]
+id = "D185"
+title = "What can a continuous sensor resolve exactly at a harmonic threshold?"
+status = "next"
+question = "For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate?"
+why = "This would turn the onset into a calibrated target at a finite deadline."
+first = "Optimise the paid estimate and final rotation, then seek a matching bound on the Fourier coefficient."
+kill = "An uncharged angle estimate, a refreshed drive or higher harmonics change the experiment."
+from = ["R421","R422"]
+spark = "Two constructions retain a signal at the threshold. The optimal constant is missing even though both adjacent regimes are understood."
+closest = "Discrete phase classification and ballistic transfer supply ingredients but price different resources."
+searched = "28 December 2026. See PRIOR-FINAL in explorations/diamond-observers."
+notes = "explorations/diamond-observers/SENSOR-BLIND.md"
+
+[[direction]]
+id = "D186"
+title = "Can a finite quantum reference read a relative diamond size?"
+status = "next"
+question = "Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size?"
+why = "A count needs a region observable. Absolute proper radii already fail mode by mode for a sharp centre."
+first = "Specify a smeared worldline and angular resolution independently of the wave. Compute the two-cut covariance including the dressing."
+kill = "A residual divergence, assuming the target field equation or imposing a window on a mean instead of the operator."
+from = ["D161","R423","R424","R425"]
+spark = "The relative radius is an annular curvature measurement with fixed external frame. The history constraint changes the lapse equation."
+closest = "Quantum time delays and proper-distance renormalisation address related ultraviolet problems. Some recent texts were inaccessible."
+searched = "28 December 2026. See COUNT-PRIOR and CHALLENGE in explorations/diamond-observers."
+notes = "explorations/diamond-observers/CHALLENGE.md"

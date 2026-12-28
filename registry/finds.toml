@@ -3335,3 +3335,59 @@ title = "Can predecessor counts select a vacuum on an expanding causal set?"
 finds = ["N225", "N226"]
 why = "Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch."
 needs = "Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof."
+
+[[find]]
+id = "N221"
+title = "How fast a chain can reveal an interference signal across one contact"
+size = "useful"
+results = ["R420"]
+use = "A spin-chain experimenter can bound what even adaptive controls can gain by taking readings earlier, and can implement a matching leading-time protocol."
+closest = "Moriya et al. give the uniform current and large deviations. Faupin et al. bound transport over distance. Mirror transfer and its static endpoint speed are known."
+ours = "We found no earlier example combining the exclusion bound on many cuts for arbitrary bounded exchange blocks with a matching single-bit interference test. At any fixed positive fraction below threshold even the best contrast is exponentially suppressed in the squared length."
+search = "full"
+searched = "28 December 2026. See CHAIN-PRIOR and PRIOR in explorations/diamond-observers. Two recent full texts unavailable."
+paper = "worth writing"
+paper_note = "The sharp clock, near-threshold converse and failed finite-size optimum form one specialist question. Keep collection latency separate."
+notes = "explorations/diamond-observers/CHAIN.md"
+
+[[write]]
+title = "How quickly one contact can test a many-spin phase"
+finds = ["N221"]
+why = "The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls."
+needs = "Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile."
+
+[[find]]
+id = "N222"
+title = "When two continuously coupled detectors lose sensitivity to fine phase structure"
+size = "useful"
+results = ["R421", "R422"]
+use = "Quantum sensing groups can tell when a stronger phase standard is insufficient and how a paid rough estimate helps."
+closest = "Known finite batteries, Jacobi-chain tails, discrete phase classification and amplifier extremisers supply important parts of the argument."
+ours = "We found no earlier example of the full optimised vanishing criterion in both continuous experiments, or the reduction and attainment of the discrete response optimum at fixed continuous budgets between odd thresholds."
+search = "full"
+searched = "28 December 2026. See PHASE-PRIOR, PRIOR and PRIOR-FINAL in explorations/diamond-observers for sensor, transport and approximation searches and limits."
+paper = "maybe"
+paper_note = "Review beside the discrete Bayes and extremal waveform literature. The exact critical response remains open."
+notes = "explorations/diamond-observers/SENSOR-BLIND.md"
+
+[[find]]
+id = "N223"
+title = "Two radii can cancel a divergence that survives averaging over directions"
+size = "useful"
+results = ["R423"]
+use = "Researchers defining quantum regions can test a relative edge observable before interpreting a fixed volume as a constraint on states."
+closest = "G37 treats coordinate fluctuations. Prior work on geodesic measurements already identifies sensitivity to short wavelengths."
+ours = "For the specified stationary edge we found no earlier example of both the exact zero-sum condition for radii and the angular regularity threshold on their difference."
+search = "light"
+searched = "28 December 2026. CHALLENGE and EDGE-BLIND in explorations/diamond-observers. Some recent work on quantum lengths and earlier Zenodo notes could not be reopened."
+paper = "maybe"
+paper_note = "Check related dressing calculations and a dynamical reference before considering a separate paper. G37 itself has not been revised."
+notes = "explorations/diamond-observers/CHALLENGE.md"
+
+[[skip]]
+result = "R424"
+why = "Specific obstruction using known Hamiltonian and stationary-action arguments. No no-go for a count with independent evolution."
+
+[[skip]]
+result = "R425"
+why = "A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law."

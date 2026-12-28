@@ -291,3 +291,35 @@ rivals = "Ordinary unitary dynamics predicts both arms. Preparation leakage, unc
 status = "waiting"
 date = "2026-12-28"
 by = "OpenAI Codex, D175 lead. Prediction for a future independent hardware test."
+
+[[prediction]]
+id = "P20"
+title = "A spin sensing a random field phase should lose high harmonics below a fixed interaction time"
+expect = "Simulation only. For d = 4, 8, 16, 32, two phase laws (1 ± cos(d phi))/(2 pi), one draw per run, the acceptance gap stays below exp[-d(acosh(2) - sqrt(3)/2)] at time d/4. The commuting control should give |J_d(d/2)| and recover at least 0.2 at d=8, time 4. Check a noncommuting control too."
+because = "Test whether the nearest-sector bound motivated by D178 transfers from a quantum charge ladder to a classical random drive. Only first harmonics enter the Hamiltonian, with maximum derivative norm at most one. No parameters fitted."
+from = ["R421"]
+where = "Numerically evolve a spin prepared and read in +X, hbar=1. Use Z cos(phi) throughout, then in a separate experiment use Z cos(phi) for T/3 and X sin(phi) + Y cos(phi)/2 for the remaining 2T/3. Integrate the two laws independently over the circle. See FREEZE.md."
+fails_if = "Any ceiling exceeded or Bessel check missed by more than 1e-10, or the d=8 recovery gap below 0.2. Resolve numerical error first. A simulation tests the mathematical mapping, not a physical law."
+rivals = "Direct two-level dynamics must agree. Higher harmonics in the drive or a free phase estimate would defeat the stated premises."
+status = "passed"
+date = "2026-12-28"
+by = "D178 lead, before simulation. Standard Fourier expansion used to choose the commuting control."
+tested_on = "2026-12-28"
+tested_by = "Separate D178 sensor simulation agent"
+outcome = "All eight ceilings passed. The d=8 recovery gap was 0.223454986351. The two numerical methods agreed within 1.1 × 10⁻¹⁵ on probabilities. See explorations/diamond-observers/TEST.md. Simulation only, frozen at 7001fc37."
+
+[[prediction]]
+id = "P22"
+title = "An engineered spin chain should turn a charge cat into a parity signal at half the mirror time"
+expect = "Simulation only. For d=2,4,6 and times T/d=0.4,0.65,pi/4 predict absolute acceptance gap sin(2T/d)^(d²)/4. In particular the last gap should be 1/4 at every tested length."
+because = "D178. A single charge step per contact gives a speed bound. Exclusion may slow an extended chain. Try to falsify the proposed matching parity protocol before interpreting the current coefficient."
+from = ["R420"]
+where = "Open XX chain on 2d spins with hopping matrix element sqrt(j(2d-j))/d between j and j+1, j from 1. First d spins in the positive superposition of all empty and all full, or their equal mixture. Last d independently in the same positive superposition. Read the parity of the sum of occupied site indices. No noise or postselection. Measure interaction time, collect bits afterwards."
+fails_if = "Any error exceeds 1e-10 after resolving numerical precision. Test without using a one-body determinant for at least one method. Also try dephasing the reference, which should give zero."
+rivals = "The mirror construction is based on known state transfer. Passing only checks this protocol, never optimality over all controls."
+status = "passed"
+date = "2026-12-28"
+by = "D178 lead, before any chain simulation, after the distinct P20 sensor test."
+tested_on = "2026-12-28"
+tested_by = "Separate D178 chain simulation agent"
+outcome = "All nine passed, maximum gap error below 1.72 × 10⁻¹⁵. The dephased reference gave zero to numerical accuracy. See explorations/diamond-observers/CHAIN-TEST.md. Simulation only, frozen at 1620fd58."
