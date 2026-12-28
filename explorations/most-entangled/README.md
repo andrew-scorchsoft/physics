@@ -76,14 +76,14 @@ From [the full search](PRIOR-WORK.md), 28 December 2026. It didn't check the mat
 A small ball of space, together with everything that can only be affected by it, makes a diamond in spacetime. Jacobson's rule fixes V₃, the volume of space in the ball. The agent tried fixing V₄, the diamond's volume in space *and* time, with the edge where A − (3/R²)V₄ is stationary. Then:
 
 - **Gravity's waves:** Q = K, for every pattern, both parities and both kinds of wave. The mismatch is gone.
-- **Matter whose stress tensor has no trace**, such as light: Q = K too.
+- **Matter whose stress tensor has no trace**, such as free photons: Q = K too.
 - **Matter with a trace:** it fails by a known amount.
 
-If that's right, empty space is the most entangled state after all, for gravitons and light, as long as the right thing is held fixed. The states that beat it do so only at fixed V₃.
+If that's right, empty space is the most entangled state of the ball after all, for gravitons and free photons, as long as the right thing is held fixed. The states that beat it do so only at fixed V₃.
 
 The second referee has a written proof of the same thing for odd waves, for every pattern. It had seen an early note of this result, so it isn't a blind check. It didn't check the even waves.
 
-**It also changes what we say about [2306.01837](https://arxiv.org/abs/2306.01837).** That paper leaves open how the region is fixed. With V₃, its assumption about a "most entropic" state seems to fail. With V₄ it holds, and that state is empty space. So "an assumption of that paper fails" was too strong, and we've dropped it.
+**It also changes what we say about [2306.01837](https://arxiv.org/abs/2306.01837).** That paper leaves open how the region is fixed. With V₃, its assumption about a "most entropic" state seems to fail. If V₄ is allowed, it holds, and that state is empty space. So "an assumption of that paper fails" was too strong, and we've dropped it.
 
 ### What would kill it
 
@@ -102,8 +102,23 @@ Written on 28 December 2026, before any check of this claim began.
 | --- | --- |
 | **V1** | **Passed.** [A blind agent](checks/blind-v4.md) finds that the area change at fixed V₄ is exactly K, for both parities and both kinds of wave. It used exact fractions for l = 2 to 12. The proofs for every l are in [gaps](checks/gaps.md) (unrefereed) and, for odd waves only, [referee-2](checks/referee-2.md) |
 | **V2** | **Passed.** The arXiv version of 1904.01034 has two wrong coefficients in its 4-volume formula. Two exact solutions of Einstein's equations agree with our values, and one of them has only electric curvature, so each part is tested. Its area formula is right. We couldn't open the journal version |
-| **V3** | With the referee |
+| **V3** | **Passed.** [The referee](checks/referee-3.md) agrees that Q = K makes empty space the maximum at leading order, and found a reason for V₄. That proof is new and nobody has checked it yet |
 | **V4** | Being searched |
+
+**The reason, in short.** In de Sitter space, which has a cosmological constant, a horizon of radius R obeys this rule already, with no volume term. A flat ball isn't a horizon. But along the light rays leaving its edge, a cosmological constant only ever appears multiplied by the area the rays sweep out, and changing V₄ is also area swept out. So fixing V₄ does the same job as the cosmological constant would. It works in four dimensions because gravitons are conformal there and the edge's total curvature is a fixed number.
+
+**Limits the referee found**
+
+- **It's special to four dimensions.** The rule is FALSE in more than four, shown for one kind of wave.
+- **"Only empty space" means only the state inside the ball.** States that match it there and differ outside tie with it.
+- **It's a maximum over states, not over shapes.** Wobbling the edge in space at fixed V₄ raises the area.
+- **The edge has to follow the wave.** Placing it by averages gives a different answer for electric waves.
+- **V₃ is still better for ordinary matter.** For a minimally coupled scalar field, neither works.
+- **Say "free photons", not "light".** Interactions give light a trace.
+- **2306.01837 leaves room for V₄, but doesn't mention it.** Its text names the volume of space.
+- **The strongest objection stands.** [2212.10607](https://arxiv.org/abs/2212.10607) says a limit on size should apply at one time. Nobody has counted states with V₄ held fixed.
+
+Einstein's equation still follows with V₄ fixed, by Jacobson's own standard, with an undetermined cosmological constant. His version leaves that constant undetermined too.
 
 **A gap the blind agent found.** With V₄ fixed, moving the edge in time costs nothing at second order. Waves don't push it that way, but matter can, even light. Then no stationary edge exists. So for matter and gravitons *together*, the rule needs one more condition to fix the edge in time.
 
