@@ -29,15 +29,15 @@ Written on 28 December 2026, before any check began.
 
 ### Results so far
 
-**[A blind agent](checks/blind.md) got the same answer by its own route.** A separate referee is still working on the logic. No specialist has checked any of it.
+**[A blind agent](checks/blind.md) got the same answer by its own route, and [a hostile referee](checks/referee-1.md) couldn't break it.** The referee also wrote proofs that go further. **Nobody has checked those proofs yet**, so treat them as unchecked. No specialist has seen any of this.
 
 | Test | Result |
 | --- | --- |
-| **M1** | **Passed.** The mismatch is real and doesn't depend on coordinates. Three methods agree |
-| **M2** | Partly tested. Moving the edge or the slice can't remove the magnetic half of the mismatch. Holding something other than volume fixed hasn't been tried |
-| **M3** | An argument with its assumptions listed, plus an explicit example. Squeezing one gravity wave inside the ball leaves its entanglement unchanged and makes the edge area bigger than in empty space. The referee is testing this |
-| **M4** | PROVED for every l for waves in the rate of change. For waves in the shape of space, the match is checked by algebra for l = 2 to 7, and is only an argument beyond that |
-| **M5** | A full search is running |
+| **M1** | **Passed.** The mismatch is real and doesn't depend on coordinates |
+| **M2** | **Passed for every choice tested but one.** The referee has a proof that no local quantity on the slice can replace volume. One choice is undecided: a diamond fixed by its two tips and the time between them |
+| **M3** | **Passed**, within linearised gravity and the usual formula for the total entropy. Squeezing one gravity wave inside the ball leaves its entanglement unchanged and raises the total. At this order the total has no upper limit |
+| **M4** | **Passed.** The referee has a proof for every l and both parities, in four dimensions. The blind agent's formulas agree |
+| **M5** | Two short searches found no earlier example. A full search is running |
 
 **What the mismatch is**, for a ball of radius R (stationary edge):
 
@@ -45,11 +45,21 @@ Written on 28 December 2026, before any check began.
 - Electric ones: Q − K = (π/R) ∫ P (−∂² + l(l+1)/r²)⁻¹ P dr.
 - Waves in the shape of space: zero.
 
-**What it means if it holds.** Ordinary, classical gravitational waves still lower the total entropy. Some quantum states raise it. So empty space isn't a maximum at fixed volume, and it isn't even level once gravitons are allowed any quantum state. Jacobson's derivation of Einstein's equations works at the order before this one, so this doesn't undo it.
+**What it means if it holds.** Ordinary, classical gravitational waves still lower the total entropy. Some quantum states raise it. So empty space isn't a maximum at fixed volume, and it isn't even level once gravitons are allowed any quantum state.
+
+**What it doesn't mean**
+
+- **It doesn't undo Jacobson's derivation of Einstein's equations.** That works at the order before this one, and the 2015 paper sets gravitons aside for balls much smaller than the wavelength, where counting them would be "double counting".
+- **It isn't because gravitons lack conformal symmetry.** In four dimensions they have it. The area treats electric and magnetic waves differently, and the entanglement doesn't.
+- **It's tiny.** Up to l = 200 the gain is about 4.4 units of entropy.
+
+**The "most entropic" state.** The referee has a proof that the thermal state built from Q isn't in empty space's Hilbert space, for odd gravitons on an ordinary slice. If so, an assumption in [2306.01837](https://arxiv.org/abs/2306.01837) fails for the area operator we use. We haven't shown that this is the same operator as theirs. On a light cone the question is still open.
 
 **One correction so far.** The scout's figures for how far empty space is from the "best" state were too small, because they left out a zero-point energy. The conclusion got stronger. See the note in [A.md](../open-problems/screen-2/A.md).
 
-## If it survives
+## Next
 
-1. **Can something replace volume?** Look for a geometric quantity that, held fixed, makes empty space a true maximum for gravitons and matter alike. If there is one, it's the right thing to hold fixed when deriving gravity from entanglement. If we can prove there isn't, the maximum fails for gravity itself.
-2. **Does the "most entropic" state exist?** A well-cited paper ([2306.01837](https://arxiv.org/abs/2306.01837)) assumes that a ball has a state of greatest entropy. The scout's sums suggest that for gravitons no such state exists on an ordinary slice of space.
+Written on 28 December 2026, before either check began.
+
+1. **A fresh referee for the new proofs** (Theorems A to D). The result shrinks to the plain mismatch if Theorem B or D fails.
+2. **The two gaps.** Does the diamond fixed by its two tips give Q = K for matter and waves alike? If it does, the headline changes to "hold this fixed, not volume", which would be a better result. And is our Q the operator used in 2306.01837?
