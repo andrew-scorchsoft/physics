@@ -71,5 +71,6 @@ If the last check is over a month old, search again first. If a check fails, sto
 
 ## What's on Zenodo now
 
-- **The whole repo**, [10.5281/zenodo.25709345](https://doi.org/10.5281/zenodo.25709345), published 28 December 2026 through a GitHub release. We suggested it before reading the AI policy, and it may not meet it. Andrew hasn't yet decided whether to keep it. It can be deleted until about 27 January 2027.
+- **The whole repo**, [10.5281/zenodo.25709345](https://doi.org/10.5281/zenodo.25709345), published 28 December 2026 through a GitHub release. We suggested it before reading the AI policy, and it may not meet it. Andrew knows that and decided on 28 December 2026 to keep it up, as a collection of working papers. Its description says that AI did most of the maths and checking: keep it that plain. Andrew can delete it until about 27 January 2027.
+- **Single papers:** none. Andrew's plan is to give a paper its own record only after a physicist has picked it up and checked it.
 - **What Zenodo has told us:** we haven't asked yet.
