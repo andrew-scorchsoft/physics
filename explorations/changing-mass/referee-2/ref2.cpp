@@ -5,7 +5,6 @@
 //   M     : rebuilt rule, working from the ORDER MATRIX and labels only (ranks recovered by
 //           orienting the incomparability graph with bitsets)
 //   Mraw  : same as M without the "make it monotone" step
-//   K0    : sum over chains of (-1/rho)^k prod(mu-m0^2) prod g, g=J0/2 (saturates Theorem 6)
 // s-average: 16-node generalised Gauss-Laguerre, or exact coefficient recursion for small n.
 // usage: ref2 case tau rho nweb seed doX doM
 #include <cstdio>
@@ -28,6 +27,7 @@ double mu(double U,double V){
     case 'D': return 0.625+0.375*tanh((x-5)/20.);
     case 'E': return 0.625*(1+0.6*sin(2*M_PI*t/40.));
     case 'F': return 1.0;
+    case 'H': return 0.625; // true wave of the rough background in the fine limit
     case 'G': return u<Lu/2?0.25:1.0;
   } return 0;}
 void setup(){ double L=TAU/M_SQRT2,lam=1; X0=0;
@@ -122,13 +122,14 @@ double ruleX(const vd&U,const vd&V,const vd&lab,mt19937_64&rng,int&nd){ vi A,B;f
   int d=D.size();vd psi(d);double tot=Q(-1,nb);
   for(int j=0;j<d;j++){double s=Q(-1,D[j]);for(int i=0;i<j;i++)if(bv[D[i]]<bv[D[j]])s-=psi[i]*dl[i]*Q(D[i],D[j])/(RHO/2);psi[j]=s;tot-=s*dl[j]*Q(D[j],nb)/(RHO/2);}
   return tot;}
+// case H: an independent fair label 0.25 or 1 on every point (Theorem 6's background, cells -> 0)
 int main(int c,char**v){ CASE=v[1][0];TAU=atof(v[2]);RHO=atof(v[3]);int nw=atoi(v[4]);mt19937_64 rng(atoll(v[5]));int doX=atoi(v[6]),doM=atoi(v[7]);setup();
   uniform_real_distribution<double> un(0,1);
   {vd a=pde(1500),b=pde(3000); double g=(4*b[3000]-a[1500])/3; // local size: rms over the last 7 units of time
    double s=0;int k=0;for(int i=max(0,(int)(3000*(1-7/TAU)));i<=3000;i++){s+=b[i]*b[i];k++;}
    printf("# case %c tau %g rho %g  true %.7f (n=3000 %.7f, n=1500 %.7f) localrms %.5f  J0(1)/2 %.7f\n",CASE,TAU,RHO,g,b[3000],a[1500],sqrt(s/k),.5*j0(TAU));fflush(stdout);}
   double V=Lu*Lv; poisson_distribution<int> po(RHO*V);
-  for(int w=0;w<nw;w++){ int n=po(rng);vd U(n),W(n);for(auto&x:U)x=un(rng);for(auto&x:W)x=un(rng);sort(U.begin(),U.end());vd lab(n);for(int i=0;i<n;i++)lab[i]=mu(U[i],W[i]);
+  for(int w=0;w<nw;w++){ int n=po(rng);vd U(n),W(n);for(auto&x:U)x=un(rng);for(auto&x:W)x=un(rng);sort(U.begin(),U.end());vd lab(n);for(int i=0;i<n;i++)lab[i]=CASE=='H'?(rng()>>40&1?0.25:1.0):mu(U[i],W[i]);
     vd phi(n);double C=1;for(int j=0;j<n;j++){double s=1;for(int i=0;i<j;i++)if(W[i]<W[j])s-=lab[i]*phi[i]/(2*RHO);phi[j]=s;C-=lab[j]*s/(2*RHO);} C*=.5;
     double M=NAN,Mr=NAN,X=NAN;int ng=0,nd=0;double disp=0;
     if(doM){ // give the rule a randomly relabelled order matrix

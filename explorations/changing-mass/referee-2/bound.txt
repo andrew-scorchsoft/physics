@@ -1,0 +1,7 @@
+labels 0.625+-0.375, rho 1. K0 = sum over chains of (-1/rho)^k prod(mu-m2) prod J0/2: should equal the bound
+tau 12 bound M=0.01828  wave^2 0.00920 | mean squares: K0 0.018+-0.00054  chain 0.1043+-0.0066  X 0.4164+-0.029  M 0.01156+-0.00045  Mraw 0.01929+-0.00086
+       averages: true -0.0959 chain -0.08845+-0.0098 X -0.09186+-0.02 M -0.05327+-0.003 Mraw -0.07934+-0.0036
+tau 20 bound M=0.01807  wave^2 0.00599 | mean squares: K0 0.01854+-0.00091  chain 0.2768+-0.023  X 3.546+-0.97  M 0.00928+-0.00038  Mraw 0.01244+-0.00085
+       averages: true -0.0774 chain -0.06179+-0.026 X -0.05948+-0.094 M 0.08186+-0.0025 Mraw -0.05531+-0.0048
+tau 30 bound M=0.02070  wave^2 0.00236 | mean squares: K0 0.01928+-0.0011  chain 1.64+-0.35  X 18.8+-3.5  M 0.006109+-0.00044  Mraw 0.01645+-0.0026
+       averages: true -0.0486 chain 0.02733+-0.1 X -0.2973+-0.35 M -0.06403+-0.0037 Mraw -0.07449+-0.0085
