@@ -1,0 +1,62 @@
+\clearpage
+\subsection{Dynamics and energy}
+Use $\hbar=c=1$ and the smallest mass as unit. Take a fixed finite list of real free scalar fields in three space dimensions, split into source and probe species. Write $w_i(k)=(|k|^2+m_i^2)^{1/2}$, $\Omega=\operatorname{diag}(w_i)$, $W=\operatorname{diag}(\Omega,\Omega)$ and $P_b={\bf1}_{|k|\le b}$. Each leg of the interaction carries the same multiplier
+\[
+ M=P_\Lambda\quad\text{or}\quad M=m(k/\Lambda),
+ \qquad m\in\mathcal S(\R^3)\ \text{fixed, real and even},\qquad m(0)=1 .
+\]
+The second option includes Gaussian smoothing and convolution with a rescaled smooth even compact spatial profile of integral one. Its transform may have zeros. Neither option requires strict propagation locality at finite $\Lambda$.
+
+Write $\varphi,\pi$ for fields and momenta. Before applying $M$, the control is a homogeneous quadratic density in $\varphi,\pi,\nabla\varphi$ with real smooth coefficients of magnitude at most a fixed constant, supported in a fixed compact $\mathcal K\subset(0,T)\times\R^3$. Its integrated form is
+\[
+ \half(\pi,A_{\rm raw}\pi)+(\pi,K\varphi)+\half(\varphi,L\varphi).
+\]
+Here $A_{\rm raw}$ is a real symmetric matrix of functions, $K$ has order at most one, and $L=L^*$ has order at most two. The coefficient bound applies before integration by parts. In scaled phase coordinates $x=(\Omega^{1/2}\varphi,\Omega^{-1/2}\pi)$ let $Jx=(x_2,-x_1)$. With $U(t)=e^{tJW}$ and $S(0)=I$ write
+\begin{equation}\label{eq:gen}
+ \dot S=GS,\quad G=JW+V,\quad
+ V=M\begin{pmatrix}
+ \Omega^{1/2}K\Omega^{-1/2}&\Omega^{1/2}A_{\rm raw}\Omega^{1/2}\\
+ -\Omega^{-1/2}L\Omega^{-1/2}&-\Omega^{-1/2}K^*\Omega^{1/2}
+ \end{pmatrix}M .
+\end{equation}
+On the one-particle space use the amplitude $(x_1+\ii x_2)/\sqrt2$ and the real-linear interaction-picture map $X(t)=U(-t)S(t)$. Write the physical map $S$ as $f\mapsto\alpha f+\beta\bar f$, absorbing the momentum reflection in conjugation. At finite cutoff the perturbation is Hilbert--Schmidt, as is $S-U$, so the symplectic dynamics have a Fock implementation~\cite{ns}. For Weyl displacements $D(f)=\exp(a^\dagger(f)-a(f))$ we use $\mathcal U D(f)\mathcal U^*=D(Sf)$.
+
+Our constraint is
+\[
+  E(t)=\langle d\Gamma(\Omega)\rangle_{\mathcal U(t)\ket{0}}
+       =\|\Omega^{1/2}\beta(t)\|_{\HS}^2\le E_*,
+       \qquad 0\le t\le T .
+\]
+This counts excitations of all species relative to their original free vacuum. It is a separate vacuum run. We impose no energy bound on the incident pair. Even finite-energy rest pairs have diverging mean energy under these boosts. Neither switching work nor the energy needed to implement a decoder is charged.
+
+\subsection{Code and boost}
+Initially all probes are in vacuum. Encode the two logical basis states as the joint vacuum and the boosted source pair. Keep only the probes at $T$ and apply any trace-preserving quantum decoder to a qubit. Let $e_\Lambda(C)$ be the infimum over admissible controls and decoders of half the diamond norm distance of the resulting channel from the identity. This norm includes a reference system. A constant answer has optimal error $3/4$, by the Bell test and the completely depolarising channel~\cite{g35}.
+Write $p=(k_1,k_2)$, $s=(w_i(k)+k_3)/2$ and $L_0=\log\Lambda$. For a boost along axis three (cf.~\cite{hoff}),
+\[
+ k_3=s-\frac{m_i^2+|p|^2}{4s},\qquad
+ \frac{\D^3 k}{2w_i}=\frac{\D s\,\D^2p}{2s},\qquad
+ s\longmapsto\lambda s,\qquad \lambda=e^y=C\sqrt{L_0}.
+\]
+A unit rest amplitude $F_i(s,p)$ in the invariant measure gives
+$(2w_i)^{-1/2}F_i(s/\lambda,p)$ in ordinary momentum $L^2$ after boosting. Under the unitary rescaling $D_\lambda f(p,z)=\sqrt\lambda\,f(p,\lambda z)$ it tends in norm to
+$\mathbf1_{z>0}F_i(z,p)/\sqrt{2z}$. This follows first for smooth compact supports away from $s=0$ by dominated convergence, then by density~\cite{g35}. By finite tensor approximation it holds on the symmetric two-particle space, without a rank restriction. After inverse transverse Fourier transformation denote the limiting pair by $\Phi$, the transverse position by $q$, and the one-particle space for $z>0$ by $\mathcal H_+$. The transverse distribution here is evaluated at fixed light-front coordinate, which matters when the rest momenta are correlated.
+
+\subsection{Results}
+\thm{Theorem 1 (fixed pair).} For every fixed normalised source pair and fixed laboratory bounds there are $c,K_*>0$ such that for each $C>0$
+\begin{equation}\label{eq:floor}
+ \liminf_{\Lambda\to\infty} e_\Lambda(C)\ \ge\ c e^{-K_*C}.
+\end{equation}
+Let $P$ multiply by the indicator of the transverse points $q$ for which $(t,q,t)\notin\mathcal K$ for every $t\in[0,T]$. With $p_{\rm hit}=\|((I-P)\otimes(I-P))\Phi\|^2$, the same liminf is at least
+\begin{equation}\label{eq:aperture}
+                         (1-\sqrt{p_{\rm hit}})/2 .
+\end{equation}
+If both particles always miss, meaning $\|(P\otimes P)\Phi\|^2=1$, the optimal error tends to $3/4$.
+
+\thm{Theorem 2 (attainment in order).} With positive budgets there exist a fixed laboratory region, four equal-mass fields and one fixed double-occupation rest pair such that, for all sufficiently large $C$,
+\begin{equation}\label{eq:upper}
+ \limsup_{\Lambda\to\infty} e_\Lambda(C)\ \le\ c' e^{-k_* C}
+ \qquad(c',k_*>0).
+\end{equation}
+Thus in this example the infimum of the fixed prefactors $C$ giving limiting upper error at most $\tau$ has order $\log(1/\tau)$ as $\tau\downarrow0$. Neither existence of a minimiser nor monotonicity is needed. The result gives no uniform rate along a prescribed joint limit of $C$ and $\Lambda$.
+
+For orientation, if both rays reach the laboratory with probability $0.81$, the geometric bound alone gives error at least $0.05$. Even a perfectly tailored pulse cannot erase this loss by increasing $C$ after the cutoff limit. When all rays intersect the region, the separate analytic bound still applies.

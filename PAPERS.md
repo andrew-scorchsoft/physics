@@ -700,13 +700,14 @@ One lab sees a single noisy count from many perfect Bell pairs. If the other lab
 
 A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field.
 
-**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
+**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. No growing disturbance was found before the solutions run out, though they aren't shown to be stable. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
 
-- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294)
-- **What it leaves open:** Are these static solutions stable, and what do they turn into when they run out? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
+- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294), [R365](RESULTS.md#r365)
+- **What it leaves open:** What do these static solutions turn into when they run out, and can anything grow slowly before that? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
-- **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
+  - Claude: Wrote and ran the programs, did the searches, the stability test, the trap rule and the text. Separate Claude agents did the repeats, the refereeing and the final read.
+- **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. The stability test was refereed with separate code at one strength and past two turns. Some numbers rest on one program, and the paper says which.
 
 <a id="g34"></a>
 ## G34 · When self-gravity reduces absorption
@@ -767,3 +768,19 @@ Einstein's equations follow if entanglement in a small ball of empty space is le
 - **AI used:** Claude, with parallel agents for the calculations, blind checks, proofs, searches and reviews
   - Claude: Did the calculations and proofs, wrote the code and the text, and ran the searches. Separate Claude agents did the blind calculations and the reviews.
 - **Checks so far:** A referee redid every step of the main proof, and another redid the proof of the maximum. Two blind agents calculated the main result from scratch, one in curved space. A further reader checked version 3's changes. Nobody has checked version 4's wording fixes. No specialist has reviewed it.
+
+<a id="g38"></a>
+## G38 · The cost of transferring a boosted pair
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-38/cost-of-transferring-a-boosted-pair.pdf) · [Source and files](papers/gravity/gravity-38)
+
+Can a receiver recover a qubit more accurately simply by sending the same two particles faster, while keeping the vacuum energy bounded throughout the run?
+
+**Verdict:** Every fixed boost prefactor leaves a positive error for a fixed pair in the quadratic field model. The prefactor must grow at least logarithmically in inverse target error. One fixed packet and four fields attain that order, taking the cutoff limit separately at each prefactor. Rays missing the laboratory impose a separate floor.
+
+- **Builds on:** [G35](PAPERS.md#g35)
+- **Results:** [R360](RESULTS.md#r360), [R361](RESULTS.md#r361), [R362](RESULTS.md#r362), [R363](RESULTS.md#r363), [R364](RESULTS.md#r364)
+- **What it leaves open:** What is the sharp cost for packets with weight near zero longitudinal fraction? How slowly can the smoothing profile decay? Can pulse count and cutoff grow together at a controlled rate?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Derived and tested the field estimates, wrote the paper and produced the figure. Separate agents searched the literature, tested alternative arguments, reviewed the proofs and read the complete PDF.
+- **Checks so far:** Independent shell fits, moving-frame limit, two missed-ray arguments, pulse matrices and switching checks. Separate readers checked the row estimates, lower bound, construction and final 16-page PDF. No external specialist or formal verification.

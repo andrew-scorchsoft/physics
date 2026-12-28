@@ -56,6 +56,7 @@ flowchart TD
     G35["G35<br/>The cost of reading a fast pair"]
     G36["G36<br/>Unstable flag spaces"]
     G37["G37<br/>Most entangled ball"]
+    G38["G38<br/>Boost and accuracy"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -129,6 +130,7 @@ flowchart TD
   F05 --> F06
   G27 --> G34
   G29 --> G34
+  G35 --> G38
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -332,8 +334,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R356](RESULTS.md#r356) In a finite laboratory, translated one-sided linear ramps of a single fixed affine length determine a smooth conserved tensor up to a constant times the metric. | None | [D156](DIRECTIONS.md#d156) |
 | [R357](RESULTS.md#r357) On the specified curved patch, corrected null ramp records at lengths L and 2L bounded by ε control the averaged conserved defect up to one common metric term with sharp worst-case order ε[1+log(R/r)+L/r]. Opposite weights on one segment also suffice. | None | [D156](DIRECTIONS.md#d156), [D157](DIRECTIONS.md#d157) |
 | [R358](RESULTS.md#r358) For a stationary unit-Lipschitz density in [0,1] the optimal deterministic worst-case error in the unit cube mean from N unit ramp readings with bounded error δ in [0,1] has order N^(-1/2)+δ. Without regularity or amplitude control, finite rays can miss an arbitrarily large mean. | None | [D157](DIRECTIONS.md#d157) |
+| [R360](RESULTS.md#r360) G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | None | [D159](DIRECTIONS.md#d159) |
+| [R362](RESULTS.md#r362) At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | None | [D160](DIRECTIONS.md#d160) |
+| [R363](RESULTS.md#r363) For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | None | [D160](DIRECTIONS.md#d160) |
 | [R369](RESULTS.md#r369) In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | None | [D161](DIRECTIONS.md#d161) |
 | [R370](RESULTS.md#r370) With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | None | [D161](DIRECTIONS.md#d161) |
+| [R365](RESULTS.md#r365) For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | [C24](CLAIMS.md#c24) | None |
 
 ## The thread running through it
 

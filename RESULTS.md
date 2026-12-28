@@ -373,6 +373,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R357](#r357) | On the specified curved patch, corrected null ramp records at lengths L and 2L bounded by ε control the averaged conserved defect up to one common metric term with sharp worst-case order ε[1+log(R/r)+L/r]. Opposite weights on one segment also suffice. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/records/LOCAL.md) |
 | [R358](#r358) | For a stationary unit-Lipschitz density in [0,1] the optimal deterministic worst-case error in the unit cube mean from N unit ramp readings with bounded error δ in [0,1] has order N^(-1/2)+δ. Without regularity or amplitude control, finite rays can miss an arbitrarily large mean. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/records/SAMPLES.md) |
 | [R359](#r359) | With 14 ideal Bell pairs per trial, Gaussian count noise 0.09 and four-bit rounded counts, both the collective example and an alternative separate parity protocol permit a 24,000-trial test with each error below 1%. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/records/BELL.md) |
+| [R360](#r360) | G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R361](#r361) | With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R362](#r362) | At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R363](#r363) | For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R364](#r364) | Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
 | [R366](#r366) | Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
 | [R367](#r367) | The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4. | 🔢 Numerical |  | [G36](PAPERS.md#g36) |
 | [R368](#r368) | Ordinary CP3 is the only symmetric space of this kind that passes the vibration test. | ❌ False |  | [notes](explorations/unstable-worlds) |
@@ -380,6 +385,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R370](#r370) | With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R371](#r371) | With the volume of space fixed instead, gravity's waves don't fit, and some states of gravitons have more total entropy than the vacuum, with no upper limit at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R372](#r372) | At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states. | ✅ Proved | 👀 Read only | [G37](PAPERS.md#g37) |
+| [R365](#r365) | For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
 
 ## Details
 
@@ -3987,6 +3993,59 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block.
 - **Source:** [notes](explorations/horizon-information/records/BELL.md)
 
+<a id="r360"></a>
+### R360 · 🔗 Conditional
+
+**G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives.**
+
+- **Why:** Fit products on a shell below the transfer scale without dividing by a possibly tiny multiplier. Two calculations with different shell scalings and an adversarial check cover the far transfers and the unbounded free generator.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed smoothing shape, compact original control support and strength bound, finitely many massive fields in three dimensions and a uniform instantaneous total vacuum free-energy ceiling. Attainment allows an equal-mass probe and a chosen input.
+- **Used in:** [D159](DIRECTIONS.md#d159)
+- **Source:** [G38](PAPERS.md#g38)
+
+<a id="r361"></a>
+### R361 · 🔗 Conditional
+
+**With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost.**
+
+- **Why:** The weak exchange's weighted propagator bound survives smooth legs. The moving signal commutator in the reciprocal scalar-current estimate retains the inverse square root of the carrier frequency.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixes one output mode and compares two specified models. D148 assumes reciprocal weak dynamics. This gives neither a scalar-current decoder bound nor existence at its lower cost.
+- **Source:** [G38](PAPERS.md#g38)
+
+<a id="r362"></a>
+### R362 · 🔗 Conditional
+
+**At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs.**
+
+- **Why:** Only one coefficient survives on moving test functions. It gives an entire species matrix in longitudinal momentum. The source block is injective almost everywhere and a bounded discarded-source test retains information. A separate review tested changing controls, arbitrary pair rank and full decoding.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The floor depends on the packet and budgets. Does not exclude a different packet at each cutoff or tolerance. The dynamics are homogeneous quadratic with fixed finite species.
+- **Used in:** [D160](DIRECTIONS.md#d160)
+- **Source:** [G38](PAPERS.md#g38)
+
+<a id="r363"></a>
+### R363 · 🔗 Conditional
+
+**For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error).**
+
+- **Why:** Kovrijkine's analytic estimate controls survival on an occupied orbital. A known broadband inversion train can be embedded in real kinetic couplings. A second commutator division bounds transient vacuum energy independently of the pulse count in the iterated limit.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** First send Λ to infinity at fixed C. Different C allow different controls and output modes. Constants need not match. The upper example has a disc of transverse support and a longitudinal band bounded away from zero.
+- **Used in:** [D160](DIRECTIONS.md#d160)
+- **Source:** [G38](PAPERS.md#g38)
+
+<a id="r364"></a>
+### R364 · 🔗 Conditional
+
+**Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4.**
+
+- **Why:** Distributional reconstruction recovers the spatial support despite nonlocal cutoff legs. The vacuum energy bound makes the missed source displacements converge strongly. Limiting probe observables commute with them, so only the exterior-vacuum component contributes to the coherence. Independent orbital and commutant proofs were checked together.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Use transverse position after the longitudinal light-front coordinate change. The bound need not be sharp for partial loss. It persists on increasing C after the cutoff limit. No joint limit or causal finite-cutoff statement follows.
+- **Source:** [G38](PAPERS.md#g38)
+
 <a id="r366"></a>
 ### R366 · ✅ Proved
 
@@ -4055,3 +4114,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The first part assumes that the rule for the edge uses only the shape of space on the slice. With a cut-off on the number of waves, the favoured state does exist.
 - **Source:** [G37](PAPERS.md#g37)
+
+<a id="r365"></a>
+### R365 · 🔢 Numerical
+
+**For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested.**
+
+- **Why:** Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)

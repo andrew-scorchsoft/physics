@@ -152,6 +152,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N194](#n194) | When a fast pair can carry a qubit through a weak field interaction | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
 | [N195](#n195) | Reciprocal forces obstruct a scaled local detector current | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N198](#n198) | The pair threshold survives smooth resolution | 🔗 Conditional | 🔎 Full search | In [G38](PAPERS.md#g38) |
+| [N199](#n199) | The price of accurate transfer of a fixed boosted pair | 🔗 Conditional | 🔎 Full search | In [G38](PAPERS.md#g38) |
 | [N201](#n201) | The solutions behind M-theory dark bubbles are all unstable | 🔢 Numerical | 🔎 Full search | In [G36](PAPERS.md#g36) |
 | [N203](#n203) | States of gravity's waves that beat empty space when you fix the volume of space | ✅ Proved | 🔎 Full search | In [G37](PAPERS.md#g37) |
 
@@ -217,6 +219,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N196](#n196) | Comparing two receivers on the same fast output packet | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N197](#n197) | One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Papers worth writing next
 
@@ -2410,7 +2413,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles.
 - **What we searched:** 27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md.
 - **Paper:** Results 1 and 2.
-- **Who might want to know:** The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids.
+- **Who might want to know:** The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to, and on 28 December 2026 Andrew decided not to. It's recorded here and as C24 instead. The likely fault is in shared coordinates, and we haven't shown it on their own grids.
 - **The full record:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272)
 
 <a id="n153"></a>
@@ -2773,6 +2776,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R357](RESULTS.md#r357)
 - **Working notes:** [explorations/horizon-information/records/README.md](explorations/horizon-information/records/README.md)
 
+<a id="n198"></a>
+### N198 · The pair threshold survives smooth resolution
+
+🔗 Conditional · 🔎 Full search · In [G38](PAPERS.md#g38)
+
+- **Who could use it:** Field detector designers can compare kinetic and scalar-current models on the same spatial average while counting energy during switching.
+- **Closest earlier work:** Denk and collaborators smear each interaction leg. Sachs and collaborators propose separate smearings in detector couplings. G35 uses a sharp ball.
+- **What we add:** We found no earlier example of this uniform moving-pair law for general fixed Schwartz smoothing, including profiles with zeros, or the matched comparison with the reciprocal scalar current.
+- **What we searched:** 28 December 2026. See d152/PRIOR.md and FINAL-SEARCH.md for opened sources, coverage and limits.
+- **Paper:** Sections 2 and 6. The single-mode comparison uses the reciprocal weak equations in D148.
+- **The full record:** [R360](RESULTS.md#r360), [R361](RESULTS.md#r361)
+- **Working notes:** [explorations/joining-up/d152](explorations/joining-up/d152)
+
+<a id="n199"></a>
+### N199 · The price of accurate transfer of a fixed boosted pair
+
+🔗 Conditional · 🔎 Full search · In [G38](PAPERS.md#g38)
+
+- **Who could use it:** Relativistic quantum information researchers can distinguish changing the emitted state from improving one receiver's accuracy with increasing incident energy.
+- **Closest earlier work:** Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile. Ballesteros and Weder give high-momentum phases along rays.
+- **What we add:** We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus.
+- **What we searched:** 28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits.
+- **Paper:** Sections 3–5. The paper identifies the full inaccessible subspace by a strong limit of inverse displacement labels. The known pulse and propagation inequality are credited.
+- **The full record:** [R362](RESULTS.md#r362), [R363](RESULTS.md#r363), [R364](RESULTS.md#r364)
+- **Working notes:** [explorations/joining-up/d153](explorations/joining-up/d153)
+
 <a id="n201"></a>
 ### N201 · The solutions behind M-theory dark bubbles are all unstable
 
@@ -2810,6 +2839,19 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 28 December 2026: the same three searches as N202.
 - **Paper:** Theorems 3 to 6.
 - **The full record:** [R371](RESULTS.md#r371), [R372](RESULTS.md#r372)
+
+<a id="n200"></a>
+### N200 · Driven charged stars show no growing disturbance before their solutions run out
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People working on the link between hidden singularities and weak gravity, and anyone who plans to follow these stars through time.
+- **Closest earlier work:** Arias, Mas and Serantes (1606.00830) do this for round stars with no edge field. Crisford, Horowitz and Santos (1709.07880) test only solutions without the scalar. The charge rule for where growth starts is known.
+- **What we add:** We found no earlier stability test of these solutions with the scalar present.
+- **What we searched:** 28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md.
+- **Weak point:** Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal.
+- **Paper:** Result 4, Section 6. A supporting check, not worth a paper on its own.
+- **The full record:** [R365](RESULTS.md#r365)
 
 ## What we left out, and why
 

@@ -258,21 +258,21 @@ helps = [
 [[direction]]
 id = "D16"
 title = "What does a strongly driven charged star turn into when smooth solutions run out?"
-status = "active"
+status = "idea"
 importance = 4
 tractable = 2
 checkable = 3
 data = 1
 novel = 4
 fit = 3
-question = "As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point?"
+question = "As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view?"
 why = "The project can say that the weak gravity charge doesn't guarantee a smooth solution, but not whether anything is exposed. Whether singularities stay hidden is the actual question, so the static results can't be used by anyone until this is known."
-first = "Look for the first growing wobble of the static star as the strength nears 7.245. It's cheap, and it's the first half of the code needed to follow the star through time."
-kill = "The star turns unstable well below 7.245, so the end point never matters. Or a published evolution with a charged field and an edge field turns up."
+first = "Write a code that follows a small disturbance through time and gives a clean result on empty anti-de Sitter space. One agent's evolution of a star was spoiled by a numerical mode, and another's search for growing oscillations gave false alarms even for empty space. Then push the star just past 7.245."
+kill = "A published evolution with a charged field and an edge field turns up."
 from = []
 notes = "explorations/charge-limit"
 spark = "explorations/charge-limit/README.md, 'Can a hidden black hole take over?': black holes hovering above the edge exist just past the end of the smooth solutions, but whether one forms isn't known. explorations/charge-limit/time/REPORT.md puts the chance of a convincing full answer at only 10 to 15 per cent."
-closest = "arXiv 1709.07880 (opened) has static solutions with the charged field but no evolution. arXiv 2510.18947 (abstract only) evolves a flat extremal black hole and finds growing curvature, with no localised edge field."
+closest = "arXiv 1709.07880 (opened) has static solutions with the charged field but no evolution. arXiv 2510.18947 (opened) evolves a flat extremal black hole and finds growing curvature, with no localised edge field."
 searched = "27 December 2026, a light search. arXiv abstracts for hovering black holes, cosmic censorship and charged scalars in AdS4, plus a web search. No evolution with both a charged field and an edge field found."
 helps = [
   { id = "Q0976", how = "narrows", why = "It tests whether the end of the smooth solutions has anything to do with exposing a singularity." },
@@ -2379,7 +2379,7 @@ notes = "explorations/detector-threshold/BUDGET115.md"
 [[direction]]
 id = "D152"
 title = "Can the moving-band threshold survive a regulator with no hard edge?"
-status = "idea"
+status = "done"
 question = "Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?"
 why = "A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection."
 first = "Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail."
@@ -2388,12 +2388,14 @@ from = ["R350", "R351"]
 spark = "The upper proof recovers low rows from overlap of two projected shells. The exact outer radius enters the integration by parts."
 closest = "Tao, Hexagon 2612.08104, treats two fixed finite bands in the first Born approximation."
 searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers."
-notes = "explorations/joining-up/d144"
+notes = "explorations/joining-up/d152"
+outcome = "R360–R361. The sharp order survives every fixed real even Schwartz leg profile normalised at zero. With a common compact spatial average the scalar-current and kinetic costs still separate on the same output test."
+verdict = "Written into G38 under the G35 energy and density bounds. A transfer-sized shell can be a poor test. A lower shell measures products even near zeros."
 
 [[direction]]
 id = "D153"
 title = "Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?"
-status = "idea"
+status = "done"
 question = "At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?"
 why = "Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion."
 first = "Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum."
@@ -2402,7 +2404,9 @@ from = ["R352"]
 spark = "The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance."
 closest = "Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics."
 searched = "28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases."
-notes = "explorations/joining-up/d144/BOOST.md"
+notes = "explorations/joining-up/d153"
+outcome = "R362–R364. No fixed C gives vanishing error at boost C√log Λ for a fixed rest pair. The necessary C grows at least logarithmically in inverse error. One fixed four-field example attains that order in the iterated limit. Rays missing the laboratory impose a separate floor."
+verdict = "Written into G38 in the quadratic receiver model for sharp and smooth legs. Composite pulses help, but the vacuum ceiling bounds the available rotation at each fixed C."
 
 [[direction]]
 id = "D151"
@@ -2491,6 +2495,34 @@ notes = "explorations/horizon-information/records/G33.md"
 spark = "The G33 infimum grows while any one selected average can stay quiet. The order of state choice and random choice of position matters."
 closest = "G33 Theorem 5 and Proposition 6, plus the finite displacement example in the D155 review."
 searched = "28 December 2026. Causal set fields, smeared variance, finite detector statistics and local quantum field measurements. No such finite error guarantee found in that screen."
+
+[[direction]]
+id = "D159"
+title = "How fast must a physical form factor decay for the receiver bound?"
+status = "idea"
+question = "Does R360 survive a multiplier (1+|k/Λ|²)^(−α/2) down to the threshold for finite energy of the evolution? Keep the free dynamics unchanged."
+why = "A bound valid at low powers would cover spatial responses that do not have every derivative."
+first = "Use dyadic transfer annuli instead of a global remote radius. Check implementability and energy on vacuum before testing the decoder."
+kill = "A tail sends a detectable signal below threshold without violating the energy bound, or the finite-energy criterion already supplies an adequate tail estimate."
+from = ["R360"]
+spark = "The lower shell avoids zeros but the proof drops extreme transfers by rapid decay."
+closest = "Gamet 2506.08590 separates regularity regimes for a rank-one model. Zou 2612.34041 uses an algebraic filter with different free dynamics."
+searched = "28 December 2026. See d152/FINAL-SEARCH.md on algebraic form factors and implementation."
+notes = "explorations/joining-up/d152"
+
+[[direction]]
+id = "D160"
+title = "How much do low light-front momenta cost in accurate transfer?"
+status = "idea"
+question = "For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit?"
+why = "This would tell receiver designers which parts of a prepared spectrum dominate the incoming energy bill."
+first = "Use the near-identity interval of the limiting rotation at z below a constant over C. Compare with broadband filters of shrinking lower band edge and count loss into the discarded field."
+kill = "A known ensemble pulse bound and a pure-loss code estimate give the same order, or one can hide the low-frequency tail in a collective decoder."
+from = ["R362", "R363"]
+spark = "The attaining train works on a band separated from zero. Every limiting rotation is identity at zero."
+closest = "Low, Yoder and Chuang 1603.03996 optimise pulse profiles on bands. Li and Khaneja quant-ph/0510012 synthesise rotations on positive intervals."
+searched = "28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md and COST-SEARCH.md, including broadband control with small coupling."
+notes = "explorations/joining-up/d153"
 
 [[direction]]
 id = "D161"

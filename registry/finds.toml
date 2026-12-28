@@ -2419,7 +2419,7 @@ search = "full"
 searched = "27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md."
 paper = "G32"
 paper_note = "Results 1 and 2."
-tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
+tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to, and on 28 December 2026 Andrew decided not to. It's recorded here and as C24 instead. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
 
 [[find]]
 id = "N153"
@@ -2804,6 +2804,34 @@ result = "R359"
 why = "A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate."
 
 [[find]]
+id = "N198"
+title = "The pair threshold survives smooth resolution"
+size = "useful"
+results = ["R360", "R361"]
+use = "Field detector designers can compare kinetic and scalar-current models on the same spatial average while counting energy during switching."
+closest = "Denk and collaborators smear each interaction leg. Sachs and collaborators propose separate smearings in detector couplings. G35 uses a sharp ball."
+ours = "We found no earlier example of this uniform moving-pair law for general fixed Schwartz smoothing, including profiles with zeros, or the matched comparison with the reciprocal scalar current."
+search = "full"
+searched = "28 December 2026. See d152/PRIOR.md and FINAL-SEARCH.md for opened sources, coverage and limits."
+paper = "G38"
+paper_note = "Sections 2 and 6. The single-mode comparison uses the reciprocal weak equations in D148."
+notes = "explorations/joining-up/d152"
+
+[[find]]
+id = "N199"
+title = "The price of accurate transfer of a fixed boosted pair"
+size = "useful"
+results = ["R362", "R363", "R364"]
+use = "Relativistic quantum information researchers can distinguish changing the emitted state from improving one receiver's accuracy with increasing incident energy."
+closest = "Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile. Ballesteros and Weder give high-momentum phases along rays."
+ours = "We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus."
+search = "full"
+searched = "28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits."
+paper = "G38"
+paper_note = "Sections 3–5. The paper identifies the full inaccessible subspace by a strong limit of inverse displacement labels. The known pulse and propagation inequality are credited."
+notes = "explorations/joining-up/d153"
+
+[[find]]
 id = "N201"
 title = "The solutions behind M-theory dark bubbles are all unstable"
 size = "useful"
@@ -2843,3 +2871,16 @@ search = "full"
 searched = "28 December 2026: the same three searches as N202."
 paper = "G37"
 paper_note = "Theorems 3 to 6."
+
+[[find]]
+id = "N200"
+title = "Driven charged stars show no growing disturbance before their solutions run out"
+size = "small"
+results = ["R365"]
+use = "People working on the link between hidden singularities and weak gravity, and anyone who plans to follow these stars through time."
+closest = "Arias, Mas and Serantes (1606.00830) do this for round stars with no edge field. Crisford, Horowitz and Santos (1709.07880) test only solutions without the scalar. The charge rule for where growth starts is known."
+ours = "We found no earlier stability test of these solutions with the scalar present."
+search = "full"
+searched = "28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md."
+paper = "G32"
+paper_note = "Result 4, Section 6. A supporting check, not worth a paper on its own."

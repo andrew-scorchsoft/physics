@@ -3146,6 +3146,56 @@ why = "Exact rational trace calculations and a Gaussian tail bound put CHSH abov
 weak = "A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block."
 
 [[result]]
+id = "R360"
+paper = "G38"
+exploration = "explorations/joining-up/d152/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives."
+why = "Fit products on a shell below the transfer scale without dividing by a possibly tiny multiplier. Two calculations with different shell scalings and an adversarial check cover the far transfers and the unbounded free generator."
+weak = "Fixed smoothing shape, compact original control support and strength bound, finitely many massive fields in three dimensions and a uniform instantaneous total vacuum free-energy ceiling. Attainment allows an equal-mass probe and a chosen input."
+
+[[result]]
+id = "R361"
+paper = "G38"
+exploration = "explorations/joining-up/d152/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost."
+why = "The weak exchange's weighted propagator bound survives smooth legs. The moving signal commutator in the reciprocal scalar-current estimate retains the inverse square root of the carrier frequency."
+weak = "Fixes one output mode and compares two specified models. D148 assumes reciprocal weak dynamics. This gives neither a scalar-current decoder bound nor existence at its lower cost."
+
+[[result]]
+id = "R362"
+paper = "G38"
+exploration = "explorations/joining-up/d153/BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs."
+why = "Only one coefficient survives on moving test functions. It gives an entire species matrix in longitudinal momentum. The source block is injective almost everywhere and a bounded discarded-source test retains information. A separate review tested changing controls, arbitrary pair rank and full decoding."
+weak = "The floor depends on the packet and budgets. Does not exclude a different packet at each cutoff or tolerance. The dynamics are homogeneous quadratic with fixed finite species."
+
+[[result]]
+id = "R363"
+paper = "G38"
+exploration = "explorations/joining-up/d153/COST.md"
+status = "conditional"
+checked = "read"
+claim = "For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error)."
+why = "Kovrijkine's analytic estimate controls survival on an occupied orbital. A known broadband inversion train can be embedded in real kinetic couplings. A second commutator division bounds transient vacuum energy independently of the pulse count in the iterated limit."
+weak = "First send Λ to infinity at fixed C. Different C allow different controls and output modes. Constants need not match. The upper example has a disc of transverse support and a longitudinal band bounded away from zero."
+
+[[result]]
+id = "R364"
+paper = "G38"
+exploration = "explorations/joining-up/d153/TAIL-BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4."
+why = "Distributional reconstruction recovers the spatial support despite nonlocal cutoff legs. The vacuum energy bound makes the missed source displacements converge strongly. Limiting probe observables commute with them, so only the exterior-vacuum component contributes to the coherence. Independent orbital and commutant proofs were checked together."
+weak = "Use transverse position after the longitudinal light-front coordinate change. The bound need not be sharp for partial loss. It persists on increasing C after the cutoff limit. No joint limit or causal finite-cutoff statement follows."
+
+[[result]]
 id = "R366"
 paper = "G36"
 exploration = "explorations/unstable-worlds"
@@ -3210,3 +3260,13 @@ checked = "read"
 claim = "At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states."
 why = "Two waves in separate places whose cross term can't be cancelled, and a comparison of thermal states summed over all wave shapes."
 weak = "The first part assumes that the rule for the edge uses only the shape of space on the slice. With a cut-off on the number of waves, the favoured state does exist."
+
+[[result]]
+id = "R365"
+paper = "G32"
+exploration = "explorations/charge-limit/stability/README.md"
+status = "numerical"
+checked = "again"
+claim = "For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested."
+why = "Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn."
+weak = "Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal."

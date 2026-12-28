@@ -16,7 +16,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | Stage | Papers |
 | --- | --- |
 | 🟢 A person has checked it | 0 |
-| 🔵 AI checks done | 6 |
+| 🔵 AI checks done | 7 |
 | 🟠 AI checks incomplete | 38 |
 | ⚫ Not for sharing | 6 |
 
@@ -30,6 +30,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F06](PAPERS.md#f06)** How much of a Bell experiment must be measured together? | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
 | **[G34](PAPERS.md#g34)** When self-gravity reduces absorption | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
 | **[G35](PAPERS.md#g35)** The energy cost of a field receiver | 🔵 AI checks done | ✅ Full | ✅ All 7 | ✅ Final text | No | No |
+| **[G38](PAPERS.md#g38)** The cost of transferring a boosted pair | 🔵 AI checks done | ✅ Full | ✅ All 5 | ✅ Final text | No | No |
 | **[DS12](PAPERS.md#ds12)** Can entanglement link dark matter and dark energy? (v12) | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 2 | ⚪ Not recorded | No | No |
 | **[G01](PAPERS.md#g01)** Can entanglement recover gravity? | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
 | **[G02](PAPERS.md#g02)** The energy of a quantum signal and a gravitational wave | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
@@ -65,7 +66,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F03](PAPERS.md#f03)** How much information must Bell settings share? | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | ⚪ Not recorded | No | No |
 | **[F04](PAPERS.md#f04)** When a larger Bell experiment tells us less | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[G31](PAPERS.md#g31)** Measuring the second null expansion from causal order | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
-| **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 10 | 🟠 Changed since | No | No |
+| **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 7 of 11 | 🟠 Changed since | No | No |
 | **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | ⚪ Not recorded | No | No |
 | **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | 🟠 Changed since | No | No |
 
@@ -75,7 +76,7 @@ Each paper listed here has its own public entry. A working paper is out for anyo
 
 - **G10, working paper, version 0.1**, 2026-12-28, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). Its AI checks are done and Andrew said yes to it. It isn't more than a working paper because no person has checked the proof. It isn't under review at a journal.
 
-Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G33, F05, F06, G34, G35. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
+Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G33, F05, F06, G34, G35, G38. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
 
 ## What each one still needs
 
