@@ -28,6 +28,15 @@ We solve the same equations as [Crisford, Horowitz and Santos (2017)](https://ar
 
 The figure is there to show that the curvature climbs steeply as the charge falls. It still does. At strength 8.5, using the other settings moves the critical charge by about 0.0015.
 
+## Does it explain our main disagreement? No
+
+Their critical charge keeps rising towards the weak gravity value, to 0.995 at strength 10. Ours peaks at 0.982 and then falls. [We tested whether this setting could be the cause](referee/REPORT-CRITICAL-CHARGE.md):
+
+- **The setting isn't the cause.** It moves the critical charge by only 0.001 to 0.003.
+- **The grid is the likely cause, but we haven't shown it.** The figure points to a grid of 151 points. In our tests, a grid like that is too coarse from about strength 9.5, and the curvature seems to blow up near the weak gravity charge when it doesn't. No grid we tried gives exactly 0.995.
+- **Their curve rests on few computed points.** From strength 8.8 to 10, one parabola fits every plotted point. So we disagree with two or three numbers, not a whole curve.
+- **Our solutions hold up.** A separate program confirmed smooth solutions at strength 10 below 0.995, down to 0.98196. It didn't work out the turning points again.
+
 ## How it was checked
 
 One agent found it after trying a very large number of formulas, so chance was a real worry. [A referee](referee/REPORT.md) wrote a separate solver and separate curvature code, then tested it in four new ways. The best one is that the same recipe also reproduces the figure in the paper's first version. [The first report](REPORT.md) says "solved" and "73 points" where it should say "very likely" and "81".
