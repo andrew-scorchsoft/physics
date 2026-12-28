@@ -1815,7 +1815,7 @@ searched = "27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector
 [[direction]]
 id = "D118"
 title = "How much fringe can one angular mode recover with a fractional power of the radiation modes?"
-status = "idea"
+status = "active"
 question = "In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover?"
 why = "The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent."
 first = "Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality."
