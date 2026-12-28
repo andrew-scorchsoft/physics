@@ -1,0 +1,6 @@
+T=10 q=0: webs 0.0131 +- 0.0014   formula 0.0151   late rate 0.0000
+T=10 q=0.5: webs 0.0519 +- 0.0018   formula 0.0495   late rate 0.1248
+T=10 q=1: webs 0.1991 +- 0.0035   formula 0.1989   late rate 0.2481
+T=16 q=0: webs 0.0115 +- 0.0073   formula 0.0076   late rate 0.0000
+T=16 q=0.5: webs 0.0676 +- 0.0098   formula 0.0711   late rate 0.1248
+T=16 q=1: webs 0.6766 +- 0.0216   formula 0.6673   late rate 0.2481

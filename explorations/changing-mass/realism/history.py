@@ -22,8 +22,12 @@ for n,m in (("electron",.511e-3),("Higgs",125.2),("top mass",172.6)):
     print(f"{n:9s} today: X over the age of the universe if ALL inserted {s:.2g}; so a lasting offset dm2/m^2 is harmless (X<1) below {1/s:.1g}, and noise stays under signal (X<{3*np.log(EP/m):.0f}, blur 1/m) below {3*np.log(EP/m)/s:.1g}")
 print("\nGLOW. Continuum field with the mass (or the difference dm2) switched on only at Poisson points = white-noise mass, strength kap=dm2^2 l^4.")
 print("First order: pairs per volume per time = kap L^4/(128 pi^4), energy rate = kap L^5/(96 pi^4), L = largest momentum that feels it (PROVED for this model; infinite with no L).")
-rhoc=3.7e-47/EP**4     # GeV^4, critical density about 4e-6 GeV/cm^3... (0.0024 eV)^4=3.3e-47 is dark energy
+rhoc=3.7e-47/EP**4     # critical density, 3.7e-47 GeV^4
 for n,m in (("electron",.511e-3),("Higgs",125.2)):
     kap=(m/EP)**4
     L=(rhoc*96*np.pi**4/(kap*age))**.2
     print(f"{n}: kap={kap:.2g}; energy made in the age of the universe reaches the critical density if L > {L*EP:.2g} GeV; with L = Planck it is {kap/(96*np.pi**4)*age/rhoc:.1g} times critical")
+
+print("\nThe same for a Higgs-sized difference inserted only while the mass is changing (t ~ 9e-12 s, T=160 GeV):")
+kap=(125.2/EP)**4; tc=t_of(160.,106.75); rho=np.pi**2/30*106.75*(160/EP)**4
+print("energy made / energy present = %.1g (L/Planck)^5, so harmless only if L < %.1g GeV"%(kap*tc/(96*np.pi**4)/rho,(rho*96*np.pi**4/kap/tc)**.2*EP))

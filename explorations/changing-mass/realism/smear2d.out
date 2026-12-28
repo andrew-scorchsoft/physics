@@ -11,3 +11,13 @@ T  webs  w | mean | inserted: rms, median|.| | kernel: rms, median|.|
  48   70  0.7 | -0.0489 |  35.2173   4.0065 |   0.0600   0.0339 | rms noise ins  35.2219 ker   0.0389
  48   70  1.5 | -0.0489 |  13.6852   3.2189 |   0.0566   0.0425 | rms noise ins  13.6859 ker   0.0304
  48   70  3.0 | -0.0473 |   6.5902   2.3631 |   0.0513   0.0436 | rms noise ins   6.5871 ker   0.0213
+ 60   40  0.7 | -0.0388 |  47.2150  14.6894 |   0.0549   0.0200 | rms noise ins  47.2209 ker   0.0413
+ 60   40  1.5 | -0.0381 |  44.5492  12.2943 |   0.0438   0.0316 | rms noise ins  44.5542 ker   0.0271
+ 60   40  3.0 | -0.0348 |  33.9689   5.5131 |   0.0391   0.0352 | rms noise ins  33.9736 ker   0.0213
+w=0.7: rate of rms*sqrt(T) 0.129, of median*sqrt(T) 0.121; theory rms 0.124
+w=1.5: rate of rms*sqrt(T) 0.130, of median*sqrt(T) 0.123; theory rms 0.124
+w=3.0: rate of rms*sqrt(T) 0.137, of median*sqrt(T) 0.112; theory rms 0.124
+
+real	7m54.966s
+user	6m13.710s
+sys	0m25.207s

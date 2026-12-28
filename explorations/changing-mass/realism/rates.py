@@ -18,8 +18,8 @@ def exact(m):   # root of (m^4) (4pi/s) Int tau^2 K1(s tau) F dtau = 1, still le
     return mp.findroot(f,s4*m**2)
 for m in (1e-3,.1,.3): print("   m l=%g: s/(m^2 l)=%.5f ; averaged link field's own growing mode, (sqrt6/4) m^3 l^2 -> rms-rate ratio %.3f"%(m,exact(m)/m**2,(mp.sqrt(6)/4*m**3)/(s4/2*m**2)))
 # --- C
-a2=1/(24*pi**2); b=pi/12
-I=mp.quad(lambda S:4*a2*b**2*S**2*mp.exp(-b*S**2),[0,2,20])                 # Int K^2 d(tau^2), K=2 dG0/d(tau^2)
+b=pi/24; c0=4*b**1.5/(2*pi*mp.sqrt(pi))                                     # hop of dirac4d.py
+I=mp.quad(lambda S:(4*c0*(S-b*S**3)*mp.exp(-b*S**2))**2,[0,2,20])           # Int K^2 d(tau^2), K=2 dG0/d(tau^2)
 sD=(24*pi*I)**.25
 print("4D spin-1/2 toy: s = %.4f sqrt(m/l), rms %.4f ;  2D toy: s = m/sqrt2, rms %.4f m, any density"%(sD,sD/2,1/mp.sqrt(8)))
 tP=mp.mpf('5.391e-44'); lP=mp.mpf('1.616e-35'); EP=mp.mpf('1.2209e19')
@@ -42,3 +42,9 @@ for lk in (1e-19,1e-15):
         L=max(1/m,k); lnR=mp.log(4*L**3*mp.sqrt(posn)/k)   # exp(sT)=4 s L^3/m^2
         sd=(24*pi*I)**.25*mp.sqrt(m)/k**1.5/tP
         print("  lk=%g m %-9s rms e-fold %-22s noise=signal %-22s | spin-1/2 toy rms e-fold %s"%(lk,n,sm(2/s),sm(lnR/s),sm(2/sd)))
+
+lk=(sD*mp.sqrt(.511e-3/EP)*(age/tP)/2)**(mp.mpf(2)/3)*lP
+print("\nspin-1/2 toy, electron: one rms e-fold in the age of the universe needs lk > %.2g m"%lk)
+# a largest boost B in some frame: free hops of proper time ~l reach at most B*l. Cone channel needs s4^2 m^4 l^2 (B l)^2/2 > 1.
+for n,mG in (("electron",.511e-3),("Higgs",125.2)):
+    print("scalar, %s: the near-cone channel closes if boosts stop below about %.1g"%(n,mp.sqrt(2)/(s4*(mG/EP)**2)))
