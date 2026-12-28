@@ -59,12 +59,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
 | Not yet | [D106 · When does increasing the size of a Bell experiment wash out the evidence?](#d106) | Done | How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows? |
 | Not yet | [D107 · Can the impulse strength be predicted from the early radiation?](#d107) | Idea | For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge? |
-| Not yet | [D108 · How many events resolve the second expansion?](#d108) | Idea | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
+| Not yet | [D108 · How many events resolve the second expansion?](#d108) | Done | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
 | Not yet | [D109 · What survives a minimum averaging length?](#d109) | Idea | Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L? |
 | Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Done | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
 | Not yet | [D113 · Is there a sharp limit on the charge that any edge field can demand?](#d113) | Idea | In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it? |
 | Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
-| Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
+| Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Active | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Done | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
 | Not yet | [D119 · When do macroscopic counters hide every Bell signal?](#d119) | Done | Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts? |
 | Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Done | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
@@ -75,6 +75,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
 | Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
 | Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
+| Not yet | [D135 · How large can the extra reflection be?](#d135) | Idea | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
+| Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Idea | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
 | Not yet | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](#d137) | Idea | For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -134,7 +136,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Done | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
 | Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
-| Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
+| Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Done | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
 | Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Done | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
 | Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Parked | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
 | Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Done | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
@@ -755,17 +757,18 @@ For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse co
 <a id="d108"></a>
 ### D108 · How many events resolve the second expansion?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?
 
 - **Why it matters:** The counts exist in simulation code. Large weights could make sign recovery impractical.
 - **First step:** Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale.
 - **What would kill it:** Check for sign-indistinguishable laws or an irreducible bias before extrapolating.
+- **How it ended:** Gravity 31 supplement. Sharp error rate on fully marked spherical slabs, finite lower bounds, plus sharp past-window cost to query every label.
 - **Grows from:** [R262](RESULTS.md#r262)
 - **What we saw:** The mixed response is nonzero but one coefficient exceeds 270.
 - **Closest published work:** The single-sprinkling candidate treats ordinary counts. Eichhorn et al. 2605.06813 study a two-dimensional ladder model. Searched: 27 December 2026. See observers/orderprior.md and orderfinal.md.
-- **Working notes:** [explorations/horizon-information/observers/geometry.md](explorations/horizon-information/observers/geometry.md)
+- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
 
 <a id="d109"></a>
 ### D109 · What survives a minimum averaging length?
@@ -832,7 +835,7 @@ For a massive scalar field and a fixed central signal, what is the best limiting
 <a id="d117"></a>
 ### D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?
 
@@ -999,6 +1002,36 @@ If Bob must record each pair, or each group of k pairs, classically before the n
 - **What we saw:** Observers without quantum memory need exponentially more copies for some learning tasks. Bell evidence per pair has a known ceiling.
 - **Closest published work:** Chen, Cotler, Huang and Li 2111.05881. Searched: 27 December 2026, none beyond WOLFRAM.md.
 - **Working notes:** [explorations/bell-settings/observers/WOLFRAM.md](explorations/bell-settings/observers/WOLFRAM.md)
+
+<a id="d135"></a>
+### D135 · How large can the extra reflection be?
+
+**Not scored yet · Idea**
+
+Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?
+
+- **Why it matters:** The asymptotic comparison leaves open whether the effect ever competes with ordinary numerical errors.
+- **First step:** Enclose the unit linear problem at a finite time and bound the remaining influx by the corrected ray mass. Optimise pulse shape at fixed energy.
+- **What would kill it:** Require the upper bound for the test deficit to fall below the lower bound for the coupled deficit at a specified duration. A finite-lag point estimate is insufficient.
+- **Grows from:** [G29](PAPERS.md#g29), [D92](DIRECTIONS.md#d92)
+- **What we saw:** The same constant governs every nonzero leading moment. The escaping-ray proof allows a late-time remainder.
+- **Closest published work:** Kehrberger 2105.08079 gives the moment. Trace identities in 2212.03732 have a different spectral weight. Searched: 28 December 2026. See tests/refconstant.md and coefficient.md.
+- **Working notes:** [explorations/horizon-information/tests/limit.md](explorations/horizon-information/tests/limit.md)
+
+<a id="d136"></a>
+### D136 · Can unlabelled events lower the cost of detecting trapping?
+
+**Not scored yet · Idea**
+
+On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?
+
+- **Why it matters:** Discarding all unlabelled events might waste most of the experiment.
+- **First step:** Compare a marked estimator on thinned anchors with one using the whole order to estimate cap volumes. Allow an unknown position of the null surface.
+- **What would kill it:** Separate the necessary total density of order m^-4 and labelled density of order m^-1 from the sufficient labelled density of order m^-4. An adaptive oracle solves a different problem.
+- **Grows from:** [G31](PAPERS.md#g31), [D108](DIRECTIONS.md#d108)
+- **What we saw:** The conformal alternatives and displaced cuts give different obstructions.
+- **Closest published work:** G31 needs side marks. The monotone query calculations allow exact answers on demand. Searched: 27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md.
+- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
 
 <a id="d137"></a>
 ### D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?
@@ -1940,17 +1973,18 @@ For G equal to a time derivative of a compact bump times the quadrupole, find th
 <a id="d92"></a>
 ### D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?
 
 - **Why it matters:** R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field.
 - **First step:** Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof.
 - **What would kill it:** One finished pulse whose final absorbed fraction falls as its strength rises, confirmed in two codes.
+- **How it ended:** Gravity 34. Both strict orderings occur. The final d³ coefficient follows from one linear problem. See tests/limit.md and flux.md.
 - **Grows from:** [G27](PAPERS.md#g27), [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
 - **What we saw:** In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption.
 - **Closest published work:** De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse. Searched: 27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully.
-- **Working notes:** [explorations/horizon-information/independent-review/editorial/SENIOR.md](explorations/horizon-information/independent-review/editorial/SENIOR.md)
+- **Working notes:** [explorations/horizon-information/tests/short.md](explorations/horizon-information/tests/short.md)
 
 <a id="d93"></a>
 ### D93 · When do separate field tests work simultaneously?

@@ -544,7 +544,6 @@ Long waves mostly bounce off a black hole. How little of a pulse can it get away
 
 - **Results:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215), [R232](RESULTS.md#r232)
 - **What it leaves open:** Does self-gravity ever lower the absorbed fraction of a particular finished pulse? What changes at a prescribed positive energy? How do charge and a cosmological constant change the constants?
-- **Questions it raised:** [D92](DIRECTIONS.md#d92)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review for version 1. Claude review agents and rewrite for version 2
 - **Checks so far:** A fresh AI referee rederived every step of version 2, found no error in the theorems and asked for wording fixes, which were made. Two earlier AI readers derived the constants from the question alone. Several separate codes agree on the values tested. Two pages of standard existence argument were followed but not rewritten.
 
@@ -575,6 +574,7 @@ How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadl
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R233](RESULTS.md#r233)
 - **What it leaves open:** [Supplement](explorations/horizon-information/observers/final-absorption.pdf) R259–260 covers final marginal mass and derivative constraints. How does the final gain of a given waveform compare with its linear prediction?
+- **Questions it raised:** [D135](DIRECTIONS.md#d135)
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform.
 
@@ -636,6 +636,7 @@ Do relations between the successors of a marked point reveal whether a second li
 - **Builds on:** [G26](PAPERS.md#g26)
 - **Results:** [R262](RESULTS.md#r262)
 - **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
+- **Questions it raised:** [D136](DIRECTIONS.md#d136)
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
 
