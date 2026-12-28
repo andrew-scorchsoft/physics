@@ -36,7 +36,7 @@ int main(int c,char**v){
     for(long i=0;i<n;i++)for(long j=i+1;j<n;j++)if(prec(p+i,p+j)){F[i*W+j/64]|=1ULL<<(j%64);B[j*W+i/64]|=1ULL<<(i%64);}
     for(long i=0;i<n;i++)for(long j=i+1;j<n;j++)if(F[i*W+j/64]>>(j%64)&1){int m=0;for(long w=i/64;w<=j/64&&m<4;w++)m+=__builtin_popcountll(F[i*W+w]&B[j*W+w]);if(m<4)k[m]++;}
     if(D==2)S=n-2.*k[0]+4.*k[1]-2.*k[2];
-    if(D==3)S=n-2.*(k[0]-27./8*k[1]+9./4*k[2]);
+    if(D==3)S=n-(k[0]-27./8*k[1]+9./4*k[2]);
     if(D==4)S=n-k[0]+9.*k[1]-16.*k[2]+8.*k[3];
     free(F);free(B);}
    printf("%ld %d %ld %.6g %.6g\n",n,best,nm,gap,S);free(p);free(L);free(mx);}
