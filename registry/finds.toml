@@ -3144,3 +3144,17 @@ why = "A deliberately restricted combination of the known Thue–Morse peak, pow
 [[skip]]
 result = "R401"
 why = "The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point."
+
+[[find]]
+id = "N206"
+title = "Sharing a random spacetime changes the sample cost for some wave scans"
+size = "useful"
+results = ["R377", "R378"]
+use = "A simulator can test for a common reversal before investing in joint measurements, and can separate loss due to independent samples from loss in the underlying field."
+closest = "R375 covers independent scalar readings. Sontag gives generic finite sampling of analytic families. Poisson perturbation, hidden joint information and Gaussian injectivity are known."
+ours = "We found no earlier example of this separation for the ordinary count inverse. The original five share a reversal. Two tilted scans instead identify signed contributions from nearly null pairs."
+search = "full"
+searched = "28 December 2026. See PRIOR163.md and FINAL163.md in explorations/detector-threshold for detector correlations, sampling, tomography, quantisation and noise. Some archives unavailable."
+paper = "maybe"
+paper_note = "Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case."
+notes = "explorations/detector-threshold/SHARED163.md"

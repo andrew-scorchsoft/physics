@@ -15,7 +15,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
-- [D163 · Can shared readings escape the fourth-power cost?](#d163)
+- [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
@@ -115,10 +115,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
 | Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
-| Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Next | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
+| Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Done | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
 | Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
 | Not yet | [D165 · What can a finite set of boundary balls check about gravity inside AdS?](#d165) | Done | How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state? |
 | Not yet | [D166 · Which features of a holographic model can two observers agree on?](#d166) | Done | Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary? |
+| Not yet | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167) | Next | Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision? |
 | Not yet | [D168 · Can a small sequential quantum register approach the full Bell rate?](#d168) | Idea | For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices? |
 | Not yet | [D169 · Can a local field probe implement the bounded one-history test?](#d169) | Idea | For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout? |
 | Not yet | [D170 · Can two stable collisionless halos hide the same optical difference?](#d170) | Idea | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
@@ -1640,17 +1641,18 @@ For two symmetric lists of separated pulses matching powers through five and tot
 <a id="d163"></a>
 ### D163 · Can shared readings escape the fourth-power cost?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?
 
 - **Why it matters:** Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry.
 - **First step:** Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density.
 - **What would kill it:** Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints.
+- **How it ended:** R377 and R378. The original five share a reversal. A finite design with 2,402 ordinary scalar readings at two tilts attains the quadratic rate for the two profiles.
 - **Grows from:** [G21](PAPERS.md#g21), [R375](RESULTS.md#r375)
 - **What we saw:** The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points.
-- **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver.
-- **Working notes:** [explorations/detector-threshold/COST134.md](explorations/detector-threshold/COST134.md)
+- **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR163.md and FINAL163.md.
+- **Working notes:** [explorations/detector-threshold/SHARED163.md](explorations/detector-threshold/SHARED163.md)
 
 <a id="d164"></a>
 ### D164 · How much gravitating mass can pressure and incomplete galaxy records hide?
@@ -1700,6 +1702,21 @@ Can restricted probes distinguish state labels, compact dimensions and bulk reco
 - **What we saw:** The distinction between sampling and processing in D155 needs an explicit dictionary before it can be applied to bulk access.
 - **Closest published work:** See the independent microstate, reconstruction and compactification comparisons in the shared search register. Searched: 28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads.
 - **Working notes:** [explorations/finite-ads/README.md](explorations/finite-ads/README.md)
+
+<a id="d167"></a>
+### D167 · Can two ordinary readings alone reveal the weak duration contrast?
+
+**Not scored yet · Next**
+
+Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?
+
+- **Why it matters:** A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan.
+- **First step:** Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator.
+- **What would kill it:** A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain.
+- **Grows from:** [R375](RESULTS.md#r375), [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
+- **What we saw:** The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown.
+- **Closest published work:** Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast. Searched: 28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found.
+- **Working notes:** [explorations/detector-threshold/SIGN163.md](explorations/detector-threshold/SIGN163.md)
 
 <a id="d168"></a>
 ### D168 · Can a small sequential quantum register approach the full Bell rate?

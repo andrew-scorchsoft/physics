@@ -420,6 +420,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R399](#r399) | In the concatenated three-share tree at height j, a uniform basis symbol can be read perfectly from the fixed leaves in depth j with 2^j−1 two-input gates. At smaller depth the best success is 1/3. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/PRIOR-CODE.md) |
 | [R400](#r400) | Two half-BPS oscillator labels with N=2^(m−1) particles agree in all level moments below m. At fixed visibility the defined binary phase meter needs order (2N)^log₂(4/3) calls at full band but 2^(m²+O(m)) at the narrowest band, even with classical adaptation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/MICRO.md) |
 | [R401](#r401) | For the truncated compact scalar source against one species, the optimal maximum error in N noiseless controlled phase slots is (1−p)^N/[1+(1−p)^N] with endpoint click probability p in the monotone band. A lower-dimensional tower can reproduce all allowed records. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/CIRCLE.md) |
+| [R377](#r377) | Even the complete vector of the five G21 duration readings on one sprinkling needs at least 2 log(1+0.9²)/((5 × 1.149)² a⁴) independent groups for 95% success on both weak alternatives of R375. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/FIVE163.md) |
+| [R378](#r378) | Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/SHARED163.md) |
 
 ## Details
 
@@ -4190,7 +4192,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent sign mixing preserves each scalar law and removes its linear likelihood term. Condition on eligibility of the endpoint samples and apply a concave bound on testing distance. The raw Poisson affinity keeps the lower-order sensitivity. Separate calculations checked the conditioning, concavity and numerical integrals.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Decreasing energy floors as amplitude decreases. Two alternatives, noiseless raw data. The wave bound does not cover shared geometry, other gains or measurements of the points themselves. No upper rate for the five readings.
-- **Used in:** [D163](DIRECTIONS.md#d163)
+- **Used in:** [D163](DIRECTIONS.md#d163), [D167](DIRECTIONS.md#d167)
 - **Source:** [G21](PAPERS.md#g21)
 
 <a id="r376"></a>
@@ -4508,3 +4510,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Independent preparations with a specified cutoff. A model count for fixed-duration binary records grows as √N only on a fixed first-shell band with nonzero angular range. This does not count string vacua.
 - **Source:** [notes](explorations/finite-ads/CIRCLE.md)
+
+<a id="r377"></a>
+### R377 · ✅ Proved
+
+**Even the complete vector of the five G21 duration readings on one sprinkling needs at least 2 log(1+0.9²)/((5 × 1.149)² a⁴) independent groups for 95% success on both weak alternatives of R375.**
+
+- **Why:** One reversal swaps both ends of every labelled setting. Sign mixing once per group therefore removes all odd orders. A separate calculation checked the reversal, squared norm and testing bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This rules out a quadratic sample cost for the original five. It gives no achievable rate for those settings.
+- **Used in:** [D167](DIRECTIONS.md#d167)
+- **Source:** [notes](explorations/detector-threshold/FIVE163.md)
+
+<a id="r378"></a>
+### R378 · ✅ Proved
+
+**Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle.**
+
+- **Why:** Analytic translation traces identify projected endpoint pairs and the signs of their chain sums. In selected nearly null diamonds a single point changes the sign and the averaged field contrast is positive. The bounded statistic has expectation gap above 10⁻¹⁵⁵ a before noise. Separate readers checked the decoder and signed bound. Rational arithmetic checks the constants.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An existence proof for two known profiles. The bound is impractically large. It uses almost every choice in tiny shift intervals. Noise thresholds are existential. No two-scalar construction, general reconstruction or specialist review.
+- **Used in:** [D167](DIRECTIONS.md#d167)
+- **Source:** [notes](explorations/detector-threshold/SHARED163.md)
