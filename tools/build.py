@@ -54,6 +54,7 @@ def page_papers():
         if p.get("leaves_open"): o.append(f'- **What it leaves open:** {p["leaves_open"]}')
         asks = [d["id"] for d in dirs if p["id"] in d["from"] and d["status"] not in ("done", "dropped")]
         if asks: o.append(f'- **Questions it raised:** {refs(asks)}')
+        if p.get("doi"): o.append(f'- **On Zenodo:** {p["zenodo"]["level"].lower()}, version {p["zenodo"]["version"]}, [{p["doi"]}](https://doi.org/{p["doi"]}). [Why that level](READINESS.md)')
         o += [f'- **AI used:** {p["ai"]}'] + [f'  - {w}' for w in p.get("ai_work", [])] + [f'- **Checks so far:** {p["checks"]}\n']
     return "\n".join(o)
 

@@ -24,7 +24,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 
 | Paper | Stage | Search for earlier work | Results checked separately | Finished paper read | Checked by a person | Zenodo |
 | --- | --- | --- | --- | --- | --- | --- |
-| **[G10](PAPERS.md#g10)** The most compact stable star is made of the stiffest matter | 🔵 AI checks done | ✅ Full | ✅ All 1 | ✅ Final text | No | No |
+| **[G10](PAPERS.md#g10)** The most compact stable star is made of the stiffest matter | 🔵 AI checks done | ✅ Full | ✅ All 1 | ✅ Final text | No | [Working paper, v0.1](https://doi.org/10.5281/zenodo.25712953) |
 | **[G34](PAPERS.md#g34)** When self-gravity reduces absorption | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
 | **[DS12](PAPERS.md#ds12)** Can entanglement link dark matter and dark energy? (v12) | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 2 | ⚪ Not recorded | No | No |
 | **[G01](PAPERS.md#g01)** Can entanglement recover gravity? | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
@@ -64,6 +64,14 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F05](PAPERS.md#f05)** How precisely must one count to see a Bell violation? | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[F06](PAPERS.md#f06)** How much of a Bell experiment must be measured together? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
 | **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 10 | 🟠 Changed since | No | No |
+
+## What's on Zenodo, and why
+
+Each paper listed here has its own public entry. A working paper is out for anyone to read, but it isn't finished, peer reviewed or waiting on a journal.
+
+- **G10, working paper, version 0.1**, 2026-12-28, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). Its AI checks are done and Andrew said yes to it. It isn't more than a working paper because no person has checked the proof. It isn't under review at a journal.
+
+Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G34. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
 
 ## What each one still needs
 
