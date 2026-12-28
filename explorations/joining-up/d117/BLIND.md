@@ -97,7 +97,7 @@ w_i(k)w_j(k-u)=r^2-rn\cdot u+
 \tfrac12\big(m_i^2+m_j^2+|u|^2-(n\cdot u)^2\big)+O(r^{-1}).
 $$
 
-Thus for $u\ne0$, comparing the constant term for $n$ parallel and perpendicular to $u$ forces $\widehat A_{ij}(u)=0$. Continuity handles zero. The remaining polynomial must vanish, so $L=0$ as an operator. This also checks the local energy-density example. Its numerator for equal masses and a common weight is proportional at order one to $|u|^2-(n\cdot u)^2$.
+Thus for $u\ne0$, comparing the constant term for $n$ parallel and perpendicular to $u$ forces $\widehat A_{ij}(u)=0$. Continuity handles zero. The remaining polynomial must vanish, so $L=0$ as an operator. This also checks the local energy-density example. Its numerator for equal masses and a common weight is proportional in the constant term to $|u|^2-(n\cdot u)^2$.
 
 For the other block abbreviate $c=(\widehat C^a_{ij}(u))_a$, $d=(\widehat C^a_{ji}(u))_a$, $f=\widehat F_{ij}(u)$ and $g=\widehat F_{ji}(u)$. Reality of the coefficients gives the exact numerator
 

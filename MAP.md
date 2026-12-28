@@ -286,6 +286,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R293](RESULTS.md#r293) Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | None | [D124](DIRECTIONS.md#d124) |
 | [R319](RESULTS.md#r319) In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count. | None | [D137](DIRECTIONS.md#d137) |
 | [R321](RESULTS.md#r321) With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | None | [D137](DIRECTIONS.md#d137) |
+| [R328](RESULTS.md#r328) Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | None | [D139](DIRECTIONS.md#d139) |
+| [R329](RESULTS.md#r329) With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | None | [D140](DIRECTIONS.md#d140) |
+| [R330](RESULTS.md#r330) In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | None | [D140](DIRECTIONS.md#d140) |
 
 ## The thread running through it
 

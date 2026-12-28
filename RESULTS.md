@@ -321,6 +321,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R319](#r319) | In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count. | 🔗 Conditional | 👥 Found twice | [notes](explorations/joining-up/d118/LIMIT.md) |
 | [R320](#r320) | With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/BAND.md) |
 | [R321](#r321) | With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/ADDENDUM.md) |
+| [R326](#r326) | For finitely many massive real scalars in 3+1 dimensions, no nonzero smooth compact local quadratic control in q, p and spatial gradients of q keeps the original total free energy finite throughout on vacuum. On any interval containing a nonzero control, the output energy integrated over time grows at least logarithmically in the output momentum cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d117/BLIND.md) |
+| [R327](#r327) | Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d117/CONTACT.md) |
+| [R328](#r328) | Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/RAPID.md) |
+| [R329](#r329) | With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/POINTER.md) |
+| [R330](#r330) | In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/SECOND.md) |
 
 ## Details
 
@@ -3373,3 +3378,56 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The required mode count is sufficient. The minimum constant rank and the case w=1 at exact equality remain unresolved.
 - **Used in:** [D137](DIRECTIONS.md#d137)
 - **Source:** [notes](explorations/joining-up/d118/ADDENDUM.md)
+
+<a id="r326"></a>
+### R326 · ✅ Proved
+
+**For finitely many massive real scalars in 3+1 dimensions, no nonzero smooth compact local quadratic control in q, p and spatial gradients of q keeps the original total free energy finite throughout on vacuum. On any interval containing a nonzero control, the output energy integrated over time grows at least logarithmically in the output momentum cutoff.**
+
+- **Why:** Two independent covariance calculations force a weighted square-integrability condition on the time-tested pair source. Testing all spatial directions kills every coefficient up to integrated identities. BLIND derives the output bound and pointwise statement, checked separately by an AI referee.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes a bounded weakly continuous symplectic evolution with the specified weak equations. Fixed free canonical variables and vacuum subtraction. The logarithm is an intermediate cost, with no implication of steady emission.
+- **Source:** [notes](explorations/joining-up/d117/BLIND.md)
+
+<a id="r327"></a>
+### R327 · ✅ Proved
+
+**Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff.**
+
+- **Why:** High momentum blocks of the centred covariance admit stronger bounds in terms of free energy. Smoothness suppresses coupling across a wide gap in momentum. This avoids assuming any uniform propagator bound as the cutoff rises.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Sharp momentum compression, fixed coefficients, positive masses and a fixed time interval containing a nonzero interaction. The state-uniform conclusion differs from the vacuum output-only test.
+- **Source:** [notes](explorations/joining-up/d117/CONTACT.md)
+
+<a id="r328"></a>
+### R328 · 🔗 Conditional
+
+**Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior.**
+
+- **Why:** The covariance test kills every weak limiting interaction. Integration of the adjoint dynamics on fixed tests then gives free propagation. All weak limits of bounded probe observables commute with the input source.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Homogeneous quadratic class of R326 with common compact support and uniform bounds on all spatial derivatives, including order zero. Fixed code, fixed duration, vacuum probes. No access to the source in the final decoder.
+- **Used in:** [D139](DIRECTIONS.md#d139)
+- **Source:** [notes](explorations/joining-up/d117/RAPID.md)
+
+<a id="r329"></a>
+### R329 · 🔗 Conditional
+
+**With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy.**
+
+- **Why:** For each fixed list of small quadrature pulses, the packet can be covered at speeds below light. Coherent control labels return before the next pulse. Three-level exchanges on successive pair modes approximate the transfer in the energy form norm.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No energy charged for wires, registers or external control. The elementary source is extended within a cell with only its commuting observable available. No error rate or microscopic local implementation.
+- **Used in:** [D140](DIRECTIONS.md#d140)
+- **Source:** [notes](explorations/joining-up/d117/POINTER.md)
+
+<a id="r330"></a>
+### R330 · 🔗 Conditional
+
+**In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity.**
+
+- **Why:** Sequential rotations within dyadic energy shells keep the weighted excitations bounded. Smaller shear strengths control intermediate energy at high frequency. Finite registers approximate each finite prefix.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** As in R329 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin.
+- **Used in:** [D140](DIRECTIONS.md#d140)
+- **Source:** [notes](explorations/joining-up/d117/SECOND.md)

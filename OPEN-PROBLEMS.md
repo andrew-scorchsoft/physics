@@ -193,7 +193,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
-| [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](DIRECTIONS.md#d117) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
@@ -205,6 +204,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
 | [D135 · How large can the extra reflection be?](DIRECTIONS.md#d135) 🌱 Ours | Not linked to one yet |
 | [D136 · Can unlabelled events lower the cost of detecting trapping?](DIRECTIONS.md#d136) 🌱 Ours | Not linked to one yet |
+| [D139 · Can fine spatial structure save a quadratic field receiver?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
+| [D140 · What does it cost to supply a commuting control inside one small detector cell?](DIRECTIONS.md#d140) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

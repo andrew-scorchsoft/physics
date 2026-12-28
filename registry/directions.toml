@@ -1805,16 +1805,18 @@ searched = "27 December 2026. See d100/MODULAR-SEARCH.md on recent interval, mod
 [[direction]]
 id = "D117"
 title = "Can a causal three-dimensional receiver keep energy bounded while collecting a pair?"
-status = "active"
+status = "parked"
 question = "Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?"
 why = "An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices."
 first = "Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff."
 kill = "A known finite-energy implementation or a general lower bound preventing every coupling in the specified class."
 from = ["D100", "R283", "R284"]
-notes = "explorations/joining-up/d100/FINAL-SEARCH.md"
+notes = "explorations/joining-up/d117"
 spark = "The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced."
 closest = "Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved."
-searched = "27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector collection and alternative couplings."
+searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md, FINAL-SEARCH.md and EXTRA-SEARCH.md."
+outcome = "R326–R330. Smooth compact quadratic contacts fail the free-energy test. Spatially controlled rapid modulation loses fixed-code information. Ideal commuting ports can collect the pair if their machinery is free."
+verdict = "Parked at the microscopic receiver. The quadratic obstruction merits a focused note. The conditional circuits do not establish a physical implementation or a gravitational radiation measurement."
 
 [[direction]]
 id = "D118"
@@ -2071,3 +2073,31 @@ notes = "explorations/horizon-information/tests/lower.md"
 spark = "The conformal alternatives and displaced cuts give different obstructions."
 closest = "G31 needs side marks. The monotone query calculations allow exact answers on demand."
 searched = "27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md."
+
+[[direction]]
+id = "D139"
+title = "Can fine spatial structure save a quadratic field receiver?"
+status = "idea"
+question = "With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?"
+why = "This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction."
+first = "Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances."
+kill = "A uniform energy argument already excludes all such gratings or an existing homogenisation result supplies a working example."
+from = ["D117", "R328"]
+notes = "explorations/joining-up/d117/RAPID.md"
+spark = "Both the covariance estimate and the integrated adjoint argument use bounds on spatial derivatives. Neither needs a bound on temporal frequency."
+closest = "Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions."
+searched = "28 December 2026. See d117/EXTRA-SEARCH.md on fast controls, homogenisation and ultraviolet bounds."
+
+[[direction]]
+id = "D140"
+title = "What does it cost to supply a commuting control inside one small detector cell?"
+status = "idea"
+question = "Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport?"
+why = "The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells."
+first = "Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling."
+kill = "An existing microscopic detector already realises the controlled displacement under a uniform energy bound, or an obstruction covers the chosen matter model."
+from = ["D117", "R329", "R330"]
+notes = "explorations/joining-up/d117/LOOPHOLES.md"
+spark = "A fixed commuting pointer avoids a spacelike commutator but leaves the hardware and its energy unspecified."
+closest = "Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe."
+searched = "28 December 2026. See d117/LOOPHOLES.md and EXTRA-SEARCH.md on local implementations and transfer."

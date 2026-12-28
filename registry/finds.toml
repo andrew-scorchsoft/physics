@@ -2424,3 +2424,37 @@ searched = "28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for the sour
 paper = "maybe"
 paper_note = "Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist."
 notes = "explorations/joining-up/d118"
+
+[[write]]
+title = "The intermediate free energy of local quadratic field probes"
+finds = ["N181"]
+why = "One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards."
+needs = "Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate."
+
+[[find]]
+id = "N181"
+title = "A vacuum energy test for quadratic field receivers"
+size = "useful"
+results = ["R326", "R327", "R328"]
+use = "Researchers building relativistic field probes can check whether a proposed interaction meets an intermediate free-energy budget and distinguish two momentum cutoffs."
+closest = "Fewster gives the local field rotation. Dereziński studies implementability and related external potentials. The scalar electric logarithm, the covariance equation and averaging with generator primitives have prior work."
+ours = "We found no earlier example of the full contact cancellation test, the cutoff bound uniform in the state or the loss of fixed-code information under spatially controlled rapid switching."
+search = "full"
+searched = "28 December 2026. See d117/PRIOR.md, FINAL-SEARCH.md and EXTRA-SEARCH.md for comparisons and gaps."
+paper = "worth writing"
+paper_note = "A focused mathematical physics note. The original canonical energy convention is essential. No inference of a measurable energy divergence in an actual detector."
+notes = "explorations/joining-up/d117"
+
+[[find]]
+id = "N182"
+title = "What ideal commuting register controls would suffice to collect a pair"
+size = "useful"
+results = ["R329", "R330"]
+use = "Researchers studying relativistic information transfer can isolate the physical primitive an abstract collection protocol assumes."
+closest = "Simmons and collaborators give the pointer phase. Fiurášek gives three-shear swaps. Quadrature compilation, coherent fanout and propagation of field smears are established techniques."
+ours = "We found no earlier example of this combination of delayed collection, fixed massive pair coherence and throughout field-energy control under the stated ideal assumptions."
+search = "full"
+searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.md for prior art and limits."
+paper = "maybe"
+paper_note = "Price the distributed ports and transport before proposing a physical receiver."
+notes = "explorations/joining-up/d117"

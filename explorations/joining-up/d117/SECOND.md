@@ -1,6 +1,6 @@
 # D117. Collecting one mode at a time
 
-Independent construction using the question, D100 and the [pointer search](LOOPHOLES.md). No comparison with the other D117 answer. This argument has not been independently checked.
+Independent construction using the question, D100 and the [pointer search](LOOPHOLES.md). No comparison with the other D117 answer. See [the independent check](SECOND-REVIEW.md).
 
 **Kill test.** Parallel swaps of many initially empty modes can cost arbitrarily much during the first shear. Even a single mode can have arbitrarily high frequency. Can we keep the energy bounded while serialising the swaps, given that the remaining packet spreads while the register travels?
 
