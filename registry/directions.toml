@@ -2583,7 +2583,7 @@ notes = "explorations/joining-up/d153"
 [[direction]]
 id = "D161"
 title = "Can you count a ball's quantum states while holding its spacetime volume fixed?"
-status = "idea"
+status = "active"
 question = "Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?"
 why = "Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time."
 first = "Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks."
@@ -2785,3 +2785,17 @@ spark = "The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ 
 closest = "Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast."
 searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found."
 notes = "explorations/detector-threshold/SIGN163.md"
+
+[[direction]]
+id = "D178"
+title = "How much phase reference can reach a coherence test in time?"
+status = "active"
+question = "Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier?"
+why = "A finite detector has to bring its phase standard as well as its evidence. This tests which observer limits have a physical cause and which depend on the encoding."
+first = "Allow arbitrary prior apparatus states on a charged lattice, controls and neutral memory. Compare an absolute charge gap with a relational encoding and repeated preparations. Price the readout as well as the measurement."
+kill = "A free external phase, a cheap joint or upstream comparison, a hidden record, or an existing theorem giving the full operational cost. Reject any transfer requiring a fitted exponent."
+from = ["R380", "R359", "D166"]
+spark = "The live D175 study allows a known phase reference. The earlier transfer theorem uses the response order as input. Can one predict a cost directly from transport and a symmetry?"
+closest = "Skotiniotis, Dür and Sekatski on macroscopic coherence and reference frames, and the observer and record-survival prior-work registers. Check optimal quantum references before claiming a gain."
+searched = "28 December 2026. Registry, observer-budgets/CLASSICAL-PRIOR and live record-survival screen. Dedicated comparisons to precede derivations."
+notes = "explorations/diamond-observers/README.md"
