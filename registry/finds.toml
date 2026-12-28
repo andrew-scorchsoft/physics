@@ -2791,8 +2791,8 @@ closest = "Denk and collaborators smear each interaction leg. Sachs and collabor
 ours = "We found no earlier example of this uniform moving-pair law for general fixed Schwartz smoothing, including profiles with zeros, or the matched comparison with the reciprocal scalar current."
 search = "full"
 searched = "28 December 2026. See d152/PRIOR.md and FINAL-SEARCH.md for opened sources, coverage and limits."
-paper = "worth writing"
-paper_note = "Include the smooth version in the fixed-packet article with N199. Keep the single-mode current comparison separate from the decoder theorem."
+paper = "G38"
+paper_note = "Sections 2 and 6. The single-mode comparison uses the reciprocal weak equations in D148."
 notes = "explorations/joining-up/d152"
 
 [[find]]
@@ -2805,15 +2805,9 @@ closest = "Beauchard, Coron and Rouchon use analytic dependence in ensemble cont
 ours = "We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus."
 search = "full"
 searched = "28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits."
-paper = "worth writing"
-paper_note = "Make the order of limits, source witness and transient energy estimate central. Credit the known pulse and propagation inequality."
+paper = "G38"
+paper_note = "Sections 3–5. The paper identifies the full inaccessible subspace by a strong limit of inverse displacement labels. The known pulse and propagation inequality are credited."
 notes = "explorations/joining-up/d153"
-
-[[write]]
-title = "The cost of transferring a fixed boosted pair"
-finds = ["N198", "N199"]
-why = "The same momentum scale that permits perfect asymptotic transfer for changing packets leaves an error floor for every fixed rest pair. The extra boost needed for accuracy has matching logarithmic order in a fixed example."
-needs = "Present the moving-frame limit and the two commutator equations together. Keep the scalar-current test distinct. Have a fresh reader check the manuscript and seek specialist scrutiny."
 
 [[find]]
 id = "N201"

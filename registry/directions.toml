@@ -2379,7 +2379,7 @@ notes = "explorations/detector-threshold/BUDGET115.md"
 [[direction]]
 id = "D152"
 title = "Can the moving-band threshold survive a regulator with no hard edge?"
-status = "active"
+status = "done"
 question = "Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?"
 why = "A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection."
 first = "Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail."
@@ -2390,12 +2390,12 @@ closest = "Tao, Hexagon 2612.08104, treats two fixed finite bands in the first B
 searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers."
 notes = "explorations/joining-up/d152"
 outcome = "R360–R361. The sharp order survives every fixed real even Schwartz leg profile normalised at zero. With a common compact spatial average the scalar-current and kinetic costs still separate on the same output test."
-verdict = "Done under the G35 energy and density bounds. A transfer-sized shell can be a poor test. A lower shell measures products even near zeros."
+verdict = "Written into G38 under the G35 energy and density bounds. A transfer-sized shell can be a poor test. A lower shell measures products even near zeros."
 
 [[direction]]
 id = "D153"
 title = "Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?"
-status = "active"
+status = "done"
 question = "At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?"
 why = "Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion."
 first = "Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum."
@@ -2406,7 +2406,7 @@ closest = "Hoffmann 1806.08913 describes the boost and relative width. The energ
 searched = "28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases."
 notes = "explorations/joining-up/d153"
 outcome = "R362–R364. No fixed C gives vanishing error at boost C√log Λ for a fixed rest pair. The necessary C grows at least logarithmically in inverse error. One fixed four-field example attains that order in the iterated limit. Rays missing the laboratory impose a separate floor."
-verdict = "Done in the quadratic receiver model for sharp and smooth legs. Composite pulses help, but the vacuum ceiling bounds the available rotation at each fixed C."
+verdict = "Written into G38 in the quadratic receiver model for sharp and smooth legs. Composite pulses help, but the vacuum ceiling bounds the available rotation at each fixed C."
 
 [[direction]]
 id = "D151"

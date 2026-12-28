@@ -56,6 +56,7 @@ flowchart TD
     G35["G35<br/>The cost of reading a fast pair"]
     G36["G36<br/>Unstable flag spaces"]
     G37["G37<br/>Most entangled ball"]
+    G38["G38<br/>Boost and accuracy"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -129,6 +130,7 @@ flowchart TD
   F05 --> F06
   G27 --> G34
   G29 --> G34
+  G35 --> G38
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed

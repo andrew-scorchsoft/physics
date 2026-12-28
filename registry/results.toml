@@ -3106,6 +3106,7 @@ weak = "Fixed test gap on one freely propagated mode, before decoding. Compares 
 
 [[result]]
 id = "R360"
+paper = "G38"
 exploration = "explorations/joining-up/d152/PROOF.md"
 status = "conditional"
 checked = "read"
@@ -3115,6 +3116,7 @@ weak = "Fixed smoothing shape, compact original control support and strength bou
 
 [[result]]
 id = "R361"
+paper = "G38"
 exploration = "explorations/joining-up/d152/PROOF.md"
 status = "conditional"
 checked = "read"
@@ -3124,6 +3126,7 @@ weak = "Fixes one output mode and compares two specified models. D148 assumes re
 
 [[result]]
 id = "R362"
+paper = "G38"
 exploration = "explorations/joining-up/d153/BLIND.md"
 status = "conditional"
 checked = "read"
@@ -3133,6 +3136,7 @@ weak = "The floor depends on the packet and budgets. Does not exclude a differen
 
 [[result]]
 id = "R363"
+paper = "G38"
 exploration = "explorations/joining-up/d153/COST.md"
 status = "conditional"
 checked = "read"
@@ -3142,6 +3146,7 @@ weak = "First send Λ to infinity at fixed C. Different C allow different contro
 
 [[result]]
 id = "R364"
+paper = "G38"
 exploration = "explorations/joining-up/d153/TAIL-BLIND.md"
 status = "conditional"
 checked = "read"

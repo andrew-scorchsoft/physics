@@ -369,11 +369,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R353](#r353) | For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R354](#r354) | Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R355](#r355) | At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/COMPARISON.md) |
-| [R360](#r360) | G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d152/PROOF.md) |
-| [R361](#r361) | With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d152/PROOF.md) |
-| [R362](#r362) | At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d153/BLIND.md) |
-| [R363](#r363) | For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d153/COST.md) |
-| [R364](#r364) | Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d153/TAIL-BLIND.md) |
+| [R360](#r360) | G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R361](#r361) | With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R362](#r362) | At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R363](#r363) | For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
+| [R364](#r364) | Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
 | [R366](#r366) | Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
 | [R367](#r367) | The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4. | 🔢 Numerical |  | [G36](PAPERS.md#g36) |
 | [R368](#r368) | Ordinary CP3 is the only symmetric space of this kind that passes the vibration test. | ❌ False |  | [notes](explorations/unstable-worlds) |
@@ -3955,7 +3955,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Fixed smoothing shape, compact original control support and strength bound, finitely many massive fields in three dimensions and a uniform instantaneous total vacuum free-energy ceiling. Attainment allows an equal-mass probe and a chosen input.
 - **Used in:** [D159](DIRECTIONS.md#d159)
-- **Source:** [notes](explorations/joining-up/d152/PROOF.md)
+- **Source:** [G38](PAPERS.md#g38)
 
 <a id="r361"></a>
 ### R361 · 🔗 Conditional
@@ -3965,7 +3965,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The weak exchange's weighted propagator bound survives smooth legs. The moving signal commutator in the reciprocal scalar-current estimate retains the inverse square root of the carrier frequency.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Fixes one output mode and compares two specified models. D148 assumes reciprocal weak dynamics. This gives neither a scalar-current decoder bound nor existence at its lower cost.
-- **Source:** [notes](explorations/joining-up/d152/PROOF.md)
+- **Source:** [G38](PAPERS.md#g38)
 
 <a id="r362"></a>
 ### R362 · 🔗 Conditional
@@ -3976,7 +3976,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The floor depends on the packet and budgets. Does not exclude a different packet at each cutoff or tolerance. The dynamics are homogeneous quadratic with fixed finite species.
 - **Used in:** [D160](DIRECTIONS.md#d160)
-- **Source:** [notes](explorations/joining-up/d153/BLIND.md)
+- **Source:** [G38](PAPERS.md#g38)
 
 <a id="r363"></a>
 ### R363 · 🔗 Conditional
@@ -3987,7 +3987,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** First send Λ to infinity at fixed C. Different C allow different controls and output modes. Constants need not match. The upper example has a disc of transverse support and a longitudinal band bounded away from zero.
 - **Used in:** [D160](DIRECTIONS.md#d160)
-- **Source:** [notes](explorations/joining-up/d153/COST.md)
+- **Source:** [G38](PAPERS.md#g38)
 
 <a id="r364"></a>
 ### R364 · 🔗 Conditional
@@ -3997,7 +3997,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Distributional reconstruction recovers the spatial support despite nonlocal cutoff legs. The vacuum energy bound makes the missed source displacements converge strongly. Limiting probe observables commute with them, so only the exterior-vacuum component contributes to the coherence. Independent orbital and commutant proofs were checked together.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Use transverse position after the longitudinal light-front coordinate change. The bound need not be sharp for partial loss. It persists on increasing C after the cutoff limit. No joint limit or causal finite-cutoff statement follows.
-- **Source:** [notes](explorations/joining-up/d153/TAIL-BLIND.md)
+- **Source:** [G38](PAPERS.md#g38)
 
 <a id="r366"></a>
 ### R366 · ✅ Proved
