@@ -88,8 +88,7 @@ and ties. It supplies a necessary condition only.
 
 A direct recursion checks the scaling of [the moving cuts](BLOCKS-AUDIT.md)
 without counting successful endpoints. It also improves the constant
-and avoids the floor. This extra calculation has not itself been
-independently refereed here.
+and avoids the floor. It has since had a [separate check](RECURSION-AUDIT.md) and a [second reading](BLOCKS-AUDIT.md).
 
 **PROVED.** For integer $m\ge0$ the same comparison gives
 

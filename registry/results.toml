@@ -3373,3 +3373,66 @@ checked = "again"
 claim = "A compact conformal change g=u^−2 η in a bounded convex region is invisible to the specified exterior free-field tests. For u(p)=1+A, the sharp infimum of the largest negative signed integrated null Ricci contraction is 2A² max(1/h+ + 1/h−), using forward and backward flat null exit times at p. At the centre of a diamond of half-duration T it is 8A²/T."
 why = "The affine integral becomes the squared line derivative times two. A convex gauge profile attains all chord bounds in the smooth limit, including displaced rays. Conformal covariance supplies the probe equivalence."
 weak = "Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim."
+
+[[result]]
+id = "R379"
+exploration = "explorations/observer-budgets/STREAM.md"
+status = "proved"
+checked = "blind"
+claim = "With n Bell pairs per trial and a late independent index into Alice’s recorded answers, an analyst retaining m bits or qubits across a one-pass stream has at most Tm/n bits of relative entropy from a single fair local model after T trials. At fixed error, order max(1,n/m) trials suffice against all sequential local strategies with fixed memory overhead."
+why = "Charge the random indexed bit to the information left in the analyst’s register. For the converse retain a fixed subset and test CHSH on hits. A second derivation used the same chain rule, followed by an adversarial check."
+weak = "Scheduled stream with no side storage. A second pass, addressed input or earlier index breaks the comparison. An application of random access bounds."
+
+[[result]]
+id = "R380"
+exploration = "explorations/observer-budgets/ENDPOINT-CHECK.md"
+status = "proved"
+checked = "again"
+claim = "With n Bell pairs, any collective Alice and Bob reading each qubit once with m coherent qubits between steps, the deficit below n bits of evidence against locality is at least n log₂(1+2⁻ᵐ/12). Disjoint adaptive groups of at most k qubits without coherent carry lose at least ceil(n/k) log₂(4/3)."
+why = "One separable Pauli comparison handles every path. Schmidt ranks of the refined effects obey tensor cut bounds. Moving intervals and a separate all-cuts recursion give the same dependence on register dimension. Two readers checked the recursion."
+weak = "Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants."
+
+[[result]]
+id = "R381"
+exploration = "explorations/observer-budgets/STRIP.md"
+status = "proved"
+checked = "blind"
+claim = "In a fixed flat laboratory with null contractions bounded by Q, translated one-length ramps through m extra lengths and errors ε ≤ Q, the worst ambiguity of a fixed interior tensor mean up to a constant metric term has order ε + Q exp(−2.088843… m)."
+why = "Subtract the limiting density in the known uniform renewal expansion. A separate stopped renewal proof and the invisible pressure give the same exponent. A further reader checked both boundary coverage and the absence of zeros of the averaging factor."
+weak = "Continuous translations, fixed geometry, signed conserved tensors. The scalar exponent is known. No claim about the exact minimax prefactor."
+
+[[result]]
+id = "R382"
+exploration = "explorations/observer-budgets/DYNAMIC-INDEPENDENT.md"
+status = "proved"
+checked = "read"
+claim = "For the D157 unit four-ball mean of a bounded Lipschitz conserved tensor modulo the metric, deterministic two-length error is at most C(N^(−2/5)+δ) and at least c(N^(−1/2)+δ), even allowing genuinely moving lower examples."
+why = "Flux through a null slice has a derivative of bounded variation. A geometric net uses two transverse coordinates and one longitudinal sample per cell. Two moving densities hide between projected segments. A blind calculation got the weaker three-coordinate rate, and the improved proof was checked separately."
+weak = "Fixed flat chart, nine directions and fixed length with continuation. Exponents differ. A full-field rate is a different target."
+
+[[result]]
+id = "R383"
+exploration = "explorations/observer-budgets/WEB.md"
+status = "proved"
+checked = "blind"
+claim = "A weighted phase matrix gives a positive state-independent lower bound on a bounded two-copy Weyl score. On almost every four-dimensional link web, at a fixed compact profile and sufficiently large integer durations then spatial boxes, finite menus can keep the gap positive against fixed quiet variance without tail assumptions on the Weyl state."
+why = "Compare two Gram matrices by trace norm, then trim extreme centres. An independent polar-factor argument also gives a fixed frequency option and an isolated-point route around the G33 shifted loop estimate. Both calculations underwent separate review."
+weak = "Requires Weyl relations, certified geometry, controlled measurements and independent preparations on the same web for this score. No practical onset, width-uniform bound or physical signal inferred."
+
+[[result]]
+id = "R384"
+exploration = "explorations/observer-budgets/ONE.md"
+status = "proved"
+checked = "read"
+claim = "A finite array can test a single link-field history against a calibrated quiet comparison without independent outcomes. Three spacelike regions per group can cancel an unknown shared offset, even if only one region per group has a passing phase certificate. Unrestricted offsets can defeat the test."
+why = "Independent choices turn each group’s averaged effect into an operator lower bound. Two derivations agree for known means. The second uses signed sums of squared coefficients to isolate one region’s commutation phases. Separate review included the Gaussian table obstruction."
+weak = "Specified Weyl and joint measurement statistics. Price includes spatial extent, reference constraints, common future readout and calibration. Arbitrarily small errors may require a larger physical scale."
+
+[[result]]
+id = "R385"
+exploration = "explorations/observer-budgets/FIELD.md"
+status = "proved"
+checked = "blind"
+claim = "The deterministic uniform reconstruction error for a whole bounded Lipschitz conserved tensor on a flat four-cube, modulo one constant metric term, is of order N^(−1/4)+√δ from N two-length null ramps with absolute errors δ in [0,1]."
+why = "Recover trace changes on a hierarchy of cells. Axial smoothing pays for higher accuracy on coarse levels without a logarithmic loss. Compact conserved stresses force both costs. An independent multiscale interpolation argument recovers the same order."
+weak = "Nine directions, lengths one and two, padded laboratory, supplied metric and corrected readings. The rate concerns uniform error, not one integral. The bit-cost construction is separate from the independent query proof."
