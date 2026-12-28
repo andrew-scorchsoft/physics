@@ -36,3 +36,8 @@ Written down on 27 December 2026, before any check.
 | [Referee for the added theorems](referee-4/REPORT.md) | Yes. **They hold,** with small repairs. The fermion one was too wide. The referee adds that for the usual rule it isn't half the points but almost all of them. Nobody has checked that yet |
 | [Fresh referee for the blind proof](referee-2/REPORT.md) | Yes. **It holds.** Repairs to details, none to a statement. Its own additions haven't been checked |
 | [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |
+| [Referee for the growth proofs and the "mended" state](referee-5/REPORT.md) | Yes |
+| [Referee for "almost all points"](referee-6/REPORT.md) | Yes |
+| [Is there one state that keeps every smooth average quiet?](quiet-vacuum/REPORT.md) If not, the usual four-dimensional rule is in trouble whatever the state | Yes |
+| [How big is it in our real universe?](real-universe/REPORT.md) | Yes |
+| [Third search](PRIOR-WORK-3.md), for the newest results | Yes |
