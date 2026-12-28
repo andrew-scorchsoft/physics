@@ -47,7 +47,7 @@ Both, in different senses. All of this is for random webs in flat, two-dimension
 
 - Two agents got the same closed-form rate, one of them blind. I checked the algebra: the two formulas are identical.
 - It's sharp. A rule told every position reaches it exactly, so causal order isn't to blame.
-- Adding mass step by step, as the published interacting theories do, *is* exact for every background. So they can't be cured while keeping that property.
+- Adding mass step by step, as the published interacting theories do, *is* exact for every background in two dimensions. So they can't be cured while keeping that property.
 
 **Who would change what they do:** the few people who simulate massive or interacting fields on causal sets. They'd stop asking for an exact average on every background, and put the local mass in the kernel. For smooth masses the forced noise is far too small to matter, so nobody should read this as a barrier to real matter.
 
