@@ -65,7 +65,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G33](PAPERS.md#g33)** An endless flat random web has no quiet state | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[F05](PAPERS.md#f05)** How precisely must one count to see a Bell violation? | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[F06](PAPERS.md#f06)** How much of a Bell experiment must be measured together? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
-| **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 10 | 🟠 Changed since | No | No |
+| **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 7 of 11 | 🟠 Changed since | No | No |
 | **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | ⚪ Not recorded | No | No |
 | **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | 🟠 Changed since | No | No |
 
