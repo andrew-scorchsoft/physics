@@ -67,9 +67,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
 | Not yet | [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](#d121) | Dropped | Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape? |
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
-| Not yet | [D126 · Can a relativistic web of points have a quantum vacuum of its own?](#d126) | Active | Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response. |
+| Not yet | [D126 · Can a relativistic web of points have a quiet quantum vacuum?](#d126) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
 | Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Idea | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
+| Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -869,15 +870,16 @@ On a random, relativistic web of points, no rule conserves energy and momentum. 
 - **Working notes:** [explorations/points-glow/README.md](explorations/points-glow/README.md)
 
 <a id="d126"></a>
-### D126 · Can a relativistic web of points have a quantum vacuum of its own?
+### D126 · Can a relativistic web of points have a quiet quantum vacuum?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
-Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response.
+Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet?
 
-- **Why it matters:** The best-known way to make spacetime grainy without breaking relativity uses such a web, and its standard vacuum is meant to come from the web alone. If no finite one exists, something has to give: relativity, the fixed web or the vacuum.
+- **Why it matters:** The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum.
 - **First step:** Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work.
 - **What would kill it:** It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions.
+- **How it ended:** In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand.
 - **Grows from:** [R100](RESULTS.md#r100)
 - **What we saw:** The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps.
 - **Closest published work:** Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened.
@@ -912,6 +914,21 @@ In four dimensions, the usual link rule gives waves the wrong strength across an
 - **What we saw:** While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour.
 - **Closest published work:** Hamilton (zenodo.23851814), section 8, shows the mismatch in general and rules out the simplest fixes. Boguna and Krioukov (2506.18745) build a wave operator from distances on the web, shown to work in flat space. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No corrected link rule found.
 - **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
+
+<a id="d132"></a>
+### D132 · In an expanding universe, can a random web pick its own quiet vacuum?
+
+**Not scored yet · Idea**
+
+We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?
+
+- **Why it matters:** The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe.
+- **First step:** Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong.
+- **What would kill it:** At high density the state differs from the usual vacuum by a fixed amount whatever a does, or a published paper has a state like this.
+- **Grows from:** [R310](RESULTS.md#r310), [R315](RESULTS.md#r315)
+- **What we saw:** With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall.
+- **Closest published work:** Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found.
+- **Working notes:** [explorations/no-shared-vacuum/quiet-vacuum/REPORT.md](explorations/no-shared-vacuum/quiet-vacuum/REPORT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

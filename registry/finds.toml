@@ -4,17 +4,17 @@
 # size:    main | useful | small
 # results: the R ids behind it. Use anomalies = ["A02"] or claims = ["C07"] for faults in published work
 # search:  full (citation lists read or several separate searches, and the closest papers opened) | light | none. Say what and when in searched
-# paper:   the ID of our paper it's in, or: worth writing | maybe | no. Anything "worth writing" goes in a [[write]]
-title = "No quiet vacuum on an endless random web"
-finds = ["N173"]
-why = "One cause behind several results: on a web that obeys relativity, far points on the light cone never average away. It says exactly what has to give, and why an expanding universe can escape."
-needs = "Read Moore's 1988 comment and the reply, make the referees' repairs, search again (close work appeared this month), and referee the finished text."
-
-[[write]] block
+# paper:   the ID of our paper it's in, or: worth writing | maybe | no. Anything "worth writing" goes in a [[write]] block
 # tell:    whose question it answers, or whose paper it affects, and whether Andrew has written to them. Leave it out if nobody.
 #          Most finds don't justify an email. The tests are in OUTBOX.md, under "Before we email anyone"
 #
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
+
+[[write]]
+title = "No quiet vacuum on an endless random web"
+finds = ["N173"]
+why = "One cause behind several results: on a web that obeys relativity, far points on the light cone never average away. It says exactly what has to give, and why an expanding universe can escape."
+needs = "Read Moore's 1988 comment and the reply, make the referees' repairs, search again (close work appeared this month), and referee the finished text."
 
 [[write]]
 title = "Checking published stability rules for Higgs models"

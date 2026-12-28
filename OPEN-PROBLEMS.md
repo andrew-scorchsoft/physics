@@ -200,9 +200,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
-| [D126 · Can a relativistic web of points have a quantum vacuum of its own?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
 | [D130 · Do negative-energy bubbles of nothing always bounce?](DIRECTIONS.md#d130) 🌱 Ours | Not linked to one yet |
 | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](DIRECTIONS.md#d131) 🌱 Ours | Not linked to one yet |
+| [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](DIRECTIONS.md#d132) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -303,6 +303,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R311](#r311) | On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/referee-6) |
 | [R312](#r312) | In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 for every pair only in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/real-universe) |
 | [R313](#r313) | In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/growth) |
+| [R314](#r314) | With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
+| [R315](#r315) | On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
 
 ## Details
 
@@ -3139,6 +3141,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code.
+- **Used in:** [D132](DIRECTIONS.md#d132)
 - **Source:** [notes](explorations/no-shared-vacuum/de-sitter)
 
 <a id="r311"></a>
@@ -3171,3 +3174,24 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It holds for each average on its own, not evenly for all sizes. So the estimate that today's noise would win below about 10 micrometres is an extrapolation. The quiet state is built by hand and has no symmetry. If the region stays fixed and points are added, averages settle down instead, as others have found.
 - **Source:** [notes](explorations/no-shared-vacuum/growth)
+
+<a id="r314"></a>
+### R314 · ✅ Proved
+
+**With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state.**
+
+- **Why:** Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide.
+- **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
+
+<a id="r315"></a>
+### R315 · ✅ Proved
+
+**On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser.**
+
+- **Why:** Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair.
+- **Used in:** [D132](DIRECTIONS.md#d132)
+- **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
