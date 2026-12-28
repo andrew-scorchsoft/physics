@@ -45,7 +45,7 @@ Zenodo also [discourages](https://support.zenodo.org/help/en-gb/2-content/257-ca
 | Fresh read | A fresh agent reads the final PDF cold. Any later change needs reading too | `read` in `papers.toml` |
 | A person's check (not needed for a working paper) | Only a real person can do this. Never write it for them | `human` in `papers.toml`, in words they've agreed |
 
-If the last check is over a month old, search again first. If a check fails, stop and tell Andrew.
+If the last check is over a month old, search again first. If a check fails, stop and tell Andrew. If the paper needs a fix, that has to be merged into `main` before the gate will pass again, so tell them that when you suggest it.
 
 ## 3. Prepare the draft
 
@@ -58,10 +58,19 @@ If the last check is over a month old, search again first. If a check fails, sto
 | --- | --- |
 | `upload_type`, `publication_type` | `publication`, `workingpaper`. Use `preprint` only if it's going to a journal |
 | `creators` | The people who take responsibility, as `Ward, Andrew Lee`. Never an AI |
-| `description` | What it shows, in plain words. What the AI did, which AI, and what a person checked. "Not peer reviewed." The weakest point |
+| `description` | See "Writing the description" below |
 | `version` | `0.1` to start. `1.0` once a specialist has checked it |
 | `license` | `cc-by-4.0`. If files include outside data, check `DATA.md` first |
 | `related_identifiers` | The paper's folder on GitHub |
+
+**Writing the description.** Lead with the physics, not with warnings. Say each thing once, in this order:
+
+1. The question, what the paper shows, and who got there first.
+2. How anyone can check it: the code, proofs and review reports, with a link.
+3. What it doesn't cover, and its weakest point.
+4. How it was made, in three or four plain sentences: what Andrew did, which AI it was and what it did, whether a person has checked it, and "not peer reviewed". Point to the paper for the detail.
+
+Part 4 always stays in the description, even when the paper says it too. Zenodo's AI policy asks for it there: which tools, what for, and which parts of the work. If AI developed the argument, say so. Don't soften that to "AI-assisted" or "helped with", and never word it so that a moderator might miss it. If we're worried a paper would be turned down, the answer is to ask Zenodo, not to say less.
 
 5. Read the draft back and check every field and the file size against what you sent.
 6. Give Andrew the link and a short summary: what it claims, its weakest point, what AI did, and that publishing makes them responsible for it. Then ask whether to publish that paper. They can also press **Publish** themselves.
