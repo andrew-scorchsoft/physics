@@ -2419,7 +2419,7 @@ search = "full"
 searched = "27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md."
 paper = "G32"
 paper_note = "Results 1 and 2."
-tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
+tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to, and on 28 December 2026 Andrew decided not to. It's recorded here and as C24 instead. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
 
 [[find]]
 id = "N153"
@@ -2821,3 +2821,16 @@ search = "full"
 searched = "28 December 2026: the same three searches as N202."
 paper = "G37"
 paper_note = "Theorems 3 to 6."
+
+[[find]]
+id = "N200"
+title = "Driven charged stars show no growing disturbance before their solutions run out"
+size = "small"
+results = ["R365"]
+use = "People working on the link between hidden singularities and weak gravity, and anyone who plans to follow these stars through time."
+closest = "Arias, Mas and Serantes (1606.00830) do this for round stars with no edge field. Crisford, Horowitz and Santos (1709.07880) test only solutions without the scalar. The charge rule for where growth starts is known."
+ours = "We found no earlier stability test of these solutions with the scalar present."
+search = "full"
+searched = "28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md."
+paper = "G32"
+paper_note = "Result 4, Section 6. A supporting check, not worth a paper on its own."

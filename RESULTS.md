@@ -376,6 +376,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R370](#r370) | With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R371](#r371) | With the volume of space fixed instead, gravity's waves don't fit, and some states of gravitons have more total entropy than the vacuum, with no upper limit at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R372](#r372) | At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states. | ✅ Proved | 👀 Read only | [G37](PAPERS.md#g37) |
+| [R365](#r365) | For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
 
 ## Details
 
@@ -4008,3 +4009,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The first part assumes that the rule for the edge uses only the shape of space on the slice. With a cut-off on the number of waves, the favoured state does exist.
 - **Source:** [G37](PAPERS.md#g37)
+
+<a id="r365"></a>
+### R365 · 🔢 Numerical
+
+**For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested.**
+
+- **Why:** Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
