@@ -1803,7 +1803,7 @@ searched = "27 December 2026. See d100/MODULAR-SEARCH.md on recent interval, mod
 [[direction]]
 id = "D117"
 title = "Can a causal three-dimensional receiver keep energy bounded while collecting a pair?"
-status = "idea"
+status = "active"
 question = "Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?"
 why = "An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices."
 first = "Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff."
