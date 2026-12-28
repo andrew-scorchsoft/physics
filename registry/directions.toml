@@ -2671,7 +2671,7 @@ helps = [{ id = "Q0596", how = "narrows", why = "Homologous observations and a s
 [[direction]]
 id = "D170"
 title = "Can two stable collisionless halos hide the same optical difference?"
-status = "idea"
+status = "active"
 question = "Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability?"
 why = "This would turn a stress reconstruction into an ambiguity within one causal matter theory, or show how dynamics restores uniqueness."
 first = "Linearise about a compact equilibrium and test whether the moment map reaches an exterior deflection bump at fixed lapse. Check positivity at the energy cutoff before a continuation argument."
