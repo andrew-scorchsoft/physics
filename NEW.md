@@ -165,6 +165,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N209](#n209) | Finite light segments can reconstruct a moving conserved tensor up to one constant | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N210](#n210) | A bounded field test can survive rare outcomes and arbitrary correlations across regions | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N211](#n211) | How much positive radial pressure can an isolated exterior support? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N213](#n213) | Which points can two fixed interval lengths see? | ✅ Proved | 🔎 Full search | In [G39](PAPERS.md#g39) |
+| [N214](#n214) | A finite error budget for checking radial gravity | ✅ Proved | 🔎 Full search | In [G40](PAPERS.md#g40) |
+| [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3042,6 +3045,45 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R388](RESULTS.md#r388), [R389](RESULTS.md#r389)
 - **Working notes:** [explorations/galactic-inference/OPTICS.md](explorations/galactic-inference/OPTICS.md)
 
+<a id="n213"></a>
+### N213 · Which points can two fixed interval lengths see?
+
+✅ Proved · 🔎 Full search · In [G39](PAPERS.md#g39)
+
+- **Who could use it:** CFT and inverse-problem researchers testing what can be inferred from fixed-size interval entropies without moving just one endpoint.
+- **Closest earlier work:** Classical local two-radii theory covers the smooth linear width. Hill determinants, period-three rigidity and sampled numerical differentiation have close published precedents.
+- **What we add:** We found no earlier example combining the exact nonlinear chiral inverse, point-by-point finite-window ambiguities and matching finite entropy error bounds.
+- **What we searched:** 28 December 2026. See PRIOR-ADS.md and FINAL-CFT.md, including local Pompeiu, continuous friezes, QNEC, variable chords, numerical differentiation, recent preprints, GitHub and Zenodo. Some texts unavailable.
+- **Paper:** Working argument for one varying chiral sector. Have a specialist check the entropy prescription and the incomplete-data geometry before drawing a priority conclusion.
+- **The full record:** [R393](RESULTS.md#r393), [R394](RESULTS.md#r394)
+- **Working notes:** [explorations/finite-ads/BLIND-CFT.md](explorations/finite-ads/BLIND-CFT.md)
+
+<a id="n214"></a>
+### N214 · A finite error budget for checking radial gravity
+
+✅ Proved · 🔎 Full search · In [G40](PAPERS.md#g40)
+
+- **Who could use it:** Researchers deciding which ball radii and error budgets suffice to check a proposed AdS geometry, or how to price a smooth average in another calibrated experiment.
+- **Closest earlier work:** Jokela et al. give the continuum radial metric inverse. Abel stability exponents, adjoint smoothing and the basic numerical differentiation rates are known.
+- **What we add:** We found no earlier example combining the off-shell radial equation test, arbitrary adaptive finite samples, scaled smooth targets and the matching interior lower construction for these physical records.
+- **What we searched:** 28 December 2026. PRIOR-ADS.md, PRIOR-TRANSFER.md and SEARCH.md on tomography, nonlinear and linear area inversion, fractional recovery and spherical optics. Some recent sources could only be screened.
+- **Paper:** A conditional quantitative refinement. It does not certify a full solution from finitely many samples.
+- **The full record:** [R396](RESULTS.md#r396), [R397](RESULTS.md#r397)
+- **Working notes:** [explorations/finite-ads/TRANSFER.md](explorations/finite-ads/TRANSFER.md)
+
+<a id="n206"></a>
+### N206 · Sharing a random spacetime changes the sample cost for some wave scans
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** A simulator can test for a common reversal before investing in joint measurements, and can separate loss due to independent samples from loss in the underlying field.
+- **Closest earlier work:** R375 covers independent scalar readings. Sontag gives generic finite sampling of analytic families. Poisson perturbation, hidden joint information and Gaussian injectivity are known.
+- **What we add:** We found no earlier example of this separation for the ordinary count inverse. The original five share a reversal. Two tilted scans instead identify signed contributions from nearly null pairs.
+- **What we searched:** 28 December 2026. See PRIOR163.md and FINAL163.md in explorations/detector-threshold for detector correlations, sampling, tomography, quantisation and noise. Some archives unavailable.
+- **Paper:** Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case.
+- **The full record:** [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
+- **Working notes:** [explorations/detector-threshold/SHARED163.md](explorations/detector-threshold/SHARED163.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3075,5 +3117,9 @@ Every result that still stands is either above or here.
 | [R379](RESULTS.md#r379) | A useful controlled example of the known random access information bound and sequential CHSH test. We do not claim a new streaming principle. |
 | [R387](RESULTS.md#r387) | Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget. |
 | [R390](RESULTS.md#r390) | A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights. |
+| [R398](RESULTS.md#r398) | Polynomial moments, nonintegral power series and the analytic continuation obstruction are standard mechanisms. Keep the application as a control in G40. |
+| [R399](RESULTS.md#r399) | Direct application of threshold secret sharing, concatenation and bounded gate support. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
+| [R400](RESULTS.md#r400) | A deliberately restricted combination of the known Thue–Morse peak, power-sum collisions and binary testing. A local implementation would be a different question. |
+| [R401](RESULTS.md#r401) | The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

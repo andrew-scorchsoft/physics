@@ -2610,20 +2610,6 @@ searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLL
 notes = "explorations/detector-threshold/MARKS133.md"
 
 [[direction]]
-id = "D163"
-title = "Can shared readings escape the fourth-power cost?"
-status = "next"
-question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
-why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
-first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
-kill = "Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints."
-from = ["G21", "R375"]
-spark = "The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points."
-closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
-searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver."
-notes = "explorations/detector-threshold/COST134.md"
-
-[[direction]]
 id = "D168"
 title = "Can a small sequential quantum register approach the full Bell rate?"
 status = "idea"
@@ -2697,6 +2683,110 @@ searched = "28 December 2026. SPARC, beam smearing, inclination, mock neutral hy
 notes = "explorations/galactic-inference/SPARC.md"
 
 [[direction]]
+id = "D165"
+title = "What can a finite set of boundary balls check about gravity inside AdS?"
+status = "done"
+question = "How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state?"
+why = "Anyone inferring field equations from boundary data needs to know what a finite tolerance and a finite list of regions actually certify. This tests a necessary part of the sufficiency question in Q0103."
+first = "Start with vacuum AdS, audit the off-shell dictionary and test a radially varying metric. Compare with R356 without importing a null-ray inverse."
+kill = "Reject a pure gauge example, an unmeasurable derivative, an assumed bulk equation or a claim about states inferred only from trial metrics. Check the complete and restricted transform literature first."
+from = ["R356", "R357", "D155"]
+spark = "A second affine length exposes a hidden pressure in R356. A ball first-law residual has a different integral kernel."
+closest = "The all-balls argument of arXiv:1312.7856 is the starting point. See the independent search register for the restricted inverse."
+searched = "28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads."
+notes = "explorations/finite-ads/README.md"
+outcome = "G40 prices the uniform and smoothed radial Einstein residual. G39 recovers stress on exactly the covered triples of a chiral vacuum orbit. One length can be completely blind in both experiments."
+verdict = "PROVED under distinct hypotheses. The AdS trial need not be a state. The chiral stress changes within a locally AdS family. Neither infers gravity without a dictionary."
+
+[[direction]]
+id = "D166"
+title = "Which features of a holographic model can two observers agree on?"
+status = "done"
+question = "Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary?"
+why = "A quantitative comparison could separate loss of information in coarse graining from the cost of recovering information that remains, relevant to Q0227 and Q0065."
+first = "Use controlled code, half-BPS and circle models. Test a transferable measurement bound against the AdS calculation and existing observer examples."
+kill = "Reject mere parameter counting, relabelling dual models, treating a code graph as inferred gravity or treating restricted moments as arbitrary experiments."
+from = ["D155", "R359", "R343"]
+spark = "The distinction between sampling and processing in D155 needs an explicit dictionary before it can be applied to bulk access."
+closest = "See the independent microstate, reconstruction and compactification comparisons in the shared search register."
+searched = "28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads."
+notes = "explorations/finite-ads/README.md"
+outcome = "One finite sampling theorem prices four linear experiments. A code tree separates processor depth from data access. Half-BPS sign meters and a compact scalar separate detectable features from model identity."
+verdict = "PROVED for the stated probes. FALSE that one universal copy cost, a physical horizon or a unique dimension follows. No general law of classical emergence."
+
+[[direction]]
+id = "D172"
+title = "Can a finite set of tilted scans separate both directions of energy flow?"
+status = "next"
+question = "In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling?"
+why = "This would turn G39 from a one-sector test into a reconstruction of both boundary stress profiles."
+first = "Use independent translations of the light-cone coordinates. Determine what the two addends in each log chord leave undetermined, then impose consistency between triangles sharing a side."
+kill = "Construct distinct profiles with exactly identical readings at all designated shifts. A method requiring a known vacuum endpoint, shrinking separations or freely moving just one endpoint would miss the question."
+from = ["G39"]
+spark = "Common-time data with equal central charges are invariant under exchanging the spatially oriented profiles."
+closest = "The one-endpoint Hill identity in 1901.04499 allows different data. The local two-radii precedent covers a linear scalar convolution."
+searched = "28 December 2026. See FINAL-CFT.md and SEARCH.md, including boosted QNEC, kinematic space and fixed-separation searches."
+notes = "explorations/finite-ads/BLIND-CFT.md"
+
+[[direction]]
+id = "D173"
+title = "How costly is the first departure from radial symmetry?"
+status = "next"
+question = "For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth?"
+why = "The answer would tell observers when a radial reconstruction gives a misleading impression of spatial resolution."
+first = "Use a boundary-periodic coefficient with one known nonzero wave number. Transform the translated ball integrals in their centres. Check stability of the resulting Volterra inverse and then budget sampling of the unknown phases."
+kill = "Reject a witness outside the gauge-invariant equation image. A numerical condition number on a chosen mesh is insufficient without a continuum error budget."
+from = ["G40"]
+spark = "All frames and centres coincide in the radial family. The separated layer can already be exponentially quiet."
+closest = "2504.07016 treats a spatially varying inverse and 2007.00004 discretises tensor tomography. The target here is a finite-query equation norm."
+searched = "28 December 2026. PRIOR-ADS.md and SEARCH.md on non-radial, finite-wave-number and limited tensor inversions."
+notes = "explorations/finite-ads/RADIAL.md"
+
+[[direction]]
+id = "D174"
+title = "When do interactions reveal a compact direction?"
+status = "idea"
+question = "How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings?"
+why = "Spectroscopy alone can count accessible modes while giving no evidence about locality in the putative extra coordinate."
+first = "Freeze the allowable species interactions and their calibration errors first. Compare weighted mode-overlap selection rules and one permitted low-energy scattering experiment."
+kill = "An unrestricted lower-dimensional Lagrangian can copy the couplings. Do not count exact Fourier or dual descriptions as competing worlds."
+from = ["D166"]
+spark = "Two durations identify a gap in the first accessible band but the free tower reproduces every allowed channel."
+closest = "hep-th/0212144 addresses inverse compactification and 1112.5631 describes coupling corrections. A sharp cost must include a specified competitor."
+searched = "28 December 2026. KK spectra, probes, deconstruction, dimensional reconstruction and corrected couplings in SEARCH.md and CIRCLE.md."
+notes = "explorations/finite-ads/CIRCLE.md"
+
+[[direction]]
+id = "D163"
+title = "Can shared readings escape the fourth-power cost?"
+status = "done"
+question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
+why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
+first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
+kill = "Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints."
+from = ["G21", "R375"]
+spark = "The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points."
+closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR163.md and FINAL163.md."
+notes = "explorations/detector-threshold/SHARED163.md"
+outcome = "R377 and R378. The original five share a reversal. A finite design with 2,402 ordinary scalar readings at two tilts attains the quadratic rate for the two profiles."
+verdict = "PROVED in the model. The constants are impractical. Two individual scalar views remain open."
+
+[[direction]]
+id = "D167"
+title = "Can two ordinary readings alone reveal the weak duration contrast?"
+status = "next"
+question = "Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?"
+why = "A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan."
+first = "Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator."
+kill = "A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain."
+from = ["R375", "R377", "R378"]
+spark = "The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown."
+closest = "Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast."
+searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found."
+notes = "explorations/detector-threshold/SIGN163.md"
+
+[[direction]]
 id = "D175"
 title = "How much interference can an observer see while a measurement record survives?"
 status = "active"
@@ -2708,4 +2798,18 @@ from = ["R379", "R380", "R359"]
 spark = "The late Bell label tests a saved stream. A friend experiment instead tests an off-diagonal term while the observer may itself be a record."
 closest = "See observer-budgets/CLASSICAL-PRIOR.md and Q0756 for the initial screen. Dedicated searches precede proofs."
 searched = "28 December 2026. Registry, open problems, observer-budgets and related failed tests screened. See record-survival/SEARCH.md for search assignments."
+notes = "explorations/record-survival"
+
+[[direction]]
+id = "D176"
+title = "Does the trace-distance wave and particle circle hold in four and five paths?"
+status = "active"
+question = "Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension?"
+why = "Interferometry researchers distinguishing a phase test from path bias need to know when a common complementarity plot is valid."
+first = "Check for a published answer. Attack with two levels of unequal populations, mixed inputs and the exact trace norm."
+kill = "Earlier solution or a counterexample. Do not silently substitute an external witness for population bias."
+from = ["D175"]
+spark = "The same off-diagonal trace distance occurs in D175. Sun et al. explicitly leave d=4 and d=5 open after their d=6 violation."
+closest = "Sun et al. 2609.24074 Theorems 3–5, section IV, checked 28 December 2026."
+searched = "28 December 2026. Registry and source check. Dedicated second screen before proof in record-survival/FINAL-PRIOR.md."
 notes = "explorations/record-survival"

@@ -4,6 +4,8 @@ D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102,
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
+**After version 12 · D163.** [Sharing the original five](FIVE163.md) still costs at least order $a^{-4}$. [Two tilted scans](SHARED163.md) of 1,201 readings each recover the quadratic rate for the weak pair. The [signed test](SIGN163.md) has an impractical constant. See [plan](PLAN163.md), [initial](PRIOR163.md) and [final search](FINAL163.md), [decoder review](REFSCAN163.md), [sign review](REFSIGN163.md) and [arithmetic](check_shared163.py). The two-scalar question remains open.
+
 **Version 12.** The [third correction](MARKS133.md) separates Figure 7 in the original ordinary variance through total pair separation. See the [independent check](REF133.md), [search](PRIOR-G21-FOLLOWUP.md) and [failure tests](PLAN133.md). The result assumes the earlier estimates.
 
 The [finite expansion and schedule obstruction](FINITE134.md), [simulation](TRIAL134.md) and [information bound](COST134.md) separate truncation error, sampling scatter and the cost of observing only one number. See [checks](REFCOST134.md), [final reading](READ12.md) and the [handover](HANDOVER12.md).

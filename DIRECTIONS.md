@@ -15,7 +15,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
-- [D163 · Can shared readings escape the fourth-power cost?](#d163)
+- [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167)
+- [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
+- [D173 · How costly is the first departure from radial symmetry?](#d173)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -113,12 +115,18 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
 | Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
-| Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Next | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
+| Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Done | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
 | Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
+| Not yet | [D165 · What can a finite set of boundary balls check about gravity inside AdS?](#d165) | Done | How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state? |
+| Not yet | [D166 · Which features of a holographic model can two observers agree on?](#d166) | Done | Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary? |
+| Not yet | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167) | Next | Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision? |
 | Not yet | [D168 · Can a small sequential quantum register approach the full Bell rate?](#d168) | Idea | For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices? |
 | Not yet | [D169 · Can a local field probe implement the bounded one-history test?](#d169) | Idea | For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout? |
 | Not yet | [D170 · Can two stable collisionless halos hide the same optical difference?](#d170) | Idea | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
 | Not yet | [D171 · How far can refitting inclination after beam smoothing move the outer speed?](#d171) | Idea | Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy? |
+| Not yet | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172) | Next | In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling? |
+| Not yet | [D173 · How costly is the first departure from radial symmetry?](#d173) | Next | For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth? |
+| Not yet | [D174 · When do interactions reveal a compact direction?](#d174) | Idea | How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1633,17 +1641,18 @@ For two symmetric lists of separated pulses matching powers through five and tot
 <a id="d163"></a>
 ### D163 · Can shared readings escape the fourth-power cost?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?
 
 - **Why it matters:** Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry.
 - **First step:** Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density.
 - **What would kill it:** Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints.
+- **How it ended:** R377 and R378. The original five share a reversal. A finite design with 2,402 ordinary scalar readings at two tilts attains the quadratic rate for the two profiles.
 - **Grows from:** [G21](PAPERS.md#g21), [R375](RESULTS.md#r375)
 - **What we saw:** The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points.
-- **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver.
-- **Working notes:** [explorations/detector-threshold/COST134.md](explorations/detector-threshold/COST134.md)
+- **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR163.md and FINAL163.md.
+- **Working notes:** [explorations/detector-threshold/SHARED163.md](explorations/detector-threshold/SHARED163.md)
 
 <a id="d164"></a>
 ### D164 · How much gravitating mass can pressure and incomplete galaxy records hide?
@@ -1661,6 +1670,53 @@ Which mass bounds survive finite radial coverage of rotation and lensing, and ca
 - **Closest published work:** See the search register. Q0555, Q0596 and Q0556 motivate the physical tests. No claim on the parent problems. Searched: 28 December 2026. Initial screen of the registry, one-force, A08 and 1112.3960 section 4.3.1. Full screen assigned before proof.
 - **Published problems it would move:** [Q0596 · Why does the strange acceleration in galaxies match the expansion of the universe?](explorations/open-problems/areas/dark-matter.md#q0596) (narrow it: Homologous observations and a scale-covariant decoder alone cannot produce a fixed acceleration.)
 - **Working notes:** [explorations/galactic-inference](explorations/galactic-inference)
+
+<a id="d165"></a>
+### D165 · What can a finite set of boundary balls check about gravity inside AdS?
+
+**Not scored yet · Done**
+
+How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state?
+
+- **Why it matters:** Anyone inferring field equations from boundary data needs to know what a finite tolerance and a finite list of regions actually certify. This tests a necessary part of the sufficiency question in Q0103.
+- **First step:** Start with vacuum AdS, audit the off-shell dictionary and test a radially varying metric. Compare with R356 without importing a null-ray inverse.
+- **What would kill it:** Reject a pure gauge example, an unmeasurable derivative, an assumed bulk equation or a claim about states inferred only from trial metrics. Check the complete and restricted transform literature first.
+- **How it ended:** G40 prices the uniform and smoothed radial Einstein residual. G39 recovers stress on exactly the covered triples of a chiral vacuum orbit. One length can be completely blind in both experiments.
+- **Grows from:** [R356](RESULTS.md#r356), [R357](RESULTS.md#r357), [D155](DIRECTIONS.md#d155)
+- **What we saw:** A second affine length exposes a hidden pressure in R356. A ball first-law residual has a different integral kernel.
+- **Closest published work:** The all-balls argument of arXiv:1312.7856 is the starting point. See the independent search register for the restricted inverse. Searched: 28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads.
+- **Working notes:** [explorations/finite-ads/README.md](explorations/finite-ads/README.md)
+
+<a id="d166"></a>
+### D166 · Which features of a holographic model can two observers agree on?
+
+**Not scored yet · Done**
+
+Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary?
+
+- **Why it matters:** A quantitative comparison could separate loss of information in coarse graining from the cost of recovering information that remains, relevant to Q0227 and Q0065.
+- **First step:** Use controlled code, half-BPS and circle models. Test a transferable measurement bound against the AdS calculation and existing observer examples.
+- **What would kill it:** Reject mere parameter counting, relabelling dual models, treating a code graph as inferred gravity or treating restricted moments as arbitrary experiments.
+- **How it ended:** One finite sampling theorem prices four linear experiments. A code tree separates processor depth from data access. Half-BPS sign meters and a compact scalar separate detectable features from model identity.
+- **Grows from:** [D155](DIRECTIONS.md#d155), [R359](RESULTS.md#r359), [R343](RESULTS.md#r343)
+- **What we saw:** The distinction between sampling and processing in D155 needs an explicit dictionary before it can be applied to bulk access.
+- **Closest published work:** See the independent microstate, reconstruction and compactification comparisons in the shared search register. Searched: 28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads.
+- **Working notes:** [explorations/finite-ads/README.md](explorations/finite-ads/README.md)
+
+<a id="d167"></a>
+### D167 · Can two ordinary readings alone reveal the weak duration contrast?
+
+**Not scored yet · Next**
+
+Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?
+
+- **Why it matters:** A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan.
+- **First step:** Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator.
+- **What would kill it:** A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain.
+- **Grows from:** [R375](RESULTS.md#r375), [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
+- **What we saw:** The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown.
+- **Closest published work:** Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast. Searched: 28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found.
+- **Working notes:** [explorations/detector-threshold/SIGN163.md](explorations/detector-threshold/SIGN163.md)
 
 <a id="d168"></a>
 ### D168 · Can a small sequential quantum register approach the full Bell rate?
@@ -1721,6 +1777,51 @@ Can a bound fixed from resolved gas emission and held-out beam changes predict t
 - **What we saw:** The full tabulated curve fails to supply the speed for 99 galaxies, but the instrument sees projected gas and the analyst also estimates inclination.
 - **Closest published work:** 3D-Barolo fits cubes with instrumental effects. P19 did not use raw intensity, orientation changes or velocity extraction. Searched: 28 December 2026. SPARC, beam smearing, inclination, mock neutral hydrogen rotation curves and forward modelling in SEARCH.md. No matching held-out bound found in this screen.
 - **Working notes:** [explorations/galactic-inference/SPARC.md](explorations/galactic-inference/SPARC.md)
+
+<a id="d172"></a>
+### D172 · Can a finite set of tilted scans separate both directions of energy flow?
+
+**Not scored yet · Next**
+
+In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling?
+
+- **Why it matters:** This would turn G39 from a one-sector test into a reconstruction of both boundary stress profiles.
+- **First step:** Use independent translations of the light-cone coordinates. Determine what the two addends in each log chord leave undetermined, then impose consistency between triangles sharing a side.
+- **What would kill it:** Construct distinct profiles with exactly identical readings at all designated shifts. A method requiring a known vacuum endpoint, shrinking separations or freely moving just one endpoint would miss the question.
+- **Grows from:** [G39](PAPERS.md#g39)
+- **What we saw:** Common-time data with equal central charges are invariant under exchanging the spatially oriented profiles.
+- **Closest published work:** The one-endpoint Hill identity in 1901.04499 allows different data. The local two-radii precedent covers a linear scalar convolution. Searched: 28 December 2026. See FINAL-CFT.md and SEARCH.md, including boosted QNEC, kinematic space and fixed-separation searches.
+- **Working notes:** [explorations/finite-ads/BLIND-CFT.md](explorations/finite-ads/BLIND-CFT.md)
+
+<a id="d173"></a>
+### D173 · How costly is the first departure from radial symmetry?
+
+**Not scored yet · Next**
+
+For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth?
+
+- **Why it matters:** The answer would tell observers when a radial reconstruction gives a misleading impression of spatial resolution.
+- **First step:** Use a boundary-periodic coefficient with one known nonzero wave number. Transform the translated ball integrals in their centres. Check stability of the resulting Volterra inverse and then budget sampling of the unknown phases.
+- **What would kill it:** Reject a witness outside the gauge-invariant equation image. A numerical condition number on a chosen mesh is insufficient without a continuum error budget.
+- **Grows from:** [G40](PAPERS.md#g40)
+- **What we saw:** All frames and centres coincide in the radial family. The separated layer can already be exponentially quiet.
+- **Closest published work:** 2504.07016 treats a spatially varying inverse and 2007.00004 discretises tensor tomography. The target here is a finite-query equation norm. Searched: 28 December 2026. PRIOR-ADS.md and SEARCH.md on non-radial, finite-wave-number and limited tensor inversions.
+- **Working notes:** [explorations/finite-ads/RADIAL.md](explorations/finite-ads/RADIAL.md)
+
+<a id="d174"></a>
+### D174 · When do interactions reveal a compact direction?
+
+**Not scored yet · Idea**
+
+How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings?
+
+- **Why it matters:** Spectroscopy alone can count accessible modes while giving no evidence about locality in the putative extra coordinate.
+- **First step:** Freeze the allowable species interactions and their calibration errors first. Compare weighted mode-overlap selection rules and one permitted low-energy scattering experiment.
+- **What would kill it:** An unrestricted lower-dimensional Lagrangian can copy the couplings. Do not count exact Fourier or dual descriptions as competing worlds.
+- **Grows from:** [D166](DIRECTIONS.md#d166)
+- **What we saw:** Two durations identify a gap in the first accessible band but the free tower reproduces every allowed channel.
+- **Closest published work:** hep-th/0212144 addresses inverse compactification and 1112.5631 describes coupling corrections. A sharp cost must include a specified competitor. Searched: 28 December 2026. KK spectra, probes, deconstruction, dimensional reconstruction and corrected couplings in SEARCH.md and CIRCLE.md.
+- **Working notes:** [explorations/finite-ads/CIRCLE.md](explorations/finite-ads/CIRCLE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
