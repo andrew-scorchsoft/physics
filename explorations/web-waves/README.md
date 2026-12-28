@@ -19,3 +19,9 @@ Written on 28 December 2026, before any work on the rule.
 | **W5. Not already out there** | A published rule does this. [The fourth search](../no-shared-vacuum/PRIOR-WORK-4.md) found none on 28 December 2026 |
 
 A proof that nothing on the web can pass W1 to W4 together would also be a good result.
+
+## Where it stands
+
+**28 December 2026: the builder has a rule that passes the tests on its own reading. Nobody else has checked it yet.** Read [the report](build/REPORT.md) and [the proofs](build/PROOF.md). Three separate agents are now trying to break the proofs, rebuild the numbers from the rule alone, and find an earlier example. Until they report, treat every "PROVED" in those two files as the builder's own claim.
+
+The builder read W1 loosely: the rule has two free numbers, plus five fractions fixed by algebra. The referee decides whether that counts as a pass.
