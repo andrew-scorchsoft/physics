@@ -1,6 +1,8 @@
 # Almost all points are loud, in every dimension from 3 up
 
-**28 December 2026. Written by the referee of [referee-4's section 3](../referee-4/REPORT.md). Nobody has checked this version.** One AI agent, no specialist. The idea (walks of long links spread evenly) is referee-4's. What's changed: a sharper decay estimate removes the limit D ≤ 7, a trace on a box replaces pairs of walks and mass transport, and an approximation step removes the "interval-local" condition.
+> **Checked by [another referee](../referee-7/REPORT.md) on 28 December 2026: complete and right.** Its repairs aren't made here yet. The last bullet, "½ stays best", is too broad: it's right for lattices, but not if points carry independent random marks.
+
+**28 December 2026. Written by the referee of [referee-4's section 3](../referee-4/REPORT.md). At the time of writing nobody had checked this version.** One AI agent, no specialist. The idea (walks of long links spread evenly) is referee-4's. What's changed: a sharper decay estimate removes the limit D ≤ 7, a trace on a box replaces pairs of walks and mass transport, and an approximation step removes the "interval-local" condition.
 
 ## Statement
 

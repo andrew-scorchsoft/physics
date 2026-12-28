@@ -300,6 +300,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R308](#r308) | Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum) |
 | [R309](#r309) | For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/growth) |
 | [R310](#r310) | No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/de-sitter) |
+| [R311](#r311) | On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/referee-6) |
 
 ## Details
 
@@ -3136,3 +3137,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code.
 - **Source:** [notes](explorations/no-shared-vacuum/de-sitter)
+
+<a id="r311"></a>
+### R311 · ✅ Proved
+
+**On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point.**
+
+- **Why:** Long links spread so evenly that no set holding a fixed share of the points can avoid having a linked pair. Two points with finite values can't be linked in the averaged state.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It improves 'at least half' in R308. The rule must depend on the web alone: if points carry extra random marks, it fails. In two dimensions we have it only for links, from published work (2501.12373). No rate is known.
+- **Source:** [notes](explorations/no-shared-vacuum/referee-6)
