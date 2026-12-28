@@ -1,6 +1,6 @@
 # Late label after Alice's entire answer
 
-Blind derivation for the streaming part of D129. Read the experiment and
+OpenAI Codex, 28 December 2026. Blind derivation for the streaming part of D129. Read the experiment and
 [prior-work index](COMPUTE-PRIOR.md) before seeing any proposed solution.
 The point for a Bell analyst is to decide whether a small register can
 certify a violation from a long stream, including against devices with memory.
@@ -12,7 +12,7 @@ one trial at a time, a bound for retrieving a single bit will not suffice.
 
 ## PROVED under the following conventions
 
-Take independent positive error tolerances $\alpha,\beta$ with
+Take fixed positive error tolerances $\alpha,\beta$ with
 $\alpha+\beta<1$, for false rejection and missed detection respectively.
 There are $T$ rounds of $n$ pairs $|\Phi^+\rangle$. Read the classical
 symbols $x,A_1,\ldots,A_n,I,y,B$ once in this order per round. The analyst
