@@ -1,0 +1,8 @@
+./light.py:98: RuntimeWarning: invalid value encountered in scalar divide
+  P=b.U[1:-1,1:,6]; return float(max(0.,-P.min())/np.abs(P).max())
+  0 a 0.925490 rq 1.000000 Phi 0.00000 @0.000 Q0 0.20829 K 153.1 @1.583 xi2 8.6e-04/2.9e-05 tl +1.00e+00 g 110x48 bare start
+   fail big [] 265.2481861199432
+   fail big [] 22231.41552176509
+   fail big [] 1928.9948697016146
+   fail big [14.224 21.593 38.369] 167.72446946084506
+   fail stall [15.719 12.041 10.467 16.689 22.366] 22.36552845568671

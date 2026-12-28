@@ -1,0 +1,30 @@
+e 0.25
+ psi0 0.800 Om fig 1.2344 mine 1.2343  Qfig 2.2556 | Gauss=2.2559 int=2.2559 no-sig=2.0450 sig^-2=2.5029 noN=2.4306 Omega=2.3977 omega0=2.1978 M/al=3.0023 M/al/Om=2.4323 (M-aQ2..)=0.0000
+ psi0 1.199 Om fig 1.1244 mine 1.1245  Qfig 3.1758 | Gauss=3.1547 int=3.1547 no-sig=2.6193 sig^-2=3.8820 noN=2.9424 Omega=3.5320 omega0=3.0163 M/al=4.0658 M/al/Om=3.6155 (M-aQ2..)=0.0000
+ psi0 1.600 Om fig 1.0392 mine 1.0391  Qfig 3.6069 | Gauss=3.4827 int=3.4827 no-sig=2.6199 sig^-2=4.8909 noN=2.8332 Omega=4.1060 omega0=3.2783 M/al=4.4243 M/al/Om=4.2576 (M-aQ2..)=0.0000
+ psi0 2.000 Om fig 0.9943 mine 0.9942  Qfig 3.4492 | Gauss=3.1608 int=3.1609 no-sig=2.1926 sig^-2=5.0866 noN=2.2840 Omega=3.8283 omega0=2.9515 M/al=4.1007 M/al/Om=4.1246 (M-aQ2..)=0.0000
+ psi0 2.391 Om fig 1.0030 mine 1.0031  Qfig 2.5921 | Gauss=2.4981 int=2.4981 no-sig=1.6946 sig^-2=4.3858 noN=1.6776 Omega=2.9814 omega0=2.3296 M/al=3.4418 M/al/Om=3.4310 (M-aQ2..)=0.0000
+ psi0 2.800 Om fig 1.0465 mine 1.0465  Qfig 1.9086 | Gauss=2.0618 int=2.0618 no-sig=1.4565 sig^-2=3.6408 noN=1.3803 Omega=2.3848 omega0=1.9178 M/al=2.9966 M/al/Om=2.8634 (M-aQ2..)=0.0000
+ psi0 3.201 Om fig 1.0691 mine 1.0691  Qfig 1.8928 | Gauss=2.0571 int=2.0571 no-sig=1.5161 sig^-2=3.4906 noN=1.4250 Omega=2.3476 omega0=1.9027 M/al=2.9922 M/al/Om=2.7988 (M-aQ2..)=0.0000
+ psi0 3.590 Om fig 1.0649 mine 1.0649  Qfig 2.0874 | Gauss=2.1916 int=2.1916 no-sig=1.6282 sig^-2=3.6416 noN=1.5368 Omega=2.5080 omega0=2.0203 M/al=3.1359 M/al/Om=2.9447 (M-aQ2..)=0.0000
+ psi0 3.999 Om fig 1.0559 mine 1.0558  Qfig 2.1768 | Gauss=2.2544 int=2.2544 no-sig=1.6594 sig^-2=3.7604 noN=1.5688 Omega=2.5943 omega0=2.0775 M/al=3.2025 M/al/Om=3.0333 (M-aQ2..)=0.0000
+e 0.4
+ psi0 0.800 Om fig 1.3433 mine 1.3432  Qfig 2.6500 | Gauss=2.6527 int=2.6527 no-sig=2.3910 sig^-2=2.9620 noN=2.8917 Omega=3.1373 omega0=2.4624 M/al=3.6596 M/al/Om=2.7245 (M-aQ2..)=0.0000
+ psi0 1.199 Om fig 1.3019 mine 1.3019  Qfig 4.1853 | Gauss=4.1817 int=4.1817 no-sig=3.4094 sig^-2=5.2603 noN=3.8994 Omega=5.8295 omega0=3.6360 M/al=5.6812 M/al/Om=4.3638 (M-aQ2..)=0.0000
+ psi0 1.600 Om fig 1.2744 mine 1.2743  Qfig 5.4104 | Gauss=5.3929 int=5.3929 no-sig=3.8765 sig^-2=8.0395 noN=4.2559 Omega=9.2691 omega0=4.3628 M/al=7.2410 M/al/Om=5.6822 (M-aQ2..)=0.0000
+ psi0 2.010 Om fig 1.2515 mine 1.2515  Qfig 5.9783 | Gauss=5.8354 int=5.8354 no-sig=3.6772 sig^-2=10.7686 noN=3.8861 Omega=12.3618 omega0=4.4329 M/al=7.8023 M/al/Om=6.2343 (M-aQ2..)=0.0000
+ psi0 2.259 Om fig 1.2295 mine 1.2295  Qfig 5.6102 | Gauss=5.3009 int=5.3010 no-sig=3.1997 sig^-2=10.8309 noN=3.2679 Omega=11.6645 omega0=3.9696 M/al=7.1403 M/al/Om=5.8076 (M-aQ2..)=0.0000
+ psi0 2.609 Om fig 1.2024 mine 1.2024  Qfig 4.1643 | Gauss=3.9691 int=3.9692 no-sig=2.4626 sig^-2=8.3745 noN=2.3676 Omega=7.7650 omega0=3.0040 M/al=5.5236 M/al/Om=4.5939 (M-aQ2..)=0.0000
+ psi0 2.800 Om fig 1.2010 mine 1.2012  Qfig 3.4807 | Gauss=3.4828 int=3.4828 no-sig=2.2426 sig^-2=7.1997 noN=2.1045 Omega=6.3000 omega0=2.6435 M/al=4.9395 M/al/Om=4.1123 (M-aQ2..)=0.0000
+ psi0 3.000 Om fig 1.2062 mine 1.2063  Qfig 3.1337 | Gauss=3.2467 int=3.2467 no-sig=2.1682 sig^-2=6.5086 noN=2.0086 Omega=5.5465 omega0=2.4535 M/al=4.6555 M/al/Om=3.8593 (M-aQ2..)=0.0000
+ psi0 3.160 Om fig 1.2111 mine 1.2111  Qfig 3.0706 | Gauss=3.2101 int=3.2101 no-sig=2.1894 sig^-2=6.2868 noN=2.0223 Omega=5.3495 omega0=2.4092 M/al=4.6113 M/al/Om=3.8076 (M-aQ2..)=0.0000
+e 0.02
+ psi0 0.800 Om fig 1.1756 mine 1.1759  Qfig 2.0716 | Gauss=2.0676 int=2.0676 no-sig=1.8796 sig^-2=2.2867 noN=2.2141 Omega=2.0684 omega0=2.0673 M/al=2.6993 M/al/Om=2.2955 (M-aQ2..)=0.0000
+ psi0 1.199 Om fig 1.0385 mine 1.0393  Qfig 2.7919 | Gauss=2.7562 int=2.7562 no-sig=2.3055 sig^-2=3.3615 noN=2.5693 Omega=2.7581 omega0=2.7555 M/al=3.4664 M/al/Om=3.3355 (M-aQ2..)=0.0000
+ psi0 1.600 Om fig 0.9400 mine 0.9404  Qfig 3.0706 | Gauss=2.9078 int=2.9078 no-sig=2.2195 sig^-2=4.0075 noN=2.3863 Omega=2.9106 omega0=2.9068 M/al=3.6204 M/al/Om=3.8497 (M-aQ2..)=0.0000
+ psi0 2.000 Om fig 0.9007 mine 0.9012  Qfig 2.9024 | Gauss=2.5576 int=2.5576 no-sig=1.8140 sig^-2=3.9906 noN=1.8813 Omega=2.5604 omega0=2.5566 M/al=3.3013 M/al/Om=3.6633 (M-aQ2..)=0.0000
+ psi0 2.391 Om fig 0.9285 mine 0.9292  Qfig 2.0190 | Gauss=2.0236 int=2.0236 no-sig=1.4077 sig^-2=3.4209 noN=1.3907 Omega=2.0257 omega0=2.0229 M/al=2.8154 M/al/Om=3.0299 (M-aQ2..)=0.0000
+ psi0 2.810 Om fig 0.9877 mine 0.9881  Qfig 1.5300 | Gauss=1.7095 int=1.7096 no-sig=1.2372 sig^-2=2.9027 noN=1.1738 Omega=1.7110 omega0=1.7088 M/al=2.5161 M/al/Om=2.5462 (M-aQ2..)=0.0000
+ psi0 3.201 Om fig 1.0099 mine 1.0102  Qfig 1.5248 | Gauss=1.7351 int=1.7351 no-sig=1.3046 sig^-2=2.8388 noN=1.2300 Omega=1.7364 omega0=1.7343 M/al=2.5421 M/al/Om=2.5164 (M-aQ2..)=0.0000
+ psi0 3.600 Om fig 1.0012 mine 1.0015  Qfig 1.6510 | Gauss=1.8494 int=1.8494 no-sig=1.4000 sig^-2=2.9673 noN=1.3254 Omega=1.8509 omega0=1.8485 M/al=2.6572 M/al/Om=2.6533 (M-aQ2..)=0.0000
+ psi0 3.999 Om fig 0.9905 mine 0.9907  Qfig 1.7982 | Gauss=1.8901 int=1.8901 no-sig=1.4186 sig^-2=3.0446 noN=1.3446 Omega=1.8917 omega0=1.8892 M/al=2.6978 M/al/Om=2.7232 (M-aQ2..)=0.0000

@@ -1,0 +1,10 @@
+  regrid core s=0.5881 ds=0.0705 th=0.0186 -> nw=35 ns=104 L=0.113 kap=9.71
+D7a a=7.314365 res=1.00 grid 35x104 s0=-4 s1=7  qc/qW=0.9999750 (T 3e-06) K=9708.3 phi=0.5124 lapse=0.1511 xi2=2e-08 tail=8e-07 node=2.4e-05
+  regrid core s=0.5877 ds=0.0655 th=0.0174 -> nw=36 ns=106 L=0.105 kap=9.87
+D7a a=7.330000 res=1.00 grid 36x106 s0=-4 s1=7  qc/qW=1.0009457 (T -6e-07) K=11502 phi=0.5269 lapse=0.1370 xi2=2e-08 tail=9e-07 node=2.4e-05
+  regrid core s=0.5881 ds=0.0567 th=0.0151 -> nw=36 ns=109 L=0.091 kap=10.19
+D7a a=7.350000 res=1.00 grid 36x109 s0=-4 s1=7  qc/qW=1.0017852 (T -3e-06) K=14880 phi=0.5485 lapse=0.1178 xi2=1e-08 tail=8e-07 node=2.3e-05
+  regrid core s=0.5891 ds=0.0456 th=0.0122 -> nw=37 ns=114 L=0.073 kap=10.65
+D7a a=7.370000 res=1.00 grid 37x114 s0=-4 s1=7  qc/qW=1.0021669 (T -1e-05) K=21415 phi=0.5778 lapse=0.0958 xi2=3e-08 tail=8e-07 node=2.2e-05
+  regrid core s=0.5901 ds=0.0340 th=0.0091 -> nw=39 ns=121 L=0.054 kap=11.31
+  no fold found

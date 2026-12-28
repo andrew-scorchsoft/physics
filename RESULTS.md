@@ -307,6 +307,17 @@ None of this says whether a result matters, or whether specialists already know 
 | [R302](#r302) | For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/CRITICAL.md) |
 | [R303](#r303) | Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
 | [R304](#r304) | With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard. | 🔗 Conditional |  | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
+| [R270](#r270) | For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | 🔢 Numerical | 👥 Found twice | [G32](PAPERS.md#g32) |
+| [R271](#r271) | For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R272](#r272) | The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | 🔢 Numerical | 👥 Found twice | [G32](PAPERS.md#g32) |
+| [R273](#r273) | For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R274](#r274) | A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R275](#r275) | The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R276](#r276) | In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R292](#r292) | In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | ✅ Proved | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R293](#r293) | Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R294](#r294) | For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R295](#r295) | In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3). | ✅ Proved | ✍️ Worked out again | [notes](explorations/no-levitation/README.md) |
 
 ## Details
 
@@ -3211,3 +3222,119 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A referee keeping f bits distinguishes LPN samples from uniform with advantage about f/n.
 - **Weak point:** Assumes LPN hardness and no trapdoor. A trapdoor sampler would give public-key encryption from constant-noise LPN.
 - **Source:** [notes](explorations/bell-settings/scoring/EFFICIENT.md)
+
+<a id="r270"></a>
+### R270 · 🔢 Numerical
+
+**For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12.**
+
+- **Why:** Three programs agree to about one part in ten thousand, and all go round the turning point. Smooth static solutions exist at 0.985 of the weak gravity charge at every strength tried from 6.4 to 18.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Static solutions on one family. Three published curves disagree, probably because of their coordinates. The published peak curvature at strength 8.5 is still unexplained.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r271"></a>
+### R271 · 🔢 Numerical
+
+**For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge.**
+
+- **Why:** Three climbs from very different starts, with up to 18 bumps, stalled at 0.98688, 0.98699 and 0.98704.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** One program, local searches, and only fields that are the same all the way round. A ceiling is a conjecture.
+- **Used in:** [D113](DIRECTIONS.md#d113)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r272"></a>
+### R272 · 🔢 Numerical
+
+**The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field.**
+
+- **Why:** Two programs give 1.002178 and 1.002184, and 1.001785 and 1.001784. The second agent wasn't given the first one's numbers.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Static solutions on the family joined to the onset. The second agent already knew that the branch turns back at lowest energy 7.
+- **Used in:** [C24](CLAIMS.md#c24), [D113](DIRECTIONS.md#d113)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r273"></a>
+### R273 · 🔢 Numerical
+
+**For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35.**
+
+- **Why:** The throats were followed to redshifts of 1e-7 to 1e-16, and settle onto the space inside an extremal charged black hole. A 1/r^3 field gives the same radii at 1.02 and 1.05.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** The full throats come from one program, and the end points are extrapolated. Curvature scalars stay finite, so no singularity is shown.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r274"></a>
+### R274 · 🔢 Numerical
+
+**A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge.**
+
+- **Why:** Numbers were committed before the full solutions were measured: 0.6215, 0.642, 0.663, 0.863 and, at lowest energy 10, 0.549. A referee's own code gives the same radii.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fails for the largest throats, above about 1.09 times the weak gravity charge, where the space outside also matters.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r275"></a>
+### R275 · 🔢 Numerical
+
+**The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings.**
+
+- **Why:** Predicted first. Two methods agree on the radii to four figures. The branch should start at 0.5576, and the paper plots it from 0.558.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Not refereed as a whole. The plotted masses are about 2% to 5% below the endings.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r276"></a>
+### R276 · 🔢 Numerical
+
+**In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348.**
+
+- **Why:** Two programs, the second a referee's with a different method. Throats exist up to e²/α = 13/6, the large black hole condition, and none was found just above it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Our predicted radius, 6.00, was wrong. With a stronger self-interaction the throats stop at a lower charge, so the condition isn't general.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r292"></a>
+### R292 · ✅ Proved
+
+**In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field.**
+
+- **Why:** Two lines from Maxwell's and Einstein's static equations. Checked with computer algebra and on exact solutions that aren't round.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It doesn't say that each curvature is positive, so a trap has to be checked separately. With no cosmological constant, Kunduri and Lucietti (1712.02668) have an equivalent equation.
+- **Used in:** [D124](DIRECTIONS.md#d124)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r293"></a>
+### R293 · 🔢 Numerical
+
+**Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7.**
+
+- **Why:** By the agent's log, predictions were frozen before any measured peak was opened: 0.9870, 0.9939, 0.9967, 0.9985 and 0.9996 against 0.9822, 0.9857, 0.9951, 0.9999 and 1.0022. Nothing is fitted.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Multiplying the effects is a guess, and the level depends on using the space where a tiny lump hovers. At lowest energy 2 it misses other edge fields by up to 1.6%. It puts the crossing of the weak gravity charge near 8, not just above 6, and its one new test was off by about 1.4 points. It doesn't cover a dilaton.
+- **Used in:** [D124](DIRECTIONS.md#d124)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r294"></a>
+### R294 · 🔢 Numerical
+
+**For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4.**
+
+- **Why:** Shooting and collocation agree to about ten digits, and a referee's own code gives the same. The reduced heavy equations were derived twice and give the same c as the full ones.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** What looks like the same value was already in print in other units (1301.2452), with a conversion we had to infer. The heavy expansion is formal, not rigorous.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r295"></a>
+### R295 · ✅ Proved
+
+**In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3).**
+
+- **Why:** Its energy obeys an elliptic equation with the right sign everywhere, so the strong maximum principle forbids a minimum. Tested on a charged C-metric, a charged Curzon solution and others.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
+- **Source:** [notes](explorations/no-levitation/README.md)

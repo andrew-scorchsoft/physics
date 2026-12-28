@@ -1,0 +1,3 @@
+start regauge Rc ratio 0.958 ok True
+  change 0.274
+M3102018 #0 W0/Rc=-0.43 Rc=3.058e-04 tl=1e-05 nR=200 a=5.052061 q=1.02000 K=314.884 (R=0.0001) K0=264.05 xi2=3.0e-05 F2=10.037 phi=0.28393 phi0=0.25787 lapse=2.72e-06 lap0=1.736e-06 minat W=-0.0001
