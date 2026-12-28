@@ -295,7 +295,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46), [D139](DIRECTIONS.md#d139)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -578,7 +578,6 @@ How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadl
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R233](RESULTS.md#r233)
 - **What it leaves open:** [Supplement](explorations/horizon-information/observers/final-absorption.pdf) R259–260 covers final marginal mass and derivative constraints. How does the final gain of a given waveform compare with its linear prediction?
-- **Questions it raised:** [D135](DIRECTIONS.md#d135)
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform.
 
@@ -640,7 +639,6 @@ Do relations between the successors of a marked point reveal whether a second li
 - **Builds on:** [G26](PAPERS.md#g26)
 - **Results:** [R262](RESULTS.md#r262)
 - **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
-- **Questions it raised:** [D136](DIRECTIONS.md#d136)
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
 
@@ -688,3 +686,18 @@ A charged particle can stop an unhidden singularity from forming in a box-like u
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
 - **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
+
+<a id="g34"></a>
+## G34 · When self-gravity reduces absorption
+
+🟢 Current · 2026-12-28 · [PDF](explorations/horizon-information/tests/short-pulses.pdf) · [Source and files](explorations/horizon-information/tests)
+
+If the incoming wave also gravitates, does a black hole always absorb a larger fraction of it?
+
+**Verdict:** No. Short spherical scalar pulses give both strict orderings at identical input. A known mass-weighted moment controls the leading energy that escapes. The absolute difference tends to zero.
+
+- **Builds on:** [G27](PAPERS.md#g27), [G29](PAPERS.md#g29)
+- **Results:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **What it leaves open:** Can we certify the universal coefficient and quantify the effect at moderate duration? What is the next term at cancellation?
+- **AI used:** OpenAI Codex with parallel AI calculations and adversarial checks
+- **Checks so far:** Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review.

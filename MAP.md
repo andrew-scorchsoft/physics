@@ -51,6 +51,7 @@ flowchart TD
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
     G32["G32<br/>Charge that keeps space smooth"]
+    G34["G34<br/>Short pulses"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -122,6 +123,8 @@ flowchart TD
   G26 --> G31
   F04 --> F05
   F05 --> F06
+  G27 --> G34
+  G29 --> G34
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -284,6 +287,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
 | [R292](RESULTS.md#r292) In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | None | [D124](DIRECTIONS.md#d124) |
 | [R293](RESULTS.md#r293) Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | None | [D124](DIRECTIONS.md#d124) |
+| [R328](RESULTS.md#r328) Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε). | None | [D139](DIRECTIONS.md#d139) |
 
 ## The thread running through it
 

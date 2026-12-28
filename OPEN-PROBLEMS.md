@@ -203,8 +203,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](DIRECTIONS.md#d129) 🌱 Ours | Not linked to one yet |
 | [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
-| [D135 · How large can the extra reflection be?](DIRECTIONS.md#d135) 🌱 Ours | Not linked to one yet |
-| [D136 · Can unlabelled events lower the cost of detecting trapping?](DIRECTIONS.md#d136) 🌱 Ours | Not linked to one yet |
+| [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -75,8 +75,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
 | Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
 | Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
-| Not yet | [D135 · How large can the extra reflection be?](#d135) | Idea | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
-| Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Idea | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
+| Not yet | [D135 · How large can the extra reflection be?](#d135) | Done | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
+| Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Done | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
+| Not yet | [D138 · Does approximate local horizon balance force approximate Einstein dynamics?](#d138) | Done | Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover? |
+| Not yet | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](#d139) | Idea | With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1004,32 +1006,65 @@ If Bob must record each pair, or each group of k pairs, classically before the n
 <a id="d135"></a>
 ### D135 · How large can the extra reflection be?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?
 
 - **Why it matters:** The asymptotic comparison leaves open whether the effect ever competes with ordinary numerical errors.
 - **First step:** Enclose the unit linear problem at a finite time and bound the remaining influx by the corrected ray mass. Optimise pulse shape at fixed energy.
 - **What would kill it:** Require the upper bound for the test deficit to fall below the lower bound for the coupled deficit at a specified duration. A finite-lag point estimate is insufficient.
+- **How it ended:** R326. An explicit smooth input at d=0.1 forces a final fractional difference over 4.4e-12. The universal coefficient lies between 0.00410 and 0.0058.
 - **Grows from:** [G29](PAPERS.md#g29), [D92](DIRECTIONS.md#d92)
 - **What we saw:** The same constant governs every nonzero leading moment. The escaping-ray proof allows a late-time remainder.
 - **Closest published work:** Kehrberger 2105.08079 gives the moment. Trace identities in 2212.03732 have a different spectral weight. Searched: 28 December 2026. See tests/refconstant.md and coefficient.md.
-- **Working notes:** [explorations/horizon-information/tests/limit.md](explorations/horizon-information/tests/limit.md)
+- **Working notes:** [explorations/horizon-information/laws/d135.md](explorations/horizon-information/laws/d135.md)
 
 <a id="d136"></a>
 ### D136 · Can unlabelled events lower the cost of detecting trapping?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?
 
 - **Why it matters:** Discarding all unlabelled events might waste most of the experiment.
 - **First step:** Compare a marked estimator on thinned anchors with one using the whole order to estimate cap volumes. Allow an unknown position of the null surface.
 - **What would kill it:** Separate the necessary total density of order m^-4 and labelled density of order m^-1 from the sufficient labelled density of order m^-4. An adaptive oracle solves a different problem.
+- **How it ended:** R327. A sufficient total density of order m^-4 needs only order m^(-8/3) revealed density in the spherical Poisson experiment with known slice.
 - **Grows from:** [G31](PAPERS.md#g31), [D108](DIRECTIONS.md#d108)
 - **What we saw:** The conformal alternatives and displaced cuts give different obstructions.
 - **Closest published work:** G31 needs side marks. The monotone query calculations allow exact answers on demand. Searched: 27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md.
-- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
+- **Working notes:** [explorations/horizon-information/laws/d136.md](explorations/horizon-information/laws/d136.md)
+
+<a id="d138"></a>
+### D138 · Does approximate local horizon balance force approximate Einstein dynamics?
+
+**Not scored yet · Done**
+
+Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover?
+
+- **Why it matters:** A microscopic account of gravity needs a stable route from an approximate information law to a macroscopic field equation.
+- **First step:** Test a conserved radial source, then bound the drift of the missing trace without assuming spherical symmetry.
+- **What would kill it:** Try to keep an order-one mismatch with arbitrarily small null residuals, and check the regularity needed to hide it.
+- **How it ended:** R328. Small null errors alone give no uniform pointwise guarantee. Averaged errors cost at most a logarithm in resolution. Sharp stationary comparison.
+- **Grows from:** [G01](PAPERS.md#g01), [G12](PAPERS.md#g12)
+- **What we saw:** The original area-capacity question concerns a dynamical response. Exact Jacobson balance discards a trace and uses conservation to restore it.
+- **Closest published work:** Jacobson gr-qc/9504004, Dymnikova gr-qc/0010016 and Carstensen and Heuer 2403.01291. Searched: 28 December 2026. Horizon thermodynamics, finite null probes, anisotropic pressures, almost-Schur estimates and trace control. See the horizon information notes.
+- **Working notes:** [explorations/horizon-information/laws/balance.md](explorations/horizon-information/laws/balance.md)
+
+<a id="d139"></a>
+### D139 · Can a microscopic model predict a horizon response before seeing the area change?
+
+**Not scored yet · Idea**
+
+With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?
+
+- **Why it matters:** The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts.
+- **First step:** Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data.
+- **What would kill it:** Reject a purported derivation if the update uses the target Einstein equation or the coupling must be fitted separately on each pulse. An exact universal affine readout of relative entropy fails on mixtures.
+- **Grows from:** [R328](RESULTS.md#r328), [G12](PAPERS.md#g12)
+- **What we saw:** Approximate null balance can hide large local errors. Test the response and the physical averaging scale together.
+- **Closest published work:** Dorau and Much 2510.24491 assume a response relation. Sorkin and Yazdi 1611.10281 and Surya et al. 2008.07697 analyse regulated entropy on supplied causal sets. Searched: 28 December 2026. See laws/prior.md and mixtures.md. A follow-up search for causal set response, cutoff, eigenvectors, mixtures and held-out perturbations found no such model test in the sources checked.
+- **Working notes:** [explorations/horizon-information/laws/mixtures.md](explorations/horizon-information/laws/mixtures.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
