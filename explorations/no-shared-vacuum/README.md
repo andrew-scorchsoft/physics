@@ -20,7 +20,7 @@ Some physicists think spacetime is a random web of points, linked by cause and e
 ## What it leaves open
 
 - **Can the web pick its own quiet vacuum in an expanding universe?** ([D132](../../DIRECTIONS.md#d132))
-- **Is there a rule that sends waves correctly across an expanding universe?** The usual one doesn't, as Hamilton had already shown in general. We have a lead ([D131](../../DIRECTIONS.md#d131))
+- **Is there a rule that sends waves correctly across an expanding universe?** The usual one doesn't, as Hamilton had already shown in general. We now have one that gets close, at a price in noise, and a proof that no rule of its kind can be exact everywhere ([notes](../web-waves/README.md))
 - **Does the growth in point 3 hold evenly for all sizes?** That's the step between the theorem and a real number for our universe.
 - **What happens to fields that interact?** At single points they feel jitters that grow with the region. Nobody has worked out whether that can be repaired.
 
