@@ -2,6 +2,10 @@
 
 28 December 2026. Density is 1 unless stated, so lengths are in units of the discreteness length ℓ. T is the size of the region. **Nobody else has checked my proofs, which are in [PROOF.md](PROOF.md), and no specialist has seen any of this.** I haven't searched the literature.
 
+> **Corrections from [a fresh referee](../referee-5/REPORT.md), 28 December 2026.** Every theorem in PROOF.md holds, with some conditions to add.
+> - **"Below about 10 micrometres" is an extrapolation, not a result.** The proof keeps the blob a fixed size while the region grows, and stops working for blobs wider than about 10⁻²³ m. Beyond that we're assuming that the noise stays white, as it does in every test, for blobs up to 3 grains wide.
+> - **Only the lower number, about 2 × 10⁵⁹, holds for every state.** The upper one limits the quietest state's average.
+
 ## Answers
 
 1. **Would low-energy physics notice? In the Sorkin–Johnston (SJ) state, yes.** The noise is white: it reaches smooth averages at full strength, and it grows with the universe. PROVED to grow without limit for links; the size is NUMERICAL.

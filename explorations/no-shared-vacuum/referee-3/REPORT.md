@@ -6,6 +6,10 @@
 > - **The "mended" state is KNOWN.** It's the purification of W in Chmielowski's sense (1994), quoted and proved in Verch, [funct-an/9609004](https://arxiv.org/abs/funct-an/9609004), eq 2.10. We found nobody who has used it on a web.
 > - **The calculation for a finite slab in smooth space is KNOWN too.** Mathur's thesis, [2308.06727](https://arxiv.org/abs/2308.06727), section 3.3.1, has it, and already calls the 2018 result inconsistent. What we add is the proof on webs.
 
+> **Corrections from [another referee](../referee-5/REPORT.md), 28 December 2026.** The mended state, the mid-slab result for smoothed fields and the big-bang state all hold. Two sentences are FALSE:
+> - **"Points that share a past link stay correlated at any distance, in every finite state."** There are finite states with no correlation between different points. The inequality itself is right.
+> - **"This state's W(x,x) grows in proportion to age."** As written it grows like age squared. Letting *a* grow with age fixes that, and then it's the least growth possible, up to a constant.
+
 > **Correction, 28 December 2026.** The mean numbers of past links in universes with a big bang, below, are about 11% too high at large age. [The real-universe report](../real-universe/REPORT.md) gives 0.181 where this one has 1/5 (radiation), and 0.1445 for 9/56 (matter). No conclusion changes.
 
 ## Verdict

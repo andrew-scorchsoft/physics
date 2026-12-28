@@ -1,6 +1,6 @@
 # How loud must the field be? Proofs
 
-28 December 2026. Written and checked by the same agent. **Nobody else has checked these proofs, and no specialist has seen them.** The order-T result for D = 4 (part of Theorem 1) was also proved separately by [another blind agent](../../points-glow/blind/REPORT.md), with the same method. Neither saw the other's. The numbers that test them are in [REPORT.md](REPORT.md).
+28 December 2026. Written and checked by the same agent. **[A fresh referee](../referee-5/REPORT.md) has since checked every theorem here, and they hold. It lists conditions to add, which aren't made here yet: Theorem 3 is for one fixed blob, not all sizes at once, and Theorem 5 needs four conditions stated.** No specialist has seen them. The order-T result for D = 4 (part of Theorem 1) was also proved separately by [another blind agent](../../points-glow/blind/REPORT.md), with the same method. Neither saw the other's. The numbers that test them are in [REPORT.md](REPORT.md).
 
 ## Setting
 

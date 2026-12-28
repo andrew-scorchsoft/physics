@@ -8,7 +8,7 @@ Some physicists think spacetime is a random web of points, linked by cause and e
 
 **The ways out.** Pick a special moment, such as a beginning of time. Let the rules themselves pick a frame. Or add up over many webs, which this doesn't cover.
 
-**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. Expanding space seems to have a way out too (not refereed yet). Low-energy physics would notice in the standard state (not refereed yet), but perhaps not in a better one.
+**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. Expanding space seems to have a way out too (not refereed yet). In the standard state, any fixed smooth average gets noisier without limit as the region grows (proved). A better state might avoid that.
 
 **What it feeds:** whether space can be grainy and still obey relativity. That's one of the main hopes for joining gravity and quantum theory.
 
@@ -36,7 +36,7 @@ Written down on 27 December 2026, before any check.
 | [Referee for the added theorems](referee-4/REPORT.md) | Yes. **They hold,** with small repairs. The fermion one was too wide. The referee adds that for the usual rule it isn't half the points but almost all of them. Nobody has checked that yet |
 | [Fresh referee for the blind proof](referee-2/REPORT.md) | Yes. **It holds.** Repairs to details, none to a statement. Its own additions haven't been checked |
 | [Growth](growth/REPORT.md): how fast, and would smooth, everyday averages notice? | Yes. **In four dimensions the spread grows in step with the region's duration, in every state** (proved twice). In the standard state, smooth averages get noisier without limit too, so low-energy physics would notice. Another state can keep any short list of averages quiet. Whether one can keep them all quiet is open |
-| [Referee for the growth proofs and the "mended" state](referee-5/REPORT.md) | Yes |
+| [Referee for the growth proofs and the "mended" state](referee-5/REPORT.md) | Yes. **The theorems hold.** But the claim that the noise wins below about 10 micrometres is only an extrapolation, and two side remarks by the earlier referee were false |
 | [Referee for "almost all points"](referee-6/REPORT.md) | Yes. **It holds,** after one small gap was filled. The referee also has [a shorter proof](referee-6/PROOF.md) that covers every rule in three or more dimensions. [Another referee](referee-7/REPORT.md) checked it: it's complete, and three small repairs are listed there |
 | [Is there one state that keeps every smooth average quiet?](quiet-vacuum/REPORT.md) If not, the usual four-dimensional rule is in trouble whatever the state | Yes |
 | [How big is it in our real universe?](real-universe/REPORT.md) | Yes. About half the flat estimate, so **still huge**. Light like this in the standard state is ruled out already, though nobody has claimed light works this way. It also found that **the usual link rule carries signals wrongly across an expanding universe,** in every state. No referee yet |

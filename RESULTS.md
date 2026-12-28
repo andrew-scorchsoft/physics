@@ -302,6 +302,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R310](#r310) | No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/de-sitter) |
 | [R311](#r311) | On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/referee-6) |
 | [R312](#r312) | In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/real-universe) |
+| [R313](#r313) | In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/growth) |
 
 ## Details
 
@@ -3126,7 +3127,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
-- **Weak point:** Flat spacetime. Two agents proved the growth separately by the same method. The constants, 0.0226 and 0.0736 at density 1, come from one of them and haven't been checked. The growth in link numbers was stated in 1988.
+- **Weak point:** Flat spacetime. Two agents proved the growth separately by the same method. A referee rederived the constants, 0.0226 and 0.0736 at density 1. The growth in link numbers was stated in 1988.
 - **Used in:** [D131](DIRECTIONS.md#d131)
 - **Source:** [notes](explorations/no-shared-vacuum/growth)
 
@@ -3160,3 +3161,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Partly known: X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and their expansion gives the same first correction. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it and the session's main agent rederived the factor. No fresh referee yet.
 - **Used in:** [D131](DIRECTIONS.md#d131)
 - **Source:** [notes](explorations/no-shared-vacuum/real-universe)
+
+<a id="r313"></a>
+### R313 · ✅ Proved
+
+**In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet.**
+
+- **Why:** The same count of links and closed walks works for the average as for a single point. The commutator of a few averages doesn't know how big the region is, so it can't force the noise.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It holds for each average on its own, not evenly for all sizes. So the estimate that today's noise would win below about 10 micrometres is an extrapolation. The quiet state is built by hand and has no symmetry. If the region stays fixed and points are added, averages settle down instead, as others have found.
+- **Source:** [notes](explorations/no-shared-vacuum/growth)

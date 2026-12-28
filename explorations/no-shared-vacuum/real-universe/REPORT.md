@@ -2,6 +2,8 @@
 
 28 December 2026. The field is massless and lives on a random relativistic web with the published 4D link rule. Density is one point per ℓ⁴, with ℓ the Planck length. Our universe is spatially flat, with matter 0.315, H₀ = 67.4 km/s/Mpc and an age of 13.797 billion years ([Planck 2018](https://arxiv.org/abs/1807.06209)). **I wrote the proofs and nobody else has checked them. No specialist has seen any of this.**
 
+> **How firm is this?** Everything about light and matter in the standard state assumes that the noise stays white from the Planck length up to the scale in question. That's an extrapolation, not a proof: see [referee 5](../referee-5/REPORT.md). The result about signals (section 3) doesn't depend on it.
+
 ## Answers
 
 1. **Our universe isn't much quieter than flat space.** W(x,x) today is **1.0 to 3.7 × 10⁵⁹ ℓ⁻²** in the Sorkin–Johnston (SJ) state, against 1.8 to 5.9 × 10⁵⁹ in the flat estimate. Expansion cuts it by a bit under half.
