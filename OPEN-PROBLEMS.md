@@ -198,7 +198,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
 | [D127 · What fraction of the pairs must Bob join at a given count noise?](DIRECTIONS.md#d127) 🌱 Ours | Not linked to one yet |
 | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](DIRECTIONS.md#d128) 🌱 Ours | Not linked to one yet |
-| [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](DIRECTIONS.md#d129) 🌱 Ours | Not linked to one yet |
 | [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
@@ -207,14 +206,13 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D147 · Can the two indistinguishable interior records be prepared by collapse?](DIRECTIONS.md#d147) 🌱 Ours | Not linked to one yet |
 | [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
 | [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
-| [D156 · How far past a target must a single ramp see?](DIRECTIONS.md#d156) 🌱 Ours | Not linked to one yet |
-| [D157 · How many finite light segments are needed for a time-dependent field?](DIRECTIONS.md#d157) 🌱 Ours | Not linked to one yet |
-| [D158 · Can a finite random sample of web measurements reveal the noise floor?](DIRECTIONS.md#d158) 🌱 Ours | Not linked to one yet |
 | [D159 · How fast must a physical form factor decay for the receiver bound?](DIRECTIONS.md#d159) 🌱 Ours | Not linked to one yet |
 | [D160 · How much do low light-front momenta cost in accurate transfer?](DIRECTIONS.md#d160) 🌱 Ours | Not linked to one yet |
 | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
 | [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
 | [D163 · Can shared readings escape the fourth-power cost?](DIRECTIONS.md#d163) 🌱 Ours | Not linked to one yet |
+| [D168 · Can a small sequential quantum register approach the full Bell rate?](DIRECTIONS.md#d168) 🌱 Ours | Not linked to one yet |
+| [D169 · Can a local field probe implement the bounded one-history test?](DIRECTIONS.md#d169) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

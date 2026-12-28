@@ -153,4 +153,3 @@ if __name__ == "__main__":
     print("swapped quadrant labels", [float(x) for x in second])
     assert abs(second[-1] - 8.93854646e-5) < 1e-12
     assert errors[-1] < errors[0] and errors[-1] < .0002
-
