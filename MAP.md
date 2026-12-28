@@ -50,6 +50,7 @@ flowchart TD
     G29["G29<br/>Fixed-energy absorption"]
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
+    G33["G33<br/>No quiet state on an endless web"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]

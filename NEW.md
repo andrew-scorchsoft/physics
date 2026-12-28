@@ -20,7 +20,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
-| [N173](#n173) | On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In flat space even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N173](#n173) | On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In flat space even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | In [G33](PAPERS.md#g33) |
 
 ## Useful to people in the field
 
@@ -185,7 +185,6 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
-| **No quiet vacuum on an endless random web** | [N173](#n173) | One cause behind several results: on a web that obeys relativity, far points on the light cone never average away. It says exactly what has to give, and why an expanding universe can escape. | Read Moore's 1988 comment and the reply, make the referees' repairs, search again (close work appeared this month), and referee the finished text. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -2226,13 +2225,13 @@ The strongest case comes first. None of these is ready yet.
 <a id="n173"></a>
 ### N173 · On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In flat space even its smooth averages get noisier for ever. An expanding universe can escape.
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [G33](PAPERS.md#g33)
 
 - **Who could use it:** People building quantum fields on causal sets learn what has to give in the infinite version of the theory: sameness in time, the fixed web, or a finite field at a point.
 - **Closest earlier work:** Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the theory works on infinite sets. Bombelli, Henson and Sorkin (gr-qc/0605006) show that a web can't pick a frame. Wizimirski's theorem covers smooth spacetime.
 - **What we add:** We found no earlier example of the theorem, of the growth laws, or of the finite states in an expanding universe.
 - **What we searched:** 27 and 28 December 2026. Four searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened.
-- **Paper:** Every theorem has had a referee. Read the 1988 exchange and search again before it goes out.
+- **Paper:** Read the 1988 exchange before it goes out.
 - **Who might want to know:** Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed.
 - **The full record:** [R308](RESULTS.md#r308), [R309](RESULTS.md#r309), [R310](RESULTS.md#r310), [R311](RESULTS.md#r311), [R313](RESULTS.md#r313), [R314](RESULTS.md#r314), [R315](RESULTS.md#r315)
 - **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)

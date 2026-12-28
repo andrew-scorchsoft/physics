@@ -136,7 +136,7 @@ def page_map():
     short.update({"G24": "Radial clocks and waves", "G25": "Magnetic expansion limits",
                   "G26": "Matching horizon histories", "G27": "Finite-time absorption",
                   "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
-                  "G30": "Retimed pulses", "G31": "Second expansion"})
+                  "G30": "Retimed pulses", "G31": "Second expansion", "G33": "No quiet state on an endless web"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity"), ("foundations", "Quantum foundations")):

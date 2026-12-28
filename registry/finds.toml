@@ -11,12 +11,6 @@
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
 [[write]]
-title = "No quiet vacuum on an endless random web"
-finds = ["N173"]
-why = "One cause behind several results: on a web that obeys relativity, far points on the light cone never average away. It says exactly what has to give, and why an expanding universe can escape."
-needs = "Read Moore's 1988 comment and the reply, make the referees' repairs, search again (close work appeared this month), and referee the finished text."
-
-[[write]]
 title = "Checking published stability rules for Higgs models"
 finds = ["N10", "N11"]
 why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
@@ -2268,8 +2262,8 @@ closest = "Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the 
 ours = "We found no earlier example of the theorem, of the growth laws, or of the finite states in an expanding universe."
 search = "full"
 searched = "27 and 28 December 2026. Four searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened."
-paper = "worth writing"
-paper_note = "Every theorem has had a referee. Read the 1988 exchange and search again before it goes out."
+paper = "G33"
+paper_note = "Read the 1988 exchange before it goes out."
 tell = "Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed."
 notes = "explorations/no-shared-vacuum/README.md"
 
