@@ -2499,10 +2499,10 @@ weak = "Asymptotic, for growth rates only. Mirrored observables are known as twi
 id = "R302"
 exploration = "explorations/bell-settings/observers/CRITICAL.md"
 status = "proved"
-checked = "read"
-claim = "For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant: a CHSH violation persists for c ≤ 0.1, and none is possible for c ≥ 0.62, uniformly over all binning rules. The two unbinned readings stay incompatible at every c."
-why = "In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors."
-weak = "Two binned settings only. The referee's sharper bounds 0.288 ≤ c* ≤ 0.55 are not yet refereed. The conjectured value is 0.2909."
+checked = "again"
+claim = "For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c."
+why = "In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors. Both numerical ends are computer-assisted proofs with every rounding error bounded, recomputed by a second referee with its own code and ball arithmetic."
+weak = "Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved."
 
 [[result]]
 id = "R303"

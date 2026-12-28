@@ -304,7 +304,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R299](#r299) | For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
 | [R300](#r300) | Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals. | ❌ False |  | [notes](explorations/bell-settings/observers/GENERAL.md) |
 | [R301](#r301) | For n copies of any bipartite state, fixed questions and vanishing mean commutators, a Bell signal survives count noise up to order n^(1/4) exactly when two of Alice's questions are mirrored (Bob can predict each with certainty) and fail to commute. Otherwise every diverging noise removes all evidence, through local hidden state models. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/GENERAL.md) |
-| [R302](#r302) | For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant: a CHSH violation persists for c ≤ 0.1, and none is possible for c ≥ 0.62, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/observers/CRITICAL.md) |
+| [R302](#r302) | For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/CRITICAL.md) |
 | [R303](#r303) | Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
 | [R304](#r304) | With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard. | 🔗 Conditional |  | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
 
@@ -3185,11 +3185,11 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r302"></a>
 ### R302 · ✅ Proved
 
-**For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant: a CHSH violation persists for c ≤ 0.1, and none is possible for c ≥ 0.62, uniformly over all binning rules. The two unbinned readings stay incompatible at every c.**
+**For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c.**
 
-- **Why:** In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors.
-- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Two binned settings only. The referee's sharper bounds 0.288 ≤ c* ≤ 0.55 are not yet refereed. The conjectured value is 0.2909.
+- **Why:** In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors. Both numerical ends are computer-assisted proofs with every rounding error bounded, recomputed by a second referee with its own code and ball arithmetic.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved.
 - **Used in:** [D126](DIRECTIONS.md#d126)
 - **Source:** [notes](explorations/bell-settings/observers/CRITICAL.md)
 

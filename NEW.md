@@ -2274,8 +2274,8 @@ The strongest case comes first. None of these is ready yet.
 - **Who could use it:** Shows concretely that losing every two-setting Bell violation is not the same as the readings becoming compatible.
 - **Closest earlier work:** Binned homodyne CHSH thresholds (Munro; Wenger et al.; García-Patrón et al.) use one fixed Planck constant and chosen states. Carmeli, Heinonen and Toigo give sector incompatibility. Pironio 1402.6914 Theorem 1 gives the finite local-model fact.
 - **What we add:** We found no earlier example of a critical constant with a random central commutator.
-- **What we searched:** 27 December 2026. observers/PAPER-SEARCH.md and REVIEW-CRITICAL.md. Coverage is incomplete.
-- **Weak point:** Two binned settings only. The referee's sharper bounds 0.288 ≤ c* ≤ 0.55 are not yet refereed. The conjectured value is 0.2909.
+- **What we searched:** 27–28 December 2026. observers/PAPER-SEARCH.md, REVIEW-CRITICAL.md and REVIEW-CRITICAL-2.md. Coverage is incomplete.
+- **Weak point:** Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved.
 - **Paper:** Section of the noise-threshold paper.
 - **The full record:** [R302](RESULTS.md#r302)
 - **Working notes:** [explorations/bell-settings/observers/CRITICAL.md](explorations/bell-settings/observers/CRITICAL.md)

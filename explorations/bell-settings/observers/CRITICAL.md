@@ -1,6 +1,6 @@
 # Is there a finite critical constant for a noisy counter?
 
-D122 · Working proof · 27 December 2026. AI-assisted, no specialist review. An independent referee agent has checked it. See Status.
+D122 · Working proof · 27 December 2026. AI-assisted, no specialist review. An independent referee agent has checked it. A second referee checked Theorem 1(d) and both bounds: [REVIEW-CRITICAL-2.md](REVIEW-CRITICAL-2.md). See Status.
 
 This continues [SPIN.md](../counts/SPIN.md) and [BLIND.md](../counts/BLIND.md). Alice holds one half of each of $n$ Bell pairs. For a chosen axis $a$ she reads $J_a+N(0,s^2)$ once. Bob may measure all his halves together in any way. Put $s=c\,n^{1/4}$. Run [check_critical.py](check_critical.py) for the main numbers. The $n=160000$ run and the random-start searches were separate scratch runs and are not in that script.
 
@@ -8,11 +8,12 @@ This continues [SPIN.md](../counts/SPIN.md) and [BLIND.md](../counts/BLIND.md). 
 
 The referee report is [REVIEW-CRITICAL.md](REVIEW-CRITICAL.md), with its own script [check_critical_bounds.py](check_critical_bounds.py).
 
-- It found no fatal error. It asked for three repairs to Theorem 1(d). They are made below. The repaired text has not been refereed again.
-- It gave better bounds on both sides. They are the referee's results, not ours. We reread the proofs and recomputed the numbers with separate code. A third party has not refereed them.
+- It found no fatal error. It asked for three repairs to Theorem 1(d). They are made below. The repaired text was checked by a second referee, who found one wrong sentence (in the averaging step (d)) and asked for one estimate to be written out.
+- It gave better bounds on both sides. They are the referee's results, not ours. We reread the proofs and recomputed the numbers with separate code. They were then checked by a second referee.
 - Theorem 2 as first written gave $0.62$, or $0.67$ by hand. It is correct and is kept below because it is simpler.
+- The repaired Theorem 1(d) and both bounds were checked by a second, independent referee, [REVIEW-CRITICAL-2.md](REVIEW-CRITICAL-2.md), with independent code in [critical-code/review2/](critical-code/review2/) that imports nothing from our scripts. It found both bounds correct and Theorem 1(d) correct as an outline proof. The corrections made in response to that report have not been re-read by anyone. They are the sentence in (d) on what is constant on a square, the written-out continuity estimate for the patch norms, the clause on frame invariance, and the inequality added to the sector move.
 
-Rigorous interval now: $0.288\le c_*\le0.55$, where the numbers come from ordinary double-precision computation.
+Rigorous interval now: $0.288\le c_*\le0.55$, both ends PROVED with computer assistance; the statements for spins rest on Theorem 1, an outline proof. Both ends are computer-assisted proofs with bounded arithmetic error, checked by a second referee. The same method also certified $c_*\ge0.289$ (a 12-minute run), and $c_*\le0.547$ could be stated. $c_*\approx0.2909$ stays a CONJECTURE.
 
 ## Answer in brief
 
@@ -20,10 +21,10 @@ Rigorous interval now: $0.288\le c_*\le0.55$, where the numbers come from ordina
 
 | Statement | Status |
 |---|---|
-| For $c\ge0.55$ every two-setting CHSH value is at most $2+o(1)$, uniformly over all rules. By hand: $c\ge0.585$. | PROVED by the referee, one-dimensional integrals by computer, not yet refereed. We checked it. |
+| For $c\ge0.55$ every two-setting CHSH value is at most $2+o(1)$, uniformly over all rules. By hand: $c\ge0.585$. | PROVED, computer-assisted: one-dimensional integrals bounded by proved one-sided Riemann sums, gain/loss $\le0.961$. The proof is the first referee's. Checked by us and by a second referee, whose code gives the one-sided sums. |
 | The same for $c\ge0.62$, or $c\ge0.67$ by hand. | PROVED here, refereed |
 | In those ranges one local model reproduces, up to $o(1)$, all of Bob's collective measurements at once for the chosen pair of rules. The relative-entropy evidence goes to zero. | PROVED, refereed |
-| For $c\le0.288$ one square wave per axis has limiting CHSH above 2. Foundations 05 had $0.05$. | PROVED by the referee, double-precision eigenvalues, not interval arithmetic, not yet refereed. We checked the proof and the number. |
+| For $c\le0.288$ one square wave per axis has limiting CHSH above 2. Foundations 05 had $0.05$. | PROVED, computer-assisted with bounded floating-point error. The proof is the first referee's. Checked by us and by a second referee, whose code bounds every arithmetic error and also certifies $c\le0.289$. |
 | For $c\le0.1$ a written-out test does so. | PROVED here, with a computed series, refereed |
 | Square waves with long periods violate CHSH in the limit for every $c<0.2909$. | NUMERICAL, three codes |
 | The two-setting critical constant is exactly this $c_*\approx0.2909$, set by a single sign corner. | CONJECTURE |
@@ -47,7 +48,7 @@ For fixed $f,g$, $S_k$ is Bob's best CHSH value in sector $k$.
 
 **Perpendicular axes are the best case.** For axes at angle $\theta$ the commutator is $k=(a\times b)\cdot J/s^2$, of standard deviation $\sin\theta/(2c^2)$. This is the perpendicular problem at the larger constant $c/\sqrt{\sin\theta}$. Also $S_*$ is nonincreasing in $c$, because extra Gaussian noise is a processing of the answer.
 
-### Theorem 1 (transfer). PROVED
+### Theorem 1 (transfer). PROVED in outline (no rate in $n$)
 
 For fixed $c$ and perpendicular axes,
 $$\lim_n\ \sup_{f_n,g_n}\ S_n(f_n,g_n)=S_*(c),$$
@@ -76,7 +77,9 @@ Fix $j$ first. Divide the plane of centres $(ju_x/s,ju_z/s)$ into squares of sid
 
 For the full Gaussian vector $(L_x,L_y,L_z)$ that conditional law is exactly $N(0,1/(4c^4))$, because $a\times b$ is orthogonal to $a$ and $b$. We have cut to $x\in[\eta,1/\eta]$ and $|u_y|\ge\eta$. After the cuts independence and the normal law hold only approximately. The total variation error, averaged over squares, is $o_\eta(1)$. Since $0\le S_k\le2\sqrt2$, this costs $o_\eta(1)$ in the CHSH value.
 
-The operators $X^\circ,Z^\circ$ are the centres plus linear forms in $(Q,P)$. The coefficients of these forms are continuous functions of $(j/\sqrt n)u$ and do not depend on $n$ otherwise. On a square $L_x$ and $L_z$ are constant up to $o(1)$. The coefficients still depend on $L_y$, so they change with $k$. Split $k$ into short bins. In each bin freeze $k$ *and* all the coefficients of the linear forms, at any one point of the bin. By the estimate in (b) the patch norms are uniformly continuous in these coefficients, so this costs a uniformly small amount. This is done before any absolute value is taken inside the trace. The opposite order would fail, because $\operatorname{Tr}\rho|A|$ has no such uniform continuity.
+The operators $X^\circ,Z^\circ$ are the centres plus linear forms in $(Q,P)$. The coefficients of these forms are continuous functions of $(j/\sqrt n)u$ and do not depend on $n$ otherwise. They need a frame $(e_1,e_2)$ on the sphere, and no continuous global frame exists. This does not matter: $\rho_u$ is invariant under rotations of $(Q,P)$, so the patch norms do not depend on the frame. On a square the direction $u$ and $j/\sqrt n$ change by $O(Rn^{-1/4})$ on each sheet, so the coefficients depend, up to $o(1)$, only on $L_y$, that is on $k$. ($L_x$ and $L_z$ themselves range over the whole square, and the centre-average below uses that range.) Split $k$ into short bins. In each bin freeze $k$ *and* all the coefficients of the linear forms, at any one point of the bin. The patch norms are uniformly continuous in these coefficients, so this costs a uniformly small amount. Here is the estimate. Write $X_\alpha=\alpha\cdot\hat R$ for the linear form with coefficients $\alpha$, where $\hat R=(Q,P)$; the common centre $x_0$ only adds a phase $e^{itx_0}$ below. By Cauchy–Schwarz with $\|\sqrt\rho\|_2=1$, a change of patch norm is at most $\|(f_1(X_\alpha)-f_1(X_{\alpha'}))\sqrt\rho\|_2$ plus the same for $g$. Write $f_1(X)=\int\hat f(t)e^{-t^2/2}e^{itX}dt$ for the windowed rule. For displacements
+$$\|(e^{it\alpha\cdot\hat R}-e^{it\alpha'\cdot\hat R})\sqrt\rho\|_2\le|t|\,|\alpha-\alpha'|\,\|\hat R\sqrt\rho\|_2+\tfrac12t^2|\alpha\times(\alpha-\alpha')| ,$$
+and $\|\hat R\sqrt\rho\|_2=O(\varepsilon^{-1/2})$. The factor $e^{-t^2/2}$ and $\int|\hat f(t)|e^{-t^2/2}dt\le C\sqrt\Lambda$ from (b) make this uniform over rules at fixed $\varepsilon$ and $\Lambda$, which is the order of limits used below. This is done before any absolute value is taken inside the trace. The opposite order would fail, because $\operatorname{Tr}\rho|A|$ has no such uniform continuity.
 
 Replace $f,g$ by the $R$-periodic extensions $f_W,g_W$ of their restrictions to the square. This matters only for centres within $\Lambda$ of the edge, a fraction $O(\Lambda/R)$. Only now use $\|\sqrt\rho A\sqrt\rho\|_1\le\operatorname{Tr}\rho|A|$. At frozen $k$ and frozen coefficients, the average over centres in the square of $\operatorname{Tr}\rho|F^\circ\pm G^\circ|$ is exactly $\tau_k|F\pm G|$, since translation over a full period leaves just the zero frequency. Choose in each bin the $k$ that makes $S_k(f_W,g_W)$ no larger than its bin average. The result is at most $\mathbb E_kS_k(f_W,g_W)+$ error $\le S_*(c)+$ error. Send $n\to\infty$, then $R,\Lambda,M\to\infty$, the bin width to zero, then $\varepsilon\to0$, then $\eta\to0$. ∎
 
@@ -118,13 +121,13 @@ $$\tfrac a2\,\mathbb E\big[\bar{\mathcal N}(|k|/a);|k|>2\big]\le2\,\mathbb E\big
 
 ### The referee's sharper bound: $c\ge0.55$
 
-Status: PROVED by the referee, with one-dimensional integrals by computer. Not yet refereed. Full proofs are in [REVIEW-CRITICAL.md](REVIEW-CRITICAL.md). By convexity it is enough to take rules with values $\pm1$. Three changes are made.
+Status: PROVED by the first referee, computer-assisted. Checked by a second referee ([REVIEW-CRITICAL-2.md](REVIEW-CRITICAL-2.md), section 3). Its [certify_upper.py](critical-code/review2/certify_upper.py) replaces each one-dimensional integral by a Riemann sum whose direction is proved, and gives a gain/loss ratio of at most $0.961$ at $c=0.55$. At $c=0.5465$ the ratio is at most $0.991$, so $c_*\le0.547$ could also be stated. Full proofs are in [REVIEW-CRITICAL.md](REVIEW-CRITICAL.md). By convexity it is enough to take rules with values $\pm1$. Three changes are made.
 
 1. *Step 4 is replaced by an averaged bound.* For $b\ge v/2$, $\ \overline{|f_b'|}\le\sqrt{\pi/4v}\;\overline{1-f_v^2}$. For smaller $b$ there is an explicit extra factor $R(b/v)$. The proof uses subadditivity of $\overline{|f(y+d)-f(y)|}$ in $d$. Isolated sign changes give equality.
 2. *Loss is kept in every sector.* $S_k\le2-\frac12\overline{\min(1-f_1^2,1-g_1^2)}+\frac12\tau_k|[F,G]|$, where the bar averages $x$ and $z$ independently.
 3. *Balance.* With $a=0.65$ gain equals loss at $c=0.5455$. At $c=0.55$ the ratio is $0.950$. By hand with $a=b=\frac12$ and $c=0.585$ the two sides are $0.703<0.713$.
 
-**Our check.** We followed each line of the lemma, of the sector bound and of the balance, and found no error. One step is used there without comment: the constant for general $v\le1$ is taken at $R(b)$ instead of $R(b/v)$. It is justified, because $\overline{|f_b'|}\le\overline{|f_{bv}'|}$ and the lemma at $(bv,v)$ has factor $R(b)$. With our own code we reproduced $R(0.3)=1.141$, $R(0.35)=1.037$, the ratios at $0.5455$ and $0.55$, and the hand values. On 60 random rules the lemma held up to $10^{-5}$ discretisation error, and on 25 random pairs the sector bound held. Our verdict: correct, awaiting an independent referee.
+**Our check.** We followed each line of the lemma, of the sector bound and of the balance, and found no error. One step is used there without comment: the constant for general $v\le1$ is taken at $R(b)$ instead of $R(b/v)$. It is justified, because $\overline{|f_b'|}\le\overline{|f_{bv}'|}$ and the lemma at $(bv,v)$ has factor $R(b)$. With our own code we reproduced $R(0.3)=1.141$, $R(0.35)=1.037$, the ratios at $0.5455$ and $0.55$, and the hand values. On 60 random rules the lemma held up to $10^{-5}$ discretisation error, and on 25 random pairs the sector bound held. Our verdict: correct. A second referee also checked every step, including the use of $R(b)$.
 
 Neither bound is sharp. In a single corner the true $S_k-2$ stays negative until $k\approx5.49$, while Step 2 allows a gain from $k=2$. The referee has a stronger sector inequality whose single-corner constant is $0.332$ (NUMERICAL), but no version for all rules.
 
@@ -146,9 +149,11 @@ This theorem fixes Alice's two rules. It does not give a local model for her ful
 
 ## Where violation is certain, and the best numerical witness
 
-**PROVED by the referee, $c\le0.288$. Double-precision eigenvalues, not interval arithmetic. Not yet refereed.** One square wave per axis is enough. The proof has two ideas. First, $S_k$ at noise variance $v$ is at least $S_{k+\delta}$ at variance $v+\delta/2$, by adding a vacuum oscillator with the opposite commutator. So finitely many sectors bound the whole average from below. Second, at rational sectors averaging over phases inside the trace norm gives one finite matrix and a lower bound with no discretisation error. The referee's values are $2.0016$ at $c=0.28$ (period 34), $2.0004$ at $0.285$ (period 34) and $2.00002$ at $0.288$ (period 42).
+**PROVED, $c\le0.288$ (and $c\le0.289$). Computer-assisted with bounded floating-point error. Checked by a second referee.** One square wave per axis is enough. The proof is the first referee's, and it has two ideas. First, $S_k$ at noise variance $v$ is at least $S_{k+\delta}$ at variance $v+\delta/2$, by adding a vacuum oscillator with the opposite commutator. The product of $\tau_{k+\delta}$ and the vacuum restricts to the trace $\tau_k$ on the algebra of the new pair. The step that makes Bob's best strategy legal is this inequality: if a state restricts to a trace $\tau$ on Alice's von Neumann algebra, then $|\langle\psi|AB|\psi\rangle|\le\tau|A|$ for every $B$ with $\|B\|\le1$ that commutes with $A$. (Write $A=w|A|$, apply Cauchy–Schwarz to $\langle|A|^{1/2}w^*\psi,B|A|^{1/2}\psi\rangle$, and use $\tau(w|A|w^*)=\tau|A|$.) So finitely many sectors bound the whole average from below. Second, at rational sectors averaging over phases inside the trace norm gives one finite matrix and a lower bound with no discretisation error. The first referee's values, in double precision without error bounds, are $2.0016$ at $c=0.28$ (period 34), $2.0004$ at $0.285$ (period 34) and $2.00002$ at $0.288$ (period 42).
 
-**Our check.** We followed the proof and found no error. Our own code, with a different choice of sectors, gives the lower bounds $2.0003$ at $c=0.28$ and $2.00035$ at $0.285$, both at period 34. At $0.288$ and period 42 our first three choices of sectors were too coarse and fell just below 2, which is inconclusive. A finer choice of 2572 sectors gave $2.00034$. That margin is far above rounding error, but it is not certified by intervals. These were scratch runs of up to half an hour and are not in our script. Our verdict: correct, awaiting an independent referee.
+The certified values come from the second referee's [certify_lower.py](critical-code/review2/certify_lower.py), which bounds every floating-point error and computes cell means and Gaussian weights at 30 digits. All error terms together are below $10^{-9}$. At period 42 it gives $\mathbb E_kS_k\ge2.000113$ at $c=0.288$ with 1334 sectors (the default run, under two minutes), $\ge2.000249$ with 2157 sectors (`fine`), and $\ge2.000146$ at $c=0.289$ with 4532 sectors (`extra`, a 12-minute run). In a scratch run that referee repeated the computation in ball arithmetic (Arb, through python-flint), and the two codes agree to 11 digits; the per-sector ball-arithmetic routine is kept as [certify_lower_ball.py](critical-code/review2/certify_lower_ball.py) (it spot-checks single sectors; the full sector loop was run from scratch code). The true value at $0.288$ is about $2.00046$ (NUMERICAL, a different method: [estimate_true.py](critical-code/review2/estimate_true.py)).
+
+**Our check.** We followed the proof and found no error. Our own code, with a different choice of sectors, gave $2.0003$ at $c=0.28$ and $2.00035$ at $0.285$, both at period 34, and $2.00034$ at $0.288$ with 2572 sectors. Those were double-precision scratch runs without error bounds. They are not in the repository and cannot be reproduced from it. Nothing depends on them now: use [certify_lower.py](critical-code/review2/certify_lower.py).
 
 **PROVED (computed series), $c\le0.1$.** This is now superseded in range, but the test is explicit. Use the cubic Bob observables of SPIN.md with $t=1.87\,n^{-1/4}$. With $w_k=8/(\pi^2k^2)$ on positive odd $k$ and $d=1.87c$, the same Fourier calculation gives
 $$\liminf S_n\ge\frac14\Big(9\sum_kw_ke^{-d^2k^2/2}-\sum_{k,l}w_kw_le^{-d^2k^2/2}e^{-1.87^4k^2l^2/8}\Big).$$
@@ -184,9 +189,8 @@ Suppose the two noisy readings in sector $k$ had a joint measurement. Average it
 
 ## What could be wrong
 
-- Theorem 1 is the longest argument. The referee accepted it subject to three repairs in (d). The repaired text has not been read again. It has no explicit rate in $n$.
-- The bounds $0.55$ and $0.288$ have been checked by us but by no third party.
-- The values $0.55$ and $0.62$ rely on ordinary double-precision quadrature of smooth one-dimensional integrals. The values $0.585$ and $0.67$ need just a calculator.
+- Theorem 1 is the longest argument. The first referee accepted it subject to three repairs in (d), and a second referee checked the repaired text. It is an outline proof with no explicit rate in $n$. The statements for spins of both bounds rest on it; in the limit model they do not need it.
+- The value $0.62$ relies on ordinary double-precision quadrature of smooth one-dimensional integrals. The value $0.55$ uses one-sided Riemann sums whose direction is proved. The values $0.585$ and $0.67$ need just a calculator.
 - The value $0.2909$ is a numerical lower estimate for $c_*$, with no rigorous error bound.
 
 ## What remains open
