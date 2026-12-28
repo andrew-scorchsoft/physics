@@ -101,6 +101,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D149 · Can the moving-band threshold survive a regulator with no hard edge?](#d149) | Idea | Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff? |
 | Not yet | [D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](#d150) | Idea | At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls? |
 | Not yet | [D151 · Can a detector use several local matter observables to cancel its pair source?](#d151) | Idea | Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included? |
+| Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1419,6 +1420,22 @@ Do the D148 lower bounds survive a local control made from several differently s
 - **What we saw:** D148 controls the derivative of one local average. The force on the carrier itself is essential in the high-momentum identity.
 - **Closest published work:** Xu 1810.03850 treats Gaussian scaling limits. Confined detector constructions are compared in d148/PRIOR.md. Searched: 28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md plus searches on nonlinear and multiple-smearing probes.
 - **Working notes:** [explorations/joining-up/d148](explorations/joining-up/d148)
+
+<a id="d161"></a>
+### D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?
+
+**Not scored yet · Idea**
+
+Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?
+
+- **Why it matters:** Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time.
+- **First step:** Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks.
+- **What would kill it:** The constraint has no consistent quantum version, or the saddle point gives something other than the area divided by 4G at leading order.
+- **Grows from:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370)
+- **What we saw:** Gravitons fit exactly at fixed spacetime volume and fail at fixed volume of space, but the one published count of a ball's states fixes the volume of space and argues against the other choice.
+- **Closest published work:** Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball. Searched: 28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball.
+- **Published problems it would move:** [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) (narrow it: It would say which volume is the right one to hold fixed.)
+- **Working notes:** [explorations/most-entangled/README.md](explorations/most-entangled/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

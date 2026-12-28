@@ -1,6 +1,6 @@
 # Is empty space the most entangled it can be, once gravity's own waves count?
 
-**[Q0855](../../OPEN-PROBLEMS.md) · Started 28 December 2026 · In progress. Claimed by the session on `claude/cool-planck-if1vjo`.**
+**[Q0855](../../OPEN-PROBLEMS.md) · Started 28 December 2026 · Done. Written up as [Gravity 37](../../papers/gravity/gravity-37/README.md).**
 
 In 2015 Ted Jacobson showed that Einstein's equations follow from one assumption about entanglement ([1505.04753](https://arxiv.org/abs/1505.04753)). Take a small ball of empty space and hold its volume fixed. If its total entropy doesn't change under any small disturbance, gravity has to follow. That says empty space sits at a level point. Is it really a maximum? The paper left gravity's own quanta, gravitons, as an open question.
 
@@ -13,7 +13,7 @@ In 2015 Ted Jacobson showed that Einstein's equations follow from one assumption
 - **Q**, the area the wave removes from the ball's edge at fixed volume, with the edge placed so that area minus (2/R) × volume is stationary.
 - **K**, the operator that describes how entangled empty space's own gravitons are.
 
-Empty space can only be a maximum if Q = K. The scout found that they match for waves in the shape of space, and don't for waves in its rate of change. **That was checked for two angular patterns (l = 2 and 3) by one agent. Nobody else has checked it yet.**
+Empty space can only be a maximum if Q = K. The scout found that they match for waves in the shape of space, and don't for waves in its rate of change. That was checked for two angular patterns (l = 2 and 3) by one agent. The tests below checked it properly.
 
 ## What would kill it
 
@@ -118,11 +118,11 @@ Written on 28 December 2026, before any check of this claim began.
 - **2306.01837 leaves room for V₄, but doesn't mention it.** Its text names the volume of space.
 - **The strongest objection stands.** [2212.10607](https://arxiv.org/abs/2212.10607) says a limit on size should apply at one time. Nobody has counted states with V₄ held fixed.
 
-Einstein's equation still follows with V₄ fixed, by Jacobson's own standard, with an undetermined cosmological constant. His version leaves that constant undetermined too.
+Einstein's equation still follows with V₄ fixed, by Jacobson's own standard, with an undetermined cosmological constant. Jacobson's version leaves that constant undetermined too.
 
-**A gap the blind agent found.** With V₄ fixed, moving the edge in time costs nothing at second order. Waves don't push it that way, but matter can, even light. Then no stationary edge exists. So for matter and gravitons *together*, the rule needs one more condition to fix the edge in time. The fourth referee argues that this doesn't spoil the result at leading order: any rule that pins the edge in time closely enough gives the same entropy. They suggest a natural one, in [section 8](checks/referee-4.md).
+**A gap the blind agent found.** With V₄ fixed, moving the edge in time costs nothing at second order. Waves don't push it that way, but matter can, even light. Then no stationary edge exists. So for matter and gravitons *together*, the rule needs one more condition to fix the edge in time. The fourth referee argues that this doesn't spoil the result at leading order: any rule that pins the edge in time closely enough gives the same entropy. They suggest a natural one, in [section 6](checks/referee-4.md).
 
-**Still missing:** a careful definition of the edge's quantum jitter for electric waves. And nobody has refereed the parts of the proof that the fourth referee rewrote.
+**Still missing:** a careful definition of the edge as a quantum object. The paper's referee has since redone the parts of the proof that the fourth referee rewrote, and found no error.
 
 ## Next
 
@@ -130,4 +130,11 @@ Written on 28 December 2026, before either check began.
 
 1. **A fresh referee for the earlier proofs** (Theorems A to D). Done: they stand after repairs. The result shrinks to the plain mismatch if Theorem B or D fails.
 2. **The two gaps.** Done, and the answer is in the section above.
-3. **Tests V1 to V4.** Running.
+3. **Tests V1 to V4.** Done.
+
+## Outcome
+
+- **The answer:** in four dimensions, at leading order, empty space is the most entangled state of the ball if you fix the volume of its causal diamond, and isn't if you fix the volume of space.
+- **Where it's logged:** [Gravity 37](../../papers/gravity/gravity-37/README.md), results R369 to R372, finds N202 and N203, direction D161.
+- **What isn't ours:** Iizumi found the core of the mismatch and the graviton formula for a flat ball first.
+- **Verdict:** it answers a question that physicists asked in print, and specialists in gravity from entanglement could use it. It hasn't met the project's bar. We know of nothing you could observe, because the effect is far too small.

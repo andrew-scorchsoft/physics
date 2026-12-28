@@ -2417,3 +2417,18 @@ spark = "D148 controls the derivative of one local average. The force on the car
 closest = "Xu 1810.03850 treats Gaussian scaling limits. Confined detector constructions are compared in d148/PRIOR.md."
 searched = "28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md plus searches on nonlinear and multiple-smearing probes."
 notes = "explorations/joining-up/d148"
+
+[[direction]]
+id = "D161"
+title = "Can you count a ball's quantum states while holding its spacetime volume fixed?"
+status = "idea"
+question = "Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?"
+why = "Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time."
+first = "Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks."
+kill = "The constraint has no consistent quantum version, or the saddle point gives something other than the area divided by 4G at leading order."
+from = ["R369", "R370"]
+notes = "explorations/most-entangled/README.md"
+spark = "Gravitons fit exactly at fixed spacetime volume and fail at fixed volume of space, but the one published count of a ball's states fixes the volume of space and argues against the other choice."
+closest = "Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball."
+searched = "28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball."
+helps = [{ id = "Q0855", how = "narrows", why = "It would say which volume is the right one to hold fixed." }]

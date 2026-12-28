@@ -372,6 +372,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R366](#r366) | Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
 | [R367](#r367) | The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4. | 🔢 Numerical |  | [G36](PAPERS.md#g36) |
 | [R368](#r368) | Ordinary CP3 is the only symmetric space of this kind that passes the vibration test. | ❌ False |  | [notes](explorations/unstable-worlds) |
+| [R369](#r369) | In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
+| [R370](#r370) | With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
+| [R371](#r371) | With the volume of space fixed instead, gravity's waves don't fit, and some states of gravitons have more total entropy than the vacuum, with no upper limit at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
+| [R372](#r372) | At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states. | ✅ Proved | 👀 Read only | [G37](PAPERS.md#g37) |
 
 ## Details
 
@@ -3962,3 +3966,45 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A referee found two solutions with a flat torus that sit exactly on the limit too. CP3 itself was already known to decay by a bubble.
 - **Source:** [notes](explorations/unstable-worlds)
+
+<a id="r369"></a>
+### R369 · ✅ Proved
+
+**In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant.**
+
+- **Why:** The proof follows light rays from one tip of the ball's diamond. A referee redid every step. Two blind agents got the same answer by direct calculation for some waves, one of them in curved space, and exact solutions agree.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Second order in the wave, and four dimensions only. The edge has to move to where a particular mix of area and spacetime volume is level. It fails for matter with a trace.
+- **Used in:** [D161](DIRECTIONS.md#d161)
+- **Source:** [G37](PAPERS.md#g37)
+
+<a id="r370"></a>
+### R370 · ✅ Proved
+
+**With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order.**
+
+- **Why:** R369 turns the change in total entropy into minus a relative entropy, which is never positive. One referee wrote the proof and another redid every step.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Assumes the usual formula for the entropy, and an edge that follows the wave as a quantum object. States that are singular at the edge aren't covered. If the cosmological constant is negative, the winner isn't the usual anti-de Sitter vacuum. The effect is tiny.
+- **Used in:** [D161](DIRECTIONS.md#d161)
+- **Source:** [G37](PAPERS.md#g37)
+
+<a id="r371"></a>
+### R371 · ✅ Proved
+
+**With the volume of space fixed instead, gravity's waves don't fit, and some states of gravitons have more total entropy than the vacuum, with no upper limit at leading order.**
+
+- **Why:** An exact formula for the gap, wave by wave, and states built by squeezing one kind of wave. Iizumi found the core of the mismatch first, for an edge that stays put.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The number of waves is fixed first and gravity's strength goes to zero after. Nothing is proved at a fixed strength. The gain is tiny.
+- **Source:** [G37](PAPERS.md#g37)
+
+<a id="r372"></a>
+### R372 · ✅ Proved
+
+**At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states.**
+
+- **Why:** Two waves in separate places whose cross term can't be cancelled, and a comparison of thermal states summed over all wave shapes.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The first part assumes that the rule for the edge uses only the shape of space on the slice. With a cut-off on the number of waves, the favoured state does exist.
+- **Source:** [G37](PAPERS.md#g37)

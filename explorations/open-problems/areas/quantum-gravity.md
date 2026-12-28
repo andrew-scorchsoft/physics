@@ -325,14 +325,16 @@
 <a id="q0855"></a>
 ### Q0855 · Is empty space the most entangled it can be once gravitons count?
 
-**66 out of 100 · rank 107 · Still open · Active**
+**66 out of 100 · rank 107 · Partly solved · Done**
 
 - **The question:** Einstein's equations follow if entanglement in a small ball of empty space doesn't change under tiny disturbances. That only shows it is at a flat point, not a true maximum. At the next order gravitons join in: does empty space really have the most entanglement?
 - **In the authors' words:** "One would expect that graviton contributions would appear at this order, and it would be interesting to examine how they play into the entanglement equilibrium story." [1908.05469](https://arxiv.org/abs/1908.05469) (2019), Future research directions.
 - **What would settle it:** A second-order calculation, including gravitons, that shows whether the vacuum entropy of a small ball is a maximum at fixed volume.
-- **Is it still open?** Searched for second-order entropy of a small ball with gravitons. Reviews and extensions stay at the flat-point level (1810.12236, 2212.03168). Looked on 2026-12-26.
+- **Is it still open?** Iizumi (Zenodo 24706813) shows that gravitons don't fit at fixed volume of space. Our Gravity 37 (R369 to R371) shows that empty space is the maximum at fixed spacetime volume in four dimensions, and isn't at fixed volume of space. Whether spacetime volume is the right thing to fix is still open. Looked on 2026-12-28.
+- **Our own questions that would move it:** [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](../../../DIRECTIONS.md#d161) 🌱 Ours
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 3. First calculation: second-order ball entropy with graviton modes at fixed volume. Bears on gravity from entanglement; gauge edge terms are awkward.
 - **Later papers opened:** [1810.12236](https://arxiv.org/abs/1810.12236), [2212.03168](https://arxiv.org/abs/2212.03168)
+- **What happened:** Answered by us at leading order (R369 to R371). In four dimensions, empty space is the maximum if you fix the ball's volume in space and time together, and isn't if you fix the volume of space. Iizumi found the core of the second part first. [Full account](../../most-entangled/README.md)
 
 <a id="q0049"></a>
 ### Q0049 · Does asymptotically safe gravity forbid exact global symmetries?
