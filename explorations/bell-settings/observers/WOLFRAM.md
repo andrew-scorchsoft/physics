@@ -14,6 +14,16 @@ His [2021 update](https://writings.stephenwolfram.com/2021/04/the-wolfram-physic
 
 Gorard, [*Some Quantum Mechanical Properties of the Wolfram Model*, Complex Systems 29 (2020), §2.4, p. 561](https://content.wolfram.com/sites/13/2020/07/29-2-2.pdf), makes a different argument. He predicts that "following appropriate coarse-graining (i.e., following the application of a Knuth–Bendix completion)... P = BQP", but adds that this "presumes that the computational complexity of the completion procedure itself is negligible". He says a rigorous proof "will be explored more fully in a future publication". On 27 December 2026 we found no such publication on arXiv, in Complex Systems or on the project's Q&A pages. The [Q&A answer on quantum computation](https://www.wolframphysics.org/questions/quantum-mechanics/how-does-quantum-computation-work-within-the-context-of-your-models/) only restates the mapping between Turing machines and multiway systems. We did not find the title "Quantum computation in the multicomputational paradigm". The two arguments differ. Gorard says the observer's completion turns the computation classical. Wolfram says completion costs about as much as the parallelism saves.
 
+## Earlier critiques
+
+Searched 28 December 2026 (web, arXiv). We found no published refutation of the 2023 cost-of-observation argument itself.
+
+- Aaronson's thesis, [*Limits on Efficient Computation in the Physical World*, arXiv:quant-ph/0412143](https://arxiv.org/abs/quant-ph/0412143), Chapter 12, answers Wolfram's earlier scepticism about quantum computing in *A New Kind of Science* (2002, p. 771). It argues that the "long-range threads" Wolfram uses for Bell violations break his own causal and relativistic invariance. That is a different argument from the 2023 one.
+- Samir Varma, [*The Only Thing a Quantum Computer Is Good At Is Being One*](https://samirvarma.substack.com/p/the-only-thing-a-quantum-computer) (Substack, 17 August 2026), section "The Case Against My Own Case", treats the observer-cost question as an unresolved test that Wolfram's framework must pass. He does not call it false.
+- Wolfram's own wording is hedged: "putative quantum computers", "making it seem". So W1 below is our literal reading, not a claim he states as proved.
+
+Refuting W1 uses only textbook facts: a BQP algorithm ends by measuring one qubit. It is a clarification of what the argument would need, not a significant result.
+
 ## 1. Precise versions
 
 Let $n$ be the number of qubits and $G$ the number of gates. Count every cost: preparation, gates, error correction, measurement and classical post-processing.

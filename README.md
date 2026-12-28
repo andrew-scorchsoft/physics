@@ -182,6 +182,8 @@ To cite this work, use [CITATION.cff](CITATION.cff) and name the paper you used.
 
 Our code is under the [MIT licence](LICENSE). Our papers, notes and figures are under [CC BY 4.0](LICENSE-TEXT.md), so you can share and adapt them if you credit Andrew Lee Ward. Outside data keeps [its own terms](DATA.md), and the Planck files are for non-commercial use only.
 
+**Want to publish something from here?** If you're a physicist and a paper looks worth taking to a journal, you're welcome to. See [PUBLISHING.md](PUBLISHING.md) for what's here, what we'd ask, and how to tell us.
+
 ## The story behind it
 
 - [How it started, and the gravity papers](https://www.andrewleeward.com/blog/quantum-information-and-gravity/)
