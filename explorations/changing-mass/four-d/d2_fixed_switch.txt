@@ -1,0 +1,4 @@
+D=2 switch fixed at t=5: tau=10 webs 10000  EK2 0.0866339 +- 0.00115658  tau*EK2 0.866339
+D=2 switch fixed at t=5: tau=20 webs 5000  EK2 0.0429987 +- 0.00075264  tau*EK2 0.859973
+D=2 switch fixed at t=5: tau=40 webs 1200  EK2 0.0213585 +- 0.000761572  tau*EK2 0.854339
+D=2 switch fixed at t=5: tau=80 webs 100  EK2 0.00990038 +- 0.00125465  tau*EK2 0.792031

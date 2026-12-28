@@ -22,6 +22,10 @@ def run(ell,Tmax,case,dt=.05,R=2.,s=1.,a=1.,b=2.,nq=36,qmax=7.,ts=None):
         l,Kn=K.modes(t-t[0],qi); J=w(t,s)
         tr=true_wave(t,f,qi,lambda x:float(w(np.array(x),s)),sub=2)
         fr,st,fx=march(t,mu,l,Kn,nodes,J)
+        if case=='switch':  # trapezoid rule at the jump: average the two one-sided labels of the grid point on it
+            j=int(np.argmin(abs(t-ts)))
+            if abs(t[j]-ts)<1e-9:
+                m2=mu.copy(); m2[j]=a; g=march(t,m2,l,Kn,nodes,J); fr,st,fx=(fr+g[0])/2,(st+g[1])/2,(fx+g[2])/2
         B=wi*qi*qi/(2*np.pi**2)*bhat(qi,R)**2
         for k,z in enumerate((tr,fr,st,fx)): res[k]+=B*(D@z)
     return Td,res
