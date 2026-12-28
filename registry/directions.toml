@@ -2791,7 +2791,7 @@ verdict = "PROVED for the two-setting existence and the noise obstruction in thi
 [[direction]]
 id = "D177"
 title = "Can two overlapping wave measurements give a usable advantage?"
-status = "next"
+status = "active"
 question = "For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?"
 why = "Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan."
 first = "Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound."
