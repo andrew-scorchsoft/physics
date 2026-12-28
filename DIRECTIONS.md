@@ -81,7 +81,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](#d126) | Idea | At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows? |
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
 | Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
-| Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
+| Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Done | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
 | Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Done | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
 | Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
@@ -106,14 +106,16 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D153 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](#d153) | Done | At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls? |
 | Not yet | [D154 · What can finite stretches of a horizon test about Einstein's equation?](#d154) | Done | Can finite affine records, without access to pointwise null projections or shorter and shorter probes, control the averaged Einstein defect up to one constant? Which optical data and windows are sufficient? |
 | Not yet | [D155 · When do observer limits come from missing information and when from the cost of processing it?](#d155) | Done | Can one give a finite test that separates indistinguishability, sample budget and processing cost across finite horizon records, noisy Bell counts and random web fluctuations? |
-| Not yet | [D156 · How far past a target must a single ramp see?](#d156) | Idea | For conserved tensors bounded by Q and a single ramp of length L tested to ε through a strip of N extra lengths, what is the optimal decay of the boundary uncertainty in a fixed interior mean? |
-| Not yet | [D157 · How many finite light segments are needed for a time-dependent field?](#d157) | Idea | For unit-bounded Lipschitz conserved tensors on a flat laboratory, what deterministic query rate controls a fixed four-ball mean modulo the metric from two-length rays in nine fixed directions? |
-| Not yet | [D158 · Can a finite random sample of web measurements reveal the noise floor?](#d158) | Idea | In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors? |
+| Not yet | [D156 · How far past a target must a single ramp see?](#d156) | Done | For conserved tensors bounded by Q and a single ramp of length L tested to ε through a strip of N extra lengths, what is the optimal decay of the boundary uncertainty in a fixed interior mean? |
+| Not yet | [D157 · How many finite light segments are needed for a time-dependent field?](#d157) | Parked | For unit-bounded Lipschitz conserved tensors on a flat laboratory, what deterministic query rate controls a fixed four-ball mean modulo the metric from two-length rays in nine fixed directions? |
+| Not yet | [D158 · Can a finite random sample of web measurements reveal the noise floor?](#d158) | Done | In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors? |
 | Not yet | [D159 · How fast must a physical form factor decay for the receiver bound?](#d159) | Idea | Does R360 survive a multiplier (1+|k/Λ|²)^(−α/2) down to the threshold for finite energy of the evolution? Keep the free dynamics unchanged. |
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
 | Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
 | Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Next | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
+| Not yet | [D168 · Can a small sequential quantum register approach the full Bell rate?](#d168) | Idea | For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices? |
+| Not yet | [D169 · Can a local field probe implement the bounded one-history test?](#d169) | Idea | For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1127,17 +1129,18 @@ Without mid-circuit feedback but with unlimited clean ancillas, can a constant o
 <a id="d129"></a>
 ### D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit?
 
 - **Why it matters:** It is the precise sense in which an observer without quantum memory may pay an exponential price, applied to Bell tests. It tests Wolfram's intuition on firm ground.
 - **First step:** Full prior work search, starting from Chen, Cotler, Huang and Li 2111.05881 Theorem 1.4. Then compare F02's half bit for independent settings with single-pair recording.
 - **What would kill it:** Recording one pair at a time already reaches the collective ceiling, or the tradeoff is published.
+- **How it ended:** R379–380. Adaptive disjoint k-blocks lose at least ceil(n/k) log₂(4/3) bits from n. One-pass m-qubit carry loses at least n log₂(1+2⁻ᵐ/12). Separately a late-index Bell record gives a matching memory versus trials order for analysts.
 - **Grows from:** [F02](PAPERS.md#f02), [F03](PAPERS.md#f03), [R296](RESULTS.md#r296)
 - **What we saw:** Observers without quantum memory need exponentially more copies for some learning tasks. Bell evidence per pair has a known ceiling.
 - **Closest published work:** Chen, Cotler, Huang and Li 2111.05881. Searched: 27 December 2026, none beyond WOLFRAM.md.
-- **Working notes:** [explorations/bell-settings/observers/WOLFRAM.md](explorations/bell-settings/observers/WOLFRAM.md)
+- **Working notes:** [explorations/observer-budgets/BLOCKS-INDEPENDENT.md](explorations/observer-budgets/BLOCKS-INDEPENDENT.md)
 
 <a id="d130"></a>
 ### D130 · Do negative-energy bubbles of nothing always bounce?
@@ -1518,47 +1521,50 @@ Can one give a finite test that separates indistinguishability, sample budget an
 <a id="d156"></a>
 ### D156 · How far past a target must a single ramp see?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For conserved tensors bounded by Q and a single ramp of length L tested to ε through a strip of N extra lengths, what is the optimal decay of the boundary uncertainty in a fixed interior mean?
 
 - **Why it matters:** This would tell an observer when moving one instrument can replace changing its weighting.
 - **First step:** Compare the delay equation for homogeneous pressure to the Neumann tail in INDEPENDENT.md. Separate the zero-data exponent from amplification of measurement noise.
 - **What would kill it:** A bound for homogeneous pressure alone cannot settle the tensor upper estimate. Check existing renewal and finite convolution estimates before trying a new inverse.
+- **How it ended:** R381. Fixed geometry gives order ε + Q exp(−2.088843… m) for m additional lengths of starts. Two calculations and adversarial review.
 - **Grows from:** [R356](RESULTS.md#r356), [R357](RESULTS.md#r357)
 - **What we saw:** The invisible complex root and the factor 2^(-N) in the sufficient bound give different rates.
 - **Closest published work:** The local convolution literature in records/PRIOR.md. No assertion of a new scalar renewal problem. Searched: 28 December 2026. Targeted searches on weighted moving averages, finite strip renewal rates, transform inversion and the characteristic roots. Refresh the renewal comparison before proof.
-- **Working notes:** [explorations/horizon-information/records/INDEPENDENT.md](explorations/horizon-information/records/INDEPENDENT.md)
+- **Working notes:** [explorations/observer-budgets/STRIP.md](explorations/observer-budgets/STRIP.md)
 
 <a id="d157"></a>
 ### D157 · How many finite light segments are needed for a time-dependent field?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 For unit-bounded Lipschitz conserved tensors on a flat laboratory, what deterministic query rate controls a fixed four-ball mean modulo the metric from two-length rays in nine fixed directions?
 
 - **Why it matters:** A four-dimensional grid may be wasteful if a line measurement already integrates one coordinate.
 - **First step:** Compare direct integration along a foliation with a lower bound from divergence-free examples. Fix the noise and ball before optimising.
 - **What would kill it:** Reject examples where conservation forces the target integral to vanish, or where the estimator needs queries outside the laboratory.
+- **How it ended:** R382 and R385. The fixed mean needs between order η⁻² and order η⁻⁵ᐟ² queries. The whole moving field has sharp error of order N^(−1/4)+√δ modulo a single metric constant.
 - **Grows from:** [R357](RESULTS.md#r357), [R358](RESULTS.md#r358)
 - **What we saw:** The stationary cube rate and the sufficient Lipschitz grid rate differ. The targets and regularity hypotheses also differ.
 - **Closest published work:** The adaptive integration precedents in records/PRIOR.md concern other measurement sets. Searched: 28 December 2026. Line queries, optimal integration of Lipschitz functions, ray measurements and quadrature. No matching tensor estimate located.
-- **Working notes:** [explorations/horizon-information/records/SAMPLES.md](explorations/horizon-information/records/SAMPLES.md)
+- **Working notes:** [explorations/observer-budgets/DYNAMIC-INDEPENDENT.md](explorations/observer-budgets/DYNAMIC-INDEPENDENT.md)
 
 <a id="d158"></a>
 ### D158 · Can a finite random sample of web measurements reveal the noise floor?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors?
 
 - **Why it matters:** The growth of an average does not yet tell a finite observer what can be detected.
 - **First step:** Start with Gaussian states, a fixed compact real profile and independent preparations. Bound the fraction of useful centres before counting repetitions. Keep web and state randomness separate.
 - **What would kill it:** Test concentration of the full variance on rare centres, the finite-list construction in G33 and mixtures with rare displacements.
+- **How it ended:** R383–384. Bounded Weyl effects and finite geometry checks give controlled tests against specified quiet laws. A spacelike array removes independent resets. Three regions per group can cancel an unknown common offset.
 - **Grows from:** [R314](RESULTS.md#r314), [D155](DIRECTIONS.md#d155)
 - **What we saw:** The G33 infimum grows while any one selected average can stay quiet. The order of state choice and random choice of position matters.
 - **Closest published work:** G33 Theorem 5 and Proposition 6, plus the finite displacement example in the D155 review. Searched: 28 December 2026. Causal set fields, smeared variance, finite detector statistics and local quantum field measurements. No such finite error guarantee found in that screen.
-- **Working notes:** [explorations/horizon-information/records/G33.md](explorations/horizon-information/records/G33.md)
+- **Working notes:** [explorations/observer-budgets/ONE.md](explorations/observer-budgets/ONE.md)
 
 <a id="d159"></a>
 ### D159 · How fast must a physical form factor decay for the receiver bound?
@@ -1635,6 +1641,36 @@ Can a bounded observable of joint views on a single sample distinguish the two w
 - **What we saw:** The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points.
 - **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver.
 - **Working notes:** [explorations/detector-threshold/COST134.md](explorations/detector-threshold/COST134.md)
+
+<a id="d168"></a>
+### D168 · Can a small sequential quantum register approach the full Bell rate?
+
+**Not scored yet · Idea**
+
+For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices?
+
+- **Why it matters:** An attainable bound would tell experimental designers whether adding a coherent qubit can halve the evidence lost.
+- **First step:** Compare disjoint collective tests with sequential matrix product measurements. Check the common local null on the entire output string.
+- **What would kill it:** A stronger upper bound from completeness of the effects or a previously published construction rules out this target as a research direction.
+- **Grows from:** [R380](RESULTS.md#r380)
+- **What we saw:** A cut estimate supplies a loss of order at least n/2^m, but it uses one refined effect at a time.
+- **Closest published work:** F03 and the measurement simulation, min-cut and weighted path references in the recursion review. Searched: 28 December 2026. Bell games, sequential POVMs, tensor cuts and attainable violations. See BLOCKS-AUDIT and RECURSION-AUDIT.
+- **Working notes:** [explorations/observer-budgets/RECURSION-AUDIT.md](explorations/observer-budgets/RECURSION-AUDIT.md)
+
+<a id="d169"></a>
+### D169 · Can a local field probe implement the bounded one-history test?
+
+**Not scored yet · Idea**
+
+For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout?
+
+- **Why it matters:** This separates a detector inequality from an observation possible inside the field model.
+- **First step:** Specify an ancillary field or carriers, compact interaction region and clock. Derive the induced effects and bound errors on the claimed state class before increasing the slab.
+- **What would kill it:** Acausal signalling, unbounded energy, state-dependent calibration or a published physical construction with the required uniform accuracy.
+- **Grows from:** [R383](RESULTS.md#r383), [R384](RESULTS.md#r384)
+- **What we saw:** The spatial construction removes repeated preparations. It still assumes access to a family of bounded effects on extended supports.
+- **Closest published work:** Fewster and Verch on composition, and 2306.12980 on ideal scalar measurements. The apparatus needs a causal update as well as an outcome distribution. Searched: 28 December 2026. Local probes, update maps, single-copy witnesses and causal set field detectors. See ONE-PRIOR, ONE-AUDIT and SEARCH.
+- **Working notes:** [explorations/observer-budgets/ONE-INDEPENDENT.md](explorations/observer-budgets/ONE-INDEPENDENT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

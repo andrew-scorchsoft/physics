@@ -397,6 +397,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R347](#r347) | For unrestricted m by n diagonal interaction phases, m,n at least two, exact rectangle cosines recover the table up to local phases and conjugation. All rectangles are necessary for a fixed design. Exactly 2(m−1)(n−1)−1 suffice and are necessary adaptively in the deterministic worst case, with sharp uniform square-root stability exponent. | 🔗 Conditional | 👀 Read only | [notes](explorations/gravity-from-information/quantum/rectangles.md) |
 | [R348](#r348) | Two complete regular one-ended spherical preparations in a fixed Einstein–map theory with null dust can have the same growing outer event horizon and future exterior. Short radial, optical, reduced-wave and intrinsic null-sheet data agree inside although the marked sphere is future trapped in only one solution. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/horizons/GROWTH.md) |
 | [R349](#r349) | A compact conformal change g=u^−2 η in a bounded convex region is invisible to the specified exterior free-field tests. For u(p)=1+A, the sharp infimum of the largest negative signed integrated null Ricci contraction is 2A² max(1/h+ + 1/h−), using forward and backward flat null exit times at p. At the centre of a diamond of half-duration T it is 8A²/T. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/foundations/README.md) |
+| [R379](#r379) | With n Bell pairs per trial and a late independent index into Alice’s recorded answers, an analyst retaining m bits or qubits across a one-pass stream has at most Tm/n bits of relative entropy from a single fair local model after T trials. At fixed error, order max(1,n/m) trials suffice against all sequential local strategies with fixed memory overhead. | ✅ Proved | 👥 Found twice | [notes](explorations/observer-budgets/STREAM.md) |
+| [R380](#r380) | With n Bell pairs, any collective Alice and Bob reading each qubit once with m coherent qubits between steps, the deficit below n bits of evidence against locality is at least n log₂(1+2⁻ᵐ/12). Disjoint adaptive groups of at most k qubits without coherent carry lose at least ceil(n/k) log₂(4/3). | ✅ Proved | ✍️ Worked out again | [notes](explorations/observer-budgets/ENDPOINT-CHECK.md) |
+| [R381](#r381) | In a fixed flat laboratory with null contractions bounded by Q, translated one-length ramps through m extra lengths and errors ε ≤ Q, the worst ambiguity of a fixed interior tensor mean up to a constant metric term has order ε + Q exp(−2.088843… m). | ✅ Proved | 👥 Found twice | [notes](explorations/observer-budgets/STRIP.md) |
+| [R382](#r382) | For the D157 unit four-ball mean of a bounded Lipschitz conserved tensor modulo the metric, deterministic two-length error is at most C(N^(−2/5)+δ) and at least c(N^(−1/2)+δ), even allowing genuinely moving lower examples. | ✅ Proved | 👀 Read only | [notes](explorations/observer-budgets/DYNAMIC-INDEPENDENT.md) |
+| [R383](#r383) | A weighted phase matrix gives a positive state-independent lower bound on a bounded two-copy Weyl score. On almost every four-dimensional link web, at a fixed compact profile and sufficiently large integer durations then spatial boxes, finite menus can keep the gap positive against fixed quiet variance without tail assumptions on the Weyl state. | ✅ Proved | 👥 Found twice | [notes](explorations/observer-budgets/WEB.md) |
+| [R384](#r384) | A finite array can test a single link-field history against a calibrated quiet comparison without independent outcomes. Three spacelike regions per group can cancel an unknown shared offset, even if only one region per group has a passing phase certificate. Unrestricted offsets can defeat the test. | ✅ Proved | 👀 Read only | [notes](explorations/observer-budgets/ONE.md) |
+| [R385](#r385) | The deterministic uniform reconstruction error for a whole bounded Lipschitz conserved tensor on a flat four-cube, modulo one constant metric term, is of order N^(−1/4)+√δ from N two-length null ramps with absolute errors δ in [0,1]. | ✅ Proved | 👥 Found twice | [notes](explorations/observer-budgets/FIELD.md) |
 
 ## Details
 
@@ -4251,3 +4258,76 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim.
 - **Source:** [notes](explorations/gravity-from-information/foundations/README.md)
+
+<a id="r379"></a>
+### R379 · ✅ Proved
+
+**With n Bell pairs per trial and a late independent index into Alice’s recorded answers, an analyst retaining m bits or qubits across a one-pass stream has at most Tm/n bits of relative entropy from a single fair local model after T trials. At fixed error, order max(1,n/m) trials suffice against all sequential local strategies with fixed memory overhead.**
+
+- **Why:** Charge the random indexed bit to the information left in the analyst’s register. For the converse retain a fixed subset and test CHSH on hits. A second derivation used the same chain rule, followed by an adversarial check.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Scheduled stream with no side storage. A second pass, addressed input or earlier index breaks the comparison. An application of random access bounds.
+- **Source:** [notes](explorations/observer-budgets/STREAM.md)
+
+<a id="r380"></a>
+### R380 · ✅ Proved
+
+**With n Bell pairs, any collective Alice and Bob reading each qubit once with m coherent qubits between steps, the deficit below n bits of evidence against locality is at least n log₂(1+2⁻ᵐ/12). Disjoint adaptive groups of at most k qubits without coherent carry lose at least ceil(n/k) log₂(4/3).**
+
+- **Why:** One separable Pauli comparison handles every path. Schmidt ranks of the refined effects obey tensor cut bounds. Moving intervals and a separate all-cuts recursion give the same dependence on register dimension. Two readers checked the recursion.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants.
+- **Used in:** [D168](DIRECTIONS.md#d168)
+- **Source:** [notes](explorations/observer-budgets/ENDPOINT-CHECK.md)
+
+<a id="r381"></a>
+### R381 · ✅ Proved
+
+**In a fixed flat laboratory with null contractions bounded by Q, translated one-length ramps through m extra lengths and errors ε ≤ Q, the worst ambiguity of a fixed interior tensor mean up to a constant metric term has order ε + Q exp(−2.088843… m).**
+
+- **Why:** Subtract the limiting density in the known uniform renewal expansion. A separate stopped renewal proof and the invisible pressure give the same exponent. A further reader checked both boundary coverage and the absence of zeros of the averaging factor.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Continuous translations, fixed geometry, signed conserved tensors. The scalar exponent is known. No claim about the exact minimax prefactor.
+- **Source:** [notes](explorations/observer-budgets/STRIP.md)
+
+<a id="r382"></a>
+### R382 · ✅ Proved
+
+**For the D157 unit four-ball mean of a bounded Lipschitz conserved tensor modulo the metric, deterministic two-length error is at most C(N^(−2/5)+δ) and at least c(N^(−1/2)+δ), even allowing genuinely moving lower examples.**
+
+- **Why:** Flux through a null slice has a derivative of bounded variation. A geometric net uses two transverse coordinates and one longitudinal sample per cell. Two moving densities hide between projected segments. A blind calculation got the weaker three-coordinate rate, and the improved proof was checked separately.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed flat chart, nine directions and fixed length with continuation. Exponents differ. A full-field rate is a different target.
+- **Source:** [notes](explorations/observer-budgets/DYNAMIC-INDEPENDENT.md)
+
+<a id="r383"></a>
+### R383 · ✅ Proved
+
+**A weighted phase matrix gives a positive state-independent lower bound on a bounded two-copy Weyl score. On almost every four-dimensional link web, at a fixed compact profile and sufficiently large integer durations then spatial boxes, finite menus can keep the gap positive against fixed quiet variance without tail assumptions on the Weyl state.**
+
+- **Why:** Compare two Gram matrices by trace norm, then trim extreme centres. An independent polar-factor argument also gives a fixed frequency option and an isolated-point route around the G33 shifted loop estimate. Both calculations underwent separate review.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Requires Weyl relations, certified geometry, controlled measurements and independent preparations on the same web for this score. No practical onset, width-uniform bound or physical signal inferred.
+- **Used in:** [D169](DIRECTIONS.md#d169)
+- **Source:** [notes](explorations/observer-budgets/WEB.md)
+
+<a id="r384"></a>
+### R384 · ✅ Proved
+
+**A finite array can test a single link-field history against a calibrated quiet comparison without independent outcomes. Three spacelike regions per group can cancel an unknown shared offset, even if only one region per group has a passing phase certificate. Unrestricted offsets can defeat the test.**
+
+- **Why:** Independent choices turn each group’s averaged effect into an operator lower bound. Two derivations agree for known means. The second uses signed sums of squared coefficients to isolate one region’s commutation phases. Separate review included the Gaussian table obstruction.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specified Weyl and joint measurement statistics. Price includes spatial extent, reference constraints, common future readout and calibration. Arbitrarily small errors may require a larger physical scale.
+- **Used in:** [D169](DIRECTIONS.md#d169)
+- **Source:** [notes](explorations/observer-budgets/ONE.md)
+
+<a id="r385"></a>
+### R385 · ✅ Proved
+
+**The deterministic uniform reconstruction error for a whole bounded Lipschitz conserved tensor on a flat four-cube, modulo one constant metric term, is of order N^(−1/4)+√δ from N two-length null ramps with absolute errors δ in [0,1].**
+
+- **Why:** Recover trace changes on a hierarchy of cells. Axial smoothing pays for higher accuracy on coarse levels without a logarithmic loss. Compact conserved stresses force both costs. An independent multiscale interpolation argument recovers the same order.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Nine directions, lengths one and two, padded laboratory, supplied metric and corrected readings. The rate concerns uniform error, not one integral. The bit-cost construction is separate from the independent query proof.
+- **Source:** [notes](explorations/observer-budgets/FIELD.md)
