@@ -517,3 +517,16 @@ cite = "Lee, Adelberger, Cook, Fleischer & Heckel 2020, arXiv:2002.11761"
 version = "Table in appendix A.1 of J. G. Lee's 2020 thesis"
 folders = ["explorations/fat-graviton"]
 check = "explorations/fat-graviton/README.md"
+
+[[data]]
+id = "sparc-outer"
+name = "SPARC mass models and galaxy properties, Tables 1 and 2"
+who = "Federico Lelli, Stacy McGaugh and James Schombert"
+url = "https://astroweb.case.edu/SPARC/"
+used = "P19 outer speed test with variable radial coverage"
+held = "Nothing"
+terms = "Public research tables. Cite the authors."
+cite = "Lelli, McGaugh & Schombert 2016, AJ 152, 157"
+version = "2016 release, hashes in sparc.py"
+folders = ["explorations/galactic-inference"]
+check = "explorations/galactic-inference/SPARC.md"

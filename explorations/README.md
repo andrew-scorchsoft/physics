@@ -10,6 +10,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [observer-budgets](observer-budgets) | What a finite observer can learn from Bell records, light rays and a random web | D129 and D156–158. [Proofs and limits](observer-budgets/README.md) |
 | [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Working proof. [Next test](../DIRECTIONS.md#d50) |
 | [gravity-from-information](gravity-from-information) | Can information force gravity? | D139. What probe records miss, two interiors behind one growing horizon and limits on hidden pressure |
+| [galactic-inference](galactic-inference) | What finite lensing coverage, rotation and radial pressure can hide | D164. Conditional mass limits, an exact ambiguity and a SPARC test. No dark matter replacement |
 | [horizon-information](horizon-information) | Can clocks inside a black hole see cosmic expansion? | D60. Exact radial examples, limits from waves and transverse motion, and sharp bounds for nested marginal spheres |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |

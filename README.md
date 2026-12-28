@@ -35,6 +35,10 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 [What the observer results mean](explorations/observer-budgets/README.md) · Restrictions can hide a signal even after it has been recorded. We still have no shared physical mechanism explaining classical reality or the laws of gravity.
 
+**Could missing information explain missing mass?** We built [two spherical models](explorations/galactic-inference/README.md) with different amounts of mass inside the same radius. They give exactly the same circular speeds and bend all the light rays in a limited field by the same angles. Both require a source of gravity. In the same spherical setting, an [independent limit on the total mass](explorations/galactic-inference/EXTERIOR.md) can leave very little room for pressure to imitate extra mass, provided the transverse pressure stays non-negative all the way out.
+
+We also tried letting each galaxy mix the speeds predicted from its visible matter in whatever proportions helped most. Even using every measured radius, 99 of 129 galaxies still turned too fast at the outer edge. [That test](explorations/galactic-inference/SPARC.md) covers one kind of blurring. We have no evidence here that lost information supplies the missing gravity.
+
 ## Find your way around
 
 | If you want to | Go to |

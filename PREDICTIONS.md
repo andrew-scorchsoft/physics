@@ -23,6 +23,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P18](#p18) | If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion | ⏳ Waiting | R312 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
+| [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -39,6 +40,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P12](#p12): A 98-qubit trapped-ion computer should win a 20-pair Bell game about half the time, where any world of separate halves wins less than 1 time in 150
 - [P13](#p13): If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres
 - [P16](#p16): DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters
+- [P19](#p19): A large outer speed excess survives even an optimally chosen local average in SPARC
 
 ## What the labels mean
 
@@ -271,3 +273,16 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Mergers whose redshift is known. Today's limit is far too loose: the ratio's high-redshift value is 1.2 +/- 0.7 (arXiv 2112.05728). One Einstein Telescope with a gamma-ray partner is forecast to reach about 1% on that value (arXiv 1907.01487), for a curve of a different shape, so the forecast needs redoing.
 - **We'd be wrong if:** The measured ratio stays within 1% of 1 at redshift 0.5, or within 3% of 1 at redshift 1. That rules out the plain link rule for gravitational waves, but not one corrected for expansion.
 - **Who else would predict it:** General relativity expects exactly 1, and that's what we expect to be seen, since light following the same rule already fails. Several modified gravity theories expect another ratio, but theirs usually levels off at high redshift and this one keeps growing.
+
+<a id="p19"></a>
+### P19 · A large outer speed excess survives even an optimally chosen local average in SPARC
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** At least half the eligible galaxies still exceed the fastest permitted baryonic speed after subtracting twice the listed speed error. This is a catalogue stress test with fixed mass calibration, not a significance test.
+- **Why:** R50 suggests an excess in weak fields. A08 leaves blurring open for small bumps. A positive average of speeds, or a root mean square, cannot exceed the maximum in its support. The fraction is a forecast, not a theorem.
+- **Follows from:** [R50](RESULTS.md#r50), [A08](ANOMALIES.md#a08)
+- **Where to look:** SPARC 2016 tables. Q=1 or 2, inclination at least 30 degrees. Take the outermost row (before speed cuts), require V>0, eV/V<=0.1. Use all tabulated rows at radii >=0.8 times that radius in that galaxy. Maximum speed is the square root of the largest of zero and the signed-square gas + 0.5 disc + 0.7 bulge sum over those rows. Use nominal distances, inclinations and deprojected speeds.
+- **We'd be wrong if:** Fewer than half have V minus 2 eV strictly above that maximum. Report the same count at radius fractions 1, 0.5 and 0, plus a sensitivity at 0.8 allowing the largest component-wise contributions over disc 0.3 to 0.8, bulge 0.5 to 1.0, gas 0.9 to 1.1 and distance up to 1.2 times nominal. No sensitivity decides the test.
+- **Who else would predict it:** Both a gravitating halo and modified dynamics can give an excess. The discrete support model assumes no faster hidden peak, exterior contaminant, inclination error or pipeline bias.
+- **What happened (2026-12-28):** 128 of 129 passed. The wider mass and distance allowance left 112. Using the whole tabulated curve at nominal calibration left 99. One nominal miss was within 0.012 km/s of a tie. The test uses processed, deprojected curves and excludes neither arbitrary beam effects nor inclination errors. See explorations/galactic-inference/SPARC.md.

@@ -114,8 +114,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
 | Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Next | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
+| Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
 | Not yet | [D168 · Can a small sequential quantum register approach the full Bell rate?](#d168) | Idea | For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices? |
 | Not yet | [D169 · Can a local field probe implement the bounded one-history test?](#d169) | Idea | For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout? |
+| Not yet | [D170 · Can two stable collisionless halos hide the same optical difference?](#d170) | Idea | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
+| Not yet | [D171 · How far can refitting inclination after beam smoothing move the outer speed?](#d171) | Idea | Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1642,6 +1645,23 @@ Can a bounded observable of joint views on a single sample distinguish the two w
 - **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver.
 - **Working notes:** [explorations/detector-threshold/COST134.md](explorations/detector-threshold/COST134.md)
 
+<a id="d164"></a>
+### D164 · How much gravitating mass can pressure and incomplete galaxy records hide?
+
+**Not scored yet · Done**
+
+Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law?
+
+- **Why it matters:** Observers need to know when matching profiles reflect a physical source and when several sources give the same record. This tests one route towards Q0555 and Q0596.
+- **First step:** Search joint reconstruction and pressure bounds. Test a positive source separately from differences between two sources. Attack the mass budget before fitting curves.
+- **What would kill it:** Known inversions, sign constraints, stress conservation or an unavoidable mass floor can kill the proposed explanation. An uncalibrated blur cannot set an acceleration scale.
+- **How it ended:** R386–391 and P19. A one-sided exterior pressure constraint, a conserved optical ambiguity with an exact count of extra mass readings, and a catalogue test of positive radial averaging. See the guide for H1–H8.
+- **Grows from:** [R356](RESULTS.md#r356), [R357](RESULTS.md#r357), [R358](RESULTS.md#r358), [R359](RESULTS.md#r359)
+- **What we saw:** A pressure defect escaped the one-length laboratory test. Galaxy orbits and light sample different combinations, and a positive source may have no such freedom.
+- **Closest published work:** See the search register. Q0555, Q0596 and Q0556 motivate the physical tests. No claim on the parent problems. Searched: 28 December 2026. Initial screen of the registry, one-force, A08 and 1112.3960 section 4.3.1. Full screen assigned before proof.
+- **Published problems it would move:** [Q0596 · Why does the strange acceleration in galaxies match the expansion of the universe?](explorations/open-problems/areas/dark-matter.md#q0596) (narrow it: Homologous observations and a scale-covariant decoder alone cannot produce a fixed acceleration.)
+- **Working notes:** [explorations/galactic-inference](explorations/galactic-inference)
+
 <a id="d168"></a>
 ### D168 · Can a small sequential quantum register approach the full Bell rate?
 
@@ -1671,6 +1691,36 @@ For a finite four-dimensional link slab and one smooth real profile, can a local
 - **What we saw:** The spatial construction removes repeated preparations. It still assumes access to a family of bounded effects on extended supports.
 - **Closest published work:** Fewster and Verch on composition, and 2306.12980 on ideal scalar measurements. The apparatus needs a causal update as well as an outcome distribution. Searched: 28 December 2026. Local probes, update maps, single-copy witnesses and causal set field detectors. See ONE-PRIOR, ONE-AUDIT and SEARCH.
 - **Working notes:** [explorations/observer-budgets/ONE-INDEPENDENT.md](explorations/observer-budgets/ONE-INDEPENDENT.md)
+
+<a id="d170"></a>
+### D170 · Can two stable collisionless halos hide the same optical difference?
+
+**Not scored yet · Idea**
+
+Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability?
+
+- **Why it matters:** This would turn a stress reconstruction into an ambiguity within one causal matter theory, or show how dynamics restores uniqueness.
+- **First step:** Linearise about a compact equilibrium and test whether the moment map reaches an exterior deflection bump at fixed lapse. Check positivity at the energy cutoff before a continuation argument.
+- **What would kill it:** A rigidity identity, positivity or unavoidable instability eliminates the mode. A formal stress perturbation by itself does not qualify.
+- **Grows from:** [R388](RESULTS.md#r388), [R389](RESULTS.md#r389)
+- **What we saw:** The energy inequalities have slack in R388, but its two perturbed tensors have no common evolution law. The explicit particle pair only matches exterior orbits.
+- **Closest published work:** Einstein clusters and static inverse problems in PRIOR-STRESS.md. The scalar tomography kernel alone supplies no particle distribution. Searched: 28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See SEARCH.md. Refresh the kinetic search before work.
+- **Working notes:** [explorations/galactic-inference/OPTICS.md](explorations/galactic-inference/OPTICS.md)
+
+<a id="d171"></a>
+### D171 · How far can refitting inclination after beam smoothing move the outer speed?
+
+**Not scored yet · Idea**
+
+Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy?
+
+- **Why it matters:** P19 limits averaging of a tabulated curve. Refitting geometry can leave that class and affect real halo estimates.
+- **First step:** Freeze an independent sample of resolved neutral hydrogen cubes and degradation factors. Predict a bias interval before running identical fits on held-out views, with noise-only and injected-halo controls.
+- **What would kill it:** Reject a catalogue-only proxy, shared-noise leakage or an interval too wide to distinguish a factor-of-two discrepancy. Check published cube benchmarks first.
+- **Grows from:** [R390](RESULTS.md#r390), [P19](PREDICTIONS.md#p19)
+- **What we saw:** The full tabulated curve fails to supply the speed for 99 galaxies, but the instrument sees projected gas and the analyst also estimates inclination.
+- **Closest published work:** 3D-Barolo fits cubes with instrumental effects. P19 did not use raw intensity, orientation changes or velocity extraction. Searched: 28 December 2026. SPARC, beam smearing, inclination, mock neutral hydrogen rotation curves and forward modelling in SEARCH.md. No matching held-out bound found in this screen.
+- **Working notes:** [explorations/galactic-inference/SPARC.md](explorations/galactic-inference/SPARC.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
