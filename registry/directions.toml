@@ -1635,16 +1635,18 @@ verdict = "PROVED subject to the earlier G21 estimates. Population covariances w
 [[direction]]
 id = "D92"
 title = "Does self-gravity ever lower the share of a pulse that a black hole absorbs?"
-status = "active"
+status = "done"
 question = "Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?"
 why = "R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field."
 first = "Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof."
 kill = "One finished pulse whose final absorbed fraction falls as its strength rises, confirmed in two codes."
 from = ["G27", "R212", "R215"]
-notes = "explorations/horizon-information/independent-review/editorial/SENIOR.md"
+notes = "explorations/horizon-information/tests/short.md"
 spark = "In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption."
 closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse."
 searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."
+outcome = "Gravity 34. Both strict orderings occur. The final d³ coefficient follows from one linear problem. See tests/limit.md and flux.md."
+verdict = "FALSE for the proposed universal lower bound. PROVED counterexamples for smooth spherical short pulses. The optimum bounds in G29 stand."
 
 [[direction]]
 id = "D93"
@@ -1843,16 +1845,18 @@ searched = "27 December 2026. See observers/detprior.md and lastprior.md."
 [[direction]]
 id = "D108"
 title = "How many events resolve the second expansion?"
-status = "active"
+status = "done"
 question = "Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?"
 why = "The counts exist in simulation code. Large weights could make sign recovery impractical."
 first = "Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale."
 kill = "Check for sign-indistinguishable laws or an irreducible bias before extrapolating."
 from = ["R262"]
-notes = "explorations/horizon-information/observers/geometry.md"
+notes = "explorations/horizon-information/tests/lower.md"
 spark = "The mixed response is nonzero but one coefficient exceeds 270."
 closest = "The single-sprinkling candidate treats ordinary counts. Eichhorn et al. 2605.06813 study a two-dimensional ladder model."
 searched = "27 December 2026. See observers/orderprior.md and orderfinal.md."
+outcome = "Gravity 31 supplement. Sharp error rate on fully marked spherical slabs, finite lower bounds, plus sharp past-window cost to query every label."
+verdict = "PARTIAL. Independent erasure still leaves a gap. No calibrated count for a given detector. See D136."
 
 [[direction]]
 id = "D109"
@@ -1988,3 +1992,31 @@ spark = "Observers without quantum memory need exponentially more copies for som
 closest = "Chen, Cotler, Huang and Li 2111.05881."
 searched = "27 December 2026, none beyond WOLFRAM.md."
 
+
+[[direction]]
+id = "D135"
+title = "How large can the extra reflection be?"
+status = "idea"
+question = "Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?"
+why = "The asymptotic comparison leaves open whether the effect ever competes with ordinary numerical errors."
+first = "Enclose the unit linear problem at a finite time and bound the remaining influx by the corrected ray mass. Optimise pulse shape at fixed energy."
+kill = "Require the upper bound for the test deficit to fall below the lower bound for the coupled deficit at a specified duration. A finite-lag point estimate is insufficient."
+from = ["G29", "D92"]
+notes = "explorations/horizon-information/tests/limit.md"
+spark = "The same constant governs every nonzero leading moment. The escaping-ray proof allows a late-time remainder."
+closest = "Kehrberger 2105.08079 gives the moment. Trace identities in 2212.03732 have a different spectral weight."
+searched = "28 December 2026. See tests/refconstant.md and coefficient.md."
+
+[[direction]]
+id = "D136"
+title = "Can unlabelled events lower the cost of detecting trapping?"
+status = "idea"
+question = "On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?"
+why = "Discarding all unlabelled events might waste most of the experiment."
+first = "Compare a marked estimator on thinned anchors with one using the whole order to estimate cap volumes. Allow an unknown position of the null surface."
+kill = "Separate the necessary total density of order m^-4 and labelled density of order m^-1 from the sufficient labelled density of order m^-4. An adaptive oracle solves a different problem."
+from = ["G31", "D108"]
+notes = "explorations/horizon-information/tests/lower.md"
+spark = "The conformal alternatives and displaced cuts give different obstructions."
+closest = "G31 needs side marks. The monotone query calculations allow exact answers on demand."
+searched = "27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md."

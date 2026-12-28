@@ -16,3 +16,5 @@ PR 71, research/horizon-tests. The conjecture fails. Independent transport varia
 For D108 start with lower.md. G31's two-level bias bound is insufficient for the sharp spherical rate. Uniform optical estimates and a third level at s=3 close the gap. Missing information depends on the experiment. The full-cylinder query estimate fails at the top face of a past-only sample. See refadapt.md and adaptfinal.md for the replacement. The final supplement incorporates the clarification in coldsample.md. Internal review only.
 
 Use D135 for quantitative reflection, D136 for passive erasure. Keep G29 and G31 unchanged. No empirical test or external contact. Before assigning further numbers, recheck all branches. G32 and G33 were already taken elsewhere.
+
+The central direction records carry the outcomes. Proposed paper, finding and result entries are in [registers.toml](registers.toml) pending integration. Check IDs before transferring them to the corresponding central files and giving G34 a short label in tools/build.py. The paper and both proofs are available directly from this folder.

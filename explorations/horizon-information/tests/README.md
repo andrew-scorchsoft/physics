@@ -45,4 +45,4 @@ These are AI-assisted proofs and checks, without external specialist review. We 
 
 ## What to test next
 
-D135 asks whether the extra reflection is appreciable at finite duration. D136 asks how many missing labels we can tolerate if the order itself survives.
+[D135](../../../DIRECTIONS.md#d135) asks whether the extra reflection is appreciable at finite duration. [D136](../../../DIRECTIONS.md#d136) asks how many missing labels we can tolerate if the order itself survives.
