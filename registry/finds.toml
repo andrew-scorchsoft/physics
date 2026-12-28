@@ -2990,3 +2990,39 @@ searched = "28 December 2026. Conformal inverse problems, averaged convergence, 
 paper = "no"
 paper_note = "A short geometric estimate. It lacks a self-consistent stress law."
 notes = "explorations/gravity-from-information/foundations/README.md"
+
+[[find]]
+id = "N207"
+title = "How much positive radial pressure can an isolated exterior support?"
+size = "useful"
+results = ["R379"]
+use = "Relativists checking whether pressure can account for a large orbital mass without a large reservoir outside the orbit."
+closest = "Karageorgis and Stalker give the key differential identity. Yang and Lü compare the optical potential outside a photon sphere under different energy assumptions."
+ours = "We found no earlier example of this signed derivative bound from an exterior mass cap, finite asymptotic lapse and non-negative transverse pressure alone."
+search = "full"
+searched = "28 December 2026. Anisotropic equilibrium, orbital and redshift bounds, Schwarzschild and photon comparisons, references and later applications. See EXTERIOR.md and SEARCH.md. Some recent texts unavailable."
+paper = "maybe"
+paper_note = "Check for equivalence with older comparison principles and test finite outer boundary data before a standalone note."
+notes = "explorations/galactic-inference/EXTERIOR.md"
+
+[[find]]
+id = "N208"
+title = "How many local mass readings compensate for missing light deflections?"
+size = "small"
+results = ["R381", "R382"]
+use = "Researchers testing joint spherical recovery from orbital motion and light with incomplete angular coverage."
+closest = "Klann, Quinto and Ramlau give the interior null kernel. Abel inversion, sign changes of Chebyshev systems, local epicyclic probes and analytic interpolation are known."
+ours = "We found no earlier example combining the regular Einstein realisation with positive pressures, the sharp point-measurement count and an interior precision bound."
+search = "full"
+searched = "28 December 2026. Deflection inversion, lensing, tomography, sign changes, frequency inversion and equilibrium sources, including arXiv, GitHub and Zenodo indexing. See PRIOR-OPTICS.md, PRIOR-TAIL.md and SEARCH.md."
+paper = "maybe"
+paper_note = "A material model with a common evolution law or a stability result for actual shear data would make a stronger case."
+notes = "explorations/galactic-inference/OPTICS.md"
+
+[[skip]]
+result = "R380"
+why = "Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget."
+
+[[skip]]
+result = "R383"
+why = "A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights."

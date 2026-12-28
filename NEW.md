@@ -161,6 +161,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N189](#n189) | What a fully controlled thermal probe can still miss | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N190](#n190) | The sharp price of hiding radial scalar pressure in unstable modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N192](#n192) | Different trapping behind the same growing event horizon | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N207](#n207) | How much positive radial pressure can an isolated exterior support? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -227,6 +228,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N191](#n191) | Exactly how many phase comparisons suffice even for degenerate tables | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N193](#n193) | The least integrated null curvature deficit for a concealed clock change | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N208](#n208) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -2956,6 +2958,33 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R349](RESULTS.md#r349)
 - **Working notes:** [explorations/gravity-from-information/foundations/README.md](explorations/gravity-from-information/foundations/README.md)
 
+<a id="n207"></a>
+### N207 · How much positive radial pressure can an isolated exterior support?
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Relativists checking whether pressure can account for a large orbital mass without a large reservoir outside the orbit.
+- **Closest earlier work:** Karageorgis and Stalker give the key differential identity. Yang and Lü compare the optical potential outside a photon sphere under different energy assumptions.
+- **What we add:** We found no earlier example of this signed derivative bound from an exterior mass cap, finite asymptotic lapse and non-negative transverse pressure alone.
+- **What we searched:** 28 December 2026. Anisotropic equilibrium, orbital and redshift bounds, Schwarzschild and photon comparisons, references and later applications. See EXTERIOR.md and SEARCH.md. Some recent texts unavailable.
+- **Weak point:** One-sided. The mass cap and transverse pressure sign must hold everywhere outside. Radial tension can act at first order. There is no disc or cosmological version here.
+- **Paper:** Check for equivalence with older comparison principles and test finite outer boundary data before a standalone note.
+- **The full record:** [R379](RESULTS.md#r379)
+- **Working notes:** [explorations/galactic-inference/EXTERIOR.md](explorations/galactic-inference/EXTERIOR.md)
+
+<a id="n208"></a>
+### N208 · How many local mass readings compensate for missing light deflections?
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing joint spherical recovery from orbital motion and light with incomplete angular coverage.
+- **Closest earlier work:** Klann, Quinto and Ramlau give the interior null kernel. Abel inversion, sign changes of Chebyshev systems, local epicyclic probes and analytic interpolation are known.
+- **What we add:** We found no earlier example combining the regular Einstein realisation with positive pressures, the sharp point-measurement count and an interior precision bound.
+- **What we searched:** 28 December 2026. Deflection inversion, lensing, tomography, sign changes, frequency inversion and equilibrium sources, including arXiv, GitHub and Zenodo indexing. See PRIOR-OPTICS.md, PRIOR-TAIL.md and SEARCH.md.
+- **Paper:** A material model with a common evolution law or a stability result for actual shear data would make a stronger case.
+- **The full record:** [R381](RESULTS.md#r381), [R382](RESULTS.md#r382)
+- **Working notes:** [explorations/galactic-inference/OPTICS.md](explorations/galactic-inference/OPTICS.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -2986,5 +3015,7 @@ Every result that still stands is either above or here.
 | [R358](RESULTS.md#r358) | Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison. |
 | [R359](RESULTS.md#r359) | A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate. |
 | [R376](RESULTS.md#r376) | A numerical stress test of R374 with an unresolved denominator. No independent positive finding. |
+| [R380](RESULTS.md#r380) | Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget. |
+| [R383](RESULTS.md#r383) | A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
