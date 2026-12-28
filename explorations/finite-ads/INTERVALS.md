@@ -12,7 +12,7 @@ $$
  Q=\frac{12\pi}{c}\langle T_{++}\rangle=-\frac12\{F,x\}.
 $$
 
-Here $\{F,x\}=F'''/F'-3(F''/F')^2/2$. Transforming the two-point function of replica twists of weight $c(n-1/n)/24$ gives the logarithm in the entropy limit. See [the conformal transformation, (16)–(20), (34)–(39)](https://arxiv.org/pdf/1605.00341) and [the stress and Hill conventions, (2.4)–(2.10)](https://arxiv.org/pdf/1901.04499). We take that entropy relation as an input. In the semiclassical Bañados dictionary $Q$ is one metric function. The geometries are locally AdS. The state change acts on the boundary, with measurable stress. It changes neither local curvature invariants nor the Einstein equation.
+Here $\{F,x\}=F'''/F'-3(F''/F')^2/2$. Transforming the two-point function of replica twists of [weight $c(n-1/n)/24$](https://arxiv.org/pdf/1405.2792#page=7) gives the logarithm in the entropy limit. See [the conformal transformation, (16)–(20), (34)–(39)](https://arxiv.org/pdf/1605.00341) and [the stress and Hill conventions, (2.4)–(2.10)](https://arxiv.org/pdf/1901.04499). We take that entropy relation as an input. In the semiclassical Bañados dictionary $Q$ is one metric function. The geometries are locally AdS. The state change acts on the boundary, with measurable stress. It changes neither local curvature invariants nor the Einstein equation.
 
 ## FALSE · one fixed length suffices on a finite patch
 
@@ -56,7 +56,7 @@ $$
 
 The identity $[w,w']=1$ gives $1=a^2+b^2+A(ab'-ba'+ab(q-p))$, which determines $p$ as above. Compare coefficients of $u$ in $u''$. Positivity of each chord ensures no denominator vanishes. At the vacuum $A=C=1,B=2,p=-1,Q=0$. This proof uses no bulk equation. It is related to the three-vector arguments for [self-Bäcklund curves, §3](https://arxiv.org/abs/2010.02719) and [continuous friezes, §3](https://arxiv.org/abs/1312.3021). The usual formula $D_{bb}/D=Q(b)$ moves just one endpoint, so cannot be applied directly to fixed lengths.
 
-At least one doubled interval detects the preceding counterexample if the unit scan covers starts $[0,2]$ and the doubled scan covers $[0,1]$. This is minimal in distinct lengths for that design. If both chiral stresses are unknown, the equal-time entropy is a sum and swapping the two oriented spatial profiles leaves it unchanged. One extra length does not remove that ambiguity. If the time or boost may change, the set of chiral intervals changes too.
+At least one doubled interval detects the preceding counterexample if the unit scan covers starts $[0,2]$ and the doubled scan covers $[0,1]$. This is minimal in distinct lengths for that design. If both reparametrisations are allowed, both chiral stresses are unknown and the central charges agree, the equal-time entropy is a sum and swapping the two oriented spatial profiles leaves it unchanged. One extra length does not remove that ambiguity. If the time or boost may change, the set of chiral intervals changes too.
 
 ## PROVED · optimal finite cost, even against other lengths
 
@@ -71,6 +71,8 @@ The upper bound uses only the three translated records. The lower bound even per
 **Upper.** For lengths 1 and 2 the chords are in $[1/4,8]$ and their first three derivatives are uniformly bounded. For $\delta\le1$, exponentiating costs $O(\delta)$ absolute chord error. Choose a uniform mesh with step comparable to $h=\max(1/N,\delta^{1/3})$ and with three replies per node within budget (for example $\lfloor1/(6h)\rfloor$ equal cells when $h\le1/12$). Use a quadratic through three neighbouring nodes, one-sided where needed. Taylor's formula gives error at most $C_0(h^{3-j}+\delta h^{-j})$ for derivative $j=0,1,2$ throughout the cells. For small enough $h$ the recovered values stay separated from zero and the rational inverse is Lipschitz on the resulting bounded jets. This gives $O(h)$ uniformly with $O(1/h)$ operations for a piecewise representation. Return zero for larger $h$, using the uniform bound on $Q$. Fixed-cost elementary functions and exact arithmetic do not price state preparation or entropy estimation.
 
 **Lower.** Compare identity with $F=x+\kappa h^4 b((x-x_0)/h)$ for a fixed interior bump in the unit interval, rescaled into a subinterval of $[0,1]$, $0<h\le1$. Take a sufficiently small fixed $\kappa>0$. The derivative bounds hold and $\|Q\|_\infty\ge c_0 h$ by evaluation where $b'''\ne0$ (the squared second derivative term is $O(\kappa^2 h^4)$). The secant slope and both endpoint derivatives differ from one by $O(h^3)$ for **every** interval, however short. Thus all $s$ are $O(h^3)$. For $h$ a small constant times $\min(1,\delta^{1/3})$ when $\delta>0$, errors can return zero throughout. Independently, on the zero transcript at most $2N$ endpoints lie in $[0,1]$. A gap of length at least $1/(2N+1)$ fits the bump without touching any endpoint, giving exact zero replies even to intervals enclosing it. Each pair forces error at least half its separation, also under adaptation.
+
+[A second derivation](BLIND-CFT.md) gives an all-vertex formula and a sharp coverage test. With all intervals inside a patch of width $W$ and only lengths $L,2L$, the entire patch is recoverable exactly when $W\ge 3L$. The adaptive lower bounds on the recoverable set even permit arbitrary intervals.
 
 ## What remains open
 
