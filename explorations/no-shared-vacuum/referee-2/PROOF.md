@@ -1,5 +1,7 @@
 # No finite homogeneous state on a relativistic web: clean proof
 
+> **Checked by [another referee](../referee-4/REPORT.md) on 28 December 2026.** The added theorems hold. Its section 4 lists seven repairs, which aren't made here yet. The main one: the fermion statement is only proved for fields with no spin index. Its section 3 also improves "half the points" to "almost all" for the usual rules, but nobody has checked that.
+
 **27 December 2026. Written by the second referee from the [blind answer](../blind/REPORT.md), with repairs.** The core argument (Theorem 1, and the averaging trick in Theorem 2) is the blind answer's. The referee added the general kernel form, the "half the points" bound, the Weyl version, the decaying case, lattices and fermions. **Those additions have had no fresh reader, and no specialist has seen any of this. The literature hasn't been searched for this version.**
 
 ## 0. What is proved

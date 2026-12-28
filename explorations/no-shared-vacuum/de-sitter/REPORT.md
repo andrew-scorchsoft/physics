@@ -2,6 +2,11 @@
 
 *27 December 2026. Worked out by the agent given the flat-space result. Nobody has checked it since, and no specialist has seen it. The proofs are in [PROOF.md](PROOF.md).*
 
+> **Corrections from [a fresh referee](../referee-3/REPORT.md), 28 December 2026.**
+> - **The clash with the 2018 paper is narrower than this report says.** That paper is about pairs of points, so growth of W(x,x) alone doesn't contradict it. The conflict rests on smoothed fields, and only for mass √2 in 4D. For its other masses the paper may be right.
+> - **We missed an earlier result.** Aslanbeigi and Buck ([1306.3231](https://arxiv.org/abs/1306.3231)) had already found that this field's SJ state is "ill-defined in even dimensions". Ours is the version on a web.
+> - **Most of the pair growth in our table isn't the real divergence.** It's small webs climbing towards the smooth value. The steep rise starts beyond T = 1.5.
+
 ## Answer
 
 **Yes for the full symmetry of de Sitter space, no for the symmetry of an expanding universe.**

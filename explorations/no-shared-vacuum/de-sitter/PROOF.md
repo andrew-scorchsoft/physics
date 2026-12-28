@@ -1,5 +1,7 @@
 # De Sitter space: no finite state with the full symmetry, but finite states with less
 
+> **Checked by [a fresh referee](../referee-3/REPORT.md) on 28 December 2026.** All four theorems hold after small repairs, listed at the end of its report and not made here yet. A state has to be "jointly measurable". Theorem 4 needs density over 0.60 in D = 4, not 0.72. The state in Theorem 3(a) shows that a finite one exists, but it isn't a usable vacuum.
+
 **27 December 2026. Written by the agent who was given the flat-space result. Nobody else has checked it, and no specialist has seen it.**
 
 ## Setting
