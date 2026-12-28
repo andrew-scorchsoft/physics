@@ -1,0 +1,8 @@
+CMASS galaxies, 0.44 < z < 0.70: 765551 (paper: 765,433)
+dark: 6065137 rows kept from the stream, 4486430 good, 4486430 different targets
+matched to DESI 173205  matched by chance with DESI moved 1 arcmin 124
+dropped for differing by over 0.001(1+z): 424
+used 172781  bright 101282  faint 71499  sky pixels 220
+  shift put in +0.0: got back -0.01, scatter between shuffles 0.25; mean quoted errors, by galaxy 0.25, by sky pixel 0.24
+  shift put in -1.0: got back -0.99, scatter between shuffles 0.26; mean quoted errors, by galaxy 0.25, by sky pixel 0.24
+  shift put in +3.3: got back +3.31, scatter between shuffles 0.24; mean quoted errors, by galaxy 0.25, by sky pixel 0.25

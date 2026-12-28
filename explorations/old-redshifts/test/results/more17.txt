@@ -1,0 +1,40 @@
+u band, cmodel                                       +0.94 +/- 0.24  n=172781
+u band, model magnitudes                             +1.81 +/- 0.24  n=172781
+g band, cmodel                                       +1.71 +/- 0.24  n=172781
+g band, model magnitudes                             +1.50 +/- 0.25  n=172781
+r band, cmodel                                       +0.53 +/- 0.26  n=172781
+r band, model magnitudes                             +0.43 +/- 0.28  n=172781
+i band, cmodel                                       +0.04 +/- 0.25  n=172781
+i band, model magnitudes                             -0.53 +/- 0.25  n=172781
+z band, cmodel                                       -0.75 +/- 0.26  n=172781
+z band, model magnitudes                             -0.78 +/- 0.27  n=172781
+u band, cmodel with a rough band-shift correction    +0.99 +/- 0.25  n=172781
+g band, cmodel with a rough band-shift correction    +1.74 +/- 0.23  n=172781
+r band, cmodel with a rough band-shift correction    +0.55 +/- 0.28  n=172781
+i band, cmodel with a rough band-shift correction    +0.06 +/- 0.26  n=172781
+z band, cmodel with a rough band-shift correction    -0.85 +/- 0.26  n=172781
+i with that correction, redshift 0.44-0.48           -1.65 +/- 0.81  n=20325
+i with that correction, redshift 0.48-0.52           -0.98 +/- 0.54  n=33969
+i with that correction, redshift 0.52-0.56           +1.01 +/- 0.53  n=38167
+i with that correction, redshift 0.56-0.6            +0.59 +/- 0.57  n=34117
+i with that correction, redshift 0.6-0.7             +1.36 +/- 0.55  n=46203
+i, cut at 3,000 km/s instead of 300                  +0.29 +/- 0.29  n=173029
+i, cut at 200 km/s                                   +0.03 +/- 0.24  n=172385
+i, clipped at 4 times the scatter                    +0.06 +/- 0.25  n=172060
+medians ['i, medians', np.float64(0.21774857696373395), np.float64(0.26159074847786956), 172781]
+i, BOSS spectra only                                 +0.06 +/- 0.25  n=169143
+i, north                                             +0.08 +/- 0.30  n=124481
+i, south                                             -0.08 +/- 0.54  n=48300
+i, 0.53 < z < 0.57, where the band shift vanishes    +1.17 +/- 0.51  n=38260
+i, only DESI redshifts with DELTACHI2 > 40           +0.03 +/- 0.25  n=172721
+i, redshift 0.44-0.48                                -1.90 +/- 0.82  n=20325
+i, redshift 0.48-0.52                                -1.17 +/- 0.57  n=33969
+i, redshift 0.52-0.56                                +1.04 +/- 0.52  n=38167
+i, redshift 0.56-0.6                                 +0.63 +/- 0.55  n=34117
+i, redshift 0.6-0.7                                  +1.53 +/- 0.53  n=46203
+i, the paper's weights                               +0.05 +/- 0.27
+i, both halves given the full sample's redshifts     +0.12 +/- 0.25
+galaxies in cells DESI never sampled 23 largest weight 17.7
+i, reweighted to all of CMASS by redshift, brightness, colour +0.13 +/- 0.27
+overall mean BOSS minus DESI 4.54 scatter 50.4  share of CMASS bright half matched 0.265 faint 0.187
+red half minus blue half (g-i, within DESI overlap)  -2.30 +/- 0.23  n=172779

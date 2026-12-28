@@ -1,0 +1,8 @@
+rho T^4= 2.5e+05 whole, T     webs  800 | links mean 0.990 scatter 0.0344 (lower bound, dense limit 0.0343) | G4 mean 0.958+-0.036 scatter 1.015 | ratio 29.5 +- 1.1
+rho T^4= 1.6e+04 whole, T/2   webs  800 | links mean 0.962 scatter 0.0645 (lower bound, dense limit 0.0685) | G4 mean 0.801+-0.057 scatter 1.606 | ratio 24.9 +- 1.3
+rho T^4= 9.8e+02 whole, T/4   webs  800 | links mean 0.877 scatter 0.1089 (lower bound, dense limit 0.1371) | G4 mean 0.350+-0.056 scatter 1.580 | ratio 14.5 +- 1.1
+rho T^4= 2.5e+05 far quarter  webs  800 | links mean 1.000 scatter 0.0342 (lower bound, dense limit 0.0307) | G4 mean 1.023+-0.030 scatter 0.856 | ratio 25.1 +- 1.1
+rho T^4=   1e+06 whole, T     webs  600 | links mean 0.992 scatter 0.0247 (lower bound, dense limit 0.0242) | G4 mean 0.937+-0.033 scatter 0.813 | ratio 33.0 +- 1.9
+rho T^4= 6.2e+04 whole, T/2   webs  600 | links mean 0.976 scatter 0.0491 (lower bound, dense limit 0.0485) | G4 mean 0.853+-0.057 scatter 1.384 | ratio 28.2 +- 2.0
+rho T^4= 3.9e+03 whole, T/4   webs  600 | links mean 0.926 scatter 0.0866 (lower bound, dense limit 0.0969) | G4 mean 0.543+-0.083 scatter 2.031 | ratio 23.4 +- 2.7
+rho T^4=   1e+06 far quarter  webs  600 | links mean 0.998 scatter 0.0229 (lower bound, dense limit 0.0217) | G4 mean 0.957+-0.027 scatter 0.659 | ratio 28.7 +- 1.7

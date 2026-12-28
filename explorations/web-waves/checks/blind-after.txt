@@ -1,0 +1,12 @@
+Made after opening the builder's report, to compare like with like. Not part of the blind numbers.
+fixed-thickness z=1 S=0.003 link 0.92572 rule 0.99679
+fixed-thickness z=1 S=0.03 link 0.92732 rule 0.98755
+fixed-thickness z=2 S=0.003 link 0.80088 rule 0.97071
+fixed-thickness z=2 S=0.03 link 0.80392 rule 0.95482
+k=2.3 (np.float64(0.7798602375171254), np.float64(1.0915311406323966))
+Source: constant source, sharp start
+   T/tau60  rho T^4   window  webs | mean rule/mean link |  sd link/|mean|    sd rule/|mean|    sd ratio rule/link (err)   sd ratio with q's set to 1 
+     6.83      1e+06  40-80   600 |   0.913 +- 0.022 |  0.0271 +- 0.0010   0.5973 +- 0.0482 |  22.03 +- 1.32 |  0.32 +- 0.01 | 0.6287 13.85
+     4.83   2.49e+05  80-320   400 |   0.836 +- 0.020 |  0.0364 +- 0.0012   0.4426 +- 0.0254 |  12.15 +- 0.63 |  0.19 +- 0.01 | 0.4196 5.097
+     6.83      1e+06  80-320   273 |   0.894 +- 0.024 |  0.0255 +- 0.0014   0.3531 +- 0.0254 |  13.86 +- 0.95 |  0.18 +- 0.01 | 0.5907 8.187
+     9.67      4e+06  80-320   120 |   0.941 +- 0.022 |  0.0180 +- 0.0011   0.2673 +- 0.0200 |  14.86 +- 1.07 |  0.20 +- 0.02 | 0.8362 12.42

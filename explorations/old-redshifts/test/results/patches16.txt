@@ -1,0 +1,4 @@
+sv3b: 480646 rows kept from the stream, 254055 good, 254055 different targets
+large pixels with a galaxy P05 could match: 30  matches 10778
+x7: -6.30, errors by cluster and by sky pixel [1.57 1.48] 1950 centres 7734 pairs
+x18: -3.86, errors by cluster and by sky pixel [1.37 1.21] 1938 centres 7676 pairs

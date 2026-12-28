@@ -174,7 +174,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D20 · Which published models of particle families break the quaternion counting rule?](DIRECTIONS.md#d20) 🌱 Ours | Not linked to one yet |
 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](DIRECTIONS.md#d22) 🌱 Ours | Not linked to one yet |
 | [D23 · How much of the entanglement can a fair Bell test turn into evidence?](DIRECTIONS.md#d23) 🌱 Ours | Not linked to one yet |
-| [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](DIRECTIONS.md#d24) 🌱 Ours | Not linked to one yet |
 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](DIRECTIONS.md#d26) 🌱 Ours | Not linked to one yet |
 | [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](DIRECTIONS.md#d27) 🌱 Ours | [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](explorations/open-problems/areas/amplitudes.md#q0148) |
 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](DIRECTIONS.md#d29) 🌱 Ours | [Q0027 · Do lattice models of quantum spacetime recover Einstein's full symmetry?](explorations/open-problems/areas/quantum-gravity.md#q0027) |
@@ -189,22 +188,26 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
 | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
-| [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
-| [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
-| [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
-| [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](DIRECTIONS.md#d117) 🌱 Ours | Not linked to one yet |
-| [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](DIRECTIONS.md#d118) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
-| [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
+| [D130 · Do negative-energy bubbles of nothing always bounce?](DIRECTIONS.md#d130) 🌱 Ours | Not linked to one yet |
+| [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](DIRECTIONS.md#d132) 🌱 Ours | Not linked to one yet |
+| [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](DIRECTIONS.md#d142) 🌱 Ours | Not linked to one yet |
 | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
 | [D127 · What fraction of the pairs must Bob join at a given count noise?](DIRECTIONS.md#d127) 🌱 Ours | Not linked to one yet |
 | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](DIRECTIONS.md#d128) 🌱 Ours | Not linked to one yet |
 | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](DIRECTIONS.md#d129) 🌱 Ours | Not linked to one yet |
 | [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
+| [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
+| [D133 · Do four pulse factors break the matched-history ambiguity?](DIRECTIONS.md#d133) 🌱 Ours | Not linked to one yet |
+| [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
+| [D149 · Can the moving-band threshold survive a regulator with no hard edge?](DIRECTIONS.md#d149) 🌱 Ours | Not linked to one yet |
+| [D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](DIRECTIONS.md#d150) 🌱 Ours | Not linked to one yet |
+| [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -1,0 +1,5 @@
+1. smallest S/|E| over 20000 random branch pairs: 2.16e-03
+2. parallel arms, Gaussian blur: entangles with the NORMAL sign out to d = 1.76 blur widths
+3. check, no loss: N(2.6 s) = 0.0813
+   coherence time to pass 0.0813: 28.3 s;  to entangle at all (N>1e-4): 16.0 s
+4. parallel arms, Gaussian blur: largest share of Newton's rate when entangling: 0.682

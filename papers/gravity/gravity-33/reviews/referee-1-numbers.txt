@@ -1,0 +1,18 @@
+second 5.130199320647455 upper 1.13249716563083 0.07358370145404691
+retrace, 2+2, 1+2+1, total 55.26978464610041 148.8301280654391 74.41506403271956 278.5149767442591
+lower 0.3481345175482133 0.02261994747761425
+sigma 1 c_h kappa /vacuum *sigma^4 = 0.007610375253795932
+sigma 1.5 c_h kappa /vacuum *sigma^4 = 0.007981507406564744
+sigma 2 c_h kappa /vacuum *sigma^4 = 0.008049458008125345
+sigma 10 c_h kappa /vacuum *sigma^4 = 0.008081450975878843
+Monte Carlo: 2+2 = [147.72151384  37.13927457  36.76903037] (second entry: starts at top or bottom, half of 1+2+1; third: start at a middle corner, other half)
+V near 1: 0.9993337081329671  V-(4pi/3)lnZ: -7.090981792839742 -7.092237068554233
+rho 0.1 past links 1.663167711788372 bound 4.820429127010441
+rho 1 past links 5.028860432606673 bound 13.578973877075242
+rho 10 past links 18.57327322672568 bound 45.65064450033207
+rho 100 past links 66.72863671511716 bound 150.27019271685802
+kappa sqrt(3/2)*4pi = 1.0
+half graph n 5 average 0.659593353642541 claimed at least 0.38163688568254955
+half graph n 50 average 0.9824025294185348 claimed at least 0.7345192432201093
+half graph n 500 average 1.3412833845057888 claimed at least 1.0995624737377738
+null pairs count as related: 3 ; timelike pairs, 'between' causal: 1 ; timelike pairs, 'between' timelike, up to t=12: 23

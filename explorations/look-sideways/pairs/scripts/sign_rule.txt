@@ -1,0 +1,8 @@
+A. Gaussian blur, minimum noise. d in blur widths
+  largest entangling d = 0.872 ; S sign when entangling: {np.float64(-1.0)} (Newton +1); eps from -1.0204 to -1.0
+B. positive exchange: smallest eps over random spectra
+  4000 random mirror pairs, any shape: Newton S<=0 in 0; smallest eps = 4.79e-03 (theorem: S_N>0, eps>=0)
+C. controls. Same test, one weight negative (ghost), or not mirror images
+  non-mirror pairs with the wrong sign under plain Newton: 3024 of 4000
+  Stelle-type ghost, eps at d=0.5,1,3 (m2 d): [np.float64(-1.007), np.float64(-1.001), np.float64(-0.544)]
+  gauged B-L vector, 1.5 x gravity, eps: [np.float64(-1.479), np.float64(-1.381), np.float64(-0.635)]

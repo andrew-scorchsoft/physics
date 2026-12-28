@@ -1,0 +1,15 @@
+B= [[3, 2, 2], [2, 1, 2], [2, 2, 1]]  preserves form: True  eigenvalues [ 5.8284+0.j  0.1716+0.j -1.    +0.j]
+orbit of the link (1,0,0): [[1, 0, 0], [3, 2, 2], [17, 12, 12], [99, 70, 70]]
+D=2 future links with t<=T, T=1..12: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  D=2 side  4 points    16 least mean W(x,x) = 0.7318
+  D=2 side  8 points    64 least mean W(x,x) = 0.8047
+  D=2 side 16 points   256 least mean W(x,x) = 0.8619
+  D=2 side 32 points  1024 least mean W(x,x) = 0.8867
+  D=2 side 48 points  2304 least mean W(x,x) = 0.8962
+D=3 future links with t<=T, T=1..12: [5, 5, 9, 9, 17, 17, 17, 17, 25, 25, 25, 25]
+  D=3 side  3 points    27 least mean W(x,x) = 0.7497
+  D=3 side  5 points   125 least mean W(x,x) = 1.0238
+  D=3 side  7 points   343 least mean W(x,x) = 1.2197
+  D=3 side  9 points   729 least mean W(x,x) = 1.3986
+  D=3 side 11 points  1331 least mean W(x,x) = 1.5514
+  D=3 side 13 points  2197 least mean W(x,x) = 1.6814

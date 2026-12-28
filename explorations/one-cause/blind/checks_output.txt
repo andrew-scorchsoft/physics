@@ -1,0 +1,48 @@
+== 1. d=1 Poisson, fixed real kernel f=-m^2/(2rho): Monte Carlo v pole formula
+growth rate M* = 0.8142872219802992
+tau=2: mean +0.289+-0.007 (f J0 = +0.293);  E G^2 = 1.049+-0.015  pole 1.105  median 0.031
+tau=4: mean -0.181+-0.014 (f J0 = -0.169);  E G^2 = 3.798+-0.088  pole 3.738  median 0.868
+tau=6: mean +0.100+-0.027 (f J0 = +0.102);  E G^2 = 14.722+-0.385  pole 15.264  median 2.068
+tau=8: mean -0.041+-0.059 (f J0 = -0.054);  E G^2 = 68.481+-2.125  pole 66.826  median 7.691
+tau=10: mean +0.020+-0.124 (f J0 = +0.016);  E G^2 = 307.898+-11.042  pole 303.250  median 28.655
+== 2. d=1, bra and ket media share only a fraction q of points (average over the unshared points done exactly)
+q=1.0: M*=0.8143 tau=6: E[G_bra G_ket] = 15.95+-0.73   pole 15.26   (q=0 would be 0.01)
+q=1.0: M*=0.8143 tau=10: E[G_bra G_ket] = 278.9+-22   pole 303.3   (q=0 would be 0.00026)
+q=1.0: M*=0.8143 tau=16: E[G_bra G_ket] = 2.534e+04+-1.7e+03   pole 3.153e+04   (q=0 would be 0.004)
+q=0.5: M*=0.4178 tau=6: E[G_bra G_ket] = 1.12+-0.048   pole 1.133   (q=0 would be 0.01)
+q=0.5: M*=0.4178 tau=10: E[G_bra G_ket] = 4.299+-0.19   pole 4.52   (q=0 would be 0.00026)
+q=0.5: M*=0.4178 tau=16: E[G_bra G_ket] = 51.16+-4.2   pole 43.2   (q=0 would be 0.004)
+q=0.2: M*=0.1685 tau=6: E[G_bra G_ket] = 0.1617+-0.0058   pole 0.18   (q=0 would be 0.01)
+q=0.2: M*=0.1685 tau=10: E[G_bra G_ket] = 0.2461+-0.0092   pole 0.2612   (q=0 would be 0.00026)
+q=0.2: M*=0.1685 tau=16: E[G_bra G_ket] = 0.5247+-0.019   pole 0.5417   (q=0 would be 0.004)
+q=0.05: M*=0.0422 tau=6: E[G_bra G_ket] = 0.03007+-0.00096   pole 0.03615   (q=0 would be 0.01)
+q=0.05: M*=0.0422 tau=10: E[G_bra G_ket] = 0.02589+-0.00084   pole 0.03718   (q=0 would be 0.00026)
+q=0.05: M*=0.0422 tau=16: E[G_bra G_ket] = 0.03329+-0.00089   pole 0.03975   (q=0 would be 0.004)
+== 3. d=3 Poisson, zero-mean random-sign weights, variance g exp(-tau^2)
+M* = 0.7533340151408314
+tau=2: 0.01154+-0.00017   pole 0.01417  median 0.0103
+tau=3: 0.01877+-0.00021   pole 0.01933  median 0.0177
+tau=4: 0.02857+-0.00023   pole 0.02868  median 0.0273
+tau=5: 0.04566+-0.00067   pole 0.04529  median 0.0436
+tau=6: 0.07502+-0.00092   pole 0.07489  median 0.0744
+== 4. Weak-noise growth rate: root v closed form (I = int tau exp(-tau^2) = 1/2)
+d=1 g=0.3: root 5.3609e-02  formula 5.3461e-02
+d=1 g=0.15: root 1.9072e-03  formula 1.9072e-03
+d=1 g=0.08: root 5.5848e-06  formula 5.5848e-06
+d=2 g=0.01: root 3.0579e-02  formula 3.1416e-02
+d=2 g=0.0001: root 3.1407e-04  formula 3.1416e-04
+d=2 g=1e-06: root 3.1416e-06  formula 3.1416e-06
+d=3 g=0.01: root 2.4368e-01  formula 2.5066e-01
+d=3 g=0.0001: root 2.5050e-02  formula 2.5066e-02
+d=3 g=1e-06: root 2.5066e-03  formula 2.5066e-03
+== 5. Expanding de Sitter patch: threshold restored
+d=2 H=0.1: critical g=3.4688e-02; flat-space M*(gc)/H=0.9985, predicted 1.0000
+d=2 H=0.03: critical g=9.8042e-03; flat-space M*(gc)/H=0.9999, predicted 1.0000
+d=2 H=0.01: critical g=3.2113e-03; flat-space M*(gc)/H=1.0000, predicted 1.0000
+d=3 H=0.1: critical g=3.2528e-03; flat-space M*(gc)/H=1.4126, predicted 1.4142
+d=3 H=0.03: critical g=2.8734e-04; flat-space M*(gc)/H=1.4141, predicted 1.4142
+d=3 H=0.01: critical g=3.1845e-05; flat-space M*(gc)/H=1.4142, predicted 1.4142
+== 6. Quantum side: number made in finite time T, with top momentum Kmax
+d=1 T=10: number density for Kmax=1e2..1e5: ['4.72', '4.756', '4.759', '4.76']
+d=2 T=10: number density for Kmax=1e2..1e5: ['8.6', '13.18', '17.76', '22.34']
+d=3 T=10: number density for Kmax=1e2..1e5: ['62.01', '631.9', '6331', '6.332e+04']

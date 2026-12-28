@@ -1,0 +1,36 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 35\quad / \quad RESEARCH DRAFT}
+\vspace{8mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}The energy cost of a field receiver\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}When a fast packet can carry a qubit\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 28 December 2026\enspace $\cdot$\enspace AI-assisted research draft for specialist review\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+Can a local interaction transfer the state of one field to another while keeping the excitation energy of the vacuum bounded throughout? We study finitely many massive scalar fields in three spatial dimensions with smooth, compactly supported quadratic interactions in the fields, their momenta and first spatial gradients. We project the dynamics to momenta below $\Lambda$ and measure energy in the original free canonical variables. A fixed nonzero interaction costs at least a logarithm in time-integrated free energy, even if the initial state changes with the cutoff.
+
+We then allow the interaction itself to change with $\Lambda$. Only its strength, spacetime support and the free energy of the evolving vacuum are bounded uniformly. On every fixed momentum ball the change in the classical output rows is $O((\log\Lambda)^{-1/2})$ in Hilbert--Schmidt norm. The probe loses all information about any fixed finite code once the source is discarded. For a qubit encoded in the vacuum and a bandlimited two-particle state, the best improvement in half diamond error over a constant answer is of order $1/\log\Lambda$. The bound is uniform over pairs in a fixed band. For each fixed single-species pair, a tailored equal-mass probe attains this order by measurement and preparation. When the allowed incoming momentum grows, the conclusion changes at the scale $\sqrt{\log\Lambda}$. We give a coherent transfer at that scale and distinguish moving packets from boosts of a fixed packet.
+
+\take{\textbf{What drives the bound?} A receiver tuned to one incoming packet also acts on pairs of much larger momenta. Many disjoint frequency ranges carry information about the same local coupling. Bounding the energy in all of them limits how strongly the receiver can act on the packet.}
+
+\section{What is being priced?}
+Suppose two fields are mixed briefly and only the second field is retained. A rotation of two identical free fields everywhere in space can exchange them and preserve the vacuum. Localising that rotation makes the situation different. Even if the output is quiet when the pulse ends, the state during the pulse can have a large free energy. We ask what a receiver can learn under a ceiling on that intermediate quantity.
+
+The ceiling is a choice of physical accounting. We count excitations relative to the original free vacuum on each time slice. We do not identify that energy with switching work, with a renormalised interacting Hamiltonian or with particles escaping to infinity. The calculation takes place in flat spacetime. It gives no test of whether gravity transmits entanglement.
+\input{model}
+\input{shells}
+\input{fixed}
+\input{quantum}
+\input{example}
+\input{upper}
+\input{moving}
+\input{boost}
+\input{context}
+\end{document}

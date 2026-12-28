@@ -16,15 +16,17 @@ This shows what we've recorded for each paper, and what it still needs before it
 | Stage | Papers |
 | --- | --- |
 | 🟢 A person has checked it | 0 |
-| 🔵 AI checks done | 1 |
-| 🟠 AI checks incomplete | 38 |
+| 🔵 AI checks done | 3 |
+| 🟠 AI checks incomplete | 39 |
 | ⚫ Not for sharing | 6 |
 
 ## The papers
 
 | Paper | Stage | Search for earlier work | Results checked separately | Finished paper read | Checked by a person | Zenodo |
 | --- | --- | --- | --- | --- | --- | --- |
-| **[G10](PAPERS.md#g10)** The most compact stable star is made of the stiffest matter | 🔵 AI checks done | ✅ Full | ✅ All 1 | ✅ Final text | No | No |
+| **[G10](PAPERS.md#g10)** The most compact stable star is made of the stiffest matter | 🔵 AI checks done | ✅ Full | ✅ All 1 | ✅ Final text | No | [Working paper, v0.1](https://doi.org/10.5281/zenodo.25712953) |
+| **[G34](PAPERS.md#g34)** When self-gravity reduces absorption | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
+| **[G35](PAPERS.md#g35)** The energy cost of a field receiver | 🔵 AI checks done | ✅ Full | ✅ All 7 | ✅ Final text | No | No |
 | **[DS12](PAPERS.md#ds12)** Can entanglement link dark matter and dark energy? (v12) | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 2 | ⚪ Not recorded | No | No |
 | **[G01](PAPERS.md#g01)** Can entanglement recover gravity? | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
 | **[G02](PAPERS.md#g02)** The energy of a quantum signal and a gravitational wave | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
@@ -50,7 +52,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G22](PAPERS.md#g22)** Charged horizons with identical response | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | ⚪ Not recorded | No | No |
 | **[F01](PAPERS.md#f01)** The price of a conspiracy | 🟠 AI checks incomplete | 🟠 Light | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[F02](PAPERS.md#f02)** Independent settings cost at least half | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
-| **[G21](PAPERS.md#g21)** When a wave survives on a random spacetime | 🟠 AI checks incomplete | ✅ Full | 🟠 21 of 27 | ⚪ Not recorded | No | No |
+| **[G21](PAPERS.md#g21)** When a wave survives on a random spacetime | 🟠 AI checks incomplete | ✅ Full | 🟠 31 of 39 | ✅ Final text | No | No |
 | **[G23](PAPERS.md#g23)** A quiet vacuum or a relativistic average | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[G24](PAPERS.md#g24)** What can radial clocks, light and waves say about expansion? | 🟠 AI checks incomplete | 🟠 Light | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[G26](PAPERS.md#g26)** When can a growing black hole copy a cosmological event horizon? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 1 | ⚪ Not recorded | No | No |
@@ -60,9 +62,18 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F03](PAPERS.md#f03)** How much information must Bell settings share? | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | ⚪ Not recorded | No | No |
 | **[F04](PAPERS.md#f04)** When a larger Bell experiment tells us less | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[G31](PAPERS.md#g31)** Measuring the second null expansion from causal order | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
+| **[G33](PAPERS.md#g33)** An endless flat random web has no quiet state | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[F05](PAPERS.md#f05)** How precisely must one count to see a Bell violation? | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[F06](PAPERS.md#f06)** How much of a Bell experiment must be measured together? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
 | **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 10 | 🟠 Changed since | No | No |
+
+## What's on Zenodo, and why
+
+Each paper listed here has its own public entry. A working paper is out for anyone to read, but it isn't finished, peer reviewed or waiting on a journal.
+
+- **G10, working paper, version 0.1**, 2026-12-28, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). Its AI checks are done and Andrew said yes to it. It isn't more than a working paper because no person has checked the proof. It isn't under review at a journal.
+
+Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G34, G35. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
 
 ## What each one still needs
 
@@ -91,7 +102,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 - **G22:** a fresh agent to read the finished paper.
 - **F01:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **F02:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
-- **G21:** a separate check of R192, R201, R205, R225, R226, R244; a fresh agent to read the finished paper.
+- **G21:** a separate check of R192, R201, R205, R225, R226, R244, R255, R280.
 - **G23:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **G24:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **G26:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
@@ -101,6 +112,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 - **F03:** a fresh agent to read the finished paper.
 - **F04:** a fresh agent to read the finished paper.
 - **G31:** a fresh agent to read the finished paper.
+- **G33:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **F05:** a fresh agent to read the finished paper.
 - **F06:** a fresh read of the changes made since the last read.
 - **G32:** a separate check of R271, R273, R275, R293; a fresh read of the changes made since the last read.

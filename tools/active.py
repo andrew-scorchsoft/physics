@@ -57,5 +57,16 @@ for t, ref in rows:
     for c in new[-3:][::-1]: print("    commit:", git("log", "-1", "--format=%s", c))
     print("    touches:", ", ".join(places[:8]) + (f" and {len(places) - 8} more" if len(places) > 8 else ""))
 if not live: print("  none")
+
+# Where the effort went, so we notice if one narrow line takes over. A commit counts once for each line it touches.
+effort, seen = {}, set()
+for l in git("log", "--remotes=origin", "--no-merges", f"--since={DAYS * 24:g} hours ago", "--name-only", "--format=tformat:@", "--", "explorations", "papers/*/*/*", need=False).splitlines():
+    if l == "@": seen = set(); continue
+    parts = l.split("/")
+    line = "/".join(parts[1:2] if parts[0] == "explorations" else parts[2:3])
+    if len(parts) < 3 or line in seen: continue
+    seen.add(line); effort[line] = effort.get(line, 0) + 1
+print(f"\nWhere the last {DAYS:g} days of commits went:", ", ".join(f"{k} {n}" for k, n in sorted(effort.items(), key=lambda x: -x[1])[:10]))
+print("  Is the balance right? See 'Balancing big questions and small steps' in CLAUDE.md")
 print("\nNext free numbers, counting every branch above:", ", ".join(f"{k}{n + 1:02d}" for k, n in sorted(top.items())))
 if old: print(f"\n{old} older unmerged branch{'es' if old > 1 else ''} not shown. To see them: python tools/active.py 60")

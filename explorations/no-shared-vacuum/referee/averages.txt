@@ -1,0 +1,49 @@
+D=3 M=5: not spacelike AA 6.0e-06 AB 6.0e-04 BB 9.7e-04
+   sign sin(log L)            AA +0.3632 AB +0.3897 BB +0.4111  AA+BB-2AB -0.0051
+   sign sin(7 log L)          AA +0.0011 AB +0.0015 BB -0.0002  AA+BB-2AB -0.0020
+   random steps, width 0.05   AA +0.0396 AB +0.0295 BB +0.0199  AA+BB-2AB +0.0005
+   log L > median-ish 1.45M   AA +0.3936 AB +0.4190 BB +0.4438  AA+BB-2AB -0.0007
+D=3 M=20: not spacelike AA 0.0e+00 AB 0.0e+00 BB 0.0e+00
+   sign sin(log L)            AA -0.0331 AB -0.0330 BB -0.0337  AA+BB-2AB -0.0008
+   sign sin(7 log L)          AA +0.0007 AB +0.0007 BB +0.0007  AA+BB-2AB -0.0000
+   random steps, width 0.05   AA -0.1169 AB -0.1155 BB -0.1148  AA+BB-2AB -0.0008
+   log L > median-ish 1.45M   AA +0.5300 AB +0.5377 BB +0.5447  AA+BB-2AB -0.0008
+D=3 M=80: not spacelike AA 0.0e+00 AB 0.0e+00 BB 0.0e+00
+   sign sin(log L)            AA +0.0003 AB +0.0002 BB +0.0006  AA+BB-2AB +0.0005
+   sign sin(7 log L)          AA +0.0000 AB -0.0004 BB +0.0002  AA+BB-2AB +0.0010
+   random steps, width 0.05   AA -0.0003 AB -0.0003 BB -0.0004  AA+BB-2AB -0.0001
+   log L > median-ish 1.45M   AA +0.5789 AB +0.5807 BB +0.5830  AA+BB-2AB +0.0005
+D=3 M=170: not spacelike AA 0.0e+00 AB 0.0e+00 BB 0.0e+00
+   sign sin(log L)            AA +0.0007 AB -0.0003 BB -0.0005  AA+BB-2AB +0.0007
+   sign sin(7 log L)          AA -0.0004 AB +0.0002 BB -0.0003  AA+BB-2AB -0.0011
+   random steps, width 0.05   AA +0.0228 AB +0.0226 BB +0.0225  AA+BB-2AB +0.0002
+   log L > median-ish 1.45M   AA +0.5877 AB +0.5882 BB +0.5890  AA+BB-2AB +0.0003
+D=4 M=5: not spacelike AA 0.0e+00 AB 2.8e-06 BB 6.2e-06
+   sign sin(log L)            AA +0.4467 AB +0.4756 BB +0.4996  AA+BB-2AB -0.0049
+   sign sin(7 log L)          AA +0.0012 AB +0.0006 BB +0.0002  AA+BB-2AB +0.0003
+   random steps, width 0.05   AA +0.0238 AB +0.0110 BB -0.0002  AA+BB-2AB +0.0016
+   log L > median-ish 1.45M   AA +0.4212 AB +0.4498 BB +0.4768  AA+BB-2AB -0.0015
+D=4 M=20: not spacelike AA 0.0e+00 AB 0.0e+00 BB 0.0e+00
+   sign sin(log L)            AA -0.0381 AB -0.0403 BB -0.0390  AA+BB-2AB +0.0035
+   sign sin(7 log L)          AA +0.0008 AB -0.0004 BB +0.0010  AA+BB-2AB +0.0027
+   random steps, width 0.05   AA -0.1173 AB -0.1158 BB -0.1140  AA+BB-2AB +0.0004
+   log L > median-ish 1.45M   AA +0.5475 AB +0.5550 BB +0.5621  AA+BB-2AB -0.0004
+D=4 M=80: not spacelike AA 0.0e+00 AB 0.0e+00 BB 0.0e+00
+   sign sin(log L)            AA +0.0003 AB +0.0006 BB +0.0010  AA+BB-2AB +0.0001
+   sign sin(7 log L)          AA +0.0004 AB -0.0004 BB -0.0009  AA+BB-2AB +0.0003
+   random steps, width 0.05   AA +0.0003 AB -0.0005 BB -0.0002  AA+BB-2AB +0.0011
+   log L > median-ish 1.45M   AA +0.5832 AB +0.5854 BB +0.5870  AA+BB-2AB -0.0005
+D=4 M=170: not spacelike AA 0.0e+00 AB 0.0e+00 BB 0.0e+00
+   sign sin(log L)            AA -0.0010 AB -0.0002 BB -0.0005  AA+BB-2AB -0.0011
+   sign sin(7 log L)          AA -0.0003 AB +0.0009 BB +0.0005  AA+BB-2AB -0.0016
+   random steps, width 0.05   AA +0.0234 AB +0.0226 BB +0.0230  AA+BB-2AB +0.0012
+   log L > median-ish 1.45M   AA +0.5898 AB +0.5901 BB +0.5912  AA+BB-2AB +0.0008
+binned total variation between laws of log L (noise floor in brackets)
+  D=3 M=5: AA/AB 0.0259  AB/BB 0.0261  AA/BB 0.0518  [0.0022]  M*TV(AA,BB) 0.26
+  D=3 M=20: AA/AB 0.0080  AB/BB 0.0085  AA/BB 0.0160  [0.0039]  M*TV(AA,BB) 0.32
+  D=3 M=80: AA/AB 0.0078  AB/BB 0.0076  AA/BB 0.0083  [0.0076]  M*TV(AA,BB) 0.66
+  D=3 M=170: AA/AB 0.0114  AB/BB 0.0113  AA/BB 0.0111  [0.0113]  M*TV(AA,BB) 1.89
+  D=4 M=5: AA/AB 0.0287  AB/BB 0.0277  AA/BB 0.0564  [0.0024]  M*TV(AA,BB) 0.28
+  D=4 M=20: AA/AB 0.0084  AB/BB 0.0083  AA/BB 0.0162  [0.0040]  M*TV(AA,BB) 0.32
+  D=4 M=80: AA/AB 0.0078  AB/BB 0.0075  AA/BB 0.0083  [0.0079]  M*TV(AA,BB) 0.66
+  D=4 M=170: AA/AB 0.0111  AB/BB 0.0113  AA/BB 0.0110  [0.0111]  M*TV(AA,BB) 1.88

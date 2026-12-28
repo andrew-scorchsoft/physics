@@ -210,7 +210,7 @@ Two measurements limit both the size of a horizon and how much of its energy is 
 
 In a family of black hole models, stability forces chaos to spread faster than sound.
 
-**Verdict:** Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature.
+**Verdict:** A proof with an exact limit, for idealised uncharged models. It isn't a law of nature.
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R19](RESULTS.md#r19), [R20](RESULTS.md#r20)
@@ -231,7 +231,9 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Builds on:** [G07](PAPERS.md#g07)
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **What it leaves open:** The exact limit was proved only when the squared speed of sound is capped at a third of light's. The later paper G10 deals with the other caps. Stars whose matter changes form slowly, stars that spin, and stars with magnetic fields or solid crusts are still open.
-- **AI used:** Claude
+- **AI used:** Claude and, it seems, OpenAI Codex
+  - Claude: the proof, programs, paper and version 2
+  - OpenAI Codex: it seems, one round of fixes to the computer check's boxes, barrier slope and surface margin (commit fc541f7c). The commit names no AI, but its branch was called codex/gravity-08-verify-section-4
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
 
 <a id="g09"></a>
@@ -256,13 +258,16 @@ Can two charged horizons obey the same analytic laws and give the same readings,
 
 Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star.
 
-**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes.
+**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No person has checked ours. It assumes no rotation and fast phase changes.
 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
 - **What it leaves open:** The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open.
-- **AI used:** Claude
-- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found.
+- **On Zenodo:** working paper, version 0.1, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). [Why that level](READINESS.md)
+- **AI used:** Claude, OpenAI's models or both. Andrew was using both, and we can't say for certain whether one or both worked on it
+  - Claude: signed the saved changes to the proof, both programs, the paper and its reviews
+  - OpenAI: in heavy use over the same days, but any part it had in this paper wasn't recorded. Its Codex seems to have fixed part of G08, which this builds on
+- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. On 28 December 2026 another read the whole paper again and compared it with its main sources, and four more read the wording changes that followed. No fatal errors found. No person has checked the proof.
 
 <a id="g11"></a>
 ## G11 · How tightly can a gas cloud be packed?
@@ -291,7 +296,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46), [D139](DIRECTIONS.md#d139)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -465,18 +470,19 @@ What Bell tests lose when the two sides choose their settings independently, and
 <a id="g21"></a>
 ## G21 · When a wave survives on a random spacetime
 
-🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
 
 For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three.
 
 **Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
 
 - **Builds on:** [G13](PAPERS.md#g13)
-- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
-- **What it leaves open:** Where does the first cube crossing occur? What contrast survives pixelation and calibrated noise? Can a second geometry separate time profiles with matching statistics? How do finite rotation gains evolve towards the transition?
-- **Questions it raised:** [D102](DIRECTIONS.md#d102), [D103](DIRECTIONS.md#d103)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281), [R316](RESULTS.md#r316), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
+- **What it leaves open:** Where does the first cube crossing occur? Can the third covariance correction separate the matched histories? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
+- **Questions it raised:** [D133](DIRECTIONS.md#d133), [D134](DIRECTIONS.md#d134)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
-- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs.
+  - OpenAI Codex: Worked on the joint covariance and duration proofs, the finite design and the version 11 manuscript. Separate agents checked the proofs, example and final text.
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class. A fresh reader checked the manuscript against the new proofs. The paper has no independent human review.
 
 <a id="g23"></a>
 ## G23 · A quiet vacuum or a relativistic average
@@ -544,7 +550,6 @@ Long waves mostly bounce off a black hole. How little of a pulse can it get away
 
 - **Results:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215), [R232](RESULTS.md#r232)
 - **What it leaves open:** Does self-gravity ever lower the absorbed fraction of a particular finished pulse? What changes at a prescribed positive energy? How do charge and a cosmological constant change the constants?
-- **Questions it raised:** [D92](DIRECTIONS.md#d92)
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review for version 1. Claude review agents and rewrite for version 2
 - **Checks so far:** A fresh AI referee rederived every step of version 2, found no error in the theorems and asked for wording fixes, which were made. Two earlier AI readers derived the constants from the question alone. Several separate codes agree on the values tested. Two pages of standard existence argument were followed but not rewritten.
 
@@ -639,6 +644,19 @@ Do relations between the successors of a marked point reveal whether a second li
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
 
+<a id="g33"></a>
+## G33 · An endless flat random web has no quiet state
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-33/endless-web-no-quiet-state.pdf) · [Source and files](papers/gravity/gravity-33)
+
+If spacetime is a random web of points that obeys relativity, can empty space on it be quiet?
+
+**Verdict:** Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe.
+
+- **What it leaves open:** Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?
+- **AI used:** Claude, with parallel agents for proofs, searches, simulations and checks
+- **Checks so far:** A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it.
+
 <a id="f05"></a>
 ## F05 · How precisely must one count to see a Bell violation?
 
@@ -683,3 +701,33 @@ A charged particle can stop an unhidden singularity from forming in a box-like u
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
 - **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
+
+<a id="g34"></a>
+## G34 · When self-gravity reduces absorption
+
+🟢 Current · 2026-12-28 · [PDF](explorations/horizon-information/tests/short-pulses.pdf) · [Source and files](explorations/horizon-information/tests)
+
+If the incoming wave also gravitates, does a black hole always absorb a larger fraction of it?
+
+**Verdict:** No. Short spherical scalar pulses give both strict orderings at identical input. A known mass-weighted moment controls the leading energy that escapes. The absolute difference tends to zero.
+
+- **Builds on:** [G27](PAPERS.md#g27), [G29](PAPERS.md#g29)
+- **Results:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **What it leaves open:** Can we certify the universal coefficient and quantify the effect at moderate duration? What is the next term at cancellation?
+- **AI used:** OpenAI Codex with parallel AI calculations and adversarial checks
+- **Checks so far:** Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review.
+
+<a id="g35"></a>
+## G35 · The energy cost of a field receiver
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-35/energy-cost-of-a-field-receiver.pdf) · [Source and files](papers/gravity/gravity-35)
+
+How fast must a pair of particles move to carry a qubit through a weak interaction that keeps the energy of empty space bounded while the receiver is on?
+
+**Verdict:** Within a sharply regulated quadratic scalar field model in three spatial dimensions, the threshold momentum grows as the square root of the logarithm of the cutoff. Below it even a joint readout loses its advantage. At a sufficiently large multiple, specially chosen moving packets transfer coherently with vanishing error. They carry growing incident energy. No gravitational measurement follows.
+
+- **Results:** [R332](RESULTS.md#r332), [R333](RESULTS.md#r333), [R341](RESULTS.md#r341), [R342](RESULTS.md#r342), [R350](RESULTS.md#r350), [R351](RESULTS.md#r351), [R352](RESULTS.md#r352)
+- **What it leaves open:** Does the threshold survive smooth regulation? Can a single fixed rest packet and apparatus reach vanishing error along a boost sequence? What is the cost when the control and its transport are included?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Developed the fixed and moving band estimates, examples and boost argument, ran counterexample tests, searched the literature and wrote the manuscript. Separate agents derived and reviewed the arguments and read the revised PDF.
+- **Checks so far:** Independent covariance and shell arguments, two constructions at the moving threshold, separate checks of the quantum readout and true boosts, and manuscript review repeated on the revised PDF. No external specialist or formal verification.

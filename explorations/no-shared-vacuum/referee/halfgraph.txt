@@ -1,0 +1,8 @@
+n=4: tr|iD|/(2|S|) = 0.6330  formula 0.6330  lower bound ln(2n+1)/2pi = 0.3497
+n=16: tr|iD|/(2|S|) = 0.8142  formula 0.8142  lower bound ln(2n+1)/2pi = 0.5565
+n=64: tr|iD|/(2|S|) = 1.0201  formula 1.0201  lower bound ln(2n+1)/2pi = 0.7735
+n=256: tr|iD|/(2|S|) = 1.2357  formula 1.2357  lower bound ln(2n+1)/2pi = 0.9932
+Link rule on sprinkled causal diamonds: least possible mean W(x,x) (Sorkin-Johnston reaches it)
+  D=2   125: 1.007  250: 1.117  500: 1.197  1000: 1.281  2000: 1.376
+  D=3   125: 1.153  250: 1.422  500: 1.728  1000: 2.037  2000: 2.435
+  D=4   125: 0.899  250: 1.176  500: 1.537  1000: 1.972  2000: 2.520

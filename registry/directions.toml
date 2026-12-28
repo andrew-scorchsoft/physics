@@ -435,7 +435,7 @@ was = "T11-107"   # its number on the retired list
 [[direction]]
 id = "D24"
 title = "Does a redshift fault hide part of gravity's pull on light in galaxy clusters?"
-status = "idea"
+status = "parked"
 importance = 3
 tractable = 3
 checkable = 4
@@ -443,8 +443,8 @@ data = 5
 novel = 3
 fit = 4
 question = "Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars?"
-why = "The signal is about 10 km/s, and the error is 10 to 20 km/s for exactly the kind of galaxy that sits at a cluster's centre. These measurements are used to test Einstein's gravity against rivals. If the correction is large, the published agreement was partly luck and the tests need redoing."
-first = "Build a correction from star age and star speed using galaxies that have both old Sloan and newer MaNGA or DESI redshifts. Freeze it, then repeat one published stacking with and without it."
+why = "The published signal is about 8 to 11 km/s. Correcting for star age should move it by about 3 to 6 km/s, because most other cluster galaxies are old too and much of the error cancels. That would make the 2011 measurement larger. These measurements are used to test Einstein's gravity against rivals."
+first = "Check whether Sloan release 7 has the fault. The 2011 paper (1109.6571) used it, and its redshifts came from different software. Then freeze the prediction in explorations/look-sideways/real-world/REPORT.md and compare Sloan with DESI for the same cluster galaxies."
 kill = "The published samples mostly use newer redshifts without the error, or the correction moves the result by less than 3 km/s."
 from = ["A03", "P05"]
 notes = "explorations/data-anomalies"
@@ -452,6 +452,8 @@ spark = "explorations/data-anomalies/galaxies/README.md, section 2: old Sloan re
 closest = "arXiv 1410.5262 (read) measures -11 km/s and suspects the spectrum-fitting step of a bias of a few km/s between data releases, but doesn't tie it to star age. arXiv 2206.05313 (parts read) tests cluster choices, not this. arXiv 2505.01710 (parts read) finds redshift offsets between two surveys that come from the reference spectra."
 searched = "27 December 2026, a light search. The web and arXiv for cluster gravitational redshift with Sloan, DESI, template and star-population errors, including 2603.25339 and 2612.15641 (parts read). No correction for star age found."
 was = "T13-103"   # its number on the retired list
+outcome = "Release 7 has the fault. Against DESI, cluster centres and their neighbours shift by -6.5 +/- 1.65 km/s, as the galaxies' ages predict, but the error missed our own limit, so P16 is no result. The 2017 BOSS paper is cleared of the fault (P17)."
+verdict = "Parked. Even a clean measurement couldn't correct the 2011 number, because the paper doesn't say which list of Sloan redshifts it used, and the two lists move it in opposite directions. Finding that out would bring us back, as would a bigger DESI release."
 
 [[direction]]
 id = "D25"
@@ -1637,16 +1639,18 @@ verdict = "PROVED subject to the earlier G21 estimates. Population covariances w
 [[direction]]
 id = "D92"
 title = "Does self-gravity ever lower the share of a pulse that a black hole absorbs?"
-status = "idea"
+status = "done"
 question = "Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?"
 why = "R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field."
 first = "Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof."
 kill = "One finished pulse whose final absorbed fraction falls as its strength rises, confirmed in two codes."
 from = ["G27", "R212", "R215"]
-notes = "explorations/horizon-information/independent-review/editorial/SENIOR.md"
+notes = "explorations/horizon-information/tests/short.md"
 spark = "In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption."
 closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse."
 searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."
+outcome = "Gravity 34. Both strict orderings occur. The final d³ coefficient follows from one linear problem. See tests/limit.md and flux.md."
+verdict = "FALSE for the proposed universal lower bound. PROVED counterexamples for smooth spherical short pulses. The optimum bounds in G29 stand."
 
 [[direction]]
 id = "D93"
@@ -1715,7 +1719,7 @@ verdict = "Done for the ideal matched cloud, with a subband and a directional re
 [[direction]]
 id = "D102"
 title = "What contrast can a pixelated receiver detect at a calibrated noise level?"
-status = "next"
+status = "done"
 question = "With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?"
 why = "First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes."
 first = "Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver."
@@ -1723,13 +1727,15 @@ kill = "If the coupled Gaussian bound excludes 55%, report that exclusion for th
 from = ["G21", "R244"]
 spark = "The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096."
 closest = "R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing."
-notes = "explorations/detector-threshold/FINITE90.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR102.md for finite readout, calibration and compression, including a follow-up after replication."
+notes = "explorations/detector-threshold/PIXELS102.md"
+outcome = "R255. At 50% contrast a one-bit rule beat chance. At 75% the primary rule did not establish 55%. At 90% the 4 by 4 and 8 by 8 doubling comparisons cleared 55% twice at a 1% noise budget."
+verdict = "NUMERICAL. The lower contrasts were detectable but missed the materiality criterion. No minimum contrast established. Noise and quantisation scales are illustrative."
 
 [[direction]]
 id = "D103"
 title = "Can a second window geometry distinguish changes at different times with the same three statistics?"
-status = "idea"
+status = "done"
 question = "Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?"
 why = "This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply."
 first = "Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting."
@@ -1737,8 +1743,10 @@ kill = "Discard any geometry that samples the perturbation at either end. If the
 from = ["G21", "R245", "R246", "R247"]
 spark = "Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry."
 closest = "R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof."
-notes = "explorations/detector-threshold/MOMENTS91.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md on restricted projections, time moments, propagation and ambiguity."
+notes = "explorations/detector-threshold/TURN103.md"
+outcome = "R256–258. Every straight full-support line average misses the distinction. A quarter turn separates the Figure 6 pair in the first covariance correction. Two separations suffice for the centred axial family. A different pair survives all separate views through this order."
+verdict = "PROVED subject to the G21 estimates. Fixed spatial polynomial and smooth gains, each view separately. AI checks only. No guarantee of finite sample stability."
 
 [[direction]]
 id = "D99"
@@ -1803,30 +1811,34 @@ searched = "27 December 2026. See d100/MODULAR-SEARCH.md on recent interval, mod
 [[direction]]
 id = "D117"
 title = "Can a causal three-dimensional receiver keep energy bounded while collecting a pair?"
-status = "idea"
+status = "parked"
 question = "Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?"
 why = "An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices."
 first = "Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff."
 kill = "A known finite-energy implementation or a general lower bound preventing every coupling in the specified class."
 from = ["D100", "R283", "R284"]
-notes = "explorations/joining-up/d100/FINAL-SEARCH.md"
+notes = "explorations/joining-up/d117"
 spark = "The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced."
 closest = "Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved."
-searched = "27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector collection and alternative couplings."
+searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md, FINAL-SEARCH.md and EXTRA-SEARCH.md."
+outcome = "R331–R335. Smooth compact quadratic contacts fail the free-energy test. Spatially controlled rapid modulation loses fixed-code information. Ideal commuting ports can collect the pair if their machinery is free."
+verdict = "Parked at the microscopic receiver. The quadratic obstruction merits a focused note. The conditional circuits do not establish a physical implementation or a gravitational radiation measurement."
 
 [[direction]]
 id = "D118"
 title = "How much fringe can one angular mode recover with a fractional power of the radiation modes?"
-status = "idea"
+status = "done"
 question = "In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover?"
 why = "The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent."
 first = "Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality."
 kill = "The existing ensemble optimisation yields the limiting fraction explicitly, or sequences with the same exponent give different limiting fractions for the same packet."
 from = ["D101", "R286", "R287"]
-notes = "explorations/joining-up/d101/FINAL-SEARCH.md"
+notes = "explorations/joining-up/d118"
 spark = "BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target."
-closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open."
-searched = "27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures."
+closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. The angular localisation and optimisation over growing mode spaces are separate steps."
+searched = "28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for Gaussian optimisation, soft radiation, erasure and aperture comparisons."
+outcome = "R319–R321. The optimal full-sky rank-one limiting fraction is 4α/(1+√α)² for 0≤α≤1. One hemisphere halves the effective exponent. For opposite caps with 0<w<1 rank three suffices to reach w at large finite a with enough modes."
+verdict = "Done within the ideal matched cloud. Worth assessing with D94 and D101. No finite-time receiver or unassisted gravity conclusion. AI checks only."
 
 [[direction]]
 id = "D107"
@@ -1845,16 +1857,18 @@ searched = "27 December 2026. See observers/detprior.md and lastprior.md."
 [[direction]]
 id = "D108"
 title = "How many events resolve the second expansion?"
-status = "idea"
+status = "done"
 question = "Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?"
 why = "The counts exist in simulation code. Large weights could make sign recovery impractical."
 first = "Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale."
 kill = "Check for sign-indistinguishable laws or an irreducible bias before extrapolating."
 from = ["R262"]
-notes = "explorations/horizon-information/observers/geometry.md"
+notes = "explorations/horizon-information/tests/lower.md"
 spark = "The mixed response is nonzero but one coefficient exceeds 270."
 closest = "The single-sprinkling candidate treats ordinary counts. Eichhorn et al. 2605.06813 study a two-dimensional ladder model."
 searched = "27 December 2026. See observers/orderprior.md and orderfinal.md."
+outcome = "Gravity 31 supplement. Sharp error rate on fully marked spherical slabs, finite lower bounds, plus sharp past-window cost to query every label."
+verdict = "PARTIAL. Independent erasure still leaves a gap. No calibrated count for a given detector. See D136."
 
 [[direction]]
 id = "D109"
@@ -1869,6 +1883,112 @@ notes = "explorations/horizon-information/observers/signed.md"
 spark = "The optimiser in the full test probes slopes on the scale of the readings."
 closest = "Fliss and Rolph 2610.38713 discuss smearing and spectral comparisons."
 searched = "27 December 2026. See observers/signprior.md and lastprior.md."
+
+[[direction]]
+id = "D121"
+title = "Is one cause behind the noise on random spacetimes and the glow of classical gravity?"
+status = "dropped"
+question = "Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape?"
+why = "People who build discrete spacetimes and people who build non-quantum gravity seem to hit the same wall. One theorem with a full list of ways out would tell both what to give up, and let each borrow the other's repairs."
+first = "Full search for the general statement. Then give one agent only the question, and another the job of breaking the link."
+kill = "It's already published in general form. Or the only shared part is one line (an even spread over all boosts is infinite) and it predicts nothing that the two separate proofs don't. Or a repair that works in one setting has no meaning in the other."
+from = ["R100", "R164", "R219"]
+closest = "Bombelli, Henson and Sorkin (gr-qc/0605006, Theorem 1) prove the shared lemma for random points. Myrvold (1709.03219, eq. 11) uses it for collapse models. Perez and Sudarsky (2205.08469, p. 40) and Piccione (2610.10980) put the two settings side by side."
+searched = "27 December 2026, a full search by a separate agent. INSPIRE, arXiv, Zenodo, GitHub and the web, plus the citation lists of 20 papers. No single theorem or shared list of ways out found, but the shared cause is known."
+outcome = "Three agents agree: what the two share is one known line, that nothing finite can be spread evenly over all boosts. The noise can grow with no boosts at all, and the ways out don't match."
+verdict = "Killed. All three kill conditions were met, in whole or in part. It gave us a wording fix and a missing credit for Gravity 13, and a missing credit for Gravity 23."
+notes = "explorations/one-cause/README.md"
+spark = "G13's proof says 'There's always room': the steps of a given length fill a surface of infinite volume, one point for each boost. G23's says that a relativistic average sets the same least noise at every boost, and there's no top boost. Neither paper mentions the other."
+
+[[direction]]
+id = "D125"
+title = "Does empty space light up on a spacetime made of random points?"
+status = "dropped"
+question = "On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice?"
+why = "Random points are the best-known way to make spacetime grainy without breaking relativity. If empty space on them glows, people building interacting fields there must change the rules. If it stays dark, we'd learn which ingredient keeps it dark."
+first = "A full search, a calculation by an agent who isn't told our answer, and an agent whose job is to show the particles aren't real."
+kill = "Someone has the rate already. Or it comes from switching on and off, is only a change of description, or happens on a regular lattice too. Thresholds are frozen in the notes."
+from = ["R100", "R101", "R166"]
+notes = "explorations/points-glow/README.md"
+spark = "Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run."
+closest = "Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings."
+searched = "27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points."
+outcome = "With the published rules, the chance per volume of leaving the vacuum grows without limit at lowest order. But a regular lattice does the same, so it isn't about randomness or relativity. The growth is already in the field before anything interacts. What randomness adds is steady shot noise."
+verdict = "Dropped by our own fourth test. It led to D143, which asks whether a relativistic web can have a finite vacuum at all."
+
+[[direction]]
+id = "D143"
+title = "Can a relativistic web of points have a quiet quantum vacuum?"
+status = "done"
+question = "Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet?"
+why = "The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum."
+first = "Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work."
+kill = "It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions."
+from = ["R100"]
+notes = "explorations/no-shared-vacuum/README.md"
+spark = "The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps."
+closest = "Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time."
+searched = "27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened."
+outcome = "In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand."
+verdict = "Holds, and worth a paper. It doesn't meet the bar: it matters to people who study causal sets, and it doesn't rule their approach out. Two questions carry on: D131 (sending waves) and D132 (can the web pick its own vacuum?)."
+
+[[direction]]
+id = "D130"
+title = "Do negative-energy bubbles of nothing always bounce?"
+status = "idea"
+question = "Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity?"
+why = "It can't become a black string, so if one did collapse, nothing would hide the singularity. That would be a clean failure of cosmic censorship in smooth empty space. A proof that they bounce would close off a place people have looked for one."
+first = "Look for a quantity that stops the bubble's radius reaching zero while the energy is negative. Or push the search towards zero energy, where the shrinking was still getting deeper."
+kill = "An earlier proof, or a run with negative energy that reaches zero radius and holds up on finer grids and in a second code."
+from = ["R305", "R306", "R307"]
+notes = "explorations/shrinking-bubbles/NOTE.md"
+spark = "All 2,670 or so of our negative-energy runs bounced, even the ones chosen to shrink furthest, and we have a proof only that they can't form a black string."
+closest = "Sarbach and Lehner (hep-th/0308116) saw charged ones bounce in simulations. Copsey and Mann (0803.3801) argue that collapse seems unlikely in a related setting, without a proof."
+searched = "27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, as part of the bubble search. We found no proof and no counterexample."
+
+[[direction]]
+id = "D131"
+title = "Is there a rule for waves on a random web that works in an expanding universe?"
+status = "done"
+question = "In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?"
+why = "Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. Hamilton (zenodo.23851814) shows that reweighting pairs by how many points lie between them can't fix it. The other published route, which steps a wave forward point by point, has the right average for short waves in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100)."
+first = "Chains of points inside thin intervals that hold many points do carry the missing factor, on paper. Build a rule from them and sprinkle it. See section (e) of explorations/no-shared-vacuum/blind-signal/REPORT.md. A rough version gives 0.990 of the right strength from redshift 1, against 0.926 for plain links, but it needs a great many points."
+kill = "A published rule that already does this, or a proof that no quantity on the web near a link can see the factor. Counts of points between the pair are already ruled out, and so are corrections that use only the web near the two ends. A chain rule dies if its noise has to grow faster than the plain rule's."
+from = ["R312", "R100", "R309"]
+notes = "explorations/web-waves/README.md"
+outcome = "Partly. A rule that also reads how the points in between are ordered gives the right light-cone strength in flat and de Sitter space, and is off by 0.22% at redshift 1 and 2.75% at redshift 2 on a dense enough web (R336). But it uses seven fixed numbers where we'd allowed two, it's about 3 to 30 times noisier, and it has no tail inside the light cone. No fixed rule with weights of finite sum can be right even at first order in curvature for every tide (R337), though one can be as accurate as you like over a chosen range (R338)."
+verdict = "A small step for causal set theorists, and a clear limit on what such rules can do. It failed one of our own tests as written. Not a breakthrough. No specialist has checked it."
+spark = "While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour."
+closest = "Hamilton (zenodo.23851814), section 8, shows the mismatch in general and rules out the simplest fixes. Boguna and Krioukov (2506.18745) build a wave operator from distances on the web, shown to work in flat space."
+searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No corrected link rule found."
+
+[[direction]]
+id = "D132"
+title = "In an expanding universe, can a random web pick its own quiet vacuum?"
+status = "idea"
+question = "We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?"
+why = "The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe."
+first = "Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong."
+kill = "At high density the state differs from the usual vacuum by a fixed amount whatever a does, or a published paper has a state like this."
+from = ["R310", "R315"]
+notes = "explorations/no-shared-vacuum/quiet-vacuum/REPORT.md"
+spark = "With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall."
+closest = "Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch."
+searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found."
+
+[[direction]]
+id = "D142"
+title = "On a random web, must a wave rule that's exactly right also be hopelessly noisy?"
+status = "idea"
+question = "Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise?"
+why = "If it can, a web of points can carry waves through curved spacetime with a known price in noise. If it can't, exact waves and quiet webs exclude each other, which would limit any theory of fields on causal sets."
+first = "The no-go in R337 needs weights with a finite sum. An unchecked construction (Theorem 3 in the notes) gets round it with weights that die away slowly. Check it, then work out its scatter in flat space, or find a lower bound on the scatter of any exact rule from the noise needed to see a thin sheet of matter near one end."
+kill = "A published trade-off of this kind, or a short argument that the noise is always finite or always infinite."
+from = ["R337", "R338"]
+notes = "explorations/web-waves/checks/check-2.md"
+spark = "The agent checking our no-go tried to weaken its condition and found that it breaks: just past it, one fixed rule is exactly right."
+closest = "Pellegrin (zenodo.23632256) shows how weakly short chains sense the start of a wave. Fathi (zenodo.23678840) bounds how fast a web's order reveals an expansion history. Neither has a response or its noise."
+searched = "28 December 2026: explorations/web-waves/PRIOR-WORK.md and section 4 of the notes. arXiv, INSPIRE, Zenodo, GitHub and the web. No earlier example found."
 
 [[direction]]
 id = "D119"
@@ -2023,3 +2143,277 @@ searched = "27 December 2026. The full search in explorations/charge-limit/why-c
 helps = [
   { id = "Q0976", how = "narrows", why = "It asks why the two limits agree so closely. This would calculate the difference." },
 ]
+
+[[direction]]
+id = "D137"
+title = "Can a non-Gaussian measurement beat homodyne with two angular modes?"
+status = "idea"
+question = "For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1?"
+why = "Knowing when a second comparison changes the best radiation measurement would guide designs for restricted quantum erasure."
+first = "On the local plane compare the two largest conditional eigenvalues after homodyne with non-Gaussian momentum seeds. For the cap boundary compare the leading interior loss with the exterior gain for packets concentrated inside."
+kill = "A general Gaussian extremality theorem already gives the sum of the two leading Schmidt weights in the relevant ensembles."
+from = ["D118", "R319", "R321"]
+notes = "explorations/joining-up/d118/README.md"
+spark = "The rank-one proofs use the largest eigenvalue. The exact cap construction spends one extra dimension for each of two derivatives."
+closest = "Gao and Adesso 2611.33955 (S52) give the ensemble objective. Theorem 1 controls individual Rényi orders."
+searched = "28 December 2026. See d118/FINAL-SEARCH.md for rank two, dilution and angular recovery."
+
+[[direction]]
+id = "D135"
+title = "How large can the extra reflection be?"
+status = "done"
+question = "Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?"
+why = "The asymptotic comparison leaves open whether the effect ever competes with ordinary numerical errors."
+first = "Enclose the unit linear problem at a finite time and bound the remaining influx by the corrected ray mass. Optimise pulse shape at fixed energy."
+kill = "Require the upper bound for the test deficit to fall below the lower bound for the coupled deficit at a specified duration. A finite-lag point estimate is insufficient."
+from = ["G29", "D92"]
+notes = "explorations/horizon-information/laws/d135.md"
+spark = "The same constant governs every nonzero leading moment. The escaping-ray proof allows a late-time remainder."
+closest = "Kehrberger 2105.08079 gives the moment. Trace identities in 2212.03732 have a different spectral weight."
+searched = "28 December 2026. See tests/refconstant.md and coefficient.md."
+outcome = "R326. An explicit smooth input at d=0.1 forces a final fractional difference over 4.4e-12. The universal coefficient lies between 0.00410 and 0.0058."
+verdict = "PROVED finite reversal. Whether the extra reflection becomes large remains open."
+
+[[direction]]
+id = "D136"
+title = "Can unlabelled events lower the cost of detecting trapping?"
+status = "done"
+question = "On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?"
+why = "Discarding all unlabelled events might waste most of the experiment."
+first = "Compare a marked estimator on thinned anchors with one using the whole order to estimate cap volumes. Allow an unknown position of the null surface."
+kill = "Separate the necessary total density of order m^-4 and labelled density of order m^-1 from the sufficient labelled density of order m^-4. An adaptive oracle solves a different problem."
+from = ["G31", "D108"]
+notes = "explorations/horizon-information/laws/d136.md"
+spark = "The conformal alternatives and displaced cuts give different obstructions."
+closest = "G31 needs side marks. The monotone query calculations allow exact answers on demand."
+searched = "27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md."
+outcome = "R327. A sufficient total density of order m^-4 needs only order m^(-8/3) revealed density in the spherical Poisson experiment with known slice."
+verdict = "PARTIAL. The lower obstruction has labelled exponent one. No optimality claim."
+
+[[direction]]
+id = "D138"
+title = "Does approximate local horizon balance force approximate Einstein dynamics?"
+status = "done"
+question = "Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover?"
+why = "A microscopic account of gravity needs a stable route from an approximate information law to a macroscopic field equation."
+first = "Test a conserved radial source, then bound the drift of the missing trace without assuming spherical symmetry."
+kill = "Try to keep an order-one mismatch with arbitrarily small null residuals, and check the regularity needed to hide it."
+from = ["G01", "G12"]
+notes = "explorations/horizon-information/laws/balance.md"
+spark = "The original area-capacity question concerns a dynamical response. Exact Jacobson balance discards a trace and uses conservation to restore it."
+closest = "Jacobson gr-qc/9504004, Dymnikova gr-qc/0010016 and Carstensen and Heuer 2403.01291."
+searched = "28 December 2026. Horizon thermodynamics, finite null probes, anisotropic pressures, almost-Schur estimates and trace control. See the horizon information notes."
+outcome = "R328. Small null errors alone give no uniform pointwise guarantee. Averaged errors cost at most a logarithm in resolution. Sharp stationary comparison."
+verdict = "PROVED for the stated tests. No microscopic derivation. The universal one-copy relative-entropy rule also fails on mixtures by a known identity."
+
+[[direction]]
+id = "D139"
+title = "Can a microscopic model predict a horizon response before seeing the area change?"
+status = "idea"
+question = "With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?"
+why = "The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts."
+first = "Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data."
+kill = "Reject a purported derivation if the update uses the target Einstein equation or the coupling must be fitted separately on each pulse. An exact universal affine readout of relative entropy fails on mixtures."
+from = ["R328", "G12"]
+notes = "explorations/horizon-information/laws/mixtures.md"
+spark = "Approximate null balance can hide large local errors. Test the response and the physical averaging scale together."
+closest = "Dorau and Much 2510.24491 assume a response relation. Sorkin and Yazdi 1611.10281 and Surya et al. 2008.07697 analyse regulated entropy on supplied causal sets."
+searched = "28 December 2026. See laws/prior.md and mixtures.md. A follow-up search for causal set response, cutoff, eigenvectors, mixtures and held-out perturbations found no such model test in the sources checked."
+
+[[direction]]
+id = "D141"
+title = "Can fine spatial structure save a quadratic field receiver?"
+status = "done"
+question = "With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?"
+why = "This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction."
+first = "Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances."
+kill = "A uniform energy argument already excludes all such gratings or an existing homogenisation result supplies a working example."
+from = ["D117", "R333"]
+notes = "explorations/joining-up/d141"
+spark = "Both the covariance estimate and the integrated adjoint argument use bounds on spatial derivatives. Neither needs a bound on temporal frequency."
+closest = "Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions."
+searched = "28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the initial and final comparisons."
+outcome = "R341–R342. Arbitrarily fine spatial structure fails at bounded strength. Fixed-band response falls at least as fast as 1/√log Λ and the best improvement over trivial vacuum–pair error as 1/log Λ. Both orders are attained."
+verdict = "Done for sharply compressed quadratic massive scalar dynamics with a uniform intermediate vacuum energy budget. Worth writing with D117. No experimental inference or entanglement witness."
+
+[[direction]]
+id = "D140"
+title = "What does it cost to supply a commuting control inside one small detector cell?"
+status = "parked"
+question = "Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport?"
+why = "The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells."
+first = "Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling."
+kill = "An existing microscopic detector already realises the controlled displacement under a uniform energy bound, or an obstruction covers the chosen matter model."
+from = ["D117", "R334", "R335"]
+notes = "explorations/joining-up/d140"
+spark = "A fixed commuting pointer avoids a spacelike commutator but leaves the hardware and its energy unspecified."
+closest = "Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe."
+searched = "28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md for the initial and final comparisons."
+outcome = "R339–R340. A fixed spatial average of bounded radius-r matter controls has contrast at most of order r√E. For a fixed distinguishable displacement the required time-integrated matter energy grows at least as r⁻²."
+verdict = "The microscopic gate remains open. This excludes bounded-strength controls in a specified vacuum net as local resolution shrinks. It leaves unbounded currents and fixed-size ports open."
+
+[[direction]]
+id = "D148"
+title = "Can an unbounded matter current operate a coherent detector at finite energy?"
+status = "parked"
+question = "Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout?"
+why = "The first scale that evades the bounded array estimate includes the strength of a canonical scalar field. It could distinguish physical detector models from ideal controls."
+first = "Try a scaled sine of a smeared field divided by r. Separate vacuum fluctuations that average out from pair creation during the interaction. Check the free linear limit against the quadratic obstruction."
+kill = "An existing confined-field implementation gives uniform control through the pulse or a domain estimate excludes all such currents under explicit energy assumptions."
+from = ["D140", "R339", "R340", "R341"]
+notes = "explorations/joining-up/d148"
+spark = "The bounded sine observable saturates the spatial array power. Dividing by r restores a fixed expectation but destroys the norm bound. A linear current runs into the quadratic energy test."
+closest = "Perche, Pitelli and Vanzella 2411.09732 price confinement. Shaibat 2612.03016 treats bounded observables."
+searched = "28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits."
+outcome = "R353–R354. A fixed pulse acting through a uniformly Lipschitz function of one smeared field, scaled by inverse radius, cannot give a fixed coherent control at bounded energy. Even the sine incurs a logarithmic cost on every input."
+verdict = "The scaled current test fails under the reciprocal weak equations. A broader matter model and the true cost of delivering its label remain open. This was D143 before main used that number for web waves."
+
+[[direction]]
+id = "D144"
+title = "How fast can the input momenta rise before a field probe can read them?"
+status = "done"
+question = "In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage?"
+why = "A relativistic boost moves the input packet. A bound for a fixed packet cannot be used unchanged in a sum over boosts."
+first = "Keep the band radius explicit in the shell inversion. Compare the resulting bound with packets moved near the diameter grating and with resonant internal rotations."
+kill = "An existing uniform frequency conversion estimate or a grating with bounded total intermediate energy already determines the threshold."
+from = ["D141", "R341", "R342"]
+notes = "explorations/joining-up/d144"
+spark = "The sharp fixed-band argument has constants depending on the output ball. The numerical diameter grating mixes high modes yet misses fixed inputs."
+closest = "Lin Tao 2612.08104 uses fixed scattering bands and first-order kernels. The moving grating precedents do not impose this total intermediate vacuum energy bound."
+searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits."
+outcome = "R350–R352. Sharp momentum scale √log Λ. A moving pair can transfer coherently above it. Boosting one fixed rest packet can meet any prescribed tolerance if the packet and apparatus are tailored to that tolerance."
+verdict = "Written into G35. The vacuum budget allows input energy to grow. A uniform sum over boosts does not follow."
+
+[[direction]]
+id = "D104"
+title = "Can two views of the same random spacetime separate the matched histories?"
+status = "done"
+question = "For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?"
+why = "First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement."
+first = "Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap."
+kill = "An overlap bound of smaller order than 1/X for the changed kernels rules out that angle regime. Reject endpoint leakage, disjoint hulls and mere recombinations of transverse gains in a single view."
+from = ["G21", "R258"]
+spark = "The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap."
+closest = "The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR104.md for the new search on mixed views and tilted transmission correlations."
+notes = "explorations/detector-threshold/JOINT104.md"
+outcome = "R277. The normalised mixed covariance difference is O(X^(-3/2)) for the matched pair even as the axes converge. At fixed different directions or different fixed separations each normalised overlap decays exponentially."
+verdict = "RULED OUT through the first correction, conditional on G21. This leaves higher orders and other statistics open. Separate AI check."
+
+[[direction]]
+id = "D105"
+title = "How many independent samples would resolve the duration of an interior change?"
+status = "done"
+question = "For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?"
+why = "First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply."
+first = "Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything."
+kill = "Do not infer sampling precision from a Gaussian weak limit or a better matrix condition number alone. If finite-X bias can dominate at the proposed scale, report the unresolved bias separately."
+from = ["G21", "R255", "R256", "R257"]
+spark = "A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors."
+closest = "Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md for the search on covariance estimation, finite bounds and detection."
+notes = "explorations/detector-threshold/DESIGN105.md"
+outcome = "R278 to R281. A translated pair of windows at one separation gives five variances. For fixed profiles the scaled bias is O(X^(-1/2)) and independent groups proportional to X squared give fixed limiting precision. At any finite budget smooth histories with the same peak and energy can defeat the measurement."
+verdict = "PARTIAL. The asymptotic sampling law and the obstruction to uniform accuracy have separate AI checks. No certified finite onset for a restricted profile class. D115 takes up that question."
+
+[[direction]]
+id = "D114"
+title = "Can a higher covariance correction distinguish the Figure 7 pair?"
+status = "done"
+question = "For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?"
+why = "The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts."
+first = "Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision."
+kill = "Reject a formal coefficient if the finite endpoint depths, omitted kernels or conditional moment remainders can be as large. If all tensors reduce to matched powers again, record the cancellation."
+from = ["G21", "R277"]
+spark = "The first correction only needs a matrix of integrals of gradient primitives. Products of three or four visits could raise the degree in the offsets."
+closest = "Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, cumulants and the second search."
+notes = "explorations/detector-threshold/BLIND114.md"
+outcome = "R316. The normalised covariance difference is O(X^(-3)) even for two overlapping poses. The unmatched sixth power sum has zero coefficient by pulse parity."
+verdict = "RULED OUT through order X^(-2), conditional on the earlier inverse estimates. The third inverse power is open."
+
+[[direction]]
+id = "D115"
+title = "How fine must the sampling be for a bounded family of time profiles?"
+status = "done"
+question = "For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?"
+why = "The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset."
+first = "Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference."
+kill = "Reject bounds that hide dependence on the chosen profile, use a known population divisor, assume a fourth moment for the full inverse without proof or permit denominator errors as large as the energy floor."
+from = ["G21", "R278", "R279", "R281"]
+spark = "The unknown bias constant in the offset calculation and the finite time transport example leave a gap between pointwise recovery and an implementable guarantee."
+closest = "Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for the search and follow-up."
+notes = "explorations/detector-threshold/CERT115.md"
+outcome = "R317 and R318. Uniform bias control and a strict finite test yield a terminating design search with a common regularity budget, positive energy floor and independent pairs. BUDGET115 separates the amplitude bound from the high derivative bounds."
+verdict = "PROVED as computability under the stated G21 assumptions. No practical numerical density established."
+
+[[direction]]
+id = "D133"
+title = "Do four pulse factors break the matched-history ambiguity?"
+status = "next"
+question = "Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?"
+why = "R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear."
+first = "Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones."
+kill = "Reject a surviving local fourth power alone. Require a remainder smaller than X^(-3) for the full comparison or an explicit restriction to a derivative in intensity."
+from = ["G21", "R316"]
+spark = "Four factors allow even parity, and two occupied intervals can both avoid the singleton cancellation."
+closest = "Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR114.md for higher connected terms, pulse design and path cumulants. Refresh before proof."
+notes = "explorations/detector-threshold/BLIND114.md"
+
+[[direction]]
+id = "D134"
+title = "Can a simulator afford a certified duration measurement?"
+status = "next"
+question = "Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations?"
+why = "The existence proof gives no realistic computational budget. The large derivative ceiling alone should not set the intensity scale."
+first = "Start with the explicit class in BUDGET115. Bound the two signed linear contrasts directly. Compare a truncated path expansion with an independent simulation on a smaller finite family."
+kill = "Reject a claimed uniform numerical guarantee based only on a finite profile grid, an unchecked series tail, a small divisor or a pointwise Gaussian limit."
+from = ["G21", "R317", "R318"]
+spark = "Both contrasts cancel the common noise factor. Their difference may admit sharper enclosures than separate bounds on the five readings."
+closest = "Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation."
+notes = "explorations/detector-threshold/BUDGET115.md"
+
+[[direction]]
+id = "D149"
+title = "Can the moving-band threshold survive a regulator with no hard edge?"
+status = "idea"
+question = "Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?"
+why = "A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection."
+first = "Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail."
+kill = "A multiplier comparison preserves the sharp orders, or a high-transfer tail transmits a fixed signal below threshold."
+from = ["R350", "R351"]
+spark = "The upper proof recovers low rows from overlap of two projected shells. The exact outer radius enters the integration by parts."
+closest = "Tao, Hexagon 2612.08104, treats two fixed finite bands in the first Born approximation."
+searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers."
+notes = "explorations/joining-up/d144"
+
+[[direction]]
+id = "D150"
+title = "Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?"
+status = "idea"
+question = "At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?"
+why = "Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion."
+first = "Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum."
+kill = "A robust pulse works on a fixed continuum of input momenta with bounded support and strength, or an analytic continuation argument forbids this even for rapidly varying controls."
+from = ["R352"]
+spark = "The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance."
+closest = "Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics."
+searched = "28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases."
+notes = "explorations/joining-up/d144/BOOST.md"
+
+[[direction]]
+id = "D151"
+title = "Can a detector use several local matter observables to cancel its pair source?"
+status = "idea"
+question = "Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included?"
+why = "This would test a detector with its own internal dynamics and conjugate variables."
+first = "Start with two commuting averages with different bumps. Test whether cancelling the first Gaussian coefficients also cancels the useful signal. Then try a symmetrised momentum coupling in the mixed moment equation."
+kill = "A complete controlled displacement at finite energy, or an existing vector-valued estimate already excluding it with the same transport assumptions."
+from = ["D140", "R353", "R354"]
+spark = "D148 controls the derivative of one local average. The force on the carrier itself is essential in the high-momentum identity."
+closest = "Xu 1810.03850 treats Gaussian scaling limits. Confined detector constructions are compared in d148/PRIOR.md."
+searched = "28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md plus searches on nonlinear and multiple-smearing probes."
+notes = "explorations/joining-up/d148"

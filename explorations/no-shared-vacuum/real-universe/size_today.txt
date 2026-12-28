@@ -1,0 +1,28 @@
+age = 8.08e+60 l;  age^2 check H0 t0 = 0.9506
+
+R(z) = averaged link rule / true field on a light ray; exact interval volumes at rho t^4 = 1e10 beside it; distance factor 1/R; dimming in magnitudes; brightness factor R^2
+z=   0.01  R=0.99999  exact 0.92374   1/R=1.0000  0.000 mag  R^2=1
+z=    0.1  R=0.99906  exact 0.99825   1/R=1.0009  0.002 mag  R^2=0.998
+z=    0.3  R=0.99170  exact 0.99159   1/R=1.0084  0.018 mag  R^2=0.983
+z=    0.5  R=0.97797  exact 0.97792   1/R=1.0225  0.048 mag  R^2=0.956
+z=      1  R=0.92554  exact 0.92552   1/R=1.0805  0.168 mag  R^2=0.857
+z=    1.5  R=0.86274  exact 0.86273   1/R=1.1591  0.321 mag  R^2=0.744
+z=      2  R=0.80054  exact 0.80054   1/R=1.2491  0.483 mag  R^2=0.641
+z=      3  R=0.69162  exact 0.69162   1/R=1.4459  0.801 mag  R^2=0.478
+z=      5  R=0.53696  exact 0.53696   1/R=1.8623  1.350 mag  R^2=0.288
+z=   1100  R=0.00470  exact 0.00470   1/R=212.6646  11.638 mag  R^2=2.21e-05
+
+SJ noise strength w = W l^4 = c * age * l, c = lower bound, best guess (0.625 of the ceiling, from web.txt), upper bound
+low   W=1e+59 l^-2  w=2.7e-11 m^2  crossover sqrt(w)=5.2 um = 0.038 eV | noise energy = critical density (7.7e-10 J/m^3) at blob sigma = 13.8 um | photons per mode, 0.75 eV, 10% band: 12 | H atom excited/decay, waves k<k0 only: 4.6e+03; all k<1/(2 a0): 9.4e+14
+guess W=2.3e+59 l^-2  w=6e-11 m^2  crossover sqrt(w)=7.8 um = 0.025 eV | noise energy = critical density (7.7e-10 J/m^3) at blob sigma = 15.8 um | photons per mode, 0.75 eV, 10% band: 28 | H atom excited/decay, waves k<k0 only: 1.0e+04; all k<1/(2 a0): 2.1e+15
+high  W=3.7e+59 l^-2  w=9.6e-11 m^2  crossover sqrt(w)=9.8 um = 0.020 eV | noise energy = critical density (7.7e-10 J/m^3) at blob sigma = 17.1 um | photons per mode, 0.75 eV, 10% band: 44 | H atom excited/decay, waves k<k0 only: 1.6e+04; all k<1/(2 a0): 3.3e+15
+
+Coupling limits on g (Yukawa coupling to nucleons) from white-noise searches: lambda = g^2 c w/(4 pi r^2)^1.5; gravity strength = 2.7e-19
+smoothing r=1e-07 m: Majorana X-rays (lambda/r^2<0.494) g<1.1e-16 = 4e+02 of gravity;  Neptune heat (6.6e-11 at 1e-7) g<1.3e-14 = 5e+04 of gravity
+smoothing r=1e-08 m: Majorana X-rays (lambda/r^2<0.494) g<3.5e-19 = 1e+00 of gravity;  Neptune heat (6.6e-11 at 1e-7) g<4.0e-17 = 1e+02 of gravity
+smoothing r=1e-09 m: Majorana X-rays (lambda/r^2<0.494) g<1.1e-21 = 4e-03 of gravity;  Neptune heat (6.6e-11 at 1e-7) g<1.3e-19 = 5e-01 of gravity
+smoothing r=1e-10 m: Majorana X-rays (lambda/r^2<0.494) g<3.5e-24 = 1e-05 of gravity;  Neptune heat (6.6e-11 at 1e-7) g<4.0e-22 = 1e-03 of gravity
+smoothing r=1e-15 m: Majorana X-rays (lambda/r^2<0.494) g<1.1e-36 = 4e-18 of gravity;  Neptune heat (6.6e-11 at 1e-7) g<1.3e-34 = 5e-16 of gravity
+
+Gravitational-wave strain noise if gravitons did this: averaged over (4 km)^3 4e-49, over a 4 km x 0.01 m^2 beam 2e-44 per sqrt(Hz)
+Inflation at H=6e13 GeV: scale factor at its end 1.5e-29, links from today back into inflation (any N e-folds): 5e-19

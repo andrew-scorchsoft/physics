@@ -1,0 +1,19 @@
+D=2 N=4000 n=6 | dark 0.215(0.021) c2 1.637(0.1) | clicks phi3 0.9212(0.076) shot-only 0.7997 | phi4 0.2651(0.024) shot-only 0.2642 | phi4 clicks/(c2 Wxx^3/6)=0.999 | Wxx 0.988
+D=2 N=8000 n=6 | dark 0.130(0.013) c2 3.088(0.1) | clicks phi3 1.935(0.24) shot-only 1.84 | phi4 0.651(0.031) shot-only 0.6697 | phi4 clicks/(c2 Wxx^3/6)=0.973 | Wxx 1.092
+D=2 N=16000 n=6 | dark 0.068(0.001) c2 5.876(0.2) | clicks phi3 4.077(0.85) shot-only 4.274 | phi4 1.657(0.093) shot-only 1.719 | phi4 clicks/(c2 Wxx^3/6)=0.963 | Wxx 1.206
+D=2 N=32000 n=6 | dark 0.041(0.004) c2 11.52(0.2) | clicks phi3 9.975(1.4) shot-only 10.19 | phi4 4.391(0.23) shot-only 4.518 | phi4 clicks/(c2 Wxx^3/6)=0.970 | Wxx 1.330
+D=2 N=64000 n=4 | dark 0.023(0.002) c2 23.62(0.7) | clicks phi3 21.39(12) shot-only 24.95 | phi4 12.22(0.71) shot-only 12.09 | phi4 clicks/(c2 Wxx^3/6)=1.009 | Wxx 1.453
+   exponent in N: dark -0.81(0.04)
+   exponent in N: phi3 1.13(0.07)
+   exponent in N: phi4 1.39(0.03)
+   exponent in N: phi3 shot 1.25(0.02)
+   exponent in N: phi4 shot 1.39(0.02)
+   exponent in N: c2 0.97(0.02)
+D=4 N=30000 n=4 | dark 2.632(0.594) c2 0.01648(0.003) | clicks phi3 0.002412(0.00055) shot-only 0.002262 | phi4 0.0003989(8.4e-05) shot-only 0.0003956 | phi4 clicks/(c2 Wxx^3/6)=1.007 | Wxx 0.524
+D=4 N=100000 n=3 | dark 1.674(0.125) c2 0.03039(0.002) | clicks phi3 0.008545(0.00073) shot-only 0.008285 | phi4 0.002052(0.00019) shot-only 0.002046 | phi4 clicks/(c2 Wxx^3/6)=1.003 | Wxx 0.737
+   exponent in N: dark -0.38(0.00)
+   exponent in N: phi3 1.05(0.00)
+   exponent in N: phi4 1.36(0.00)
+   exponent in N: phi3 shot 1.08(0.00)
+   exponent in N: phi4 shot 1.36(0.00)
+   exponent in N: c2 0.51(0.00)

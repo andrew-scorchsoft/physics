@@ -1,0 +1,39 @@
+check,km_s,err,galaxies
+"u band, cmodel",0.936,0.243,172781
+"u band, model magnitudes",1.805,0.245,172781
+"g band, cmodel",1.712,0.236,172781
+"g band, model magnitudes",1.498,0.247,172781
+"r band, cmodel",0.53,0.263,172781
+"r band, model magnitudes",0.425,0.276,172781
+"i band, cmodel",0.042,0.248,172781
+"i band, model magnitudes",-0.535,0.253,172781
+"z band, cmodel",-0.746,0.258,172781
+"z band, model magnitudes",-0.779,0.266,172781
+"u band, cmodel with a rough band-shift correction",0.989,0.25,172781
+"g band, cmodel with a rough band-shift correction",1.742,0.233,172781
+"r band, cmodel with a rough band-shift correction",0.554,0.279,172781
+"i band, cmodel with a rough band-shift correction",0.061,0.26,172781
+"z band, cmodel with a rough band-shift correction",-0.848,0.264,172781
+"i with that correction, redshift 0.44-0.48",-1.646,0.809,20325
+"i with that correction, redshift 0.48-0.52",-0.978,0.537,33969
+"i with that correction, redshift 0.52-0.56",1.01,0.529,38167
+"i with that correction, redshift 0.56-0.6",0.594,0.574,34117
+"i with that correction, redshift 0.6-0.7",1.355,0.55,46203
+"i, cut at 3,000 km/s instead of 300",0.29,0.29,173029
+"i, cut at 200 km/s",0.032,0.242,172385
+"i, clipped at 4 times the scatter",0.064,0.255,172060
+"i, medians",0.218,0.262,172781
+"i, BOSS spectra only",0.059,0.251,169143
+"i, north",0.077,0.299,124481
+"i, south",-0.079,0.541,48300
+"i, 0.53 < z < 0.57, where the band shift vanishes",1.169,0.509,38260
+"i, only DESI redshifts with DELTACHI2 > 40",0.028,0.248,172721
+"i, redshift 0.44-0.48",-1.896,0.816,20325
+"i, redshift 0.48-0.52",-1.17,0.569,33969
+"i, redshift 0.52-0.56",1.043,0.524,38167
+"i, redshift 0.56-0.6",0.632,0.552,34117
+"i, redshift 0.6-0.7",1.53,0.535,46203
+"i, the paper's weights",0.047,0.267,172781
+"i, both halves given the full sample's redshifts",0.12,0.255,172781
+"i, reweighted to all of CMASS by redshift, brightness, colour",0.127,0.274,172781
+"red half minus blue half (g-i, within DESI overlap)",-2.304,0.235,172779

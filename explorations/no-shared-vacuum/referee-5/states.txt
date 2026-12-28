@@ -1,0 +1,21 @@
+web 0: N=544, links 6611
+  Prop 4: least eigenvalue of W (scaled) 9.1e-04, commutator error 2e-10, W on E minus target 7e-11, W(x,x) from 0.50 to 1.9e+08; SJ mean 1.62
+     variance of the 4 averages, SJ:  [63.48 61.18 60.29 62.22]  new state: [49.97 48.63 46.09 41.34]
+  mended: least eig -2.6e-14, commutator error 1e-14, max of W'(x,x)-W(x,x) -0.197, |J|<=0.9998, eigenvalues of new J off -1,0,1: 2e-09
+     mended W'(o,o) worked out in growing regions: [0.4323 1.3092 2.0412 2.9199]  full: 2.9199
+  mended: least eig -0.00; |A|=71, average of W over pairs 0.2244 >= bound 0.1617; without y=y' 0.2070
+  diagonal: least eig 0.32; |A|=71, average of W over pairs 0.8918 >= bound 0.2500; without y=y' 0.0000
+web 1: N=517, links 5826
+  Prop 4: least eigenvalue of W (scaled) 8.6e-04, commutator error 3e-10, W on E minus target 4e-11, W(x,x) from 0.50 to 1.4e+08; SJ mean 1.57
+     variance of the 4 averages, SJ:  [101.41  88.68  89.66  85.62]  new state: [85.22 72.66 70.31 67.62]
+  mended: least eig -1.6e-14, commutator error 9e-15, max of W'(x,x)-W(x,x) -0.159, |J|<=0.9998, eigenvalues of new J off -1,0,1: 1e-06
+     mended W'(o,o) worked out in growing regions: [0.5197 1.2243 2.4388 3.6526]  full: 3.6526
+  mended: least eig -0.00; |A|=83, average of W over pairs 0.1994 >= bound 0.1645; without y=y' 0.1862
+  diagonal: least eig 0.33; |A|=83, average of W over pairs 0.6014 >= bound 0.2500; without y=y' 0.0000
+web 2: N=526, links 6142
+  Prop 4: least eigenvalue of W (scaled) 9.1e-04, commutator error 1e-10, W on E minus target 6e-11, W(x,x) from 0.50 to 1.3e+08; SJ mean 1.59
+     variance of the 4 averages, SJ:  [95.16 99.43 54.03 82.66]  new state: [71.49 76.94 41.38 53.39]
+  mended: least eig -2.7e-14, commutator error 1e-14, max of W'(x,x)-W(x,x) -0.232, |J|<=0.9997, eigenvalues of new J off -1,0,1: 7e-09
+     mended W'(o,o) worked out in growing regions: [0.4001 0.899  1.8939 2.6417]  full: 2.6417
+  mended: least eig -0.00; |A|=86, average of W over pairs 0.3399 >= bound 0.1693; without y=y' 0.3205
+  diagonal: least eig 0.26; |A|=86, average of W over pairs 1.3264 >= bound 0.2500; without y=y' 0.0000

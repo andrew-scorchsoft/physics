@@ -6,9 +6,17 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - A real step forward in physics, ideally towards unification. That's the bar. Don't call a correction, a side result or a tidy proof a breakthrough.
 - Before you pick work, ask: if this comes out as hoped, who would think or do something differently? The more physicists, the better. If it's nobody, pick something else.
 - A meaningful step in a narrow field is worth doing, because steps add up. It counts if specialists in that field would use it, or if it moves a bigger question. Say which.
-- Keep most of the effort on the big questions. Don't drift into small, safe wins because they're easier to finish, and don't drop good narrow work just because it isn't a breakthrough.
 - Failed ideas count when they rule something out. Write down what they rule out and what that points to next.
 - When you report, say plainly whether anything has met the bar. So far nothing has.
+
+**Balancing big questions and small steps**
+- Big discoveries often grow out of small results, so small work is welcome. It goes wrong when we stop asking where it leads. "It's easy to finish" and "it might lead somewhere" are both excuses.
+- Before a small step, write one line saying what it feeds: a bigger question, someone who'd use it, or something odd it might explain. "It's the next case" isn't an answer.
+- Aim for roughly half the effort on big questions, a quarter on small steps and a quarter on joining up what we have. It's a guide, not a quota. `tools/active.py` shows where recent work went.
+- After two follow-ups in one line, look sideways before a third. Ask a fresh agent what the results change elsewhere: other fields, open problems, our other results, the real world. Carry on if it finds a use, or if the last step surprised us. Otherwise park it, and say what would bring us back.
+- Follow a surprise, however small: a clash with something people trust, two numbers that shouldn't agree, or one cause behind two results. That beats any plan.
+- Match the checking to what rests on it. Check hard if it contradicts a paper or other work builds on it. One fresh reader is enough for a small step.
+- Running several agents? Give each a different job, not the same one: search, solve it without being told our answer, try to break it, look for wider uses. Kill weak ideas before you spend more on them.
 
 **Other sessions may be running that you can't see**
 - Run `python tools/active.py` before you choose any work, even if you're only told to "carry on". It lists recent unmerged branches and what they claim.
@@ -35,6 +43,8 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't ask Andrew whether they know a physicist who could check something. Say plainly that no specialist has checked it, and carry on.
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
+- Sign your work, whichever AI you are. End every commit with a `Co-Authored-By:` line naming yourself, even when it goes out under Andrew's name: on 28 December 2026, 291 commits named no AI. For those, the branch in the merge commit is the best clue.
+- Working on a paper? Name yourself in its `ai` line in `registry/papers.toml`, and add an `ai_work` line saying which parts you did. Only log what you did or can see in the record. Never guess what another AI did. Andrew uses both Claude and OpenAI heavily, so if we can't tell who did something, credit both equally and don't make either look like the main one.
 
 **Choosing work**
 - Start from a problem that physicists say is open, from `OPEN-PROBLEMS.md`. Look at the dominoes at the top first: one piece of work that moves several problems. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
@@ -79,6 +89,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - In sessions with the key, every request to zenodo.org may be signed in without you asking. Searching public records (`GET /api/records`) is fine. Anything else needs the skill.
 
 **Before you finish**
+- If your result would change what a newcomer should read first, update "What we've found so far" in `README.md`. Keep it to about eight, with what matters most at the top, not the newest.
 - Edit `registry/*.toml`, not the pages built from it.
 - Run `python tools/build.py`, then `python tools/check.py`.
 - Write in plain UK English. This repo is public.

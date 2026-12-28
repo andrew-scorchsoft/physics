@@ -1,0 +1,55 @@
+--- A. thin sheet of matter at u: response per unit eps, divided by u
+u       [0.5  0.3  0.2  0.1  0.05 0.02 0.01]
+needed  [0.625  0.847  0.928  0.981  0.9951 0.9992 0.9998]
+G4      [0.4502 1.0448 1.2014 0.6891 0.2509 0.0497 0.0133]
+3-pt    [0.875  0.8644 0.5734 0.2041 0.06   0.0105 0.0027]
+G4 response/u^3 (finite window: should level off) [  1.8   11.61  30.03  68.91 100.34 124.37 133.38]
+steady tide: X 0.100000 (1/10)  q10 -0.019048 (-2/105=-0.019048)  q22 -0.092308 (-6/65=-0.092308)
+tide 1+cos(2 pi w): G4 strength error per eps +0.0035
+tide 1+cos(6 pi w): G4 strength error per eps +0.0034
+--- B. empty space, impulsive wave at u, eps=0.2: (X-1)/(eps u)^2 -> 1/2, rule goes as eps^2 u^3
+  u=0.300  needed 0.3182  G4 +0.45166  G4/(eps^2 u^3) +1.506
+  u=0.100  needed 0.4640  G4 +0.57123  G4/(eps^2 u^3) +5.712
+  u=0.030  needed 0.4952  G4 +0.14599  G4/(eps^2 u^3) +4.866
+  u=0.010  needed 0.4993  G4 +0.02736  G4/(eps^2 u^3) +2.736
+  u=0.003  needed 0.4999  G4 +0.00361  G4/(eps^2 u^3) +1.202
+  u=0.001  needed 0.5000  G4 +0.00052  G4/(eps^2 u^3) +0.522
+   strong wave, eps u = 0.8 (still no focal point): strength of G4 and links
+  u=0.100  X 1.5389  G4 sum 1.5975  strength 1.0380  links 0.6498
+  u=0.030  X 1.6425  G4 sum 1.2619  strength 0.7683  links 0.6088
+  u=0.010  X 1.6626  G4 sum 1.0713  strength 0.6443  links 0.6015
+  u=0.003  X 1.6662  G4 sum 1.0118  strength 0.6072  links 0.6002
+--- C. sprinkled check of the kernels: E[q Sum score] on flat intervals, n=8, u=.5
+  sprinkled [-0.083  -0.1431 -0.4197] +- [0.0002 0.0004 0.0111]  exact [-0.0833, -0.1437, -0.4023]
+--- D. best first-order error against points and weight size
+  Error = strength error per eps for the worst tide with 0<=|f''|<=1. Plain links: 0.2000
+  n=10   flat means of the patterns (should be 1): 0.993 to 1.076
+    one-size rule: rms weight   2.833  sqrt(n)*rms    8.96  error 0.05368  proved floor 2.5e-04
+    one-size rule: rms weight   4.933  sqrt(n)*rms   15.60  error 0.03745  proved floor 8.4e-05
+    one-size rule: rms weight  10.326  sqrt(n)*rms   32.65  error 0.02014  proved floor 2.0e-05
+    one-size rule: rms weight  29.009  sqrt(n)*rms   91.73  error 0.01118  proved floor 2.6e-06
+    one-size rule: rms weight  57.494  sqrt(n)*rms  181.81  error 0.00821  proved floor 3.2e-07
+    one-size rule: rms weight 137.906  sqrt(n)*rms  436.10  error 0.00527  proved floor 2.1e-07
+  n=30   flat means of the patterns (should be 1): 0.995 to 1.014
+    one-size rule: rms weight   1.454  sqrt(n)*rms    7.96  error 0.05262  proved floor 3.4e-04
+    one-size rule: rms weight   3.032  sqrt(n)*rms   16.61  error 0.02493  proved floor 7.3e-05
+    one-size rule: rms weight   6.268  sqrt(n)*rms   34.33  error 0.01295  proved floor 1.8e-05
+    one-size rule: rms weight  14.318  sqrt(n)*rms   78.42  error 0.00716  proved floor 3.0e-06
+    one-size rule: rms weight  21.982  sqrt(n)*rms  120.40  error 0.00523  proved floor 1.8e-06
+    one-size rule: rms weight  41.718  sqrt(n)*rms  228.50  error 0.00480  proved floor 3.0e-07
+  n=100   flat means of the patterns (should be 1): 0.988 to 1.011
+    one-size rule: rms weight   0.712  sqrt(n)*rms    7.12  error 0.05350  proved floor 4.1e-04
+    one-size rule: rms weight   1.586  sqrt(n)*rms   15.86  error 0.02295  proved floor 7.9e-05
+    one-size rule: rms weight   3.170  sqrt(n)*rms   31.70  error 0.01060  proved floor 2.2e-05
+    one-size rule: rms weight   6.132  sqrt(n)*rms   61.32  error 0.00555  proved floor 5.7e-06
+    one-size rule: rms weight   8.324  sqrt(n)*rms   83.24  error 0.00503  proved floor 2.9e-06
+    one-size rule: rms weight  32.455  sqrt(n)*rms  324.55  error 0.00410  proved floor 2.6e-07
+  n=300   flat means of the patterns (should be 1): 0.985 to 1.035
+    one-size rule: rms weight   0.374  sqrt(n)*rms    6.48  error 0.05160  proved floor 5.1e-04
+    one-size rule: rms weight   0.843  sqrt(n)*rms   14.61  error 0.02355  proved floor 1.0e-04
+    one-size rule: rms weight   1.720  sqrt(n)*rms   29.79  error 0.01129  proved floor 2.5e-05
+    one-size rule: rms weight   3.818  sqrt(n)*rms   66.14  error 0.00582  proved floor 4.2e-06
+    one-size rule: rms weight   5.221  sqrt(n)*rms   90.42  error 0.00510  proved floor 2.7e-06
+    one-size rule: rms weight  21.652  sqrt(n)*rms  375.03  error 0.00371  proved floor 2.3e-07
+--- E. three points can match any ONE profile: exact kernel of q_10
+   K_10(u) = 16*u**3*(u - 1)**3/3   integral/2 = -2/105  at u=.3: -0.04939 vs -0.04939
