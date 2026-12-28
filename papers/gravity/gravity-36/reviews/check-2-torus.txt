@@ -1,0 +1,44 @@
+Part A
+S5, sign +1: first integrability condition leaves 4, all conditions leave 4; fibre charges [-1.5  0.5  0.5  0.5]
+   k = 1: lift -1 keeps 4
+   k = 2: no spin structure
+   k = 3: lift -1 keeps 1
+   k = 4: no spin structure
+   k = 5: lift -1 keeps 0
+   k = 6: no spin structure
+   k = 7: lift -1 keeps 0
+   k = 8: no spin structure
+S5, sign -1: first integrability condition leaves 4, all conditions leave 4; fibre charges [-0.5 -0.5 -0.5  1.5]
+   k = 1: lift -1 keeps 4
+   k = 2: no spin structure
+   k = 3: lift -1 keeps 1
+   k = 4: no spin structure
+   k = 5: lift -1 keeps 0
+   k = 6: no spin structure
+   k = 7: lift -1 keeps 0
+   k = 8: no spin structure
+T11, sign +1: first integrability condition leaves 2, all conditions leave 1; fibre charges [-1.]
+   k = 1: lift +1 keeps 1
+   k = 2: lift +1 keeps 0, lift -1 keeps 1
+   k = 3: lift +1 keeps 0
+   k = 4: lift +1 keeps 0, lift -1 keeps 0
+   k = 5: lift +1 keeps 0
+   k = 6: lift +1 keeps 0, lift -1 keeps 0
+   k = 7: lift +1 keeps 0
+   k = 8: lift +1 keeps 0, lift -1 keeps 0
+T11, sign -1: first integrability condition leaves 2, all conditions leave 1; fibre charges [1.]
+   k = 1: lift +1 keeps 1
+   k = 2: lift +1 keeps 0, lift -1 keeps 1
+   k = 3: lift +1 keeps 0
+   k = 4: lift +1 keeps 0, lift -1 keeps 0
+   k = 5: lift +1 keeps 0
+   k = 6: lift +1 keeps 0, lift -1 keeps 0
+   k = 7: lift +1 keeps 0
+   k = 8: lift +1 keeps 0, lift -1 keeps 0
+Part B: uniform m^2 L^2, S2 x S2 x T2 with fluxes (p, q) against T(p,q)
+  (1, 1): M-theory [-4. 12. 32.]   IIB [-4. 12. 32.]
+  (1, 0.95): M-theory [-4.11271 12.11271 32.     ]   IIB [-4.11271 12.11271 32.     ]
+  (1, 0.6): M-theory [-6.60724 14.60724 32.     ]   IIB [-6.60724 14.60724 32.     ]
+  (1, 0.2): M-theory [-7.86456 15.86456 32.     ]   IIB [-7.86456 15.86456 32.     ]
+  (2, 1): M-theory [-7.07727 15.07727 32.     ]   IIB [-7.07727 15.07727 32.     ]
+  (3, 2): M-theory [-6.21734 14.21734 32.     ]   IIB [-6.21734 14.21734 32.     ]

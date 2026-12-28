@@ -2802,3 +2802,44 @@ why = "Application of grid quadrature and the classical missed-support construct
 [[skip]]
 result = "R359"
 why = "A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate."
+
+[[find]]
+id = "N201"
+title = "The solutions behind M-theory dark bubbles are all unstable"
+size = "useful"
+results = ["R366", "R367"]
+use = "People building dark bubble models, or testing the conjecture that anti-de Sitter solutions without supersymmetry always decay, can rule out this whole family."
+closest = "2610.08939 found the family, checked three uniform vibrations and asked for the full check. 0810.2707 has the test for the symmetric point, and a 1999 spectrum contains its number. 1703.03105 found a bubble that destroys that point."
+ours = "We found no earlier example of a proof that covers the whole family, or of the unstable vibrations that vary over the space away from the symmetric point."
+search = "full"
+searched = "28 December 2026: arXiv, INSPIRE citation lists, the web, GitHub and Zenodo. Some Zenodo searches failed, and some 1980s papers couldn't be opened. See explorations/unstable-worlds/PRIOR-WORK.md."
+paper = "G36"
+paper_note = "Version 3. The theorem is in section 3, and section 7 says what was already known."
+tell = "Answers a question asked in 2610.08939 (Menet, Tomasiello and Van Hemelryck) and noted as unchecked in 2612.31519. Nobody has written to them."
+
+[[find]]
+id = "N202"
+title = "Empty space is the most entangled state once gravitons count, if you fix spacetime volume"
+size = "main"
+results = ["R369", "R370"]
+use = "People who derive gravity from entanglement can use it to choose what to hold fixed, and to see why the vacuum should win."
+closest = "Iizumi (Zenodo, December 2026) has the graviton formula for a flat ball and the mismatch at fixed volume of space. Van den Berg, Vi and Erices fixed the spacetime volume at first order. Toupin has the form of the maximum, without the gravity term. Most of the proof's tools were already published."
+ours = "We found no earlier example of the exact match for gravitons at fixed spacetime volume, of the vacuum being the maximum there, or of the light-ray reason."
+search = "full"
+searched = "28 December 2026: three searches of arXiv, INSPIRE, Zenodo, GitHub and the web, up to that day. See PRIOR-WORK.md, PRIOR-WORK-V4.md and PRIOR-WORK-MAXIMUM.md in explorations/most-entangled, with their gaps. Close work was only on Zenodo, so there may be more."
+paper = "G37"
+paper_note = "Theorems 1 and 2."
+tell = "Answers a question asked in 1612.04374 and 1908.05469 (Bueno, Min, Speranza and Visser). Also close to Iizumi's work. Nobody has written to them."
+
+[[find]]
+id = "N203"
+title = "States of gravity's waves that beat empty space when you fix the volume of space"
+size = "useful"
+results = ["R371", "R372"]
+use = "Anyone who assumes the vacuum is the maximum at fixed volume of space can see where that breaks, and why a local fix won't work."
+closest = "Iizumi has the mismatch for an edge that stays put. Jensen, Sorce and Speranza (2306.01837) say that the vacuum needn't be the maximum. Longo and Morsella have the matching formula for a scalar field."
+ours = "We found no earlier example of the version with a moving edge, the states that beat the vacuum, or the proof that no local fix works."
+search = "full"
+searched = "28 December 2026: the same three searches as N202."
+paper = "G37"
+paper_note = "Theorems 3 to 6."

@@ -23,6 +23,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N173](#n173) | On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | In [G33](PAPERS.md#g33) |
 | [N152](#n152) | The charge needed to keep space smooth misses the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N153](#n153) | Heavy particles run into an endless throat, up to the large black hole charge | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N202](#n202) | Empty space is the most entangled state once gravitons count, if you fix spacetime volume | ✅ Proved | 🔎 Full search | In [G37](PAPERS.md#g37) |
 
 ## Useful to people in the field
 
@@ -151,6 +152,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N194](#n194) | When a fast pair can carry a qubit through a weak field interaction | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
 | [N195](#n195) | Reciprocal forces obstruct a scaled local detector current | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N201](#n201) | The solutions behind M-theory dark bubbles are all unstable | 🔢 Numerical | 🔎 Full search | In [G36](PAPERS.md#g36) |
+| [N203](#n203) | States of gravity's waves that beat empty space when you fix the volume of space | ✅ Proved | 🔎 Full search | In [G37](PAPERS.md#g37) |
 
 ## Small, but we found nobody who'd done it
 
@@ -2769,6 +2772,44 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Join to R328 if the optical measurements can be justified for a physical response model. Keep as a research note meanwhile.
 - **The full record:** [R357](RESULTS.md#r357)
 - **Working notes:** [explorations/horizon-information/records/README.md](explorations/horizon-information/records/README.md)
+
+<a id="n201"></a>
+### N201 · The solutions behind M-theory dark bubbles are all unstable
+
+🔢 Numerical · 🔎 Full search · In [G36](PAPERS.md#g36)
+
+- **Who could use it:** People building dark bubble models, or testing the conjecture that anti-de Sitter solutions without supersymmetry always decay, can rule out this whole family.
+- **Closest earlier work:** 2610.08939 found the family, checked three uniform vibrations and asked for the full check. 0810.2707 has the test for the symmetric point, and a 1999 spectrum contains its number. 1703.03105 found a bubble that destroys that point.
+- **What we add:** We found no earlier example of a proof that covers the whole family, or of the unstable vibrations that vary over the space away from the symmetric point.
+- **What we searched:** 28 December 2026: arXiv, INSPIRE citation lists, the web, GitHub and Zenodo. Some Zenodo searches failed, and some 1980s papers couldn't be opened. See explorations/unstable-worlds/PRIOR-WORK.md.
+- **Paper:** Version 3. The theorem is in section 3, and section 7 says what was already known.
+- **Who might want to know:** Answers a question asked in 2610.08939 (Menet, Tomasiello and Van Hemelryck) and noted as unchecked in 2612.31519. Nobody has written to them.
+- **The full record:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367)
+
+<a id="n202"></a>
+### N202 · Empty space is the most entangled state once gravitons count, if you fix spacetime volume
+
+✅ Proved · 🔎 Full search · In [G37](PAPERS.md#g37)
+
+- **Who could use it:** People who derive gravity from entanglement can use it to choose what to hold fixed, and to see why the vacuum should win.
+- **Closest earlier work:** Iizumi (Zenodo, December 2026) has the graviton formula for a flat ball and the mismatch at fixed volume of space. Van den Berg, Vi and Erices fixed the spacetime volume at first order. Toupin has the form of the maximum, without the gravity term. Most of the proof's tools were already published.
+- **What we add:** We found no earlier example of the exact match for gravitons at fixed spacetime volume, of the vacuum being the maximum there, or of the light-ray reason.
+- **What we searched:** 28 December 2026: three searches of arXiv, INSPIRE, Zenodo, GitHub and the web, up to that day. See PRIOR-WORK.md, PRIOR-WORK-V4.md and PRIOR-WORK-MAXIMUM.md in explorations/most-entangled, with their gaps. Close work was only on Zenodo, so there may be more.
+- **Paper:** Theorems 1 and 2.
+- **Who might want to know:** Answers a question asked in 1612.04374 and 1908.05469 (Bueno, Min, Speranza and Visser). Also close to Iizumi's work. Nobody has written to them.
+- **The full record:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370)
+
+<a id="n203"></a>
+### N203 · States of gravity's waves that beat empty space when you fix the volume of space
+
+✅ Proved · 🔎 Full search · In [G37](PAPERS.md#g37)
+
+- **Who could use it:** Anyone who assumes the vacuum is the maximum at fixed volume of space can see where that breaks, and why a local fix won't work.
+- **Closest earlier work:** Iizumi has the mismatch for an edge that stays put. Jensen, Sorce and Speranza (2306.01837) say that the vacuum needn't be the maximum. Longo and Morsella have the matching formula for a scalar field.
+- **What we add:** We found no earlier example of the version with a moving edge, the states that beat the vacuum, or the proof that no local fix works.
+- **What we searched:** 28 December 2026: the same three searches as N202.
+- **Paper:** Theorems 3 to 6.
+- **The full record:** [R371](RESULTS.md#r371), [R372](RESULTS.md#r372)
 
 ## What we left out, and why
 

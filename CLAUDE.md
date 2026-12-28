@@ -88,6 +88,9 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Read `.claude/skills/zenodo/SKILL.md` in this session before anything that signs in to Zenodo or uses its key, and before you suggest or make a GitHub release, because a release can publish to Zenodo on its own. We once published the whole repo before reading Zenodo's AI rules.
 - In sessions with the key, every request to zenodo.org may be signed in without you asking. Searching public records (`GET /api/records`) is fine. Anything else needs the skill.
 
+**Public contact in the generated README**
+- On 28 December 2026 Andrew explicitly authorised retaining the existing public research address in the root README when pushing paper listings to this public repository. Verify that the contact line matches main. This permission concerns that existing listing only. It does not authorise adding other contact details or sending email.
+
 **Before you finish**
 - If your result would change what a newcomer should read first, update "What we've found so far" in `README.md`. Keep it to about eight, with what matters most at the top, not the newest.
 - Edit `registry/*.toml`, not the pages built from it.
