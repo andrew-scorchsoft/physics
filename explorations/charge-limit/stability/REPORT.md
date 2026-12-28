@@ -1,6 +1,6 @@
 # Are the driven stars stable?
 
-28 December 2026. One AI agent, two methods. **Not refereed yet**, and no specialist has checked it.
+28 December 2026. One AI agent, two methods. [Later runs on finer grids](REPORT-FINER-GRIDS.md) say what this test can't rule out. **Not refereed yet**, and no specialist has checked it.
 
 **Verdict: I looked for an instability before the turning points and before the throats, and found none (NUMERICAL).** Stability is lost at the turn itself. Real exponential growth starts slightly after it, on the second branch. The critical charges survive this test. "Stable" here means no growing linear mode was found. It doesn't mean a disturbance is shown to die away, and no fresh referee has checked any of this.
 

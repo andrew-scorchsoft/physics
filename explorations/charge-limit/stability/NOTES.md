@@ -33,3 +33,28 @@ Not to be trusted: anything for Delta 8 from the first method on grids coarser t
 Same solution, both methods: Delta 2, a=9, q=.98246: G=0.24132 (first), between 0.2332 and 0.2418 (second); gauge violation of the mode 0.3%. Delta 8, q_W, a=7.2219: G between 0.0983 and 0.1020.
 1.05 q_W: a=8.46,10.22,10.66 clean m=0,1. 1.10: a=9.26,10.74 clean m=0,1. Separate family at q_W: a=8.68, 9.08 clean m=0,1.
 Scalar-free growth rate: attempt with complex scaling failed (sf3/sf4: answer depends on the contour), so no rate is claimed.
+10:20 UTC follow-up round. The killed process (9930) was mine: last file of d102b (1.02 q_W, a=9.673, m=0,1). Will rerun with a sign routine that needs far less memory.
+Weakness found in my own second-method runs: the solutions I converted from the P2 solver (Q8_*, D2A9_*, D2A10_985) had pure-Einstein residuals of up to 0.1-0.3 near the axis away from the star (median 1e-3), because the reference metric was an interpolated one that broke axis regularity. Fixed in disc/polish.py (max 8e-3, median 5e-5). Repeating the key cases with polished solutions on two grids. The stored cl-repeat/d solutions (1.02 etc.) were fine (max 7e-3 in the outermost row, median 1e-6).
+10:27 UTC: no killed file other than 1.02 a=9.673. Fine first-method grid (140x48), 0.985 q_W: a=9.53 and 10.0 clean m=0,1,2 (m=0 0.246, 0.2535 against 0.25-0.27 on 100x36). New: wind.py counts complex growing modes by the phase of det(sol)/det(AdS) round a sector |arg G|<80 deg.
+10:38 UTC: VERDICT SO FAR: no instability before the turns or throats. 0.985 q_W, m=0,1,2, two grids first method at a=9.53,10,10.58; second method (polished solutions) at a=9.8 (static + real G scan 0.003,0.1,3), 11, 12: all clean, lowest m=0 0.287, 0.319, 0.333. Delta 8 q_W second method on two grids at a=7.117 (one grid), 7.230, 7.238, 7.244: clean m=0,1,2; dQ/domega 2.0 rising to 3.8 near the turn.
+11:00 UTC IMPORTANT: the gauge-fixed operator has COMPLEX growing modes at 0.985 q_W, a=9.8 (e.g. G=0.625+1.311i, 0.350+0.854i, 0.183+0.526i, 0.958+1.036i). They are exact roots of the separate gauge operator box eta_a + R_ab eta^b (code/vecop.py, vtest.py), so they are pure gauge or break the gauge condition: not physical. Counting physical modes needs det(full)/det(gauge)^2: code/windp.py, running.
+1.02 q_W, a=9.6734 (the killed run) redone: signs + for m=0,1, lowest m=0 0.0041, dQ/domega 0.797.
+11:01 UTC CORRECTION. The entry headed "11:00 UTC IMPORTANT" (really written about 10:54) is wrong in its conclusion. FALSE: "exact roots of the gauge operator, so not physical". Those four values were found by Newton ON the gauge operator (vtest.py), so they say nothing about the full operator. The direct root search on the full operator (roots.py, r_WA.log, r_WB.log, 26-angle grids) finds many complex roots with Re G>0, and NONE matches a gauge root. The gauge roots don't show up in the full list either, though they should appear twice. So: open question whether the full complex roots are physical, gauge or grid artefacts. Until settled, complex growth is NOT excluded numerically; only argument T1 excludes it.
+11:08 UTC final verdict written to FINAL.md. Header times of the entries 10:20 to 11:00 above run up to about 10 minutes ahead of the clock.
+# Is the family stable? Final verdict, 28 December 2026, 11:08 UTC (replaces the earlier FINAL.md; working notes in REPORT.md)
+VERDICT. NUMERICAL: no instability with a REAL growth rate found before the turns or throats. Real growing modes appear just past the turns, as expected.
+OPEN numerically: COMPLEX (oscillating) growth. Only the unrefereed argument T1 (ARGUED) excludes it. The numerical test for it failed: see below.
+## Tables (lowest static eigenvalue m=0/1/2; all signs +)
+0.985 q_W, Delta 2, first method, 100x36 -> 140x48:
+ a=9.53  .249/.343/.396 -> .246/.331/.375 ; 10.0 .257/.341/.393 -> .254/.329/.373 ; 10.58 .268/.339/.390 -> .264/.328/.370
+ a=11.49 .278/.337/.385 -> .272/.325/.366 ; 12.10 .282/.335/.382 -> .276/.324/.364
+ second method, 36 angles: a=9.8 .287/.416/.502, 11 .319/.412/.493, 12 .333/.410/.440. 48 angles: a=9.8 only, .280/.400/.477 (a=11 and 12 lost to a memory kill, not redone).
+ real G=.003,.1,3 at a=9.8, m=0,1,2: no sign change.
+Delta 8, q_W: second method, 40 and 52 angles, m=0,1,2 at a=7.230, 7.238, 7.244, 7.2447; 7.117 on 52 only. First method a=7.2447 m=2 .402. dQ/domega 2.0 -> 3.7 -> 10-12, as expected near a turn.
+ At 7.2447 the lowest m=0 pair is complex on both grids (.24+-.13i, .26+-.15i): a non-symmetric operator, not a growth rate; sign +.
+Delta 8, 1.02 q_W, a=9.6734 (the killed run), one grid, m=0,1: signs +, dQ/domega .80, but lowest m=0 only .0041. Trend .353,.101,.031,.004 follows the lapse to zero: marginal, no safety margin claimed.
+## Complex growth rates
+roots.py lists roots of the full gauge-fixed operator with Re G>0 (26 angles, m=0). Many complex ones appear at a=9.8, with no real one. Empty AdS, which is stable, has the same kind on the same grid, and they move when the grid changes, so the grid makes false complex roots. About half of those at a=9.8 match an AdS root to .003; the rest are .01-.07 away, no closer than the root spacing, so they are NOT identified. A physical complex mode could hide there. None matches the separate gauge operator either, which is unexplained.
+wind.py/windp.py (phase counts) were stopped unfinished and give no result.
+## Lost jobs: all four memory kills were mine (4924, 9930, 21277, 22237).
+Logs in code/: fine985, sw985, n985a, n985a2, n985b, n8a, n8b, x8m2, dp102, npast, r_WA, r_WB, r2_ads, r2_ads0, r2_adsC.
