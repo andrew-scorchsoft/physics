@@ -2657,7 +2657,7 @@ helps = [{ id = "Q0596", how = "narrows", why = "Homologous observations and a s
 [[direction]]
 id = "D170"
 title = "Can two stable collisionless halos hide the same optical difference?"
-status = "idea"
+status = "done"
 question = "Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability?"
 why = "This would turn a stress reconstruction into an ambiguity within one causal matter theory, or show how dynamics restores uniqueness."
 first = "Linearise about a compact equilibrium and test whether the moment map reaches an exterior deflection bump at fixed lapse. Check positivity at the energy cutoff before a continuation argument."
@@ -2665,8 +2665,10 @@ kill = "A rigidity identity, positivity or unavoidable instability eliminates th
 from = ["R388", "R389"]
 spark = "The energy inequalities have slack in R388, but its two perturbed tensors have no common evolution law. The explicit particle pair only matches exterior orbits."
 closest = "Einstein clusters and static inverse problems in PRIOR-STRESS.md. The scalar tomography kernel alone supplies no particle distribution."
-searched = "28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See SEARCH.md. Refresh the kinetic search before work."
-notes = "explorations/galactic-inference/OPTICS.md"
+searched = "28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See kinetic/SEARCH.md and its three independent registers."
+notes = "explorations/galactic-inference/kinetic"
+outcome = "R404–410 and C26. A smooth compact pair with a shared lapse and restricted deflections, a supported radial linear bound, and a local mass ceiling with matching weak-field order."
+verdict = "YES for the specified linear radial test. Nonlinear and non-spherical stability remain open. A small ambiguity in the distribution of real mass supplies no extra force."
 
 [[direction]]
 id = "D171"
@@ -2787,6 +2789,34 @@ searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. N
 notes = "explorations/detector-threshold/SIGN163.md"
 
 [[direction]]
+id = "D180"
+title = "Does the ambiguity survive perturbations that change orbital planes?"
+status = "idea"
+question = "Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm?"
+why = "A growing shape mode could invalidate the physical interpretation even with a radial gap. Q0002 asks the distinct nonlinear spherical question."
+first = "Derive the even quadrupole equations and gauge constraints for the smooth seed. Test the angular correction on resonant orbits before asserting continuity of stability."
+kill = "A physical growing mode, a pure gauge signal or a gap estimate that ignores angular transport defeats that argument."
+from = ["R404","R405"]
+spark = "The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof."
+closest = "See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature."
+searched = "28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found."
+notes = "explorations/galactic-inference/kinetic/STABILITY.md"
+
+[[direction]]
+id = "D179"
+title = "How large is the leading mass ambiguity at a fixed aperture?"
+status = "idea"
+question = "Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds?"
+why = "Both the aperture and the orbit population could reduce the practical effect far below the lapse ceiling."
+first = "Enclose the two angular coefficients and their energy derivatives on the full accessible set. Use the integrated susceptibility to bound the projected field norm. Optimise the tail with the margins fixed."
+kill = "A grid-only positivity test, changing derivative budgets, or an upper bound derived from a different admissible class cannot establish the coefficient."
+from = ["R406","R410"]
+spark = "The weak-field powers match but the coefficients do not. An unfiltered inverse returned a false-looking slope sign at high resolution."
+closest = "See kinetic/SEARCH.md and kinetic/PERTURBED.md. The comparison and tomography kernel alone give no optimum for a positive distribution."
+searched = "28 December 2026. Aperture-limited inversion, velocity dispersion, kinetic positivity and mass extremisers. No matching certified optimum found."
+notes = "explorations/galactic-inference/kinetic/BOUNDS.md"
+
+[[direction]]
 id = "D175"
 title = "How much interference can an observer see while a measurement record survives?"
 status = "done"
@@ -2817,3 +2847,31 @@ searched = "28 December 2026. Registry and source check. Dedicated second screen
 notes = "explorations/record-survival"
 outcome = "F07 and R411–412 give the complete attainable region, dimensions and equality conditions. Both open cases obey the circle."
 verdict = "A focused answer for these scores. The general reduction and possible jump sites are known. The search found no earlier example of this specific solution. No implication for collapse."
+
+[[direction]]
+id = "D181"
+title = "Can a randomly timed check catch a record rewrite during an interference test?"
+status = "next"
+question = "In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?"
+why = "Intermediate availability is closer to a laboratory’s notion of record persistence than a single endpoint. A sharp cost would say what monitoring to install."
+first = "Try moving the flag into an uninspected meter before the read. Compare the F08 saturation error at a fixed logarithmic depth with an early causal cut."
+kill = "An immediate transfer or free global operation could bypass the audit. Reject clocks with unlimited padding. Do not confuse one random intervention with continuous protection."
+from = ["F08", "R416"]
+spark = "An endpoint test can pass even when all the rare positive calibration verdicts nearly erase the label."
+closest = "Schild and Emary, Knee et al. and Wang et al. on blind interventions and coherence controls. See NEXT.md for the different task."
+searched = "28 December 2026. Intervention, disturbance and witness sources, including recent preprints and public archives in explorations/record-survival/NEXT.md."
+notes = "explorations/record-survival/NEXT.md"
+
+[[direction]]
+id = "D182"
+title = "How many paths must interfere together to exceed the trace-distance circle?"
+status = "next"
+question = "At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation?"
+why = "A limited interferometer needs the observable boundary, even if the input is capable of more under a global test."
+first = "Concentrate the state inside one group, then vary the mass in a second. Keep the full dimension for normalisation and count every port."
+kill = "Check whether restricting support already gives the complete envelope. A cascade mixing different partitions is outside the question."
+from = ["F07", "R411", "R412"]
+spark = "The unrestricted edge has pure maximisers with known populations, including empty paths at each jump."
+closest = "Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md."
+searched = "28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md."
+notes = "explorations/record-survival/NEXT.md"

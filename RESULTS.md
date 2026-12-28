@@ -422,6 +422,20 @@ None of this says whether a result matters, or whether specialists already know 
 | [R401](#r401) | For the truncated compact scalar source against one species, the optimal maximum error in N noiseless controlled phase slots is (1−p)^N/[1+(1−p)^N] with endpoint click probability p in the monotone band. A lower-dimensional tower can reproduce all allowed records. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/CIRCLE.md) |
 | [R377](#r377) | Even the complete vector of the five G21 duration readings on one sprinkling needs at least 2 log(1+0.9²)/((5 × 1.149)² a⁴) independent groups for 95% success on both weak alternatives of R375. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/FIVE163.md) |
 | [R378](#r378) | Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/SHARED163.md) |
+| [R404](#r404) | Smooth, non-negative compact massive Einstein–Vlasov equilibria can have identical lapse, circular speed and total mass, and identical absolute deflections through any prescribed finite aperture, but different enclosed mass at every positive optical radius inside it. | ✅ Proved | 👥 Found twice | [notes](explorations/galactic-inference/kinetic/PAIR.md) |
+| [R405](#r405) | Both members of the R404 construction can retain a quadratic energy gap of at least 1/32 on zero first-order ADM mass perturbations. Their supported spherical linearised evolution stays uniformly bounded in the stated finite kinetic norm. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/STABILITY.md) |
+| [R406](#r406) | With non-negative density and pressures in a regular isolated static sphere, (1+q)√(1−2m/r) ≤ cosh Φ for q=rΦ′ and lapse exp Φ. The maximum common-record ambiguity in m/r has quadratic order in a small local depth cap even with R405 stability, at fixed positive interior radius in the scaled experiment. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/BOUNDS.md) |
+| [R407](#r407) | No finite deterministic list of adaptive continuous scalar measurements always identifies the whole interior mass profile in R404–405. With at most k sign changes in the missing deflection difference, k+1 exact interior mass values are sufficient and k can fail. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/kinetic/BOUNDS.md) |
+| [R408](#r408) | Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
+| [R409](#r409) | Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
+| [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
+| [R411](#r411) | For Sun et al.’s normalised distances W from dephasing and P of the populations from uniform, W² + P² ≤ 1 holds for every state exactly in dimensions two through five. Every larger dimension admits violations arbitrarily close to uniform populations. | ✅ Proved | 👥 Found twice | [F07](PAPERS.md#f07) |
+| [R412](#r412) | The full upper edge in R411 has pure optimisers with at most two population levels. At total variation s use m=min(floor(d/2), floor(d(1−s))) high entries, except for an explicit switch to m−1 near one half in even d ≥ 4. The edge jumps down to the right precisely at s=1−k/d for integers 2 ≤ k < d/2. | ✅ Proved | 👥 Found twice | [F07](PAPERS.md#f07) |
+| [R413](#r413) | For a uniform pure superposition on d labels against full dephasing, require every hidden basis input returned correctly with error at most e, averaged over verdicts. The sharp pass gap is (1−1/d)√(z(2−z)), z=min(1,ed²/(2(d−1))). A variational formula covers every Fourier-diagonal alternative and gives a sector sum for a common unknown phase under per-word calibration. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
+| [R414](#r414) | With a separate witness outside coherent control from preparation and guessing the branch to error e, the sharp gap over tags and testers with an orthogonal accessible label is (cr+√(c²r²+4r(1−r)))/2, c=(d−2)/(d−1), r=min(e,1−1/d). At the ten-bit saturation error of R413 this caps equal-odds success at 52.26% versus an attainable 99.95%. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
+| [R415](#r415) | For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
+| [R416](#r416) | Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected. | ❌ False |  | [notes](explorations/record-survival/SEALED-BLIND.md) |
+| [R417](#r417) | Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state. | ❌ False |  | [notes](explorations/record-survival/PHYSICAL.md) |
 
 ## Details
 
@@ -4027,7 +4041,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block.
-- **Used in:** [D164](DIRECTIONS.md#d164), [D166](DIRECTIONS.md#d166)
+- **Used in:** [D164](DIRECTIONS.md#d164), [D166](DIRECTIONS.md#d166), [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/horizon-information/records/BELL.md)
 
 <a id="r360"></a>
@@ -4287,6 +4301,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Charge the random indexed bit to the information left in the analyst’s register. For the converse retain a fixed subset and test CHSH on hits. A second derivation used the same chain rule, followed by an adversarial check.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Scheduled stream with no side storage. A second pass, addressed input or earlier index breaks the comparison. An application of random access bounds.
+- **Used in:** [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/observer-budgets/STREAM.md)
 
 <a id="r380"></a>
@@ -4297,7 +4312,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One separable Pauli comparison handles every path. Schmidt ranks of the refined effects obey tensor cut bounds. Moving intervals and a separate all-cuts recursion give the same dependence on register dimension. Two readers checked the recursion.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants.
-- **Used in:** [D168](DIRECTIONS.md#d168)
+- **Used in:** [D168](DIRECTIONS.md#d168), [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/observer-budgets/ENDPOINT-CHECK.md)
 
 <a id="r381"></a>
@@ -4532,3 +4547,146 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** An existence proof for two known profiles. The bound is impractically large. It uses almost every choice in tiny shift intervals. Noise thresholds are existential. No two-scalar construction, general reconstruction or specialist review.
 - **Used in:** [D167](DIRECTIONS.md#d167)
 - **Source:** [notes](explorations/detector-threshold/SHARED163.md)
+
+<a id="r404"></a>
+### R404 · ✅ Proved
+
+**Smooth, non-negative compact massive Einstein–Vlasov equilibria can have identical lapse, circular speed and total mass, and identical absolute deflections through any prescribed finite aperture, but different enclosed mass at every positive optical radius inside it.**
+
+- **Why:** Change the optical factor inside the matter and invert two pressures with terms constant and linear in squared angular momentum. Conservation fixes density. A second solver given only the question used a different seed and energy variable. A further check integrated the density separately.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Weak fields with the aperture strictly inside the material edge. The exact solutions are given by quadratures and a smallness argument. No largest admissible amplitude is certified.
+- **Used in:** [D180](DIRECTIONS.md#d180)
+- **Source:** [notes](explorations/galactic-inference/kinetic/PAIR.md)
+
+<a id="r405"></a>
+### R405 · ✅ Proved
+
+**Both members of the R404 construction can retain a quadratic energy gap of at least 1/32 on zero first-order ADM mass perturbations. Their supported spherical linearised evolution stays uniformly bounded in the stated finite kinetic norm.**
+
+- **Why:** Use the Lin–Wang mass comparison at the index 5/2 limit, then convergence of the field kernel and mass projection in norm. Independent derivations checked the flux cancellation and constants. Controls fail outside the constraint or the kinetic space.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The gap bounds relative energy. It gives neither nonlinear nor non-spherical stability and excludes adding new populations in vacuum.
+- **Used in:** [D180](DIRECTIONS.md#d180)
+- **Source:** [notes](explorations/galactic-inference/kinetic/STABILITY.md)
+
+<a id="r406"></a>
+### R406 · ✅ Proved
+
+**With non-negative density and pressures in a regular isolated static sphere, (1+q)√(1−2m/r) ≤ cosh Φ for q=rΦ′ and lapse exp Φ. The maximum common-record ambiguity in m/r has quadratic order in a small local depth cap even with R405 stability, at fixed positive interior radius in the scaled experiment.**
+
+- **Why:** Differentiate the signed lapse comparison and use its asymptotic value. A second calculation checked the resulting interval. R404 attains the order with one fixed small exterior bump.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** An absolute lapse measurement matters. The fractional order needs q comparable to depth. No optimal prefactor or conclusion for discs follows.
+- **Used in:** [D179](DIRECTIONS.md#d179)
+- **Source:** [notes](explorations/galactic-inference/kinetic/BOUNDS.md)
+
+<a id="r407"></a>
+### R407 · ✅ Proved
+
+**No finite deterministic list of adaptive continuous scalar measurements always identifies the whole interior mass profile in R404–405. With at most k sign changes in the missing deflection difference, k+1 exact interior mass values are sufficient and k can fail.**
+
+- **Why:** The pressure inversion admits a finite ball of any dimension in the missing deflections. Apply Ullrich’s adaptive antipode theorem and the invertible interior matrix of R388. An independent check tested the hypotheses and singular-value bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The separation can shrink with dimension. One calibrated local probe can still identify a specified mass. Each fixed setting must depend continuously on the coefficients.
+- **Source:** [notes](explorations/galactic-inference/kinetic/BOUNDS.md)
+
+<a id="r408"></a>
+### R408 · ✅ Proved
+
+**Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments.**
+
+- **Why:** Invert three radial pressure components in ratios 1, −2, 1. Both stresses and density cancel. Two checks recovered the angular factors and tested the physical mass shell of C26.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This changes the population only. Isotropic stress still fixes the mass from a full lapse and asymptotic conditions.
+- **Used in:** [C26](CLAIMS.md#c26)
+- **Source:** [notes](explorations/galactic-inference/kinetic/RANGE.md)
+
+<a id="r409"></a>
+### R409 · ✅ Proved
+
+**Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation.**
+
+- **Why:** Analytic continuation gives uniqueness. Approximate the missing deflection using a polynomial times a faster edge taper than the seed. A separate check tracked derivatives and endpoint signs through inversion.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only linear radial stability in the R405 norm. Analyticity through the vacuum boundary would exclude the nonzero compact seed.
+- **Source:** [notes](explorations/galactic-inference/kinetic/RANGE.md)
+
+<a id="r410"></a>
+### R410 · 🔢 Numerical
+
+**Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign.**
+
+- **Why:** Compare fractional differences to direct Abel integration, integrate velocity moments and trace rays separately. Increasing the amplitude breaks positivity.
+- **Weak point:** Synthetic profiles, no continuum certificate at these amplitudes. An unfiltered derivative changes sign under grid refinement. The analytic existence result does not depend on these samples.
+- **Used in:** [D179](DIRECTIONS.md#d179)
+- **Source:** [notes](explorations/galactic-inference/kinetic/TESTS.md)
+
+<a id="r411"></a>
+### R411 · ✅ Proved
+
+**For Sun et al.’s normalised distances W from dephasing and P of the populations from uniform, W² + P² ≤ 1 holds for every state exactly in dimensions two through five. Every larger dimension admits violations arbitrarily close to uniform populations.**
+
+- **Why:** Reduce to two levels at fixed path bias. Testing the larger quadratic root on the circle gives a sign identity. A finite inequality covers d ≤ 5 and a balanced split gives violations for d ≥ 6. Independent derivation, separate audit and direct matrix tests.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Specific scores in arXiv 2609.24074 (7)–(8). Their d=2,3 bounds and d=6 violation were known. No outside path witness or measurement dynamics.
+- **Used in:** [D182](DIRECTIONS.md#d182)
+- **Source:** [F07](PAPERS.md#f07)
+
+<a id="r412"></a>
+### R412 · ✅ Proved
+
+**The full upper edge in R411 has pure optimisers with at most two population levels. At total variation s use m=min(floor(d/2), floor(d(1−s))) high entries, except for an explicit switch to m−1 near one half in even d ≥ 4. The edge jumps down to the right precisely at s=1−k/d for integers 2 ≤ k < d/2.**
+
+- **Why:** Compare other quadratics at a candidate root. Strict equality for the diagonal channel forces a pure state. A separate derivation and a fresh referee checked the split, jumps and equality.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The two-level method and possible jump sites have prior art. The discontinuous function is the maximum at fixed bias, while each score is continuous in the state.
+- **Used in:** [D182](DIRECTIONS.md#d182)
+- **Source:** [F07](PAPERS.md#f07)
+
+<a id="r413"></a>
+### R413 · ✅ Proved
+
+**For a uniform pure superposition on d labels against full dephasing, require every hidden basis input returned correctly with error at most e, averaged over verdicts. The sharp pass gap is (1−1/d)√(z(2−z)), z=min(1,ed²/(2(d−1))). A variational formula covers every Fourier-diagonal alternative and gives a sector sum for a common unknown phase under per-word calibration.**
+
+- **Why:** Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels.
+- **Source:** [F08](PAPERS.md#f08)
+
+<a id="r414"></a>
+### R414 · ✅ Proved
+
+**With a separate witness outside coherent control from preparation and guessing the branch to error e, the sharp gap over tags and testers with an orthogonal accessible label is (cr+√(c²r²+4r(1−r)))/2, c=(d−2)/(d−1), r=min(e,1−1/d). At the ten-bit saturation error of R413 this caps equal-odds success at 52.26% versus an attainable 99.95%.**
+
+- **Why:** Condition on a witness readout, equalise all the wrong labels, then use concavity. A correlated flag inside the laboratory attains the bound. Independent proof and unrestricted numerical tests.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The witness has to remain outside coherent control. Copies of its classical guess can share one error. This bound over preparations need not be reachable for given physical tags.
+- **Source:** [F08](PAPERS.md#f08)
+
+<a id="r415"></a>
+### R415 · ✅ Proved
+
+**For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin.**
+
+- **Why:** The decoder cost controls variance under the fair coin for every soft decision. Likelihood projection gives the other side. A blind calculation and separate audit recover the normal window.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Fixed known phase and visibility, unlimited collective instrument. No inference about an observer’s physical control cost. Auxiliary rates and a second window are in the exploration.
+- **Source:** [F08](PAPERS.md#f08)
+
+<a id="r416"></a>
+### R416 · ❌ False
+
+**Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected.**
+
+- **Why:** A reversible decoding followed by a binary test and fresh copying passes those checks. A superposition of two other labels exposes the alteration. On rare positive calibration verdicts in R413 the whole word survives with probability only 1/d at saturation.
+- **Used in:** [D181](DIRECTIONS.md#d181)
+- **Source:** [notes](explorations/record-survival/SEALED-BLIND.md)
+
+<a id="r417"></a>
+### R417 · ❌ False
+
+**Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state.**
+
+- **Why:** Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary.
+- **Source:** [notes](explorations/record-survival/PHYSICAL.md)

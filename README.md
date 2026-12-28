@@ -25,6 +25,10 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ### What can an observer miss?
 
+**An accurate record at the end can hide a rewrite.** A [joint test on ten independent records](papers/foundations/foundations-08/) can distinguish a coherent preparation from a mixture with 99.95% success at equal odds. On separate calibration trials it returns the entire input word correctly 99.80% of the time. Require a witness outside the tester’s control to retain that same accuracy and success falls to at most 52.26%. [What observers can safely compare](explorations/record-survival/) depends on who could alter the evidence.
+
+**Four and five paths obey the circle.** Sun and colleagues left two cases open for a particular pair of wave and path scores. [Our calculation](papers/foundations/foundations-07/) gives the full boundary. Six is the smallest number of paths that can exceed the circle, and every larger dimension permits it. The path score measures how uneven the populations are. It says nothing about who kept a record.
+
 **One size can hide a real change in a quantum state.** In [a two-dimensional model](papers/gravity/gravity-39), every interval of length L inside a finite patch can have exactly the same entanglement entropy as empty space even where energy flow differs. Add intervals twice as long and the observer can recover that flow throughout the patch if it spans at least three lengths. The result assumes only one direction of propagation changes. It does not say gravity has changed.
 
 **How closely can a finite observer check gravity?** In [a symmetric four-dimensional example](papers/gravity/gravity-40), a proposed geometry can pass every check at one radius and still fail Einstein’s equation. Once measurement noise dominates, halving the worst-case local error calls for roughly sixteen times finer precision in the rate law. [Smooth averages are easier to recover](explorations/finite-ads). The calculation tests trial geometries under a smoothness assumption. It supplies no physical state that violates Einstein’s equation.
@@ -41,7 +45,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 [What the observer results mean](explorations/observer-budgets/README.md) · Restrictions can hide a signal even after it has been recorded. We still have no shared physical mechanism explaining classical reality or the laws of gravity.
 
-**Could missing information explain missing mass?** We built [two spherical models](explorations/galactic-inference/README.md) with different amounts of mass inside the same radius. They give exactly the same circular speeds and bend all the light rays in a limited field by the same angles. Both require a source of gravity. In the same spherical setting, an [independent limit on the total mass](explorations/galactic-inference/EXTERIOR.md) can leave very little room for pressure to imitate extra mass, provided the transverse pressure stays non-negative all the way out.
+**Two clouds made of the same kind of particle can hide where their mass is.** In [two spherical models](explorations/galactic-inference/kinetic), clocks tick at the same rates, circular orbits have the same speeds and all light rays in a limited field bend by the same angles. Yet different amounts of mass lie inside each observed radius. Both clouds pass a test for small spherical disturbances under the linearised equations. Larger disturbances and changes of shape remain open. [The difference is tightly limited](explorations/galactic-inference/kinetic/BOUNDS.md). With circular speed 200 km/s and escape speed 600 km/s, it is at most 4.3 parts per million of the mass inferred by ignoring radial pressure. Both models need real matter.
 
 We also tried letting each galaxy mix the speeds predicted from its visible matter in whatever proportions helped most. Even using every measured radius, 99 of 129 galaxies still turned too fast at the outer edge. [That test](explorations/galactic-inference/SPARC.md) covers one kind of blurring. We have no evidence here that lost information supplies the missing gravity.
 
@@ -122,6 +126,8 @@ We also tried letting each galaxy mix the speeds predicted from its visible matt
 | **G38** [The cost of transferring a boosted pair](papers/gravity/gravity-38/cost-of-transferring-a-boosted-pair.pdf) | 🟢 Current | Can a receiver recover a qubit more accurately simply by sending the same two particles faster, while keeping the vacuum energy bounded throughout the run? | Every fixed boost prefactor leaves a positive error for a fixed pair in the quadratic field model. The prefactor must grow at least logarithmically in inverse target error. One fixed packet and four fields attain that order, taking the cutoff limit separately at each prefactor. Rays missing the laboratory impose a separate floor. |
 | **G39** [Recovering chiral stress from two interval lengths](papers/gravity/gravity-39/two-interval-lengths.pdf) | 🟢 Current | If every interval of one size has the vacuum entropy, could the energy flow still be different? | Yes on a finite patch. Add a doubled length and every point becomes recoverable when the patch spans at least three original lengths. Only one chiral sector of a vacuum descendant varies. A classical two-radius theorem already explains the linear width. |
 | **G40** [Testing the radial Einstein equation with finitely many boundary balls](papers/gravity/gravity-40/finite-balls.pdf) | 🟢 Current | How far can a trial geometry stray from Einstein gravity while agreeing with a finite set of boundary checks? | In one radial family, any finite list of radii can miss a genuine equation error. With a regularity budget, sharp bounds price the pointwise test and smooth averages. A trial metric can fail to represent any physical state. |
+| **F07** [The trace-distance boundary in a multipath interferometer](papers/foundations/foundations-07/paths.pdf) | 🟢 Current | Sun and colleagues left open whether two particular wave and path scores obey a circle bound for four and five paths. | Yes in both cases. Six paths suffice to break it and every larger dimension admits violations. We give the whole attainable region and the changes of optimal population pattern. Path bias is distinct from a readable external record. No specialist review. |
+| **F08** [Interference and the survival of a measurement record](papers/foundations/foundations-08/record-survival.pdf) | 🟢 Current | Can a phase test leave an apparently reliable measurement record? We compare a final readout on hidden inputs with an independent witness kept outside the experimenter’s control. | For ten independent records a joint device can classify coherence at 99.95% success while returning 99.80% of basis words. At that same word accuracy a protected witness caps success at 52.26%. The tests have different physical requirements. No outcome selection or change to quantum mechanics. |
 <!-- papers:end -->
 
 [More on each paper](PAPERS.md), including which AI was used and how it was checked.
@@ -156,6 +162,7 @@ We also tried letting each galaxy mix the speeds predicted from its visible matt
 | [C23](CLAIMS.md#c23) | Does strict stability exclude a larger homologous marginal surface? | Sherif and Dunsby (2023) | 🔍 Explained differently |
 | [C25](CLAIMS.md#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
 | [C24](CLAIMS.md#c24) | The charge that hides singularities is exactly the weak gravity charge | Crisford, Horowitz and Santos (2017) | ⚠️ Disputed |
+| [C26](CLAIMS.md#c26) | Does constant pressure anisotropy force a power law in angular momentum? | Gauy and Ramos-Caro, arXiv:1707.08666 | ❌ Counterexample found |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
@@ -224,7 +231,7 @@ Our code is under the [MIT licence](LICENSE). Our papers, notes and figures are 
 
 **Want to publish something from here?** If you're a physicist and a paper looks worth taking to a journal, you're welcome to. See [PUBLISHING.md](PUBLISHING.md) for what's here, what we'd ask, and how to tell us.
 
-**Questions or corrections?** [Open an issue](../../issues/new/choose) or email [andrew.research@lee-ward.com](mailto:andrew.research@lee-ward.com).
+**Questions or corrections?** [Open an issue](../../issues/new/choose) or [contact Andrew privately](CONTRIBUTING.md).
 
 ## The story behind it
 
