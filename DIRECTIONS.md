@@ -905,12 +905,12 @@ Take a smooth, round bubble of nothing in empty five-dimensional space with ener
 
 In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?
 
-- **Why it matters:** Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. The other published route, which steps a wave forward point by point, is known to give the right average in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100).
+- **Why it matters:** Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. Hamilton (zenodo.23851814) shows that reweighting pairs by how many points lie between them can't fix it. The other published route, which steps a wave forward point by point, has the right average for short waves in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100).
 - **First step:** Look for a count on the web that estimates the size of the universe along a link compared with its ends. Then check whether using it breaks the average or adds noise.
-- **What would kill it:** A published rule that already does this, or a proof that no count along a link can see the factor.
+- **What would kill it:** A published rule that already does this, or a proof that no quantity on the web near a link can see the factor. Counts of points between the pair are already ruled out.
 - **Grows from:** [R312](RESULTS.md#r312), [R100](RESULTS.md#r100), [R309](RESULTS.md#r309)
 - **What we saw:** While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour.
-- **Closest published work:** X, Dowker and Surya (1701.07212) claim the link rule only where curvature is like de Sitter space. Searched: 28 December 2026, a light search: arXiv listings and the web. No corrected rule found.
+- **Closest published work:** Hamilton (zenodo.23851814), section 8, shows the mismatch in general and rules out the simplest fixes. Boguna and Krioukov (2506.18745) build a wave operator from distances on the web, shown to work in flat space. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No corrected link rule found.
 - **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
 
 <a id="d31"></a>

@@ -3158,7 +3158,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The chance of a link depends on the volume between two points, and that volume depends on how big the universe was all along the ray, not only at its ends.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Partly known: X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and their expansion gives the same first correction. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it and the session's main agent rederived the factor. No fresh referee yet.
+- **Weak point:** Mostly known: Hamilton (zenodo.23851814, 1 November 2026, not refereed) gives the mismatch for any small curved region, and this formula follows from it. X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and have the pieces of the first correction. Khedayr (zenodo.25056533, December 2026) has the average along the ray, used for something else. What's left is the short form, that it holds over cosmic distances, and its size. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it, the session's main agent rederived the factor, and the search agent matched it to Hamilton's formula.
 - **Used in:** [D131](DIRECTIONS.md#d131)
 - **Source:** [notes](explorations/no-shared-vacuum/real-universe)
 

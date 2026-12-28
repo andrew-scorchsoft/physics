@@ -124,7 +124,6 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
-| [N174](#n174) | The usual way to send a wave across a random web gets its strength wrong in an expanding universe, and we have the formula for how wrong. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -178,6 +177,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N171](#n171) | A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N172](#n172) | Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round. | 📊 Possible fault in published work | 🔍 Light search | Too small for a paper |
+| [N174](#n174) | Across the real universe, the usual way to send a wave over a random web would leave light from redshift 1 about 7% too weak, and light from the big bang about 200 times too weak. | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -2237,16 +2237,16 @@ The strongest case comes first. None of these is ready yet.
 - **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
 
 <a id="n174"></a>
-### N174 · The usual way to send a wave across a random web gets its strength wrong in an expanding universe, and we have the formula for how wrong.
+### N174 · Across the real universe, the usual way to send a wave over a random web would leave light from redshift 1 about 7% too weak, and light from the big bang about 200 times too weak.
 
-✅ Proved · 🔍 Light search · Maybe a paper
+✅ Proved · 🔎 Full search · Too small for a paper
 
-- **Who could use it:** Anyone using causal-set links for light or gravitational waves across the universe needs a corrected rule, and can use the formula to test one.
-- **Closest earlier work:** X, Dowker and Surya (1701.07212), equations 59 and 64, give the first correction for weak curvature and claim the rule only for spaces like de Sitter.
-- **What we add:** We found no earlier example of the full formula in an expanding universe, or of its size in ours.
-- **What we searched:** 28 December 2026. An arXiv listing search and two web searches. The closest paper was opened.
-- **Weak point:** Partly known: X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and their expansion gives the same first correction. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it and the session's main agent rederived the factor. No fresh referee yet.
-- **Paper:** Could go in the paper on N173, or stand as a short note once it has a full search and a referee.
+- **Who could use it:** Anyone thinking of using causal-set links for light or gravitational waves across the universe can see how big the known error gets.
+- **Closest earlier work:** Hamilton (zenodo.23851814, 1 November 2026, not refereed), equation 23 and section 8, has the error for any small curved region, and our formula is a special case. X, Dowker and Surya (1701.07212) have the pieces of the first correction.
+- **What we add:** The short formula for an expanding universe, the fact that it holds over cosmic distances, and its size. We found no earlier example of those.
+- **What we searched:** 28 December 2026. arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web, with the closest papers opened. See explorations/no-shared-vacuum/PRIOR-WORK-4.md. The first, light search missed Hamilton, so an earlier version of this entry claimed too much.
+- **Weak point:** Mostly known: Hamilton (zenodo.23851814, 1 November 2026, not refereed) gives the mismatch for any small curved region, and this formula follows from it. X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and have the pieces of the first correction. Khedayr (zenodo.25056533, December 2026) has the average along the ray, used for something else. What's left is the short form, that it holds over cosmic distances, and its size. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it, the session's main agent rederived the factor, and the search agent matched it to Hamilton's formula.
+- **Paper:** A remark in the paper on N173 at most, with credit to Hamilton.
 - **Who might want to know:** Tsilioukas and co-authors (2612.35925), who use a link rule for gravitational waves in flat space. No email for now: they don't claim it for an expanding universe.
 - **The full record:** [R312](RESULTS.md#r312)
 - **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)

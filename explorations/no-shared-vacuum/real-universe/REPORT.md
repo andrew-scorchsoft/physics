@@ -4,6 +4,10 @@
 
 > **How firm is this?** Everything about light and matter in the standard state assumes that the noise stays white from the Planck length up to the scale in question. That's an extrapolation, not a proof: see [referee 5](../referee-5/REPORT.md). The result about signals (section 3) doesn't depend on it.
 
+> **Credit corrected, 28 December 2026, after [the fourth search](../PRIOR-WORK-4.md).** This report says too much about what's ours in section 3.
+> - **The mismatch is mostly KNOWN.** [Hamilton](https://zenodo.org/records/23851814) (1 November 2026, not refereed) has it for any small curved region, and our formula is a special case. What's left for us is the short form, that it holds over cosmic distances, and its size.
+> - **The effective age of 0.506 is KNOWN.** [Khedayr](https://zenodo.org/records/25056533) (December 2026, not refereed), section 9, has the same integral and the same number, used for the noise in a wave operator.
+
 ## Answers
 
 1. **Our universe isn't much quieter than flat space.** W(x,x) today is **1.0 to 3.7 × 10⁵⁹ ℓ⁻²** in the Sorkin–Johnston (SJ) state, against 1.8 to 5.9 × 10⁵⁹ in the flat estimate. Expansion cuts it by a bit under half.

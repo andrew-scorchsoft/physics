@@ -2474,7 +2474,7 @@ status = "proved"
 checked = "read"
 claim = "In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background."
 why = "The chance of a link depends on the volume between two points, and that volume depends on how big the universe was all along the ray, not only at its ends."
-weak = "Partly known: X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and their expansion gives the same first correction. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it and the session's main agent rederived the factor. No fresh referee yet."
+weak = "Mostly known: Hamilton (zenodo.23851814, 1 November 2026, not refereed) gives the mismatch for any small curved region, and this formula follows from it. X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and have the pieces of the first correction. Khedayr (zenodo.25056533, December 2026) has the average along the ray, used for something else. What's left is the short form, that it holds over cosmic distances, and its size. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it, the session's main agent rederived the factor, and the search agent matched it to Hamilton's formula."
 
 [[result]]
 id = "R313"
