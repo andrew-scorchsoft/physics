@@ -21,7 +21,7 @@ For general smooth global functions on a fixed compact invariant rectangle there
 
 ## Two notions of isotropy
 
-At fixed $q$, two isotropic finite-mass geometries have identical $y=m/r$. Indeed $S=q-(1+2q)y$, $P=S$, $D=y+r y'$ and $rS'=2P-q(D+S)$ imply for $u=\Delta y$
+At fixed $q$ with $0\le q<1$ on the exterior tail, two isotropic finite-mass geometries have identical $y=m/r$. Indeed $S=q-(1+2q)y$, $P=S$, $D=y+r y'$ and $rS'=2P-q(D+S)$ imply for $u=\Delta y$
 $$
  (1+q)r u'=[2(1+2q)-2q^2-2r q']u .
 $$
@@ -29,7 +29,7 @@ Thus if nonzero, $|(1+q)^2u|$ grows with logarithmic rate at least two for $0\le
 
 **The converse for the distribution fails.** In the seed of PAIR prescribe radial pressure corrections in units of $\kappa^2$ as $(W_0,W_1,W_2)=\tau (1,-2,1)b(x)$ for a smooth nonzero bump strictly inside $0<x<x_1$. Both the sum and the sum with weights $1,2,3$ vanish. Use the inverses in PAIR, also for $j=2$. The divisions by $a^j$ are regular, the coefficients and scaled first derivatives are $O(|\tau|)$, and positivity and the energy gap persist for small enough amplitude. Conservation gives zero density correction. The entire metric is identical. Yet $f_2(z)\ne0$ for some interior $z$ because $W_2$ is nonzero. Varying $\ell$ on an open interval at that energy detects a quadratic term. [The separate check](PAIR-REVIEW.md) gives a fourth angular moment distinguishing these populations.
 
-This contradicts the necessity direction of Proposition 1 in [Gauy and Ramos-Caro, §III.B, (23)–(25)](https://arxiv.org/pdf/1707.08666#page=5) as a statement about ordinary integrated stresses at $k=1$. The equality imposed separately in each energy slice would be a stronger premise. The forward implication and constructions using it survive. See the check for the coordinate conversion and mass-shell convention. No assertion about a later version or priority.
+This contradicts the necessity direction of Proposition 1 in [Gauy and Ramos-Caro, §III.B, (23)–(25)](https://arxiv.org/pdf/1707.08666#page=5) as a statement about ordinary integrated stresses at $k=1$. The equality imposed separately in each energy slice would be a stronger premise. A power law in angular momentum still implies the corresponding pressure ratio. Constructions using that implication survive. See the check for the coordinate conversion and mass-shell convention. No assertion about a later version or priority.
 
 ## Analyticity
 
