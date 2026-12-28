@@ -390,6 +390,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R374](#r374) | The BUDGET115 profile forces X > 109.8 by positivity inside the x(1) hull, hence density above 3.95 × 10^194 on the integer T = 2^X schedule. At unit density for the weaker convex family in FINITE134, degree 20 per copy bounds the truncation error in either signed cosine contrast by 1.4 × 10^(-9). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R375](#r375) | For the two profiles a f37 and a f50 at T=X=1, 0<a≤1, error 0.002 in squared duration at 95% success needs more than 3.36/a^4 fresh ordinary readings, even adaptively among the five poses. Direct access to a fixed subregion of the potential hull suffices with order 1/a² samples. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R376](#r376) | At T=X=1 and frequency 2^28 neither direct thinning nor truncated likelihood sampling established a positive duration denominator in the two batches. The weighted estimates had larger empirical standard errors. | 🔢 Numerical | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R343](#r343) | Across all energy-preserving qubit interactions with a finite Gibbs ladder, the mean change of a shell observable per net quantum transferred ranges over the hull of its successive increments. Constant response requires equal increments. Two monotone counting models agree on every allowed controlled probe history at q=1/2 but give a factor of two difference in response. | 🔗 Conditional | 👀 Read only | [notes](explorations/gravity-from-information/exchange/RESPONSE.md) |
+| [R344](#r344) | For a parity-split family on n+2 shells the log-count responses per quantum differ by 2 log 2 + o(1) at finite heat. Identifying the matching at error 1/3 requires and suffices to use order (17/15)^(2n) independent Gibbs receivers, even with adaptive reuse and temperature choices in the stated band. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/exchange/RESPONSE.md) |
+| [R345](#r345) | Static smooth spherical canonical scalar fields on a flat three-ball with unit-time null stress bounded by ε and at most m negative radial Dirichlet modes have sharp pressure-drop supremum 2ε(A+mB), A=π/√7+2/7 and B=A+2(π/2−atan(1/√7))/√7. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/thermo/DRIFT.md) |
+| [R346](#r346) | At unit hopping, binding and time in the frozen cycle, some orthogonal internal inputs with the same initial energy law have expected tagged-cut gains differing by over 1/20 for every choice of ports and every N at least five. The minimum full polarisation range across all those volumes and ports is about 0.117395, at six hubs. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/discrete/README.md) |
+| [R347](#r347) | For unrestricted m by n diagonal interaction phases, m,n at least two, exact rectangle cosines recover the table up to local phases and conjugation. All rectangles are necessary for a fixed design. Exactly 2(m−1)(n−1)−1 suffice and are necessary adaptively in the deterministic worst case, with sharp uniform square-root stability exponent. | 🔗 Conditional | 👀 Read only | [notes](explorations/gravity-from-information/quantum/rectangles.md) |
+| [R348](#r348) | Two complete regular one-ended spherical preparations in a fixed Einstein–map theory with null dust can have the same growing outer event horizon and future exterior. Short radial, optical, reduced-wave and intrinsic null-sheet data agree inside although the marked sphere is future trapped in only one solution. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/horizons/GROWTH.md) |
+| [R349](#r349) | A compact conformal change g=u^−2 η in a bounded convex region is invisible to the specified exterior free-field tests. For u(p)=1+A, the sharp infimum of the largest negative signed integrated null Ricci contraction is 2A² max(1/h+ + 1/h−), using forward and backward flat null exit times at p. At the centre of a diamond of half-duration T it is 8A²/T. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/foundations/README.md) |
 
 ## Details
 
@@ -4171,3 +4178,76 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Exploratory floating-point simulations with common random numbers across settings. No simultaneous confidence statement, bias certificate or conclusion about the sign of the exact denominator.
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r343"></a>
+### R343 · 🔗 Conditional
+
+**Across all energy-preserving qubit interactions with a finite Gibbs ladder, the mean change of a shell observable per net quantum transferred ranges over the hull of its successive increments. Constant response requires equal increments. Two monotone counting models agree on every allowed controlled probe history at q=1/2 but give a factor of two difference in response.**
+
+- **Why:** Trace conservation in each energy block gives independent transition weights. For disjoint identical exchanges the whole accessible process reduces to one readable binary flag per receiver.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known gap, initially independent probe, fixed shell meter and controls only on the probe side. The counterexample withholds absolute energy labels. No metric or physical area is derived.
+- **Source:** [notes](explorations/gravity-from-information/exchange/RESPONSE.md)
+
+<a id="r344"></a>
+### R344 · 🔗 Conditional
+
+**For a parity-split family on n+2 shells the log-count responses per quantum differ by 2 log 2 + o(1) at finite heat. Identifying the matching at error 1/3 requires and suffices to use order (17/15)^(2n) independent Gibbs receivers, even with adaptive reuse and temperature choices in the stated band.**
+
+- **Why:** The active probabilities differ by a binomial cancellation. The binary flag is sufficient and accessible. Relative entropy controls adaptive testing and the cold endpoint attains the rate.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** n is a multiple of four. The per-step Gibbs weight lies between 1/16 and 1/8. The number of states grows exponentially in n. Exact invariant sectors, no direct receiver measurements or control of the entire propagator.
+- **Used in:** [D145](DIRECTIONS.md#d145)
+- **Source:** [notes](explorations/gravity-from-information/exchange/RESPONSE.md)
+
+<a id="r345"></a>
+### R345 · 🔗 Conditional
+
+**Static smooth spherical canonical scalar fields on a flat three-ball with unit-time null stress bounded by ε and at most m negative radial Dirichlet modes have sharp pressure-drop supremum 2ε(A+mB), A=π/√7+2/7 and B=A+2(π/2−atan(1/√7))/√7.**
+
+- **Why:** The radial derivative trial function bounds weighted log radius between successive phase crossings. A smooth scalar sequence approaches the optimum. A blind inward calculation recovered both constants.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fixed metric with no gravitational backreaction. Smooth potentials vary across the sharpness sequence. This controls one matter class, leaving the off-shell geometric example in R328 intact.
+- **Used in:** [D146](DIRECTIONS.md#d146)
+- **Source:** [notes](explorations/gravity-from-information/thermo/DRIFT.md)
+
+<a id="r346"></a>
+### R346 · 🔗 Conditional
+
+**At unit hopping, binding and time in the frozen cycle, some orthogonal internal inputs with the same initial energy law have expected tagged-cut gains differing by over 1/20 for every choice of ports and every N at least five. The minimum full polarisation range across all those volumes and ports is about 0.117395, at six hubs.**
+
+- **Why:** The central weight exceeds half the binding. Opposing every other port is optimal. Blind trigonometric bounds and finite real-space walk counts with a norm remainder separate six from every other volume.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The pair of inputs may depend on the apparatus. The tagged cut is a communication observable on an imposed graph. The hopping particle does not move along the links it opens.
+- **Source:** [notes](explorations/gravity-from-information/discrete/README.md)
+
+<a id="r347"></a>
+### R347 · 🔗 Conditional
+
+**For unrestricted m by n diagonal interaction phases, m,n at least two, exact rectangle cosines recover the table up to local phases and conjugation. All rectangles are necessary for a fixed design. Exactly 2(m−1)(n−1)−1 suffice and are necessary adaptively in the deterministic worst case, with sharp uniform square-root stability exponent.**
+
+- **Why:** A pivot allows one extra comparison per other interior entry. A fourth-root coset loses at most one bit on an adversarial query. Two exceptional corners force the fixed count. See reviews/BLIND-MATH.md and REF-MATH.md.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Cosine queries, not runs or copies. Labelled paths, no orthogonality constraints on the phase table. The count and generic reconstruction have optical precedents. A phase reference can resolve the sign.
+- **Source:** [notes](explorations/gravity-from-information/quantum/rectangles.md)
+
+<a id="r348"></a>
+### R348 · 🔗 Conditional
+
+**Two complete regular one-ended spherical preparations in a fixed Einstein–map theory with null dust can have the same growing outer event horizon and future exterior. Short radial, optical, reduced-wave and intrinsic null-sheet data agree inside although the marked sphere is future trapped in only one solution.**
+
+- **Why:** A common smooth potential permits a de Sitter patch and a critical equatorial map. Velocity pulses tune the masses on a spacelike slice. The common trapped Schwarzschild end accepts an identical late Vaidya pulse. One angular curvature reading separates the marks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Different initial data with trapped spheres already present. The late pulse changes both initial ends and misses the early experiments. Existence only. The record omits the fields, slice normal and transverse radius derivative. No full cosmology or collapse history.
+- **Used in:** [D147](DIRECTIONS.md#d147)
+- **Source:** [notes](explorations/gravity-from-information/horizons/GROWTH.md)
+
+<a id="r349"></a>
+### R349 · 🔗 Conditional
+
+**A compact conformal change g=u^−2 η in a bounded convex region is invisible to the specified exterior free-field tests. For u(p)=1+A, the sharp infimum of the largest negative signed integrated null Ricci contraction is 2A² max(1/h+ + 1/h−), using forward and backward flat null exit times at p. At the centre of a diamond of half-duration T it is 8A²/T.**
+
+- **Why:** The affine integral becomes the squared line derivative times two. A convex gauge profile attains all chord bounds in the smooth limit, including displaced rays. Conformal covariance supplies the probe equivalence.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim.
+- **Source:** [notes](explorations/gravity-from-information/foundations/README.md)

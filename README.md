@@ -146,6 +146,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ## What we might try next
 
+**Possible long-term goal.** [Can limits on observation give rise to apparent physical laws?](explorations/joining-up/OBSERVER-GOAL.md) We could test whether the same rule predicts what observers can recover from quantum experiments, galaxy measurements and models of spacetime in string theory. The harder question is why observers with different resources might agree on the same large-scale laws.
+
 We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). Our own work raises questions too, and we log those as we go, the way papers end by saying what they leave open. These are the highest scores out of 35 among the ones still open.
 
 <!-- directions:start -->

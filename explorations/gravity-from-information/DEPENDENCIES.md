@@ -1,0 +1,28 @@
+# Can the chain be closed?
+
+Read left to right only where an argument supplies the next input. **False** means false as a universal implication under the stated premises. **Open** means this round has no proof either way.
+
+| Proposed step | Status | Decisive test |
+| --- | --- | --- |
+| Information capacity → causal order | False | Independent finite registers can be left alone, swapped or locally shifted. The same log dimension permits different signalling relations. A choice of updates and interventions defines the causal test. |
+| Order → spacetime | Conditional, known | In the appropriate distinguishing continuum class the causal relation fixes a conformal class. Multiply the metric by a positive function to see the missing scale. A calibrated volume form fixes that factor. Nothing guarantees a manifold from an arbitrary order. |
+| Marked events → measured geometry | Conditional, repository | [G31](../horizon-information/observers/geometry.md) and [D136](../horizon-information/laws/d136.md) use a supplied smooth spherical geometry, Poisson measure and side information. With sign margin $m$, total density of order $m^{-4}$ and revealed density of order $m^{-8/3}$ suffice in the latter model. The revealed rate is not claimed optimal. |
+| Local capacity → area law (A) | False | Independent sites give volume capacity. [A Gibbs boundary bound](thermo/README.md) costs locality and a state prescription. Even a bound does not force saturation or select its coefficient. |
+| Area law + conservation → response (B,C) | False in general, classified for the ladder | [Exchange](exchange/RESPONSE.md) fixes the response over all couplings exactly when equal energy steps carry equal area steps. Restricted interactions can imitate this. [The network](discrete/README.md) tests an independent channel count. |
+| Entanglement or production → attractive sign (D,H) | False for the tested data | [Sign reversal](quantum/rectangles.md) preserves every product-output Schmidt spectrum. A calibrated phase or non-product input is extra access. Neither a nonzero long-range mode nor an orientation is forced. |
+| Attraction → inverse square (E) | Conditional, known | In three Euclidean spatial dimensions a conserved radial flux through every vacuum sphere decreases as $1/(4\pi r^2)$. Identifying it with acceleration, assigning source charge and sign, and selecting dimension are inputs. The link model selects none. |
+| Distinguishable changes → proper time and universal speed (F,G) | False for bare resources | State-space speed depends on generator and state. Rescaling energies rescales rates. Two uncoupled species can have different hopping strengths. Even a causal upper bound would not make all dispersion relations identical. |
+| Area response → Einstein dynamics | Conditional, known | Raychaudhuri at local equilibrium plus a universal heat balance gives $R_{kk}=\alpha T_{kk}$ on every null direction. Conservation restores the trace up to one constant. Substituting this response directly would assume the hard step. |
+| Approximate balance → cosmology (I,J) | Pointwise claim false, averaged claim conditional | [D138](../horizon-information/laws/balance.md) permits scale accumulation. [Radial stability](thermo/DRIFT.md) bounds the stress in one matter class. Neither selects the integration constant, a vacuum density or a cosmic expansion history. |
+| Einstein dynamics → horizons and cosmology | Conditional | Initial state, stress, global boundary conditions and observer choices remain. Both vacuum Minkowski and a Schwarzschild exterior obey the same local vacuum equation. [Our pair](horizons/README.md) agrees even on an exterior and more local data. |
+| Redshift → information loss (K) | False globally | The frequency ratio depends on momentum and observers. In a FLRW flow it involves the scale factor, in stationary settings a lapse ratio. Restricting modes is a separate channel. [Earlier tests](../horizon-information/redshift.md) have no evaporating quantum evolution. |
+| Quantum → classical → gravity (L) | First arrow depends on the experiment, second open | [D106](../../DIRECTIONS.md#d106) and [D119](../../DIRECTIONS.md#d119) show that readout resolution and collective settings matter. There is no inference from system size to an Einstein equation. |
+| Emergent versus fundamental (M,N,O) | Unidentifiable from coincident records | An experiment needs different output laws. A microscopic model exactly simulating a chosen accessible channel predicts no compulsory discrepancy on it. No argument here fixes a dimensionless gravitational strength such as $Gm^2/(\hbar c)$ or a physical deviation. |
+
+## Three different ways to add physics
+
+1. **Thermodynamic.** Assume a geometric balance and derive a conditional equation of state. Alter the geometric entropy or the production term and different equations can result.
+2. **Holographic.** Supply a boundary theory, background and area dictionary, or a code and correctable algebras. The [quantum comparison](quantum/README.md) separates algebraic entropy identities from a local response. Linearised AdS results do not pick our universe.
+3. **Effective field theory.** Impose the soft spin-two hypotheses to constrain universal coupling, or supply a local metric action and its derivative order. Those choices are stronger than causal consistency and information conservation. The finite models do not satisfy the assumptions needed to invoke a relativistic bootstrap.
+
+The results intersect at a practical requirement. Give a proposed geometry a measurement that is independent of the statistic used to predict it. If the geometry is defined to equal that statistic, no discrepancy is possible.
