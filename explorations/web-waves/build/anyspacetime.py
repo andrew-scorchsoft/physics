@@ -1,4 +1,4 @@
-# Derives the G4 weights: exact to second order in curvature in any spacetime, from Jacobi determinants with a general tide.
+# Derives the G4 weights: right to fourth order in the length of the ray, for any smooth tide, from Jacobi determinants with a general tide.
 # r0,r1,r2: R_kk and its derivatives along the ray, s: shear part (Weyl). Columns of each list: r0, r2, r0^2, s^2.
 # any curved spacetime: thin interval = interval of a plane wave, Jacobi eq E''=-A E, A=diag(R/2+s, R/2-s) to order eps^4
 import sympy as sp, json, itertools

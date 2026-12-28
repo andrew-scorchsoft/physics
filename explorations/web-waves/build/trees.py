@@ -5,7 +5,7 @@ import numpy as np
 from scipy.special import beta
 import profile as P
 T4={(0,0):1705/48,(1,0):-3213/32,(2,0):825/8,(3,0):-3575/96}    # unique solution, exact to order (affine length)^4
-G4={(0,0):9251/192,(1,0):-2217/16,(2,0):3795/28,(3,0):-19305/448,(2,2):-715/672}  # exact to second order in curvature in ANY spacetime
+G4={(0,0):9251/192,(1,0):-2217/16,(2,0):3795/28,(3,0):-19305/448,(2,2):-715/672}  # right to fourth order in ray length, for any smooth tide
 T2={(0,0):25/4,(1,0):-21/4}
 def LU(a,N=4000):
     x,w=np.polynomial.legendre.leggauss(8); h=1/N; s=((np.arange(N)[:,None]+(x+1)/2)*h); W=w*h/2
