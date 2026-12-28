@@ -1,0 +1,6 @@
+n=1 posets: unknowns 2, independent conditions 2, freedom 0; gap in singular values 7.06e-01 -> 0.0e+00
+n=1 embedded 2D orders: unknowns 2, independent conditions 2, freedom 0; gap in singular values 7.06e-01 -> 0.0e+00
+n=2 posets: unknowns 7, independent conditions 6, freedom 1; gap in singular values 3.79e-01 -> 1.1e-15
+n=2 embedded 2D orders: unknowns 8, independent conditions 7, freedom 1; gap in singular values 3.51e-01 -> 6.7e-16
+n=3 posets: unknowns 32, independent conditions 23, freedom 9; gap in singular values 1.47e-01 -> 1.2e-15
+n=3 embedded 2D orders: unknowns 48, independent conditions 34, freedom 14; gap in singular values 1.13e-01 -> 1.2e-15
