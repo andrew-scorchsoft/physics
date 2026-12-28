@@ -1,20 +1,29 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 11 · 28 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 12 · 28 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104, D105, D114 and D115. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104, D105, D114, D115, D133 and D134. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 12
+
+[Section 24](certificate.tex), pp. 54–55, answers the Figure 7 question left by [version 11](https://github.com/andrew-scorchsoft/physics/blob/802aa6d3/papers/gravity/gravity-21/when-a-wave-survives.pdf).
+
+* Under the earlier estimates, the [sum of all fifteen pair distances](../../../explorations/detector-threshold/MARKS133.md) separates the two rows in the ordinary normalised variance at order $X^{-3}$. The first row has lower variance for sufficiently large $X$. The onset is unknown.
+* [Finite bounds](../../../explorations/detector-threshold/FINITE134.md) show why the original example is prohibitive on the integer search schedule. [Two batches](../../../explorations/detector-threshold/TRIAL134.md) at a weaker setting leave the denominator unresolved.
+* For two specified profiles, [reversal symmetry](../../../explorations/detector-threshold/COST134.md) separates the sample requirements of ordinary readings and direct access to the points. The comparison assumes fresh samples per reading.
+* [Proof review](../../../explorations/detector-threshold/REF133.md) · [Finite checks](../../../explorations/detector-threshold/REFCOST134.md) · [Final reading](../../../explorations/detector-threshold/READ12.md) · [Prior comparisons](../../../explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md). AI checks only.
 
 ## What changed in version 11
 
 [Section 23](certificate.tex) answers two questions left by [version 10](https://github.com/andrew-scorchsoft/physics/blob/d148fd7885c6aff707ccd0b76091930c7241b74a/papers/gravity/gravity-21/when-a-wave-survives.pdf).
 
-* **What if the detector measures the next correction?** The pulse offsets in Figure 7 have different sixth power sums. The [higher-order argument](../../../explorations/detector-threshold/BLIND114.md) shows that the coefficient multiplying that difference cancels. The two normalised covariances differ by at most order $X^{-3}$ even on a common sample. We do not know if the coefficient at that order is nonzero.
+* **What if the detector measures the next correction?** The pulse offsets in Figure 7 have different sixth power sums. The [higher-order argument](../../../explorations/detector-threshold/BLIND114.md) shows that the coefficient multiplying that difference cancels. The two normalised covariances differ by at most order $X^{-3}$ even on a common sample. Version 11 left that coefficient open.
 * **When can one put a finite budget on a duration measurement?** With a common gap margin, derivative bounds and an energy floor, a [uniform approximation](../../../explorations/detector-threshold/UNIFORM115.md) gives a [terminating design search](../../../explorations/detector-threshold/CERT115.md). The measurement uses independent pairs at five settings. Two combinations of bounded cosine measurements share a noise factor that cancels in their population ratio. The argument requires a common additive noise law up to offsets and a variance ceiling. We have no numerical density at which the experiment is practical.
 * **Which bounds matter?** The [example](../../../explorations/detector-threshold/BUDGET115.md) separates the peak from the higher derivative bounds. The arithmetic script checks the example and noise cancellation on discrete test distributions. It does not simulate the full inverse.
 
@@ -146,6 +155,11 @@ python explorations/detector-threshold/check_noise87.py
 python explorations/detector-threshold/check_views103.py
 python explorations/detector-threshold/check_design105.py
 python explorations/detector-threshold/check_budget115.py
+python explorations/detector-threshold/check_gaps133.py
+python explorations/detector-threshold/check_finite134.py
+python explorations/detector-threshold/check_cost134.py
+# Two numerical batches, requires g++ with C++17
+python explorations/detector-threshold/replay134.py
 python explorations/detector-threshold/check_pixels102.py
 python explorations/detector-threshold/replicate102.py
 python explorations/detector-threshold/check_odd91.py
@@ -170,4 +184,4 @@ Separate AI readers considered the arguments, including a final review of the as
 
 ## What remains open
 
-The next questions concern [joint observations of different views](../../../DIRECTIONS.md#d104) and [the finite sample cost of resolving a duration](../../../DIRECTIONS.md#d105). The first cube crossing and the approach of the finite angular gain to the transition remain unresolved. This model gives no direct astronomical prediction.
+Can a turn distinguish [histories matching total distance](../../../DIRECTIONS.md#d162)? Can [joint readings](../../../DIRECTIONS.md#d163) avoid the independent reversal cost? [Practical duration certification](../../../DIRECTIONS.md#d134), the first cube crossing and finite rotation gains near it remain open. This model gives no direct astronomical prediction.

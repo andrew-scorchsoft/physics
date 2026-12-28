@@ -2782,6 +2782,28 @@ paper_note = "Corollary of the two estimates. Revisit if both mechanisms can be 
 notes = "explorations/joining-up/d148/COMPARISON.md"
 
 [[find]]
+id = "N197"
+title = "One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation."
+use = "Researchers testing a predicted geometric response can price finite resolution separately from the loss in recovering the trace."
+size = "small"
+results = ["R357"]
+closest = "R328 assumes pointwise data. Scalar two-window identities and trace control have clear precedents. Weighted tensor ray results in the prior comparison use different data."
+ours = "We found no earlier example of this combined sharp-order guarantee for conserved tensors from translated, finite affine ramps with one fitted constant. No priority claim for the component methods."
+search = "full"
+searched = "28 December 2026. See records/PRIOR.md for the literature screen, limitations and follow-up on the final bound, including momentum transforms, local inversion, pressure and sampling."
+paper = "maybe"
+paper_note = "Join to R328 if the optical measurements can be justified for a physical response model. Keep as a research note meanwhile."
+notes = "explorations/horizon-information/records/README.md"
+
+[[skip]]
+result = "R358"
+why = "Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison."
+
+[[skip]]
+result = "R359"
+why = "A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate."
+
+[[find]]
 id = "N198"
 title = "The pair threshold survives smooth resolution"
 size = "useful"
@@ -2862,3 +2884,35 @@ search = "full"
 searched = "28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md."
 paper = "G32"
 paper_note = "Result 4, Section 6. A supporting check, not worth a paper on its own."
+
+[[find]]
+id = "N204"
+title = "Pairwise pulse gaps separate the two histories missed by lower covariance corrections"
+size = "useful"
+results = ["R373"]
+use = "A simulator can target the first surviving population contrast at a single orientation and test more demanding matched histories."
+closest = "Equal-power pulse trains, connected path expansions and fourth-order temporal weighting in diffusion studies are known. R316 only bounds the size of the remaining signal."
+ours = "We found no earlier example of this signed third-order coefficient in the ordinary variance of the six-layer count inverse."
+search = "full"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search, follow-up and inaccessible records."
+paper = "G21"
+paper_note = "Version 12, Theorem 19. Conditional on the earlier inverse estimates."
+tell = "Narrow theoretical result awaiting specialist review. No direct observation proposed."
+
+[[find]]
+id = "N205"
+title = "Independent wave readings lose a power of intensity information under reversal"
+size = "useful"
+results = ["R374", "R375"]
+use = "A simulator choosing between recording points and retaining one scalar per realisation can compare budgets, and test a signed likelihood truncation before attempting a duration scan."
+closest = "Poisson likelihoods, symmetry-induced loss of moments, testing bounds and simulation extension are known. R318 gives existence without an affordable onset."
+ours = "We found no earlier example of this finite comparison of ordinary readings and raw subregion observations in G21, or the signed uniform tail bound for the stated weak family."
+search = "full"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for Poisson experiments, symmetry, wave operators and characteristic functions."
+paper = "G21"
+paper_note = "Version 12, Section 24 including Theorem 20. No practical duration design certified."
+tell = "Useful for planning simulations. The results concern a specified observation model."
+
+[[skip]]
+result = "R376"
+why = "A numerical stress test of R374 with an unresolved denominator. No independent positive finding."

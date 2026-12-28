@@ -1,5 +1,7 @@
 # Can falling into a black hole look like cosmic expansion?
 
+**[What can an observer learn from a finite record?](records/README.md)** · Why one horizon length can miss a signal, what two lengths recover and what it costs to sample them.
+
 **[Could gravity come from information?](laws/README.md)** · What local horizon tests can establish, with new bounds for finite pulses and missing labels.
 
 **[Short pulses and the cost of measuring trapping](tests/README.md)** · Gravity 34 and Gravity 31 supplement

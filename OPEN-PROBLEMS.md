@@ -203,12 +203,16 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
 | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
-| [D133 · Do four pulse factors break the matched-history ambiguity?](DIRECTIONS.md#d133) 🌱 Ours | Not linked to one yet |
 | [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
 | [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
+| [D156 · How far past a target must a single ramp see?](DIRECTIONS.md#d156) 🌱 Ours | Not linked to one yet |
+| [D157 · How many finite light segments are needed for a time-dependent field?](DIRECTIONS.md#d157) 🌱 Ours | Not linked to one yet |
+| [D158 · Can a finite random sample of web measurements reveal the noise floor?](DIRECTIONS.md#d158) 🌱 Ours | Not linked to one yet |
 | [D159 · How fast must a physical form factor decay for the receiver bound?](DIRECTIONS.md#d159) 🌱 Ours | Not linked to one yet |
 | [D160 · How much do low light-front momenta cost in accurate transfer?](DIRECTIONS.md#d160) 🌱 Ours | Not linked to one yet |
 | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
+| [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
+| [D163 · Can shared readings escape the fourth-power cost?](DIRECTIONS.md#d163) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

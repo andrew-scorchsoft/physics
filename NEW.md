@@ -156,6 +156,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N199](#n199) | The price of accurate transfer of a fixed boosted pair | 🔗 Conditional | 🔎 Full search | In [G38](PAPERS.md#g38) |
 | [N201](#n201) | The solutions behind M-theory dark bubbles are all unstable | 🔢 Numerical | 🔎 Full search | In [G36](PAPERS.md#g36) |
 | [N203](#n203) | States of gravity's waves that beat empty space when you fix the volume of space | ✅ Proved | 🔎 Full search | In [G37](PAPERS.md#g37) |
+| [N204](#n204) | Pairwise pulse gaps separate the two histories missed by lower covariance corrections | 🔗 Conditional | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N205](#n205) | Independent wave readings lose a power of intensity information under reversal | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -218,6 +220,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N196](#n196) | Comparing two receivers on the same fast output packet | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N197](#n197) | One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Papers worth writing next
@@ -2761,6 +2764,20 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R355](RESULTS.md#r355)
 - **Working notes:** [explorations/joining-up/d148/COMPARISON.md](explorations/joining-up/d148/COMPARISON.md)
 
+<a id="n197"></a>
+### N197 · One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing a predicted geometric response can price finite resolution separately from the loss in recovering the trace.
+- **Closest earlier work:** R328 assumes pointwise data. Scalar two-window identities and trace control have clear precedents. Weighted tensor ray results in the prior comparison use different data.
+- **What we add:** We found no earlier example of this combined sharp-order guarantee for conserved tensors from translated, finite affine ramps with one fitted constant. No priority claim for the component methods.
+- **What we searched:** 28 December 2026. See records/PRIOR.md for the literature screen, limitations and follow-up on the final bound, including momentum transforms, local inversion, pressure and sampling.
+- **Weak point:** Uniformly controlled affine tangents, connection, inverse and required derivatives. Continuous coverage or an external interpolation budget. A separate calculation recovered the flat result. No inference of the cosmological constant or a microscopic law.
+- **Paper:** Join to R328 if the optical measurements can be justified for a physical response model. Keep as a research note meanwhile.
+- **The full record:** [R357](RESULTS.md#r357)
+- **Working notes:** [explorations/horizon-information/records/README.md](explorations/horizon-information/records/README.md)
+
 <a id="n198"></a>
 ### N198 · The pair threshold survives smooth resolution
 
@@ -2838,6 +2855,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Result 4, Section 6. A supporting check, not worth a paper on its own.
 - **The full record:** [R365](RESULTS.md#r365)
 
+<a id="n204"></a>
+### N204 · Pairwise pulse gaps separate the two histories missed by lower covariance corrections
+
+🔗 Conditional · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulator can target the first surviving population contrast at a single orientation and test more demanding matched histories.
+- **Closest earlier work:** Equal-power pulse trains, connected path expansions and fourth-order temporal weighting in diffusion studies are known. R316 only bounds the size of the remaining signal.
+- **What we add:** We found no earlier example of this signed third-order coefficient in the ordinary variance of the six-layer count inverse.
+- **What we searched:** 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search, follow-up and inaccessible records.
+- **Weak point:** Uses the earlier G21 signed inverse, projected step and endpoint estimates. One fixed pose suffices. No practical onset, general reconstruction or full-law expansion. AI review only.
+- **Paper:** Version 12, Theorem 19. Conditional on the earlier inverse estimates.
+- **Who might want to know:** Narrow theoretical result awaiting specialist review. No direct observation proposed.
+- **The full record:** [R373](RESULTS.md#r373)
+
+<a id="n205"></a>
+### N205 · Independent wave readings lose a power of intensity information under reversal
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulator choosing between recording points and retaining one scalar per realisation can compare budgets, and test a signed likelihood truncation before attempting a duration scan.
+- **Closest earlier work:** Poisson likelihoods, symmetry-induced loss of moments, testing bounds and simulation extension are known. R318 gives existence without an affordable onset.
+- **What we add:** We found no earlier example of this finite comparison of ordinary readings and raw subregion observations in G21, or the signed uniform tail bound for the stated weak family.
+- **What we searched:** 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for Poisson experiments, symmetry, wave operators and characteristic functions.
+- **Paper:** Version 12, Section 24 including Theorem 20. No practical duration design certified.
+- **Who might want to know:** Useful for planning simulations. The results concern a specified observation model.
+- **The full record:** [R374](RESULTS.md#r374), [R375](RESULTS.md#r375)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -2864,5 +2908,8 @@ Every result that still stands is either above or here.
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |
+| [R358](RESULTS.md#r358) | Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison. |
+| [R359](RESULTS.md#r359) | A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate. |
+| [R376](RESULTS.md#r376) | A numerical stress test of R374 with an unresolved denominator. No independent positive finding. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
