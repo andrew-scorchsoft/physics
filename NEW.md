@@ -186,6 +186,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N235](#n235) | Two incomplete records can recover spacetime volume without event coordinates | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -282,6 +283,7 @@ The strongest case comes first. None of these is ready yet.
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
+| **What two incomplete causal orders can measure** | [N235](#n235) | The marked-law identification criterion and an attainable finite volume rate answer complementary versions of one observation problem. | Check priority with the closest nonparametric and causal-set work. Review the estimator, uniform matched-tip extension and physical data model together. Keep the gravity example as a control. |
 
 ## Details
 
@@ -3360,6 +3362,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
 - **Working notes:** [explorations/persistent-histories/THEOREM.md](explorations/persistent-histories/THEOREM.md)
 
+<a id="n235"></a>
+### N235 · Two incomplete records can recover spacetime volume without event coordinates
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Causal-set reconstruction and survey researchers can ask when overlap corrects unknown spatial selection, how much shared failure can pass for a metric change and which interval counts a finite observer can trust.
+- **Closest earlier work:** Braun extends dense chronological maps. Conditional capture–recapture, the coefficient of source dependence, partial graph overlaps, balancing weights and Madsen’s homogeneous counting bounds have direct precedents.
+- **What we add:** We found no earlier example in the checked material of the matched-order criterion together with a root-density estimator using only comparison rows, or one fitted positive measure controlling every matched-tip interval under these retention assumptions.
+- **What we searched:** 28 December 2026. Five source notes including PRIOR-FINAL in explorations/shared-geometry. Separate searches and a final comparison, including recent preprints and citations. Several texts and deposits inaccessible.
+- **Paper:** One joint methods paper after checking the statistical and Lorentzian arguments. No specialist review.
+- **The full record:** [R455](RESULTS.md#r455), [R456](RESULTS.md#r456), [R457](RESULTS.md#r457), [R458](RESULTS.md#r458)
+- **Working notes:** [explorations/shared-geometry/README.md](explorations/shared-geometry/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3403,4 +3418,6 @@ Every result that still stands is either above or here.
 | [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
 | [R453](RESULTS.md#r453) | A direct consequence of known results on quantum combs, phrased for records. |
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
+| [R459](RESULTS.md#r459) | A control from established higher-curvature gravity and small-diamond geometry. No new dynamical principle. |
+| [R460](RESULTS.md#r460) | Finite controls for N235 and the F08 circuit. They test implementation and scope. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

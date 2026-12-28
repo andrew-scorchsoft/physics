@@ -29,4 +29,4 @@ $$
 +\frac{3}{a}\left(L\delta+\sqrt{\frac{\log(6K/\beta)}{2m}}\right).
 $$
 
-Apply two-sided Hoeffding to the $3K$ frequencies and use the $1/a$ Lipschitz constant of the logarithm. Independence between frequencies is unnecessary. The net, lower bound and comparability of scheduled and passive trials are extra inputs. This design calculation has no independent referee yet. **Left open.** Can the apparatus certify coverage of the relevant profile space, including ports where both readers usually fail, without a separate map of the region?
+Apply two-sided Hoeffding to the $3K$ frequencies and use the $1/a$ Lipschitz constant of the logarithm. Independence between frequencies is unnecessary. The net, lower bound and comparability of scheduled and passive trials are extra inputs. A separate reader checked this bound against the three-frequency union bound. For two settings allocate half the failure budget to each. **Left open.** Can the apparatus certify coverage of the relevant profile space, including ports where both readers usually fail, without a separate map of the region?

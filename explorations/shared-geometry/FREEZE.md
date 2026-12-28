@@ -2,7 +2,7 @@
 
 D197, 28 December 2026. Frozen by the lead before running either test. Independent implementations by another agent. Both are synthetic. No parameter fitting or exclusions. The first checks ordinary quantum dynamics. The second is a finite sample bet, stronger than a rate statement.
 
-The [frozen commit](https://github.com/andrew-scorchsoft/physics/commit/926cdfef544df8c1a09171ac2218948894a9b971) called the circuit prediction P24. After #101 merged we changed its ID to P26. Its protocol and test criteria are unchanged.
+The [frozen commit](https://github.com/andrew-scorchsoft/physics/commit/926cdfef544df8c1a09171ac2218948894a9b971) called the circuit prediction P24. After #101 merged we changed its ID to P26. Registry cross-references now point to the corresponding result IDs. Its protocol and test criteria are unchanged.
 
 ## P26 · Can a scheduled calibration separate two otherwise identical archives?
 

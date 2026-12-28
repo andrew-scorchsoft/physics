@@ -84,4 +84,3 @@ A flat Minkowski diamond in dimension at most four with bounded coordinates also
 **Error in a flat clock reading.** For $V=\kappa_d T^d$ and true $V>0$, a nonnegative estimate has $|\hat T/T-1|\le|\hat V/V-1|$ by factoring the difference of powers. The same bound holds for the relative error of the round waist area proportional to $V^{(d-2)/d}$ for $d\ge3$. This does not estimate the shape or replace the moving edge of G37.
 
 **Scope.** The proof assumes correct matches, faithful ternary comparisons and a region fixed before selection. If a calibrated device gives an entire transcript within total variation $\epsilon$ of this law, clip estimates to the allowed volume interval. Bounded squared loss then adds at most $\epsilon(V_{\max}-V_{\min})^2$ to mean squared error. One pairwise error bound cannot simply be used as $\epsilon$. A [separate argument](DIAMONDS.md) covers shrinking intervals with matched tips. There is no general curvature bound here.
-

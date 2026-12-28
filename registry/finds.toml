@@ -3475,3 +3475,31 @@ why = "A direct consequence of known results on quantum combs, phrased for recor
 [[skip]]
 result = "R454"
 why = "A short step from Debarba, Huber and Friis. Useful as bookkeeping only."
+
+[[find]]
+id = "N235"
+title = "Two incomplete records can recover spacetime volume without event coordinates"
+size = "useful"
+results = ["R455","R456","R457","R458"]
+use = "Causal-set reconstruction and survey researchers can ask when overlap corrects unknown spatial selection, how much shared failure can pass for a metric change and which interval counts a finite observer can trust."
+closest = "Braun extends dense chronological maps. Conditional capture–recapture, the coefficient of source dependence, partial graph overlaps, balancing weights and Madsen’s homogeneous counting bounds have direct precedents."
+ours = "We found no earlier example in the checked material of the matched-order criterion together with a root-density estimator using only comparison rows, or one fitted positive measure controlling every matched-tip interval under these retention assumptions."
+search = "full"
+searched = "28 December 2026. Five source notes including PRIOR-FINAL in explorations/shared-geometry. Separate searches and a final comparison, including recent preprints and citations. Several texts and deposits inaccessible."
+paper = "worth writing"
+paper_note = "One joint methods paper after checking the statistical and Lorentzian arguments. No specialist review."
+notes = "explorations/shared-geometry/README.md"
+
+[[skip]]
+result = "R459"
+why = "A control from established higher-curvature gravity and small-diamond geometry. No new dynamical principle."
+
+[[skip]]
+result = "R460"
+why = "Finite controls for N235 and the F08 circuit. They test implementation and scope."
+
+[[write]]
+title = "What two incomplete causal orders can measure"
+finds = ["N235"]
+why = "The marked-law identification criterion and an attainable finite volume rate answer complementary versions of one observation problem."
+needs = "Check priority with the closest nonparametric and causal-set work. Review the estimator, uniform matched-tip extension and physical data model together. Keep the gravity example as a control."

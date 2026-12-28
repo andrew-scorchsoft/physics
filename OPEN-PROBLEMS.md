@@ -226,6 +226,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D196 · If gravity leaves everything dark, can it be anything but quantum?](DIRECTIONS.md#d196) 🌱 Ours | Not linked to one yet |
 | [D198 · What does a readable record cost when time is continuous?](DIRECTIONS.md#d198) 🌱 Ours | Not linked to one yet |
 | [D199 · Do records still add up safely when events share the same fragment?](DIRECTIONS.md#d199) 🌱 Ours | Not linked to one yet |
+| [D200 · Can two incomplete orders calibrate diamonds with unseen tips?](DIRECTIONS.md#d200) 🌱 Ours | Not linked to one yet |
+| [D201 · Which independent checks can distinguish shared loss from weak curvature?](DIRECTIONS.md#d201) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

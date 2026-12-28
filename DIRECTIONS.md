@@ -23,6 +23,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
 - [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192)
 - [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
+- [D200 · Can two incomplete orders calibrate diamonds with unseen tips?](#d200)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -153,8 +154,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D194 · Do records that stay readable make a many-step quantum process look classical?](#d194) | Done | If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential? |
 | Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
 | Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Idea | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
+| Not yet | [D197 · When can separate quantum records certify the same distances?](#d197) | Done | Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then? |
 | Not yet | [D198 · What does a readable record cost when time is continuous?](#d198) | Idea | For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t? |
 | Not yet | [D199 · Do records still add up safely when events share the same fragment?](#d199) | Idea | If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events? |
+| Not yet | [D200 · Can two incomplete orders calibrate diamonds with unseen tips?](#d200) | Next | Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates? |
+| Not yet | [D201 · Which independent checks can distinguish shared loss from weak curvature?](#d201) | Idea | Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2180,6 +2184,22 @@ Suppose gravity acts linearly on quantum matter, to first order in Newton's cons
 - **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof.
 - **Working notes:** [explorations/quiet-principle/BREAK.md](explorations/quiet-principle/BREAK.md)
 
+<a id="d197"></a>
+### D197 · When can separate quantum records certify the same distances?
+
+**Not scored yet · Done**
+
+Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then?
+
+- **Why it matters:** An experimenter comparing archives needs to know whether their agreement tests a path, the record channel or the physical geometry.
+- **First step:** Separate a physical signal from a common cause. Try to make two different propagation times or geometries give exactly the same entire accessible record process. Compare the causal cut for retaining a witness with that for learning a delay.
+- **What would kill it:** The reconstruction reads hidden coordinates or a synchronised clock, presumes the paths it claims to learn, or uses a later comparison as a verdict available earlier.
+- **How it ended:** R455–460, P25 and P26. Two matched, independently incomplete orders identify a fixed metric in law with full overlap support. A finite pair gives a sharp rate for volume under stronger restrictions. Shared omissions can exactly imitate a change of scale.
+- **Grows from:** [F08](PAPERS.md#f08), [R413](RESULTS.md#r413), [R420](RESULTS.md#r420), [R429](RESULTS.md#r429), [R442](RESULTS.md#r442), [D139](DIRECTIONS.md#d139)
+- **What we saw:** Protection of a record restricts who can compare it by a deadline. Neither that protection nor a count says which physical distance or size the record measures.
+- **Closest published work:** Riedel, Zurek and Zwolak on redundant records, Giarmatzi and Costa on causal discovery, and arXiv:2607.13096 on events. Check the full assumptions and finite timing bounds. Searched: Initial search 28 December 2026. See the five source notes including PRIOR-FINAL under explorations/shared-geometry.
+- **Working notes:** [explorations/shared-geometry](explorations/shared-geometry)
+
 <a id="d198"></a>
 ### D198 · What does a readable record cost when time is continuous?
 
@@ -2209,6 +2229,36 @@ If several events write imperfect records into one shared environment that is ne
 - **What we saw:** The square root comes entirely from fragments being fresh. The proof says nothing once a fragment is reused.
 - **Closest published work:** Riedel, Zurek and Zwolak on several events in separate sub-environments, and Strasberg on redundant records. Searched: 28 December 2026. KEPT-REVIEW.md in explorations/persistent-histories. Imperfect-detection and collision-model papers were searched only lightly.
 - **Working notes:** [explorations/persistent-histories/KEPT-REVIEW.md](explorations/persistent-histories/KEPT-REVIEW.md)
+
+<a id="d200"></a>
+### D200 · Can two incomplete orders calibrate diamonds with unseen tips?
+
+**Not scored yet · Next**
+
+Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates?
+
+- **Why it matters:** A positive answer would remove one obstruction to using curvature reconstruction methods with missing events.
+- **First step:** Test bounded Lipschitz efficiencies on a fixed Minkowski diamond. Try controlling the empirical process of boundary crossings for a single fit. Compare to equal profiles near null edges.
+- **What would kill it:** Using ground-truth tips in the fit, or replacing a fixed window by a nearest observed one at a cost greater than the tolerance. A counterexample should defeat all order-based weights.
+- **Grows from:** [R457](RESULTS.md#r457)
+- **What we saw:** The fitted measure controls all intervals with matched tips. Sampled tips can be spaced much further apart than the required error on a large interval.
+- **Closest published work:** Madsen 2610.36695 Definition 2.1, homogeneous counts. Approximate balancing on measured features is known. Searched: 28 December 2026. See PRIOR-FINAL in explorations/shared-geometry.
+- **Working notes:** [explorations/shared-geometry/DIAMONDS.md](explorations/shared-geometry/DIAMONDS.md)
+
+<a id="d201"></a>
+### D201 · Which independent checks can distinguish shared loss from weak curvature?
+
+**Not scored yet · Idea**
+
+Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response?
+
+- **Why it matters:** Two accurate records can share a common gate that hides a genuine geometric signal.
+- **First step:** Use the shell in R459. Fix the injection budget and place ports by the observed order alone. Seek two matched laws including the calibration traffic, or derive a coverage guarantee from a physical lower bound on transport.
+- **What would kill it:** Access to all positions or missed-event counters changes the problem. A gate responding differently to calibrations destroys the inference.
+- **Grows from:** [R458](RESULTS.md#r458), [R459](RESULTS.md#r459), [P26](PREDICTIONS.md#p26)
+- **What we saw:** The present calibration bound needs an independently certified cover. Even known total dark counts would not certify each location.
+- **Closest published work:** Conditional capture–recapture and coefficient-of-dependence sensitivity analyses use additional calibration or covariates. Searched: 28 December 2026. See REVIEW-LOSS, PRIOR-COUNTS and PRIOR-FINAL in explorations/shared-geometry.
+- **Working notes:** [explorations/shared-geometry/REVIEW-LOSS.md](explorations/shared-geometry/REVIEW-LOSS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

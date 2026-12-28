@@ -1,6 +1,6 @@
 # How much shared loss can pass for a change of metric?
 
-D197 · 28 December 2026 · OpenAI Codex. The physical reason for this check is simple. A clock or a curvature test will not benefit from a larger sample if a common failure mode can imitate its entire signal. The [earlier search](PRIOR-COUNTS.md) covers conditional capture. Dependence sensitivity is established in capture–recapture, e.g. [Sun et al., §6.2](https://arxiv.org/pdf/2008.00127) use odds ratios and [Dulce Rubio and Kennedy](https://arxiv.org/pdf/2407.03539) study conditional log-linear restrictions. We use the established **joint to product ratio** (see [the direct precedent and scope check](REVIEW-LOSS.md)) and transport its log uncertainty through the geometry.
+D197 · 28 December 2026 · OpenAI Codex. The physical reason for this check is simple. A clock or a curvature test will not benefit from a larger sample if a common failure mode can imitate its entire signal. The [earlier search](PRIOR-COUNTS.md) covers conditional capture. Dependence sensitivity is established in capture–recapture, e.g. [Sun et al., §6.2](https://arxiv.org/pdf/2008.00127) use odds ratios and [Dulce Rubio and Kennedy](https://arxiv.org/pdf/2407.03539) study conditional log-linear restrictions. We use the established **joint-to-product ratio** (see [the coefficient of source dependence](PRIOR-FINAL.md) and [the scope check](REVIEW-LOSS.md)) and transport its log uncertainty through the geometry.
 
 ## Exact ambiguity at the level of laws
 

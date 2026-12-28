@@ -3141,7 +3141,9 @@ notes = "explorations/persistent-histories/KEPT-REVIEW.md"
 [[direction]]
 id = "D197"
 title = "When can separate quantum records certify the same distances?"
-status = "active"
+status = "done"
+outcome = "R455–460, P25 and P26. Two matched, independently incomplete orders identify a fixed metric in law with full overlap support. A finite pair gives a sharp rate for volume under stronger restrictions. Shared omissions can exactly imitate a change of scale."
+verdict = "PARTIAL. Conditional reconstruction, no emergence, universal physical cost, selected outcome or gravitational dynamics. D200 and D201 isolate the remaining observational tests."
 question = "Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then?"
 why = "An experimenter comparing archives needs to know whether their agreement tests a path, the record channel or the physical geometry."
 first = "Separate a physical signal from a common cause. Try to make two different propagation times or geometries give exactly the same entire accessible record process. Compare the causal cut for retaining a witness with that for learning a delay."
@@ -3149,5 +3151,33 @@ kill = "The reconstruction reads hidden coordinates or a synchronised clock, pre
 from = ["F08","R413","R420","R429","R442","D139"]
 spark = "Protection of a record restricts who can compare it by a deadline. Neither that protection nor a count says which physical distance or size the record measures."
 closest = "Riedel, Zurek and Zwolak on redundant records, Giarmatzi and Costa on causal discovery, and arXiv:2607.13096 on events. Check the full assumptions and finite timing bounds."
-searched = "Initial search 28 December 2026. Separate full searches in progress under explorations/shared-geometry."
+searched = "Initial search 28 December 2026. See the five source notes including PRIOR-FINAL under explorations/shared-geometry."
 notes = "explorations/shared-geometry"
+
+[[direction]]
+id = "D200"
+title = "Can two incomplete orders calibrate diamonds with unseen tips?"
+status = "next"
+question = "Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates?"
+why = "A positive answer would remove one obstruction to using curvature reconstruction methods with missing events."
+first = "Test bounded Lipschitz efficiencies on a fixed Minkowski diamond. Try controlling the empirical process of boundary crossings for a single fit. Compare to equal profiles near null edges."
+kill = "Using ground-truth tips in the fit, or replacing a fixed window by a nearest observed one at a cost greater than the tolerance. A counterexample should defeat all order-based weights."
+from = ["R457"]
+spark = "The fitted measure controls all intervals with matched tips. Sampled tips can be spaced much further apart than the required error on a large interval."
+closest = "Madsen 2610.36695 Definition 2.1, homogeneous counts. Approximate balancing on measured features is known."
+searched = "28 December 2026. See PRIOR-FINAL in explorations/shared-geometry."
+notes = "explorations/shared-geometry/DIAMONDS.md"
+
+[[direction]]
+id = "D201"
+title = "Which independent checks can distinguish shared loss from weak curvature?"
+status = "idea"
+question = "Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response?"
+why = "Two accurate records can share a common gate that hides a genuine geometric signal."
+first = "Use the shell in R459. Fix the injection budget and place ports by the observed order alone. Seek two matched laws including the calibration traffic, or derive a coverage guarantee from a physical lower bound on transport."
+kill = "Access to all positions or missed-event counters changes the problem. A gate responding differently to calibrations destroys the inference."
+from = ["R458","R459","P26"]
+spark = "The present calibration bound needs an independently certified cover. Even known total dark counts would not certify each location."
+closest = "Conditional capture–recapture and coefficient-of-dependence sensitivity analyses use additional calibration or covariates."
+searched = "28 December 2026. See REVIEW-LOSS, PRIOR-COUNTS and PRIOR-FINAL in explorations/shared-geometry."
+notes = "explorations/shared-geometry/REVIEW-LOSS.md"

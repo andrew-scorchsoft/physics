@@ -4045,3 +4045,56 @@ checked = "author"
 claim = "If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory."
 why = "Perfect reading makes supports orthogonal in every register. Unitarity and Hölder's inequality give the count."
 weak = "A short step from Debarba, Huber and Friis. The best accuracy of a single copy for any starting spectrum is in the same note."
+
+[[result]]
+id = "R455"
+exploration = "explorations/shared-geometry/RIGIDITY.md"
+status = "proved"
+checked = "again"
+claim = "Two incomplete chronological orders with exact matches identify a fixed metric in law up to time-oriented isometry. Assume equal known Poisson density, smooth connected globally hyperbolic candidates of the same dimension at least three and finite volume, independent captures conditional on location and overlap of full support on both sides."
+why = "Dense matches complete missing comparisons in coupled infinite samples. Braun extends the chronology map. The same map transports three intensity measures, forcing its volume multiplier to be one. REVIEW-METRIC also works from the matched subset alone."
+weak = "Uses the entire law, including every count. An open gap in overlap permits an invisible conformal bump. Persistence alone does not imply a sampling or order model."
+
+[[result]]
+id = "R456"
+exploration = "explorations/shared-geometry/VOLUME.md"
+status = "proved"
+checked = "blind"
+claim = "From one pair of incomplete orders with matches but no coordinates, root mean square error of order ρ^(−1/2) is attainable for a fixed volume at known Poisson density ρ. This is optimal in rate over the specified scale family. Assume independent captures, positive lower coverage, Lipschitz efficiencies in the comparison profile and packing at most C r^(−4)."
+why = "Split off independent shared landmarks. Groups of nearby rows estimate successive terms of an inverse probability expansion. Symmetry cancels linear bias, packing bounds squared diameters and geometric tails control reuse. BLIND-RATE gives the same statistic with different centre selection. REVIEW-VOLUME checks both the proof and an anchor reduction."
+weak = "True induced orders and exact matching. Profile regularity is substantive. The finite test P25 uses a fixed truncation with persistent bias and tests neither the optimal rate nor a universal critical dimension."
+
+[[result]]
+id = "R457"
+exploration = "explorations/shared-geometry/DIAMONDS.md"
+status = "proved"
+checked = "again"
+claim = "In the atomless R456 model one positive weight per matched event suffices simultaneously for all intervals with matched tips, with volume errors O(√(v log ρ / ρ) + log ρ / ρ) at true volume v and failure probability O(ρ^(−2)). This bounds maximal proper-time errors by O((log ρ / ρ)^(1/d)) on causally convex subsets of Minkowski spacetime in dimensions two through four."
+why = "Use global anchors, independent Poisson splits and medians. Insert each pair of tips to control selection. The inaccessible inverse probabilities certify a bounded linear fit to all interval estimates and the total. See REVIEW-DIAMONDS."
+weak = "The fit needs a coverage bound. These tips do not cover every prescribed continuum test window. Even a flat periodic spatial direction can invalidate the time inversion."
+
+[[result]]
+id = "R458"
+exploration = "explorations/shared-geometry/LOSS.md"
+status = "proved"
+checked = "again"
+claim = "With positive probabilities and absolute log joint-to-product detection ratio at most η, the whole archive law allows an exact band of conformal volume forms. Two compatible proper times can differ by a factor exp(2η/d). The worst fixed-volume error has order η + ρ^(−1/2) on the specified regular classes."
+why = "Transport the visible intensities. Every smooth form in the band dominating visible mass is realised by assigning the remaining probability to missing both. Constant changes attain the endpoints. The group estimator recovers the invariant weighted volume. REVIEW-LOSS checks the construction."
+weak = "Independent marks across events, no independent clock or stronger detector calibration. Dependence sensitivity and the log coefficient are known. A literal common gate followed by independent readers has a smaller one-sided range."
+
+[[result]]
+id = "R459"
+exploration = "explorations/shared-geometry/REVIEW-METRIC.md"
+status = "proved"
+checked = "again"
+claim = "Even a common vacuum archive law and stationary Ricci-flat area coefficient fail to fix the response. A weak static external shell changes an interior fixed-clock diamond volume in metric R + αR² theory relative to Einstein gravity. For α positive the leading small-duration fractional response difference is −S₀τ²/90 per unit source amplitude."
+why = "Remove the constant central clock shift. The massive scalar profile increases radially in the cavity. Integration of the conformal volume perturbation gives the sign. REVIEW-DIAMONDS recomputes the integral and checks the tensor equation."
+weak = "Known theories in linear response, positive nonzero shell, central proper time τ, central scalar curvature derivative S₀ and no free radiation. No self-supporting nonlinear shell or laboratory reach claimed."
+
+[[result]]
+id = "R460"
+exploration = "explorations/shared-geometry/TESTS.md"
+status = "numerical"
+claim = "The order estimate beat pooling on all 80 preselected simulations. Two devices with equal passive marked histories gave early flag gaps 7/64 and 63/128 on scheduled tests. A permanent extra copy suppressed both."
+why = "P25 and P26 frozen at 926cdfef before a separate tester ran the two geometries and two delayed-copy placements. A different grouping calculation and integer gate paths cross-check the simulations."
+weak = "Synthetic tests. The volume estimates still run low. A source that knows the schedule can fake end records and a classical scheduled trial can also expose misses."
