@@ -221,6 +221,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
 | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](DIRECTIONS.md#d181) 🌱 Ours | Not linked to one yet |
 | [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
+| [D194 · Do records that stay readable make a many-step quantum process look classical?](DIRECTIONS.md#d194) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

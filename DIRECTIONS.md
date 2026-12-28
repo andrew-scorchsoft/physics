@@ -18,7 +18,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
 - [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
-- [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181)
 - [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
@@ -134,8 +133,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
-| Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
+| Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Active | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
+| Not yet | [D194 · Do records that stay readable make a many-step quantum process look classical?](#d194) | Active | If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1914,7 +1914,7 @@ Can the weak collisionless pair remain bounded under the coupled quadrupole evol
 <a id="d181"></a>
 ### D181 · Can a randomly timed check catch a record rewrite during an interference test?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?
 
@@ -1940,6 +1940,21 @@ At fixed global population bias and dimension, maximise the accessible wave scor
 - **What we saw:** The unrestricted edge has pure maximisers with known populations, including empty paths at each jump.
 - **Closest published work:** Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md. Searched: 28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md.
 - **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
+
+<a id="d194"></a>
+### D194 · Do records that stay readable make a many-step quantum process look classical?
+
+**Not scored yet · Active**
+
+If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential?
+
+- **Why it matters:** Small interference between pairs of histories can add up over exponentially many of them. F08's endpoint test is an example. A bound free of that count would say when a definite past is a safe working assumption, and what an experimenter must give up to see otherwise.
+- **First step:** Search records theorems for approximate decoherence and multitime classicality. Then test whether persistence, rather than endpoint accuracy, stops the accumulation.
+- **What would kill it:** A known records theorem already gives a bound free of the number of histories. Or a circuit keeps every word readable at every step, uses few steps and still shows large interference.
+- **Grows from:** [D181](DIRECTIONS.md#d181), [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [F08](PAPERS.md#f08)
+- **What we saw:** F08's endpoint gap grows as the square root of the number of words at fixed error, while a sealed witness removes that factor. The two tests differ in when the word must be readable.
+- **Closest published work:** Gell-Mann and Hartle on records and medium decoherence, Milz et al. on classical multitime statistics, and Aaronson, Atia and Susskind on detecting and swapping branches. Search in progress. Searched: Started 28 December 2026. See explorations/persistent-histories.
+- **Working notes:** [explorations/persistent-histories](explorations/persistent-histories)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

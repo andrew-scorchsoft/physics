@@ -2867,7 +2867,7 @@ verdict = "A focused answer for these scores. The general reduction and possible
 [[direction]]
 id = "D181"
 title = "Can a randomly timed check catch a record rewrite during an interference test?"
-status = "next"
+status = "active"
 question = "In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?"
 why = "Intermediate availability is closer to a laboratory’s notion of record persistence than a single endpoint. A sharp cost would say what monitoring to install."
 first = "Try moving the flag into an uninspected meter before the read. Compare the F08 saturation error at a fixed logarithmic depth with an early causal cut."
@@ -2891,3 +2891,17 @@ spark = "The unrestricted edge has pure maximisers with known populations, inclu
 closest = "Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md."
 searched = "28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md."
 notes = "explorations/record-survival/NEXT.md"
+
+[[direction]]
+id = "D194"
+title = "Do records that stay readable make a many-step quantum process look classical?"
+status = "active"
+question = "If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential?"
+why = "Small interference between pairs of histories can add up over exponentially many of them. F08's endpoint test is an example. A bound free of that count would say when a definite past is a safe working assumption, and what an experimenter must give up to see otherwise."
+first = "Search records theorems for approximate decoherence and multitime classicality. Then test whether persistence, rather than endpoint accuracy, stops the accumulation."
+kill = "A known records theorem already gives a bound free of the number of histories. Or a circuit keeps every word readable at every step, uses few steps and still shows large interference."
+from = ["D181", "R413", "R414", "F08"]
+spark = "F08's endpoint gap grows as the square root of the number of words at fixed error, while a sealed witness removes that factor. The two tests differ in when the word must be readable."
+closest = "Gell-Mann and Hartle on records and medium decoherence, Milz et al. on classical multitime statistics, and Aaronson, Atia and Susskind on detecting and swapping branches. Search in progress."
+searched = "Started 28 December 2026. See explorations/persistent-histories."
+notes = "explorations/persistent-histories"

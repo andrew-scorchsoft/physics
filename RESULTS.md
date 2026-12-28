@@ -4676,6 +4676,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels.
+- **Used in:** [D194](DIRECTIONS.md#d194)
 - **Source:** [F08](PAPERS.md#f08)
 
 <a id="r414"></a>
@@ -4686,6 +4687,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Condition on a witness readout, equalise all the wrong labels, then use concavity. A correlated flag inside the laboratory attains the bound. Independent proof and unrestricted numerical tests.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The witness has to remain outside coherent control. Copies of its classical guess can share one error. This bound over preparations need not be reachable for given physical tags.
+- **Used in:** [D194](DIRECTIONS.md#d194)
 - **Source:** [F08](PAPERS.md#f08)
 
 <a id="r415"></a>
