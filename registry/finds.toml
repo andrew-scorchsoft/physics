@@ -3239,3 +3239,203 @@ search = "full"
 searched = "28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison."
 paper = "F08"
 paper_note = "Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review."
+
+[[find]]
+id = "N224"
+title = "Hidden collisionless mass survives finite shape tests, with a limit to the energy argument"
+size = "useful"
+results = ["R427", "R428"]
+use = "Stellar dynamicists testing nonspherical stability and researchers asking whether a stability requirement can restore gravitational reconstruction."
+closest = "Kandrup and O’Neill formulate the relativistic test. Lau and Binney give the Fourier energy. Palmer and Papaloizou study the radial resonance. Perez and Aly report unrestricted Newtonian negative directions."
+ours = "We found no earlier example combining a uniform orbit estimate with the constrained radiative evolution for these anisotropic pairs, or showing both unbounded energy ratios within each sufficiently high degree and parity."
+search = "full"
+searched = "28 December 2026. Four independent screens and repeat searches in quadrupole/SEARCH.md. The older Ipser and Semenzato scans and Perez thesis remain access gaps."
+paper = "worth writing"
+paper_note = "A focused stability paper. Seek specialist assessment of the Hamiltonian reduction and domain before submission and check historical sources."
+notes = "explorations/galactic-inference/quadrupole"
+
+[[write]]
+title = "Linear shape stability and a high-degree obstruction for weak Einstein–Vlasov spheres"
+finds = ["N224"]
+why = "Resolves a quadrupole test for the hidden pair and identifies exactly where the positive generated energy strategy fails."
+needs = "Check the older sources in full, get a fresh specialist review of the constraint lift and state the finite-band quantifiers explicitly. No inference of growth from the sign."
+
+[[find]]
+id = "N225"
+title = "A vacuum from the order on a whole expanding patch"
+size = "main"
+results = ["R429", "R432"]
+use = "Field theorists can ask for a state on the entire random order and check how far back a finite calculation must go."
+closest = "G33 supplied the target in Theorem 9. Volume time, the de Sitter volume increment, purification and past-horizon selection in smooth spacetime are known."
+ours = "We found no earlier example of using differences of infinite predecessor sets to partition and purify the web, restore cross links and obtain this smeared limit, or of the sharp continuum cutoff condition."
+search = "full"
+searched = "28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete."
+paper = "worth writing"
+paper_note = "Keep the whole-patch existence result distinct from uncut purification."
+notes = "explorations/quiet-tests/CLOCK.md"
+
+[[find]]
+id = "N226"
+title = "A finite causal set can choose the conformal vacuum by counting predecessors"
+size = "useful"
+results = ["R430", "R431"]
+use = "A causal-set simulation can calculate the covariance with no time coordinates and has controls that fail on exactly the same orders."
+closest = "Generalised inner products are known. Aslanbeigi and Buck analyse ordinary SJ. Surya and collaborators simulate global slabs."
+ours = "We found no earlier example of this count threshold and joint high-density and large-region limit for the singular four-dimensional link kernel."
+search = "full"
+searched = "28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete."
+paper = "worth writing"
+paper_note = "A separate finite recipe, with the cost of the ideal bounded readout stated."
+notes = "explorations/quiet-tests/COUNTS.md"
+
+[[find]]
+id = "N227"
+title = "When a point has only finitely many links into its past"
+size = "useful"
+results = ["R433", "R434"]
+use = "Check link rules on an expansion history before choosing a vacuum. Test rare events separately from typical samples."
+closest = "Borde uses a finite cone difference. Hamilton and the earlier web-waves notes give the optical mismatch."
+ours = "We found no earlier example of the exact link criterion and whole-past mean-square criterion with a smooth counterexample separating them."
+search = "full"
+searched = "28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete."
+paper = "maybe"
+paper_note = "Use alongside the state constructions."
+notes = "explorations/quiet-tests/GEOMETRY.md"
+
+[[find]]
+id = "N228"
+title = "Two stresses that destabilise the proposed slow-sound law"
+size = "useful"
+results = ["R435"]
+use = "Require stability after returning the field to its source when testing a classical filter."
+closest = "R222 flagged both signs of work. Photon and gravitational wave mixing and passive feedback tests are known."
+ours = "We found no earlier example of the conserved-load tests including the light-pole splitting and opposite spacelike work signs for this filter."
+search = "full"
+searched = "28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete."
+paper = "maybe"
+paper_note = "Include a finite damped medium or a stronger class theorem before a separate paper."
+notes = "explorations/quiet-tests/MEDIUM.md"
+
+[[find]]
+id = "N229"
+title = "How much spectral weight a quiet classical record needs"
+size = "useful"
+results = ["R436", "R437"]
+use = "Restricts preferred-frame passive response models and prevents extrapolating the obstruction to a finite mass band."
+closest = "G23 gives the independent-record inequality. Positive-real sum rules and Stieltjes asymptotics are known."
+ours = "We found no earlier example of the smooth-window Maxwell bound, the linear strength requirement with friction subtraction and the band counterexample together."
+search = "full"
+searched = "28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete."
+paper = "maybe"
+paper_note = "A scalar response floor is only one test of a complete theory."
+notes = "explorations/quiet-tests/SPECTRUM.md"
+
+[[write]]
+title = "Can predecessor counts select a vacuum on an expanding causal set?"
+finds = ["N225", "N226"]
+why = "Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch."
+needs = "Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof."
+
+[[find]]
+id = "N221"
+title = "How fast a chain can reveal an interference signal across one contact"
+size = "useful"
+results = ["R420"]
+use = "A spin-chain experimenter can bound what even adaptive controls can gain by taking readings earlier, and can implement a matching leading-time protocol."
+closest = "Moriya et al. give the uniform current and large deviations. Faupin et al. bound transport over distance. Mirror transfer and its static endpoint speed are known."
+ours = "We found no earlier example combining the exclusion bound on many cuts for arbitrary bounded exchange blocks with a matching single-bit interference test. At any fixed positive fraction below threshold even the best contrast is exponentially suppressed in the squared length."
+search = "full"
+searched = "28 December 2026. See CHAIN-PRIOR and PRIOR in explorations/diamond-observers. Two recent full texts unavailable."
+paper = "worth writing"
+paper_note = "The sharp clock, near-threshold converse and failed finite-size optimum form one specialist question. Keep collection latency separate."
+notes = "explorations/diamond-observers/CHAIN.md"
+
+[[write]]
+title = "How quickly one contact can test a many-spin phase"
+finds = ["N221"]
+why = "The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls."
+needs = "Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile."
+
+[[find]]
+id = "N222"
+title = "When two continuously coupled detectors lose sensitivity to fine phase structure"
+size = "useful"
+results = ["R421", "R422"]
+use = "Quantum sensing groups can tell when a stronger phase standard is insufficient and how a paid rough estimate helps."
+closest = "Known finite batteries, Jacobi-chain tails, discrete phase classification and amplifier extremisers supply important parts of the argument."
+ours = "We found no earlier example of the full optimised vanishing criterion in both continuous experiments, or the reduction and attainment of the discrete response optimum at fixed continuous budgets between odd thresholds."
+search = "full"
+searched = "28 December 2026. See PHASE-PRIOR, PRIOR and PRIOR-FINAL in explorations/diamond-observers for sensor, transport and approximation searches and limits."
+paper = "maybe"
+paper_note = "Review beside the discrete Bayes and extremal waveform literature. The exact critical response remains open."
+notes = "explorations/diamond-observers/SENSOR-BLIND.md"
+
+[[find]]
+id = "N223"
+title = "Two radii can cancel a divergence that survives averaging over directions"
+size = "useful"
+results = ["R423"]
+use = "Researchers defining quantum regions can test a relative edge observable before interpreting a fixed volume as a constraint on states."
+closest = "G37 treats coordinate fluctuations. Prior work on geodesic measurements already identifies sensitivity to short wavelengths."
+ours = "For the specified stationary edge we found no earlier example of both the exact zero-sum condition for radii and the angular regularity threshold on their difference."
+search = "light"
+searched = "28 December 2026. CHALLENGE and EDGE-BLIND in explorations/diamond-observers. Some recent work on quantum lengths and earlier Zenodo notes could not be reopened."
+paper = "maybe"
+paper_note = "Check related dressing calculations and a dynamical reference before considering a separate paper. G37 itself has not been revised."
+notes = "explorations/diamond-observers/CHALLENGE.md"
+
+[[skip]]
+result = "R424"
+why = "Specific obstruction using known Hamiltonian and stationary-action arguments. No no-go for a count with independent evolution."
+
+[[skip]]
+result = "R425"
+why = "A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law."
+
+[[write]]
+title = "How fast can charge cross one occupied spin chain?"
+finds = ["N230"]
+why = "A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question."
+needs = "Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review."
+
+[[find]]
+id = "N230"
+title = "One contact permits a growing head start, smaller than any power"
+size = "useful"
+results = ["R438", "R439"]
+use = "Quantum transport and control groups can bound transfer in a specified wire and distinguish a population signal from coherent detection."
+closest = "Static mirror inversion, particle propagation bounds and homogeneous counting statistics. AFTER184 shows that existing counting results already imply a logarithmic excess with freely chosen initial states."
+ours = "We found no earlier example of the all-control logarithmic converse, attaining that order in mean starting from the prescribed filled half, or the unbounded saving for fixed interference gap."
+search = "full"
+searched = "28 December 2026. PRIOR184, AFTER184 and CONTACT-INDEPENDENT in explorations/observer-limits, with two recent texts inaccessible."
+paper = "worth writing"
+paper_note = "A short transport paper together with R420. Exact growth for the interference experiment remains open."
+notes = "explorations/observer-limits/README.md"
+
+[[find]]
+id = "N231"
+title = "A positive time penalty for high contrast in two distinct detectors"
+size = "useful"
+results = ["R440", "R441"]
+use = "A continuous sensing calculation can bound charge-ladder discrimination before the next odd harmonic becomes accessible."
+closest = "Fourier queries, static front broadening, finite batteries, phase discrimination and extremal trigonometric polynomials all have antecedents."
+ours = "We found no earlier example in this search of the strict critical loss from positivity of a reweighted law and its transfer by a folded phase grid under these continuous control budgets."
+search = "full"
+searched = "28 December 2026. See PRIOR185 and the comparison review in explorations/observer-limits and the R422 screens."
+paper = "maybe"
+paper_note = "Compare the two optima in one manuscript if the exact limiting profile or a usable separation constant can be secured."
+notes = "explorations/observer-limits/SENSOR.md"
+
+[[find]]
+id = "N232"
+title = "A sharp geometrical decision costs more than a smooth distance reading"
+size = "useful"
+results = ["R442", "R443"]
+use = "Quantum reference and gravitational observable calculations can specify an operational error before treating a sharp window as measurable."
+closest = "Compression by a clock spectrum, Gaussian boundary noise and restrictions on single mass shells are established."
+ours = "We found no earlier example in the checked sources of the leading optimal vacuum transition error for a sharp annular quadrupole window with finite energy bandwidth."
+search = "light"
+searched = "28 December 2026. See PRIOR186 and the scope of SHARP in explorations/observer-limits. Some recent geometric observable papers could not be read."
+paper = "maybe"
+paper_note = "A physical reference, gravitational dressing of transitions and a finite-time local instrument remain outstanding."
+notes = "explorations/observer-limits/CLOCK.md"

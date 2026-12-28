@@ -429,6 +429,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R408](#r408) | Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
 | [R409](#r409) | Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
 | [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
+| [R420](#r420) | On a chain of 2d spins with only adjacent charge exchanges of strength at most J, detecting one d-step cat against its mixture at any fixed acceptance gap up to 1/4 takes asymptotically πd/(4J) exchange time. At fixed positive JT/d below π/4 the optimal gap is exp[−Θ(d²)]. | ✅ Proved | 👀 Read only | [notes](explorations/diamond-observers/CHAIN.md) |
+| [R421](#r421) | The best gap vanishes exactly when (d−2A)/d^(1/3) tends to positive infinity in two experiments, a controllable single-step ladder measuring an even charge gap d with optimised reference width at least d, and a first-harmonic sensor distinguishing two random phase laws of order d. | ✅ Proved | 👀 Read only | [notes](explorations/diamond-observers/WINDOW.md) |
+| [R422](#r422) | For a persistent random angle with densities (1 ± cos(dφ))/(2π), the optimal acceptance gap of the continuous sensor in R421 tends to 2 cot(π/(m+3))/(m+3) when 2A/d is fixed strictly between consecutive positive odd integers m and m+2. | ✅ Proved | 👀 Read only | [notes](explorations/diamond-observers/SENSOR-BLIND.md) |
+| [R423](#r423) | For the linear proper radius of the G37 stationary edge in the free Minkowski vacuum even one angular mode l≥2 has a logarithmic sharp-centre divergence. At fixed mode a finite combination of concentric radii has finite variance exactly when its coefficients sum to zero. A two-radius difference permits precisely H^(−1/2) angular weights. | ✅ Proved | ✍️ Worked out again | [notes](explorations/diamond-observers/CHALLENGE.md) |
+| [R424](#r424) | The canonical constraints on every spatial slice can coexist with unequal Lorentzian diamond volumes. A direct fixed-volume history multiplier cannot give a size-dependent leading stationary action while preserving the original interior lapse equation under the stated free variations. | ✅ Proved | 👀 Read only | [notes](explorations/diamond-observers/COUNT.md) |
+| [R425](#r425) | At a marked flat four-dimensional round diamond the metric variation of volume includes a null-sheet weight r/3. Conservation fixes c=3/R² within A−cV₄. Infinitely many covariant size functionals nevertheless preserve G37’s tested balance. | ✅ Proved | ✍️ Worked out again | [notes](explorations/diamond-observers/RESPONSE.md) |
 | [R402](#r402) | For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/TWO167.md) |
 | [R403](#r403) | For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/NOISE167.md) |
 | [R411](#r411) | For Sun et al.’s normalised distances W from dephasing and P of the populations from uniform, W² + P² ≤ 1 holds for every state exactly in dimensions two through five. Every larger dimension admits violations arbitrarily close to uniform populations. | ✅ Proved | 👥 Found twice | [F07](PAPERS.md#f07) |
@@ -438,6 +444,24 @@ None of this says whether a result matters, or whether specialists already know 
 | [R415](#r415) | For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
 | [R416](#r416) | Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected. | ❌ False |  | [notes](explorations/record-survival/SEALED-BLIND.md) |
 | [R417](#r417) | Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state. | ❌ False |  | [notes](explorations/record-survival/PHYSICAL.md) |
+| [R427](#r427) | For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/FIELD.md) |
+| [R428](#r428) | For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/LIMIT.md) |
+| [R429](#r429) | On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/CLOCK.md) |
+| [R430](#r430) | On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/COUNTS.md) |
+| [R431](#r431) | In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/DETECTOR.md) |
+| [R432](#r432) | For the continuum past-link purification with b = density/(2a) tending to infinity in radius units and the future conformal cutoff tending to zero, recovery on every smooth compact test requires and suffices that the past conformal depth T divided by √b tend to infinity. Explicit growing web slabs realise success and failure inside the proposed density window. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/PAST.md) |
+| [R433](#r433) | In four-dimensional spatially flat FLRW with full spatial slices a sprinkled point has finitely many past links almost surely exactly when the integral of R² times the fourth power of the scale factor over conformal lookback R is finite. | ✅ Proved | ✍️ Worked out again | [notes](explorations/quiet-tests/GEOMETRY.md) |
+| [R434](#r434) | The advanced link responses to every fixed smooth compact test converge in mean square over the whole past to their own thin-cone limit exactly when some point has finite mean past degree at some density. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/GEOMETRY.md) |
+| [R435](#r435) | For every allowed sound speed, the R222 multiplier with the universal linear Einstein response admits conservative loads with growing tensor and shear modes at arbitrarily weak coupling. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/MEDIUM.md) |
+| [R436](#r436) | A nonzero passive diagonal susceptibility with finite total oscillator strength on a positive volume of wave vectors forces infinite first-order photon production under the G23 independent-record and unbounded free Maxwell assumptions. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/LOOPHOLES.md) |
+| [R437](#r437) | For an unsubtracted positive diagonal oscillator spectrum with ordinary high-frequency boundary values, finiteness of the G23 free photon floor forces cumulative strength up to frequency Y to be asymptotically a strictly positive constant times Y on almost every nonzero port. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/SPECTRUM.md) |
+| [R426](#r426) | The mirror profile giving the sharp leading threshold in R420 also maximises the finite-length acceptance gap at every earlier exchange time. | ❌ False |  | [notes](explorations/diamond-observers/CHAIN-TEST.md) |
+| [R438](#r438) | In the single-contact spin chain of R420, fix an acceptance gap strictly between zero and 1/4. In units 1/J the best saving below πd/4 grows at least as c times √log d and at most as √(π/32) log d + O((log d)^(1/3)), with c positive depending on the target. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/PULSE.md) |
+| [R439](#r439) | With unit hopping block cap, the supremum mean charge transfer through one bond on a finite open exclusion chain, optimising length and controls, is 2t/π + Θ(log t) at large time t. Even starting completely filled on the left and empty on the right attains this order. The upper bound allows arbitrary inputs. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/REF184.md) |
+| [R440](#r440) | The sensor of R422 has limiting upper gap strictly below exp[−(2√2/3)L^(3/2)]/2 at 2T=d−L d^(1/3) for every fixed L≥0. For any fixed target sufficiently close to 1/2 from below the minimum budget is d/2 + Θ(d^(1/3)). Five bounded settings suffice even at fixed minimum dwell time. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/SENSOR.md) |
+| [R441](#r441) | The full single-step ladder optimum of R421 equals the alternating grid functional of the sensor, times the optimised finite reference cosine. After division by this nonzero factor it differs exponentially little from the continuous sensor optimum throughout 2A/d ≤ 3−η for fixed η>0, including odd d. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/REF185.md) |
+| [R442](#r442) | For a sharp ball window on the five normalised annular quadrupoles of R423, the optimal squared vacuum transition error with an independent continuous clock band of width B and invariant joint readout is asymptotic to f₅(r)√k̄/(π√B). Here r is the window radius, f₅ the chi density and k̄ the mode mean frequency. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/SHARP.md) |
+| [R443](#r443) | In the infinite-volume free model a pure point clock gives no vacuum-to-radiation interference with exact time invariance. Under all four translations a freely moving reference with countably many rest masses still cannot access the non-vacuum part of this even window on vacuum. A continuous four-momentum box permits order B^(−1/4) transition error in norm. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/CLOCK.md) |
 
 ## Details
 
@@ -4043,7 +4067,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block.
-- **Used in:** [D164](DIRECTIONS.md#d164), [D166](DIRECTIONS.md#d166), [D175](DIRECTIONS.md#d175)
+- **Used in:** [D164](DIRECTIONS.md#d164), [D166](DIRECTIONS.md#d166), [D178](DIRECTIONS.md#d178), [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/horizon-information/records/BELL.md)
 
 <a id="r360"></a>
@@ -4314,7 +4338,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One separable Pauli comparison handles every path. Schmidt ranks of the refined effects obey tensor cut bounds. Moving intervals and a separate all-cuts recursion give the same dependence on register dimension. Two readers checked the recursion.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants.
-- **Used in:** [D168](DIRECTIONS.md#d168), [D175](DIRECTIONS.md#d175)
+- **Used in:** [D168](DIRECTIONS.md#d168), [D178](DIRECTIONS.md#d178), [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/observer-budgets/ENDPOINT-CHECK.md)
 
 <a id="r381"></a>
@@ -4558,7 +4582,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Change the optical factor inside the matter and invert two pressures with terms constant and linear in squared angular momentum. Conservation fixes density. A second solver given only the question used a different seed and energy variable. A further check integrated the density separately.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Weak fields with the aperture strictly inside the material edge. The exact solutions are given by quadratures and a smallness argument. No largest admissible amplitude is certified.
-- **Used in:** [D180](DIRECTIONS.md#d180)
+- **Used in:** [D180](DIRECTIONS.md#d180), [D190](DIRECTIONS.md#d190)
 - **Source:** [notes](explorations/galactic-inference/kinetic/PAIR.md)
 
 <a id="r405"></a>
@@ -4623,6 +4647,72 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Synthetic profiles, no continuum certificate at these amplitudes. An unfiltered derivative changes sign under grid refinement. The analytic existence result does not depend on these samples.
 - **Used in:** [D179](DIRECTIONS.md#d179)
 - **Source:** [notes](explorations/galactic-inference/kinetic/TESTS.md)
+
+<a id="r420"></a>
+### R420 · ✅ Proved
+
+**On a chain of 2d spins with only adjacent charge exchanges of strength at most J, detecting one d-step cat against its mixture at any fixed acceptance gap up to 1/4 takes asymptotically πd/(4J) exchange time. At fixed positive JT/d below π/4 the optimal gap is exp[−Θ(d²)].**
+
+- **Why:** Sum charges to the left of neighbouring cuts and tilt both propagators. A path spectrum bounds even operator-valued hopping blocks. Half a mirror transfer and occupation parity attain the full gap. P22 checks the protocol.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Independent d-spin reference optimised, neutral processing unrestricted. The sharp coefficient excludes delivery of the final bit. Extra charged links or prior input access change the model.
+- **Used in:** [D184](DIRECTIONS.md#d184)
+- **Source:** [notes](explorations/diamond-observers/CHAIN.md)
+
+<a id="r421"></a>
+### R421 · ✅ Proved
+
+**The best gap vanishes exactly when (d−2A)/d^(1/3) tends to positive infinity in two experiments, a controllable single-step ladder measuring an even charge gap d with optimised reference width at least d, and a first-harmonic sensor distinguishing two random phase laws of order d.**
+
+- **Why:** A complex tilt bounds both protocols with the same Debye exponent. Transport of packets and a separate coarse phase estimate give nonzero power throughout each fixed scaled deficit. The finite battery cosine is established.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A is the integrated current norm on the ladder and the integrated maximum phase-derivative norm in the sensor. Both need calibrated first harmonics. Growing controls are allowed.
+- **Used in:** [D184](DIRECTIONS.md#d184), [D185](DIRECTIONS.md#d185)
+- **Source:** [notes](explorations/diamond-observers/WINDOW.md)
+
+<a id="r422"></a>
+### R422 · ✅ Proved
+
+**For a persistent random angle with densities (1 ± cos(dφ))/(2π), the optimal acceptance gap of the continuous sensor in R421 tends to 2 cot(π/(m+3))/(m+3) when 2A/d is fixed strictly between consecutive positive odd integers m and m+2.**
+
+- **Why:** An exponential tail reduces every control to a bounded polynomial after averaging. A paid rough estimate and corrected pulses attain it. A separate calculation checked the extremiser. P20 tests two finite protocols.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Free phase-independent processing and hard interaction budget. No exact limit claimed at an odd boundary. Polynomial synthesis and some extremal values have precedents.
+- **Used in:** [D185](DIRECTIONS.md#d185)
+- **Source:** [notes](explorations/diamond-observers/SENSOR-BLIND.md)
+
+<a id="r423"></a>
+### R423 · ✅ Proved
+
+**For the linear proper radius of the G37 stationary edge in the free Minkowski vacuum even one angular mode l≥2 has a logarithmic sharp-centre divergence. At fixed mode a finite combination of concentric radii has finite variance exactly when its coefficients sum to zero. A two-radius difference permits precisely H^(−1/2) angular weights.**
+
+- **Why:** The geodesic line element adds a common high-frequency term to the coordinate shift. An independent curvature calculation recovers the quadrupole log coefficient 3πG/32. A second Legendre calculation checks the large-l variance.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fixed external centre and frame, linearised gravity, stipulated radiative algebra. This concerns a different observable from G37’s coordinate position. A dynamical reference or nonlinear area projector requires separate work.
+- **Used in:** [D186](DIRECTIONS.md#d186)
+- **Source:** [notes](explorations/diamond-observers/CHALLENGE.md)
+
+<a id="r424"></a>
+### R424 · ✅ Proved
+
+**The canonical constraints on every spatial slice can coexist with unequal Lorentzian diamond volumes. A direct fixed-volume history multiplier cannot give a size-dependent leading stationary action while preserving the original interior lapse equation under the stated free variations.**
+
+- **Why:** A compact lapse bump changes the volume while leaving the domain, edge and spatial data fixed. Varying the lapse forces the multiplier to vanish if the old equation holds. The envelope derivative then vanishes.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Off-shell counterexample and differentiable saddle branch with size-independent boundary data. Does not rule out changed constraints, complex contours or independently evolved observables.
+- **Used in:** [D186](DIRECTIONS.md#d186)
+- **Source:** [notes](explorations/diamond-observers/COUNT.md)
+
+<a id="r425"></a>
+### R425 · ✅ Proved
+
+**At a marked flat four-dimensional round diamond the metric variation of volume includes a null-sheet weight r/3. Conservation fixes c=3/R² within A−cV₄. Infinitely many covariant size functionals nevertheless preserve G37’s tested balance.**
+
+- **Why:** Integrating the perturbed null travel time cancels the bulk divergence except at the edge. The area variation cancels the remainder. The shape test in CHALLENGE adds a variance of the product of null expansions, invisible at the stationary edge.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Kinematic first variation and perturbative ambiguity only. No preferred ensemble, nonlinear junction, entropy coefficient or field equation follows.
+- **Used in:** [D186](DIRECTIONS.md#d186)
+- **Source:** [notes](explorations/diamond-observers/RESPONSE.md)
 
 <a id="r402"></a>
 ### R402 · ✅ Proved
@@ -4716,3 +4806,194 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary.
 - **Source:** [notes](explorations/record-survival/PHYSICAL.md)
+
+<a id="r427"></a>
+### R427 · ✅ Proved
+
+**For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together.**
+
+- **Why:** Uniform apsidal splitting cancels the small torque denominator. The limiting translation identity pays for the attractive field with a strict angular margin. Solve the constraints, keep both radiative degrees and conjugate by the positive energy. Independent derivation and separate orbit, field, gauge and combined checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Existential thresholds. The changed core and admissible amplitudes may shrink with m. Excludes dipoles, new particles outside the support and nonlinear stability. The profiles can respond differently if driven.
+- **Used in:** [D187](DIRECTIONS.md#d187), [D190](DIRECTIONS.md#d190)
+- **Source:** [notes](explorations/galactic-inference/quadrupole/FIELD.md)
+
+<a id="r428"></a>
+### R428 · ✅ Proved
+
+**For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs.**
+
+- **Why:** Localise a pure rotation harmonic on either side of a rational value of the ratio from the distribution gradient. The bare constrained field form stays bounded. Independent localisation and review of the degree and parity restrictions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Smooth generators may concentrate on arbitrarily small action sets. This obstructs a particular positive energy argument. It does not prove dynamical instability or nonlinear realisability of every constrained tangent.
+- **Used in:** [D187](DIRECTIONS.md#d187)
+- **Source:** [notes](explorations/galactic-inference/quadrupole/LIMIT.md)
+
+<a id="r429"></a>
+### R429 · ✅ Proved
+
+**On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state.**
+
+- **Why:** Differences of two infinite past counts are finite. Use them to divide the web into slabs, purify inside each, restore omitted links and average the origin. Concentration and graph projection estimates control the random boundaries.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A global prescription with auxiliary scales. The state can be mixed. This does not show dynamical preparation, uniqueness, convergence on the uncut pure prescription or any need for cosmic acceleration.
+- **Used in:** [D188](DIRECTIONS.md#d188)
+- **Source:** [notes](explorations/quiet-tests/CLOCK.md)
+
+<a id="r430"></a>
+### R430 · ✅ Proved
+
+**On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair.**
+
+- **Why:** A point counts all its predecessors. The spread of those counts sets the scale. Control the shared blockers and transfer one application of the commutator through resolvents, then use the oscillating two-mode Gram matrix.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The coefficient multiplies counts divided by population deviation. Geometry enters the choice of regions. No pointwise limit or useful onset density follows.
+- **Source:** [notes](explorations/quiet-tests/COUNTS.md)
+
+<a id="r431"></a>
+### R431 · ✅ Proved
+
+**In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability.**
+
+- **Why:** Independent mode calculations locate the threshold. A test moved into the past controls large exponents. A vanishing comparison variance with nonzero commutator forces the divergence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Centred quasifree fields and ideal joint cosine effects permit a million-setting spatial array with asymptotic error at most 1.625%. No instrument, energy bound or finite-density guarantee.
+- **Source:** [notes](explorations/quiet-tests/DETECTOR.md)
+
+<a id="r432"></a>
+### R432 · ✅ Proved
+
+**For the continuum past-link purification with b = density/(2a) tending to infinity in radius units and the future conformal cutoff tending to zero, recovery on every smooth compact test requires and suffices that the past conformal depth T divided by √b tend to infinity. Explicit growing web slabs realise success and failure inside the proposed density window.**
+
+- **Why:** Two derivations bound the terminal Riccati matrix. Two fixed test profiles detect even the borderline failure. Projections onto graphs control the passage from links to the positive part.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The web proof controls restricted schedules. A continuum mode estimate alone gives no web density threshold. Purifying the infinite order without cuts is open.
+- **Used in:** [D188](DIRECTIONS.md#d188)
+- **Source:** [notes](explorations/quiet-tests/PAST.md)
+
+<a id="r433"></a>
+### R433 · ✅ Proved
+
+**In four-dimensional spatially flat FLRW with full spatial slices a sprinkled point has finitely many past links almost surely exactly when the integral of R² times the fourth power of the scale factor over conformal lookback R is finite.**
+
+- **Why:** The volume of every fixed-width shell at the cone decides it. One past point blocks every sufficiently deep interior link. An independent calculation recovers both implications.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This tests pointwise finiteness for the past-link law. Even eternal acceleration can fail it. A smooth increasing example passes with infinite mean degree.
+- **Source:** [notes](explorations/quiet-tests/GEOMETRY.md)
+
+<a id="r434"></a>
+### R434 · ✅ Proved
+
+**The advanced link responses to every fixed smooth compact test converge in mean square over the whole past to their own thin-cone limit exactly when some point has finite mean past degree at some density.**
+
+- **Why:** Split off deep intervals by their void probability. The remaining angular cap estimate is integrable by the shell criterion. The repeated endpoint gives necessity.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** For infinite conformal past the shell test alone suffices for convergence in probability. The optical amplitude generally differs from that of the conformal scalar. Equality on all segments requires constant Hubble rate for this rule.
+- **Source:** [notes](explorations/quiet-tests/GEOMETRY.md)
+
+<a id="r435"></a>
+### R435 · ✅ Proved
+
+**For every allowed sound speed, the R222 multiplier with the universal linear Einstein response admits conservative loads with growing tensor and shear modes at arbitrarily weak coupling.**
+
+- **Why:** A lossless wave at the light pole splits it with a complex coefficient. Away from the pole the conserved vector and tensor stresses have opposite work signs on a spacelike band. Direct roots and contour counts agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Universal stability fails even though each driven stage is causal. Losses, a changed response and the gravity of a material background matter. No stellar instability is inferred.
+- **Used in:** [D189](DIRECTIONS.md#d189)
+- **Source:** [notes](explorations/quiet-tests/MEDIUM.md)
+
+<a id="r436"></a>
+### R436 · ✅ Proved
+
+**A nonzero passive diagonal susceptibility with finite total oscillator strength on a positive volume of wave vectors forces infinite first-order photon production under the G23 independent-record and unbounded free Maxwell assumptions.**
+
+- **Why:** Smooth high-frequency windows give a cubic lower order for the number in each octave at fixed momentum. No pointwise expansion through resonances or Lorentz symmetry of the response is needed.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A positive causal oscillator spectrum evades the floor at large boosts on any prescribed bounded mass band. An infinite-strength example gives an integrable floor. These are scalar responses without a complete instrument or stress budget.
+- **Used in:** [D189](DIRECTIONS.md#d189)
+- **Source:** [notes](explorations/quiet-tests/LOOPHOLES.md)
+
+<a id="r437"></a>
+### R437 · ✅ Proved
+
+**For an unsubtracted positive diagonal oscillator spectrum with ordinary high-frequency boundary values, finiteness of the G23 free photon floor forces cumulative strength up to frequency Y to be asymptotically a strictly positive constant times Y on almost every nonzero port.**
+
+- **Why:** Friction subtraction bounds the weighted real part. Its Poisson integral and a Stieltjes limit then fix the spectral tail.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This requires validity out to unlimited invariant mass. It is a necessary condition. No complete causal classical gravity model or empirical exclusion follows.
+- **Used in:** [D189](DIRECTIONS.md#d189)
+- **Source:** [notes](explorations/quiet-tests/SPECTRUM.md)
+
+<a id="r426"></a>
+### R426 · ❌ False
+
+**The mirror profile giving the sharp leading threshold in R420 also maximises the finite-length acceptance gap at every earlier exchange time.**
+
+- **Why:** For d≥2 a short increase of the hopping next to the centre improves contrast at every strictly positive subthreshold time. A separate argument in CHAIN-REVIEW uses a constant perturbation. Optimality of the leading logarithmic rate remains open.
+- **Source:** [notes](explorations/diamond-observers/CHAIN-TEST.md)
+
+<a id="r438"></a>
+### R438 · ✅ Proved
+
+**In the single-contact spin chain of R420, fix an acceptance gap strictly between zero and 1/4. In units 1/J the best saving below πd/4 grows at least as c times √log d and at most as √(π/32) log d + O((log d)^(1/3)), with c positive depending on the target.**
+
+- **Why:** Two independently derived widening current tests limit even interacting controls. A timed speed-up of the unsaturated mirror links accumulates savings across scales. In the rotating frame a Fourier difference estimate keeps total leakage small. REF184 checks the finite-chain error.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The exact growth remains open. The construction converges slowly and assumes ideal control, a phase-aligned reference and unpriced final parity collection.
+- **Used in:** [D191](DIRECTIONS.md#d191)
+- **Source:** [notes](explorations/observer-limits/PULSE.md)
+
+<a id="r439"></a>
+### R439 · ✅ Proved
+
+**With unit hopping block cap, the supremum mean charge transfer through one bond on a finite open exclusion chain, optimising length and controls, is 2t/π + Θ(log t) at large time t. Even starting completely filled on the left and empty on the right attains this order. The upper bound allows arbitrary inputs.**
+
+- **Why:** The spreading Gaussian cut bounds the integrated current in operator norm. A stronger pulse followed in reverse order leaves O(κ² log d) particles misplaced for a time saving proportional to κ log d. Choose small fixed κ. TEST checks the argument.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An optimised input can already exploit current fluctuations of a uniform wire. The universal converse and the construction for a fixed initial step matter here. Mean transport does not control a product of many overlaps.
+- **Used in:** [D191](DIRECTIONS.md#d191)
+- **Source:** [notes](explorations/observer-limits/REF184.md)
+
+<a id="r440"></a>
+### R440 · ✅ Proved
+
+**The sensor of R422 has limiting upper gap strictly below exp[−(2√2/3)L^(3/2)]/2 at 2T=d−L d^(1/3) for every fixed L≥0. For any fixed target sufficiently close to 1/2 from below the minimum budget is d/2 + Θ(d^(1/3)). Five bounded settings suffice even at fixed minimum dwell time.**
+
+- **Why:** Saturating the exponential moment would force a cubic phase of modulus one as a characteristic function. A paid coherent phase estimate followed by one conditional rotation gives the upper time bound. P23 tests the finite schedule.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The strict loss is not quantified usefully. Arbitrary known matrices on growing registers are allowed. The optimised Airy integral concerns a particular protocol family.
+- **Used in:** [D192](DIRECTIONS.md#d192)
+- **Source:** [notes](explorations/observer-limits/SENSOR.md)
+
+<a id="r441"></a>
+### R441 · ✅ Proved
+
+**The full single-step ladder optimum of R421 equals the alternating grid functional of the sensor, times the optimised finite reference cosine. After division by this nonzero factor it differs exponentially little from the continuous sensor optimum throughout 2A/d ≤ 3−η for fixed η>0, including odd d.**
+
+- **Why:** Fold a 2d-cycle onto charge levels 0 through d. The signed shift is unitary, so the current cap is respected. In the opposite direction conjugation produces a pure d harmonic. Higher odd aliases are exponentially suppressed.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires freely programmable ladder blocks and enough neutral memory. This does not identify a spin chain with the ladder or settle the exact critical profile.
+- **Used in:** [D192](DIRECTIONS.md#d192)
+- **Source:** [notes](explorations/observer-limits/REF185.md)
+
+<a id="r442"></a>
+### R442 · ✅ Proved
+
+**For a sharp ball window on the five normalised annular quadrupoles of R423, the optimal squared vacuum transition error with an independent continuous clock band of width B and invariant joint readout is asymptotic to f₅(r)√k̄/(π√B). Here r is the window radius, f₅ the chi density and k̄ the mode mean frequency.**
+
+- **Why:** A common spherical Coulomb field gives no quadrupole. Gaussian boundary crossings determine the high-energy tail of the projected vacuum. Energy support forces the loss. Amplifying the accessible transition amplitudes compensates clock overlap. REF186 checks a projection implementation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Free linear radiation, static prescribed source, no local control restriction. The limit may leave the weak-field range for a physical clock. Uniform operator norm error is at least 1/2. No state count follows.
+- **Used in:** [D193](DIRECTIONS.md#d193)
+- **Source:** [notes](explorations/observer-limits/SHARP.md)
+
+<a id="r443"></a>
+### R443 · ✅ Proved
+
+**In the infinite-volume free model a pure point clock gives no vacuum-to-radiation interference with exact time invariance. Under all four translations a freely moving reference with countably many rest masses still cannot access the non-vacuum part of this even window on vacuum. A continuous four-momentum box permits order B^(−1/4) transition error in norm.**
+
+- **Why:** The paired radiation has absolutely continuous four-momentum. The vacuum with a countable mass-shell reference has singular total spectrum. An invariant readout preserves the support. Overlaps of translated boxes give the contrasting estimate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Exact translation symmetry without extra clocks or momentum sources. Kinematic reference model. Recoil alone does not model a dynamical gravitational dressing.
+- **Used in:** [D193](DIRECTIONS.md#d193)
+- **Source:** [notes](explorations/observer-limits/CLOCK.md)

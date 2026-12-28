@@ -947,7 +947,7 @@ searched = "27 December 2026, in stars/CHECK.md."
 [[direction]]
 id = "D88"
 title = "Can a real medium keep a classical gravity's vacuum dark without braking slow stars?"
-status = "idea"
+status = "parked"
 question = "Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it?"
 why = "It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know."
 first = "Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter."
@@ -960,6 +960,8 @@ searched = "27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No 
 helps = [
   { id = "Q0285", how = "narrows", why = "It would add a working classical theory to the list, or cross one route off it." },
 ]
+outcome = "R435–R437. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests."
+verdict = "PROVED under the stated assumptions. No complete gravitating medium and no general exclusion of classical gravity. Reopen for a specified reciprocal completion."
 
 [[direction]]
 id = "D89"
@@ -1965,7 +1967,7 @@ searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR
 [[direction]]
 id = "D132"
 title = "In an expanding universe, can a random web pick its own quiet vacuum?"
-status = "idea"
+status = "done"
 question = "We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?"
 why = "The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe."
 first = "Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong."
@@ -1975,6 +1977,8 @@ notes = "explorations/no-shared-vacuum/quiet-vacuum/REPORT.md"
 spark = "With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall."
 closest = "Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch."
 searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found."
+outcome = "R429–R434. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests."
+verdict = "PROVED for these prescriptions. FALSE that the density window alone suffices along every exhaustion. No selection of cosmological dynamics."
 
 [[direction]]
 id = "D142"
@@ -2583,7 +2587,7 @@ notes = "explorations/joining-up/d153"
 [[direction]]
 id = "D161"
 title = "Can you count a ball's quantum states while holding its spacetime volume fixed?"
-status = "idea"
+status = "parked"
 question = "Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?"
 why = "Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time."
 first = "Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks."
@@ -2594,6 +2598,8 @@ spark = "Gravitons fit exactly at fixed spacetime volume and fail at fixed volum
 closest = "Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball."
 searched = "28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball."
 helps = [{ id = "Q0855", how = "narrows", why = "It would say which volume is the right one to hold fixed." }]
+outcome = "R423–425. The direct Lorentzian history replacement changes the lapse equation. An angularly resolved relative radius survives the sharp-centre divergence. See explorations/diamond-observers/README.md and D186."
+verdict = "No state count obtained. The obstruction assumes a fixed field space and unchanged lapse constraint. A positive projector with independently supplied evolution remains open."
 
 [[direction]]
 id = "D162"
@@ -2668,7 +2674,7 @@ closest = "Einstein clusters and static inverse problems in PRIOR-STRESS.md. The
 searched = "28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See kinetic/SEARCH.md and its three independent registers."
 notes = "explorations/galactic-inference/kinetic"
 outcome = "R404–410 and C26. A smooth compact pair with a shared lapse and restricted deflections, a supported radial linear bound, and a local mass ceiling with matching weak-field order."
-verdict = "YES for the specified linear radial test. Nonlinear and non-spherical stability remain open. A small ambiguity in the distribution of real mass supplies no extra force."
+verdict = "YES for the specified linear radial test. D180 extends this to selected linear shape tests. Nonlinear stability remains open. A small ambiguity in the distribution of real mass supplies no extra force."
 
 [[direction]]
 id = "D171"
@@ -2805,9 +2811,25 @@ searched = "28 December 2026. See explorations/detector-threshold/FINAL167.md. N
 notes = "explorations/detector-threshold/NOISE167.md"
 
 [[direction]]
+id = "D178"
+title = "How much phase reference can reach a coherence test in time?"
+status = "done"
+question = "Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier?"
+why = "A finite detector has to bring its phase standard as well as its evidence. This tests which observer limits have a physical cause and which depend on the encoding."
+first = "Allow arbitrary prior apparatus states on a charged lattice, controls and neutral memory. Compare an absolute charge gap with a relational encoding and repeated preparations. Price the readout as well as the measurement."
+kill = "A free external phase, a cheap joint or upstream comparison, a hidden record, or an existing theorem giving the full operational cost. Reject any transfer requiring a fitted exponent."
+from = ["R380", "R359", "D166"]
+spark = "The live D175 study allows a known phase reference. The earlier transfer theorem uses the response order as input. Can one predict a cost directly from transport and a symmetry?"
+closest = "Skotiniotis, Dür and Sekatski on macroscopic coherence and reference frames, and the observer and record-survival prior-work registers. Check optimal quantum references before claiming a gain."
+searched = "28 December 2026. Registry, observer-budgets/CLASSICAL-PRIOR and live record-survival screen. Dedicated comparisons to precede derivations."
+notes = "explorations/diamond-observers/README.md"
+outcome = "R420–422. Single-step ladders and first-harmonic sensors share a sharp onset. Exclusion in a spin chain changes both time and suppression. P20 and P22 passed as simulations."
+verdict = "PROVED in the models. A general inference to objective classicality fails. D184 and D185 ask for the optimal finite windows."
+
+[[direction]]
 id = "D180"
 title = "Does the ambiguity survive perturbations that change orbital planes?"
-status = "idea"
+status = "done"
 question = "Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm?"
 why = "A growing shape mode could invalidate the physical interpretation even with a radial gap. Q0002 asks the distinct nonlinear spherical question."
 first = "Derive the even quadrupole equations and gauge constraints for the smooth seed. Test the angular correction on resonant orbits before asserting continuity of stability."
@@ -2816,7 +2838,9 @@ from = ["R404","R405"]
 spark = "The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof."
 closest = "See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature."
 searched = "28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found."
-notes = "explorations/galactic-inference/kinetic/STABILITY.md"
+notes = "explorations/galactic-inference/quadrupole"
+outcome = "R427–428. Coupled linear stability in both quadrupole parities and any preselected finite band starting at two for suitably chosen pairs. For a fixed changed star the generated energy takes both signs in every sufficiently high degree."
+verdict = "YES for the stated gauge and supported energy space. Indefinite high-degree energy leaves actual growth undecided."
 
 [[direction]]
 id = "D179"
@@ -2891,6 +2915,152 @@ spark = "The unrestricted edge has pure maximisers with known populations, inclu
 closest = "Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md."
 searched = "28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md."
 notes = "explorations/record-survival/NEXT.md"
+
+[[direction]]
+id = "D187"
+title = "Do the opposite energy signs on fine angular scales actually couple?"
+status = "idea"
+question = "For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow?"
+why = "An instability could exclude that population as a lasting source of the gravitational ambiguity. Boundedness would require an argument beyond positivity of its generated energy."
+first = "Project the two signs near a rational value of the distribution gradient ratio in LIMIT.md onto stress moments. Test the coupled resolvent with the outgoing gravitational field and track its bounds in degree."
+kill = "A sign change without growth, a gauge signal, a bound for each degree with divergent constants, or a different background for every degree cannot decide this."
+from = ["R427", "R428"]
+spark = "A tailored cloud passes every preselected finite band, yet a fixed changed cloud has unbounded energy quotients of both signs in each sufficiently high degree."
+closest = "Kandrup and O’Neill §V distinguish negative energy from instability. See quadrupole/PRIOR-LIMIT.md and PRIOR-GR.md."
+searched = "28 December 2026. High harmonics, resonant response, kinetic sign criteria, radiation and nonradial Einstein–Vlasov stability. No applicable dynamical resolution found."
+notes = "explorations/galactic-inference/quadrupole/LIMIT.md"
+
+[[direction]]
+id = "D190"
+title = "Can a hidden collisionless cloud develop an internal dipole?"
+status = "idea"
+question = "For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion?"
+why = "Even a bound on all higher angular degrees would leave a possible internal sloshing instability. A drifting centre by itself tells us nothing about the viability of the mass ambiguity."
+first = "Fix the asymptotic frame and a class with well-defined momentum and centre of mass. Identify the translation and boost solutions, then test coercivity on the remaining data and recheck the low-frequency constraint lift for vector potentials."
+kill = "Moving the entire cloud or changing coordinates cannot establish instability. A physical growing internal dipole would refute boundedness."
+from = ["R404", "R427"]
+spark = "The translation profile saturates the limiting field inequality exactly in degree one. The angular gap and the vector mean argument in R427 both start at degree two."
+closest = "Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test."
+searched = "28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found."
+notes = "explorations/galactic-inference/quadrupole/REVIEW.md"
+
+[[direction]]
+id = "D188"
+title = "Can the uncut infinite web give a pure conformal vacuum?"
+status = "next"
+question = "On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule?"
+why = "This would remove the artificial cuts and mixture from the whole-patch construction."
+first = "Test for vertical directions in the closed graph. Use compact sources with cancelled future trace, then check whether cancellation survives the random links."
+kill = "A persistent excess on two fixed compact profiles, a collapsed graph projection, or earlier work giving the limit."
+spark = "A slowly moving boundary suffices but the failure at T of order √b shows that taking limits in a different order needs a proof."
+closest = "G33, the graph argument and cutoff analysis in PAST and BLIND-PAST."
+searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
+notes = "explorations/quiet-tests/PAST.md"
+from = ["R429", "R432"]
+
+[[direction]]
+id = "D189"
+title = "Can an oscillator continuum implement a classical record with finite stress?"
+status = "idea"
+question = "Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy?"
+why = "The scalar example evades the photon floor but supplies neither autonomous noise nor the other stresses."
+first = "Complete the infinite-strength example with a positive bath Hamiltonian, couple both conserved shear ports and compute the stationary noise and energy."
+kill = "A growing pole, divergent required energy or a failure of positivity in the record instrument."
+spark = "The positive bath has finite minimum photon production. The original universal multiplier is unstable against conservative loads."
+closest = "G23, the sound-cone tests and the finite-band construction."
+searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
+notes = "explorations/quiet-tests/LOOPHOLES.md"
+from = ["R435", "R436", "R437"]
+
+[[direction]]
+id = "D184"
+title = "How much exchange time can a spin detector save near half a mirror transfer?"
+status = "done"
+outcome = "R438–439. At fixed gap the best saving lies between a positive multiple of √log d and a constant times log d. The excess mean charge transfer has logarithmic order."
+verdict = "PROVED in the single-contact model. Both original candidate scales fail. D191 asks for the remaining gap."
+question = "At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)?"
+why = "This tests whether the onset for a many-body detector follows the same law as the ladder."
+first = "Fix the open 2d-site geometry. Optimise a terminal layer of bond controls and bound the singular values of the transmitted occupied subspace."
+kill = "One tagged-particle velocity, an extra charged path or a protocol needing a phase read after time T misses the problem."
+from = ["R420","R421"]
+spark = "A tapered bound permits a growing saving. The mirror saves only a constant and misses the finite-size optimum."
+closest = "Uniform domain-wall current and mirror transfer are known. The open question optimises over controls."
+searched = "28 December 2026. See CHAIN-PRIOR in explorations/diamond-observers."
+notes = "explorations/diamond-observers/CHAIN.md"
+
+[[direction]]
+id = "D185"
+title = "What can a continuous sensor resolve exactly at a harmonic threshold?"
+status = "done"
+outcome = "R440–441 and P23. High contrast costs positive cube-root extra time, even with a matching five-setting construction. A folded grid transports the first window to a charge ladder."
+verdict = "PARTIAL. The fixed switching question has a construction. The unrestricted limiting profile in D192 remains open."
+question = "For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate?"
+why = "This would turn the onset into a calibrated target at a finite deadline."
+first = "Optimise the paid estimate and final rotation, then seek a matching bound on the Fourier coefficient."
+kill = "An uncharged angle estimate, a refreshed drive or higher harmonics change the experiment."
+from = ["R421","R422"]
+spark = "Two constructions retain a signal at the threshold. The optimal constant is missing even though both adjacent regimes are understood."
+closest = "Discrete phase classification and ballistic transfer supply ingredients but price different resources."
+searched = "28 December 2026. See PRIOR-FINAL in explorations/diamond-observers."
+notes = "explorations/diamond-observers/SENSOR-BLIND.md"
+
+[[direction]]
+id = "D186"
+title = "Can a finite quantum reference read a relative diamond size?"
+status = "done"
+outcome = "R442–443. A shared spherical reference preserves the cancellation at linear order. The clock spectrum determines whether the vacuum transitions can be recovered."
+verdict = "PARTIAL. Sharp vacuum error with unrestricted joint readout in a reduced free model. D193 asks about a physical implementation."
+question = "Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size?"
+why = "A count needs a region observable. Absolute proper radii already fail mode by mode for a sharp centre."
+first = "Specify a smeared worldline and angular resolution independently of the wave. Compute the two-cut covariance including the dressing."
+kill = "A residual divergence, assuming the target field equation or imposing a window on a mean instead of the operator."
+from = ["D161","R423","R424","R425"]
+spark = "The relative radius is an annular curvature measurement with fixed external frame. The history constraint changes the lapse equation."
+closest = "Quantum time delays and proper-distance renormalisation address related ultraviolet problems. Some recent texts were inaccessible."
+searched = "28 December 2026. See COUNT-PRIOR and CHALLENGE in explorations/diamond-observers."
+notes = "explorations/diamond-observers/CHALLENGE.md"
+
+[[direction]]
+id = "D191"
+title = "Can the logarithmic current gain preserve a fixed interference signal?"
+status = "next"
+question = "Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate?"
+why = "This would separate the cost of carrying mean charge from that of preserving interference, or identify a common scale."
+first = "In the quadratic subclass compare the product of occupied transmission singular values with accumulated excess charge. Then test whether conditioning a hopping on the configuration can evade that inequality."
+kill = "Loss of order log d in mean is compatible with a vanishing determinant. A bound on one tagged excitation cannot resolve this."
+from = ["R438","R439"]
+spark = "The two pulse strengths give different guarantees even though they use the same contacts."
+closest = "Static mirror transfer and free counting statistics under different control and input assumptions."
+searched = "28 December 2026. PRIOR184 and AFTER184 in explorations/observer-limits."
+notes = "explorations/observer-limits/REF184.md"
+
+[[direction]]
+id = "D192"
+title = "What common contrast curve do the ladder and continuous sensor approach?"
+status = "next"
+question = "Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0."
+why = "One profile would calibrate the two different experiments thanks to the alternating grid."
+first = "Optimise the current factorisation in SENSOR under positivity, retaining its complex tilt constraints. Compare with the restricted Airy operator and try to bound the gap to its norm."
+kill = "An uncharged estimate, a higher harmonic or a limit justified only at the level of pointwise amplitudes misses the optimisation."
+from = ["R440","R441"]
+spark = "A characteristic function cannot attain the formal bound even at zero deficit."
+closest = "Optimal Airy concentration, discrete phase queries and fixed-Hamiltonian fronts."
+searched = "28 December 2026. PRIOR185 and COMPARE in explorations/observer-limits."
+notes = "explorations/observer-limits/SENSOR.md"
+
+[[direction]]
+id = "D193"
+title = "Can a pair of mobile clocks implement an annular measurement?"
+status = "next"
+question = "Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance?"
+why = "This tests whether the abstract continuum reference has a physical implementation."
+first = "Give the two particles a relative wave packet of controlled spread, resolve their total four-momentum and compare the overlap construction with a coupling confined to the sampling region."
+kill = "A prescribed classical trajectory or an uncounted external switching clock supplies the resource. A single sharp mass shell already fails."
+from = ["R442","R443"]
+spark = "A moving particle can have continuous energy without enough independent four-momentum to couple the vacuum to even radiation."
+closest = "Covariant reference localisation excludes single mass shells. The abstract box gives no control of relative localisation or gravitational dressing."
+searched = "28 December 2026. PRIOR186 in explorations/observer-limits, subject to its access limits."
+notes = "explorations/observer-limits/CLOCK.md"
 
 [[direction]]
 id = "D194"

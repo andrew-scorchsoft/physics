@@ -186,14 +186,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
-| [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D130 · Do negative-energy bubbles of nothing always bounce?](DIRECTIONS.md#d130) 🌱 Ours | Not linked to one yet |
-| [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](DIRECTIONS.md#d132) 🌱 Ours | Not linked to one yet |
 | [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](DIRECTIONS.md#d142) 🌱 Ours | Not linked to one yet |
 | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
 | [D127 · What fraction of the pairs must Bob join at a given count noise?](DIRECTIONS.md#d127) 🌱 Ours | Not linked to one yet |
@@ -208,7 +206,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
 | [D159 · How fast must a physical form factor decay for the receiver bound?](DIRECTIONS.md#d159) 🌱 Ours | Not linked to one yet |
 | [D160 · How much do low light-front momenta cost in accurate transfer?](DIRECTIONS.md#d160) 🌱 Ours | Not linked to one yet |
-| [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
 | [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
 | [D168 · Can a small sequential quantum register approach the full Bell rate?](DIRECTIONS.md#d168) 🌱 Ours | Not linked to one yet |
 | [D169 · Can a local field probe implement the bounded one-history test?](DIRECTIONS.md#d169) 🌱 Ours | Not linked to one yet |
@@ -217,10 +214,16 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D173 · How costly is the first departure from radial symmetry?](DIRECTIONS.md#d173) 🌱 Ours | Not linked to one yet |
 | [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
 | [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
-| [D180 · Does the ambiguity survive perturbations that change orbital planes?](DIRECTIONS.md#d180) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
 | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](DIRECTIONS.md#d181) 🌱 Ours | Not linked to one yet |
 | [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
+| [D187 · Do the opposite energy signs on fine angular scales actually couple?](DIRECTIONS.md#d187) 🌱 Ours | Not linked to one yet |
+| [D190 · Can a hidden collisionless cloud develop an internal dipole?](DIRECTIONS.md#d190) 🌱 Ours | Not linked to one yet |
+| [D188 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
+| [D189 · Can an oscillator continuum implement a classical record with finite stress?](DIRECTIONS.md#d189) 🌱 Ours | Not linked to one yet |
+| [D191 · Can the logarithmic current gain preserve a fixed interference signal?](DIRECTIONS.md#d191) 🌱 Ours | Not linked to one yet |
+| [D192 · What common contrast curve do the ladder and continuous sensor approach?](DIRECTIONS.md#d192) 🌱 Ours | Not linked to one yet |
+| [D193 · Can a pair of mobile clocks implement an annular measurement?](DIRECTIONS.md#d193) 🌱 Ours | Not linked to one yet |
 | [D194 · Do records that stay readable make a many-step quantum process look classical?](DIRECTIONS.md#d194) 🌱 Ours | Not linked to one yet |
 
 ## By area
