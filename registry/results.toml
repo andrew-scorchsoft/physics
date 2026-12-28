@@ -3103,3 +3103,13 @@ checked = "read"
 claim = "At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run."
 why = "The moving field commutator has spatial norm of order at most the inverse square root of the carrier momentum. Keeping this factor in the nonlinear estimate and propagating the input energy through the quadratic pulse gives the comparison."
 weak = "Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts."
+
+[[result]]
+id = "R365"
+paper = "G32"
+exploration = "explorations/charge-limit/stability/README.md"
+status = "numerical"
+checked = "again"
+claim = "For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops changing."
+why = "Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn."
+weak = "Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal."

@@ -1,8 +1,10 @@
 # Are the driven stars stable?
 
-28 December 2026. One AI agent, two methods. [Later runs on finer grids](REPORT-FINER-GRIDS.md) say what this test can't rule out. **Not refereed yet**, and no specialist has checked it.
+28 December 2026. One AI agent, two methods. [Later runs on finer grids](REPORT-FINER-GRIDS.md) say what this test can't rule out. [A referee](referee/REPORT.md) has since checked it, and lines marked "corrected" were changed because of that. No specialist has checked it.
 
-**Verdict: I looked for an instability before the turning points and before the throats, and found none (NUMERICAL).** Stability is lost at the turn itself. Real exponential growth starts slightly after it, on the second branch. The critical charges survive this test. "Stable" here means no growing linear mode was found. It doesn't mean a disturbance is shown to die away, and no fresh referee has checked any of this.
+**Corrected after refereeing: what was really covered before a turn or throat.** For Δ=2, m=0 only at 0.97 q_W, and m=0, 1, 2 at 0.985 q_W. At 0.98 q_W nothing was run before the turn. For Δ=8, m=0, 1, 2 at q_W, m=0 and 1 at 1.05 and 1.10 q_W, and at 1.02 q_W m=2 only up to a=9.354. The last point before the Δ=8 turn is a=7.2447. Some Δ=8 backgrounds there have errors up to about 1 in the innermost grid row.
+
+**Verdict: I looked for an instability before the turning points and before the throats, and found none (NUMERICAL).** Real exponential growth starts slightly after the turn, on the second branch. The critical charges survive this test. "Stable" here means no growing linear mode was found. It doesn't mean a disturbance is shown to die away, and no fresh referee has checked any of this.
 
 ## What is held fixed (the argument)
 - **Growth rates are real (ARGUED, close to a proof, not refereed).** The background is static with a real scalar of one sign, so the quadratic energy splits into kinetic and potential parts with no cross term. The kinetic part is positive. Modes can then only start growing through zero frequency, for any m. This extends the argument in Prabhu and Wald, arXiv:1501.02522, which I opened. Their theorem covers static vacuum.
@@ -19,7 +21,7 @@ Growth starts at the maximum of the charge, not at the turn in chemical potentia
 | Delta=2, 0.97 | 0.6697 | 0.7371 | 0.7371 |
 | Delta=4, q_W | 0.5658 | 0.6183 | 0.6183 |
 
-- Delta=8 at q_W is cruder (0.428, 0.467, 0.473).
+- Delta=8 at q_W is cruder (0.428, 0.473, 0.473; corrected, this said 0.467 for the charge maximum).
 - No complex growth rates appeared among the low modes.
 - The massless-scalar version is KNOWN: arXiv:1606.00830, opened, already in our bibliography.
 

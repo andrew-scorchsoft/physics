@@ -213,6 +213,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N196](#n196) | Comparing two receivers on the same fast output packet | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Papers worth writing next
 
@@ -2754,6 +2755,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Corollary of the two estimates. Revisit if both mechanisms can be treated with the same regulator.
 - **The full record:** [R355](RESULTS.md#r355)
 - **Working notes:** [explorations/joining-up/d148/COMPARISON.md](explorations/joining-up/d148/COMPARISON.md)
+
+<a id="n200"></a>
+### N200 · Driven charged stars show no growing disturbance before their solutions run out
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People working on the link between hidden singularities and weak gravity, and anyone who plans to follow these stars through time.
+- **Closest earlier work:** Arias, Mas and Serantes (1606.00830) do this for round stars with no edge field. Crisford, Horowitz and Santos (1709.07880) test only solutions without the scalar. The charge rule for where growth starts is known.
+- **What we add:** We found no earlier stability test of these solutions with the scalar present.
+- **What we searched:** 28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md.
+- **Weak point:** Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal.
+- **Paper:** Result 4, Section 6. A supporting check, not worth a paper on its own.
+- **The full record:** [R365](RESULTS.md#r365)
 
 ## What we left out, and why
 

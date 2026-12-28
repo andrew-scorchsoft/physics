@@ -1,6 +1,6 @@
 # Finer grids, and what the stability test can't rule out
 
-28 December 2026. Same agent as REPORT.md. Not refereed yet. Two runs were lost to memory limits and not redone.
+28 December 2026. Same agent as REPORT.md. [A referee](referee/REPORT.md) has since checked it. Two runs were lost to memory limits and not redone.
 
 **Verdict**
 - **NUMERICAL:** I found no instability with a real growth rate before the turns or throats. That includes Delta 2 at 0.985 q_W for a = 9.8 to 12, m = 0, 1, 2.
@@ -51,7 +51,7 @@ Lowest static eigenvalue for m = 0 / 1 / 2. All signs are positive.
 - At a = 9.8 (26 angles, m = 0) the full operator shows many complex roots with positive real part, and no real ones.
 - Empty AdS, which is stable, shows the same kind on the same grid, and they move when the grid changes. So the method makes false complex roots.
 - About half of the a = 9.8 roots match an AdS root to within 0.003. The rest are 0.01 to 0.07 away, no closer than the spacing between roots, so I can't identify them. A physical mode could hide there.
-- None match my separate gauge operator either, which I can't explain. It also leaves "gauge modes enter twice, so they don't affect the sign" as an argument I haven't confirmed numerically.
+- None match my separate gauge operator either, which I couldn't explain (the referee did: the gauge part of these equations really does grow round the star, and small grid errors split gauge and constraint modes that share a frequency). It also leaves "gauge modes enter twice, so they don't affect the sign" as an argument I haven't confirmed numerically.
 - I briefly logged these roots as "pure gauge". That was wrong, and it's marked FALSE in REPORT.md.
 
 **Other caveats**

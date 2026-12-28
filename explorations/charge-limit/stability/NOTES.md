@@ -26,7 +26,7 @@ Status 08:17 UTC, partial.
 - Delta 2, a=9 fixed: q=0.97806 (before the turn in q at 0.97517): lowest 0.265, no growing mode G=0.003-3. q=0.97542 just past the turn: static sign -, dQ/domega=+2.6, one growing mode with 0.03<G<0.3.
 - Delta 8, q_W: a=7.2219 and 7.1723 past the turn: static sign -, dQ/domega +0.62, +0.72, one growing mode with 0.03<G<0.3 each.
 # Is the family stable? (final notes, 28 December 2026; earlier working notes are in REPORT.md)
-Verdict: no instability found before the turning points or before the throats. The turn in a is where stability is lost, to the accuracy that matters.
+Verdict: no instability found before the turning points or before the throats. (Corrected after refereeing: growth starts slightly after the turn, not at it.)
 See the hand-back message for the tables. Logs in code/: sw1,sw2,sw985,swx8,g1,g2,nx8,nx9 (first method); dq8,dA9,d102,d102b,drest,d10,dm34,dref (second method); gcmp (same solution, both methods); swB (scalar-free); trap.py (trap estimate); sphscan.py (round test).
 Not to be trusted: anything for Delta 8 from the first method on grids coarser than about 160x48 (r8b_*, v8lo2_*, sw102.log, X9).
 10:06 UTC: 0.985 q_W, a=10, second method, m=0,1,2: static signs +, no growing mode at G=0.003,0.1,3; m=3,4 static signs +. 1.02 at a=8.42: m=3,4 signs + (one m=4 value -0.04 in the outermost grid row: numerical).

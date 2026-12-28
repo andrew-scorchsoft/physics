@@ -39,7 +39,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Done | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
-| 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Active | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
+| 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
@@ -464,13 +464,13 @@ Can computer-assisted proof show that the starting solutions in G06 exist?
 <a id="d16"></a>
 ### D16 · What does a strongly driven charged star turn into when smooth solutions run out?
 
-**21 out of 35 · Active**
+**21 out of 35 · Idea**
 
-As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point?
+As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view?
 
 - **Why it matters:** The project can say that the weak gravity charge doesn't guarantee a smooth solution, but not whether anything is exposed. Whether singularities stay hidden is the actual question, so the static results can't be used by anyone until this is known.
-- **First step:** Look for the first growing wobble of the static star as the strength nears 7.245. It's cheap, and it's the first half of the code needed to follow the star through time.
-- **What would kill it:** The star turns unstable well below 7.245, so the end point never matters. Or a published evolution with a charged field and an edge field turns up.
+- **First step:** Write a code that follows a small disturbance through time and gives a clean result on empty anti-de Sitter space. Two agents have now failed at that step. Then push the star just past 7.245.
+- **What would kill it:** A published evolution with a charged field and an edge field turns up.
 - **What we saw:** explorations/charge-limit/README.md, 'Can a hidden black hole take over?': black holes hovering above the edge exist just past the end of the smooth solutions, but whether one forms isn't known. explorations/charge-limit/time/REPORT.md puts the chance of a convincing full answer at only 10 to 15 per cent.
 - **Closest published work:** arXiv 1709.07880 (opened) has static solutions with the charged field but no evolution. arXiv 2510.18947 (abstract only) evolves a flat extremal black hole and finds growing curvature, with no localised edge field. Searched: 27 December 2026, a light search. arXiv abstracts for hovering black holes, cosmic censorship and charged scalars in AdS4, plus a web search. No evolution with both a charged field and an edge field found.
 - **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It tests whether the end of the smooth solutions has anything to do with exposing a singularity.)

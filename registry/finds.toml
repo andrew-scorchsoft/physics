@@ -2780,3 +2780,16 @@ searched = "28 December 2026. See d148/COMPARISON-SEARCH.md plus both searches i
 paper = "no"
 paper_note = "Corollary of the two estimates. Revisit if both mechanisms can be treated with the same regulator."
 notes = "explorations/joining-up/d148/COMPARISON.md"
+
+[[find]]
+id = "N200"
+title = "Driven charged stars show no growing disturbance before their solutions run out"
+size = "small"
+results = ["R365"]
+use = "People working on the link between hidden singularities and weak gravity, and anyone who plans to follow these stars through time."
+closest = "Arias, Mas and Serantes (1606.00830) do this for round stars with no edge field. Crisford, Horowitz and Santos (1709.07880) test only solutions without the scalar. The charge rule for where growth starts is known."
+ours = "We found no earlier stability test of these solutions with the scalar present."
+search = "full"
+searched = "28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md."
+paper = "G32"
+paper_note = "Result 4, Section 6. A supporting check, not worth a paper on its own."

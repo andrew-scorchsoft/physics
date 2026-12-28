@@ -26,7 +26,7 @@
 \newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 32\quad / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 32\quad / \quad VERSION 2, DECEMBER 2026}
 
 \vspace{8mm}
 {\sffamily\bfseries\fontsize{28}{32}\selectfont\color{ink}
@@ -105,7 +105,9 @@ We expected the fall. For $\Delta=2$ the right side of~(\ref{ql}) is $-1$, so a 
 \sub{Why the published curves differ}
 Three published curves for this case keep rising towards $\qW$~\cite{chs,song,cui}. The likely cause is the coordinates. All the papers that we opened use those of Ref.~\cite{chs}, and one of our programs used them too. From about $a=9$ they squeeze a stretch of the axis into an ever thinner strip. Space itself stays smooth there, but a program that can't resolve the strip reports a curvature that runs away, just as a singularity would. In our copy, the false runaway comes at $q/\qW\approx0.975$, 0.985 and 0.992 for $a=9$, 9.5 and 10. The curve in Ref.~\cite{song} reads 0.976, 0.985 and 0.992. The fit to the curve in Ref.~\cite{chs} is looser: copying its method, we match it at $a=9$, miss by 0.003 at 9.5, and couldn't run it at 10. In other coordinates the runaway goes away, and four grids agree.
 
-We haven't seen the authors' programs or used their exact grids, so this remains a likely cause. Two things are unexplained. The peak curvature plotted in Ref.~\cite{chs} is about half of ours at $a=8.5$ (407 against 765), although the solutions themselves match. And our programs run past some of the published largest strengths without the particle.
+We haven't seen the authors' programs or used their exact grids, so this remains a likely cause. Later tests, by one agent and not refereed, point the same way. A separate program accepted our smooth solutions at $a=10$, down to $0.98196\,\qW$. In the published coordinates, a grid of 40 by 150 points is too coarse from about $a=9.5$, and shows a false runaway near $\qW$. No grid we tried gives the published 0.995.
+
+At $a=8.5$ the peak curvature plotted in Ref.~\cite{chs} is about half of ours (407 against 765), although the solutions themselves match. We can probably say why. The first version of that paper studied $\Delta=4$. If the curvature is worked out from the field equations with the $\Delta=4$ settings, for the $\Delta=2$ solution, we recover the plotted curve from $q/\qW=0.96$ to 1 within 0.4\%. That's our inference, and we may have misunderstood their method. It doesn't change what the figure is there to show. It moves the critical charge by at most 0.003, so it doesn't explain the gap at strong fields. One thing is still unexplained: our programs run past some of the published largest strengths without the particle.
 
 \sub{Other shapes of field}
 The 2017 claim is about edge fields that fade faster than $1/r$, so one shape isn't enough. We tried six rates of fading, a ring and a flat top. Then we let a program change the shape step by step, always moving towards a higher peak, with up to 18 positive or negative bumps.
@@ -134,7 +136,7 @@ Peak of $q_c/\qW$, best field found&0.98704&0.98990&0.99795&1.00178&not searched
 
 The overshoot is only 0.2\%, so we checked it with a second program, whose agent wasn't given the first one's numbers. It got 1.001784 against 1.001785 for $\Delta=6$, and 1.002184 against 1.002178 for $\Delta=7$, with an error of about 0.000005. The better field at $\Delta=6$ has a weak, wide tail, and a version that's positive everywhere still reaches 1.00145. The peaks for $\Delta=4$ and 5 come from one program.
 
-With the $1/r^8$ field, a smooth solution without the scalar still exists at these peaks. We expect it to be unstable, but haven't tested it. So Result 2 is about the family with the scalar.
+With the $1/r^8$ field, a smooth solution without the scalar still exists at these peaks. We expect it to be unstable, as Ref.~\cite{chs} found for $\Delta=4$ at $\qW$ once the scalar can switch on, but haven't tested it at these peaks. So Result 2 is about the family with the scalar.
 
 \begin{center}\includegraphics[width=.98\linewidth]{map.pdf}\end{center}
 \figcap{2}{Left: the peak of the critical charge. Right: what happens to the solutions at stronger fields, all for the $1/r^8$ field. The two black curves are $\qW$ and $\qL$, which cross at $\Delta=5.45$. The point at $\Delta=8$ and charge 1 belongs to a separate family.}
@@ -189,6 +191,28 @@ No throat of a stable size can exist above $\qL$, apart from the tiny ones. That
 
 \textbf{Where it fails.} In that model the throats exist right up to $\qL$ and not above it. But this is only because the self-interaction is weak enough. In a rougher test, a somewhat stronger one made the throats stop at a lower charge. So $\qL$ isn't a universal boundary. It's what a particle with little or no self-interaction obeys.
 
+\section{Do they fall apart first?}\label{sec:stab}
+If these solutions went unstable long before they ran out, the end points would matter much less. So we looked for small disturbances that grow in time.
+
+\textbf{Result 4 (numerical).} \emph{We found no growing disturbance before a family turns back, or on the way to a throat, at the solutions we sampled. Past a turn there is one.}
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright}p{.36\linewidth}p{.58\linewidth}@{}}\toprule
+Family, all with the $1/r^8$ field&Disturbances checked before the end ($m=0$ is round)\\\midrule
+$\Delta=2$, $0.97\,\qW$&$m=0$\\
+$\Delta=2$, $0.985\,\qW$, $a=6.5$ to 14.4&$m=0,1,2$\\
+$\Delta=8$, $\qW$, up to $a=7.2447$&$m=0,1,2$\\
+$\Delta=8$, $1.02\,\qW$, up to $a=9.673$&$m=0,1$, and $m=2$ up to $a=9.354$. Marginal at the very end\\
+$\Delta=8$, 1.05 and $1.10\,\qW$&$m=0,1$ at a few points\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Steady growth or growing oscillations?} These runs only look for steady growth. There's a formal argument that nothing else can happen here. For a static background whose scalar is real and has no zeros, the energy of a small disturbance splits into a positive kinetic part and a potential part. Then any exponentially growing mode that dies off at the horizon has a real growth rate. It extends Refs.~\cite{pw,shb}, and nobody has checked it. A referee also looked directly, with a second code, at round disturbances for $\Delta=2$, $0.985\,\qW$ and $a=9.8$. It found nothing growing faster than 0.04 per unit of edge time, for oscillation frequencies up to 1.
+
+\textbf{Growth doesn't start at the turn.} It starts slightly after, where $dQ/d\omega$ at fixed edge field passes back through zero. Here $Q$ is the total charge and $\omega$ is the scalar's frequency. A growing mode can't change $Q$, while the static mode at the turn does. This is the usual charge rule for solitary waves~\cite{yang}, and it's known for round stars~\cite{arias}. It can fail when there's a gauge field~\cite{ps}, but the obstacle found there goes away here once Gauss's law is solved first. Past the turn, two codes agree on the growth rate: 0.24 at $\Delta=2$, $a=9$ and $0.98246\,\qW$. Between the turn and the start of growth, we'd expect charge to leak slowly through the horizon, but haven't shown it.
+
+\textbf{We don't call these solutions stable.} We haven't tested slower growth, growth on the horizon or large disturbances. Flat extremal horizons can have weak instabilities of that kind~\cite{ff}.
+
 \section{What it means}
 \textbf{For the link between the two ideas.} The charge that keeps static solutions smooth isn't exactly the weak gravity charge, in the very example used to argue that it is. The two are still close, within about 2\% at the peak, for the best fields we found up to $\Delta=6$ and the $1/r^8$ field at $\Delta=7$. The next section gives a partial reason for the closeness, and a rough estimate of the gap.
 
@@ -200,13 +224,13 @@ No throat of a stable size can exist above $\qL$, apart from the tiny ones. That
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{It doesn't show an exposed singularity.} Where our families end or turn back, curvature scalars are finite. A black hole might form and hide everything, as Ref.~\cite{chs} says could happen below $\qW$. For $\Delta=8$ at $\qW$, one program of ours, which nobody has refereed, found static black holes with the scalar around them, just past the point where the smooth family turns back. We don't know whether one would form.
 \item \textbf{It doesn't break the weak gravity conjecture.} The conjecture says that some particle has at least this charge. It doesn't say that this much is enough to keep space smooth.
-\item \textbf{Stability is untested,} apart from where the scalar first switches on. If the solutions go unstable earlier, the end points matter less.
+\item \textbf{It doesn't show that the solutions are stable.} We found no growing disturbance before they end, but Section~\ref{sec:stab} says what we didn't test.
 \item \textbf{Nothing here follows a field as it's turned up in time.} We looked at whether we could, and judged it a long shot with our tools.
 \item \textbf{There may be other families.} We followed those joined to the onset, and a few found on the way.
 \item \textbf{Nothing here can be observed.} Our universe has no such edge.
 \end{itemize}
 
-\section{Why are they so close?}
+\section{Why are they so close?}\label{sec:close}
 Horowitz and Santos call the link ``quite mysterious''~\cite{hs}. We have a partial, rough reason. It builds on a hint in Ref.~\cite{chs}, that the charge near the middle looks like a small charged black hole.
 
 \sub{The trap adds up to three}
@@ -264,10 +288,14 @@ Bare hovering holes&One program, with a separate check of the scalar on it\\
 2012 stars&Two methods. Not refereed as a whole\\
 2022 stars&Two programs, the second a referee's. It corrected one radius and found where the rule fails\\
 Why they're close&The trap rule has a written proof, checked with computer algebra and on exact solutions. The estimate comes from one agent. A referee got both factors with new code for the $1/r^8$ and $1/r$ fields. Nobody has derived the rule that multiplies them\\
+No growing disturbance&Two methods from one agent, with solutions from two programs. A referee checked one strength and two points past a turn with separate code. The runs near the throats rest on the first agent\\
+The 407 against 765&Two agents with separate programs. The second tried to break the explanation\\
 The 32/3 near miss&Three agents with separate programs, one of them a referee\\\bottomrule
 \end{tabular}
 \end{center}
-All the programs for edge fields solve the Einstein--DeTurck equations with Newton's method and step along each family, so that turning points are passed and not mistaken for ends. They share equations and mostly the same general method, so a mistake in the set-up itself would affect them all. The round problems use simpler equations and other methods. A second referee read this whole paper, checked its numbers against the reports, and got the same round throats with new code. That referee ran no solution with an edge field. A third did the same for Section~7 alone. We made the changes they asked for, and nobody has read the paper again since.
+All the programs for edge fields solve the Einstein--DeTurck equations with Newton's method and step along each family, so that turning points are passed and not mistaken for ends. They share equations and mostly the same general method, so a mistake in the set-up itself would affect them all. The round problems use simpler equations and other methods. A second referee read this whole paper, checked its numbers against the reports, and got the same round throats with new code. That referee ran no solution with an edge field. A third did the same for Section~\ref{sec:close} alone. We made the changes they asked for, and nobody read it again before version~1 went out.
+
+We then added Result 4, the account of the 407 and a few lines that follow from them.
 
 \textbf{Predictions that failed.} We thought broader fields would give lower peaks for $\Delta=2$; from $1/r^{12}$ to $1/r^2$ they give higher ones. We thought the round problem fixed every throat's size, and it doesn't for the biggest. We got the size of the 2022 throat wrong. We thought the lump picture would put the charge above the weak gravity value when there's a dilaton, and the published curves are below it. And our first test for heavy particles expected throats where the family turned back instead.
 
@@ -276,11 +304,11 @@ All the programs for edge fields solve the Einstein--DeTurck equations with Newt
 
 \textbf{Closest to Result 1.} Horowitz and Santos~\cite{hs} find solutions that turn back at a finite field strength when a dilaton is added, and say that this ``does not seem to occur'' without one. In our runs it does. They also suggest that with a strong enough dilaton coupling the critical charge may stay below $\qW$. Ref.~\cite{song} finds a different charge when the scalar interacts with itself, and suggests that the weak gravity bound itself then changes.
 
-\textbf{What we add.} We found no earlier example of: a critical charge that peaks below $\qW$ in the original model; a peak above it for heavier particles; heavy particles ending in throats under a localised field at and above $\qW$; what sets the size of those throats; the explanation of the 2012 masses; the trap rule~(\ref{trap}) for a general edge field; or that the 32/3 match isn't exact. For no cosmological constant, an equivalent identity is used in uniqueness proofs~\cite{kl}. We searched arXiv, INSPIRE citation lists, Zenodo, GitHub and the web on 27 December 2026. We couldn't open a 2019 undergraduate thesis on a nearby set-up~\cite{firat}, beyond its abstract.
+\textbf{What we add.} We found no earlier example of: a critical charge that peaks below $\qW$ in the original model; a peak above it for heavier particles; heavy particles ending in throats under a localised field at and above $\qW$; what sets the size of those throats; the explanation of the 2012 masses; the trap rule~(\ref{trap}) for a general edge field; that the 32/3 match isn't exact; or a stability test of these solutions with the particle present. For no cosmological constant, an equivalent identity is used in uniqueness proofs~\cite{kl}. We searched arXiv, INSPIRE citation lists, Zenodo, GitHub and the web on 27 December 2026. We couldn't open a 2019 undergraduate thesis on a nearby set-up~\cite{firat}, beyond its abstract.
 
 \section{What this leaves open}
 \begin{enumerate}\setlength{\itemsep}{1pt}
-\item \textbf{Are these static solutions stable?} In particular, does $\Delta=8$ at $\qW$ go unstable before its family turns back?
+\item \textbf{Can anything grow slowly?} We found no fast growth before the solutions end. Slow growth at the horizon, and the leak of charge we expect just past a turn, are untested.
 \item \textbf{What does the family turn into?} If the field is pushed past the end, does a black hole form, and does it hide everything?
 \item \textbf{What fixes the gap exactly?} We multiply two effects together without deriving it. The way to do it properly is to solve for a star in a slightly uneven, accelerating trap. That should also say which space to use, since the star isn't at $P=1$.
 \item \textbf{Why does the match survive a dilaton?} For weak coupling Ref.~\cite{hs} still finds it, and our reason doesn't apply.
@@ -320,6 +348,11 @@ The programs, logs, referees' reports and every prediction with its score are in
 \bibitem{hs} G. T. Horowitz and J. E. Santos, \emph{Further evidence for the weak gravity--cosmic censorship connection}. \arx{1901.11096}.
 \bibitem{dfm} \'O. J. C. Dias, P. Figueras, S. Minwalla, P. Mitra, R. Monteiro and J. E. Santos, \emph{Hairy black holes and solitons in global AdS$_5$}. \arx{1112.4447}.
 \bibitem{kl} H. K. Kunduri and J. Lucietti, \emph{No static bubbling spacetimes in higher dimensional Einstein--Maxwell theory}. \arx{1712.02668}.
+\bibitem{pw} K. Prabhu and R. M. Wald, \emph{Black hole instabilities and exponential growth}, Commun. Math. Phys. \textbf{340}, 253 (2015). \arx{1501.02522}.
+\bibitem{shb} O. Sarbach, M. Heusler and O. Brodbeck, \emph{Self-adjoint wave equations for dynamical perturbations of self-gravitating fields}, Phys. Rev. D \textbf{63}, 104015 (2001). \arx{gr-qc/0010067}.
+\bibitem{yang} J. Yang, \emph{No stability switching at saddle-node bifurcations of solitary waves in generalized nonlinear Schr\"odinger equations}. \arx{1112.2583}.
+\bibitem{ps} A. G. Panin and M. N. Smolyakov, \emph{Problem with classical stability of U(1) gauged Q-balls}, Phys. Rev. D \textbf{95}, 065006 (2017). \arx{1612.00737}.
+\bibitem{ff} G. T. Horowitz, M. Kolanowski and J. E. Santos, \emph{Frozen firewall: generic singularity formation on an extremal horizon}. \arx{2510.18947}.
 \bibitem{firat} A. H. F{\i}rat, \emph{Local holographic superconductors and hovering black holes}, undergraduate honours thesis, University of Colorado Boulder (2019). Abstract only.
 \end{thebibliography}
 \endgroup
