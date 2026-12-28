@@ -256,13 +256,13 @@ Can two charged horizons obey the same analytic laws and give the same readings,
 
 Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star.
 
-**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes.
+**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No person has checked ours. It assumes no rotation and fast phase changes.
 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
 - **What it leaves open:** The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open.
 - **AI used:** Claude
-- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found.
+- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. On 28 December 2026 another read the whole paper again and compared it with its main sources, and two more read the wording changes that followed. No fatal errors found. No person has checked the proof.
 
 <a id="g11"></a>
 ## G11 · How tightly can a gas cloud be packed?

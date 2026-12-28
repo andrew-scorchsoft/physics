@@ -1,6 +1,6 @@
 # Who checked it, and what they found
 
-All of these were AI agents. No physicist has checked it.
+All of these were AI agents. No person has checked it.
 
 | Check | What they were given | Result |
 | --- | --- | --- |
@@ -8,8 +8,11 @@ All of these were AI agents. No physicist has checked it.
 | Referee 6 | Only the changes made after referee 4 | Every proof step is right, including the extra step in Lemma 8. Our remark on Maeda's variable was still wrong in part: it holds only near the centre. No theorem uses it |
 | Blind rebuild | Only the statement of (H*) | Its own program, with different software, proves (H*) directly for every cap. It then reviewed our program and found no gap. [Details](../certificate/rebuild) |
 | Cold reader | The finished paper, [G10](../../../papers/gravity/gravity-10) | Nothing fatal, and every equation and lemma re-derived. Six errors outside the main argument, including one unfair to Maeda, five steps cut too short, and some overclaiming. All fixed |
-| Reader of those fixes | Only the changed text of G10 | Every changed proof step is right. Five wording fixes, now made and not read again |
+| Reader of those fixes | Only the changed text of G10 | Every changed proof step is right. Five wording fixes, read later by the final reader |
+| Final reader, 28 December | The finished paper, its sources and these records | No error in the maths, with most of the hand proof re-derived. Eight main sources opened, all fairly described. It didn't rerun the programs. It found that the paper seemed to say Andrew had checked the proof, and didn't name the AI. Both fixed, with eight smaller points |
+| Reader of the 28 December changes | The changed text, against these records | No false statement. Nine small wording points |
+| Second reader of those changes | The changed text after those points were dealt with, against these records and two Zenodo records | No false or misleading statement |
 
 The numbering carries on from [critical-cloud](../../critical-cloud/reviews), where referees 1 to 3 worked. The last rewording of that remark hasn't been read again. The scripts are in [`referee-4`](referee-4).
 
-Referees 4 and 6 read the hand proof, and the rebuild covered the computer part. Nobody but the author has checked both together.
+Referees 4 and 6 read the hand proof, and the rebuild covered the computer part. No single checker has gone through both together.
