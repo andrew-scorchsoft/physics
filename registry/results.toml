@@ -3794,6 +3794,105 @@ claim = "Size, rates, volume, energy and memory alone determine whether a finite
 why = "Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary."
 
 [[result]]
+id = "R427"
+status = "proved"
+checked = "read"
+exploration = "explorations/galactic-inference/quadrupole/FIELD.md"
+claim = "For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together."
+why = "Uniform apsidal splitting cancels the small torque denominator. The limiting translation identity pays for the attractive field with a strict angular margin. Solve the constraints, keep both radiative degrees and conjugate by the positive energy. Independent derivation and separate orbit, field, gauge and combined checks."
+weak = "Existential thresholds. The changed core and admissible amplitudes may shrink with m. Excludes dipoles, new particles outside the support and nonlinear stability. The profiles can respond differently if driven."
+
+[[result]]
+id = "R428"
+status = "proved"
+checked = "read"
+exploration = "explorations/galactic-inference/quadrupole/LIMIT.md"
+claim = "For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs."
+why = "Localise a pure rotation harmonic on either side of a rational value of the ratio from the distribution gradient. The bare constrained field form stays bounded. Independent localisation and review of the degree and parity restrictions."
+weak = "Smooth generators may concentrate on arbitrarily small action sets. This obstructs a particular positive energy argument. It does not prove dynamical instability or nonlinear realisability of every constrained tangent."
+
+[[result]]
+id = "R429"
+exploration = "explorations/quiet-tests/CLOCK.md"
+status = "proved"
+checked = "read"
+claim = "On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state."
+why = "Differences of two infinite past counts are finite. Use them to divide the web into slabs, purify inside each, restore omitted links and average the origin. Concentration and graph projection estimates control the random boundaries."
+weak = "A global prescription with auxiliary scales. The state can be mixed. This does not show dynamical preparation, uniqueness, convergence on the uncut pure prescription or any need for cosmic acceleration."
+
+[[result]]
+id = "R430"
+exploration = "explorations/quiet-tests/COUNTS.md"
+status = "proved"
+checked = "read"
+claim = "On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair."
+why = "A point counts all its predecessors. The spread of those counts sets the scale. Control the shared blockers and transfer one application of the commutator through resolvents, then use the oscillating two-mode Gram matrix."
+weak = "The coefficient multiplies counts divided by population deviation. Geometry enters the choice of regions. No pointwise limit or useful onset density follows."
+
+[[result]]
+id = "R431"
+exploration = "explorations/quiet-tests/DETECTOR.md"
+status = "proved"
+checked = "read"
+claim = "In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability."
+why = "Independent mode calculations locate the threshold. A test moved into the past controls large exponents. A vanishing comparison variance with nonzero commutator forces the divergence."
+weak = "Centred quasifree fields and ideal joint cosine effects permit a million-setting spatial array with asymptotic error at most 1.625%. No instrument, energy bound or finite-density guarantee."
+
+[[result]]
+id = "R432"
+exploration = "explorations/quiet-tests/PAST.md"
+status = "proved"
+checked = "read"
+claim = "For the continuum past-link purification with b = density/(2a) tending to infinity in radius units and the future conformal cutoff tending to zero, recovery on every smooth compact test requires and suffices that the past conformal depth T divided by √b tend to infinity. Explicit growing web slabs realise success and failure inside the proposed density window."
+why = "Two derivations bound the terminal Riccati matrix. Two fixed test profiles detect even the borderline failure. Projections onto graphs control the passage from links to the positive part."
+weak = "The web proof controls restricted schedules. A continuum mode estimate alone gives no web density threshold. Purifying the infinite order without cuts is open."
+
+[[result]]
+id = "R433"
+exploration = "explorations/quiet-tests/GEOMETRY.md"
+status = "proved"
+checked = "again"
+claim = "In four-dimensional spatially flat FLRW with full spatial slices a sprinkled point has finitely many past links almost surely exactly when the integral of R² times the fourth power of the scale factor over conformal lookback R is finite."
+why = "The volume of every fixed-width shell at the cone decides it. One past point blocks every sufficiently deep interior link. An independent calculation recovers both implications."
+weak = "This tests pointwise finiteness for the past-link law. Even eternal acceleration can fail it. A smooth increasing example passes with infinite mean degree."
+
+[[result]]
+id = "R434"
+exploration = "explorations/quiet-tests/GEOMETRY.md"
+status = "proved"
+checked = "read"
+claim = "The advanced link responses to every fixed smooth compact test converge in mean square over the whole past to their own thin-cone limit exactly when some point has finite mean past degree at some density."
+why = "Split off deep intervals by their void probability. The remaining angular cap estimate is integrable by the shell criterion. The repeated endpoint gives necessity."
+weak = "For infinite conformal past the shell test alone suffices for convergence in probability. The optical amplitude generally differs from that of the conformal scalar. Equality on all segments requires constant Hubble rate for this rule."
+
+[[result]]
+id = "R435"
+exploration = "explorations/quiet-tests/MEDIUM.md"
+status = "proved"
+checked = "read"
+claim = "For every allowed sound speed, the R222 multiplier with the universal linear Einstein response admits conservative loads with growing tensor and shear modes at arbitrarily weak coupling."
+why = "A lossless wave at the light pole splits it with a complex coefficient. Away from the pole the conserved vector and tensor stresses have opposite work signs on a spacelike band. Direct roots and contour counts agree."
+weak = "Universal stability fails even though each driven stage is causal. Losses, a changed response and the gravity of a material background matter. No stellar instability is inferred."
+
+[[result]]
+id = "R436"
+exploration = "explorations/quiet-tests/LOOPHOLES.md"
+status = "proved"
+checked = "read"
+claim = "A nonzero passive diagonal susceptibility with finite total oscillator strength on a positive volume of wave vectors forces infinite first-order photon production under the G23 independent-record and unbounded free Maxwell assumptions."
+why = "Smooth high-frequency windows give a cubic lower order for the number in each octave at fixed momentum. No pointwise expansion through resonances or Lorentz symmetry of the response is needed."
+weak = "A positive causal oscillator spectrum evades the floor at large boosts on any prescribed bounded mass band. An infinite-strength example gives an integrable floor. These are scalar responses without a complete instrument or stress budget."
+
+[[result]]
+id = "R437"
+exploration = "explorations/quiet-tests/SPECTRUM.md"
+status = "proved"
+checked = "read"
+claim = "For an unsubtracted positive diagonal oscillator spectrum with ordinary high-frequency boundary values, finiteness of the G23 free photon floor forces cumulative strength up to frequency Y to be asymptotically a strictly positive constant times Y on almost every nonzero port."
+why = "Friction subtraction bounds the weighted real part. Its Poisson integral and a Stieltjes limit then fix the spectral tail."
+weak = "This requires validity out to unlimited invariant mass. It is a necessary condition. No complete causal classical gravity model or empirical exclusion follows."
+
+[[result]]
 id = "R426"
 exploration = "explorations/diamond-observers/CHAIN-TEST.md"
 status = "false"

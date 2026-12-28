@@ -23,6 +23,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184)
 - [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185)
 - [D186 · Can a finite quantum reference read a relative diamond size?](#d186)
+- [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -91,7 +92,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Done | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
 | Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Done | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
-| Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
+| Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Done | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
 | Not yet | [D133 · Do four pulse factors break the matched-history ambiguity?](#d133) | Done | Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose? |
 | Not yet | [D134 · Can a simulator afford a certified duration measurement?](#d134) | Next | Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations? |
 | Not yet | [D135 · How large can the extra reflection be?](#d135) | Done | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
@@ -137,12 +138,16 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D178 · How much phase reference can reach a coherence test in time?](#d178) | Done | Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
-| Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
+| Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Done | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
 | Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
 | Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Next | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
 | Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Next | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
 | Not yet | [D186 · Can a finite quantum reference read a relative diamond size?](#d186) | Next | Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size? |
+| Not yet | [D187 · Do the opposite energy signs on fine angular scales actually couple?](#d187) | Idea | For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow? |
+| Not yet | [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188) | Next | On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule? |
+| Not yet | [D189 · Can an oscillator continuum implement a classical record with finite stress?](#d189) | Idea | Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy? |
+| Not yet | [D190 · Can a hidden collisionless cloud develop an internal dipole?](#d190) | Idea | For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -197,7 +202,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Done | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
 | Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Done | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
 | Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Done | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
-| Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
+| Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Parked | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Done | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
 | Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
@@ -1203,13 +1208,14 @@ In four dimensions, the usual link rule gives waves the wrong strength across an
 <a id="d132"></a>
 ### D132 · In an expanding universe, can a random web pick its own quiet vacuum?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?
 
 - **Why it matters:** The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe.
 - **First step:** Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong.
 - **What would kill it:** At high density the state differs from the usual vacuum by a fixed amount whatever a does, or a published paper has a state like this.
+- **How it ended:** R429–R434. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests.
 - **Grows from:** [R310](RESULTS.md#r310), [R315](RESULTS.md#r315)
 - **What we saw:** With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall.
 - **Closest published work:** Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found.
@@ -1923,17 +1929,18 @@ Under explicit scaled derivative bounds and a radial energy margin, can we brack
 <a id="d180"></a>
 ### D180 · Does the ambiguity survive perturbations that change orbital planes?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm?
 
 - **Why it matters:** A growing shape mode could invalidate the physical interpretation even with a radial gap. Q0002 asks the distinct nonlinear spherical question.
 - **First step:** Derive the even quadrupole equations and gauge constraints for the smooth seed. Test the angular correction on resonant orbits before asserting continuity of stability.
 - **What would kill it:** A physical growing mode, a pure gauge signal or a gap estimate that ignores angular transport defeats that argument.
+- **How it ended:** R427–428. Coupled linear stability in both quadrupole parities and any preselected finite band starting at two for suitably chosen pairs. For a fixed changed star the generated energy takes both signs in every sufficiently high degree.
 - **Grows from:** [R404](RESULTS.md#r404), [R405](RESULTS.md#r405)
 - **What we saw:** The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof.
 - **Closest published work:** See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature. Searched: 28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found.
-- **Working notes:** [explorations/galactic-inference/kinetic/STABILITY.md](explorations/galactic-inference/kinetic/STABILITY.md)
+- **Working notes:** [explorations/galactic-inference/quadrupole](explorations/galactic-inference/quadrupole)
 
 <a id="d181"></a>
 ### D181 · Can a randomly timed check catch a record rewrite during an interference test?
@@ -2009,6 +2016,66 @@ Does a finite central clock with prescribed gravitational dressing preserve the 
 - **What we saw:** The relative radius is an annular curvature measurement with fixed external frame. The history constraint changes the lapse equation.
 - **Closest published work:** Quantum time delays and proper-distance renormalisation address related ultraviolet problems. Some recent texts were inaccessible. Searched: 28 December 2026. See COUNT-PRIOR and CHALLENGE in explorations/diamond-observers.
 - **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
+
+<a id="d187"></a>
+### D187 · Do the opposite energy signs on fine angular scales actually couple?
+
+**Not scored yet · Idea**
+
+For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow?
+
+- **Why it matters:** An instability could exclude that population as a lasting source of the gravitational ambiguity. Boundedness would require an argument beyond positivity of its generated energy.
+- **First step:** Project the two signs near a rational value of the distribution gradient ratio in LIMIT.md onto stress moments. Test the coupled resolvent with the outgoing gravitational field and track its bounds in degree.
+- **What would kill it:** A sign change without growth, a gauge signal, a bound for each degree with divergent constants, or a different background for every degree cannot decide this.
+- **Grows from:** [R427](RESULTS.md#r427), [R428](RESULTS.md#r428)
+- **What we saw:** A tailored cloud passes every preselected finite band, yet a fixed changed cloud has unbounded energy quotients of both signs in each sufficiently high degree.
+- **Closest published work:** Kandrup and O’Neill §V distinguish negative energy from instability. See quadrupole/PRIOR-LIMIT.md and PRIOR-GR.md. Searched: 28 December 2026. High harmonics, resonant response, kinetic sign criteria, radiation and nonradial Einstein–Vlasov stability. No applicable dynamical resolution found.
+- **Working notes:** [explorations/galactic-inference/quadrupole/LIMIT.md](explorations/galactic-inference/quadrupole/LIMIT.md)
+
+<a id="d188"></a>
+### D188 · Can the uncut infinite web give a pure conformal vacuum?
+
+**Not scored yet · Next**
+
+On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule?
+
+- **Why it matters:** This would remove the artificial cuts and mixture from the whole-patch construction.
+- **First step:** Test for vertical directions in the closed graph. Use compact sources with cancelled future trace, then check whether cancellation survives the random links.
+- **What would kill it:** A persistent excess on two fixed compact profiles, a collapsed graph projection, or earlier work giving the limit.
+- **Grows from:** [R429](RESULTS.md#r429), [R432](RESULTS.md#r432)
+- **What we saw:** A slowly moving boundary suffices but the failure at T of order √b shows that taking limits in a different order needs a proof.
+- **Closest published work:** G33, the graph argument and cutoff analysis in PAST and BLIND-PAST. Searched: 28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found.
+- **Working notes:** [explorations/quiet-tests/PAST.md](explorations/quiet-tests/PAST.md)
+
+<a id="d189"></a>
+### D189 · Can an oscillator continuum implement a classical record with finite stress?
+
+**Not scored yet · Idea**
+
+Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy?
+
+- **Why it matters:** The scalar example evades the photon floor but supplies neither autonomous noise nor the other stresses.
+- **First step:** Complete the infinite-strength example with a positive bath Hamiltonian, couple both conserved shear ports and compute the stationary noise and energy.
+- **What would kill it:** A growing pole, divergent required energy or a failure of positivity in the record instrument.
+- **Grows from:** [R435](RESULTS.md#r435), [R436](RESULTS.md#r436), [R437](RESULTS.md#r437)
+- **What we saw:** The positive bath has finite minimum photon production. The original universal multiplier is unstable against conservative loads.
+- **Closest published work:** G23, the sound-cone tests and the finite-band construction. Searched: 28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found.
+- **Working notes:** [explorations/quiet-tests/LOOPHOLES.md](explorations/quiet-tests/LOOPHOLES.md)
+
+<a id="d190"></a>
+### D190 · Can a hidden collisionless cloud develop an internal dipole?
+
+**Not scored yet · Idea**
+
+For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion?
+
+- **Why it matters:** Even a bound on all higher angular degrees would leave a possible internal sloshing instability. A drifting centre by itself tells us nothing about the viability of the mass ambiguity.
+- **First step:** Fix the asymptotic frame and a class with well-defined momentum and centre of mass. Identify the translation and boost solutions, then test coercivity on the remaining data and recheck the low-frequency constraint lift for vector potentials.
+- **What would kill it:** Moving the entire cloud or changing coordinates cannot establish instability. A physical growing internal dipole would refute boundedness.
+- **Grows from:** [R404](RESULTS.md#r404), [R427](RESULTS.md#r427)
+- **What we saw:** The translation profile saturates the limiting field inequality exactly in degree one. The angular gap and the vector mean argument in R427 both start at degree two.
+- **Closest published work:** Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test. Searched: 28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found.
+- **Working notes:** [explorations/galactic-inference/quadrupole/REVIEW.md](explorations/galactic-inference/quadrupole/REVIEW.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
@@ -2870,13 +2937,14 @@ Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible fin
 <a id="d88"></a>
 ### D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it?
 
 - **Why it matters:** It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know.
 - **First step:** Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter.
 - **What would kill it:** The medium has runaway solutions for every choice of sound speed, or the leak into matter beats the published limits.
+- **How it ended:** R435–R437. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests.
 - **Grows from:** [R222](RESULTS.md#r222), [R223](RESULTS.md#r223)
 - **What we saw:** The sound-cone referee found that the filter gives energy to some sources and takes it from others, and couldn't tell whether matter plus medium is stable.
 - **Closest published work:** Pospelov and Shang (1010.5249) work out the leak into matter when only quantum gravity breaks relativity. Pearle (0804.3427) has collapse noise that carries energy, but with no equation of motion. Einstein-aether and superfluid models are real media, but none is joined to a classical-record theory. Searched: 27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No example and no no-go found.

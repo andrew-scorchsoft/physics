@@ -20,7 +20,7 @@ The missing information is how the particles divide their motion between the rad
 | Does extra regularity help? | R409. Interior analyticity with identical exterior restores exact uniqueness. Arbitrarily small observation errors can still hide a fixed positive gap without uniform analytic control. | [Approximation and edge estimates](RANGE.md) |
 | Can we resolve a specific example numerically? | R410. Two sampled inversions, independent velocity and ray tests and constrained energy estimates. The larger example has fractional gap about $8.32\times10^{-11}$ at the test radius. | [Particle and ray checks](TESTS.md) · [Seed](SPECTRUM.md) · [Perturbed examples](PERTURBED.md) |
 
-The energy estimate allows **spherical perturbations on occupied phase space with finite weighted norm**. Some smooth changes at the energy edge have infinite norm. The result controls the first-order dynamics of the particles and their gravity together. A nonlinear instability, a mode that changes the shape of a cloud, or failure to form such clouds could change the physical assessment. The proof specifies an existence neighbourhood. Its size has not been certified at the numerical parameters.
+The energy estimate allows **spherical perturbations on occupied phase space with finite weighted norm**. Some smooth changes at the energy edge have infinite norm. The result controls the first-order dynamics of the particles and their gravity together. A nonlinear instability, a growing mode outside the [tested angular band](../quadrupole/README.md), or failure to form such clouds could change the physical assessment. The proof specifies an existence neighbourhood. Its size has not been certified at the numerical parameters.
 
 ## Hypotheses
 
@@ -28,7 +28,7 @@ The energy estimate allows **spherical perturbations on occupied phase space wit
 | --- | --- |
 | H1 · Same full lapse | **PROVED** for smooth anisotropic equilibria. Isotropy of the pressure tensor in both would force equal mass profiles. |
 | H2 · Also same absolute inner bending | **PROVED** on a single transparent turning branch, with room for a missing band inside the matter. Full coverage instead determines mass. |
-| H3 · Two stable equilibria | **PROVED** for the linear radial test above. **OPEN** beyond it. |
+| H3 · Two stable equilibria | **PROVED** for the linear radial test above and [D180’s selected shape tests](../quadrupole/README.md). **OPEN** for unrestricted stability. |
 | H4 · Kinetic positivity tightens bounds | **CONDITIONAL.** A slow population gives a strong integrated trace bound even at one radius. The sharper clock bound here uses only pressure signs. Positivity cannot improve the weak-field exponent across our class. |
 | H5 · Extra ceiling from stability | **OPEN** for an optimal coefficient or threshold. A positive radial margin alone cannot remove the quadratic ambiguity. |
 | H6 · Exact impossible, approximate survives | **FALSE** for ordinary smoothness. **PROVED** with the stated interior analyticity and matching exterior, without a uniform analytic norm. |
@@ -70,5 +70,5 @@ The [observer programme](../../joining-up/OBSERVER-GOAL.md) asks for a quantitat
 **Worth a focused specialist paper** combining the kinetic construction, radial estimate, local ceiling and matching weak-field powers with N212. The methods have close predecessors. In particular the 1996 contour inversion was accessible only as an abstract and the closest 2026 stability comparison is a recent preprint. Check both again before a manuscript and referee that text separately. This is an exploration, so the paper-only readiness table has no new paper. No claim of priority, breakthrough, submission or external release.
 
 1. [D179](../../../DIRECTIONS.md#d179) asks for certified lower and upper coefficients at a fixed aperture, with the same phase-space and energy margins.
-2. [D180](../../../DIRECTIONS.md#d180) tests quadrupole perturbations that can change orbital planes. A growing mode would matter even with the radial result intact.
+2. [D180](../../../DIRECTIONS.md#d180) now [bounds the linear quadrupole evolution](../quadrupole/README.md), including disturbances that change orbital planes. [D187](../../../DIRECTIONS.md#d187) asks whether opposite energy signs at higher degrees lead to actual growth.
 3. [Q0002](../../open-problems/areas/mathematical-physics.md#q0002) remains open. Can a nonlinear estimate control changes of support through the flat cutoff and keep a perturbed cloud close for all time?
