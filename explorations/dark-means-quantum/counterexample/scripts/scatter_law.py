@@ -1,23 +1,24 @@
 """Law 1: V_x = S1(x) S2(x), S(x) = int dmu(q) dmu(p) F((q-p)^2) e^{i(p-q)x} a+(q) a(p), in 1+1 dimensions.
-Part 1: total rate for one particle of each species, two ways, and after boosts. Part 2: energy gained.
+(In 1+1 the two-body phase space blows up for pairs at rest, so the packets are kept apart in rapidity.
+In 3+1 it goes to zero there, and is at most 1/(8 pi).) Part 1: total rate for one particle of each species, two ways, and after boosts. Part 2: energy gained.
 Part 3: slow matter on a ring: entangling, and no change in the average momentum."""
 import numpy as np
 from scipy.linalg import expm
 m1,m2,Lam=1.0,1.5,1.0
 mink=lambda a,b,m:np.where(True,2*(np.sqrt(a*a+m*m)*np.sqrt(b*b+m*m)-a*b-m*m),0)   # (a-b)^2 >= 0
-def grid(m,ymax=7.,n=561): y=np.linspace(-ymax,ymax,n); return m*np.sinh(y),np.full(n,(y[1]-y[0])/(4*np.pi)),m*np.cosh(y)
+def grid(m,ymax=5.,n=501): y=np.linspace(-ymax,ymax,n); return m*np.sinh(y),np.full(n,(y[1]-y[0])/(4*np.pi)),m*np.cosh(y)
 def kern(m):
     p,w,E=grid(m); F=np.exp(-mink(p[:,None],p[None,:],m)/(2*Lam**2)); return p,w,E,F,(F*w)@F,(F*(w*E))@F
 K1,K2=kern(m1),kern(m2)
-def state(K,y0,m,sig=.25):
+def state(K,y0,m,sig=.1):
     p,w,E=K[:3]; y=np.arcsinh(p/m); v=np.exp(-(y-y0)**2/(4*sig**2)); return v/np.sqrt((w*v*v).sum())
 def direct(b,which=(4,4)):
     v1=state(K1,.6+b,m1); v2=state(K2,-.5+b,m2)
     # integrate over x,t in the boosted frame (same region, boosted)
-    T=np.linspace(-40,40,321); X=np.linspace(-40,40,321); dt=T[1]-T[0]; tot=0
+    T=np.linspace(-45,45,181); X=np.linspace(-45,45,181); dt=T[1]-T[0]; tot=0
     ch,sh=np.cosh(b),np.sinh(b)
     def dens(K,v,G,t,x):
-        p,w,E=K[:3]; ph=np.exp(1j*(np.outer(p,x)-np.outer(E,t))) ; a=(w*v)[:,None]*ph; keep=np.abs(w*v)>1e-9
+        p,w,E=K[:3]; ph=np.exp(1j*(np.outer(p,x)-np.outer(E,t))) ; a=(w*v)[:,None]*ph; keep=np.abs(w*v)>1e-6*np.abs(w*v).max()
         a=a[keep]; return np.einsum('ix,ij,jx->x',a.conj(),G[np.ix_(keep,keep)],a).real
     for t in T:
         tt=ch*t+sh*X; xx=ch*X+sh*t
@@ -25,8 +26,8 @@ def direct(b,which=(4,4)):
     return tot
 def fibre(b):
     # (2 pi)^2 delta^2(P-P'): in 1+1 two solutions, p'=p or the reflected pair in the centre-of-mass frame
-    y=np.linspace(-1.6,1.6,321)
-    f1=lambda y:np.exp(-(y-.6-b)**2/(4*.25**2)); f2=lambda y:np.exp(-(y+.5-b)**2/(4*.25**2))
+    y=np.linspace(-1.2,1.3,501)
+    f1=lambda y:np.exp(-(y-.6-b)**2/(4*.1**2)); f2=lambda y:np.exp(-(y+.5-b)**2/(4*.1**2))
     dy=y[1]-y[0]; n1=(f1(y+b)**2).sum()*dy/(4*np.pi); n2=(f2(y+b)**2).sum()*dy/(4*np.pi)
     yy=np.linspace(-7,7,561); wy=(yy[1]-yy[0])/(4*np.pi)
     def G(m,a,c): 
