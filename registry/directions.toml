@@ -258,7 +258,7 @@ helps = [
 [[direction]]
 id = "D16"
 title = "What does a strongly driven charged star turn into when smooth solutions run out?"
-status = "idea"
+status = "active"
 importance = 4
 tractable = 2
 checkable = 3

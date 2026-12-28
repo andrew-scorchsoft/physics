@@ -62,7 +62,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G31](PAPERS.md#g31)** Measuring the second null expansion from causal order | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
 | **[F05](PAPERS.md#f05)** How precisely must one count to see a Bell violation? | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[F06](PAPERS.md#f06)** How much of a Bell experiment must be measured together? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
-| **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 10 | 🟠 Changed since | No | No |
+| **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 10 | 🟠 Changed since | No | No |
 
 ## What each one still needs
 
@@ -103,6 +103,6 @@ This shows what we've recorded for each paper, and what it still needs before it
 - **G31:** a fresh agent to read the finished paper.
 - **F05:** a fresh agent to read the finished paper.
 - **F06:** a fresh read of the changes made since the last read.
-- **G32:** a separate check of R270, R271, R272, R273, R274, R275, R276, R293, R294; a fresh read of the changes made since the last read.
+- **G32:** a separate check of R271, R273, R275, R293; a fresh read of the changes made since the last read.
 
 Not for sharing: ORIGINAL, DS09, DS10, DS11, G25, G28.
