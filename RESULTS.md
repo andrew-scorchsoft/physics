@@ -431,6 +431,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
 | [R402](#r402) | For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/TWO167.md) |
 | [R403](#r403) | For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/NOISE167.md) |
+| [R411](#r411) | For Sun et al.’s normalised distances W from dephasing and P of the populations from uniform, W² + P² ≤ 1 holds for every state exactly in dimensions two through five. Every larger dimension admits violations arbitrarily close to uniform populations. | ✅ Proved | 👥 Found twice | [F07](PAPERS.md#f07) |
+| [R412](#r412) | The full upper edge in R411 has pure optimisers with at most two population levels. At total variation s use m=min(floor(d/2), floor(d(1−s))) high entries, except for an explicit switch to m−1 near one half in even d ≥ 4. The edge jumps down to the right precisely at s=1−k/d for integers 2 ≤ k < d/2. | ✅ Proved | 👥 Found twice | [F07](PAPERS.md#f07) |
+| [R413](#r413) | For a uniform pure superposition on d labels against full dephasing, require every hidden basis input returned correctly with error at most e, averaged over verdicts. The sharp pass gap is (1−1/d)√(z(2−z)), z=min(1,ed²/(2(d−1))). A variational formula covers every Fourier-diagonal alternative and gives a sector sum for a common unknown phase under per-word calibration. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
+| [R414](#r414) | With a separate witness outside coherent control from preparation and guessing the branch to error e, the sharp gap over tags and testers with an orthogonal accessible label is (cr+√(c²r²+4r(1−r)))/2, c=(d−2)/(d−1), r=min(e,1−1/d). At the ten-bit saturation error of R413 this caps equal-odds success at 52.26% versus an attainable 99.95%. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
+| [R415](#r415) | For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
+| [R416](#r416) | Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected. | ❌ False |  | [notes](explorations/record-survival/SEALED-BLIND.md) |
+| [R417](#r417) | Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state. | ❌ False |  | [notes](explorations/record-survival/PHYSICAL.md) |
 | [R429](#r429) | On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/CLOCK.md) |
 | [R430](#r430) | On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/COUNTS.md) |
 | [R431](#r431) | In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/DETECTOR.md) |
@@ -4045,7 +4052,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block.
-- **Used in:** [D164](DIRECTIONS.md#d164), [D166](DIRECTIONS.md#d166)
+- **Used in:** [D164](DIRECTIONS.md#d164), [D166](DIRECTIONS.md#d166), [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/horizon-information/records/BELL.md)
 
 <a id="r360"></a>
@@ -4305,6 +4312,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Charge the random indexed bit to the information left in the analyst’s register. For the converse retain a fixed subset and test CHSH on hits. A second derivation used the same chain rule, followed by an adversarial check.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Scheduled stream with no side storage. A second pass, addressed input or earlier index breaks the comparison. An application of random access bounds.
+- **Used in:** [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/observer-budgets/STREAM.md)
 
 <a id="r380"></a>
@@ -4315,7 +4323,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One separable Pauli comparison handles every path. Schmidt ranks of the refined effects obey tensor cut bounds. Moving intervals and a separate all-cuts recursion give the same dependence on register dimension. Two readers checked the recursion.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants.
-- **Used in:** [D168](DIRECTIONS.md#d168)
+- **Used in:** [D168](DIRECTIONS.md#d168), [D175](DIRECTIONS.md#d175)
 - **Source:** [notes](explorations/observer-budgets/ENDPOINT-CHECK.md)
 
 <a id="r381"></a>
@@ -4646,6 +4654,75 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs.
 - **Used in:** [D177](DIRECTIONS.md#d177)
 - **Source:** [notes](explorations/detector-threshold/NOISE167.md)
+
+<a id="r411"></a>
+### R411 · ✅ Proved
+
+**For Sun et al.’s normalised distances W from dephasing and P of the populations from uniform, W² + P² ≤ 1 holds for every state exactly in dimensions two through five. Every larger dimension admits violations arbitrarily close to uniform populations.**
+
+- **Why:** Reduce to two levels at fixed path bias. Testing the larger quadratic root on the circle gives a sign identity. A finite inequality covers d ≤ 5 and a balanced split gives violations for d ≥ 6. Independent derivation, separate audit and direct matrix tests.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Specific scores in arXiv 2609.24074 (7)–(8). Their d=2,3 bounds and d=6 violation were known. No outside path witness or measurement dynamics.
+- **Used in:** [D182](DIRECTIONS.md#d182)
+- **Source:** [F07](PAPERS.md#f07)
+
+<a id="r412"></a>
+### R412 · ✅ Proved
+
+**The full upper edge in R411 has pure optimisers with at most two population levels. At total variation s use m=min(floor(d/2), floor(d(1−s))) high entries, except for an explicit switch to m−1 near one half in even d ≥ 4. The edge jumps down to the right precisely at s=1−k/d for integers 2 ≤ k < d/2.**
+
+- **Why:** Compare other quadratics at a candidate root. Strict equality for the diagonal channel forces a pure state. A separate derivation and a fresh referee checked the split, jumps and equality.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The two-level method and possible jump sites have prior art. The discontinuous function is the maximum at fixed bias, while each score is continuous in the state.
+- **Used in:** [D182](DIRECTIONS.md#d182)
+- **Source:** [F07](PAPERS.md#f07)
+
+<a id="r413"></a>
+### R413 · ✅ Proved
+
+**For a uniform pure superposition on d labels against full dephasing, require every hidden basis input returned correctly with error at most e, averaged over verdicts. The sharp pass gap is (1−1/d)√(z(2−z)), z=min(1,ed²/(2(d−1))). A variational formula covers every Fourier-diagonal alternative and gives a sector sum for a common unknown phase under per-word calibration.**
+
+- **Why:** Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels.
+- **Source:** [F08](PAPERS.md#f08)
+
+<a id="r414"></a>
+### R414 · ✅ Proved
+
+**With a separate witness outside coherent control from preparation and guessing the branch to error e, the sharp gap over tags and testers with an orthogonal accessible label is (cr+√(c²r²+4r(1−r)))/2, c=(d−2)/(d−1), r=min(e,1−1/d). At the ten-bit saturation error of R413 this caps equal-odds success at 52.26% versus an attainable 99.95%.**
+
+- **Why:** Condition on a witness readout, equalise all the wrong labels, then use concavity. A correlated flag inside the laboratory attains the bound. Independent proof and unrestricted numerical tests.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The witness has to remain outside coherent control. Copies of its classical guess can share one error. This bound over preparations need not be reachable for given physical tags.
+- **Source:** [F08](PAPERS.md#f08)
+
+<a id="r415"></a>
+### R415 · ✅ Proved
+
+**For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin.**
+
+- **Why:** The decoder cost controls variance under the fair coin for every soft decision. Likelihood projection gives the other side. A blind calculation and separate audit recover the normal window.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Fixed known phase and visibility, unlimited collective instrument. No inference about an observer’s physical control cost. Auxiliary rates and a second window are in the exploration.
+- **Source:** [F08](PAPERS.md#f08)
+
+<a id="r416"></a>
+### R416 · ❌ False
+
+**Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected.**
+
+- **Why:** A reversible decoding followed by a binary test and fresh copying passes those checks. A superposition of two other labels exposes the alteration. On rare positive calibration verdicts in R413 the whole word survives with probability only 1/d at saturation.
+- **Used in:** [D181](DIRECTIONS.md#d181)
+- **Source:** [notes](explorations/record-survival/SEALED-BLIND.md)
+
+<a id="r417"></a>
+### R417 · ❌ False
+
+**Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state.**
+
+- **Why:** Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary.
+- **Source:** [notes](explorations/record-survival/PHYSICAL.md)
 
 <a id="r429"></a>
 ### R429 · ✅ Proved

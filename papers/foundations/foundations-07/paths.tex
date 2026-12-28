@@ -1,0 +1,154 @@
+\input{style}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}QUANTUM INFORMATION\hfill FOUNDATIONS 07\quad / \quad RESEARCH DRAFT}
+\vspace{6mm}
+
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\color{ink}The trace-distance boundary in a\\multipath interferometer\par}
+\vspace{3mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 28 December 2026\par}
+{\small Research, proofs, text and checks by OpenAI Codex. No external specialist review.\par}
+\vspace{2mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+Sun et al.\ [1] ask whether the sum of squares of two normalised trace distances can exceed one for four or five paths. We show that it cannot. For these particular measures the circle holds universally precisely in dimensions two through five. We determine the whole attainable region, give the maximising populations and show that the upper boundary can jump as the path bias increases. The result concerns the choice of measures. It places no new constraint on the dynamics of an interferometer.
+
+\section{Two distances}
+For a density matrix $\rho$ on $d\ge2$ paths let $p_i=\rho_{ii}$, $D=\diag(p)$, $q=1/d$ and $r=1-q$. Write $\norm{\cdot}_1$ for the trace norm. Equations (7) and (8) of [1] define
+\[
+  W=\frac{\norm{\rho-D}_1}{2r},\qquad
+  P=\frac{s}{r},\qquad
+  s=\frac12\sum_i |p_i-q|=\sum_i(p_i-q)_+.
+\]
+Thus $rW$ is the greatest probability difference between $\rho$ and its fully dephased state in any binary test. The quantity $rP$ measures how far the path populations are from uniform. It does not measure the accuracy of an external path detector.
+
+\take{\textbf{Theorem 1.} All states satisfy $W^2+P^2\le1$ if and only if $2\le d\le5$. In every $d\ge6$ there are pure violations arbitrarily close to uniform populations.}
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{edge.pdf}
+\end{center}
+{\small\textbf{Figure 1.} Signed excess over the unit circle at the highest attainable $W$. Both plots use the same scale. Filled dots give the maximum. Hollow dots give its right limit, attainable below the maximum. The discontinuities come from losing a feasible population pattern. Section 4 gives the exact switch rule.\par}
+
+\newpage
+\section{The entire attainable region}
+
+For a fixed $s\in[0,r]$, consider each integer $1\le k\le d-1$ with $s\le(d-k)/d$. Set $l=d-k$ and
+\[
+  a=q+\frac{s}{k},\qquad b=q-\frac{s}{l},\qquad
+  x_k=\frac{1-a-b+\sqrt{(1-a-b)^2+4(d-1)ab}}{2}.
+\]
+\take{\textbf{Theorem 2.} At $P=s/r$ the possible values of $W$ are exactly $[0,\max_k x_k/r]$. A pure state with $k$ populations $a$ and $l$ populations $b$ attains the upper endpoint for a maximising $k$.}
+
+\paragraph{Fixed populations.}
+Let $v_i=\sqrt{p_i}$. On the support of $p$ the matrix $C=D^{-1/2}\rho D^{-1/2}$ is positive with unit diagonal. Extend it by an identity block on the unused paths. Positivity of $\rho$ makes the unused rows and columns vanish. The map $\Phi$ of entrywise multiplication by $C$ fixes $D$ and sends $vv^*$ to $\rho$. A factorisation $C=\sum_j u_j u_j^*$ gives diagonal Kraus matrices $B_j=\diag(u_j)$ with $\sum_j B_j^* B_j=I$. This is the fixed-diagonal construction of [2]. Splitting a Hermitian argument into positive and negative parts and applying the triangle inequality shows that $\Phi$ contracts its trace norm. Hence the pure input suffices.
+
+\paragraph{The single positive eigenvalue.}
+The matrix $A=vv^*-D$ is traceless and nonpositive on $v^\perp$. Unless there is just one populated path, $A$ is nonzero and its unique positive eigenvalue $x$ equals $\norm{A}_1/2$. The eigenvector is proportional to $(xI+D)^{-1}v$, giving the familiar secular equation [1,3]
+\[
+             \sum_i \frac{p_i}{p_i+x}=1. \tag{1}
+\]
+The sum decreases strictly in $x>0$. For fixed positive $x$ each summand is strictly concave in its population.
+
+\paragraph{Two levels.}
+Group the entries at or above $q$ and at or below $q$, assigning ties to keep both groups nonempty. With group sizes $k,l$, the sums are $kq+s$ and $lq-s$. Jensen's inequality on each group increases or preserves the left side of (1), so it increases or preserves the root. This is the two-level extremiser at fixed total variation [4]. For these populations the matrix on the two normalised group indicators is
+\[
+  \begin{pmatrix}(k-1)a&\sqrt{klab}\\\sqrt{klab}&(l-1)b\end{pmatrix},
+\quad
+ F_k(X)=X^2-(1-a-b)X-(d-1)ab . \tag{2}
+\]
+The remaining eigenvalues are $-a$ or $-b$. The larger root of $F_k$ is $x_k$, including $b=0$ when it is $1-1/k$. At $s=0$ every split gives $r$. Mixing a maximising pure state with its diagonal scales $W$ continuously to zero and fixes $P$. This proves Theorem 2.\done
+
+\newpage
+\section{When does the circle hold?}
+For $0<s<r$ let $y=\sqrt{r^2-s^2}$ and $K=k(d-k)$. The smaller root in (2) is nonpositive. Thus the circle holds on the entire $k$ branch exactly when $F_k(y)\ge0$. Expanding (2) gives
+\[
+ K F_k(X)=(d-1)s^2-(r-X)[K(X+q)+(d-2k)s]. \tag{3}
+\]
+Use $r-y=s^2/(r+y)$ to obtain
+\[
+ \frac{dK(r+y)}{s^2}F_k(y)
+ =(d-1)^2-K-d[(k-1)(l-1)y+(l-k)s]. \tag{4}
+\]
+By Cauchy--Schwarz, the subtracted term is at most
+$(d-1)\sqrt{(k-1)^2(l-1)^2+(l-k)^2}$. The following comparisons exhaust $d\le5$. They need no estimate of where each branch wins.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Unordered split & Constant in (4) & Upper bound on subtraction\\
+\midrule
+$1,\ d-1$ & $(d-1)(d-2)$ & $(d-1)(d-2)$\\
+$2,\ 2$   & $5$ & $3$\\
+$2,\ 3$   & $10$ & $4\sqrt5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $s=0,r$ the assertion follows immediately from Theorem 2. This recovers the two and three path cases of [1, Theorem 5] and answers the two remaining cases in its Section IV.
+
+\paragraph{Violations.}
+For $d\ge6$ choose $k=\lfloor d/2\rfloor$. As $s$ decreases to zero the right side of (4) tends to
+\[
+ 2(d-1)^2-dK<0.
+\]
+Indeed $K\ge(d^2-1)/4$ and $d(d+1)>8(d-1)$ for every $d\ge6$. The branch is feasible for small positive $s$, so continuity gives a strict violation. This proves Theorem 1.\done
+
+\ssec{An exact six-path check}
+For three populations $2/9$ and three $1/9$, take a pure state with positive amplitudes. Equations (1)--(2) give
+\[
+ P=\frac15,\quad W=\frac{6+\sqrt{76}}{15},\quad
+ W^2+P^2=\frac{121+12\sqrt{76}}{225}>1 .
+\]
+The existence of a six-path violation was already reported in [1, Fig.~2]. The dimension classification answers the open question.
+
+\newpage
+\section{Which populations maximise the wave score?}
+
+\take{\textbf{Theorem 3.} Set $m=\min(\lfloor d/2\rfloor,\lfloor d(1-s)\rfloor)$. Use $k=m$, except when $d\ge4$ is even and
+\[
+  \frac{d^2}{2(d^2+d-1)}<s\le\frac12 .
+\]
+In this interval use $k=d/2-1$. At its lower boundary both choices work.}
+
+For $0<s<r$ every feasible $x_k$ lies strictly between zero and $r$ by (2)--(3). Let $z_k=s/(x_k+q)$. Subtract (3) for $k$ and $j$ at $X=x_k$ to get
+\[
+ j(d-j)F_j(x_k)=(r-x_k)(x_k+q)(k-j)(d-k-j-2z_k). \tag{5}
+\]
+Thus $k$ beats or ties every smaller index if $2z_k\le d-2k+1$, and every larger one if $2z_k\ge d-2k-1$.
+
+For $x>0$ the derivative with respect to $s$ of the two-level sum in (1) at fixed $x$ is $x/(x+a)^2-x/(x+b)^2<0$. Consequently $x_k$ decreases and $z_k$ increases up to the last feasible point $s=1-k/d$. There $x_k=1-1/k$. For $2\le k<d/2$ this yields
+\[
+   2z_k\le\frac{2k(d-k)}{(k-1)d+k}<d-2k+1.
+\]
+After cross multiplication the positive difference is $d[(k-1)(d-2k)-1]+k$. Each such $k$ beats every smaller index. If $m<d/2$, either no larger index is feasible or $d$ is odd and $m=(d-1)/2$, which beats every larger index by (5). For $m=1$ there are no smaller indices.
+
+When $m=d/2$ and $d\ge4$, it beats every larger index. Among smaller indices only $m-1$ need be compared. By (5) the central branch wins up to $z_m=1/2$. The crossing exists since $z_m$ rises from zero to $d/[2(d-1)]$. Substitution of $x_m=2s-q$ in (2) gives precisely the threshold in Theorem 3. At $s=0,r$ and for $d=2$ the result follows directly.\done
+
+\ssec{Why the edge jumps}
+At each $s=1-k/d$ with $2\le k<d/2$, the winning branch still strictly beats $k-1$ when it ceases to be feasible. For $d=5$ at $P=3/4$ the edge attains $5/8$. Its right limit is $(3+\sqrt{265})/32<5/8$. Both distances remain continuous functions of the state. The discontinuity is in the optimisation at fixed bias.
+
+\newpage
+\section{When can equality hold?}
+At fixed $0<s<r$, strict concavity in (1) forces the two flat groups of any maximising split, up to permutation. At zero bias the populations are uniform, and at maximal bias only a single path is occupied. Any path phases work for a pure optimiser.
+
+\paragraph{Only pure states attain the upper edge.}
+On the occupied support with at least two entries, $D^{-1/2}AD^{-1/2}$ is the all-ones matrix minus the identity. Thus $A$ has no kernel there. Its positive unit eigenvector $h$ has full support by (1) and its other eigenvalues are strictly negative. Write $E$ for the positive spectral projection of $\Phi(A)$. Equality in trace-norm contraction requires $\tr(E\Phi(A))=x$. In an eigenbasis of $A$ the positive term contributes at most $x$, and every negative term at most zero. Consequently $EB_jh=B_jh$ and $EB_jg=0$ for every $g\perp h$ and every Kraus matrix $B_j$ on this support.
+
+Then $B_i^*B_jh$ is proportional to $h$ for all $i,j$. Since the products are diagonal and $h$ has no zero component, each product is scalar. For any nonzero $B_i$, $B_i^*B_i$ is a positive scalar multiple of the identity. Every $B_j$ is therefore proportional to this $B_i$, proving that $\Phi(vv^*)$ has rank one.\done
+
+\section{Scope and open question}
+The Schur channel [2], pure-state equation [1,3] and two-level reduction [4] are prior results or direct applications. Rioul [4, Proposition 3] already identifies possible jump locations for general randomness measures. For collision entropy [4, Example 19] the index $m$ suffices. Here we also need the even-dimensional switch. The specific comparisons in (4) and (5) decide the dimensions and determine the changes of maximiser. Searches up to 28 December 2026 found no earlier example of this classification. They cannot establish priority.
+
+The result addresses state geometry. The population score involves no outside witness, measurement history or loss of coherence in time. The calculation assumes unrestricted binary tests. Which part of this boundary remains attainable when the analyser can combine only a bounded number of paths and must produce its output before a fixed deadline?
+
+\ssec{References}
+{\small
+[1] Y. Sun, J. Liu, P.-T. Li, C. Li and M.-J. Zhao. \emph{Trace-distance-based complementarity relations in a multipath interferometer}. \arx{2609.24074}, Sections III--IV and Appendices A--C.
+
+[2] J. I. de Vicente and A. Streltsov. \emph{Genuine quantum coherence}. \arx{1511.08346}, Theorems 2 and 8 and Corollary 9.
+
+[3] C. W. Cowan and R. Tumulka. \emph{Can One Detect Whether a Wave Function Has Collapsed?} \arx{1307.0810}, Theorem 3 and Eqs.~(19)--(20).
+
+[4] O. Rioul. \emph{The Interplay between Error, Total Variation, Alpha-Entropy and Guessing: Fano and Pinsker Direct and Reverse Inequalities}. \href{https://doi.org/10.3390/e25070978}{Entropy 25, 978 (2023)}, Lemma 4, Theorem 6, Proposition 3 and Example 19.\par}
+\end{document}
