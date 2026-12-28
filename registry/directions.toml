@@ -2079,7 +2079,7 @@ verdict = "PROVED for the stated tests. No microscopic derivation. The universal
 [[direction]]
 id = "D139"
 title = "Can a microscopic model predict a horizon response before seeing the area change?"
-status = "idea"
+status = "active"
 question = "With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?"
 why = "The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts."
 first = "Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data."
