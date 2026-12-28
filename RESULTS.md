@@ -297,6 +297,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R305](#r305) | A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like. | ✅ Proved | 👥 Found twice | [notes](explorations/shrinking-bubbles) |
 | [R306](#r306) | If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shrinking-bubbles) |
 | [R307](#r307) | In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards. | 🔢 Numerical |  | [notes](explorations/shrinking-bubbles) |
+| [R308](#r308) | Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum) |
+| [R309](#r309) | For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/growth) |
+| [R310](#r310) | No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/de-sitter) |
 
 ## Details
 
@@ -3103,3 +3106,33 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Many runs are close cousins. The depth was still creeping down as the energy came up to zero. One evolution code, and the referee didn't rerun it.
 - **Used in:** [D130](DIRECTIONS.md#d130)
 - **Source:** [notes](explorations/shrinking-bubbles)
+
+<a id="r308"></a>
+### R308 · ✅ Proved
+
+**Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound.**
+
+- **Why:** Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened.
+- **Source:** [notes](explorations/no-shared-vacuum)
+
+<a id="r309"></a>
+### R309 · ✅ Proved
+
+**For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration.**
+
+- **Why:** Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat spacetime. Two agents proved the growth separately by the same method. The constants, 0.0226 and 0.0736 at density 1, come from one of them and haven't been checked. The growth in link numbers was stated in 1988.
+- **Source:** [notes](explorations/no-shared-vacuum/growth)
+
+<a id="r310"></a>
+### R310 · ✅ Proved
+
+**No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state.**
+
+- **Why:** A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code.
+- **Source:** [notes](explorations/no-shared-vacuum/de-sitter)

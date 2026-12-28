@@ -2251,3 +2251,18 @@ paper = "no"
 paper_note = "A note on one paper. It's in our bubble notes."
 tell = "Hirotaka Yoshino. No email for now. We'd need to read the journal version first, and few results rest on it."
 notes = "explorations/shrinking-bubbles/PRIOR-WORK.md"
+
+[[find]]
+id = "N173"
+title = "On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. An expanding universe can escape."
+use = "People building quantum fields on causal sets learn what has to give in the infinite version of the theory: sameness in time, the fixed web, or a finite field at a point."
+size = "main"
+results = ["R308", "R309", "R310"]
+closest = "Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the theory works on infinite sets. Bombelli, Henson and Sorkin (gr-qc/0605006) show that a web can't pick a frame. Wizimirski's theorem covers smooth spacetime."
+ours = "We found no earlier example of the theorem, or of the growth law for the field squared."
+search = "full"
+searched = "27 and 28 December 2026. Two full searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened."
+paper = "maybe"
+paper_note = "Likely worth a paper once the last referees report and the 1988 exchange has been read."
+tell = "Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed."
+notes = "explorations/no-shared-vacuum/README.md"

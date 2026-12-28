@@ -2430,3 +2430,30 @@ status = "numerical"
 claim = "In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards."
 why = "Climbing towards deeper shrinking, not just random draws. The deepest nine were rerun on grids up to four times finer, and moved by 0.007 at most."
 weak = "Many runs are close cousins. The depth was still creeping down as the energy came up to zero. One evolution code, and the referee didn't rerun it."
+
+[[result]]
+id = "R308"
+exploration = "explorations/no-shared-vacuum"
+status = "proved"
+checked = "blind"
+claim = "Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound."
+why = "Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame."
+weak = "Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened."
+
+[[result]]
+id = "R309"
+exploration = "explorations/no-shared-vacuum/growth"
+status = "proved"
+checked = "blind"
+claim = "For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration."
+why = "Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up."
+weak = "Flat spacetime. Two agents proved the growth separately by the same method. The constants, 0.0226 and 0.0736 at density 1, come from one of them and haven't been checked. The growth in link numbers was stated in 1988."
+
+[[result]]
+id = "R310"
+exploration = "explorations/no-shared-vacuum/de-sitter"
+status = "proved"
+checked = "read"
+claim = "No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state."
+why = "A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one."
+weak = "The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code."

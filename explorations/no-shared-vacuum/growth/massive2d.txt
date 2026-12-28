@@ -1,0 +1,21 @@
+N=1000 T=44.7 (rms entry, spread about average, rms average) in tau bands 0-2,4-6,9-11,18-22,28-32:
+ [[0.451 0.054 0.447]
+ [0.123 0.097 0.074]
+ [0.142 0.102 0.099]
+ [0.15  0.105 0.104]
+ [0.14  0.122 0.053]] 
+  m(T): chains 0.8146  average rule 0.7172; largest single-precision error 1.2e-06
+N=2000 T=63.2 (rms entry, spread about average, rms average) in tau bands 0-2,4-6,9-11,18-22,28-32:
+ [[0.449 0.056 0.446]
+ [0.124 0.099 0.074]
+ [0.143 0.107 0.098]
+ [0.148 0.107 0.105]
+ [0.135 0.124 0.054]] 
+  m(T): chains 0.9197  average rule 0.7718; largest single-precision error 3.1e-06
+N=4000 T=89.4 (rms entry, spread about average, rms average) in tau bands 0-2,4-6,9-11,18-22,28-32:
+ [[0.45  0.055 0.446]
+ [0.123 0.097 0.074]
+ [0.144 0.104 0.097]
+ [0.149 0.104 0.105]
+ [0.132 0.12  0.054]] 
+  m(T): chains 1.0530  average rule 0.8266; largest single-precision error 5.1e-06

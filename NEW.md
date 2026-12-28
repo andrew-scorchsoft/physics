@@ -20,6 +20,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
+| [N173](#n173) | On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. An expanding universe can escape. | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Useful to people in the field
 
@@ -2219,6 +2220,20 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Hirotaka Yoshino. No email for now. We'd need to read the journal version first, and few results rest on it.
 - **The full record:** [C25](CLAIMS.md#c25)
 - **Working notes:** [explorations/shrinking-bubbles/PRIOR-WORK.md](explorations/shrinking-bubbles/PRIOR-WORK.md)
+
+<a id="n173"></a>
+### N173 · On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. An expanding universe can escape.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People building quantum fields on causal sets learn what has to give in the infinite version of the theory: sameness in time, the fixed web, or a finite field at a point.
+- **Closest earlier work:** Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the theory works on infinite sets. Bombelli, Henson and Sorkin (gr-qc/0605006) show that a web can't pick a frame. Wizimirski's theorem covers smooth spacetime.
+- **What we add:** We found no earlier example of the theorem, or of the growth law for the field squared.
+- **What we searched:** 27 and 28 December 2026. Two full searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened.
+- **Paper:** Likely worth a paper once the last referees report and the 1988 exchange has been read.
+- **Who might want to know:** Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed.
+- **The full record:** [R308](RESULTS.md#r308), [R309](RESULTS.md#r309), [R310](RESULTS.md#r310)
+- **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
 
 ## What we left out, and why
 
