@@ -2258,9 +2258,9 @@ The strongest case comes first. None of these is ready yet.
 ✅ Proved · 🔎 Full search · Worth a paper
 
 - **Who could use it:** Quantum foundations researchers get a sharp, checkable version of the decoherence picture for coarse collective readouts: the n^(1/4) window exists only if no record of two incompatible readings reaches the environment.
-- **Closest earlier work:** Kuperberg math-ph/0202035 Theorem 1 gives the one-party classical limit. Herbut and Damnjanović define twin observables. Goderis, Verbeure and Vets give fluctuation algebras. Gu 2611.05955 has a commuting-record analogue.
+- **Closest earlier work:** Kuperberg math-ph/0202035 Theorem 1 gives the one-party classical limit, close to our Theorem 1 part 1. Broidioi, Momont and Verbeure §3 give the scale-invariant fluctuation algebra behind Theorem 2. Herbut and Damnjanović define twin observables. Goderis, Verbeure and Vets give fluctuation algebras. Gu 2611.05955 has a commuting-record analogue.
 - **What we add:** We found no earlier example of the division or of the free-blurring lemma.
-- **What we searched:** 27 December 2026. observers/PAPER-SEARCH.md and REVIEW-GENERAL.md. Anomalous-fluctuation papers still being opened. Coverage is incomplete.
+- **What we searched:** 27–28 December 2026. observers/PAPER-SEARCH.md, PAPER-SEARCH-2.md, REVIEW-GENERAL.md and REVIEW-GENERAL-ERRORS-2.md. Broidioi–Momont–Verbeure §3 has the scale-invariant algebra (credited). Momont–Verbeure–Zagrebnov 1997 and Verbeure 2011 ch. 6 could not be opened; second-hand accounts suggest their hypotheses exclude this case. Coverage is incomplete.
 - **Weak point:** Asymptotic, for growth rates only. Mirrored observables are known as twin observables, and the one-party classical limit is Kuperberg's. Isotropic noise on each pair removes the window, but known Pauli errors do not.
 - **Paper:** Centre of a paper on noise thresholds with N167 and N169.
 - **The full record:** [R301](RESULTS.md#r301)

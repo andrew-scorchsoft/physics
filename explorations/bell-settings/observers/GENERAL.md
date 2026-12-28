@@ -1,6 +1,6 @@
 # Which totals stay quantum? A corrected commutator law
 
-D122 · Working proofs · 27 December 2026. AI-assisted, no specialist review. One independent referee has checked the main proofs. The passages rewritten afterwards have not been checked again. See [Status](#status).
+D122 · Working proofs · 27 December 2026. AI-assisted, no specialist review. A first referee checked the main proofs. A second referee ([REVIEW-GENERAL-ERRORS-2](REVIEW-GENERAL-ERRORS-2.md)) checked every passage rewritten afterwards and found them correct. Three clarifying sentences it suggested are added. See [Status](#status).
 
 ## Short answer
 
@@ -112,12 +112,14 @@ For spin counts on Bell pairs $V=1/4$, which returns SPIN's $0.05\,n^{1/4}$.
 
 ## What the window needs, as a statement about entanglement
 
-**Corollary. PROVED by the referee from Theorems 1 and 2, in [REVIEW-GENERAL](REVIEW-GENERAL.md). The corollary itself has not been refereed.** We re-derived it and sharpened the wording. Keep the assumptions of the division above. Then the fourth-root window exists exactly when both of these hold:
+**Corollary. PROVED from Theorems 1 and 2.** First derived in [REVIEW-GENERAL](REVIEW-GENERAL.md), rewritten here, checked in [REVIEW-GENERAL-ERRORS-2](REVIEW-GENERAL-ERRORS-2.md). We re-derived it and sharpened the wording. Keep the assumptions of the division above. Then the fourth-root window exists exactly when both of these hold:
 
 - Bob can, without error, turn each pair into a known mixture of blocks $k$, with probability $p_k$, where block $k$ holds an exact maximally entangled state $\Phi_{d_k}$ and he knows $k$.
 - Two of Alice's questions act as $\bigoplus_ka_k\otimes1$ and $\bigoplus_ka'_k\otimes1$ on these blocks, and $[a_k,a'_k]\ne0$ for some $k$ with $p_k>0$. Such a block has $d_k\ge2$.
 
-*Proof.* The operators on the support of $\rho_A$ that commute with $\rho_{AE}$ form a $*$-algebra. In a suitable basis it is $\bigoplus_kM_{d_k}\otimes1$. As $\rho_{AE}$ commutes with it, $\rho_{AE}=\bigoplus_kp_k(1_{d_k}/d_k)\otimes\sigma_k$. One purification is $\sum_k\sqrt{p_k}\,|k\rangle|\Phi_{d_k}\rangle|\sigma_k\rangle$, with $k$, half of $\Phi_{d_k}$ and the purifier of $\sigma_k$ held by Bob. All purifications on Bob's side differ by an isometry there, so he can reach it without error. By Lemma 0 the mirrored questions are exactly those of the form $\bigoplus_ka_k\otimes1$. Two of them fail to commute exactly when they do so in some block. Apply Theorems 1 and 2. Conversely, if Bob can reach such a form, both questions are mirrored and do not commute, so Theorem 2 applies. ∎
+With a single block of $d=1$ the first condition always holds. The content is in the second.
+
+*Proof.* The operators on the support of $\rho_A$ that commute with $\rho_{AE}$ form a $*$-algebra. In a suitable basis it is $\bigoplus_kM_{d_k}\otimes1$. As $\rho_{AE}$ commutes with it, $\rho_{AE}=\bigoplus_kp_k(1_{d_k}/d_k)\otimes\sigma_k$. One purification is $\sum_k\sqrt{p_k}\,|k\rangle|\Phi_{d_k}\rangle|\sigma_k\rangle$, with $k$, half of $\Phi_{d_k}$ and the purifier of $\sigma_k$ held by Bob. All purifications on Bob's side differ by an isometry there, so he can reach it without error. By Lemma 0 the mirrored questions are exactly those of the form $\bigoplus_ka_k\otimes1$. Two of them fail to commute exactly when they do so in some block. Apply Theorems 1 and 2. Perfect prediction by any measurement of Bob's already gives a Hermitian mirror: from $\langle\Pi_j\otimes F_{j'}\rangle=0$ for $j\ne j'$ one gets $(\Pi_j\otimes1)\psi=(1\otimes F_j)\psi$. Conversely, if Bob can reach such a form, both questions are mirrored and do not commute, so Theorem 2 applies. ∎
 
 **A point of wording.** The referee's version can be read as saying that every pair must yield entanglement of dimension at least two. That is not needed. When Alice loses 30% of her particles and Bob is told, the lost pairs are blocks with $d_k=1$ and the window survives. What is needed is that both questions are predictable in *every* block, and clash in at least one.
 
@@ -171,7 +173,7 @@ The gap shrinks to $5\times10^{-10}$ near $\tan^2t=0.25$. We found no violation 
 
 **Plateau. PROVED.** The evidence for $x,y$ is asymptotically the same for every noise with $1\ll s\ll\sqrt n$.
 
-*Proof.* Take $s<\sigma$ in this range, with laws $P,P'$ and evidence $K,K'$. More noise is local processing, so $K'\le K$. Lemma 1 gives $H(P_x,P'_x)\to0$, but closeness in $H$ alone does not control an infimum of relative entropies. Let $Q'$ be within $\varepsilon$ of optimal for $P'$, and let $R,R'$ be the reference models of Step 1 for the two noises. Use $Q''=(1-\varepsilon)Q'+\frac\varepsilon2(R+R')$. Then $P$ and $P'$ are both at most $(2M/\varepsilon)Q''$. On ratios in $[0,2M/\varepsilon]$ the function $u\ln u$ is uniformly continuous. So at fixed $\varepsilon$, uniformly over Bob, $D(P\Vert Q'')-D(P'\Vert Q'')\to0$. Also $D(P'\Vert Q'')\le D(P'\Vert Q')-\log_2(1-\varepsilon)$. So $\limsup(K-K')\le\varepsilon-\log_2(1-\varepsilon)$ for every $\varepsilon$. ∎
+*Proof.* Take $s<\sigma$ in this range, with laws $P,P'$ and evidence $K,K'$. More noise is local processing, so $K'\le K$. Lemma 1 gives $H(P_x,P'_x)\to0$, but closeness in $H$ alone does not control an infimum of relative entropies. Let $Q'$ be within $\varepsilon$ of optimal for $P'$, and let $R,R'$ be the reference models of Step 1 for the two noises. Use $Q''=(1-\varepsilon)Q'+\frac\varepsilon2(R+R')$. Then $P$ and $P'$ are both at most $(2M/\varepsilon)Q''$. On ratios in $[0,2M/\varepsilon]$ the function $u\ln u$ is uniformly continuous; take a concave modulus $\omega$, so by Jensen the difference is at most $\omega(\int|P-P'|)\le\omega(2H)$. So at fixed $\varepsilon$, uniformly over Bob, $D(P\Vert Q'')-D(P'\Vert Q'')\to0$. Also $D(P'\Vert Q'')\le D(P'\Vert Q')-\log_2(1-\varepsilon)$. So $\limsup(K-K')\le\varepsilon-\log_2(1-\varepsilon)$ for every $\varepsilon$. ∎
 
 ### Counts along $x$ and $z$: constant noise is enough
 
@@ -241,7 +243,8 @@ Convergence for $x,y$ is slow, because $j$ varies by order $\sqrt n$ and changes
 ## Status
 
 - **Refereed once.** [REVIEW-GENERAL](REVIEW-GENERAL.md) re-derived every proof in the first version line by line. It found both main theorems correct and withdrew nothing. It asked for four corrections, which are applied here.
-- **Not refereed again:** the averaging over bin phases, the plateau proof, the two-halves step in Theorem 2, the corollary and its rewording. The first two and the corollary follow the referee's own suggestions, so they have had one author and one reader, not a fresh check.
+- **Refereed again:** the averaging over bin phases, the plateau proof, the two-halves step in Theorem 2, the corollary and its rewording were checked by a second, fresh referee in [REVIEW-GENERAL-ERRORS-2](REVIEW-GENERAL-ERRORS-2.md). All correct. Phase averaging, two halves and corollary: worked out again, with independent code. Plateau: read only. The three clarifying sentences added afterwards have not been re-read.
+- **Prior work not fully settled.** Momont–Verbeure–Zagrebnov (J. Stat. Phys. 89, 1997) and Verbeure (2011) chapter 6 could not be opened. Second-hand accounts suggest their hypotheses exclude this case. Someone with library access should read them before any claim that no earlier example was found.
 - **NUMERICAL only:** the binning table and the claim that weakly entangled pairs show no $x,y$ violation.
 - **Weakest points.** The theorems are asymptotic, with no explicit constants in the general case. A nonzero mean commutator has only an upper bound and examples.
 - No specialist has checked any of this.
