@@ -1,0 +1,7 @@
+k=1.0 links 0.99245 (leading term 0.99246) | T2 theory 1.00839 sprinkled 1.00857+-0.00081 T4 theory 1.00483 sprinkled 1.00593+-0.00307 G4 theory 1.00008 sprinkled 0.99936+-0.00339
+k=1.8 links 0.91968 (leading term 0.92085) | T2 theory 1.08381 sprinkled 1.08377+-0.00073 T4 theory 1.05661 sprinkled 1.05842+-0.00276 G4 theory 1.01040 sprinkled 1.01125+-0.00309
+k=2.3 links 0.77986 (leading term 0.78901) | T2 theory 1.19600 sprinkled 1.19583+-0.00059 T4 theory 1.18584 sprinkled 1.18727+-0.00221 G4 theory 1.09153 sprinkled 1.09229+-0.00257
+
+real	2m35.214s
+user	7m44.088s
+sys	0m0.036s

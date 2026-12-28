@@ -1,0 +1,72 @@
+D=4 link random N=1000 T=9.35 webs=12 | average w over region 0.1296
+   width 1.0: w(middle)=0.1555  var=0.00487+-0.00024  vacuum=0.00633  var/vacuum=0.770  (var-vacuum)/sum f^2=-0.220  off-shell noise per point=0.1568+-0.0047
+   width 1.5: w(middle)=0.1550  var=0.00139+-0.00003  vacuum=0.00281  var/vacuum=0.493  (var-vacuum)/sum f^2=-1.157  off-shell noise per point=0.1437+-0.0032
+D=4 link random N=2000 T=11.12 webs=6 | average w over region 0.1666
+   width 1.0: w(middle)=0.2031  var=0.00503+-0.00013  vacuum=0.00633  var/vacuum=0.794  (var-vacuum)/sum f^2=-0.225  off-shell noise per point=0.1977+-0.0040
+   width 1.5: w(middle)=0.2014  var=0.00181+-0.00003  vacuum=0.00281  var/vacuum=0.643  (var-vacuum)/sum f^2=-0.829  off-shell noise per point=0.1862+-0.0037
+D=4 link random N=4000 T=13.22 webs=4 | average w over region 0.2081
+   width 1.0: w(middle)=0.2550  var=0.00637+-0.00058  vacuum=0.00633  var/vacuum=1.007  (var-vacuum)/sum f^2=0.006  off-shell noise per point=0.2578+-0.0059
+   width 1.5: w(middle)=0.2543  var=0.00220+-0.00010  vacuum=0.00281  var/vacuum=0.780  (var-vacuum)/sum f^2=-0.505  off-shell noise per point=0.2445+-0.0034
+D=4 link random N=8000 T=15.72 webs=2 | average w over region 0.2579
+   width 1.0: w(middle)=0.3240  var=0.00725+-0.00055  vacuum=0.00633  var/vacuum=1.144  (var-vacuum)/sum f^2=0.142  off-shell noise per point=0.3206+-0.0105
+   width 1.5: w(middle)=0.3200  var=0.00262+-0.00012  vacuum=0.00281  var/vacuum=0.932  (var-vacuum)/sum f^2=-0.149  off-shell noise per point=0.3069+-0.0068
+D=4 link lattice N=990 T=9.35 webs=6 | average w over region 0.1145
+   width 1.0: w(middle)=0.1282  var=0.00249+-0.00001  vacuum=0.00633  var/vacuum=0.393  (var-vacuum)/sum f^2=-0.608  off-shell noise per point=0.0542+-0.0018
+   width 1.5: w(middle)=0.1318  var=0.00074+-0.00000  vacuum=0.00281  var/vacuum=0.262  (var-vacuum)/sum f^2=-1.714  off-shell noise per point=0.0609+-0.0018
+D=4 link lattice N=1991 T=11.12 webs=3 | average w over region 0.1328
+   width 1.0: w(middle)=0.1633  var=0.00289+-0.00001  vacuum=0.00633  var/vacuum=0.456  (var-vacuum)/sum f^2=-0.544  off-shell noise per point=0.1058+-0.0033
+   width 1.5: w(middle)=0.1626  var=0.00093+-0.00000  vacuum=0.00281  var/vacuum=0.329  (var-vacuum)/sum f^2=-1.518  off-shell noise per point=0.1210+-0.0024
+D=4 link lattice N=4020 T=13.22 webs=2 | average w over region 0.1590
+   width 1.0: w(middle)=0.1990  var=0.00328+-0.00001  vacuum=0.00633  var/vacuum=0.517  (var-vacuum)/sum f^2=-0.483  off-shell noise per point=0.1677+-0.0047
+   width 1.5: w(middle)=0.1932  var=0.00107+-0.00000  vacuum=0.00281  var/vacuum=0.380  (var-vacuum)/sum f^2=-1.396  off-shell noise per point=0.1840+-0.0046
+D=4 link lattice N=8079 T=15.72 webs=1 | average w over region 0.1866
+   width 1.0: w(middle)=0.2189  var=0.00335+-0.00000  vacuum=0.00633  var/vacuum=0.529  (var-vacuum)/sum f^2=-0.471  off-shell noise per point=0.2043+-0.0000
+   width 1.5: w(middle)=0.2203  var=0.00113+-0.00000  vacuum=0.00281  var/vacuum=0.401  (var-vacuum)/sum f^2=-1.347  off-shell noise per point=0.2412+-0.0000
+D=2 rel random N=1000 T=44.72 webs=12 | average w over region 1.0674
+   width 1.0: w(middle)=1.0593  var=0.50893+-0.03792  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=0.8930+-0.0715
+   width 2.0: w(middle)=1.0584  var=0.34746+-0.01443  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=0.8307+-0.0629
+   width 3.0: w(middle)=1.0586  var=0.27844+-0.00865  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=0.8697+-0.0611
+D=2 rel random N=2000 T=63.25 webs=6 | average w over region 1.1759
+   width 1.0: w(middle)=1.1668  var=0.54402+-0.10313  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.0550+-0.1359
+   width 2.0: w(middle)=1.1658  var=0.41762+-0.04244  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.1569+-0.1733
+   width 3.0: w(middle)=1.1657  var=0.36765+-0.02945  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.1711+-0.1621
+D=2 rel random N=4000 T=89.44 webs=4 | average w over region 1.2841
+   width 1.0: w(middle)=1.2727  var=0.83891+-0.15368  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.2412+-0.1548
+   width 2.0: w(middle)=1.2733  var=0.58344+-0.07734  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=0.9668+-0.1310
+   width 3.0: w(middle)=1.2740  var=0.46913+-0.05301  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.0212+-0.1091
+D=2 rel random N=8000 T=126.49 webs=2 | average w over region 1.3890
+   width 1.0: w(middle)=1.3793  var=0.56234+-0.08467  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.0565+-0.0814
+   width 2.0: w(middle)=1.3826  var=0.41226+-0.02545  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.3019+-0.0453
+   width 3.0: w(middle)=1.3824  var=0.39559+-0.00826  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.4669+-0.0586
+D=2 mass0.5 random N=1000 T=44.72 webs=12 | average w over region 0.8133
+   width 1.0: w(middle)=0.7967  var=0.17264+-0.01331  vacuum=0.12267  var/vacuum=1.407  (var-vacuum)/sum f^2=0.617  off-shell noise per point=0.6902+-0.0239
+   width 2.0: w(middle)=0.7969  var=0.03967+-0.00112  vacuum=0.03350  var/vacuum=1.184  (var-vacuum)/sum f^2=0.314  off-shell noise per point=0.6732+-0.0317
+   width 3.0: w(middle)=0.7970  var=0.00804+-0.00013  vacuum=0.00669  var/vacuum=1.202  (var-vacuum)/sum f^2=0.157  off-shell noise per point=0.6952+-0.0306
+D=2 mass0.5 random N=2000 T=63.25 webs=6 | average w over region 0.9206
+   width 1.0: w(middle)=0.9050  var=0.19565+-0.03691  vacuum=0.12267  var/vacuum=1.595  (var-vacuum)/sum f^2=0.934  off-shell noise per point=0.7821+-0.0620
+   width 2.0: w(middle)=0.8877  var=0.04452+-0.00259  vacuum=0.03350  var/vacuum=1.329  (var-vacuum)/sum f^2=0.571  off-shell noise per point=0.7626+-0.0671
+   width 3.0: w(middle)=0.8823  var=0.00860+-0.00030  vacuum=0.00669  var/vacuum=1.286  (var-vacuum)/sum f^2=0.215  off-shell noise per point=0.7808+-0.0497
+D=2 mass0.5 random N=4000 T=89.44 webs=4 | average w over region 1.0557
+   width 1.0: w(middle)=0.9401  var=0.23237+-0.05347  vacuum=0.12267  var/vacuum=1.894  (var-vacuum)/sum f^2=1.179  off-shell noise per point=0.9827+-0.0323
+   width 2.0: w(middle)=0.9585  var=0.04710+-0.00301  vacuum=0.03350  var/vacuum=1.406  (var-vacuum)/sum f^2=0.610  off-shell noise per point=0.9618+-0.0904
+   width 3.0: w(middle)=0.9681  var=0.00897+-0.00038  vacuum=0.00669  var/vacuum=1.342  (var-vacuum)/sum f^2=0.234  off-shell noise per point=0.9986+-0.0942
+D=2 mass0.5 random N=8000 T=126.49 webs=2 | average w over region 1.2602
+   width 1.0: w(middle)=1.2458  var=0.29101+-0.08547  vacuum=0.12267  var/vacuum=2.372  (var-vacuum)/sum f^2=2.161  off-shell noise per point=1.1182+-0.1810
+   width 2.0: w(middle)=1.2006  var=0.06256+-0.00065  vacuum=0.03350  var/vacuum=1.867  (var-vacuum)/sum f^2=1.675  off-shell noise per point=1.1615+-0.1744
+   width 3.0: w(middle)=1.1765  var=0.01277+-0.00030  vacuum=0.00669  var/vacuum=1.909  (var-vacuum)/sum f^2=0.772  off-shell noise per point=1.2111+-0.2251
+D=2 link random N=1000 T=44.72 webs=12 | average w over region 1.2833
+   width 1.0: w(middle)=1.3622  var=0.15402+-0.01393  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.1708+-0.0355
+   width 2.0: w(middle)=1.3648  var=0.04149+-0.00114  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.1937+-0.0289
+   width 3.0: w(middle)=1.3631  var=0.01834+-0.00035  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.2108+-0.0240
+D=2 link random N=2000 T=63.25 webs=6 | average w over region 1.3700
+   width 1.0: w(middle)=1.4750  var=0.15280+-0.01842  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.3099+-0.0464
+   width 2.0: w(middle)=1.4462  var=0.04172+-0.00295  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.2868+-0.0506
+   width 3.0: w(middle)=1.4360  var=0.01916+-0.00082  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.2717+-0.0412
+D=2 link random N=4000 T=89.44 webs=4 | average w over region 1.4523
+   width 1.0: w(middle)=1.4803  var=0.19938+-0.05455  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.4728+-0.0643
+   width 2.0: w(middle)=1.4940  var=0.04860+-0.00525  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.4845+-0.0133
+   width 3.0: w(middle)=1.5002  var=0.02147+-0.00175  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.4772+-0.0149
+D=2 link random N=8000 T=126.49 webs=2 | average w over region 1.5297
+   width 1.0: w(middle)=1.7659  var=0.24118+-0.10567  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.9162+-0.4713
+   width 2.0: w(middle)=1.6872  var=0.04593+-0.00712  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.7173+-0.3289
+   width 3.0: w(middle)=1.6421  var=0.01932+-0.00109  vacuum=nan  var/vacuum=nan  (var-vacuum)/sum f^2=nan  off-shell noise per point=1.6130+-0.2344

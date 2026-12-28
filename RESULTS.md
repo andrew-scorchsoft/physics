@@ -294,6 +294,20 @@ None of this says whether a result matters, or whether specialists already know 
 | [R261](#r261) | In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/detproof.md) |
 | [R262](#r262) | Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | ✅ Proved | 👀 Read only | [G31](PAPERS.md#g31) |
 | [R263](#r263) | For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/signed.md) |
+| [R305](#r305) | A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like. | ✅ Proved | 👥 Found twice | [notes](explorations/shrinking-bubbles) |
+| [R306](#r306) | If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shrinking-bubbles) |
+| [R307](#r307) | In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards. | 🔢 Numerical |  | [notes](explorations/shrinking-bubbles) |
+| [R308](#r308) | Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum) |
+| [R309](#r309) | For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/growth) |
+| [R310](#r310) | No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/de-sitter) |
+| [R311](#r311) | On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/referee-6) |
+| [R312](#r312) | In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 for every pair only in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/real-universe) |
+| [R313](#r313) | In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/growth) |
+| [R314](#r314) | With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
+| [R315](#r315) | On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
+| [R336](#r336) | On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space. | 🔢 Numerical |  | [notes](explorations/web-waves) |
+| [R337](#r337) | Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
+| [R338](#r338) | Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
 | [R288](#r288) | On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
 | [R289](#r289) | If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
 | [R290](#r290) | If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | ✅ Proved | 👀 Read only | [F05](PAPERS.md#f05) |
@@ -1336,7 +1350,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38)
+- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121), [D125](DIRECTIONS.md#d125), [D143](DIRECTIONS.md#d143), [D131](DIRECTIONS.md#d131)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
@@ -1347,7 +1361,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
-- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44)
+- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44), [D125](DIRECTIONS.md#d125)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
 <a id="r102"></a>
@@ -1892,6 +1906,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The average pull sets the least noise. A relativistic average sets the same least noise at every boost, and there's no top boost. Three referees read it, and an agent given only the question found the same rate.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat space, weak gravity and lowest order only. Any other noise must be independent of the record, and a pull that's pure friction is an exception. If the noise is relativistic too, the infinite rate was already known.
+- **Used in:** [D121](DIRECTIONS.md#d121)
 - **Source:** [notes](explorations/joining-up/glow)
 
 <a id="r165"></a>
@@ -1911,6 +1926,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two agents' separate codes agree, and a blind solver got 0.35 to 1 MeV.
 - **Weak point:** It takes two leaps: from the tested pull between masses to the pull on light, and from static fields to changing ones.
+- **Used in:** [D125](DIRECTIONS.md#d125)
 - **Source:** [notes](explorations/joining-up/glow)
 
 <a id="r167"></a>
@@ -1984,7 +2000,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
-- **Used in:** [D89](DIRECTIONS.md#d89)
+- **Used in:** [D89](DIRECTIONS.md#d89), [D121](DIRECTIONS.md#d121)
 - **Source:** [notes](explorations/joining-up/exact)
 
 <a id="r220"></a>
@@ -3117,6 +3133,153 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied.
 - **Used in:** [D109](DIRECTIONS.md#d109)
 - **Source:** [notes](explorations/horizon-information/observers/signed.md)
+
+<a id="r305"></a>
+### R305 · ✅ Proved
+
+**A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like.**
+
+- **Why:** An explicit formula. The first push depends on the shape right at the bubble, and the energy hardly notices a thin dent there. By hand its energy is at most −0.49, and the first push on the area is −8π/25.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It answers the question as Horowitz and Lu wrote it, but not their reason for asking, which was naked singularities. Every bubble we ran bounced.
+- **Used in:** [D130](DIRECTIONS.md#d130)
+- **Source:** [notes](explorations/shrinking-bubbles)
+
+<a id="r306"></a>
+### R306 · ✅ Proved
+
+**If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string.**
+
+- **Why:** Seen in four dimensions, the usual mass function only grows outwards, and at a horizon it equals half the radius. A plain black string gives equality.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The tools are standard, and Horowitz and Lu state the conclusion in passing. Round bubbles that vary along the circle aren't covered. A naked singularity with no trapped surface isn't ruled out.
+- **Used in:** [C25](CLAIMS.md#c25), [D130](DIRECTIONS.md#d130)
+- **Source:** [notes](explorations/shrinking-bubbles)
+
+<a id="r307"></a>
+### R307 · 🔢 Numerical
+
+**In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards.**
+
+- **Why:** Climbing towards deeper shrinking, not just random draws. The deepest nine were rerun on grids up to four times finer, and moved by 0.007 at most.
+- **Weak point:** Many runs are close cousins. The depth was still creeping down as the energy came up to zero. One evolution code, and the referee didn't rerun it.
+- **Used in:** [D130](DIRECTIONS.md#d130)
+- **Source:** [notes](explorations/shrinking-bubbles)
+
+<a id="r308"></a>
+### R308 · ✅ Proved
+
+**Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound.**
+
+- **Why:** Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened.
+- **Source:** [notes](explorations/no-shared-vacuum)
+
+<a id="r309"></a>
+### R309 · ✅ Proved
+
+**For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration.**
+
+- **Why:** Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Flat spacetime. Two agents proved the growth separately by the same method. A referee rederived the constants, 0.0226 and 0.0736 at density 1. The growth in link numbers was stated in 1988.
+- **Used in:** [D131](DIRECTIONS.md#d131)
+- **Source:** [notes](explorations/no-shared-vacuum/growth)
+
+<a id="r310"></a>
+### R310 · ✅ Proved
+
+**No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state.**
+
+- **Why:** A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code.
+- **Used in:** [D132](DIRECTIONS.md#d132)
+- **Source:** [notes](explorations/no-shared-vacuum/de-sitter)
+
+<a id="r311"></a>
+### R311 · ✅ Proved
+
+**On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point.**
+
+- **Why:** Long links spread so evenly that no set holding a fixed share of the points can avoid having a linked pair. Two points with finite values can't be linked in the averaged state.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It improves 'at least half' in R308. The rule must depend on the web alone: if points carry extra random marks, it fails. In two dimensions we have it only for links, from published work (2501.12373). No rate is known.
+- **Source:** [notes](explorations/no-shared-vacuum/referee-6)
+
+<a id="r312"></a>
+### R312 · ✅ Proved
+
+**In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 for every pair only in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background.**
+
+- **Why:** The chance of a link depends on the volume between two points, and that volume depends on how big the universe was all along the ray, not only at its ends.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Mostly known: Hamilton (zenodo.23851814, 1 November 2026, not refereed) gives the mismatch for any small curved region, and this formula follows from it. X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and have the pieces of the first correction. Khedayr (zenodo.25056533, December 2026) has the average along the ray, used for something else. What's left is the short form, that it holds over cosmic distances, and its size. It's for the average of the massless field that couples to curvature in the conformal way. An agent given only the question proved the same formula and matched it with direct sprinklings out to redshift 2.
+- **Used in:** [D131](DIRECTIONS.md#d131)
+- **Source:** [notes](explorations/no-shared-vacuum/real-universe)
+
+<a id="r313"></a>
+### R313 · ✅ Proved
+
+**In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet.**
+
+- **Why:** The same count of links and closed walks works for the average as for a single point. The commutator of a few averages doesn't know how big the region is, so it can't force the noise.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It holds for each average on its own, not evenly for all sizes. So the estimate that today's noise would win below about 10 micrometres is an extrapolation. The quiet state is built by hand and has no symmetry. If the region stays fixed and points are added, averages settle down instead, as others have found.
+- **Source:** [notes](explorations/no-shared-vacuum/growth)
+
+<a id="r314"></a>
+### R314 · ✅ Proved
+
+**With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state.**
+
+- **Why:** Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide.
+- **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
+
+<a id="r315"></a>
+### R315 · ✅ Proved
+
+**On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser.**
+
+- **Why:** Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair.
+- **Used in:** [D132](DIRECTIONS.md#d132)
+- **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
+
+<a id="r336"></a>
+### R336 · 🔢 Numerical
+
+**On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space.**
+
+- **Why:** Counting the points between two events gives only the volume. Their order also shows how the focusing is spread along the ray, and four patterns of it can cancel the error to fourth order in the ray's length.
+- **Weak point:** An agent given only the rule derived and simulated the same strengths. The rule has seven fixed numbers. No simulated web in our universe has been dense enough to pass at redshift 2. It's about 3 to 30 times noisier than links, depending on the source and the window. It gives only the light-cone part, so it's complete only for a field with conformal coupling. Cleary (zenodo.25296412) had this kind of weight first, in a wave operator.
+- **Source:** [notes](explorations/web-waves)
+
+<a id="r337"></a>
+### R337 · ✅ Proved
+
+**Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it.**
+
+- **Why:** A sheet a small fraction u along the ray changes the right answer in proportion to u. But only about 3u^2 of the points lie on its near side, so the rule's response is at most of order u^2.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Each rule has a sheet that fools it, but no one sheet fools them all. If the weights die away more slowly, one fixed rule seems able to be exact for all gentle curvature, though nobody has checked that proof. One agent argued it, and another proved it afresh in a stronger form. The method is standard in statistics.
+- **Used in:** [D142](DIRECTIONS.md#d142)
+- **Source:** [notes](explorations/web-waves)
+
+<a id="r338"></a>
+### R338 · ✅ Proved
+
+**Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough.**
+
+- **Why:** As chains get longer, their average numbers in a thin interval settle on the exact focusing factor. So a finite set of them can match it as closely as you like.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Nothing limits the noise, which grows with the accuracy. It covers the light-cone strength only, not any tail. The average chain counts are Pellegrin's for a class of empty waves (zenodo.23425395), and the approximation method is standard. One agent refereed the proof, and another filled a gap about thin intervals.
+- **Used in:** [D142](DIRECTIONS.md#d142)
+- **Source:** [notes](explorations/web-waves)
 
 <a id="r288"></a>
 ### R288 · ✅ Proved

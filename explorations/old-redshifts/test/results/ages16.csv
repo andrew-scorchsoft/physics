@@ -1,0 +1,27 @@
+check,release,km_s,err,pairs_or_groups
+"measured, tested pairs with a D4000",release 7,-6.437,1.6848883048637924,7432
+"expected from star age and redshift, same pairs",release 7,-5.757,0.3545522138417826,7432
+measured less expected,release 7,-0.680,1.693795106426858,7432
+"expected from star age and redshift, every GMBCG pair",release 7,-5.808,0.13659652276449782,111563
+"  the same, clusters with four or more others",release 7,-6.589,,96244
+"  the same, centre redshift above 0.2",release 7,-1.190,,27997
+"measured, tested pairs with a D4000",release 18,-4.121,1.3638152604700782,7418
+"expected from star age and redshift, same pairs",release 18,-2.956,0.17674736309840505,7418
+measured less expected,release 18,-1.166,1.3653576952076294,7418
+"expected from star age and redshift, every GMBCG pair",release 18,-2.995,0.0741694455178757,111563
+"  the same, clusters with four or more others",release 18,-3.383,,96244
+"  the same, centre redshift above 0.2",release 18,-0.717,,27997
+"mixed: centres from release 7, others from release 18",mixed,1.845,1.5185588968673345,7507
+both on the same Sloan plate,release 7,-7.410,1.5413235050458973,4964
+on different Sloan plates,release 7,-4.622,2.6511513554920856,2576
+both on the same DESI tile,release 7,-6.359,2.080248062918327,3095
+both on the same tile and petal (spectrograph),release 7,-6.939,1.9392713325500819,1921
+"on different tiles, or on several",release 7,-6.526,1.7714845833649528,4445
+both on the same DESI tile,release 18,-4.115,1.7666118269208848,3069
+both on the same tile and petal (spectrograph),release 18,-5.332,1.5719264486614026,1900
+"on different tiles, or on several",release 18,-4.175,1.482541758859035,4413
+real spread between groups: DESI tile,release 18,1.076,,1176
+real spread between groups: DESI tile and petal,release 18,1.817,,8218
+real spread between groups: Sloan plate,release 18,1.246,,1246
+both with only one Sloan spectrum,release 7,-6.608,1.7688778750812895,6409
+at least one with repeat Sloan spectra,release 7,-5.605,2.747002678393246,1131

@@ -1,0 +1,36 @@
+D=4 link N=4000 T=13.22 webs=4 links/point=84.2 m=0.2047 w(middle)=0.2542+-0.0021
+   width 1.0: var=0.006007+-0.000239 var/vacuum=0.949+-0.038  off-shell noise per point=0.2593+-0.0061
+   width 1.5: var=0.002178+-0.000061 var/vacuum=0.774+-0.022  off-shell noise per point=0.2399+-0.0054
+   width 2.5: var=0.000390+-0.000003 var/vacuum=0.385+-0.003  off-shell noise per point=0.2343+-0.0022
+D=4 link N=8000 T=15.72 webs=4 links/point=126.8 m=0.2590 w(middle)=0.3219+-0.0014
+   width 1.0: var=0.006530+-0.000400 var/vacuum=1.031+-0.063  off-shell noise per point=0.3134+-0.0056
+   width 1.5: var=0.002436+-0.000038 var/vacuum=0.865+-0.013  off-shell noise per point=0.3025+-0.0031
+   width 2.5: var=0.000551+-0.000003 var/vacuum=0.544+-0.003  off-shell noise per point=0.2999+-0.0013
+D=4 link N=16000 T=18.70 webs=3 links/point=189.6 m=0.3231 w(middle)=0.3956+-0.0008
+   width 1.0: var=0.007952+-0.000684 var/vacuum=1.256+-0.108  off-shell noise per point=0.4143+-0.0119
+   width 1.5: var=0.002857+-0.000180 var/vacuum=1.015+-0.064  off-shell noise per point=0.3921+-0.0027
+   width 2.5: var=0.000727+-0.000018 var/vacuum=0.717+-0.018  off-shell noise per point=0.3832+-0.0022
+D=4 link N=32000 T=22.24 webs=2 links/point=278.3 m=0.3946 w(middle)=0.4898+-0.0019
+   width 1.0: var=0.008934+-0.000792 var/vacuum=1.411+-0.125  off-shell noise per point=0.5159+-0.0139
+   width 1.5: var=0.003172+-0.000182 var/vacuum=1.127+-0.065  off-shell noise per point=0.4932+-0.0075
+   width 2.5: var=0.000855+-0.000022 var/vacuum=0.844+-0.022  off-shell noise per point=0.4818+-0.0042
+D=2 link N=4000 T=89.44 webs=4 links/point=13.7 m=1.4566 w(middle)=1.5005+-0.0285
+   width 1.0: var=0.211493+-0.070422  off-shell noise per point=1.4265+-0.0741
+   width 1.5: var=0.088019+-0.016599  off-shell noise per point=1.4142+-0.0648
+   width 2.5: var=0.031522+-0.003423  off-shell noise per point=1.4267+-0.0468
+D=2 link N=16000 T=178.89 webs=3 links/point=16.5 m=1.5951 w(middle)=1.7053+-0.0443
+   width 1.0: var=0.140022+-0.014452  off-shell noise per point=1.5827+-0.1257
+   width 1.5: var=0.055545+-0.006839  off-shell noise per point=1.5952+-0.1144
+   width 2.5: var=0.022165+-0.002253  off-shell noise per point=1.5721+-0.0658
+D=2 link N=64000 T=357.77 webs=1 links/point=19.3 m=1.7423 w(middle)=1.7593+-0.0000
+   width 1.0: var=0.143600+-0.000000  off-shell noise per point=1.4802+-0.0000
+   width 1.5: var=0.080846+-0.000000  off-shell noise per point=1.4596+-0.0000
+   width 2.5: var=0.032196+-0.000000  off-shell noise per point=1.5409+-0.0000
+D=3 link N=4000 T=24.81 webs=2 links/point=54.1 m=2.7865 w(middle)=3.1885+-0.0005
+   width 1.0: var=0.149528+-0.030450  off-shell noise per point=3.0576+-0.0332
+   width 1.5: var=0.061330+-0.003772  off-shell noise per point=2.9898+-0.0511
+   width 2.5: var=0.018597+-0.000616  off-shell noise per point=3.0137+-0.0171
+D=3 link N=16000 T=39.39 webs=2 links/point=94.7 m=3.7844 w(middle)=4.3694+-0.0246
+   width 1.0: var=0.139877+-0.024263  off-shell noise per point=4.2288+-0.1806
+   width 1.5: var=0.061598+-0.000710  off-shell noise per point=4.1877+-0.1782
+   width 2.5: var=0.020711+-0.000418  off-shell noise per point=4.1016+-0.0934

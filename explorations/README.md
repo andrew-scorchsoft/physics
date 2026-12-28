@@ -34,6 +34,13 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [pick-two](pick-two) | Whether networks like Wolfram's can obey relativity | Finished. Not exactly, but perhaps at large scales |
 | [branch-tax](branch-tax) | Whether many quantum branches cost a quantum computer accuracy | Finished. No sign of it at 56 qubits |
 | [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | Finished for now. Not in any version we could calculate |
+| [one-cause](one-cause) | Whether one cause is behind the noise on random spacetimes and the glow of classical gravity | Dropped. They share one known line and little else |
+| [look-sideways](look-sideways) | Whether our small results add up to something bigger | Finished. Five ideas judged, three taken on |
+| [no-shared-vacuum](no-shared-vacuum) | Whether a relativistic web of points can have a quiet quantum vacuum | Done. Not in endless flat space, whatever state you choose. An expanding universe can escape. Worth a paper |
+| [points-glow](points-glow) | Whether empty space lights up on a spacetime made of random points | Done. Dropped: a regular lattice does the same. It led to no-shared-vacuum |
+| [shrinking-bubbles](shrinking-bubbles) | Whether negative-energy bubbles of nothing always start by growing | Done. No (R305), but every one we ran bounced |
+| [web-waves](web-waves) | Whether a random web can carry waves correctly across an expanding universe | In progress |
+| [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | Parked. One paper cleared (P17), one unsettled (P16) |
 | [joining-up](joining-up) | Whether our own results say more together than apart | Finished. Two linked theorems on what gravity gives up if it isn't quantum. Worth a specialist paper; nothing meets the bar |
 
 ## Start a new one

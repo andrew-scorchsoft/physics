@@ -1,0 +1,11 @@
+S 2.4494897427831783 second moment 5.130199320647457 retraced 55.26978464610041 loops 223.24519209815867 sum 278.51497674425906
+limits for wide blobs, times kappa T/sigma^4: 0.12437915672512138 0.36048504389541514  times T/sigma^4: 0.008081502553226603 0.023422419634819714
+low sigma 5.04e+14 l = 8.15e-21 m, energy 24.2 TeV
+random matrix sigma 5.89e+14 l = 9.51e-21 m, energy 20.7 TeV
+high sigma 6.58e+14 l = 1.06e-20 m, energy 18.6 TeV
+tr D^2: ordinary/noise = 1.29e+04 sigma^7/T
+tr D^4: ordinary/noise = 4.31e+06 sigma^13/T
+light-cone sum: averaged rule / links = 0.7071067811865475  (integral of exp(-2V) over integral of exp(-V))
+sigma 0.6 t f(t) in closed form: 8.332957731214728
+sigma 1 t f(t) in closed form: 38.578508014883
+sigma 1.5 t f(t) in closed form: 130.2024645502301

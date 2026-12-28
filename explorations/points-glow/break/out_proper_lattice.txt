@@ -1,0 +1,17 @@
+leapfrog tau/b=0.4 tau=0.503 b=1.257 w=0.1598  omega_max*tau/2pi=0.245 (phi^n dark if < 1/n)
+   duration    6.0: total/contact n2 1.777e-01 n3 5.126e-04 n4 5.495e-04
+   duration   12.1: total/contact n2 1.931e-02 n3 6.564e-06 n4 1.477e-05
+   duration   24.1: total/contact n2 1.977e-04 n3 1.945e-07 n4 3.135e-07
+   duration   48.3: total/contact n2 6.094e-06 n3 4.675e-09 n4 8.465e-09
+   duration   96.6: total/contact n2 1.100e-07 n3 1.572e-10 n4 2.570e-10
+leapfrog tau/b=0.55 tau=0.639 b=1.161 w=0.2271  omega_max*tau/2pi=0.407 (phi^n dark if < 1/n)
+   duration    7.7: total/contact n2 5.216e-02 n3 4.181e-02 n4 2.461e+00
+   duration   15.3: total/contact n2 3.241e-03 n3 3.243e-04 n4 2.524e+00
+   duration   30.7: total/contact n2 1.135e-05 n3 8.060e-06 n4 2.525e+00
+   duration   61.3: total/contact n2 2.309e-07 n3 2.345e-07 n4 2.500e+00
+   duration  122.6: total/contact n2 2.162e-08 n3 7.138e-09 n4 2.489e+00
+random vertices, cut-off continuum field |k|<pi, m=0.3, box 6^3
+   T=4 N~864 w=0.1275 total/contact n2,n3,n4: [2.785 1.083 1.003] +- [0.036 0.01  0.01 ]
+   T=8 N~1728 w=0.1275 total/contact n2,n3,n4: [2.921 1.043 1.002] +- [0.023 0.014 0.007]
+   T=16 N~3456 w=0.1275 total/contact n2,n3,n4: [1.206 1.007 1.007] +- [0.021 0.004 0.002]
+   T=32 N~6912 w=0.1275 total/contact n2,n3,n4: [1.    0.998 0.998] +- [0.012 0.006 0.006]

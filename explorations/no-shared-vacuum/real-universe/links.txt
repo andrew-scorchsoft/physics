@@ -1,0 +1,49 @@
+ratio averaged link rule / true field = -(H**2*L**2 - Hp*L**2 - 5)/5 ; R_ab y^a y^b on a light ray = 2(H^2-Hp)L^2
+flat check, slab T=1: M2 5.130 (5.130) retraced 55.27 (55.27) I 148.8 (148.8) II 74.4 (74.4)  -> 0.0226 T <= m <= 0.0736 T (0.0226, 0.0736)
+flat, SJ at the last slice: 0.0357 T <= W <= 0.0901 T; 'earlier' state 0.1802 T
+
+Our universe: conformal age 3.1800, age 0.9506 Hubble times
+radiation only  plain   past links: J=0.04524  T_eff/age = 0.6016
+radiation only  mended  past links: J=0.05657  T_eff/age = 0.6727
+matter only     plain   past links: J=0.06423  T_eff/age = 0.5376
+matter only     mended  past links: J=0.08159  T_eff/age = 0.6059
+ours            plain   past links: J=0.11573  T_eff/age = 0.5061
+ours            mended  past links: J=0.14115  T_eff/age = 0.5589
+analytic T_eff/age, plain: radiation sqrt(2/5)=0.6325  matter sqrt(9/28)... J/t^2 = 1/5 and 9/56
+
+Where today's past links go: share of links reaching back beyond redshift z; ratio = averaged rule/true field
+z=   0.1  age then 0.90211 of now  plain 9.66e-01  mended 9.72e-01   ratio 0.9991
+z=   0.5  age then 0.62223 of now  plain 6.23e-01  mended 6.85e-01   ratio 0.9780
+z=     1  age then 0.42353 of now  plain 3.13e-01  mended 4.07e-01   ratio 0.9255
+z=     2  age then 0.23706 of now  plain 9.02e-02  mended 1.69e-01   ratio 0.8005
+z=     5  age then 0.08467 of now  plain 7.14e-03  mended 3.23e-02   ratio 0.5370
+z=    10  age then 0.03409 of now  plain 6.28e-04  mended 7.29e-03   ratio 0.3427
+z=   100  age then 0.00119 of now  plain 4.57e-08  mended 2.88e-05   ratio 0.0478
+z=  1100  age then 0.00003 of now  plain 9.60e-13  mended 6.18e-08   ratio 0.0047
+z=  3400  age then 0.00000 of now  plain 4.84e-15  mended 2.86e-09   ratio 0.0015
+
+Bounds, W in units of (age)*l^-3. Any state, averaged over the 4-volume of the window; then SJ on the last slice
+radiation plain   window from 0.0 of age: 0.0164 <= least average <= 0.0571   (loops/retraced 3.25)
+radiation plain   SJ, last slice: 0.0169 <= W <= 0.0542 ; 'earlier' state 0.1084
+radiation mended  window from 0.0 of age: 0.0168 <= least average <= 0.0639   (loops/retraced 1.57)
+radiation mended  SJ, last slice: 0.0174 <= W <= 0.0606 ; 'earlier' state 0.1212
+matter    plain   window from 0.0 of age: 0.0147 <= least average <= 0.0531   (loops/retraced 2.94)
+matter    plain   SJ, last slice: 0.0143 <= W <= 0.0485 ; 'earlier' state 0.0969
+matter    mended  window from 0.0 of age: 0.0134 <= least average <= 0.0598   (loops/retraced 0.88)
+matter    mended  SJ, last slice: 0.0131 <= W <= 0.0546 ; 'earlier' state 0.1092
+ours      plain   window from 0.0 of age: 0.0140 <= least average <= 0.0520   (loops/retraced 2.73)
+ours      plain   window from 0.5 of age: 0.0104 <= least average <= 0.0350   (loops/retraced 3.72)
+ours      plain   window from 0.9 of age: 0.0023 <= least average <= 0.0073   (loops/retraced 4.03)
+ours      plain   SJ, last slice: 0.0128 <= W <= 0.0456 ; 'earlier' state 0.0912
+ours      mended  window from 0.0 of age: 0.0124 <= least average <= 0.0577   (loops/retraced 0.84)
+ours      mended  window from 0.5 of age: 0.0106 <= least average <= 0.0355   (loops/retraced 3.65)
+ours      mended  window from 0.9 of age: 0.0023 <= least average <= 0.0073   (loops/retraced 4.03)
+ours      mended  SJ, last slice: 0.0113 <= W <= 0.0504 ; 'earlier' state 0.1007
+
+If the web runs on into the future: links from today to points up to scale factor af (plain rule)
+af=  1.5  time ahead 0.44 Hubble times  future/past links = 1.25   J_f/af^2 = 0.064
+af=    2  time ahead 0.77 Hubble times  future/past links = 5.27   J_f/af^2 = 0.153
+af=    5  time ahead 1.87 Hubble times  future/past links = 89.8   J_f/af^2 = 0.416
+af=   10  time ahead 2.70 Hubble times  future/past links = 459   J_f/af^2 = 0.532
+af=   30  time ahead 4.03 Hubble times  future/past links = 4.79e+03   J_f/af^2 = 0.616
+af=  100  time ahead 5.48 Hubble times  future/past links = 5.57e+04   J_f/af^2 = 0.645

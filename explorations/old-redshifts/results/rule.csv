@@ -1,0 +1,53 @@
+reference,statistic,release,group,n,km_s,error
+MaNGA,clipped mean,release 7,fifth 1,1159,-6.62,0.42
+MaNGA,clipped mean,release 7,fifth 2,1160,-9.95,0.63
+MaNGA,clipped mean,release 7,fifth 3,1325,-7.55,0.4
+MaNGA,clipped mean,release 7,fifth 4,1184,1.24,0.43
+MaNGA,clipped mean,release 7,fifth 5,1860,9.3,0.38
+MaNGA,clipped mean,release 7,oldest minus youngest,6688,15.92,0.56
+MaNGA,clipped mean,release 18,fifth 1,1159,-0.4,0.37
+MaNGA,clipped mean,release 18,fifth 2,1160,0.01,0.41
+MaNGA,clipped mean,release 18,fifth 3,1325,3.42,0.29
+MaNGA,clipped mean,release 18,fifth 4,1184,8.25,0.32
+MaNGA,clipped mean,release 18,fifth 5,1860,14.31,0.31
+MaNGA,clipped mean,release 18,oldest minus youngest,6688,14.71,0.48
+MaNGA,clipped mean,ratio 7/18,,6688,1.082,0.028
+DESI,clipped mean,release 7,fifth 1,2305,-8.2,0.45
+DESI,clipped mean,release 7,fifth 2,2331,-19.55,0.63
+DESI,clipped mean,release 7,fifth 3,2552,-10.62,0.78
+DESI,clipped mean,release 7,fifth 4,2405,2.15,0.48
+DESI,clipped mean,release 7,fifth 5,2239,4.94,0.46
+DESI,clipped mean,release 7,oldest minus youngest,11832,13.14,0.55
+DESI,clipped mean,release 18,fifth 1,2305,-0.32,0.31
+DESI,clipped mean,release 18,fifth 2,2331,-1.72,0.41
+DESI,clipped mean,release 18,fifth 3,2552,2.51,0.52
+DESI,clipped mean,release 18,fifth 4,2405,8.71,0.4
+DESI,clipped mean,release 18,fifth 5,2239,10.05,0.41
+DESI,clipped mean,release 18,oldest minus youngest,11832,10.38,0.5
+DESI,clipped mean,ratio 7/18,,11832,1.267,0.033
+MaNGA,median,release 7,fifth 1,1159,-6.53,0.41
+MaNGA,median,release 7,fifth 2,1160,-8.59,0.55
+MaNGA,median,release 7,fifth 3,1325,-7.17,0.46
+MaNGA,median,release 7,fifth 4,1184,1.31,0.55
+MaNGA,median,release 7,fifth 5,1860,9.02,0.43
+MaNGA,median,release 7,oldest minus youngest,6688,15.54,0.61
+MaNGA,median,release 18,fifth 1,1159,-0.28,0.44
+MaNGA,median,release 18,fifth 2,1160,-0.46,0.38
+MaNGA,median,release 18,fifth 3,1325,3.73,0.26
+MaNGA,median,release 18,fifth 4,1184,8.39,0.34
+MaNGA,median,release 18,fifth 5,1860,14.16,0.32
+MaNGA,median,release 18,oldest minus youngest,6688,14.44,0.55
+MaNGA,median,ratio 7/18,,6688,1.077,0.035
+DESI,median,release 7,fifth 1,2305,-7.33,0.32
+DESI,median,release 7,fifth 2,2331,-16.95,0.58
+DESI,median,release 7,fifth 3,2552,-8.77,0.88
+DESI,median,release 7,fifth 4,2405,2.66,0.51
+DESI,median,release 7,fifth 5,2239,5.2,0.59
+DESI,median,release 7,oldest minus youngest,11832,12.53,0.58
+DESI,median,release 18,fifth 1,2305,0.08,0.3
+DESI,median,release 18,fifth 2,2331,-0.9,0.26
+DESI,median,release 18,fifth 3,2552,3.06,0.47
+DESI,median,release 18,fifth 4,2405,8.79,0.36
+DESI,median,release 18,fifth 5,2239,10.17,0.52
+DESI,median,release 18,oldest minus youngest,11832,10.09,0.54
+DESI,median,ratio 7/18,,11832,1.242,0.04

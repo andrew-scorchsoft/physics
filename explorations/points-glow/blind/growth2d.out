@@ -1,0 +1,30 @@
+2D m2 1.0 s* 0.24809839340235618 m^3/4 0.25
+  tau 4.0  <K^2> 0.07992 +- 0.0021  theory(asympt) 0.08112  continuum 0.0165  typical exp<log> 0.0702
+  tau 8.0  <K^2> 0.1428 +- 0.0058  theory(asympt) 0.1445  continuum 0.0109  typical exp<log> 0.114
+  tau 12.0  <K^2> 0.2936 +- 0.013  theory(asympt) 0.3059  continuum 0.00784  typical exp<log> 0.219
+  tau 16.0  <K^2> 0.6731 +- 0.035  theory(asympt) 0.7014  continuum 0.00442  typical exp<log> 0.472
+  tau 20.0  <K^2> 1.646 +- 0.12  theory(asympt) 1.675  continuum 0.00344  typical exp<log> 1.01
+  tau 24.0  <K^2> 3.71 +- 0.26  theory(asympt) 4.098  continuum 0.00383  typical exp<log> 2.24
+  tau 28.0  <K^2> 9.36 +- 0.78  theory(asympt) 10.19  continuum 0.00312  typical exp<log> 5.03
+  tau 32.0  <K^2> 22.15 +- 1.8  theory(asympt) 25.63  continuum 0.00204  typical exp<log> 11.2
+  tau 36.0  <K^2> 52.75 +- 5.2  theory(asympt) 65.03  continuum 0.00212  typical exp<log> 24.5
+2D m2 0.5 s* 0.08821688351624445 m^3/4 0.08838834764831846
+  tau 7.7  <K^2> 0.04219 +- 0.0012  theory(asympt) 0.03574  continuum 0.0177  typical exp<log> 0.0389
+  tau 15.5  <K^2> 0.04703 +- 0.0019  theory(asympt) 0.04858  continuum 0.00702  typical exp<log> 0.0411
+  tau 23.2  <K^2> 0.07387 +- 0.0039  theory(asympt) 0.07514  continuum 0.00428  typical exp<log> 0.0611
+  tau 31.0  <K^2> 0.1317 +- 0.01  theory(asympt) 0.1254  continuum 0.0038  typical exp<log> 0.101
+  tau 38.7  <K^2> 0.2323 +- 0.019  theory(asympt) 0.2185  continuum 0.00327  typical exp<log> 0.169
+  tau 46.5  <K^2> 0.3968 +- 0.032  theory(asympt) 0.3912  continuum 0.00232  typical exp<log> 0.282
+  tau 54.2  <K^2> 0.7005 +- 0.061  theory(asympt) 0.7126  continuum 0.00183  typical exp<log> 0.483
+  tau 62.0  <K^2> 1.257 +- 0.11  theory(asympt) 1.314  continuum 0.00191  typical exp<log> 0.837
+  tau 69.7  <K^2> 2.317 +- 0.22  theory(asympt) 2.445  continuum 0.0018  typical exp<log> 1.46
+2D m2 0.25 s* 0.03123476722810183 m^3/4 0.03125
+  tau 12.6  <K^2> 0.02415 +- 0.00067  theory(asympt) 0.01637  continuum 0.015  typical exp<log> 0.0232
+  tau 25.3  <K^2> 0.02008 +- 0.00079  theory(asympt) 0.0183  continuum 0.00669  typical exp<log> 0.0187
+  tau 37.9  <K^2> 0.02191 +- 0.001  theory(asympt) 0.02177  continuum 0.00435  typical exp<log> 0.0201
+  tau 50.6  <K^2> 0.02704 +- 0.0013  theory(asympt) 0.02721  continuum 0.00323  typical exp<log> 0.0246
+  tau 63.2  <K^2> 0.0353 +- 0.0018  theory(asympt) 0.03526  continuum 0.00257  typical exp<log> 0.0315
+  tau 75.9  <K^2> 0.04658 +- 0.0025  theory(asympt) 0.04691  continuum 0.00214  typical exp<log> 0.0414
+  tau 88.5  <K^2> 0.06172 +- 0.0033  theory(asympt) 0.06362  continuum 0.00183  typical exp<log> 0.0546
+  tau 101.2  <K^2> 0.08272 +- 0.004  theory(asympt) 0.08749  continuum 0.0016  typical exp<log> 0.0731
+  tau 113.8  <K^2> 0.1169 +- 0.0067  theory(asympt) 0.1216  continuum 0.00142  typical exp<log> 0.1

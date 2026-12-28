@@ -1,0 +1,14 @@
+N=1000 T=9.35 seed=1 links/point 37.2 mean rule 36.6
+  sigma=1.0 modes=3318 | over ordinary vacuum, per volume: links 0.3675 average 0.3556 random part 0.0510, times sigma^4 0.0510
+  sigma=1.5 modes=1581 | over ordinary vacuum, per volume: links 0.2221 average 0.2166 random part 0.0159, times sigma^4 0.0807
+N=2000 T=11.12 seed=1 links/point 55.6 mean rule 56.2
+  sigma=1.0 modes=4904 | over ordinary vacuum, per volume: links 0.4371 average 0.4369 random part 0.0687, times sigma^4 0.0687
+  sigma=1.5 modes=2132 | over ordinary vacuum, per volume: links 0.2864 average 0.2880 random part 0.0234, times sigma^4 0.1183
+N=4000 T=13.22 seed=1 links/point 85.4 mean rule 85.9
+  sigma=1.0 modes=7433 | over ordinary vacuum, per volume: links 0.5320 average 0.5286 random part 0.0803, times sigma^4 0.0803
+  sigma=1.5 modes=3012 | over ordinary vacuum, per volume: links 0.3727 average 0.3732 random part 0.0266, times sigma^4 0.1349
+N=8000 T=15.72 seed=1 links/point 129.6 mean rule 128.5
+  sigma=1.5 modes=4376 | over ordinary vacuum, per volume: links 0.4562 average 0.4519 random part 0.0311, times sigma^4 0.1576
+  sigma=1.0 modes=11644 | over ordinary vacuum, per volume: random part 0.0962, times sigma^4 0.0962
+N=8000 T=15.72 seed=1 links/point 129.6 mean rule 128.5
+  sigma=1.5 modes=4376 | over ordinary vacuum, per volume: links 0.4562 average 0.4519 random part 0.0311, times sigma^4 0.1576

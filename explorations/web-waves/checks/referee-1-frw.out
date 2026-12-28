@@ -1,0 +1,20 @@
+--- 5. our universe: links and G4 from the a^4 formulas, and again from the tide -a_ll/a along the affine ray
+  z=0.5 links 0.97797 0.97797   G4 0.99992 0.99992
+  z=1   links 0.92554 0.92554   G4 0.99782 0.99782
+  z=2   links 0.80054 0.80054   G4 0.97248 0.97248
+  z=3   links 0.69162 0.69162   G4 0.92067 0.92067
+  z=5   links 0.53696 0.53696   G4 0.79758 0.79758
+--- 6. Theorem A: 1/a = 1 for w>d, convex, 2 at w=0 [1/a=1+(1-w/d)^3 there]
+  d=0.30 links 0.5137 G4 0.7719 | q10-1 = -4.012e-02 = -0.45 d^2 | two-term rule 1+k(q10-1) at n=3: k=-23.6 gives strength 1.000000
+  d=0.10 links 0.5016 G4 0.5719 | q10-1 = -6.988e-03 = -0.70 d^2 | two-term rule 1+k(q10-1) at n=3: k=-142 gives strength 1.000000
+  d=0.03 links 0.5001 G4 0.5092 | q10-1 = -7.395e-04 = -0.82 d^2 | two-term rule 1+k(q10-1) at n=3: k=-1.35e+03 gives strength 1.000000
+  d=0.01 links 0.5000 G4 0.5011 | q10-1 = -8.612e-05 = -0.86 d^2 | two-term rule 1+k(q10-1) at n=3: k=-1.16e+04 gives strength 1.000000
+   plain radiation, a from e to 1: links, G4 : [(0.25, 0.5328, 0.809), (0.1, 0.2436, 0.4308), (0.03, 0.0775, 0.1455), (0.01, 0.0262, 0.0501), (0.001, 0.0026, 0.0051)]
+--- 7. Lemma 2: X exp(..) bound. ratio 2 sqrt m exp(-sqrt(m/c)) Phi(m) * R, tide route, non-commuting tide
+  m/c=   25 : R * 2 sqrt(m) exp(-sqrt(m/c)) Phi(m) = 0.93537
+  m/c=  100 : R * 2 sqrt(m) exp(-sqrt(m/c)) Phi(m) = 0.96404
+  m/c=  400 : R * 2 sqrt(m) exp(-sqrt(m/c)) Phi(m) = 0.98099
+  m/c= 1600 : R * 2 sqrt(m) exp(-sqrt(m/c)) Phi(m) = 0.98957
+--- section 5: ratio a_x a_y * int_0^inf psi(1;-u^2)du / (pi/2) (improper integral)
+  z=1  0.9107    int|psi| to u=100,200,400: [7.001, 7.883, 8.766]
+  z=2  0.7712    int|psi| to u=100,200,400: [9.161, 10.476, 11.791]

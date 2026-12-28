@@ -1,0 +1,8 @@
+d=0: V=0.8847 (exact 0.8836) overlap 0.88469  correlation 1.0000
+d=0.5: V=0.8847 (exact 0.8836) overlap 0.51140  correlation 0.4694
+d=1: V=0.8847 (exact 0.8836) overlap 0.27268  correlation 0.2204
+d=2: V=0.8847 (exact 0.8836) overlap 0.06867  correlation 0.0500
+d=3: V=0.8847 (exact 0.8836) overlap 0.01602  correlation 0.0114
+d=4: V=0.8847 (exact 0.8836) overlap 0.00375  correlation 0.0026
+d=5: V=0.8847 (exact 0.8836) overlap 0.00087  correlation 0.0006
+d=6: V=0.8847 (exact 0.8836) overlap 0.00019  correlation 0.0001
