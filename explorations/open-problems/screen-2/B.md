@@ -41,6 +41,8 @@ NUMERICAL:
 - So the mode in the 8 of SU(3) is below the bound at every point sampled, by at least 0.45. No gap appears in the scan. The members that resist brane decay go too, so none of them is a counterexample.
 - At the Kähler-Einstein point the eigenvalue is 3.255437 c², which matches 9 − √33. That sits inside Martin and Reall's window. The closed form is a match to six decimals, not a derivation.
 - **[B_cosets.py](B_cosets.py) does the other symmetric spaces.** The quadric is unstable (−4.329, in the 5 of SO(5), which means an eigenvalue of 8/3 c² by their formula), which fills Martin and Reall's other symmetric "?". The squashed CP3 of 1205.1349 is unstable (−16/3, in the 14 of Sp(2)); 1707.00435 had called it stable after testing only breathing and squashing. CP2 x S2 and S2 x S2 x S2 are unstable at every flux ratio sampled (14 and about 30 points).
+> **Corrected on 28 December 2026: "CP3 is the only one left" is FALSE.** [A referee](../../unstable-worlds/checks/referee-1.md) found that we missed spaces with a torus. CP2 x T² sits exactly on the bound at −4, and S2 x S2 x T² does too when the torus is small enough. Our list is complete only for simply connected spaces. We also left out that CP3 is already known to decay through a bubble (1703.03105), and that the quadric and CP2 x S2 have no spin structure, so they aren't ordinary M-theory backgrounds.
+
 - **Ordinary CP3 is the only one left**, sitting exactly on the bound at −4, as known since 2008. We think this covers every simply connected symmetric M6 that can carry the flux, but we listed those spaces by hand. That list needs checking.
 
 **Why we believe it**

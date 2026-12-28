@@ -27,8 +27,16 @@ Written on 28 December 2026, before any check began.
 | --- | --- |
 | **U1** | **Passed.** NUMERICAL. A [blind agent](checks/blind.md) gets the same eigenvalue, (9 − √33)c², and the same mass, −4.4674 |
 | **U2** | **Passed.** NUMERICAL. The lowest modes found are −6.251 at p1 and −7.200 at p2, and the 8 is below −4.45 at all 46 points it tried. It wrote its own equations and froze its answers before it saw ours. Both calculations fix the gauge the same way, so they aren't fully independent |
-| **U3** | With the referee |
+| **U3** | **Failed.** "Only CP3 is left" is FALSE. [The referee](checks/referee-1.md) found two families with a flat torus that sit exactly on the bound. The list is complete only for simply connected spaces |
 | **U4** | The symmetric point is partly known. We found no earlier answer for the rest of the family. See below |
+
+**What stands now**
+
+- **Every solution in the flag family has a growing vibration**, with a mode always below −4.45. The referee has a computer-assisted proof for the whole curve. Its key formula was fitted to exact values and then tested, and nobody has checked it yet. The blind scan agrees: its highest value is −4.4528.
+- **The eigenvalue at the symmetric point is exactly 9 − √33**, so the mass is 30 − 6√33. The referee has a proof in exact arithmetic, unchecked, and the number also fits a 1999 table.
+- **Dividing the space by a symmetry doesn't rescue it.** Only a few such divisions are allowed, and every one stays unstable (NUMERICAL).
+- **CP3 passes the vibration test exactly on the bound, but it's already known to decay** through a bubble ([1703.03105](https://arxiv.org/abs/1703.03105)).
+- **Not settled:** how the two torus solutions decay, if they do, and how the mode behaves in the full dark bubble set-up with its wall.
 
 ## What the search changed
 
