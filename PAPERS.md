@@ -716,3 +716,18 @@ If the incoming wave also gravitates, does a black hole always absorb a larger f
 - **What it leaves open:** Can we certify the universal coefficient and quantify the effect at moderate duration? What is the next term at cancellation?
 - **AI used:** OpenAI Codex with parallel AI calculations and adversarial checks
 - **Checks so far:** Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review.
+
+<a id="g35"></a>
+## G35 · The energy cost of a field receiver
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-35/energy-cost-of-a-field-receiver.pdf) · [Source and files](papers/gravity/gravity-35)
+
+How fast must a pair of particles move to carry a qubit through a weak interaction that keeps the energy of empty space bounded while the receiver is on?
+
+**Verdict:** Within a sharply regulated quadratic scalar field model in three spatial dimensions, the threshold momentum grows as the square root of the logarithm of the cutoff. Below it even a joint readout loses its advantage. At a sufficiently large multiple, specially chosen moving packets transfer coherently with vanishing error. They carry growing incident energy. No gravitational measurement follows.
+
+- **Results:** [R332](RESULTS.md#r332), [R333](RESULTS.md#r333), [R341](RESULTS.md#r341), [R342](RESULTS.md#r342), [R350](RESULTS.md#r350), [R351](RESULTS.md#r351), [R352](RESULTS.md#r352)
+- **What it leaves open:** Does the threshold survive smooth regulation? Can a single fixed rest packet and apparatus reach vanishing error along a boost sequence? What is the cost when the control and its transport are included?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Developed the fixed and moving band estimates, examples and boost argument, ran counterexample tests, searched the literature and wrote the manuscript. Separate agents derived and reviewed the arguments and read the revised PDF.
+- **Checks so far:** Independent covariance and shell arguments, two constructions at the moving threshold, separate checks of the quantum readout and true boosts, and manuscript review repeated on the revised PDF. No external specialist or formal verification.

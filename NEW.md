@@ -138,8 +138,10 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N181](#n181) | A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
 | [N182](#n182) | Unlabelled events reduce the sufficient number of horizon side labels. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N177](#n177) | The fraction of interference recovered by one adaptive angular comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
-| [N184](#n184) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N184](#n184) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
 | [N185](#n185) | What ideal commuting register controls would suffice to collect a pair | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N187](#n187) | A spatial array bound on the matter energy of a detector control | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N188](#n188) | Sharp rates for finely patterned quadratic field receivers | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
 | [N142](#n142) | Eight active pixels can carry a directional signal from the gap | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N143](#n143) | Which features of an interior change can a second view recover? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N155](#n155) | The ambiguity survives joint readings of the same spacetime | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
@@ -147,6 +149,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N157](#n157) | A change of duration that can preserve every order reading | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N175](#n175) | A wave covariance that misses two separate histories through the second correction | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N194](#n194) | When a fast pair can carry a qubit through a weak field interaction | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
+| [N195](#n195) | Reciprocal forces obstruct a scaled local detector current | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -208,6 +212,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N164](#n164) | A published coincidence about charged stars isn't exact | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N196](#n196) | Comparing two receivers on the same fast output packet | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -227,7 +232,6 @@ The strongest case comes first. None of these is ready yet.
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 | **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
 | **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
-| **The intermediate free energy of local quadratic field probes** | [N184](#n184) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
 
 ## Details
 
@@ -2567,7 +2571,7 @@ The strongest case comes first. None of these is ready yet.
 <a id="n184"></a>
 ### N184 · A vacuum energy test for quadratic field receivers
 
-🔗 Conditional · 🔎 Full search · Worth a paper
+🔗 Conditional · 🔎 Full search · In [G35](PAPERS.md#g35)
 
 - **Who could use it:** Researchers building relativistic field probes can check whether a proposed interaction meets an intermediate free-energy budget and distinguish two momentum cutoffs.
 - **Closest earlier work:** Fewster gives the local field rotation. Dereziński studies implementability and related external potentials. The scalar electric logarithm, the covariance equation and averaging with generator primitives have prior work.
@@ -2589,6 +2593,32 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Price the distributed ports and transport before proposing a physical receiver.
 - **The full record:** [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
 - **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
+
+<a id="n187"></a>
+### N187 · A spatial array bound on the matter energy of a detector control
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Relativistic measurement theorists can test whether an assumed commuting label can be supplied by bounded local matter controls at increasing resolution.
+- **Closest earlier work:** Shaibat gives the positive-generator comparison for small measurements. Herdegen and Dybalski treat related averaged observables and energy restrictions.
+- **What we add:** We found no earlier example of this mean-energy estimate for an arbitrary spatial array with the stated Coulomb weight or its application to coherent displacement with the matter included.
+- **What we searched:** 28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md, including the December preprints and search limits.
+- **Paper:** A narrow result. Check the comparison with Shaibat independently and test unbounded sources or a matching implementation before making a physical detector claim.
+- **The full record:** [R339](RESULTS.md#r339), [R340](RESULTS.md#r340)
+- **Working notes:** [explorations/joining-up/d140](explorations/joining-up/d140)
+
+<a id="n188"></a>
+### N188 · Sharp rates for finely patterned quadratic field receivers
+
+🔗 Conditional · 🔎 Full search · In [G35](PAPERS.md#g35)
+
+- **Who could use it:** Researchers designing relativistic probes can distinguish fixed-packet information from large mixing near the regulator and price even a joint quantum readout.
+- **Closest earlier work:** Lin Tao relates two scattering bands at first order in one spatial dimension. Fewster gives the rotation. The pair power for an attenuator and Pauli discrimination have prior work.
+- **What we add:** We found no earlier example of a sharp logarithmic rate at bounded intermediate energy across this class of three-dimensional controls, or the matching error advantage for the vacuum–pair code.
+- **What we searched:** 28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the two searches and coverage gaps.
+- **Paper:** Sections 3–6 give the fixed-band rates and distinguish improved readout from coherent transfer.
+- **The full record:** [R341](RESULTS.md#r341), [R342](RESULTS.md#r342)
+- **Working notes:** [explorations/joining-up/d141](explorations/joining-up/d141)
 
 <a id="n142"></a>
 ### N142 · Eight active pixels can carry a directional signal from the gap
@@ -2684,6 +2714,46 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115.
 - **Who might want to know:** This is a mathematical feasibility result. No practical density or physical sensitivity is established.
 - **The full record:** [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
+
+<a id="n194"></a>
+### N194 · When a fast pair can carry a qubit through a weak field interaction
+
+🔗 Conditional · 🔎 Full search · In [G35](PAPERS.md#g35)
+
+- **Who could use it:** Relativistic quantum information researchers can distinguish a fixed-band receiver bound from a bound on a sequence of boosted inputs, including the incident energy they must supply.
+- **Closest earlier work:** Anastopoulos and Hu discuss high-frequency phase sensitivity, Bruschi and collaborators study cavity mode conversion, and Tao relates pairing to transfer at first order.
+- **What we add:** We found no earlier example of this sharp moving-band law, coherent construction and fixed-packet boost comparison under a total intermediate vacuum free-energy ceiling.
+- **What we searched:** 28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md and the G35 bibliography check.
+- **Paper:** Sections 7–9. The incoming packet pays an increasing energy cost and the regulator is part of the model.
+- **The full record:** [R350](RESULTS.md#r350), [R351](RESULTS.md#r351), [R352](RESULTS.md#r352)
+- **Working notes:** [explorations/joining-up/d144](explorations/joining-up/d144)
+
+<a id="n195"></a>
+### N195 · Reciprocal forces obstruct a scaled local detector current
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Detector theorists can test a nonlinear control that looks promising from its equal-time expectation but has to interact with a quantum signal.
+- **Closest earlier work:** Xu gives a weak universality result for scaled Gaussian nonlinearities. The covariance equation and linear quench logarithm have prior work.
+- **What we add:** We found no earlier example of these integrated lower bounds allowing regulator-dependent states and a varying uniformly Lipschitz profile for the stated reciprocal evolution.
+- **What we searched:** 28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md including the weak-domain limitations.
+- **Paper:** Assess together with the D140 array estimate after testing more general currents. The bounds do not yet characterise the cheapest physical gate.
+- **The full record:** [R353](RESULTS.md#r353), [R354](RESULTS.md#r354)
+- **Working notes:** [explorations/joining-up/d148](explorations/joining-up/d148)
+
+<a id="n196"></a>
+### N196 · Comparing two receivers on the same fast output packet
+
+🔗 Conditional · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Detector modellers can compare both input budgets while requiring delivery into a prescribed physical mode.
+- **Closest earlier work:** The opposite carrier dependence of velocity and mass oscillations is known. Tao, Hexagon 2612.06884, treats packet transfer in an expanding laboratory.
+- **What we add:** We found no earlier example comparing these two integrated energy budgets for a boosted output mode with fixed laboratory support and a uniformly Lipschitz family of scaled matter currents.
+- **What we searched:** 28 December 2026. See d148/COMPARISON-SEARCH.md plus both searches in d144 and d148.
+- **Weak point:** Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts.
+- **Paper:** Corollary of the two estimates. Revisit if both mechanisms can be treated with the same regulator.
+- **The full record:** [R355](RESULTS.md#r355)
+- **Working notes:** [explorations/joining-up/d148/COMPARISON.md](explorations/joining-up/d148/COMPARISON.md)
 
 ## What we left out, and why
 
