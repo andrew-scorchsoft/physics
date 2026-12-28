@@ -15,9 +15,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
-- [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
+- [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
 - [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181)
 - [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
@@ -121,7 +121,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
 | Not yet | [D165 · What can a finite set of boundary balls check about gravity inside AdS?](#d165) | Done | How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state? |
 | Not yet | [D166 · Which features of a holographic model can two observers agree on?](#d166) | Done | Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary? |
-| Not yet | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167) | Next | Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision? |
+| Not yet | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](#d167) | Done | Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision? |
 | Not yet | [D168 · Can a small sequential quantum register approach the full Bell rate?](#d168) | Idea | For n Bell pairs and a one-pass m-qubit detector with collective Alice, can an explicit family attain a deficit O(n/2^m + log n) from n bits, for correlated questions independent of the devices? |
 | Not yet | [D169 · Can a local field probe implement the bounded one-history test?](#d169) | Idea | For a finite four-dimensional link slab and one smooth real profile, can a local interaction of bounded energy realise the required cosine effects with error below the certificate gap and a causal readout? |
 | Not yet | [D170 · Can two stable collisionless halos hide the same optical difference?](#d170) | Done | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
@@ -131,6 +131,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D174 · When do interactions reveal a compact direction?](#d174) | Idea | How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings? |
 | Not yet | [D175 · How much interference can an observer see while a measurement record survives?](#d175) | Done | Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared? |
 | Not yet | [D176 · Does the trace-distance wave and particle circle hold in four and five paths?](#d176) | Done | Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension? |
+| Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
 | Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
@@ -1714,17 +1715,18 @@ Can restricted probes distinguish state labels, compact dimensions and bulk reco
 <a id="d167"></a>
 ### D167 · Can two ordinary readings alone reveal the weak duration contrast?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?
 
 - **Why it matters:** A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan.
 - **First step:** Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator.
 - **What would kill it:** A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain.
+- **How it ended:** R402 and R403. Two ordinary scalar poses suffice, even after thresholding. Their regions of influence overlap away from the centre of the pulse. The resulting gain is negligible for this geometry at the stated read noise and finite budgets.
 - **Grows from:** [R375](RESULTS.md#r375), [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
 - **What we saw:** The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown.
-- **Closest published work:** Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast. Searched: 28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found.
-- **Working notes:** [explorations/detector-threshold/SIGN163.md](explorations/detector-threshold/SIGN163.md)
+- **Closest published work:** Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR167.md and FINAL167.md.
+- **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
 
 <a id="d168"></a>
 ### D168 · Can a small sequential quantum register approach the full Bell rate?
@@ -1863,6 +1865,21 @@ Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for
 - **What we saw:** The same off-diagonal trace distance occurs in D175. Sun et al. explicitly leave d=4 and d=5 open after their d=6 violation.
 - **Closest published work:** Sun et al. 2609.24074 Theorems 3–5, section IV, checked 28 December 2026. Searched: 28 December 2026. Registry and source check. Dedicated second screen before proof in record-survival/FINAL-PRIOR.md.
 - **Working notes:** [explorations/record-survival](explorations/record-survival)
+
+<a id="d177"></a>
+### D177 · Can two overlapping wave measurements give a usable advantage?
+
+**Not scored yet · Next**
+
+For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?
+
+- **Why it matters:** Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan.
+- **First step:** Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound.
+- **What would kill it:** Reject covariance at a single field, thresholds chosen on the evaluation draws or a nonzero derivative without a controlled finite-amplitude comparison. Check the total variation ceiling from NOISE167 before simulation.
+- **Grows from:** [R375](RESULTS.md#r375), [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
+- **What we saw:** At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent.
+- **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found.
+- **Working notes:** [explorations/detector-threshold/NOISE167.md](explorations/detector-threshold/NOISE167.md)
 
 <a id="d179"></a>
 ### D179 · How large is the leading mass ambiguity at a fixed aperture?
