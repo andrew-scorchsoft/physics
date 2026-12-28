@@ -2111,7 +2111,7 @@ searched = "28 December 2026. See laws/prior.md and mixtures.md. A follow-up sea
 [[direction]]
 id = "D141"
 title = "Can fine spatial structure save a quadratic field receiver?"
-status = "idea"
+status = "active"
 question = "With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?"
 why = "This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction."
 first = "Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances."
@@ -2125,7 +2125,7 @@ searched = "28 December 2026. See d117/EXTRA-SEARCH.md on fast controls, homogen
 [[direction]]
 id = "D140"
 title = "What does it cost to supply a commuting control inside one small detector cell?"
-status = "idea"
+status = "active"
 question = "Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport?"
 why = "The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells."
 first = "Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling."
