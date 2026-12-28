@@ -2,6 +2,8 @@
 
 28 December 2026. This checks everything in [referee-2/PROOF.md](../referee-2/PROOF.md) that its author added to the blind proof. One AI agent, who was told the claims. No specialist has checked this.
 
+> **Citation corrected on 28 December 2026.** For links in two dimensions, cite Jin, Kwan and Lichev, [2501.12373](https://arxiv.org/abs/2501.12373), Theorem 1.1, which proves the one-direction case with a sharper bound. Section 3 has since been [checked](../referee-6/REPORT.md) and [widened](../referee-6/PROOF.md).
+
 ## Verdict
 
 **The additions hold. PROVED, with small repairs.** I tried to break each step and couldn't. One extension (fermions) claims more than its proof gives. The other repairs are to wording, and one hypothesis is slightly too narrow.

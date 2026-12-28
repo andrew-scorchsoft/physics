@@ -40,4 +40,4 @@ Written down on 27 December 2026, before any check.
 | [Referee for "almost all points"](referee-6/REPORT.md) | Yes. **It holds,** after one small gap was filled. The referee also has [a shorter proof](referee-6/PROOF.md) that covers every rule in three or more dimensions. [Another referee](referee-7/REPORT.md) checked it: it's complete, and three small repairs are listed there |
 | [Is there one state that keeps every smooth average quiet?](quiet-vacuum/REPORT.md) If not, the usual four-dimensional rule is in trouble whatever the state | Yes |
 | [How big is it in our real universe?](real-universe/REPORT.md) | Yes |
-| [Third search](PRIOR-WORK-3.md), for the newest results | Yes |
+| [Third search](PRIOR-WORK-3.md), for the newest results | Yes. **No earlier example** of the noise in smooth averages at fixed size, or of "almost all points" in three or more dimensions. The "mended" state is known (Chmielowski 1994), and so is a smooth-space version of the clash with the 2018 paper (Mathur's thesis) |

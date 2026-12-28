@@ -2,6 +2,10 @@
 
 *28 December 2026. A fresh agent, told the claim and asked to break it. No specialist has checked this. My own additions, marked "mine", haven't been refereed. It covers [PROOF.md](../de-sitter/PROOF.md) and [REPORT.md](../de-sitter/REPORT.md).*
 
+> **Credits added on 28 December 2026, after [the third search](../PRIOR-WORK-3.md).**
+> - **The "mended" state is KNOWN.** It's the purification of W in Chmielowski's sense (1994), quoted and proved in Verch, [funct-an/9609004](https://arxiv.org/abs/funct-an/9609004), eq 2.10. We found nobody who has used it on a web.
+> - **The calculation for a finite slab in smooth space is KNOWN too.** Mathur's thesis, [2308.06727](https://arxiv.org/abs/2308.06727), section 3.3.1, has it, and already calls the 2018 result inconsistent. What we add is the proof on webs.
+
 ## Verdict
 
 **I couldn't break any of the four theorems.** Each needs small repairs, and none changes a statement by much. The 2018 paper is quoted correctly, but the comparison needs four changes.
