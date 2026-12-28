@@ -1,5 +1,7 @@
 # Can falling into a black hole look like cosmic expansion?
 
+**[Short pulses and the cost of measuring trapping](tests/README.md)** · Gravity 34 and Gravity 31 supplement
+
 **[Plain-language guide](observers/START-HERE.md)** · [Final absorption, falling particles and causal order](observers/README.md) · [Fixed-energy and fixed-matter results](follow-up/README.md)
 
 **D60, D63, D64, D70, D74–D76 and D79 · 27 December 2026 · Classical gravity and an ideal quantum probe**
