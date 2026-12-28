@@ -2775,7 +2775,7 @@ verdict = "PROVED in the model. The constants are impractical. Two individual sc
 [[direction]]
 id = "D167"
 title = "Can two ordinary readings alone reveal the weak duration contrast?"
-status = "next"
+status = "active"
 question = "Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?"
 why = "A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan."
 first = "Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator."
