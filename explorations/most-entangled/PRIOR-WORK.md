@@ -8,7 +8,7 @@
 
 | Claim | Verdict | What is left |
 | --- | --- | --- |
-| **1. Gravitons: Q = K for metric data, Q > K for momentum data, so the vacuum isn't a maximum at fixed volume** | **PARTLY** | The exact result for every l, the match with K, and the quantum conclusion. We found no earlier example of those |
+| **1. Gravitons: Q = K for metric data, Q > K for momentum data, so the vacuum isn't a maximum at fixed volume** | **PARTLY** | The exact result for every l, the match with K, and the quantum conclusion. We found no earlier example of those *at the time*. **Corrected 28 December 2026:** Iizumi has K for a flat ball and the mismatch at fixed volume, so both are KNOWN. See [the second pass](PRIOR-WORK-V4.md#second-pass-finishing-the-search). The states that raise the entropy still weren't found |
 | **2. The scalar: Q = K − (π/R)∫u²** | **KNOWN** | At most, one sentence putting two published facts together |
 | **3. No maximum-entropy state on an ordinary slice** | **We found no earlier example** on an ordinary slice. The light-cone version for a massless scalar is **KNOWN** | The slice result, for gravitons and the minimally coupled scalar |
 | **4. Something better than volume to hold fixed** | **PARTLY** | We found nobody with one quantity that works for matter and gravitational waves alike. The question is asked in print |

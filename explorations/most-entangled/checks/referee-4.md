@@ -10,7 +10,7 @@
 2. **Half of step 3 was asserted, not shown.** The claim that the edge is also stationary along the other null direction is true. It needed a proof, and there's one below (new).
 3. **The step 4 relation had been checked only for odd waves in flat space.** It's now derived for both parities and any Λ_c (new).
 4. **For Λ_c < 0, "vacuum" can't mean the usual global anti-de Sitter vacuum.** E = −4GK is still true there as an identity between quadratic forms. But K is the modular Hamiltonian of a different state (section 4).
-5. **1908.01800 doesn't contain K.** It reduces gravitons in a sphere to scalar modes, which we need. It never writes down the modular Hamiltonian. That takes a separate argument, given below.
+5. **1908.01800 doesn't contain K.** It reduces gravitons in a sphere to scalar modes, which we need. It never writes down the modular Hamiltonian. That takes a separate argument, given below. *[Added later, 28 December 2026: for flat space, Iizumi already has K. See [PRIOR-WORK-V4](../PRIOR-WORK-V4.md#second-pass-finishing-the-search).]*
 6. **Step 5 now has a two-line hand proof for all functions** (new). The computer algebra isn't needed any more.
 
 | Question | Ruling |
