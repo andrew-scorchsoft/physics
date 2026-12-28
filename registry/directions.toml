@@ -2633,7 +2633,7 @@ verdict = "PARTIAL. Restricted observations hide real differences. The tested me
 helps = [{ id = "Q0596", how = "narrows", why = "Homologous observations and a scale-covariant decoder alone cannot produce a fixed acceleration." }]
 
 [[direction]]
-id = "D168"
+id = "D170"
 title = "Can two stable collisionless halos hide the same optical difference?"
 status = "idea"
 question = "Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability?"
@@ -2647,7 +2647,7 @@ searched = "28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium
 notes = "explorations/galactic-inference/OPTICS.md"
 
 [[direction]]
-id = "D169"
+id = "D171"
 title = "How far can refitting inclination after beam smoothing move the outer speed?"
 status = "idea"
 question = "Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy?"

@@ -115,8 +115,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
 | Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Next | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
 | Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
-| Not yet | [D168 · Can two stable collisionless halos hide the same optical difference?](#d168) | Idea | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
-| Not yet | [D169 · How far can refitting inclination after beam smoothing move the outer speed?](#d169) | Idea | Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy? |
+| Not yet | [D170 · Can two stable collisionless halos hide the same optical difference?](#d170) | Idea | Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability? |
+| Not yet | [D171 · How far can refitting inclination after beam smoothing move the outer speed?](#d171) | Idea | Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1656,8 +1656,8 @@ Which mass bounds survive finite radial coverage of rotation and lensing, and ca
 - **Published problems it would move:** [Q0596 · Why does the strange acceleration in galaxies match the expansion of the universe?](explorations/open-problems/areas/dark-matter.md#q0596) (narrow it: Homologous observations and a scale-covariant decoder alone cannot produce a fixed acceleration.)
 - **Working notes:** [explorations/galactic-inference](explorations/galactic-inference)
 
-<a id="d168"></a>
-### D168 · Can two stable collisionless halos hide the same optical difference?
+<a id="d170"></a>
+### D170 · Can two stable collisionless halos hide the same optical difference?
 
 **Not scored yet · Idea**
 
@@ -1671,8 +1671,8 @@ Can two non-negative, smooth distribution functions in the same massive Einstein
 - **Closest published work:** Einstein clusters and static inverse problems in PRIOR-STRESS.md. The scalar tomography kernel alone supplies no particle distribution. Searched: 28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See SEARCH.md. Refresh the kinetic search before work.
 - **Working notes:** [explorations/galactic-inference/OPTICS.md](explorations/galactic-inference/OPTICS.md)
 
-<a id="d169"></a>
-### D169 · How far can refitting inclination after beam smoothing move the outer speed?
+<a id="d171"></a>
+### D171 · How far can refitting inclination after beam smoothing move the outer speed?
 
 **Not scored yet · Idea**
 

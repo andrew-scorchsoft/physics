@@ -4287,7 +4287,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Realise the known interior tomography kernel as a small change in radial geometry. Alternating minors give indistinguishable examples. OPTICS-REVIEW.md uses a separate Rolle argument. NUMERICS.md checks cancellation and energy inequalities.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Exact profiles, untrapped single branch, known calibration and pointwise mass queries. No common constitutive law or collective stability proof. The missing tail can have arbitrarily many sign changes.
-- **Used in:** [D168](DIRECTIONS.md#d168)
+- **Used in:** [D170](DIRECTIONS.md#d170)
 - **Source:** [notes](explorations/galactic-inference/OPTICS.md)
 
 <a id="r389"></a>
@@ -4298,7 +4298,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Integrate the tail kernel, expand in squared optical radius and interpolate. F-REVIEW.md redoes the estimate and gives a persistent small signal under bounded errors.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The common inner angular record and lapse are exact. No general optimal noisy inversion rate or computational separation.
-- **Used in:** [D168](DIRECTIONS.md#d168)
+- **Used in:** [D170](DIRECTIONS.md#d170)
 - **Source:** [notes](explorations/galactic-inference/BUDGET.md)
 
 <a id="r390"></a>
@@ -4309,7 +4309,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** P19 was pushed before the new row test. A positive average cannot exceed the fastest permitted input. Separate parsing, optimisation and a rational recount agree.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** R50 and the literature already showed the excess. This only tests discrete mixing of a fixed baryonic model, with no confidence-level interpretation. No raw cube or inclination refit.
-- **Used in:** [D169](DIRECTIONS.md#d169)
+- **Used in:** [D171](DIRECTIONS.md#d171)
 - **Source:** [notes](explorations/galactic-inference/SPARC.md)
 
 <a id="r391"></a>

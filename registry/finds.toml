@@ -2992,7 +2992,7 @@ paper_note = "A short geometric estimate. It lacks a self-consistent stress law.
 notes = "explorations/gravity-from-information/foundations/README.md"
 
 [[find]]
-id = "N207"
+id = "N211"
 title = "How much positive radial pressure can an isolated exterior support?"
 size = "useful"
 results = ["R386"]
@@ -3006,7 +3006,7 @@ paper_note = "Check for equivalence with older comparison principles and test fi
 notes = "explorations/galactic-inference/EXTERIOR.md"
 
 [[find]]
-id = "N208"
+id = "N212"
 title = "How many local mass readings compensate for missing light deflections?"
 size = "small"
 results = ["R388", "R389"]

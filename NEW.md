@@ -161,7 +161,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N189](#n189) | What a fully controlled thermal probe can still miss | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N190](#n190) | The sharp price of hiding radial scalar pressure in unstable modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N192](#n192) | Different trapping behind the same growing event horizon | 🔗 Conditional | 🔎 Full search | Maybe a paper |
-| [N207](#n207) | How much positive radial pressure can an isolated exterior support? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N211](#n211) | How much positive radial pressure can an isolated exterior support? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -228,7 +228,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N191](#n191) | Exactly how many phase comparisons suffice even for degenerate tables | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N193](#n193) | The least integrated null curvature deficit for a concealed clock change | 🔗 Conditional | 🔎 Full search | Too small for a paper |
-| [N208](#n208) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -2958,8 +2958,8 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R349](RESULTS.md#r349)
 - **Working notes:** [explorations/gravity-from-information/foundations/README.md](explorations/gravity-from-information/foundations/README.md)
 
-<a id="n207"></a>
-### N207 · How much positive radial pressure can an isolated exterior support?
+<a id="n211"></a>
+### N211 · How much positive radial pressure can an isolated exterior support?
 
 🔗 Conditional · 🔎 Full search · Maybe a paper
 
@@ -2972,8 +2972,8 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R386](RESULTS.md#r386)
 - **Working notes:** [explorations/galactic-inference/EXTERIOR.md](explorations/galactic-inference/EXTERIOR.md)
 
-<a id="n208"></a>
-### N208 · How many local mass readings compensate for missing light deflections?
+<a id="n212"></a>
+### N212 · How many local mass readings compensate for missing light deflections?
 
 🔗 Conditional · 🔎 Full search · Maybe a paper
 

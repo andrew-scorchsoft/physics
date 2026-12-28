@@ -215,8 +215,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
 | [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
 | [D163 · Can shared readings escape the fourth-power cost?](DIRECTIONS.md#d163) 🌱 Ours | Not linked to one yet |
-| [D168 · Can two stable collisionless halos hide the same optical difference?](DIRECTIONS.md#d168) 🌱 Ours | Not linked to one yet |
-| [D169 · How far can refitting inclination after beam smoothing move the outer speed?](DIRECTIONS.md#d169) 🌱 Ours | Not linked to one yet |
+| [D170 · Can two stable collisionless halos hide the same optical difference?](DIRECTIONS.md#d170) 🌱 Ours | Not linked to one yet |
+| [D171 · How far can refitting inclination after beam smoothing move the outer speed?](DIRECTIONS.md#d171) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
