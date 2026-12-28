@@ -458,25 +458,25 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 - **Builds on:** [F01](PAPERS.md#f01)
 - **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
-- **Questions it raised:** [D23](DIRECTIONS.md#d23)
+- **Questions it raised:** [D23](DIRECTIONS.md#d23), [D129](DIRECTIONS.md#d129)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
 
 <a id="g21"></a>
 ## G21 · When a wave survives on a random spacetime
 
-🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
 
-For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A digitised 4 by 4 receiver detects high contrast inside the gap. A quarter turn separates two time histories in the first covariance correction. A different pair agrees through this order even in the mixed covariance of two views on one sample. Five variances at one separation recover a fixed profile’s squared duration in the limit. No finite budget works uniformly over smooth profiles.
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three.
 
 **Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
 
 - **Builds on:** [G13](PAPERS.md#g13)
-- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281)
-- **What it leaves open:** Where does the first cube crossing occur? At what higher order can the matched histories separate? At what density does the duration estimate become accurate for a fixed smoothness budget? How do finite rotation gains evolve towards the transition?
-- **Questions it raised:** [D114](DIRECTIONS.md#d114), [D115](DIRECTIONS.md#d115)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281), [R316](RESULTS.md#r316), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
+- **What it leaves open:** Where does the first cube crossing occur? Can the third covariance correction separate the matched histories? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
+- **Questions it raised:** [D133](DIRECTIONS.md#d133), [D134](DIRECTIONS.md#d134)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
-- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs.
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class.
 
 <a id="g23"></a>
 ## G23 · A quiet vacuum or a relativistic average
@@ -605,7 +605,7 @@ Can a Bell test approach a bit of evidence per entangled pair with only a fixed 
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R248](RESULTS.md#r248), [R249](RESULTS.md#r249), [R250](RESULTS.md#r250), [R251](RESULTS.md#r251)
 - **What it leaves open:** Can the deficit be logarithmic, and can the shared cost then match the necessary order n²/log n? D99.
-- **Questions it raised:** [D99](DIRECTIONS.md#d99)
+- **Questions it raised:** [D99](DIRECTIONS.md#d99), [D129](DIRECTIONS.md#d129)
 - **AI used:** OpenAI Codex with independent AI literature searches, derivations and critical reviews
 - **Checks so far:** Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review.
 
@@ -621,7 +621,6 @@ Can adding noisy pairs destroy all the statistical evidence in a Bell experiment
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
 - **What it leaves open:** Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?
-- **Questions it raised:** [D110](DIRECTIONS.md#d110)
 - **AI used:** OpenAI Codex with independent AI search, derivation, numerical tests and critical review
 - **Checks so far:** Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist.
 
@@ -639,3 +638,33 @@ Do relations between the successors of a marked point reveal whether a second li
 - **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
+
+<a id="f05"></a>
+## F05 · How precisely must one count to see a Bell violation?
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-05/counter.pdf) · [Source and files](papers/foundations/foundations-05)
+
+One lab sees a single noisy count from many perfect Bell pairs. Can the other lab rescue the signal by measuring its halves jointly?
+
+**Verdict:** A fixed CHSH gap survives count uncertainty at a small multiple of the fourth root of the pair count. Faster growing noise hides all evidence. With independent blocks of bounded size, any diverging count noise suffices. Ideal operations and one Gaussian counter. No specialist review.
+
+- **Builds on:** [F04](PAPERS.md#f04)
+- **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
+- **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
+- **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
+- **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
+
+<a id="f06"></a>
+## F06 · How much of a Bell experiment must be measured together?
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-06/joint.pdf) · [Source and files](papers/foundations/foundations-06)
+
+One lab sees a single noisy count from many perfect Bell pairs. If the other lab can only measure blocks of qubits jointly, how big must the blocks be?
+
+**Verdict:** At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review.
+
+- **Builds on:** [F05](PAPERS.md#f05)
+- **Results:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **What it leaves open:** Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?
+- **AI used:** Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees
+- **Checks so far:** Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant.

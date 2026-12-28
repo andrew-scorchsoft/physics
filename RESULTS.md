@@ -294,6 +294,19 @@ None of this says whether a result matters, or whether specialists already know 
 | [R261](#r261) | In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/detproof.md) |
 | [R262](#r262) | Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | ✅ Proved | 👀 Read only | [G31](PAPERS.md#g31) |
 | [R263](#r263) | For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/signed.md) |
+| [R288](#r288) | On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
+| [R289](#r289) | If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
+| [R290](#r290) | If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | ✅ Proved | 👀 Read only | [F05](PAPERS.md#f05) |
+| [R291](#r291) | At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/counts/BLIND.md) |
+| [R296](#r296) | On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | ✅ Proved | ✍️ Worked out again | [F06](PAPERS.md#f06) |
+| [R297](#r297) | For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | ✅ Proved | ✍️ Worked out again | [F06](PAPERS.md#f06) |
+| [R298](#r298) | If each of n Bell pairs is depolarised with probability p, an observer reading only one total count, even a perfect one, gives at most √3/(p√n) bits of evidence against every local model, whatever the partner measures. So such an observer tolerates at most of order √n bad pairs. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
+| [R299](#r299) | For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
+| [R300](#r300) | Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals. | ❌ False |  | [notes](explorations/bell-settings/observers/GENERAL.md) |
+| [R301](#r301) | For n copies of any bipartite state, fixed questions and vanishing mean commutators, a Bell signal survives count noise up to order n^(1/4) exactly when two of Alice's questions are mirrored (Bob can predict each with certainty) and fail to commute. Otherwise every diverging noise removes all evidence, through local hidden state models. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/GENERAL.md) |
+| [R302](#r302) | For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/CRITICAL.md) |
+| [R303](#r303) | Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
+| [R304](#r304) | With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard. | 🔗 Conditional |  | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
 | [R255](#r255) | At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R256](#r256) | After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R257](#r257) | For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
@@ -303,6 +316,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R279](#r279) | For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R280](#r280) | At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R281](#r281) | At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R316](#r316) | For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R317](#r317) | The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R318](#r318) | With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -3076,6 +3092,138 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [D109](DIRECTIONS.md#d109)
 - **Source:** [notes](explorations/horizon-information/observers/signed.md)
 
+<a id="r288"></a>
+### R288 · ✅ Proved
+
+**On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob.**
+
+- **Why:** One spin-coherent measurement supplies a common classical variable. Its simulated component differs from the sharp component by mean square j/3 in sector j, and the mean total spin is at most √(3n)/2.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Noise is added once to the count. This does not model faulty gates or a noisy source.
+- **Used in:** [D122](DIRECTIONS.md#d122)
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r289"></a>
+### R289 · ✅ Proved
+
+**If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit.**
+
+- **Why:** Unbalanced rotations wash out under the normalised trace. Balanced rotations retain a fourth-order term. A cubic response uses three controlled selections of the band reflections.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A sufficient constant only. Assumes ideal gates, clean workspace and joint control on Bob’s side.
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r290"></a>
+### R290 · ✅ Proved
+
+**If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n.**
+
+- **Why:** Condition on block spins, couple conditional spin means and residual fluctuations to a common Gaussian vector, then compare shifted detector laws.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
+- **Used in:** [D120](DIRECTIONS.md#d120), [D122](DIRECTIONS.md#d122)
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r291"></a>
+### R291 · ✅ Proved
+
+**At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats.**
+
+- **Why:** Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c.
+- **Source:** [notes](explorations/bell-settings/counts/BLIND.md)
+
+<a id="r296"></a>
+### R296 · ✅ Proved
+
+**On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs.**
+
+- **Why:** A gentle look at each block's direction, then partial time reversal of chosen blocks so their spins nearly cancel. Two nearly opposite spins form a rotor whose difference vector can be read jointly. A blind derivation by another route reached the same conclusion for product blocks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Constants not evaluated. Needs noise of at least order n^(1/6): at almost zero noise, blocks of two qubits violate CHSH using parity. The rotor identity and the partial transpose step are known. No specialist review.
+- **Used in:** [D127](DIRECTIONS.md#d127), [D128](DIRECTIONS.md#d128), [D129](DIRECTIONS.md#d129)
+- **Source:** [F06](PAPERS.md#f06)
+
+<a id="r297"></a>
+### R297 · ✅ Proved
+
+**For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward.**
+
+- **Why:** Filter the other blocks on a small middle component, read their two counts gently, then run the F05 collective witness on one block with known phase shifts.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Asymptotic only, and convergence is extremely slow: the explicit protocol stays below 2 at 25,600 qubits per block. Each extra block costs about a factor of ten in tolerable noise. Two halves at c=0.05 give only about 2.014 in the limit model.
+- **Used in:** [D127](DIRECTIONS.md#d127)
+- **Source:** [F06](PAPERS.md#f06)
+
+<a id="r298"></a>
+### R298 · ✅ Proved
+
+**If each of n Bell pairs is depolarised with probability p, an observer reading only one total count, even a perfect one, gives at most √3/(p√n) bits of evidence against every local model, whatever the partner measures. So such an observer tolerates at most of order √n bad pairs.**
+
+- **Why:** Give Bob the list of failed pairs. Each perfect Alice qubit then passes through a channel that adds a fair binomial count, which carries at most 1/(M+1) bits per qubit.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Covers independent pairs and unital noise only. The scale is an order of growth: tests found so far work up to about 150–200 bad pairs per million. Collectively entangled sources may behave differently (Gallego and Dakić).
+- **Source:** [notes](explorations/bell-settings/observers/ERRORS.md)
+
+<a id="r299"></a>
+### R299 · ✅ Proved
+
+**For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter.**
+
+- **Why:** A gentle measurement of the cleaner count rotates the other only slightly. Parity on a clean axis anticommutes with the sign of the other count.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The converse joins two regimes by compactness, so its constant is not explicit. The parity test needs a perfect counter.
+- **Source:** [notes](explorations/bell-settings/observers/ERRORS.md)
+
+<a id="r300"></a>
+### R300 · ❌ False
+
+**Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals.**
+
+- **Why:** Counts along x and z on partially entangled pairs have a commutator of typical size √n/2, yet any growing noise removes the evidence: K ≤ (1−r)/(4r²s² ln 2). The correct criterion is R301.
+- **Source:** [notes](explorations/bell-settings/observers/GENERAL.md)
+
+<a id="r301"></a>
+### R301 · ✅ Proved
+
+**For n copies of any bipartite state, fixed questions and vanishing mean commutators, a Bell signal survives count noise up to order n^(1/4) exactly when two of Alice's questions are mirrored (Bob can predict each with certainty) and fail to commute. Otherwise every diverging noise removes all evidence, through local hidden state models.**
+
+- **Why:** Measuring an unmirrored total kicks a conjugate collective observable whose record sits in Alice's system or its environment, so its fine detail is blurred for free up to noise of order √n.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Asymptotic, for growth rates only. Mirrored observables are known as twin observables, and the one-party classical limit is Kuperberg's. Isotropic noise on each pair removes the window, but known Pauli errors do not.
+- **Source:** [notes](explorations/bell-settings/observers/GENERAL.md)
+
+<a id="r302"></a>
+### R302 · ✅ Proved
+
+**For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c.**
+
+- **Why:** In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors. Both numerical ends are computer-assisted proofs with every rounding error bounded, recomputed by a second referee with its own code and ball arithmetic.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved.
+- **Used in:** [D126](DIRECTIONS.md#d126)
+- **Source:** [notes](explorations/bell-settings/observers/CRITICAL.md)
+
+<a id="r303"></a>
+### R303 · ✅ Proved
+
+**Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model.**
+
+- **Why:** A product game lemma bounds the k-block local value with any error shift by C_b^k 2^(−m), so a product of brute-force block likelihoods is a valid test martingale.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The final constant has no non-vacuous numerical test. The deficit is about 0.13 bits per pair at b = 20.
+- **Source:** [notes](explorations/bell-settings/scoring/EFFICIENT.md)
+
+<a id="r304"></a>
+### R304 · 🔗 Conditional
+
+**With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard.**
+
+- **Why:** A referee keeping f bits distinguishes LPN samples from uniform with advantage about f/n.
+- **Weak point:** Assumes LPN hardness and no trapdoor. A trapdoor sampler would give public-key encryption from constant-noise LPN.
+- **Source:** [notes](explorations/bell-settings/scoring/EFFICIENT.md)
+
 <a id="r255"></a>
 ### R255 · 🔢 Numerical
 
@@ -3170,4 +3318,37 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The profiles depend on the budget. The gap must contain the four intervals. There is no common derivative bound. The two specified alternatives concern the order and window readings. With all coordinates the worst case argument uses mixtures.
 - **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r316"></a>
+### R316 · ✅ Proved
+
+**For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277.**
+
+- **Why:** Order the steps by independent uniform labels. Through the second inverse power every connected term has at most three field factors. The sixth offset powers differ, but the odd pulse cancels their coefficient. Separate readers checked repeated indices, changes within a step and the integrated remainder.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the earlier G21 estimates, with the same margins, polynomial, fixed gains and separations. Does not show a nonzero term at the third inverse power or equality of full laws.
+- **Used in:** [D133](DIRECTIONS.md#d133)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r317"></a>
+### R317 · ✅ Proved
+
+**The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor.**
+
+- **Why:** A weighted Fourier estimate on the average over the causal diamond controls the changes within a step. The endpoint and permutation bounds use fixed windows. The review checks the derivative budget and the extension by mollification.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on G21. This derivative count suffices and may be excessive. The constant and onset remain unknown.
+- **Used in:** [D134](DIRECTIONS.md#d134)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r318"></a>
+### R318 · ✅ Proved
+
+**With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice.**
+
+- **Why:** Two linear combinations of bounded paired cosines cancel the same noise factor in their population ratio. Finite outer grids and labelled Poisson integrals certify strict margins. Separate checks verified closure, sampling, rounding and individual derivative bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** R317 ensures termination. Independent pairs and common independent additive noise up to offsets, with a known variance ceiling. No tractable onset computed. Fixed digitisation and unknown changes in the noise law are outside the proof.
+- **Used in:** [D134](DIRECTIONS.md#d134)
 - **Source:** [G21](PAPERS.md#g21)

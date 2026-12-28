@@ -192,15 +192,18 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
-| [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](DIRECTIONS.md#d110) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
 | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](DIRECTIONS.md#d117) 🌱 Ours | Not linked to one yet |
 | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](DIRECTIONS.md#d118) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
-| [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](DIRECTIONS.md#d114) 🌱 Ours | Not linked to one yet |
-| [D115 · How fine must the sampling be for a bounded family of time profiles?](DIRECTIONS.md#d115) 🌱 Ours | Not linked to one yet |
+| [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
+| [D127 · What fraction of the pairs must Bob join at a given count noise?](DIRECTIONS.md#d127) 🌱 Ours | Not linked to one yet |
+| [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](DIRECTIONS.md#d128) 🌱 Ours | Not linked to one yet |
+| [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](DIRECTIONS.md#d129) 🌱 Ours | Not linked to one yet |
+| [D133 · Do four pulse factors break the matched-history ambiguity?](DIRECTIONS.md#d133) 🌱 Ours | Not linked to one yet |
+| [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

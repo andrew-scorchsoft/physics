@@ -19,13 +19,14 @@ for n in ("papers", "results", "claims", "directions"):
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
-import finds; bad += finds.problems()
+import finds, readiness; bad += finds.problems() + readiness.problems()
 for f in files:
     rel = f.relative_to(ROOT)
     if f.stat().st_size > LIMIT: bad.append(f"{rel}: over {LIMIT:,} bytes")
     if f.suffix not in {".md", ".py", ".tex", ".txt", ".toml", ".csv", ".json", ".yml", ".cff", ".ini", ".dat"}: continue
     t = f.read_text(errors="replace")
-    for m in re.findall(r"(?<![\w.])[\w.+-]+@[\w-]+\.(?:com|org|net|edu|ac\.uk|co\.uk|uk|de)\b", t): bad.append(f"{rel}: email address {m}")
+    for m in re.findall(r"(?<![\w.])[\w.+-]+@[\w-]+\.(?:com|org|net|edu|ac\.uk|co\.uk|uk|de)\b", t):
+        if m != "andrew.research@lee-ward.com": bad.append(f"{rel}: email address {m}")  # Andrew's public contact address, the only one allowed
     if re.search(r"^(<{7}|>{7}) ", t, re.M): bad.append(f"{rel}: unfinished merge")
     if f.name != "check.py":
         for m in set(re.findall(r"/home/user/|/root/|/tmp/claude", t)): bad.append(f"{rel}: private path {m}")

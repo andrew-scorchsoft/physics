@@ -123,11 +123,17 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N161](#n161) | A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
+| [N166](#n166) | Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs | ✅ Proved | 🔎 Full search | In [F06](PAPERS.md#f06) |
+| [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N142](#n142) | Eight active pixels can carry a directional signal from the gap | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N143](#n143) | Which features of an interior change can a second view recover? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N155](#n155) | The ambiguity survives joint readings of the same spacetime | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N156](#n156) | A duration measurement at one separation and its sampling cost | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N157](#n157) | A change of duration that can preserve every order reading | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N175](#n175) | A wave covariance that misses two separate histories through the second correction | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -179,6 +185,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N162](#n162) | Independent measurements on small blocks cannot rescue a noisy counter | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
+| [N169](#n169) | Two-setting Bell tests through a noisy counter have a finite critical constant | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N170](#n170) | Blocking the noisy Pauli test makes its evidence efficiently computable | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -186,6 +195,8 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
+| **How much of a Bell experiment must be measured together?** | [N166](#n166) | Settles the order of the block size Bob needs behind a coarse counter, with a matching construction and circuit-depth corollaries. | Draft as Foundations 06, then a fresh referee for the paper text, which changed after the proofs were checked. |
+| **When does a noisy total stay quantum?** | [N167](#n167), [N168](#n168), [N169](#n169) | Three linked thresholds for coarse observers: faulty pairs, mirrored observables and a finite critical constant. | Credit Broidioi, Momont and Verbeure §3 for the scale-invariant fluctuation algebra and Kuperberg for the one-party limit. Open Momont, Verbeure and Zagrebnov 1997 and Verbeure's 2011 chapter 6. Referee the late additions. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -2195,6 +2206,100 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R263](RESULTS.md#r263)
 - **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
 
+<a id="n161"></a>
+### N161 · A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement
+
+✅ Proved · 🔎 Full search · In [F05](PAPERS.md#f05)
+
+- **Who could use it:** Designers of many-pair Bell tests can distinguish the count resolution needed for a signal from the precision needed to resolve individual qubits.
+- **Closest earlier work:** Roditi 2611.07776 uses perpendicular periodic bins for collective spins. Barchielli and Gregoratti 1912.09758 give a spin measurement kernel. Bartlett and Wiseman quant-ph/0303140 decompose the same pair source.
+- **What we add:** Uniform noisy full-record bounds and an unfiltered construction matching the power across the independent Bell-pair ensemble. We found no earlier example in the sources searched.
+- **What we searched:** 27 December 2026. See bell-settings/counts/FINAL-SEARCH.md and both pre-proof reviews, including spin measurements, counting noise, macroscopic locality and periodic binning.
+- **Paper:** The variance-adjusted comparison and a second witness are in the accompanying notes.
+- **The full record:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R291](RESULTS.md#r291)
+- **Working notes:** [explorations/bell-settings/counts](explorations/bell-settings/counts)
+
+<a id="n162"></a>
+### N162 · Independent measurements on small blocks cannot rescue a noisy counter
+
+✅ Proved · 🔎 Full search · In [F05](PAPERS.md#f05)
+
+- **Who could use it:** Bell experiment designers can exclude a restricted readout architecture even when all its raw results are available.
+- **Closest earlier work:** Navascués and Wunderlich 0907.0372 give a limiting classical field. Fang et al. 2610.35354 give the transport estimate.
+- **What we add:** A common simulation with full outcomes on one side and a question-dependent partition. We found no earlier example of this block requirement.
+- **What we searched:** 27 December 2026. See bell-settings/counts/FINAL-SEARCH.md on one-sided approaches, block measurement and Gaussian approximations.
+- **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
+- **Paper:** The main fourth-root bounds do not depend on the recent transport preprint.
+- **The full record:** [R290](RESULTS.md#r290)
+- **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
+
+<a id="n166"></a>
+### N166 · Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs
+
+✅ Proved · 🔎 Full search · In [F06](PAPERS.md#f06)
+
+- **Who could use it:** Designers of many-pair Bell tests with collective readout learn that small quantum processors joined only by classical links cannot see the signal, while a fixed fraction measured jointly can.
+- **Closest earlier work:** Becker, Datta, Lami and Rouzé 1912.06129 Lemma 16 and Miao 2611.14295 Theorem 2 use partial transposes for other tasks. Jiang (Zenodo 25137730) bounds measurement entanglement depth as a fraction for a work meter. Subag et al. 1210.6023 give the rotor identity.
+- **What we add:** We found no earlier example of a block-size requirement linear in n for a Bell test, of the single local model for PPT blocks, or of the matching construction.
+- **What we searched:** 27 December 2026. observers/PRIOR.md and observers/FINAL-SEARCH.md: arXiv including November–December 2026, web, Zenodo and GitHub; citing works of the closest papers. Coverage is incomplete.
+- **Paper:** Main result of a draft Foundations 06.
+- **The full record:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **Working notes:** [explorations/bell-settings/observers/JOINT.md](explorations/bell-settings/observers/JOINT.md)
+
+<a id="n167"></a>
+### N167 · An observer who only counts tolerates about √n faulty pairs, even with a perfect counter
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Experimenters relying on collective spin or photon counts can see that per-pair source quality, not counting precision, sets the limit, and that one clean axis changes the answer.
+- **Closest earlier work:** Bancal et al. 0810.0942 and Poh et al. 1704.00969 give 1/n tolerance for particular two-sided rules. Patrick and Cabello 2004.13443 and Gallego and Dakić 2104.03988 treat other sources.
+- **What we add:** We found no earlier example of the √3/(p√n) bound for a perfect counter facing an unrestricted partner, or of the product rule for two Pauli axes.
+- **What we searched:** 27 December 2026. observers/PRIOR.md, FINAL-SEARCH.md and PAPER-SEARCH.md. Coverage is incomplete.
+- **Paper:** With N168 and N169 as a paper on noise thresholds for coarse observers.
+- **The full record:** [R298](RESULTS.md#r298), [R299](RESULTS.md#r299)
+- **Working notes:** [explorations/bell-settings/observers/ERRORS.md](explorations/bell-settings/observers/ERRORS.md)
+
+<a id="n168"></a>
+### N168 · Mirrored observables decide whether a noisy total keeps a Bell signal
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum foundations researchers get a sharp, checkable version of the decoherence picture for coarse collective readouts: the n^(1/4) window exists only if no record of two incompatible readings reaches the environment.
+- **Closest earlier work:** Kuperberg math-ph/0202035 Theorem 1 gives the one-party classical limit, close to our Theorem 1 part 1. Broidioi, Momont and Verbeure §3 give the scale-invariant fluctuation algebra behind Theorem 2. Herbut and Damnjanović define twin observables. Goderis, Verbeure and Vets give fluctuation algebras. Gu 2611.05955 has a commuting-record analogue.
+- **What we add:** We found no earlier example of the division or of the free-blurring lemma.
+- **What we searched:** 27–28 December 2026. observers/PAPER-SEARCH.md, PAPER-SEARCH-2.md, REVIEW-GENERAL.md and REVIEW-GENERAL-ERRORS-2.md. Broidioi–Momont–Verbeure §3 has the scale-invariant algebra (credited). Momont–Verbeure–Zagrebnov 1997 and Verbeure 2011 ch. 6 could not be opened; second-hand accounts suggest their hypotheses exclude this case. Coverage is incomplete.
+- **Weak point:** Asymptotic, for growth rates only. Mirrored observables are known as twin observables, and the one-party classical limit is Kuperberg's. Isotropic noise on each pair removes the window, but known Pauli errors do not.
+- **Paper:** Centre of a paper on noise thresholds with N167 and N169.
+- **The full record:** [R301](RESULTS.md#r301)
+- **Working notes:** [explorations/bell-settings/observers/GENERAL.md](explorations/bell-settings/observers/GENERAL.md)
+
+<a id="n169"></a>
+### N169 · Two-setting Bell tests through a noisy counter have a finite critical constant
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Shows concretely that losing every two-setting Bell violation is not the same as the readings becoming compatible.
+- **Closest earlier work:** Binned homodyne CHSH thresholds (Munro; Wenger et al.; García-Patrón et al.) use one fixed Planck constant and chosen states. Carmeli, Heinonen and Toigo give sector incompatibility. Pironio 1402.6914 Theorem 1 gives the finite local-model fact.
+- **What we add:** We found no earlier example of a critical constant with a random central commutator.
+- **What we searched:** 27–28 December 2026. observers/PAPER-SEARCH.md, REVIEW-CRITICAL.md and REVIEW-CRITICAL-2.md. Coverage is incomplete.
+- **Weak point:** Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved.
+- **Paper:** Section of the noise-threshold paper.
+- **The full record:** [R302](RESULTS.md#r302)
+- **Working notes:** [explorations/bell-settings/observers/CRITICAL.md](explorations/bell-settings/observers/CRITICAL.md)
+
+<a id="n170"></a>
+### N170 · Blocking the noisy Pauli test makes its evidence efficiently computable
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Gives a concrete case where evidence exists in the data but costs as much as breaking LPN to compute, and shows that a modest redesign removes the gap.
+- **Closest earlier work:** Bankston 2212.09933 checks exact agreement. Arnon, Brakerski and Vidick 2310.02783 and Gheorghiu and Hoban 2002.12814 study computational entanglement tests.
+- **What we add:** We found no earlier example of either the blocked referee or the LPN bound for this score.
+- **What we searched:** 27 December 2026. scoring/PRIOR.md and scoring/REVIEW.md, short searches only.
+- **Paper:** A short note at most.
+- **The full record:** [R303](RESULTS.md#r303), [R304](RESULTS.md#r304)
+- **Working notes:** [explorations/bell-settings/scoring/EFFICIENT.md](explorations/bell-settings/scoring/EFFICIENT.md)
+
 <a id="n142"></a>
 ### N142 · Eight active pixels can carry a directional signal from the gap
 
@@ -2262,6 +2367,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105.
 - **Who might want to know:** The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent.
 - **The full record:** [R281](RESULTS.md#r281)
+
+<a id="n175"></a>
+### N175 · A wave covariance that misses two separate histories through the second correction
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulator testing whether extra viewing angles reveal a hidden change can rule out a second-order covariance test for this pair.
+- **Closest earlier work:** Prouhet power matching, cumulants of paths and permutation identities are known. R277 left a larger remainder.
+- **What we add:** We found no earlier example of this cancellation through the second inverse power for the signed count inverse, including joint angles on one sample.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, additive observables, coded pulses and the follow-up search.
+- **Weak point:** Conditional on the earlier G21 estimates, with the same margins, polynomial, fixed gains and separations. Does not show a nonzero term at the third inverse power or equality of full laws.
+- **Paper:** Version 11, Section 23, Theorem 16. See REF114 for the separate calculation.
+- **Who might want to know:** Specialist interest in limits of reconstruction. Higher orders are open.
+- **The full record:** [R316](RESULTS.md#r316)
+
+<a id="n176"></a>
+### N176 · A finite duration guarantee for bounded changes in density
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulation designer can specify a class of time profiles and test a finite design without substituting a limiting normal approximation.
+- **Closest earlier work:** Paired characteristic functions, cancellation of common noise and effective compactness have precedents. R281 excludes a guarantee without a common regularity constraint.
+- **What we add:** We found no earlier example combining the uniform count-inverse scan estimate with a terminating single-density test for this duration functional.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for statistical geometry, finite estimation, noise and computation. Follow-up checks covered regularity of the inverse and common noise cancellation.
+- **Paper:** Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115.
+- **Who might want to know:** This is a mathematical feasibility result. No practical density or physical sensitivity is established.
+- **The full record:** [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
 
 ## What we left out, and why
 

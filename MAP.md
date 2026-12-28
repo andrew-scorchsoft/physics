@@ -56,6 +56,8 @@ flowchart TD
     F02["F02<br/>Independent settings"]
     F03["F03<br/>Shared Bell settings"]
     F04["F04<br/>Noisy Pauli tests"]
+    F05["F05<br/>Counting resolution"]
+    F06["F06<br/>Block measurements"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -117,6 +119,8 @@ flowchart TD
   F01 --> F04
   F02 --> F04
   G26 --> G31
+  F04 --> F05
+  F05 --> F06
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -268,6 +272,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R261](RESULTS.md#r261) In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | None | [D107](DIRECTIONS.md#d107) |
 | [R262](RESULTS.md#r262) Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | None | [D108](DIRECTIONS.md#d108) |
 | [R263](RESULTS.md#r263) For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | None | [D109](DIRECTIONS.md#d109) |
+| [R288](RESULTS.md#r288) On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob. | None | [D122](DIRECTIONS.md#d122) |
+| [R290](RESULTS.md#r290) If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | None | [D120](DIRECTIONS.md#d120), [D122](DIRECTIONS.md#d122) |
+| [R296](RESULTS.md#r296) On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | None | [D127](DIRECTIONS.md#d127), [D128](DIRECTIONS.md#d128), [D129](DIRECTIONS.md#d129) |
+| [R297](RESULTS.md#r297) For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | None | [D127](DIRECTIONS.md#d127) |
+| [R302](RESULTS.md#r302) For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | None | [D126](DIRECTIONS.md#d126) |
 | [R255](RESULTS.md#r255) At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | None | [D105](DIRECTIONS.md#d105) |
 | [R256](RESULTS.md#r256) After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | None | [D105](DIRECTIONS.md#d105) |
 | [R257](RESULTS.md#r257) For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | None | [D105](DIRECTIONS.md#d105) |
@@ -276,6 +285,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R278](RESULTS.md#r278) At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy. | None | [D115](DIRECTIONS.md#d115) |
 | [R279](RESULTS.md#r279) For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency. | None | [D115](DIRECTIONS.md#d115) |
 | [R281](RESULTS.md#r281) At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together. | None | [D115](DIRECTIONS.md#d115) |
+| [R316](RESULTS.md#r316) For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | None | [D133](DIRECTIONS.md#d133) |
+| [R317](RESULTS.md#r317) The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | None | [D134](DIRECTIONS.md#d134) |
+| [R318](RESULTS.md#r318) With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | None | [D134](DIRECTIONS.md#d134) |
 
 ## The thread running through it
 

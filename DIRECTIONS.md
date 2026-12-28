@@ -14,6 +14,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
+- [D133 · Do four pulse factors break the matched-history ambiguity?](#d133)
+- [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -62,12 +64,22 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D107 · Can the impulse strength be predicted from the early radiation?](#d107) | Idea | For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge? |
 | Not yet | [D108 · How many events resolve the second expansion?](#d108) | Idea | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
 | Not yet | [D109 · What survives a minimum averaging length?](#d109) | Idea | Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L? |
-| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Idea | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
-| Not yet | [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](#d114) | Active | For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order? |
-| Not yet | [D115 · How fine must the sampling be for a bounded family of time profiles?](#d115) | Active | For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration? |
+| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Done | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
+| Not yet | [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](#d114) | Done | For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order? |
+| Not yet | [D115 · How fine must the sampling be for a bounded family of time profiles?](#d115) | Done | For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration? |
 | Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
 | Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
+| Not yet | [D119 · When do macroscopic counters hide every Bell signal?](#d119) | Done | Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts? |
+| Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Done | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
+| Not yet | [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](#d122) | Done | For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair? |
+| Not yet | [D123 · Does removing heat force every error-corrected machine to grow like its surface?](#d123) | Done | If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape? |
+| Not yet | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](#d126) | Idea | At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows? |
+| Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
+| Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
+| Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
+| Not yet | [D133 · Do four pulse factors break the matched-history ambiguity?](#d133) | Next | Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose? |
+| Not yet | [D134 · Can a simulator afford a certified duration measurement?](#d134) | Next | Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -810,13 +822,14 @@ Does the finite signed focusing test admit an analogue if tests must satisfy ∫
 <a id="d110"></a>
 ### D110 · Can an efficient referee keep the evidence in a noisy Pauli test?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?
 
 - **Why it matters:** It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract.
 - **First step:** Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law.
 - **What would kill it:** A proof in an explicit referee model that all efficient scores lose a positive fraction of the evidence. Slow evaluation of one proposed score alone does not settle it.
+- **How it ended:** R303 and R304. Blocks of log n pairs give an efficient referee at the leading rate. With fully random settings efficient scoring is as hard as LPN.
 - **Grows from:** [F04](PAPERS.md#f04), [R264](RESULTS.md#r264)
 - **What we saw:** The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms.
 - **Closest published work:** Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate. Searched: 27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review.
@@ -825,32 +838,34 @@ For fixed independent phase noise below the F04 threshold, can a referee evaluat
 <a id="d114"></a>
 ### D114 · Can a higher covariance correction distinguish the Figure 7 pair?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?
 
 - **Why it matters:** The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts.
 - **First step:** Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision.
 - **What would kill it:** Reject a formal coefficient if the finite endpoint depths, omitted kernels or conditional moment remainders can be as large. If all tensors reduce to matched powers again, record the cancellation.
+- **How it ended:** R316. The normalised covariance difference is O(X^(-3)) even for two overlapping poses. The unmatched sixth power sum has zero coefficient by pulse parity.
 - **Grows from:** [G21](PAPERS.md#g21), [R277](RESULTS.md#r277)
 - **What we saw:** The first correction only needs a matrix of integrals of gradient primitives. Products of three or four visits could raise the degree in the offsets.
-- **Closest published work:** Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR104.md and PRIOR105.md for angle and higher covariance searches. Refresh on higher conditional expansions before proof.
-- **Working notes:** [explorations/detector-threshold/JOINT104.md](explorations/detector-threshold/JOINT104.md)
+- **Closest published work:** Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, cumulants and the second search.
+- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
 
 <a id="d115"></a>
 ### D115 · How fine must the sampling be for a bounded family of time profiles?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?
 
 - **Why it matters:** The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset.
 - **First step:** Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference.
 - **What would kill it:** Reject bounds that hide dependence on the chosen profile, use a known population divisor, assume a fourth moment for the full inverse without proof or permit denominator errors as large as the energy floor.
+- **How it ended:** R317 and R318. Uniform bias control and a strict finite test yield a terminating design search with a common regularity budget, positive energy floor and independent pairs. BUDGET115 separates the amplitude bound from the high derivative bounds.
 - **Grows from:** [G21](PAPERS.md#g21), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R281](RESULTS.md#r281)
 - **What we saw:** The unknown bias constant in the offset calculation and the finite time transport example leave a gap between pointwise recovery and an implementable guarantee.
-- **Closest published work:** Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR105.md for finite covariance estimation, time regularity and quadratic functionals. Refresh on quantitative Poisson approximation before proof.
-- **Working notes:** [explorations/detector-threshold/LIMIT105.md](explorations/detector-threshold/LIMIT105.md)
+- **Closest published work:** Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for the search and follow-up.
+- **Working notes:** [explorations/detector-threshold/CERT115.md](explorations/detector-threshold/CERT115.md)
 
 <a id="d116"></a>
 ### D116 · What energy distribution does a large bounded detector see in a massive field?
@@ -896,6 +911,160 @@ In the matched cloud model, if m grows as a to a fixed power α between zero and
 - **What we saw:** BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target.
 - **Closest published work:** Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open. Searched: 27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures.
 - **Working notes:** [explorations/joining-up/d101/FINAL-SEARCH.md](explorations/joining-up/d101/FINAL-SEARCH.md)
+
+<a id="d119"></a>
+### D119 · When do macroscopic counters hide every Bell signal?
+
+**Not scored yet · Done**
+
+Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?
+
+- **Why it matters:** Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this.
+- **First step:** Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence.
+- **What would kill it:** A positive limiting witness under growing count uncertainty disproves uniform washing out. Exact counts retaining parity would disprove dilution by aggregation alone.
+- **How it ended:** R288–291 and F05. The fourth root of the pair count is the resolution scale when one arm has a Gaussian-blurred counter and the other is unrestricted. Independent bounded blocks on the other arm lose the signal at any diverging blur.
+- **Grows from:** [F04](PAPERS.md#f04)
+- **What we saw:** F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector.
+- **Closest published work:** Roditi 2611.07776 uses periodic spin bins and a different source. Barchielli and Gregoratti 1912.09758 compare marginal spin measurements. Poh et al. 1704.00969 use parity. Searched: 27 December 2026. Independent searches of macroscopic locality, spin measurements, periodic bins, covariant comparisons and Gaussian approximation. See bell-settings/counts/FINAL-SEARCH.md.
+- **Working notes:** [explorations/bell-settings/counts](explorations/bell-settings/counts)
+
+<a id="d120"></a>
+### D120 · How many qubits must the other laboratory measure together?
+
+**Not scored yet · Done**
+
+In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?
+
+- **Why it matters:** It would turn an observer limit into a resource estimate for collective readout.
+- **First step:** Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds.
+- **What would kill it:** A uniform divergence bound tending to zero for all sublinear blocks, or one explicit sublinear construction with a fixed positive gap.
+- **How it ended:** R296 and R297, in Foundations 06. Blocks must hold a fixed fraction of the pairs at fourth-root noise, and a fixed fraction suffices at small enough noise. Circuit depth corollaries in observers/SHALLOW.md.
+- **Grows from:** [F05](PAPERS.md#f05), [R290](RESULTS.md#r290)
+- **What we saw:** A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n.
+- **Closest published work:** Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts. Searched: 27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality.
+- **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
+
+<a id="d122"></a>
+### D122 · Is there one law for when a limited observer stops seeing quantum behaviour?
+
+**Not scored yet · Done**
+
+For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair?
+
+- **Why it matters:** It would replace separate limits on counting precision, joint control and pair quality by one resource rule, and say what a Bell experiment on many pairs has to pay for.
+- **First step:** Test the rule in the large-n limit, where the readouts act like position and momentum with a random Planck constant. Try to break it with partially entangled pairs, where the mean commutator is nonzero.
+- **What would kill it:** A persistent violation above the predicted noise, or a pair state whose threshold has a different power. Or the rule is already published in this form.
+- **How it ended:** R300 false, R301 to R302 and observers/ERRORS.md. Mirrored observables, not commutator size, decide the fourth-root window. Two-setting tests have a finite critical constant.
+- **Grows from:** [F05](PAPERS.md#f05), [R288](RESULTS.md#r288), [R290](RESULTS.md#r290)
+- **What we saw:** In F05 the commutator of two spin counts is a third spin of typical size √n, and its square root is the fourth-root law.
+- **Closest published work:** Navascués and Wunderlich 0907.0372, Kofler and Brukner quant-ph/0609079 and Gallego and Dakić 2104.03988. Full search under way. Searched: Started 27 December 2026.
+- **Working notes:** [explorations/bell-settings/observers/README.md](explorations/bell-settings/observers/README.md)
+
+<a id="d123"></a>
+### D123 · Does removing heat force every error-corrected machine to grow like its surface?
+
+**Not scored yet · Done**
+
+If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape?
+
+- **Why it matters:** It would test a scaling limit that does not depend on one code or architecture, and name the exact assumption a machine has to break to avoid it.
+- **First step:** Search reversible computing, heat removal and self-correcting memory. Then try to build a counterexample from a memory in thermal equilibrium.
+- **What would kill it:** Already published for quantum error correction, or a passive or concentrated-entropy design that evades it under the same assumptions.
+- **How it ended:** No new result: the entropy floor per protected qubit is Tripodo's (23 December 2026). Self-correcting memories escape any universal area law.
+- **Grows from:** [F04](PAPERS.md#f04)
+- **What we saw:** FAULTS.md found no size limit that survives a change of design. Entropy leaving through a surface depends on neither the code nor the layout.
+- **Closest published work:** Search under way. Searched: Started 27 December 2026.
+- **Working notes:** [explorations/scaling-limits/README.md](explorations/scaling-limits/README.md)
+
+<a id="d126"></a>
+### D126 · Does a noisy counter have a finite critical constant with three or more settings?
+
+**Not scored yet · Idea**
+
+At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows?
+
+- **Why it matters:** If unlimited settings rescue a violation at every c, coarse observers never become fully classical at this scale. If not, there is a sharp operational boundary.
+- **First step:** Extend the two-setting loss and gain comparison to three settings. Test whether Gisin–Gisin style flagged sectors hide the rare nonclassical sectors from all directions.
+- **What would kill it:** A violation at every c with growing m, or a published local model for all settings of Gaussian-blurred spin readouts.
+- **Grows from:** [R302](RESULTS.md#r302)
+- **What we saw:** The two-setting proof uses one factor per rule. The expected 1/m hiding argument does not apply, because Gisin and Gisin hide a flagged sector of weight one half from every direction.
+- **Closest published work:** Pironio 1402.6914 for two settings. Gisin and Gisin quant-ph/9905018 for flagged sectors. Searched: 27 December 2026, observers/PAPER-SEARCH.md.
+- **Working notes:** [explorations/bell-settings/observers/CRITICAL.md](explorations/bell-settings/observers/CRITICAL.md)
+
+<a id="d127"></a>
+### D127 · What fraction of the pairs must Bob join at a given count noise?
+
+**Not scored yet · Idea**
+
+At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05?
+
+- **Why it matters:** R296 and R297 fix the order but not the number. A sharp curve would say what collective control an experiment needs.
+- **First step:** Run the partial-reversal argument for questions in a plane, where the twist is the difference of block spins. Look for a global trade-off argument that gives an exact threshold.
+- **What would kill it:** A proof that no single-sector argument can decide it, together with matching numerics showing the fraction is not monotone in c.
+- **Grows from:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **What we saw:** Sign-cosine answers suggest two halves fail above c ≈ 0.23 while joint control works to about 0.29.
+- **Closest published work:** None found. See observers/FINAL-SEARCH.md. Searched: 27 December 2026.
+- **Working notes:** [explorations/bell-settings/observers/REVIEW-FRACTION.md](explorations/bell-settings/observers/REVIEW-FRACTION.md)
+
+<a id="d128"></a>
+### D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?
+
+**Not scored yet · Idea**
+
+Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter?
+
+- **Why it matters:** Feedback makes constant depth possible, and Clifford strategies never work. The answer says whether real-time classical control is a genuine resource here.
+- **First step:** Study non-Clifford rotations whose signs are randomised by teleportation by-products. Try to prove a frame obstruction, or build a protocol that tolerates the random signs.
+- **What would kill it:** An explicit low-depth protocol, or a proof covering random-sign non-Clifford layers.
+- **Grows from:** [R296](RESULTS.md#r296)
+- **What we saw:** Without feedback a non-Clifford rotation after teleportation acquires a random, known sign of its angle. Every Clifford strategy has an exact local model.
+- **Closest published work:** Zi et al. on constant-depth Hamming weight circuits with feedback. Rethinasamy, LaBorde and Wilde 2404.07151 use resets. Searched: 27 December 2026, short search only.
+- **Working notes:** [explorations/bell-settings/observers/REVIEW-SHALLOW.md](explorations/bell-settings/observers/REVIEW-SHALLOW.md)
+
+<a id="d129"></a>
+### D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?
+
+**Not scored yet · Idea**
+
+If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit?
+
+- **Why it matters:** It is the precise sense in which an observer without quantum memory may pay an exponential price, applied to Bell tests. It tests Wolfram's intuition on firm ground.
+- **First step:** Full prior work search, starting from Chen, Cotler, Huang and Li 2111.05881 Theorem 1.4. Then compare F02's half bit for independent settings with single-pair recording.
+- **What would kill it:** Recording one pair at a time already reaches the collective ceiling, or the tradeoff is published.
+- **Grows from:** [F02](PAPERS.md#f02), [F03](PAPERS.md#f03), [R296](RESULTS.md#r296)
+- **What we saw:** Observers without quantum memory need exponentially more copies for some learning tasks. Bell evidence per pair has a known ceiling.
+- **Closest published work:** Chen, Cotler, Huang and Li 2111.05881. Searched: 27 December 2026, none beyond WOLFRAM.md.
+- **Working notes:** [explorations/bell-settings/observers/WOLFRAM.md](explorations/bell-settings/observers/WOLFRAM.md)
+
+<a id="d133"></a>
+### D133 · Do four pulse factors break the matched-history ambiguity?
+
+**Not scored yet · Next**
+
+Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?
+
+- **Why it matters:** R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear.
+- **First step:** Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones.
+- **What would kill it:** Reject a surviving local fourth power alone. Require a remainder smaller than X^(-3) for the full comparison or an explicit restriction to a derivative in intensity.
+- **Grows from:** [G21](PAPERS.md#g21), [R316](RESULTS.md#r316)
+- **What we saw:** Four factors allow even parity, and two occupied intervals can both avoid the singleton cancellation.
+- **Closest published work:** Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for higher connected terms, pulse design and path cumulants. Refresh before proof.
+- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
+
+<a id="d134"></a>
+### D134 · Can a simulator afford a certified duration measurement?
+
+**Not scored yet · Next**
+
+Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations?
+
+- **Why it matters:** The existence proof gives no realistic computational budget. The large derivative ceiling alone should not set the intensity scale.
+- **First step:** Start with the explicit class in BUDGET115. Bound the two signed linear contrasts directly. Compare a truncated path expansion with an independent simulation on a smaller finite family.
+- **What would kill it:** Reject a claimed uniform numerical guarantee based only on a finite profile grid, an unchecked series tail, a small divisor or a pointwise Gaussian limit.
+- **Grows from:** [G21](PAPERS.md#g21), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
+- **What we saw:** Both contrasts cancel the common noise factor. Their difference may admit sharper enclosures than separate bounds on the five readings.
+- **Closest published work:** Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation.
+- **Working notes:** [explorations/detector-threshold/BUDGET115.md](explorations/detector-threshold/BUDGET115.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

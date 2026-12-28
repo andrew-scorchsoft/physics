@@ -11,6 +11,18 @@
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
 [[write]]
+title = "How much of a Bell experiment must be measured together?"
+finds = ["N166"]
+why = "Settles the order of the block size Bob needs behind a coarse counter, with a matching construction and circuit-depth corollaries."
+needs = "Draft as Foundations 06, then a fresh referee for the paper text, which changed after the proofs were checked."
+
+[[write]]
+title = "When does a noisy total stay quantum?"
+finds = ["N167", "N168", "N169"]
+why = "Three linked thresholds for coarse observers: faulty pairs, mirrored observables and a finite critical constant."
+needs = "Credit Broidioi, Momont and Verbeure §3 for the scale-invariant fluctuation algebra and Kuperberg for the one-party limit. Open Momont, Verbeure and Zagrebnov 1997 and Verbeure's 2011 chapter 6. Referee the late additions."
+
+[[write]]
 title = "Checking published stability rules for Higgs models"
 finds = ["N10", "N11"]
 why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
@@ -2222,6 +2234,104 @@ paper_note = "Keep as a note until the smearing class or a matter model supplies
 notes = "explorations/horizon-information/observers/signed.md"
 
 [[find]]
+id = "N161"
+title = "A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement"
+size = "useful"
+results = ["R288", "R289", "R291"]
+use = "Designers of many-pair Bell tests can distinguish the count resolution needed for a signal from the precision needed to resolve individual qubits."
+closest = "Roditi 2611.07776 uses perpendicular periodic bins for collective spins. Barchielli and Gregoratti 1912.09758 give a spin measurement kernel. Bartlett and Wiseman quant-ph/0303140 decompose the same pair source."
+ours = "Uniform noisy full-record bounds and an unfiltered construction matching the power across the independent Bell-pair ensemble. We found no earlier example in the sources searched."
+search = "full"
+searched = "27 December 2026. See bell-settings/counts/FINAL-SEARCH.md and both pre-proof reviews, including spin measurements, counting noise, macroscopic locality and periodic binning."
+paper = "F05"
+paper_note = "The variance-adjusted comparison and a second witness are in the accompanying notes."
+notes = "explorations/bell-settings/counts"
+
+[[find]]
+id = "N162"
+title = "Independent measurements on small blocks cannot rescue a noisy counter"
+size = "small"
+results = ["R290"]
+use = "Bell experiment designers can exclude a restricted readout architecture even when all its raw results are available."
+closest = "Navascués and Wunderlich 0907.0372 give a limiting classical field. Fang et al. 2610.35354 give the transport estimate."
+ours = "A common simulation with full outcomes on one side and a question-dependent partition. We found no earlier example of this block requirement."
+search = "full"
+searched = "27 December 2026. See bell-settings/counts/FINAL-SEARCH.md on one-sided approaches, block measurement and Gaussian approximations."
+paper = "F05"
+paper_note = "The main fourth-root bounds do not depend on the recent transport preprint."
+notes = "explorations/bell-settings/counts/BLOCKS.md"
+
+[[find]]
+id = "N166"
+title = "Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs"
+size = "useful"
+results = ["R296", "R297"]
+use = "Designers of many-pair Bell tests with collective readout learn that small quantum processors joined only by classical links cannot see the signal, while a fixed fraction measured jointly can."
+closest = "Becker, Datta, Lami and Rouzé 1912.06129 Lemma 16 and Miao 2611.14295 Theorem 2 use partial transposes for other tasks. Jiang (Zenodo 25137730) bounds measurement entanglement depth as a fraction for a work meter. Subag et al. 1210.6023 give the rotor identity."
+ours = "We found no earlier example of a block-size requirement linear in n for a Bell test, of the single local model for PPT blocks, or of the matching construction."
+search = "full"
+searched = "27 December 2026. observers/PRIOR.md and observers/FINAL-SEARCH.md: arXiv including November–December 2026, web, Zenodo and GitHub; citing works of the closest papers. Coverage is incomplete."
+paper = "F06"
+paper_note = "Main result of a draft Foundations 06."
+notes = "explorations/bell-settings/observers/JOINT.md"
+
+[[find]]
+id = "N167"
+title = "An observer who only counts tolerates about √n faulty pairs, even with a perfect counter"
+size = "useful"
+results = ["R298", "R299"]
+use = "Experimenters relying on collective spin or photon counts can see that per-pair source quality, not counting precision, sets the limit, and that one clean axis changes the answer."
+closest = "Bancal et al. 0810.0942 and Poh et al. 1704.00969 give 1/n tolerance for particular two-sided rules. Patrick and Cabello 2004.13443 and Gallego and Dakić 2104.03988 treat other sources."
+ours = "We found no earlier example of the √3/(p√n) bound for a perfect counter facing an unrestricted partner, or of the product rule for two Pauli axes."
+search = "full"
+searched = "27 December 2026. observers/PRIOR.md, FINAL-SEARCH.md and PAPER-SEARCH.md. Coverage is incomplete."
+paper = "worth writing"
+paper_note = "With N168 and N169 as a paper on noise thresholds for coarse observers."
+notes = "explorations/bell-settings/observers/ERRORS.md"
+
+[[find]]
+id = "N168"
+title = "Mirrored observables decide whether a noisy total keeps a Bell signal"
+size = "useful"
+results = ["R301"]
+use = "Quantum foundations researchers get a sharp, checkable version of the decoherence picture for coarse collective readouts: the n^(1/4) window exists only if no record of two incompatible readings reaches the environment."
+closest = "Kuperberg math-ph/0202035 Theorem 1 gives the one-party classical limit, close to our Theorem 1 part 1. Broidioi, Momont and Verbeure §3 give the scale-invariant fluctuation algebra behind Theorem 2. Herbut and Damnjanović define twin observables. Goderis, Verbeure and Vets give fluctuation algebras. Gu 2611.05955 has a commuting-record analogue."
+ours = "We found no earlier example of the division or of the free-blurring lemma."
+search = "full"
+searched = "27–28 December 2026. observers/PAPER-SEARCH.md, PAPER-SEARCH-2.md, REVIEW-GENERAL.md and REVIEW-GENERAL-ERRORS-2.md. Broidioi–Momont–Verbeure §3 has the scale-invariant algebra (credited). Momont–Verbeure–Zagrebnov 1997 and Verbeure 2011 ch. 6 could not be opened; second-hand accounts suggest their hypotheses exclude this case. Coverage is incomplete."
+paper = "worth writing"
+paper_note = "Centre of a paper on noise thresholds with N167 and N169."
+notes = "explorations/bell-settings/observers/GENERAL.md"
+
+[[find]]
+id = "N169"
+title = "Two-setting Bell tests through a noisy counter have a finite critical constant"
+size = "small"
+results = ["R302"]
+use = "Shows concretely that losing every two-setting Bell violation is not the same as the readings becoming compatible."
+closest = "Binned homodyne CHSH thresholds (Munro; Wenger et al.; García-Patrón et al.) use one fixed Planck constant and chosen states. Carmeli, Heinonen and Toigo give sector incompatibility. Pironio 1402.6914 Theorem 1 gives the finite local-model fact."
+ours = "We found no earlier example of a critical constant with a random central commutator."
+search = "full"
+searched = "27–28 December 2026. observers/PAPER-SEARCH.md, REVIEW-CRITICAL.md and REVIEW-CRITICAL-2.md. Coverage is incomplete."
+paper = "worth writing"
+paper_note = "Section of the noise-threshold paper."
+notes = "explorations/bell-settings/observers/CRITICAL.md"
+
+[[find]]
+id = "N170"
+title = "Blocking the noisy Pauli test makes its evidence efficiently computable"
+size = "small"
+results = ["R303", "R304"]
+use = "Gives a concrete case where evidence exists in the data but costs as much as breaking LPN to compute, and shows that a modest redesign removes the gap."
+closest = "Bankston 2212.09933 checks exact agreement. Arnon, Brakerski and Vidick 2310.02783 and Gheorghiu and Hoban 2002.12814 study computational entanglement tests."
+ours = "We found no earlier example of either the blocked referee or the LPN bound for this score."
+search = "light"
+searched = "27 December 2026. scoring/PRIOR.md and scoring/REVIEW.md, short searches only."
+paper = "maybe"
+paper_note = "A short note at most."
+notes = "explorations/bell-settings/scoring/EFFICIENT.md"
+
+[[find]]
 id = "N142"
 title = "Eight active pixels can carry a directional signal from the gap"
 size = "useful"
@@ -2290,3 +2400,31 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md an
 paper = "G21"
 paper_note = "Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105."
 tell = "The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent."
+
+[[find]]
+id = "N175"
+title = "A wave covariance that misses two separate histories through the second correction"
+size = "useful"
+results = ["R316"]
+use = "A simulator testing whether extra viewing angles reveal a hidden change can rule out a second-order covariance test for this pair."
+closest = "Prouhet power matching, cumulants of paths and permutation identities are known. R277 left a larger remainder."
+ours = "We found no earlier example of this cancellation through the second inverse power for the signed count inverse, including joint angles on one sample."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, additive observables, coded pulses and the follow-up search."
+paper = "G21"
+paper_note = "Version 11, Section 23, Theorem 16. See REF114 for the separate calculation."
+tell = "Specialist interest in limits of reconstruction. Higher orders are open."
+
+[[find]]
+id = "N176"
+title = "A finite duration guarantee for bounded changes in density"
+size = "useful"
+results = ["R317", "R318"]
+use = "A simulation designer can specify a class of time profiles and test a finite design without substituting a limiting normal approximation."
+closest = "Paired characteristic functions, cancellation of common noise and effective compactness have precedents. R281 excludes a guarantee without a common regularity constraint."
+ours = "We found no earlier example combining the uniform count-inverse scan estimate with a terminating single-density test for this duration functional."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for statistical geometry, finite estimation, noise and computation. Follow-up checks covered regularity of the inverse and common noise cancellation."
+paper = "G21"
+paper_note = "Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115."
+tell = "This is a mathematical feasibility result. No practical density or physical sensitivity is established."
