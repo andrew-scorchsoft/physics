@@ -55,6 +55,4 @@ To typeset any paper, enter its directory and run `tectonic manuscript.tex`. The
 
 ## What next
 
-1. [D81](../../../DIRECTIONS.md#d81) fixes the incoming energy to see whether self-gravity changes the leading constants.
-2. [D92](../../../DIRECTIONS.md#d92) asks whether every single finished pulse is absorbed at least as much as it would be without its own gravity.
-3. [D82](../../../DIRECTIONS.md#d82) and [D83](../../../DIRECTIONS.md#d83) ask what one exterior can send into a hole.
+The questions we listed here are done. [Gravity 29](../follow-up/absorption/fixed-energy-absorption.pdf) fixes the incoming energy (D81), [Gravity 34](../tests/short-pulses.pdf) shows that some short pulses are absorbed less because of their own gravity (D92), and the [follow-up notes](../follow-up/README.md) cover what one exterior can send into a hole (D82 and D83). Pulses of moderate duration, charged holes and a cosmological constant remain open.

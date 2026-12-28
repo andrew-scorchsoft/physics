@@ -34,7 +34,7 @@ pdflatex -halt-on-error -jobname=finite-shear-readings-and-horizon-area manuscri
 - The symbolic checks cover eight local identities, including the scalar form, static constraint and near-vacuum expansion.
 - The integer calculation encloses the limiting profiles and the independent integration checks the signs. The plot illustrates these limits. It is not a computed pair of polynomial potentials.
 - The analytic law is obtained by existence arguments. No explicit polynomial coefficients or degree bounds are supplied. The code does not certify the shooting, stability or approximation theorems.
-- The test concerns homogeneous scalar disturbances at fixed flux. Whether these solutions survive finite-wavelength disturbances or represent preferred thermal phases is open.
+- The test concerns homogeneous scalar disturbances at fixed flux. The paper doesn't test finite-wavelength disturbances. [Later work](../../../explorations/stable-shear) argues, conditionally, that the ambiguity can survive them. Whether these solutions are preferred thermal phases is open.
 
 ## Review record
 

@@ -2081,7 +2081,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems.
-- **Used in:** [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89)
+- **Used in:** [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89), [D196](DIRECTIONS.md#d196)
 - **Source:** [notes](explorations/joining-up/no-entangling)
 
 <a id="r177"></a>
@@ -2092,7 +2092,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The flashes here are built from whole wave packets. R220 has causal ones. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating.
-- **Used in:** [D65](DIRECTIONS.md#d65)
+- **Used in:** [D65](DIRECTIONS.md#d65), [D196](DIRECTIONS.md#d196)
 - **Source:** [notes](explorations/joining-up/no-entangling/joint-kicks)
 
 <a id="r219"></a>
@@ -2103,7 +2103,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
-- **Used in:** [D89](DIRECTIONS.md#d89), [D121](DIRECTIONS.md#d121)
+- **Used in:** [D89](DIRECTIONS.md#d89), [D121](DIRECTIONS.md#d121), [D195](DIRECTIONS.md#d195), [D196](DIRECTIONS.md#d196)
 - **Source:** [notes](explorations/joining-up/exact)
 
 <a id="r220"></a>
@@ -3277,6 +3277,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened.
+- **Used in:** [D195](DIRECTIONS.md#d195)
 - **Source:** [G33](PAPERS.md#g33)
 
 <a id="r309"></a>
@@ -4169,7 +4170,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** R369 turns the change in total entropy into minus a relative entropy, which is never positive. One referee wrote the proof and another redid every step.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Assumes the usual formula for the entropy, and an edge that follows the wave as a quantum object. States that are singular at the edge aren't covered. If the cosmological constant is negative, the winner isn't the usual anti-de Sitter vacuum. The effect is tiny.
-- **Used in:** [D161](DIRECTIONS.md#d161)
+- **Used in:** [D161](DIRECTIONS.md#d161), [D195](DIRECTIONS.md#d195)
 - **Source:** [G37](PAPERS.md#g37)
 
 <a id="r371"></a>

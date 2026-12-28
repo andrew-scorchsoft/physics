@@ -5,13 +5,13 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | Folder | What it's about | Status |
 | --- | --- | --- |
 | [finite-ads](finite-ads) | What finite boundary measurements can tell us about stress, geometry and extra dimensions | [Two working papers and the limits of the comparison](finite-ads/README.md) |
-| [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | All fixed powers classified in probability. [Next test](../DIRECTIONS.md#d52) |
+| [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | Done. The result is in [G21](../papers/gravity/gravity-21) |
 | [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Probability extension](typical-smearing) |
 | [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Changing smearing](smearing-limit) |
 | [observer-budgets](observer-budgets) | What a finite observer can learn from Bell records, light rays and a random web | D129 and D156–158. [Proofs and limits](observer-budgets/README.md) |
-| [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Working proof. [Next test](../DIRECTIONS.md#d50) |
+| [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Written up as Foundations 03 to 06. [Next test](../DIRECTIONS.md#d99) |
 | [gravity-from-information](gravity-from-information) | Can information force gravity? | D139. What probe records miss, two interiors behind one growing horizon and limits on hidden pressure |
-| [galactic-inference](galactic-inference) | What finite lensing coverage, rotation and radial pressure can hide | D164. Conditional mass limits, an exact ambiguity and a SPARC test. No dark matter replacement |
+| [galactic-inference](galactic-inference) | What finite lensing coverage, rotation and radial pressure can hide | D164, D170 and D180. Two particle clouds with the same clocks, orbits and light bending but different masses, and a SPARC test. No dark matter replacement |
 | [horizon-information](horizon-information) | Can clocks inside a black hole see cosmic expansion? | D60. Exact radial examples, limits from waves and transverse motion, and sharp bounds for nested marginal spheres |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
@@ -43,7 +43,17 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [no-shared-vacuum](no-shared-vacuum) | Whether a relativistic web of points can have a quiet quantum vacuum | Done. Not in endless flat space, whatever state you choose. An expanding universe can escape. Worth a paper |
 | [points-glow](points-glow) | Whether empty space lights up on a spacetime made of random points | Done. Dropped: a regular lattice does the same. It led to no-shared-vacuum |
 | [shrinking-bubbles](shrinking-bubbles) | Whether negative-energy bubbles of nothing always start by growing | Done. No (R305), but every one we ran bounced |
-| [web-waves](web-waves) | Whether a random web can carry waves correctly across an expanding universe | In progress |
+| [web-waves](web-waves) | Whether a random web can carry waves correctly across an expanding universe | Done. Partly: one rule gets the light-cone strength nearly right, but no fixed rule is always right |
+| [quiet-tests](quiet-tests) | Which random spacetimes can supply a quiet field state | Done. An expanding de Sitter patch can. The slow-sound filter fails |
+| [most-entangled](most-entangled) | Whether empty space is the most entangled state once gravity's waves count | Done. Yes at fixed spacetime volume in four dimensions. Led to [G37](../papers/gravity/gravity-37) |
+| [unstable-worlds](unstable-worlds) | Whether every small universe without supersymmetry falls apart | Part 1 done, in [G36](../papers/gravity/gravity-36). Part 2 parked |
+| [record-survival](record-survival) | When collapse works as a description | Done. Led to [F07](../papers/foundations/foundations-07) and [F08](../papers/foundations/foundations-08) |
+| [scaling-limits](scaling-limits) | Whether heat caps the size of a quantum computer | Done. Not in general |
+| [detector-threshold](detector-threshold) | What a detector on a random web sees at the transition | Led to [G21](../papers/gravity/gravity-21). [Next test](../DIRECTIONS.md#d177) |
+| [shear-gap](shear-gap), [stable-shear](stable-shear), [noisy-shear](noisy-shear) | What shear readings reveal, and hide, about a horizon | Done. They support G12 and G14 |
+| [bethe-cardy](bethe-cardy) | A finite correction to a black hole state count | Done. Led to [G18](../papers/gravity/gravity-18) |
+| [dominoes](dominoes) | Seven pieces of work that might each move several open problems | Finished. Four useful answers. Nothing meets the bar |
+| [quiet-principle](quiet-principle) | Whether a quiet empty space forces gravity to be quantum, and Einstein's equations with it | Done. No: the last step is circular. [One question survives](../DIRECTIONS.md#d196) |
 | [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | Parked. One paper cleared (P17), one unsettled (P16) |
 | [joining-up](joining-up) | Whether our own results say more together than apart | Finished. Two linked theorems on what gravity gives up if it isn't quantum. Worth a specialist paper; nothing meets the bar |
 

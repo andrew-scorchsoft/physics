@@ -51,5 +51,7 @@ Each script except figures.py writes its own named CSV. The Python checks are in
 
 1. Does an earlier inverse spectral, control theory or holography paper already give the finite-duration reciprocal-cost identity or the normalisation-free redshift ratio in these physical variables? Compare Makarov and Poltoratski, Fan and Yang, and Yan and collaborators on page 18.
 2. Does the state space used in the thermal and vacuum minimisations match the admissible states in a proposed microscopic example? Pay particular attention to zero modes, the order of limits, contact terms and what a bandwidth cutoff would change.
+**Later correction:** [Gravity 04B](../gravity-04/which-tests-can-a-quantum-fluid-pass.pdf) shows that an ordinary fluid with random forcing also passes the crossed shear check, so passing it isn't evidence of gravity.
+
 3. Can independently specified stress data pass both the crossed shear test and a held-out third momentum? Coupled matter channels need a separate calculation.
 4. Can an interaction-sensitive test distinguish theories that agree on the two-point functions? The present work does not resolve the obstruction found in Gravity 02.

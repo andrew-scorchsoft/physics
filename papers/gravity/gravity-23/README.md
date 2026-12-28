@@ -1,6 +1,6 @@
 # A quiet vacuum or a relativistic average
 
-**Gravity 23 · Version 1, 27 December 2026 · Research draft for review**
+**Gravity 23 · Version 2, 27 December 2026 · Research draft for review**
 
 [Read the paper](quiet-vacuum-or-relativistic-average.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/joining-up/README.md) · [Search for earlier work](../../../explorations/joining-up/paper/SEARCH.md)
 
@@ -32,7 +32,7 @@ We found no earlier example of the three theorems as stated, of the causal flash
 
 - **It doesn't show that gravity is quantum.** It says what a non-quantum theory of these kinds has to give up.
 - It's all in flat space, and Theorems 2 and 3 are at lowest order.
-- The count in Theorem 1 includes particles made by switching the force on and off.
+- The count in Theorem 1 includes particles made by switching the force on and off. For single bosons that respond throughout the run, a second part shows that no finite long-run rate exists.
 - Most published models of classical gravity treat only slow matter, and the theorems don't touch those.
 - The pulsar numbers stretch Einstein's law from masses to light, and from static fields to changing ones.
 

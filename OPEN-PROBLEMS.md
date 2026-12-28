@@ -224,6 +224,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](DIRECTIONS.md#d191) 🌱 Ours | Not linked to one yet |
 | [D192 · What common contrast curve do the ladder and continuous sensor approach?](DIRECTIONS.md#d192) 🌱 Ours | Not linked to one yet |
 | [D193 · Can a pair of mobile clocks implement an annular measurement?](DIRECTIONS.md#d193) 🌱 Ours | Not linked to one yet |
+| [D196 · If gravity leaves everything dark, can it be anything but quantum?](DIRECTIONS.md#d196) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

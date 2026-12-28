@@ -10,4 +10,4 @@ Run `./build.sh` with a populated Tectonic cache or a local pdfLaTeX installatio
 
 ## What remains open
 
-How large can a fixed multiple of the fourth root be before every violation disappears? Is it necessary to combine a linear number of qubits in one measurement?
+How large can a fixed multiple of the fourth root be before every violation disappears? For two binned settings it lies [between 0.288 and 0.55](../../../explorations/bell-settings/observers/CRITICAL.md), but the exact value is open. [Foundations 06](../foundations-06/) has since shown that a fixed fraction of the qubits must be measured together.

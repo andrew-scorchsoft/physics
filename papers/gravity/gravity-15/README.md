@@ -34,7 +34,7 @@ The script checks algebra in the reconstruction, scalar form, tail estimates, lo
 
 ## Subsequent work
 
-[Gravity 16](../gravity-16/) gives a conditional answer to the first question below for a sequence chosen with stricter parameter bounds. The original Gravity 15 paper is unchanged.
+[Gravity 16](../gravity-16/) gives a conditional answer to the first question below for a sequence chosen with stricter parameter bounds. [Gravity 17](../gravity-17/) gives a conditional counterexample for the second. The original Gravity 15 paper is unchanged.
 
 ## What remains open
 

@@ -32,7 +32,7 @@ pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 ```
 
-The first six scripts regenerate the tables and figures in place. LaTeX produces manuscript.pdf. The copy in the repository is named gravity-02.pdf. PDF creation dates and floating-point last digits may vary. The ZIP excludes the compiled manuscript.
+The first six scripts regenerate the tables and figures in place. LaTeX produces manuscript.pdf. The copy in the repository is named the-energy-of-a-quantum-signal-and-a-gravitational-wave.pdf. PDF creation dates and floating-point last digits may vary. The ZIP excludes the compiled manuscript.
 
 | Source | Output | Independent check |
 | --- | --- | --- |

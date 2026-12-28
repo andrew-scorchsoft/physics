@@ -151,6 +151,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191) | Next | Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate? |
 | Not yet | [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192) | Next | Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0. |
 | Not yet | [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193) | Next | Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance? |
+| Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
+| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Idea | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2127,6 +2129,37 @@ Does a two-body reference with continuous invariant mass permit R442 scaling wit
 - **What we saw:** A moving particle can have continuous energy without enough independent four-momentum to couple the vacuum to even radiation.
 - **Closest published work:** Covariant reference localisation excludes single mass shells. The abstract box gives no control of relative localisation or gravitational dressing. Searched: 28 December 2026. PRIOR186 in explorations/observer-limits, subject to its access limits.
 - **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
+
+<a id="d195"></a>
+### D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?
+
+**Not scored yet · Done**
+
+Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together?
+
+- **Why it matters:** Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs.
+- **First step:** Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them.
+- **What would kill it:** A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published.
+- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed.
+- **Grows from:** [R219](RESULTS.md#r219), [R308](RESULTS.md#r308), [R370](RESULTS.md#r370)
+- **What we saw:** Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two.
+- **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Bianchi (1211.0522) and Chirco, Haggard, Riello and Rovelli (1401.5262) join gravitons, thermality and area over 4G for a flat horizon. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed.
+- **Working notes:** [explorations/quiet-principle/README.md](explorations/quiet-principle/README.md)
+
+<a id="d196"></a>
+### D196 · If gravity leaves everything dark, can it be anything but quantum?
+
+**Not scored yet · Idea**
+
+Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?
+
+- **Why it matters:** It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it.
+- **First step:** Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md.
+- **What would kill it:** A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise.
+- **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177), [R219](RESULTS.md#r219)
+- **What we saw:** The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem.
+- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof.
+- **Working notes:** [explorations/quiet-principle/BREAK.md](explorations/quiet-principle/BREAK.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

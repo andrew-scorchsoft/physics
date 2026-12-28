@@ -73,4 +73,4 @@ python typeset.py
 
 ## Next decisions
 
-Prioritise [D108](../../../DIRECTIONS.md#d108) on resolving the sign with realistic numbers of events. [D107](../../../DIRECTIONS.md#d107) asks for the strength of the impulse, [D109](../../../DIRECTIONS.md#d109) restricts the smearing tests, and [D92](../../../DIRECTIONS.md#d92) concerns a given waveform. Nothing here establishes the emergence of the Einstein equations, a relationship between horizons and cosmic beginnings, or a mechanism for quantum evaporation.
+[D108](../../../DIRECTIONS.md#d108), on resolving the sign with realistic numbers of events, is done. [D107](../../../DIRECTIONS.md#d107) asks for the strength of the impulse, [D109](../../../DIRECTIONS.md#d109) restricts the smearing tests. Two follow-ups are done: [D135](../../../DIRECTIONS.md#d135) on the size of the extra reflection and [D136](../../../DIRECTIONS.md#d136) on unlabelled events. Nothing here establishes the emergence of the Einstein equations, a relationship between horizons and cosmic beginnings, or a mechanism for quantum evaporation.
