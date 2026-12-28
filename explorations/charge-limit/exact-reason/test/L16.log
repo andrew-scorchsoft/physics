@@ -1,0 +1,17 @@
+  regrid core s=0.5719 ds=0.0158 th=0.0041 -> nw=43 ns=137 L=0.025 kap=13.06
+L16 a=7.117500 res=1.00 grid 43x137 s0=-4 s1=7  qc/qW=1.00308861 (T -8e-05) K=67294 phi=0.3946 lapse=0.0888 xi2=8e-09 tail=1e-06 node=1.2e-11  18s nf=1
+L16 a=7.120000 res=1.00 grid 43x137 s0=-4 s1=7  qc/qW=1.00308960 (T -3e-03) K=78287 phi=0.4055 lapse=0.0799 xi2=9e-09 tail=1e-06 node=1.2e-11  112s nf=2
+L16 a=7.122500 res=1.00 grid 43x137 s0=-4 s1=7  qc/qW=1.00304795 (T -2e-03) K=96824 phi=0.4207 lapse=0.0691 xi2=1e-07 tail=9e-07 node=1.2e-11  187s nf=3
+L16 a=7.115000 res=1.00 grid 43x137 s0=-4 s1=7  qc/qW=1.00305222 (T 5e-04) K=59009 phi=0.3852 lapse=0.0974 xi2=8e-09 tail=1e-06 node=1.2e-11  349s nf=4
+L16 a=7.112500 res=1.00 grid 43x137 s0=-4 s1=7  qc/qW=1.00298426 (T 1e-04) K=52660 phi=0.3771 lapse=0.1054 xi2=8e-09 tail=1e-06 node=1.2e-11  414s nf=5
+L16 a=7.110000 res=1.00 grid 43x137 s0=-4 s1=7  qc/qW=1.00288691 (T 3e-03) K=47805 phi=0.3701 lapse=0.1128 xi2=8e-09 tail=1e-06 node=1.3e-11  450s nf=5
+PARABOLA3 top q=1.00309444 at a=7.118808
+QUARTIC5 top q=1.00309392 at a=7.118834
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/766337036446/scratchpad/test16/x/pkf2.py", line 40, in <module>
+    print('TABLE',tag,res,' '.join('%.6f:%.8f'%x for x in o))
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/766337036446/scratchpad/test16/x/pkf2.py", line 40, in <genexpr>
+    print('TABLE',tag,res,' '.join('%.6f:%.8f'%x for x in o))
+                                   ~~~~~~~~~~~^~
+TypeError: only 0-dimensional arrays can be converted to Python scalars
