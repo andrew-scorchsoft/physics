@@ -4,14 +4,14 @@
 
 This shows what we've recorded for each paper, and what it still needs before it could have its own entry on [Zenodo](https://zenodo.org), a public research archive. A check we didn't record counts as missing.
 
-**AI checks aren't enough.** Zenodo's [AI policy](https://support.zenodo.org/help/en-gb/13-policies/227-what-is-your-usage-policy-for-generative-ai-for-depositors) says the research itself must be done by people, with AI only as a tool. So no paper goes up until a named person has checked it and takes responsibility.
+**A paper can go up as a working paper once its AI checks are done and Andrew says yes to that paper.** Its record must say plainly what AI did. That's a judgement call: Zenodo's [AI policy](https://support.zenodo.org/help/en-gb/13-policies/227-what-is-your-usage-policy-for-generative-ai-for-depositors) says the research itself must be done by people, with AI as a tool, and it could decide these don't qualify. Nothing goes up as finished work until a physicist has checked it.
 
 ## The stages
 
 - ⚫ Not for sharing: failed, or replaced by a later paper.
 - 🟠 AI checks incomplete: something below is missing.
-- 🔵 AI checks done: a full search, a separate check of every result, and a fresh read of the final text. All by AI.
-- 🟢 A person has checked it: all of that, and a named person has checked it too. Only these can be considered for Zenodo.
+- 🔵 AI checks done: a full search, a separate check of every result, and a fresh read of the final text. All by AI. These can be working papers.
+- 🟢 A person has checked it: all of that, and a named person has checked it too. These can go up as more than a working paper.
 
 | Stage | Papers |
 | --- | --- |
@@ -66,44 +66,43 @@ This shows what we've recorded for each paper, and what it still needs before it
 
 ## What each one still needs
 
-- **DS12:** a full search for earlier work; a separate check of R06, R07; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G01:** a full search for earlier work; a separate check of R08; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G02:** a full search for earlier work; a separate check of R09; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G03:** a full search for earlier work; a separate check of R11; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G04:** a full search for earlier work; a separate check of R13; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G04B:** a full search for earlier work; a separate check of R14; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G05:** a full search for earlier work; a separate check of R15; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G06:** a full search for earlier work; a separate check of R16; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G06B:** a full search for earlier work on every find (some were light); a separate check of R18; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G07:** a full search for earlier work on every find (some were light); a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G08:** a full search for earlier work; a separate check of R28; a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G09:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G10:** a person to check it and take responsibility.
-- **G11:** a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G12:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G13:** a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G14:** a separate check of R119; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G15:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G16:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G17:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G18:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G19:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G20:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G22:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **F01:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **F02:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G21:** a separate check of R192, R201, R205, R225, R226, R244; a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G23:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G24:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G26:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G27:** a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G29:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G30:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **F03:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **F04:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **G31:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **F05:** a fresh agent to read the finished paper; a person to check it and take responsibility.
-- **F06:** a fresh read of the changes made since the last read; a person to check it and take responsibility.
-- **G32:** a separate check of R270, R271, R272, R273, R274, R275, R276, R293, R294; a fresh read of the changes made since the last read; a person to check it and take responsibility.
+- **DS12:** a full search for earlier work; a separate check of R06, R07; a fresh agent to read the finished paper.
+- **G01:** a full search for earlier work; a separate check of R08; a fresh agent to read the finished paper.
+- **G02:** a full search for earlier work; a separate check of R09; a fresh agent to read the finished paper.
+- **G03:** a full search for earlier work; a separate check of R11; a fresh agent to read the finished paper.
+- **G04:** a full search for earlier work; a separate check of R13; a fresh agent to read the finished paper.
+- **G04B:** a full search for earlier work; a separate check of R14; a fresh agent to read the finished paper.
+- **G05:** a full search for earlier work; a separate check of R15; a fresh agent to read the finished paper.
+- **G06:** a full search for earlier work; a separate check of R16; a fresh agent to read the finished paper.
+- **G06B:** a full search for earlier work on every find (some were light); a separate check of R18; a fresh agent to read the finished paper.
+- **G07:** a full search for earlier work on every find (some were light); a fresh read of the changes made since the last read.
+- **G08:** a full search for earlier work; a separate check of R28; a fresh read of the changes made since the last read.
+- **G09:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
+- **G11:** a fresh read of the changes made since the last read.
+- **G12:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
+- **G13:** a fresh read of the changes made since the last read.
+- **G14:** a separate check of R119; a fresh agent to read the finished paper.
+- **G15:** a fresh agent to read the finished paper.
+- **G16:** a fresh agent to read the finished paper.
+- **G17:** a fresh agent to read the finished paper.
+- **G18:** a fresh agent to read the finished paper.
+- **G19:** a fresh agent to read the finished paper.
+- **G20:** a fresh agent to read the finished paper.
+- **G22:** a fresh agent to read the finished paper.
+- **F01:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
+- **F02:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
+- **G21:** a separate check of R192, R201, R205, R225, R226, R244; a fresh agent to read the finished paper.
+- **G23:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
+- **G24:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
+- **G26:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
+- **G27:** a fresh read of the changes made since the last read.
+- **G29:** a fresh agent to read the finished paper.
+- **G30:** a fresh agent to read the finished paper.
+- **F03:** a fresh agent to read the finished paper.
+- **F04:** a fresh agent to read the finished paper.
+- **G31:** a fresh agent to read the finished paper.
+- **F05:** a fresh agent to read the finished paper.
+- **F06:** a fresh read of the changes made since the last read.
+- **G32:** a separate check of R270, R271, R272, R273, R274, R275, R276, R293, R294; a fresh read of the changes made since the last read.
 
 Not for sharing: ORIGINAL, DS09, DS10, DS11, G25, G28.
