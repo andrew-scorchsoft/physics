@@ -1,6 +1,13 @@
 # Claims for a fresh checker to break
 
-**28 December 2026. Nothing on this page has been checked by a second agent yet.** Definitions are in [QUESTION.md](QUESTION.md).
+**28 December 2026. Now checked, in [check/REPORT.md](check/REPORT.md). The claims below are kept as they were given to the checker, mistakes included.** Definitions are in [QUESTION.md](QUESTION.md).
+
+| Claim | After the check |
+| --- | --- |
+| 1, 2 and 6 | Hold with repairs |
+| 3 | Holds with repairs. **Its last sentence is FALSE** |
+| 4 | Holds |
+| 5 | **FALSE as worded.** A repaired version is in the report, and nobody has refereed it |
 
 Species 1 and 2 are free massive scalars unless stated. L_g is the graviton law. λ is of order G.
 

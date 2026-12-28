@@ -24,3 +24,8 @@ It has to be pinned down. State which of these you use.
 ## The question
 
 Suppose that L is causal and exactly dark, and that its average effect is that of linearised Einstein gravity. Is L the graviton law, joint kicks included? Prove it, or build an L that isn't.
+
+## Corrections made afterwards
+
+- **"Dark" needs care.** "Apart from a phase" is too strict, because the graviton law itself shifts an atom's mass. It should say that the *rate* of being kicked is zero, with fixed mass shifts allowed, for packets at every velocity.
+- **"Causal" must mean** with people making matter and acting at any time. Otherwise every law passes.

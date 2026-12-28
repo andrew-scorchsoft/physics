@@ -90,7 +90,7 @@ Then L is the graviton law, joint kicks included.
 
 *Proof.* By Lemma 0, kicks act on each dark state as a number. A kick with p ≠ 0 changes its momentum, so it must kill it. By (4), the diagonal w_II(p) is zero unless p is in the closed forward cone V⁺ (matter gives up P future). p = 0 is ruled out separately below. A positive matrix with a zero on the diagonal has zeros along that row, so |w_IJ(p)|² ≤ w_II(p)w_JJ(p) = 0: **the joint kicks vanish there too.** Now 2i Im w has Fourier transform w_IJ(p) − w_JI(−p). The first term lives in V⁺ and the second in −V⁺. They don't overlap away from p = 0, so
 
-  w_IJ(p) = 1_{V⁺}(p) · FT[2i Im w_IJ](p),
+  w_IJ(p) = 1_{V⁺}(p) · FT[2i Im w_IJ] (p),
 
 and Im w comes from F. So w, then K by Lemma 2, are fixed. The graviton law is one solution, so it's the only one. ∎
 

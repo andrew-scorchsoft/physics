@@ -2,6 +2,8 @@
 
 **28 December 2026. Adversarial AI referee (Claude). No specialist has checked this. Nobody has refereed what's marked "here".**
 
+**Corrected the same day**, after a [referee's report](../dark-means-quantum/referee/REPORT.md) on step 3. Changes are marked *(corrected)*.
+
 **Verdict: KEEP AS A MAP.** As one argument it's circular: step 5 uses Einstein's equation to second order, and step 6 returns it to first order. Nothing here meets the bar.
 
 | Step | Verdict |
@@ -38,13 +40,13 @@ Use G23's first-order setting: kicks of strength M_ij(P) that act on one species
 
 1. Dark means that emission, M_ii(-P), vanishes for every future P. If single particles aren't kicked either, it vanishes at spacelike P.
 2. Positivity then kills M_12 there too, since |M_12|² <= M_11 M_22.
-3. So M lives on the forward cone and M_ii = 2 Im F_ii. Write M_12 = n + iq as in the no-entangling proof. Vanishing at -P gives n(P) = iq(P). The pulls fix q and the direct force.
+3. So M lives on the forward cone and M_ii = 2 Im F_ii. Write M_12 = n + iq as in the no-entangling proof. Vanishing at -P gives n(P) = iq(P), if n and q are defined for flipped P. In the no-entangling proof's own convention it's n(P) = -iq(P) *(corrected)*. The pulls fix q and the direct force.
 
-**So the average law fixes the whole first-order map: PROVED here, in that setting.** It's the spectrum condition plus the zero-temperature fluctuation-dissipation relation, both KNOWN. With a Wightman function W it's one line: W(P) - W(-P) = 2 Im χ(P), and W(-P) = 0. But that assumes a quantum mediator.
+**So the average law fixes every kick and the force between the species: PROVED at first order in that setting, if some dark state sees every part of T. Refereed once by an AI agent, whose repairs nobody has refereed** *(corrected)*. We first said that it fixes the whole map. That's FALSE. A term acting on one species alone, such as Gλ∫φ₁⁴, is left over. It's the spectrum condition plus the zero-temperature fluctuation-dissipation relation, both KNOWN. With a Wightman function W it's one line: W(P) - W(-P) = 2 Im χ(P), and W(-P) = 0. But that assumes a quantum mediator.
 
 Two repairs:
 
-- **A gap at the light cone. FALSE as worded.** Add covariant noise c·δ(P²) at both signs of energy, a bath with equally many gravitons in every mode. A lone stable particle can't absorb a lightlike kick, and nor can the vacuum. So both stay dark at first order, though the noise isn't minimal. Atoms in their ground states must stay dark too.
+- **A gap at the light cone. FALSE as worded.** Add covariant noise c·δ(P²) at both signs of energy, a bath with equally many gravitons in every mode. A lone *free or neutral* particle can't absorb a lightlike kick at lowest order, and nor can the vacuum. A charged one can, by shining *(corrected)*. So free particles and the vacuum stay dark at first order, though the noise isn't minimal. Atoms in their ground states must stay dark too, at every velocity and in superpositions, with fixed mass shifts allowed *(corrected)*.
 - **"Least noise" means two things:** |F| for G23's classical record, but |Im F| here, which is zero for Einstein's response off the light cone.
 
 *What it does rule out.* Darkness forces Im F >= 0. The ghost in curvature-squared gravity, 1/P² - 1/(P² + m²), has Im F < 0 at s = m², so emission there is at least 2|Im F|. This is the KNOWN ghost instability, if the ghost responds causally. Healthy extra scalars and massive spin 2 pass.
@@ -91,7 +93,7 @@ G33 is about a free field on an endless flat sprinkling, and computes no entropy
 
 > **Only one dark completion (CONJECTURE).** Gravity acts linearly on quantum matter, at first order in G. Its average effect on every local observable is that of linearised Einstein gravity. The vacuum, single particles and atoms in their ground states stay exactly dark. Then the whole map, *joint kicks included*, is the one given by exchanging and emitting quantum gravitons.
 
-- **Why it matters.** It assumes nothing quantum about gravity. Without joint kicks it's proved above.
+- **Why it matters.** It assumes nothing quantum about gravity. Without joint kicks, the kicks and the force between species are proved above. **This conjecture is now FALSE as worded.** See [dark-means-quantum](../dark-means-quantum/README.md).
 - **What kills it.** A causal law with joint kicks that is exactly dark and has the same average but different noise. Try this first, with kicks spread over all spacetime.
-- **What we'd see.** If F couples only to stress, Im F >= 0 makes every extra Yukawa term attractive. Gravity could be stronger than Newton's at short range, never weaker. PROVED here without joint kicks, if F grows no faster than a power. Probably KNOWN from unitarity.
+- **What we'd see.** If F couples only to stress, Im F >= 0 makes extra Yukawa terms attractive between bodies of the same make-up, or if the extra force couples equally to all matter *(corrected: "every" was FALSE)*. It also needs F to grow no faster than a power. KNOWN, for example Dvali and others ([1006.0984](https://arxiv.org/abs/1006.0984), section III).
 - **Does it meet the bar?** No, not alone. It would help people testing whether gravity is quantum, but it isn't unification.

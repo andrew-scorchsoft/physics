@@ -152,9 +152,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193) | Next | Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance? |
 | Not yet | [D194 · Do records that stay readable make a many-step quantum process look classical?](#d194) | Done | If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential? |
 | Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
-| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Idea | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
+| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Done | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
 | Not yet | [D198 · What does a readable record cost when time is continuous?](#d198) | Idea | For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t? |
 | Not yet | [D199 · Do records still add up safely when events share the same fragment?](#d199) | Idea | If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events? |
+| Not yet | [D202 · Is there a dark law that isn't the shadow of a quantum field?](#d202) | Idea | Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2159,7 +2160,7 @@ Suppose gravity's average effect looks the same to every observer and matches Ne
 - **Why it matters:** Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs.
 - **First step:** Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them.
 - **What would kill it:** A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published.
-- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed.
+- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument that a referee later found to hold with repairs.
 - **Grows from:** [R219](RESULTS.md#r219), [R308](RESULTS.md#r308), [R370](RESULTS.md#r370)
 - **What we saw:** Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two.
 - **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Bianchi (1211.0522) and Chirco, Haggard, Riello and Rovelli (1401.5262) join gravitons, thermality and area over 4G for a flat horizon. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed.
@@ -2168,17 +2169,18 @@ Suppose gravity's average effect looks the same to every observer and matches Ne
 <a id="d196"></a>
 ### D196 · If gravity leaves everything dark, can it be anything but quantum?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?
 
 - **Why it matters:** It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it.
 - **First step:** Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md.
 - **What would kill it:** A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise.
+- **How it ended:** False as worded. A second hidden quantum field in its vacuum, coupled to two kinds of matter at one point, has the same pull of stress on stress, is causal and stays dark. But it is quantum, so this is not a non-quantum gravity. If kicks happen at single points, the graviton noise and force are still there in full (R463, not refereed).
 - **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177), [R219](RESULTS.md#r219)
 - **What we saw:** The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem.
-- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof.
-- **Working notes:** [explorations/quiet-principle/BREAK.md](explorations/quiet-principle/BREAK.md)
+- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026, full: explorations/dark-means-quantum/search/SEARCH.md and test/REPORT.md. arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web. Three passivity and detailed-balance papers were blocked.
+- **Working notes:** [explorations/dark-means-quantum/README.md](explorations/dark-means-quantum/README.md)
 
 <a id="d198"></a>
 ### D198 · What does a readable record cost when time is continuous?
@@ -2209,6 +2211,21 @@ If several events write imperfect records into one shared environment that is ne
 - **What we saw:** The square root comes entirely from fragments being fresh. The proof says nothing once a fragment is reused.
 - **Closest published work:** Riedel, Zurek and Zwolak on several events in separate sub-environments, and Strasberg on redundant records. Searched: 28 December 2026. KEPT-REVIEW.md in explorations/persistent-histories. Imperfect-detection and collision-model papers were searched only lightly.
 - **Working notes:** [explorations/persistent-histories/KEPT-REVIEW.md](explorations/persistent-histories/KEPT-REVIEW.md)
+
+<a id="d202"></a>
+### D202 · Is there a dark law that isn't the shadow of a quantum field?
+
+**Not scored yet · Idea**
+
+Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle?
+
+- **Why it matters:** If it does, there's a causal, exactly dark law that no quantum field in its vacuum gives, and it can heat matter from nowhere. If it can't, the assumption that kicks happen at single points might be derived, and darkness would then force the graviton part for every law.
+- **First step:** Bound how fast the swap steps must weaken with depth in the past for a massive free field, for one velocity. The sum needs them to fall faster than about depth to the minus four. Then sum over velocities.
+- **What would kill it:** A proof that somebody acting in the middle always makes the sum diverge, or a paper that already derives single-point kicks from causality.
+- **Grows from:** [R461](RESULTS.md#r461), [R463](RESULTS.md#r463)
+- **What we saw:** One swap event was proved exactly dark and causal, but it picks out a place, so it isn't a law. The checker could neither prove nor break the sum.
+- **Closest published work:** Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses. Searched: 28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting.
+- **Working notes:** [explorations/dark-means-quantum/counterexample/REPORT.md](explorations/dark-means-quantum/counterexample/REPORT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
