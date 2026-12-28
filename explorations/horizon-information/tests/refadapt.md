@@ -7,7 +7,7 @@ Test that would kill the proposed restriction. A thin strip along the null face 
 I reviewed the earlier D108 search and searched arXiv and the web including indexed GitHub, Zenodo and recent results for spacelike boundaries, null boundaries and corners, maximal elements, hidden ideals, exact monotone learning, queries, borders, labels and Pareto records. A further search covered sampling followed by top-down queries. Index coverage is incomplete.
 
 * **KNOWN.** [Buck, Dowker, Jubb and Surya, (45), second line for F_k](https://arxiv.org/pdf/1502.05388#page=12) give the spacelike leading term for k=0, d=4, including the coefficient per unit proper volume. Their full spacelike calculation does not itself bound the competing null edge in the near region. [Rideout and Zohren, §4.1.2](https://arxiv.org/pdf/gr-qc/0606065#page=12) already have the null square-root order for a flat example.
-* **KNOWN.** [Torvik and Triantaphyllou, p. 146](https://www.csc.lsu.edu/trianta/Journal_PAPERS1/INFORMS2002PaperonMonotoneBooleanFunctionsByTRIANTA1.pdf#page=4) state the compulsory border lower bound on the Boolean cube. [The hidden ideal problem, §1.1](https://combinatorialpress.com/jcmcc-articles/volume-128/an-efficient-search-strategy-for-hidden-ideals-in-pointed-partially-ordered-sets/) is closely related but limits positive answers, with worst-case bounds. The near set is an order ideal. The three earlier references for disagreement, records (Remark 1.4) and the Mecke equation check out.
+* **KNOWN.** [Torvik and Triantaphyllou, pp. 146–147](https://www.csc.lsu.edu/trianta/Journal_PAPERS1/INFORMS2002PaperonMonotoneBooleanFunctionsByTRIANTA1.pdf#page=4) state the compulsory border lower bound on the Boolean cube. [The hidden ideal problem, §1.1](https://combinatorialpress.com/jcmcc-articles/volume-128/an-efficient-search-strategy-for-hidden-ideals-in-pointed-partially-ordered-sets/) is closely related but requires a single generator for each nonempty ideal and limits positive answers, with worst-case bounds. The near set is an order ideal. The three earlier references for disagreement, records (Remark 1.4) and the Mecke equation check out.
 * We found no earlier example in this search of a bound on the exact missing-label cost on this cylinder, including the truncation effect. This is an application of standard ingredients and has no direct bearing on how many events resolve the sign.
 
 ## Audit of the original calculation
@@ -16,7 +16,7 @@ The stated constants check out. The half-interval comparison multiplies π/24 by
 
 ## Restriction to 0<t<T=t₀
 
-**PROVED here, pending independent check.** For fixed 0≤q<1 the optimal expected additional cost is asymptotic to (1−q) A ρ^(3/4), where
+**PROVED here, see [independent check](adaptfinal.md).** For fixed 0≤q<1 the optimal expected additional cost is asymptotic to (1−q) A ρ^(3/4), where
 
     A = Γ(5/4)(3/π)^(1/4) ∫_{χ>T} F(T,y)^(3/4) dvol_{S³}(y).
 
@@ -43,6 +43,6 @@ This proves the claimed optimum to leading order. For fixed q>0 omit the pilot a
 
     (n/V)∫_far exp(−(n−1)pW/V) dV ≤ (L/2)n/√(V(n−1)p)
 
-for n≥2, again O(n^(2/3)). Handle n≤1 directly and take expectations by concavity. These guarantees count questions only. No coordinates, sign data or extra above-slice points are used. The pilot argument is an additional calculation requiring fresh review.
+for n≥2, again O(n^(2/3)). Handle n≤1 directly and take expectations by concavity. These guarantees count questions only. No coordinates, sign data or extra above-slice points are used. The pilot argument is an additional calculation checked in [the second review](adaptfinal.md).
 
 No breakthrough. The practical distinction is between a two-sided observation and a past sample. Neither cost lower-bounds sign-only inference, and neither claims a passive estimator.
