@@ -24,7 +24,7 @@ $$
  C_d(A)=\begin{cases}0&A=0,\\ e^{-d F(x)}&0<x<1,\\1&x\ge1.\end{cases}
 $$
 
-**PROVED under this model.** Every allowed protocol obeys $2g\le C_d(A)$. With exact total charge conservation, charge-invariant pointer and apparatus initially supported in an integer interval of width $L$, this strengthens to
+**PROVED under this model.** Every allowed protocol obeys $2g\le C_d(A)$. With exact total charge conservation, charge-invariant pointer and an optimised or fixed apparatus initially supported on integer charges in an interval of width $L$, this strengthens to
 $$
  2g\le C_d(A)\,\cos\!\left(\frac{\pi}{\lfloor L/d\rfloor+2}\right).
 $$

@@ -127,7 +127,7 @@ $$
 $$
 is invariant under local rescalings of the null normals. Consider $F[S]=V_4[S]\exp(-cB[S])$ for any constant $c\ge0$. These are positive, covariant and have the correct units. They are locally increasing along smooth radius variations sufficiently near each round sphere for fixed $c$, since $B$ and its derivative vanish on the round family. No monotonicity under arbitrary inclusion or additivity is imposed.
 
-By §4, step 3 of Gravity 37, $H$ is constant through first order on its stationary edges. Hence $B=O(\varepsilon^4)$ there and its shape derivative is $O(\varepsilon^2)$. The first-order stationary solution persists with the same constrained area through second order, the same size multiplier and the same smooth state differences at the order tested. For uniqueness of the spatial shape after centring and fixing time, let $Z$ be an additional first-order radial displacement from that solution in one harmonic $l\ge2$. The extra term in the quadratic coefficient of $A-(3/R^2-\Lambda)F$ is
+By §4, step 3 of Gravity 37, $H$ is constant through first order on its stationary edges. Hence $B=O(\varepsilon^4)$ there and its shape derivative is $O(\varepsilon^2)$. The first-order stationary solution persists with the same constrained area through second order, the same size multiplier and the same smooth state differences at the order tested. For uniqueness of the spatial shape after centring and fixing time, let $Z$ be an additional first-order radial displacement in areal coordinates from that solution in one harmonic $l\ge2$. The extra term in the quadratic coefficient of $A-(3/R^2-\Lambda)F$ is
 $$
  (3/R^2-\Lambda)V_{4,0}\,c\,\frac{4\mu^2}{R^2}\overline{Z^2}.
 $$
