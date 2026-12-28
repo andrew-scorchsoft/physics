@@ -37,7 +37,7 @@ Written on 28 December 2026, before any check began.
 | **M2** | **Passed for every choice tested but one.** The referee has a proof that no local quantity on the slice can replace volume. One choice is undecided: a diamond fixed by its two tips and the time between them |
 | **M3** | **Passed**, within linearised gravity and the usual formula for the total entropy. Squeezing one gravity wave inside the ball leaves its entanglement unchanged and raises the total. At this order the total has no upper limit |
 | **M4** | **Passed.** The referee has a proof for every l and both parities, in four dimensions. The blind agent's formulas agree |
-| **M5** | Two short searches found no earlier example. A full search is running |
+| **M5** | **Partly known.** [A full search](PRIOR-WORK.md) found that the general point is in print. The formula for gravitons, the match with K and the states that raise the entropy weren't found |
 
 **What the mismatch is**, for a ball of radius R (stationary edge):
 
@@ -56,6 +56,16 @@ Written on 28 December 2026, before any check began.
 **The "most entropic" state.** The referee has a proof that the thermal state built from Q isn't in empty space's Hilbert space, for odd gravitons on an ordinary slice. If so, an assumption in [2306.01837](https://arxiv.org/abs/2306.01837) fails for the area operator we use. We haven't shown that this is the same operator as theirs. On a light cone the question is still open.
 
 **One correction so far.** The scout's figures for how far empty space is from the "best" state were too small, because they left out a zero-point energy. The conclusion got stronger. See the note in [A.md](../open-problems/screen-2/A.md).
+
+## What's already known
+
+From [the full search](PRIOR-WORK.md), 28 December 2026. It didn't check the maths.
+
+- **"Empty space isn't the state of greatest entropy" is already in print** as a general point ([2306.01837](https://arxiv.org/abs/2306.01837)). That paper puts another state in its place and leaves gravitons to "future work".
+- **The matching formula for an ordinary scalar field is KNOWN** ([2012.00565](https://arxiv.org/abs/2012.00565), Corollary 5.5).
+- **The mismatch for tiny balls follows in one step** from [1710.07379](https://arxiv.org/abs/1710.07379), eq. 75.
+- **What we add, as far as we found:** the exact graviton formula for every pattern and any size of ball, the graviton states that raise the entropy, and the missing "best" state on an ordinary slice.
+- **Who relies on the opposite:** [2212.10607](https://arxiv.org/abs/2212.10607) says the entropy "of matter and gravity in small balls at fixed volume is maximized" in the vacuum.
 
 ## Next
 
