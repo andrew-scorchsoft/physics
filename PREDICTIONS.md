@@ -21,6 +21,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P13](#p13) | If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres | ⏳ Waiting | T05-113, T05-112 |
 | [P14](#p14) | On a quantum computer with more than 98 qubits, running a circuit forwards and back shows no extra loss that grows with entanglement | ⏳ Waiting | T11-108 |
 | [P18](#p18) | If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion | ⏳ Waiting | R312 |
+| [P21](#p21) | Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness | ⏳ Waiting | R413, R414 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
@@ -43,6 +44,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P13](#p13): If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres
 - [P16](#p16): DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters
 - [P19](#p19): A large outer speed excess survives even an optimally chosen local average in SPARC
+- [P21](#p21): Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
 
 ## What the labels mean
 
@@ -288,6 +290,18 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Fewer than half have V minus 2 eV strictly above that maximum. Report the same count at radius fractions 1, 0.5 and 0, plus a sensitivity at 0.8 allowing the largest component-wise contributions over disc 0.3 to 0.8, bulge 0.5 to 1.0, gas 0.9 to 1.1 and distance up to 1.2 times nominal. No sensitivity decides the test.
 - **Who else would predict it:** Both a gravitating halo and modified dynamics can give an excess. The discrete support model assumes no faster hidden peak, exterior contaminant, inclination error or pipeline bias.
 - **What happened (2026-12-28):** 128 of 129 passed. The wider mass and distance allowance left 112. Using the whole tabulated curve at nominal calibration left 99. One nominal miss was within 0.012 km/s of a tie. The test uses processed, deprojected curves and excludes neither arbitrary beam effects nor inclination errors. See explorations/galactic-inference/SPARC.md.
+
+<a id="p21"></a>
+### P21 · Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
+
+**⏳ Waiting** · written down 2026-12-28
+
+- **What we'd expect:** Under the specified 2% phase-flip and 2% uniform report noise, expect endpoint pass gap 0.800 with worst word error 0.232. Copying to an isolated register first gives gap zero and outside error 0.0175. The lower gap bound should exceed the sealed ceiling at the upper error bound only in the endpoint arm.
+- **Why:** R413 and R414 distinguish two tests of the record. Assume calibrated gates, secret interleaving, no side labels, independent reports and the specified noise. The numerical checks used exact circuit laws only. No hardware data seen.
+- **Follows from:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414)
+- **Where to look:** Test 1 in explorations/record-survival/EXPERIMENTS.md. Ten preparations in each arm with 10,000 trials each. Use simultaneous 99% margins 0.021 per mean and any independent calibration allowances.
+- **We'd be wrong if:** For a calibrated implementation, values outside the joint intervals reject the specified instrument and noise law. A significant crossing in the sealed arm contradicts the trusted isolation and readout model. If uncertainties prevent resolving the endpoint crossing, report unclear.
+- **Who else would predict it:** Ordinary unitary dynamics predicts both arms. Preparation leakage, uncontrolled dephasing and faulty gates could spoil the comparison. This does not identify an objective collapse process.
 
 <a id="p20"></a>
 ### P20 · A spin sensing a random field phase should lose high harmonics below a fixed interaction time

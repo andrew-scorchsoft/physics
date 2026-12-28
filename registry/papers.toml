@@ -840,3 +840,37 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: Derived and independently checked the geometric reduction, rates and calibrations, searched prior work, produced the manuscript, figure and scripts, and read the paper."]
 read = "final"
 checks = "Independent point calculation, separate adversarial review of the full proof and comparisons, direct curvature checks and numerical tests of the forward maps. Separate read of all nine pages including the amended optical assumptions. No external specialist review."
+
+[[paper]]
+id = "F07"
+title = "The trace-distance boundary in a multipath interferometer"
+date = "2026-12-28"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-07"
+pdf = "paths.pdf"
+summary = "Sun and colleagues left open whether two particular wave and path scores obey a circle bound for four and five paths."
+verdict = "Yes in both cases. Six paths suffice to break it and every larger dimension admits violations. We give the whole attainable region and the changes of optimal population pattern. Path bias is distinct from a readable external record. No specialist review."
+leaves_open = "What is the boundary if only a limited number of paths can interfere together before the result is due?"
+builds_on = []
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: literature searches, derivations, independent proofs, adversarial reviews, matrix checks, text, figure and final reading"]
+read = "final"
+checks = "Independent derivation and audits including the split rule and purity. Symbolic identities and direct matrix checks. Fresh final reader reproduced the PDF. See explorations/record-survival/F07-REVIEW.md. No external specialist review."
+
+[[paper]]
+id = "F08"
+title = "Interference and the survival of a measurement record"
+date = "2026-12-28"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-08"
+pdf = "record-survival.pdf"
+summary = "Can a phase test leave an apparently reliable measurement record? We compare a final readout on hidden inputs with an independent witness kept outside the experimenter’s control."
+verdict = "For ten independent records a joint device can classify coherence at 99.95% success while returning 99.80% of basis words. At that same word accuracy a protected witness caps success at 52.26%. The tests have different physical requirements. No outcome selection or change to quantum mechanics."
+leaves_open = "Can an unannounced check during the test close the gap? What can local gates achieve before a deadline and how much do independently noisy witnesses cost?"
+builds_on = []
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: searches, proofs, independent calculations and adversarial reviews, numerical optimisation, text, figure and final reading"]
+read = "final"
+checks = "Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review."
