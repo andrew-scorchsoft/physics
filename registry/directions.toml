@@ -2339,3 +2339,17 @@ spark = "Both contrasts cancel the common noise factor. Their difference may adm
 closest = "Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation."
 notes = "explorations/detector-threshold/BUDGET115.md"
+
+[[direction]]
+id = "D148"
+title = "What can finite stretches of a horizon test about Einstein's equation?"
+status = "active"
+question = "Can finite affine records, without access to pointwise null projections or shorter and shorter probes, control the averaged Einstein defect up to one constant? Which optical data and windows are sufficient?"
+why = "An emergent dynamics model could pass an infinitesimal balance test yet give different answers at its physical resolution, or vice versa."
+first = "Separate finite optical bias, loss in the affine average and conservation of the inferred tensor. Test signed travelling modes before claiming an inverse."
+kill = "Find conserved invisible modes or unresolved optical terms. Reject estimates that need shrinking segments or unmeasured derivatives of the noise."
+from = ["D138", "R328"]
+notes = "explorations/horizon-information/records/README.md"
+spark = "R328 starts with pointwise leading coefficients and explicitly leaves their extraction and instrumental averaging separate."
+closest = "R328 and its prior search cover trace drift, directional sampling and exact optical balance. Check weighted segment data separately."
+searched = "28 December 2026. Repository screen and laws/prior.md. Targeted literature comparison in progress."
