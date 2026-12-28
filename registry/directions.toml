@@ -2560,7 +2560,7 @@ notes = "explorations/detector-threshold/MARKS133.md"
 [[direction]]
 id = "D163"
 title = "Can shared readings escape the fourth-power cost?"
-status = "next"
+status = "active"
 question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
 why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
 first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
