@@ -161,6 +161,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N189](#n189) | What a fully controlled thermal probe can still miss | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N190](#n190) | The sharp price of hiding radial scalar pressure in unstable modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N192](#n192) | Different trapping behind the same growing event horizon | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N207](#n207) | A detector that reads each qubit once loses Bell evidence even with unlimited classical storage | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N209](#n209) | Finite light segments can reconstruct a moving conserved tensor up to one constant | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N210](#n210) | A bounded field test can survive rare outcomes and arbitrary correlations across regions | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N211](#n211) | How much positive radial pressure can an isolated exterior support? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
@@ -228,6 +231,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N200](#n200) | Driven charged stars show no growing disturbance before their solutions run out | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N191](#n191) | Exactly how many phase comparisons suffice even for degenerate tables | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N193](#n193) | The least integrated null curvature deficit for a concealed clock change | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N208](#n208) | The boundary cost of using one length on a flat patch | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
@@ -248,6 +252,9 @@ The strongest case comes first. None of these is ready yet.
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 | **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
 | **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
+| **How much evidence can a sequential Bell detector record?** | [N207](#n207) | The detector pays a separate price from the settings and from the analyst’s memory. | Compare the finite bound with block constructions and strong simulation bounds. Seek a matching design and a separate check of the condensed proof. |
+| **A finite light-ray budget for a moving conserved field** | [N209](#n209) | Matching uniform costs give a precise inverse problem with a reproducible upper construction. | Check the full-field proof with an inverse-problems specialist if possible. Keep the single average and one-length companion separate from the sharp target. |
+| **A finite detector for the random web** | [N210](#n210) | The result addresses rare events, correlated sites and the cost of having only one history. | Compare with the existing unitary hierarchy, quantify geometric onset and examine causal measurement implementations. No natural-world prediction yet. |
 
 ## Details
 
@@ -2958,6 +2965,56 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R349](RESULTS.md#r349)
 - **Working notes:** [explorations/gravity-from-information/foundations/README.md](explorations/gravity-from-information/foundations/README.md)
 
+<a id="n207"></a>
+### N207 · A detector that reads each qubit once loses Bell evidence even with unlimited classical storage
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Designers can rule out near-unit evidence rates with a fixed coherent register, independently of the cost of choosing the questions.
+- **Closest earlier work:** Schmidt reduction, tensor cuts, clipped random walks and path spectra have published precedents. F03 limits the settings budget.
+- **What we add:** We found no earlier example of the finite evidence deficit n log₂(1+2⁻ᵐ/12) for a one-pass m-qubit detector or this adaptive block comparison.
+- **What we searched:** 28 December 2026. See explorations/observer-budgets/COMPUTE-PRIOR.md, BLOCKS-AUDIT.md and RECURSION-AUDIT.md.
+- **Weak point:** Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants.
+- **Paper:** A focused detector bound alongside F03 and F06. Separate the online detector from the analyst in R379.
+- **The full record:** [R380](RESULTS.md#r380)
+
+<a id="n208"></a>
+### N208 · The boundary cost of using one length on a flat patch
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Compare extending a laboratory with changing the measurement length.
+- **Closest earlier work:** Dombry and Rabehasaina give the uniform renewal spectrum including the exponent. R357 has a sufficient truncation estimate.
+- **What we add:** We found no earlier example of the sharp order with a bounded field and bounded ramp errors for this conserved tensor mean.
+- **What we searched:** 28 December 2026. See explorations/observer-budgets/RAYS-PRIOR.md and SEARCH.md.
+- **Weak point:** Continuous translations, fixed geometry, signed conserved tensors. The scalar exponent is known. No claim about the exact minimax prefactor.
+- **Paper:** A useful companion to the two-length result. Credit the scalar renewal theorem.
+- **The full record:** [R381](RESULTS.md#r381)
+
+<a id="n209"></a>
+### N209 · Finite light segments can reconstruct a moving conserved tensor up to one constant
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** A simulation can budget probes for the worst local error and spend fewer when only one regional average matters.
+- **Closest earlier work:** Trace stability, scalar differentiation, linear information lower bounds and geometric nets are known. R357 assumes continuous starts.
+- **What we add:** We found no earlier example here of matching uniform bounds N^(−1/4)+√δ with the specified two ramp lengths and one trace fit, or the separate conserved flux upper bound for a ball.
+- **What we searched:** 28 December 2026. See explorations/observer-budgets/RAYS-PRIOR.md, AUDIT.md and FIELD-PRIOR.md.
+- **Paper:** The uniform theorem stands alone. The one-ball query gap should remain explicit.
+- **The full record:** [R382](RESULTS.md#r382), [R385](RESULTS.md#r385)
+
+<a id="n210"></a>
+### N210 · A bounded field test can survive rare outcomes and arbitrary correlations across regions
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers can check whether one finite link web certifies a measurable contrast before assuming that an averaged variance predicts a signal.
+- **Closest earlier work:** Multi-unitary uncertainty optimisation, Weyl algebras, single-copy witnesses and products of commuting effects are known. G33 gives a variance floor.
+- **What we add:** We found no earlier example of this trace-norm field guarantee and its one-history test with cancellation of a common displacement using three regions.
+- **What we searched:** 28 December 2026. See explorations/observer-budgets/WEB-PRIOR.md, ONE-PRIOR.md, ONE-AUDIT.md and SEARCH.md.
+- **Paper:** An operational companion to G33. Price the detector assumptions and the onset before suggesting an experiment.
+- **The full record:** [R383](RESULTS.md#r383), [R384](RESULTS.md#r384)
+
 <a id="n211"></a>
 ### N211 · How much positive radial pressure can an isolated exterior support?
 
@@ -3015,6 +3072,7 @@ Every result that still stands is either above or here.
 | [R358](RESULTS.md#r358) | Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison. |
 | [R359](RESULTS.md#r359) | A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate. |
 | [R376](RESULTS.md#r376) | A numerical stress test of R374 with an unresolved denominator. No independent positive finding. |
+| [R379](RESULTS.md#r379) | A useful controlled example of the known random access information bound and sequential CHSH test. We do not claim a new streaming principle. |
 | [R387](RESULTS.md#r387) | Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget. |
 | [R390](RESULTS.md#r390) | A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |

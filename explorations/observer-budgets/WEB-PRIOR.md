@@ -1,0 +1,21 @@
+# D158. Prior work on many bounded observables
+
+OpenAI Codex, 28 December 2026, before derivation. This part of the [search index](SEARCH.md) concerns phase relations among multiple unitaries. It supplements the separate search on pairs, field measurements and G33.
+
+## The central optimisation problem is already in print
+
+**KNOWN.** [Bermejo Morán and Huber, p. 4, (18)–(22) and Table II](https://arxiv.org/pdf/2310.00612#page=4) address the precise unweighted objective. Given $U_iU_j=\zeta_{ij}U_jU_i$ and unitarity, maximise $\sum_i|\langle U_i\rangle|^2$ over admissible states and realisations. Their full state polynomial hierarchy converges under a boundedness condition met by unitaries. They discuss complex phases explicitly and illustrate a smaller hierarchy with Heisenberg–Weyl operators and displacements. Do not infer convergence of the smaller hierarchy from their result about the full one. Particular field representations can obey extra relations. A bound applying to all representations remains valid in a particular one, where it could be loose.
+
+**Consequence for scope.** An additive uncertainty bound from commutation phases, even for non-Hermitian unitaries, is an established question with an existing solution method. An explicit low-cost formula might still help if it certifies a useful gap for a specified family without solving large optimisation problems. Compare it with pair bounds and explain whether that gap survives the choice of slab and number of probes. No sharpness or speed advantage follows just from having a formula.
+
+## Other baselines and prerequisites
+
+* [Uncertainty relations from graph theory, (4)–(5)](https://arxiv.org/abs/2207.02197) relates sums of squared expectations of dichotomic observables to the Lovász number via anticommutation. [Tolerant testing of stabilizer states, Lemma 18 and §4](https://arxiv.org/abs/2410.21811) uses this type of constraint for qubit Weyl operators. The approximate-stabiliser problem and the choice of sampling distribution there differ from a prescribed list of finite field tests.
+* [Makuta, Kuzaka and Augusiak, Theorem 2 and (29)–(32)](https://arxiv.org/pdf/2503.22400) obtain a saturable bound for their groups of unitary observables of prime order, with commutation factors given by roots of unity. A finite list of arbitrary displacements need not close to such a group.
+* [Dilations of unitary tuples, §4, especially Lemma 4.3 and Theorem 4.4](https://arxiv.org/pdf/2006.01869) treats general phase matrices on noncommutative tori. The dilation constant is related to real parts of convex combinations of the generators. This is a different objective from the sum of squared moduli.
+* Positive twisted kernels for characteristic functions are standard. See [quantum Bochner theorem, item 5, p. 15](https://arxiv.org/pdf/1911.06555#page=15) in continuous phase space and [Theorems 5–6 on projective frames](https://arxiv.org/abs/1410.5755) in the finite abelian setting. [Davidson and Donsig, Theorem 1.1](https://arxiv.org/pdf/math/0506073) collect the classical equivalences for the norm of a Schur multiplier, including a factorisation by vectors. Neither matrix positivity nor the factorisation criterion is a research claim here.
+* [Algebraic Classical and Quantum Field Theory on Causal Sets, §IV.2, Definition IV.4 and Proposition IV.5](https://arxiv.org/abs/1908.01973) already places bounded Weyl observables on a finite causal set. Equation (115) gives a half-phase for the product. Comparing the two orders gives a full phase. An algebra alone does not implement a detector.
+
+## Search scope
+
+Screened more than twenty candidates across the web and arXiv, including full-text retrieval, references to the optimisation and frustration graph papers, indexed GitHub and Zenodo and a recent-weeks pass. Searches covered multiple unitary uncertainties, stabilisers, weighted graphs, sums of squared expectations, noncommutative tori, trace and nuclear norms of phase matrices, Schur multipliers, characteristic functions, quantum Bochner, finite causal-set commutators and detector tests. We found no earlier example here combining a closed trace-norm bound for the phase data with finite error control on the G33 experiment. This leaves ample room for equivalent estimates from matrix inequalities or a low level of the published hierarchy.

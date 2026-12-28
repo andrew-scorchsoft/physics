@@ -7,6 +7,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | All fixed powers classified in probability. [Next test](../DIRECTIONS.md#d52) |
 | [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Probability extension](typical-smearing) |
 | [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Changing smearing](smearing-limit) |
+| [observer-budgets](observer-budgets) | What a finite observer can learn from Bell records, light rays and a random web | D129 and D156–158. [Proofs and limits](observer-budgets/README.md) |
 | [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Working proof. [Next test](../DIRECTIONS.md#d50) |
 | [gravity-from-information](gravity-from-information) | Can information force gravity? | D139. What probe records miss, two interiors behind one growing horizon and limits on hidden pressure |
 | [galactic-inference](galactic-inference) | What finite lensing coverage, rotation and radial pressure can hide | D164. Conditional mass limits, an exact ambiguity and a SPARC test. No dark matter replacement |
