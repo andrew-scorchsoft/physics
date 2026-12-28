@@ -115,7 +115,7 @@ All on 28 December 2026.
 
 **What failed**
 
-- Semantic Scholar refused the first four attempts (error 429). It worked later for citing lists, but still refused at least two of the four topic searches.
+- Semantic Scholar refused the first four attempts (error 429). It worked later for citing lists, but refused three of the four topic searches.
 - Project Euclid served a robot check, so the three detailed-balance and passivity papers weren't opened.
 - INSPIRE's `refersto:arxiv:` search returned unrelated results. We used record numbers instead.
 - Fain (1966) and Senitzky (1968), cited by Dalibard and others, weren't opened.
