@@ -50,6 +50,7 @@ flowchart TD
     G29["G29<br/>Fixed-energy absorption"]
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
+    G32["G32<br/>Charge that keeps space smooth"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -277,6 +278,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R296](RESULTS.md#r296) On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | None | [D127](DIRECTIONS.md#d127), [D128](DIRECTIONS.md#d128), [D129](DIRECTIONS.md#d129) |
 | [R297](RESULTS.md#r297) For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | None | [D127](DIRECTIONS.md#d127) |
 | [R302](RESULTS.md#r302) For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | None | [D126](DIRECTIONS.md#d126) |
+| [R270](RESULTS.md#r270) For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | [C24](CLAIMS.md#c24) | None |
+| [R271](RESULTS.md#r271) For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | None | [D113](DIRECTIONS.md#d113) |
+| [R272](RESULTS.md#r272) The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | [C24](CLAIMS.md#c24) | [D113](DIRECTIONS.md#d113) |
+| [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
+| [R292](RESULTS.md#r292) In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | None | [D124](DIRECTIONS.md#d124) |
+| [R293](RESULTS.md#r293) Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | None | [D124](DIRECTIONS.md#d124) |
 
 ## The thread running through it
 

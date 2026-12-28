@@ -1,0 +1,1 @@
+for i in 010 013 014; do python3 rg.py s_C115_$i.npz M115$i "hs=.05,nc=50,nmax=1,ximax=1e-2" > M115$i.log 2>&1; python3 rg.py s_C115_$i.npz F115$i "hs=.042,nc=60,nmax=1,ximax=1e-2" > F115$i.log 2>&1; done

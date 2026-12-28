@@ -668,3 +668,18 @@ One lab sees a single noisy count from many perfect Bell pairs. If the other lab
 - **What it leaves open:** Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?
 - **AI used:** Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees
 - **Checks so far:** Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant.
+
+<a id="g32"></a>
+## G32 · How much charge keeps a driven universe smooth?
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-32/how-much-charge-keeps-a-driven-universe-smooth.pdf) · [Source and files](papers/gravity/gravity-32)
+
+A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field.
+
+**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
+
+- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294)
+- **What it leaves open:** Are these static solutions stable, and what do they turn into when they run out? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
+- **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
+- **AI used:** Claude
+- **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.

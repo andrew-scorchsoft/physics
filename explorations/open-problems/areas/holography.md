@@ -64,7 +64,6 @@
 - **What would settle it:** A single inequality on charges and energies that holds in every known holographic theory, ideally with a proof.
 - **Is it still open?** 2503.05862 and 2511.21809 propose one form of the rule, and 2301.08262 disproves the general quantum-theory version. 2612.08194 links it to stability of the matching theory. No proven common rule was found. Looked on 2026-12-26.
 - **Dominoes that would move it:** [Which charge rule keeps a strongly driven universe smooth?](../DOMINOES.md#k18) (we're on it)
-- **Our own questions that would move it:** [D15 · Which charge rule keeps space smooth: small black holes or large ones?](../../../DIRECTIONS.md#d15) 🌱 Ours
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 4. Needed to test weak gravity with holography, but rival forms persist and one general version is already disproved.
 - **Later papers opened:** [2503.05862](https://arxiv.org/abs/2503.05862), [2511.21809](https://arxiv.org/abs/2511.21809), [2301.08262](https://arxiv.org/abs/2301.08262), [2206.06703](https://arxiv.org/abs/2206.06703), [2612.08194](https://arxiv.org/abs/2612.08194)
 - **Note from the check:** The disproof has no known gravity twin.

@@ -1,0 +1,12 @@
+Written 11:25 UTC 27 Dec 2026, before computing any number for this question.
+Question: what radius does the scalar's stability test see in the 1.12 throat (n=8)?
+Model: long static throat, ds2 = L(th)^2 [-rho^2 dt^2 + drho^2/rho^2] + h_ab dx dx, A = E0 rho dt. Static scalar phi = rho^s Y(th) with s(s+1) = lam gives
+  -(1/sqrt h) d_th( L^2 sqrt h h^{thth} Y' ) + ( m^2 L^2 - q^2 A^2/N^2 L^2 ) Y = lam Y ,  nu2_eff = 1/4 + lam_min.
+  Round sphere: L^2=1/(6+x), q^2A^2/N^2 L^2 = q^2 (3+x) L^4, giving back nu2(r).
+r_eff := the r at which the round formula nu2(r) equals nu2_eff.
+Inputs at the ring where area radius is flattest: L from 1/L = proper gradient of ln lapse; h from the ring's metric; gauge potential term
+  (A) directly q^2 A^2/N^2, (B) from local field: q^2 E^2 L^2 (removes the constant offset in A).
+(C) check: lam from the scalar itself, lam = (f''+f')/f, f = ring average (weight Y or 1) of phi against x = ln lapse.
+Also report simple readings: r from E^2 = 3+1/r^2, r from 1/L^2 = 6+1/r^2 averaged over the surface.
+Verdict rule: if A,B,C agree on r_eff to better than its distance from area radius, quote r_eff; "fair" if |r_eff - r_area| < 0.03 (the estimated error on the settled radius) .
+Then find where nu2_eff crosses zero along the run and compare with area radius crossing r*=2.1365.

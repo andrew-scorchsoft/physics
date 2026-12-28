@@ -1,0 +1,3 @@
+start regauge Rc ratio 1.160 ok True
+  change 0.271
+LB6_017 #0 W0/Rc=-0.46 Rc=1.003e-04 tl=4e-04 nR=151 a=18.396642 q=1.12000 K=173.84 (R=0.5825) K0=70.939 xi2=3.5e-03 F2=6.7214 phi=0.20116 phi0=0.18569 lapse=1.749e-15 lap0=2.695e-15 minat W=-0.0000

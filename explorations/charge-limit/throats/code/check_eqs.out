@@ -1,0 +1,9 @@
+h''= -4*m**2*phi(x)**2 + 8*q**2*A(x)**2*phi(x)**2/h(x) + 2*Derivative(A(x), x)**2 + 6 - 2*Derivative(R(x), x)*Derivative(h(x), x)/R(x)
+null comb: 0
+theta theta: -2*m**2*R(x)**2*phi(x)**2 + 2*q**2*A(x)**2*R(x)**2*phi(x)**2/h(x) + 2*R(x)**2*h(x)*Derivative(phi(x), x)**2 - R(x)**2*Derivative(A(x), x)**2 + 3*R(x)**2 - R(x)*Derivative(R(x), x)*Derivative(h(x), x) - h(x)*Derivative(R(x), x)**2 + 1
+Maxwell (2*q**2*A(x)*R(x)*phi(x)**2 - (R(x)*Derivative(A(x), (x, 2)) + 2*Derivative(A(x), x)*Derivative(R(x), x))*h(x))*R(x)/h(x)
+KG -m**2*R(x)**2*phi(x) + q**2*A(x)**2*R(x)**2*phi(x)/h(x) + R(x)**2*h(x)*Derivative(phi(x), (x, 2)) + R(x)**2*Derivative(h(x), x)*Derivative(phi(x), x) + 2*R(x)*h(x)*Derivative(R(x), x)*Derivative(phi(x), x)
+throat residual Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]) 0
+alpha''= -2*m**2*phi(x)**2 + 4*q**2*A(x)**2*phi(x)**2*exp(-2*alpha(x)) - Derivative(alpha(x), x)**2 + 3 + exp(-2*alpha(x))*Derivative(A(x), x)**2 - 2*Derivative(R(x), x)*Derivative(alpha(x), x)/R(x)
+R''= -2*m**2*R(x)*phi(x)**2 + 3*R(x) - R(x)*exp(-2*alpha(x))*Derivative(A(x), x)**2 - Derivative(R(x), x)*Derivative(alpha(x), x) - Derivative(R(x), x)**2/R(x) + 1/R(x)
+constraint*: 4*m**2*R(x)**2*phi(x)**2 - 4*q**2*A(x)**2*R(x)**2*phi(x)**2*exp(-2*alpha(x)) - 4*R(x)**2*Derivative(phi(x), x)**2 - 6*R(x)**2 + 2*R(x)**2*exp(-2*alpha(x))*Derivative(A(x), x)**2 + 4*R(x)*Derivative(R(x), x)*Derivative(alpha(x), x) + 2*Derivative(R(x), x)**2 - 2

@@ -1,0 +1,9 @@
+  regrid core s=0.5026 ds=0.0603 th=0.0188 -> nw=35 ns=112 L=0.097 kap=9.69
+D6a a=0.991161 res=1.00 grid 35x112 s0=-5 s1=8  qc/qW=0.9999981 (T 8e-06) K=9532.1 phi=0.5641 lapse=0.1413 xi2=1e-08 tail=3e-04 node=6.4e-05
+  regrid core s=0.4996 ds=0.0648 th=0.0202 -> nw=35 ns=110 L=0.104 kap=9.54
+D6a a=0.995000 res=1.00 grid 35x110 s0=-5 s1=8  qc/qW=1.0011767 (T -1e-04) K=12328 phi=0.5866 lapse=0.1220 xi2=2e-08 tail=3e-04 node=6.3e-05
+  regrid core s=0.5000 ds=0.0516 th=0.0161 -> nw=36 ns=115 L=0.083 kap=10.05
+D6a a=1.000000 res=1.00 grid 36x115 s0=-5 s1=8  qc/qW=1.0017841 (T 4e-06) K=19961 phi=0.6261 lapse=0.0930 xi2=2e-08 tail=3e-04 node=6.1e-05
+  regrid core s=0.5014 ds=0.0347 th=0.0109 -> nw=38 ns=124 L=0.056 kap=10.90
+D6a a=1.005000 res=1.00 grid 38x124 s0=-5 s1=8  qc/qW=1.0011218 (T 2e-04) K=46912 phi=0.6915 lapse=0.0590 xi2=4e-06 tail=3e-04 node=5.8e-05
+  regrid core s=0.5024 ds=0.0178 th=0.0056 -> nw=41 ns=138 L=0.029 kap=12.37

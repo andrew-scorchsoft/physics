@@ -1,0 +1,326 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={How much charge keeps a driven universe smooth?},pdfauthor={Andrew Ward},pdfsubject={Static solutions, the weak gravity bound and large black holes in AdS4}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Charge and smoothness}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 32}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.15}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt}{6pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\qW}{q_{\rm W}}
+\newcommand{\qL}{q_{\rm L}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 32\quad / \quad DECEMBER 2026}
+
+\vspace{8mm}
+{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{ink}
+How much charge keeps\\a driven universe smooth?\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}The match with the weak gravity bound\\is close, but not exact\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+\vspace{4mm}
+Two ideas about gravity seem to be linked. One says that singularities are always hidden inside black holes. The other, the weak gravity conjecture, says that some particle must feel its charge at least as strongly as its own gravity. In 2017 Crisford, Horowitz and Santos~\cite{chs} found a striking connection. In a universe with a negative cosmological constant, a strong electric field at the edge can make a singularity that nothing hides. A charged particle prevents this, and the charge needed ``appears to be precisely the weak gravity bound''. Reviews quote the match as exact~\cite{review,rudelius}.
+
+We solved the same static equations again, for more particles and more shapes of edge field. \textbf{The match is close, but it isn't exact on either side.} We measure charge in units of the weak gravity value. A particle is labelled by $\Delta$, its lowest energy in this universe.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright}p{.27\linewidth}>{\raggedright}p{.31\linewidth}p{.33\linewidth}@{}}\toprule
+Particle&Charge needed (1 = weak gravity)&What stops the solutions below it\\\midrule
+$\Delta=2$, the 2017 field&0.982&The family turns back\\
+$\Delta=2$, best field found&0.987&The family turns back\\
+$\Delta=6$, best field found&at least 1.0018&It turns back near its peak\\
+$\Delta=8$, the 2017 field&between 1.12 and 1.15 in our runs; we think 1.126 to 1.139 (conjecture)&It ends in an endless throat\\\bottomrule
+\end{tabular}
+\end{center}
+
+The first three rows give the height of the first peak. The last gives the charge at which endings seem to stop at very strong fields. For $\Delta=6$, strong fields may push the charge needed up to about 1.04. All rows are for one family of solutions, with no black hole.
+
+So for every field we tried, light particles need slightly less than the weak gravity charge. Heavy ones need more. At strong fields that seems to be because a second condition takes over: the one that makes a \emph{large} black hole unstable.
+
+\tagline{\textbf{Status.} The results are numerical. AI systems wrote and ran the programs, and other AI systems repeated and refereed most of the work. No specialist has reviewed it. It covers solutions that don't change with time and have no black hole. It doesn't show that a singularity is ever exposed, that the weak gravity conjecture is wrong, or that the 2017 paper is wrong to see a link.}
+
+\newpage
+\section{The question}
+We follow Ref.~\cite{chs}. The action is
+\[
+S=\frac1{16\pi G}\int\!\sqrt{-g}\,\Bigl[R+6-F^2-4|D\Phi|^2-4m^2|\Phi|^2\Bigr],\qquad D=\nabla-iqA,
+\]
+with the curvature scale of anti-de Sitter space set to 1. The scalar has mass $m^2=\Delta(\Delta-3)$, and we switch off its source at the edge. The edge of the universe is flat and carries an electric potential
+\[
+\mu(r)=\frac{a}{(1+r^2)^{n/2}} ,
+\]
+so $a$ is the strength of the field and $n$ says how fast it fades. The temperature is exactly zero, and we haven't checked small ones. In these units the weak gravity bound of Ref.~\cite{chs} is $q\ge\qW=\Delta$. It comes from \emph{small} black holes: when it holds, a small charged one near its limit can shed its charge.
+
+Without the particle, smooth static solutions stop at some strength. With enough charge, the scalar switches on first and the solutions carry on. Take all the static solutions with a scalar that are joined to the place where it first switches on. At a fixed strength $a$, lower the charge. At weak fields the scalar just fades away. That's harmless, because the solution without it is still there. At stronger fields the solutions stop, by turning back or by ending in a throat. We call that charge the \emph{critical charge} $q_c(a)$. In every run with $q$ above the highest $q_c$ we found, the solutions carried on as far as we followed them.
+
+The proposed match says that the largest value of $q_c(a)$ is $\qW$. In what follows, the \emph{peak} means the first high point of $q_c(a)$. For heavy particles it isn't the highest, because $q_c$ climbs again at stronger fields.
+
+\sub{Two conditions, not one}
+There's a second, well-known charge. A large, flat black hole at zero temperature is unstable to the scalar when~\cite{dh}
+\begin{equation}
+q^2>\qL^2=2\Delta(\Delta-3)+3 .\label{ql}
+\end{equation}
+Nakayama and Nomura~\cite{nn} noted, in five dimensions, that this asks for more than the weak gravity charge when the particle is heavy. Fig.~1 of Ref.~\cite{dh} draws both lines in four. They cross at $\Delta=3+\sqrt6\approx5.45$, as follows from Ref.~\cite{lms}. Above that, $\qL/\qW$ climbs towards $\sqrt2$.
+
+A strong edge field makes the middle of the space look more and more like a large, flat black hole. So we expected heavy particles to need $\qL$, not $\qW$, and wrote that down before testing it. The rest of this paper is about what the solutions do.
+
+\section{Light particles: the critical charge turns over}
+For $\Delta=2$ and $n=8$, the example worked out in full in Ref.~\cite{chs}, the critical charge rises, peaks and falls (Figure~1).
+
+\begin{center}\includegraphics[width=.86\linewidth]{fold.pdf}\end{center}
+\figcap{1}{Critical charge against field strength for $\Delta=2$, $n=8$. The published points are read from figures. All three agree at $a=8.5$ and part company after $a=9$. The line through our points is only a guide.}
+
+\begin{center}\small
+\begin{tabular}{@{}lccccccc@{}}\toprule
+$a$&8.5&9&9.5&9.8&10&11&12\\\midrule
+$q_c/\qW$&0.9552&0.9747&0.9814&0.9822&0.9818&0.9736&0.9601\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Result 1 (numerical).} \emph{For $\Delta=2$ and $n=8$, $q_c$ peaks at $0.982\,\qW$ near $a=9.8$. At $q=0.985\,\qW$ smooth static solutions exist at every strength we tried, from 6.4 to 18.}
+
+That run comes from one program. The other two ran $0.99\,\qW$, up to $a=21.8$ and 15.6, and found no end either. At $0.97\,\qW$ the solutions stop at $a=8.83$ and come back at 11.30, which is the plainest sign of a peak.
+
+At each critical charge the family turns back smoothly, with finite curvature. Where three programs overlap they agree to about one part in ten thousand; the values at $a=8.5$ and 9.8 come from two. Two of them were run by agents who weren't told the answer.
+
+We expected the fall. For $\Delta=2$ the right side of~(\ref{ql}) is $-1$, so a large flat black hole is unstable at any charge, and there's no reason for $\qW$ to matter when the field is very strong. That is an argument, not a proof, and we haven't followed the critical charge past $a=14$.
+
+\sub{Why the published curves differ}
+Three published curves for this case keep rising towards $\qW$~\cite{chs,song,cui}. The likely cause is the coordinates. All the papers that we opened use those of Ref.~\cite{chs}, and one of our programs used them too. From about $a=9$ they squeeze a stretch of the axis into an ever thinner strip. Space itself stays smooth there, but a program that can't resolve the strip reports a curvature that runs away, just as a singularity would. In our copy, the false runaway comes at $q/\qW\approx0.975$, 0.985 and 0.992 for $a=9$, 9.5 and 10. The curve in Ref.~\cite{song} reads 0.976, 0.985 and 0.992. The fit to the curve in Ref.~\cite{chs} is looser: copying its method, we match it at $a=9$, miss by 0.003 at 9.5, and couldn't run it at 10. In other coordinates the runaway goes away, and four grids agree.
+
+We haven't seen the authors' programs or used their exact grids, so this remains a likely cause. Two things are unexplained. The peak curvature plotted in Ref.~\cite{chs} is about half of ours at $a=8.5$ (407 against 765), although the solutions themselves match. And our programs run past some of the published largest strengths without the particle.
+
+\sub{Other shapes of field}
+The 2017 claim is about edge fields that fade faster than $1/r$, so one shape isn't enough. We tried six rates of fading, a ring and a flat top. Then we let a program change the shape step by step, always moving towards a higher peak, with up to 18 positive or negative bumps.
+
+\begin{center}\small
+\begin{tabular}{@{}lccccccc@{}}\toprule
+Field&$1/r$&$1/r^{1.5}$&$1/r^2$&$1/r^4$&$1/r^8$&$1/r^{12}$&best found\\\midrule
+Peak of $q_c/\qW$&0.8972&0.9802&0.9855&0.9841&0.9822&0.9816&0.9870\\\bottomrule
+\end{tabular}
+\end{center}
+
+Three searches from very different starts stalled at 0.98688, 0.98699 and 0.98704. That suggests a ceiling near $0.987$ for $\Delta=2$. It's a \emph{conjecture}: a search that stalls isn't a proof, and we only tried fields that are the same all the way round. Apart from $1/r^8$, this table comes from one program. The $1/r$ field falls outside the 2017 claim, and we include it for comparison.
+
+\section{Heavier particles: the peak passes the bound}
+The same peak rises with $\Delta$ (Figure~2, left).
+
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+$\Delta$&2&4&5&6&7\\\midrule
+Peak of $q_c/\qW$, $1/r^8$ field&0.98220&0.98566&0.99513&0.99990&1.00218\\
+Peak of $q_c/\qW$, best field found&0.98704&0.98990&0.99795&1.00178&not searched\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Result 2 (numerical).} \emph{The peak isn't capped at $\qW$. It passes it for $\Delta=7$ with the $1/r^8$ field, and for $\Delta=6$ with a better field.}
+
+The overshoot is only 0.2\%, so we checked it with a second program, whose agent wasn't given the first one's numbers. It got 1.001784 against 1.001785 for $\Delta=6$, and 1.002184 against 1.002178 for $\Delta=7$, with an error of about 0.000005. The better field at $\Delta=6$ has a weak, wide tail, and a version that's positive everywhere still reaches 1.00145. The peaks for $\Delta=4$ and 5 come from one program.
+
+With the $1/r^8$ field, a smooth solution without the scalar still exists at these peaks. We expect it to be unstable, but haven't tested it. So Result 2 is about the family with the scalar.
+
+\begin{center}\includegraphics[width=.98\linewidth]{map.pdf}\end{center}
+\figcap{2}{Left: the peak of the critical charge. Right: what happens to the solutions at stronger fields, all for the $1/r^8$ field. The two black curves are $\qW$ and $\qL$, which cross at $\Delta=5.45$. The point at $\Delta=8$ and charge 1 belongs to a separate family.}
+
+What happens at exactly $q=\qW$, for $\Delta=6$ and a field from partway up the search? Take its strength as 1 at the top of its own peak. The family turns back at 0.9917. A second family exists above 1.0077. In the gap between, about 1.6\% wide, we found no static solution with the scalar. There could be one that isn't joined to either family. The solution \emph{without} the scalar survives in about half the gap, where it should be unstable.
+
+\section{Heavy particles: solutions end in a throat}
+Getting past the peak isn't enough for heavy particles. For $\Delta=8$ and $n=8$ we followed the solutions to much stronger fields.
+
+\begin{center}\small
+\begin{tabular}{@{}lp{.72\linewidth}@{}}\toprule
+$q/\qW$&What happens as the field is turned up\\\midrule
+1&The family turns back at $a=7.247$. A separate family runs from $a=7.366$ to an ending at 9.137\\
+1.005, 1.01, 1.02, 1.05&Ends in a throat at $a=9.264$, 9.396, 9.677, 10.739\\
+1.10, 1.12&Ends in a throat near $a=15.2$ and 22.8 (extrapolated)\\
+1.15, 1.16, 1.20&Still going at $a=35$, 48 and 50\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Result 3 (numerical).} \emph{For $\Delta=8$, at the six charges we ran between $1.005\,\qW$ and $1.12\,\qW$, the family of smooth static solutions ends at a finite strength, in an endless throat. At $1.15\,\qW$ and above we found no end.}
+
+Ref.~\cite{chs} shows full solutions only for $\Delta=2$, and says in passing that other values give similar conclusions. For $\Delta=8$ ours don't.
+
+Two agents ran this with separate programs, and neither was told what we expected. Their turning points at $\qW$ for $\Delta=8$ and 10 agree to 0.03\%. Only the second reached the throats. $\Delta=6$ looks set to end this way too at exactly $\qW$, near $a=13.95$. That's extrapolated: we followed it to 13.73. So for that particle the weak gravity charge isn't enough to keep these solutions going, even with the field of Ref.~\cite{chs}. $\Delta=10$ at $1.02\,\qW$ ends at 8.707.
+
+\sub{What the ending is}
+At the end, a small star of scalar sits infinitely far down a throat. From outside it looks like a small charged black hole at zero temperature, hovering in the middle of the space. Such bare holes are known~\cite{hover}. We built the curve of their size against $a$ separately, and seven endings lie on it, six to about 0.01\%. Curvature scalars stay finite, so the ending looks like a horizon and not an exposed singularity. But tidal forces, which stretch a falling body, probably grow without limit there, as they do for bare hovering holes~\cite{tidal}. That's an argument. We haven't computed them.
+
+\sub{What sets its size}
+Inside the throat the space is AdS$_2$ times a sphere of radius $r_0$. The scalar must be stable there. With $L_2^2=1/(6+r_0^{-2})$ and $E^2=3+r_0^{-2}$, that needs~\cite{dias}
+\begin{equation}
+\nu^2=\tfrac14+\Delta(\Delta-3)L_2^2-q^2E^2L_2^4\ \ge0 .\label{nu}
+\end{equation}
+As $r_0\to\infty$ this becomes $q\le\qL$. For $\qW\le q<\qL$ and $\Delta=8$ it sets a smallest radius, apart from tiny throats that haven't turned up in any run. That radius grows without limit as $q\to\qL$ (Figure~3).
+
+\begin{center}\includegraphics[width=.84\linewidth]{throat.pdf}\end{center}
+\figcap{3}{Radius of the throat where the solutions end, for $\Delta=8$ and the $1/r^8$ field. The curve is the smallest radius allowed by~(\ref{nu}). It isn't a fit.}
+
+The actual radius comes from a simpler problem: a round star in an endless throat, with no edge at all. The star has to be tuned so that the scalar's slowly fading part vanishes. At charges of 1, 1.005, 1.01, 1.02 and 1.05 it gives 0.6215, 0.6420, 0.6630, 0.7067 and 0.8621. The full solutions give 0.6215, 0.6420, 0.6629, 0.7067 and 0.8621, and the $1/r^3$ field gives the same radii at 1.02 and 1.05.
+
+We wrote predictions down before the full solutions were measured: 0.6215, 0.642, 0.663, 0.7067 and 0.863. Three were read between computed points, and at 1.02 we'd already seen an unsettled value of 0.7045.
+
+\textbf{This rule fails for the largest throats.} Above about $1.09\,\qW$ the full solutions end with larger throats than the round problem gives: 2.32 with an error of 0.06, against 2.14, at $1.12\,\qW$. The space just outside a big throat stays out of round for a long way, and the scalar can switch on there first. A referee's rule built on that gives 2.31, but was found with the answer in view. For two other edge fields at $1.12\,\qW$ it named ending strengths in advance. The runs then went past the round problem's numbers and stayed below the new ones, though none could reach its ending.
+
+\sub{How much charge is enough?}
+No throat of a stable size can exist above $\qL$, apart from the tiny ones. That follows from~(\ref{nu}). For $\Delta=8$, $\qL=1.139\,\qW$. Our full solutions still head for a throat at $1.12\,\qW$, and at $1.15\,\qW$ we found no end. The referee's rule, applied to bare holes, puts a throat at $1.126\,\qW$ too. That comes from one program and an argument, not from full solutions. So we \textbf{conjecture} that for this particle and field, solutions first carry on to any strength at some charge between $1.126\,\qW$ and $1.139\,\qW$. No calculation like ours can show that a family never ends.
+
+\section{Do other people's solutions show the same thing?}
+\textbf{Charged stars in a round universe, 2012.} Hu, Liu and Pando Zayas~\cite{hlp} studied a heavy particle, $\Delta=11.6$, with no edge field. They plot a largest mass for each charge on one branch and don't explain it. We predicted that the branch ends in a throat. An agent who wasn't told found that it does, with the radii of our round problem to four figures. The plotted masses are about 2\% to 5\% below those endings, as if the last points computed stop just short. The branch should appear at 0.5576 in their units, and they plot it from 0.558.
+
+\textbf{Charged stars with a self-interaction, 2022.} Brihaye, Console and Hartmann~\cite{bch} have a particle with $\Delta=6$ whose potential isn't a plain mass term. One of their curves stops at $1.006\,\qW$. We predicted a throat of radius 6.00 in their units. There is a throat, but its radius is 7.348, so our size was wrong by 22\%. A referee with separate code got the same. The published curve seems to stop because the family turns back in the star's central strength.
+
+\textbf{Where it fails.} In that model the throats exist right up to $\qL$ and not above it. But this is only because the self-interaction is weak enough. In a rougher test, a somewhat stronger one made the throats stop at a lower charge. So $\qL$ isn't a universal boundary. It's what a particle with little or no self-interaction obeys.
+
+\section{What it means}
+\textbf{For the link between the two ideas.} The charge that keeps static solutions smooth isn't exactly the weak gravity charge, in the very example used to argue that it is. The two are still close, within about 2\% at the peak, for the best fields we found up to $\Delta=6$ and the $1/r^8$ field at $\Delta=7$. The next section gives a partial reason for the closeness, and a rough estimate of the gap.
+
+\textbf{For the form of the conjecture.} In a universe with an edge there are several versions of the weak gravity bound, and physicists haven't agreed on one~\cite{nn,lms}. If keeping static solutions smooth is the test, heavy particles favour a version that also covers large black holes.
+
+\textbf{For anyone who follows families of solutions.} Two traps showed up. Coordinates can fake a singularity. And a family can seem to stop when it has only turned back in the quantity being stepped.
+
+\sub{What it doesn't mean}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{It doesn't show an exposed singularity.} Where our families end or turn back, curvature scalars are finite. A black hole might form and hide everything, as Ref.~\cite{chs} says could happen below $\qW$. For $\Delta=8$ at $\qW$, one program of ours, which nobody has refereed, found static black holes with the scalar around them, just past the point where the smooth family turns back. We don't know whether one would form.
+\item \textbf{It doesn't break the weak gravity conjecture.} The conjecture says that some particle has at least this charge. It doesn't say that this much is enough to keep space smooth.
+\item \textbf{Stability is untested,} apart from where the scalar first switches on. If the solutions go unstable earlier, the end points matter less.
+\item \textbf{Nothing here follows a field as it's turned up in time.} We looked at whether we could, and judged it a long shot with our tools.
+\item \textbf{There may be other families.} We followed those joined to the onset, and a few found on the way.
+\item \textbf{Nothing here can be observed.} Our universe has no such edge.
+\end{itemize}
+
+\section{Why are they so close?}
+Horowitz and Santos call the link ``quite mysterious''~\cite{hs}. We have a partial, rough reason. It builds on a hint in Ref.~\cite{chs}, that the charge near the middle looks like a small charged black hole.
+
+\sub{The trap adds up to three}
+Write the static metric as $-N^2dt^2+g_{ij}dx^idx^j$ and let $P=A_t/N$. Ref.~\cite{hover} argues that a tiny extremal lump, with mass equal to charge, can hover at rest where $P=1$ and $P$ has a maximum, if it's at the same electric potential as the horizon far below. A note added to that paper says that other cases exist when the potentials differ. We take the equal case, because our scalar doesn't change with time when the potential is zero at that horizon. The field equations without the scalar give, at any stationary point of $P$,
+\begin{equation}
+\frac{\nabla^2P}{P}=-\bigl[\,3-(1-P^2)\,|\nabla\ln N|^2\,\bigr].\label{trap}
+\end{equation}
+So at $P=1$ the three curvatures $h_i$ of the trap add to exactly 3, \emph{whatever the edge field}. The proof is short. Maxwell's equation is $\nabla^i(N^{-1}\nabla_iA_t)=0$, and Einstein's gives $\nabla^2N/N=3+|\nabla A_t|^2/N^2$. Put $A_t=PN$ in both, and set $\nabla P=0$. This is a trap only if all three curvatures are positive, or at worst zero. The rule doesn't guarantee that, but we checked it for the $1/r^8$, $1/r^2$ and $1/r$ fields.
+
+A heavy scalar in a trap has a zero-point energy. It needs $q^2-q\sum_i\sqrt{h_i}=\Delta(\Delta-3)$, up to terms of order 1, which change $q$ by a fraction of order $1/\Delta^2$. It's a heavy-particle formula. At $\Delta=2$ it can have no solution at all. If the trap is even, each $h_i=1$ and this is $q=\Delta$, the weak gravity charge. If it's uneven, $\sum\sqrt{h_i}$ is below 3 and $q$ is slightly smaller. The sum is flat near its top, so this term changes little between compact edge fields. It isn't small for $1/r$, where one curvature is zero.
+
+\sub{Two corrections that nearly cancel}
+For real values of $\Delta$ there are two more effects. The formula above leaves out smaller terms, because the hovering point accelerates and the trap isn't a perfect bowl. They matter more than the unevenness. Solving the scalar in full, in the scalar-free space at $P=1$, gives a charge below $\qW$: 0.879 at $\Delta=2$ and 0.981 at 6. And the lump has size and gravity of its own. In a perfectly even trap, which is empty anti-de Sitter space, the star's critical charge, where its two families merge, is above $\qW$: 1.122 at $\Delta=2$, as Ref.~\cite{gentle} found, and 1.017 at 6. Multiplying the two gives our estimate. Nothing is fitted, but two choices matter:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Multiplying is a guess, not a derivation.} Adding the two shifts is just as natural. It gives almost the same answer for heavy particles, but 1.001 at $\Delta=2$. We froze several rival estimates at the same time and named this one as the favourite.
+\item \textbf{The level depends on using the space at $P=1$.} Moving $P$ by 1\% moves the estimate by about 1\%, as much as the gaps themselves. $P=1$ is right for a tiny lump, but the real star isn't tiny. In empty anti-de Sitter space it sits where $P$ is about 1.4 at $\Delta=2$ and 1.1 at 6. Using the space at the actual peak strength made the estimate worse.
+\end{itemize}
+So being near $\qW$ is mostly built in by the extremal lump. What's tested is the size of the small gap.
+
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+$\Delta$&2&4&5&6&7\\\midrule
+Predicted peak, $1/r^8$ field&0.9870&0.9939&0.9967&0.9985&0.9996\\
+Measured peak&0.9822&0.9857&0.9951&0.9999&1.0022\\\bottomrule
+\end{tabular}
+\end{center}
+
+By its own log, the agent froze these predictions before it opened any measured peak, though it had been told that the gaps were 0.2\% to 2\%. They miss by up to 0.8\%. Finer grids later lowered every prediction by about 0.0005, and a referee's separate program agrees. We show the frozen numbers. The estimate beats simply guessing $\qW$ at $\Delta=2$, 4 and 5. It does worse at 6 and 7, and has the wrong sign at 7.
+
+The frozen file also gave the scalar's value at the centre of the star: 0.76 and 0.64 at $\Delta=4$ and 6, against 0.75 and 0.63 measured. At $\Delta=2$ the same star has 1.03, against about 1.15 measured, and the frozen peak curvature at $\Delta=4$ was about a third too high. So for $\Delta=4$ and above, the object at the peak is close to the critical star of empty anti-de Sitter space. The $1/r$ field should fall well short at $\Delta=2$, because its trap has one flat direction. It does: the estimate is 0.904 and the measurement 0.897. The agent had already seen that number.
+
+\sub{What it doesn't explain}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item For $\Delta=2$ it does worse on other edge fields. It gives 0.997 for $1/r^{1.5}$ and $1/r^2$, and 1.000 for the best field, against 0.980, 0.986 and 0.987 measured. So it misses by up to 1.6\%, and it doesn't show why no field we tried gets above 0.987.
+\item It puts the crossing of $\qW$ near $\Delta=8$. We measure it just above 6.
+\item Its one test on a new case was only fair. For $1/r$ at $\Delta=4$ it said that the gap would be 5.4\%, and a rough run gave about 4.0\%.
+\item At $\Delta=2$ each effect is about 12\%, so the close match there is mostly cancellation. We know no reason for that.
+\item Ref.~\cite{hs} found the match with two electric fields, and with a weakly coupled dilaton ($\alpha<1$). For stronger coupling it saw no approach to the bound at the strengths it reached. The same reasoning gives the right bound for two fields. For the dilaton, a version of~(\ref{trap}) contains the right factor, $\sqrt{1+\alpha^2}$, but for a particle that feels the dilaton. The scalar in Ref.~\cite{hs} doesn't, so our reason doesn't cover it.
+\end{itemize}
+
+\sub{A similar near miss}
+Charged stars in five-dimensional anti-de Sitter space have the same feature. For a massless scalar, Ref.~\cite{dfm} found that two families of stars merge at $e^2=32/3$ within numerical accuracy. That is also where small black holes first grow a scalar. The authors called it ``a numerical coincidence for which we do not have an explanation'', and allowed that it might only be close. It is only close. We get $e^2=10.531309$, which is 1.27\% lower. Ref.~\cite{b5} had already printed what looks like the same value in other units (2.3696), without the comparison. Its text doesn't fix the conversion. We inferred a factor of $40/9$, which fits all three particle masses it lists. For heavy scalars there is a reason: at the balance charge a star behaves like charged dust, whose push and pull cancel at any density. Only effects of relative size $1/\Delta$ are left to decide where the families merge. The ratio tends to $1+c/\Delta$, with $c=-0.1063$ in five dimensions and $+0.0514$ in four. The expansion is formal, not rigorous. A referee got the same equations and the same numbers with new code.
+
+\section{How we checked it}
+All the checkers were AI agents. None is a specialist.
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright}p{.27\linewidth}p{.67\linewidth}@{}}\toprule
+Result&How it was checked\\\midrule
+Turnover at $\Delta=2$, $n=8$&Three programs. The third belongs to a referee who was told both sides' numbers and asked who was right. Its field equations agree with a separate tensor calculation\\
+Best field at $\Delta=2$; peaks at $\Delta=4$, 5&One program, three grids. Not repeated\\
+Peaks above 1 at $\Delta=6$, 7&Two programs. The second wasn't given the first one's numbers, but knew that $\Delta=7$ turns back\\
+Endings at $\Delta=8$, 10&Two programs up to the first turning points; the throats in full from one. A referee rebuilt the round problem and the radii with its own code\\
+No end above $\qL$&One program, checked by a referee from the saved runs\\
+Bare hovering holes&One program, with a separate check of the scalar on it\\
+2012 stars&Two methods. Not refereed as a whole\\
+2022 stars&Two programs, the second a referee's. It corrected one radius and found where the rule fails\\
+Why they're close&The trap rule has a written proof, checked with computer algebra and on exact solutions. The estimate comes from one agent. A referee got both factors with new code for the $1/r^8$ and $1/r$ fields. Nobody has derived the rule that multiplies them\\
+The 32/3 near miss&Three agents with separate programs, one of them a referee\\\bottomrule
+\end{tabular}
+\end{center}
+All the programs for edge fields solve the Einstein--DeTurck equations with Newton's method and step along each family, so that turning points are passed and not mistaken for ends. They share equations and mostly the same general method, so a mistake in the set-up itself would affect them all. The round problems use simpler equations and other methods. A second referee read this whole paper, checked its numbers against the reports, and got the same round throats with new code. That referee ran no solution with an edge field. A third did the same for Section~7 alone. We made the changes they asked for, and nobody has read the paper again since.
+
+\textbf{Predictions that failed.} We thought broader fields would give lower peaks for $\Delta=2$; from $1/r^{12}$ to $1/r^2$ they give higher ones. We thought the round problem fixed every throat's size, and it doesn't for the biggest. We got the size of the 2022 throat wrong. We thought the lump picture would put the charge above the weak gravity value when there's a dilaton, and the published curves are below it. And our first test for heavy particles expected throats where the family turned back instead.
+
+\section{Earlier work}
+\textbf{Not ours.} The set-up and the link are from Refs.~\cite{cs,chs}, after Ref.~\cite{hsw}. The weak gravity conjecture is from Ref.~\cite{ahmnv}. The large black hole condition is in Ref.~\cite{dh}, its comparison with $\qW$ in Refs.~\cite{dh,nn,lms}, and the stability formula~(\ref{nu}) in Ref.~\cite{dias}. Stars that end, or nearly end, inside an extremal throat are known in related set-ups: charged in five dimensions~\cite{b5}, rotating in three~\cite{stotyn}, and with a self-interaction in four~\cite{bch,koga}. For light particles, Refs.~\cite{gentle,arias} have critical charges above which the branch joined to empty space has no upper limit. A specialist could guess from these that no family of heavy stars can grow for ever below $\qL$.
+
+\textbf{Closest to Result 1.} Horowitz and Santos~\cite{hs} find solutions that turn back at a finite field strength when a dilaton is added, and say that this ``does not seem to occur'' without one. In our runs it does. They also suggest that with a strong enough dilaton coupling the critical charge may stay below $\qW$. Ref.~\cite{song} finds a different charge when the scalar interacts with itself, and suggests that the weak gravity bound itself then changes.
+
+\textbf{What we add.} We found no earlier example of: a critical charge that peaks below $\qW$ in the original model; a peak above it for heavier particles; heavy particles ending in throats under a localised field at and above $\qW$; what sets the size of those throats; the explanation of the 2012 masses; the trap rule~(\ref{trap}) for a general edge field; or that the 32/3 match isn't exact. For no cosmological constant, an equivalent identity is used in uniqueness proofs~\cite{kl}. We searched arXiv, INSPIRE citation lists, Zenodo, GitHub and the web on 27 December 2026. We couldn't open a 2019 undergraduate thesis on a nearby set-up~\cite{firat}, beyond its abstract.
+
+\section{What this leaves open}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item \textbf{Are these static solutions stable?} In particular, does $\Delta=8$ at $\qW$ go unstable before its family turns back?
+\item \textbf{What does the family turn into?} If the field is pushed past the end, does a black hole form, and does it hide everything?
+\item \textbf{What fixes the gap exactly?} We multiply two effects together without deriving it. The way to do it properly is to solve for a star in a slightly uneven, accelerating trap. That should also say which space to use, since the star isn't at $P=1$.
+\item \textbf{Why does the match survive a dilaton?} For weak coupling Ref.~\cite{hs} still finds it, and our reason doesn't apply.
+\item \textbf{Is there a sharp ceiling over all edge fields?} For $\Delta=2$ we find 0.987. A proof of any ceiling below 1 would settle whether the match can be exact.
+\item \textbf{Where exactly does the critical charge end up for heavy particles,} between $1.12\,\qW$ and $\qL$ at $\Delta=8$? We think it's above $1.126\,\qW$, but that end rests on an argument.
+\item \textbf{Do particles like electrons behave the same way?} They can't pile into one state, and we found nobody who has tried with a field that fades this fast.
+\end{enumerate}
+
+\sub{Reproducibility}
+The programs, logs, referees' reports and every prediction with its score are in \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/charge-limit}{our notes on GitHub}. The source of this paper is \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-32}{next to it}.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\footnotesize
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}
+\bibitem{chs} T. Crisford, G. T. Horowitz and J. E. Santos, \emph{Testing the weak gravity--cosmic censorship connection}, Phys. Rev. D \textbf{97}, 066005 (2018). \arx{1709.07880}. Quotations are from version 3.
+\bibitem{review} D. Harlow, B. Heidenreich, M. Reece and T. Rudelius, \emph{The weak gravity conjecture: a review}, Rev. Mod. Phys. \textbf{95}, 035003 (2023). \arx{2201.08380}.
+\bibitem{rudelius} T. Rudelius, \emph{An introduction to the weak gravity conjecture}, Contemp. Phys. (2024). \arx{2409.02161}.
+\bibitem{dh} F. Denef and S. A. Hartnoll, \emph{Landscape of superconducting membranes}. \arx{0901.1160}.
+\bibitem{nn} Y. Nakayama and Y. Nomura, \emph{Weak gravity conjecture in AdS/CFT}, Phys. Rev. D \textbf{92}, 126006 (2015). \arx{1509.01647}.
+\bibitem{lms} P. Lin, A. Mininno and G. Shiu, \emph{Formulating the weak gravity conjecture in AdS space}. \arx{2503.05862}.
+\bibitem{song} Y. Song, T.-T. Hu and Y.-Q. Wang, \emph{Weak cosmic censorship with self-interacting scalar and bound on charge to mass ratio}. \arx{2008.02513}.
+\bibitem{cui} S.-Y. Cui and Y.-Q. Wang, \emph{Weak cosmic censorship with excited scalar fields and bound on charge-to-mass ratio}. \arx{2401.07866}.
+\bibitem{hover} G. T. Horowitz, N. Iqbal, J. E. Santos and B. Way, \emph{Hovering black holes from charged defects}, Class. Quantum Grav. \textbf{32}, 105001 (2015). \arx{1412.1830}.
+\bibitem{tidal} G. T. Horowitz, M. Kolanowski and J. E. Santos, \emph{Almost all extremal black holes in AdS are singular}. \arx{2210.02473}.
+\bibitem{dias} \'O. J. C. Dias and R. Masachs, \emph{Hairy black holes and the endpoint of AdS$_4$ charged superradiance}, JHEP 02 (2017) 128. \arx{1610.03496}.
+\bibitem{hlp} S. Hu, J. T. Liu and L. A. Pando Zayas, \emph{Charged boson stars in AdS and a zero temperature phase transition}. \arx{1209.2378}.
+\bibitem{bch} Y. Brihaye, F. Console and B. Hartmann, \emph{Charged and radially excited boson stars (in anti-de Sitter)}. \arx{2209.07978}.
+\bibitem{cs} T. Crisford and J. E. Santos, \emph{Violating weak cosmic censorship in AdS$_4$}, Phys. Rev. Lett. \textbf{118}, 181101 (2017). \arx{1702.05490}.
+\bibitem{hsw} G. T. Horowitz, J. E. Santos and B. Way, \emph{Evidence for an electrifying violation of cosmic censorship}. \arx{1604.06465}.
+\bibitem{ahmnv} N. Arkani-Hamed, L. Motl, A. Nicolis and C. Vafa, \emph{The string landscape, black holes and gravity as the weakest force}, JHEP 06 (2007) 060. \arx{hep-th/0601001}.
+\bibitem{b5} Y. Brihaye, B. Hartmann and S. Tojiev, \emph{Stability of charged solitons and formation of boson stars in 5-dimensional anti-de Sitter space-time}. \arx{1301.2452}.
+\bibitem{stotyn} S. Stotyn, M. Chanona and R. B. Mann, \emph{Numerical boson stars with a single Killing vector II: the $D=3$ case}, Phys. Rev. D \textbf{89}, 044018 (2014). \arx{1309.2911}.
+\bibitem{koga} Y. Koga, K. Murata and S. Terashima, \emph{Realization of de Sitter spacetime in AdS/CFT}. \arx{2610.27246}.
+\bibitem{gentle} S. A. Gentle, M. Rangamani and B. Withers, \emph{A soliton menagerie in AdS}. \arx{1112.3979}.
+\bibitem{arias} R. Arias, J. Mas and A. Serantes, \emph{Stability of charged global AdS$_4$ spacetimes}. \arx{1606.00830}.
+\bibitem{hs} G. T. Horowitz and J. E. Santos, \emph{Further evidence for the weak gravity--cosmic censorship connection}. \arx{1901.11096}.
+\bibitem{dfm} \'O. J. C. Dias, P. Figueras, S. Minwalla, P. Mitra, R. Monteiro and J. E. Santos, \emph{Hairy black holes and solitons in global AdS$_5$}. \arx{1112.4447}.
+\bibitem{kl} H. K. Kunduri and J. Lucietti, \emph{No static bubbling spacetimes in higher dimensional Einstein--Maxwell theory}. \arx{1712.02668}.
+\bibitem{firat} A. H. F{\i}rat, \emph{Local holographic superconductors and hovering black holes}, undergraduate honours thesis, University of Colorado Boulder (2019). Abstract only.
+\end{thebibliography}
+\endgroup
+\end{document}
