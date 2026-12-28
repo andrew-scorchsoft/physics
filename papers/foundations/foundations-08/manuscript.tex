@@ -1,0 +1,280 @@
+\input{style}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}QUANTUM INFORMATION \hfill FOUNDATIONS 08\quad / \quad WORKING PAPER}
+\vspace{7mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Interference and the survival\\of a measurement record\par}
+\vspace{3mm}
+{\sffamily\large\color{teal}Returning a whole word and keeping an outside witness\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 28 December 2026\par}
+{\small Research, proofs, text and checks by OpenAI Codex. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\ssec{Abstract}
+A laboratory tests a uniform superposition of $d$ possible records against its dephased mixture. On separate trials with a definite input it must also return the entire record. We calculate the largest difference in acceptance probabilities when the error probability for each record is at most $e$. For $d\ge2$ the unrestricted difference $1-1/d$ is already attainable at $e=2(d-1)/d^2$. If a separate register outside the laboratory must carry a readable record from preparation, the sharp bound is at most $\sqrt e+e$ for every $d$. Even matching the initial and final states of that register on all calibration inputs can miss a change made during the test.
+
+We also solve the endpoint problem for pure binary preparations sharing an unknown phase. For independent noisy preparations with a known phase, a variance bound on the decision gives the normal transition as the allowed error decreases exponentially.
+
+\section{Which record must survive?}
+Consider ten independent binary preparations. The laboratory makes one binary decision and returns a ten-bit word. With equal prior odds, one device can classify the two hypotheses correctly $99.951\%$ of the time and pass the separate whole-word check with probability $99.805\%$ on \emph{each} possible word. At the same error, an outside witness limits classification success to about $52.26\%$.
+
+\begin{center}
+\begin{tikzpicture}[x=12cm,y=4.15cm,font=\sffamily\small]
+\foreach \y in {0,.25,.5,.75,1}{
+  \draw[ink!14] (0,\y)--(1,\y);
+  \node[left,ink] at (0,\y) {\pgfmathprintnumber{\y}};}
+\foreach \x in {0,.25,.5,.75,1}{
+  \node[below,ink] at (\x,0) {\pgfmathprintnumber{\x}};}
+\draw[ink] (0,1)--(0,0)--(1,0);
+\draw[teal,densely dashed] (.21875,0)--(.21875,.875);
+\draw[teal,very thick] plot[domain=0:90,samples=81] ({.21875*(1-cos(\x))},{.875*sin(\x)}) --(1,.875);
+\draw[rust,very thick] plot[domain=0:1,samples=101] ({.875*\x*\x},{.375*\x*\x+.5*\x*sqrt(3.5-2.5*\x*\x)})--(1,.875);
+\node[teal,above] at (.47,.88) {Endpoint};
+\node[rust,below right] at (.35,.58) {Outside witness};
+\node[ink,rotate=90] at (-.107,.5) {Acceptance gap};
+\node[ink,below] at (.5,-.12) {Allowed whole-word error $e$};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} The exact optima for three bits ($d=8$). The endpoint curve reaches $7/8$ at error $7/32$ (dashed line). The witness curve reaches it only at random guessing, $e=7/8$.}
+
+\newpage
+\section{Two sharp bounds for the same error}
+Let $\ket{x}$, $0\le x<d$, denote orthogonal logical records. Write
+\[
+ \ket{s}=d^{-1/2}\sum_x\ket{x},\qquad P=\ket{s}\bra{s},\qquad U=I/d .
+\]
+A test accepts $P$ with probability $p_1$ and $U$ with probability $p_0$. Its gap is $G=p_1-p_0$, with decision names chosen to make this nonnegative. Equal prior odds give success $(1+G)/2$. Separately, on hidden inputs $\ket{x}$, the same apparatus must report $y=x$ with probability at least $1-e$ for each $x$, averaging over both decisions. Take $0\le e\le1$. No postselection or advance indication of the task is allowed.
+
+\paragraph{Endpoint.} The laboratory has full joint access to the logical input before its decision. It can retain quantum memory, use initially independent ancillas and let the final decoder see the decision. There is no side channel carrying $x$. Accessible copies belong to the encoding. Thus $n$ independent bits give $d=2^n$, while $n$ copies of a single bit give $d=2$.
+
+\paragraph{Outside witness.} At preparation an isometry encodes both hypotheses and the calibration inputs by
+\begin{equation}\label{enc}
+ V\ket{x}=\ket{x}_A\ket{\psi_x}_{LB},\qquad \norm{\psi_x}=1.
+\end{equation}
+The laboratory controls $AL$. A fixed measurement on $B$, beyond its control, supplies $y$. We even allow the laboratory to learn this classical answer. It cannot act on $B$ or receive a quantum system back from it. The optimum ranges over tags, measurements and tests. For fixed tags it is an upper bound.
+
+\take{\textbf{Theorem 1.} For $d\ge2$, put $h=2(d-1)/d^2$, $z=\min(1,e/h)$, $c=(d-2)/(d-1)$ and $r=\min(e,1-1/d)$. The largest gaps are
+\begin{align}
+ \text{Endpoint}\qquad F_d(e)&=(1-1/d)\sqrt{z(2-z)},\label{F}\\
+ \text{Outside witness}\qquad S_d(e)&=\tfrac12\bigl(cr+\sqrt{c^2r^2+4r(1-r)}\bigr).\label{S}
+\end{align}
+Each remains sharp under a uniform mean error constraint. For $d>2$ and $0<e<1-1/d$ the endpoint gap is strictly larger. For $d=1$ both gaps vanish.}
+
+\ssec{A common optimisation}
+Pull the decision $b\in\{0,1\}$ and the reported word $y$ back to joint positive effects $M_{b,y}$ on the input. This gives the familiar joint measurement formulation \cite{CHT}. Write $D_y=M_{0,y}+M_{1,y}$. In both experiments we maximise
+\begin{equation}\label{joint}
+ \sum_y\tr[M_{1,y}(P-U)]\quad\text{subject to}\quad
+ \sum_yD_y=I,\quad \bra{x}D_x\ket{x}\ge 1-e .
+\end{equation}
+Every such measurement is available at the endpoint by simply reporting both outputs. For an outside measurement $\{B_y\}$, the marginal is $D_y=V^\dagger(I_{AL}\otimes B_y)V$. The orthogonal labels on $A$ make every $D_y$ \emph{diagonal}. This extra constraint suffices to obtain the sharp upper bound, which a physical preparation will attain.
+
+\newpage
+\section{Optimising the endpoint test}
+We allow the first hypothesis to be any state $\rho$ diagonal in the Fourier basis of a cyclic group of order $d$, or the binary Hadamard basis for $d=2^n$. Its eigenvalue law is $p$. Its record diagonal is uniform, so its dephased state is $U$. Let $u_j=1/d$ and put $w(a)=(\sqrt a,\sqrt{1-a})$.
+
+\boldlead{Proposition 2.} The largest endpoint gap for $\rho$ versus $U$ is
+\begin{equation}\label{opt}
+ G_e(p)=\max_{0\le a_j\le1}\left\{\sum_j(p_j-u_j)a_j:
+       1-\left\|\sum_j u_jw(a_j)\right\|^2\le e\right\}.
+\end{equation}
+
+\paragraph{Proof.} Translate the input by a uniformly random group element and undo that translation on the reported word. Both hypotheses are invariant. Every calibration error becomes the original mean error, so this also covers the uniform mean constraint. The averaged effects obey $M_{b,x}=T_x C_b T_x^\dagger$ with $T_x$ translation by $x$ and $C_b=M_{b,0}$. Thus $E_b=\sum_x M_{b,x}$ commutes with translations. The Fourier characters are distinct, so $E_b$ is diagonal in that basis, with entries $a_{1j}=a_j$ and $a_{0j}=1-a_j$.
+
+In Fourier coordinates $(C_b)_{jj}=a_{bj}/d$. Positivity gives
+$|(C_b)_{ij}|\le\sqrt{a_{bi}a_{bj}}/d$. The record vector $\ket{0}$ has all Fourier coordinates $1/\sqrt d$. The correct contribution of decision $b$ on \emph{every} word is therefore at most
+\[
+ \bra{0}C_b\ket{0}\ \le\ \left(\frac1d\sum_j\sqrt{a_{bj}}\right)^2.
+\]
+The instrument with Kraus operators $\sqrt{E_b}$ followed by a record-basis readout attains equality. Indeed, $C_b=\sqrt{E_b}\ket{0}\bra{0}\sqrt{E_b}$ has precisely the positive entries saturating the bound. Adding the two contributions gives \eqref{opt}.\done
+
+This decoder cost is known. Conditional on $b$, the normalised vectors proportional to $\sqrt{E_b}\ket{x}$ form a uniform group orbit with mean state $\sigma_b=E_b/\tr E_b$. The optimal success $(\tr\sqrt{\sigma_b})^2/d$ \cite{EMV,Zhou}, weighted by $\tr E_b/d$, gives the same square. Omit zero-weight outcomes. Equivalently, Renes's channel duality \cite{Renes} gives the squared norm in \eqref{opt} by optimising the squared classical fidelity to a uniform input times a free decision law.
+
+\ssec{The single distinguished Fourier label}
+Averaging $a_j$ within groups of equal $p_j$ preserves the objective and increases or preserves both mean square roots by concavity. For $P$, one label has mass one. Write the two responses as $\sin^2\alpha$ there and $\sin^2\beta$ elsewhere, with $0\le\beta\le\alpha\le\pi/2$. Put $\delta=\alpha-\beta$. Then
+\[
+ \text{error}=h(1-\cos\delta),\qquad G=(1-1/d)\sin(\alpha+\beta)\sin\delta .
+\]
+For any allowed $\delta$ take $\alpha+\beta=\pi/2$. Maximising $\delta$ gives \eqref{F}. At zero error \eqref{opt} forces all unit vectors $w(a_j)$ to agree, so every admissible gap vanishes.
+
+\newpage
+\section{The constraint imposed by an outside witness}
+Assume just that the $D_y$ in \eqref{joint} are diagonal. For each $y$ of positive weight define
+\[
+ s_y=\tr(D_y)/d,\qquad q_x=(D_y)_{xx}/\tr D_y,\qquad u_y=1-q_y .
+\]
+Here $q$ is the posterior distribution of the true word given the reported one on uniform basis trials. Each $y$ has its own $q$. The mean error is $\sum_y s_y u_y\le e$.
+
+\paragraph{Conditional test.} Since $0\le M_{1,y}\le D_y$, factoring on the support gives $M_{1,y}=\sqrt{D_y}H_y\sqrt{D_y}$ with $0\le H_y\le I$. Hence
+\[
+ \tr[M_{1,y}(P-U)]=s_y\tr[H_yK(q)],\qquad
+ K(q)=\ket{\sqrt q}\bra{\sqrt q}-\diag(q),
+\]
+where $\ket{\sqrt q}$ has entries $\sqrt{q_x}$. The matrix $K(q)$ is traceless and nonpositive on the orthogonal complement of $\ket{\sqrt q}$. For a point mass it vanishes. Otherwise it has a single positive eigenvalue $\lambda$, which bounds the absolute trace against any effect. Inverting $\diag(q)+\lambda I$ in the eigenvector equation gives the known relation \cite{CT,Sun}
+\begin{equation}\label{root}
+ \sum_x\frac{q_x}{q_x+\lambda}=1 .
+\end{equation}
+The left side decreases from the support size to zero for $\lambda>0$.
+
+\paragraph{Extremal posterior.} Fix $u=1-q_y$. At each $\lambda>0$ concavity of $t/(t+\lambda)$ maximises the sum, and hence the root, when all remaining entries equal $u/(d-1)$. This is the familiar equalisation behind Fano bounds \cite{Rioul}. Here the designated guess $y$ need not be a most probable label. In the span of $\ket y$ and the uniform vector over the rest, the matrix becomes
+\[
+ \begin{pmatrix}0&\sqrt{u(1-u)}\\ \sqrt{u(1-u)}&cu\end{pmatrix},
+ \qquad
+ g(u)=\frac{cu+\sqrt{4u-(4-c^2)u^2}}2
+\]
+with largest eigenvalue $g(u)$. All other eigenvalues are $-u/(d-1)$. The formula includes point masses by continuity. The quadratic under the square root is nonnegative and concave on $[0,1]$, so $g$ is concave. Equalising all entries in \eqref{root} gives the maximum at $u=1-1/d$. Jensen's inequality now gives
+\[
+ G\le\sum_y s_y g(u_y)\le g\Bigl(\sum_y s_y u_y\Bigr)\le g(r)=S_d(e)\le\sqrt e+e .
+\]
+
+\ssec{Attainment without a message}
+Choose $p(y|x)=1-r$ if $y=x$ and $r/(d-1)$ otherwise. In \eqref{enc} take
+\[
+ \ket{\psi_x}=\sum_y\sqrt{p(y|x)}\,\ket y_L\ket y_B .
+\]
+Both parties read $y$ locally. Tracing out $B$ gives the above conditional blocks on $A$, with $s_y=1/d$. Using $L$ to select the positive spectral projector of $K(q)$ attains the bound, with error $r$ on every input. Replacing $\ket y_B$ by multiple copies gives the same result for any number of outside readers. Their errors coincide.
+
+\newpage
+\section{Can the final state hide a rewrite?}
+For $d=2$ both answers reduce to $\sqrt{e(1-e)}$ up to error $1/2$ and then stay at $1/2$. In a balanced two-path test the gap is half the aligned fringe visibility, which recovers the standard complementarity circle \cite{Coles}.
+
+For $d>2$ and $0<e\le h$, write $F=F_d(e)$. Since $F^2=(d-1)e-d^2e^2/4$,
+\[
+ F^2-ceF-e(1-e)=(d-2)e\left[1-\frac{d+2}{4}e-\frac{F}{d-1}\right]>0 .
+\]
+Indeed $e\le h$ and $F\le 1-1/d$ bound the bracket below by $(d-1)(d-2)/(2d^2)$. Thus $F$ exceeds the positive root $S_d(e)$. Above $h$, $F$ stays at its maximum, which $S_d$ reaches only at $1-1/d$ by strict concavity in \eqref{root} for fixed $\lambda$. This completes Theorem 1.\done
+
+\ssec{Why ten bits suffice}
+At $e=h$ the endpoint test projects onto $P$ versus $I-P$, attaining the known unrestricted optimum \cite{CT}. For $d=2^n$ apply Hadamard gates, set a flag coherently for the all-zero string, then undo the Hadamards. Retain just the flag and read the word. Measuring every Fourier bit along the way would destroy the coherence within the rejected subspace.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Independent bits & Word error $h$ & Gap $F_d(h)$ & Gap $S_d(h)$ & Endpoint success\\
+\midrule
+1 & 0.500000 & 0.500000 & 0.500000 & 0.750000\\
+3 & 0.218750 & 0.875000 & 0.517646 & 0.937500\\
+10 & 0.001951 & 0.999023 & 0.045115 & 0.999512\\
+\bottomrule
+\end{tabular}
+\end{center}
+On a basis input the flag fires with probability $1/d$. Conditional on this rare event only $1/d$ of the returned words are correct. An error bound after \emph{each} decision would ask more.
+
+\ssec{A counterexample with matching states}
+Start with the attaining tags of Section 4 at $r=h$, $d>2$. Now grant the laboratory access to $B$. A unitary controlled by $A$ maps each tag to $\ket{x}_L\ket{x}_B$. On the resulting code $\ket{x,x,x}$ perform the endpoint projection just described, in logical coordinates. A later reader measures $B$ alone. On input $x$ the probability of $y$ is
+\[
+ |P_{yx}|^2+|(I-P)_{yx}|^2=d^{-2}+(\delta_{yx}-1/d)^2 .
+\]
+This equals the original $p(y|x)$ for every $x,y$. The reduced states of $B$ are diagonal at both ends. They also agree for both hypotheses, where each is maximally mixed. Yet the final marginal $P\ket y\bra yP+(I-P)\ket y\bra y(I-P)$ has entry $2/d^2$ between distinct labels different from $y$. The gap exceeds the outside bound.
+
+Matching the original readout probabilities for \emph{all} superpositions would force equal effects by polarisation. A measured excess over $S_d(e)$ rules out the stipulated witness under the model assumptions. A smaller gap cannot certify a history of physical custody.
+
+\newpage
+\section{A common unknown phase}
+Return to endpoint calibration. Take the input
+$\bigl[(\ket0+\exp(i\phi)\ket1)/\sqrt2\bigr]^{\otimes n}$ against $U$ with $d=2^n$. Use one test with a fixed decision convention for every $\phi$. Write $d_k=\binom nk$.
+
+\boldlead{Proposition 3.} With the error bound on every word, the maximum of the minimum signed gap over $\phi$ is
+\begin{equation}\label{common}
+ \sum_{k=0}^n\frac{d_k}{2^n}F_{d_k}(e).
+\end{equation}
+
+\paragraph{Proof.} The minimum cannot exceed the uniform phase average. Averaging removes cross terms between distinct Hamming weights \cite{BRS}. Both hypotheses have weight $d_k/2^n$ in sector $k$. There the comparison is exactly the uniform superposition against its dephased mixture. Compress the joint effects to the sector and reassign any out-of-sector report to a word inside. This cannot worsen any in-sector calibration. Theorem 1 bounds the resulting gap in each sector. Measuring weight first and applying the attaining sector instruments achieves \eqref{common} for every $\phi$.\done
+
+With unrestricted error the gap is $1-(n+1)/2^n$. Independent uniform phases erase the entire signal. Mean calibration also changes the answer. For two bits, spending error $2e$ in the weight-one sector alone gives $F_2(2e)/2>F_2(e)/2$ at $0<e<1/4$.
+
+\section{Independent noisy records with a known phase}
+Take $\rho=[(I+vX)/2]^{\otimes n}$ with $X$ the bit flip and $0<v<1$ fixed. In the Hadamard basis the laws are $p$ with independent plus signs of probability $t=(1+v)/2$, and $u$ uniform. Put $L=\ln(p/u)$, with natural logarithms, and define
+\[
+ J=t\ln(2t)+(1-t)\ln(2(1-t)),\qquad V=t(1-t)\ln^2\!\frac{t}{1-t}.
+\]
+These are the mean and variance of $L$ per bit under $p$. For $0<e_n\le1$ put $A_n=-\ln e_n$.
+
+\take{\textbf{Theorem 4.} If $(A_n-nJ)/\sqrt{nV}\to b$ in the extended real line, then $G_{e_n}(p)\to 1-\Phi(b)$, where $\Phi$ is the standard normal distribution function.}
+
+\paragraph{Proof.} For any $\ell\ge\ln 2$ we have
+\begin{equation}\label{tail}
+ p\{L\ge A_n+\ell\}-e_n\exp(-\ell)
+ \ \le G_{e_n}(p)\le\
+ p\{L>A_n-\ell\}+\exp(-\ell/2).
+\end{equation}
+Project onto the lower-bound event. Its uniform mass $q\le e_n\exp(-\ell)$ makes the cost $2q(1-q)\le e_n$ in \eqref{opt}. For the converse, write $a=\sin^2\theta$ for each response. For independent labels drawn from $u$, with primes denoting the second draw,
+\[
+ \Var_u(a)=\tfrac12\E(a-a')^2
+ \le\tfrac12\E\sin^2(\theta-\theta')
+ \le\E[1-\cos(\theta-\theta')]=1-\|\E_u w(a)\|^2\le e_n .
+\]
+Take $0\le\theta,\theta'\le\pi/2$. The first inequality uses $a-a'=\sin(\theta+\theta')\sin(\theta-\theta')$.
+
+\newpage
+Write the objective as $\E_u[\exp(L)(a-\E_u a)]$. On $L>A_n-\ell$ the contribution is at most that event's $p$ mass. On the complement, Cauchy--Schwarz bounds it by
+\[
+ \sqrt{e_n\E_u[\exp(2L)\mathbf1_{\{L\le A_n-\ell\}}]}
+ \le\sqrt{e_n\exp(A_n-\ell)}=\exp(-\ell/2).
+\]
+This proves \eqref{tail}. Set $\ell=n^{1/4}$ for large $n$. The central limit theorem under $p$ gives the stated limit on both sides, with tightness covering infinite $b$.\done
+
+In particular, the gap tends to one if the limiting exponent $A_n/n$ lies below $J$, and to zero if it lies above. The normal scale is familiar from hypothesis testing \cite{Li}. The condition here bounds the variance of a response. It allows a large false acceptance probability, even one half for a constant response with zero calibration cost. The centred argument is what makes the usual likelihood scale applicable.
+
+\section{Relation to earlier results}
+\paragraph{Two compatible answers.} The general joint measurement framework of Carmeli, Heinosaari and Toigo \cite{CHT} already handles guessing with delayed information. Ballester, Wehner and Winter \cite{BWW} study the AND function in two conjugate bases. Their single distinguished word against its complement gives the pure binary objective here after multiplying the gap by $1-1/d$ to include that word in the mixture. We require the entire word in the other basis. Equation \eqref{opt} applies established optimal decoding results \cite{EMV,Zhou,Renes}. Equation \eqref{F} optimises the two remaining responses.
+
+\paragraph{Which interference score?} Bagan et al.\ \cite{Bagan} derive a sharp relation for guessing a phase pattern or using entrywise coherence against path guessing. L\"u \cite{Lu} uses detector outcomes to average posterior predictabilities and relates guessing to geometric coherence. Our wave score is the binary gap against the dephased state, allowing the tester a local flag. Sun et al.\ \cite{Sun} use this trace distance up to normalisation but compare it with the bias of the populations. The populations here are uniform even with a perfect outside record. The positive-root calculation \cite{CT,Sun} and the equalisation step \cite{Rioul} have direct precedents. The specific comparison is between \eqref{F} and \eqref{S} with the same whole-word guarantee.
+
+\paragraph{Scope of the search.} On 28 December 2026 we checked joint guessing, group orbits, channel duality, path games, record disturbance and asymptotic testing in arXiv and indexed literature, including GitHub and Zenodo searches. We found no earlier example of these two sharp curves compared under the stated controls. This leaves priority open.
+
+\paragraph{Checks.} Independent calculations and a direct optimisation over the joint effects accompany the paper. The latter treats the diagonality constraint explicitly. In 45 finite cases, including mixed spectra and phase averaging, the computed primal and dual gaps differed by at most $1.12\times10^{-8}$. These are floating-point checks without certified rounding bounds.
+
+\ssec{What remains open}
+What is the sharp gap if a reader can remove part of the record at an unannounced intermediate time? How much do independent errors conditional on the true word reduce the outside bound for several witnesses? For a device with local gates and a deadline, which of the collective tests can it implement in time?
+
+\newpage
+\begin{thebibliography}{99}
+\bibitem{CHT} C. Carmeli, T. Heinosaari and A. Toigo.
+\emph{State discrimination with post-measurement information and incompatibility of quantum measurements}.
+\arx{1804.09693}, Proposition 1 and (11)--(12).
+\bibitem{EMV} Y.\,C. Eldar, A. Megretski and G.\,C. Verghese.
+\emph{Optimal Detection of Symmetric Mixed Quantum States}.
+\arx{quant-ph/0211111}, Theorem 2, parts 2--3 in the preprint.
+\bibitem{Zhou} J. Zhou, S. Chessa, E. Chitambar and F. Leditzky.
+\emph{On the distinguishability of geometrically uniform quantum states}.
+\arx{2501.12376}, section 6, Lemma 14, (61) and Proposition 15.
+\bibitem{Renes} J.\,M. Renes.
+\emph{Duality of channels and codes}.
+\arx{1701.05583}, section 3.1, Theorem 2 and Corollary 3.
+\bibitem{CT} C.\,W. Cowan and R. Tumulka.
+\emph{Can One Detect Whether a Wave Function Has Collapsed?}
+\arx{1307.0810}, section 3, Theorem 3, (19)--(20) and Remark 2 following the theorem.
+\bibitem{Sun} Y. Sun, J. Liu, P.-T. Li, C. Li and M.-J. Zhao.
+\emph{Trace-distance-based complementarity relations in a multipath interferometer}.
+\arx{2609.24074}, (5)--(9).
+\bibitem{Rioul} O. Rioul.
+\emph{The Interplay between Error, Total Variation, Alpha-Entropy and Guessing: Fano and Pinsker Direct and Reverse Inequalities}.
+\href{https://www.mdpi.com/1099-4300/25/7/978}{Entropy 25 (2023), 978}, Lemma 3 and Theorems 4--5.
+\bibitem{Coles} P.\,J. Coles.
+\emph{Entropic framework for wave-particle duality in multipath interferometers}.
+\arx{1512.09081}, (11)--(15).
+\bibitem{BRS} S.\,D. Bartlett, T. Rudolph and R.\,W. Spekkens.
+\emph{Reference frames, superselection rules, and quantum information}.
+\arx{quant-ph/0610030}, section II.B.
+\bibitem{Li} K. Li.
+\emph{Second-order asymptotics for quantum hypothesis testing}.
+\arx{1208.1400}, Theorem 2.
+\bibitem{BWW} M.\,A. Ballester, S. Wehner and A. Winter.
+\emph{State Discrimination with Post-Measurement Information}.
+\arx{quant-ph/0608014}, section 4.2.1, Theorem 4.3.
+\bibitem{Bagan} E. Bagan, J. Calsamiglia, J.\,A. Bergou and M. Hillery.
+\emph{Duality games and operational duality relations}.
+\arx{1708.03968}, (12)--(16) and Theorem 2.
+\bibitem{Lu} X. L\"u.
+\emph{Geometric coherence and path distinguishability}.
+\href{https://doi.org/10.1088/1367-2630/ae0824}{New Journal of Physics 27 (2025), 094511}, sections 2--4.
+\end{thebibliography}
+\end{document}
