@@ -133,9 +133,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D176 · Does the trace-distance wave and particle circle hold in four and five paths?](#d176) | Done | Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension? |
 | Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
-| Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
+| Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Done | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
 | Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
+| Not yet | [D187 · Do the opposite energy signs on fine angular scales actually couple?](#d187) | Idea | For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow? |
+| Not yet | [D190 · Can a hidden collisionless cloud develop an internal dipole?](#d190) | Idea | For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1899,17 +1901,18 @@ Under explicit scaled derivative bounds and a radial energy margin, can we brack
 <a id="d180"></a>
 ### D180 · Does the ambiguity survive perturbations that change orbital planes?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm?
 
 - **Why it matters:** A growing shape mode could invalidate the physical interpretation even with a radial gap. Q0002 asks the distinct nonlinear spherical question.
 - **First step:** Derive the even quadrupole equations and gauge constraints for the smooth seed. Test the angular correction on resonant orbits before asserting continuity of stability.
 - **What would kill it:** A physical growing mode, a pure gauge signal or a gap estimate that ignores angular transport defeats that argument.
+- **How it ended:** R427–428. Coupled linear stability in both quadrupole parities and any preselected finite band starting at two for suitably chosen pairs. For a fixed changed star the generated energy takes both signs in every sufficiently high degree.
 - **Grows from:** [R404](RESULTS.md#r404), [R405](RESULTS.md#r405)
 - **What we saw:** The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof.
 - **Closest published work:** See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature. Searched: 28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found.
-- **Working notes:** [explorations/galactic-inference/kinetic/STABILITY.md](explorations/galactic-inference/kinetic/STABILITY.md)
+- **Working notes:** [explorations/galactic-inference/quadrupole](explorations/galactic-inference/quadrupole)
 
 <a id="d181"></a>
 ### D181 · Can a randomly timed check catch a record rewrite during an interference test?
@@ -1940,6 +1943,36 @@ At fixed global population bias and dimension, maximise the accessible wave scor
 - **What we saw:** The unrestricted edge has pure maximisers with known populations, including empty paths at each jump.
 - **Closest published work:** Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md. Searched: 28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md.
 - **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
+
+<a id="d187"></a>
+### D187 · Do the opposite energy signs on fine angular scales actually couple?
+
+**Not scored yet · Idea**
+
+For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow?
+
+- **Why it matters:** An instability could exclude that population as a lasting source of the gravitational ambiguity. Boundedness would require an argument beyond positivity of its generated energy.
+- **First step:** Project the two signs near a rational value of the distribution gradient ratio in LIMIT.md onto stress moments. Test the coupled resolvent with the outgoing gravitational field and track its bounds in degree.
+- **What would kill it:** A sign change without growth, a gauge signal, a bound for each degree with divergent constants, or a different background for every degree cannot decide this.
+- **Grows from:** [R427](RESULTS.md#r427), [R428](RESULTS.md#r428)
+- **What we saw:** A tailored cloud passes every preselected finite band, yet a fixed changed cloud has unbounded energy quotients of both signs in each sufficiently high degree.
+- **Closest published work:** Kandrup and O’Neill §V distinguish negative energy from instability. See quadrupole/PRIOR-LIMIT.md and PRIOR-GR.md. Searched: 28 December 2026. High harmonics, resonant response, kinetic sign criteria, radiation and nonradial Einstein–Vlasov stability. No applicable dynamical resolution found.
+- **Working notes:** [explorations/galactic-inference/quadrupole/LIMIT.md](explorations/galactic-inference/quadrupole/LIMIT.md)
+
+<a id="d190"></a>
+### D190 · Can a hidden collisionless cloud develop an internal dipole?
+
+**Not scored yet · Idea**
+
+For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion?
+
+- **Why it matters:** Even a bound on all higher angular degrees would leave a possible internal sloshing instability. A drifting centre by itself tells us nothing about the viability of the mass ambiguity.
+- **First step:** Fix the asymptotic frame and a class with well-defined momentum and centre of mass. Identify the translation and boost solutions, then test coercivity on the remaining data and recheck the low-frequency constraint lift for vector potentials.
+- **What would kill it:** Moving the entire cloud or changing coordinates cannot establish instability. A physical growing internal dipole would refute boundedness.
+- **Grows from:** [R404](RESULTS.md#r404), [R427](RESULTS.md#r427)
+- **What we saw:** The translation profile saturates the limiting field inequality exactly in degree one. The angular gap and the vector mean argument in R427 both start at degree two.
+- **Closest published work:** Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test. Searched: 28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found.
+- **Working notes:** [explorations/galactic-inference/quadrupole/REVIEW.md](explorations/galactic-inference/quadrupole/REVIEW.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

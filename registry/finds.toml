@@ -3239,3 +3239,23 @@ search = "full"
 searched = "28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison."
 paper = "F08"
 paper_note = "Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review."
+
+[[find]]
+id = "N224"
+title = "Hidden collisionless mass survives finite shape tests, with a limit to the energy argument"
+size = "useful"
+results = ["R427", "R428"]
+use = "Stellar dynamicists testing nonspherical stability and researchers asking whether a stability requirement can restore gravitational reconstruction."
+closest = "Kandrup and O’Neill formulate the relativistic test. Lau and Binney give the Fourier energy. Palmer and Papaloizou study the radial resonance. Perez and Aly report unrestricted Newtonian negative directions."
+ours = "We found no earlier example combining a uniform orbit estimate with the constrained radiative evolution for these anisotropic pairs, or showing both unbounded energy ratios within each sufficiently high degree and parity."
+search = "full"
+searched = "28 December 2026. Four independent screens and repeat searches in quadrupole/SEARCH.md. The older Ipser and Semenzato scans and Perez thesis remain access gaps."
+paper = "worth writing"
+paper_note = "A focused stability paper. Seek specialist assessment of the Hamiltonian reduction and domain before submission and check historical sources."
+notes = "explorations/galactic-inference/quadrupole"
+
+[[write]]
+title = "Linear shape stability and a high-degree obstruction for weak Einstein–Vlasov spheres"
+finds = ["N224"]
+why = "Resolves a quadrupole test for the hidden pair and identifies exactly where the positive generated energy strategy fails."
+needs = "Check the older sources in full, get a fresh specialist review of the constraint lift and state the finite-band quantifiers explicitly. No inference of growth from the sign."
