@@ -215,6 +215,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D169 · Can a local field probe implement the bounded one-history test?](DIRECTIONS.md#d169) 🌱 Ours | Not linked to one yet |
 | [D170 · Can two stable collisionless halos hide the same optical difference?](DIRECTIONS.md#d170) 🌱 Ours | Not linked to one yet |
 | [D171 · How far can refitting inclination after beam smoothing move the outer speed?](DIRECTIONS.md#d171) 🌱 Ours | Not linked to one yet |
+| [D172 · Can a finite set of tilted scans separate both directions of energy flow?](DIRECTIONS.md#d172) 🌱 Ours | Not linked to one yet |
+| [D173 · How costly is the first departure from radial symmetry?](DIRECTIONS.md#d173) 🌱 Ours | Not linked to one yet |
+| [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -808,3 +808,35 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: Derived and tested the field estimates, wrote the paper and produced the figure. Separate agents searched the literature, tested alternative arguments, reviewed the proofs and read the complete PDF."]
 read = "final"
 checks = "Independent shell fits, moving-frame limit, two missed-ray arguments, pulse matrices and switching checks. Separate readers checked the row estimates, lower bound, construction and final 16-page PDF. No external specialist or formal verification."
+
+[[paper]]
+id = "G39"
+title = "Recovering chiral stress from two interval lengths"
+date = "2026-12-28"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-39"
+pdf = "two-interval-lengths.pdf"
+summary = "If every interval of one size has the vacuum entropy, could the energy flow still be different?"
+verdict = "Yes on a finite patch. Add a doubled length and every point becomes recoverable when the patch spans at least three original lengths. Only one chiral sector of a vacuum descendant varies. A classical two-radius theorem already explains the linear width."
+leaves_open = "D172 asks whether fixed tilted scans can separate both chiral stresses without vacuum references. What is the cost of measuring the entropies on physical copies?"
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: Derived two forms of the inverse, checked the finite-patch examples and rates, searched prior work, wrote the text, code and figure, and reviewed the final paper."]
+read = "final"
+checks = "Independent derivations of the one-length failure and local inverse. Separate check of all vertex signs, the width cases and the smoothness and noise proof. Rechecked the corrected reflection construction and all eight pages. No external specialist review."
+
+[[paper]]
+id = "G40"
+title = "Testing the radial Einstein equation with finitely many boundary balls"
+date = "2026-12-28"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-40"
+pdf = "finite-balls.pdf"
+summary = "How far can a trial geometry stray from Einstein gravity while agreeing with a finite set of boundary checks?"
+verdict = "In one radial family, any finite list of radii can miss a genuine equation error. With a regularity budget, sharp bounds price the pointwise test and smooth averages. A trial metric can fail to represent any physical state."
+leaves_open = "D173 asks what happens when a boundary wave number enters. Can one match the logarithmic obstruction for separated layers, price entropy estimates in copies and control corrections to the area prescription?"
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: Derived and independently checked the geometric reduction, rates and calibrations, searched prior work, produced the manuscript, figure and scripts, and read the paper."]
+read = "final"
+checks = "Independent point calculation, separate adversarial review of the full proof and comparisons, direct curvature checks and numerical tests of the forward maps. Separate read of all nine pages including the amended optical assumptions. No external specialist review."
