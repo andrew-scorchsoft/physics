@@ -2791,7 +2791,7 @@ notes = "explorations/detector-threshold/SIGN163.md"
 [[direction]]
 id = "D180"
 title = "Does the ambiguity survive perturbations that change orbital planes?"
-status = "idea"
+status = "active"
 question = "Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm?"
 why = "A growing shape mode could invalidate the physical interpretation even with a radial gap. Q0002 asks the distinct nonlinear spherical question."
 first = "Derive the even quadrupole equations and gauge constraints for the smooth seed. Test the angular correction on resonant orbits before asserting continuity of stability."
