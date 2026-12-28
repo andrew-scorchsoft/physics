@@ -44,7 +44,7 @@ Put these into step 2, divide by twice the volume and let ε → 0. ∎
 
 *For almost every web.* Cut the slab, spatially, into far-apart copies of one big box. The boxes' values of ½tr|D|/volume are independent, with mean at least half of c_hκT if the box is big. So almost surely some box has a value at least its mean. Any state on the whole web restricts to that box, so sup_z Var Φ(z) ≥ ½c_hκT. This holds for every T. ∎
 
-**Why smoothing doesn't average the noise away.** A blob holds about σ⁴ points. But between two blobs a distance t apart on each other's light cones there are only about σ⁷/t links. Once t is over σ³ most pairs of blobs share one link or none. The scatter is then like single random events, not an average. A blob has T³/σ³ partners, and the squares add up to κ²T²/σ⁴.
+**Why smoothing doesn't average the noise away.** A blob holds about σ⁴ points. But between two blobs a distance t apart on each other's light cones there are only about σ⁷/t links. Once t is over σ³ each point of one blob has at most about one link to the other. (Corrected: this said that most pairs of blobs share one link or none, which is only true past σ⁷.) The scatter is then like single random events, not an average. A blob has T³/σ³ partners, and the squares add up to κ²T²/σ⁴.
 
 **What smoothing does buy.** Noise from every state is at least of order κT/σ⁴ times the vacuum. In the SJ state it's κT/σ² times. So a good state gains a factor σ².
 

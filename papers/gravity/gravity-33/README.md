@@ -11,13 +11,13 @@ One way to make spacetime grainy is to build it from a random web of points, spr
 - **In endless flat space, no.** It fails for every relativistic rule that works from the web alone. In three or more dimensions, almost every point gets as noisy as you like as the region grows.
 - **In four dimensions the noise grows with time.** With the published rule, the average noise at a point grows at least in proportion to how long the web lasts.
 - **Smoothing doesn't cure it.** Averages over a blob of any fixed size get noisier in the same way, once you average over where the blob is.
-- **An expanding universe can escape.** In de Sitter space, finite states exist that are the same everywhere and at all times, even with an endless past.
+- **An expanding universe can escape.** In the expanding part of de Sitter space, with the published rule, finite states exist that are statistically the same everywhere and at all times, even with an endless past.
 
 One cause is behind all of it. Relativity links each point to others arbitrarily far along its light cone. In the end they're too thinly spread to average out.
 
 ## What isn't ours
 
-- Moore pointed out the endless links in 1988. Bombelli, Lee, Meyer and Sorkin are reported to have answered that an expanding universe avoids them.
+- Moore pointed out the endless links in 1988. Bombelli, Lee, Meyer and Sorkin are reported to have answered that in important cases, such as Friedmann universes, each past light cone has a finite volume.
 - Johnston and Sorkin asked whether the theory works on endless webs.
 - The rule for sending waves along links is Johnston's. X, Dowker and Surya took it to de Sitter space.
 - The bounds from matrices are standard.
@@ -27,8 +27,9 @@ We found no earlier example of the main theorems. We searched arXiv, INSPIRE, Ze
 ## How it was checked
 
 - Different AI agents found, refereed and repaired each proof. One of them found the main theorem from the question alone.
-- [A fresh referee](reviews/referee-1.md) read the finished paper. Every numbered theorem held. Four side remarks were false, and are now corrected.
+- [A fresh referee](reviews/referee-1.md) read version 1. Every numbered theorem held. Four side remarks were false, and are now corrected.
 - [A cold reader](reviews/cold-read.md) checked the citations and quotations, and searched again.
+- [Another agent](reviews/check-2.md) checked the changes made after that. They found two more false sentences, now corrected, and no fault in a theorem.
 - No specialist has checked any of it.
 
 ## What it doesn't show

@@ -20,7 +20,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
-| [N173](#n173) | On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In flat space even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | In [G33](PAPERS.md#g33) |
+| [N173](#n173) | On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | In [G33](PAPERS.md#g33) |
 
 ## Useful to people in the field
 
@@ -2223,7 +2223,7 @@ The strongest case comes first. None of these is ready yet.
 - **Working notes:** [explorations/shrinking-bubbles/PRIOR-WORK.md](explorations/shrinking-bubbles/PRIOR-WORK.md)
 
 <a id="n173"></a>
-### N173 · On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In flat space even its smooth averages get noisier for ever. An expanding universe can escape.
+### N173 · On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape.
 
 ✅ Proved · 🔎 Full search · In [G33](PAPERS.md#g33)
 

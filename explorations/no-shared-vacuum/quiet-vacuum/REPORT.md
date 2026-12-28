@@ -30,7 +30,7 @@ So the published 4D link rule isn't in trouble because of its low-energy modes. 
 ## Why smoothing isn't enough
 
 - A blob holds about σ⁴ points, so you'd expect the scatter to average away. It does between nearby blobs.
-- But far up the light cone, two blobs a time t apart share only about σ⁷/t links. Past t ~ σ³ most pairs share one link or none, so nothing averages.
+- But far up the light cone, two blobs a time t apart share only about σ⁷/t links. Past t ~ σ³ each point of one blob has at most about one link to the other, so the links scatter like separate random events. (Corrected: this said that most pairs of blobs share one link or none, which is only true past σ⁷.)
 - Each blob has about T³/σ³ such partners. The uncertainty relation with all of them adds up to κT/σ² per smooth mode, against σ² for the vacuum.
 
 The key step, that nearby pairs lose their link to each other as 1/t, was checked by random sampling from t = 3 to 192 ([pairs.txt](pairs.txt)).

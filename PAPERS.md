@@ -647,8 +647,8 @@ Do relations between the successors of a marked point reveal whether a second li
 
 If spacetime is a random web of points that obeys relativity, can empty space on it be quiet?
 
-**Verdict:** Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions even smooth averages get noisier in proportion to how long the web lasts. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe.
+**Verdict:** Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe.
 
 - **What it leaves open:** Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?
 - **AI used:** Claude, with parallel agents for proofs, searches, simulations and checks
-- **Checks so far:** A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. The two 1988 notes on the subject couldn't be. No specialist has reviewed it.
+- **Checks so far:** A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it.
