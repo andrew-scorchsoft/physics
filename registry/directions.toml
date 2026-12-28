@@ -3061,3 +3061,17 @@ spark = "A moving particle can have continuous energy without enough independent
 closest = "Covariant reference localisation excludes single mass shells. The abstract box gives no control of relative localisation or gravitational dressing."
 searched = "28 December 2026. PRIOR186 in explorations/observer-limits, subject to its access limits."
 notes = "explorations/observer-limits/CLOCK.md"
+
+[[direction]]
+id = "D197"
+title = "When can separate quantum records certify the same distances?"
+status = "active"
+question = "Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then?"
+why = "An experimenter comparing archives needs to know whether their agreement tests a path, the record channel or the physical geometry."
+first = "Separate a physical signal from a common cause. Try to make two different propagation times or geometries give exactly the same entire accessible record process. Compare the causal cut for retaining a witness with that for learning a delay."
+kill = "The reconstruction reads hidden coordinates or a synchronised clock, presumes the paths it claims to learn, or uses a later comparison as a verdict available earlier."
+from = ["F08","R413","R420","R429","R442","D139"]
+spark = "Protection of a record restricts who can compare it by a deadline. Neither that protection nor a count says which physical distance or size the record measures."
+closest = "Riedel, Zurek and Zwolak on redundant records, Giarmatzi and Costa on causal discovery, and arXiv:2607.13096 on events. Check the full assumptions and finite timing bounds."
+searched = "Initial search 28 December 2026. Separate full searches in progress under explorations/shared-geometry."
+notes = "explorations/shared-geometry"
