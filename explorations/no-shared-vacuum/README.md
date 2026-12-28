@@ -37,7 +37,7 @@ Written down on 27 December 2026, before any check.
 | [Fresh referee for the blind proof](referee-2/REPORT.md) | Yes. **It holds.** Repairs to details, none to a statement. Its own additions haven't been checked |
 | [Growth](growth/REPORT.md): how fast, and would smooth, everyday averages notice? | Yes. **In four dimensions the spread grows in step with the region's duration, in every state** (proved twice). In the standard state, smooth averages get noisier without limit too, so low-energy physics would notice. Another state can keep any short list of averages quiet. Whether one can keep them all quiet is open |
 | [Referee for the growth proofs and the "mended" state](referee-5/REPORT.md) | Yes |
-| [Referee for "almost all points"](referee-6/REPORT.md) | Yes |
+| [Referee for "almost all points"](referee-6/REPORT.md) | Yes. **It holds,** after one small gap was filled. The referee also has [a shorter proof](referee-6/PROOF.md) that covers every rule in three or more dimensions. Nobody has checked that one |
 | [Is there one state that keeps every smooth average quiet?](quiet-vacuum/REPORT.md) If not, the usual four-dimensional rule is in trouble whatever the state | Yes |
 | [How big is it in our real universe?](real-universe/REPORT.md) | Yes |
 | [Third search](PRIOR-WORK-3.md), for the newest results | Yes |
