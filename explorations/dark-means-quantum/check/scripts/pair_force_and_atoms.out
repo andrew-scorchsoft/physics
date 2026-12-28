@@ -1,0 +1,11 @@
+m2 r=0.01: V m1^2/lam = -2.0139e+03   short form -2.0157e+03   long form -3.5020e+02
+m2 r=0.1: V m1^2/lam = -1.9254e+00   short form -2.0157e+00   long form -9.2501e-01
+m2 r=1: V m1^2/lam = -5.6386e-04   short form -2.0157e-03   long form -4.8352e-04
+m2 r=3: V m1^2/lam = -6.0199e-07   short form -7.4656e-05   long form -5.6811e-07
+m2 r=6: V m1^2/lam = -2.5653e-10   short form -9.3320e-06   long form -2.4894e-10
+m2 r=12: V m1^2/lam = -2.7456e-16   short form -1.1665e-06   long form -2.7039e-16
+bound energy -0.23606797749978983 second 0.0009674354160236716 <J> in the atom 0.44721359549995776 tuned: 0.0
+size of tuned operator between scattering states: 0.0004937366658284136 untuned 0.0012599930871107358
+atom packet with velocity spread 0.001: Var(m/E) = 5.000e-13  (chance of being changed = lam c^2 T^2 x this)
+atom packet with velocity spread 0.01: Var(m/E) = 4.995e-09  (chance of being changed = lam c^2 T^2 x this)
+atom packet with velocity spread 0.3: Var(m/E) = 2.215e-03  (chance of being changed = lam c^2 T^2 x this)
