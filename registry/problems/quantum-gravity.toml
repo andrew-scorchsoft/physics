@@ -1684,6 +1684,7 @@ latest = ["1810.12236", "2212.03168"]
 scores = [3.5, 3, 4, 2.5, 4, 3.5, 3]
 scorers = 2
 score_note = "First calculation: second-order ball entropy with graviton modes at fixed volume. Bears on gravity from entanglement; gauge edge terms are awkward."
+status = "active"
 
 [[problem]]
 id = "Q0857"

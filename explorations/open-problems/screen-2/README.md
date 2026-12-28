@@ -1,6 +1,6 @@
 # Second screen: 16 problems nobody here had looked at
 
-**28 December 2026 · In progress, on `claude/cool-planck-if1vjo`.** The [first screen](../SCREEN.md) turned down most of the top 20. This one covers the next 16 that look both important and possible to start on. Four scouts take four each. Their job is to find reasons to say no.
+**28 December 2026 · Done.** The [first screen](../SCREEN.md) turned down most of the top 20. This one covers the next 16 that look both important and possible to start on. Four scouts take four each. Their job is to find reasons to say no.
 
 ## What counts as a GO
 
@@ -35,4 +35,18 @@ Written before any scout started. A problem needs all five:
 
 ## Results
 
-To come.
+One agent per scout, one method for each test, and nobody has refereed the verdicts. The details are in [A](A.md), [B](B.md), [C](C.md) and [D](D.md).
+
+| Verdict | Problems | What happened |
+| --- | --- | --- |
+| **GO, for a sharper version** | Q0855 | Gravity's own waves seem to stop empty space being the most entangled state at fixed volume. [Now being checked](../../most-entangled/README.md) |
+| **GO, but narrowed** | Q0182 | A family of solutions without supersymmetry looks unstable. The type IIA half is undecided. [Now being checked](../../unstable-worlds/README.md) |
+| **SMALLER** | Q0506, Q0278, Q0529 | Each has a quick partial answer that would make a short note |
+| **NO** | Q0986, Q0008, Q0935, Q0531, Q1014, Q0367, Q0887, Q0883, Q0920, Q0941, Q0305 | Already answered, a foregone conclusion, or no calculation that would decide it |
+
+**Leads worth keeping, all unchecked:**
+
+- Q0883: a December 2026 argument for weak gravity ([2612.02568](https://arxiv.org/abs/2612.02568)) may miss a case. Its main idea probably survives.
+- Q0986: a proposed entanglement formula for de Sitter space breaks strong subadditivity for some boosted regions.
+- Q0305: the critical mass in [2604.16144](https://arxiv.org/abs/2604.16144) doesn't seem to exist in its own equation.
+- Q0506: about half the gap between two published quasar results is how each counted significance.

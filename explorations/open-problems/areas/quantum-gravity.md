@@ -325,7 +325,7 @@
 <a id="q0855"></a>
 ### Q0855 · Is empty space the most entangled it can be once gravitons count?
 
-**66 out of 100 · rank 107 · Still open · Not started**
+**66 out of 100 · rank 107 · Still open · Active**
 
 - **The question:** Einstein's equations follow if entanglement in a small ball of empty space doesn't change under tiny disturbances. That only shows it is at a flat point, not a true maximum. At the next order gravitons join in: does empty space really have the most entanglement?
 - **In the authors' words:** "One would expect that graviton contributions would appear at this order, and it would be interesting to examine how they play into the entanglement equilibrium story." [1908.05469](https://arxiv.org/abs/1908.05469) (2019), Future research directions.
