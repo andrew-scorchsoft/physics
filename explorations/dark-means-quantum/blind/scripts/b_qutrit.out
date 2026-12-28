@@ -1,0 +1,4 @@
+both dark, overlap 0.6 delta=0.01 max|L'-L|=1.1337 |L|=12.34 optimal
+both dark, overlap 0.6 delta=0.001 max|L'-L|=0.2908 |L|=12.34 optimal
+both dark, overlap 0.6 delta=0.0001 max|L'-L|=0.0844 |L|=12.34 optimal_inaccurate
+neither dark: A+A^T, sx delta=0.01 max|L'-L|=15.1608 |L|=22.39 optimal

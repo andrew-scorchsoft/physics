@@ -1,0 +1,9 @@
+both dark (lowering), overlap 0.0                          |L|=5.29  max|L'-L|: d=0.01: 0.8018  d=0.0001: 0.0787  d=1e-06: 0.0170
+both dark (lowering), overlap 0.5                          |L|=5.57  max|L'-L|: d=0.01: 0.6879  d=0.0001: 0.0831  d=1e-06: 0.0123
+both dark (lowering), overlap 1.0                          |L|=6.32  max|L'-L|: d=0.01: 0.2143  d=0.0001: 0.0022  d=1e-06: 0.0000
+only species 2 dark; 1 gets unitary kicks                  |L|=7.62  max|L'-L|: d=0.01: 1.3190  d=0.0001: 0.1638  d=1e-06: 0.0343
+neither dark; both get unitary kicks                       |L|=9.80  max|L'-L|: d=0.01: 7.7897  d=0.0001: 7.9997  d=1e-06: 8.0000
+thermal vacuum-glow n=0.001, full overlap                  |L|=6.33  max|L'-L|: d=0.01: 0.2104  d=0.0001: 0.0145  d=1e-06: 0.0129
+thermal vacuum-glow n=0.01, full overlap                   |L|=6.41  max|L'-L|: d=0.01: 0.3014  d=0.0001: 0.1246  d=1e-06: 0.1510
+thermal vacuum-glow n=0.1, full overlap                    |L|=7.23  max|L'-L|: d=0.01: 1.1912  d=0.0001: 1.3657  d=1e-06: 1.4004
+thermal vacuum-glow n=1, full overlap                      |L|=16.25  max|L'-L|: d=0.01: 8.8177  d=0.0001: 9.8570  d=1e-06: 9.3932

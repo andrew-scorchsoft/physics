@@ -1,0 +1,19 @@
+1. graviton kernel is positive on conserved T at null q (T_mn T^mn* - |T|^2/2 = |Txx-Tyy|^2/2+2|Txy|^2)
+   min over 2000 samples: 0.026948188264970308
+2. joint noise without single-species noise breaks positivity: least eigenvalue of [[0,c],[c,0]] c=.1: -0.1
+   glow e1,e2 allows joint noise up to sqrt(e1 e2), saturated: eig [0.     0.0401]
+3. contact kick V=A x B with A,B lowering: dark on every product of ground states, yet averages move
+   state (0, 0) |D|=0.000 d<excitation of 1>=0.000
+   state (0, 1) |D|=0.000 d<excitation of 1>=0.000
+   state (1, 0) |D|=0.000 d<excitation of 1>=0.000
+   state (1, 1) |D|=1.414 d<excitation of 1>=-1.000
+   so species 1 decays faster if 2 is excited: a signal unless the kick is local at one point
+4. free scalar: trace form factor <p'|T|p>=q^2-2m^2 (zero on the spacelike shell q^2=2m^2)
+    -1.7763568394002505e-15
+    -1.7763568394002505e-15
+    8.881784197001252e-16
+5. reading (D): spin-2 share a, spin-0 share 1-a; same static pull, different elsewhere
+   scalar power / graviton power for a circular binary = 0.1665 (1/6=0.1667)
+   a=1.0 static pull 1.0  light bending/GR 1.00  radiated power/GR 1.000
+   a=0.5 static pull 1.0  light bending/GR 0.50  radiated power/GR 0.583
+   a=0.0 static pull 1.0  light bending/GR 0.00  radiated power/GR 0.167
