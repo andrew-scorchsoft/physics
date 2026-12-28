@@ -281,7 +281,7 @@ helps = [
 [[direction]]
 id = "D17"
 title = "Can matter on a discrete spacetime cope when the field that gives it mass changes?"
-status = "idea"
+status = "active"
 importance = 2
 tractable = 3
 checkable = 4
@@ -293,7 +293,7 @@ why = "Real particles get their mass from the Higgs field, which has changed sin
 first = "In two dimensions, build the mass into the step rule on each side of a boundary, with a different mass on each side. Work out the average exactly, then measure whether the noise grows near the join."
 kill = "A proof that every order-only rule that handles two masses grows exponentially at the join. That would be a result in itself."
 from = ["R101", "R100"]
-notes = "explorations/named-problems"
+notes = "explorations/changing-mass/README.md"
 spark = "explorations/named-problems/q0031/escape/REPORT.md, section 5: a uniform background is the worst case for noise, it must be absorbed into the rule, and 'nobody has a rule for changing the kernel when a background changes'. The referee added that it's also the case nature uses."
 closest = "arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this."
 searched = "27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found."
@@ -2136,7 +2136,7 @@ helps = [
 [[direction]]
 id = "D124"
 title = "Does a charged star in an uneven, accelerating trap give the exact gap?"
-status = "idea"
+status = "active"
 question = "Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?"
 why = "We can say why the charge needed lands near the weak gravity value, but the size of the gap rests on multiplying two effects with no derivation. Doing it properly would turn a partial reason into a theory of the gap, or show that the reason is wrong."
 first = "Treat the unevenness as a small change to the round star in empty anti-de Sitter space, and work out the first shift in its critical charge. Compare with 0.9857 at lowest energy 4 and 1.0022 at 7."

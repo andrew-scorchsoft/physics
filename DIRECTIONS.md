@@ -48,7 +48,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
-| 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
+| 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Active | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
@@ -84,7 +84,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](#d121) | Dropped | Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape? |
 | Not yet | [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](#d122) | Done | For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair? |
 | Not yet | [D123 · Does removing heat force every error-corrected machine to grow like its surface?](#d123) | Done | If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape? |
-| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Idea | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
+| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Active | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
 | Not yet | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](#d126) | Idea | At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows? |
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
@@ -531,7 +531,7 @@ As the edge field is slowly turned up past the last smooth solution, does a hidd
 <a id="d17"></a>
 ### D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Active**
 
 If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time?
 
@@ -541,7 +541,7 @@ If spacetime is a random web of points, is there a rule for how a field moves on
 - **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
 - **What we saw:** explorations/named-problems/q0031/escape/REPORT.md, section 5: a uniform background is the worst case for noise, it must be absorbed into the rule, and 'nobody has a rule for changing the kernel when a background changes'. The referee added that it's also the case nature uses.
 - **Closest published work:** arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this. Searched: 27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found.
-- **Working notes:** [explorations/named-problems](explorations/named-problems)
+- **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
 
 <a id="d21"></a>
 ### D21 · How badly must non-quantum gravity break relativity to drag space around a planet?
@@ -1089,7 +1089,7 @@ If each physical qubit suffers errors at a fixed rate and entropy can leave only
 <a id="d124"></a>
 ### D124 · Does a charged star in an uneven, accelerating trap give the exact gap?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?
 
