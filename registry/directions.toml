@@ -2891,7 +2891,9 @@ verdict = "A focused answer for these scores. The general reduction and possible
 [[direction]]
 id = "D181"
 title = "Can a randomly timed check catch a record rewrite during an interference test?"
-status = "active"
+status = "done"
+outcome = "R445–446. For a gap of one half in C log₂n layers, the per-word error at every layer must be at least about 1/(C²n log₂²n), and about 1/(Cn log₂n) is enough. A real audit at a random layer gives the same lower limit on average. F08's endpoint error is exponentially too small."
+verdict = "ANSWERED up to a factor of order C log n. A blind derivation, a referee and simulation agree. No specialist review."
 question = "In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?"
 why = "Intermediate availability is closer to a laboratory’s notion of record persistence than a single endpoint. A sharp cost would say what monitoring to install."
 first = "Try moving the flag into an uninspected meter before the read. Compare the F08 saturation error at a fixed logarithmic depth with an early causal cut."
@@ -2900,7 +2902,7 @@ from = ["F08", "R416"]
 spark = "An endpoint test can pass even when all the rare positive calibration verdicts nearly erase the label."
 closest = "Schild and Emary, Knee et al. and Wang et al. on blind interventions and coherence controls. See NEXT.md for the different task."
 searched = "28 December 2026. Intervention, disturbance and witness sources, including recent preprints and public archives in explorations/record-survival/NEXT.md."
-notes = "explorations/record-survival/NEXT.md"
+notes = "explorations/persistent-histories"
 
 [[direction]]
 id = "D182"
@@ -3065,13 +3067,43 @@ notes = "explorations/observer-limits/CLOCK.md"
 [[direction]]
 id = "D194"
 title = "Do records that stay readable make a many-step quantum process look classical?"
-status = "active"
+status = "done"
+outcome = "R444–454. Lasting records set a price for seeing interference, with no count of histories, but don't force classicality. Separately kept imperfect records build up error as the square root of the number of events."
+verdict = "PARTIAL. The bounds are proved and refereed by AI. The larger hope, that persistence explains the classical world, is FALSE."
 question = "If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential?"
 why = "Small interference between pairs of histories can add up over exponentially many of them. F08's endpoint test is an example. A bound free of that count would say when a definite past is a safe working assumption, and what an experimenter must give up to see otherwise."
 first = "Search records theorems for approximate decoherence and multitime classicality. Then test whether persistence, rather than endpoint accuracy, stops the accumulation."
 kill = "A known records theorem already gives a bound free of the number of histories. Or a circuit keeps every word readable at every step, uses few steps and still shows large interference."
 from = ["D181", "R413", "R414", "F08"]
 spark = "F08's endpoint gap grows as the square root of the number of words at fixed error, while a sealed witness removes that factor. The two tests differ in when the word must be readable."
-closest = "Gell-Mann and Hartle on records and medium decoherence, Milz et al. on classical multitime statistics, and Aaronson, Atia and Susskind on detecting and swapping branches. Search in progress."
-searched = "Started 28 December 2026. See explorations/persistent-histories."
+closest = "Gell-Mann and Hartle on records and medium decoherence, Milz et al. on classical multitime statistics, and Aaronson, Atia and Susskind on detecting and swapping branches. See the closest-source tables in the folder."
+searched = "28 December 2026. PRIOR-PERSISTENCE, PRIOR-HISTORIES and KEPT-REVIEW in explorations/persistent-histories."
 notes = "explorations/persistent-histories"
+
+[[direction]]
+id = "D198"
+title = "What does a readable record cost when time is continuous?"
+status = "idea"
+question = "For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t?"
+why = "R445 counts layers of gates, which isn't a physical quantity. A version in n and Jt would apply to real devices and to memories made of ordinary matter."
+first = "Cut time into windows of length about 1/J, apply R447 to each with light-cone tails, and compare with a weak collective pulse of bounded strength."
+kill = "A drive of bounded strength that keeps the gap with error far below 1/(n(Jt)²), or tails that make every window bound empty."
+from = ["R445", "R447"]
+spark = "The bound T√e grows without limit as the same evolution is cut into finer steps, although nothing physical changes."
+closest = "Lieb–Robinson simulation bounds, and the continuous-time form of the watched-run law in explorations/persistent-histories/BLIND-WATCHED.md."
+searched = "28 December 2026. Screened in PRIOR-PERSISTENCE.md and SIDEWAYS.md. The light-cone search was thin, so search again before starting."
+notes = "explorations/persistent-histories/SIDEWAYS.md"
+
+[[direction]]
+id = "D199"
+title = "Do records still add up safely when events share the same fragment?"
+status = "idea"
+question = "If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events?"
+why = "Air and light carry records of many events at once. R450 needs a fresh fragment for each event, which real surroundings don't supply."
+first = "Take two events writing non-orthogonal states into one register, bound the loss using the chance that the second write disturbs a reading of the first, and look for exponential growth over L events."
+kill = "Records that stay readable throughout while the error grows exponentially with the number of events, or an earlier theorem on collision models with memory."
+from = ["R448", "R450"]
+spark = "The square root comes entirely from fragments being fresh. The proof says nothing once a fragment is reused."
+closest = "Riedel, Zurek and Zwolak on several events in separate sub-environments, and Strasberg on redundant records."
+searched = "28 December 2026. KEPT-REVIEW.md in explorations/persistent-histories. Imperfect-detection and collision-model papers were searched only lightly."
+notes = "explorations/persistent-histories/KEPT-REVIEW.md"

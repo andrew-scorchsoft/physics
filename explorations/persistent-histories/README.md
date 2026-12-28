@@ -4,7 +4,7 @@
 
 **No, not by itself.** A long record can stay almost perfectly readable at every moment while a test still sees the quantum superposition of everything it might have said. With 1,000 independent bits, the whole word can be read correctly 99.75% of the time after every step, and a superposition of all the words still stands out from an ordinary mixture almost perfectly.
 
-**But lasting records do set a price.** Seeing that superposition disturbs the record a little. We worked out how much, and showed with explicit circuits that the price is close to the lowest possible. Records that are made one event at a time, each in its own place, and then left alone do better. Their errors add up over the number of *events*, not the far larger number of possible *histories*.
+**But lasting records do set a price.** Seeing that superposition disturbs the record a little. We worked out how much, and showed with explicit circuits that the price is close to the lowest possible. Records that are made one event at a time, each in its own place, and then left alone do better. Their errors build up only as the square root of the number of events, however many histories are possible.
 
 None of this explains why one outcome happens, where the Born rule comes from, or why time has a direction. **Nothing here meets the project's bar for a step forward in fundamental physics.**
 
@@ -27,7 +27,7 @@ The scrambling trick then fails. What remains is a gentler one. Nudge every lett
 | **Circuits that nearly reach it.** One shared nudge, spread nudges and repeated nudges cover short and long times, up to logarithms | PROVED, and simulated |
 | **How often to check.** If checks are $\tau$ steps apart, the bits of reliability needed grow as the volume a signal can cross between them | PROVED |
 | **Histories.** Records written as events happen obey the same limit, however many histories are possible. *When* an entry was written has to be on the record too | PROVED, after two false versions |
-| **Imperfect records add over events.** For $L$ yes-or-no events, each kept in its own place, the number of copies needed grows only as $\log L$ | PROVED, [separately reviewed](KEPT-REVIEW.md) |
+| **Imperfect records build up slowly.** If each event's record is misread with chance $\varepsilon_k$, the total error is at most $\sqrt{\sum_k\varepsilon_k}$. For $L$ events, each with its own copies, the number of copies per event need only grow as $\ln L$ | PROVED. [The referee](KEPT-REVIEW.md) found this stronger version and the lead checked it |
 | **Lasting records force a classical world** | FALSE |
 | **Record-keeping gives time a direction** | FALSE. The condition reads the same backwards |
 | **Checks can prove a record lasted, rather than being wiped and rebuilt** | FALSE for any fixed list of check times |
@@ -41,11 +41,11 @@ The proofs were written out by one agent. Two others derived the main bounds aft
 * In continuous time the first finding turns into the ordinary strength of the interaction with the record, added up over time. So it isn't a new principle.
 * Ordinary decoherence hides large superpositions far sooner than any of these limits.
 
-We found no earlier example of the unwatched limit with its matching circuits, the check-spacing rule, or the event-by-event result. The searches, and what they couldn't open, are in the [index below](#index).
+We found no earlier example of the unwatched limit with its matching circuits, the check-spacing rule, or the square-root rule for separately kept records. The searches, and what they couldn't open, are in the [index below](#index).
 
 ## Who might use it
 
-**People who use records to define histories in quantum theory.** [Strasberg's recent paper](https://arxiv.org/pdf/2610.09845) asks for far more redundancy than the number of possible histories. That is the price when records are checked only at the end. If each record is known to have been made and kept separately, a few more copies per event are enough. This is modest, and depends on knowing the dynamics.
+**People who use records to define histories in quantum theory.** [Strasberg's recent paper](https://arxiv.org/pdf/2610.09845) bounds the error by a count of alternatives. When records are checked only at the end, $L$ events can then need a number of copies proportional to $L$. If each record is known to have been made and kept separately, $\ln L$ is enough. This is modest, partly implied by that paper's own formula, and depends on knowing the dynamics.
 
 **People testing quantum computers.** The [experiment](EXPERIMENT.md) compares gentle nudges with a control that has the same readout error but no coherence.
 
@@ -77,7 +77,7 @@ We looked for uses in error correction, sensing, cryptography, black holes, area
 | [SIDEWAYS.md](SIDEWAYS.md) | Who else could use it, and dead ends |
 | [EXPERIMENT.md](EXPERIMENT.md) | A test on quantum hardware, with a prediction fixed in advance |
 
-**Reproduce it.** Python 3 with NumPy and SciPy, from the project root. Each takes about a minute or less.
+**Reproduce it.** Python 3 with NumPy and SciPy, from the project root. Most take under a minute.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1
@@ -89,4 +89,12 @@ for m in lemmas factor2 clock pulses sharp fanin pairs continuous steered; do
 done
 ```
 
-Simulations here check the algebra. They aren't independent evidence about nature.
+The experiment script takes two minutes on three cores. Simulations here check the algebra. They aren't independent evidence about nature.
+
+## What this leaves open
+
+1. **What does a readable record cost in continuous time?** Counting gates isn't physical ([D198](../../DIRECTIONS.md#d198)).
+2. **What happens when many events write into the same surroundings?** Our square-root rule needs a fresh place for each ([D199](../../DIRECTIONS.md#d199)).
+3. **Is there an exactly classical set of histories close to one with nearly perfect records?** [Halliwell, §4(E)](https://arxiv.org/pdf/quant-ph/9902008), left this open in 1999. Our result gives a nearby classical *process*, which isn't the same thing.
+4. **Must cleaning up a record while keeping its phase cost $\log n$ steps?** That is the remaining gap in D181.
+5. **Is there a physical floor on the error of a record that an observer can't choose?** Without one, persistence can't decide what looks classical.

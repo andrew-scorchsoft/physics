@@ -339,3 +339,16 @@ by = "D184–186 lead, before any five-setting simulation. The earlier P20 used 
 tested_on = "2026-12-28"
 tested_by = "Independent D185 protocol tester"
 outcome = "P23 frozen at 422b090b. All nine passed in simulation. Direct evolution differed by less than 8.89 × 10⁻¹⁶ from the formula. Separate quadrature agreed. The first 64-mode gap was below the predeclared tolerance but resolved. See explorations/observer-limits/TEST.md."
+
+[[prediction]]
+id = "P24"
+title = "An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words"
+expect = "On a trapped-ion machine with the assumed error rates: gap 0.61 ± 0.10 with no reading and 0.61 ± 0.10 with a real reading at a hidden random time after the pulse. Gap 0 ± 0.07 with a reading before the pulse or a sealed copy. Final word error 0.10 ± 0.05. Unread against watched distance 0.61 ± 0.10, chance of a seen change 0.11 ± 0.05. Split pulse: word error 0.31 ± 0.09 unwatched and 0.16 ± 0.06 watched."
+because = "R444 to R446 with eight weak gates of angle π/32 between eight record qubits and an eight-qubit cat state. Exact ideal law, then Monte Carlo with average error rates from arXiv 2511.05465, Table II, treated as random Pauli errors. No hardware data seen."
+from = ["R444", "R445"]
+where = "explorations/persistent-histories/EXPERIMENT.md. 18 settings, 4,000 shots each, secret interleaving, phase setting fixed beforehand, no discarded runs. Tolerances are simultaneous 99% margins plus calibration allowances, which are a judgement."
+fails_if = "On a calibrated device, the lower limit on the gap doesn't exceed the sealed-record ceiling S₂₅₆ at the upper limit on word error, unread or with the random reader. Or a gap beyond 0.07 appears with a reading before the pulse. Or watching doesn't lower the split-pulse error. If calibration misses its allowances, report unclear."
+rivals = "Ordinary quantum theory predicts all of it, so passing supports nothing new. It would rule out the blunt rule that a word which could be read has lost its coherence. The inequality in R444 is not seriously tested at this noise. Collapse models make no useful prediction for these qubits."
+status = "waiting"
+date = "2026-12-28"
+by = "D194 experiment design agent. For a future independent hardware test."

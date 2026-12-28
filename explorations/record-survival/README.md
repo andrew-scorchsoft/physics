@@ -82,4 +82,4 @@ The [finite optimisation](OPTIMA.md) checks 45 cases with independent upper and 
 
 ## What remains open
 
-[Two precise follow-ups](NEXT.md) would test how much the ideal control matters. D181 places a hidden intermediate read on a fixed clock. D182 limits the number of paths that can interfere together. A stronger physical account would have to bound every permissible pre-emptive intervention using the dynamics of an embedded apparatus. Even success on that question would still leave the selection of a definite outcome unexplained.
+[Two precise follow-ups](NEXT.md) would test how much the ideal control matters. D181 places a hidden intermediate read on a fixed clock. It is now [answered up to logarithms](../persistent-histories/README.md): the exponential loophole closes, but a price of about one over the number of bits replaces it. D182 limits the number of paths that can interfere together. A stronger physical account would have to bound every permissible pre-emptive intervention using the dynamics of an embedded apparatus. Even success on that question would still leave the selection of a definite outcome unexplained.

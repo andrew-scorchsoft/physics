@@ -12,7 +12,7 @@ A record is a register $R$ with orthogonal words $P_x$. "Gap" is how much better
 | 2. Good every $\tau$ steps | The same after every $\tau$-th layer of gates | The needed reliability, in bits, grows as the volume a signal can cross in $\tau$ (Theorem 4) |
 | 3. Good at every step | The same after every layer, with nobody reading | At most about $\sqrt n\,T\sqrt e$ after $T$ layers (Theorem 2) |
 | 4. Never seen to change | Someone reads after every gate. The logged word ever changes with probability $Q$ | Watched and unwatched runs differ by at most $\sqrt{WQ}+Q/2$ (Theorem 1) |
-| 5. Written event by event and kept | Each event goes to its own cell, on a schedule that is itself recorded | The same bound, whatever the number of histories (Theorem 3). Imperfect writing adds one term per event (Theorem 5) |
+| 5. Written event by event and kept | Each event goes to its own cell, on a schedule that is itself recorded | The same bound, whatever the number of histories (Theorem 3). Imperfect writing adds $\sqrt{\sum_k\varepsilon_k}$, where $\varepsilon_k$ is the chance of misreading a fresh record of event $k$ (Theorem 5) |
 | 6. Good on superposed inputs too | The reading matches for every input, including halves of entangled pairs | Nothing left to see. This *is* dephasing, so it assumes the answer |
 | 7. The same physical record all along | The register was never emptied and refilled | Not testable from any fixed list of check times ([proof](ARROW-AND-SELF.md)) |
 
@@ -31,7 +31,7 @@ Two further properties are separate from all seven. **Redundant** means several 
 | Gates of bounded size, in layers | Theorems 2 and 4 | One global gate has fan-in $2^n-1$, and F08's limit returns |
 | Bounded strength of the coupling that changes the record | Continuous time | $Q$ alone says nothing, by the Zeno effect |
 | A new entry goes to a cell fixed in advance or by earlier entries | Theorems 3 and 5 | FALSE without it. The time of writing carries hidden coherence |
-| Fresh, pure fragments | Theorem 5 | Mixed or shared fragments are [discussed in its review](KEPT-REVIEW.md) |
+| A fresh fragment for each event | Theorem 5 | Fragments shared between events are open |
 | Blank memory at one end of time | Making any copy | This is where an arrow of time gets put in. We don't derive it |
 
 ## Ideas that failed
@@ -45,6 +45,7 @@ Two further properties are separate from all seven. **Redundant** means several 
 | An observer inside the system faces a different limit from one outside | **FALSE** | Once you list which registers each can reach, the limits are the same |
 | Checks can show a record really lasted | **FALSE** | Every set of results at fixed times also fits a record that was wiped and rebuilt in between |
 | A small chance of ever seeing a change shows that watching is harmless | **FALSE** | Watch often enough and the chance goes to zero while the difference stays |
+| Keeping records separately saves an exponential number of copies | **FALSE** | It brings the number needed from proportional to $L$ events down to $\ln L$. Part of that was already in Strasberg's formula |
 | Our watched-record law is a general law of its own | Demoted | Its skeleton is published, and in continuous time it is ordinary interaction strength |
 
 ## How it compares with F08

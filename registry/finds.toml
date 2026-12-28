@@ -3439,3 +3439,39 @@ searched = "28 December 2026. See PRIOR186 and the scope of SHARP in exploration
 paper = "maybe"
 paper_note = "A physical reference, gravitational dressing of transitions and a finite-time local instrument remain outstanding."
 notes = "explorations/observer-limits/CLOCK.md"
+
+[[find]]
+id = "N233"
+title = "What it costs to see interference while a record stays readable"
+size = "useful"
+results = ["R444", "R445", "R446", "R447"]
+use = "Anyone testing coherence of a multi-qubit register can say how often a record must be readable, and to what error, before a classical account of that register is safe. F08's authors asked this in their paper."
+closest = "Mulherkar, Lemma 8 (arXiv 2609.04503) has the skeleton for one fixed target. Lin and Lin (1410.0932) have the bomb-query form with matching rotations. One-way-to-hiding (1904.11477, Theorem 10) covers a marked set. Renes, Scholz and Huber (1612.02051, §5.1) show that testing definite words alone costs a factor of the dimension."
+ours = "We found no earlier example of the bound for a word nobody reads, the circuits that match it up to logarithms, or the rule linking check spacing to a light-cone volume. R444 is a short extension of known methods."
+search = "full"
+searched = "28 December 2026. About 90 arXiv queries, 11 web searches, citation lists, Zenodo and GitHub, in explorations/persistent-histories/PRIOR-PERSISTENCE.md, plus a sideways search that added the one-way-to-hiding lemma. Some papers couldn't be opened."
+paper = "maybe"
+paper_note = "A short note with N234 if the remaining factor of order log n is closed or continuous time is handled. No specialist has read it."
+notes = "explorations/persistent-histories/README.md"
+
+[[find]]
+id = "N234"
+title = "Records kept one event at a time: errors grow only as the square root of the number of events"
+size = "useful"
+results = ["R448", "R450"]
+use = "People who define decoherent histories through records. With a separate fragment for each of L events, about ln L copies per event are enough, against a number proportional to L when records are judged only at the end."
+closest = "Strasberg (2610.09845, (39)) gives a plain sum over events once fragments are separate. Riedel, Zurek and Zwolak (1312.0331, §V) describe the setting with no total bound. The method follows adaptive channel discrimination (2511.10832, Theorem 19) and gentle sequential measurement."
+ours = "We found no earlier example of the square-root bound for histories, with its matching growth and an allowance for records that are later disturbed."
+search = "full"
+searched = "28 December 2026. PRIOR-HISTORIES.md and KEPT-REVIEW.md in explorations/persistent-histories. Dowker and Halliwell 1992 and Finkelstein 1993 couldn't be opened, and imperfect-detection papers were searched only lightly."
+paper = "maybe"
+paper_note = "See N233."
+notes = "explorations/persistent-histories/THEOREM.md"
+
+[[skip]]
+result = "R453"
+why = "A direct consequence of known results on quantum combs, phrased for records."
+
+[[skip]]
+result = "R454"
+why = "A short step from Debarba, Huber and Friis. Useful as bookkeeping only."

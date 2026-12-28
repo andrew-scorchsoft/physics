@@ -4,6 +4,8 @@
 
 **Short answer.** One real use, for people working on decoherent histories: keeping records lets errors add over *events* instead of multiplying over *histories*. The rest is standard or shares only words.
 
+**Superseded in part.** A [later review](KEPT-REVIEW.md) improved item (e) and question 1. Errors add in quadrature, noisy records are covered, and Strasberg's own (39) already gives a sum over events once the fragments are separate. Use [Theorem 5](THEOREM.md).
+
 ## Two facts first
 
 **Cryptographers already have the watched-run law for one marked set.** The semi-classical "one-way to hiding" lemma compares an algorithm with a run measured after every query. The gap is at most $\sqrt{(d+1)P[\text{Find}]}$, for query depth $d$ and the chance that a check ever fires ([Czajkowski et al., Theorem 10, (22)](https://arxiv.org/pdf/1904.11477), crediting Ambainis, Hamburg and Unruh). [Our search](PRIOR-PERSISTENCE.md) missed it. It lacks unknown *superpositions* of words, and fan-in. The original (ePrint 2018/904) was blocked, so unread.
