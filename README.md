@@ -25,6 +25,10 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ### What can an observer miss?
 
+**One size can hide a real change in a quantum state.** In [a two-dimensional model](papers/gravity/gravity-39), every interval of length L inside a finite patch can have exactly the same entanglement entropy as empty space even where energy flow differs. Add intervals twice as long and the observer can recover that flow throughout the patch if it spans at least three lengths. The result assumes only one direction of propagation changes. It does not say gravity has changed.
+
+**How closely can a finite observer check gravity?** In [a symmetric four-dimensional example](papers/gravity/gravity-40), a proposed geometry can pass every check at one radius and still fail Einstein’s equation. Once measurement noise dominates, halving the worst-case local error calls for roughly sixteen times finer precision in the rate law. [Smooth averages are easier to recover](explorations/finite-ads). The calculation tests trial geometries under a smoothness assumption. It supplies no physical state that violates Einstein’s equation.
+
 **A changing pressure can give a perfect zero reading.** In a [mathematical example in flat spacetime](explorations/horizon-information/records/README.md), each reading follows a light ray and gives steadily less weight to later points. At one fixed length, every reading in the laboratory is zero, wherever the observer starts and whichever direction they choose. Double the length and one reading gives exactly half the starting pressure. No amount of calculation on the original readings could reveal the difference between that pressure and zero.
 
 **Entangled pairs can also look classical to a particular experiment.** In our [noisy counting model](papers/foundations/foundations-06/README.md), each lab holds one half of every pair. One lab counts how many of its spins point up. Suppose the standard deviation of its Gaussian counting error grows as a small fixed multiple of the fourth root of the number of pairs. If the other lab measures its spins in separate blocks, each holding a vanishing fraction of the total, the evidence per trial against a local model tends to zero. [A joint measurement can keep a Bell violation visible](papers/foundations/foundations-05/README.md) at the same noise level.
@@ -147,10 +151,6 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
 
 ## What we might try next
-
-**One size can hide a real change in a quantum state.** In [a two-dimensional model](papers/gravity/gravity-39), every interval of length L inside a finite patch can have exactly the same entanglement entropy as empty space even where energy flow differs. Add intervals twice as long and the observer can recover that flow throughout the patch if it spans at least three lengths. The result assumes only one direction of propagation changes. It does not say gravity has changed.
-
-**How closely can a finite observer check gravity?** In [a symmetric four-dimensional example](papers/gravity/gravity-40), a proposed geometry can pass every check at one radius and still fail Einstein’s equation. Once measurement noise dominates, halving the worst-case local error calls for roughly sixteen times finer precision in the rate law. [Smooth averages are easier to recover](explorations/finite-ads). The calculation tests trial geometries under a smoothness assumption. It supplies no physical state that violates Einstein’s equation.
 
 **Possible long-term goal.** [Can limits on observation give rise to apparent physical laws?](explorations/joining-up/OBSERVER-GOAL.md) We could test whether the same rule predicts what observers can recover from quantum experiments, galaxy measurements and models of spacetime in string theory. The harder question is why observers with different resources might agree on the same large-scale laws.
 
