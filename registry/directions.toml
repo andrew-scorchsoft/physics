@@ -947,7 +947,7 @@ searched = "27 December 2026, in stars/CHECK.md."
 [[direction]]
 id = "D88"
 title = "Can a real medium keep a classical gravity's vacuum dark without braking slow stars?"
-status = "idea"
+status = "parked"
 question = "Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it?"
 why = "It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know."
 first = "Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter."
@@ -960,6 +960,8 @@ searched = "27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No 
 helps = [
   { id = "Q0285", how = "narrows", why = "It would add a working classical theory to the list, or cross one route off it." },
 ]
+outcome = "R435–R437. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests."
+verdict = "PROVED under the stated assumptions. No complete gravitating medium and no general exclusion of classical gravity. Reopen for a specified reciprocal completion."
 
 [[direction]]
 id = "D89"
@@ -1965,7 +1967,7 @@ searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR
 [[direction]]
 id = "D132"
 title = "In an expanding universe, can a random web pick its own quiet vacuum?"
-status = "idea"
+status = "done"
 question = "We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?"
 why = "The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe."
 first = "Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong."
@@ -1975,6 +1977,8 @@ notes = "explorations/no-shared-vacuum/quiet-vacuum/REPORT.md"
 spark = "With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall."
 closest = "Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch."
 searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found."
+outcome = "R429–R434. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests."
+verdict = "PROVED for these prescriptions. FALSE that the density window alone suffices along every exhaustion. No selection of cosmological dynamics."
 
 [[direction]]
 id = "D142"
@@ -2921,3 +2925,31 @@ spark = "The translation profile saturates the limiting field inequality exactly
 closest = "Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test."
 searched = "28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found."
 notes = "explorations/galactic-inference/quadrupole/REVIEW.md"
+
+[[direction]]
+id = "D188"
+title = "Can the uncut infinite web give a pure conformal vacuum?"
+status = "next"
+question = "On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule?"
+why = "This would remove the artificial cuts and mixture from the whole-patch construction."
+first = "Test for vertical directions in the closed graph. Use compact sources with cancelled future trace, then check whether cancellation survives the random links."
+kill = "A persistent excess on two fixed compact profiles, a collapsed graph projection, or earlier work giving the limit."
+spark = "A slowly moving boundary suffices but the failure at T of order √b shows that taking limits in a different order needs a proof."
+closest = "G33, the graph argument and cutoff analysis in PAST and BLIND-PAST."
+searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
+notes = "explorations/quiet-tests/PAST.md"
+from = ["R429", "R432"]
+
+[[direction]]
+id = "D189"
+title = "Can an oscillator continuum implement a classical record with finite stress?"
+status = "idea"
+question = "Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy?"
+why = "The scalar example evades the photon floor but supplies neither autonomous noise nor the other stresses."
+first = "Complete the infinite-strength example with a positive bath Hamiltonian, couple both conserved shear ports and compute the stationary noise and energy."
+kill = "A growing pole, divergent required energy or a failure of positivity in the record instrument."
+spark = "The positive bath has finite minimum photon production. The original universal multiplier is unstable against conservative loads."
+closest = "G23, the sound-cone tests and the finite-band construction."
+searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
+notes = "explorations/quiet-tests/LOOPHOLES.md"
+from = ["R435", "R436", "R437"]

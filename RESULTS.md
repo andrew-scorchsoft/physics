@@ -440,6 +440,15 @@ None of this says whether a result matters, or whether specialists already know 
 | [R417](#r417) | Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state. | ❌ False |  | [notes](explorations/record-survival/PHYSICAL.md) |
 | [R427](#r427) | For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/FIELD.md) |
 | [R428](#r428) | For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/LIMIT.md) |
+| [R429](#r429) | On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/CLOCK.md) |
+| [R430](#r430) | On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/COUNTS.md) |
+| [R431](#r431) | In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/DETECTOR.md) |
+| [R432](#r432) | For the continuum past-link purification with b = density/(2a) tending to infinity in radius units and the future conformal cutoff tending to zero, recovery on every smooth compact test requires and suffices that the past conformal depth T divided by √b tend to infinity. Explicit growing web slabs realise success and failure inside the proposed density window. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/PAST.md) |
+| [R433](#r433) | In four-dimensional spatially flat FLRW with full spatial slices a sprinkled point has finitely many past links almost surely exactly when the integral of R² times the fourth power of the scale factor over conformal lookback R is finite. | ✅ Proved | ✍️ Worked out again | [notes](explorations/quiet-tests/GEOMETRY.md) |
+| [R434](#r434) | The advanced link responses to every fixed smooth compact test converge in mean square over the whole past to their own thin-cone limit exactly when some point has finite mean past degree at some density. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/GEOMETRY.md) |
+| [R435](#r435) | For every allowed sound speed, the R222 multiplier with the universal linear Einstein response admits conservative loads with growing tensor and shear modes at arbitrarily weak coupling. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/MEDIUM.md) |
+| [R436](#r436) | A nonzero passive diagonal susceptibility with finite total oscillator strength on a positive volume of wave vectors forces infinite first-order photon production under the G23 independent-record and unbounded free Maxwell assumptions. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/LOOPHOLES.md) |
+| [R437](#r437) | For an unsubtracted positive diagonal oscillator spectrum with ordinary high-frequency boundary values, finiteness of the G23 free photon floor forces cumulative strength up to frequency Y to be asymptotically a strictly positive constant times Y on almost every nonzero port. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/SPECTRUM.md) |
 
 ## Details
 
@@ -4738,3 +4747,98 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Smooth generators may concentrate on arbitrarily small action sets. This obstructs a particular positive energy argument. It does not prove dynamical instability or nonlinear realisability of every constrained tangent.
 - **Used in:** [D187](DIRECTIONS.md#d187)
 - **Source:** [notes](explorations/galactic-inference/quadrupole/LIMIT.md)
+
+<a id="r429"></a>
+### R429 · ✅ Proved
+
+**On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state.**
+
+- **Why:** Differences of two infinite past counts are finite. Use them to divide the web into slabs, purify inside each, restore omitted links and average the origin. Concentration and graph projection estimates control the random boundaries.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A global prescription with auxiliary scales. The state can be mixed. This does not show dynamical preparation, uniqueness, convergence on the uncut pure prescription or any need for cosmic acceleration.
+- **Used in:** [D188](DIRECTIONS.md#d188)
+- **Source:** [notes](explorations/quiet-tests/CLOCK.md)
+
+<a id="r430"></a>
+### R430 · ✅ Proved
+
+**On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair.**
+
+- **Why:** A point counts all its predecessors. The spread of those counts sets the scale. Control the shared blockers and transfer one application of the commutator through resolvents, then use the oscillating two-mode Gram matrix.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The coefficient multiplies counts divided by population deviation. Geometry enters the choice of regions. No pointwise limit or useful onset density follows.
+- **Source:** [notes](explorations/quiet-tests/COUNTS.md)
+
+<a id="r431"></a>
+### R431 · ✅ Proved
+
+**In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability.**
+
+- **Why:** Independent mode calculations locate the threshold. A test moved into the past controls large exponents. A vanishing comparison variance with nonzero commutator forces the divergence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Centred quasifree fields and ideal joint cosine effects permit a million-setting spatial array with asymptotic error at most 1.625%. No instrument, energy bound or finite-density guarantee.
+- **Source:** [notes](explorations/quiet-tests/DETECTOR.md)
+
+<a id="r432"></a>
+### R432 · ✅ Proved
+
+**For the continuum past-link purification with b = density/(2a) tending to infinity in radius units and the future conformal cutoff tending to zero, recovery on every smooth compact test requires and suffices that the past conformal depth T divided by √b tend to infinity. Explicit growing web slabs realise success and failure inside the proposed density window.**
+
+- **Why:** Two derivations bound the terminal Riccati matrix. Two fixed test profiles detect even the borderline failure. Projections onto graphs control the passage from links to the positive part.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The web proof controls restricted schedules. A continuum mode estimate alone gives no web density threshold. Purifying the infinite order without cuts is open.
+- **Used in:** [D188](DIRECTIONS.md#d188)
+- **Source:** [notes](explorations/quiet-tests/PAST.md)
+
+<a id="r433"></a>
+### R433 · ✅ Proved
+
+**In four-dimensional spatially flat FLRW with full spatial slices a sprinkled point has finitely many past links almost surely exactly when the integral of R² times the fourth power of the scale factor over conformal lookback R is finite.**
+
+- **Why:** The volume of every fixed-width shell at the cone decides it. One past point blocks every sufficiently deep interior link. An independent calculation recovers both implications.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This tests pointwise finiteness for the past-link law. Even eternal acceleration can fail it. A smooth increasing example passes with infinite mean degree.
+- **Source:** [notes](explorations/quiet-tests/GEOMETRY.md)
+
+<a id="r434"></a>
+### R434 · ✅ Proved
+
+**The advanced link responses to every fixed smooth compact test converge in mean square over the whole past to their own thin-cone limit exactly when some point has finite mean past degree at some density.**
+
+- **Why:** Split off deep intervals by their void probability. The remaining angular cap estimate is integrable by the shell criterion. The repeated endpoint gives necessity.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** For infinite conformal past the shell test alone suffices for convergence in probability. The optical amplitude generally differs from that of the conformal scalar. Equality on all segments requires constant Hubble rate for this rule.
+- **Source:** [notes](explorations/quiet-tests/GEOMETRY.md)
+
+<a id="r435"></a>
+### R435 · ✅ Proved
+
+**For every allowed sound speed, the R222 multiplier with the universal linear Einstein response admits conservative loads with growing tensor and shear modes at arbitrarily weak coupling.**
+
+- **Why:** A lossless wave at the light pole splits it with a complex coefficient. Away from the pole the conserved vector and tensor stresses have opposite work signs on a spacelike band. Direct roots and contour counts agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Universal stability fails even though each driven stage is causal. Losses, a changed response and the gravity of a material background matter. No stellar instability is inferred.
+- **Used in:** [D189](DIRECTIONS.md#d189)
+- **Source:** [notes](explorations/quiet-tests/MEDIUM.md)
+
+<a id="r436"></a>
+### R436 · ✅ Proved
+
+**A nonzero passive diagonal susceptibility with finite total oscillator strength on a positive volume of wave vectors forces infinite first-order photon production under the G23 independent-record and unbounded free Maxwell assumptions.**
+
+- **Why:** Smooth high-frequency windows give a cubic lower order for the number in each octave at fixed momentum. No pointwise expansion through resonances or Lorentz symmetry of the response is needed.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A positive causal oscillator spectrum evades the floor at large boosts on any prescribed bounded mass band. An infinite-strength example gives an integrable floor. These are scalar responses without a complete instrument or stress budget.
+- **Used in:** [D189](DIRECTIONS.md#d189)
+- **Source:** [notes](explorations/quiet-tests/LOOPHOLES.md)
+
+<a id="r437"></a>
+### R437 · ✅ Proved
+
+**For an unsubtracted positive diagonal oscillator spectrum with ordinary high-frequency boundary values, finiteness of the G23 free photon floor forces cumulative strength up to frequency Y to be asymptotically a strictly positive constant times Y on almost every nonzero port.**
+
+- **Why:** Friction subtraction bounds the weighted real part. Its Poisson integral and a Stieltjes limit then fix the spectral tail.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This requires validity out to unlimited invariant mass. It is a necessary condition. No complete causal classical gravity model or empirical exclusion follows.
+- **Used in:** [D189](DIRECTIONS.md#d189)
+- **Source:** [notes](explorations/quiet-tests/SPECTRUM.md)
