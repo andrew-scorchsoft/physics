@@ -1,0 +1,503 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}QUANTUM GRAVITY\hfill GRAVITY 37\quad / \quad RESEARCH DRAFT}
+\vspace{7mm}
+
+{\sffamily\bfseries\fontsize{24}{29}\selectfont\color{ink}Is the vacuum the most entangled state\\of a ball once gravitons count?\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}\raggedright In four dimensions, yes at fixed spacetime volume. Not at fixed volume of space\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 4, 28 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Jacobson derived Einstein's equation by asking that the entropy of a small ball be stationary, with its volume held fixed, when the vacuum is varied. Whether the vacuum is a \emph{maximum} for such a ball, once gravitons are included, was left open. We hold fixed the four-dimensional volume $V_4$ of the ball's causal diamond, and put the edge where $A-(3/R^2-\Lambda)V_4$ is stationary. Then, in four dimensions, the second-order change in the edge's area is exactly $-4GK$, where $K$ is the modular Hamiltonian of the vacuum's gravitons. This holds for every gravitational wave and every size of ball, in flat, de~Sitter and anti-de~Sitter space. Take the entropy to be $S=\av A/4G+\Sout$, and let the edge follow the wave as an operator. Then at leading order $\Delta S=-\Srel\le0$ for every state that differs smoothly from the vacuum. So the vacuum (the conformal vacuum if $\Lambda\ne0$) is the only maximum among them, as a state of the ball. In flat space this includes free photons. The reason is that a cosmological constant couples to the area swept out by the light rays from the edge, and so does $V_4$. With the volume of the \emph{slice} fixed instead, the area change and $K$ differ. Iizumi found this earlier this month for a sphere that stays put: the half of the wave that is extrinsic curvature gets an extra non-local term. We put the edge where $A-2V_3/R$ is stationary, and give the gap mode by mode. It's never negative. Squeezed graviton states then beat the vacuum, with no upper bound at leading order. No functional of the slice that gives the right answer at first order and is additive in the extrinsic curvature repairs this, if the edge is set by the slice's intrinsic geometry. The $V_4$ result fails for some waves in more than four dimensions and for matter with a trace.
+
+\take{\textbf{Status.} AI systems found the arguments, wrote the code and did the checking. No specialist has reviewed it. AI referees have redone the main proof (Theorem~\ref{thm:main}). A separate AI referee has redone the proof of the maximum (Theorem~\ref{thm:max}) and read version~2 as a whole. Another AI has since checked what changed in version~3 and read that version through once. Only the wording changed in version~4 hasn't been read by a second AI (\S\ref{sec:checked}). The effect is tiny, and says nothing against Jacobson's derivation, which is first order and sets gravitons aside in tiny balls.}
+
+\take{\textbf{Before you test this quickly.} The edge must sit where $A-(3/R^2-\Lambda)V_4$ is stationary. If you use the published formulas for a diamond fixed by its two \emph{tips} instead, the electric part comes out with the wrong sign. For a tiny diamond in vacuum at fixed $V_4$ they give $\delta A=\pi R^6(\frac1{189}E^2-\frac1{105}B^2)$. The stationary edge gives $-\frac{\pi}{105}R^6(E^2+B^2)$. Here $E^2=E_{ij}E^{ij}$ and $B^2=B_{ij}B^{ij}$ are the squares of the electric and magnetic parts of the Weyl tensor at the centre. The magnetic part can't tell the two apart, because magnetic waves don't move the edge.}
+
+\enlargethispage{4mm}
+\section{The question and who asked it}
+Jacobson's ``maximal vacuum entanglement hypothesis''~\cite{jac} says that when geometry and quantum fields are varied together from maximal symmetry, ``the entanglement entropy in a small geodesic ball is maximal at fixed volume''. The derivation of Einstein's equation needs only that the entropy is stationary at first order. Bueno, Min, Speranza and Visser~\cite{bmsv} put the next step like this, and Visser's thesis~\cite{visser} repeats it almost word for word:
+\begin{quote}\small
+``One such possibility would be proving that the vacuum entanglement entropy is maximal, as opposed to merely extremal. [\dots] One would expect that graviton contributions would appear at this order\,\dots''
+\end{quote}
+We do the graviton calculation for a round ball of any size, with the volume of spacetime fixed and then with the volume of space fixed. The two agree at first order for matter without a trace. At second order gravitons tell them apart.
+
+Much of the argument for a maximum was already in print (\S\ref{sec:known}). What we add is the graviton part of the area at fixed $V_4$, the result that it makes the vacuum the only maximum for the ball, and the reason on the light cone.
+
+\section{What was already known}\label{sec:known}
+Much of this is other people's, including $K$ for a flat ball, the mismatch at fixed $V_3$, the idea of fixing $V_4$ and the form of the maximum.
+\begin{itemize}
+\item \textbf{The modular Hamiltonian and the mismatch at fixed $V_3$.} Iizumi~\cite{iiz1,iiz2} wrote down the vacuum's modular Hamiltonian for free gravitons in a flat ball, for all modes and both polarisations, on 1 and 17 December 2026. They compared it with the second-order area at fixed $V_3$, and found that the metric half agrees and the momentum half doesn't. Their gap is $\langle P,(-\nabla^2)^{-1}P\rangle/16\pi GR$, where $P$ is the extrinsic curvature, up to sign, on all of space. (In their normalisation it's $2\pi$ smaller than our $Q-K$.) Theirs came first. Our first search missed it, and we found it only after the first draft. They keep the sphere where it is and then drop the terms on it. We let the edge move to where $A-2V_3/R$ is stationary. They don't consider $V_4$, $\Lambda$, light cones, or whether any state beats the vacuum.
+\item \textbf{The graviton modes.} Benedetti and Casini~\cite{bc} reduced linearised gravitons in a sphere to two scalars without their $l=0,1$ modes. They don't write down a modular Hamiltonian. Huerta and van~der~Velde~\cite{hv} did for each radial mode of a scalar, and Sperzel~\cite{sperzel} put the two together for gravitons in an online essay of June 2026. That gives eq.~\eqref{K}.
+\item \textbf{Fixing $V_4$ at first order.} Van~den~Berg~\cite{vdb}, Vi~\cite{vi} and Erices~\cite{erices}, in three separate Zenodo preprints this month, held $V_4$ fixed for tiny diamonds and got Einstein's equation with an undetermined constant. (Van~den~Berg puts a mean causal-set action in place of the area, and notes that the area alone passes the same test.) None of them goes to second order. Toupin~\cite{tou} argues that fixed $V_3$ is the only constraint that works at first order (their Theorem~8). $V_4$ agrees with it when the matter is traceless.
+\item \textbf{The vacuum need not be the maximum.} Jensen, Sorce and Speranza~\cite{jss} wrote in 2023: ``Instead of the vacuum state defining the maximal entropy state, we find that it is the KMS state associated with the boost flow within the diamond that determines the maximal entropy state.'' (KMS: thermal for that flow.) They left the graviton part to ``future work'' (\S4.3) and gave only a proposal for how to choose the region (\S3.3).
+\item \textbf{The form of the maximum.} Bueno and others~\cite{bmsv} expected a proof to use ``the positivity of relative entropy'' and a second-order identity for the area. They and Varadarajan~\cite{var} noted the puzzle that a coherent state carries energy but has the vacuum's entropy. Toupin~\cite{tou2} wrote the change in total entropy as $-\Srel$ plus a geometric term, at fixed $V_3$. They call the equilibrium state a strict maximum in the ``state directions''. They say that the geometric term is Hollands and Wald's canonical energy, and don't calculate it. For gravitons, that term is what decides the matter. Jensen, Sorce and Speranza include an observer, and get $-\Srel$ minus a second relative entropy for the observer (\cite{jss}, eq.~5.46). For conformal matter in a flat ball, which covers photons, their maximum is built on the vacuum.
+\item \textbf{Gravitons elsewhere.} For the whole static patch of de~Sitter space, with an observer, the vacuum gives the maximum~\cite{clpw}, and Klinger, Kudler-Flam and Satishchandran~\cite{kks} include gravitons. Hollands and Ishibashi~\cite{hi} combine the relative entropy of graviton coherent states with the second-order area of a black-hole horizon, using Raychaudhuri's equation. Colin-Ellerin, Lin and Penington~\cite{clp} treat the area as an operator on gravitons in AdS--Rindler space, in a gauge that keeps the quantum extremal surface in place. That's the closest precedent for our assumption about the edge. None of these is about a ball smaller than the horizon, or holds $V_4$ fixed.
+\item \textbf{The entropy difference.} The identity $\Delta\Sout=\Delta\av K-\Srel$ is standard (see~\cite{casini}). Kudler-Flam and others~\cite{kf} defined $\Delta\Sout$ with a covariant regulator in place of a short-distance cut-off, and proved the identity for states with finite $\Srel$, if the modular Hamiltonian splits into two sides. We use a limit over finite sets of modes, which doesn't need the split and allows $\Srel=\infty$.
+\item \textbf{The scalar analogue.} Longo and Morsella~\cite{lm} proved in 2020 that the vacuum's modular Hamiltonian for a massless scalar in a ball is the usual energy integral plus $\frac{\pi(d-1)}{2R}\int\Phi^2$, for $d$ space dimensions (Corollary~5.5). The magnetic mismatch at fixed $V_3$ has the same form with the opposite sign.
+\item \textbf{Tiny balls.} Jacobson, Senovilla and Speranza~\cite{jsenos} found in 2017 that ``for no choice of shape deformation will the area change at fixed volume be proportional to'' the Bel--Robinson energy (their eq.~75). For a tiny ball that energy is proportional to $K$, so the mismatch at fixed volume follows in one step. Wang~\cite{wang} worked out the area and $V_4$ of a tiny vacuum diamond. Pellegrin~\cite{pel} found two wrong coefficients in the $V_4$ formula, and reports that Wang confirmed them. We use the corrected volume. Abdel-Sattar~\cite{as} got the same one.
+\item \textbf{The light-cone method.} Chru\'sciel and Paetz~\cite{cp} wrote the mass of a spacetime as a positive integral of the shear squared over a light cone, using Raychaudhuri's equation, Gauss--Bonnet and an integral over directions. Our Step~1 works the same way. Choquet-Bruhat, Chru\'sciel and Mart\'in-Garc\'ia~\cite{ccm} showed that cuts of a light cone have at most the area they'd have in the model space, for any $\Lambda$, if the matter obeys the dominant energy condition. Chandrasekaran and Flanagan~\cite{cf} write the area operator of a ball's diamond as an integral along its light cone, with the same weight as in our eq.~\eqref{Kcone}, up to sign. They note that this generates the vacuum's modular flow for a conformal theory, but that gravitons aren't one (see below). They hold the proper time between the tips fixed. Chakraborty, Das and Mahato~\cite{cdm} have a balance law for the area on a diamond's light cones, to second order in vacuum. Hamilton~\cite{ham} finds that shear along the cone of a tiny vacuum diamond gives the Bel--Robinson density. None of the last three holds $V_4$ fixed or compares the area with $K$ for gravitons.
+\end{itemize}
+
+\textbf{Are gravitons conformal?} Chandrasekaran and Flanagan~\cite{cf} write that ``linearized gravity is not a CFT'', so the vacuum isn't thermal for the flow of a causal diamond. Satishchandran and Sorce~\cite{ss} say that it ``is not conformally invariant'', so a state they build on the light cone isn't the vacuum. Both work in general dimension. In four, Casini and Saba~\cite{cs} write that the free graviton, as ``a free massless model of the curvature field'', is conformally invariant. We follow them for the gauge-invariant algebra of the ball, and think the first statement needs an exception for $D=4$. The second fits: the field that's thermal on the cone is $\phi$ in Step~4, not the shear that their state is built on.
+
+% ---- SEARCH PARAGRAPH: update here if the search is repeated ----
+\textbf{What we searched.} The heart of Theorem~\ref{thm:mis} and eq.~\eqref{K} are Iizumi's, and the pieces of Theorem~\ref{thm:max} listed above aren't ours. For Theorem~\ref{thm:main}, for Theorem~\ref{thm:max} as a whole, for the stationary-edge form of Theorem~\ref{thm:mis}, and for Theorems \ref{thm:sq}--\ref{thm:state}, \textbf{we found no earlier example.} We made three searches of arXiv, INSPIRE, Zenodo, GitHub and the web on 28~December 2026: for \repo{explorations/most-entangled/PRIOR-WORK.md}{the mismatch}, for \repo{explorations/most-entangled/PRIOR-WORK-V4.md}{fixed $V_4$ and the light cone}, and for \repo{explorations/most-entangled/PRIOR-WORK-MAXIMUM.md}{the maximum and its proof}. There are gaps. We mostly read titles, and abstracts that looked close. We read only the top 12 of 107 Zenodo records on ``entanglement equilibrium'', and the newest 40 of 86 recent arXiv papers on relative entropy. A few Zenodo searches timed out, and we couldn't search code on GitHub. The step from classical waves to all states got only a light search. We couldn't open the paper behind Wang and Braunstein's causal-set scripts (Zenodo 24962477), arXiv:2612.29682, the journal page of~\cite{wang}, or a 1971 paper by Campbell and Morgan on potentials for the gravitational field (Physica 53, 264), which may have the two-function form of Appendix~A. Iizumi's work is weeks old and only on Zenodo, so there could be more like it.
+% ---- END OF SEARCH PARAGRAPH ----
+
+\section{The ball, the two rules and the comparison}\label{sec:setup}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.24,>={Stealth[length=2.2mm]},font=\small\sffamily]
+\begin{scope}
+\fill[mist] (0,-1.5)--(1.5,0)--(0,1.5)--(-1.5,0)--cycle;
+\draw[ink,thick] (0,-1.5)--(1.5,0)--(0,1.5)--(-1.5,0)--cycle;
+\draw[rust,line width=1.6pt] (-1.5,0)--(1.5,0);
+\fill[ink] (1.5,0) circle(1.4pt) (-1.5,0) circle(1.4pt) (0,1.5) circle(1.4pt) (0,-1.5) circle(1.4pt);
+\node[rust] at (0,.17) {slice, volume $V_3$};
+\node[teal] at (0,-.42) {diamond, $V_4$};
+\node[ink,right] at (1.55,0) {edge, area $A$};
+\node[ink,above] at (0,1.53) {$q$};\node[ink,below] at (0,-1.53) {$p$};
+\draw[->,ink] (-2.05,-1.25)--(-2.05,-.55) node[above]{time};
+\draw[->,ink] (-2.05,-1.25)--(-1.35,-1.25) node[right]{space};
+\node[ink] at (0,2.05) {\bfseries (a) Two things to hold fixed};
+\end{scope}
+\begin{scope}[xshift=5.3cm]
+\def\d{.3}
+\fill[teal!28] (0,-1.5)--(1.5,0)--({1.5-\d},\d)--(0,{-1.5+2*\d})--({-1.5+\d},\d)--(-1.5,0)--cycle;
+\draw[ink,thick] (0,-1.5)--(1.5,0)--(0,1.5)--(-1.5,0)--cycle;
+\draw[teal,thick,dashed] (-1.5+\d,\d)--(0,{-1.5+2*\d})--(1.5-\d,\d);
+\fill[ink] (1.5,0) circle(1.4pt) (-1.5,0) circle(1.4pt) (0,1.5) circle(1.4pt) (0,-1.5) circle(1.4pt);
+\fill[teal] (0,{-1.5+2*\d}) circle(1.4pt);
+\draw[->,rust,thick] (.9,-.6)--(1.22,-.28);\node[rust,right] at (1.22,-.55) {$l$, light rays of $\cN$};
+\draw[->,rust,thick] (1.5,0)--(1.2,.3);\node[rust,above right] at (1.33,.12) {$k$};
+\draw[->,teal,thick] (0,-1.46)--(0,{-1.54+2*\d});
+\node[ink,above] at (0,1.53) {$q$ stays put};\node[ink,below] at (0,-1.53) {$p$ moves up};
+\node[teal,align=left,right] at (.85,1.12) {shaded: lost from $V_4$,\\the area the rays sweep};
+\node[ink] at (0,2.05) {\bfseries (b) The slide used in the proof};
+\end{scope}
+\end{tikzpicture}
+\caption{A ball and its causal diamond, with two dimensions of space not drawn. (a)~The rule in use fixes $V_3$, the volume of the slice. The rule studied here fixes $V_4$, the volume of the whole diamond. (b)~Moving the lower tip $p$ up pushes the edge along $k$. The change in $V_4$ is exactly the area swept out by the light rays of the cone $\cN$, summed along them. A cosmological constant affects those rays through the same quantity.}\label{fig:diamond}
+\end{figure}
+
+\textbf{The ball.} We work in $D=4$ with $\hbar=c=1$ and signature $(-+++)$. The background is Minkowski, de~Sitter or anti-de~Sitter space with $R_{ab}=\Lambda g_{ab}$. A round causal diamond has tips $p$ and $q$ and an edge of areal radius $R$, and $f=1-\Lambda R^2/3>0$. For a closed surface $S$ near the edge, $A$ is its area, $V_3$ the volume of the largest slice that ends on it, and $V_4$ the four-volume of its domain of dependence. In flat space $V_3=\frac43\pi R^3$ and $V_4=\frac23\pi R^4$.
+
+\textbf{The two rules.} Comparing areas at fixed $V$ is the same as varying a combination for which the round edge is stationary:
+\[
+\mathcal E^{(3)}=A-\tfrac2RV_3\ \ (\Lambda=0),\qquad\qquad \mathcal E^{(4)}=A-\Bigl(\tfrac3{R^2}-\Lambda\Bigr)V_4 .
+\]
+The multipliers aren't free. They're fixed by the size of the round ball being stationary.
+
+\textbf{The wave.} Let $g(\varepsilon)=g_0+\varepsilon h+\varepsilon^2h_2+\dots$ be a smooth family of vacuum metrics on a neighbourhood of the closed diamond. Only $l\ge2$ matters in $h$, because the parts with $l=0$ and $1$ are coordinate changes for a solution that's regular at the centre. A \emph{first-order stationary edge} is a family $S(\varepsilon)$ at which the first variation of $\mathcal E$ is $O(\varepsilon^2)$ at every point and in every direction. (At the next order none need exist.) $\mathcal E_2$ is the $\varepsilon^2$ coefficient of $\mathcal E[S(\varepsilon)]$, and we write $Q=-\mathcal E_2/4G$. So $Q$ is what the wave takes off the area term of the entropy.
+
+\textbf{The modular Hamiltonian.} For each $(l,m)$ with $l\ge2$ there's an electric and a magnetic mode, each with a canonical radial field $\phi$ and momentum $\pi$. They come from the radial curvature: $\phi$ is proportional to $r^3C_{rtrt}$, or to the same component of the dual Weyl tensor. With $\lambda=l(l+1)$, $\mu=\lambda-2=(l-1)(l+2)$ and $\beta=(R^2-r^2)/2R$, in flat space
+\begin{equation}
+K=2\pi\sum_{\text{modes}}\int_0^R\!\beta\;\tfrac12\Bigl[\pi^2+\phi'^2+\frac{\lambda\phi^2}{r^2}\Bigr]\D r .\label{K}
+\end{equation}
+Data for a wave are of two kinds. \emph{Metric data} have no extrinsic curvature on the slice: they are $\phi_{\rm el}$ and $\pi_{\rm mag}$. \emph{Momentum data} have only extrinsic curvature: they are $\phi_{\rm mag}$ and $\pi_{\rm el}$.
+
+\textbf{Entropy.} We take the generalised entropy to be $S=\av A/4G+\Sout$, where $\Sout$ is the entropy of the fields in the ball and $\av{\ }$ is a quantum average. $\Sout$ is infinite, but its change is defined: $\Delta\Sout=\Delta\av K-\Srel$ (\S\ref{sec:entropy} says in what sense). So comparing a state with the vacuum at fixed volume gives
+\begin{equation}
+\Delta S=-\Srel(\rho\,\|\,\mathrm{vac})-\Delta\av{Q-K}\label{dS}
+\end{equation}
+at order $G^0$. The vacuum is a maximum at this order if $Q=K$ up to a constant. If not, the last term is first order in the change of state while $\Srel$ is second order, so some state beats the vacuum.
+
+\begin{table}[t]\small
+\setlength{\tabcolsep}{2.6pt}\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{16.8mm}>{\centering\arraybackslash}p{16.8mm}>{\centering\arraybackslash}p{16.8mm}>{\centering\arraybackslash}p{16.8mm}>{\centering\arraybackslash}p{16.8mm}>{\centering\arraybackslash}p{16.8mm}@{}}\toprule
+& \multicolumn{2}{c}{Matter, first order} & \multicolumn{2}{c}{Magnetic waves} & \multicolumn{2}{c}{Electric waves}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Held fixed, and how the edge is set & \footnotesize Any trace & \footnotesize No trace & \footnotesize Metric data & \footnotesize Momentum data & \footnotesize Metric data & \footnotesize Momentum data\\\midrule
+$\mathbf{V_4}$\textbf{, stationary edge} & \textbf{No} & Yes & Yes & Yes & Yes & Yes\\
+$V_3$, stationary edge & Yes & Yes & Yes & \textbf{No} & Yes & \textbf{No}\\\midrule
+$V_4$, edge from the two tips & No & Yes & Yes & Yes & \textbf{No} & Yes\\
+$V_3$, edge from the two tips & Yes & Yes & Yes & No & No & No\\
+Time between the tips & No & No & No & No & No & No\\\bottomrule
+\end{tabularx}
+\caption{Does the area change match? For waves, ``Yes'' means $Q=K$ at second order: for every $l$ in the first two rows, which are proved below, and for $l=2$ to $8$ in the last three. For matter it means $-\delta A/4G=2\pi\int\beta\,T_{00}$ at first order. That's the vacuum's modular Hamiltonian for free photons, but a conformally coupled scalar has an extra term at the edge (\S\ref{sec:entropy}). The last three rows come from exact calculations by one agent (\repo{explorations/most-entangled/checks/gaps.md}{\texttt{gaps.md}}). Tiny-ball formulas in~\cite{jsenos,wang} agree with the entries they cover, with the volume from~\cite{pel}.}\label{tab:rules}
+\end{table}
+
+\section{With the volume of spacetime fixed, yes}\label{sec:v4}
+\thm{Theorem \refstepcounter{thmc}\label{thm:main}\thethmc.} \emph{Let $D=4$, let $\Lambda$ have any sign, and let $f=1-\Lambda R^2/3>0$. For $\mathcal E=A-(3/R^2-\Lambda)V_4$ a first-order stationary edge exists. $\mathcal E_2$ doesn't depend on which one is chosen, or on $h_2$, and}
+\begin{equation}
+\mathcal E_2=-4G\,K=-\pi\int_0^R\Bigl(u-\frac{u^2}R\Bigr)\av{\phi'^2}\,\D u .\label{main}
+\end{equation}
+\emph{Here $u$ is the areal radius on the light cone of the lower tip, $\av{\ }$ averages over directions, and $\phi$ is the wave's radial curvature there, scaled as in~\eqref{phidef}. This holds for all $l\ge2$, both parities and every mixture of initial data. Up to a constant, $K$ is the modular Hamiltonian of free gravitons in the ball for the conformal vacuum. That's the Minkowski vacuum in flat space, the Bunch--Davies vacuum in de~Sitter space, and not the global vacuum in anti-de~Sitter space.} \lab{PROVED.}
+
+The closed form has no $\Lambda$ in it. Balls with the same $R$ and the same $\phi$ on the cone have the same $\mathcal E_2$, whatever the cosmological constant.
+
+\subsection{Notation for the proof}
+From here to the end of \S\ref{sec:v4}, $\av{\ }$ is an average over directions at $p$, not a quantum average. Let $\mathbf t$ be the unit tangent at $p$ of the geodesic from $p$ to $q$. The light cone $\cN$ of $p$ has affine generators $l$ with $l\cdot\mathbf t=-1$ at $p$ and affine distance $u$. In the background $u$ is the areal radius. The other future null normal of a cut of $\cN$ is $k$, with $l\cdot k=-1$. In the background $k$ changes the areal radius at the rate $-f/2$. We use the unit-sphere metric $q_{AB}$ to raise indices and take lengths, and let a prime be $\partial_u$. The first-order metric of a cut is $u^2(q_{AB}+s_{AB})$. The other symbols are:
+
+\smallskip
+{\small\renewcommand{\arraystretch}{1.08}\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{\quad}l>{\raggedright\arraybackslash}X@{}}\toprule
+$a$, $j$ & area element of a cut, $\sqrt a=u(1-j)$ & $\nu$ & $\cD^A\cD^Bs_{AB}$, the shear's double divergence\\
+$\theta_l$, $\theta_k$, $\sigma$ & expansions along $l$ and $k$, shear of $l$ & $\phi$ & reduced field, from the Weyl tensor $C_{abcd}$\\
+$\omega_A$, $\hat\omega_A$ & twist $k\cdot\nabla_Al$, and $\omega_A/u$ & $\gamma$, $\xi$, $\eta$ & 2D metric and two Killing fields (Step~4)\\
+$X$, $U$, $\bar U$ & edge shift in radius, along $l$, along $k$ & $\lambda$, $\mu$ & $l(l+1)$ and $(l-1)(l+2)$\\\bottomrule
+\end{tabularx}}
+\smallskip
+
+The reduced field is defined for the electric part by
+\begin{equation}
+\phi_\nu=-2r^3C_{rtrt}[h],\label{phidef}
+\end{equation}
+where $\phi_\nu$ goes with $\nu$. For the magnetic part it's the same with the dual Weyl tensor and $\epsilon^{AC}\cD_C\cD^Bs_{AB}$. Divide each mode by $\sqrt{\lambda\mu/2}$, so that $\av{\phi^2}$ is a sum over modes. The canonical field of~\eqref{K} is $\phi/\sqrt{8G}$, for each mode with $\av{Y^2}=1$. (Per unit solid angle it's $\phi/\sqrt{32\pi G}$, as in Step~4.) On the cone,
+\begin{equation}
+K=\frac\pi{4G}\int_0^R\Bigl(u-\frac{u^2}R\Bigr)\av{\phi'^2}\,\D u .\label{Kcone}
+\end{equation}
+
+\subsection{Step 0. $\mathcal E_2$ is well defined}
+The background edge is stationary, so an $O(\varepsilon^2)$ change of $S$ changes $\mathcal E$ only at $O(\varepsilon^3)$. Two first-order stationary edges may differ at order $\varepsilon$ by a vector $d$. That changes $\mathcal E_2$ by the first variation along $d$ plus half the Hessian on $d$, and both vanish if both edges are stationary. The proof uses only the vacuum equations for $h_2$, so its choice can't matter either. Near a tip, generators that cross fill a four-volume of order $\varepsilon^4$, which can be ignored.
+
+\subsection{Step 1. Exact equations on the cone}
+Let $a\,\D\Omega$ be the area element of a cut $u=$ const, $\sigma$ the shear of $l$, $\theta_l$ and $\theta_k$ the expansions, $\omega_A=k\cdot\nabla_Al$ and $\mathcal R$ the cut's scalar curvature. In vacuum
+\begin{align*}
+\partial_u^2\sqrt a&=-\tfrac12|\sigma|^2\sqrt a,\\
+\partial_u(a\,\omega_A)&=a\,D^B\sigma_{AB}-\tfrac12a\,\partial_A\theta_l,\\
+\partial_u(a\,\theta_k)&=-\tfrac12a\mathcal R-a\,\mathrm{div}\,\omega+a|\omega|^2+\Lambda a .
+\end{align*}
+Here $D$, $|\cdot|$ and div use the metric of the cut. The equations are exact for any affine $u$, so $u$ may be rescaled by a different factor on each generator. Averaging over directions commutes with $\partial_u$. The divergence averages to zero, and Gauss--Bonnet gives $\av{a\mathcal R}=2$.
+
+At first order $a$ doesn't change, and $\sigma_{AB}=\frac12u^2s'_{AB}$. Smoothness at $p$ makes $s=O(u^2)$. Write $\sqrt a=u(1-j)$ and $\hat\omega=\omega/u$. Then to the order needed
+\begin{equation}
+(uj)''=\tfrac18u\,|s'|^2,\qquad\qquad \partial_u(u^3\hat\omega_A)=\tfrac12u^2\cD^Bs'_{AB}.\label{ab}
+\end{equation}
+
+\emph{The edge as a cut.} Step~3 shows that a stationary edge $S$ can be taken to lie on $\cN$, at $u=R\,\mathsf G(n)$ with $\mathsf G=1+O(\varepsilon)$. Use $\tilde u=u/\mathsf G(n)$, so that $S$ is the cut $\tilde u=R$. This adds nothing to $\omega$ at the tip: on an exactly flat cone the point is $\tilde u\,\tilde l(n)$ with $\tilde l=\mathsf G(1,n)$, so $\partial_A\tilde l$ is tangent to the cut and $k\cdot\partial_A\tilde l=0$. The area becomes $\av a=\tilde u^2(1+\kappa-2\av j)$, where $\kappa=\av{\mathsf G^2}-1$ is a number of order $\varepsilon^2$. From now on $u$ means $\tilde u$. As $a\theta_k\to0$ at $p$,
+\begin{equation}
+\av{a\theta_k}(R)=-R+W+\Lambda\int_0^R\av a\,\D u,\qquad W=\int_0^Ru^2\av{|\hat\omega|^2}\,\D u .\label{thk}
+\end{equation}
+
+\subsection{Step 2. Slide the ball}
+Let $M=(R^2/f)\,\mathcal E=(R^2/f)A-3V_4$. Keep $q$ fixed and move $p$ up along the central geodesic at unit rate (Figure~\ref{fig:diamond}b). Then $\D R=-f/2$ and $\D(R^2/f)=-R/f$.
+
+\emph{A push along $k$ is enough.} The stationary edges form a family along the slide. The real displacement from one to the next and a unit push along $k$ differ by $O(\varepsilon)$. The first variation of $\mathcal E$ at a stationary edge is $O(\varepsilon^2)$, so using the push costs $O(\varepsilon^3)$.
+
+\emph{The volume.} A push by $e(n)$ along $k$ moves the lower null sheet. If $\zeta$ is the displacement of its generators, $\partial_u(\zeta\cdot l)=\frac12\nabla_\zeta(l\cdot l)=0$, so $\zeta\cdot l$ is constant along each one. Hence $\D V_4=-\iint e\,a\,\D u\,\D\Omega$ \emph{exactly}: the change in $V_4$ is the area swept out by the rays, summed along them.
+
+Using \eqref{thk} and $R^2\Lambda+3f=3$,
+\[
+\frac{\D M}{4\pi}=\frac1f\Bigl[R^2\av{a\theta_k}+3f\!\int_0^R\!\av a\D u-R\av a(R)\Bigr]=\frac1f\Bigl[-R^3+R^2W+2R^3\av j(R)-6\!\int_0^R\!u^2\av j\D u\Bigr].
+\]
+The number $\kappa$ drops out, $-R^3$ is the background, and $\Lambda$ has gone from the bracket. At second order
+\begin{equation}
+\frac{\D M_2}{4\pi}=\frac1f\Bigl[R^2W+2R^3\av j(R)-6\int_0^Ru^2\av j\,\D u\Bigr].\label{one}
+\end{equation}
+
+\subsection{Step 3. A stationary edge exists, and lies on the cone}
+Let $r_k$ be the first variation of $\mathcal E$ per unit push along $k$, per solid angle, and $r_l$ the same along $l$.
+
+\textbf{Lemma 1.} \emph{On the cut $u=R+U(n)$ of $\cN$, to first order, $r_k=-\mu U-\frac1R\int_0^Ru\nu\,\D u$, and $\int_0^Ru\nu\,\D u=\frac12(R^2\nu-R\phi_\nu)$.}
+
+\emph{Proof.} We act on one $l$ at a time. In the background $a\theta_k$ changes by $-(1-\Lambda R^2)U+\cD^2U$, where $\cD^2U$ comes from the tilt of the cut, and the volume term by $3fU$. The sum is $(2-\lambda)U$. For the wave, $a$ doesn't change and $(a\mathcal R)_1=\nu$. By~\eqref{ab}, $a\,\mathrm{div}\,\omega=\delta$ with $\delta=\frac12\nu-u^{-2}\!\int u\nu$. So $(a\theta_k)_1=-\int(\frac12\nu+\delta)\D u=-\frac1R\int_0^Ru\nu\,\D u$. The second formula is~\eqref{c} below, $(u\phi_\nu)'=u^2\nu'$, integrated.\done
+
+\textbf{Lemma 2.} \emph{Move the background edge by $X(n)$ in areal radius and by any amount in time. Then $r_k=-\mu X$. Shifts in time cost nothing.}
+
+\emph{Proof.} A shift $U$ along $l$ has $X=U$, and Lemma~1 covers it. A shift $\bar U$ along $k$ has $X=-f\bar U/2$. At the shifted edge the lower sheet has $a=r^2$ with $r=R+X$, and $\theta_l=\frac2r\frac{f(r)}{f(R)}+\cD^2\bar U/R^2$. Along that sheet $\int a\,\D u=\frac23a/\theta_l$. This gives $r_k=\frac12f\mu\bar U=-\mu X$. Every shift is a sum of the two.\done
+
+\textbf{Lemma 3.} \emph{An edge with $r_k=0$ also has $r_l=0$.}
+
+\emph{Proof.} Let $S_p$ be the cut $u=R$ of $p$'s cone and $S_q$ the matching cut of $q$'s cone. By Lemmas 1 and 2, $r_k=0$ says that $S$ lies at $X_p$ outside $S_p$ with $\mu X_p=-\frac12(R\nu_p-\phi_\nu)$. Reversing time, $r_l=0$ says that $S$ lies at $X_q$ outside $S_q$ with $\mu X_q=-\frac12(R\nu_q-\phi_\nu)$. The same $\phi_\nu$ appears in both, because the background Weyl tensor is zero: so $r^3C_{rtrt}$ is unchanged at first order by coordinate changes, by small shifts of position, by radial boosts and by time reversal. The surfaces $S_p$ and $S_q$ differ by some $X$ in radius, and some shift in time that doesn't matter here. Their first-order curvatures $\nu/R^2$ then differ by that of a dented round sphere, so $\nu_q-\nu_p=2\mu X/R$. Hence $\mu(X_p-X_q)=\mu X$, which is what the geometry requires. The two conditions are the same. For $l=0$ and $1$, $\nu$ and $\phi_\nu$ vanish, so $X_p$, $X_q$ and $X$ have no $l=0$ part, and $l=1$ costs nothing because $\mu=0$.\done
+
+For $l\ge2$ we have $\mu\ne0$, so there's one solution $U$ and it lies on $\cN$. For magnetic waves $U=0$.
+
+\textbf{What this edge is.} To first order, the stationary edges are exactly the surfaces near the round one on which $\theta_l\theta_k$ keeps its round value, $-2f/R^2$. That needs no choice of gauge. (They can differ from each other in time, and by a shift with $l=1$.) By Lemma~3, $\nu$ on $S$ is $\nu_p+2\mu X_p/R=\phi_\nu/R$, so its scalar curvature changes by $\phi_\nu/R^3=-2C_{rtrt}$. In vacuum the Gauss equation reads $\mathcal R+\theta_l\theta_k=\frac23\Lambda-2C_{rtrt}$ to first order, so nothing is left for $\theta_l\theta_k$. Moving $S$ outwards by $X$ changes $\theta_l\theta_k$ by $-2\mu X/R^3$, so for $l\ge2$ no other radius will do. For $\Lambda=0$ the edge at fixed $V_3$ is one of these. It fixes the time as well.
+
+\subsection{Step 4. The field $\phi$ and the operator $K$}
+\emph{From shear to field.} The background is conformally flat, so the first-order Weyl tensor obeys the massless spin-2 equations on it. Let $\alpha_{AB}=C_{lAlB}$, $b_A=C_{lAlk}$ and $\tau=C_{rtrt}$, in components scaled to the unit sphere. The shear equation and the components of the Bianchi identity along $l$ are
+\[
+(u^2s'_{AB})'=-2u^2\alpha_{AB},\qquad (u^4b_A)'=u^3\cD^B\alpha_{AB},\qquad (u^3\tau)'=u^2\cD^Ab_A .
+\]
+Together they give $(u\phi_\nu)''=-2(u^4\tau)''=-2u^2\cD^A\cD^B\alpha_{AB}=(u^2\nu')'$. With regularity at $p$, and in the same way for the magnetic part, mode by mode
+\begin{equation}
+(u\phi)'=u^2s' .\label{c}
+\end{equation}
+Here $s(u)$ multiplies a tensor harmonic $S_{AB}$ with $\av{|S|^2}=1$. For both parities $\av{|\cD^BS_{AB}|^2}=\mu/2$, and for the electric one $\cD^A\cD^BS_{AB}=\sqrt{\lambda\mu/2}\;Y$ with $\av{Y^2}=1$.
+
+\emph{Normalisation.} The symplectic form of gravity on $\cN$ is $\frac1{32\pi G}\int u^2(s_1\!\cdot\!s_2'-s_2\!\cdot\!s_1')\,\D u\,\D\Omega$. With $\chi'=us$ we have $\phi=\chi'-2\chi/u$, and
+\[
+\phi_1\phi_2'-\phi_2\phi_1'=u^2(s_1s_2'-s_2s_1')-\bigl[2(\chi_1\chi_2'-\chi_2\chi_1')/u\bigr]' .
+\]
+So for data inside the ball $\phi/\sqrt{32\pi G}$ is a canonical field, for every $l$ and both parities. For data that reach the edge the last term doesn't vanish, so the two forms aren't equal on a cut cone.
+
+\emph{A two-dimensional picture.} For any $\Lambda$ the background is $r^2(\gamma+\D\Omega^2)$, where $\gamma$ is two-dimensional anti-de~Sitter space of unit radius. By the conformal weight of spin-2 fields, each mode of $\phi$ is a free scalar on $\gamma$ with mass$^2$ $\lambda$. (In flat space this is just the statement that $x^ix^jE_{ij}$ obeys the wave equation.) The diamond is a wedge in $\gamma$ with a Killing field $\xi$ that vanishes at the edge with unit surface gravity. An affine parameter of $\gamma$ along $\cN$ is $-1/u$, so on $\cN$, for every $\Lambda$, $\xi=(u-u^2/R)\partial_u$. The conserved flux of $\hat T\!\cdot\!\xi$ is~\eqref{Kcone}, with $\hat T$ the stress tensor of these scalars. In flat space, on $t=0$, it's~\eqref{K}.
+
+\emph{Why $K$ is the modular Hamiltonian.} In flat space the ball's gauge-invariant graviton algebra is that of these modes, with the Minkowski vacuum as the vacuum of each~\cite{bc}. That state is invariant under all the symmetries of $\gamma$, and it's thermal at temperature $1/2\pi$ along $\xi$, by the usual argument for a conformal field in a ball~\cite{chm} applied mode by mode, as in~\cite{hv}. Iizumi~\cite{iiz2} proves it another way, from Hislop's theorem for massless fields of any helicity. In de~Sitter space the conformal map carries it to the Bunch--Davies vacuum. In anti-de~Sitter space it does \emph{not} give the usual global vacuum, whose reflecting wall adds an image term to $\av{\phi\phi}$ even inside the ball.
+
+\emph{The slide of $K$.} As $p$ moves, $\xi$ changes by $-\eta$, where $\eta$ is the Killing field of $\gamma$ that fixes $q$ and moves $p$ at unit rate. On $\cN$,
+\[
+\eta=k+\tfrac12(1-u/R)^2\,\partial_u .
+\]
+To see this, note that $\eta\cdot l$ is constant along a null geodesic; that the $\partial_u$ part of a Killing field of $\gamma$ is a quadratic polynomial in $u$; that $[\xi,\eta]=-\eta$, which makes it a multiple of $(1-u/R)^2$; and that $\eta=\mathbf t=k+\frac12l$ at $p$. The flux of the new $\xi$ through the short piece of $q$'s cone between the two edges is second order in the step, and no flux crosses $r=0$. So $\D K$ is the flux of $-\eta$ through $\cN$. With $\hat T_{ll}=\phi'^2$ and $\hat T_{lk}=\frac12\lambda\phi^2/u^2$, and $\D(R^2/f)=-R/f$,
+\begin{equation}
+-\frac{4G}{4\pi}\,\D\Bigl[\frac{R^2}fK\Bigr]=\frac1{8f}\Bigl[\int_0^R(R^2-u^2)\av{\phi'^2}\,\D u+R^2\!\int_0^R\frac{\av{\lambda\phi^2}}{u^2}\,\D u\Bigr].\label{two}
+\end{equation}
+
+\subsection{Step 5. The two brackets are equal}
+Take one mode, since different modes don't mix after averaging. By~\eqref{ab} and~\eqref{c}, $u^3\hat\omega_A=\frac12u\phi\,\cD^BS_{AB}$, so
+\[
+R^2W=\frac{\mu R^2}8\int_0^R\frac{\phi^2}{u^2}\,\D u .
+\]
+For the area, $uj=\frac18\int_0^u(u-x)\,x\,s'(x)^2\D x$. Swap the order of integration in~\eqref{one}. The kernel is $2R^2(R-x)x-6x\int_x^Ry(y-x)\D y=x^2(R^2-x^2)$, so by~\eqref{c}
+\[
+2R^3j(R)-6\int_0^Ru^2j\,\D u=\tfrac18\int_0^Rx^2(R^2-x^2)s'^2\,\D x=\tfrac18\int_0^R(R^2-x^2)\Bigl(\phi'+\frac\phi x\Bigr)^2\D x .
+\]
+For any function $\phi$,
+\[
+(R^2-x^2)\Bigl(\phi'+\frac\phi x\Bigr)^2=(R^2-x^2)\phi'^2+\frac{2R^2\phi^2}{x^2}+\Bigl[\frac{(R^2-x^2)\phi^2}x\Bigr]' .
+\]
+The total derivative gives nothing: it vanishes at $x=R$, and at $x=0$ because $\phi=O(x^{l+1})$. Adding $R^2W$ and using $\mu+2=\lambda$, the bracket in~\eqref{one} is $\frac18$ of the bracket in~\eqref{two}. So $(R^2/f)(\mathcal E_2+4GK)$ doesn't change along the slide.
+
+\subsection{Step 6. The starting point}
+Slide until $R\to0$ at $q$. The rate $f/2$ never vanishes on the way. The smaller diamonds all lie inside the neighbourhood where $h$ and $h_2$ are smooth, so $\mathcal E_2=O(R^2)$ at worst, and $K=O(R^6)$ because $\phi=O(r^3)$. With the factor $R^2/f\to0$, the constant is zero. Hence $\mathcal E_2=-4GK$.\done
+
+\textbf{A known case.} When $3/R^2=\Lambda$ the edge is the de~Sitter horizon. The multiplier of $V_4$ vanishes, both sides are continuous there, and the theorem becomes the usual statement for a true horizon.
+
+\section{Why it works}
+In de~Sitter space a horizon of radius $R=\sqrt{3/\Lambda}$ has $-\delta A/4G=K$ with no volume term. Jacobson noted that a flat ball needs one because it ``has a conformal Killing vector rather than a true Killing vector''~\cite{jac}. The proof shows which one. Three facts do the work.
+\begin{enumerate}[leftmargin=1.5em,topsep=1pt,itemsep=1pt,parsep=0pt]
+\item \textbf{The cosmological constant couples to swept area.} In the equation for $a\theta_k$, $\Lambda$ appears only as $\Lambda\times$ (area). Changing $V_4$ is also exactly (area swept). So $A-\Lambda'V_4$ behaves as if the cosmological constant were $\Lambda+\Lambda'$, and stationarity of the size makes the sum $3/R^2$, the value for a horizon of radius $R$.
+\item \textbf{Gauss--Bonnet.} The other source, the total curvature of a cut, is a fixed number in four dimensions.
+\item \textbf{Gravitons are conformal in four dimensions}, through their curvature. So their $K$ is the same functional on the cone for every $\Lambda$.
+\end{enumerate}
+The last two are special to $D=4$. $V_3$ and $V_4$ agree at first order for any vacuum wave and part ways at second order. The difference is the mismatch of \S\ref{sec:v3}.
+
+\section{The vacuum is the maximum}\label{sec:entropy}
+\textbf{Matter.} Take flat space and let $F=(R-|t|)^2-r^2$, which vanishes on both cones. Then $\partial_a\partial_bF-\eta_{ab}\Box F=6\eta_{ab}-4R\,\delta(t)q_{ab}$, with $q_{ab}$ the metric of the slice. Integrate $F$ times the first-order scalar curvature by parts over the diamond $\Diamond$, in coordinates that keep the cones in place. With $T$ the trace of $T_{ab}$ this gives, for any size and profile,
+\begin{equation}
+8R\,\delta V_3-12\,\delta V_4=8\pi G\int_{\Diamond}F\,T\,\D^4x,\qquad -\frac{\delta A}{4G}\Big|_{V_4}=2\pi\!\int\!\beta\,T_{00}\,\D^3x-\frac{\pi}{2R^2}\int_{\Diamond}F\,T\,\D^4x .\label{matter}
+\end{equation}
+So for traceless matter fixing $V_4$ and fixing $V_3$ are the same at first order. \lab{PROVED.}
+
+\textbf{What we assume.} Three things go into the maximum besides Theorem~\ref{thm:main}.
+\begin{itemize}
+\item \textbf{The entropy.} $S=\av A/4G+\Sout$, with no other terms. $\Sout$ is infinite, so we use differences. Let $\mathfrak A_n$ be the algebra of finitely many canonical pairs, each smeared with smooth functions supported inside the ball. On it the vacuum, and any state with finite second moments, are density matrices with finite entropy. We define $\Delta\Sout$ as the limit of $S(\rho|_{\mathfrak A_n})-S(\mathrm{vac}|_{\mathfrak A_n})$ over an increasing sequence of $\mathfrak A_n$ that together generate the ball's algebra, and $\Srel$ as the limit of the finite relative entropies.
+\item \textbf{The edge follows the wave as an operator.} For a classical wave $u$, $\mathcal E_2(u)$ is a quadratic form in $u$, once the edge has moved to its stationary place $X[u]$. In a quantum state we put the two-point function into that same form. So $X$ is averaged as $\av{XX}$, not as $\av X\av X$. This says how to average at second order. It isn't derived from a quantum theory of the edge.
+\item \textbf{The class of states.} Let $w$ be the two-point function of the linearised Weyl tensor (and of the photon field, if there is one) in the state $\rho$, minus the vacuum's. We ask that $w$ and all its derivatives extend continuously to the closed ball in both arguments. The state needn't be Gaussian, and the field may have a mean value. Every state that looks like the vacuum at short distances (Hadamard) on a neighbourhood of the closed diamond is in the class, and so are the states of Theorem~\ref{thm:sq}. (Cadamuro and others~\cite{cfkm} have squeezed scalar states that are Hadamard, with finite $\Srel$ in a wedge. They show that squeezing that's local in space generally makes $\Srel$ infinite. Ours squeeze finitely many modes.)
+\end{itemize}
+
+\thm{Theorem \refstepcounter{thmc}\label{thm:max}\thethmc\ (the maximum).} \emph{Take free gravitons in $D=4$ with $\Lambda$ and $f$ as in Theorem~\ref{thm:main}, and also free photons if $\Lambda=0$. Assume that $K$ is the modular Hamiltonian of the vacuum (the conformal vacuum if $\Lambda\neq0$) for waves supported inside the ball. For photons $K$ is $2\pi\int\beta\,T_{00}\,\D^3x$, which is~\eqref{K} with $l\ge1$, and we assume the same of it. Take $S=\av A/4G+\Sout$, let the edge follow the wave as an operator, and compare states at equal $\av{V_4}$. Fix the state and then let $G\to0$. For every $\rho$ in the class, $\Delta\av K$ is finite, $\Delta\Sout=\Delta\av K-\Srel(\rho\,\|\,\mathrm{vac})$, and the order $G^0$ part of $\Delta S$ is}
+\[
+\Delta S=-\Srel(\rho\,\|\,\mathrm{vac})\le0,
+\]
+\emph{with equality only if $\rho$ is the vacuum on the ball's algebra.} \lab{PROVED, given those assumptions.} One AI referee wrote the proof and another redid it.
+
+The proof is in Appendix~A. That the answer has the form $-\Srel$ plus an area term was known. What's needed is that the area term vanishes. It does because $w$, being smooth, is a convergent sum of products of classical waves, and Theorem~\ref{thm:main} holds for each, so $\Delta\av Q=\Delta\av K$. States that match the vacuum inside the ball and differ outside tie with it. The states of Theorem~\ref{thm:sq}, which win at fixed $V_3$, lose here.
+
+\textbf{What the theorem doesn't say.}
+\begin{itemize}
+\item \textbf{$\Srel$ can be infinite in the class.} A state can have exactly the vacuum's two-point function and differ from it in the four-point functions of infinitely many modes. Then $\Delta S=-\infty$.
+\item \textbf{Wider states.} If states in the class tend to some state $\rho$, their $\Delta S$ has a limit superior of at most $-\Srel(\rho\,\|\,\mathrm{vac})$, because relative entropy is lower semicontinuous~\cite{hs}. So no limit of such states beats the vacuum. We don't extend the formula itself to them. For a state that's singular at the edge the area and $\Sout$ needn't change by finite amounts separately.
+\item \textbf{Not every traceless field works.} For a conformally coupled scalar, the vacuum's $K$ and $2\pi\int\beta T_{00}$ differ by $\frac\pi3\oint\varphi^2$ over the edge. With $S$ as above, the classical wave with $\varphi\propto r^2$ and $\dot\varphi=0$ beats the vacuum, by $\frac{32\pi^2}{105}R^2\varphi(R)^2$. If $S$ also has the Wald term $-\frac\pi3\oint\varphi^2$, then $\Delta S=-\Srel$ again.
+\item \textbf{The operator edge is needed.} If the edge sits at its average place in some gauge, $\Delta S$ gains $\frac1{4Gf}\int\sum_l\mu\,\Delta(\av{X_l^2}-\av{X_l}^2)\,\D\Omega$, by Lemma~2. For weak noise that's first order in the change of state and $\Srel$ is second order, so some state then beats the vacuum.
+\end{itemize}
+
+\textbf{The rule for the edge.} With $V_4$ fixed, moving the edge in time costs nothing at second order (Lemma~2). Vacuum waves don't push it that way, but matter can, even traceless matter, and then no exactly stationary edge exists. A general edge has no two tips to measure from either. So our rule is this. \emph{Take a point $o$ and a unit time direction there, and let $\Sigma$ be the slice made of the geodesics from $o$ at right angles to it. The edge lies in $\Sigma$ and is centred on $o$: its geodesic distance from $o$, as a function of direction at $o$, has no $l=1$ part. Its shape, the part with $l\ge2$, makes $A-cV_4$ stationary among such surfaces, with $c=3/R^2-\Lambda$. Its size is set by $V_4$.} So each part is fixed once, and the shape has one solution because $\mu\ne0$. For gravitons alone this agrees with Theorem~\ref{thm:main}: by Lemmas 2 and 3 a shape that's stationary in $\Sigma$ is stationary in time too, and $l=1$ costs nothing. Setting the size by stationarity instead makes no difference at this order, because the two sizes differ at order $\varepsilon^2$ and the round edge is stationary. A rule that moves the edge in time by a different amount, linear in the wave, gives the same $\mathcal E_2$. \lab{ARGUMENT:} it rests on Lemma~2 and on counting powers of~$G$.
+
+\section{With the volume of space fixed, no}\label{sec:v3}
+Here $\Lambda=0$ and the edge is where $A-\frac2RV_3$ is stationary.
+
+\thm{Theorem \refstepcounter{thmc}\label{thm:mis}\thethmc\ (the mismatch).} \emph{For every wave regular at the centre,}
+\[
+Q-K=\frac\pi R\sum_{l\ge2,\,m}\int_0^R\Bigl[\phi_{\rm mag}^2+\pi_{\rm el}\bigl(-\partial_r^2+\tfrac{\lambda}{r^2}\bigr)^{-1}\pi_{\rm el}\Bigr]\D r\;\ge\;0,
+\]
+\emph{where the inverse has solutions that vanish at $r=R$ and are regular at $0$.} \lab{PROVED; the core is KNOWN~\cite{iiz1,iiz2}. We found no earlier example of the stationary-edge form.}
+
+\textbf{What's Iizumi's.} For magnetic data this is the gap in~\cite{iiz1,iiz2}, term by term. For electric momentum data it's the same expression with a different inverse. Theirs is the inverse on all of space. Ours vanishes at $r=R$, because the edge has moved in time to its stationary place. The two agree when $P(R)=0$, where $P$ is the radial function of $K_{rr}$ in Appendix~B. Otherwise theirs gives a larger $4G(Q-K)$, by $(2l+1)P(R)^2/\lambda\mu R^2$ for each mode. Our starting formula, eq.~\eqref{q0}, is Proposition~7.1 of~\cite{iiz2}.
+
+So metric data match and momentum data don't. Every classical wave still lowers the entropy, since $Q\ge K\ge0$.
+
+\emph{Proof for the magnetic momentum data, which carry the main point.} Such a wave can't move the edge or tilt the slice at first order, because those moves are scalars on the sphere and have electric parity. The metric on the slice is flat at first order, so the Hamiltonian constraint for the second-order metric reads $R_1[h_2]=K_{ij}K^{ij}$. For any symmetric tensor $k_{ij}$ on the flat ball, $\partial_i\partial_j\beta=-\delta_{ij}/R$ and two integrations by parts give
+\begin{equation}
+\int\beta\,R_1[k]\,\D^3x=-2\bigl(\delta A[k]-\tfrac2R\delta V_3[k]\bigr).\label{constraint}
+\end{equation}
+So $4GQ=\frac12\int\beta K_{ij}K^{ij}$. Write $K_{rA}=(P/r)X_A$ and $K_{AB}=\frac2\mu(rP)'\cD_{(A}X_{B)}$, where $X_A=\epsilon_A{}^B\partial_BY$ and $\cD_A$ is the derivative on the unit sphere. Integrating over angles,
+\[
+r^2\!\oint K_{ij}K^{ij}=\frac{2\lambda}\mu\Bigl[P'^2+\frac{\lambda P^2}{r^2}+\Bigl(\frac{P^2}r\Bigr)'\,\Bigr].
+\]
+The first two terms are $4GK$, with $\phi_{\rm mag}^2=(\lambda/4\pi G\mu)P^2$. Since $\beta'=-r/R$, the last one integrates to $\frac{1}{R}\frac{\lambda}{\mu}\int P^2\D r$. That's $4G$ times the stated excess. The other three cases are in Appendix~B.\done
+
+\textbf{Where it comes from.} The area treats the metric and momentum halves of the wave differently, and the vacuum's entanglement doesn't. For a tiny ball $Q\propto3E^2+4B^2$ and $K\propto3(E^2+B^2)$. That can't be moved into a local cosmological constant, because $E^2-B^2$ is the only Lorentz scalar that could help, and taking it out leaves $\frac76K$.
+
+\thm{Theorem \refstepcounter{thmc}\label{thm:sq}\thethmc\ (states that beat the vacuum).} \emph{Let $b$ be smooth and supported strictly inside the ball, and squeeze one magnetic mode by the unitary $e^{i\varepsilon G_b}$ with $G_b=\frac12\{\phi(b),\pi(b)\}$. Then $\Delta\Sout=0$, and at fixed $V_3$ the generalised entropy rises at first order in $\varepsilon$ for one sign of $\varepsilon$. Normalised states with finitely many modes excited beat the vacuum by as much as you like at order $G^0$. Exciting modes up to $l=L$ gains at least $c\ln L$ with $c>0$.} \lab{PROVED, given linearised gravity and the usual formula for $S$.}
+
+\emph{Order of limits.} The number of modes is fixed, then $G\to0$. We prove nothing at a fixed $G$.
+
+\emph{Proof.} Put $y=2\,\mathrm{artanh}(r/R)$, so $\D r=\beta\,\D y$. In these variables, for one magnetic mode,
+\[
+K=\pi\!\int(\pi^2+\phi\mathsf A\phi)\,\D y,\quad Q=K+\pi\!\int\mathsf V\phi^2\,\D y,\quad \mathsf A=-\partial_y^2+\frac{\lambda}{\sinh^2y},\quad\mathsf V=\frac1{1+\cosh y}.
+\]
+The vacuum has $\av{\phi\phi}=\Gamma=\coth(\pi\sqrt{\mathsf A})/2\sqrt{\mathsf A}$. The squeeze is a unitary in the ball's own algebra, so $\Delta\av K=\Srel$ and nothing changes outside. It acts by a finite-rank linear map, and with $\int b^2\D y=1$ and $\eta=e^\varepsilon-1$,
+\[
+\Delta S=\pi\Bigl[-2\eta\,(\mathsf Vb,\Gamma b)-\eta^2(b,(\mathsf A+\mathsf V)b)(b,\Gamma b)-\{(1+\eta)^{-2}-1+2\eta\}(b,\mathsf A\Gamma b)\Bigr].
+\]
+The curly bracket is $O(\eta^2)$. $\Gamma$ is a sum of operators with positive kernels, so $(\mathsf Vb,\Gamma b)>0$ for $b\ge0$, and a small negative $\varepsilon$ raises $S$. For the growth, use $b_l(y)=b(y-\ln2l)$. Appendix~C shows that $(\mathsf Vb_l,\Gamma b_l)\ge c_1/l$, with the other coefficients bounded for all $l$. So $\eta=-c_2/l$ gains at least $c_3/l^2$ in each of $2l+1$ modes, and $\sum(2l+1)/l^2$ diverges.\done
+
+\textbf{How big is it?} Tiny. The best possible gain from all magnetic modes up to $l=200$ is about 4.5 units of entropy \lab{(NUMERICAL)}. An estimate, not a proof, is that it grows as $\frac18(\ln l)^2$. For a ball of radius one metre with modes down to the Planck length that's about 800, against an area term of about $10^{70}$.
+
+\thm{Theorem \refstepcounter{thmc}\label{thm:loc}\thethmc\ (nothing additive on the slice repairs it).} \emph{Replace $V_3$ by a functional $\mathcal F[g_{ij},K_{ij}]$ of the data on the slice, and choose the edge by a rule that depends only on the slice's intrinsic geometry. Suppose that (i)~when $K_{ij}=0$, fixing $\mathcal F$ gives $-\delta A/4G=2\pi\int\beta T_{00}$ at first order for every energy density $T_{00}\ge0$; and (ii)~on flat space the part of $\mathcal F$ that depends on $K_{ij}$ is additive: its value on $K_1+K_2$ is the sum of its values on $K_1$ and $K_2$ whenever their supports are a positive distance apart. Then $Q\ne K$ for some smooth magnetic wave with compact support.} \lab{PROVED.}
+
+Condition~(ii) holds for the integral of any local function of $K_{ij}$ and any number of its derivatives, with any weight. The proof (Appendix~D) finds two magnetic waves with disjoint supports, one a ring and the other filling the walls of a ring-shaped cavity around it, whose cross term in $Q-K$ isn't zero. Non-local functionals escape, and so do integrals over spacetime, such as $V_4$.
+
+\thm{Theorem \refstepcounter{thmc}\label{thm:state}\thethmc\ (the ``best'' state isn't there).} \emph{Take the operator $Q$ for the magnetic modes at fixed $V_3$. Its Gaussian thermal state exists for each mode, and is normal in the vacuum's representation if only finitely many $l$ are kept. With every $l$ kept, it's disjoint from every normal state of the ball's algebra. So no density matrix on the vacuum's Hilbert space agrees with it on the ball.} \lab{PROVED}, Appendix~C.
+
+This is a statement about infinitely many modes. With a cut-off at the Planck length the state exists. Tested on one field per mode, its overlap with the vacuum falls only like $L^{-0.012}$ for modes up to $l=L$ \lab{(NUMERICAL)}. The flow generated by $Q$ also fails to extend to the ball's algebra, at least for small times (\repo{explorations/most-entangled/checks/referee-2.md}{\texttt{referee-2.md}}, Theorem~8, checked in \repo{explorations/most-entangled/checks/referee-5.md}{\texttt{referee-5.md}}). Jensen, Sorce and Speranza~\cite{jss} assume that a state with such a flow exists (their A4), and invite a proof or a counterexample. Our operator is the one that fixing $V_3$ gives. We haven't shown that it's the one they have in mind. Iizumi~\cite{iiz1,iiz2} reached a similar conclusion first, for the fixed-$V_3$ charge extended to all of space: no modular flow of a faithful normal state on the ball's algebra can start out that way.
+
+\section{Limits}\label{sec:limits}
+\begin{itemize}
+\item \textbf{Four dimensions only.} For the waves whose angular pattern is a transverse-traceless tensor on the $n$-sphere, in flat space with $D=n+2>4$, the same steps leave
+\[
+K-Q=\Omega_n\frac{n(n+2)}{128\,G R^2}\iint\av{\phi^2}\,\D t\,\D r>0,
+\]
+with $\phi=u^{n/2}s$, $\Omega_n$ the area of the unit $n$-sphere, and the integral over the diamond's $(t,r)$ half-plane. Gauss--Bonnet no longer fixes the curvature term. So the rule is \lab{FALSE} there, taking $K$ pattern by pattern as before. (The 2-sphere has no such patterns, so this says nothing about $D=4$. We didn't look at the other patterns.)
+\item \textbf{Matter with a trace fails, and $V_3$ does better for ordinary matter.} For a uniform source \eqref{matter} gives $\frac{8\pi^2R^4}{15}(T_{00}-\frac16T)$, where fixed $V_3$ gives $T_{00}$ alone. In a tiny ball a local cosmological constant can absorb the trace, as in~\cite{jac}. In a finite ball it can't.
+\item \textbf{Neither rule works for a minimally coupled massless scalar.} The leftovers are $-\frac\pi R\int\varphi^2\D^3x$ at fixed $V_3$ and $-\frac{2\pi}{R^2}\int_{\Diamond}\varphi^2\D^4x$ at fixed $V_4$. Casini, Galante and Myers~\cite{cgm} list the repairs, and say that the one with a local cosmological constant ``has the uncomfortable feature'' that it ``grows arbitrarily large as $R\to0$''. Interactions give even light a trace, so our result is for free photons, not QED.
+\item \textbf{The edge must follow the wave as an operator.} If it's placed using averages, the answer for electric waves changes and depends on the coordinates. How much the edge jitters depends on what its position is measured from. In transverse-traceless gauge each electric mode moves it in or out by a finite amount, with mean zero and variance $G(\lambda+16)/6\pi\mu^2$ in the vacuum. That falls as $1/l^2$, so the sum over $l$ and $m$ diverges logarithmically. Differences between states like those in \S\ref{sec:entropy} are finite, but a definition of the edge as an operator beyond this order is \textbf{missing}.
+\item \textbf{A maximum over states, not over shapes.} Denting the edge in space at fixed $V_4$ raises the area, as at fixed $V_3$. That fits a theorem of Le~\cite{le}: among cuts of a light cone in flat spacetime with a given area, the flat round one has the largest $V_4$.
+\item \textbf{A published objection stands.} Jacobson and Visser~\cite{jv22} considered fixing the \emph{Euclidean} spacetime volume in a path integral that counts the states of a ball. They call it ``not a physically valid way to implement the constraint that the ball has a particular `size'\,'', since the constraint should apply to a system ``whose states are enumerated \emph{at one time}''. Our $V_4$ is Lorentzian, and data on one slice fix it. But it's a non-local quantity on that slice, and we know of no count of states with it held fixed. In~\cite{jv18} the $V_3$ term is the variation of the gravitational Hamiltonian, tied to York time. We know no such reading of $V_4$.
+\item \textbf{You could say $V_4$ was picked because it works.} That's partly true. But it has no free number, and it's what a cosmological constant couples to. It isn't unique: anything that vanishes in vacuum can be added.
+\item \textbf{Leading order.} The state is fixed first, and then $G\to0$. We haven't bounded the next term. The entropy has no extra term for fluctuations of the area or for edge modes.
+\item \textbf{Nothing here touches Jacobson's derivation.} It works at first order. In balls much smaller than the wavelength Jacobson sets gravitons aside, as ``it would be double counting to include any graviton energy''~\cite{jac}. What our result bears on is the claim of a true maximum, which is stated for ``matter and gravity in small balls at fixed volume'' in~\cite{jv22}, with the caution that full justification needs ``mastery of the corrections to the saddle point approximation''.
+\end{itemize}
+
+\section{How it was checked}\label{sec:checked}
+\textbf{Everything was checked by AI agents. No specialist has read any of it.} The first two referees' reports use version~1's numbering, in which Theorem~\ref{thm:main} was Theorem~5 and Theorems \ref{thm:mis}--\ref{thm:state} were 1--4.
+
+\textbf{The match at fixed $V_4$ (Theorem~\ref{thm:main}).} One agent found it, with a proof that used computer algebra. A second, given only the definitions, got $Q=K$ for $l=2$ to $12$ in exact fractions. A third found the light-cone argument. A fourth filled its gaps. A fifth, given only version~1 of this paper, redid every step by hand, tested the cone and Weyl equations on random metrics and plane waves, and found no wrong equation.
+
+\textbf{Direct calculation in curved space.} A separate agent, given only the question, computed $\mathcal E_2$ by second-order perturbation theory, without the slide or Raychaudhuri's equation. $\mathcal E_2/(-4GK)$ was 1 to about $5\times10^{-13}$ for $l=2$ and $3$, both parities and five radial profiles at a time, at $\Lambda R^2=2.25$, $1.19$, $0.54$, $0$, $-0.54$, $-1.96$ and $-9$ \lab{(NUMERICAL, one code)}. The agent also derived the multiplier of $V_4$, the cost $\mu X^2/f$ of moving the edge, with no cost in time, and the existence of the stationary edge. So those have a second derivation, for either sign of $\Lambda$. This compares classical forms only, and doesn't test which quantum state $K$ belongs to when $\Lambda<0$ (\repo{explorations/most-entangled/checks/blind-curved.md}{\texttt{blind-curved.md}}).
+
+\textbf{Exact solutions.} The fourth agent also tested Theorem~\ref{thm:main} on exact vacuum solutions, with areas and four-volumes from exact null cones. The same ratio was 1 to within $2\times10^{-9}$ for four flat plane waves, which contain every $l\ge2$ and both parities; and 1.0000002, 0.9999999 and 1.0000000 for an electric $l=2$ wave in de~Sitter space. Separate exact Kasner and plane-wave diamonds confirm the tiny-ball numbers in the box on page~1.
+
+\textbf{The mismatch at fixed $V_3$.} One agent found it for $l=2$ and $3$. A second, given only the question, got the formula of Theorem~\ref{thm:mis} by its own route. Two referees proved it, a third reworked the proofs, and the paper's referee redid $l=2$ and $3$. Iizumi's work~\cite{iiz1,iiz2} is a further check of the magnetic half, of the electric half when $P(R)=0$, of eq.~\eqref{q0} and of $K$ in flat space. Theorems \ref{thm:sq}--\ref{thm:state} were each written by one agent and checked by two.
+
+\textbf{The maximum (Theorem~\ref{thm:max}).} One referee wrote the proof, and tested the entropy formula and the sign of $\Delta S$ on a lattice for $l=2$ (\repo{papers/gravity/gravity-37/reviews/referee-2-maximum.md}{\texttt{referee-2-maximum.md}}). Another redid every step, looked for counterexamples, and tested step~(iii) with exact two-point functions for up to 24 modes. They also redid the edge's variance and the claim about moving the edge in time, and compared the proof of Theorem~\ref{thm:main} in version~2 with the one refereed before (\repo{papers/gravity/gravity-37/reviews/referee-3.md}{\texttt{referee-3.md}}). They found no wrong equation, and asked for the reasons and definitions added in version~3.
+
+\textbf{What has been checked least.} Another reader checked what changed in version~3 (\repo{papers/gravity/gravity-37/reviews/check-4.md}{\texttt{check-4.md}}): the three reasons in step~(ii) of Appendix~A, the rule for the edge, what the stationary edge is, the shorter step~(i) and the new credits. They found no wrong equation, and corrected some wording. The \lab{NUMERICAL} figures at fixed $V_3$ and the last three rows of Table~\ref{tab:rules} have had no referee, apart from the 4.5 units, which several agents got. The last reader read version~3 through once, but didn't redo the parts that hadn't changed. Version~4 makes the wording changes they asked for. Only the drafting agent has checked those as they now stand.
+
+\section{What this leaves open}
+\begin{itemize}
+\item \textbf{Is there a count of states with the Lorentzian $V_4$ held fixed?} A path integral or an algebra that does it would answer the objection in~\cite{jv22}.
+\item \textbf{What is the edge as a quantum object?} For electric waves its shift, summed over all $l$, has a logarithmically divergent variance. Is there a definition of the edge as an operator that works beyond this order, and gives $\av{XX}$ at this one?
+\item \textbf{Does anything natural work for $D>4$?} Gravitons aren't conformal there, and the vacuum's $K$ isn't known in closed form for a ball. Is there a quantity to hold fixed for which the vacuum is the maximum, or is $D=4$ special?
+\item \textbf{Is there one rule for all matter and gravitons?} $V_3$ handles matter with a trace and fails for gravitons. $V_4$ does the reverse, and a conformally coupled scalar needs its Wald term with either. Adding the integral of $F$ times the scalar curvature to $V_4$ does both at the order we used, but only because it's built to. Does anything explain it?
+\item \textbf{Which rule should the region follow in the algebraic approach?} In~\cite{jss} it's left open. Our result suggests that the choice decides whether the maximum-entropy state is the vacuum or, with every $l$ kept, isn't in its Hilbert space.
+\end{itemize}
+
+\appendix
+\setcounter{secnumdepth}{0}
+\section{Appendix A. Proof of Theorem 2, the maximum}
+Here $u$ is a classical wave, not a radius, and $a$ and $b$ are new functions.
+
+\emph{(i) $w$ is a sum of products of classical waves.} The commutator is the same in both states, so $w$ is real and symmetric. Two free functions are enough to fix a transverse-traceless field: Dain and Friedrich~\cite{df} proved it for the punctured flat ball, apart from ten constants with $l=0,1$ that a field smooth at the centre doesn't have, Jezierski~\cite{jez} did it for the linearised Weyl tensor with the same two functions as here, and Novak, Cornou and Vasset~\cite{ncv} used two potentials inside a sphere. We use a Cartesian form, which shows that nothing goes wrong at the centre or the edge. Let $a=x^ix^jE_{ij}$ and $b=x^ix^j(\mathrm{curl}\,E)_{ij}$. They have no $l=0,1$ part. With $\ell=x\times\nabla$ and $\chi=(2+r\partial_r)\Psi$,
+\[
+E=-\mathsf T[(\lambda\mu)^{-1}b]-\mathrm{curl}\,\mathsf T[(\lambda\mu)^{-1}a],\qquad
+\mathsf T_{ij}[\Psi]=\ell_i\partial_j\chi+\ell_j\partial_i\chi-(x_i\ell_j+x_j\ell_i)\nabla^2\Psi .
+\]
+To check this, use that $\mathsf T$ is transverse and traceless, with $x^j\mathsf T_{ij}=-\ell_i(\ell^2+2)\Psi$, $x^ix^j\mathsf T_{ij}=0$ and $\ell^2=-\lambda$. Dividing by $\lambda\mu$ is an average over rotations with an integrable weight, so it keeps functions with $l\ge2$ smooth, up to the edge too. So data on the closed ball are four free smooth functions, $a$ and $b$ for the electric and the magnetic part of the Weyl tensor. (For photons use $x\cdot E$ and $x\cdot B$ with $l\ge1$.) Conboye and \'O~Murchadha~\cite{com} write that explicit expressions ``depending on two scalar functions alone, cannot be given in general''. As we read it, that's about a general spatial metric, and they add that the form depends on boundary conditions. So there's no clash: our formula, like Dain and Friedrich's, needs flat space and a chosen centre, and ours is for fields that are smooth there.
+
+Now $w$ is a smooth function of two points of the closed ball. Extend it smoothly past the edge in each argument, make it periodic in a box, expand it in a Fourier series and project out $l=0,1$. Pairing terms with $2(e\otimes e'+e'\otimes e)=(e+e')^{\otimes2}-(e-e')^{\otimes2}$ gives
+\begin{equation}
+w=\sum_ic_i\,u_i\otimes u_i,\qquad \sum_i|c_i|\,\|u_i\|_{C^m}^2<\infty\ \text{ for every }m,\label{nuclear}
+\end{equation}
+where the norm is that of the four functions and each $u_i$ is a real classical wave, smooth on a neighbourhood of the closed diamond. For $\Lambda\ne0$ use the conformal map to the flat diamond, under which the Weyl tensor of the wave is a massless spin-2 field.
+
+\emph{(ii) The area.} The first-order term $\mathcal E_1[h]$ is zero as an operator, because $h$ has only $l\ge2$ and the background is round. A mean second-order shift of the edge costs nothing at this order, because the edge is stationary. The mean second-order metric, with its $l=0$ and $1$ parts, solves the linearised Einstein equation with a source quadratic in the wave, and $\mathcal E_1$ of it depends only on that source. A change of operator ordering adds the same number in both states. So $\Delta\av{\mathcal E}$ at order $G$ is $\sum_ic_i\,\mathcal E_2(u_i)$, and Theorem~\ref{thm:main} for each $u_i$ makes it $-4G\sum_ic_iK(u_i)=-4G\,\Delta\av K$. Photons add $-4GK$ of their own by~\eqref{matter}, because $T=0$. Since $\av{\mathcal E}=\av A-c\av{V_4}$ exactly, with $c$ a number, $\Delta\av A=\Delta\av{\mathcal E}$ at equal $\av{V_4}$.
+
+\emph{Three reasons behind that.} First, each $u_i$ has a second-order metric, as Theorem~\ref{thm:main} needs. On a ball slightly larger than the slice (inside the horizon if $\Lambda>0$) the linearised constraints have a smooth solution for any smooth source: use a conformal factor and a vector potential that vanish on the outer sphere, where the operators have no zero modes. Evolving it gives $h_2$. The metric then solves Einstein's equation up to order $\varepsilon^2$, which is all that the proof of Theorem~\ref{thm:main} uses. Second, the sum can be taken term by term, edge terms included. $\mathcal E_2$ is a quadratic form, because $X[u]$ is linear in $u$ and the source of $h_2$ is quadratic. Theorem~\ref{thm:main} for $u+v$ and $u-v$ then says that its bilinear form is $-4G$ times that of $K$. Third, the bilinear form of $K$ is an integral of products of the data and their first derivatives on the same sphere, against integrable weights. So it's bounded by a constant times $\|u\|_{C^1}\|v\|_{C^1}$, and the sum converges. It can also be applied to $w$ directly, so the answer doesn't depend on how $w$ was split.
+
+\emph{(iii) Classical waves on a finite algebra.} Let $K_n(u)$ be the relative entropy on $\mathfrak A_n$ between the vacuum displaced by $u$ and the vacuum. It's a positive quadratic form in $u$, and $\Delta\av{K_n}=\sum_ic_iK_n(u_i)$ for the finite modular Hamiltonian $K_n$. If $u$ is supported inside the ball, $K_n(u)$ increases to $K(u)$, because $K$ is the modular Hamiltonian and relative entropy is monotone and continuous along increasing algebras~\cite{lx}. If $u$ reaches the edge, multiply its four functions by a radial cut-off $\chi_\delta$ that falls from 1 to 0 like a logarithm between the distances $\delta$ and $\delta^2$ from the edge, smoothed at its two ends. The weight $\beta$ vanishes there, so $K(u-\chi_\delta u)=O(1/|\ln\delta|)$. For fixed $n$, $u$ and $\chi_\delta u$ agree on $\mathfrak A_n$ once $\delta$ is small. So $K_n(u)\le K(u)$, and the triangle inequality for $\sqrt{K_n}$ gives $\sup_nK_n(u)=K(u)$. In particular $K$ needs no extra term at the edge. (For a massless scalar this is Corollary~5.6 of~\cite{lm}.)
+
+\emph{(iv) The entropy.} On $\mathfrak A_n$ everything is finite, and $S(\rho|_{\mathfrak A_n})-S(\mathrm{vac}|_{\mathfrak A_n})=\Delta\av{K_n}-\Srel^{(n)}$ is an identity for density matrices. It holds for non-Gaussian $\rho$ too, because $K_n$ is quadratic and only sees second moments. By (iii) and dominated convergence in~\eqref{nuclear}, $\Delta\av{K_n}\to\Delta\av K$. $\Srel^{(n)}$ increases to $\Srel\in[0,\infty]$, which is Araki's relative entropy when $\rho$ is a normal state. That's the formula for $\Delta\Sout$. Adding (ii) gives $\Delta S=-\Srel$. If $\Srel=0$, then $\rho$ and the vacuum agree on every $\mathfrak A_n$, and so on the ball.\done
+
+\section{Appendix B. The rest of Theorem 3}
+Let $h$ be transverse and traceless. By~\eqref{constraint} $h_2$ drops out, and integrating by parts gives, before the edge is moved,
+\begin{equation}
+-\mathcal E_2^{(3)}=\tfrac12\!\int\!\beta K_{ij}K^{ij}+\tfrac18\!\int\!\beta(\partial_kh_{ij})^2-\tfrac18\!\oint(h_{nn}^2+2h_{nA}^2).\label{q0}
+\end{equation}
+Moving the edge to its stationary place adds $J^2/2\mu$ for metric data with $h_{nn}=pY/r^3$ and $J=(p'+p/R)/2R$ at $r=R$, and $-P(R)^2/2l(l-1)R^2$ for momentum data with $K_{rr}=(P/r^3)Y$. The first is a move in space and the second one in time. Magnetic waves do neither. There are no cross terms, by time reversal and parity.
+
+\emph{Electric momentum data.} Let $\mathcal HP=-P''+\lambda P/r^2$. Then
+\[
+r^2\!\oint K_{ij}K^{ij}=\frac2{\lambda\mu}\bigl[(\mathcal HP)^2+Z'\bigr],\qquad Z=\frac{P'^2}r+\frac{\lambda PP'}{r^2}+\frac{\lambda P^2}{2r^3}.
+\]
+The first term gives $K$, with $\pi_{\rm el}\propto\mathcal HP$. The second adds $\frac2{\lambda\mu}\cdot\frac1{2R}\bigl[\int(P'^2+\lambda P^2/r^2)\D r+\frac\lambda2P(R)^2/R\bigr]$ to $4GQ$. With the factor $\frac2{\lambda\mu}$ taken out, moving the edge turns the coefficient $\frac\lambda2$ into $-(l+1)$, and the sum is $\frac1{2R}\int(P'-(l+1)P/r)^2\D r$. Let $w=P-P(R)(r/R)^{l+1}$. It has $\mathcal Hw=\mathcal HP$ and $w(R)=0$, and the integral is $\int w\,\mathcal Hw$. That's the term with the inverse in Theorem~\ref{thm:mis}.
+
+\emph{Metric data.} Put the harmonics into~\eqref{q0}. The bulk terms leave $K$ plus terms at the edge, and the coefficient of each product of $p$, $p'$ and $\mathcal Hp$ at $r=R$ is zero once the edge has moved. The lines are in \repo{explorations/most-entangled/checks/referee-2.md}{\texttt{referee-2.md}}, \S1. \repo{explorations/most-entangled/checks/referee-5-forms.py}{\texttt{referee-5-forms.py}} checks all four cases from the tensor components, with $l$ and the powers of $r$ symbolic.\done
+
+\section{Appendix C. Bounds for every $l$, and the missing state}
+\textbf{Bounds.} Let $b\ge0$ be smooth, supported in $[0,1]$, with $\int b^2=1$. Put $z=y-\ln2l$ and $b_l(y)=b(z)$. For $0\le z\le1$ and every $l\ge2$, $\lambda/\sinh^2y+\mathsf V+1\le4$ and $l\mathsf V\ge0.3$. So on this window the kernels of $(\mathsf A+1)^{-1}$ and $(\mathsf A+\mathsf V+1)^{-1}$ are at least that of $\mathsf G=(-\partial_z^2+4)^{-1}$ on $[0,1]$ with Dirichlet ends. Since $\Gamma=\frac1{2\pi}\sum_n(\mathsf A+n^2)^{-1}$, keeping $n=\pm1$ gives $(\mathsf Vb_l,\Gamma b_l)\ge\frac{0.3}{\pi l}(b,\mathsf Gb)$. In the other direction $\Gamma\le\frac14+(\frac14+\frac1{2\pi})\mathsf A^{-1}$, and $\lambda/\sinh^2y\ge e^{-2}$ for $z\le1$ bounds $(b_l,\Gamma b_l)$ by a number that doesn't depend on $l$.
+
+\textbf{Proof of Theorem \ref{thm:state}.} Write $\Gamma_{\mathsf B}$ for $\Gamma$ with $\mathsf A$ replaced by $\mathsf B=\mathsf A+\mathsf V$. The thermal state of $Q$ has $\av{\phi\phi}=\Gamma_{\mathsf B}$. (Thermal states that differ from it by a static classical wave are set aside here.) The operators $\phi_{lm}(b_l)$ commute, and in both states they're independent centred Gaussians. From one state to the other the variance falls by at least $\frac1\pi((\mathsf A+1)^{-1}b_l,\mathsf V(\mathsf B+1)^{-1}b_l)\ge\frac{0.3}{\pi l}\|\mathsf Gb\|^2$, a relative drop $\delta_l\ge c/l$ for every $l\ge2$. The overlap of two such Gaussians is at most $e^{-\delta_l^2/16}$, so the product over all modes is at most $\exp(-\sum(2l+1)c^2/16l^2)=0$. By Kakutani's theorem the two product measures are mutually singular.
+
+The vacuum vector is separating for the ball's algebra, so every normal state's measure on these commuting fields is absolutely continuous with respect to the vacuum's. If the thermal state weren't disjoint from the normal states, it would dominate a positive multiple of one of them. That state's measure would be absolutely continuous with respect to two mutually singular measures, and so would be zero. A density matrix on the whole Hilbert space restricts to a normal state of the ball, so it can't agree with the thermal state. For finitely many $l$ the two states are equivalent by Shale's theorem (\repo{explorations/most-entangled/checks/referee-2.md}{\texttt{referee-2.md}}, Lemma~6).\done
+
+\section{Appendix D. Two linked waves}
+\textbf{Proof of Theorem \ref{thm:loc}.} With flat metric data, assumption~(i) and the constraint fix $-\delta A$ at fixed $\mathcal F$ as $\frac12\int\beta K_{ij}K^{ij}$, plus whatever $\mathcal F$ contains that depends on $K_{ij}$. So $Q=K$ would need that part to cancel $\Xi=\frac1R\sum\frac\lambda\mu\int P^2\D r$ on all magnetic data. We show that $\Xi$ isn't additive.
+
+Every magnetic wave comes from a potential $\Psi(r,\Omega)$, with $K_{rA}=\epsilon_A{}^B\partial_B(\cD^2+2)\Psi/r^2$ and $K_{AB}=-2\cD_{(A}\epsilon_{B)}{}^C\partial_C\partial_r\Psi$. Then $rP_l=-\mu\Psi_l$ and $\Xi=\frac1R\int\frac{\D r}{r^2}\oint\Psi\cD^2(\cD^2+2)\Psi$. The point is that $K_{ij}$ can vanish where $\Psi$ doesn't.
+\begin{itemize}
+\item $\Psi_1=g_1(r)\psi(\theta)$. Here $\psi$ is $L(\cos\theta)$ for $\theta_0<\theta<\pi-\theta_0$, smoothed off near the poles, where $L$ is the Legendre function of the second kind with $l=1$, and $g_1$ is a bump that equals 1 on an interval $I$. As $(\cD^2+2)L=0$, this $K_{ij}$ vanishes for $r\in I$ and $\theta_0<\theta<\pi-\theta_0$.
+\item $\Psi_2=g_2(r)\chi(\theta)\cos\theta$, with $g_2\ge0$ supported inside $I$, and $\chi$ falling from 1 to 0 between $\theta_1$ and $\theta_2$, where $\theta_0<\theta_1<\theta_2<\pi-\theta_0$. As $(\cD^2+2)\cos\theta=0$ and $\epsilon_A{}^B\partial_B\cos\theta$ generates a rotation, this $K_{ij}$ vanishes unless $\theta_1\le\theta\le\theta_2$. It's a ring inside the hole of the first.
+\end{itemize}
+The supports are a positive distance apart. The cross term in $\Xi$ is $\frac2R\int g_2\frac{\D r}{r^2}\oint L\,\cD^2(\cD^2+2)(\chi\cos\theta)$. Move $\cD^2$ across with $\cD^2L=-2L$. Green's formula and the Wronskian $(1-x^2)(xL'-L)=1$ then give $4\pi$ for the angular integral, whatever the shapes. So the cross term is $\frac{8\pi}R\int g_2\,\D r/r^2>0$. (Adding up spherical harmonics gives the same to nine digits for two shapes, and zero for two rings that aren't linked.)\done
+
+\section*{How this was made and checked}
+Several AI agents (Claude) had different jobs, set out in \S\ref{sec:checked}. The reports, code and dropped claims are in~\cite{repo}. \repo{papers/gravity/gravity-37/reviews/drafter-numbers.py}{\texttt{drafter-numbers.py}} rechecks the printed algebra, and \repo{papers/gravity/gravity-37/reviews/drafter-jitter.py}{\texttt{drafter-jitter.py}} the edge's variance. Andrew Ward directed the work and is responsible for it.
+
+\textbf{What changed.} Version~3 added credit for the form of the maximum, the entropy identity, the two-function form and the de~Sitter case, three missing reasons in Appendix~A, and a rule for the edge that doesn't need two tips. No formula changed. Theorem~\ref{thm:max} now says what $K$ is for photons, and what it assumes about it, so version~3 was wrong to say that no theorem had changed. Version~4 changes only wording and credits, after another check.
+
+\begin{thebibliography}{99}\fontsize{8.5}{9.7}\selectfont\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\item[] The Zenodo records and the online essay aren't refereed.
+\bibitem{jac} T. Jacobson, ``Entanglement Equilibrium and the Einstein Equation'', Phys. Rev. Lett. 116, 201101 (2016), \arx{1505.04753}.
+\bibitem{bmsv} P. Bueno, V. S. Min, A. J. Speranza and M. R. Visser, ``Entanglement equilibrium for higher order gravity'', Phys. Rev. D 95, 046003 (2017), \arx{1612.04374}.
+\bibitem{visser} M. R. Visser, ``Emergent Gravity in a Holographic Universe'', PhD thesis, University of Amsterdam (2019), \arx{1908.05469}.
+\bibitem{jss} K. Jensen, J. Sorce and A. Speranza, ``Generalized entropy for general subregions in quantum gravity'', JHEP 12 (2023) 020, \arx{2306.01837}.
+\bibitem{var} M. Varadarajan, ``A Note on Entanglement Entropy, Coherent States and Gravity'' (2016), \arx{1602.00106}.
+\bibitem{tou2} D. Toupin, ``The Fisher Form of the Causal Diamond'', \href{https://zenodo.org/records/24629126}{Zenodo 24629126} (28 November 2026), Corollary~4.
+\bibitem{clpw} V. Chandrasekaran, R. Longo, G. Penington and E. Witten, ``An Algebra of Observables for de Sitter Space'' (2022), \arx{2206.10780}, \S1.
+\bibitem{kks} M. S. Klinger, J. Kudler-Flam and G. Satishchandran, ``Generalized Entropy is von Neumann Entropy II: The complete symmetry group and edge modes'' (2026), \arx{2601.07910}, eq.~3.107.
+\bibitem{hi} S. Hollands and A. Ishibashi, ``News vs Information'' (2019), \arx{1904.00007}, eq.~1.2.
+\bibitem{clp} S. Colin-Ellerin, G. Lin and G. Penington, ``Generalized entropy of gravitational fluctuations'' (2025), \arx{2501.08308}.
+\bibitem{casini} H. Casini, ``Relative entropy and the Bekenstein bound'', Class. Quantum Grav. 25, 205021 (2008), \arx{0804.2182}.
+\bibitem{kf} J. Kudler-Flam, S. Leutheusser, A. A. Rahman, G. Satishchandran and A. J. Speranza, ``A covariant regulator for entanglement entropy: proofs of the Bekenstein bound and QNEC'' (2023), \arx{2312.07646}, eq.~25.
+\bibitem{lm} R. Longo and G. Morsella, ``The massless modular Hamiltonian'' (2020), \arx{2012.00565}.
+\bibitem{jsenos} T. Jacobson, J. M. M. Senovilla and A. J. Speranza, ``Area deficits and the Bel--Robinson tensor'' (2017), \arx{1710.07379}, \href{https://doi.org/10.1088/1361-6382/aab06e}{doi:10.1088/1361-6382/aab06e}.
+\bibitem{iiz1} M. Iizumi, ``Records without a gravitational clock and the modular charge of a causal diamond'', \href{https://zenodo.org/records/24706813}{Zenodo 24706813} (1 December 2026), Theorem~4.1 and Corollary~5.1.
+\bibitem{iiz2} M. Iizumi, ``The Vacuum Modular Generator of Linearized Gravity in a Ball'' (17 December 2026), in the archive by M. and T. Iizumi, \href{https://zenodo.org/records/25363356}{Zenodo 25363356}, Theorem~1.1 and Proposition~7.1.
+\bibitem{hv} M. Huerta and G. van der Velde, ``Modular Hamiltonian of the scalar in the semi infinite line: dimensional reduction for spherically symmetric regions'', JHEP 06 (2023) 097, \arx{2301.00294}.
+\bibitem{sperzel} M. Sperzel, ``The Graviton's Hidden Geometry: Modular Flow Without Conformal Invariance'', \href{https://www.marcsperzel.com/writing/2026-06-13-graviton-modular-flow}{online essay} (13 June 2026). The working paper behind it was later withdrawn, but the essay says ``The geometric flow itself stands''.
+\bibitem{bc} V. Benedetti and H. Casini, ``Entanglement entropy of linearized gravitons in a sphere'', Phys. Rev. D 101, 045004 (2020), \arx{1908.01800}.
+\bibitem{vdb} F. G. A. van den Berg, ``Entanglement equilibrium with the mean causal-set action of an interval: a conditional first-order compatibility check'', version 2, \href{https://zenodo.org/records/24712926}{Zenodo 24712926} (1 December 2026).
+\bibitem{vi} D. V. Vi, ``Sub-Matsubara Pole Freedom, Ultraviolet Spin-2 Instability, and Fixed-Four-Volume Unimodular Equilibrium in Fermionic Spectral Entropy Gravity'', \S V.B and Theorem~5, \href{https://zenodo.org/records/25110976}{Zenodo 25110976} (12 December 2026).
+\bibitem{erices} R. Erices, ``Area as a link count: three of Jacobson's four conditions for the Einstein equation on causal sets'', \href{https://zenodo.org/records/25606173}{Zenodo 25606173} (24 December 2026), ``Fixed volume by counting''.
+\bibitem{tou} D. Toupin, ``The Volume Constraint in Entanglement Equilibrium'', \href{https://zenodo.org/records/24629198}{Zenodo 24629198} (17 November 2026).
+\bibitem{wang} J. Wang, ``Geometry of small causal diamonds'', Phys. Rev. D 100, 064020 (2019), \arx{1904.01034}.
+\bibitem{pel} G. Pellegrin, ``Weyl-curvature corrections to causal-set chain abundances: a corrected diamond volume and a symmetric-plane-wave measurement'', \href{https://zenodo.org/records/22051160}{Zenodo 22051160} (22 August 2026).
+\bibitem{as} M. Abdel-Sattar, ``The $\tau^4$ Order of the Small Causal-Diamond Volume: Smooth Dependence, Polynomial Structure, a Signed 25-Diamond Stencil, Exact Constants, and Weighted Counts'', \href{https://zenodo.org/records/25609057}{Zenodo 25609057} (24 December 2026).
+\bibitem{cp} P. T. Chru\'sciel and T.-T. Paetz, ``The mass of light-cones'', Class. Quantum Grav. 31, 102001 (2014), \arx{1401.3789}.
+\bibitem{ccm} Y. Choquet-Bruhat, P. T. Chru\'sciel and J. M. Mart\'in-Garc\'ia, ``The light-cone theorem'', Class. Quantum Grav. 26, 135011 (2009), \arx{0905.2133}.
+\bibitem{cdm} A. Chakraborty, P. K. Das and M. Mahato, ``Dynamical entropy and thermodynamics of causal diamonds'' (2026), \arx{2610.22398}.
+\bibitem{ham} T. G. Hamilton, ``Causal-set links see light-cone focusing'', \href{https://zenodo.org/records/23851815}{Zenodo 23851815} (1 November 2026).
+\bibitem{cfkm} D. Cadamuro, M. B. Fr\"ob, D. Katsinis and J. Mandrysch, ``Finite relative entropy for locally squeezed states'' (2025), \arx{2511.11203}.
+\bibitem{df} S. Dain and H. Friedrich, ``Asymptotically Flat Initial Data with Prescribed Regularity at Infinity'', Commun. Math. Phys. 222, 569 (2001), \arx{gr-qc/0102047}, Theorem~4.1.
+\bibitem{jez} J. Jezierski, ``CYK Tensors, Maxwell Field and Conserved Quantities for Spin-2 Field'', Class. Quantum Grav. 19, 4405 (2002), \arx{gr-qc/0211039}, Theorem~7 and appendix~B.
+\bibitem{ncv} J. Novak, J.-L. Cornou and N. Vasset, ``A spectral method for the wave equation of divergence-free vectors and symmetric tensors inside a sphere'', J. Comput. Phys. 229, 399 (2010), \arx{0905.2048}, \S3.3.
+\bibitem{com} R. Conboye and N. \'O Murchadha, ``Potentials for transverse trace-free tensors'', Class. Quantum Grav. 31, 085019 (2014), \arx{1306.1363}, \S1.
+\bibitem{lx} R. Longo and F. Xu, ``Relative Entropy in CFT'' (2017), \arx{1712.07283}, Theorem~2.2.
+\bibitem{hs} S. Hollands and K. Sanders, ``Entanglement measures and their properties in quantum field theory'' (2017), \arx{1702.04924}, property (h2).
+\bibitem{le} P. Le, ``Lorentz polarisation and isoperimetric inequality in Minkowski spacetime'' (2023), \arx{2307.03301}.
+\bibitem{ss} G. Satishchandran and J. Sorce, ``Uniqueness of null-local modular flow'' (2026), \arx{2607.20678}, \S6.2 and appendix B.2.
+\bibitem{cf} V. Chandrasekaran and \'E. \'E. Flanagan, ``Subregion algebras in classical and quantum gravity'' (2026), \arx{2601.07915}, \S8.3.
+\bibitem{cs} H. Casini and L. Saba, ``Non-local modular Hamiltonian for a DI non CI model: The case of the Maxwell field in $d\neq4$'' (2026), \arx{2612.09766}, closing discussion.
+\bibitem{chm} H. Casini, M. Huerta and R. C. Myers, ``Towards a derivation of holographic entanglement entropy'', JHEP 05 (2011) 036, \arx{1102.0440}, \S2.
+\bibitem{cgm} H. Casini, D. A. Galante and R. C. Myers, ``Comments on Jacobson's `Entanglement equilibrium and the Einstein equation'\,'', JHEP 03 (2016) 194, \arx{1601.00528}.
+\bibitem{jv18} T. Jacobson and M. R. Visser, ``Gravitational Thermodynamics of Causal Diamonds in (A)dS'', SciPost Phys. 7, 079 (2019), \arx{1812.01596}.
+\bibitem{jv22} T. Jacobson and M. R. Visser, ``Partition function for a volume of space'', Phys. Rev. Lett. 130, 221501 (2023), \arx{2212.10607}.
+\bibitem{repo} Notes, code, reports and searches: \repo{explorations/most-entangled}{explorations/most-entangled} in github.com/andrew-scorchsoft/physics.
+\end{thebibliography}
+\end{document}
