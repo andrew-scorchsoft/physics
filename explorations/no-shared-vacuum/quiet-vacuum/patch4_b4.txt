@@ -1,0 +1,9 @@
+rho=400.0 s=0.25 s/l=1.12 e0=4.0 top=0.25 N~1878 webs=20 past links near blob 73.3
+  a=0.559 rho^3/4 (b=rho/2a=4.0): variance/Bunch-Davies: mended 0.998+-0.034 (smooth space 0.817 0.820) | starting state 2.637+-0.089 (smooth 2.477) | mended W(x,x) l^2 0.251
+  SJ of the region 0.907+-0.032 (smooth 0.751)
+rho=1600.0 s=0.25 s/l=1.58 e0=4.0 top=0.25 N~7513 webs=10 past links near blob 151.0
+  a=0.791 rho^3/4 (b=rho/2a=4.0): variance/Bunch-Davies: mended 0.976+-0.021 (smooth space 0.864 0.862) | starting state 2.554+-0.055 (smooth 2.534) | mended W(x,x) l^2 0.372
+  SJ of the region 0.893+-0.019 (smooth 0.798)
+rho=6400.0 s=0.25 s/l=2.24 e0=4.0 top=0.25 N~30051 webs=4 past links near blob 351.0
+  a=1.12 rho^3/4 (b=rho/2a=4.0): variance/Bunch-Davies: mended 0.976+-0.019 (smooth space 0.889 0.888) | starting state 2.553+-0.049 (smooth 2.571) | mended W(x,x) l^2 0.587
+  SJ of the region 0.898+-0.018 (smooth 0.827)

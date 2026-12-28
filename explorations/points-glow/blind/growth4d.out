@@ -1,0 +1,52 @@
+4D m2 0.25 predicted s* (path-pair, no overlaps) 0.054
+  tau 4 <K^2> 6.2e-05 +- 3e-06  continuum 3.3e-05
+  tau 6 <K^2> 4.49e-05 +- 3e-06  continuum 5.1e-06
+  tau 8 <K^2> 1.67e-05 +- 4e-07  continuum 1.1e-07
+  tau 10 <K^2> 2.09e-05 +- 1e-06  continuum 1.7e-06
+  tau 12 <K^2> 2.48e-05 +- 1e-06  continuum 8.4e-07
+  tau 14 <K^2> 1.78e-05 +- 6e-07  continuum 1.8e-10
+  tau 16 <K^2> 2.06e-05 +- 1e-06  continuum 3.4e-07
+  tau 18 <K^2> 2.41e-05 +- 2e-06  continuum 2.9e-07
+  tau 20 <K^2> 2.07e-05 +- 8e-07  continuum 7.5e-09
+  tau 22 <K^2> 2.3e-05 +- 1e-06  continuum 1e-07
+  tau 24 <K^2> 2.85e-05 +- 3e-06  continuum 1.4e-07
+  fitted growth of <K^2> (last 6 bins): pure exp 0.036, exp*tau^-1.5 0.117
+4D m2 1.0 predicted s* (path-pair, no overlaps) 0.214
+  tau 4 <K^2> 0.000678 +- 4e-05  continuum 1.7e-06
+  tau 6 <K^2> 0.000635 +- 5e-05  continuum 1.3e-05
+  tau 8 <K^2> 0.00115 +- 9e-05  continuum 5.4e-06
+  tau 10 <K^2> 0.00256 +- 0.0003  continuum 1.2e-07
+  tau 12 <K^2> 0.00356 +- 0.0004  continuum 2.2e-06
+  tau 14 <K^2> 0.0127 +- 0.002  continuum 5.7e-07
+  tau 16 <K^2> 0.0217 +- 0.004  continuum 2e-07
+  tau 18 <K^2> 0.0584 +- 0.009  continuum 6.9e-07
+  tau 20 <K^2> 0.173 +- 0.04  continuum 7.1e-08
+  tau 22 <K^2> 0.302 +- 0.07  continuum 1.8e-07
+  tau 24 <K^2> 1.25 +- 0.4  continuum 2.6e-07
+  fitted growth of <K^2> (last 6 bins): pure exp 0.456, exp*tau^-1.5 0.536
+4D m2 2.0 predicted s* (path-pair, no overlaps) 0.429
+  tau 4 <K^2> 0.0021 +- 0.0001  continuum 8.6e-05
+  tau 6 <K^2> 0.00815 +- 0.0006  continuum 2.6e-05
+  tau 8 <K^2> 0.0293 +- 0.003  continuum 9.2e-06
+  tau 10 <K^2> 0.0946 +- 0.01  continuum 3e-06
+  tau 12 <K^2> 0.547 +- 0.07  continuum 7.6e-07
+  tau 14 <K^2> 3.73 +- 0.5  continuum 6.9e-08
+  tau 16 <K^2> 17.4 +- 3  continuum 2.4e-08
+  tau 18 <K^2> 84.4 +- 2e+01  continuum 1.8e-07
+  tau 20 <K^2> 678 +- 1e+02  continuum 3.4e-07
+  tau 22 <K^2> 4.98e+03 +- 2e+03  continuum 4.2e-07
+  tau 24 <K^2> 1.61e+04 +- 5e+03  continuum 4e-07
+  fitted growth of <K^2> (last 6 bins): pure exp 0.870, exp*tau^-1.5 0.951
+4D m2 4.0 predicted s* (path-pair, no overlaps) 0.857
+  tau 4 <K^2> 0.0134 +- 0.0006  continuum 8.7e-05
+  tau 6 <K^2> 0.102 +- 0.007  continuum 3.5e-05
+  tau 8 <K^2> 1.19 +- 0.1  continuum 3.2e-06
+  tau 10 <K^2> 17.7 +- 2  continuum 1.1e-06
+  tau 12 <K^2> 290 +- 4e+01  continuum 4.2e-06
+  tau 14 <K^2> 4.79e+03 +- 7e+02  continuum 2.2e-06
+  tau 16 <K^2> 7.62e+04 +- 1e+04  continuum 7e-08
+  tau 18 <K^2> 1.15e+06 +- 2e+05  continuum 5.3e-07
+  tau 20 <K^2> 1.8e+07 +- 3e+06  continuum 1e-06
+  tau 22 <K^2> 2.92e+08 +- 5e+07  continuum 3.6e-07
+  tau 24 <K^2> 4.14e+09 +- 6e+08  continuum 5.6e-09
+  fitted growth of <K^2> (last 6 bins): pure exp 1.369, exp*tau^-1.5 1.450

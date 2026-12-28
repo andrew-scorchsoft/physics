@@ -1,0 +1,9 @@
+N=1500 age=2.77 l | links per point (late) 7.1 past, 7.1 all | W late 0.0520 = 0.0188 age | W/(kappa sqrt n/2) 0.613 | noise k=2.5: 1.178 of W  noise k=3.7: 1.017 of W  
+N=3000 age=3.29 l | links per point (late) 12.8 past, 12.8 all | W late 0.0716 = 0.0218 age | W/(kappa sqrt n/2) 0.624 | noise k=2.6: 1.125 of W  noise k=3.6: 1.011 of W  
+N=1500 age=2.77 l | links per point (late) 7.0 past, 7.0 all | W late 0.0520 = 0.0188 age | W/(kappa sqrt n/2) 0.620 | noise k=2.5: 1.190 of W  noise k=3.7: 1.042 of W  
+N=3000 age=3.29 l | links per point (late) 12.6 past, 12.6 all | W late 0.0705 = 0.0214 age | W/(kappa sqrt n/2) 0.619 | noise k=2.6: 1.092 of W  noise k=3.6: 0.976 of W  
+N=1500 age=2.77 l | links per point (late) 7.6 past, 7.6 all | W late 0.0541 = 0.0195 age | W/(kappa sqrt n/2) 0.617 | noise k=2.5: 1.165 of W  noise k=3.7: 1.036 of W  
+N=3000 age=3.29 l | links per point (late) 13.9 past, 13.9 all | W late 0.0740 = 0.0225 age | W/(kappa sqrt n/2) 0.618 | noise k=2.6: 1.142 of W  noise k=3.6: 1.009 of W  
+N=6000 age=3.91 l | links per point (late) 20.9 past, 21.0 all | W late 0.0919 = 0.0235 age | W/(kappa sqrt n/2) 0.625 | noise k=2.6: 1.062 of W  noise k=3.5: 0.979 of W  
+N=6000 age=3.91 l | links per point (late) 21.1 past, 21.1 all | W late 0.0926 = 0.0237 age | W/(kappa sqrt n/2) 0.626 | noise k=2.6: 1.058 of W  noise k=3.5: 0.997 of W  
+N=12000 age=4.65 l | links per point (late) 33.2 past, 33.4 all | W late 0.1181 = 0.0254 age | W/(kappa sqrt n/2) 0.634 | noise k=2.6: 1.025 of W  noise k=3.7: 0.977 of W  

@@ -1,3 +1,0 @@
-# D143. Does a singular matter current help?
-
-28 December 2026. Try to retain the mean of a free scalar source by scaling the bounded sine in D140 by 1/r. Count intermediate energy during switch-on. Check a linear source, a cutoff-dependent nonlinear one, special correlated initial states, label transport and relevant spectral restrictions. Test any proposed obstruction against global labels and classical sources. A divergence computed only at finite perturbative order cannot exclude finite-coupling dynamics without uniform control. A diagonal label test can exclude a gate but cannot certify it.

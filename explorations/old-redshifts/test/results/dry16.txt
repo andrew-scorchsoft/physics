@@ -1,0 +1,11 @@
+bright: 9022680 rows kept from the stream, 6187238 good, 6187238 different targets
+release 7 galaxies 801378  matched to DESI 264372  matched by chance with DESI moved 1 arcmin 182
+sv3b: 480646 rows kept from the stream, 254055 good, 254055 different targets
+sky pixels left out as P05 patches 36 ; matched galaxies in them 64247
+clusters whose centre has a release 7 redshift 20050  centres with a usable DESI redshift too 3735
+x7 pairs 7540  centres 1901  other galaxies 6831  sky pixels 157  galaxies dropped for differing by over 300 km/s 267 of 200125
+  shift put in +0.0: got back -0.08, scatter between shuffles 1.79; mean quoted errors, by cluster 1.84, by sky pixel 1.77
+  shift put in -6.0: got back -6.06, scatter between shuffles 2.01; mean quoted errors, by cluster 1.95, by sky pixel 1.65
+x18 pairs 7482  centres 1889  other galaxies 6774  sky pixels 156  galaxies dropped for differing by over 300 km/s 242 of 199110
+  shift put in +0.0: got back -0.23, scatter between shuffles 1.61; mean quoted errors, by cluster 1.29, by sky pixel 1.34
+  shift put in -3.3: got back -3.32, scatter between shuffles 1.43; mean quoted errors, by cluster 1.36, by sky pixel 1.43

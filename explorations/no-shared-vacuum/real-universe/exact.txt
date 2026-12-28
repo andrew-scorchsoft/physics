@@ -1,0 +1,16 @@
+flat, rho T^4 = 1e4: exact/leading 0.9512
+radiation rho t^4=1e+03  exact 68.54   leading 88.07   ratio 0.7783
+radiation rho t^4=1e+04  exact 252.1   leading 278.5   ratio 0.9053
+radiation rho t^4=1e+06  exact 2745   leading 2785   ratio 0.9856
+radiation rho t^4=1e+08  exact 2.78e+04   leading 2.785e+04   ratio 0.9981
+radiation rho t^4=1e+10  exact 2.784e+05   leading 2.785e+05   ratio 0.9998
+matter    rho t^4=1e+03  exact 52.92   leading 70.34   ratio 0.7523
+matter    rho t^4=1e+04  exact 198.3   leading 222.4   ratio 0.8914
+matter    rho t^4=1e+06  exact 2186   leading 2224   ratio 0.9830
+matter    rho t^4=1e+08  exact 2.219e+04   leading 2.224e+04   ratio 0.9977
+matter    rho t^4=1e+10  exact 2.224e+05   leading 2.224e+05   ratio 0.9997
+ours      rho t^4=1e+03  exact 46.64   leading 62.33   ratio 0.7482
+ours      rho t^4=1e+04  exact 175   leading 197.1   ratio 0.8877
+ours      rho t^4=1e+06  exact 1935   leading 1971   ratio 0.9819
+ours      rho t^4=1e+08  exact 1.966e+04   leading 1.971e+04   ratio 0.9975
+ours      rho t^4=1e+10  exact 1.971e+05   leading 1.971e+05   ratio 0.9997

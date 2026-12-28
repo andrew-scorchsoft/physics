@@ -2406,6 +2406,130 @@ why = "Minimise over log slopes segment by segment with a Pinney test function. 
 weak = "Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied."
 
 [[result]]
+id = "R305"
+exploration = "explorations/shrinking-bubbles"
+status = "proved"
+checked = "blind"
+claim = "A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like."
+why = "An explicit formula. The first push depends on the shape right at the bubble, and the energy hardly notices a thin dent there. By hand its energy is at most −0.49, and the first push on the area is −8π/25."
+weak = "It answers the question as Horowitz and Lu wrote it, but not their reason for asking, which was naked singularities. Every bubble we ran bounced."
+
+[[result]]
+id = "R306"
+exploration = "explorations/shrinking-bubbles"
+status = "proved"
+checked = "again"
+claim = "If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string."
+why = "Seen in four dimensions, the usual mass function only grows outwards, and at a horizon it equals half the radius. A plain black string gives equality."
+weak = "The tools are standard, and Horowitz and Lu state the conclusion in passing. Round bubbles that vary along the circle aren't covered. A naked singularity with no trapped surface isn't ruled out."
+
+[[result]]
+id = "R307"
+exploration = "explorations/shrinking-bubbles"
+status = "numerical"
+claim = "In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards."
+why = "Climbing towards deeper shrinking, not just random draws. The deepest nine were rerun on grids up to four times finer, and moved by 0.007 at most."
+weak = "Many runs are close cousins. The depth was still creeping down as the energy came up to zero. One evolution code, and the referee didn't rerun it."
+
+[[result]]
+id = "R308"
+exploration = "explorations/no-shared-vacuum"
+status = "proved"
+checked = "blind"
+claim = "Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound."
+why = "Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame."
+weak = "Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened."
+
+[[result]]
+id = "R309"
+exploration = "explorations/no-shared-vacuum/growth"
+status = "proved"
+checked = "blind"
+claim = "For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration."
+why = "Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up."
+weak = "Flat spacetime. Two agents proved the growth separately by the same method. A referee rederived the constants, 0.0226 and 0.0736 at density 1. The growth in link numbers was stated in 1988."
+
+[[result]]
+id = "R310"
+exploration = "explorations/no-shared-vacuum/de-sitter"
+status = "proved"
+checked = "read"
+claim = "No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state."
+why = "A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one."
+weak = "The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code."
+
+[[result]]
+id = "R311"
+exploration = "explorations/no-shared-vacuum/referee-6"
+status = "proved"
+checked = "read"
+claim = "On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point."
+why = "Long links spread so evenly that no set holding a fixed share of the points can avoid having a linked pair. Two points with finite values can't be linked in the averaged state."
+weak = "It improves 'at least half' in R308. The rule must depend on the web alone: if points carry extra random marks, it fails. In two dimensions we have it only for links, from published work (2501.12373). No rate is known."
+
+[[result]]
+id = "R312"
+exploration = "explorations/no-shared-vacuum/real-universe"
+status = "proved"
+checked = "blind"
+claim = "In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 for every pair only in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background."
+why = "The chance of a link depends on the volume between two points, and that volume depends on how big the universe was all along the ray, not only at its ends."
+weak = "Mostly known: Hamilton (zenodo.23851814, 1 November 2026, not refereed) gives the mismatch for any small curved region, and this formula follows from it. X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and have the pieces of the first correction. Khedayr (zenodo.25056533, December 2026) has the average along the ray, used for something else. What's left is the short form, that it holds over cosmic distances, and its size. It's for the average of the massless field that couples to curvature in the conformal way. An agent given only the question proved the same formula and matched it with direct sprinklings out to redshift 2."
+
+[[result]]
+id = "R313"
+exploration = "explorations/no-shared-vacuum/growth"
+status = "proved"
+checked = "read"
+claim = "In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet."
+why = "The same count of links and closed walks works for the average as for a single point. The commutator of a few averages doesn't know how big the region is, so it can't force the noise."
+weak = "It holds for each average on its own, not evenly for all sizes. So the estimate that today's noise would win below about 10 micrometres is an extrapolation. The quiet state is built by hand and has no symmetry. If the region stays fixed and points are added, averages settle down instead, as others have found."
+
+[[result]]
+id = "R314"
+exploration = "explorations/no-shared-vacuum/quiet-vacuum"
+status = "proved"
+checked = "read"
+claim = "With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state."
+why = "Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise."
+weak = "Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide."
+
+[[result]]
+id = "R315"
+exploration = "explorations/no-shared-vacuum/quiet-vacuum"
+status = "proved"
+checked = "read"
+claim = "On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser."
+why = "Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't."
+weak = "The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair."
+
+[[result]]
+id = "R336"
+exploration = "explorations/web-waves"
+status = "numerical"
+claim = "On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space."
+why = "Counting the points between two events gives only the volume. Their order also shows how the focusing is spread along the ray, and four patterns of it can cancel the error to fourth order in the ray's length."
+weak = "An agent given only the rule derived and simulated the same strengths. The rule has seven fixed numbers. No simulated web in our universe has been dense enough to pass at redshift 2. It's about 3 to 30 times noisier than links, depending on the source and the window. It gives only the light-cone part, so it's complete only for a field with conformal coupling. Cleary (zenodo.25296412) had this kind of weight first, in a wave operator."
+
+[[result]]
+id = "R337"
+exploration = "explorations/web-waves"
+status = "proved"
+checked = "read"
+claim = "Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it."
+why = "A sheet a small fraction u along the ray changes the right answer in proportion to u. But only about 3u^2 of the points lie on its near side, so the rule's response is at most of order u^2."
+weak = "Each rule has a sheet that fools it, but no one sheet fools them all. If the weights die away more slowly, one fixed rule seems able to be exact for all gentle curvature, though nobody has checked that proof. One agent argued it, and another proved it afresh in a stronger form. The method is standard in statistics."
+
+[[result]]
+id = "R338"
+exploration = "explorations/web-waves"
+status = "proved"
+checked = "read"
+claim = "Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough."
+why = "As chains get longer, their average numbers in a thin interval settle on the exact focusing factor. So a finite set of them can match it as closely as you like."
+weak = "Nothing limits the noise, which grows with the accuracy. It covers the light-cone strength only, not any tail. The average chain counts are Pellegrin's for a class of empty waves (zenodo.23425395), and the approximation method is standard. One agent refereed the proof, and another filled a gap about thin intervals."
+
+[[result]]
 id = "R288"
 paper = "F05"
 status = "proved"
@@ -2800,3 +2924,121 @@ checked = "read"
 claim = "In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs."
 why = "Double commutators cost two row errors even for infinite Schmidt rank. A second expansion checks the entire channel against its constant approximation. A centred binary measurement gives a Pauli channel with matching advantage. Both arguments received a separate review."
 weak = "Vacuum probes and deterministic readout with all probe species available. Measurement and preparation suffice for the example. No entanglement transmission, optimal leading constant or rate for arbitrary codes is inferred."
+
+[[result]]
+id = "R255"
+paper = "G21"
+exploration = "explorations/detector-threshold/PIXELS102.md"
+status = "numerical"
+claim = "At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance."
+why = "Independent calibration fixes the total Gaussian noise RMS at 1% of the median homogeneous eight-by-eight norm. Two samplers and solvers give simultaneous lower limits above 55% at 90% contrast for both 4 and 8 pixels per side under the doubling rule."
+weak = "The primary 75% comparison beat chance but both intervals include 55%. Conditional on calibration, separate 99% coverage per family. Only the readout is pixelated. No real instrument sensitivity follows."
+
+[[result]]
+id = "R256"
+paper = "G21"
+exploration = "explorations/detector-threshold/TURN103.md"
+status = "proved"
+checked = "read"
+claim = "After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration."
+why = "All straight full-support line integrals agree. Fluctuations away from the line give a quadratic polynomial in the squared transverse coordinate. Its slope distinguishes the pulse spacings. A separate calculation checked the coefficients and the uniform sign bound."
+weak = "Ordinary sign bound for the specified turn at R=4 and the stated widths and offsets. Fixed lab quadrupole, centred population comparisons and G21 estimates. No finite rate."
+
+[[result]]
+id = "R257"
+paper = "G21"
+exploration = "explorations/detector-threshold/TWO103.md"
+status = "proved"
+checked = "read"
+claim = "For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4."
+why = "At the longer separation the extra primitive term drops out of the constant. A cubic gain separates the odd response from the three even coefficients. Two slopes then separate the second moment from the integrated squared primitive. A separate reader checked the inversion and conditioning."
+weak = "Requires a common profile and multiplier, the G21 estimates and a homogeneous comparison at each separation. The scaled power basis gives a poorly conditioned system. No finite precision guarantee."
+
+[[result]]
+id = "R258"
+paper = "G21"
+exploration = "explorations/detector-threshold/ALLVIEWS103.md"
+status = "proved"
+checked = "read"
+claim = "Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign."
+why = "Permuting homogeneous increments and translating a marked visit cancel the linear term under vanishing moments. A second argument uses independent random labels. The remaining integrals reduce to matched powers of the offsets through degree four."
+weak = "Uses the G21 estimates. Fixed smooth transverse gains with the full change inside the gap and the spatial polynomial uncut near the hull. Does not compare cross covariances between views, higher orders or complete finite laws."
+
+[[result]]
+id = "R277"
+paper = "G21"
+exploration = "explorations/detector-threshold/JOINT104.md"
+status = "proved"
+checked = "read"
+claim = "For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units."
+why = "Pair the common ordered marks and add the two damping exponents in the rest frame of the sum of the two velocities. Near coincident velocities, permuting increments at fixed total displacement reduces the first correction to a matrix of matched integrals. A separate argument checked the cancellation in the double integral."
+weak = "Conditional on the G21 estimates. Fixed separations and smooth transverse gains, poses in a compact set, common interior margin and uncut polynomial near the hulls. No conclusion about higher orders, the complete law or unbounded amplification."
+
+[[result]]
+id = "R278"
+paper = "G21"
+exploration = "explorations/detector-threshold/SCAN105.md"
+status = "proved"
+checked = "read"
+claim = "At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy."
+why = "Translate the pair transversely at two orientations. Matching the squared offsets cancels both the primitive term and the energy in one difference. A separate calculation checked the limit and the end depth error."
+weak = "Uses earlier G21 estimates in the logarithmic band. Fixed smooth profile and common multiplier across a wider aperture. The implicit constant is unknown and the ratio requires nonzero energy."
+
+[[result]]
+id = "R279"
+paper = "G21"
+exploration = "explorations/detector-threshold/SAMPLING105.md"
+status = "proved"
+checked = "read"
+claim = "For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency."
+why = "A frozen radial approximation has converging fourth moments and O(1/X) root mean square error. A truncated product comparison transfers the centred fluctuations without assuming kurtosis control for the full inverse. A separate review tested the transfer and the estimated divisor."
+weak = "Uses the G21 estimates and independent realisations within and across groups. Channels on the same draw can be correlated. Independent additive Gaussian read noise has known variance. No finite onset or guarantee for repeated use of one sample."
+
+[[result]]
+id = "R280"
+paper = "G21"
+exploration = "explorations/detector-threshold/DESIGN105.md"
+status = "numerical"
+claim = "At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively."
+why = "Propagate the joint covariance with equal group sizes including the reference. Independent quadrature and a separate high precision calculation reproduced the estimates and the larger costs for unknown moments."
+weak = "Rounded sufficient multipliers for chosen designs and energy normalisation. No optimisation, full inverse simulation at these sizes or finite density claim. The scan uses wider spatial access."
+
+[[result]]
+id = "R281"
+paper = "G21"
+exploration = "explorations/detector-threshold/LIMIT105.md"
+status = "proved"
+checked = "read"
+claim = "At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together."
+why = "Redistribute point times within cells of zero net intensity change. Unless two points nearly meet the light cone the exact causal order, both windows and every count survive both maps. A separate check covered the coupling, a mixture argument for full coordinates and the population ratio."
+weak = "The profiles depend on the budget. The gap must contain the four intervals. There is no common derivative bound. The two specified alternatives concern the order and window readings. With all coordinates the worst case argument uses mixtures."
+
+[[result]]
+id = "R316"
+paper = "G21"
+exploration = "explorations/detector-threshold/BLIND114.md"
+status = "proved"
+checked = "read"
+claim = "For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277."
+why = "Order the steps by independent uniform labels. Through the second inverse power every connected term has at most three field factors. The sixth offset powers differ, but the odd pulse cancels their coefficient. Separate readers checked repeated indices, changes within a step and the integrated remainder."
+weak = "Conditional on the earlier G21 estimates, with the same margins, polynomial, fixed gains and separations. Does not show a nonzero term at the third inverse power or equality of full laws."
+
+[[result]]
+id = "R317"
+paper = "G21"
+exploration = "explorations/detector-threshold/UNIFORM115.md"
+status = "proved"
+checked = "read"
+claim = "The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor."
+why = "A weighted Fourier estimate on the average over the causal diamond controls the changes within a step. The endpoint and permutation bounds use fixed windows. The review checks the derivative budget and the extension by mollification."
+weak = "Conditional on G21. This derivative count suffices and may be excessive. The constant and onset remain unknown."
+
+[[result]]
+id = "R318"
+paper = "G21"
+exploration = "explorations/detector-threshold/CERT115.md"
+status = "proved"
+checked = "read"
+claim = "With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice."
+why = "Two linear combinations of bounded paired cosines cancel the same noise factor in their population ratio. Finite outer grids and labelled Poisson integrals certify strict margins. Separate checks verified closure, sampling, rounding and individual derivative bounds."
+weak = "R317 ensures termination. Independent pairs and common independent additive noise up to offsets, with a known variance ceiling. No tractable onset computed. Fixed digitisation and unknown changes in the noise law are outside the proof."

@@ -1,0 +1,26 @@
+(1) patch, mended state: b=rho/2a, squeeze e^(2 alpha) (1 = Bunch-Davies)
+  b=0.1: 6.4925   with cut-offs moved: 6.5380
+  b=0.3: 2.5442   with cut-offs moved: 2.5397
+  b=1: 1.3269   with cut-offs moved: 1.3268
+  b=3: 1.0512   with cut-offs moved: 1.0512
+  b=10: 1.0019   with cut-offs moved: 1.0019
+  b=30: 1.0000   with cut-offs moved: 1.0000
+  b=100: 1.0000   with cut-offs moved: 1.0000
+  b=300: 1.0000   with cut-offs moved: 1.0000
+(2) slab, SJ: amplitude factor sqrt(Q_s/Q_c) of mode K at t=0; Bunch-Davies is 1; odd K limit sqrt(2 tan T/(pi K))
+  T=1.2 tanT=2.6: K=1: 1.069 K=2: 1.426 K=3: 0.685 K=4: 1.195 K=5: 1.044 | limit K=1 1.280
+  T=1.42 tanT=6.6: K=1: 1.906 K=2: 0.794 K=3: 0.973 K=4: 1.229 K=5: 0.728 | limit K=1 2.047
+  T=1.5 tanT=14.1: K=1: 2.898 K=2: 0.504 K=3: 1.568 K=4: 0.760 K=5: 1.144 | limit K=1 2.996
+  T=1.56 tanT=92.6: K=1: 7.640 K=2: 0.186 K=3: 4.367 K=4: 0.266 K=5: 3.348 | limit K=1 7.679
+  T=1.57 tanT=1255.8: K=1: 28.264 K=2: 0.147 K=3: 16.306 K=4: 0.156 K=5: 12.621 | limit K=1 28.274
+    Re W between two points at t=0, distance 0.75 (Bunch-Davies 0.0472):
+  T=1 tanT=1.56: 0.0557
+  T=1.1 tanT=1.96: 0.0572
+  T=1.2 tanT=2.57: 0.0567
+  T=1.3 tanT=3.60: 0.0569
+  T=1.42 tanT=6.58: 0.0588
+  T=1.5 tanT=14.10: 0.0900
+  T=1.55 tanT=48.08: 0.1623
+  T=1.565 tanT=172.52: 0.3050
+(3) slab SJ, continuum: variance of the field averaged over all of space at t=0 (mode K=1 only), in units of its Bunch-Davies value: tanT=14: 2.9 tanT=93: 7.6 tanT=1256: 28.3
+(4) slab SJ, continuum, pairs with |t|<0.8 and spacelike distance 0.5-1, mean over the volume measure: T=1.3: 0.0559 T=1.315: 0.0559 T=1.4: 0.0587 T=1.42: 0.0602 T=1.45: 0.0632 T=1.475: 0.0666 T=1.5: 0.0722 T=1.55: 0.1217

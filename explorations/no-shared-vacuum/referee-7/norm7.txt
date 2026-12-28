@@ -1,0 +1,6 @@
+R=  3.0 N=   747 deg=   9.9  link: |A-Abar|=0.627 |Abar|=1.054 ratio=0.595 (mean chk 0.939)  odd: |A-Abar|=0.646 |Abar|=0.465 ratio=1.388 (mean chk 1.092)  marked: |A-Abar|=0.703 |Abar|=0.264 ratio=2.668 (mean chk 0.936)
+R=  4.5 N=  2486 deg=  14.4  link: |A-Abar|=0.518 |Abar|=0.986 ratio=0.525 (mean chk 1.012)  odd: |A-Abar|=0.509 |Abar|=0.424 ratio=1.201 (mean chk 0.976)  marked: |A-Abar|=0.583 |Abar|=0.246 ratio=2.367 (mean chk 0.995)
+R=  6.0 N=  5862 deg=  19.6  link: |A-Abar|=0.425 |Abar|=0.924 ratio=0.460 (mean chk 0.994)  odd: |A-Abar|=0.439 |Abar|=0.393 ratio=1.116 (mean chk 1.008)  marked: |A-Abar|=0.518 |Abar|=0.231 ratio=2.242 (mean chk 0.999)
+R=  8.0 N= 13818 deg=  25.7  link: |A-Abar|=0.365 |Abar|=0.886 ratio=0.412 (mean chk 1.002)  odd: |A-Abar|=0.366 |Abar|=0.371 ratio=0.985 (mean chk 0.995)  marked: |A-Abar|=0.442 |Abar|=0.222 ratio=1.995 (mean chk 1.005)
+R= 11.0 N= 35979 deg=  35.5  link: |A-Abar|=0.296 |Abar|=0.866 ratio=0.342 (mean chk 0.996)  odd: |A-Abar|=0.288 |Abar|=0.362 ratio=0.795 (mean chk 1.006)  marked: |A-Abar|=0.408 |Abar|=0.216 ratio=1.883 (mean chk 0.998)
+R= 14.0 N= 74133 deg=  45.1  link: |A-Abar|=0.255 |Abar|=0.852 ratio=0.299 (mean chk 0.998)  odd: |A-Abar|=0.253 |Abar|=0.356 ratio=0.710 (mean chk 1.003)  marked: |A-Abar|=0.388 |Abar|=0.213 ratio=1.822 (mean chk 1.000)

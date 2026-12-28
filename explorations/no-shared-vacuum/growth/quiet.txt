@@ -1,0 +1,9 @@
+D=4 link random N=500 T=7.86 | q=0.02: least 0.1906 sj 0.3504  q=0.05: least 0.1788 sj 0.2560  q=0.1: least 0.1565 sj 0.2041  q=0.2: least 0.1288 sj 0.1622  q=1.0: least 0.1025 sj 0.1025
+D=4 link random N=1000 T=9.35 | q=0.02: least 0.3128 sj 0.4542  q=0.05: least 0.2345 sj 0.3155  q=0.1: least 0.1930 sj 0.2489  q=0.2: least 0.1534 sj 0.1969  q=1.0: least 0.1299 sj 0.1299
+D=4 link random N=2000 T=11.12 | q=0.02: least 0.3804 sj 0.5243  q=0.05: least 0.2941 sj 0.3839  q=0.1: least 0.2247 sj 0.2987  q=0.2: least 0.1814 sj 0.2395  q=1.0: least 0.1659 sj 0.1659
+D=4 link random N=4000 T=13.22 | q=0.02: least 0.4492 sj 0.6165  q=0.05: least 0.3308 sj 0.4462  q=0.1: least 0.2592 sj 0.3548  q=0.2: least 0.2130 sj 0.2898  q=1.0: least 0.2067 sj 0.2067
+D=4 link random N=7000 T=15.21 | q=0.02: least 0.5148 sj 0.7041  q=0.05: least 0.3648 sj 0.5052  q=0.1: least 0.2887 sj 0.4071  q=0.2: least 0.2413 sj 0.3370  q=1.0: least 0.2482 sj 0.2482
+D=2 mass0.5 random N=1000 T=44.72 | q=0.02: least 1.3016 sj 1.7929  q=0.05: least 2.6550 sj 3.0423  q=0.1: least 2.1841 sj 2.5053  q=0.2: least 1.5958 sj 1.8208  q=1.0: least 0.8131 sj 0.8132
+D=2 mass0.5 random N=2000 T=63.25 | q=0.02: least 1.1932 sj 1.7457  q=0.05: least 3.0171 sj 3.5070  q=0.1: least 2.4773 sj 2.8605  q=0.2: least 1.8102 sj 2.0663  q=1.0: least 0.9213 sj 0.9213
+D=2 mass0.5 random N=4000 T=89.44 | q=0.02: least 1.4399 sj 2.0689  q=0.05: least 3.4545 sj 4.1107  q=0.1: least 2.8718 sj 3.3429  q=0.2: least 2.1106 sj 2.3997  q=1.0: least 1.0639 sj 1.0640
+D=2 mass0.5 random N=7000 T=118.32 | q=0.02: least 1.5839 sj 2.2446  q=0.05: least 3.9225 sj 4.7370  q=0.1: least 3.2471 sj 3.7974  q=0.2: least 2.3871 sj 2.7081  q=1.0: least 1.1923 sj 1.1923

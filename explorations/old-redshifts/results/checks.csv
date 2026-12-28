@@ -1,0 +1,163 @@
+check,case,km_s,error,n
+A MaNGA minus release 18,d4000_n 1 to 1.4,-0.34,0.28,1781
+A MaNGA minus release 18,d4000_n 1.4 to 1.6,1.53,0.43,1113
+A MaNGA minus release 18,d4000_n 1.6 to 1.8,5.06,0.34,1153
+A MaNGA minus release 18,d4000_n 1.8 to 1.9,9.25,0.34,971
+A MaNGA minus release 18,d4000_n 1.9 to 2.1,14.76,0.3,1640
+A MaNGA minus release 18,old (1.9-2.1) minus young (1.0-1.4),15.1,0.41,6689
+A MaNGA minus release 7,d4000_n 1 to 1.4,-7.3,0.44,1781
+A MaNGA minus release 7,d4000_n 1.4 to 1.6,-9.94,0.59,1113
+A MaNGA minus release 7,d4000_n 1.6 to 1.8,-4.37,0.43,1153
+A MaNGA minus release 7,d4000_n 1.8 to 1.9,2.73,0.42,971
+A MaNGA minus release 7,d4000_n 1.9 to 2.1,9.89,0.34,1640
+A MaNGA minus release 7,old (1.9-2.1) minus young (1.0-1.4),17.19,0.55,6689
+A DESI minus release 18,d4000_n 1 to 1.4,-0.62,0.3,3503
+A DESI minus release 18,d4000_n 1.4 to 1.6,-0.05,0.69,1797
+A DESI minus release 18,d4000_n 1.6 to 1.8,5.87,0.42,1963
+A DESI minus release 18,d4000_n 1.8 to 1.9,10.04,0.5,1501
+A DESI minus release 18,d4000_n 1.9 to 2.1,10.78,0.55,1462
+A DESI minus release 18,old (1.9-2.1) minus young (1.0-1.4),11.4,0.63,10300
+A DESI minus release 7,d4000_n 1 to 1.4,-10.69,0.56,3503
+A DESI minus release 7,d4000_n 1.4 to 1.6,-18.3,0.95,1797
+A DESI minus release 7,d4000_n 1.6 to 1.8,-3.41,0.56,1963
+A DESI minus release 7,d4000_n 1.8 to 1.9,4.63,0.54,1501
+A DESI minus release 7,d4000_n 1.9 to 2.1,5.85,0.61,1462
+A DESI minus release 7,old (1.9-2.1) minus young (1.0-1.4),16.54,0.85,10300
+"B MaNGA, D4000 (fifths of this sample)","release 7, top fifth minus bottom fifth of d4000_n",17.68,0.59,6688
+"B MaNGA, D4000 (fifths of this sample)","release 18, top fifth minus bottom fifth of d4000_n",15.89,0.48,6688
+"B MaNGA, D4000 (fifths of this sample)","ratio, top fifth minus bottom fifth of d4000_n",1.11,0.03,6688
+"B MaNGA, cleanest release 7 redshifts","release 7, top fifth minus bottom fifth of d4000_n",16.74,0.65,5973
+"B MaNGA, cleanest release 7 redshifts","release 18, top fifth minus bottom fifth of d4000_n",15.42,0.52,5973
+"B MaNGA, cleanest release 7 redshifts","ratio, top fifth minus bottom fifth of d4000_n",1.09,0.03,5973
+"B MaNGA, colour ranked at fixed redshift","release 7, top fifth minus bottom fifth of colour_rank",13.98,0.63,6651
+"B MaNGA, colour ranked at fixed redshift","release 18, top fifth minus bottom fifth of colour_rank",11.4,0.52,6651
+"B MaNGA, colour ranked at fixed redshift","ratio, top fifth minus bottom fifth of colour_rank",1.23,0.04,6651
+"B MaNGA, star speed (all with 70-400)","release 7, top fifth minus bottom fifth of velDisp",17.23,0.69,5076
+"B MaNGA, star speed (all with 70-400)","release 18, top fifth minus bottom fifth of velDisp",15.0,0.52,5076
+"B MaNGA, star speed (all with 70-400)","ratio, top fifth minus bottom fifth of velDisp",1.15,0.03,5076
+"B MaNGA, star speed, D4000 over 1.8","release 7, top fifth minus bottom fifth of velDisp",13.51,0.77,2607
+"B MaNGA, star speed, D4000 over 1.8","release 18, top fifth minus bottom fifth of velDisp",10.92,0.63,2607
+"B MaNGA, star speed, D4000 over 1.8","ratio, top fifth minus bottom fifth of velDisp",1.24,0.05,2607
+"B MaNGA, MPA-JHU copy in place of release 7","release 7, top fifth minus bottom fifth of d4000_n",15.89,0.48,6688
+"B MaNGA, MPA-JHU copy in place of release 7","release 18, top fifth minus bottom fifth of d4000_n",15.89,0.48,6688
+"B MaNGA, MPA-JHU copy in place of release 7","ratio, top fifth minus bottom fifth of d4000_n",1.0,0.0,6688
+"B DESI, D4000 (fifths of this sample)","release 7, top fifth minus bottom fifth of d4000_n",13.22,0.55,11832
+"B DESI, D4000 (fifths of this sample)","release 18, top fifth minus bottom fifth of d4000_n",10.34,0.52,11832
+"B DESI, D4000 (fifths of this sample)","ratio, top fifth minus bottom fifth of d4000_n",1.28,0.03,11832
+"B DESI, cleanest release 7 redshifts","release 7, top fifth minus bottom fifth of d4000_n",15.66,0.73,10075
+"B DESI, cleanest release 7 redshifts","release 18, top fifth minus bottom fifth of d4000_n",10.58,0.5,10075
+"B DESI, cleanest release 7 redshifts","ratio, top fifth minus bottom fifth of d4000_n",1.48,0.05,10075
+"B DESI, colour ranked at fixed redshift","release 7, top fifth minus bottom fifth of colour_rank",14.41,0.65,11767
+"B DESI, colour ranked at fixed redshift","release 18, top fifth minus bottom fifth of colour_rank",9.79,0.6,11767
+"B DESI, colour ranked at fixed redshift","ratio, top fifth minus bottom fifth of colour_rank",1.47,0.05,11767
+"B DESI, star speed (all with 70-400)","release 7, top fifth minus bottom fifth of velDisp",12.36,1.15,9466
+"B DESI, star speed (all with 70-400)","release 18, top fifth minus bottom fifth of velDisp",6.09,0.94,9466
+"B DESI, star speed (all with 70-400)","ratio, top fifth minus bottom fifth of velDisp",2.03,0.2,9466
+"B DESI, star speed, D4000 over 1.8","release 7, top fifth minus bottom fifth of velDisp",-1.88,1.4,3705
+"B DESI, star speed, D4000 over 1.8","release 18, top fifth minus bottom fifth of velDisp",-2.14,1.4,3705
+"B DESI, star speed, D4000 over 1.8","ratio, top fifth minus bottom fifth of velDisp",0.88,1.04,3705
+"B DESI, MPA-JHU copy in place of release 7","release 7, top fifth minus bottom fifth of d4000_n",10.34,0.52,11832
+"B DESI, MPA-JHU copy in place of release 7","release 18, top fifth minus bottom fifth of d4000_n",10.34,0.52,11832
+"B DESI, MPA-JHU copy in place of release 7","ratio, top fifth minus bottom fifth of d4000_n",1.0,0.0,11832
+B MaNGA gas (H-alpha) in place of stars,"release 7, top fifth minus bottom fifth of d4000_n",0.38,1.08,3265
+B MaNGA gas (H-alpha) in place of stars,"release 18, top fifth minus bottom fifth of d4000_n",4.0,0.81,3265
+B MaNGA gas (H-alpha) in place of stars,"ratio, top fifth minus bottom fifth of d4000_n",0.1,0.32,3265
+C,all,8.76,0.03,618784
+C,"share differing by over 200 km/s, percent",0.04,0.0,618784
+C by star age,d4000_n 1 to 1.1,6.9,0.1,4975
+C by star age,d4000_n 1.1 to 1.2,7.1,0.05,35409
+C by star age,d4000_n 1.2 to 1.3,7.08,0.04,77906
+C by star age,d4000_n 1.3 to 1.4,15.68,0.1,75798
+C by star age,d4000_n 1.4 to 1.5,19.62,0.09,59500
+C by star age,d4000_n 1.5 to 1.6,16.26,0.09,49017
+C by star age,d4000_n 1.6 to 1.7,12.0,0.07,48240
+C by star age,d4000_n 1.7 to 1.8,8.19,0.05,64592
+C by star age,d4000_n 1.8 to 1.9,5.77,0.04,95778
+C by star age,d4000_n 1.9 to 2,4.72,0.04,81524
+C by star age,d4000_n 2 to 2.1,4.3,0.06,22088
+C by star age,d4000_n 2.1 to 2.2,4.86,0.25,2545
+C by star age,d4000_n 2.2 to 2.3,6.68,0.74,486
+C young by redshift,z 0.02 to 0.05,7.12,0.05,37037
+C young by redshift,z 0.05 to 0.08,7.54,0.05,34347
+C young by redshift,z 0.08 to 0.11,7.13,0.06,26117
+C young by redshift,z 0.11 to 0.15,5.94,0.09,19850
+C young by redshift,z 0.15 to 0.2,5.95,0.16,6406
+C young by brightness,pr 12 to 15.5,6.26,0.29,2473
+C young by brightness,pr 15.5 to 16.5,6.42,0.09,11914
+C young by brightness,pr 16.5 to 17,6.73,0.06,18183
+C young by brightness,pr 17 to 17.4,7.1,0.05,29043
+C young by brightness,pr 17.4 to 17.8,7.15,0.05,49862
+C young by signal,sn 0.1036 to 13.05,7.98,0.05,47417
+C young by signal,sn 13.05 to 16.5,7.07,0.05,28816
+C young by signal,sn 16.5 to 20.02,6.51,0.06,21155
+C young by signal,sn 20.02 to 25.52,6.08,0.06,16067
+C young by signal,sn 25.52 to 98.7,5.35,0.12,10302
+C young by date,mjd 5.161e+04 to 5.232e+04,6.68,0.08,24584
+C young by date,mjd 5.232e+04 to 5.276e+04,6.87,0.07,25253
+C young by date,mjd 5.276e+04 to 5.338e+04,7.09,0.07,23998
+C young by date,mjd 5.338e+04 to 5.385e+04,7.11,0.07,24752
+C young by date,mjd 5.385e+04 to 5.459e+04,7.27,0.06,25170
+C young by how release 7 chose,cross-correlation and lines agree,7.46,0.03,95205
+C young by how release 7 chose,cross-correlation only,12.32,0.19,10335
+C young by how release 7 chose,lines plus a weaker cross-correlation,3.36,0.07,16977
+C middle (second fifth) by redshift,z 0.02 to 0.05,11.87,0.18,17565
+C middle (second fifth) by redshift,z 0.05 to 0.08,15.23,0.12,32070
+C middle (second fifth) by redshift,z 0.08 to 0.11,20.9,0.14,29858
+C middle (second fifth) by redshift,z 0.11 to 0.15,19.95,0.17,29619
+C middle (second fifth) by redshift,z 0.15 to 0.2,19.45,0.25,14645
+C middle (second fifth) by brightness,pr 12 to 15.5,9.25,0.32,3797
+C middle (second fifth) by brightness,pr 15.5 to 16.5,15.54,0.19,14433
+C middle (second fifth) by brightness,pr 16.5 to 17,18.88,0.17,20398
+C middle (second fifth) by brightness,pr 17 to 17.4,19.07,0.15,29205
+C middle (second fifth) by brightness,pr 17.4 to 17.8,18.29,0.12,46048
+C middle (second fifth) by signal,sn 0.1036 to 13.05,18.0,0.14,43177
+C middle (second fifth) by signal,sn 13.05 to 16.5,19.27,0.15,30396
+C middle (second fifth) by signal,sn 16.5 to 20.02,18.76,0.18,21594
+C middle (second fifth) by signal,sn 20.02 to 25.52,17.33,0.21,16767
+C middle (second fifth) by signal,sn 25.52 to 98.7,12.94,0.2,11823
+C middle (second fifth) by date,mjd 5.161e+04 to 5.232e+04,17.4,0.2,24338
+C middle (second fifth) by date,mjd 5.232e+04 to 5.276e+04,17.87,0.16,24845
+C middle (second fifth) by date,mjd 5.276e+04 to 5.338e+04,17.79,0.17,24775
+C middle (second fifth) by date,mjd 5.338e+04 to 5.385e+04,17.97,0.2,24897
+C middle (second fifth) by date,mjd 5.385e+04 to 5.459e+04,18.14,0.18,24902
+C middle (second fifth) by how release 7 chose,cross-correlation and lines agree,17.01,0.11,79288
+C middle (second fifth) by how release 7 chose,cross-correlation only,21.05,0.13,40162
+C middle (second fifth) by how release 7 chose,lines plus a weaker cross-correlation,-3.27,0.37,3291
+C old by redshift,z 0.02 to 0.05,5.75,0.08,7355
+C old by redshift,z 0.05 to 0.08,2.93,0.08,23556
+C old by redshift,z 0.08 to 0.11,4.69,0.06,25094
+C old by redshift,z 0.11 to 0.15,5.08,0.05,34444
+C old by redshift,z 0.15 to 0.2,5.41,0.06,33309
+C old by brightness,pr 12 to 15.5,5.26,0.06,10208
+C old by brightness,pr 15.5 to 16.5,4.16,0.05,23354
+C old by brightness,pr 16.5 to 17,4.2,0.05,23821
+C old by brightness,pr 17 to 17.4,4.72,0.06,26981
+C old by brightness,pr 17.4 to 17.8,5.25,0.06,32944
+C old by signal,sn 0.1036 to 13.05,7.5,0.22,4747
+C old by signal,sn 13.05 to 16.5,5.89,0.09,16476
+C old by signal,sn 16.5 to 20.02,5.02,0.05,24333
+C old by signal,sn 20.02 to 25.52,4.34,0.05,31091
+C old by signal,sn 25.52 to 98.7,4.26,0.04,47111
+C old by date,mjd 5.161e+04 to 5.232e+04,4.57,0.07,24765
+C old by date,mjd 5.232e+04 to 5.276e+04,4.64,0.08,24008
+C old by date,mjd 5.276e+04 to 5.338e+04,4.68,0.07,25106
+C old by date,mjd 5.338e+04 to 5.385e+04,4.84,0.07,24703
+C old by date,mjd 5.385e+04 to 5.459e+04,4.84,0.06,25176
+C old by how release 7 chose,cross-correlation and lines agree,7.76,0.15,3675
+C old by how release 7 chose,cross-correlation only,4.74,0.04,100137
+C old by how release 7 chose,lines plus a weaker cross-correlation,-43.52,15.28,21
+"D final redshift minus release 18, by best model","model 23, D4000 1-1.4",18.47,1.22,338
+"D final redshift minus release 18, by best model","model 23, D4000 1.4-1.7",15.56,0.46,1174
+"D final redshift minus release 18, by best model","model 23, D4000 1.7-2.2",11.85,0.56,381
+"D final redshift minus release 18, by best model","model 24, D4000 1-1.4",6.65,0.06,28133
+"D final redshift minus release 18, by best model","model 24, D4000 1.4-1.7",4.44,0.21,2042
+"D final redshift minus release 18, by best model","model 25, D4000 1-1.4",4.49,0.45,2184
+"D final redshift minus release 18, by best model","model 25, D4000 1.4-1.7",1.12,0.71,1193
+"D final redshift minus release 18, by best model","model 28, D4000 1-1.4",30.74,0.25,8382
+"D final redshift minus release 18, by best model","model 28, D4000 1.4-1.7",17.69,0.15,27062
+"D final redshift minus release 18, by best model","model 28, D4000 1.7-2.2",5.86,0.06,53015
+"D same spectrum, two models",model 23 minus model 28,0.14,0.05,101384
+"D same spectrum, two models",model 24 minus model 28,-21.15,0.11,80134
+"D same spectrum, two models",model 25 minus model 28,-19.84,0.1,95952
+"D same spectrum, two models",model 26 minus model 28,-23.91,0.11,62794
+"D same spectrum, two models",model 27 minus model 28,-35.04,0.41,7842

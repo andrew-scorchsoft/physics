@@ -1,0 +1,4 @@
+T=  10 squares     4.62+-0.00 (5.13)  two-below-two-above   113.62+-0.27 (148.8)  up-and-down paths    35.24+-0.10 (74.4)
+T=  20 squares     4.96+-0.00 (5.13)  two-below-two-above   136.11+-0.64 (148.8)  up-and-down paths    57.30+-0.25 (74.4)
+T=  40 squares     5.08+-0.00 (5.13)  two-below-two-above   146.14+-1.24 (148.8)  up-and-down paths    68.41+-0.56 (74.4)
+T=  80 squares     5.11+-0.00 (5.13)  two-below-two-above   143.26+-2.26 (148.8)  up-and-down paths    72.11+-1.19 (74.4)

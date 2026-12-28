@@ -1,0 +1,71 @@
+check,release,km_s,err,centres,pairs
+as planned,release 7,-6.458,1.668,1901,7540
+as planned,release 18,-4.15,1.388,1889,7482
+cut at 50 km/s,release 7,-4.745,1.669,1254,5788
+cut at 50 km/s,release 18,-2.773,1.399,1349,6124
+cut at 100 km/s,release 7,-6.074,1.566,1772,7232
+cut at 100 km/s,release 18,-3.745,1.338,1785,7270
+cut at 200 km/s,release 7,-6.442,1.594,1897,7529
+cut at 200 km/s,release 18,-4.297,1.321,1886,7476
+cut at 1000 km/s,release 7,-7.905,1.947,1907,7573
+cut at 1000 km/s,release 18,-5.526,1.702,1895,7515
+cut at 3000 km/s,release 7,-7.883,2.046,1909,7575
+cut at 3000 km/s,release 18,-5.66,1.744,1896,7516
+pairs clipped at 4 times the scatter,release 7,-6.559,1.568,1864,7464
+median over pairs,release 7,-6.479,1.709,1901,7540
+"every cluster equal, one weight each",release 7,-4.28,1.409,1901,7540
+"centres alone, DESI minus Sloan",release 7,-0.946,1.045,1901,1901
+"others alone, DESI minus Sloan",release 7,-5.136,0.452,6831,6831
+pairs clipped at 4 times the scatter,release 18,-4.09,1.32,1845,7362
+median over pairs,release 18,-3.852,1.729,1889,7482
+"every cluster equal, one weight each",release 18,-3.281,1.296,1889,7482
+"centres alone, DESI minus Sloan",release 18,5.222,0.962,1889,1889
+"others alone, DESI minus Sloan",release 18,3.334,0.39,6774,6774
+at least four others,release 7,-8.241,2.44,394,5251
+at least four others,release 18,-5.237,1.939,392,5213
+0-1.1 Mpc from the centre,release 7,-5.238,2.14,537,1015
+0-1.1 Mpc from the centre,release 18,-4.834,1.899,527,1000
+1.1-2.1 Mpc from the centre,release 7,-5.364,2.485,565,1146
+1.1-2.1 Mpc from the centre,release 18,-4.132,2.101,559,1133
+2.1-4.4 Mpc from the centre,release 7,-6.069,1.917,1107,2954
+2.1-4.4 Mpc from the centre,release 18,-3.613,1.65,1102,2936
+4.4-6 Mpc from the centre,release 7,-7.958,1.865,1017,2425
+4.4-6 Mpc from the centre,release 18,-4.529,1.524,1011,2413
+centre redshift 0.05-0.13,release 7,-8.731,3.794,89,2913
+centre redshift 0.05-0.13,release 18,-4.338,3.017,88,2888
+centre redshift 0.13-0.17,release 7,-4.687,3.007,128,1222
+centre redshift 0.13-0.17,release 18,-2.887,2.653,128,1220
+centre redshift 0.17-0.22,release 7,-11.299,2.561,233,974
+centre redshift 0.17-0.22,release 18,-8.638,2.514,232,965
+centre redshift 0.22-0.6,release 7,-2.684,1.737,1451,2431
+centre redshift 0.22-0.6,release 18,-2.767,1.719,1441,2409
+centre D4000 over 1.9,release 7,-9.002,2.044,1145,5000
+centre D4000 over 1.9,release 18,-5.643,1.824,1144,4987
+centre D4000 under 1.9,release 7,-0.987,2.48,728,2473
+centre D4000 under 1.9,release 18,-0.875,1.811,725,2461
+other D4000 over 1.9,release 7,-1.848,1.591,1258,2514
+other D4000 over 1.9,release 18,-1.661,1.443,1252,2502
+other D4000 1.6-1.9,release 7,-2.665,1.837,1159,3068
+other D4000 1.6-1.9,release 18,-2.479,1.605,1155,3055
+other D4000 1.4-1.6,release 7,-23.463,2.688,357,895
+other D4000 1.4-1.6,release 18,-10.484,2.086,355,887
+other D4000 under 1.4,release 7,-15.151,2.593,300,1011
+other D4000 under 1.4,release 18,-10.249,2.235,297,1007
+both over 1.9,release 7,-2.554,1.992,781,1675
+both over 1.9,release 18,-1.976,1.753,779,1672
+other younger than centre by over 0.2,release 7,-14.125,2.346,736,2904
+other younger than centre by over 0.2,release 18,-8.218,1.91,734,2900
+"release 7 redshift confidence over 0.95, both galaxies",release 7,-6.039,1.616,1777,6864
+"release 7 redshift confidence over 0.95, both galaxies",release 18,-3.513,1.371,1772,6827
+"DESI spectra from one tile only, both galaxies",release 7,-6.376,1.673,1853,7339
+"DESI spectra from one tile only, both galaxies",release 18,-4.053,1.525,1841,7283
+matching within 1.0 arcsec,release 7,-6.431,1.707,1897,7525
+matching within 1.0 arcsec,release 18,-4.122,1.351,1885,7467
+pairs chosen with DESI redshifts,release 7,-6.46,1.638,1905,7548
+pairs chosen with DESI redshifts,release 18,-4.124,1.399,1891,7488
+leaving out only the small pixels P05 covered,release 7,-6.526,1.405,2414,9822
+leaving out only the small pixels P05 covered,release 18,-3.47,1.137,2397,9753
+adding DESI dark-time redshifts,release 7,-6.631,1.453,2465,9302
+adding DESI dark-time redshifts,release 18,-4.018,1.272,2449,9231
+both of those: the biggest sample,release 7,-6.233,1.254,3149,12115
+both of those: the biggest sample,release 18,-3.143,1.102,3125,12021

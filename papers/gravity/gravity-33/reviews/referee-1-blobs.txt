@@ -1,0 +1,12 @@
+(a) mean links between balls of radius s, centres (0,0) and (t,t): times t/s^7 should be constant
+  s=1.5 t=3.4  links=66  links*t/s^7=13
+  s=1.5 t=7.6  links=30.9  links*t/s^7=13.7
+  s=1.5 t=17.1  links=13.9  links*t/s^7=13.9
+  s=2 t=8.0  links=220  links*t/s^7=13.8
+  s=2 t=32.0  links=55.6  links*t/s^7=13.9
+  s=2 t=128.0  links=13.8  links*t/s^7=13.8
+  s=3 t=27.0  links=1.12e+03  links*t/s^7=13.9
+  s=3 t=243.0  links=125  links*t/s^7=13.9
+  s=3 t=2187.0  links=13.8  links*t/s^7=13.8
+(b) links per point / T^2, large T: slab 5.130199320647455  diamond 0.6409977356096959
+    prediction scales as root mean square: slab 0.015 T, diamond about 0.005291550297921978 T  (Table 3: 0.045/11.12, 0.069/15.72, 0.103/22.24 = 0.0040467625899280575 0.004408396946564886 0.004649280575539569 )

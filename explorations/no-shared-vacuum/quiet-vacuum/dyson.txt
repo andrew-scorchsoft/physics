@@ -1,0 +1,11 @@
+slab: noise floor/vacuum = 2.8951*[kappa T H0^(1/2)... see below]
+slab: noise floor/vacuum = 0.2304 kappa T/sig^4 = 0.01497 T/sig^4   (proved limits .124 and .3605 kappa T/sig^4)
+diamond T=7.86: links/point (centred) 4.3, kappa*rms 0.134, noise floor/vacuum*sig^4 = 0.0116  limits 0.0059 0.0214
+diamond T=9.35: links/point (centred) 7.4, kappa*rms 0.177, noise floor/vacuum*sig^4 = 0.0159  limits 0.0081 0.0282
+diamond T=11.12: links/point (centred) 12.4, kappa*rms 0.229, noise floor/vacuum*sig^4 = 0.0210  limits 0.0107 0.0364
+diamond T=13.22: links/point (centred) 20.0, kappa*rms 0.290, noise floor/vacuum*sig^4 = 0.0271  limits 0.0139 0.0462
+diamond T=15.72: links/point (centred) 31.3, kappa*rms 0.363, noise floor/vacuum*sig^4 = 0.0344  limits 0.0177 0.0578
+diamond T=18.7: links/point (centred) 48.0, kappa*rms 0.450, noise floor/vacuum*sig^4 = 0.0431  limits 0.0222 0.0716
+diamond T=22.24: links/point (centred) 72.3, kappa*rms 0.553, noise floor/vacuum*sig^4 = 0.0533  limits 0.0276 0.0880
+diamond T=26.4: links/point (centred) 107.0, kappa*rms 0.672, noise floor/vacuum*sig^4 = 0.0652  limits 0.0338 0.1070
+diamond T=31.4: links/point (centred) 157.3, kappa*rms 0.815, noise floor/vacuum*sig^4 = 0.0794  limits 0.0412 0.1297

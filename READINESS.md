@@ -17,7 +17,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | --- | --- |
 | 🟢 A person has checked it | 0 |
 | 🔵 AI checks done | 2 |
-| 🟠 AI checks incomplete | 38 |
+| 🟠 AI checks incomplete | 39 |
 | ⚫ Not for sharing | 6 |
 
 ## The papers
@@ -51,7 +51,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G22](PAPERS.md#g22)** Charged horizons with identical response | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | ⚪ Not recorded | No | No |
 | **[F01](PAPERS.md#f01)** The price of a conspiracy | 🟠 AI checks incomplete | 🟠 Light | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[F02](PAPERS.md#f02)** Independent settings cost at least half | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
-| **[G21](PAPERS.md#g21)** When a wave survives on a random spacetime | 🟠 AI checks incomplete | ✅ Full | 🟠 21 of 27 | ⚪ Not recorded | No | No |
+| **[G21](PAPERS.md#g21)** When a wave survives on a random spacetime | 🟠 AI checks incomplete | ✅ Full | 🟠 31 of 39 | ✅ Final text | No | No |
 | **[G23](PAPERS.md#g23)** A quiet vacuum or a relativistic average | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[G24](PAPERS.md#g24)** What can radial clocks, light and waves say about expansion? | 🟠 AI checks incomplete | 🟠 Light | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[G26](PAPERS.md#g26)** When can a growing black hole copy a cosmological event horizon? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 1 | ⚪ Not recorded | No | No |
@@ -61,6 +61,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F03](PAPERS.md#f03)** How much information must Bell settings share? | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | ⚪ Not recorded | No | No |
 | **[F04](PAPERS.md#f04)** When a larger Bell experiment tells us less | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[G31](PAPERS.md#g31)** Measuring the second null expansion from causal order | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
+| **[G33](PAPERS.md#g33)** An endless flat random web has no quiet state | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[F05](PAPERS.md#f05)** How precisely must one count to see a Bell violation? | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[F06](PAPERS.md#f06)** How much of a Bell experiment must be measured together? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
 | **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 10 | 🟠 Changed since | No | No |
@@ -100,7 +101,7 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **G22:** a fresh agent to read the finished paper.
 - **F01:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **F02:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
-- **G21:** a separate check of R192, R201, R205, R225, R226, R244; a fresh agent to read the finished paper.
+- **G21:** a separate check of R192, R201, R205, R225, R226, R244, R255, R280.
 - **G23:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **G24:** a full search for earlier work on every find (some were light); its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **G26:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
@@ -110,6 +111,7 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **F03:** a fresh agent to read the finished paper.
 - **F04:** a fresh agent to read the finished paper.
 - **G31:** a fresh agent to read the finished paper.
+- **G33:** its results logged in `results.toml`, with how each was checked; a fresh read of the changes made since the last read.
 - **F05:** a fresh agent to read the finished paper.
 - **F06:** a fresh read of the changes made since the last read.
 - **G32:** a separate check of R271, R273, R275, R293; a fresh read of the changes made since the last read.

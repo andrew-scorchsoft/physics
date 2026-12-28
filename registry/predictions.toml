@@ -9,7 +9,7 @@
 # where = ""       # the data or experiment, and how sensitive it has to be compared with today
 # fails_if = ""    # what would prove it wrong
 # rivals = ""      # which other theories expect the same thing
-# status = ""      # ready, waiting, passed, failed or late
+# status = ""      # ready, waiting, passed, failed, unclear (tested, but too uncertain to count) or late
 # date = ""        # the day it was written down
 # by = ""          # which agent, by role
 # When tested, add outcome, tested_on and tested_by. The tester can't be the predictor.
@@ -217,3 +217,48 @@ rivals = "Anyone who takes the decay at weak noise as a real threshold expects i
 status = "ready"
 date = "2026-12-27"
 by = "Session's main agent, from the Kaneko test"
+
+[[prediction]]
+id = "P16"
+title = "DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters"
+expect = "Take GMBCG cluster centres and other galaxies within 6 Mpc and 1,500 km/s of them (positions and speeds from release 7), where both have a DESI main-survey redshift. For (other minus centre) in DESI less the same in Sloan, over 1+z, averaged over pairs, we expect -6 km/s for Sloan release 7 and -3.3 km/s for release 18. The sky patches used for P05 are left out."
+because = "A03, and explorations/old-redshifts/REPORT.md. Old Sloan redshifts read low for galaxies with old stars, and cluster centres have more of those than the other galaxies do. The sizes come from the galaxies' ages alone. If it holds, the 2011 measurement of -7.7 +/- 3.0 km/s (1109.6571) would become about -14."
+from = ["A03", "P05"]
+where = "DESI Data Release 1, zpix-main-bright.fits, matched to Sloan releases 7 and 18. The main claim is the release 7 one. Pass: between -3 and -9 km/s, and at least 3 of its own errors below zero. For release 18, pass is between -1.8 and -5.0. No result if there are fewer than 300 centres, or an error above 1.5 for release 7 or 1.0 for release 18."
+fails_if = "Release 7 comes out above -3 or below -9 km/s with an error under 1.5. Above -3, the 2011 claim is dropped."
+rivals = "Any fault that follows star age gives the same answer, including one in DESI. It tests the redshifts, not gravity. P05 already saw the fault in other DESI data, so this mainly tests its size inside clusters."
+status = "unclear"
+outcome = "No result under our own rule, though close to what we expected. Release 7 gave -6.5 +/- 1.65 km/s from 1,901 centres, and the rule needed an error of 1.5 or less. Release 18 gave -4.2 +/- 1.4, and its limit was 1.0. We'd guessed the errors at about half their real size, so those limits were never likely to be met. The tester's plan took the larger of two error estimates. The smaller one, 1.498, would have passed. The 2011 number can't be corrected from this: which way it moves depends on which list of Sloan redshifts that paper used, and it doesn't say. No referee has checked the test."
+date = "2026-12-27"
+by = "Session's main agent, from two other agents' forecasts. Already seen: P05's result, release 7 against MaNGA and early DESI data by star age, and the published cluster values. Nobody has looked at DESI redshifts of these cluster galaxies."
+tested_on = "2026-12-27"
+tested_by = "a separate testing agent"
+
+[[prediction]]
+id = "P17"
+title = "The first claimed gravity signal in galaxy clustering isn't a redshift fault"
+expect = "For BOSS CMASS galaxies that DESI has also measured, (BOSS minus DESI) over 1+z, bright half minus faint half, is -1 +/- 1.5 km/s. The halves are split at the median i-band brightness in redshift steps of 0.01, as in 1709.07855. Differences above 0.001(1+z) are dropped."
+because = "A03 shows that a redshift fault can follow galaxy type. A rough model says 3.3 km/s between the halves would fake the whole 2017 signal (0.44 +/- 0.16). Both halves are mostly old galaxies, so we expect the difference to be small and, if anything, to hide signal."
+from = ["A03"]
+where = "The BOSS DR12 CMASS catalogue and DESI Data Release 1, zpix-main-dark.fits. No result if the error is above 0.5 km/s. The other four brightness bands are reported too, but only i decides."
+fails_if = "The difference is above +2 or below -4 km/s, with an error under 0.5. Above +2, more than half of the 2017 signal could be a fault. Between -1.2 and +1.2, that paper is cleared of this fault."
+rivals = "If BOSS and DESI disagree, this can't say which is wrong. The December 2026 DESI paper (2612.09545) makes the same kind of check for its own signal, against the GAMA survey."
+status = "passed"
+outcome = "Passed. The i-band difference is +0.04 +/- 0.26 km/s from 172,781 galaxies, so the 2017 paper is cleared of this fault under our rule. Two cautions, both found after the test. The g band, at +1.7, is above the 1.2 limit for clearing. And the i-band difference drifts from about -1.9 to +1.5 with distance, so part of the zero is cancellation. The prediction was pushed before the test, but the tester's own plan wasn't. No referee has checked the test."
+date = "2026-12-27"
+by = "Session's main agent, from another agent's forecast. Already seen: the 2017 paper's values, and DESI's overall mean difference from BOSS, which isn't split by brightness."
+tested_on = "2026-12-27"
+tested_by = "a separate testing agent"
+
+[[prediction]]
+id = "P18"
+title = "If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion"
+expect = "Distance from gravitational waves divided by distance from light: 1.0009 at redshift 0.1, 1.008 at 0.3, 1.023 at 0.5, 1.081 at 1, 1.159 at 1.5 and 1.249 at 2. There's no free number. It assumes matter 0.315 and H0 67.4."
+because = "R312. It holds in every quantum state, as it's about signals. Extra assumptions: gravitational waves use the link rule with its flat-space strength, as arXiv 2612.35925 does on flat webs; the web is spread evenly; the waves are much shorter than the Hubble distance and are born as in general relativity; light travels normally."
+from = ["R312"]
+where = "Mergers whose redshift is known. Today's limit is far too loose: the ratio's high-redshift value is 1.2 +/- 0.7 (arXiv 2112.05728). One Einstein Telescope with a gamma-ray partner is forecast to reach about 1% on that value (arXiv 1907.01487), for a curve of a different shape, so the forecast needs redoing."
+fails_if = "The measured ratio stays within 1% of 1 at redshift 0.5, or within 3% of 1 at redshift 1. That rules out the plain link rule for gravitational waves, but not one corrected for expansion."
+rivals = "General relativity expects exactly 1, and that's what we expect to be seen, since light following the same rule already fails. Several modified gravity theories expect another ratio, but theirs usually levels off at high redshift and this one keeps growing."
+status = "waiting"
+date = "2026-12-28"
+by = "real-universe agent"
