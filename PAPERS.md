@@ -472,17 +472,18 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
 
-For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three.
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three. For the matched pair in Figure 7 the ordinary variance separates them at third order through their total pair distance. Reversal limits what independent readings can reveal about weak profiles.
 
 **Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
 
 - **Builds on:** [G13](PAPERS.md#g13)
-- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281), [R316](RESULTS.md#r316), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
-- **What it leaves open:** Where does the first cube crossing occur? Can the third covariance correction separate the matched histories? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
-- **Questions it raised:** [D133](DIRECTIONS.md#d133), [D134](DIRECTIONS.md#d134)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281), [R316](RESULTS.md#r316), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318), [R373](RESULTS.md#r373), [R374](RESULTS.md#r374), [R375](RESULTS.md#r375), [R376](RESULTS.md#r376)
+- **What it leaves open:** Where does the first cube crossing occur? Can a turn distinguish histories that also match total pair distance? Can joint readings escape the independent reversal cost? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
+- **Questions it raised:** [D134](DIRECTIONS.md#d134), [D162](DIRECTIONS.md#d162), [D163](DIRECTIONS.md#d163)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
   - OpenAI Codex: Worked on the joint covariance and duration proofs, the finite design and the version 11 manuscript. Separate agents checked the proofs, example and final text.
-- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class. A fresh reader checked the manuscript against the new proofs. The paper has no independent human review.
+  - OpenAI Codex: Derived and reviewed the pair-distance coefficient, finite likelihood estimates and sampling comparison. Wrote and tested the simulation and version 12, including a separate final reading.
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class. A fresh reader checked the manuscript against the new proofs. Version 12 adds separate checks of the full third correction, the signed likelihood expansion and the information bounds. Two simulated batches used separate seeds and solver traces. A fresh reader checked the assembled changes and the capped Jensen argument. The paper has no independent human review.
 
 <a id="g23"></a>
 ## G23 · A quiet vacuum or a relativistic average
@@ -654,9 +655,12 @@ If spacetime is a random web of points that obeys relativity, can empty space on
 
 **Verdict:** Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe.
 
+- **Results:** [R308](RESULTS.md#r308), [R309](RESULTS.md#r309), [R310](RESULTS.md#r310), [R311](RESULTS.md#r311), [R314](RESULTS.md#r314), [R315](RESULTS.md#r315)
 - **What it leaves open:** Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?
-- **AI used:** Claude, with parallel agents for proofs, searches, simulations and checks
-- **Checks so far:** A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it.
+- **AI used:** Claude and OpenAI Codex
+  - Claude: initial arguments, searches, simulations, manuscript and earlier reviews
+  - OpenAI Codex: reviewed version 2, revised the compactness lemma and scope, rebuilt version 3 and separately checked the changes
+- **Checks so far:** Full manuscript review followed by separate inspection of version 3 repairs, including the corrected subsequence and weighted variance infimum. See D155. No rerun of large web simulations. Two 1988 notes were inaccessible. No specialist review.
 
 <a id="f05"></a>
 ## F05 · How precisely must one count to see a Bell violation?
@@ -671,6 +675,7 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 - **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
 - **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
 - **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
+  - OpenAI Codex: original proofs and checks, then a final read and replay of the finite examples and circuit effects
 - **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
 
 <a id="f06"></a>
@@ -685,8 +690,10 @@ One lab sees a single noisy count from many perfect Bell pairs. If the other lab
 - **Builds on:** [F05](PAPERS.md#f05)
 - **Results:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
 - **What it leaves open:** Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?
-- **AI used:** Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees
-- **Checks so far:** Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant.
+- **AI used:** Claude Code and OpenAI Codex
+  - Claude: original searches, derivations, manuscript and reviews
+  - OpenAI Codex: final read and revision 2 corrections with a separate check of changed steps
+- **Checks so far:** Theorem 1 had two independent checks. A fresh read found errors in secondary statements. Revision 2 corrects the block and noise hypotheses, filter conditioning, phase units and parity remarks. Changed steps checked separately. Earlier reservations about the two-halves model and large circuit proof remain. No specialist review.
 
 <a id="g32"></a>
 ## G32 · How much charge keeps a driven universe smooth?
@@ -695,13 +702,14 @@ One lab sees a single noisy count from many perfect Bell pairs. If the other lab
 
 A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field.
 
-**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
+**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. No growing disturbance was found before the solutions run out, though they aren't shown to be stable. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
 
-- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294)
-- **What it leaves open:** Are these static solutions stable, and what do they turn into when they run out? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
+- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294), [R365](RESULTS.md#r365)
+- **What it leaves open:** What do these static solutions turn into when they run out, and can anything grow slowly before that? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
-- **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
+  - Claude: Wrote and ran the programs, did the searches, the stability test, the trap rule and the text. Separate Claude agents did the repeats, the refereeing and the final read.
+- **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. The stability test was refereed with separate code at one strength and past two turns. Some numbers rest on one program, and the paper says which.
 
 <a id="g34"></a>
 ## G34 · When self-gravity reduces absorption
@@ -717,3 +725,64 @@ If the incoming wave also gravitates, does a black hole always absorb a larger f
 - **What it leaves open:** Can we certify the universal coefficient and quantify the effect at moderate duration? What is the next term at cancellation?
 - **AI used:** OpenAI Codex with parallel AI calculations and adversarial checks
 - **Checks so far:** Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review.
+
+<a id="g35"></a>
+## G35 · The energy cost of a field receiver
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-35/energy-cost-of-a-field-receiver.pdf) · [Source and files](papers/gravity/gravity-35)
+
+How fast must a pair of particles move to carry a qubit through a weak interaction that keeps the energy of empty space bounded while the receiver is on?
+
+**Verdict:** Within a sharply regulated quadratic scalar field model in three spatial dimensions, the threshold momentum grows as the square root of the logarithm of the cutoff. Below it even a joint readout loses its advantage. At a sufficiently large multiple, specially chosen moving packets transfer coherently with vanishing error. They carry growing incident energy. No gravitational measurement follows.
+
+- **Results:** [R332](RESULTS.md#r332), [R333](RESULTS.md#r333), [R341](RESULTS.md#r341), [R342](RESULTS.md#r342), [R350](RESULTS.md#r350), [R351](RESULTS.md#r351), [R352](RESULTS.md#r352)
+- **What it leaves open:** Does the threshold survive smooth regulation? Can a single fixed rest packet and apparatus reach vanishing error along a boost sequence? What is the cost when the control and its transport are included?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Developed the fixed and moving band estimates, examples and boost argument, ran counterexample tests, searched the literature and wrote the manuscript. Separate agents derived and reviewed the arguments and read the revised PDF.
+- **Checks so far:** Independent covariance and shell arguments, two constructions at the moving threshold, separate checks of the quantum readout and true boosts, and manuscript review repeated on the revised PDF. No external specialist or formal verification.
+
+<a id="g36"></a>
+## G36 · The flag-space solutions behind M-theory dark bubbles are unstable
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-36/flag-space-solutions-are-unstable.pdf) · [Source and files](papers/gravity/gravity-36)
+
+Some models put our universe on the wall of a bubble in a larger space with no supersymmetry. Is the space behind one family of them stable enough to use?
+
+**Verdict:** No. Every solution in the family has a vibration that grows, with m²L² below -4.45, where the limit is -4. The proof uses computer algebra. The bubble calculations in the original papers aren't affected, and we haven't included the bubble's wall.
+
+- **Results:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367)
+- **What it leaves open:** Why does the same vibration always fail? Does it still grow, and outrun the bubble, with the wall in place? Can the one torus solution with a spin structure decay? Is there an M-theory dark bubble whose parent space has no growing vibration?
+- **AI used:** Claude, with parallel agents for the calculation, a blind check, the proof, searches and reviews
+  - Claude: Found the instability, wrote the proof, the code and the text, and ran the searches. Separate Claude agents did the blind calculation and the reviews.
+- **Checks so far:** A blind agent got the same masses. A second referee redid the key determinant exactly. A fresh AI referee read version 1, reran the proof and found no mathematical error. A second reader checked the changes in version 2. Nobody has checked the wording added in version 3. No specialist has reviewed it.
+
+<a id="g37"></a>
+## G37 · Is the vacuum the most entangled state of a ball once gravitons count?
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-37/most-entangled-ball-with-gravitons.pdf) · [Source and files](papers/gravity/gravity-37)
+
+Einstein's equations follow if entanglement in a small ball of empty space is level. Is empty space really the most entangled state, once gravity's own waves count?
+
+**Verdict:** It depends on what you hold fixed. In four dimensions, yes if it's the ball's volume in space and time together, at leading order and for states that differ smoothly from empty space. No if it's the volume of space. Iizumi found the core of that second part first. It fails for matter with a trace, and in more dimensions for at least one kind of wave.
+
+- **Results:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370), [R371](RESULTS.md#r371), [R372](RESULTS.md#r372)
+- **What it leaves open:** Can you count a ball's quantum states with its spacetime volume fixed? What is the ball's edge as a quantum object? Is there something natural to hold fixed in more than four dimensions, or one rule for all matter and gravitons?
+- **AI used:** Claude, with parallel agents for the calculations, blind checks, proofs, searches and reviews
+  - Claude: Did the calculations and proofs, wrote the code and the text, and ran the searches. Separate Claude agents did the blind calculations and the reviews.
+- **Checks so far:** A referee redid every step of the main proof, and another redid the proof of the maximum. Two blind agents calculated the main result from scratch, one in curved space. A further reader checked version 3's changes. Nobody has checked version 4's wording fixes. No specialist has reviewed it.
+
+<a id="g38"></a>
+## G38 · The cost of transferring a boosted pair
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-38/cost-of-transferring-a-boosted-pair.pdf) · [Source and files](papers/gravity/gravity-38)
+
+Can a receiver recover a qubit more accurately simply by sending the same two particles faster, while keeping the vacuum energy bounded throughout the run?
+
+**Verdict:** Every fixed boost prefactor leaves a positive error for a fixed pair in the quadratic field model. The prefactor must grow at least logarithmically in inverse target error. One fixed packet and four fields attain that order, taking the cutoff limit separately at each prefactor. Rays missing the laboratory impose a separate floor.
+
+- **Builds on:** [G35](PAPERS.md#g35)
+- **Results:** [R360](RESULTS.md#r360), [R361](RESULTS.md#r361), [R362](RESULTS.md#r362), [R363](RESULTS.md#r363), [R364](RESULTS.md#r364)
+- **What it leaves open:** What is the sharp cost for packets with weight near zero longitudinal fraction? How slowly can the smoothing profile decay? Can pulse count and cutoff grow together at a controlled rate?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Derived and tested the field estimates, wrote the paper and produced the figure. Separate agents searched the literature, tested alternative arguments, reviewed the proofs and read the complete PDF.
+- **Checks so far:** Independent shell fits, moving-frame limit, two missed-ray arguments, pulse matrices and switching checks. Separate readers checked the row estimates, lower bound, construction and final 16-page PDF. No external specialist or formal verification.

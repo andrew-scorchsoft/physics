@@ -2433,6 +2433,7 @@ weak = "Many runs are close cousins. The depth was still creeping down as the en
 
 [[result]]
 id = "R308"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum"
 status = "proved"
 checked = "blind"
@@ -2442,24 +2443,27 @@ weak = "Free fields at single points in flat, unchanging spacetime. It doesn't c
 
 [[result]]
 id = "R309"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/growth"
 status = "proved"
 checked = "blind"
-claim = "For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration."
+claim = "For the four-dimensional massless link rule on a flat slab, the infimum of the average point second moment has linear order in the duration. The lower bound applies to every state."
 why = "Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up."
 weak = "Flat spacetime. Two agents proved the growth separately by the same method. A referee rederived the constants, 0.0226 and 0.0736 at density 1. The growth in link numbers was stated in 1988."
 
 [[result]]
 id = "R310"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/de-sitter"
 status = "proved"
 checked = "read"
-claim = "No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state."
+claim = "For the four-dimensional link rule on whole de Sitter space, a measurable state fixed by the web alone and covariant under the connected isometry group has infinite point values almost surely. The expanding patch admits a finite state covariant under its flat-slice symmetries."
 why = "A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one."
 weak = "The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code."
 
 [[result]]
 id = "R311"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/referee-6"
 status = "proved"
 checked = "read"
@@ -2487,21 +2491,23 @@ weak = "It holds for each average on its own, not evenly for all sizes. So the e
 
 [[result]]
 id = "R314"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/quiet-vacuum"
 status = "proved"
 checked = "read"
-claim = "With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state."
+claim = "With the four-dimensional link rule in flat space, the infimum of the position-averaged variance of each fixed compact continuous unit-integral profile grows linearly in order with slab duration. Every state obeys the lower bound."
 why = "Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise."
 weak = "Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide."
 
 [[result]]
 id = "R315"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/quiet-vacuum"
 status = "proved"
 checked = "read"
-claim = "On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser."
+claim = "For the four-dimensional link rule on the expanding de Sitter patch, finite states with flat-slice symmetries converge in mean on each fixed smooth compact test pair to the supplied Bunch–Davies vacuum of the conformally coupled massless field at high density."
 why = "Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't."
-weak = "The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair."
+weak = "The target vacuum is supplied. Version 3 clarifies symmetry and regularity restrictions. A separate AI reader checked the changed steps, including the remote past estimate. No specialist review."
 
 [[result]]
 id = "R336"
@@ -2855,6 +2861,7 @@ weak = "Assumes a bounded weakly continuous symplectic evolution with the specif
 
 [[result]]
 id = "R332"
+paper = "G35"
 exploration = "explorations/joining-up/d117/CONTACT.md"
 status = "proved"
 checked = "read"
@@ -2864,6 +2871,7 @@ weak = "Sharp momentum compression, fixed coefficients, positive masses and a fi
 
 [[result]]
 id = "R333"
+paper = "G35"
 exploration = "explorations/joining-up/d117/RAPID.md"
 status = "conditional"
 checked = "read"
@@ -2888,6 +2896,44 @@ checked = "read"
 claim = "In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity."
 why = "Sequential rotations within dyadic energy shells keep the weighted excitations bounded. Smaller shear strengths control intermediate energy at high frequency. Finite registers approximate each finite prefix."
 weak = "As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin."
+
+[[result]]
+id = "R339"
+exploration = "explorations/joining-up/d140/ARRAY.md"
+status = "proved"
+checked = "read"
+claim = "For arbitrary local matter contractions of radius r averaged against a fixed bounded compact spatial weight in three dimensions, the change from vacuum at mean energy E is O(r√E) as r tends to zero. The power is sharp, even with free scalar matter."
+why = "A positive-generator comparison applied to the entire array bounds nearby contributions by locality and distant ones by a Coulomb integral. Two calculations recover the power. A separate review checked the weighted estimate and spectator extension."
+weak = "Translation covariant local net in its irreducible vacuum representation with the spectrum condition, normal states. Matching example for the averaged observable alone."
+
+[[result]]
+id = "R340"
+exploration = "explorations/joining-up/d140/GATE.md"
+status = "conditional"
+checked = "read"
+claim = "With a bounded matter source resolved at radius r in a fixed pulse, the sum of the two label runs’ time-integrated matter energies must grow at least as r⁻² to approximate two coherent outputs within fixed half trace error less than half their half trace distance."
+why = "Test a common signal input against a finite sum of Weyl observables. The scalar drive cancels between inputs and R339 bounds the remainder even during entanglement. An independent calculation gives a single-test version. The full accuracy argument received separate review."
+weak = "R339 assumptions, fixed bounded envelope, linear signal coupling and the stated weak Weyl evolution. No construction of a returning control, exclusion of unbounded currents, or identification of carried energy with radiation."
+
+[[result]]
+id = "R341"
+paper = "G35"
+exploration = "explorations/joining-up/d141/BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order."
+why = "Recover the generator from its symmetric part on overlapping high shells and integrate the covariance derivative before evolving the test. A separate argument excludes repeated excursions into higher modes. Review caught and corrected a missing angular constant, then rechecked both bounds."
+weak = "Finitely many massive scalar species in three spatial dimensions, common compact support and duration, bounded raw quadratic coefficients, sharply compressed dynamics and bounded original free energy throughout the vacuum run. Fixed finite source code, independent vacuum probe and no source access for decoding."
+
+[[result]]
+id = "R342"
+paper = "G35"
+exploration = "explorations/joining-up/d141/PAIR-BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs."
+why = "Double commutators cost two row errors even for infinite Schmidt rank. A second expansion checks the entire channel against its constant approximation. A centred binary measurement gives a Pauli channel with matching advantage. Both arguments received a separate review."
+weak = "Vacuum probes and deterministic readout with all probe species available. Measurement and preparation suffice for the example. No entanglement transmission, optimal leading constant or rate for arbitrary codes is inferred."
 
 [[result]]
 id = "R255"
@@ -3006,6 +3052,264 @@ checked = "read"
 claim = "With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice."
 why = "Two linear combinations of bounded paired cosines cancel the same noise factor in their population ratio. Finite outer grids and labelled Poisson integrals certify strict margins. Separate checks verified closure, sampling, rounding and individual derivative bounds."
 weak = "R317 ensures termination. Independent pairs and common independent additive noise up to offsets, with a known variance ceiling. No tractable onset computed. Fixed digitisation and unknown changes in the noise law are outside the proof."
+
+[[result]]
+id = "R350"
+paper = "G35"
+exploration = "explorations/joining-up/d144/BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "With the bounded vacuum energy of R341 and both incoming momenta below b≥1 in mass units, the improvement over 3/4 half diamond error is at most order min(1,b²/log Λ), uniformly over all vacuum–pair codes in that band. The order is attainable with an equal-mass probe and choice of packet."
+why = "Shell inversion bounds the full rows in operator norm and the antilinear part in Hilbert–Schmidt norm. These different estimates close the commutators even at unbounded Schmidt rank. Two pulse calculations give the matching order. The proof and the manuscript received independent checks."
+weak = "Sharp momentum compression, fixed spacetime support and bounded coefficients of the quadratic density. Independent vacuum probe. Deterministic probe-only decoding."
+
+[[result]]
+id = "R351"
+paper = "G35"
+exploration = "explorations/joining-up/d144/EXAMPLE.md"
+status = "conditional"
+checked = "read"
+claim = "At a sufficiently large constant times √log Λ, an incoming pair chosen at each cutoff transfers its qubit coherently with half diamond error tending to zero, under any fixed positive ceiling on the vacuum run."
+why = "A local coupling of the two energy densities through cross terms gives a carrier-dependent rotation. A divided commutator equation controls all intermediate creation blocks and the phase integral of a coherent packet recovers the pair with a reference. Both arguments were checked."
+weak = "Equal masses and a moving packet of diverging incident energy. The phase convention is known to the decoder. The cutoff is nonlocal at finite Λ and the final decoder is unrestricted."
+
+[[result]]
+id = "R352"
+paper = "G35"
+exploration = "explorations/joining-up/d144/BOOST.md"
+status = "conditional"
+checked = "read"
+claim = "For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually."
+why = "Truncation before boosting gives necessity. Invariant longitudinal momentum and the transverse envelope give a uniform propagation estimate. An independent calculation checked the phase and norm errors."
+weak = "The rest packet, apparatus and constant C may depend on the tolerance. This does not prove vanishing error for one fixed design or performance over a simultaneous orbit of inputs."
+
+[[result]]
+id = "R353"
+exploration = "explorations/joining-up/d148/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine."
+why = "The mixed pair equation retains a source proportional to the expected derivative. A Gaussian gradient estimate controls the forces on arbitrary states, and disjoint high momenta cost a logarithm. A separate sine calculation and adversarial review checked the mechanism."
+weak = "Two massive free reference fields with the stated reciprocal evolution and normal states. The matter average has radius r and the signal smearing is no wider. Existence of dynamics is assumed through weak equations."
+
+[[result]]
+id = "R354"
+exploration = "explorations/joining-up/d148/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ²."
+why = "After removing the common scalar and linear parts of the current, a weighted Gaussian integration by parts bounds the remaining signal. A separate referee checked the derivative estimates and the weak equations."
+weak = "One scalar average per point with fixed envelope. Does not price general control networks, prove attainability or imply energy dissipation."
+
+[[result]]
+id = "R355"
+exploration = "explorations/joining-up/d148/COMPARISON.md"
+status = "conditional"
+checked = "read"
+claim = "At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run."
+why = "The moving field commutator has spatial norm of order at most the inverse square root of the carrier momentum. Keeping this factor in the nonlinear estimate and propagating the input energy through the quadratic pulse gives the comparison."
+weak = "Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts."
+
+[[result]]
+id = "R356"
+exploration = "explorations/horizon-information/records/INDEPENDENT.md"
+status = "false"
+claim = "In a finite laboratory, translated one-sided linear ramps of a single fixed affine length determine a smooth conserved tensor up to a constant times the metric."
+why = "A spatially uniform pressure with a complex exponential time profile in the window kernel is invisible even with every direction. Cutting it off beyond all sampled segments preserves conservation. Taking twice the length at time zero yields exactly half the starting pressure."
+weak = "Global translated data with a growth condition change this answer. A box alone also fails."
+
+[[result]]
+id = "R357"
+exploration = "explorations/horizon-information/records/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "On the specified curved patch, corrected null ramp records at lengths L and 2L bounded by ε control the averaged conserved defect up to one common metric term with sharp worst-case order ε[1+log(R/r)+L/r]. Opposite weights on one segment also suffice."
+why = "Combine shifted ramps to recover a box average. Transfer derivatives onto the test function. Integrating in scale before estimating separates the trace drift and the resolution penalty. Flat examples force both terms."
+weak = "Uniformly controlled affine tangents, connection, inverse and required derivatives. Continuous coverage or an external interpolation budget. A separate calculation recovered the flat result. No inference of the cosmological constant or a microscopic law."
+
+[[result]]
+id = "R358"
+exploration = "explorations/horizon-information/records/SAMPLES.md"
+status = "proved"
+checked = "read"
+claim = "For a stationary unit-Lipschitz density in [0,1] the optimal deterministic worst-case error in the unit cube mean from N unit ramp readings with bounded error δ in [0,1] has order N^(-1/2)+δ. Without regularity or amplitude control, finite rays can miss an arbitrarily large mean."
+why = "Average opposite ramps on a transverse grid. The tubes near any finite family of queried lines leave room for a smooth density that vanishes on the entire zero transcript."
+weak = "The matching exponents apply to this scalar subclass. No lower bound on decoding time or randomised integration with continuous seeds."
+
+[[result]]
+id = "R359"
+exploration = "explorations/horizon-information/records/BELL.md"
+status = "proved"
+checked = "again"
+claim = "With 14 ideal Bell pairs per trial, Gaussian count noise 0.09 and four-bit rounded counts, both the collective example and an alternative separate parity protocol permit a 24,000-trial test with each error below 1%."
+why = "Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions."
+weak = "A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block."
+
+[[result]]
+id = "R360"
+paper = "G38"
+exploration = "explorations/joining-up/d152/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives."
+why = "Fit products on a shell below the transfer scale without dividing by a possibly tiny multiplier. Two calculations with different shell scalings and an adversarial check cover the far transfers and the unbounded free generator."
+weak = "Fixed smoothing shape, compact original control support and strength bound, finitely many massive fields in three dimensions and a uniform instantaneous total vacuum free-energy ceiling. Attainment allows an equal-mass probe and a chosen input."
+
+[[result]]
+id = "R361"
+paper = "G38"
+exploration = "explorations/joining-up/d152/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost."
+why = "The weak exchange's weighted propagator bound survives smooth legs. The moving signal commutator in the reciprocal scalar-current estimate retains the inverse square root of the carrier frequency."
+weak = "Fixes one output mode and compares two specified models. D148 assumes reciprocal weak dynamics. This gives neither a scalar-current decoder bound nor existence at its lower cost."
+
+[[result]]
+id = "R362"
+paper = "G38"
+exploration = "explorations/joining-up/d153/BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs."
+why = "Only one coefficient survives on moving test functions. It gives an entire species matrix in longitudinal momentum. The source block is injective almost everywhere and a bounded discarded-source test retains information. A separate review tested changing controls, arbitrary pair rank and full decoding."
+weak = "The floor depends on the packet and budgets. Does not exclude a different packet at each cutoff or tolerance. The dynamics are homogeneous quadratic with fixed finite species."
+
+[[result]]
+id = "R363"
+paper = "G38"
+exploration = "explorations/joining-up/d153/COST.md"
+status = "conditional"
+checked = "read"
+claim = "For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error)."
+why = "Kovrijkine's analytic estimate controls survival on an occupied orbital. A known broadband inversion train can be embedded in real kinetic couplings. A second commutator division bounds transient vacuum energy independently of the pulse count in the iterated limit."
+weak = "First send Λ to infinity at fixed C. Different C allow different controls and output modes. Constants need not match. The upper example has a disc of transverse support and a longitudinal band bounded away from zero."
+
+[[result]]
+id = "R364"
+paper = "G38"
+exploration = "explorations/joining-up/d153/TAIL-BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4."
+why = "Distributional reconstruction recovers the spatial support despite nonlocal cutoff legs. The vacuum energy bound makes the missed source displacements converge strongly. Limiting probe observables commute with them, so only the exterior-vacuum component contributes to the coherence. Independent orbital and commutant proofs were checked together."
+weak = "Use transverse position after the longitudinal light-front coordinate change. The bound need not be sharp for partial loss. It persists on increasing C after the cutoff limit. No joint limit or causal finite-cutoff statement follows."
+
+[[result]]
+id = "R366"
+paper = "G36"
+exploration = "explorations/unstable-worlds"
+status = "proved"
+checked = "rerun"
+claim = "Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles."
+why = "The solutions form a rational curve, and an exact 12 x 12 determinant is negative all along it. A blind agent got the same masses with its own equations. A second agent redid the determinant with no fitting, and the paper's referee reran it."
+weak = "Not a hand proof. The agents share one way of simplifying the equations. The bubble's wall isn't included. One solution was already known to decay by a bubble, and some others were already known to be unstable."
+
+[[result]]
+id = "R367"
+paper = "G36"
+exploration = "explorations/unstable-worlds"
+status = "numerical"
+claim = "The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4."
+why = "The same method, with a more general vibration than the breathing and squashing ones tested before. The paper's referee got the same mass with a separate program."
+weak = "Solutions of classical supergravity only."
+
+[[result]]
+id = "R368"
+exploration = "explorations/unstable-worlds"
+status = "false"
+claim = "Ordinary CP3 is the only symmetric space of this kind that passes the vibration test."
+why = "A referee found two solutions with a flat torus that sit exactly on the limit too. CP3 itself was already known to decay by a bubble."
+
+[[result]]
+id = "R369"
+paper = "G37"
+exploration = "explorations/most-entangled"
+status = "proved"
+checked = "again"
+claim = "In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant."
+why = "The proof follows light rays from one tip of the ball's diamond. A referee redid every step. Two blind agents got the same answer by direct calculation for some waves, one of them in curved space, and exact solutions agree."
+weak = "Second order in the wave, and four dimensions only. The edge has to move to where a particular mix of area and spacetime volume is level. It fails for matter with a trace."
+
+[[result]]
+id = "R370"
+paper = "G37"
+exploration = "explorations/most-entangled"
+status = "proved"
+checked = "again"
+claim = "With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order."
+why = "R369 turns the change in total entropy into minus a relative entropy, which is never positive. One referee wrote the proof and another redid every step."
+weak = "Assumes the usual formula for the entropy, and an edge that follows the wave as a quantum object. States that are singular at the edge aren't covered. If the cosmological constant is negative, the winner isn't the usual anti-de Sitter vacuum. The effect is tiny."
+
+[[result]]
+id = "R371"
+paper = "G37"
+exploration = "explorations/most-entangled"
+status = "proved"
+checked = "again"
+claim = "With the volume of space fixed instead, gravity's waves don't fit, and some states of gravitons have more total entropy than the vacuum, with no upper limit at leading order."
+why = "An exact formula for the gap, wave by wave, and states built by squeezing one kind of wave. Iizumi found the core of the mismatch first, for an edge that stays put."
+weak = "The number of waves is fixed first and gravity's strength goes to zero after. Nothing is proved at a fixed strength. The gain is tiny."
+
+[[result]]
+id = "R372"
+paper = "G37"
+exploration = "explorations/most-entangled"
+status = "proved"
+checked = "read"
+claim = "At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states."
+why = "Two waves in separate places whose cross term can't be cancelled, and a comparison of thermal states summed over all wave shapes."
+weak = "The first part assumes that the rule for the edge uses only the shape of space on the slice. With a cut-off on the number of waves, the favoured state does exist."
+
+[[result]]
+id = "R365"
+paper = "G32"
+exploration = "explorations/charge-limit/stability/README.md"
+status = "numerical"
+checked = "again"
+claim = "For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested."
+why = "Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn."
+weak = "Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal."
+
+[[result]]
+id = "R373"
+paper = "G21"
+exploration = "explorations/detector-threshold/MARKS133.md"
+status = "conditional"
+checked = "read"
+claim = "For Figure 7 at R=4 in the original ordinary x pose, the first normalised variance minus the second is a strictly negative constant times X^(-3) plus o(X^(-3)), at fixed nonzero amplitude."
+why = "The two histories match through the second correction. At third order, linking two factors in each of two intervals weights the squared transverse gradient of the one-pulse response by the sum of pair distances. This sum differs by about 0.116530106. A separate calculation checked the unsplit minimum, multiplicity, order limits and eighth-moment remainder."
+weak = "Uses the earlier G21 signed inverse, projected step and endpoint estimates. One fixed pose suffices. No practical onset, general reconstruction or full-law expansion. AI review only."
+
+[[result]]
+id = "R374"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE134.md"
+status = "proved"
+checked = "read"
+claim = "The BUDGET115 profile forces X > 109.8 by positivity inside the x(1) hull, hence density above 3.95 × 10^194 on the integer T = 2^X schedule. At unit density for the weaker convex family in FINITE134, degree 20 per copy bounds the truncation error in either signed cosine contrast by 1.4 × 10^(-9)."
+why = "A strict interior point gives the first obstruction. Reversal removes odd likelihood orders. Poisson orthogonality bounds the remaining tail uniformly. A signed norm and an endpoint event bound the denominator by 0.05244, so even if the margins hold the R318 rule costs over 3.9 trillion readings at error 0.002 and failure 0.05. Separate review and rational checks cover the inequalities."
+weak = "The two examples have different amplitudes and schedules. Tail error excludes sampling and roundoff. The rule-specific cost is not a universal lower bound. Neither example certifies affordable recovery."
+
+[[result]]
+id = "R375"
+paper = "G21"
+exploration = "explorations/detector-threshold/COST134.md"
+status = "proved"
+checked = "read"
+claim = "For the two profiles a f37 and a f50 at T=X=1, 0<a≤1, error 0.002 in squared duration at 95% success needs more than 3.36/a^4 fresh ordinary readings, even adaptively among the five poses. Direct access to a fixed subregion of the potential hull suffices with order 1/a² samples."
+why = "Independent sign mixing preserves each scalar law and removes its linear likelihood term. Condition on eligibility of the endpoint samples and apply a concave bound on testing distance. The raw Poisson affinity keeps the lower-order sensitivity. Separate calculations checked the conditioning, concavity and numerical integrals."
+weak = "Decreasing energy floors as amplitude decreases. Two alternatives, noiseless raw data. The wave bound does not cover shared geometry, other gains or measurements of the points themselves. No upper rate for the five readings."
+
+[[result]]
+id = "R376"
+paper = "G21"
+exploration = "explorations/detector-threshold/TRIAL134.md"
+status = "numerical"
+checked = "read"
+claim = "At T=X=1 and frequency 2^28 neither direct thinning nor truncated likelihood sampling established a positive duration denominator in the two batches. The weighted estimates had larger empirical standard errors."
+why = "The two methods used independent seeds for the two endpoint profiles. A repeat with four times as many pairs followed a 2.49 standard error discrepancy. A separate solver checked supplied configurations."
+weak = "Exploratory floating-point simulations with common random numbers across settings. No simultaneous confidence statement, bias certificate or conclusion about the sign of the exact denominator."
 
 [[result]]
 id = "R343"

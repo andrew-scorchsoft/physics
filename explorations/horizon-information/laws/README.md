@@ -22,6 +22,8 @@ The good news is that a fixed resolution controls the error. In a regular coordi
 
 [Full calculation](balance.md) · [Independent derivation](refemerge.md) · [Referee and earlier work](balancecheck.md)
 
+[Follow-up on finite affine segments](../records/README.md) · How a second length and an explicit sampling budget change the inference.
+
 ## A simple discriminator
 
 A natural candidate for the information that matters is how distinguishable a state is from a reference state. A random mixture of two distinguishable states can itself equal the reference. A fixed device measuring an average area change has to average the two responses when the choice is hidden. Distinguishability does not have to average that way.

@@ -481,13 +481,13 @@ line = "gravity"
 status = "current"
 folder = "papers/gravity/gravity-21"
 pdf = "when-a-wave-survives.pdf"
-summary = "For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three."
+summary = "For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. The leading covariance samples a smooth density change along timelike segments. A finite test with unchanged endpoint samples detects a strong interior contrast with very low read noise. For time-odd quadrupoles with zero segment averages, the first covariance correction determines three time statistics. Distinct histories can share all three. For the matched pair in Figure 7 the ordinary variance separates them at third order through their total pair distance. Reversal limits what independent readings can reveal about weak profiles."
 verdict = "A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only."
-leaves_open = "Where does the first cube crossing occur? Can the third covariance correction separate the matched histories? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?"
+leaves_open = "Where does the first cube crossing occur? Can a turn distinguish histories that also match total pair distance? Can joint readings escape the independent reversal cost? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?"
 builds_on = ["G13"]
 ai = "OpenAI Codex with parallel derivations, searches and separate proof readers"
-checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class. A fresh reader checked the manuscript against the new proofs. The paper has no independent human review."
-ai_work = ["OpenAI Codex: Worked on the joint covariance and duration proofs, the finite design and the version 11 manuscript. Separate agents checked the proofs, example and final text."]
+checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class. A fresh reader checked the manuscript against the new proofs. Version 12 adds separate checks of the full third correction, the signed likelihood expansion and the information bounds. Two simulated batches used separate seeds and solver traces. A fresh reader checked the assembled changes and the capped Jensen argument. The paper has no independent human review."
+ai_work = ["OpenAI Codex: Worked on the joint covariance and duration proofs, the finite design and the version 11 manuscript. Separate agents checked the proofs, example and final text.", "OpenAI Codex: Derived and reviewed the pair-distance coefficient, finite likelihood estimates and sampling comparison. Wrote and tested the simulation and version 12, including a separate final reading."]
 
 [[paper]]
 id = "G23"
@@ -670,9 +670,10 @@ summary = "If spacetime is a random web of points that obeys relativity, can emp
 verdict = "Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe."
 leaves_open = "Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?"
 builds_on = []
-ai = "Claude, with parallel agents for proofs, searches, simulations and checks"
-read = "changed"
-checks = "A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it."
+ai = "Claude and OpenAI Codex"
+ai_work = ["Claude: initial arguments, searches, simulations, manuscript and earlier reviews", "OpenAI Codex: reviewed version 2, revised the compactness lemma and scope, rebuilt version 3 and separately checked the changes"]
+read = "final"
+checks = "Full manuscript review followed by separate inspection of version 3 repairs, including the corrected subsequence and weighted variance infimum. See D155. No rerun of large web simulations. Two 1988 notes were inaccessible. No specialist review."
 
 [[paper]]
 id = "F05"
@@ -687,6 +688,8 @@ verdict = "A fixed CHSH gap survives count uncertainty at a small multiple of th
 leaves_open = "How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?"
 builds_on = ["F04"]
 ai = "OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks"
+ai_work = ["OpenAI Codex: original proofs and checks, then a final read and replay of the finite examples and circuit effects"]
+read = "final"
 checks = "Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant."
 
 [[paper]]
@@ -701,9 +704,10 @@ summary = "One lab sees a single noisy count from many perfect Bell pairs. If th
 verdict = "At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review."
 leaves_open = "Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?"
 builds_on = ["F05"]
-ai = "Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees"
-read = "changed"
-checks = "Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant."
+ai = "Claude Code and OpenAI Codex"
+ai_work = ["Claude: original searches, derivations, manuscript and reviews", "OpenAI Codex: final read and revision 2 corrections with a separate check of changed steps"]
+read = "final"
+checks = "Theorem 1 had two independent checks. A fresh read found errors in secondary statements. Revision 2 corrects the block and noise hypotheses, filter conditioning, phase units and parity remarks. Changed steps checked separately. Earlier reservations about the two-halves model and large circuit proof remain. No specialist review."
 
 [[paper]]
 id = "G32"
@@ -714,12 +718,13 @@ status = "current"
 folder = "papers/gravity/gravity-32"
 pdf = "how-much-charge-keeps-a-driven-universe-smooth.pdf"
 summary = "A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field."
-verdict = "The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review."
+verdict = "The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. No growing disturbance was found before the solutions run out, though they aren't shown to be stable. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review."
 builds_on = []
 ai = "Claude"
+ai_work = ["Claude: Wrote and ran the programs, did the searches, the stability test, the trap rule and the text. Separate Claude agents did the repeats, the refereeing and the final read."]
 read = "changed"
-checks = "The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which."
-leaves_open = "Are these static solutions stable, and what do they turn into when they run out? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?"
+checks = "The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. The stability test was refereed with separate code at one strength and past two turns. Some numbers rest on one program, and the paper says which."
+leaves_open = "What do these static solutions turn into when they run out, and can anything grow slowly before that? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?"
 
 [[paper]]
 id = "G34"
@@ -736,3 +741,70 @@ builds_on = ["G27","G29"]
 ai = "OpenAI Codex with parallel AI calculations and adversarial checks"
 read = "final"
 checks = "Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review."
+
+[[paper]]
+id = "G35"
+title = "The energy cost of a field receiver"
+date = "2026-12-28"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-35"
+pdf = "energy-cost-of-a-field-receiver.pdf"
+summary = "How fast must a pair of particles move to carry a qubit through a weak interaction that keeps the energy of empty space bounded while the receiver is on?"
+verdict = "Within a sharply regulated quadratic scalar field model in three spatial dimensions, the threshold momentum grows as the square root of the logarithm of the cutoff. Below it even a joint readout loses its advantage. At a sufficiently large multiple, specially chosen moving packets transfer coherently with vanishing error. They carry growing incident energy. No gravitational measurement follows."
+leaves_open = "Does the threshold survive smooth regulation? Can a single fixed rest packet and apparatus reach vanishing error along a boost sequence? What is the cost when the control and its transport are included?"
+builds_on = []
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: Developed the fixed and moving band estimates, examples and boost argument, ran counterexample tests, searched the literature and wrote the manuscript. Separate agents derived and reviewed the arguments and read the revised PDF."]
+read = "final"
+checks = "Independent covariance and shell arguments, two constructions at the moving threshold, separate checks of the quantum readout and true boosts, and manuscript review repeated on the revised PDF. No external specialist or formal verification."
+
+[[paper]]
+id = "G36"
+title = "The flag-space solutions behind M-theory dark bubbles are unstable"
+date = "2026-12-28"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-36"
+pdf = "flag-space-solutions-are-unstable.pdf"
+summary = "Some models put our universe on the wall of a bubble in a larger space with no supersymmetry. Is the space behind one family of them stable enough to use?"
+verdict = "No. Every solution in the family has a vibration that grows, with m²L² below -4.45, where the limit is -4. The proof uses computer algebra. The bubble calculations in the original papers aren't affected, and we haven't included the bubble's wall."
+leaves_open = "Why does the same vibration always fail? Does it still grow, and outrun the bubble, with the wall in place? Can the one torus solution with a spin structure decay? Is there an M-theory dark bubble whose parent space has no growing vibration?"
+builds_on = []
+ai = "Claude, with parallel agents for the calculation, a blind check, the proof, searches and reviews"
+ai_work = ["Claude: Found the instability, wrote the proof, the code and the text, and ran the searches. Separate Claude agents did the blind calculation and the reviews."]
+checks = "A blind agent got the same masses. A second referee redid the key determinant exactly. A fresh AI referee read version 1, reran the proof and found no mathematical error. A second reader checked the changes in version 2. Nobody has checked the wording added in version 3. No specialist has reviewed it."
+
+[[paper]]
+id = "G37"
+title = "Is the vacuum the most entangled state of a ball once gravitons count?"
+date = "2026-12-28"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-37"
+pdf = "most-entangled-ball-with-gravitons.pdf"
+summary = "Einstein's equations follow if entanglement in a small ball of empty space is level. Is empty space really the most entangled state, once gravity's own waves count?"
+verdict = "It depends on what you hold fixed. In four dimensions, yes if it's the ball's volume in space and time together, at leading order and for states that differ smoothly from empty space. No if it's the volume of space. Iizumi found the core of that second part first. It fails for matter with a trace, and in more dimensions for at least one kind of wave."
+leaves_open = "Can you count a ball's quantum states with its spacetime volume fixed? What is the ball's edge as a quantum object? Is there something natural to hold fixed in more than four dimensions, or one rule for all matter and gravitons?"
+builds_on = []
+ai = "Claude, with parallel agents for the calculations, blind checks, proofs, searches and reviews"
+ai_work = ["Claude: Did the calculations and proofs, wrote the code and the text, and ran the searches. Separate Claude agents did the blind calculations and the reviews."]
+read = "changed"
+checks = "A referee redid every step of the main proof, and another redid the proof of the maximum. Two blind agents calculated the main result from scratch, one in curved space. A further reader checked version 3's changes. Nobody has checked version 4's wording fixes. No specialist has reviewed it."
+
+[[paper]]
+id = "G38"
+title = "The cost of transferring a boosted pair"
+date = "2026-12-28"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-38"
+pdf = "cost-of-transferring-a-boosted-pair.pdf"
+summary = "Can a receiver recover a qubit more accurately simply by sending the same two particles faster, while keeping the vacuum energy bounded throughout the run?"
+verdict = "Every fixed boost prefactor leaves a positive error for a fixed pair in the quadratic field model. The prefactor must grow at least logarithmically in inverse target error. One fixed packet and four fields attain that order, taking the cutoff limit separately at each prefactor. Rays missing the laboratory impose a separate floor."
+leaves_open = "What is the sharp cost for packets with weight near zero longitudinal fraction? How slowly can the smoothing profile decay? Can pulse count and cutoff grow together at a controlled rate?"
+builds_on = ["G35"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: Derived and tested the field estimates, wrote the paper and produced the figure. Separate agents searched the literature, tested alternative arguments, reviewed the proofs and read the complete PDF."]
+read = "final"
+checks = "Independent shell fits, moving-frame limit, two missed-ray arguments, pulse matrices and switching checks. Separate readers checked the row estimates, lower bound, construction and final 16-page PDF. No external specialist or formal verification."

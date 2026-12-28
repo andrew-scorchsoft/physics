@@ -2419,7 +2419,7 @@ search = "full"
 searched = "27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md."
 paper = "G32"
 paper_note = "Results 1 and 2."
-tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
+tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to, and on 28 December 2026 Andrew decided not to. It's recorded here and as C24 instead. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
 
 [[find]]
 id = "N153"
@@ -2585,12 +2585,6 @@ paper = "maybe"
 paper_note = "Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist."
 notes = "explorations/joining-up/d118"
 
-[[write]]
-title = "The intermediate free energy of local quadratic field probes"
-finds = ["N184"]
-why = "One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards."
-needs = "Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate."
-
 [[find]]
 id = "N184"
 title = "A vacuum energy test for quadratic field receivers"
@@ -2601,7 +2595,7 @@ closest = "Fewster gives the local field rotation. Dereziński studies implement
 ours = "We found no earlier example of the full contact cancellation test, the cutoff bound uniform in the state or the loss of fixed-code information under spatially controlled rapid switching."
 search = "full"
 searched = "28 December 2026. See d117/PRIOR.md, FINAL-SEARCH.md and EXTRA-SEARCH.md for comparisons and gaps."
-paper = "worth writing"
+paper = "G35"
 paper_note = "A focused mathematical physics note. The original canonical energy convention is essential. No inference of a measurable energy divergence in an actual detector."
 notes = "explorations/joining-up/d117"
 
@@ -2618,6 +2612,34 @@ searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.m
 paper = "maybe"
 paper_note = "Price the distributed ports and transport before proposing a physical receiver."
 notes = "explorations/joining-up/d117"
+
+[[find]]
+id = "N187"
+title = "A spatial array bound on the matter energy of a detector control"
+size = "useful"
+results = ["R339", "R340"]
+use = "Relativistic measurement theorists can test whether an assumed commuting label can be supplied by bounded local matter controls at increasing resolution."
+closest = "Shaibat gives the positive-generator comparison for small measurements. Herdegen and Dybalski treat related averaged observables and energy restrictions."
+ours = "We found no earlier example of this mean-energy estimate for an arbitrary spatial array with the stated Coulomb weight or its application to coherent displacement with the matter included."
+search = "full"
+searched = "28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md, including the December preprints and search limits."
+paper = "maybe"
+paper_note = "A narrow result. Check the comparison with Shaibat independently and test unbounded sources or a matching implementation before making a physical detector claim."
+notes = "explorations/joining-up/d140"
+
+[[find]]
+id = "N188"
+title = "Sharp rates for finely patterned quadratic field receivers"
+size = "useful"
+results = ["R341", "R342"]
+use = "Researchers designing relativistic probes can distinguish fixed-packet information from large mixing near the regulator and price even a joint quantum readout."
+closest = "Lin Tao relates two scattering bands at first order in one spatial dimension. Fewster gives the rotation. The pair power for an attenuator and Pauli discrimination have prior work."
+ours = "We found no earlier example of a sharp logarithmic rate at bounded intermediate energy across this class of three-dimensional controls, or the matching error advantage for the vacuum–pair code."
+search = "full"
+searched = "28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the two searches and coverage gaps."
+paper = "G35"
+paper_note = "Sections 3–6 give the fixed-band rates and distinguish improved readout from coherent transfer."
+notes = "explorations/joining-up/d141"
 
 [[find]]
 id = "N142"
@@ -2716,6 +2738,184 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md an
 paper = "G21"
 paper_note = "Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115."
 tell = "This is a mathematical feasibility result. No practical density or physical sensitivity is established."
+
+[[find]]
+id = "N194"
+title = "When a fast pair can carry a qubit through a weak field interaction"
+size = "useful"
+results = ["R350", "R351", "R352"]
+use = "Relativistic quantum information researchers can distinguish a fixed-band receiver bound from a bound on a sequence of boosted inputs, including the incident energy they must supply."
+closest = "Anastopoulos and Hu discuss high-frequency phase sensitivity, Bruschi and collaborators study cavity mode conversion, and Tao relates pairing to transfer at first order."
+ours = "We found no earlier example of this sharp moving-band law, coherent construction and fixed-packet boost comparison under a total intermediate vacuum free-energy ceiling."
+search = "full"
+searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md and the G35 bibliography check."
+paper = "G35"
+paper_note = "Sections 7–9. The incoming packet pays an increasing energy cost and the regulator is part of the model."
+notes = "explorations/joining-up/d144"
+
+[[find]]
+id = "N195"
+title = "Reciprocal forces obstruct a scaled local detector current"
+size = "useful"
+results = ["R353", "R354"]
+use = "Detector theorists can test a nonlinear control that looks promising from its equal-time expectation but has to interact with a quantum signal."
+closest = "Xu gives a weak universality result for scaled Gaussian nonlinearities. The covariance equation and linear quench logarithm have prior work."
+ours = "We found no earlier example of these integrated lower bounds allowing regulator-dependent states and a varying uniformly Lipschitz profile for the stated reciprocal evolution."
+search = "full"
+searched = "28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md including the weak-domain limitations."
+paper = "maybe"
+paper_note = "Assess together with the D140 array estimate after testing more general currents. The bounds do not yet characterise the cheapest physical gate."
+notes = "explorations/joining-up/d148"
+
+[[find]]
+id = "N196"
+title = "Comparing two receivers on the same fast output packet"
+size = "small"
+results = ["R355"]
+use = "Detector modellers can compare both input budgets while requiring delivery into a prescribed physical mode."
+closest = "The opposite carrier dependence of velocity and mass oscillations is known. Tao, Hexagon 2612.06884, treats packet transfer in an expanding laboratory."
+ours = "We found no earlier example comparing these two integrated energy budgets for a boosted output mode with fixed laboratory support and a uniformly Lipschitz family of scaled matter currents."
+search = "full"
+searched = "28 December 2026. See d148/COMPARISON-SEARCH.md plus both searches in d144 and d148."
+paper = "no"
+paper_note = "Corollary of the two estimates. Revisit if both mechanisms can be treated with the same regulator."
+notes = "explorations/joining-up/d148/COMPARISON.md"
+
+[[find]]
+id = "N197"
+title = "One finite horizon length can miss an entire pressure signal. A second length controls the averaged equation."
+use = "Researchers testing a predicted geometric response can price finite resolution separately from the loss in recovering the trace."
+size = "small"
+results = ["R357"]
+closest = "R328 assumes pointwise data. Scalar two-window identities and trace control have clear precedents. Weighted tensor ray results in the prior comparison use different data."
+ours = "We found no earlier example of this combined sharp-order guarantee for conserved tensors from translated, finite affine ramps with one fitted constant. No priority claim for the component methods."
+search = "full"
+searched = "28 December 2026. See records/PRIOR.md for the literature screen, limitations and follow-up on the final bound, including momentum transforms, local inversion, pressure and sampling."
+paper = "maybe"
+paper_note = "Join to R328 if the optical measurements can be justified for a physical response model. Keep as a research note meanwhile."
+notes = "explorations/horizon-information/records/README.md"
+
+[[skip]]
+result = "R358"
+why = "Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison."
+
+[[skip]]
+result = "R359"
+why = "A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate."
+
+[[find]]
+id = "N198"
+title = "The pair threshold survives smooth resolution"
+size = "useful"
+results = ["R360", "R361"]
+use = "Field detector designers can compare kinetic and scalar-current models on the same spatial average while counting energy during switching."
+closest = "Denk and collaborators smear each interaction leg. Sachs and collaborators propose separate smearings in detector couplings. G35 uses a sharp ball."
+ours = "We found no earlier example of this uniform moving-pair law for general fixed Schwartz smoothing, including profiles with zeros, or the matched comparison with the reciprocal scalar current."
+search = "full"
+searched = "28 December 2026. See d152/PRIOR.md and FINAL-SEARCH.md for opened sources, coverage and limits."
+paper = "G38"
+paper_note = "Sections 2 and 6. The single-mode comparison uses the reciprocal weak equations in D148."
+notes = "explorations/joining-up/d152"
+
+[[find]]
+id = "N199"
+title = "The price of accurate transfer of a fixed boosted pair"
+size = "useful"
+results = ["R362", "R363", "R364"]
+use = "Relativistic quantum information researchers can distinguish changing the emitted state from improving one receiver's accuracy with increasing incident energy."
+closest = "Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile. Ballesteros and Weder give high-momentum phases along rays."
+ours = "We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus."
+search = "full"
+searched = "28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits."
+paper = "G38"
+paper_note = "Sections 3–5. The paper identifies the full inaccessible subspace by a strong limit of inverse displacement labels. The known pulse and propagation inequality are credited."
+notes = "explorations/joining-up/d153"
+
+[[find]]
+id = "N201"
+title = "The solutions behind M-theory dark bubbles are all unstable"
+size = "useful"
+results = ["R366", "R367"]
+use = "People building dark bubble models, or testing the conjecture that anti-de Sitter solutions without supersymmetry always decay, can rule out this whole family."
+closest = "2610.08939 found the family, checked three uniform vibrations and asked for the full check. 0810.2707 has the test for the symmetric point, and a 1999 spectrum contains its number. 1703.03105 found a bubble that destroys that point."
+ours = "We found no earlier example of a proof that covers the whole family, or of the unstable vibrations that vary over the space away from the symmetric point."
+search = "full"
+searched = "28 December 2026: arXiv, INSPIRE citation lists, the web, GitHub and Zenodo. Some Zenodo searches failed, and some 1980s papers couldn't be opened. See explorations/unstable-worlds/PRIOR-WORK.md."
+paper = "G36"
+paper_note = "Version 3. The theorem is in section 3, and section 7 says what was already known."
+tell = "Answers a question asked in 2610.08939 (Menet, Tomasiello and Van Hemelryck) and noted as unchecked in 2612.31519. Nobody has written to them."
+
+[[find]]
+id = "N202"
+title = "Empty space is the most entangled state once gravitons count, if you fix spacetime volume"
+size = "main"
+results = ["R369", "R370"]
+use = "People who derive gravity from entanglement can use it to choose what to hold fixed, and to see why the vacuum should win."
+closest = "Iizumi (Zenodo, December 2026) has the graviton formula for a flat ball and the mismatch at fixed volume of space. Van den Berg, Vi and Erices fixed the spacetime volume at first order. Toupin has the form of the maximum, without the gravity term. Most of the proof's tools were already published."
+ours = "We found no earlier example of the exact match for gravitons at fixed spacetime volume, of the vacuum being the maximum there, or of the light-ray reason."
+search = "full"
+searched = "28 December 2026: three searches of arXiv, INSPIRE, Zenodo, GitHub and the web, up to that day. See PRIOR-WORK.md, PRIOR-WORK-V4.md and PRIOR-WORK-MAXIMUM.md in explorations/most-entangled, with their gaps. Close work was only on Zenodo, so there may be more."
+paper = "G37"
+paper_note = "Theorems 1 and 2."
+tell = "Answers a question asked in 1612.04374 and 1908.05469 (Bueno, Min, Speranza and Visser). Also close to Iizumi's work. Nobody has written to them."
+
+[[find]]
+id = "N203"
+title = "States of gravity's waves that beat empty space when you fix the volume of space"
+size = "useful"
+results = ["R371", "R372"]
+use = "Anyone who assumes the vacuum is the maximum at fixed volume of space can see where that breaks, and why a local fix won't work."
+closest = "Iizumi has the mismatch for an edge that stays put. Jensen, Sorce and Speranza (2306.01837) say that the vacuum needn't be the maximum. Longo and Morsella have the matching formula for a scalar field."
+ours = "We found no earlier example of the version with a moving edge, the states that beat the vacuum, or the proof that no local fix works."
+search = "full"
+searched = "28 December 2026: the same three searches as N202."
+paper = "G37"
+paper_note = "Theorems 3 to 6."
+
+[[find]]
+id = "N200"
+title = "Driven charged stars show no growing disturbance before their solutions run out"
+size = "small"
+results = ["R365"]
+use = "People working on the link between hidden singularities and weak gravity, and anyone who plans to follow these stars through time."
+closest = "Arias, Mas and Serantes (1606.00830) do this for round stars with no edge field. Crisford, Horowitz and Santos (1709.07880) test only solutions without the scalar. The charge rule for where growth starts is known."
+ours = "We found no earlier stability test of these solutions with the scalar present."
+search = "full"
+searched = "28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md."
+paper = "G32"
+paper_note = "Result 4, Section 6. A supporting check, not worth a paper on its own."
+
+[[find]]
+id = "N204"
+title = "Pairwise pulse gaps separate the two histories missed by lower covariance corrections"
+size = "useful"
+results = ["R373"]
+use = "A simulator can target the first surviving population contrast at a single orientation and test more demanding matched histories."
+closest = "Equal-power pulse trains, connected path expansions and fourth-order temporal weighting in diffusion studies are known. R316 only bounds the size of the remaining signal."
+ours = "We found no earlier example of this signed third-order coefficient in the ordinary variance of the six-layer count inverse."
+search = "full"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search, follow-up and inaccessible records."
+paper = "G21"
+paper_note = "Version 12, Theorem 19. Conditional on the earlier inverse estimates."
+tell = "Narrow theoretical result awaiting specialist review. No direct observation proposed."
+
+[[find]]
+id = "N205"
+title = "Independent wave readings lose a power of intensity information under reversal"
+size = "useful"
+results = ["R374", "R375"]
+use = "A simulator choosing between recording points and retaining one scalar per realisation can compare budgets, and test a signed likelihood truncation before attempting a duration scan."
+closest = "Poisson likelihoods, symmetry-induced loss of moments, testing bounds and simulation extension are known. R318 gives existence without an affordable onset."
+ours = "We found no earlier example of this finite comparison of ordinary readings and raw subregion observations in G21, or the signed uniform tail bound for the stated weak family."
+search = "full"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for Poisson experiments, symmetry, wave operators and characteristic functions."
+paper = "G21"
+paper_note = "Version 12, Section 24 including Theorem 20. No practical duration design certified."
+tell = "Useful for planning simulations. The results concern a specified observation model."
+
+[[skip]]
+result = "R376"
+why = "A numerical stress test of R374 with an unresolved denominator. No independent positive finding."
 
 [[find]]
 id = "N189"

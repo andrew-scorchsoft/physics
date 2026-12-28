@@ -1,0 +1,34 @@
+\section{Why preparing the state in advance cannot help}\label{sec:fixed}
+We now prove Theorem~1. A large initial squeezing might appear to cancel the pairs produced by a known pulse. For fixed coefficients we can localise the covariance equation to frequencies where the energy cost of preparing such squeezing is itself large.
+
+\ssec{An isolated source}
+Use the annihilation coordinate $a=(\Omega^{1/2}q+\ii\Omega^{-1/2}p)/\sqrt2$, subtracting its expectation. With physical momenta for the creators, write $\dot a=Da+Ba^\dagger$. Here $D^*=-D$ and $B=B^t$ by the canonical commutators. The centred kernels $N_{ij}=\langle a_j^\dagger a_i\rangle$ and $M_{ij}=\langle a_i a_j\rangle$ include momentum labels. The commutator gives the isolated $B$ in the familiar equation~\cite{nam}
+\begin{equation}\label{eq:m}
+  \dot M=DM+MD^t+B+BN^t+NB^t .
+\end{equation}
+At finite cutoff this follows by propagation of moments on the ball. If the integral of energy is finite, one can initialise at any time of finite energy. The ball evolution is bounded at fixed cutoff, and its creation block is Hilbert--Schmidt. No uniform propagation bound is used here.
+
+We have $\tr \Omega N\le E$. Positivity of the two-by-two covariance gives $M=N^{1/2}C(I+N^t)^{1/2}$ for a contraction $C$, by applying Cauchy--Schwarz to the two linear combinations of creators and annihilators and extending on the square-root ranges. Thus
+\[
+ \norm{\Omega^{1/2}M}_{\HS}\le\sqrt{E(1+E)},\qquad
+ \norm{\Omega^{1/2}N}_{\HS}\le E.
+\]
+For both indices above a frequency floor $F\ge1$, use the compressed covariance. Then $\norm{N_{\rm high}}\le E/F$. Symmetry and adjunction on the other leg give
+\[
+ \norm{M_{\rm high}}_++\norm{N_{\rm high}}_+
+ \le C(\sqrt E+E/\sqrt F).
+\]
+The free diagonal maps the plus norm to the minus norm. The same holds uniformly for each interaction block on either leg. Indeed its kernel is bounded by $C_j(w_k+w_l)(1+|k\mp l|)^{-j}$ for every $j$ by smoothness, using the sum for the creation term. After dividing by the square roots of the two weights including the spectator frequency, frequency ratios cost only polynomial powers of the shift. Schur's test applies. Crossing a radial gap of size $F$ gains any inverse power of $F$ by increasing $j$. These constants depend on the fixed profiles.
+
+\ssec{The logarithm}
+Choose a smooth time test $g$ supported in $I$ so that the tested quadratic form is nonzero. The symmetric generator $Y$ of Section~3 is, in doubled frequency variables, twice the off-diagonal generator, since the diagonal part is skew. Reflection of a creation momentum preserves radial bands and both weighted norms. Hence the tested $Y$ on any common shell has minus norm equal to a fixed positive multiple of that of the tested $B$ there.
+
+At least one raw polynomial coefficient of the time-tested generator is nonzero on a bounded patch of transfers away from zero, by Fourier continuity. The shell inverse in Section~3 recovers this coefficient with a uniform bound from every sufficiently large shell. Indeed converting monomials in $x$ to monomials in $k$ gains inverse powers of $s$, and $r$ on the patch stays bounded above and below. Thus the minus norm of the tested $B$ on each such shell is bounded below by a positive constant. This uses the integrated form, so densities giving only spatial divergences do not count.
+
+Set $F=\sqrt\Lambda$. Summing the squared bounds over disjoint shells with both legs between $2F$ and $\Lambda$ (take scales increasing by a factor of 16) gives a lower bound $c\sqrt{\log\Lambda}$ on the restricted norm. Test~\eqref{eq:m} with $g$ and move the derivative to $g$. When an intermediate momentum is above $F$, use the high covariance bound. Below $F$, the gap to the output supplies a factor $O(F^{-2})$ against the unrestricted bound. With $X=\int_I E(t)\dd t$, Cauchy--Schwarz in time yields
+\[
+ c\sqrt{\log\Lambda}\le C_I\left(\sqrt X+X/\sqrt F\right).
+\]
+If $X\ge\sqrt F$ the conclusion follows for large cutoffs. Otherwise the second term is at most one, proving Theorem~1.\done
+
+\thm{Continuum consequence.} Suppose instead that a continuum evolution satisfies~\eqref{eq:m} on Schwartz tests in distributions in time, with the stated positive covariances and locally integrable free energy. Testing in time and applying the unrestricted norm bounds gives finite minus norm for $\int g B\dd t$ by integration of $C_g(\sqrt E+E)$. One can test first on finite sums of tensor products, dense in the weighted kernel space. This contradicts the disjoint-shell bound unless the quadratic interaction vanishes. This implication assumes the moment evolution. We have not asserted existence for an arbitrary formal Hamiltonian.

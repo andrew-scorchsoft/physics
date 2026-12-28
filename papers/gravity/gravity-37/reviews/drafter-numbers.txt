@@ -1,0 +1,19 @@
+== the proof of Theorem 1 (Theorem 5 in version 1)
+slide of R^2/f: True
+Lemma 1, background: True
+Lemma 2, push along k: True
+eq. (c): True True
+canonical field: True
+[xi, eta] = -eta: True
+slide of K: True
+kernel: True
+pointwise identity: True
+== tiny diamonds, in units of pi R^6
+tips and fixed V4: E^2 1/189  B^2 -1/105 | stationary edge: both -1/105
+ratio of the E^2 terms: -5/9
+1710.07379 eq. 75 at d = 4, gamma = 1/12: E^2 -3/4  B^2 -1
+== matter with a trace, uniform source
+int F = 8*pi*R**6/45 | K = 2 pi * 4*pi*R**4/15 * T00 | trace term / (8 pi^2 R^4/15) = -1/6
+== size of the effect at fixed slice volume
+best gain, all odd waves with l <= 200: 4.45
+one-metre ball, l up to R/l_P: (ln l)^2/8 = 802, A/4G = 1.2e+70

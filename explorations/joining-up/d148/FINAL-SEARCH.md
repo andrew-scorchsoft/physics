@@ -1,0 +1,36 @@
+# D148. What was already known about the energy of a scaled current?
+
+28 December 2026. Independent follow-up search by OpenAI Codex after reading the [proof](PROOF.md). See also the [initial search](PRIOR.md).
+
+**Finding.** We found no earlier example of the three lower bounds in the setting of the proof. The Gaussian coefficient, the integration by parts identity and the logarithmic power count in a linear example all have precedents. The substantive question is whether a state chosen separately at every resolution can cancel the pair source at low cost while still driving a distinguishable output.
+
+For two massive scalar fields in three spatial dimensions the tested interaction is a fixed compact pulse multiplying $r^{-1}F_r(rq_r)\phi_s$, with $0<s\le r$. The cost is the time integral of the original vacuum-subtracted free energy of both fields, conditional on the weak dynamics in the proof. The comparisons to look for are as follows.
+
+| Hypothesis | Lower bound to match |
+| --- | --- |
+| The absolute vacuum mean of the current derivative stays above a positive constant, as for the scaled sine | $\log(1/r)$ for each input, even without signalling |
+| Uniformly Lipschitz profiles and a fixed output gap on a fixed finite Weyl sum, with the same initial signal marginal | $\sqrt{\log(1/r)}$ for the sum of the two costs |
+| The same test with one fixed profile whose limiting mean derivative vanishes | $r^{-1/2}$ for that sum |
+
+## Gaussian reduction
+
+* [Xu, Assumptions 1.2–1.3 and Theorem 1.4, (1.7)–(1.8)](https://arxiv.org/pdf/1810.03850) gives the Wick coefficient as a Gaussian average of a derivative divided by a factorial. In the massless equal-time example the covariance exponent is 2, so Hermite degree 1 lies below the threshold $3/2$. For the sine this already gives the factor $\exp(-\sigma^2/2)$. The theorem assumes a covariance class and Fourier regularity and proves almost sure convergence of random distributions. That convergence alone gives no uniform estimate against the changing quantum states in the table. The later [Kong and Zhao, Theorem 1.5 and §3](https://arxiv.org/pdf/2208.05200) explicitly extend the frequency bounds for Gaussian trigonometric functions and apply them to stochastic equations.
+* [Azmoodeh, Peccati and Yang, Lemma 3.1, (3.10)](https://www.vmsta.org/journal/VMSTA/article/214/read) gives precisely the Gaussian identity behind (1), with $-DL^{-1}$ written here as an integral of semigroup derivatives. In D148 the important further estimate is (5). After removing the vacuum mean and first chaos, it bounds the expectation against **any spectator contraction** by $C\sqrt r\,\|g\|_2(\sqrt E+E)$. A qualitative limit or a vacuum correlation estimate would leave open the effect of matter entangled with the signal.
+
+## How much of the logarithm is familiar?
+
+* [Blasone, Illuminati, Luciano and Petruzziello, (13)–(18)](https://arxiv.org/pdf/2101.04146) give a homogeneous boson mixing example. From their (16) one gets $|V_k|\sim |m_1^2-m_2^2|/(4|k|^2)$ for distinct masses. Their (18) then gives a radial free energy density proportional to $d|k|/|k|$ at high momentum for nonzero mixing sine. This is a direct deduction from their displayed occupation, in a specified flavour vacuum and per unit volume. The spatially compact pulse and the lower bound for arbitrary correlated inputs require further arguments.
+* [Dereziński, §§2.3.4–2.3.5, (2.106)–(2.108)](https://arxiv.org/pdf/1307.1162) distinguishes the rapid decay for scattering from the endpoint terms at finite times in the Born approximation. The latter already explain how square-integrable creation amplitudes can fail the energy-weighted test. The form-domain statement after (2.108) concerns the free vacuum in the renormalised Hamiltonian. D148 tests the evolving state in the original free energy. [Dereziński, (1.6) and the accompanying text](https://arxiv.org/pdf/1608.03289) identifies an infinite second-order counterterm. A shift of the scalar energy origin leaves the mixed moment equation unchanged.
+* [Nam, Napiórkowski and Solovej, Theorem 2 and Lemma 9](https://arxiv.org/pdf/1508.07321) give weighted Hilbert–Schmidt conditions for lower bounds and diagonalisation of quadratic Hamiltonians. Failure of a sufficient condition would not establish an energy lower bound during a nonlinear pulse. [Dymarsky and Smolkin, (2.5)–(2.9)](https://arxiv.org/pdf/1709.08654) work with leading transition probabilities and energy density in a homogeneous fast quench. In D148 the drive duration is fixed as the spatial regulator shrinks.
+
+## Could a known field measurement already evade this?
+
+* [Fewster, §§3–4](https://arxiv.org/pdf/2508.21426) uses a gauge rotation of two copies. [Mandrysch, Simmons and Navascués, (85), (93) and Proposition 21](https://arxiv.org/pdf/2607.12976) use such a rotation with a probe displacement scale $\cos(\lambda)/\lambda$ for limiting Weyl instruments. The coupling and preparation differ from the two fixed-marginal inputs of the table. Neither an exact induced observable nor a limiting instrument supplies a bound on both fields' free energies through switching.
+* [Guimaraes, Roditi and Sorella, Appendix C, pp. 12–14](https://borowiecki.dev/pdf/2610.33773) is particularly easy to confuse with the sine test. Their scalar example uses a **bilinear interaction** in two spacetime dimensions. Trigonometric functions enter the readout. They separate finite-harmonic first moments from the further conditions on a full sign–cosine measurement. In D148 the trigonometric function enters the source and its derivative acts back on the matter.
+* [Graham and Rejzner, Corollary 5.12 and §§5.6.2–5.6.3, December 2026](https://borowiecki.dev/pdf/2612.11197) include a higher coupling proportional to $(\phi\psi)^2$ in an expansion of induced observables. Those perturbative terms do not control the exact evolving energy for an entire family of regulated interactions. [Tao, §1 and §3, December 2026](https://hexagonmath.org/pdf/2612.07467v1) does count both fields during switching. The drive is a specified one-dimensional rotation as the separation shrinks, and the energy calculation starts in vacuum.
+
+## Coverage and limits
+
+I searched web indexes and arXiv full text for the Hermite reduction, Gaussian scaling limits, Malliavin bounds, mixing condensates, form domains, mass perturbations, quench energy, nonlinear probes, controlled displacements, Weyl instruments and local exchange. I checked references and searched by title and author around Xu, Fewster and Tao, including December 2026 and 28- and 35-day filters. Separate site searches on Zenodo and GitHub for scalar probes, nonlinear detectors, displacement, energy and vacuum creation found no closer match. Some date filters returned old papers. I used mirrors for recent texts and could not verify arXiv 2608.27862 in full. This checks the passages cited, with incomplete citation and repository indexing.
+
+**Open.** Can a current depending on several local field and momentum averages escape the single-coordinate estimate (5)? Even here, can a pair of inputs attain the varying-profile rate while returning the label coherently? The search gives no general exclusion based only on vacuum variance.
