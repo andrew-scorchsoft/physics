@@ -2629,3 +2629,30 @@ checked = "again"
 claim = "In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3)."
 why = "Its energy obeys an elliptic equation with the right sign everywhere, so the strong maximum principle forbids a minimum. Tested on a charged C-metric, a charged Curzon solution and others."
 weak = "Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold."
+
+[[result]]
+id = "R319"
+exploration = "explorations/joining-up/d118/LIMIT.md"
+status = "conditional"
+checked = "blind"
+claim = "In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count."
+why = "Local Gaussian windows give a sharp upper bound even for arbitrary complex mode choices. A pilot measurement and quadrature readout attain it. A blind solution uses angular cells and a Gaussian integral inequality. Both received separate AI checks."
+weak = "Fixed bounded packet density, real matched displacements and free phase control. No finite-time implementation or convergence rate. D118 concerns joint measurement, not unassisted entanglement."
+
+[[result]]
+id = "R320"
+exploration = "explorations/joining-up/d118/BAND.md"
+status = "conditional"
+checked = "read"
+claim = "With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes."
+why = "The two reflected parts have equal displacement Gram matrices. Restricting to one or to a product band splits off an unobserved coherent factor. The local slopes and the pilot strategy scale together."
+weak = "Both polarisations in a fixed pair-frame aperture. Use α capped at one before applying losses. The ceiling can fail at finite strength."
+
+[[result]]
+id = "R321"
+exploration = "explorations/joining-up/d118/ADDENDUM.md"
+status = "conditional"
+checked = "read"
+claim = "With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a."
+why = "Three angular functions approximate the interior residual through first order. The exterior gain on disjoint measurement outcomes exceeds the remaining deficit."
+weak = "The required mode count is sufficient. The minimum constant rank and the case w=1 at exact equality remain unresolved."

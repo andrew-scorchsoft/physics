@@ -1817,16 +1817,18 @@ searched = "27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector
 [[direction]]
 id = "D118"
 title = "How much fringe can one angular mode recover with a fractional power of the radiation modes?"
-status = "active"
+status = "done"
 question = "In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover?"
 why = "The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent."
 first = "Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality."
 kill = "The existing ensemble optimisation yields the limiting fraction explicitly, or sequences with the same exponent give different limiting fractions for the same packet."
 from = ["D101", "R286", "R287"]
-notes = "explorations/joining-up/d101/FINAL-SEARCH.md"
+notes = "explorations/joining-up/d118"
 spark = "BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target."
-closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open."
-searched = "27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures."
+closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. The angular localisation and optimisation over growing mode spaces are separate steps."
+searched = "28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for Gaussian optimisation, soft radiation, erasure and aperture comparisons."
+outcome = "R319–R321. The optimal full-sky rank-one limiting fraction is 4α/(1+√α)² for 0≤α≤1. One hemisphere halves the effective exponent. For opposite caps with 0<w<1 rank three suffices to reach w at large finite a with enough modes."
+verdict = "Done within the ideal matched cloud. Worth assessing with D94 and D101. No finite-time receiver or unassisted gravity conclusion. AI checks only."
 
 [[direction]]
 id = "D107"
@@ -2023,3 +2025,17 @@ searched = "27 December 2026. The full search in explorations/charge-limit/why-c
 helps = [
   { id = "Q0976", how = "narrows", why = "It asks why the two limits agree so closely. This would calculate the difference." },
 ]
+
+[[direction]]
+id = "D137"
+title = "Can a non-Gaussian measurement beat homodyne with two angular modes?"
+status = "idea"
+question = "For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1?"
+why = "Knowing when a second comparison changes the best radiation measurement would guide designs for restricted quantum erasure."
+first = "On the local plane compare the two largest conditional eigenvalues after homodyne with non-Gaussian momentum seeds. For the cap boundary compare the leading interior loss with the exterior gain for packets concentrated inside."
+kill = "A general Gaussian extremality theorem already gives the sum of the two leading Schmidt weights in the relevant ensembles."
+from = ["D118", "R319", "R321"]
+notes = "explorations/joining-up/d118/README.md"
+spark = "The rank-one proofs use the largest eigenvalue. The exact cap construction spends one extra dimension for each of two derivatives."
+closest = "Gao and Adesso 2611.33955 (S52) give the ensemble objective. Theorem 1 controls individual Rényi orders."
+searched = "28 December 2026. See d118/FINAL-SEARCH.md for rank two, dilution and angular recovery."

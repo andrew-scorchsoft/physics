@@ -318,6 +318,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R293](#r293) | Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
 | [R294](#r294) | For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
 | [R295](#r295) | In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3). | ✅ Proved | ✍️ Worked out again | [notes](explorations/no-levitation/README.md) |
+| [R319](#r319) | In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count. | 🔗 Conditional | 👥 Found twice | [notes](explorations/joining-up/d118/LIMIT.md) |
+| [R320](#r320) | With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/BAND.md) |
+| [R321](#r321) | With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/ADDENDUM.md) |
 
 ## Details
 
@@ -3338,3 +3341,35 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
 - **Source:** [notes](explorations/no-levitation/README.md)
+
+<a id="r319"></a>
+### R319 · 🔗 Conditional
+
+**In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count.**
+
+- **Why:** Local Gaussian windows give a sharp upper bound even for arbitrary complex mode choices. A pilot measurement and quadrature readout attain it. A blind solution uses angular cells and a Gaussian integral inequality. Both received separate AI checks.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Fixed bounded packet density, real matched displacements and free phase control. No finite-time implementation or convergence rate. D118 concerns joint measurement, not unassisted entanglement.
+- **Used in:** [D137](DIRECTIONS.md#d137)
+- **Source:** [notes](explorations/joining-up/d118/LIMIT.md)
+
+<a id="r320"></a>
+### R320 · 🔗 Conditional
+
+**With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes.**
+
+- **Why:** The two reflected parts have equal displacement Gram matrices. Restricting to one or to a product band splits off an unobserved coherent factor. The local slopes and the pilot strategy scale together.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Both polarisations in a fixed pair-frame aperture. Use α capped at one before applying losses. The ceiling can fail at finite strength.
+- **Source:** [notes](explorations/joining-up/d118/BAND.md)
+
+<a id="r321"></a>
+### R321 · 🔗 Conditional
+
+**With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a.**
+
+- **Why:** Three angular functions approximate the interior residual through first order. The exterior gain on disjoint measurement outcomes exceeds the remaining deficit.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The required mode count is sufficient. The minimum constant rank and the case w=1 at exact equality remain unresolved.
+- **Used in:** [D137](DIRECTIONS.md#d137)
+- **Source:** [notes](explorations/joining-up/d118/ADDENDUM.md)

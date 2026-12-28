@@ -130,6 +130,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N163](#n163) | Why the charge needed sits near the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N177](#n177) | The fraction of interference recovered by one adaptive angular comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -2374,6 +2375,19 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
 - **Paper:** A short note at most, after reading the papers we couldn't open.
 - **The full record:** [R295](RESULTS.md#r295)
+
+<a id="n177"></a>
+### N177 · The fraction of interference recovered by one adaptive angular comparison
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum information researchers can price radiation access for a target joint fringe and distinguish one-sided collection from two-sided collection.
+- **Closest earlier work:** Gao and Adesso give the ensemble problem and Gaussian optimum. Chen, Dafnis and Paouris give the Gaussian product inequality. D101 supplied rank orders.
+- **What we add:** We found no earlier example giving the sharp curve for this angular family with arbitrary growing measured subspaces, the one-sided penalty or the bounded-rank construction at the exact opposite-cap target.
+- **What we searched:** 28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for the sources, search coverage and gaps.
+- **Paper:** Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist.
+- **The full record:** [R319](RESULTS.md#r319), [R320](RESULTS.md#r320), [R321](RESULTS.md#r321)
+- **Working notes:** [explorations/joining-up/d118](explorations/joining-up/d118)
 
 ## What we left out, and why
 

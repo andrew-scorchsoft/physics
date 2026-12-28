@@ -2410,3 +2410,17 @@ search = "full"
 searched = "27 December 2026. See explorations/no-levitation/REPORT.md. Bonnor 1993 and Stuchlik and Hledik 2001 weren't read in full."
 paper = "maybe"
 paper_note = "A short note at most, after reading the papers we couldn't open."
+
+[[find]]
+id = "N177"
+title = "The fraction of interference recovered by one adaptive angular comparison"
+size = "useful"
+results = ["R319", "R320", "R321"]
+use = "Quantum information researchers can price radiation access for a target joint fringe and distinguish one-sided collection from two-sided collection."
+closest = "Gao and Adesso give the ensemble problem and Gaussian optimum. Chen, Dafnis and Paouris give the Gaussian product inequality. D101 supplied rank orders."
+ours = "We found no earlier example giving the sharp curve for this angular family with arbitrary growing measured subspaces, the one-sided penalty or the bounded-rank construction at the exact opposite-cap target."
+search = "full"
+searched = "28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for the sources, search coverage and gaps."
+paper = "maybe"
+paper_note = "Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist."
+notes = "explorations/joining-up/d118"
