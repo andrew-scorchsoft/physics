@@ -278,3 +278,16 @@ by = "D164 lead. Already seen R50, A08, the one-force summary of outer excess an
 tested_on = "2026-12-28"
 tested_by = "Independent D164 SPARC tester"
 outcome = "128 of 129 passed. The wider mass and distance allowance left 112. Using the whole tabulated curve at nominal calibration left 99. One nominal miss was within 0.012 km/s of a tie. The test uses processed, deprojected curves and excludes neither arbitrary beam effects nor inclination errors. See explorations/galactic-inference/SPARC.md."
+
+[[prediction]]
+id = "P21"
+title = "Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness"
+expect = "Under the specified 2% phase-flip and 2% uniform report noise, expect endpoint pass gap 0.800 with worst word error 0.232. Copying to an isolated register first gives gap zero and outside error 0.0175. The lower gap bound should exceed the sealed ceiling at the upper error bound only in the endpoint arm."
+because = "R413 and R414 distinguish two tests of the record. Assume calibrated gates, secret interleaving, no side labels, independent reports and the specified noise. The numerical checks used exact circuit laws only. No hardware data seen."
+from = ["R413", "R414"]
+where = "Test 1 in explorations/record-survival/EXPERIMENTS.md. Ten preparations in each arm with 10,000 trials each. Use simultaneous 99% margins 0.021 per mean and any independent calibration allowances."
+fails_if = "For a calibrated implementation, values outside the joint intervals reject the specified instrument and noise law. A significant crossing in the sealed arm contradicts the trusted isolation and readout model. If uncertainties prevent resolving the endpoint crossing, report unclear."
+rivals = "Ordinary unitary dynamics predicts both arms. Preparation leakage, uncontrolled dephasing and faulty gates could spoil the comparison. This does not identify an objective collapse process."
+status = "waiting"
+date = "2026-12-28"
+by = "OpenAI Codex, D175 lead. Prediction for a future independent hardware test."

@@ -3212,3 +3212,30 @@ searched = "28 December 2026. See PRIOR167.md and FINAL167.md in explorations/de
 paper = "maybe"
 paper_note = "Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper."
 notes = "explorations/detector-threshold/TWO167.md"
+
+[[find]]
+id = "N218"
+results = ["R411", "R412"]
+title = "The exact multipath boundary for two trace distances"
+size = "useful"
+use = "Researchers using path bias and coherence can now tell whether a measured point is attainable, and when the circular bound is valid."
+closest = "Sun et al., arXiv 2609.24074, give d=2,3 and a violation for six. Rioul already gives the two-level reduction and possible jump sites. Cowan and Tumulka give the secular equation."
+ours = "The missing four and five cases, all larger dimensions, the winning population split, purity of maximisers and the exact jumps for these scores."
+search = "full"
+searched = "28 December 2026. Pre-proof and final comparisons including citation trails, arXiv, GitHub and Zenodo in explorations/record-survival/FINAL-PRIOR.md and SPLIT-REVIEW.md. We found no earlier example of the classification."
+paper = "F07"
+paper_note = "Focused proof with final AI check. No specialist review."
+tell = "The authors of arXiv 2609.24074 explicitly ask the dimension question in section IV. Worth independent specialist checking before any contact."
+
+[[find]]
+id = "N219"
+results = ["R413", "R414", "R415"]
+title = "A final readout and a protected witness allow different interference tests"
+size = "useful"
+use = "Designers of reversible measurement experiments can tell which calibration would actually rule out a protected record."
+closest = "Binary duality, symmetric-state decoding, posterior extremisers and likelihood asymptotics are known. See the detailed comparisons with joint measurements, path games and disturbance in explorations/record-survival."
+ours = "Sharp whole-word and outside-witness limits over all permitted instruments, a sector rule for a common phase and the normal transition for the whole-word error."
+search = "full"
+searched = "28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison."
+paper = "F08"
+paper_note = "Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review."

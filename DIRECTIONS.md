@@ -18,6 +18,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
 - [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
+- [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181)
+- [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -127,9 +129,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172) | Next | In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling? |
 | Not yet | [D173 · How costly is the first departure from radial symmetry?](#d173) | Next | For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth? |
 | Not yet | [D174 · When do interactions reveal a compact direction?](#d174) | Idea | How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings? |
+| Not yet | [D175 · How much interference can an observer see while a measurement record survives?](#d175) | Done | Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared? |
+| Not yet | [D176 · Does the trace-distance wave and particle circle hold in four and five paths?](#d176) | Done | Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension? |
 | Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
+| Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
+| Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1828,6 +1834,38 @@ How many low-mode couplings at finite precision separate a local interacting cir
 - **Closest published work:** hep-th/0212144 addresses inverse compactification and 1112.5631 describes coupling corrections. A sharp cost must include a specified competitor. Searched: 28 December 2026. KK spectra, probes, deconstruction, dimensional reconstruction and corrected couplings in SEARCH.md and CIRCLE.md.
 - **Working notes:** [explorations/finite-ads/CIRCLE.md](explorations/finite-ads/CIRCLE.md)
 
+<a id="d175"></a>
+### D175 · How much interference can an observer see while a measurement record survives?
+
+**Not scored yet · Done**
+
+Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared?
+
+- **Why it matters:** A laboratory can check the record cost of a phase test. This tests the interpretation of R379–380 and the comparison question behind Q0756, without claiming the quantum frame problem.
+- **First step:** Search record disturbance, many copies, observer changes, physical and processing bounds separately. Try erasure, phase parity and a correlated environment before seeking a bound.
+- **What would kill it:** A known duality may subsume the optimum. A substitute record may pass a weak check. A cheap strategy or a single inaccessible copy can defeat a universal resource law.
+- **How it ended:** F08, R413–417 and P21. Sharp competing tests of record survival. Physical and computational cutoffs hold under specific restrictions. No general observer transformation.
+- **Grows from:** [R379](RESULTS.md#r379), [R380](RESULTS.md#r380), [R359](RESULTS.md#r359)
+- **What we saw:** The late Bell label tests a saved stream. A friend experiment instead tests an off-diagonal term while the observer may itself be a record.
+- **Closest published work:** See observer-budgets/CLASSICAL-PRIOR.md and Q0756 for the initial screen. Dedicated searches precede proofs. Searched: 28 December 2026. Registry, open problems, observer-budgets and related failed tests screened. See record-survival/SEARCH.md for search assignments.
+- **Working notes:** [explorations/record-survival](explorations/record-survival)
+
+<a id="d176"></a>
+### D176 · Does the trace-distance wave and particle circle hold in four and five paths?
+
+**Not scored yet · Done**
+
+Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension?
+
+- **Why it matters:** Interferometry researchers distinguishing a phase test from path bias need to know when a common complementarity plot is valid.
+- **First step:** Check for a published answer. Attack with two levels of unequal populations, mixed inputs and the exact trace norm.
+- **What would kill it:** Earlier solution or a counterexample. Do not silently substitute an external witness for population bias.
+- **How it ended:** F07 and R411–412 give the complete attainable region, dimensions and equality conditions. Both open cases obey the circle.
+- **Grows from:** [D175](DIRECTIONS.md#d175)
+- **What we saw:** The same off-diagonal trace distance occurs in D175. Sun et al. explicitly leave d=4 and d=5 open after their d=6 violation.
+- **Closest published work:** Sun et al. 2609.24074 Theorems 3–5, section IV, checked 28 December 2026. Searched: 28 December 2026. Registry and source check. Dedicated second screen before proof in record-survival/FINAL-PRIOR.md.
+- **Working notes:** [explorations/record-survival](explorations/record-survival)
+
 <a id="d177"></a>
 ### D177 · Can two overlapping wave measurements give a usable advantage?
 
@@ -1872,6 +1910,36 @@ Can the weak collisionless pair remain bounded under the coupled quadrupole evol
 - **What we saw:** The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof.
 - **Closest published work:** See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature. Searched: 28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found.
 - **Working notes:** [explorations/galactic-inference/kinetic/STABILITY.md](explorations/galactic-inference/kinetic/STABILITY.md)
+
+<a id="d181"></a>
+### D181 · Can a randomly timed check catch a record rewrite during an interference test?
+
+**Not scored yet · Next**
+
+In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?
+
+- **Why it matters:** Intermediate availability is closer to a laboratory’s notion of record persistence than a single endpoint. A sharp cost would say what monitoring to install.
+- **First step:** Try moving the flag into an uninspected meter before the read. Compare the F08 saturation error at a fixed logarithmic depth with an early causal cut.
+- **What would kill it:** An immediate transfer or free global operation could bypass the audit. Reject clocks with unlimited padding. Do not confuse one random intervention with continuous protection.
+- **Grows from:** [F08](PAPERS.md#f08), [R416](RESULTS.md#r416)
+- **What we saw:** An endpoint test can pass even when all the rare positive calibration verdicts nearly erase the label.
+- **Closest published work:** Schild and Emary, Knee et al. and Wang et al. on blind interventions and coherence controls. See NEXT.md for the different task. Searched: 28 December 2026. Intervention, disturbance and witness sources, including recent preprints and public archives in explorations/record-survival/NEXT.md.
+- **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
+
+<a id="d182"></a>
+### D182 · How many paths must interfere together to exceed the trace-distance circle?
+
+**Not scored yet · Next**
+
+At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation?
+
+- **Why it matters:** A limited interferometer needs the observable boundary, even if the input is capable of more under a global test.
+- **First step:** Concentrate the state inside one group, then vary the mass in a second. Keep the full dimension for normalisation and count every port.
+- **What would kill it:** Check whether restricting support already gives the complete envelope. A cascade mixing different partitions is outside the question.
+- **Grows from:** [F07](PAPERS.md#f07), [R411](RESULTS.md#r411), [R412](RESULTS.md#r412)
+- **What we saw:** The unrestricted edge has pure maximisers with known populations, including empty paths at each jump.
+- **Closest published work:** Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md. Searched: 28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md.
+- **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
