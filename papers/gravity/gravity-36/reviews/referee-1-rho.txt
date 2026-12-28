@@ -1,0 +1,1 @@
+48 points: worst relative error when 12 of the 15 masses are matched to both formulas at once: 5.5e-12

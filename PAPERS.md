@@ -731,3 +731,33 @@ How fast must a pair of particles move to carry a qubit through a weak interacti
 - **AI used:** OpenAI Codex
   - OpenAI Codex: Developed the fixed and moving band estimates, examples and boost argument, ran counterexample tests, searched the literature and wrote the manuscript. Separate agents derived and reviewed the arguments and read the revised PDF.
 - **Checks so far:** Independent covariance and shell arguments, two constructions at the moving threshold, separate checks of the quantum readout and true boosts, and manuscript review repeated on the revised PDF. No external specialist or formal verification.
+
+<a id="g36"></a>
+## G36 · The flag-space solutions behind M-theory dark bubbles are unstable
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-36/flag-space-solutions-are-unstable.pdf) · [Source and files](papers/gravity/gravity-36)
+
+Some models put our universe on the wall of a bubble in a larger space with no supersymmetry. Is the space behind one family of them stable enough to use?
+
+**Verdict:** No. Every solution in the family has a vibration that grows, with m²L² below -4.45, where the limit is -4. The proof uses computer algebra. The bubble calculations in the original papers aren't affected, and we haven't included the bubble's wall.
+
+- **Results:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367)
+- **What it leaves open:** Why does the same vibration always fail? Does it still grow, and outrun the bubble, with the wall in place? Can the one torus solution with a spin structure decay? Is there an M-theory dark bubble whose parent space has no growing vibration?
+- **AI used:** Claude, with parallel agents for the calculation, a blind check, the proof, searches and reviews
+  - Claude: Found the instability, wrote the proof, the code and the text, and ran the searches. Separate Claude agents did the blind calculation and the reviews.
+- **Checks so far:** A blind agent got the same masses. A second referee redid the key determinant exactly. A fresh AI referee read version 1, reran the proof and found no mathematical error. A second reader checked the changes in version 2. Nobody has checked the wording added in version 3. No specialist has reviewed it.
+
+<a id="g37"></a>
+## G37 · Is the vacuum the most entangled state of a ball once gravitons count?
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-37/most-entangled-ball-with-gravitons.pdf) · [Source and files](papers/gravity/gravity-37)
+
+Einstein's equations follow if entanglement in a small ball of empty space is level. Is empty space really the most entangled state, once gravity's own waves count?
+
+**Verdict:** It depends on what you hold fixed. In four dimensions, yes if it's the ball's volume in space and time together, at leading order and for states that differ smoothly from empty space. No if it's the volume of space. Iizumi found the core of that second part first. It fails for matter with a trace, and in more dimensions for at least one kind of wave.
+
+- **Results:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370), [R371](RESULTS.md#r371), [R372](RESULTS.md#r372)
+- **What it leaves open:** Can you count a ball's quantum states with its spacetime volume fixed? What is the ball's edge as a quantum object? Is there something natural to hold fixed in more than four dimensions, or one rule for all matter and gravitons?
+- **AI used:** Claude, with parallel agents for the calculations, blind checks, proofs, searches and reviews
+  - Claude: Did the calculations and proofs, wrote the code and the text, and ran the searches. Separate Claude agents did the blind calculations and the reviews.
+- **Checks so far:** A referee redid every step of the main proof, and another redid the proof of the maximum. Two blind agents calculated the main result from scratch, one in curved space. A further reader checked version 3's changes. Nobody has checked version 4's wording fixes. No specialist has reviewed it.

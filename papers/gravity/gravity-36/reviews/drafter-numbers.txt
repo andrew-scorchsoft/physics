@@ -1,0 +1,16 @@
+Sigma in terms of t: True
+Sigma vanishes on the curve: True
+discriminant: True
+  (2,2)                u = 8            s = (2.00000, 2.00000)
+  end of first piece   u = 13.7289      s = (1.00000, 5.78388)
+  end of second        u = 58.2711      s = (4.62711, 4.62711)
+  p2                   u = 59.2867      s = (3.55093, 6.34564)
+  p1                   u = 385.968      s = (2.87737, 6.65331)
+  (4,4)                u = 1e+09        s = (3.99899, 4.00101)
+rho_1 at (2,2) from the masses: -17107200 | lowest root -4.46738
+rho_1 at (4,4) from the masses: -6722448425 | lowest root -5.9565
+K-E flag -4.467375879228172 -4.467375879228172 | quadric -4.329267687946132 | products -4.492422502470642 -4.492422502470642
+1999 eigenvalue / 16: 3.2554373534619714 = 3.2554373534619714
+e-folds needed: p1 2.09, p2 1.76
+eq. (3.32) with leading -2584 has real roots [np.float64(-10.6572), np.float64(-0.09383), np.float64(0.25823), np.float64(3.87251)]
+eq. (3.32) with leading 2584 has real roots [np.float64(0.1503), np.float64(0.15759), np.float64(6.34568), np.float64(6.65331)]

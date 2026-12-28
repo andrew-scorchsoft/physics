@@ -1,0 +1,15 @@
+determinant of the flux system: -1/(4*A1**2*A2**2*A3**2)
+my condition f1^2 f2^2 = (f1 f2)^2 is a multiple of the paper's 9 Sigma: remainder 0 | factor 1
+bracket identity: True | disc of 1728t^2+80t+1: -512
+curve solves it: True True
+discriminant: True
+weighted sum of f^2: -(A1**2 - 6*A1*A2 - 6*A1*A3 + A2**2 - 6*A2*A3 + A3**2)/(A1*A2*A3) | 8e2-1 = (u**2 - 16*u + 928)/(u**2 + 512) | e2 > 0: disc -2816
+s = 1 degree 31 | u=58+y: coefficients 32 all negative: True | u=(8+14y)/(1+y): 32 all positive: True | divisible by u^2+512: True | limit -6722448425
+s = 89/80 degree 31 | u=58+y: coefficients 32 all negative: True | u=(8+14y)/(1+y): 32 all positive: True | divisible by u^2+512: False | limit -426034640413586909629961454352319/68719476736000000000000
+rho_1 from the roots: -17107200 -6722448425 | from the numerator: -17107200.0
+rho_s, s=89/80, from the roots: -912187.868210839 -6199619971.646271 | from the numerator: -912187.868210839
+   rho_1(9.37) = -14361443   rho_s = -147391.84
+   rho_1(12.2) = -12114896   rho_s = -3548412.2
+   rho_1(71.3) = -1.0289877e+10   rho_s = -1.048272e+10
+   rho_1(1234.5) = -6.5685182e+09   rho_s = -6.0588592e+09
+elimination: [(1, [1, 0]), (8, [2584, -19752, 8689, -459612, 3496182, -459612, 8689, -19752, 2584])]

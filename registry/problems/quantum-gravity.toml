@@ -1677,13 +1677,15 @@ year = 2019
 cites = 9
 settled_by = "A second-order calculation, including gravitons, that shows whether the vacuum entropy of a small ball is a maximum at fixed volume."
 also = []
-state = "open"
-state_note = "Searched for second-order entropy of a small ball with gravitons. Reviews and extensions stay at the flat-point level (1810.12236, 2212.03168)."
-looked = "2026-12-26"
+state = "partly"
+state_note = "Iizumi (Zenodo 24706813) shows that gravitons don't fit at fixed volume of space. Our Gravity 37 (R369 to R371) shows that empty space is the maximum at fixed spacetime volume in four dimensions, and isn't at fixed volume of space. Whether spacetime volume is the right thing to fix is still open."
+looked = "2026-12-28"
 latest = ["1810.12236", "2212.03168"]
 scores = [3.5, 3, 4, 2.5, 4, 3.5, 3]
 scorers = 2
 score_note = "First calculation: second-order ball entropy with graviton modes at fixed volume. Bears on gravity from entanglement; gauge edge terms are awkward."
+status = "done"
+outcome = "Answered by us at leading order (R369 to R371). In four dimensions, empty space is the maximum if you fix the ball's volume in space and time together, and isn't if you fix the volume of space. Iizumi found the core of the second part first. [Full account](../../most-entangled/README.md)"
 
 [[problem]]
 id = "Q0857"

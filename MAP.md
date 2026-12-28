@@ -54,6 +54,8 @@ flowchart TD
     G32["G32<br/>Charge that keeps space smooth"]
     G34["G34<br/>Short pulses"]
     G35["G35<br/>The cost of reading a fast pair"]
+    G36["G36<br/>Unstable flag spaces"]
+    G37["G37<br/>Most entangled ball"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -326,6 +328,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R352](RESULTS.md#r352) For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually. | None | [D153](DIRECTIONS.md#d153) |
 | [R353](RESULTS.md#r353) For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | None | [D151](DIRECTIONS.md#d151) |
 | [R354](RESULTS.md#r354) Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | None | [D151](DIRECTIONS.md#d151) |
+| [R369](RESULTS.md#r369) In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | None | [D161](DIRECTIONS.md#d161) |
+| [R370](RESULTS.md#r370) With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | None | [D161](DIRECTIONS.md#d161) |
 
 ## The thread running through it
 
