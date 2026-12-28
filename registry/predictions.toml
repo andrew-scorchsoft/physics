@@ -339,3 +339,29 @@ by = "D184–186 lead, before any five-setting simulation. The earlier P20 used 
 tested_on = "2026-12-28"
 tested_by = "Independent D185 protocol tester"
 outcome = "P23 frozen at 422b090b. All nine passed in simulation. Direct evolution differed by less than 8.89 × 10⁻¹⁶ from the formula. Separate quadrature agreed. The first 64-mode gap was below the predeclared tolerance but resolved. See explorations/observer-limits/TEST.md."
+
+[[prediction]]
+id = "P24"
+title = "A timed interference test separates two matching passive histories"
+expect = "Three-bit flag gap 7/64 versus 63/128 before either return and 7/8 after both. At each deadline multiply 7/8 by the probability every enabled copy has returned. Source word error 7/32. A permanent extra copy kills the gap."
+because = "F08 applied after reversible delay lines. Only unreturned records remove the source off-diagonals."
+from = ["F08","D197"]
+where = "Synthetic quantum circuit in explorations/shared-geometry/FREEZE.md. Change both placement and available depth."
+fails_if = "Any absolute error above 1e-10 in the frozen circuit scores."
+rivals = "Ordinary unitary theory. The test uses a scheduled input absent from the passive histories."
+status = "ready"
+date = "2026-12-28"
+by = "D197 lead before simulation"
+
+[[prediction]]
+id = "P25"
+title = "Using order improves a count from two incomplete archives in two finite simulations"
+expect = "Smaller mean absolute volume error than pooling, separately on a null square and a flat torus slab, at density 2048."
+because = "Nearby relations to shared points can bring similar retention probabilities together. Pooling confuses shared variation with overlap."
+from = ["D197"]
+where = "Forty frozen seeds per geometry and fixed group sizes, populations and clocks as specified in explorations/shared-geometry/FREEZE.md."
+fails_if = "Tie or larger mean absolute error in either setting."
+rivals = "Localisation could be too poor or sampling noise too large at this density. A finite failure would leave the asymptotic question open."
+status = "ready"
+date = "2026-12-28"
+by = "D197 lead before simulation"
