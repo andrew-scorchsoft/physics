@@ -2614,3 +2614,31 @@ spark = "The cost proof uses independent sign randomisation on each draw. It can
 closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
 searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver."
 notes = "explorations/detector-threshold/COST134.md"
+
+[[direction]]
+id = "D165"
+title = "What can a finite set of boundary balls check about gravity inside AdS?"
+status = "active"
+question = "How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state?"
+why = "Anyone inferring field equations from boundary data needs to know what a finite tolerance and a finite list of regions actually certify. This tests a necessary part of the sufficiency question in Q0103."
+first = "Start with vacuum AdS, audit the off-shell dictionary and test a radially varying metric. Compare with R356 without importing a null-ray inverse."
+kill = "Reject a pure gauge example, an unmeasurable derivative, an assumed bulk equation or a claim about states inferred only from trial metrics. Check the complete and restricted transform literature first."
+from = ["R356", "R357", "D155"]
+spark = "A second affine length exposes a hidden pressure in R356. A ball first-law residual has a different integral kernel."
+closest = "The all-balls argument of arXiv:1312.7856 is the starting point. See the independent search register for the restricted inverse."
+searched = "28 December 2026. Initial registry and live branch check. Full search assigned in explorations/finite-ads/SEARCH.md."
+notes = "explorations/finite-ads/SEARCH.md"
+
+[[direction]]
+id = "D166"
+title = "Which features of a holographic model can two observers agree on?"
+status = "active"
+question = "Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary?"
+why = "A quantitative comparison could separate loss of information in coarse graining from the cost of recovering information that remains, relevant to Q0227 and Q0065."
+first = "Use controlled code, half-BPS and circle models. Test a transferable measurement bound against the AdS calculation and existing observer examples."
+kill = "Reject mere parameter counting, relabelling dual models, treating a code graph as inferred gravity or treating restricted moments as arbitrary experiments."
+from = ["D155", "R359", "R343"]
+spark = "The distinction between sampling and processing in D155 needs an explicit dictionary before it can be applied to bulk access."
+closest = "See the independent microstate, reconstruction and compactification comparisons in the shared search register."
+searched = "28 December 2026. Existing registers and active work checked. Search before any proof."
+notes = "explorations/finite-ads/SEARCH.md"
