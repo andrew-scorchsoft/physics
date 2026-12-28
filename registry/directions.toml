@@ -2538,3 +2538,17 @@ spark = "Gravitons fit exactly at fixed spacetime volume and fail at fixed volum
 closest = "Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball."
 searched = "28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball."
 helps = [{ id = "Q0855", how = "narrows", why = "It would say which volume is the right one to hold fixed." }]
+
+[[direction]]
+id = "D164"
+title = "How much gravitating mass can pressure and incomplete galaxy records hide?"
+status = "active"
+question = "Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law?"
+why = "Observers need to know when matching profiles reflect a physical source and when several sources give the same record. This tests one route towards Q0555 and Q0596."
+first = "Search joint reconstruction and pressure bounds. Test a positive source separately from differences between two sources. Attack the mass budget before fitting curves."
+kill = "Known inversions, sign constraints, stress conservation or an unavoidable mass floor can kill the proposed explanation. An uncalibrated blur cannot set an acceleration scale."
+from = ["R356", "R357", "R358", "R359"]
+notes = "explorations/galactic-inference"
+spark = "A pressure defect escaped the one-length laboratory test. Galaxy orbits and light sample different combinations, and a positive source may have no such freedom."
+closest = "See the search register. Q0555, Q0596 and Q0556 motivate the physical tests. No claim on the parent problems."
+searched = "28 December 2026. Initial screen of the registry, one-force, A08 and 1112.3960 section 4.3.1. Full screen assigned before proof."
