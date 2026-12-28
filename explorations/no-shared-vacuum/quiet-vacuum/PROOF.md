@@ -1,6 +1,6 @@
 # Can one state keep every smooth mode quiet? Proofs
 
-28 December 2026. Written by one agent, who was told the earlier results. **Nobody else has checked any of this, and no specialist has seen it.** Numbers are in [REPORT.md](REPORT.md).
+28 December 2026. Written by one agent, who was told the earlier results. **[A fresh referee](../referee-8/REPORT.md) has since checked it. Theorem 1 and Proposition 2 hold. Theorem 3 holds once a gap in "one a for every f" is filled, as the referee's report shows. The sentence saying the scatter of the points settles as T grows is FALSE as written.** Repairs aren't made here. No specialist has seen it. Numbers are in [REPORT.md](REPORT.md).
 
 ## Setting
 

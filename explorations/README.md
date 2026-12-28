@@ -35,7 +35,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | Finished for now. Not in any version we could calculate |
 | [one-cause](one-cause) | Whether one cause is behind the noise on random spacetimes and the glow of classical gravity | Dropped. They share one known line and little else |
 | [look-sideways](look-sideways) | Whether our small results add up to something bigger | Finished. Five ideas judged, three taken on |
-| [no-shared-vacuum](no-shared-vacuum) | Whether a relativistic web of points can have a finite quantum vacuum of its own | In progress |
+| [no-shared-vacuum](no-shared-vacuum) | Whether a relativistic web of points can have a quiet quantum vacuum | Done. Not in endless flat space, whatever state you choose. An expanding universe can escape. Worth a paper |
 | [points-glow](points-glow) | Whether empty space lights up on a spacetime made of random points | Done. Dropped: a regular lattice does the same. It led to no-shared-vacuum |
 | [shrinking-bubbles](shrinking-bubbles) | Whether negative-energy bubbles of nothing always start by growing | Done. No (R305), but every one we ran bounced |
 | [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | Parked. One paper cleared (P17), one unsettled (P16) |

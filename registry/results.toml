@@ -2484,3 +2484,21 @@ checked = "read"
 claim = "In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet."
 why = "The same count of links and closed walks works for the average as for a single point. The commutator of a few averages doesn't know how big the region is, so it can't force the noise."
 weak = "It holds for each average on its own, not evenly for all sizes. So the estimate that today's noise would win below about 10 micrometres is an extrapolation. The quiet state is built by hand and has no symmetry. If the region stays fixed and points are added, averages settle down instead, as others have found."
+
+[[result]]
+id = "R314"
+exploration = "explorations/no-shared-vacuum/quiet-vacuum"
+status = "proved"
+checked = "read"
+claim = "With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state."
+why = "Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise."
+weak = "Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide."
+
+[[result]]
+id = "R315"
+exploration = "explorations/no-shared-vacuum/quiet-vacuum"
+status = "proved"
+checked = "read"
+claim = "On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser."
+why = "Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't."
+weak = "The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair."

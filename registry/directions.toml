@@ -1902,10 +1902,10 @@ verdict = "Dropped by our own fourth test. It led to D126, which asks whether a 
 
 [[direction]]
 id = "D126"
-title = "Can a relativistic web of points have a quantum vacuum of its own?"
-status = "active"
-question = "Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response."
-why = "The best-known way to make spacetime grainy without breaking relativity uses such a web, and its standard vacuum is meant to come from the web alone. If no finite one exists, something has to give: relativity, the fixed web or the vacuum."
+title = "Can a relativistic web of points have a quiet quantum vacuum?"
+status = "done"
+question = "Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet?"
+why = "The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum."
 first = "Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work."
 kill = "It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions."
 from = ["R100"]
@@ -1913,7 +1913,8 @@ notes = "explorations/no-shared-vacuum/README.md"
 spark = "The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps."
 closest = "Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time."
 searched = "27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened."
-
+outcome = "In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand."
+verdict = "Holds, and worth a paper. It doesn't meet the bar: it matters to people who study causal sets, and it doesn't rule their approach out. Two questions carry on: D131 (sending waves) and D132 (can the web pick its own vacuum?)."
 
 [[direction]]
 id = "D130"
@@ -1942,3 +1943,17 @@ notes = "explorations/no-shared-vacuum/real-universe/REPORT.md"
 spark = "While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour."
 closest = "Hamilton (zenodo.23851814), section 8, shows the mismatch in general and rules out the simplest fixes. Boguna and Krioukov (2506.18745) build a wave operator from distances on the web, shown to work in flat space."
 searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No corrected link rule found."
+
+[[direction]]
+id = "D132"
+title = "In an expanding universe, can a random web pick its own quiet vacuum?"
+status = "idea"
+question = "We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?"
+why = "The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe."
+first = "Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong."
+kill = "At high density the state differs from the usual vacuum by a fixed amount whatever a does, or a published paper has a state like this."
+from = ["R310", "R315"]
+notes = "explorations/no-shared-vacuum/quiet-vacuum/REPORT.md"
+spark = "With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall."
+closest = "Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch."
+searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found."

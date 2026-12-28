@@ -1,0 +1,2 @@
+N=1000 T=9.3 s=1.2 webs=6, window |t|<1.1: floor in window 0.0148 | state tuned to window 0.0149, its mean W(x,x) 0.52 | state tuned to whole diamond, seen in window 0.1651, its mean W(x,x) 0.27
+N=2500 T=11.8 s=1.2 webs=3, window |t|<1.4: floor in window 0.0181 | state tuned to window 0.0183, its mean W(x,x) 0.63 | state tuned to whole diamond, seen in window 0.2539, its mean W(x,x) 0.32

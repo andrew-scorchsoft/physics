@@ -2,6 +2,15 @@
 
 28 December 2026. By an agent told the earlier results. **Nobody else has checked this, and no specialist has seen it.** Proofs are in [PROOF.md](PROOF.md). Lengths are in units of ℓ and the density is 1, unless stated. T is the region's duration. A blob is a Gaussian of width σ in time and space, in one fixed frame. The ordinary vacuum gives it a variance of 1/(16π²σ²).
 
+> **Corrections from [a fresh referee](../referee-8/REPORT.md), 28 December 2026.** Both main theorems hold, but this report says more than they prove.
+> - **Point 1 is for each fixed blob width, as T grows,** and it averages over every place and time in the region. A state can still be quiet for a chosen stretch of time.
+> - **"10⁻²⁰ m" and "10 micrometres" are both EXTRAPOLATIONS,** far outside what's proved.
+> - **Point 4 is nearly trivial.** The same trick reaches any ordinary state you put in. The real content is that the web's response settles down over an endless past when space expands.
+> - **"No" for flat and "yes" with a horizon use different limits.** The fair contrast is at fixed density: the average noise grows for ever in flat space, and stays bounded in the expanding patch.
+> - **K1 failed outright** by its frozen rule, not half. The referee's own test on filtered blobs does show the growth law.
+> - **Most of the noise comes from the scattered points, not the links.** So "the averaged rule on the same points" is the wrong control, and K3 is a weak test.
+> - **"Looks sick" for φ⁴ is withdrawn.** What stands: interactions at single points feel W(x,x), whose average must grow. Nobody has worked out whether that can be repaired.
+
 ## Answer
 
 **On an endless flat web, no. In a universe with a horizon, yes, down to a very small size.**

@@ -1,16 +1,28 @@
 # Can a relativistic web of points have a vacuum of its own?
 
-**[D126](../../DIRECTIONS.md#d126) · Started 27 December 2026 · In progress. The main proof was found blind, and a fresh referee has checked it. [Read the proof](referee-2/PROOF.md).**
+**[D126](../../DIRECTIONS.md#d126) · 27 to 28 December 2026 · Done, and worth a paper. Every main theorem has had a separate AI referee. No specialist has seen it. Start with [the main proof](referee-2/PROOF.md).**
 
 Some physicists think spacetime is a random web of points, linked by cause and effect. A big attraction is that it needn't break relativity: the web doesn't pick a preferred frame. People have also built a "vacuum" for quantum fields that uses nothing but the web.
 
-**The claim: no such vacuum can be finite.** It holds in two or more dimensions, for every rule that respects relativity and cause and effect. In fact no finite state can look the same everywhere and at all times, even one that picks a preferred frame. As the region grows, the least possible average spread grows without limit, whatever state you choose.
+## What we found
 
-**The ways out.** Pick a special moment, such as a beginning of time. Let the rules themselves pick a frame. Or add up over many webs, which this doesn't cover.
+1. **On an endless flat web, no state is finite at each point and the same everywhere and at all times.** That holds for every rule that respects relativity and cause and effect, even if the state picks a preferred frame (R308). In three or more dimensions almost every point passes any limit you name, in any state (R311).
+2. **The jitters grow in step with the region's duration,** in four dimensions with the usual rule, whatever the state (R309).
+3. **Smooth averages can't be kept quiet either.** For any one size of blob, the noise averaged over the whole region grows in the same way, in every state (R314).
+4. **An expanding universe can escape.** Finite states exist there that look the same everywhere in space (R310), and some get as close as you like to the usual vacuum as the points get denser (R315). But the usual vacuum is put in by hand.
 
-**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. Expanding space seems to have a way out too (not refereed yet). In the standard state, any fixed smooth average gets noisier without limit as the region grows (proved). A better state might avoid that.
+**One cause sits behind all of it.** To respect relativity, each point has to be linked to points far away along its light cone. Those links are too thinly spread to average out.
 
-**What it feeds:** whether space can be grainy and still obey relativity. That's one of the main hopes for joining gravity and quantum theory.
+**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. We can't say firmly how big the noise is at everyday sizes: the figures in these reports, such as 10 micrometres, are extrapolations.
+
+**Does it meet the bar?** No. It's useful to people who study causal sets, and it narrows down how space could be grainy and still obey relativity.
+
+## What it leaves open
+
+- **Can the web pick its own quiet vacuum in an expanding universe?** ([D132](../../DIRECTIONS.md#d132))
+- **Is there a rule that sends waves correctly across an expanding universe?** The usual one doesn't, as Hamilton had already shown in general. We have a lead ([D131](../../DIRECTIONS.md#d131))
+- **Does the growth in point 3 hold evenly for all sizes?** That's the step between the theorem and a real number for our universe.
+- **What happens to fields that interact?** At single points they feel jitters that grow with the region. Nobody has worked out whether that can be repaired.
 
 **Where it came from.** [An agent trying to break another claim](../points-glow/break/REPORT.md) found that the field's spread keeps growing with the region, for every rule it tried. [The draft argument](DRAFT-PROOF.md) says why it has to.
 
@@ -38,7 +50,7 @@ Written down on 27 December 2026, before any check.
 | [Growth](growth/REPORT.md): how fast, and would smooth, everyday averages notice? | Yes. **In four dimensions the spread grows in step with the region's duration, in every state** (proved twice). In the standard state, smooth averages get noisier without limit too, so low-energy physics would notice. Another state can keep any short list of averages quiet. Whether one can keep them all quiet is open |
 | [Referee for the growth proofs and the "mended" state](referee-5/REPORT.md) | Yes. **The theorems hold.** But the claim that the noise wins below about 10 micrometres is only an extrapolation, and two side remarks by the earlier referee were false |
 | [Referee for "almost all points"](referee-6/REPORT.md) | Yes. **It holds,** after one small gap was filled. The referee also has [a shorter proof](referee-6/PROOF.md) that covers every rule in three or more dimensions. [Another referee](referee-7/REPORT.md) checked it: it's complete, and three small repairs are listed there |
-| [Is there one state that keeps every smooth average quiet?](quiet-vacuum/REPORT.md) If not, the usual four-dimensional rule is in trouble whatever the state | Yes. **On an endless flat web, no** state keeps smooth averages quiet everywhere. **In the expanding patch, yes,** as the web gets denser, but the proof puts the usual vacuum in by hand. The best state would be far quieter than the standard one. **No referee yet** |
+| [Is there one state that keeps every smooth average quiet?](quiet-vacuum/REPORT.md) If not, the usual four-dimensional rule is in trouble whatever the state | Yes. **On an endless flat web, no** state keeps smooth averages quiet everywhere. **In the expanding patch, yes,** as the web gets denser, but the proof puts the usual vacuum in by hand. [A referee](referee-8/REPORT.md) found that both theorems hold, after filling a gap in the second, but that the report claimed too much. Corrections are at its top |
 | [How big is it in our real universe?](real-universe/REPORT.md) | Yes. About half the flat estimate, so **still huge**. Light like this in the standard state is ruled out already, though nobody has claimed light works this way. It also found that **the usual link rule carries signals wrongly across an expanding universe,** in every state. That turned out to be mostly known: Hamilton posted the general case in November 2026 |
 | [Third search](PRIOR-WORK-3.md), for the newest results | Yes. **No earlier example** of the noise in smooth averages at fixed size, or of "almost all points" in three or more dimensions. The "mended" state is known (Chmielowski 1994), and so is a smooth-space version of the clash with the 2018 paper (Mathur's thesis) |
 | [Fourth search](PRIOR-WORK-4.md), for the quiet vacuum and the signals | Yes. **No earlier example** of the noise that every state must have, the state for the expanding patch, or the growth with age. The signal error is mostly known. Khedayr and Agnese (December 2026) have the same growth for a different object |

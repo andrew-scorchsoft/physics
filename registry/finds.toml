@@ -4,7 +4,13 @@
 # size:    main | useful | small
 # results: the R ids behind it. Use anomalies = ["A02"] or claims = ["C07"] for faults in published work
 # search:  full (citation lists read or several separate searches, and the closest papers opened) | light | none. Say what and when in searched
-# paper:   the ID of our paper it's in, or: worth writing | maybe | no. Anything "worth writing" goes in a [[write]] block
+# paper:   the ID of our paper it's in, or: worth writing | maybe | no. Anything "worth writing" goes in a [[write]]
+title = "No quiet vacuum on an endless random web"
+finds = ["N173"]
+why = "One cause behind several results: on a web that obeys relativity, far points on the light cone never average away. It says exactly what has to give, and why an expanding universe can escape."
+needs = "Read Moore's 1988 comment and the reply, make the referees' repairs, search again (close work appeared this month), and referee the finished text."
+
+[[write]] block
 # tell:    whose question it answers, or whose paper it affects, and whether Andrew has written to them. Leave it out if nobody.
 #          Most finds don't justify an email. The tests are in OUTBOX.md, under "Before we email anyone"
 #
@@ -2254,16 +2260,16 @@ notes = "explorations/shrinking-bubbles/PRIOR-WORK.md"
 
 [[find]]
 id = "N173"
-title = "On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. An expanding universe can escape."
+title = "On a random web of points that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In flat space even its smooth averages get noisier for ever. An expanding universe can escape."
 use = "People building quantum fields on causal sets learn what has to give in the infinite version of the theory: sameness in time, the fixed web, or a finite field at a point."
 size = "main"
-results = ["R308", "R309", "R310", "R311", "R313"]
+results = ["R308", "R309", "R310", "R311", "R313", "R314", "R315"]
 closest = "Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the theory works on infinite sets. Bombelli, Henson and Sorkin (gr-qc/0605006) show that a web can't pick a frame. Wizimirski's theorem covers smooth spacetime."
-ours = "We found no earlier example of the theorem, or of the growth law for the field squared."
+ours = "We found no earlier example of the theorem, of the growth laws, or of the finite states in an expanding universe."
 search = "full"
-searched = "27 and 28 December 2026. Two full searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened."
-paper = "maybe"
-paper_note = "Likely worth a paper once the last referees report and the 1988 exchange has been read."
+searched = "27 and 28 December 2026. Four searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened."
+paper = "worth writing"
+paper_note = "Every theorem has had a referee. Read the 1988 exchange and search again before it goes out."
 tell = "Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed."
 notes = "explorations/no-shared-vacuum/README.md"
 
