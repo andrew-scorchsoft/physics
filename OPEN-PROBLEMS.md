@@ -186,14 +186,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
-| [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D130 · Do negative-energy bubbles of nothing always bounce?](DIRECTIONS.md#d130) 🌱 Ours | Not linked to one yet |
-| [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](DIRECTIONS.md#d132) 🌱 Ours | Not linked to one yet |
 | [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](DIRECTIONS.md#d142) 🌱 Ours | Not linked to one yet |
 | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
 | [D127 · What fraction of the pairs must Bob join at a given count noise?](DIRECTIONS.md#d127) 🌱 Ours | Not linked to one yet |
@@ -219,6 +217,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D180 · Does the ambiguity survive perturbations that change orbital planes?](DIRECTIONS.md#d180) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
+| [D187 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d187) 🌱 Ours | Not linked to one yet |
+| [D188 · Can an oscillator continuum implement a classical record with finite stress?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
