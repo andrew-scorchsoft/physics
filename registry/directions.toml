@@ -2377,7 +2377,7 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md an
 notes = "explorations/detector-threshold/BUDGET115.md"
 
 [[direction]]
-id = "D149"
+id = "D152"
 title = "Can the moving-band threshold survive a regulator with no hard edge?"
 status = "idea"
 question = "Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?"
@@ -2391,7 +2391,7 @@ searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus search
 notes = "explorations/joining-up/d144"
 
 [[direction]]
-id = "D150"
+id = "D153"
 title = "Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?"
 status = "idea"
 question = "At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?"

@@ -3883,7 +3883,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Shell inversion bounds the full rows in operator norm and the antilinear part in Hilbert–Schmidt norm. These different estimates close the commutators even at unbounded Schmidt rank. Two pulse calculations give the matching order. The proof and the manuscript received independent checks.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Sharp momentum compression, fixed spacetime support and bounded coefficients of the quadratic density. Independent vacuum probe. Deterministic probe-only decoding.
-- **Used in:** [D149](DIRECTIONS.md#d149)
+- **Used in:** [D152](DIRECTIONS.md#d152)
 - **Source:** [G35](PAPERS.md#g35)
 
 <a id="r351"></a>
@@ -3894,7 +3894,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A local coupling of the two energy densities through cross terms gives a carrier-dependent rotation. A divided commutator equation controls all intermediate creation blocks and the phase integral of a coherent packet recovers the pair with a reference. Both arguments were checked.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Equal masses and a moving packet of diverging incident energy. The phase convention is known to the decoder. The cutoff is nonlocal at finite Λ and the final decoder is unrestricted.
-- **Used in:** [D149](DIRECTIONS.md#d149)
+- **Used in:** [D152](DIRECTIONS.md#d152)
 - **Source:** [G35](PAPERS.md#g35)
 
 <a id="r352"></a>
@@ -3905,7 +3905,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Truncation before boosting gives necessity. Invariant longitudinal momentum and the transverse envelope give a uniform propagation estimate. An independent calculation checked the phase and norm errors.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The rest packet, apparatus and constant C may depend on the tolerance. This does not prove vanishing error for one fixed design or performance over a simultaneous orbit of inputs.
-- **Used in:** [D150](DIRECTIONS.md#d150)
+- **Used in:** [D153](DIRECTIONS.md#d153)
 - **Source:** [G35](PAPERS.md#g35)
 
 <a id="r353"></a>
