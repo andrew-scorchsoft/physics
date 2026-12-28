@@ -1,0 +1,43 @@
+# Blind D92 calculation
+
+The failure tests are (i) cancellation also kills the nonlinear coefficient, (ii) the entire residual pulse returns to the tube, (iii) the fixed inner boundary develops a finite-time obstruction. All three can be excluded for the question as posed.
+
+Use proof.tex notation with E=0.1. For sufficiently small d and a fixed nonzero smooth mean-zero j with first lobe positive and second negative (or opposite), the answer is
+\[
+ E-M_{\rm lin}(\infty)=O(d^5),\qquad
+ E-M(\infty)\asymp d^3 .
+\]
+Here linear means the integrated flux on the initial Schwarzschild horizon. This reverses the conjectured ordering of the absorbed fractions. It does not assert an ordering of the raw gains when changing incident energies.
+
+## Existence
+
+The forward initial tangency m=0 can be handled by extending the x quadratures to [0,2] locally and smoothly cutting off the transport velocity to zero at 2, unaltered on [0,1]. The local iteration in proof.tex applies. The constraint propagation on [0,1] is unchanged and m'=Q implies m≥0 by comparison (m'≥−D m² τ²/2), hence the restricted problem has outflow or tangency. The radial quadrature gives 0≤Dμ≤I≤E, and D≤1. Thus c,c_x are uniformly bounded throughout [0,1]. The forward transport and θ=f+∫₀ˣ cU bound sup |U| on every finite slab by Gronwall, without requiring an a priori lower bound on D. This gives continuation by the same estimates as in proof.tex, restarting with smooth extensions if necessary. In fact m>0 after nonzero input, since identically zero m up to a time would give θ(1)=0 and inverse uniqueness would force zero input. The linear case is immediate.
+
+## Short pulse
+
+Write t=v/d, U=√d W, h(t)=1/2+I(dt), I(dt)=∫₀ᵗ j'²/2. Then
+\[
+ (\partial_t-dcx^2\partial_x)W=-j'+d[(x^2c_x+xc)W-\int_0^x cW].
+\]
+Gronwall yields W=−j+O(d), whence D=1+O(d), Dμ=I+O(d) and c=1/2−hx+O(d), c_x=−h+O(d). The square bracket is now (3/2)x²hj+O(d). Rays travel O(d), so
+\[
+ U(d,x)=d^{3/2} A x^2+O(d^{5/2}),\qquad A=\tfrac32\int_0^1 I(dt)j(t)\,dt.
+\]
+All errors are uniform on [0,1]. Here ∫j=0 cancelled the constant mass term. Subtracting I at the lobe boundary shows A≠0 by strict increase somewhere on both lobes. For the fixed metric h=1/2 throughout and A=0. The remaining exterior energy at d is ∫_R^∞ cτ²/(2D) dr ≤ ∫₀¹ U² dx/4. On the fixed background the same identity with D=1, R=1 follows by differentiating the integral using the scalar equations, giving f²/2−θ(1)²/2. This proves the upper bounds by monotonicity.
+
+## Escape without a global decay theorem
+
+Write ψ=rφ. At switch-off ψ(d,r)=−A d^{3/2}/(3r²)+O(d^{5/2}) uniformly. Take a large fixed a>3 and all outgoing rays r(v,b) born at b≥a at switch-off. On that region c/D≥1/4, so ∫_r^∞ τ²≤8E and D≥exp(−4E/r); hence c≥κ>0 independent of a. Also 0≤c_r≤(1/2+E)/r². Along these rays
+\[
+ Lψ=-\int_r^∞ c_\xi ψ(\xi)/\xi\,d\xi,
+\]
+by f=0. Consequently the supremum of |ψ| on the ray region is bounded by its initial supremum times exp(C/a), by integrating C/(a+κ(v−d))². Every such ray has a limit ψ∞(b), differing from its initial value by at most (exp(C/a)−1) times that initial supremum. For a sufficiently large and then d sufficiently small, |ψ∞(2a)−ψ∞(a)|≥|A| d^{3/2}/(8a²). The ray separation stays ≤a exp(C/a) by the same estimate on c_r. As v→∞, ∫_{r(v,a)}^{r(v,2a)} φ dr tends to zero by bounded ψ. Since ∂rψ=φ+τ, Cauchy–Schwarz on this band gives
+\[
+ \liminf_{v\to\infty} \int_{r(v,a)}^{r(v,2a)} \tau^2 dr
+ \ge |A|^2 d^3/(64a^5 e^{C/a}).
+\]
+The energy outside the tube dominates one eighth of this integral. This proves the claimed lower bound, directly on an escaping family of rays. It also bounds the Bondi mass drop between these two outgoing rays, since Lμ≥0 and μ≤E there give both ray limits. In the linear case any outgoing flux at infinity after d is bounded by the residual energy at d. No identification of final horizon mass with final Bondi mass is required for the comparison.
+
+This independent derivation uses only proof.tex and tests/p92.md. It does not determine the full leading coefficient or monotonicity at all positive strengths.
+
+For a strictly positive second strength, replace j by λj with 0<λ≤1. The transport gives W=−λj+O(λd), D=1+O(λ²d), Dμ=λ²I+O(λ²d). Thus U(d,x)=d^{3/2}λ³Ax²+O(λd^{5/2}) uniformly. The coupled reflected fraction is bounded above by C(λ⁴d³+d⁵), while at λ=1 its lower bound is c d³. Choose a fixed small λ and then d small. The higher strength reflects a strictly larger fraction even comparing two positive amplitudes. This refutes nondecreasing absorption fraction with strength, without relying on continuity of the final infinite-time observable.
