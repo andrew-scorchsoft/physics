@@ -34,7 +34,7 @@
 
 ### Who has done it
 
-**Van den Berg, "Entanglement equilibrium with the mean causal-set action of an interval", version 2, 1 December 2026.** Four pages, labelled an internal working note. In a causal set, counting points measures V₄, so they fix the expected count. His table in section 2 gives the area response with curvature R_uu and R:
+**Van den Berg, "Entanglement equilibrium with the mean causal-set action of an interval", version 2, 1 December 2026.** Four pages, labelled an internal working note. In a causal set, counting points measures V₄, so they fix the expected count. Their table in section 2 gives the area response with curvature R_uu and R:
 
 | Held fixed | Area response |
 | --- | --- |
@@ -83,8 +83,8 @@ Neither has a journal reference that we found. We didn't check their maths beyon
 
 **Closest published pieces**
 
-- **Wang, [1904.01034](https://arxiv.org/abs/1904.01034), section VII**, invites it: "It is still possible that one can directly connect area deficit with T₀₀ or W, with the size ambiguity X_m determined by holding some quantities fixed". He gives the area and V₄ of a vacuum diamond and never combines them.
-- **Pellegrin (22051160), section 2.1**, has the right V₄. They say Wang's conclusion still stands, that this volume "is not Bel-Robinson-clean". That's about V₄ alone, at a fixed tip-to-tip time. He doesn't discuss area at fixed V₄.
+- **Wang, [1904.01034](https://arxiv.org/abs/1904.01034), section VII**, invites it: "It is still possible that one can directly connect area deficit with T₀₀ or W, with the size ambiguity X_m determined by holding some quantities fixed". They give the area and V₄ of a vacuum diamond and never combine them.
+- **Pellegrin (22051160), section 2.1**, has the right V₄. They say Wang's conclusion still stands, that this volume "is not Bel-Robinson-clean". That's about V₄ alone, at a fixed tip-to-tip time. They don't discuss area at fixed V₄.
 - **Z.-W. Wang and Braunstein, "Spacetime Atoms Count Gravitational Superenergy"** ([scripts, 24962477](https://doi.org/10.5281/zenodo.24962477), 8 December 2026). The record says that counts in a small vacuum diamond depend on the Weyl tensor "only through the Bel-Robinson superenergy along the interval axis and the Kretschmann scalar". V₄ is one such count. **This is the group nearest to our tiny-diamond result.** We couldn't find the paper, only its scripts.
 - **Jacobson, Senovilla and Speranza, [1710.07379](https://arxiv.org/abs/1710.07379)**, do the same job at fixed V₃, where it fails.
 - **Wang's quasi-local energy papers**, [1909.11973](https://arxiv.org/abs/1909.11973) and [2001.08485](https://arxiv.org/abs/2001.08485), use light-cone cuts. We found no V₄ condition in either.
@@ -130,7 +130,7 @@ not −(E² + B²)/420. So the magnetic half follows in one step from published 
 ### Objections
 
 1. **Jacobson and Visser, 2212.10607.** They consider fixing the *Euclidean* spacetime volume. It "admits a saddle; however, this is not a physically valid way to implement the constraint that the ball has a particular 'size'", because states "are enumerated *at one time*". They soften it: "the fixed spacetime volume partition function can perhaps be understood as a weighted sum dominated by spatial balls of a given size". Their companion paper, 2212.10608, doesn't return to it. *Our answer, untested:* ours is a Lorentzian region set by its edge, so its V₄ is fixed by data at one time.
-2. **Toupin, Theorem 8.** Any smooth constraint that makes the entropy stationary must agree with fixed V₃ at first order. V₄ does agree when the matter is traceless (*our inference*), so this doesn't rule it out. His theorem assumes a first law like the one for conformal matter, so it doesn't settle matter with a trace. They say himself that this "is not a nonlinear classification".
+2. **Toupin, Theorem 8.** Any smooth constraint that makes the entropy stationary must agree with fixed V₃ at first order. V₄ does agree when the matter is traceless (*our inference*), so this doesn't rule it out. Their theorem assumes a first law like the one for conformal matter, so it doesn't settle matter with a trace. They say himself that this "is not a nonlinear classification".
 3. **Matter with a trace.** Both V₄ notes find the extra scalar term. They remove it with a cosmological term or by comparing directions. A referee will say V₃ needs no such help.
 4. **It could look picked to fit.** We found nobody who predicted that V₄ would fix the graviton mismatch. That's good for priority and bad for motivation.
 
@@ -216,7 +216,7 @@ Two texts, neither of which we found on arXiv or INSPIRE:
 
 - V₄, a four-volume or a light cone.
 - An edge chosen to make the area stationary.
-- Any Λ. They say curved backgrounds without a conformal Killing vector are outside his result.
+- Any Λ. They say curved backgrounds without a conformal Killing vector are outside their result.
 - A maximum of the entropy, or states that raise it.
 - Any discussion of which volume to hold fixed.
 
