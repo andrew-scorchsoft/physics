@@ -1,0 +1,267 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,booktabs,tabularx,xcolor,tikz,fancyhdr,titlesec}
+\usepackage[hmargin=24mm,top=24mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{ink}{HTML}{153348}
+\definecolor{teal}{HTML}{006967}
+\definecolor{rust}{HTML}{A14226}
+\definecolor{mist}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Testing the radial Einstein equation with finitely many boundary balls},pdfauthor={OpenAI Codex under the direction of Andrew Ward},pdfsubject={Deterministic sampling of radial AdS area variations}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Finite boundary data\enspace / \enspace Radial Einstein equation}
+\fancyhead[R]{\small\sffamily\bfseries\color{teal}GRAVITY\enspace / \enspace 40}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Version 1\enspace $\cdot$\enspace 28 December 2026\quad / \quad AI research draft for review}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.3pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.7em}
+\setcounter{secnumdepth}{1}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\newcommand{\sub}[1]{\par\smallskip{\color{teal}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\take}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\norm}[1]{\lVert #1\rVert_\infty}
+\newcommand{\AdS}{\mathrm{AdS}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\repo}[2]{\href{https://github.com/andrew-scorchsoft/physics/blob/main/explorations/finite-ads/#1}{#2}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 40\quad / \quad WORKING PAPER}
+\vspace{7mm}
+
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\color{ink}Testing the radial Einstein equation\\with finitely many boundary balls\par}
+\vspace{2mm}
+{\large Research directed by Andrew Ward\par}
+{\small Written and checked by OpenAI Codex agents\enspace $\cdot$\enspace 28 December 2026\enspace $\cdot$\enspace Version 1\par}
+{\small No human specialist has checked the proofs.\par}
+\vspace{2mm}
+{\color{teal}\hrule height 1pt}
+\sub{Abstract}
+A boundary state satisfies the first law of entanglement at first order. A proposed bulk geometry need not pass the corresponding area checks. How large an error in Einstein's equation could survive those checks? We answer this for a single radial metric function about Poincar\'e $\AdS_{d+1}$, with a vacuum boundary collar and a Lipschitz bound on a scaled equation component.
+
+Every finite set of ball radii misses a nonzero defect even with all centres and Lorentz frames. With $N$ optimally placed radii and absolute area variation error $\varepsilon$, the best worst-case uniform error at unit regularity has order $N^{-1}+\varepsilon^{2/(d+5)}$ for small errors. Adaptive sampling cannot improve either exponent. A smooth average of fixed width has error of order $N^{-(d+5)/2}+\varepsilon$ uniformly over interior centres. We prove a single rate for the intermediate widths. For a layer traversed only by larger hemispheres we also distinguish exact invisibility from unstable uniqueness.
+
+\take{\textbf{In four bulk dimensions}, halving the point error in the noise-limited regime requires, in scaling terms, a sixteenfold reduction in the area tolerance. A fixed smooth mean needs only a twofold reduction. Both estimates refer to the same field and the same instrument.}
+\section{What the observer tests}
+For a differentiable family of states with the usual first-law hypotheses, $\delta S_B=\delta\langle K_B\rangle$ for the reference modular Hamiltonian $K_B$. The comparison here uses an \emph{independent trial area} in place of $4G_N\delta S_B$. We ask which trial geometries a finite list can reject. We neither assign a boundary state to each trial nor infer a physical violation of Einstein gravity.
+
+The area prescription~\cite{RT} and the all-ball derivation~\cite[\S\S4--5]{F} supply the setting. The latter needs a dictionary, nearby radii, frame information and boundary conditions. Our symmetry reduction supplies much of this structure in advance. We price scalar first variations with an imposed error budget. State preparation, estimation from copies and finite-amplitude bias would require separate budgets.
+\newpage
+\section{One radial function determines the defect}
+Use unit AdS radius, boundary dimension $d\ge2$, mostly plus signature and
+\[
+ g_\lambda=z^{-2}\big[(1+\lambda a(z))\,\dd z^2+\eta_{ij}\,\dd X^i\dd X^j\big],
+ \qquad E=G-\tfrac12d(d-1)g .
+\]
+Here $\eta$ is flat Minkowski space, $\delta=\partial_\lambda|_0$, and $a$ is smooth, zero near $z=0$ and cut off smoothly beyond $z=1$. We impose no matter equation. The boundary collar fixes the vacuum stress coefficient, so the trial residual $\delta A-4G_N\delta\langle K_B\rangle$ is just $\delta A$ with the usual Einstein dictionary. Fix boundary units and write $x=z^2$, $q(x)=z^{-d}a(z)$.
+
+\sub{Area response}
+On the hemisphere $\rho^2+z^2=R^2$ the area element is $R\rho^{d-3}z^{1-d}\dd z\,\dd\Omega$. At fixed boundary anchor stationarity removes the embedding variation. The induced radial metric changes by the fraction $a\rho^2/R^2$ at first order, so the area element changes by half that fraction. With $\omega=|S^{d-2}|$ and $p=(d-1)/2$ this gives
+\begin{equation}
+ \delta A(R)=\frac{\omega}{4R}\int_0^{R^2}(R^2-y)^p q(y)\,\dd y,\qquad 0<R\le1 .
+ \label{area}
+\end{equation}
+For $d=2$ count both branches. Translations and Lorentz transformations leave the metric invariant, so in this family all balls of a given rest-frame radius supply one number. Equation~\eqref{area} is the radial area transform of Jokela et al.~\cite[(3.28)]{J}, in squared coordinates. Their continuum inversions in \S3 and discussion of numerical errors in \S5 motivate the finite problem.
+
+\sub{Equation response}
+In proper radial coordinate $\dd r=\sqrt{1+\lambda a}\,\dd z/z$, write $U=-\log z$. The warped connection has $\Gamma^i_{rj}=U_r\delta^i_j$ and $\Gamma^r_{ij}=-U_rg_{ij}$. Contraction gives
+\[
+ G^r{}_r=\tfrac12d(d-1)U_r^2,\qquad
+ G^i{}_j=(d-1)(U_{rr}+\tfrac d2 U_r^2)\delta^i_j.
+\]
+Using $U_r=-(1+\lambda a)^{-1/2}$, the orthonormal time component gives
+\begin{align}
+ f(x)&=z^{-d-2}\delta E_{\hat t\hat t}=-(d-1)q'(x),\label{def}\\
+ \delta E^i{}_j&=-z^{d+2}f(x)\delta^i_j,\qquad
+ \delta E^z{}_z=-\tfrac12d(d-1)a(z)=\tfrac d2 z^d\int_0^x f(y)\,\dd y.\nonumber
+\end{align}
+Cross components vanish. The collar fixes the constant $q(0)=0$. Without it a constant $q$ could change the radial equation while leaving $f=0$. Conversely, every smooth $f$ zero near zero gives a trial metric by integration and a smooth extension past the measured range. Since the background $E$ vanishes, its linearisation is conserved and a pure gauge variation gives $\mathcal L_\xi E=0$. A nonzero $f$ excludes pure gauge.
+
+\newpage
+\section{The price of a point estimate}
+Write $I^\alpha$ for convolution from zero against $K_\alpha(x)=x^{\alpha-1}/\Gamma(\alpha)$ for $x>0$, zero for $x<0$, and $I^0$ for the identity. Combining \eqref{area} and \eqref{def} gives
+\begin{equation}
+ F(x)=-\frac{\sqrt{x}}{c_d}\delta A(\sqrt{x})=I^\alpha f(x),\qquad
+ \alpha=\frac{d+3}{2},\qquad c_d=\frac{\omega\Gamma(p+1)}{4(d-1)} .
+ \label{map}
+\end{equation}
+A check outside the collar class is $a=z^{d+2}$, which gives $\delta A=\omega R^{d+2}/[(d+1)(d+3)]$ by both the beta integral and~\eqref{map}.
+
+\sub{An invisible perturbation in four bulk dimensions}
+For $d=3$, $F'''=f$. With $u=x-1/2$ put
+\[
+ F(x)=
+ \begin{cases}u\exp\!\big(1-1/(1-16u^2)\big)& |u|<1/4,\\
+ 0&\text{otherwise},\end{cases}
+ \qquad a(z)=-\tfrac12 z^3 F''(z^2).
+\]
+The initial derivatives vanish, so \eqref{map} returns this same $F$. Its expansion $u-16u^3+O(u^5)$ gives $f(1/2)=-96$. Every hemisphere with $R^2=1/2$ gives zero area variation, even though the perturbation reaches into the region it traverses. At $R^2=5/8$ a single test gives $-\pi e^{-1/3}/(32\sqrt{5/8})$, about $-0.08898$. An error below half the absolute gap distinguishes this pair.
+
+\begin{center}
+\begin{tikzpicture}[x=19cm,y=19cm,font=\small\sffamily]
+\draw[ink!22] (.195,0)--(.805,0);
+\draw[ink!30] (.195,-.10)--(.195,.10);
+\draw[teal,thick] (.2,0)--(.25,0);
+\draw[teal,thick] (.75,0)--(.8,0);
+\draw[teal,very thick,domain=.251:.749,samples=151] plot (\x,{(\x-.5)*exp(1-1/(1-16*(\x-.5)^2))});
+\foreach \x/\label in {.25/{1/4},.5/{1/2},.625/{5/8},.75/{3/4}} {
+ \draw[ink!55] (\x,-.002)--(\x,.002);
+ \node[below,ink] at (\x,-.097) {$\label$};
+}
+\fill[rust] (.5,0) circle (2.4pt);
+\fill[rust] (.625,.089566) circle (2.4pt);
+\draw[rust,dashed] (.625,0)--(.625,.089566);
+\node[above left,rust] at (.497,.003) {zero signal};
+\node[above right,rust] at (.627,.088) {second radius};
+\node[ink,above] at (.195,.10) {$F(x)$};
+\node[ink,right] at (.81,0) {$x=R^2$};
+\end{tikzpicture}
+\end{center}
+\textbf{Theorem 1.} Take $M>0$ and $\Lip_x f\le M$. A deterministic observer chooses $N\ge1$ radii, possibly adaptively. Each answer differs from $\delta A$ by at most $\varepsilon$, with arbitrary dependence. The infimum over protocols of the worst uniform error on $[0,1]$ satisfies
+\begin{equation}
+ e_N\asymp_d M\min\{1,\max\{N^{-1},(\varepsilon/M)^{2/(d+5)}\}\}.
+ \label{point}
+\end{equation}
+The same order holds for the full mixed defect tensor in this fixed frame. The bounds are up to positive constants depending on $d$. Theorems 1 and 2 are proved together below.
+\newpage
+\section{Smooth averages and an attaining algorithm}
+Consider direct readings of $F=I^\alpha f$ with tolerance $\delta_0$ for any positive integer or half-integer $\alpha$. Use the same profile class. Choose a non-negative smooth $\phi$ supported compactly in $(-1,1)$ with integral one. For $t\in[1/4,3/4]$ let
+\[
+ J_{t,w}f=\int_0^1 f(x)\phi((x-t)/w)\,\frac{\dd x}{w},
+ \quad 0<w\le 1/16,\qquad J_{t,0}f=f(t).
+\]
+\textbf{Theorem 2.} For $h=\max\{N^{-1},(\delta_0/M)^{1/(1+\alpha)}\}$ sufficiently small, the optimal worst-case error uniformly over the indicated centres is
+\begin{equation}
+ e(N,\delta_0,w)\asymp_{\alpha,\phi} Mh\min\{1,(h/w)^\alpha\}.
+ \label{smooth}
+\end{equation}
+At $w=0$ take the first term. Fixed positive width gives order $MN^{-(1+\alpha)}+\delta_0$. The target is the entire profile of smooth means. A single centre fixed before sampling is a different design problem.
+
+\sub{Interpolate the data}
+Take $m=\lceil\alpha\rceil$, $\beta=m-\alpha\in\{0,1/2\}$. At $x_j=j/N$ use $N$ readings plus the known $F(0)=0$. Interpolate each cell by a polynomial of degree at most $m$ on $m+1$ consecutive nodes including both ends of that cell. For $N\ge m$ the resulting $P$ satisfies
+\[
+ \norm{P-F}\lesssim_\alpha\eta,\qquad \eta=\delta_0+MN^{-1-\alpha}.
+\]
+Indeed $f(0)=0$ gives $F=I^{1+\alpha} f'$ by the beta integral, hence $F^{(m)}=I^{1-\beta} f'$. For $0<\nu\le1$, integrating the absolute kernel difference over the old interval and the kernel over the added interval bounds the increment of $I^\nu f'$ over distance $s$ by $2Ms^\nu/\Gamma(1+\nu)$. Taylor expansion on a stencil leaves $O_\alpha(MN^{-m-1+\beta})$. The rescaled interpolation weights are uniformly bounded and reproduce the Taylor polynomial.
+
+\sub{Point estimator}
+Extend $P,F,f$ by zero on the left and let $\nabla_h v(x)=v(x)-v(x-h)$. Use $h^{-m}\nabla_h^m I^\beta P$. Applied to $F$, this averages $f(x-t_1-\cdots-t_m)$ over $[0,h]^m$ by repeated integration, with bias at most $mMh$ including at zero. For $\beta=0$ the noise gain is at most $2^mh^{-m}$. For $\beta=1/2$,
+\[
+ \|\nabla_h^m K_\beta\|_1
+ \le 2^{m-1}\|\nabla_h K_\beta\|_1
+ =2^m h^\beta/\Gamma(1+\beta).
+\]
+The first difference has equal positive and negative masses by monotonicity and translation. Thus the error is $O_\alpha(Mh+\eta h^{-\alpha})=O_\alpha(Mh)$. For $h\ge1$ or $N<m$ return zero, since $\norm{f}\le M$.
+\newpage
+\sub{Direct estimation of smooth means}
+The point estimator gives $O(Mh)$ for each mean. A second estimator helps for $w>h$. Write $\psi(x)=\phi((x-t)/w)/w$ and $I^\beta_{\rm right}$ for integration towards increasing arguments with the same kernel. Pair $P$ with
+\[
+ H_{t,w}=I^\beta_{\rm right}\big((-1)^m\psi^{(m)}\big)
+ =w^{-1-\alpha} H((x-t)/w),\qquad H=I^\beta_{\rm right}\big((-1)^m\phi^{(m)}\big).
+\]
+The pairing with $F$ gives $J_{t,w}f$ by Fubini, $I^\beta I^\alpha=I^m$ and integration by parts. The fixed $H$ vanishes to the right of the support. For $\beta=1/2$ it decays as $O(|x|^{-1-\alpha})$ below $-2$ by moving $m$ derivatives to the kernel. For $\beta=0$ it is compactly supported. Integrability gives error $O(\eta w^{-\alpha})$. Taking the better upper bound proves one half of~\eqref{smooth}. This adjoint strategy is standard~\cite[Theorem 3.1]{Louis}.
+
+\section{Why an adaptive observer cannot improve the order}
+We place bumps in the \emph{data} and bound the tails of their preimages. Take smooth, non-negative, nonzero $B$ supported compactly in $(0,1)$, and set
+\[
+ g=(I^\beta B)^{(m)}.
+\]
+Use the whole line with zero past. Differentiation can act on $B$, so $g$ is smooth and $I^\alpha g=B$ by commuting the derivatives and using the semigroup identity. In particular $g$ is nonzero somewhere in $(0,1)$. For $x>2$ differentiating the kernel gives $g=O(x^{-1-\alpha})$ and $g'=O(x^{-2-\alpha})$. At integer order there is no tail.
+
+In any disjoint cells $[x_i,x_i+\ell]$ inside $[1/8,7/8]$, the following sum of signed data bumps therefore has the indicated preimage.
+\begin{align*}
+ F(x)&=cM\ell^{1+\alpha}\sum_i\sigma_i B((x-x_i)/\ell),\\
+ f(x)&=cM\ell\sum_i\sigma_i g((x-x_i)/\ell),\qquad \sigma_i\in\{-1,1\}.
+\end{align*}
+The derivative of $f$ is bounded by a constant times $cM$, since at most two starts fall in each bin of past distances of length $\ell$, and the bounds on $g'$ sum. A sufficiently small fixed $c>0$ gives $\Lip f\le M$ and $c\norm{B}\le1$. The collar holds.
+
+Run the algorithm on zero replies. If $h=1/N$, use only cells whose interiors contain no query. Otherwise take $\ell\le h$ so each bump is within $\delta_0$ of zero. In both cases either sign of the entire input is compatible with the same replies at every step. Adaptation cannot distinguish the pair.
+\newpage
+\sub{Narrow windows}
+For $0\le w\le\gamma h$ and a small fixed $\gamma>0$, take one cell of length $h/32$ in $[3/8,5/8]$. In the sampling case a gap at least $1/[4(N+1)]$ long exists there. Centre the window where the rescaled $g$ stays bounded away from zero with fixed sign throughout the window, possible by continuity for small enough $\gamma$. Opposite signs now give separation at least a constant times $Mh$.
+
+\sub{Wider windows}
+Let $w>\gamma h$. There is an interval $J$ inside $(-1,1)$ with $H$ of fixed sign and $|H|\ge c_1>0$. Otherwise $I^\alpha_{\rm right}H=\phi$ would vanish there. Tile $[3/8,5/8]$ with cells of length $\ell=\lambda_0 h$, dropping a final fragment, where $\lambda_0<\min(1/32,\gamma|J|/2)$ is fixed. Even after discarding cells containing queries in their interiors in the sampling case, at least a constant times $1/\ell$ cells remain.
+
+Each remaining cell lies entirely in $t+wJ$ for a set of centres of length at least $w|J|/2$. All those centres belong to $[1/4,3/4]$. Integrating their counts over $t$ gives a centre with at least a constant times $w/\ell$ such cells. Fill just these cells, with equal signs. The adjoint pairing has absolute value at least a fixed multiple of
+\[
+ (w/\ell)M\ell^{2+\alpha}w^{-1-\alpha}
+ \asymp M h^{1+\alpha}w^{-\alpha}.
+\]
+The larger error on the two signs is at least half their separation. This proves Theorem 2.
+
+\sub{Return to raw area variations}
+By~\eqref{map} the upper bound needs $\delta_0=\varepsilon/c_d$ and $R_j=\sqrt{j/N}$. Conversely all the lower data bumps have $x\ge1/8$, so division by $\sqrt{x}$ there costs at most $\sqrt{8}$. Reducing the multiplier by a fixed factor gives both lower bounds in raw area units. The upper point estimate holds on all of $[0,1]$ and the interior lower examples also bound the uniform error on the whole interval. For $h$ above a fixed small threshold monotonicity in the tolerance and sample budget, or the same narrow bump at capped scale, supplies a constant multiple of $M$.
+
+The radial tensor error is bounded by $(d/2)z^{d+2}\norm{\Delta f}$ by~\eqref{def}. In the lower examples the tangential component retains a fixed fraction of the point separation since the centre stays away from zero. This proves Theorem 1. Placing just one smooth data bump in a gap of any finite list also proves exact non-uniqueness for that list. For half-integer order the metric generally extends beyond the gap. This is consistent with the collar and a cutoff beyond $z=1$.
+\newpage
+\section{Which changes to the design matter?}
+\sub{A local estimate and a limit on depth}
+In $\AdS_4$, at a known point $x\ge3r>0$, the third backward difference divided by $r^3$ averages $f$ at $x$ minus three independent uniform offsets in $[0,r]$. The bias plus noise is at most
+\[
+ \tfrac32 Mr+\frac{32\varepsilon}{\pi r^3}
+\]
+using just four radii. The coefficient follows from $c_3=\pi/4$ and the absolute stencil sum eight. The uniform target in Theorem 1 demands a scan. For the interpolating estimator the storage is $O_d(N)$. Evaluation at a point needs a bounded number of polynomial stencils for odd $d$, or $O_d(N)$ arithmetic for even $d$ by piecewise half-integration. With precomputed weights a smooth mean takes $O(N)$ multiply-adds. These are upper costs with exact real arithmetic, excluding weight preparation. The lower bounds allow unlimited computation.
+
+A step $h$ in squared depth gives proper radial span $\tfrac12\log(1+h/z^2)$ in the background. Balls of radius at most one miss changes entirely beyond $z=1$. Precision alone selects no universal maximum depth. Indeed $a_s(z)=a(z/s)$ gives $\delta A_s(sR)=\delta A(R)$ by substitution wherever the rescaled profile applies. The scaled regularity budget generally changes.
+
+\sub{A layer covered only by larger balls}
+Suppose $q$ has support in $[a_0,b_0]\subset(0,c_0)$, and only $R^2\in[c_0,1]$ are accessible, $c_0<1$. All these hemispheres traverse the layer. For odd $d$, $p$ is an integer and $R\delta A(R)$ is polynomial in $R^2$. It determines exactly the moments of $q$ through order $p$. A derivative of order $p+1$ of an interior bump defeats the entire continuum.
+
+For even $d$, divide the integral in~\eqref{area} by $R^{2p}$. Expanding $(1-y/R^2)^p$ gives an analytic function of $1/R^2$ for modulus below $1/b_0$. Exact agreement on an open interval forces agreement of all moments since no binomial coefficient vanishes. Polynomial density gives uniqueness.
+
+No positive power of noise controls the error uniformly in this last case. Put $k+1$ disjoint copies of a smooth nonzero bump of width proportional to $1/k$ inside the layer. Give them height $cM/k^2$ in $q$ and multiply by coefficients with maximum modulus one annihilating moments of degrees $0$ through $k-1$. Such a vector exists by dimension. For small fixed $c$, $\Lip f\le M$ and $\norm f\gtrsim M/k$. For any $b_0/c_0<\rho<1$ the binomial tail is $O(\rho^k)$ by absolute convergence at $(b_0/c_0)/\rho$. The area signal is therefore $O(M\rho^k/k^2)$. This is a logarithmic lower obstruction. We have no matching upper bound.
+\newpage
+\section{Two checks outside the radial trial family}
+\sub{An exact common experiment at first order}
+Let $V_\lambda(x)=x+\lambda v(x)$ with $v$ smooth and compactly supported. In a two-dimensional conformal field theory act on one chiral part of the line vacuum by this diffeomorphism. Use the usual common-cutoff interval entropy transformation~\cite{SJ}, with central charge $c$ and one fixed endpoint. For $x>0$,
+\[
+ s(0,x)=\tfrac6c\Delta S(0,x)=\log\frac{V_\lambda(x)-V_\lambda(0)}
+ {x\sqrt{V_\lambda'(0)V_\lambda'(x)}}.
+\]
+Writing $Q=-v'''/2$, the first variation of the chiral stress in units $c/(12\pi)$, integration by parts gives
+\[
+ x\delta s(0,x)=v(x)-v(0)-x[v'(0)+v'(x)]/2
+ =\int_0^x(x-y)yQ(y)\,\dd y .
+\]
+Every smooth $f$ zero near zero is realised as $yQ(y)$ by integration on the patch and smooth extension and cutoff of $v$. The diffeomorphism is increasing for small enough $|\lambda|$.
+
+In a second experiment let a conserved Minkowski tensor have spatial entries $P(t)\delta_{ij}$ and zero time components. With null tangent $(1,\mathbf n)$, $|\mathbf n|=1$, a linear ramp from time zero gives $W_x=2x^{-2}\int_0^x(x-y)P(y)\,\dd y$. Setting $P=f$ gives $x^2 W_x/2=I^2 f(x)=x\delta s(0,x)$. The same adaptive protocol works verbatim on both normalised records with identical error sets. For equal absolute errors on raw readings only the orders agree, by the support of the lower examples. This statement uses selectable lengths and one fixed start. It does not apply to a general null tensor scan.
+
+\sub{A half integral from spherical optics}
+For a static metric $e^{2\Phi}(-\dd t^2+A^2\dd R^2+R^2\dd\Omega^2)$ with monotone optical radius $R$, angular momentum and energy conservation give $\dd\varphi/\dd R=bA/(R\sqrt{R^2-b^2})$ on the outgoing leg of a null ray of impact $b$. Assume both legs are accessible, the exterior known for $R^2\ge2$ and a calibrated signed deflection angle with known winding branch. Relative to a fixed background with the same exterior, take $x=2-b^2$ for $1\le b^2\le2$ and $y=2-R^2$. Adding both legs gives
+\[
+ \frac{\Delta\mathrm{angle}(b)}{b\sqrt{\pi}}=I^{1/2} f(x),\qquad
+ f(y)=\frac{\Delta A(\sqrt{2-y})}{2-y}.
+\]
+Thus at fixed Lipschitz budget the point profile costs order $N^{-1}+\varepsilon^{2/3}$, the fixed smooth average $N^{-3/2}+\varepsilon$. This is a geometric test for sufficiently small perturbations of a positive $A$, with no microphysical matter model. It requires the known exterior. Spherical Abel inversion is established~\cite{GD}.
+\newpage
+\section{Relation to known results and checks}
+The continuous radial metric inverse already distinguishes odd and even dimensions~\cite{J}. The exponent for recovering a derivative from noisy samples has direct precedents~\cite[Theorem 3.8]{Seeber}. Gorenflo and Vessella~\cite[\S8.3, Theorem 8.3.1]{GV} give the continuum Abel exponent $1/(1+\alpha)$ for $0<\alpha<1$ with a first derivative bound. Della Valle and Pouchol~\cite{DP} study general orders in Hilbert scales. Adjoint mollification~\cite{Louis} and integration lower bounds from bumps~\cite{Novak} are established tools. The question here is how those methods apply jointly to arbitrary finite samples, bounded error and a variable averaging width for an equation component. We make no claim of priority.
+
+\sub{Reproducibility and limitations}
+The accompanying \repo{radial.py}{radial.py} checks curvature symbolically in dimensions $d=2,\ldots,7$, tests 54 area moments and integrates the invisible example using a hemisphere angle. Its residual at $R^2=1/2$ was below $10^{-14}$. The companion \repo{transfer.py}{transfer.py} tests the fractional preimages, adjoint pairing, chiral variation and two independent optical integrals. At five orders the smooth-mean slopes in its finest pair of grids were within $0.001$ of $1+\alpha$. These are numerical controls. They do not certify the worst-case bounds. OpenAI Codex agents derived the point result independently, inspected the proofs and prepared this draft under Andrew Ward's direction.
+
+\sub{Open questions}
+What sharp upper rate applies to the separated layer in even boundary dimension? With a finite angular bandwidth, which combinations of centres and boosts can constrain additional tensor components? What extra resources buy the assumed precision when the raw observations are copies of a state and the entropy prescription itself has corrections?
+
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{10}
+\setlength{\itemsep}{2pt}
+\bibitem{RT} S. Ryu and T. Takayanagi, \emph{Holographic Derivation of Entanglement Entropy from AdS/CFT}, \arx{hep-th/0603001}.
+\bibitem{F} T. Faulkner et al., \emph{Gravitation from Entanglement in Holographic CFTs}, \arx{1312.7856}.
+\bibitem{J} N. Jokela, T. Liimatainen, M. Sarkkinen and L. Tzou, \emph{Bulk metric reconstruction from entanglement data via minimal surface area variations}, \arx{2504.07016}.
+\bibitem{Louis} A. K. Louis, \href{https://www.isca-louis.com/downloads/louis_rean.pdf}{\emph{Combining Image Reconstruction and Image Analysis with an Application to 2D -- Tomography}}.
+\bibitem{SJ} M. M. Sheikh-Jabbari and H. Yavartanoo, \emph{Excitation Entanglement Entropy in 2d Conformal Field Theories}, \arx{1605.00341}. See also C. Ecker et al., \arx{1901.04499}, (2.4)--(2.10).
+\bibitem{GD} A. Ghosh and U. Debnath, \emph{An Abel-Inversion Formalism for Spacetime Metric Reconstruction from Light Deflection}, \arx{2609.16844}, \S II.
+\bibitem{Seeber} R. Seeber, \emph{Proper Implicit Discretization of Arbitrary-Order Robust Exact Differentiators}, \arx{2404.02770}.
+\bibitem{GV} R. Gorenflo and S. Vessella, \href{https://doi.org/10.1007/BFb0084665}{\emph{Abel Integral Equations}}, Springer (1991).
+\bibitem{DP} C. Della Valle and C. Pouchol, \emph{Solving Abel integral equations by regularisation in Hilbert scales}, \arx{2107.12062}.
+\bibitem{Novak} E. Novak, \emph{Some Results on the Complexity of Numerical Integration}, \arx{1409.6714}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -161,6 +161,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N189](#n189) | What a fully controlled thermal probe can still miss | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N190](#n190) | The sharp price of hiding radial scalar pressure in unstable modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N192](#n192) | Different trapping behind the same growing event horizon | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N213](#n213) | Which points can two fixed interval lengths see? | ✅ Proved | 🔎 Full search | In [G39](PAPERS.md#g39) |
+| [N214](#n214) | A finite error budget for checking radial gravity | ✅ Proved | 🔎 Full search | In [G40](PAPERS.md#g40) |
 
 ## Small, but we found nobody who'd done it
 
@@ -2956,6 +2958,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R349](RESULTS.md#r349)
 - **Working notes:** [explorations/gravity-from-information/foundations/README.md](explorations/gravity-from-information/foundations/README.md)
 
+<a id="n213"></a>
+### N213 · Which points can two fixed interval lengths see?
+
+✅ Proved · 🔎 Full search · In [G39](PAPERS.md#g39)
+
+- **Who could use it:** CFT and inverse-problem researchers testing what can be inferred from fixed-size interval entropies without moving just one endpoint.
+- **Closest earlier work:** Classical local two-radii theory covers the smooth linear width. Hill determinants, period-three rigidity and sampled numerical differentiation have close published precedents.
+- **What we add:** We found no earlier example combining the exact nonlinear chiral inverse, point-by-point finite-window ambiguities and matching finite entropy error bounds.
+- **What we searched:** 28 December 2026. See PRIOR-ADS.md and FINAL-CFT.md, including local Pompeiu, continuous friezes, QNEC, variable chords, numerical differentiation, recent preprints, GitHub and Zenodo. Some texts unavailable.
+- **Paper:** Working argument for one varying chiral sector. Have a specialist check the entropy prescription and the incomplete-data geometry before drawing a priority conclusion.
+- **The full record:** [R393](RESULTS.md#r393), [R394](RESULTS.md#r394)
+- **Working notes:** [explorations/finite-ads/BLIND-CFT.md](explorations/finite-ads/BLIND-CFT.md)
+
+<a id="n214"></a>
+### N214 · A finite error budget for checking radial gravity
+
+✅ Proved · 🔎 Full search · In [G40](PAPERS.md#g40)
+
+- **Who could use it:** Researchers deciding which ball radii and error budgets suffice to check a proposed AdS geometry, or how to price a smooth average in another calibrated experiment.
+- **Closest earlier work:** Jokela et al. give the continuum radial metric inverse. Abel stability exponents, adjoint smoothing and the basic numerical differentiation rates are known.
+- **What we add:** We found no earlier example combining the off-shell radial equation test, arbitrary adaptive finite samples, scaled smooth targets and the matching interior lower construction for these physical records.
+- **What we searched:** 28 December 2026. PRIOR-ADS.md, PRIOR-TRANSFER.md and SEARCH.md on tomography, nonlinear and linear area inversion, fractional recovery and spherical optics. Some recent sources could only be screened.
+- **Paper:** A conditional quantitative refinement. It does not certify a full solution from finitely many samples.
+- **The full record:** [R396](RESULTS.md#r396), [R397](RESULTS.md#r397)
+- **Working notes:** [explorations/finite-ads/TRANSFER.md](explorations/finite-ads/TRANSFER.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -2986,5 +3014,9 @@ Every result that still stands is either above or here.
 | [R358](RESULTS.md#r358) | Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison. |
 | [R359](RESULTS.md#r359) | A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate. |
 | [R376](RESULTS.md#r376) | A numerical stress test of R374 with an unresolved denominator. No independent positive finding. |
+| [R398](RESULTS.md#r398) | Polynomial moments, nonintegral power series and the analytic continuation obstruction are standard mechanisms. Keep the application as a control in G40. |
+| [R399](RESULTS.md#r399) | Direct application of threshold secret sharing, concatenation and bounded gate support. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
+| [R400](RESULTS.md#r400) | A deliberately restricted combination of the known Thue–Morse peak, power-sum collisions and binary testing. A local implementation would be a different question. |
+| [R401](RESULTS.md#r401) | The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

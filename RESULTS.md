@@ -397,6 +397,16 @@ None of this says whether a result matters, or whether specialists already know 
 | [R347](#r347) | For unrestricted m by n diagonal interaction phases, m,n at least two, exact rectangle cosines recover the table up to local phases and conjugation. All rectangles are necessary for a fixed design. Exactly 2(m−1)(n−1)−1 suffice and are necessary adaptively in the deterministic worst case, with sharp uniform square-root stability exponent. | 🔗 Conditional | 👀 Read only | [notes](explorations/gravity-from-information/quantum/rectangles.md) |
 | [R348](#r348) | Two complete regular one-ended spherical preparations in a fixed Einstein–map theory with null dust can have the same growing outer event horizon and future exterior. Short radial, optical, reduced-wave and intrinsic null-sheet data agree inside although the marked sphere is future trapped in only one solution. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/horizons/GROWTH.md) |
 | [R349](#r349) | A compact conformal change g=u^−2 η in a bounded convex region is invisible to the specified exterior free-field tests. For u(p)=1+A, the sharp infimum of the largest negative signed integrated null Ricci contraction is 2A² max(1/h+ + 1/h−), using forward and backward flat null exit times at p. At the centre of a diamond of half-duration T it is 8A²/T. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/foundations/README.md) |
+| [R392](#r392) | All translations of a single fixed interval length on a finite patch determine the chiral stress of a line-vacuum descendant. | ❌ False |  | [G39](PAPERS.md#g39) |
+| [R393](#r393) | For one varying chiral vacuum sector, all interval entropies at lengths L and 2L inside a patch of width W determine stress everywhere exactly when W is at least 3L. For W>2L the recoverable points are precisely the vertices of translated triples spaced by L. | ✅ Proved | 👀 Read only | [G39](PAPERS.md#g39) |
+| [R394](#r394) | For fixed W>2L and chiral stress in a fixed positive Hölder budget of order s, the optimal small-error uniform rate on the recoverable set is N^(−s)+ε^(s/(s+2)). | ✅ Proved | 👀 Read only | [G39](PAPERS.md#g39) |
+| [R395](#r395) | In a boundary Lorentz invariant radial trial family, testing the vacuum first-law constraint for every centre and frame at any finite list of radii forces the linearised Einstein equation. | ❌ False |  | [G40](PAPERS.md#g40) |
+| [R396](#r396) | For d+1 dimensional radial AdS trials with a vacuum collar and a fixed Lipschitz budget in squared depth on the scaled Einstein projection, optimal uniform error is of order N^(−1)+ε^(2/(d+5)) in the small-error regime. | ✅ Proved | 👥 Found twice | [G40](PAPERS.md#g40) |
+| [R397](#r397) | For positive integer or half-integer integration order a and fixed Lipschitz budget, the optimal uniform error for smooth local means of width w is of order h min(1,(h/w)^a), with h=max(1/N,ε^(1/(a+1))) small. | ✅ Proved | 👀 Read only | [G40](PAPERS.md#g40) |
+| [R398](#r398) | With the radial metric change confined to a known layer and every measured hemisphere extending past it by a fixed gap, odd boundary dimension retains only finitely many moments. Even boundary dimension gives uniqueness on any open radius interval but no positive-power uniform stability. | ✅ Proved | 👀 Read only | [G40](PAPERS.md#g40) |
+| [R399](#r399) | In the concatenated three-share tree at height j, a uniform basis symbol can be read perfectly from the fixed leaves in depth j with 2^j−1 two-input gates. At smaller depth the best success is 1/3. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/PRIOR-CODE.md) |
+| [R400](#r400) | Two half-BPS oscillator labels with N=2^(m−1) particles agree in all level moments below m. At fixed visibility the defined binary phase meter needs order (2N)^log₂(4/3) calls at full band but 2^(m²+O(m)) at the narrowest band, even with classical adaptation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/MICRO.md) |
+| [R401](#r401) | For the truncated compact scalar source against one species, the optimal maximum error in N noiseless controlled phase slots is (1−p)^N/[1+(1−p)^N] with endpoint click probability p in the monotone band. A lower-dimensional tower can reproduce all allowed records. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/CIRCLE.md) |
 
 ## Details
 
@@ -3969,7 +3979,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A spatially uniform pressure with a complex exponential time profile in the window kernel is invisible even with every direction. Cutting it off beyond all sampled segments preserves conservation. Taking twice the length at time zero yields exactly half the starting pressure.
 - **Weak point:** Global translated data with a growth condition change this answer. A box alone also fails.
-- **Used in:** [D156](DIRECTIONS.md#d156)
+- **Used in:** [D156](DIRECTIONS.md#d156), [D165](DIRECTIONS.md#d165)
 - **Source:** [notes](explorations/horizon-information/records/INDEPENDENT.md)
 
 <a id="r357"></a>
@@ -3980,7 +3990,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Combine shifted ramps to recover a box average. Transfer derivatives onto the test function. Integrating in scale before estimating separates the trace drift and the resolution penalty. Flat examples force both terms.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Uniformly controlled affine tangents, connection, inverse and required derivatives. Continuous coverage or an external interpolation budget. A separate calculation recovered the flat result. No inference of the cosmological constant or a microscopic law.
-- **Used in:** [D156](DIRECTIONS.md#d156), [D157](DIRECTIONS.md#d157)
+- **Used in:** [D156](DIRECTIONS.md#d156), [D157](DIRECTIONS.md#d157), [D165](DIRECTIONS.md#d165)
 - **Source:** [notes](explorations/horizon-information/records/LOCAL.md)
 
 <a id="r358"></a>
@@ -4002,6 +4012,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block.
+- **Used in:** [D166](DIRECTIONS.md#d166)
 - **Source:** [notes](explorations/horizon-information/records/BELL.md)
 
 <a id="r360"></a>
@@ -4187,6 +4198,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Trace conservation in each energy block gives independent transition weights. For disjoint identical exchanges the whole accessible process reduces to one readable binary flag per receiver.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Known gap, initially independent probe, fixed shell meter and controls only on the probe side. The counterexample withholds absolute energy labels. No metric or physical area is derived.
+- **Used in:** [D166](DIRECTIONS.md#d166)
 - **Source:** [notes](explorations/gravity-from-information/exchange/RESPONSE.md)
 
 <a id="r344"></a>
@@ -4251,3 +4263,101 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim.
 - **Source:** [notes](explorations/gravity-from-information/foundations/README.md)
+
+<a id="r392"></a>
+### R392 · ❌ False
+
+**All translations of a single fixed interval length on a finite patch determine the chiral stress of a line-vacuum descendant.**
+
+- **Why:** Propagate a compact change of coordinates by a scalar delay equation that preserves every prescribed chord. The entropy stays at vacuum while stress changes. A sufficiently small seed keeps the map increasing across any given finite patch.
+- **Weak point:** One varying chiral sector and fixed-time connected intervals. A known vacuum tail outside a finite patch changes the data.
+- **Source:** [G39](PAPERS.md#g39)
+
+<a id="r393"></a>
+### R393 · ✅ Proved
+
+**For one varying chiral vacuum sector, all interval entropies at lengths L and 2L inside a patch of width W determine stress everywhere exactly when W is at least 3L. For W>2L the recoverable points are precisely the vertices of translated triples spaced by L.**
+
+- **Why:** The three determinants and their translation derivatives recover the Hill potential. A compensating bump preserves every recorded chord off the vertex ranges. The case W=2L needs a separate join.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The linear width has a classical two-radii precedent. There were two independent derivations of the local inverse. Only one gave the sharp edge constructions, checked by a separate reader. No assertion about arbitrary CFT states.
+- **Source:** [G39](PAPERS.md#g39)
+
+<a id="r394"></a>
+### R394 · ✅ Proved
+
+**For fixed W>2L and chiral stress in a fixed positive Hölder budget of order s, the optimal small-error uniform rate on the recoverable set is N^(−s)+ε^(s/(s+2)).**
+
+- **Why:** Local fits estimate two translation derivatives. A smooth diffeomorphism bump hides from every queried endpoint or changes all chord logarithms by less than the noise.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed interval entropy errors, deterministic adaptive sampling. The lower bounds even allow arbitrary interval lengths. No estimate of the copies needed for an entropy.
+- **Source:** [G39](PAPERS.md#g39)
+
+<a id="r395"></a>
+### R395 · ❌ False
+
+**In a boundary Lorentz invariant radial trial family, testing the vacuum first-law constraint for every centre and frame at any finite list of radii forces the linearised Einstein equation.**
+
+- **Why:** A smooth data bump between radii has an explicit inverse metric perturbation. In four bulk dimensions one example has zero area variation at squared radius 1/2 and scaled time-time defect −96. The area variation at 5/8 is about −0.089.
+- **Weak point:** A consistency test on trial metrics. The nonzero tensor rules out pure gauge. This is not a pair of CFT states.
+- **Source:** [G40](PAPERS.md#g40)
+
+<a id="r396"></a>
+### R396 · ✅ Proved
+
+**For d+1 dimensional radial AdS trials with a vacuum collar and a fixed Lipschitz budget in squared depth on the scaled Einstein projection, optimal uniform error is of order N^(−1)+ε^(2/(d+5)) in the small-error regime.**
+
+- **Why:** A ball reads a fractional integral of order (d+3)/2 after normalisation. Interpolation followed by differencing attains the rate. Disjoint profiles and bounded noise separately obstruct improvement. A blind calculation recovered the kernel and both exponents.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Absolute errors on first area variations, fixed boundary units, deterministic queries and one metric function. No unrestricted bulk reconstruction.
+- **Source:** [G40](PAPERS.md#g40)
+
+<a id="r397"></a>
+### R397 · ✅ Proved
+
+**For positive integer or half-integer integration order a and fixed Lipschitz budget, the optimal uniform error for smooth local means of width w is of order h min(1,(h/w)^a), with h=max(1/N,ε^(1/(a+1))) small.**
+
+- **Why:** Transfer the inverse to the smoothing kernel and match the upper bound with hidden data bumps whose fractional tails remain controlled. Calibrations include AdS, a boundary stress tangent, a fixed-start light-ray ramp and spherical deflection with known exterior.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A fixed smooth averaging shape, interior centres and bounded errors. The measurement model and regularity are essential. The optical target is a profile, not a particle identity.
+- **Source:** [G40](PAPERS.md#g40)
+
+<a id="r398"></a>
+### R398 · ✅ Proved
+
+**With the radial metric change confined to a known layer and every measured hemisphere extending past it by a fixed gap, odd boundary dimension retains only finitely many moments. Even boundary dimension gives uniqueness on any open radius interval but no positive-power uniform stability.**
+
+- **Why:** Integral powers give a polynomial. Non-integral powers yield every moment by analytic continuation. Moment-matched bumps leave exponentially small data.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The even case has a logarithmic lower obstruction only. The layer promise is additional.
+- **Source:** [G40](PAPERS.md#g40)
+
+<a id="r399"></a>
+### R399 · ✅ Proved
+
+**In the concatenated three-share tree at height j, a uniform basis symbol can be read perfectly from the fixed leaves in depth j with 2^j−1 two-input gates. At smaller depth the best success is 1/3.**
+
+- **Why:** Two authorised child groups are necessary at every node. The backwards support of one output at depth k has at most 2^k leaves. Nested modular subtraction attains the bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known code and circuit argument with unrestricted routing. A single trit output, no free preprocessing, no claim of emergent physical distance.
+- **Source:** [notes](explorations/finite-ads/PRIOR-CODE.md)
+
+<a id="r400"></a>
+### R400 · ✅ Proved
+
+**Two half-BPS oscillator labels with N=2^(m−1) particles agree in all level moments below m. At fixed visibility the defined binary phase meter needs order (2N)^log₂(4/3) calls at full band but 2^(m²+O(m)) at the narrowest band, even with classical adaptation.**
+
+- **Why:** The Thue–Morse product controls the largest gap. A conditional affinity bound handles near-deterministic signs. One occupation projector evades the restricted meter completely.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Two promised labels in the U(N) sector. No demonstrated simple local meter, generic microstate ensemble or horizon interpretation.
+- **Source:** [notes](explorations/finite-ads/MICRO.md)
+
+<a id="r401"></a>
+### R401 · ✅ Proved
+
+**For the truncated compact scalar source against one species, the optimal maximum error in N noiseless controlled phase slots is (1−p)^N/[1+(1−p)^N] with endpoint click probability p in the monotone band. A lower-dimensional tower can reproduce all allowed records.**
+
+- **Why:** The null produces only zeros. Randomising on that path equalises the errors. The Fourier modes with their weights and phases supply the simulator.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Independent preparations with a specified cutoff. A model count for fixed-duration binary records grows as √N only on a fixed first-shell band with nonzero angular range. This does not count string vacua.
+- **Source:** [notes](explorations/finite-ads/CIRCLE.md)

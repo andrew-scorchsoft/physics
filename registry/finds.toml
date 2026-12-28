@@ -2990,3 +2990,47 @@ searched = "28 December 2026. Conformal inverse problems, averaged convergence, 
 paper = "no"
 paper_note = "A short geometric estimate. It lacks a self-consistent stress law."
 notes = "explorations/gravity-from-information/foundations/README.md"
+
+[[find]]
+id = "N213"
+title = "Which points can two fixed interval lengths see?"
+size = "useful"
+results = ["R393", "R394"]
+use = "CFT and inverse-problem researchers testing what can be inferred from fixed-size interval entropies without moving just one endpoint."
+closest = "Classical local two-radii theory covers the smooth linear width. Hill determinants, period-three rigidity and sampled numerical differentiation have close published precedents."
+ours = "We found no earlier example combining the exact nonlinear chiral inverse, point-by-point finite-window ambiguities and matching finite entropy error bounds."
+search = "full"
+searched = "28 December 2026. See PRIOR-ADS.md and FINAL-CFT.md, including local Pompeiu, continuous friezes, QNEC, variable chords, numerical differentiation, recent preprints, GitHub and Zenodo. Some texts unavailable."
+paper = "G39"
+paper_note = "Working argument for one varying chiral sector. Have a specialist check the entropy prescription and the incomplete-data geometry before drawing a priority conclusion."
+notes = "explorations/finite-ads/BLIND-CFT.md"
+
+[[find]]
+id = "N214"
+title = "A finite error budget for checking radial gravity"
+size = "useful"
+results = ["R396", "R397"]
+use = "Researchers deciding which ball radii and error budgets suffice to check a proposed AdS geometry, or how to price a smooth average in another calibrated experiment."
+closest = "Jokela et al. give the continuum radial metric inverse. Abel stability exponents, adjoint smoothing and the basic numerical differentiation rates are known."
+ours = "We found no earlier example combining the off-shell radial equation test, arbitrary adaptive finite samples, scaled smooth targets and the matching interior lower construction for these physical records."
+search = "full"
+searched = "28 December 2026. PRIOR-ADS.md, PRIOR-TRANSFER.md and SEARCH.md on tomography, nonlinear and linear area inversion, fractional recovery and spherical optics. Some recent sources could only be screened."
+paper = "G40"
+paper_note = "A conditional quantitative refinement. It does not certify a full solution from finitely many samples."
+notes = "explorations/finite-ads/TRANSFER.md"
+
+[[skip]]
+result = "R398"
+why = "Polynomial moments, nonintegral power series and the analytic continuation obstruction are standard mechanisms. Keep the application as a control in G40."
+
+[[skip]]
+result = "R399"
+why = "Direct application of threshold secret sharing, concatenation and bounded gate support."
+
+[[skip]]
+result = "R400"
+why = "A deliberately restricted combination of the known Thue–Morse peak, power-sum collisions and binary testing. A local implementation would be a different question."
+
+[[skip]]
+result = "R401"
+why = "The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point."

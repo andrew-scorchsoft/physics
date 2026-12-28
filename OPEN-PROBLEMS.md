@@ -215,6 +215,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
 | [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
 | [D163 · Can shared readings escape the fourth-power cost?](DIRECTIONS.md#d163) 🌱 Ours | Not linked to one yet |
+| [D172 · Can a finite set of tilted scans separate both directions of energy flow?](DIRECTIONS.md#d172) 🌱 Ours | Not linked to one yet |
+| [D173 · How costly is the first departure from radial symmetry?](DIRECTIONS.md#d173) 🌱 Ours | Not linked to one yet |
+| [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

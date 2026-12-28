@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [finite-ads](finite-ads) | What finite boundary measurements can tell us about stress, geometry and extra dimensions | [Two working papers and the limits of the comparison](finite-ads/README.md) |
 | [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | All fixed powers classified in probability. [Next test](../DIRECTIONS.md#d52) |
 | [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Probability extension](typical-smearing) |
 | [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Changing smearing](smearing-limit) |

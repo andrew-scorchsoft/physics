@@ -2618,7 +2618,7 @@ notes = "explorations/detector-threshold/COST134.md"
 [[direction]]
 id = "D165"
 title = "What can a finite set of boundary balls check about gravity inside AdS?"
-status = "active"
+status = "done"
 question = "How accurately can restricted ball first-law tests constrain a bulk Einstein defect? Can extra scales or other probes remove a blind spot, and what changes for a genuine state?"
 why = "Anyone inferring field equations from boundary data needs to know what a finite tolerance and a finite list of regions actually certify. This tests a necessary part of the sufficiency question in Q0103."
 first = "Start with vacuum AdS, audit the off-shell dictionary and test a radially varying metric. Compare with R356 without importing a null-ray inverse."
@@ -2626,13 +2626,15 @@ kill = "Reject a pure gauge example, an unmeasurable derivative, an assumed bulk
 from = ["R356", "R357", "D155"]
 spark = "A second affine length exposes a hidden pressure in R356. A ball first-law residual has a different integral kernel."
 closest = "The all-balls argument of arXiv:1312.7856 is the starting point. See the independent search register for the restricted inverse."
-searched = "28 December 2026. Initial registry and live branch check. Full search assigned in explorations/finite-ads/SEARCH.md."
-notes = "explorations/finite-ads/SEARCH.md"
+searched = "28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads."
+notes = "explorations/finite-ads/README.md"
+outcome = "G40 prices the uniform and smoothed radial Einstein residual. G39 recovers stress on exactly the covered triples of a chiral vacuum orbit. One length can be completely blind in both experiments."
+verdict = "PROVED under distinct hypotheses. The AdS trial need not be a state. The chiral stress changes within a locally AdS family. Neither infers gravity without a dictionary."
 
 [[direction]]
 id = "D166"
 title = "Which features of a holographic model can two observers agree on?"
-status = "active"
+status = "done"
 question = "Can restricted probes distinguish state labels, compact dimensions and bulk reconstructions at specified measurement and decoding budgets? Which features already enter the dictionary?"
 why = "A quantitative comparison could separate loss of information in coarse graining from the cost of recovering information that remains, relevant to Q0227 and Q0065."
 first = "Use controlled code, half-BPS and circle models. Test a transferable measurement bound against the AdS calculation and existing observer examples."
@@ -2640,5 +2642,49 @@ kill = "Reject mere parameter counting, relabelling dual models, treating a code
 from = ["D155", "R359", "R343"]
 spark = "The distinction between sampling and processing in D155 needs an explicit dictionary before it can be applied to bulk access."
 closest = "See the independent microstate, reconstruction and compactification comparisons in the shared search register."
-searched = "28 December 2026. Existing registers and active work checked. Search before any proof."
-notes = "explorations/finite-ads/SEARCH.md"
+searched = "28 December 2026. See the shared search register and dated pre-proof and final comparisons in explorations/finite-ads."
+notes = "explorations/finite-ads/README.md"
+outcome = "One finite sampling theorem prices four linear experiments. A code tree separates processor depth from data access. Half-BPS sign meters and a compact scalar separate detectable features from model identity."
+verdict = "PROVED for the stated probes. FALSE that one universal copy cost, a physical horizon or a unique dimension follows. No general law of classical emergence."
+
+[[direction]]
+id = "D172"
+title = "Can a finite set of tilted scans separate both directions of energy flow?"
+status = "next"
+question = "In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling?"
+why = "This would turn G39 from a one-sector test into a reconstruction of both boundary stress profiles."
+first = "Use independent translations of the light-cone coordinates. Determine what the two addends in each log chord leave undetermined, then impose consistency between triangles sharing a side."
+kill = "Construct distinct profiles with exactly identical readings at all designated shifts. A method requiring a known vacuum endpoint, shrinking separations or freely moving just one endpoint would miss the question."
+from = ["G39"]
+spark = "Common-time data with equal central charges are invariant under exchanging the spatially oriented profiles."
+closest = "The one-endpoint Hill identity in 1901.04499 allows different data. The local two-radii precedent covers a linear scalar convolution."
+searched = "28 December 2026. See FINAL-CFT.md and SEARCH.md, including boosted QNEC, kinematic space and fixed-separation searches."
+notes = "explorations/finite-ads/BLIND-CFT.md"
+
+[[direction]]
+id = "D173"
+title = "How costly is the first departure from radial symmetry?"
+status = "next"
+question = "For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth?"
+why = "The answer would tell observers when a radial reconstruction gives a misleading impression of spatial resolution."
+first = "Use a boundary-periodic coefficient with one known nonzero wave number. Transform the translated ball integrals in their centres. Check stability of the resulting Volterra inverse and then budget sampling of the unknown phases."
+kill = "Reject a witness outside the gauge-invariant equation image. A numerical condition number on a chosen mesh is insufficient without a continuum error budget."
+from = ["G40"]
+spark = "All frames and centres coincide in the radial family. The separated layer can already be exponentially quiet."
+closest = "2504.07016 treats a spatially varying inverse and 2007.00004 discretises tensor tomography. The target here is a finite-query equation norm."
+searched = "28 December 2026. PRIOR-ADS.md and SEARCH.md on non-radial, finite-wave-number and limited tensor inversions."
+notes = "explorations/finite-ads/RADIAL.md"
+
+[[direction]]
+id = "D174"
+title = "When do interactions reveal a compact direction?"
+status = "idea"
+question = "How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings?"
+why = "Spectroscopy alone can count accessible modes while giving no evidence about locality in the putative extra coordinate."
+first = "Freeze the allowable species interactions and their calibration errors first. Compare weighted mode-overlap selection rules and one permitted low-energy scattering experiment."
+kill = "An unrestricted lower-dimensional Lagrangian can copy the couplings. Do not count exact Fourier or dual descriptions as competing worlds."
+from = ["D166"]
+spark = "Two durations identify a gap in the first accessible band but the free tower reproduces every allowed channel."
+closest = "hep-th/0212144 addresses inverse compactification and 1112.5631 describes coupling corrections. A sharp cost must include a specified competitor."
+searched = "28 December 2026. KK spectra, probes, deconstruction, dimensional reconstruction and corrected couplings in SEARCH.md and CIRCLE.md."
+notes = "explorations/finite-ads/CIRCLE.md"

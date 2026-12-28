@@ -786,3 +786,35 @@ Can a receiver recover a qubit more accurately simply by sending the same two pa
 - **AI used:** OpenAI Codex
   - OpenAI Codex: Derived and tested the field estimates, wrote the paper and produced the figure. Separate agents searched the literature, tested alternative arguments, reviewed the proofs and read the complete PDF.
 - **Checks so far:** Independent shell fits, moving-frame limit, two missed-ray arguments, pulse matrices and switching checks. Separate readers checked the row estimates, lower bound, construction and final 16-page PDF. No external specialist or formal verification.
+
+<a id="g39"></a>
+## G39 · Recovering chiral stress from two interval lengths
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-39/two-interval-lengths.pdf) · [Source and files](papers/gravity/gravity-39)
+
+If every interval of one size has the vacuum entropy, could the energy flow still be different?
+
+**Verdict:** Yes on a finite patch. Add a doubled length and every point becomes recoverable when the patch spans at least three original lengths. Only one chiral sector of a vacuum descendant varies. A classical two-radius theorem already explains the linear width.
+
+- **Results:** [R392](RESULTS.md#r392), [R393](RESULTS.md#r393), [R394](RESULTS.md#r394)
+- **What it leaves open:** D172 asks whether fixed tilted scans can separate both chiral stresses without vacuum references. What is the cost of measuring the entropies on physical copies?
+- **Questions it raised:** [D172](DIRECTIONS.md#d172)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Derived two forms of the inverse, checked the finite-patch examples and rates, searched prior work, wrote the text, code and figure, and reviewed the final paper.
+- **Checks so far:** Independent derivations of the one-length failure and local inverse. Separate check of all vertex signs, the width cases and the smoothness and noise proof. Rechecked the corrected reflection construction and all eight pages. No external specialist review.
+
+<a id="g40"></a>
+## G40 · Testing the radial Einstein equation with finitely many boundary balls
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-40/finite-balls.pdf) · [Source and files](papers/gravity/gravity-40)
+
+How far can a trial geometry stray from Einstein gravity while agreeing with a finite set of boundary checks?
+
+**Verdict:** In one radial family, any finite list of radii can miss a genuine equation error. With a regularity budget, sharp bounds price the pointwise test and smooth averages. A trial metric can fail to represent any physical state.
+
+- **Results:** [R395](RESULTS.md#r395), [R396](RESULTS.md#r396), [R397](RESULTS.md#r397), [R398](RESULTS.md#r398)
+- **What it leaves open:** D173 asks what happens when a boundary wave number enters. Can one match the logarithmic obstruction for separated layers, price entropy estimates in copies and control corrections to the area prescription?
+- **Questions it raised:** [D173](DIRECTIONS.md#d173)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: Derived and independently checked the geometric reduction, rates and calibrations, searched prior work, produced the manuscript, figure and scripts, and read the paper.
+- **Checks so far:** Independent point calculation, separate adversarial review of the full proof and comparisons, direct curvature checks and numerical tests of the forward maps. Separate read of all nine pages including the amended optical assumptions. No external specialist review.
