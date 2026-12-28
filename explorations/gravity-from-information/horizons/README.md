@@ -1,4 +1,5 @@
 # Two different laboratories behind the same Schwarzschild exterior
+[Extension with an incoming pulse and a common growing horizon](GROWTH.md) · The construction below uses the original stationary exterior.
 
 28 December 2026 · D139 · [Prior work and failure tests](PRIOR.md) · [Algebra checks](check.py)
 

@@ -64,3 +64,7 @@ For $Z_{ij}=\exp(-itH_{ij}/\hbar)$ even continuous-time access to product-output
 ## What remains open
 
 A physical receiver may lose coherence or observe a sign directly. Determine which of these bounds survives for a specified dephasing channel, and whether a sparse, physically constrained potential family can remove the fixed-design obstruction. No inference about gravity or the cost of a real interferometer follows without that extra modelling.
+
+## Sharpening after independent reconstruction
+
+The earlier bounds above stand. [The blind argument, §2](../reviews/BLIND-MATH.md) closes the interval. The deterministic adaptive minimum for exact answers is **$2(m-1)(n-1)-1$**. It uses a pivot and one further comparison per remaining entry. The lower bound maintains a coset of quarter-turn tables after each report. [The independent check](../reviews/REF-MATH.md) includes the noisy small design. For instance a ten-by-ten table needs 161 settings adaptively or 2,025 when fixed. A setting returns a cosine to the required accuracy. Shot counts and access to other interference measurements are separate questions.
