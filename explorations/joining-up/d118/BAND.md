@@ -4,7 +4,7 @@
 
     w C(λ min(α,1)),
 
-taking w=1 on the full sky. A passive uniform collection efficiency multiplies λ by that intensity efficiency, provided the unused port is lost to the receiver and its input is vacuum. For just **one** circular cap of half-angle below π/2, w is still the probability of axes in its union with its opposite, but replace λ by λ/2. A hemisphere therefore has a rank-one ceiling C(1/2) even with unrestricted mode count and full frequency coverage.
+taking w=1 on the full sky. A passive uniform collection efficiency multiplies λ by that intensity efficiency, provided the unused port is lost to the receiver and its input is vacuum. For just **one** circular cap of half-angle below π/2, w is still the probability of axes in its union with its opposite, but replace λ by λ/2. A hemisphere in the pair frame with both polarisations therefore has a limiting rank-one ceiling C(1/2) even with unrestricted mode count and full frequency coverage.
 
 ## Verification
 
