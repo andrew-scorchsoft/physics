@@ -25,6 +25,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | --- | --- |
 | See how everything connects | [MAP.md](MAP.md) |
 | See what we think is new, big or small, and who could use it | [NEW.md](NEW.md) |
+| See how far each paper has been checked | [READINESS.md](READINESS.md) |
 | Check what we claim, and what failed | [RESULTS.md](RESULTS.md) |
 | See which published claims we support or dispute | [CLAIMS.md](CLAIMS.md) |
 | See which open problems we're choosing from | [explorations/open-problems](explorations/open-problems/README.md) |
@@ -84,6 +85,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | **F03** [How much information must Bell settings share?](papers/foundations/foundations-03/shared-settings.pdf) | 🟢 Current | Can a Bell test approach a bit of evidence per entangled pair with only a fixed number of question bits per pair? | No. The two settings must share a growing number of bits per pair. The uncertainty left in either setting given the other can stay at one bit per pair to leading order. The lower bound extends to entanglement of formation. No specialist has reviewed it. |
 | **F04** [When a larger Bell experiment tells us less](papers/foundations/foundations-04/noisy-pauli.pdf) | 🟢 Current | Can adding noisy pairs destroy all the statistical evidence in a Bell experiment while the same state still supports a growing signal? | Yes. At 12% independent phase flips one collective test loses evidence exponentially while parallel CHSH retains a linear amount. Keeping individual error rates fixed and correlating the errors can reverse the first conclusion too. Ideal measurements, no specialist review. |
 | **G31** [Measuring the second null expansion from causal order](explorations/horizon-information/observers/second-expansion.pdf) | 🟢 Current | Do relations between the successors of a marked point reveal whether a second light front shrinks? | Two far successors fail at first order. A closed mixed chain or a pair among three far successors resolves the missing expansion on a labelled cut. Unknown constant density still permits a compactness estimate in spherical symmetry. |
+| **F05** [How precisely must one count to see a Bell violation?](papers/foundations/foundations-05/counter.pdf) | 🟢 Current | One lab sees a single noisy count from many perfect Bell pairs. Can the other lab rescue the signal by measuring its halves jointly? | A fixed CHSH gap survives count uncertainty at a small multiple of the fourth root of the pair count. Faster growing noise hides all evidence. With independent blocks of bounded size, any diverging count noise suffices. Ideal operations and one Gaussian counter. No specialist review. |
+| **F06** [How much of a Bell experiment must be measured together?](papers/foundations/foundations-06/joint.pdf) | 🟢 Current | One lab sees a single noisy count from many perfect Bell pairs. If the other lab can only measure blocks of qubits jointly, how big must the blocks be? | At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review. |
 <!-- papers:end -->
 
 [More on each paper](PAPERS.md), including which AI was used and how it was checked.
@@ -179,6 +182,10 @@ To cite this work, use [CITATION.cff](CITATION.cff) and name the paper you used.
 ## Reuse
 
 Our code is under the [MIT licence](LICENSE). Our papers, notes and figures are under [CC BY 4.0](LICENSE-TEXT.md), so you can share and adapt them if you credit Andrew Lee Ward. Outside data keeps [its own terms](DATA.md), and the Planck files are for non-commercial use only.
+
+**Want to publish something from here?** If you're a physicist and a paper looks worth taking to a journal, you're welcome to. See [PUBLISHING.md](PUBLISHING.md) for what's here, what we'd ask, and how to tell us.
+
+**Questions or corrections?** [Open an issue](../../issues/new/choose) or email [andrew.research@lee-ward.com](mailto:andrew.research@lee-ward.com).
 
 ## The story behind it
 

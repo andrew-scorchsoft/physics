@@ -1,5 +1,9 @@
 # One entry per paper. After editing, run: python tools/build.py
-# status: current | superseded | failed.  Nothing here has had external specialist review.
+# status: current | superseded | failed.
+# read:   final (a fresh agent read the finished paper, and any later changes) | changed (read, then changed since). Leave out if nobody read it
+# human:  who checked what themselves, and when. Only a real person's own check counts, in words they've agreed. Never fill this in for them
+# doi:    the paper's own Zenodo DOI, once Andrew has published it. See .claude/skills/zenodo
+# Nothing here has had external specialist review.
 
 [[paper]]
 id = "ORIGINAL"
@@ -206,6 +210,7 @@ verdict = "Our strongest result: a proof with an exact limit, for idealised unch
 leaves_open = "The rule that chaos spreads at least as fast as sound fails for charged systems near zero temperature. The paper doesn't know the best possible limit for charged systems. Corrections to Einstein's gravity, magnetic fields, broken symmetry and real quantum matter such as the quark-gluon plasma are outside the proof."
 builds_on = ["G05"]
 ai = "Claude"
+read = "changed"
 checks = "Three fresh AI referees, one reading the finished paper cold. 476 stable test cases, none below the limit."
 
 [[paper]]
@@ -221,6 +226,7 @@ verdict = "A computer-assisted proof of one case of a recognised conjecture, for
 leaves_open = "The exact limit was proved only when the squared speed of sound is capped at a third of light's. The later paper G10 deals with the other caps. Stars whose matter changes form slowly, stars that spin, and stars with magnetic fields or solid crusts are still open."
 builds_on = ["G07"]
 ai = "Claude"
+read = "changed"
 checks = "Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found."
 
 [[paper]]
@@ -251,6 +257,7 @@ verdict = "A computer-assisted proof of a 2018 conjecture for every limit up to 
 leaves_open = "The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open."
 builds_on = ["G08", "G11"]
 ai = "Claude"
+read = "final"
 checks = "Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found."
 
 [[paper]]
@@ -266,6 +273,7 @@ verdict = "A short proof by hand, plus a computer-assisted extension to layered 
 leaves_open = "The limit counts only gas pressure, so real clouds held up by spin, turbulence or magnetic fields need more. The paper can't promise that an average temperature would do in place of the hottest one. It also leaves its test on observed gas cores to be done, and only extreme cores could decide it."
 builds_on = ["G08"]
 ai = "Claude"
+read = "changed"
 checks = "Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes."
 
 [[paper]]
@@ -295,6 +303,7 @@ summary = "On a spacetime made of randomly scattered points, a wide class of ste
 verdict = "A useful specialist result, not a breakthrough. It bears on a question that Kaneko asked in print, without settling it, after Kaneko and Gupta had seen fields grow in simulations. Versions 6 and 7 give a deterministic limiting log rate in probability for signed point responses in four dimensions with exponentially decaying count weights, and sharper upper bounds for two rules. Version 8 gives their exact leading weak-noise rate for both typical magnitudes and the root mean square, though simulations show that this law isn't a good guide at the noise levels tried so far. It doesn't show that real forces are safe. No specialist has checked it."
 builds_on = []
 ai = "Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing"
+read = "changed"
 checks = "Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states."
 leaves_open = "Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up a bound state on a typical random spacetime, or only on rare ones (D31). Whether a quantum sum over many of them cancels the growth. How tightly we can bound the signed point rate (D48), whether an RMS limit exists at fixed smearing (D56), whether the two rates differ there, and how detector averaging changes them."
 
@@ -431,6 +440,7 @@ verdict = "For many copies of a pure state the price is exactly the entanglement
 leaves_open = "The paper doesn't know whether its game is as strong as it could be, or whether a perfect game can give close to one bit of evidence per pair at a size someone could build. The price of a conspiracy that works only through ordinary common causes is unknown. So is the limit for impure, noisy entangled states."
 builds_on = []
 ai = "Claude"
+read = "changed"
 checks = "Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since."
 
 [[paper]]
@@ -446,6 +456,7 @@ verdict = "Independent settings can demand at most half the entanglement, and at
 leaves_open = "With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes."
 builds_on = ["F01"]
 ai = "Claude"
+read = "changed"
 checks = "Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read."
 
 [[paper]]
@@ -476,6 +487,7 @@ verdict = "Three theorems in flat space, two of them at lowest order. They narro
 leaves_open = "Can a real medium, and not just a formula, keep space dark without braking slow stars? Is there a full theory whose pull is Einstein's and whose drag has a rest frame? Can flashes driven by energy keep slow matter cool? For pairs of particles, does a steady response force a steady glow? And how much entangling does gravity need, for a given pull, if space is to stay dark?"
 builds_on = []
 ai = "Claude, with parallel agents for proofs, searches and checks"
+read = "changed"
 checks = "Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search."
 
 [[paper]]
@@ -491,6 +503,7 @@ verdict = "Matching clocks, light focusing and reduced waves leaves one stress c
 leaves_open = "Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?"
 builds_on = []
 ai = "OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2"
+read = "changed"
 checks = "AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md."
 
 [[paper]]
@@ -536,6 +549,7 @@ verdict = "Self-gravity never lowers the least absorbed fraction, at any duratio
 leaves_open = "Does self-gravity ever lower the absorbed fraction of a particular finished pulse? What changes at a prescribed positive energy? How do charge and a cosmological constant change the constants?"
 builds_on = []
 ai = "OpenAI Codex with parallel AI derivation, literature search and critical review for version 1. Claude review agents and rewrite for version 2"
+read = "changed"
 checks = "A fresh AI referee rederived every step of version 2, found no error in the theorems and asked for wording fixes, which were made. Two earlier AI readers derived the constants from the question alone. Several separate codes agree on the values tested. Two pages of standard existence argument were followed but not rewritten."
 
 [[paper]]
@@ -627,3 +641,34 @@ leaves_open = "How many points suffice in practice? Can one optimise the weights
 builds_on = ["G26"]
 ai = "OpenAI Codex with parallel AI literature searches, derivation and adversarial checks"
 checks = "Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review."
+
+[[paper]]
+id = "F05"
+title = "How precisely must one count to see a Bell violation?"
+date = "2026-12-27"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-05"
+pdf = "counter.pdf"
+summary = "One lab sees a single noisy count from many perfect Bell pairs. Can the other lab rescue the signal by measuring its halves jointly?"
+verdict = "A fixed CHSH gap survives count uncertainty at a small multiple of the fourth root of the pair count. Faster growing noise hides all evidence. With independent blocks of bounded size, any diverging count noise suffices. Ideal operations and one Gaussian counter. No specialist review."
+leaves_open = "How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?"
+builds_on = ["F04"]
+ai = "OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks"
+checks = "Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant."
+
+[[paper]]
+id = "F06"
+title = "How much of a Bell experiment must be measured together?"
+date = "2026-12-27"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-06"
+pdf = "joint.pdf"
+summary = "One lab sees a single noisy count from many perfect Bell pairs. If the other lab can only measure blocks of qubits jointly, how big must the blocks be?"
+verdict = "At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review."
+leaves_open = "Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?"
+builds_on = ["F05"]
+ai = "Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees"
+read = "changed"
+checks = "Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant."

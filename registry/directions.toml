@@ -1771,7 +1771,7 @@ verdict = "Worth a specialist check for designing Bell experiments. This does no
 [[direction]]
 id = "D110"
 title = "Can an efficient referee keep the evidence in a noisy Pauli test?"
-status = "idea"
+status = "done"
 question = "For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?"
 why = "It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract."
 first = "Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law."
@@ -1781,6 +1781,8 @@ notes = "explorations/bell-settings/scale/SCORE.md"
 spark = "The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms."
 closest = "Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate."
 searched = "27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review."
+outcome = "R303 and R304. Blocks of log n pairs give an efficient referee at the leading rate. With fully random settings efficient scoring is as hard as LPN."
+verdict = "Evidence that exists can be computationally inaccessible in one design and accessible in another. A small result."
 
 [[direction]]
 id = "D116"
@@ -1865,3 +1867,124 @@ notes = "explorations/horizon-information/observers/signed.md"
 spark = "The optimiser in the full test probes slopes on the scale of the readings."
 closest = "Fliss and Rolph 2610.38713 discuss smearing and spectral comparisons."
 searched = "27 December 2026. See observers/signprior.md and lastprior.md."
+
+[[direction]]
+id = "D119"
+title = "When do macroscopic counters hide every Bell signal?"
+status = "done"
+question = "Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?"
+why = "Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this."
+first = "Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence."
+kill = "A positive limiting witness under growing count uncertainty disproves uniform washing out. Exact counts retaining parity would disprove dilution by aggregation alone."
+from = ["F04"]
+notes = "explorations/bell-settings/counts"
+spark = "F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector."
+closest = "Roditi 2611.07776 uses periodic spin bins and a different source. Barchielli and Gregoratti 1912.09758 compare marginal spin measurements. Poh et al. 1704.00969 use parity."
+searched = "27 December 2026. Independent searches of macroscopic locality, spin measurements, periodic bins, covariant comparisons and Gaussian approximation. See bell-settings/counts/FINAL-SEARCH.md."
+outcome = "R288–291 and F05. The fourth root of the pair count is the resolution scale when one arm has a Gaussian-blurred counter and the other is unrestricted. Independent bounded blocks on the other arm lose the signal at any diverging blur."
+verdict = "A limit on observing nonlocality under a measurement restriction. No universal quantum computer size ceiling."
+
+[[direction]]
+id = "D120"
+title = "How many qubits must the other laboratory measure together?"
+status = "done"
+question = "In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?"
+why = "It would turn an observer limit into a resource estimate for collective readout."
+first = "Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds."
+kill = "A uniform divergence bound tending to zero for all sublinear blocks, or one explicit sublinear construction with a fixed positive gap."
+from = ["F05", "R290"]
+notes = "explorations/bell-settings/counts/BLOCKS.md"
+spark = "A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n."
+closest = "Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts."
+searched = "27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality."
+outcome = "R296 and R297, in Foundations 06. Blocks must hold a fixed fraction of the pairs at fourth-root noise, and a fixed fraction suffices at small enough noise. Circuit depth corollaries in observers/SHALLOW.md."
+verdict = "Settles the order of the block size. A meaningful step for many-pair Bell tests, not a breakthrough."
+
+[[direction]]
+id = "D122"
+title = "Is there one law for when a limited observer stops seeing quantum behaviour?"
+status = "done"
+question = "For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair?"
+why = "It would replace separate limits on counting precision, joint control and pair quality by one resource rule, and say what a Bell experiment on many pairs has to pay for."
+first = "Test the rule in the large-n limit, where the readouts act like position and momentum with a random Planck constant. Try to break it with partially entangled pairs, where the mean commutator is nonzero."
+kill = "A persistent violation above the predicted noise, or a pair state whose threshold has a different power. Or the rule is already published in this form."
+from = ["F05", "R288", "R290"]
+notes = "explorations/bell-settings/observers/README.md"
+spark = "In F05 the commutator of two spin counts is a third spin of typical size √n, and its square root is the fourth-root law."
+closest = "Navascués and Wunderlich 0907.0372, Kofler and Brukner quant-ph/0609079 and Gallego and Dakić 2104.03988. Full search under way."
+searched = "Started 27 December 2026."
+outcome = "R300 false, R301 to R302 and observers/ERRORS.md. Mirrored observables, not commutator size, decide the fourth-root window. Two-setting tests have a finite critical constant."
+verdict = "A sharper decoherence-style criterion for coarse collective readouts. Specialist-level, not a breakthrough. Wolfram's literal argument fails (observers/WOLFRAM.md)."
+
+[[direction]]
+id = "D123"
+title = "Does removing heat force every error-corrected machine to grow like its surface?"
+status = "done"
+question = "If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape?"
+why = "It would test a scaling limit that does not depend on one code or architecture, and name the exact assumption a machine has to break to avoid it."
+first = "Search reversible computing, heat removal and self-correcting memory. Then try to build a counterexample from a memory in thermal equilibrium."
+kill = "Already published for quantum error correction, or a passive or concentrated-entropy design that evades it under the same assumptions."
+from = ["F04"]
+notes = "explorations/scaling-limits/README.md"
+spark = "FAULTS.md found no size limit that survives a change of design. Entropy leaving through a surface depends on neither the code nor the layout."
+closest = "Search under way."
+searched = "Started 27 December 2026."
+outcome = "No new result: the entropy floor per protected qubit is Tripodo's (23 December 2026). Self-correcting memories escape any universal area law."
+verdict = "No physical cap on machine size follows from heat export. Rules out one route to a universal limit."
+
+[[direction]]
+id = "D126"
+title = "Does a noisy counter have a finite critical constant with three or more settings?"
+status = "idea"
+question = "At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows?"
+why = "If unlimited settings rescue a violation at every c, coarse observers never become fully classical at this scale. If not, there is a sharp operational boundary."
+first = "Extend the two-setting loss and gain comparison to three settings. Test whether Gisin–Gisin style flagged sectors hide the rare nonclassical sectors from all directions."
+kill = "A violation at every c with growing m, or a published local model for all settings of Gaussian-blurred spin readouts."
+from = ["R302"]
+notes = "explorations/bell-settings/observers/CRITICAL.md"
+spark = "The two-setting proof uses one factor per rule. The expected 1/m hiding argument does not apply, because Gisin and Gisin hide a flagged sector of weight one half from every direction."
+closest = "Pironio 1402.6914 for two settings. Gisin and Gisin quant-ph/9905018 for flagged sectors."
+searched = "27 December 2026, observers/PAPER-SEARCH.md."
+
+[[direction]]
+id = "D127"
+title = "What fraction of the pairs must Bob join at a given count noise?"
+status = "idea"
+question = "At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05?"
+why = "R296 and R297 fix the order but not the number. A sharp curve would say what collective control an experiment needs."
+first = "Run the partial-reversal argument for questions in a plane, where the twist is the difference of block spins. Look for a global trade-off argument that gives an exact threshold."
+kill = "A proof that no single-sector argument can decide it, together with matching numerics showing the fraction is not monotone in c."
+from = ["R296", "R297"]
+notes = "explorations/bell-settings/observers/REVIEW-FRACTION.md"
+spark = "Sign-cosine answers suggest two halves fail above c ≈ 0.23 while joint control works to about 0.29."
+closest = "None found. See observers/FINAL-SEARCH.md."
+searched = "27 December 2026."
+
+[[direction]]
+id = "D128"
+title = "Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?"
+status = "idea"
+question = "Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter?"
+why = "Feedback makes constant depth possible, and Clifford strategies never work. The answer says whether real-time classical control is a genuine resource here."
+first = "Study non-Clifford rotations whose signs are randomised by teleportation by-products. Try to prove a frame obstruction, or build a protocol that tolerates the random signs."
+kill = "An explicit low-depth protocol, or a proof covering random-sign non-Clifford layers."
+from = ["R296"]
+notes = "explorations/bell-settings/observers/REVIEW-SHALLOW.md"
+spark = "Without feedback a non-Clifford rotation after teleportation acquires a random, known sign of its angle. Every Clifford strategy has an exact local model."
+closest = "Zi et al. on constant-depth Hamming weight circuits with feedback. Rethinasamy, LaBorde and Wilde 2404.07151 use resets."
+searched = "27 December 2026, short search only."
+
+[[direction]]
+id = "D129"
+title = "How much Bell evidence per pair can an observer with k qubits of quantum memory collect?"
+status = "idea"
+question = "If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit?"
+why = "It is the precise sense in which an observer without quantum memory may pay an exponential price, applied to Bell tests. It tests Wolfram's intuition on firm ground."
+first = "Full prior work search, starting from Chen, Cotler, Huang and Li 2111.05881 Theorem 1.4. Then compare F02's half bit for independent settings with single-pair recording."
+kill = "Recording one pair at a time already reaches the collective ceiling, or the tradeoff is published."
+from = ["F02", "F03", "R296"]
+notes = "explorations/bell-settings/observers/WOLFRAM.md"
+spark = "Observers without quantum memory need exponentially more copies for some learning tasks. Bell evidence per pair has a known ceiling."
+closest = "Chen, Cotler, Huang and Li 2111.05881."
+searched = "27 December 2026, none beyond WOLFRAM.md."
+
