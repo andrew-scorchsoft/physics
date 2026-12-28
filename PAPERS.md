@@ -458,7 +458,7 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 - **Builds on:** [F01](PAPERS.md#f01)
 - **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
-- **Questions it raised:** [D23](DIRECTIONS.md#d23)
+- **Questions it raised:** [D23](DIRECTIONS.md#d23), [D129](DIRECTIONS.md#d129)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
 
@@ -605,7 +605,7 @@ Can a Bell test approach a bit of evidence per entangled pair with only a fixed 
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R248](RESULTS.md#r248), [R249](RESULTS.md#r249), [R250](RESULTS.md#r250), [R251](RESULTS.md#r251)
 - **What it leaves open:** Can the deficit be logarithmic, and can the shared cost then match the necessary order n²/log n? D99.
-- **Questions it raised:** [D99](DIRECTIONS.md#d99)
+- **Questions it raised:** [D99](DIRECTIONS.md#d99), [D129](DIRECTIONS.md#d129)
 - **AI used:** OpenAI Codex with independent AI literature searches, derivations and critical reviews
 - **Checks so far:** Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review.
 
@@ -621,7 +621,6 @@ Can adding noisy pairs destroy all the statistical evidence in a Bell experiment
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
 - **What it leaves open:** Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?
-- **Questions it raised:** [D110](DIRECTIONS.md#d110)
 - **AI used:** OpenAI Codex with independent AI search, derivation, numerical tests and critical review
 - **Checks so far:** Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist.
 
@@ -652,6 +651,20 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 - **Builds on:** [F04](PAPERS.md#f04)
 - **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
 - **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
-- **Questions it raised:** [D120](DIRECTIONS.md#d120)
 - **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
 - **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
+
+<a id="f06"></a>
+## F06 · How much of a Bell experiment must be measured together?
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-06/joint.pdf) · [Source and files](papers/foundations/foundations-06)
+
+One lab sees a single noisy count from many perfect Bell pairs. If the other lab can only measure blocks of qubits jointly, how big must the blocks be?
+
+**Verdict:** At fourth-root count noise, blocks holding a vanishing fraction of the pairs lose all evidence, even with any measurement that is positive under partial transposition across blocks. A fixed fraction suffices at small noise but converges far too slowly for an experiment. A two-qubit parity construction shows that some noise condition is essential. Trusted source and counter, ideal operations, no specialist review.
+
+- **Builds on:** [F05](PAPERS.md#f05)
+- **Results:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **What it leaves open:** Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?
+- **AI used:** Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees
+- **Checks so far:** Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant.

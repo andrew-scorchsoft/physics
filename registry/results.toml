@@ -2440,3 +2440,83 @@ checked = "read"
 claim = "At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats."
 why = "Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution."
 weak = "Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c."
+
+[[result]]
+id = "R296"
+paper = "F06"
+exploration = "explorations/bell-settings/observers/JOINT.md"
+status = "proved"
+checked = "again"
+claim = "On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs."
+why = "A gentle look at each block's direction, then partial time reversal of chosen blocks so their spins nearly cancel. Two nearly opposite spins form a rotor whose difference vector can be read jointly. A blind derivation by another route reached the same conclusion for product blocks."
+weak = "Constants not evaluated. Needs noise of at least order n^(1/6): at almost zero noise, blocks of two qubits violate CHSH using parity. The rotor identity and the partial transpose step are known. No specialist review."
+
+[[result]]
+id = "R297"
+paper = "F06"
+exploration = "explorations/bell-settings/observers/JOINT-BLIND.md"
+status = "proved"
+checked = "again"
+claim = "For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward."
+why = "Filter the other blocks on a small middle component, read their two counts gently, then run the F05 collective witness on one block with known phase shifts."
+weak = "Asymptotic only, and convergence is extremely slow: the explicit protocol stays below 2 at 25,600 qubits per block. Each extra block costs about a factor of ten in tolerable noise. Two halves at c=0.05 give only about 2.014 in the limit model."
+
+[[result]]
+id = "R298"
+exploration = "explorations/bell-settings/observers/ERRORS.md"
+status = "proved"
+checked = "again"
+claim = "If each of n Bell pairs is depolarised with probability p, an observer reading only one total count, even a perfect one, gives at most √3/(p√n) bits of evidence against every local model, whatever the partner measures. So such an observer tolerates at most of order √n bad pairs."
+why = "Give Bob the list of failed pairs. Each perfect Alice qubit then passes through a channel that adds a fair binomial count, which carries at most 1/(M+1) bits per qubit."
+weak = "Covers independent pairs and unital noise only. The scale is an order of growth: tests found so far work up to about 150–200 bad pairs per million. Collectively entangled sources may behave differently (Gallego and Dakić)."
+
+[[result]]
+id = "R299"
+exploration = "explorations/bell-settings/observers/ERRORS.md"
+status = "proved"
+checked = "again"
+claim = "For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter."
+why = "A gentle measurement of the cleaner count rotates the other only slightly. Parity on a clean axis anticommutes with the sign of the other count."
+weak = "The converse joins two regimes by compactness, so its constant is not explicit. The parity test needs a perfect counter."
+
+[[result]]
+id = "R300"
+exploration = "explorations/bell-settings/observers/GENERAL.md"
+status = "false"
+claim = "Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals."
+why = "Counts along x and z on partially entangled pairs have a commutator of typical size √n/2, yet any growing noise removes the evidence: K ≤ (1−r)/(4r²s² ln 2). The correct criterion is R301."
+
+[[result]]
+id = "R301"
+exploration = "explorations/bell-settings/observers/GENERAL.md"
+status = "proved"
+checked = "again"
+claim = "For n copies of any bipartite state, fixed questions and vanishing mean commutators, a Bell signal survives count noise up to order n^(1/4) exactly when two of Alice's questions are mirrored (Bob can predict each with certainty) and fail to commute. Otherwise every diverging noise removes all evidence, through local hidden state models."
+why = "Measuring an unmirrored total kicks a conjugate collective observable whose record sits in Alice's system or its environment, so its fine detail is blurred for free up to noise of order √n."
+weak = "Asymptotic, for growth rates only. Mirrored observables are known as twin observables, and the one-party classical limit is Kuperberg's. Isotropic noise on each pair removes the window, but known Pauli errors do not."
+
+[[result]]
+id = "R302"
+exploration = "explorations/bell-settings/observers/CRITICAL.md"
+status = "proved"
+checked = "again"
+claim = "For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c."
+why = "In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors. Both numerical ends are computer-assisted proofs with every rounding error bounded, recomputed by a second referee with its own code and ball arithmetic."
+weak = "Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved."
+
+[[result]]
+id = "R303"
+exploration = "explorations/bell-settings/scoring/EFFICIENT.md"
+status = "proved"
+checked = "read"
+claim = "Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model."
+why = "A product game lemma bounds the k-block local value with any error shift by C_b^k 2^(−m), so a product of brute-force block likelihoods is a valid test martingale."
+weak = "The final constant has no non-vacuous numerical test. The deficit is about 0.13 bits per pair at b = 20."
+
+[[result]]
+id = "R304"
+exploration = "explorations/bell-settings/scoring/EFFICIENT.md"
+status = "conditional"
+claim = "With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard."
+why = "A referee keeping f bits distinguishes LPN samples from uniform with advantage about f/n."
+weak = "Assumes LPN hardness and no trapdoor. A trapdoor sampler would give public-key encryption from constant-noise LPN."
