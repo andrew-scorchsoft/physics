@@ -170,6 +170,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N216](#n216) | Smooth collisionless spheres can hide different mass profiles even with a radial stability margin | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N218](#n218) | The exact multipath boundary for two trace distances | ✅ Proved | 🔎 Full search | In [F07](PAPERS.md#f07) |
+| [N219](#n219) | A final readout and a protected witness allow different interference tests | ✅ Proved | 🔎 Full search | In [F08](PAPERS.md#f08) |
 | [N224](#n224) | Hidden collisionless mass survives finite shape tests, with a limit to the energy argument | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
@@ -3131,6 +3133,31 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper.
 - **The full record:** [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
 - **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
+
+<a id="n218"></a>
+### N218 · The exact multipath boundary for two trace distances
+
+✅ Proved · 🔎 Full search · In [F07](PAPERS.md#f07)
+
+- **Who could use it:** Researchers using path bias and coherence can now tell whether a measured point is attainable, and when the circular bound is valid.
+- **Closest earlier work:** Sun et al., arXiv 2609.24074, give d=2,3 and a violation for six. Rioul already gives the two-level reduction and possible jump sites. Cowan and Tumulka give the secular equation.
+- **What we add:** The missing four and five cases, all larger dimensions, the winning population split, purity of maximisers and the exact jumps for these scores.
+- **What we searched:** 28 December 2026. Pre-proof and final comparisons including citation trails, arXiv, GitHub and Zenodo in explorations/record-survival/FINAL-PRIOR.md and SPLIT-REVIEW.md. We found no earlier example of the classification.
+- **Paper:** Focused proof with final AI check. No specialist review.
+- **Who might want to know:** The authors of arXiv 2609.24074 explicitly ask the dimension question in section IV. Worth independent specialist checking before any contact.
+- **The full record:** [R411](RESULTS.md#r411), [R412](RESULTS.md#r412)
+
+<a id="n219"></a>
+### N219 · A final readout and a protected witness allow different interference tests
+
+✅ Proved · 🔎 Full search · In [F08](PAPERS.md#f08)
+
+- **Who could use it:** Designers of reversible measurement experiments can tell which calibration would actually rule out a protected record.
+- **Closest earlier work:** Binary duality, symmetric-state decoding, posterior extremisers and likelihood asymptotics are known. See the detailed comparisons with joint measurements, path games and disturbance in explorations/record-survival.
+- **What we add:** Sharp whole-word and outside-witness limits over all permitted instruments, a sector rule for a common phase and the normal transition for the whole-word error.
+- **What we searched:** 28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison.
+- **Paper:** Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review.
+- **The full record:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
 
 <a id="n224"></a>
 ### N224 · Hidden collisionless mass survives finite shape tests, with a limit to the energy argument

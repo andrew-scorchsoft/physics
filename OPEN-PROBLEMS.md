@@ -218,7 +218,10 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
 | [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
+| [D181 · Can a randomly timed check catch a record rewrite during an interference test?](DIRECTIONS.md#d181) 🌱 Ours | Not linked to one yet |
+| [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
 | [D187 · Do the opposite energy signs on fine angular scales actually couple?](DIRECTIONS.md#d187) 🌱 Ours | Not linked to one yet |
+| [D190 · Can a hidden collisionless cloud develop an internal dipole?](DIRECTIONS.md#d190) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

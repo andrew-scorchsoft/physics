@@ -818,3 +818,35 @@ How far can a trial geometry stray from Einstein gravity while agreeing with a f
 - **AI used:** OpenAI Codex
   - OpenAI Codex: Derived and independently checked the geometric reduction, rates and calibrations, searched prior work, produced the manuscript, figure and scripts, and read the paper.
 - **Checks so far:** Independent point calculation, separate adversarial review of the full proof and comparisons, direct curvature checks and numerical tests of the forward maps. Separate read of all nine pages including the amended optical assumptions. No external specialist review.
+
+<a id="f07"></a>
+## F07 · The trace-distance boundary in a multipath interferometer
+
+🟢 Current · 2026-12-28 · [PDF](papers/foundations/foundations-07/paths.pdf) · [Source and files](papers/foundations/foundations-07)
+
+Sun and colleagues left open whether two particular wave and path scores obey a circle bound for four and five paths.
+
+**Verdict:** Yes in both cases. Six paths suffice to break it and every larger dimension admits violations. We give the whole attainable region and the changes of optimal population pattern. Path bias is distinct from a readable external record. No specialist review.
+
+- **Results:** [R411](RESULTS.md#r411), [R412](RESULTS.md#r412)
+- **What it leaves open:** What is the boundary if only a limited number of paths can interfere together before the result is due?
+- **Questions it raised:** [D182](DIRECTIONS.md#d182)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, derivations, independent proofs, adversarial reviews, matrix checks, text, figure and final reading
+- **Checks so far:** Independent derivation and audits including the split rule and purity. Symbolic identities and direct matrix checks. Fresh final reader reproduced the PDF. See explorations/record-survival/F07-REVIEW.md. No external specialist review.
+
+<a id="f08"></a>
+## F08 · Interference and the survival of a measurement record
+
+🟢 Current · 2026-12-28 · [PDF](papers/foundations/foundations-08/record-survival.pdf) · [Source and files](papers/foundations/foundations-08)
+
+Can a phase test leave an apparently reliable measurement record? We compare a final readout on hidden inputs with an independent witness kept outside the experimenter’s control.
+
+**Verdict:** For ten independent records a joint device can classify coherence at 99.95% success while returning 99.80% of basis words. At that same word accuracy a protected witness caps success at 52.26%. The tests have different physical requirements. No outcome selection or change to quantum mechanics.
+
+- **Results:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
+- **What it leaves open:** Can an unannounced check during the test close the gap? What can local gates achieve before a deadline and how much do independently noisy witnesses cost?
+- **Questions it raised:** [D181](DIRECTIONS.md#d181)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: searches, proofs, independent calculations and adversarial reviews, numerical optimisation, text, figure and final reading
+- **Checks so far:** Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review.

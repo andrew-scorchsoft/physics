@@ -3676,6 +3676,70 @@ why = "Every shared insertion requires twelve pulse factors close to a face. Gau
 weak = "Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs."
 
 [[result]]
+id = "R411"
+paper = "F07"
+exploration = "explorations/record-survival/PATHS.md"
+status = "proved"
+checked = "blind"
+claim = "For Sun et al.’s normalised distances W from dephasing and P of the populations from uniform, W² + P² ≤ 1 holds for every state exactly in dimensions two through five. Every larger dimension admits violations arbitrarily close to uniform populations."
+why = "Reduce to two levels at fixed path bias. Testing the larger quadratic root on the circle gives a sign identity. A finite inequality covers d ≤ 5 and a balanced split gives violations for d ≥ 6. Independent derivation, separate audit and direct matrix tests."
+weak = "Specific scores in arXiv 2609.24074 (7)–(8). Their d=2,3 bounds and d=6 violation were known. No outside path witness or measurement dynamics."
+
+[[result]]
+id = "R412"
+paper = "F07"
+exploration = "explorations/record-survival/SPLIT.md"
+status = "proved"
+checked = "blind"
+claim = "The full upper edge in R411 has pure optimisers with at most two population levels. At total variation s use m=min(floor(d/2), floor(d(1−s))) high entries, except for an explicit switch to m−1 near one half in even d ≥ 4. The edge jumps down to the right precisely at s=1−k/d for integers 2 ≤ k < d/2."
+why = "Compare other quadratics at a candidate root. Strict equality for the diagonal channel forces a pure state. A separate derivation and a fresh referee checked the split, jumps and equality."
+weak = "The two-level method and possible jump sites have prior art. The discontinuous function is the maximum at fixed bias, while each score is continuous in the state."
+
+[[result]]
+id = "R413"
+paper = "F08"
+exploration = "explorations/record-survival/CALIBRATION.md"
+status = "proved"
+checked = "blind"
+claim = "For a uniform pure superposition on d labels against full dephasing, require every hidden basis input returned correctly with error at most e, averaged over verdicts. The sharp pass gap is (1−1/d)√(z(2−z)), z=min(1,ed²/(2(d−1))). A variational formula covers every Fourier-diagonal alternative and gives a sector sum for a common unknown phase under per-word calibration."
+why = "Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation."
+weak = "Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels."
+
+[[result]]
+id = "R414"
+paper = "F08"
+exploration = "explorations/record-survival/SEALED.md"
+status = "proved"
+checked = "blind"
+claim = "With a separate witness outside coherent control from preparation and guessing the branch to error e, the sharp gap over tags and testers with an orthogonal accessible label is (cr+√(c²r²+4r(1−r)))/2, c=(d−2)/(d−1), r=min(e,1−1/d). At the ten-bit saturation error of R413 this caps equal-odds success at 52.26% versus an attainable 99.95%."
+why = "Condition on a witness readout, equalise all the wrong labels, then use concavity. A correlated flag inside the laboratory attains the bound. Independent proof and unrestricted numerical tests."
+weak = "The witness has to remain outside coherent control. Copies of its classical guess can share one error. This bound over preparations need not be reachable for given physical tags."
+
+[[result]]
+id = "R415"
+paper = "F08"
+exploration = "explorations/record-survival/WINDOW.md"
+status = "proved"
+checked = "blind"
+claim = "For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin."
+why = "The decoder cost controls variance under the fair coin for every soft decision. Likelihood projection gives the other side. A blind calculation and separate audit recover the normal window."
+weak = "Fixed known phase and visibility, unlimited collective instrument. No inference about an observer’s physical control cost. Auxiliary rates and a second window are in the exploration."
+
+[[result]]
+id = "R416"
+exploration = "explorations/record-survival/SEALED-BLIND.md"
+status = "false"
+claim = "Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected."
+why = "A reversible decoding followed by a binary test and fresh copying passes those checks. A superposition of two other labels exposes the alteration. On rare positive calibration verdicts in R413 the whole word survives with probability only 1/d at saturation."
+
+[[result]]
+id = "R417"
+exploration = "explorations/record-survival/PHYSICAL.md"
+status = "false"
+claim = "Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state."
+why = "Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary."
+
+[[result]]
 id = "R427"
 status = "proved"
 checked = "read"

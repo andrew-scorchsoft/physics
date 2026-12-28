@@ -32,6 +32,7 @@ An indefinite energy can describe two independent oscillations that both stay bo
 
 The [literature checks](SEARCH.md) trace all four parts of the argument. The result looks worth a focused stellar dynamics paper, subject to a specialist check of the gauge reduction, the energy domain and older literature. No submission or release. The work assumes Einstein gravity and establishes no unification result.
 
-1. For a single fixed anisotropic sphere, do the opposite signs at high angular degrees couple through any nonzero metric moment strongly enough to produce unbounded linear evolution? Test the self-consistent response near the resonance in [the high-degree calculation](LIMIT.md). An indefinite form alone cannot decide.
+1. [D187](../../../DIRECTIONS.md#d187) asks the following question. For a single fixed anisotropic sphere, do the opposite signs at high angular degrees couple through any nonzero metric moment strongly enough to produce unbounded linear evolution? Test the self-consistent response near the resonance in [the high-degree calculation](LIMIT.md). An indefinite form alone cannot decide.
 2. [D179](../../../DIRECTIONS.md#d179) still asks how large the effect can be with a fixed aperture and certified margins. The present result supplies no explicit lower coefficient at specified stellar parameters.
-3. The dipole needs separate treatment of translations and boosts. [Q0002](../../open-problems/areas/mathematical-physics.md#q0002) asks a different nonlinear question even for spherical perturbations.
+3. [D190](../../../DIRECTIONS.md#d190) asks whether a displacement inside the cloud can grow after removing translation and uniform motion of the whole cloud.
+4. [Q0002](../../open-problems/areas/mathematical-physics.md#q0002) asks a different nonlinear question even for spherical perturbations.
