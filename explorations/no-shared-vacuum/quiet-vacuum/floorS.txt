@@ -1,0 +1,30 @@
+N=2000 T=11.12 seed=1 links/point 55.6
+  sigma=0.6 | over ordinary vacuum: random part 0.2631+-0.0051 | random part * sigma^4 0.0341 | mean square of random part / (kappa^2 links H0^2) 1.037
+  sigma=0.8 | over ordinary vacuum: random part 0.1261+-0.0022 | random part * sigma^4 0.0516 | mean square of random part / (kappa^2 links H0^2) 1.922
+  sigma=1.0 | over ordinary vacuum: random part 0.0734+-0.0046 | random part * sigma^4 0.0734 | mean square of random part / (kappa^2 links H0^2) 3.332
+  sigma=1.5 | over ordinary vacuum: links 0.3534+-0.0455 average 0.3317+-0.0437 random part 0.0238+-0.0019 | random part * sigma^4 0.1205 | mean square of random part / (kappa^2 links H0^2) 4.818
+  sigma=2.5 | over ordinary vacuum: links 0.0893+-0.0229 average 0.0991+-0.0188 random part 0.0051+-0.0009 | random part * sigma^4 0.1994 | mean square of random part / (kappa^2 links H0^2) 4.218
+N=4000 T=13.22 seed=1 links/point 85.4
+  sigma=0.6 | over ordinary vacuum: random part 0.3417+-0.0059 | random part * sigma^4 0.0443 | mean square of random part / (kappa^2 links H0^2) 1.035
+  sigma=0.8 | over ordinary vacuum: random part 0.1568+-0.0016 | random part * sigma^4 0.0642 | mean square of random part / (kappa^2 links H0^2) 1.726
+  sigma=1.0 | over ordinary vacuum: random part 0.0917+-0.0029 | random part * sigma^4 0.0917 | mean square of random part / (kappa^2 links H0^2) 3.095
+  sigma=1.5 | over ordinary vacuum: links 0.3699+-0.0430 average 0.4150+-0.0400 random part 0.0254+-0.0014 | random part * sigma^4 0.1285 | mean square of random part / (kappa^2 links H0^2) 4.579
+  sigma=2.5 | over ordinary vacuum: links 0.1500+-0.0281 average 0.1336+-0.0202 random part 0.0068+-0.0009 | random part * sigma^4 0.2646 | mean square of random part / (kappa^2 links H0^2) 5.895
+N=8000 T=15.72 seed=1 links/point 129.6
+  sigma=0.6 | over ordinary vacuum: random part 0.4185+-0.0049 | random part * sigma^4 0.0542 | mean square of random part / (kappa^2 links H0^2) 0.976
+  sigma=0.8 | over ordinary vacuum: random part 0.1992+-0.0032 | random part * sigma^4 0.0816 | mean square of random part / (kappa^2 links H0^2) 1.741
+  sigma=1.0 | over ordinary vacuum: random part 0.1040+-0.0025 | random part * sigma^4 0.1040 | mean square of random part / (kappa^2 links H0^2) 2.532
+  sigma=1.5 | over ordinary vacuum: links 0.3597+-0.0232 average 0.4427+-0.0492 random part 0.0347+-0.0010 | random part * sigma^4 0.1755 | mean square of random part / (kappa^2 links H0^2) 5.105
+  sigma=2.5 | over ordinary vacuum: links 0.2568+-0.0628 average 0.3327+-0.0537 random part 0.0063+-0.0011 | random part * sigma^4 0.2460 | mean square of random part / (kappa^2 links H0^2) 7.183
+N=16000 T=18.70 seed=1 links/point 188.9
+  sigma=0.6 | over ordinary vacuum: random part 0.5166+-0.0040 | random part * sigma^4 0.0669 | mean square of random part / (kappa^2 links H0^2) 0.986
+  sigma=0.8 | over ordinary vacuum: random part 0.2406+-0.0032 | random part * sigma^4 0.0986 | mean square of random part / (kappa^2 links H0^2) 1.798
+  sigma=1.0 | over ordinary vacuum: random part 0.1310+-0.0024 | random part * sigma^4 0.1310 | mean square of random part / (kappa^2 links H0^2) 2.907
+  sigma=1.5 | over ordinary vacuum: links 0.6033+-0.0464 average 0.5630+-0.0604 random part 0.0429+-0.0014 | random part * sigma^4 0.2171 | mean square of random part / (kappa^2 links H0^2) 6.838
+  sigma=2.5 | over ordinary vacuum: links 0.3384+-0.0427 average 0.2557+-0.0364 random part 0.0080+-0.0011 | random part * sigma^4 0.3143 | mean square of random part / (kappa^2 links H0^2) 10.664
+N=32000 T=22.24 seed=1 links/point 278.5
+  sigma=0.6 | over ordinary vacuum: random part 0.6151+-0.0022 | random part * sigma^4 0.0797 | mean square of random part / (kappa^2 links H0^2) 0.921
+  sigma=0.8 | over ordinary vacuum: random part 0.2855+-0.0025 | random part * sigma^4 0.1170 | mean square of random part / (kappa^2 links H0^2) 1.744
+  sigma=1.0 | over ordinary vacuum: random part 0.1525+-0.0017 | random part * sigma^4 0.1525 | mean square of random part / (kappa^2 links H0^2) 2.731
+  sigma=1.5 | over ordinary vacuum: links 0.6658+-0.0475 average 0.6829+-0.0864 random part 0.0528+-0.0010 | random part * sigma^4 0.2675 | mean square of random part / (kappa^2 links H0^2) 8.048
+  sigma=2.5 | over ordinary vacuum: links 0.3666+-0.0450 average 0.5366+-0.0818 random part 0.0115+-0.0011 | random part * sigma^4 0.4489 | mean square of random part / (kappa^2 links H0^2) 19.321
