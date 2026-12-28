@@ -1928,3 +1928,17 @@ notes = "explorations/shrinking-bubbles/NOTE.md"
 spark = "All 2,670 or so of our negative-energy runs bounced, even the ones chosen to shrink furthest, and we have a proof only that they can't form a black string."
 closest = "Sarbach and Lehner (hep-th/0308116) saw charged ones bounce in simulations. Copsey and Mann (0803.3801) argue that collapse seems unlikely in a related setting, without a proof."
 searched = "27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, as part of the bubble search. We found no proof and no counterexample."
+
+[[direction]]
+id = "D131"
+title = "Is there a rule for waves on a random web that works in an expanding universe?"
+status = "idea"
+question = "In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?"
+why = "Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. The other published route, which steps a wave forward point by point, is known to give the right average in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100)."
+first = "Look for a count on the web that estimates the size of the universe along a link compared with its ends. Then check whether using it breaks the average or adds noise."
+kill = "A published rule that already does this, or a proof that no count along a link can see the factor."
+from = ["R312", "R100", "R309"]
+notes = "explorations/no-shared-vacuum/real-universe/REPORT.md"
+spark = "While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour."
+closest = "X, Dowker and Surya (1701.07212) claim the link rule only where curvature is like de Sitter space."
+searched = "28 December 2026, a light search: arXiv listings and the web. No corrected rule found."

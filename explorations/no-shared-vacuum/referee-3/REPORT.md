@@ -6,6 +6,8 @@
 > - **The "mended" state is KNOWN.** It's the purification of W in Chmielowski's sense (1994), quoted and proved in Verch, [funct-an/9609004](https://arxiv.org/abs/funct-an/9609004), eq 2.10. We found nobody who has used it on a web.
 > - **The calculation for a finite slab in smooth space is KNOWN too.** Mathur's thesis, [2308.06727](https://arxiv.org/abs/2308.06727), section 3.3.1, has it, and already calls the 2018 result inconsistent. What we add is the proof on webs.
 
+> **Correction, 28 December 2026.** The mean numbers of past links in universes with a big bang, below, are about 11% too high at large age. [The real-universe report](../real-universe/REPORT.md) gives 0.181 where this one has 1/5 (radiation), and 0.1445 for 9/56 (matter). No conclusion changes.
+
 ## Verdict
 
 **I couldn't break any of the four theorems.** Each needs small repairs, and none changes a statement by much. The 2018 paper is quoted correctly, but the comparison needs four changes.

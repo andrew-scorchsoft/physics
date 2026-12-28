@@ -20,6 +20,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P12](#p12) | A 98-qubit trapped-ion computer should win a 20-pair Bell game about half the time, where any world of separate halves wins less than 1 time in 150 | ⏳ Waiting | R69, T11-106 |
 | [P13](#p13) | If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres | ⏳ Waiting | T05-113, T05-112 |
 | [P14](#p14) | On a quantum computer with more than 98 qubits, running a circuit forwards and back shows no extra loss that grows with entanglement | ⏳ Waiting | T11-108 |
+| [P18](#p18) | If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion | ⏳ Waiting | R312 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
@@ -258,3 +259,15 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** The difference is above +2 or below -4 km/s, with an error under 0.5. Above +2, more than half of the 2017 signal could be a fault. Between -1.2 and +1.2, that paper is cleared of this fault.
 - **Who else would predict it:** If BOSS and DESI disagree, this can't say which is wrong. The December 2026 DESI paper (2612.09545) makes the same kind of check for its own signal, against the GAMA survey.
 - **What happened (2026-12-27):** Passed. The i-band difference is +0.04 +/- 0.26 km/s from 172,781 galaxies, so the 2017 paper is cleared of this fault under our rule. Two cautions, both found after the test. The g band, at +1.7, is above the 1.2 limit for clearing. And the i-band difference drifts from about -1.9 to +1.5 with distance, so part of the zero is cancellation. The prediction was pushed before the test, but the tester's own plan wasn't. No referee has checked the test.
+
+<a id="p18"></a>
+### P18 · If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion
+
+**⏳ Waiting** · written down 2026-12-28
+
+- **What we'd expect:** Distance from gravitational waves divided by distance from light: 1.0009 at redshift 0.1, 1.008 at 0.3, 1.023 at 0.5, 1.081 at 1, 1.159 at 1.5 and 1.249 at 2. There's no free number. It assumes matter 0.315 and H0 67.4.
+- **Why:** R312. It holds in every quantum state, as it's about signals. Extra assumptions: gravitational waves use the link rule with its flat-space strength, as arXiv 2612.35925 does on flat webs; the web is spread evenly; the waves are much shorter than the Hubble distance and are born as in general relativity; light travels normally.
+- **Follows from:** [R312](RESULTS.md#r312)
+- **Where to look:** Mergers whose redshift is known. Today's limit is far too loose: the ratio's high-redshift value is 1.2 +/- 0.7 (arXiv 2112.05728). One Einstein Telescope with a gamma-ray partner is forecast to reach about 1% on that value (arXiv 1907.01487), for a curve of a different shape, so the forecast needs redoing.
+- **We'd be wrong if:** The measured ratio stays within 1% of 1 at redshift 0.5, or within 3% of 1 at redshift 1. That rules out the plain link rule for gravitational waves, but not one corrected for expansion.
+- **Who else would predict it:** General relativity expects exactly 1, and that's what we expect to be seen, since light following the same rule already fails. Several modified gravity theories expect another ratio, but theirs usually levels off at high redshift and this one keeps growing.

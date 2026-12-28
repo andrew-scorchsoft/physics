@@ -2466,3 +2466,12 @@ checked = "read"
 claim = "On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point."
 why = "Long links spread so evenly that no set holding a fixed share of the points can avoid having a linked pair. Two points with finite values can't be linked in the averaged state."
 weak = "It improves 'at least half' in R308. The rule must depend on the web alone: if points carry extra random marks, it fails. In two dimensions we have it only for links, from published work (2501.12373). No rate is known."
+
+[[result]]
+id = "R312"
+exploration = "explorations/no-shared-vacuum/real-universe"
+status = "proved"
+checked = "read"
+claim = "In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background."
+why = "The chance of a link depends on the volume between two points, and that volume depends on how big the universe was all along the ray, not only at its ends."
+weak = "Partly known: X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and their expansion gives the same first correction. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it and the session's main agent rederived the factor. No fresh referee yet."

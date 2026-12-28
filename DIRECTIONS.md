@@ -69,6 +69,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
 | Not yet | [D126 · Can a relativistic web of points have a quantum vacuum of its own?](#d126) | Active | Scatter points at random in flat spacetime, with no preferred frame, and put a quantum field on them. If the web alone fixes the vacuum, can the field's spread at a point be finite? We think it can't, in three or more dimensions, for any rule with a response. |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
+| Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Idea | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -896,6 +897,21 @@ Take a smooth, round bubble of nothing in empty five-dimensional space with ener
 - **What we saw:** All 2,670 or so of our negative-energy runs bounced, even the ones chosen to shrink furthest, and we have a proof only that they can't form a black string.
 - **Closest published work:** Sarbach and Lehner (hep-th/0308116) saw charged ones bounce in simulations. Copsey and Mann (0803.3801) argue that collapse seems unlikely in a related setting, without a proof. Searched: 27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, as part of the bubble search. We found no proof and no counterexample.
 - **Working notes:** [explorations/shrinking-bubbles/NOTE.md](explorations/shrinking-bubbles/NOTE.md)
+
+<a id="d131"></a>
+### D131 · Is there a rule for waves on a random web that works in an expanding universe?
+
+**Not scored yet · Idea**
+
+In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?
+
+- **Why it matters:** Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. The other published route, which steps a wave forward point by point, is known to give the right average in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100).
+- **First step:** Look for a count on the web that estimates the size of the universe along a link compared with its ends. Then check whether using it breaks the average or adds noise.
+- **What would kill it:** A published rule that already does this, or a proof that no count along a link can see the factor.
+- **Grows from:** [R312](RESULTS.md#r312), [R100](RESULTS.md#r100), [R309](RESULTS.md#r309)
+- **What we saw:** While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour.
+- **Closest published work:** X, Dowker and Surya (1701.07212) claim the link rule only where curvature is like de Sitter space. Searched: 28 December 2026, a light search: arXiv listings and the web. No corrected rule found.
+- **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

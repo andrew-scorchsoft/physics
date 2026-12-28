@@ -249,3 +249,16 @@ date = "2026-12-27"
 by = "Session's main agent, from another agent's forecast. Already seen: the 2017 paper's values, and DESI's overall mean difference from BOSS, which isn't split by brightness."
 tested_on = "2026-12-27"
 tested_by = "a separate testing agent"
+
+[[prediction]]
+id = "P18"
+title = "If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion"
+expect = "Distance from gravitational waves divided by distance from light: 1.0009 at redshift 0.1, 1.008 at 0.3, 1.023 at 0.5, 1.081 at 1, 1.159 at 1.5 and 1.249 at 2. There's no free number. It assumes matter 0.315 and H0 67.4."
+because = "R312. It holds in every quantum state, as it's about signals. Extra assumptions: gravitational waves use the link rule with its flat-space strength, as arXiv 2612.35925 does on flat webs; the web is spread evenly; the waves are much shorter than the Hubble distance and are born as in general relativity; light travels normally."
+from = ["R312"]
+where = "Mergers whose redshift is known. Today's limit is far too loose: the ratio's high-redshift value is 1.2 +/- 0.7 (arXiv 2112.05728). One Einstein Telescope with a gamma-ray partner is forecast to reach about 1% on that value (arXiv 1907.01487), for a curve of a different shape, so the forecast needs redoing."
+fails_if = "The measured ratio stays within 1% of 1 at redshift 0.5, or within 3% of 1 at redshift 1. That rules out the plain link rule for gravitational waves, but not one corrected for expansion."
+rivals = "General relativity expects exactly 1, and that's what we expect to be seen, since light following the same rule already fails. Several modified gravity theories expect another ratio, but theirs usually levels off at high redshift and this one keeps growing."
+status = "waiting"
+date = "2026-12-28"
+by = "real-universe agent"

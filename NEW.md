@@ -124,6 +124,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N174](#n174) | The usual way to send a wave across a random web gets its strength wrong in an expanding universe, and we have the formula for how wrong. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -2234,6 +2235,21 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed.
 - **The full record:** [R308](RESULTS.md#r308), [R309](RESULTS.md#r309), [R310](RESULTS.md#r310), [R311](RESULTS.md#r311)
 - **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
+
+<a id="n174"></a>
+### N174 · The usual way to send a wave across a random web gets its strength wrong in an expanding universe, and we have the formula for how wrong.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Anyone using causal-set links for light or gravitational waves across the universe needs a corrected rule, and can use the formula to test one.
+- **Closest earlier work:** X, Dowker and Surya (1701.07212), equations 59 and 64, give the first correction for weak curvature and claim the rule only for spaces like de Sitter.
+- **What we add:** We found no earlier example of the full formula in an expanding universe, or of its size in ours.
+- **What we searched:** 28 December 2026. An arXiv listing search and two web searches. The closest paper was opened.
+- **Weak point:** Partly known: X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and their expansion gives the same first correction. It's for the average of the massless field that couples to curvature in the conformal way. One agent derived it and the session's main agent rederived the factor. No fresh referee yet.
+- **Paper:** Could go in the paper on N173, or stand as a short note once it has a full search and a referee.
+- **Who might want to know:** Tsilioukas and co-authors (2612.35925), who use a link rule for gravitational waves in flat space. No email for now: they don't claim it for an expanding universe.
+- **The full record:** [R312](RESULTS.md#r312)
+- **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
 
 ## What we left out, and why
 
