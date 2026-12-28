@@ -263,6 +263,7 @@ Whatever limit you put on the speed of sound, the stiffest matter allowed makes 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
 - **What it leaves open:** The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open.
+- **On Zenodo:** working paper, version 0.1, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). [Why that level](READINESS.md)
 - **AI used:** Claude, OpenAI's models or both. Andrew was using both, and we can't say for certain whether one or both worked on it
   - Claude: signed the saved changes to the proof, both programs, the paper and its reviews
   - OpenAI: in heavy use over the same days, but any part it had in this paper wasn't recorded. Its Codex seems to have fixed part of G08, which this builds on

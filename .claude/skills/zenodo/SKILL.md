@@ -17,6 +17,8 @@ You check and prepare. Nothing goes public until Andrew has seen that paper's dr
 - **Never print the key**, write it to a file or ask for it in chat. In some sessions it's added to every zenodo.org request for you.
 - **The gate comes first.** `python tools/readiness.py F06` must exit 0 before you create a draft. Don't change the registry just to make it pass.
 
+**What Andrew wants:** papers that are public for anyone to read, clearly marked as working papers, and never made to look finished or as if a journal is reviewing them. The private draft is only the step where they look before saying yes.
+
 ## 1. Is it allowed?
 
 Open both pages every time, as they change. What follows is from versions dated 17 December 2026.
@@ -78,6 +80,7 @@ Part 4 always stays in the description, even when the paper says it too. Zenodo'
 
 ## 4. After it's published
 
+- Record the level and the reason in `zenodo` in `papers.toml`: what it went up as, which version, when, and why no higher. This builds the Zenodo section of `READINESS.md`.
 - The DOI is the citable code. Zenodo gives two. Save `conceptdoi`, the one that always leads to the latest version, as `doi` in `papers.toml`, exactly as Zenodo returned it. Never save a DOI that isn't published yet, because the link won't work.
 - Open `https://doi.org/` plus the DOI to check it. New ones can take a while. Then run the build and check scripts, commit, and open a pull request.
 - Add it to the list at the bottom of this file.
@@ -88,5 +91,5 @@ Part 4 always stays in the description, even when the paper says it too. Zenodo'
 ## What's on Zenodo now
 
 - **The whole repo**, [10.5281/zenodo.25709345](https://doi.org/10.5281/zenodo.25709345), published 28 December 2026 through a GitHub release. We suggested it before reading the AI policy, and it may not meet it. Andrew knows that and decided on 28 December 2026 to keep it up, as a collection of working papers. Its description says that AI did most of the maths and checking: keep it that plain. Andrew can delete it until about 27 January 2027.
-- **Single papers:** none yet.
+- **Single papers:** G10, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953), working paper, version 0.1, published 28 December 2026.
 - **What Zenodo has told us:** we haven't asked yet.
