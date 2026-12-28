@@ -2379,7 +2379,7 @@ notes = "explorations/detector-threshold/BUDGET115.md"
 [[direction]]
 id = "D152"
 title = "Can the moving-band threshold survive a regulator with no hard edge?"
-status = "done"
+status = "active"
 question = "Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?"
 why = "A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection."
 first = "Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail."
@@ -2395,7 +2395,7 @@ verdict = "Done under the G35 energy and density bounds. A transfer-sized shell 
 [[direction]]
 id = "D153"
 title = "Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?"
-status = "done"
+status = "active"
 question = "At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?"
 why = "Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion."
 first = "Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum."
