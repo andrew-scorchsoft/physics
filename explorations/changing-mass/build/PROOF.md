@@ -36,13 +36,13 @@ It obeys G_μ = G_r − G_r(μ−r)G_μ for any two backgrounds μ, r. For const
 
 averaged over all colourings.
 
-**(a)** U uses only order, labels and ρ. **(b)** E U = G_μ exactly, at every density, for every bounded measurable μ. **(c)** If μ = m² ≥ 0 is uniform, U is an average of ½L_{N_B}(m²/ρ), and E U² ≤ ¼Σ_j (κ^j/j!)J_j(mτ)² with κ = m²/ρ. So E U² → 0 like 1/τ, for every uniform mass at once. **(d)** Let 0 ≤ μ ≤ W, with μ = m² outside a bounded region Ω. Then E U(0,x)² is bounded for all x.
+**(a)** U uses only order, labels and ρ. **(b)** E U = G_μ exactly, at every density, for every bounded measurable μ. **(c)** If μ = m² > 0 is uniform, U = ½L_{N_B}(m²/ρ) for every colouring with a point in A. So E U² ≤ ¼Σ_j (κ^j/j!)J_j(mτ)² + e^{−ρτ²/4}E C_B², with κ = m²/ρ. The last term is for colourings with no point in A, and it dies away, since E C_B² ≤ e^{Cτ}. So E U² → 0 like 1/τ, for every uniform mass at once. **(d)** Let 0 ≤ μ ≤ W, with μ = m² outside a bounded region Ω. Then E U(0,x)² is bounded for all x.
 
 *Proof.* (a) Clear.
 
 (b) Fix A, hence r. B is independent of A. By Mecke, inserting z_1…z_k gives ρ_B^k∫dz. The open intervals (z_i,z_{i+1}) are disjoint, so the Q's are independent, and E Q(p,q) = ½J₀(√r τ(p,q)) = G_r(p,q) (GR13 Theorem 1; the identity is polynomial in r, so it also holds for r < 0). So E[U|A] = Σ_k(−1)^k∫Πδ ΠG_r = G_μ. Absolute convergence: replace every factor by its absolute value and |L_n(x)| by L_n(−|x|), whose mean is finite; the result is the Born series with kernel ½I₀.
 
-(c) δ = 0. Use GR13 Theorem 1(ii) at density ρ/2, where μ/2ρ_B = m²/ρ.
+(c) If A isn't empty, r = m² and δ = 0. Use GR13 Theorem 1(ii) at density ρ/2, where μ/2ρ_B = m²/ρ.
 
 (d) Let F be the event that r = m². On F, δ is zero outside Ω, |Q| ≤ k_0 = ½e^{W/2ρ_B}, and so |U| ≤ k_0Π_{b∈B∩Ω}(1 + k_0W/ρ_B). Its moments don't depend on x. On the complement of F, A has at least as many points in Ω as outside it. That event depends on A only and has probability at most e^{−cτ²} for large τ. Given any A, |U| ≤ the chain sum with weight k_0 on each step and W/ρ_B at each stop. That has a mean square at most e^{Cτ} with C = C(W,ρ), by GR13 (Appendix A(iii), with −m²/ρ replaced by W/ρ_B). And e^{−cτ²}e^{Cτ} → 0. ∎
 
@@ -68,7 +68,7 @@ A jump in mass across a light ray, and any slow or fast variation along u, are c
 
 ---
 
-## Theorem 4. A better reference
+## Theorem 4. A better reference, for a rule that knows left from right
 
 This rule also needs to know left from right. That means it knows each point's rank in u and its rank in v. (See Proposition 4′ for order alone.)
 
@@ -130,11 +130,11 @@ Since W/ρ ≤ ¼ this covers s ≥ n/4. For s < n/4 use |f| ≤ Σ_k(n choose k
 ∫_0^{n/4}(√s + 1/√8)^{2n}e^{−s}ds/n! ≤ (√(n/4) + 0.354)^{2n}/n! ≤ (e/4)^n e^{1.416√n} ≤ 3.7.
 So |Q| ≤ ½(1 + 1.59√n + 3.7). The other cases follow by swapping i and j, or by reversing both, which maps chains to chains. ∎
 
-**Rule M.** Work out ranks in u and v from the order (choose any solution, and average over the choices). On the N × N grid of ranks, give each cell the label of the nearest point. Then make every row monotone by replacing each entry with the largest one after it, in whichever of the four directions (rows or columns, forwards or backwards) changes the grid least in total. Let M be ½E_sf(N,N) with these labels and the full density ρ. Negative labels are set to 0 and the case is excluded.
+**Rule M.** Work out ranks in u and v from the order (choose any solution, and average over the choices). On the N × N grid of ranks, give each cell the label of the nearest point. Then make every row monotone by replacing each entry with the largest one after it, in whichever of the four directions (rows or columns, forwards or backwards) changes the grid least in total. Let M be ½E_sf(N,N) with these labels and the full density ρ.
 
 **Theorem 5. Let 0 ≤ μ ≤ W ≤ ρ/4. (a) |M| ≤ 2.4 + 0.8√N always, so E M² ≤ 12 + 0.7ρτ². (b) If μ is continuous except on finitely many smooth curves, and monotone in one of the two light-cone directions, then E|M − G_μ|² → 0 as ρ → ∞. (c) At every uniform mass, E M = G exactly at every density.**
 
-*Proof.* (a) Lemma 5, and (x+y)² ≤ 2x² + 2y². (b) At fixed interval, ranks divided by N tend to coordinates uniformly, for the true choice of left and right. The nearest point's distance tends to zero, so the grid tends to μ in L¹. The monotone step changes the grid by an amount that tends to zero in the true direction, so also in the direction chosen. s/N → 1 in the mean. f is a Born series with bounded kernels, continuous in the L¹ norm of the background. |M|² is bounded by a series that converges uniformly at fixed τ (|M| ≤ ½I₀-type bound with N/ρ), so means converge too. Other choices of left and right that fit the same order differ by turning small blocks round. The largest block that isn't nearly the whole web has a size that is o(N) in probability, so ranks move by o(N). (c) M = ½L_N(m²/2ρ). ∎
+*Proof.* (a) Lemma 5, and (x+y)² ≤ 2x² + 2y². (b) At fixed interval, ranks divided by N tend to coordinates uniformly, for the true choice of left and right. The nearest point's distance tends to zero, so the grid tends to μ in L¹. The monotone step changes the grid by an amount that tends to zero in the true direction, so also in the direction chosen. s/N → 1 in the mean. f is a Born series with bounded kernels, continuous in the L¹ norm of the background. |M|² is bounded by a series that converges uniformly at fixed τ (|M| ≤ ½I₀-type bound with N/ρ), so means converge too. Other choices of left and right that fit the same order differ by an overall flip, which changes nothing, and by turning blocks round. (A block is a set of points that all have the same relations to every point outside it. I'm using the standard structure of two-dimensional orders here, and haven't written it out.) A block takes up consecutive ranks in both directions, and a random permutation of N has one of size between εN and (1−ε)N with probability tending to 0. So, after a flip if needed, ranks move by o(N). (c) M = ½L_N(m²/2ρ). ∎
 
 This includes a step in mass across any timelike straight line, across any spacelike one, and any slow change that keeps going the same way. **It is a bound, not a claim of accuracy:** (a) alone allows errors that grow like τ. The simulations show errors that *fall* with τ.
 
@@ -166,7 +166,7 @@ Hence **E K² ≥ Σ_S Ĝ(S)²(1 − e^{−ρη²})^{−|S|}.**
 
   Ĝ(S) = E 2^{−k}∫ds (−Δ)^k∫_{c_1×…×c_k}G_μ(y,z_1)G_μ(z_1,z_2)…G_μ(z_k,x)Πχ(z_i)dz_i.
 
-As η → 0, E|G_μ(p,q) − g(p,q)|² → 0 uniformly in p, q: expand in the signs with kernel g. The j-th term's mean square is an integral over 2j points of a product of 2j signs, which vanishes unless the points fall in the same cells in pairs, so it's at most (jη)²-small times a constant^j/j!²-type factor. Fixing k signs changes the background on an area kη². All G's are bounded by ½I₀(√(m²+Δ)τ). So Ĝ(S) = (−Δη²)^k(Πg + o(1)), uniformly.
+As η → 0, E|G_μ(p,q) − g(p,q)|² → 0 uniformly in p, q: expand in the signs with kernel g. The j-th term's mean square is an integral over 2j points of a product of 2j signs, which vanishes unless the points fall in the same cells in pairs, so each term tends to 0 with η. The terms are bounded by those of a convergent series that doesn't depend on η, so the sum does too. Fixing k signs changes the background on an area kη². All G's are bounded by ½I₀(√(m²+Δ)τ). So Ĝ(S) = (−Δη²)^k(Πg + o(1)), uniformly.
 
 *Step 3, the limit.* 1/π ≥ 1/ρη². So for each k_0, E K² ≥ Σ_{k≤k_0}Σ_{chains of cells}(Δ²η²/ρ)^k(Πg² + o(1)), a Riemann sum for Σ_{k≤k_0}(Δ²/ρ)^k∫_{chains}Πg². Let η → 0, then k_0 → ∞. That is M_Δ. And E G_μ² → g² by step 2. ∎
 
