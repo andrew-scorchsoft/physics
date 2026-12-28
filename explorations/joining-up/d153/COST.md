@@ -93,4 +93,3 @@ Let $P$ denote either leg regulator. Then $(P-I)zv_t$ and $(w/\lambda)(P-I)v_t$ 
 The final source component has norm at most $\sin(\pi/8)^N+o_C(1)$. Normalise the ideal train's probe component to define one output mode. The phase and shape of this mode may depend on $C$. The trial vector differs from this probe-only vector by at most $2\sin(\pi/8)^N$. Vacuum number tends to zero, so the phase integral for coherent states and two-column estimate in EXAMPLE give half diamond error at most $c'\sin(\pi/8)^N+o_C(1)$ with absolute leading constant. This proves the upper bound.
 
 **Left open.** The construction needs a selectable probe mode, multiple species and a packet with suitable transverse and longitudinal support. It gives neither optimal constants nor a physical final decoder. The resource comparison is within the model, with increasing incident energy. There is no gravitational signal prediction.
-

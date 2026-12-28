@@ -326,6 +326,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R352](RESULTS.md#r352) For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually. | None | [D153](DIRECTIONS.md#d153) |
 | [R353](RESULTS.md#r353) For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | None | [D151](DIRECTIONS.md#d151) |
 | [R354](RESULTS.md#r354) Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | None | [D151](DIRECTIONS.md#d151) |
+| [R360](RESULTS.md#r360) G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | None | [D159](DIRECTIONS.md#d159) |
+| [R362](RESULTS.md#r362) At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | None | [D160](DIRECTIONS.md#d160) |
+| [R363](RESULTS.md#r363) For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | None | [D160](DIRECTIONS.md#d160) |
 
 ## The thread running through it
 
