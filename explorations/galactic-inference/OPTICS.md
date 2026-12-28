@@ -2,6 +2,8 @@
 
 D164, 28 December 2026. Can precision inside a fixed field substitute for a wider field or another measurement? [Optical precedents](PRIOR-OPTICS.md) and [a closely matching tomography example](PRIOR-TAIL.md) supply the component methods. This is a conditional GR construction.
 
+**Follow-up.** [D170](kinetic/README.md) uses this same transform on a smooth kinetic seed and proves a linear radial estimate. The specific tapered cluster below remains a stress construction.
+
 ## Full data and the cutoff
 
 Use the [static sphere](PRESSURE.md), $s=\sqrt{1-2m/r}$, known smooth lapse $e^\Phi$ at every areal radius, normalised at infinity. Exact local circular speeds everywhere give this by integrating $q=r\Phi'$ with that boundary condition. Set
