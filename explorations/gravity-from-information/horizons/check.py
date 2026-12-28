@@ -39,4 +39,3 @@ for C in (0,1):
     assert R.subs(x,0)==1-b*y
     print("C =",C,"slopes",X.subs(mark),Y.subs(mark),"angular curvature",1-f.subs(mark))
 print("Constraint, transition and local metric identities pass.")
-

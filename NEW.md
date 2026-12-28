@@ -147,6 +147,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N157](#n157) | A change of duration that can preserve every order reading | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N175](#n175) | A wave covariance that misses two separate histories through the second correction | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N189](#n189) | What a fully controlled thermal probe can still miss | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N190](#n190) | The sharp price of hiding radial scalar pressure in unstable modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N192](#n192) | Different trapping behind the same growing event horizon | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -208,6 +211,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N164](#n164) | A published coincidence about charged stars isn't exact | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N191](#n191) | Exactly how many phase comparisons suffice even for degenerate tables | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N193](#n193) | The least integrated null curvature deficit for a concealed clock change | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -2685,6 +2690,75 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** This is a mathematical feasibility result. No practical density or physical sensitivity is established.
 - **The full record:** [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
 
+<a id="n189"></a>
+### N189 · What a fully controlled thermal probe can still miss
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum thermodynamics researchers testing whether system measurements identify a nonlinear receiver observable, including under repeated contact.
+- **Closest earlier work:** Vom Ende gives thermal qubit block sums. Owari et al. describe equivalent controlled systems. The instability of Laplace inversion is established.
+- **What we add:** We found no earlier example combining a directly readable flag for the whole controlled process with the monotone counting construction and sharp temperature-band testing cost.
+- **What we searched:** 28 December 2026. Thermal operations, inverse problems, hidden environments and multitime access. See exchange/PRIOR.md and quantum/identification.md.
+- **Paper:** A short inverse problem. A bound without isolated exchange sectors would materially increase its scope.
+- **The full record:** [R343](RESULTS.md#r343), [R344](RESULTS.md#r344)
+- **Working notes:** [explorations/gravity-from-information/exchange/RESPONSE.md](explorations/gravity-from-information/exchange/RESPONSE.md)
+
+<a id="n190"></a>
+### N190 · The sharp price of hiding radial scalar pressure in unstable modes
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing which near-vacuum sources are compatible with stability, or studying finite-index semilinear equations.
+- **Closest earlier work:** Cabré and Capella give the derivative trial function. Villegas and Martínez-Baena study stable radial bounds and finite index with different norm ratios.
+- **What we add:** We found no earlier example of the sharp pressure intercept and cost per negative mode with a pointwise gradient cap and potentials allowed to vary.
+- **What we searched:** 28 December 2026. Stable elliptic equations, weighted phase and string optimisation, Sturm bounds. See thermo/PRIOR.md and reviews/PRIOR-FINAL.md.
+- **Weak point:** Fixed metric with no gravitational backreaction. Smooth potentials vary across the sharpness sequence. This controls one matter class, leaving the off-shell geometric example in R328 intact.
+- **Paper:** Consider an atomic analysis note after checking equivalent optimisation problems. It would not be a derivation of gravity.
+- **The full record:** [R345](RESULTS.md#r345)
+- **Working notes:** [explorations/gravity-from-information/thermo/DRIFT.md](explorations/gravity-from-information/thermo/DRIFT.md)
+
+<a id="n191"></a>
+### N191 · Exactly how many phase comparisons suffice even for degenerate tables
+
+🔗 Conditional · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Interferometer designers deciding which pairs of paths to compare when only the entanglement spectrum is available.
+- **Closest earlier work:** Tillmann et al. already count this many optical data. Dhand et al. select a favourable reference. Damaschke gives the corresponding point-placement adversary.
+- **What we add:** We found no earlier example of the full deterministic worst-case theorem on unrestricted rectangular phase tables with the matching adaptive lower bound and uniform noise exponent.
+- **What we searched:** 28 December 2026. Optical tomography, distance queries, phase retrieval, integer cosine queries and references in reviews/PRIOR-FINAL.md.
+- **Weak point:** Cosine queries, not runs or copies. Labelled paths, no orthogonality constraints on the phase table. The count and generic reconstruction have optical precedents. A phase reference can resolve the sign.
+- **Paper:** Keep the generalisation with its optical and distance-geometry precedents. No shot-noise model.
+- **The full record:** [R347](RESULTS.md#r347)
+- **Working notes:** [explorations/gravity-from-information/quantum/rectangles.md](explorations/gravity-from-information/quantum/rectangles.md)
+
+<a id="n192"></a>
+### N192 · Different trapping behind the same growing event horizon
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Relativists testing what initial-data and exterior assumptions remove an ambiguity in radial measurements.
+- **Closest earlier work:** Lechner et al. already have the two local metrics, D84 the local match, and the Vaidya growth mechanism is standard. Kehle and Unger treat a stronger collapse problem with other matter.
+- **What we add:** We found no earlier example combining the short radial match with both regular centres, the same map degree and a shared accreting future end in one theory.
+- **What we searched:** 28 December 2026. Spherical constraints, sigma models, collapse and characteristic gluing, null dust and exterior matching. See horizons/PRIOR.md and GROWTH.md.
+- **Weak point:** Different initial data with trapped spheres already present. The late pulse changes both initial ends and misses the early experiments. Existence only. The record omits the fields, slice normal and transverse radius derivative. No full cosmology or collapse history.
+- **Paper:** Consider as a separate extension of the radial inverse problem if the preparation question advances. Do not revise G24 silently.
+- **The full record:** [R348](RESULTS.md#r348)
+- **Working notes:** [explorations/gravity-from-information/horizons/GROWTH.md](explorations/gravity-from-information/horizons/GROWTH.md)
+
+<a id="n193"></a>
+### N193 · The least integrated null curvature deficit for a concealed clock change
+
+🔗 Conditional · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Researchers comparing the conformal ambiguity of massless measurements with independent focusing constraints.
+- **Closest earlier work:** Pinamonti gives conformal field covariance. Conformal rigidity from focusing covers the pointwise obstruction. The single-ray energy bound is elementary.
+- **What we add:** We found no earlier example of simultaneous sharpness for every direction and offset with arbitrary bounded convex support.
+- **What we searched:** 28 December 2026. Conformal inverse problems, averaged convergence, extremal chord and line bounds. Several recent texts unavailable. See foundations/PRIOR.md.
+- **Weak point:** Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim.
+- **Paper:** A short geometric estimate. It lacks a self-consistent stress law.
+- **The full record:** [R349](RESULTS.md#r349)
+- **Working notes:** [explorations/gravity-from-information/foundations/README.md](explorations/gravity-from-information/foundations/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -2711,5 +2785,6 @@ Every result that still stands is either above or here.
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |
+| [R346](RESULTS.md#r346) | A discriminating check for one artificial link rule. Known environment rotations, transfer matrices and polygon bounds. The worst volume is too specific to this experiment. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

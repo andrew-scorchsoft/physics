@@ -79,4 +79,3 @@ if __name__ == '__main__':
     for n in [4, 16, 64, 128, 512, 1024]:
         for h in [8, 12, 16]:
             band(n, h)
-

@@ -316,6 +316,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R316](RESULTS.md#r316) For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | None | [D133](DIRECTIONS.md#d133) |
 | [R317](RESULTS.md#r317) The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | None | [D134](DIRECTIONS.md#d134) |
 | [R318](RESULTS.md#r318) With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | None | [D134](DIRECTIONS.md#d134) |
+| [R344](RESULTS.md#r344) For a parity-split family on n+2 shells the log-count responses per quantum differ by 2 log 2 + o(1) at finite heat. Identifying the matching at error 1/3 requires and suffices to use order (17/15)^(2n) independent Gibbs receivers, even with adaptive reuse and temperature choices in the stated band. | None | [D145](DIRECTIONS.md#d145) |
+| [R345](RESULTS.md#r345) Static smooth spherical canonical scalar fields on a flat three-ball with unit-time null stress bounded by ε and at most m negative radial Dirichlet modes have sharp pressure-drop supremum 2ε(A+mB), A=π/√7+2/7 and B=A+2(π/2−atan(1/√7))/√7. | None | [D146](DIRECTIONS.md#d146) |
+| [R348](RESULTS.md#r348) Two complete regular one-ended spherical preparations in a fixed Einstein–map theory with null dust can have the same growing outer event horizon and future exterior. Short radial, optical, reduced-wave and intrinsic null-sheet data agree inside although the marked sphere is future trapped in only one solution. | None | [D147](DIRECTIONS.md#d147) |
 
 ## The thread running through it
 

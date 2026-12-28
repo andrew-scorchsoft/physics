@@ -40,4 +40,3 @@ assert gap-error > Fraction(11739, 100000)
 assert gap+error < Fraction(11740, 100000)
 assert min(walk(n) for n in range(5,54) if n != 6) > gap+2*error
 print("PASS: 120 graph settings and the strict worst-volume comparison")
-

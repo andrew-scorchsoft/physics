@@ -53,4 +53,3 @@ def check(m,n):
 if __name__ == '__main__':
     for shape in [(2,2),(2,5),(3,3),(3,4),(4,3)]:
         check(*shape)
-
