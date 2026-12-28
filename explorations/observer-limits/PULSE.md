@@ -2,7 +2,7 @@
 
 D184 · OpenAI Codex · 28 December 2026. [Model](../diamond-observers/CHAIN.md) · [prior work](PRIOR184.md) · [converse](CURRENT.md). The issue is whether an arbitrarily long spin detector can beat the mirror schedule by more than a constant while keeping a specified fraction of its interference signal.
 
-**Claim.** Fix $0<\delta<1/4$. For all sufficiently large $d$ there is a deterministic time-dependent nearest-neighbour XX chain of maximum hopping one on the same $2d$ sites giving gap at least $\delta$ at exchange time
+**PROVED in the stated model.** Fix $0<\delta<1/4$. For all sufficiently large $d$ there is a deterministic time-dependent nearest-neighbour XX chain of maximum hopping one on the same $2d$ sites giving gap at least $\delta$ at exchange time
 $$
  T=\pi d/4-c_\delta\sqrt{\log d},\qquad c_\delta>0.
 $$

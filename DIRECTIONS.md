@@ -20,9 +20,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
 - [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181)
 - [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
-- [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184)
-- [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185)
-- [D186 · Can a finite quantum reference read a relative diamond size?](#d186)
+- [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
+- [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192)
+- [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -140,9 +140,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
 | Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
-| Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Next | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
-| Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Next | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
-| Not yet | [D186 · Can a finite quantum reference read a relative diamond size?](#d186) | Next | Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size? |
+| Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Done | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
+| Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Done | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
+| Not yet | [D186 · Can a finite quantum reference read a relative diamond size?](#d186) | Done | Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size? |
+| Not yet | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191) | Next | Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate? |
+| Not yet | [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192) | Next | Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0. |
+| Not yet | [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193) | Next | Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1968,13 +1971,14 @@ At fixed global population bias and dimension, maximise the accessible wave scor
 <a id="d184"></a>
 ### D184 · How much exchange time can a spin detector save near half a mirror transfer?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)?
 
 - **Why it matters:** This tests whether the onset for a many-body detector follows the same law as the ladder.
 - **First step:** Fix the open 2d-site geometry. Optimise a terminal layer of bond controls and bound the singular values of the transmitted occupied subspace.
 - **What would kill it:** One tagged-particle velocity, an extra charged path or a protocol needing a phase read after time T misses the problem.
+- **How it ended:** R438–439. At fixed gap the best saving lies between a positive multiple of √log d and a constant times log d. The excess mean charge transfer has logarithmic order.
 - **Grows from:** [R420](RESULTS.md#r420), [R421](RESULTS.md#r421)
 - **What we saw:** A tapered bound permits a growing saving. The mirror saves only a constant and misses the finite-size optimum.
 - **Closest published work:** Uniform domain-wall current and mirror transfer are known. The open question optimises over controls. Searched: 28 December 2026. See CHAIN-PRIOR in explorations/diamond-observers.
@@ -1983,13 +1987,14 @@ At a fixed acceptance gap between zero and one quarter, is the best saving from 
 <a id="d185"></a>
 ### D185 · What can a continuous sensor resolve exactly at a harmonic threshold?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate?
 
 - **Why it matters:** This would turn the onset into a calibrated target at a finite deadline.
 - **First step:** Optimise the paid estimate and final rotation, then seek a matching bound on the Fourier coefficient.
 - **What would kill it:** An uncharged angle estimate, a refreshed drive or higher harmonics change the experiment.
+- **How it ended:** R440–441 and P23. High contrast costs positive cube-root extra time, even with a matching five-setting construction. A folded grid transports the first window to a charge ladder.
 - **Grows from:** [R421](RESULTS.md#r421), [R422](RESULTS.md#r422)
 - **What we saw:** Two constructions retain a signal at the threshold. The optimal constant is missing even though both adjacent regimes are understood.
 - **Closest published work:** Discrete phase classification and ballistic transfer supply ingredients but price different resources. Searched: 28 December 2026. See PRIOR-FINAL in explorations/diamond-observers.
@@ -1998,17 +2003,63 @@ For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, 
 <a id="d186"></a>
 ### D186 · Can a finite quantum reference read a relative diamond size?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size?
 
 - **Why it matters:** A count needs a region observable. Absolute proper radii already fail mode by mode for a sharp centre.
 - **First step:** Specify a smeared worldline and angular resolution independently of the wave. Compute the two-cut covariance including the dressing.
 - **What would kill it:** A residual divergence, assuming the target field equation or imposing a window on a mean instead of the operator.
+- **How it ended:** R442–443. A shared spherical reference preserves the cancellation at linear order. The clock spectrum determines whether the vacuum transitions can be recovered.
 - **Grows from:** [D161](DIRECTIONS.md#d161), [R423](RESULTS.md#r423), [R424](RESULTS.md#r424), [R425](RESULTS.md#r425)
 - **What we saw:** The relative radius is an annular curvature measurement with fixed external frame. The history constraint changes the lapse equation.
 - **Closest published work:** Quantum time delays and proper-distance renormalisation address related ultraviolet problems. Some recent texts were inaccessible. Searched: 28 December 2026. See COUNT-PRIOR and CHALLENGE in explorations/diamond-observers.
 - **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
+
+<a id="d191"></a>
+### D191 · Can the logarithmic current gain preserve a fixed interference signal?
+
+**Not scored yet · Next**
+
+Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate?
+
+- **Why it matters:** This would separate the cost of carrying mean charge from that of preserving interference, or identify a common scale.
+- **First step:** In the quadratic subclass compare the product of occupied transmission singular values with accumulated excess charge. Then test whether conditioning a hopping on the configuration can evade that inequality.
+- **What would kill it:** Loss of order log d in mean is compatible with a vanishing determinant. A bound on one tagged excitation cannot resolve this.
+- **Grows from:** [R438](RESULTS.md#r438), [R439](RESULTS.md#r439)
+- **What we saw:** The two pulse strengths give different guarantees even though they use the same contacts.
+- **Closest published work:** Static mirror transfer and free counting statistics under different control and input assumptions. Searched: 28 December 2026. PRIOR184 and AFTER184 in explorations/observer-limits.
+- **Working notes:** [explorations/observer-limits/REF184.md](explorations/observer-limits/REF184.md)
+
+<a id="d192"></a>
+### D192 · What common contrast curve do the ladder and continuous sensor approach?
+
+**Not scored yet · Next**
+
+Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0.
+
+- **Why it matters:** One profile would calibrate the two different experiments thanks to the alternating grid.
+- **First step:** Optimise the current factorisation in SENSOR under positivity, retaining its complex tilt constraints. Compare with the restricted Airy operator and try to bound the gap to its norm.
+- **What would kill it:** An uncharged estimate, a higher harmonic or a limit justified only at the level of pointwise amplitudes misses the optimisation.
+- **Grows from:** [R440](RESULTS.md#r440), [R441](RESULTS.md#r441)
+- **What we saw:** A characteristic function cannot attain the formal bound even at zero deficit.
+- **Closest published work:** Optimal Airy concentration, discrete phase queries and fixed-Hamiltonian fronts. Searched: 28 December 2026. PRIOR185 and COMPARE in explorations/observer-limits.
+- **Working notes:** [explorations/observer-limits/SENSOR.md](explorations/observer-limits/SENSOR.md)
+
+<a id="d193"></a>
+### D193 · Can a pair of mobile clocks implement an annular measurement?
+
+**Not scored yet · Next**
+
+Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance?
+
+- **Why it matters:** This tests whether the abstract continuum reference has a physical implementation.
+- **First step:** Give the two particles a relative wave packet of controlled spread, resolve their total four-momentum and compare the overlap construction with a coupling confined to the sampling region.
+- **What would kill it:** A prescribed classical trajectory or an uncounted external switching clock supplies the resource. A single sharp mass shell already fails.
+- **Grows from:** [R442](RESULTS.md#r442), [R443](RESULTS.md#r443)
+- **What we saw:** A moving particle can have continuous energy without enough independent four-momentum to couple the vacuum to even radiation.
+- **Closest published work:** Covariant reference localisation excludes single mass shells. The abstract box gives no control of relative localisation or gravitational dressing. Searched: 28 December 2026. PRIOR186 in explorations/observer-limits, subject to its access limits.
+- **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

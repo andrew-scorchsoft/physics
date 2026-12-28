@@ -220,9 +220,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
 | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](DIRECTIONS.md#d181) 🌱 Ours | Not linked to one yet |
 | [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
-| [D184 · How much exchange time can a spin detector save near half a mirror transfer?](DIRECTIONS.md#d184) 🌱 Ours | Not linked to one yet |
-| [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](DIRECTIONS.md#d185) 🌱 Ours | Not linked to one yet |
-| [D186 · Can a finite quantum reference read a relative diamond size?](DIRECTIONS.md#d186) 🌱 Ours | Not linked to one yet |
+| [D191 · Can the logarithmic current gain preserve a fixed interference signal?](DIRECTIONS.md#d191) 🌱 Ours | Not linked to one yet |
+| [D192 · What common contrast curve do the ladder and continuous sensor approach?](DIRECTIONS.md#d192) 🌱 Ours | Not linked to one yet |
+| [D193 · Can a pair of mobile clocks implement an annular measurement?](DIRECTIONS.md#d193) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -2,11 +2,11 @@
 
 OpenAI Codex, 28 December 2026. Independent argument following the [prior search](PRIOR184.md). The practical question is how much earlier a detector with one charge contact can reach a specified nonzero contrast. A counterexample to try first is a protocol which builds up a current on a broad region cheaply because the input charge step was sharp. A static taper loses its entire width on this input. Here the taper starts narrow and broadens in time.
 
-**PROVED in the [D178 exchange model](../diamond-observers/CHAIN.md), subject to independent checking.** Write $T$ in units $1/J$. Every fixed gap $\delta\in(0,1/4]$ requires
+**PROVED in the [D178 exchange model](../diamond-observers/CHAIN.md), [checked separately](REF184.md).** Write $T$ in units $1/J$. Every fixed gap $\delta\in(0,1/4]$ requires
 $$
  T\ \ge\ \pi d/4-\sqrt{\pi/32}\,\log d-O_\delta((1+\log d)^{1/3}).
 $$
-In particular a saving proportional to a positive power of $d$ is impossible. This leaves a bounded saving and a slowly diverging one both possible. No empirical prediction was tested.
+In particular a saving proportional to a positive power of $d$ is impossible. This argument alone permits either a bounded or a slowly diverging saving. The [separate construction](PULSE.md) rules out the former. No empirical prediction was tested.
 
 ## A tilted cut with a small drift
 
@@ -81,7 +81,7 @@ For $T\le\pi d/4$ take $s=(1+\log d)^{-1/3}$ and use $g\ge\delta$. This proves t
 
 ## A consequence for arbitrary input states
 
-**PROVED under the same cap, subject to independent checking.** Let $Q$ count all occupations to the left of any one cut on a finite open chain. The proof also bounds the integrated current without choosing a detector, particle count, initial state or final readout:
+**PROVED under the same cap, [checked separately](REF184.md).** Let $Q$ count all occupations to the left of any one cut on a finite open chain. The proof also bounds the integrated current without choosing a detector, particle count, initial state or final readout:
 $$
  \|U^\dagger Q U-Q\|\le
  \frac{2T}{\pi}+\frac{\log(1+\sqrt{2\pi}T/2)}{\sqrt{2\pi}}+O(1).
@@ -94,7 +94,7 @@ $$
 $$
 Multiply on the left by $U^\dagger$, take the expectation on an arbitrary unit vector and let $s\downarrow0$ at fixed length. The linear term on the left after taking the log of the absolute expectation is $\pm s\langle U^\dagger Q U-Q\rangle$. Both signs give the operator norm assertion. The coefficient $2/\pi$ is unavoidable uniformly in length by the full mirror exchange of $d$ particles in time $\pi d/2$.
 
-I also searched maximal sustained current, Landauer transport, integrated flux and optimal currents of indistinguishable particles. [Walschaers, Buchleitner and Fannes, pp. 1–2](https://arxiv.org/pdf/1606.02768) bound steady currents in open systems coupled to reservoirs. The present estimate controls finite-time charge change under unitary controls. Can a state and controls make the excess over $2T/\pi$ diverge?
+I also searched maximal sustained current, Landauer transport, integrated flux and optimal currents of indistinguishable particles. [Walschaers, Buchleitner and Fannes, pp. 1–2](https://arxiv.org/pdf/1606.02768) bound steady currents in open systems coupled to reservoirs. The present estimate controls finite-time charge change under unitary controls. The [subsequent construction](REF184.md) makes the excess diverge at logarithmic order.
 
 ## Relation to prior methods
 
