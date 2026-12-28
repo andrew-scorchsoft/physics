@@ -72,3 +72,46 @@ So constant 1 is right for watched against unwatched and constant 2 for coherent
 * `clock`: the Theorem 3 counterexample, distance 0.5.
 
 I found no evidence on whether $2\sqrt C+1$ in Theorem 2 is the best constant. The text rightly doesn't claim it.
+
+## Second pass
+
+28 December 2026, same referee, on the revised `THEOREM.md`. I also read `BLIND.md` §§2–5 and `BLIND-WATCHED.md` §§1, 4 and 6. New checks are the `pairs`, `continuous` and `steered` modes. I didn't check the "known already" paragraph, since I ran no literature search.
+
+| Item | Verdict |
+|---|---|
+| Setting, steered gates | Right bound, but the reason given isn't quite a proof (fix A) |
+| Theorem 3 | Correct when the schedule is fixed or decided by entries. **The escape clause is still too loose** (fix B) |
+| "The 2 is needed" | Correct |
+| Pair couplings | Correct for even $n$ (fix C) |
+| D181, $c_2/(Cn\log_2n)$ | Correct |
+| Audited paragraph | The bound is correct. The matching circuit needs rewording (fix D) |
+| Theorem 4, messages | Correct |
+| Continuous time | Correct, and it can be made stronger (fix E) |
+
+**Fix A.** Theorem 1 can't be applied "for each value of the result", because the watched and unwatched runs give those results with different probabilities. Say instead: "apply Lemmas 1 and 2 for each value and keep the results in a log. Then $W$ is the largest total along any sequence of results." This holds. A gate's $c_j$ depends only on earlier results, so Cauchy–Schwarz can be done separately for each full sequence. The later gates preserve the norms, and the sum is at most $W_{\max}Q$. For Theorem 2, $C$ is the largest layer sum over all values.
+
+**Fix B.** Suppose the entry "nothing written now" goes into one shared cell at whichever step nothing was written. A control in superposition makes step 1 write "1" and step 2 write "nothing", or the reverse. Both histories end the same, so $Q=W=0$ and the distance is again 1/2 (`steered`). Say: "**Each such step has its own cell, fixed in advance, and always writes there whether or not it wrote anything else.**" With that, two histories first differ in an entry of the same cell and the proof is complete. The bracketed definition of $c(G)$ for varying schedules is right.
+
+**The factor 2.** I checked §4 line by line. The return term costs at most 1 per gate because the $P_xv$ are orthogonal. The last gate has none. The worst example works, including its fixed cost of $2n-1$ one-qubit-touching gates. It agrees with my own circuit.
+
+**Fix C.** Circuit B's proof is right. Products over different pairs are uncorrelated, so the variances add. The CZ gates are diagonal in the word, so they don't affect it. Say "for even $n$" (or leave one qubit out). The depth assumes the final bit comes from single-qubit measurements with their parity worked out afterwards, which this setting allows.
+
+Numerically, the logical-$Y$ gap is exactly 0.5 in all five cases below. The worst word error at any layer, against $\pi^2/(8nt)$, is:
+
+| $n$ | $t$ | Worst error | Bound |
+|---|---|---|---|
+| 4 | 1 | 0.271 | 0.308 |
+| 4 | 2 | 0.141 | 0.154 |
+| 6 | 1 | 0.188 | 0.206 |
+| 6 | 2 | 0.098 | 0.103 |
+| 6 | 3 | 0.065 | 0.069 |
+
+All words have the same error. The lower limit and the ratio of order $C\log n$ are right too.
+
+**Fix D.** "A fraction $O(1/C)$ of the gap is lost" is true for the *one weak pulse* and gives only $e\le c/n$. Pair couplings reach $c_2/(Cn\log_2n)$ by spending a fixed fraction of the run on pulses, and an audit during them does cost signal. Their gap is also exactly one half, with nothing to spare. The scaling still holds: use $\theta=\pi/(tn)$, twice the angle, with $t=\lfloor\delta C\log_2n\rfloor$, then idle. The unaudited gap is at least $1-\pi^2/(2nt)$, the error at most $\pi^2/(2nt)$, and the averaged gap at least $1-\delta-O(1/C)-O(1/(nt))$. That uses only that an audit during the pulses never gives a negative gap, which held at every audit time I ran. In BLIND §5, the audited upper bound is right, and so is Circuit C, which it relies on. Its circuit gives $\frac12-O(e')$, just under one half. Running it in the first quarter instead of the first half repairs that.
+
+**Theorem 4.** The message condition is what was missing. The $O(\log b')$ claim is right by gate teleportation, with the entangled pairs shared in advance.
+
+**Fix E.** Theorem 5's proof is right. As written, $\eta$ must bound *all* of $H$, including the surroundings' own Hamiltonian, which could be huge. That isn't needed. Move to the frame that rotates with the record-preserving part of $H$. This commutes with every reading and leaves $W_H$ unchanged. So **$\eta$ need only bound the part of $H$ that changes the record.** In 60 random models with two record and two ancilla qubits, record-preserving parts up to norm 30 and 4 to 256 looks, the distance never exceeded 0.85 of this stronger bound. Also say that $T/\tau$ is a whole number, that $W_H$ counts changes possible at any time in the run, and that $D$ "need not shrink" as $\tau\to0$ (it can be zero). Report $W_HQT/\tau$ when comparing different machines.
+
+**Late addition.** Theorem 5 (imperfect records) appeared in `THEOREM.md` while I was finishing. I read its proof by hand only and found no error: the polar form, $\|\sqrt G-1\|\le\|G-1\|$, Gershgorin and the one-at-a-time replacement all hold. I ran no numerics on it and didn't check what it says about Strasberg's paper. It inherits fix B through Theorem 3. Say that $e^{(k)}$ may be a joint basis of all $N$ copies, so reading it can need a collective measurement.

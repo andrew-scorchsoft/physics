@@ -1,5 +1,5 @@
 """Referee's independent attacks on THEOREM.md. numpy only; shares no code with circuits.py.
-python review_check.py lemmas | search SEED SECONDS | factor2 | clock | pulses | sharp | fanin
+python review_check.py lemmas | search SEED SECONDS | factor2 | clock | pulses | sharp | fanin | pairs | continuous | steered
 Every number is a calculation; no measured data."""
 import sys, time
 import numpy as np
@@ -193,6 +193,62 @@ def fanin():
         nz = np.abs(U.reshape(d, a, d, a)).sum((1, 3)) * (1 - np.eye(d)) > 0
         print(f'd={d}: most sources of one word (c) = {nz.sum(1).max()}, most wrong words one word can become = {nz.sum(0).max()}')
 
+# ---------- Second pass ----------
+def pairs():
+    """BLIND.md Circuit B. The GHZ state is held as one logical control g, since only Z_g is ever used."""
+    for n in (4, 6):
+        d = 2**n; h = n // 2; x = np.arange(d); bit = lambda i: (x >> i) & 1
+        cz = 1 - 2 * (sum(bit(i) for i in range(h)) % 2)
+        for t in range(1, h + 1):
+            for name, th in (('quarter turn', np.pi / (2 * t * n)), ('half turn', np.pi / (t * n))):
+                L = ['cz']
+                for r in range(t): L.append([(1 << i) | (1 << (h + (i + r) % h)) for i in range(h)])
+                L.append('cz')
+                def f(v, l):                              # v[g, word, column]
+                    if l == 'cz': return np.stack([v[0], cz[:, None] * v[1]])
+                    for m in l: v = np.cos(th) * v + 1j * np.sin(th) * v[:, x ^ m]
+                    return v
+                g0 = np.ones((2, 1, 1)) / 2**.5; V = g0 * np.eye(d)[None] + 0j; u = V.sum(2, keepdims=True) / d**.5; e = []
+                states = []
+                for l in L: V, u = f(V, l), f(u, l); e.append(1 - (np.abs(V[:, x, x])**2).sum(0)); states.append((V, u))
+                def coh(v): return (v[0].conj() * v[1]).sum()      # meter coherence summed over words and columns
+                zc, zd = coh(u), coh(V) / d; ph = (zc - zd) / abs(zc - zd)
+                gap = abs(zc - zd); aud = []                      # best equatorial verdict; probability = 1/2 + Re(..)
+                for k in range(len(L)):                           # audit after layer k+1, then finish; fixed verdict
+                    V, u = states[k]; Uc = np.stack([np.diag(u[g, :, 0]) for g in (0, 1)])
+                    Vc = np.stack([(np.eye(d)[:, :, None] * V[g][:, None, :]).reshape(d, -1) for g in (0, 1)])
+                    for l in L[k + 1:]: Uc, Vc = f(Uc, l), f(Vc, l)
+                    aud.append((np.conj(ph) * (coh(Uc) - coh(Vc) / d)).real)
+                e = np.array(e)
+                print(f'n={n} t={t} {name}: best gap={gap:.4f} logical-Y gap={abs((zc-zd).imag):.4f} worst e={e.max():.4f} bound theta^2 tn/2={th*th*t*n/2:.4f} spread over words={np.ptp(e,axis=1).max():.1e} e by layer={np.round(e.max(1),4)} mean gap, one audit during these layers={np.mean(aud):.3f} least={min(aud):.3f}')
+
+def continuous():
+    """Two record qubits, two ancilla qubits, H = record-preserving part H0 + 1-local flips. A look every tau."""
+    r = np.random.default_rng(5); X = np.array([[0, 1], [1, 0]]); I = np.eye(2); worst = {}
+    for trial in range(60):
+        herm = lambda k: (lambda M: M + M.conj().T)(r.normal(size=(k, k)) + 1j * r.normal(size=(k, k)))
+        V = np.kron(np.kron(X, I), herm(4)) + np.kron(np.kron(I, X), herm(4)); V *= r.uniform(.2, 1.5) / np.linalg.norm(V, 2)
+        for scale in (0, 1, 30):
+            H0 = np.zeros((16, 16), complex)
+            for i in range(4): H0[4*i:4*i+4, 4*i:4*i+4] = herm(4)
+            H0 *= scale / np.linalg.norm(H0, 2); eta = np.linalg.norm(V, 2)
+            V0 = np.zeros((16, 4), complex)
+            for i in range(4): V0[4*i, i] = .5
+            for N in (4, 32, 256):
+                U = expi((H0 + V) / N); Dw, Dc, Q, *_ = run(V0, [U] * N, 4, 4)
+                b = np.sqrt(2 * N * Q) + Q / 2; full = b + eta**2 / N * (1 + 2**.5 / 2)
+                k = (scale, N); w = worst.get(k, (0, 0, 0)); worst[k] = (max(w[0], Dw / full), max(w[1], Dw / b), max(w[2], Q / (eta**2 / N)))
+    for k, v in worst.items(): print(f'|H0|={k[0]} looks={k[1]}: worst D/bound={v[0]:.3f} D/(leading terms only)={v[1]:.3f} Q/(eta_V^2 T tau)={v[2]:.3f}')
+
+def steered():
+    """Theorem 3 again: one shared "nothing written" cell, used at whichever step, is not enough."""
+    # cells: K (blank,1), N (blank,"nothing"), control q. Step 1: q=0 writes K, q=1 writes N. Step 2: the other one.
+    X = np.array([[0, 1], [1, 0]]); I = np.eye(2); P0, P1 = np.diag([1, 0]), np.diag([0, 1])
+    K = np.kron(np.kron(X, I), I); N = np.kron(np.kron(I, X), I); q0, q1 = (np.kron(np.eye(4), P) for P in (P0, P1))
+    s = np.kron([1, 0, 0, 0], [1, 1]) / 2**.5 + 0j; rho = np.outer(s, s)
+    for G in (K @ q0 + N @ q1, N @ q0 + K @ q1): s = G @ s; rho = deph(G @ rho @ G.T, 4, 2)
+    print('one shared "nothing" cell: Q=W=0, distance', round(tnorm(np.outer(s, s.conj()) - rho, 4, 2), 6))
+
 if __name__ == '__main__':
     a = sys.argv[1:] or ['clock']
-    search(int(a[1]), float(a[2])) if a[0] == 'search' else {'lemmas': lemmas, 'factor2': factor2, 'clock': clock, 'pulses': pulses, 'sharp': sharp, 'fanin': fanin}[a[0]]()
+    search(int(a[1]), float(a[2])) if a[0] == 'search' else {'lemmas': lemmas, 'factor2': factor2, 'clock': clock, 'pulses': pulses, 'sharp': sharp, 'fanin': fanin, 'pairs': pairs, 'continuous': continuous, 'steered': steered}[a[0]]()
