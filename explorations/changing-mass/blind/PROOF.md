@@ -62,7 +62,7 @@ Meeting some cell twice costs a factor O(d^2) in volume, uniformly by absolute c
 Proof. Expand into chains. A cross term of two different chains contains a mean-zero label exactly once, so vanishes. Equal chains factorise over disjoint intervals. QED
 
 **Theorem 9 (step-by-step chain rule).** For constant mu=m^2 the iterated rule K=1/2-(m^2/2rho) sum K has E K^2 = W with lam = m^4/rho, so grows with kappa sqrt(kappa^2+4m^2)=m^4/(2 rho), kappa ~ m^3/(4 rho). For random labels lam=E[label^2]/rho.
-Proof. Poisson chaos (Fock space) formula E K^2 = sum_j (rho^j/j!) int (E D_{z1..zj}K)^2, D the add-a-point difference. By Mecke, E D_{z1..zj}K = (-m^2/rho)^j rho^0 prod G_m along the chain (with weights: D adds the points with factor -m^2/rho each) and 0 if not a chain. For marks, square and average the label. QED
+Proof. Poisson chaos (Fock space) formula E K^2 = sum_j (rho^j/j!) int (E D_{z1..zj}K)^2, D the add-a-point difference. D_{z1..zj}K is the sum over chains through all of z1..zj, so by Mecke its mean is (-m^2/rho)^j times the product of the j+1 factors G_m along the chain, and 0 if they do not form a chain. For random labels, the factor (m^2)^2 becomes E[label^2]. QED
 
 ## 3. Recursions with a local coupling
 
