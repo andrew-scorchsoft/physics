@@ -1,0 +1,12 @@
+n 1500
+10 G=0.0600 rms of G within half a slow period: 0.0811 rebuilt error/signal 0.59 X error/signal 1.55
+20 G=-0.0048 rms of G within half a slow period: 0.0137 rebuilt error/signal 1.31 X error/signal 2.99
+40 G=0.0018 rms of G within half a slow period: 0.0048 rebuilt error/signal 0.65 X error/signal 2.09
+60 G=0.0041 rms of G within half a slow period: 0.0026 rebuilt error/signal 0.64 X error/signal 1.93
+80 G=-0.0019 rms of G within half a slow period: 0.0015 rebuilt error/signal 1.10 X error/signal 2.21
+n 3000
+10 G=0.0592 rms of G within half a slow period: 0.0806 rebuilt error/signal 0.60 X error/signal 1.56
+20 G=-0.0046 rms of G within half a slow period: 0.0136 rebuilt error/signal 1.32 X error/signal 3.01
+40 G=0.0019 rms of G within half a slow period: 0.0047 rebuilt error/signal 0.65 X error/signal 2.11
+60 G=0.0041 rms of G within half a slow period: 0.0026 rebuilt error/signal 0.65 X error/signal 1.95
+80 G=-0.0019 rms of G within half a slow period: 0.0015 rebuilt error/signal 1.11 X error/signal 2.22
