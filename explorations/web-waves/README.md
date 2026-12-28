@@ -22,6 +22,19 @@ A proof that nothing on the web can pass W1 to W4 together would also be a good 
 
 ## Where it stands
 
-**28 December 2026: the builder has a rule that passes the tests on its own reading. Nobody else has checked it yet.** Read [the report](build/REPORT.md) and [the proofs](build/PROOF.md). Three separate agents are now trying to break the proofs, rebuild the numbers from the rule alone, and find an earlier example. Until they report, treat every "PROVED" in those two files as the builder's own claim.
+**28 December 2026: there's a rule that gets the strength on the light cone nearly right. But it doesn't meet W1 as frozen, and it carries only part of most waves.** Read [the corrected report](build/REPORT.md) and [the proofs](build/PROOF.md).
 
-The builder read W1 loosely: the rule has two free numbers, plus five fractions fixed by algebra. The referee decides whether that counts as a pass.
+| Check | What it found |
+| --- | --- |
+| [Referee](checks/referee-1.md) | The rule survives. Two claims were false and several proofs needed repairs |
+| [Blind rebuild](checks/blind-numbers.md) | Same strengths, to every digit. The noise depends on the window and the source more than we'd said |
+| [Full search](PRIOR-WORK.md) | We found no earlier rule like it, but most of the parts are already published |
+| Check of the referee's own additions | Running |
+
+| Test | Result |
+| --- | --- |
+| **W1** | **Not passed as written.** Seven fixed numbers, where we allowed one or two |
+| **W2** | Pass, for a scalar with conformal coupling, as density grows |
+| **W3** | Pass as density grows: off by 0.22% and 2.75%. No simulated web has been dense enough to show it |
+| **W4** | Pass in flat space, if the referee's lower bound holds. Not proved in an expanding universe |
+| **W5** | Pass |
