@@ -1,0 +1,44 @@
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 1.4e-13; asymmetry 2.6e-13; operator closes 2.7e-13; imag 0.0e+00; min norm 1.000; unused external equation 8.4e-13
+   dropping modes [-2.97825 32.      42.97825] gives the paper's rho_1 to relative accuracy 7e-15
+K-E      u=8.0      A/A1=[1. 1. 2.] Sigma residual -8.9e-15, det of flux system -256.000
+   8: [-4.46738 -2.97825 -0.       1.02175  2.51087 16.      20.      25.48913 32.      32.      40.      42.97825 46.97825 56.      64.46738]
+   1: [-4.  8. 24. 36.]  10: [0. 4.]  27: [-2.37355 -1.26402]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 2.6e-13; asymmetry 4.3e-13; operator closes 7.3e-13; imag 0.0e+00; min norm 1.000; unused external equation 2.3e-12
+end 1    u=13.728942548679914 A/A1=[1.      5.78388 5.78388] Sigma residual -6.5e-16, det of flux system -880.259
+   8: [ -4.85979  -2.5946   -2.09832   1.56755   4.23366   8.72131   8.84086  25.18693  30.7187   30.74579  36.40082  58.83197  60.28579  62.82386 106.50098]
+   1: [-6.76444 -3.36419 27.12049 55.24551]  10: [-1.21502  5.4867 ]  27: [-4.09003 -1.18223]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 3.3e-13; asymmetry 2.4e-13; operator closes 6.9e-13; imag 0.0e+00; min norm 1.000; unused external equation 5.7e-13
+end 2    u=58.27105745132009 A/A1=[1.      1.      4.62711] Sigma residual -4.8e-14, det of flux system -989.155
+   8: [-6.90742 12.73454 13.28239 22.96683 30.47785 32.28708 33.50061 38.84769 39.65421 45.5588  49.81961 50.67556 53.47304 74.4998  81.42389]
+   1: [ 4.24649 18.61538 34.27219 41.82857]  10: [ 4.66979 24.76088]  27: [-7.22926  0.65899]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 1.7e-13; asymmetry 1.7e-13; operator closes 6.3e-13; imag 0.0e+00; min norm 1.000; unused external equation 9.0e-13
+p2       u=59.2867  A/A1=[1.      1.78704 6.34564] Sigma residual -1.2e-14, det of flux system -1128.003
+   8: [-6.77359 10.28565 14.32274 20.93263 25.84688 26.1583  33.0831  40.7044  41.34113 42.70043 48.6757  53.92562 58.60348 62.38861 99.84341]
+   1: [ 2.11195 18.42708 27.86534 50.5695 ]  10: [ 4.7166  20.70706]  27: [-7.19967  0.46864]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 3.1e-13; asymmetry 2.6e-13; operator closes 5.9e-13; imag 0.0e+00; min norm 1.000; unused external equation 1.5e-12
+p1       u=385.968  A/A1=[1.      2.31229 6.65331] Sigma residual 7.4e-14, det of flux system -1034.667
+   8: [ -5.95515   5.25331   5.71498  13.82838  14.83759  17.68008  24.40138  26.93134  36.68951  38.47885  41.00956  57.46854  57.61592  67.8108  105.7346 ]
+   1: [ 1.94719  8.27053 25.29535 55.3722 ]  10: [6.55107 9.54473]  27: [-6.25129 -1.55123]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 3.4e-13; asymmetry 3.3e-13; operator closes 3.8e-13; imag 0.0e+00; min norm 1.000; unused external equation 7.5e-13
+(4,4)    u=inf      A/A1=[1. 1. 4.] Sigma residual -1.1e-14, det of flux system -729.000
+   8: [-5.9565   5.02175  5.02175 16.      16.      24.      24.      24.      40.      40.      40.      50.97825 50.97825 72.      85.9565 ]
+   1: [ 8.  8. 24. 48.]  10: [8. 8.]  27: [-5.8314  -1.68536]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 2.2e-13; asymmetry 2.6e-13; operator closes 3.7e-13; imag 0.0e+00; min norm 1.000; unused external equation 1.2e-12
+   dropping modes [-2.89213 31.12381 47.31386] gives the paper's rho_1 to relative accuracy 9e-09
+random   u=9.37     A/A1=[1.      2.14352 3.07197] Sigma residual 1.9e-13, det of flux system -332.432
+   8: [-4.45316 -2.89213 -1.11129  1.10438  4.44588 14.41104 17.14694 23.48073 31.12381 31.56816 38.53476 47.31386 51.20001 53.66255 78.86726]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 9.9e-13; asymmetry 2.4e-13; operator closes 5.7e-13; imag 0.0e+00; min norm 1.000; unused external equation 1.8e-12
+   dropping modes [-2.69967 30.68016 55.01829] gives the paper's rho_1 to relative accuracy 2e-08
+random   u=12.2     A/A1=[1.      4.15862 4.77592] Sigma residual 7.2e-14, det of flux system -609.276
+   8: [-4.55455 -2.69967 -1.92795  1.33341  7.3433   8.13604 11.13213 24.29026 30.68016 30.69691 37.08686 55.01829 56.97791 59.59627 97.79794]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 1.5e-12; asymmetry 3.7e-13; operator closes 1.0e-12; imag 0.0e+00; min norm 1.000; unused external equation 1.9e-12
+   dropping modes [12.5217  40.85335 67.06204] gives the paper's rho_1 to relative accuracy 4e-08
+random   u=71.3     A/A1=[ 1.       4.59003 11.73886] Sigma residual -1.7e-14, det of flux system -2331.748
+   8: [ -6.75279   4.64982   7.18958  12.5217   13.62641  19.95214  25.80076  34.9154   35.96511  40.85335  41.25837  66.61687  67.06204  72.97862 130.59248]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 1.8e-13; asymmetry 1.7e-13; operator closes 4.6e-13; imag 0.0e+00; min norm 1.000; unused external equation 9.6e-13
+   dropping modes [ 5.23411 39.28591 53.26541] gives the paper's rho_1 to relative accuracy 3e-10
+random   u=1234.5   A/A1=[1.      1.58386 5.17563] Sigma residual -5.5e-14, det of flux system -812.043
+   8: [-5.95006  5.09991  5.23411 15.49946 15.5995  21.56829 24.10097 25.02852 38.49801 39.28591 40.73777 53.26541 53.44281 68.82261 93.95831]
+   tensors 12, 3-forms 16, co-closed 8, constraint rank 5, modes 15; leak 1.7e-13; asymmetry 1.8e-13; operator closes 3.8e-13; imag 0.0e+00; min norm 1.000; unused external equation 1.2e-12
+closest  u=9.6002   A/A1=[1.      2.28917 3.20166] Sigma residual -1.4e-13, det of flux system -348.045
+   8: [-4.45276 -2.87704 -1.22023  1.11804  4.70784 14.06623 16.53988 23.42935 31.04006 31.43348 38.40589 47.98521 51.68302 54.00903 80.65672]
