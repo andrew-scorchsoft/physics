@@ -2433,6 +2433,7 @@ weak = "Many runs are close cousins. The depth was still creeping down as the en
 
 [[result]]
 id = "R308"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum"
 status = "proved"
 checked = "blind"
@@ -2442,24 +2443,27 @@ weak = "Free fields at single points in flat, unchanging spacetime. It doesn't c
 
 [[result]]
 id = "R309"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/growth"
 status = "proved"
 checked = "blind"
-claim = "For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration."
+claim = "For the four-dimensional massless link rule on a flat slab, the infimum of the average point second moment has linear order in the duration. The lower bound applies to every state."
 why = "Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up."
 weak = "Flat spacetime. Two agents proved the growth separately by the same method. A referee rederived the constants, 0.0226 and 0.0736 at density 1. The growth in link numbers was stated in 1988."
 
 [[result]]
 id = "R310"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/de-sitter"
 status = "proved"
 checked = "read"
-claim = "No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state."
+claim = "For the four-dimensional link rule on whole de Sitter space, a measurable state fixed by the web alone and covariant under the connected isometry group has infinite point values almost surely. The expanding patch admits a finite state covariant under its flat-slice symmetries."
 why = "A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one."
 weak = "The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code."
 
 [[result]]
 id = "R311"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/referee-6"
 status = "proved"
 checked = "read"
@@ -2487,21 +2491,23 @@ weak = "It holds for each average on its own, not evenly for all sizes. So the e
 
 [[result]]
 id = "R314"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/quiet-vacuum"
 status = "proved"
 checked = "read"
-claim = "With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state."
+claim = "With the four-dimensional link rule in flat space, the infimum of the position-averaged variance of each fixed compact continuous unit-integral profile grows linearly in order with slab duration. Every state obeys the lower bound."
 why = "Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise."
 weak = "Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide."
 
 [[result]]
 id = "R315"
+paper = "G33"
 exploration = "explorations/no-shared-vacuum/quiet-vacuum"
 status = "proved"
 checked = "read"
-claim = "On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser."
+claim = "For the four-dimensional link rule on the expanding de Sitter patch, finite states with flat-slice symmetries converge in mean on each fixed smooth compact test pair to the supplied Bunch–Davies vacuum of the conformally coupled massless field at high density."
 why = "Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't."
-weak = "The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair."
+weak = "The target vacuum is supplied. Version 3 clarifies symmetry and regularity restrictions. A separate AI reader checked the changed steps, including the remote past estimate. No specialist review."
 
 [[result]]
 id = "R336"

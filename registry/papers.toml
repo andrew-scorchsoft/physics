@@ -670,9 +670,10 @@ summary = "If spacetime is a random web of points that obeys relativity, can emp
 verdict = "Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe."
 leaves_open = "Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?"
 builds_on = []
-ai = "Claude, with parallel agents for proofs, searches, simulations and checks"
-read = "changed"
-checks = "A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it."
+ai = "Claude and OpenAI Codex"
+ai_work = ["Claude: initial arguments, searches, simulations, manuscript and earlier reviews", "OpenAI Codex: reviewed version 2, revised the compactness lemma and scope, rebuilt version 3 and separately checked the changes"]
+read = "final"
+checks = "Full manuscript review followed by separate inspection of version 3 repairs, including the corrected subsequence and weighted variance infimum. See D150. No rerun of large web simulations. Two 1988 notes were inaccessible. No specialist review."
 
 [[paper]]
 id = "F05"
