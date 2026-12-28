@@ -24,7 +24,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Done | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
-| 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Active | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
+| 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Parked | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
 | 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
 | 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
@@ -232,13 +232,14 @@ For any cap on the speed of sound, is the stiffest matter always what makes the 
 <a id="d24"></a>
 ### D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?
 
-**25 out of 35 · Active**
+**25 out of 35 · Parked**
 
 Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars?
 
 - **Why it matters:** The published signal is about 8 to 11 km/s. Correcting for star age should move it by about 3 to 6 km/s, because most other cluster galaxies are old too and much of the error cancels. That would make the 2011 measurement larger. These measurements are used to test Einstein's gravity against rivals.
 - **First step:** Check whether Sloan release 7 has the fault. The 2011 paper (1109.6571) used it, and its redshifts came from different software. Then freeze the prediction in explorations/look-sideways/real-world/REPORT.md and compare Sloan with DESI for the same cluster galaxies.
 - **What would kill it:** The published samples mostly use newer redshifts without the error, or the correction moves the result by less than 3 km/s.
+- **How it ended:** Release 7 has the fault. Against DESI, cluster centres and their neighbours shift by -6.5 +/- 1.65 km/s, as the galaxies' ages predict, but the error missed our own limit, so P16 is no result. The 2017 BOSS paper is cleared of the fault (P17).
 - **Grows from:** [A03](ANOMALIES.md#a03), [P05](PREDICTIONS.md#p05)
 - **What we saw:** explorations/data-anomalies/galaxies/README.md, section 2: old Sloan redshifts read about 15 km/s low for galaxies with old stars and 21 km/s low for those with the fastest stars. Central galaxies are that kind. A rough estimate says the correction would make the published shift bigger, not smaller.
 - **Closest published work:** arXiv 1410.5262 (read) measures -11 km/s and suspects the spectrum-fitting step of a bias of a few km/s between data releases, but doesn't tie it to star age. arXiv 2206.05313 (parts read) tests cluster choices, not this. arXiv 2505.01710 (parts read) finds redshift offsets between two surveys that come from the reference spectra. Searched: 27 December 2026, a light search. The web and arXiv for cluster gravitational redshift with Sloan, DESI, template and star-population errors, including 2603.25339 and 2612.15641 (parts read). No correction for star age found.

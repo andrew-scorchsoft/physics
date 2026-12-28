@@ -1,0 +1,1 @@
+i band, bright minus faint: +0.04 +/- 0.26 km/s (by galaxy 0.25, by sky pixel 0.26), 172781 galaxies: PASS (inside the range), and cleared

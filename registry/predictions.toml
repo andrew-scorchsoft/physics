@@ -9,7 +9,7 @@
 # where = ""       # the data or experiment, and how sensitive it has to be compared with today
 # fails_if = ""    # what would prove it wrong
 # rivals = ""      # which other theories expect the same thing
-# status = ""      # ready, waiting, passed, failed or late
+# status = ""      # ready, waiting, passed, failed, unclear (tested, but too uncertain to count) or late
 # date = ""        # the day it was written down
 # by = ""          # which agent, by role
 # When tested, add outcome, tested_on and tested_by. The tester can't be the predictor.
@@ -227,9 +227,12 @@ from = ["A03", "P05"]
 where = "DESI Data Release 1, zpix-main-bright.fits, matched to Sloan releases 7 and 18. The main claim is the release 7 one. Pass: between -3 and -9 km/s, and at least 3 of its own errors below zero. For release 18, pass is between -1.8 and -5.0. No result if there are fewer than 300 centres, or an error above 1.5 for release 7 or 1.0 for release 18."
 fails_if = "Release 7 comes out above -3 or below -9 km/s with an error under 1.5. Above -3, the 2011 claim is dropped."
 rivals = "Any fault that follows star age gives the same answer, including one in DESI. It tests the redshifts, not gravity. P05 already saw the fault in other DESI data, so this mainly tests its size inside clusters."
-status = "ready"
+status = "unclear"
+outcome = "No result under our own rule, though close to what we expected. Release 7 gave -6.5 +/- 1.65 km/s from 1,901 centres, and the rule needed an error of 1.5 or less. Release 18 gave -4.2 +/- 1.4, and its limit was 1.0. We'd guessed the errors at about half their real size, so those limits were never likely to be met. The tester's plan took the larger of two error estimates. The smaller one, 1.498, would have passed. The 2011 number can't be corrected from this: which way it moves depends on which list of Sloan redshifts that paper used, and it doesn't say. No referee has checked the test."
 date = "2026-12-27"
 by = "Session's main agent, from two other agents' forecasts. Already seen: P05's result, release 7 against MaNGA and early DESI data by star age, and the published cluster values. Nobody has looked at DESI redshifts of these cluster galaxies."
+tested_on = "2026-12-27"
+tested_by = "a separate testing agent"
 
 [[prediction]]
 id = "P17"
@@ -240,6 +243,9 @@ from = ["A03"]
 where = "The BOSS DR12 CMASS catalogue and DESI Data Release 1, zpix-main-dark.fits. No result if the error is above 0.5 km/s. The other four brightness bands are reported too, but only i decides."
 fails_if = "The difference is above +2 or below -4 km/s, with an error under 0.5. Above +2, more than half of the 2017 signal could be a fault. Between -1.2 and +1.2, that paper is cleared of this fault."
 rivals = "If BOSS and DESI disagree, this can't say which is wrong. The December 2026 DESI paper (2612.09545) makes the same kind of check for its own signal, against the GAMA survey."
-status = "ready"
+status = "passed"
+outcome = "Passed. The i-band difference is +0.04 +/- 0.26 km/s from 172,781 galaxies, so the 2017 paper is cleared of this fault under our rule. Two cautions, both found after the test. The g band, at +1.7, is above the 1.2 limit for clearing. And the i-band difference drifts from about -1.9 to +1.5 with distance, so part of the zero is cancellation. The prediction was pushed before the test, but the tester's own plan wasn't. No referee has checked the test."
 date = "2026-12-27"
 by = "Session's main agent, from another agent's forecast. Already seen: the 2017 paper's values, and DESI's overall mean difference from BOSS, which isn't split by brightness."
+tested_on = "2026-12-27"
+tested_by = "a separate testing agent"

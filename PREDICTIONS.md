@@ -9,8 +9,6 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
-| [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🎯 Can be tested now | A03, P05 |
-| [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | 🎯 Can be tested now | A03 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -23,8 +21,10 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P13](#p13) | If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres | ⏳ Waiting | T05-113, T05-112 |
 | [P14](#p14) | On a quantum computer with more than 98 qubits, running a circuit forwards and back shows no extra loss that grows with entanglement | ⏳ Waiting | T11-108 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
+| [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
+| [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 
 ## Where results combine
 
@@ -45,6 +45,7 @@ These need two or more of our results together, so neither gives them alone.
 - **⏳ Waiting:** No experiment is good enough yet. The entry says what it would take.
 - **✅ Came true:** Tested after we wrote it down, by a different agent. That's support, not proof.
 - **❌ Wrong:** Tested, and it didn't happen.
+- **🌫️ No result:** Tested, but the data weren't good enough to meet the rule we'd set, so it counts neither way.
 - **🕰️ Already seen:** It fits, but the evidence existed before we wrote it down, so it counts for much less.
 
 ## Details
@@ -235,7 +236,7 @@ These need two or more of our results together, so neither gives them alone.
 <a id="p16"></a>
 ### P16 · DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters
 
-**🎯 Can be tested now** · written down 2026-12-27
+**🌫️ No result** · written down 2026-12-27
 
 - **What we'd expect:** Take GMBCG cluster centres and other galaxies within 6 Mpc and 1,500 km/s of them (positions and speeds from release 7), where both have a DESI main-survey redshift. For (other minus centre) in DESI less the same in Sloan, over 1+z, averaged over pairs, we expect -6 km/s for Sloan release 7 and -3.3 km/s for release 18. The sky patches used for P05 are left out.
 - **Why:** A03, and explorations/old-redshifts/REPORT.md. Old Sloan redshifts read low for galaxies with old stars, and cluster centres have more of those than the other galaxies do. The sizes come from the galaxies' ages alone. If it holds, the 2011 measurement of -7.7 +/- 3.0 km/s (1109.6571) would become about -14.
@@ -243,11 +244,12 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** DESI Data Release 1, zpix-main-bright.fits, matched to Sloan releases 7 and 18. The main claim is the release 7 one. Pass: between -3 and -9 km/s, and at least 3 of its own errors below zero. For release 18, pass is between -1.8 and -5.0. No result if there are fewer than 300 centres, or an error above 1.5 for release 7 or 1.0 for release 18.
 - **We'd be wrong if:** Release 7 comes out above -3 or below -9 km/s with an error under 1.5. Above -3, the 2011 claim is dropped.
 - **Who else would predict it:** Any fault that follows star age gives the same answer, including one in DESI. It tests the redshifts, not gravity. P05 already saw the fault in other DESI data, so this mainly tests its size inside clusters.
+- **What happened (2026-12-27):** No result under our own rule, though close to what we expected. Release 7 gave -6.5 +/- 1.65 km/s from 1,901 centres, and the rule needed an error of 1.5 or less. Release 18 gave -4.2 +/- 1.4, and its limit was 1.0. We'd guessed the errors at about half their real size, so those limits were never likely to be met. The tester's plan took the larger of two error estimates. The smaller one, 1.498, would have passed. The 2011 number can't be corrected from this: which way it moves depends on which list of Sloan redshifts that paper used, and it doesn't say. No referee has checked the test.
 
 <a id="p17"></a>
 ### P17 · The first claimed gravity signal in galaxy clustering isn't a redshift fault
 
-**🎯 Can be tested now** · written down 2026-12-27
+**✅ Came true** · written down 2026-12-27
 
 - **What we'd expect:** For BOSS CMASS galaxies that DESI has also measured, (BOSS minus DESI) over 1+z, bright half minus faint half, is -1 +/- 1.5 km/s. The halves are split at the median i-band brightness in redshift steps of 0.01, as in 1709.07855. Differences above 0.001(1+z) are dropped.
 - **Why:** A03 shows that a redshift fault can follow galaxy type. A rough model says 3.3 km/s between the halves would fake the whole 2017 signal (0.44 +/- 0.16). Both halves are mostly old galaxies, so we expect the difference to be small and, if anything, to hide signal.
@@ -255,3 +257,4 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** The BOSS DR12 CMASS catalogue and DESI Data Release 1, zpix-main-dark.fits. No result if the error is above 0.5 km/s. The other four brightness bands are reported too, but only i decides.
 - **We'd be wrong if:** The difference is above +2 or below -4 km/s, with an error under 0.5. Above +2, more than half of the 2017 signal could be a fault. Between -1.2 and +1.2, that paper is cleared of this fault.
 - **Who else would predict it:** If BOSS and DESI disagree, this can't say which is wrong. The December 2026 DESI paper (2612.09545) makes the same kind of check for its own signal, against the GAMA survey.
+- **What happened (2026-12-27):** Passed. The i-band difference is +0.04 +/- 0.26 km/s from 172,781 galaxies, so the 2017 paper is cleared of this fault under our rule. Two cautions, both found after the test. The g band, at +1.7, is above the 1.2 limit for clearing. And the i-band difference drifts from about -1.9 to +1.5 with distance, so part of the zero is cancellation. The prediction was pushed before the test, but the tester's own plan wasn't. No referee has checked the test.

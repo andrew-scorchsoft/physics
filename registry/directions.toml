@@ -433,7 +433,7 @@ was = "T11-107"   # its number on the retired list
 [[direction]]
 id = "D24"
 title = "Does a redshift fault hide part of gravity's pull on light in galaxy clusters?"
-status = "active"
+status = "parked"
 importance = 3
 tractable = 3
 checkable = 4
@@ -450,6 +450,8 @@ spark = "explorations/data-anomalies/galaxies/README.md, section 2: old Sloan re
 closest = "arXiv 1410.5262 (read) measures -11 km/s and suspects the spectrum-fitting step of a bias of a few km/s between data releases, but doesn't tie it to star age. arXiv 2206.05313 (parts read) tests cluster choices, not this. arXiv 2505.01710 (parts read) finds redshift offsets between two surveys that come from the reference spectra."
 searched = "27 December 2026, a light search. The web and arXiv for cluster gravitational redshift with Sloan, DESI, template and star-population errors, including 2603.25339 and 2612.15641 (parts read). No correction for star age found."
 was = "T13-103"   # its number on the retired list
+outcome = "Release 7 has the fault. Against DESI, cluster centres and their neighbours shift by -6.5 +/- 1.65 km/s, as the galaxies' ages predict, but the error missed our own limit, so P16 is no result. The 2017 BOSS paper is cleared of the fault (P17)."
+verdict = "Parked. Even a clean measurement couldn't correct the 2011 number, because the paper doesn't say which list of Sloan redshifts it used, and the two lists move it in opposite directions. Finding that out would bring us back, as would a bigger DESI release."
 
 [[direction]]
 id = "D25"

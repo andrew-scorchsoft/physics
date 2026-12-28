@@ -38,7 +38,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [no-shared-vacuum](no-shared-vacuum) | Whether a relativistic web of points can have a finite quantum vacuum of its own | In progress |
 | [points-glow](points-glow) | Whether empty space lights up on a spacetime made of random points | In progress |
 | [shrinking-bubbles](shrinking-bubbles) | Whether negative-energy bubbles of nothing always start by growing | Done. No (R305), but every one we ran bounced |
-| [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | In progress |
+| [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | Parked. One paper cleared (P17), one unsettled (P16) |
 | [joining-up](joining-up) | Whether our own results say more together than apart | Finished. Two linked theorems on what gravity gives up if it isn't quantum. Worth a specialist paper; nothing meets the bar |
 
 ## Start a new one
