@@ -1,6 +1,6 @@
 # Is the vacuum the most entangled state of a ball once gravitons count?
 
-**Gravity 37 · Version 3, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 37 · Version 4, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](most-entangled-ball-with-gravitons.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/most-entangled/README.md)
 
@@ -20,7 +20,7 @@ In 2015 Ted Jacobson showed that Einstein's equation follows from an idea about 
 - **Iizumi** wrote down the formula for the entanglement of gravitons in a flat ball earlier this month, and found that it doesn't match the area at fixed volume of space. Theirs came first. Our first search missed it, and we found it only after the first draft.
 - Huerta and van der Velde have the same formula for each wave pattern of a simpler field. Benedetti and Casini reduced gravitons in a sphere to such patterns. Sperzel put the two together in an online essay in June.
 - Van den Berg, Vi and Erices each held the spacetime volume fixed this month, at first order, and got Einstein's equation. None of them looked at gravitons or a maximum.
-- **Much of the argument for the maximum was already in print.** Bueno, Min, Speranza and Visser said in 2016 what a proof would need. Toupin wrote the change in entropy as a negative part plus a geometric part, and left the geometric part uncalculated. For gravitons that's the part that decides the answer, and it's the part we work out.
+- **Much of the argument for the maximum was already in print.** Bueno, Min, Speranza and Visser said in 2016 what a proof would need. Toupin wrote the change in entropy as a negative part plus a geometric part, and named the geometric part but didn't calculate it. For gravitons that's the part that decides the answer, and it's the part we work out.
 - Jensen, Sorce and Speranza said in 2023 that empty space needn't be the maximum, and left gravitons to future work. Their formula already covers photons in a flat ball.
 - For the whole visible patch of de Sitter space, a maximum was already known (Chandrasekaran, Longo, Penington and Witten), and Klinger, Kudler-Flam and Satishchandran include gravitons. Ours is about smaller balls.
 - The formula for the change in entropy is standard. Kudler-Flam and others made it precise in 2023.
@@ -36,8 +36,9 @@ For the result at fixed spacetime volume, the maximum for gravitons in a ball, a
 - **The main theorem** has been worked through by several AI agents. The [paper's referee](reviews/referee-1.md) redid every step and found no wrong equation. Their report uses version 1's numbers, where the main theorem was Theorem 5.
 - An agent given only the question [calculated it directly in curved space](../../../explorations/most-entangled/checks/blind-curved.md), and agreed to about 5 parts in 10 trillion, for either sign of the cosmological constant. Another did the same [in flat space](../../../explorations/most-entangled/checks/blind-v4.md).
 - Exact solutions of Einstein's equation also agree: to 2 parts in a billion for flat plane waves, and 2 parts in 10 million for a wave in de Sitter space.
-- **The proof of the maximum** was written by [one referee](reviews/referee-2-maximum.md) and redone by [another](reviews/referee-3.md), who read all of version 2 and found no wrong equation. They asked for small additions, which are in version 3.
-- **Only the drafting agent has checked the new wording in version 3**: three reasons added to that proof, a clearer rule for where the edge sits, and a reply to a paper that seems to disagree. The paper marks these. The same agent rechecked the [algebra](reviews/drafter-numbers.py) and the [edge's jitter](reviews/drafter-jitter.py). Nobody has refereed version 3 as a whole.
+- **The proof of the maximum** was written by [one referee](reviews/referee-2-maximum.md) and redone by [another](reviews/referee-3.md), who read all of version 2 and found no wrong equation. They asked for small additions, which went into version 3.
+- **What changed in version 3** has been checked by [another agent](reviews/check-4.md), who found no wrong equation and corrected some wording. They read the whole paper once, but didn't redo the parts that hadn't changed. The drafting agent rechecked the [algebra](reviews/drafter-numbers.py) and the [edge's jitter](reviews/drafter-jitter.py).
+- **Version 4 makes those wording changes.** Only the drafting agent has checked that wording as it now stands.
 - No specialist has checked any of it.
 
 ## What it doesn't show
@@ -56,7 +57,11 @@ For the result at fixed spacetime volume, the maximum for gravitons in a ball, a
 - More credit: for the form of the maximum, the entropy formula, the two functions and the de Sitter case.
 - Three missing reasons in the proof of the maximum, and clearer definitions.
 - A rule for the edge that doesn't rely on the diamond having two tips, and a simple description of where the edge is.
-- No theorem or formula has changed.
+- No formula has changed. The theorem about the maximum now says what it assumes about photons.
+
+## What changed in version 4
+
+- Only wording and credits. It also corrects version 3, which said that no theorem had changed.
 
 ## Check it yourself
 
