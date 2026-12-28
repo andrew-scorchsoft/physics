@@ -18,7 +18,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
 - [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
-- [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181)
 - [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
 - [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188)
 - [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
@@ -139,7 +138,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D178 · How much phase reference can reach a coherence test in time?](#d178) | Done | Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Done | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
-| Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
+| Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Done | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
 | Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Done | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
 | Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Done | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
@@ -151,6 +150,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191) | Next | Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate? |
 | Not yet | [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192) | Next | Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0. |
 | Not yet | [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193) | Next | Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance? |
+| Not yet | [D194 · Do records that stay readable make a many-step quantum process look classical?](#d194) | Done | If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential? |
+| Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
+| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Idea | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
+| Not yet | [D198 · What does a readable record cost when time is continuous?](#d198) | Idea | For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t? |
+| Not yet | [D199 · Do records still add up safely when events share the same fragment?](#d199) | Idea | If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1948,17 +1952,18 @@ Can the weak collisionless pair remain bounded under the coupled quadrupole evol
 <a id="d181"></a>
 ### D181 · Can a randomly timed check catch a record rewrite during an interference test?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?
 
 - **Why it matters:** Intermediate availability is closer to a laboratory’s notion of record persistence than a single endpoint. A sharp cost would say what monitoring to install.
 - **First step:** Try moving the flag into an uninspected meter before the read. Compare the F08 saturation error at a fixed logarithmic depth with an early causal cut.
 - **What would kill it:** An immediate transfer or free global operation could bypass the audit. Reject clocks with unlimited padding. Do not confuse one random intervention with continuous protection.
+- **How it ended:** R445–446. For a gap of one half in C log₂n layers, the per-word error at every layer must be at least about 1/(C²n log₂²n), and about 1/(Cn log₂n) is enough. A real audit at a random layer gives the same lower limit on average. F08's endpoint error is exponentially too small.
 - **Grows from:** [F08](PAPERS.md#f08), [R416](RESULTS.md#r416)
 - **What we saw:** An endpoint test can pass even when all the rare positive calibration verdicts nearly erase the label.
 - **Closest published work:** Schild and Emary, Knee et al. and Wang et al. on blind interventions and coherence controls. See NEXT.md for the different task. Searched: 28 December 2026. Intervention, disturbance and witness sources, including recent preprints and public archives in explorations/record-survival/NEXT.md.
-- **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
+- **Working notes:** [explorations/persistent-histories](explorations/persistent-histories)
 
 <a id="d182"></a>
 ### D182 · How many paths must interfere together to exceed the trace-distance circle?
@@ -2127,6 +2132,83 @@ Does a two-body reference with continuous invariant mass permit R442 scaling wit
 - **What we saw:** A moving particle can have continuous energy without enough independent four-momentum to couple the vacuum to even radiation.
 - **Closest published work:** Covariant reference localisation excludes single mass shells. The abstract box gives no control of relative localisation or gravitational dressing. Searched: 28 December 2026. PRIOR186 in explorations/observer-limits, subject to its access limits.
 - **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
+
+<a id="d194"></a>
+### D194 · Do records that stay readable make a many-step quantum process look classical?
+
+**Not scored yet · Done**
+
+If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential?
+
+- **Why it matters:** Small interference between pairs of histories can add up over exponentially many of them. F08's endpoint test is an example. A bound free of that count would say when a definite past is a safe working assumption, and what an experimenter must give up to see otherwise.
+- **First step:** Search records theorems for approximate decoherence and multitime classicality. Then test whether persistence, rather than endpoint accuracy, stops the accumulation.
+- **What would kill it:** A known records theorem already gives a bound free of the number of histories. Or a circuit keeps every word readable at every step, uses few steps and still shows large interference.
+- **How it ended:** R444–454. Lasting records set a price for seeing interference, with no count of histories, but don't force classicality. Separately kept imperfect records build up error as the square root of the number of events.
+- **Grows from:** [D181](DIRECTIONS.md#d181), [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [F08](PAPERS.md#f08)
+- **What we saw:** F08's endpoint gap grows as the square root of the number of words at fixed error, while a sealed witness removes that factor. The two tests differ in when the word must be readable.
+- **Closest published work:** Gell-Mann and Hartle on records and medium decoherence, Milz et al. on classical multitime statistics, and Aaronson, Atia and Susskind on detecting and swapping branches. See the closest-source tables in the folder. Searched: 28 December 2026. PRIOR-PERSISTENCE, PRIOR-HISTORIES and KEPT-REVIEW in explorations/persistent-histories.
+- **Working notes:** [explorations/persistent-histories](explorations/persistent-histories)
+
+<a id="d195"></a>
+### D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?
+
+**Not scored yet · Done**
+
+Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together?
+
+- **Why it matters:** Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs.
+- **First step:** Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them.
+- **What would kill it:** A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published.
+- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed.
+- **Grows from:** [R219](RESULTS.md#r219), [R308](RESULTS.md#r308), [R370](RESULTS.md#r370)
+- **What we saw:** Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two.
+- **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Bianchi (1211.0522) and Chirco, Haggard, Riello and Rovelli (1401.5262) join gravitons, thermality and area over 4G for a flat horizon. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed.
+- **Working notes:** [explorations/quiet-principle/README.md](explorations/quiet-principle/README.md)
+
+<a id="d196"></a>
+### D196 · If gravity leaves everything dark, can it be anything but quantum?
+
+**Not scored yet · Idea**
+
+Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?
+
+- **Why it matters:** It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it.
+- **First step:** Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md.
+- **What would kill it:** A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise.
+- **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177), [R219](RESULTS.md#r219)
+- **What we saw:** The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem.
+- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof.
+- **Working notes:** [explorations/quiet-principle/BREAK.md](explorations/quiet-principle/BREAK.md)
+
+<a id="d198"></a>
+### D198 · What does a readable record cost when time is continuous?
+
+**Not scored yet · Idea**
+
+For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t?
+
+- **Why it matters:** R445 counts layers of gates, which isn't a physical quantity. A version in n and Jt would apply to real devices and to memories made of ordinary matter.
+- **First step:** Cut time into windows of length about 1/J, apply R447 to each with light-cone tails, and compare with a weak collective pulse of bounded strength.
+- **What would kill it:** A drive of bounded strength that keeps the gap with error far below 1/(n(Jt)²), or tails that make every window bound empty.
+- **Grows from:** [R445](RESULTS.md#r445), [R447](RESULTS.md#r447)
+- **What we saw:** The bound T√e grows without limit as the same evolution is cut into finer steps, although nothing physical changes.
+- **Closest published work:** Lieb–Robinson simulation bounds, and the continuous-time form of the watched-run law in explorations/persistent-histories/BLIND-WATCHED.md. Searched: 28 December 2026. Screened in PRIOR-PERSISTENCE.md and SIDEWAYS.md. The light-cone search was thin, so search again before starting.
+- **Working notes:** [explorations/persistent-histories/SIDEWAYS.md](explorations/persistent-histories/SIDEWAYS.md)
+
+<a id="d199"></a>
+### D199 · Do records still add up safely when events share the same fragment?
+
+**Not scored yet · Idea**
+
+If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events?
+
+- **Why it matters:** Air and light carry records of many events at once. R450 needs a fresh fragment for each event, which real surroundings don't supply.
+- **First step:** Take two events writing non-orthogonal states into one register, bound the loss using the chance that the second write disturbs a reading of the first, and look for exponential growth over L events.
+- **What would kill it:** Records that stay readable throughout while the error grows exponentially with the number of events, or an earlier theorem on collision models with memory.
+- **Grows from:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
+- **What we saw:** The square root comes entirely from fragments being fresh. The proof says nothing once a fragment is reused.
+- **Closest published work:** Riedel, Zurek and Zwolak on several events in separate sub-environments, and Strasberg on redundant records. Searched: 28 December 2026. KEPT-REVIEW.md in explorations/persistent-histories. Imperfect-detection and collision-model papers were searched only lightly.
+- **Working notes:** [explorations/persistent-histories/KEPT-REVIEW.md](explorations/persistent-histories/KEPT-REVIEW.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

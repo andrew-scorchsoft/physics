@@ -25,4 +25,4 @@ Run `./build.sh` with pdfLaTeX and the packages listed in [style.tex](style.tex)
 
 ## Open questions
 
-Does the threshold persist with a smooth regulator? Can a single fixed rest packet and laboratory achieve vanishing error along a sequence of boosts? What changes when control hardware and transport enter the energy budget?
+[Gravity 38](../gravity-38/) has since shown that the threshold persists with a smooth regulator, and that one fixed packet and laboratory can reach any set tolerance if the cutoff limit is taken first. Can both limits be taken together? What changes when control hardware and transport enter the energy budget?

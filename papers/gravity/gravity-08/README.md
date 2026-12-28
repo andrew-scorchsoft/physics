@@ -4,7 +4,7 @@ Andrew Lee Ward · 26 December 2026 · AI-assisted working paper for external re
 
 [Gravity 08 (PDF)](how-compact-can-a-star-be-if-sound-is-slow.pdf)
 
-Squeeze enough mass into a small enough star and it collapses. The limit depends on how stiff the star's matter is, and the speed of sound measures that. If the squared speed of sound never passes 1/3 of light's, we have a computer-assisted proof that a stable star has GM/Rc² below 0.270734. Stars exist as close to that limit as you like. For caps from 1/3 to 1, we pin the limit down to within 0.0072.
+Squeeze enough mass into a small enough star and it collapses. The limit depends on how stiff the star's matter is, and the speed of sound measures that. If the squared speed of sound never passes 1/3 of light's, we have a computer-assisted proof that a stable star has GM/Rc² below 0.270734. Stars exist as close to that limit as you like. For caps from 1/3 to 1, we pin the limit down to within 0.0072. [Gravity 10](../gravity-10) has since given a computer-assisted proof of the exact limit for every cap up to light speed.
 
 **The number isn't new.** Others had calculated it, and [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) stated the general rule as an unproved conjecture in 2018. What we think is new is the proof for slower sound. [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the case where sound can reach light speed before we did.
 

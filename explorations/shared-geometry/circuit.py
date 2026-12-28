@@ -1,4 +1,4 @@
-"""D197, P24. Can a scheduled test distinguish identical passive archives?
+"""D197, P26. Can a scheduled test distinguish identical passive archives?
 Run with Python 3 and NumPy. See FREEZE.md for the protocol and tolerance.
 """
 from itertools import product
@@ -103,7 +103,7 @@ def main():
         print(f'{hops} T={steps}  I {gaps[0]:.9f}  II {gaps[1]:.9f}'
               f'  extra I {gaps[2]:.9f}  extra II {gaps[3]:.9f}')
     print(f'Maximum absolute discrepancy {worst:.4g}')
-    print('P24', 'PASS' if worst <= TOL else 'FAIL')
+    print('P26', 'PASS' if worst <= TOL else 'FAIL')
 
 
 if __name__ == '__main__':

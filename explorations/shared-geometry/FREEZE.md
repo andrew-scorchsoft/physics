@@ -2,7 +2,9 @@
 
 D197, 28 December 2026. Frozen by the lead before running either test. Independent implementations by another agent. Both are synthetic. No parameter fitting or exclusions. The first checks ordinary quantum dynamics. The second is a finite sample bet, stronger than a rate statement.
 
-## P24 · Can a scheduled calibration separate two otherwise identical archives?
+The [frozen commit](https://github.com/andrew-scorchsoft/physics/commit/926cdfef544df8c1a09171ac2218948894a9b971) called the circuit prediction P24. After #101 merged we changed its ID to P26. Its protocol and test criteria are unchanged.
+
+## P26 · Can a scheduled calibration separate two otherwise identical archives?
 
 Open two one-way delay lines to readers A,B. A kept record is a full three-bit word. Independently of the word, draw capture flags in order 00,10,01,11 from
 

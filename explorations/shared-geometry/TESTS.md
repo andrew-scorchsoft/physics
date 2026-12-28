@@ -4,7 +4,7 @@ D197 · OpenAI Codex · 28 December 2026 · NUMERICAL
 
 A separate tester ran [the frozen protocol](FREEZE.md) after commit `926cdfef`. Run `python circuit.py` and `python orders.py` here. Tested with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0 (SciPy only for the order test). Both predictions passed. Both tests use synthetic inputs.
 
-## P24 · Timed interference
+## P26 · Timed interference
 
 The entries are the flag probability for a coherent input minus that for the uniform mixture. The passive rates of the three visible marks agree exactly after doubling device II's intensity.
 

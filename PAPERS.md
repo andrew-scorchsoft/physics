@@ -313,7 +313,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up a bound state on a typical random spacetime, or only on rare ones (D31). Whether a quantum sum over many of them cancels the growth. How tightly we can bound the signed point rate (D48), whether an RMS limit exists at fixed smearing (D56), whether the two rates differ there, and how detector averaging changes them.
 - **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
-- **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states.
+- **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states. Version 10 adds a one-line example, checked by two agents, and a credit.
 
 <a id="g14"></a>
 ## G14 · What noise hides about a horizon
@@ -326,7 +326,7 @@ Real oscillations and Laplace probes have different precision limits for recover
 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
 - **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
-- **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
+- **What it leaves open:** Gravity 15 has since proposed that scalar stability alone can't replace the pointwise radial inequality. Still open: what accuracy survives a fixed total observation time with errors in raw work?
 - **Questions it raised:** [D33](DIRECTIONS.md#d33), [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
@@ -342,7 +342,7 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
-- **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
+- **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness? Gravity 16 and 17 have since argued, conditionally, that neither does.
 - **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
@@ -358,7 +358,7 @@ Can waves that redistribute charge eliminate the infinite choice of horizon area
 
 - **Builds on:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15)
 - **Results:** [R125](RESULTS.md#r125)
-- **What it leaves open:** With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?
+- **What it leaves open:** With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value? Gravity 17 has since answered yes, conditionally.
 - **AI used:** OpenAI Codex with parallel derivation, numerical, literature and review agents
 - **Checks so far:** Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment.
 
@@ -373,7 +373,7 @@ A bounded scalar potential permits infinitely many charged horizon areas approac
 
 - **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16)
 - **Results:** [R128](RESULTS.md#r128), [R129](RESULTS.md#r129), [R130](RESULTS.md#r130)
-- **What it leaves open:** Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?
+- **What it leaves open:** Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below? Gravity 19 has since answered no, conditionally.
 - **AI used:** OpenAI Codex with parallel construction, obstruction, search and review agents
 - **Checks so far:** Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments.
 
@@ -403,7 +403,7 @@ One analytic action permits infinitely many charged horizon areas at the same ma
 
 - **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17)
 - **Results:** [R178](RESULTS.md#r178), [R151](RESULTS.md#r151)
-- **What it leaves open:** Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?
+- **What it leaves open:** Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line? Gravity 20 has since answered yes, conditionally.
 - **AI used:** OpenAI Codex with parallel construction, obstruction, literature and review agents
 - **Checks so far:** Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny.
 
@@ -418,7 +418,7 @@ One analytic action still permits infinitely many charged horizon areas at the s
 
 - **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17), [G19](PAPERS.md#g19)
 - **Results:** [R179](RESULTS.md#r179)
-- **What it leaves open:** Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?
+- **What it leaves open:** Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings? Gravity 22 has since answered yes, conditionally.
 - **AI used:** OpenAI Codex with parallel derivation, obstruction, prior-work and review agents
 - **Checks so far:** Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments.
 
@@ -478,7 +478,7 @@ For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averag
 
 - **Builds on:** [G13](PAPERS.md#g13)
 - **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281), [R316](RESULTS.md#r316), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318), [R373](RESULTS.md#r373), [R374](RESULTS.md#r374), [R375](RESULTS.md#r375), [R376](RESULTS.md#r376)
-- **What it leaves open:** Where does the first cube crossing occur? Can a turn distinguish histories that also match total pair distance? Can joint readings escape the independent reversal cost? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
+- **What it leaves open:** Where does the first cube crossing occur? Can a turn distinguish histories that also match total pair distance? Shared readings can beat the independent reversal cost for two known profiles (R378, R402), but not at a practical size. Can a practical design do it? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
 - **Questions it raised:** [D134](DIRECTIONS.md#d134), [D162](DIRECTIONS.md#d162)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
   - OpenAI Codex: Worked on the joint covariance and duration proofs, the finite design and the version 11 manuscript. Separate agents checked the proofs, example and final text.
@@ -505,7 +505,7 @@ If gravity isn't quantum it has to jostle matter at random. This asks whether a 
 
 Which measurements along one radial line can tell an expanding universe from a trapped region where the spheres shrink?
 
-**Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
+**Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and in flat slicing the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
 
 - **What it leaves open:** Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?
 - **Questions it raised:** [D147](DIRECTIONS.md#d147)
@@ -523,7 +523,7 @@ Which radial clock experiments can a smooth magnetic law with a Maxwell vacuum s
 
 - **Builds on:** [G24](PAPERS.md#g24)
 - **Results:** [R209](RESULTS.md#r209)
-- **What it leaves open:** Do the long examples survive general disturbances or formation by collapse? The separate conditional master-equation calculation is excluded.
+- **What it leaves open:** Do the long examples survive general disturbances or formation by collapse? Does the gap for one fixed law survive if clock readings only have to match to a finite tolerance?
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review
 - **Checks so far:** AI rereading of the law extension and infall proof. Three scripts check the threshold, pressure, characteristics and proper time numerically.
 
@@ -548,10 +548,10 @@ Can the round metric, affine history and pulled-back stress agree on two differe
 
 Long waves mostly bounce off a black hole. How little of a pulse can it get away with absorbing, once the pulse's own gravity is included?
 
-**Verdict:** Self-gravity never lowers the least absorbed fraction, at any duration or strength. For a long finished pulse the least fraction is 4π²(r_h/d)², or 16π²(r_h/d)² if the field returns to zero. The constants follow formally from work by De Cesare and Oliveri, which version 1 didn't credit. The proof with self-gravity is ours. A useful specialist result, not a breakthrough. Version 2 also corrects the emphasis on 80.76, which holds only at the instant the pulse stops, and moves the interior problem to a separate note. No specialist has checked it.
+**Verdict:** Read as the window closes, and for solutions that stay smooth, self-gravity never lowers the least absorbed fraction at any duration or strength. For a long finished pulse the least fraction is 4π²(r_h/d)², or 16π²(r_h/d)² if the field returns to zero. The constants follow formally from work by De Cesare and Oliveri, which version 1 didn't credit. The proof with self-gravity is ours. A useful specialist result, not a breakthrough. Version 2 also corrects the emphasis on 80.76, which holds only at the instant the pulse stops, and moves the interior problem to a separate note. No specialist has checked it.
 
 - **Results:** [R212](RESULTS.md#r212), [R215](RESULTS.md#r215), [R232](RESULTS.md#r232)
-- **What it leaves open:** Does self-gravity ever lower the absorbed fraction of a particular finished pulse? What changes at a prescribed positive energy? How do charge and a cosmological constant change the constants?
+- **What it leaves open:** Gravity 34 has since shown that self-gravity can lower the fraction for some short pulses, and Gravity 29 treats long pulses at a fixed energy. What happens at moderate duration? How do charge and a cosmological constant change the constants?
 - **AI used:** OpenAI Codex with parallel AI derivation, literature search and critical review for version 1. Claude review agents and rewrite for version 2
 - **Checks so far:** A fresh AI referee rederived every step of version 2, found no error in the theorems and asked for wording fixes, which were made. Two earlier AI readers derived the constants from the question alone. Several separate codes agree on the values tested. Two pages of standard existence argument were followed but not rewritten.
 
@@ -581,7 +581,7 @@ How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadl
 
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R233](RESULTS.md#r233)
-- **What it leaves open:** [Supplement](explorations/horizon-information/observers/final-absorption.pdf) R259–260 covers final marginal mass and derivative constraints. How does the final gain of a given waveform compare with its linear prediction?
+- **What it leaves open:** [Supplement](explorations/horizon-information/observers/final-absorption.pdf) R259–260 covers final marginal mass and derivative constraints. Gravity 34 shows that the final gain of a short pulse can fall on either side of its linear prediction. What happens at moderate and long durations?
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform.
 
@@ -592,7 +592,7 @@ How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadl
 
 Can a second pulse reach a reflected ray after the first one changes the mass and cuts the waiting time short?
 
-**Verdict:** Two separated pulses from one infinity can produce arbitrarily large timelike gradient magnitude and Ricci scalar magnitude at a regular sphere across a family of backgrounds, while their energy and local excess mass vanish.
+**Verdict:** In a specially chosen spherical theory with extra scalar fields, two separated pulses from one infinity can produce arbitrarily large timelike gradient magnitude and Ricci scalar magnitude at a regular sphere across a family of backgrounds, while their energy and local excess mass vanish.
 
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R235](RESULTS.md#r235)
@@ -627,7 +627,7 @@ Can adding noisy pairs destroy all the statistical evidence in a Bell experiment
 
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
-- **What it leaves open:** Can a referee keep the full leading rate in polynomial time (D110)? What is the high-noise exponent, and how do setting-dependent circuit faults change it?
+- **What it leaves open:** Since answered: blocks of about log n pairs let an efficient referee reach the leading rate (R303), but not with fully random settings if a standard hardness assumption holds (R304). Still open: what is the high-noise exponent, and how do setting-dependent circuit faults change it?
 - **AI used:** OpenAI Codex with independent AI search, derivation, numerical tests and critical review
 - **Checks so far:** Separate reviews of the noisy test and direct CHSH argument, 23,040 amplitude checks and two finite calculations. Uses the F01 classical results. No proof assistant or external specialist.
 
@@ -673,7 +673,7 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 
 - **Builds on:** [F04](PAPERS.md#f04)
 - **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
-- **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
+- **What it leaves open:** Foundations 06 has since shown that Bob must join a fixed fraction of the pairs, and for two binned settings the critical multiple lies between 0.288 and 0.55 (R302). What is its exact value? Can a local circuit tolerate measurement errors?
 - **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
   - OpenAI Codex: original proofs and checks, then a final read and replay of the finite examples and circuit effects
 - **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
@@ -702,7 +702,7 @@ One lab sees a single noisy count from many perfect Bell pairs. If the other lab
 
 A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field.
 
-**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. No growing disturbance was found before the solutions run out, though they aren't shown to be stable. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
+**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. For the two particles tested, no growing disturbance was found before the solutions run out, though they aren't shown to be stable. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
 
 - **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294), [R365](RESULTS.md#r365)
 - **What it leaves open:** What do these static solutions turn into when they run out, and can anything grow slowly before that? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
@@ -736,7 +736,7 @@ How fast must a pair of particles move to carry a qubit through a weak interacti
 **Verdict:** Within a sharply regulated quadratic scalar field model in three spatial dimensions, the threshold momentum grows as the square root of the logarithm of the cutoff. Below it even a joint readout loses its advantage. At a sufficiently large multiple, specially chosen moving packets transfer coherently with vanishing error. They carry growing incident energy. No gravitational measurement follows.
 
 - **Results:** [R332](RESULTS.md#r332), [R333](RESULTS.md#r333), [R341](RESULTS.md#r341), [R342](RESULTS.md#r342), [R350](RESULTS.md#r350), [R351](RESULTS.md#r351), [R352](RESULTS.md#r352)
-- **What it leaves open:** Does the threshold survive smooth regulation? Can a single fixed rest packet and apparatus reach vanishing error along a boost sequence? What is the cost when the control and its transport are included?
+- **What it leaves open:** Gravity 38 has since shown that the threshold survives smooth regulation, and that one fixed packet and laboratory can reach any set tolerance if the cutoff limit is taken first. Can both limits be taken together? What is the cost when the control and its transport are included?
 - **AI used:** OpenAI Codex
   - OpenAI Codex: Developed the fixed and moving band estimates, examples and boost argument, ran counterexample tests, searched the literature and wrote the manuscript. Separate agents derived and reviewed the arguments and read the revised PDF.
 - **Checks so far:** Independent covariance and shell arguments, two constructions at the moving threshold, separate checks of the quantum readout and true boosts, and manuscript review repeated on the revised PDF. No external specialist or formal verification.
@@ -763,7 +763,7 @@ Some models put our universe on the wall of a bubble in a larger space with no s
 
 Einstein's equations follow if entanglement in a small ball of empty space is level. Is empty space really the most entangled state, once gravity's own waves count?
 
-**Verdict:** It depends on what you hold fixed. In four dimensions, yes if it's the ball's volume in space and time together, at leading order and for states that differ smoothly from empty space. No if it's the volume of space. Iizumi found the core of that second part first. It fails for matter with a trace, and in more dimensions for at least one kind of wave.
+**Verdict:** It depends on what you hold fixed. In four dimensions, yes if it's the ball's volume in space and time together, at leading order and for states that differ smoothly from empty space. No if it's the volume of space. Iizumi found the core of that second part first. It fails for matter with a trace, and in more dimensions for at least one kind of wave. It assumes the usual entropy formula and an edge that moves with the wave.
 
 - **Results:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370), [R371](RESULTS.md#r371), [R372](RESULTS.md#r372)
 - **What it leaves open:** Can you count a ball's quantum states with its spacetime volume fixed? What is the ball's edge as a quantum object? Is there something natural to hold fixed in more than four dimensions, or one rule for all matter and gravitons?
@@ -778,7 +778,7 @@ Einstein's equations follow if entanglement in a small ball of empty space is le
 
 Can a receiver recover a qubit more accurately simply by sending the same two particles faster, while keeping the vacuum energy bounded throughout the run?
 
-**Verdict:** Every fixed boost prefactor leaves a positive error for a fixed pair in the quadratic field model. The prefactor must grow at least logarithmically in inverse target error. One fixed packet and four fields attain that order, taking the cutoff limit separately at each prefactor. Rays missing the laboratory impose a separate floor.
+**Verdict:** At a boost factor of C√log Λ, every fixed C leaves a positive error for a fixed pair in the quadratic field model. C must grow at least logarithmically in inverse target error. One fixed packet and four fields attain that order, taking the cutoff limit separately at each prefactor. Rays missing the laboratory impose a separate floor.
 
 - **Builds on:** [G35](PAPERS.md#g35)
 - **Results:** [R360](RESULTS.md#r360), [R361](RESULTS.md#r361), [R362](RESULTS.md#r362), [R363](RESULTS.md#r363), [R364](RESULTS.md#r364)
@@ -810,7 +810,7 @@ If every interval of one size has the vacuum entropy, could the energy flow stil
 
 How far can a trial geometry stray from Einstein gravity while agreeing with a finite set of boundary checks?
 
-**Verdict:** In one radial family, any finite list of radii can miss a genuine equation error. With a regularity budget, sharp bounds price the pointwise test and smooth averages. A trial metric can fail to represent any physical state.
+**Verdict:** In one radial family, any finite list of radii can miss a genuine equation error. With a regularity budget, sharp bounds price the pointwise test and smooth averages. These are first-order tests of trial metrics, and give no physical state that breaks Einstein's equation.
 
 - **Results:** [R395](RESULTS.md#r395), [R396](RESULTS.md#r396), [R397](RESULTS.md#r397), [R398](RESULTS.md#r398)
 - **What it leaves open:** D173 asks what happens when a boundary wave number enters. Can one match the logarithmic obstruction for separated layers, price entropy estimates in copies and control corrections to the area prescription?
@@ -846,7 +846,6 @@ Can a phase test leave an apparently reliable measurement record? We compare a f
 
 - **Results:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
 - **What it leaves open:** Can an unannounced check during the test close the gap? What can local gates achieve before a deadline and how much do independently noisy witnesses cost?
-- **Questions it raised:** [D181](DIRECTIONS.md#d181)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: searches, proofs, independent calculations and adversarial reviews, numerical optimisation, text, figure and final reading
 - **Checks so far:** Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review.
