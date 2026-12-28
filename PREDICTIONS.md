@@ -31,6 +31,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P23](#p23) | A bounded five-setting sensor keeps contrast at the first harmonic deadline | ✅ Came true | R422 |
 | [P25](#p25) | Using order improves a count from two incomplete archives in two finite simulations | ✅ Came true | R456 |
 | [P26](#p26) | A timed interference test separates two matching passive histories | ✅ Came true | R413, R414 |
+| [P27](#p27) | At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events | ✅ Came true | R458, R459 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -51,6 +52,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P21](#p21): Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
 - [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
 - [P26](#p26): A timed interference test separates two matching passive histories
+- [P27](#p27): At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events
 
 ## What the labels mean
 
@@ -385,3 +387,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any absolute error above 1e-10 in the frozen circuit scores.
 - **Who else would predict it:** Ordinary unitary theory. The test uses a scheduled input absent from the passive histories.
 - **What happened (2026-12-28):** Frozen as P24 at 926cdfef before #101 merged. Only the ID changed. All placements, deadlines, words and permanent-copy controls passed in simulation with maximum error 2.22e-16. See TESTS.md.
+
+<a id="p27"></a>
+### P27 · At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** For both shell pairs the passive contrast favours a smaller cavity. With replays each recovered contrast lies within half the predicted gap of the correct value.
+- **Why:** The gate exactly cancels the volume change in the passive law. Repeating through a joint success measures the reciprocal inclusion probability in expectation.
+- **Follows from:** [R458](RESULTS.md#r458), [R459](RESULTS.md#r459)
+- **Where to look:** Frozen synthetic radial shell benchmark, six seeds per setting, intensity four million. See explorations/shared-geometry/calibration/FREEZE.md.
+- **We'd be wrong if:** Any half-gap miss or tie, trial budget overrun, or integration check error above 1e-10.
+- **Who else would predict it:** A gate that recognises calibration traffic can defeat the test. No data on physical gravity.
+- **What happened (2026-12-28):** Frozen at 46642736. Passed at both durations. All 24 seeds within budget. Largest contrast error 0.000192 rounded upwards, below the smaller half-gap 0.001276. See calibration/TEST-SHELL.md. Synthetic only.

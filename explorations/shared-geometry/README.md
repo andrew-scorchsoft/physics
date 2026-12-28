@@ -8,6 +8,8 @@ Double the region's spacetime volume by a constant rescaling and, before either 
 
 Remove that common failure mode and the answer changes. If the two instruments work independently at each location and the rate per physical volume is known, their overlap can supply the missing scale. A matched flash acts as a landmark. Each reader can tell whether another flash was before it, after it or neither. Flashes with similar answers across many landmarks can be grouped without assigning coordinates. The calculation corrects for the fact that whole groups of flashes may have been missed.
 
+**Follow-up.** [D200 and D201](calibration/) now cover unseen tips in a conformal diamond, the conditional curvature consequence and the cost of detecting shared failures. See [Foundations 09](../../papers/foundations/foundations-09/) for the joint argument. The original limits below describe the earlier estimators.
+
 ## Three different levels of evidence
 
 | Question | Finding and boundary |
