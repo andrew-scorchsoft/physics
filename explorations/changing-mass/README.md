@@ -38,3 +38,23 @@ Written on 28 December 2026, before any work.
 | Blind no-go | No, only the question | `blind` |
 | Realism | Yes | `realism` |
 | Full search | Yes | `search` |
+
+## The one follow-up: four dimensions
+
+Written on 28 December 2026, after [the judge's report](judge/REPORT.md) and before any run in four dimensions.
+
+**The rule.** Let k_m be the rule for one constant mass (in four dimensions, Gravity 13's K_m, which is only approximately right). Write μ for the mass squared at a point. Then
+
+K(y, x) = k_μ(x)(y, x) − (1/ρ) Σ_z (μ(z) − μ(x)) k_μ(x)(z, x) K(y, z), summed over the points z between y and x.
+
+It uses the local mass at every stop and pays only for changes. We call it the frozen rule. In two dimensions it's exact on average for every bounded mass, and quiet for a change in time.
+
+**Cases:** a switch in time, a steady one-way drift, and a wall standing still in space, which we expect to fail. The source and detector are blurred, and the step-by-step rule runs beside it on the same webs.
+
+| Test | The rule fails in four dimensions if |
+| --- | --- |
+| **F1. Average** | The averaged equation, solved on its own, has an error that doesn't shrink as the density rises |
+| **F2. Growth** | After a switch in time, the noise grows exponentially |
+| **F3. Use** | The noise passes the signal no later than it does for the step-by-step rule |
+
+A second program, by a different agent, repeats anything that passes. An expanding universe comes only after a pass.
