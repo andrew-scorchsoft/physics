@@ -1,0 +1,20 @@
+\section{Boosting one fixed packet}
+The previous packet narrows in relative momentum and transverse position. Boosting a fixed packet need do neither. We distinguish a limit of vanishing error for freely chosen packets from attaining an arbitrarily prescribed accuracy for a single family of boosts.
+
+\thm{Corollary.} Boost both legs of any fixed normalised pair by rapidity $y\ge0$ along a fixed axis. If $\lambda=e^y=o(\sqrt{\log\Lambda})$, the readout advantage vanishes. Conversely, for every tolerance $\tau>0$ and positive vacuum ceiling, there is a fixed incident packet before boosting, an equal-mass probe, fixed profiles and a fixed $C$ such that at $\lambda=C\sqrt{\log\Lambda}$ the error is below $\tau$ for every sufficiently large cutoff. The packet, profiles and $C$ may depend on $\tau$.
+
+First truncate both rest momenta to a fixed ball and renormalise. The Lorentz formula puts the boosted support in a ball of radius at most a fixed multiple of $\lambda$. Apply Theorem~4. Removing the truncation costs at most the norm error of the original pair in half diamond distance, uniformly in the boost, since the encoding isometries differ by that norm. Remove the truncation after taking the cutoff limit.
+
+For the converse use mass one and the third axis. Put $s=(w+k_3)/2>0$, $p=(k_1,k_2)$. Then
+\[
+ k_3=s-\frac{1+|p|^2}{4s},\quad
+ w=s+\frac{1+|p|^2}{4s},\quad
+ \frac{\D^3 k}{2w}=\frac{\D s\,\D^2p}{2s}.
+\]
+The boost multiplies $s$ by $\lambda$ and preserves $p$. Take a unit scalar amplitude $F$ in this invariant measure, smooth and compactly supported with $|s-1|<\delta<1/4$. Its boosted vector in ordinary momentum $L^2$ is $v_\lambda(k)=(2w)^{-1/2}F(s/\lambda,p)$. On the support $|w/\lambda-1|\le\delta+o(1)$.
+
+Setting $k_3=\lambda z$, the rescaled wavefunction $\sqrt\lambda v_\lambda(p,\lambda z)$ converges in $L^2$ to $(2z)^{-1/2}F(z,p)$ on $z>0$, zero elsewhere, by compact support away from zero and dominated convergence. The extra free phase $e^{-\ii t(w-k_3)}$ tends uniformly to one there for $0\le t\le T$. By Plancherel the normalised spatial envelopes in transverse position and $\lambda(x_3-t)$ converge in norm uniformly in time. Choose a finite tube around the ray $x_3=t$, $x_1=x_2=0$ with smooth compact plateau $\chi$, $0\le\chi\le1$, so $\sup_t\norm{(\chi-1)v_{\lambda,t}}\le2\delta$ eventually, with $v_{\lambda,t}=e^{-\ii wt}v_\lambda$.
+
+In Section~8 choose $\epsilon=\eta/\sqrt{\log\Lambda}$ and $\lambda=\pi/(2\epsilon)$. The estimate on $K-\chi w$ with projections gives
+$\norm{(K-\lambda)v_{\lambda,t}}\le(3\delta+o(1))\lambda$.
+The integrated residual for the species rotation is at most $(\pi/2)(3\delta+o(1))+O(\epsilon)$. The propagator bound tends to one. Choose $\eta$ after the profiles to meet the vacuum ceiling. The coherent-vector overlap formula gives a uniform Lipschitz bound on a norm-two ball. The phase integral of Section~8 therefore gives half diamond error $O(\delta)+o(1)$ with absolute leading constant. Taking $\delta$ sufficiently small first proves the assertion.\done
