@@ -1,0 +1,37 @@
+60x60 q_W a 8.2 O2 10.72545 maxK 549.2 y 0.703 xi2 6.0e-09
+60x60 q_W a 8.35 O2 11.40244 maxK 645.5 y 0.703 xi2 7.8e-09
+60x60 q_W a 8.5 O2 12.08848 maxK 763.9 y 0.727 xi2 1.1e-06
+60x60 q_W a 8.6 O2 12.55130 maxK 853.9 y 0.727 xi2 1.7e-05
+60x60 q_W a 8.7 O2 13.01878 maxK 948.9 y 0.727 xi2 1.9e-04
+60x60 q_W a 8.8 O2 13.49113 maxK 1047.7 y 0.750 xi2 1.9e-03
+60x60 q_W a 8.9 O2 13.96855 maxK 1179.8 y 0.750 xi2 1.5e-02
+60x60 q_W a 9.0 O2 14.45117 maxK 1327.9 y 0.750 xi2 1.1e-01
+60x60 q_W a 9.1 O2 14.93883 maxK 1508.8 y 0.750 xi2 7.2e-01
+60x60 q_W a 9.2 O2 15.43078 maxK 1808.0 y 0.750 xi2 4.0e+00
+60x60 q_W a 9.3 O2 15.92765 maxK 4934.9 y 0.679 xi2 1.6e+01
+60x60 q_W a 9.4 O2 16.43365 maxK 36637.3 y 0.727 xi2 5.6e+01
+60x60 q_W: NO CONVERGENCE at a=9.5
+--- 60x60 a=8.5: last converged q/qW 0.9580 fail at 0.9570 (nonconv); maxK first 764 last 5522
+   xi2<0.01: down to q 0.9710 K 1506; linear 1/K extrap (last 4) q_min=0.9347
+   xi2<0.01: down to q 0.9710 K 1506; linear 1/K extrap (last 8) q_min=0.9392
+   xi2<1: down to q 0.9650 K 2026; linear 1/K extrap (last 4) q_min=0.9481
+   xi2<1: down to q 0.9650 K 2026; linear 1/K extrap (last 8) q_min=0.9467
+   xi2<1e+09: down to q 0.9580 K 5522; linear 1/K extrap (last 4) q_min=0.9549
+   xi2<1e+09: down to q 0.9580 K 5522; linear 1/K extrap (last 8) q_min=0.9531
+   t 119
+--- 60x60 a=9.0: last converged q/qW 0.9860 fail at 0.9850 (nonconv); maxK first 1328 last 739384
+   xi2<1: down to q 0.9910 K 1914; linear 1/K extrap (last 4) q_min=0.9677
+   xi2<1: down to q 0.9910 K 1914; linear 1/K extrap (last 8) q_min=0.9706
+   xi2<1e+09: down to q 0.9860 K 739384; linear 1/K extrap (last 4) q_min=0.9865
+   xi2<1e+09: down to q 0.9860 K 739384; linear 1/K extrap (last 8) q_min=0.9864
+   t 167
+--- 60x60 a=9.4: last converged q/qW 0.9980 fail at 0.9970 (nonconv); maxK first 36637 last 39836
+   t 181
+80x80 q_W a 8.2 O2 10.72545 maxK 548.7 y 0.709 xi2 6.1e-10
+80x80 q_W a 8.35 O2 11.40244 maxK 647.9 y 0.709 xi2 8.0e-10
+80x80 q_W a 8.5 O2 12.08848 maxK 764.0 y 0.727 xi2 1.3e-09
+80x80 q_W a 8.6 O2 12.55130 maxK 854.3 y 0.727 xi2 4.6e-09
+80x80 q_W a 8.7 O2 13.01878 maxK 950.3 y 0.727 xi2 2.3e-07
+80x80 q_W a 8.8 O2 13.49113 maxK 1056.9 y 0.744 xi2 5.0e-06
+80x80 q_W a 8.9 O2 13.96858 maxK 1177.8 y 0.744 xi2 7.5e-05
+80x80 q_W a 9.0 O2 14.45131 maxK 1298.7 y 0.744 xi2 8.4e-04

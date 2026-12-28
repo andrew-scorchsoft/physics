@@ -10,6 +10,7 @@ Plain meanings for the words that come up most. They leave out detail, so use th
 | **Butterfly velocity** | How fast a small disturbance spreads chaos through a system. |
 | **Compactness** | How much mass is packed into a radius, written GM/Rc². A black hole that isn't spinning has 0.5. |
 | **Conjecture** | A statement someone thinks is true but hasn't proved. |
+| **Cosmic censorship** | The idea that singularities are always hidden inside black holes. |
 | **Dark sector** | Dark matter and dark energy together. |
 | **Entanglement** | A quantum link that makes two things share information no ordinary connection can copy. |
 | **Equation of state** | The rule that says how hard a material pushes back when you squeeze it. |
@@ -26,4 +27,5 @@ Plain meanings for the words that come up most. They leave out detail, so use th
 | **Stable** | Left alone after a small nudge, it settles instead of running away. Each paper says which nudges it tested. |
 | **Tidal deformability** | How easily a star is stretched by its neighbour's gravity. |
 | **Twin stars** | Two stable stars with the same mass but different sizes, made from the same type of matter. |
+| **Weak gravity conjecture** | The idea that gravity is always the weakest force, so some particle must feel its electric charge more than its own gravity. |
 | **Weyl curvature** | The part of gravity that stretches and squeezes empty space, as gravitational waves do. |

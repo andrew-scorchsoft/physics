@@ -1,0 +1,20 @@
+{
+  "title": "Physics experiments with AI",
+  "upload_type": "dataset",
+  "description": "<p>AI-assisted explorations of open problems in physics, directed by Andrew Lee Ward, who is not a physicist. The archive holds papers, working proofs, code, AI referee reports, data sources and failed ideas.</p><p><strong>No outside specialist has reviewed this work.</strong> AI systems wrote most of the maths and code and did the checking. Treat every result as a claim to test, not a fact to cite.</p><p>To cite one paper, name the paper and give this record's DOI. PAPERS.md lists them all. Physicists who would like to audit, rework or publish a paper are welcome to: see PUBLISHING.md.</p><p><strong>Licences.</strong> Papers, notes and figures are under CC BY 4.0. Code is under the MIT licence. Outside data keeps its own terms, listed in DATA.md. In particular, the Planck files named in LICENSE-TEXT.md are under CC BY-NC 3.0 IGO and are for non-commercial use only (credit: ESA, Planck Collaboration). The CC BY 4.0 licence shown on this record does not cover them.</p>",
+  "creators": [
+    {
+      "name": "Ward, Andrew Lee"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "physics",
+    "quantum foundations",
+    "Bell inequalities",
+    "gravity",
+    "AI-assisted research"
+  ],
+  "notes": "AI-assisted and not peer reviewed. The CC BY 4.0 licence does not cover the code (MIT) or outside data. The Planck files listed in LICENSE-TEXT.md are CC BY-NC 3.0 IGO, non-commercial use only."
+}

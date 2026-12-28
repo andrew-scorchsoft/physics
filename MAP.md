@@ -51,12 +51,16 @@ flowchart TD
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
     G33["G33<br/>No quiet state on an endless web"]
+    G32["G32<br/>Charge that keeps space smooth"]
+    G34["G34<br/>Short pulses"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
     F02["F02<br/>Independent settings"]
     F03["F03<br/>Shared Bell settings"]
     F04["F04<br/>Noisy Pauli tests"]
+    F05["F05<br/>Counting resolution"]
+    F06["F06<br/>Block measurements"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -118,6 +122,10 @@ flowchart TD
   F01 --> F04
   F02 --> F04
   G26 --> G31
+  F04 --> F05
+  F05 --> F06
+  G27 --> G34
+  G29 --> G34
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -169,7 +177,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R90](RESULTS.md#r90) Three quarters of the maximum supersymmetry is still enough to force the first string-like relation in how gluons scatter, given the rule on six-particle collisions used in published work. | None | [D27](DIRECTIONS.md#d27) |
 | [R98](RESULTS.md#r98) At one loop, averaging a preferred-frame cut-off over regions with different frames multiplies the split in particles' top speeds by 1 + (4/3) times the average of sinh squared of the frames' rapidity. That's never below 1, so averaging can't hide the frame. | None | [D29](DIRECTIONS.md#d29) |
 | [R99](RESULTS.md#r99) Quantum uncertainty about its links lets a network with finitely many states per region obey relativity exactly. | None | [D29](DIRECTIONS.md#d29) |
-| [R100](RESULTS.md#r100) Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength. | [C19](CLAIMS.md#c19) | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121), [D125](DIRECTIONS.md#d125), [D126](DIRECTIONS.md#d126), [D131](DIRECTIONS.md#d131) |
+| [R100](RESULTS.md#r100) Take a random sprinkling of points in flat spacetime, and a linear field rule that steps forward and depends only on the causal order between points. If its weights are bounded functions of the number of points in between, or die off exponentially with the longest chain in between, or are a sum of the two, and their average isn't zero throughout, the mean square of its response, averaged over sprinklings, grows exponentially, however weak the noise. For smeared operators in four dimensions the rate is at least a known constant times the square root of the noise strength, in the limit of weak noise. If true volumes replace counts, the rate is given by an exact formula at every strength. | [C19](CLAIMS.md#c19) | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121), [D125](DIRECTIONS.md#d125), [D143](DIRECTIONS.md#d143), [D131](DIRECTIONS.md#d131) |
 | [R101](RESULTS.md#r101) On a sprinkling, two massive fields can have the same average and very different noise. In 1+1 dimensions we give an exact pair. Build the mass into a bounded kernel and the noise never grows exponentially. Add a uniform mass by repeated insertion and it does, for every kernel that's a function of the element count, and for every entire function of one weight at all masses but one at most. | None | [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D44](DIRECTIONS.md#d44), [D125](DIRECTIONS.md#d125) |
 | [R102](RESULTS.md#r102) There's a perturbative type II string model in five dimensions with 8 supercharges, no neutral hypermultiplets and 7 vector multiplets. So the number of vector multiplets isn't always even. | [C18](CLAIMS.md#c18) | [D19](DIRECTIONS.md#d19) |
 | [R103](RESULTS.md#r103) If a five-dimensional supergravity with 8 supercharges sits at a vacuum where a quaternion group inside its R-symmetry is gauged, the number of vector multiplets plus hypermultiplets is even, counting charged ones. | [C18](CLAIMS.md#c18) | [D19](DIRECTIONS.md#d19) |
@@ -280,6 +288,34 @@ Red outline: failed. Dashed outline: superseded.
 | [R315](RESULTS.md#r315) On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser. | None | [D132](DIRECTIONS.md#d132) |
 | [R337](RESULTS.md#r337) Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it. | None | [D142](DIRECTIONS.md#d142) |
 | [R338](RESULTS.md#r338) Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough. | None | [D142](DIRECTIONS.md#d142) |
+| [R288](RESULTS.md#r288) On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob. | None | [D122](DIRECTIONS.md#d122) |
+| [R290](RESULTS.md#r290) If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | None | [D120](DIRECTIONS.md#d120), [D122](DIRECTIONS.md#d122) |
+| [R296](RESULTS.md#r296) On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | None | [D127](DIRECTIONS.md#d127), [D128](DIRECTIONS.md#d128), [D129](DIRECTIONS.md#d129) |
+| [R297](RESULTS.md#r297) For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | None | [D127](DIRECTIONS.md#d127) |
+| [R302](RESULTS.md#r302) For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | None | [D126](DIRECTIONS.md#d126) |
+| [R270](RESULTS.md#r270) For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | [C24](CLAIMS.md#c24) | None |
+| [R271](RESULTS.md#r271) For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | None | [D113](DIRECTIONS.md#d113) |
+| [R272](RESULTS.md#r272) The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | [C24](CLAIMS.md#c24) | [D113](DIRECTIONS.md#d113) |
+| [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
+| [R292](RESULTS.md#r292) In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | None | [D124](DIRECTIONS.md#d124) |
+| [R293](RESULTS.md#r293) Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | None | [D124](DIRECTIONS.md#d124) |
+| [R328](RESULTS.md#r328) Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε). | None | [D139](DIRECTIONS.md#d139) |
+| [R319](RESULTS.md#r319) In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count. | None | [D137](DIRECTIONS.md#d137) |
+| [R321](RESULTS.md#r321) With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | None | [D137](DIRECTIONS.md#d137) |
+| [R333](RESULTS.md#r333) Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | None | [D141](DIRECTIONS.md#d141) |
+| [R334](RESULTS.md#r334) With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | None | [D140](DIRECTIONS.md#d140) |
+| [R335](RESULTS.md#r335) In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | None | [D140](DIRECTIONS.md#d140) |
+| [R255](RESULTS.md#r255) At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | None | [D105](DIRECTIONS.md#d105) |
+| [R256](RESULTS.md#r256) After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | None | [D105](DIRECTIONS.md#d105) |
+| [R257](RESULTS.md#r257) For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | None | [D105](DIRECTIONS.md#d105) |
+| [R258](RESULTS.md#r258) Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign. | None | [D104](DIRECTIONS.md#d104) |
+| [R277](RESULTS.md#r277) For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units. | None | [D114](DIRECTIONS.md#d114) |
+| [R278](RESULTS.md#r278) At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy. | None | [D115](DIRECTIONS.md#d115) |
+| [R279](RESULTS.md#r279) For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency. | None | [D115](DIRECTIONS.md#d115) |
+| [R281](RESULTS.md#r281) At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together. | None | [D115](DIRECTIONS.md#d115) |
+| [R316](RESULTS.md#r316) For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | None | [D133](DIRECTIONS.md#d133) |
+| [R317](RESULTS.md#r317) The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | None | [D134](DIRECTIONS.md#d134) |
+| [R318](RESULTS.md#r318) With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | None | [D134](DIRECTIONS.md#d134) |
 
 ## The thread running through it
 

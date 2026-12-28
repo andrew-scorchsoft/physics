@@ -11,6 +11,18 @@
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
 [[write]]
+title = "How much of a Bell experiment must be measured together?"
+finds = ["N166"]
+why = "Settles the order of the block size Bob needs behind a coarse counter, with a matching construction and circuit-depth corollaries."
+needs = "Draft as Foundations 06, then a fresh referee for the paper text, which changed after the proofs were checked."
+
+[[write]]
+title = "When does a noisy total stay quantum?"
+finds = ["N167", "N168", "N169"]
+why = "Three linked thresholds for coarse observers: faulty pairs, mirrored observables and a finite critical constant."
+needs = "Credit Broidioi, Momont and Verbeure §3 for the scale-invariant fluctuation algebra and Kuperberg for the one-party limit. Open Momont, Verbeure and Zagrebnov 1997 and Verbeure's 2011 chapter 6. Referee the late additions."
+
+[[write]]
 title = "Checking published stability rules for Higgs models"
 finds = ["N10", "N11"]
 why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
@@ -2296,3 +2308,411 @@ paper = "maybe"
 paper_note = "A short paper for specialists, better once D142 is settled. It needs a fresh search first, because this corner moves weekly."
 tell = "Hamilton, Cleary and Surya, whose work it bears on. No email: it isn't written up, and few results rest on it."
 notes = "explorations/web-waves/README.md"
+
+[[find]]
+id = "N161"
+title = "A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement"
+size = "useful"
+results = ["R288", "R289", "R291"]
+use = "Designers of many-pair Bell tests can distinguish the count resolution needed for a signal from the precision needed to resolve individual qubits."
+closest = "Roditi 2611.07776 uses perpendicular periodic bins for collective spins. Barchielli and Gregoratti 1912.09758 give a spin measurement kernel. Bartlett and Wiseman quant-ph/0303140 decompose the same pair source."
+ours = "Uniform noisy full-record bounds and an unfiltered construction matching the power across the independent Bell-pair ensemble. We found no earlier example in the sources searched."
+search = "full"
+searched = "27 December 2026. See bell-settings/counts/FINAL-SEARCH.md and both pre-proof reviews, including spin measurements, counting noise, macroscopic locality and periodic binning."
+paper = "F05"
+paper_note = "The variance-adjusted comparison and a second witness are in the accompanying notes."
+notes = "explorations/bell-settings/counts"
+
+[[find]]
+id = "N162"
+title = "Independent measurements on small blocks cannot rescue a noisy counter"
+size = "small"
+results = ["R290"]
+use = "Bell experiment designers can exclude a restricted readout architecture even when all its raw results are available."
+closest = "Navascués and Wunderlich 0907.0372 give a limiting classical field. Fang et al. 2610.35354 give the transport estimate."
+ours = "A common simulation with full outcomes on one side and a question-dependent partition. We found no earlier example of this block requirement."
+search = "full"
+searched = "27 December 2026. See bell-settings/counts/FINAL-SEARCH.md on one-sided approaches, block measurement and Gaussian approximations."
+paper = "F05"
+paper_note = "The main fourth-root bounds do not depend on the recent transport preprint."
+notes = "explorations/bell-settings/counts/BLOCKS.md"
+
+[[find]]
+id = "N166"
+title = "Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs"
+size = "useful"
+results = ["R296", "R297"]
+use = "Designers of many-pair Bell tests with collective readout learn that small quantum processors joined only by classical links cannot see the signal, while a fixed fraction measured jointly can."
+closest = "Becker, Datta, Lami and Rouzé 1912.06129 Lemma 16 and Miao 2611.14295 Theorem 2 use partial transposes for other tasks. Jiang (Zenodo 25137730) bounds measurement entanglement depth as a fraction for a work meter. Subag et al. 1210.6023 give the rotor identity."
+ours = "We found no earlier example of a block-size requirement linear in n for a Bell test, of the single local model for PPT blocks, or of the matching construction."
+search = "full"
+searched = "27 December 2026. observers/PRIOR.md and observers/FINAL-SEARCH.md: arXiv including November–December 2026, web, Zenodo and GitHub; citing works of the closest papers. Coverage is incomplete."
+paper = "F06"
+paper_note = "Main result of a draft Foundations 06."
+notes = "explorations/bell-settings/observers/JOINT.md"
+
+[[find]]
+id = "N167"
+title = "An observer who only counts tolerates about √n faulty pairs, even with a perfect counter"
+size = "useful"
+results = ["R298", "R299"]
+use = "Experimenters relying on collective spin or photon counts can see that per-pair source quality, not counting precision, sets the limit, and that one clean axis changes the answer."
+closest = "Bancal et al. 0810.0942 and Poh et al. 1704.00969 give 1/n tolerance for particular two-sided rules. Patrick and Cabello 2004.13443 and Gallego and Dakić 2104.03988 treat other sources."
+ours = "We found no earlier example of the √3/(p√n) bound for a perfect counter facing an unrestricted partner, or of the product rule for two Pauli axes."
+search = "full"
+searched = "27 December 2026. observers/PRIOR.md, FINAL-SEARCH.md and PAPER-SEARCH.md. Coverage is incomplete."
+paper = "worth writing"
+paper_note = "With N168 and N169 as a paper on noise thresholds for coarse observers."
+notes = "explorations/bell-settings/observers/ERRORS.md"
+
+[[find]]
+id = "N168"
+title = "Mirrored observables decide whether a noisy total keeps a Bell signal"
+size = "useful"
+results = ["R301"]
+use = "Quantum foundations researchers get a sharp, checkable version of the decoherence picture for coarse collective readouts: the n^(1/4) window exists only if no record of two incompatible readings reaches the environment."
+closest = "Kuperberg math-ph/0202035 Theorem 1 gives the one-party classical limit, close to our Theorem 1 part 1. Broidioi, Momont and Verbeure §3 give the scale-invariant fluctuation algebra behind Theorem 2. Herbut and Damnjanović define twin observables. Goderis, Verbeure and Vets give fluctuation algebras. Gu 2611.05955 has a commuting-record analogue."
+ours = "We found no earlier example of the division or of the free-blurring lemma."
+search = "full"
+searched = "27–28 December 2026. observers/PAPER-SEARCH.md, PAPER-SEARCH-2.md, REVIEW-GENERAL.md and REVIEW-GENERAL-ERRORS-2.md. Broidioi–Momont–Verbeure §3 has the scale-invariant algebra (credited). Momont–Verbeure–Zagrebnov 1997 and Verbeure 2011 ch. 6 could not be opened; second-hand accounts suggest their hypotheses exclude this case. Coverage is incomplete."
+paper = "worth writing"
+paper_note = "Centre of a paper on noise thresholds with N167 and N169."
+notes = "explorations/bell-settings/observers/GENERAL.md"
+
+[[find]]
+id = "N169"
+title = "Two-setting Bell tests through a noisy counter have a finite critical constant"
+size = "small"
+results = ["R302"]
+use = "Shows concretely that losing every two-setting Bell violation is not the same as the readings becoming compatible."
+closest = "Binned homodyne CHSH thresholds (Munro; Wenger et al.; García-Patrón et al.) use one fixed Planck constant and chosen states. Carmeli, Heinonen and Toigo give sector incompatibility. Pironio 1402.6914 Theorem 1 gives the finite local-model fact."
+ours = "We found no earlier example of a critical constant with a random central commutator."
+search = "full"
+searched = "27–28 December 2026. observers/PAPER-SEARCH.md, REVIEW-CRITICAL.md and REVIEW-CRITICAL-2.md. Coverage is incomplete."
+paper = "worth writing"
+paper_note = "Section of the noise-threshold paper."
+notes = "explorations/bell-settings/observers/CRITICAL.md"
+
+[[find]]
+id = "N170"
+title = "Blocking the noisy Pauli test makes its evidence efficiently computable"
+size = "small"
+results = ["R303", "R304"]
+use = "Gives a concrete case where evidence exists in the data but costs as much as breaking LPN to compute, and shows that a modest redesign removes the gap."
+closest = "Bankston 2212.09933 checks exact agreement. Arnon, Brakerski and Vidick 2310.02783 and Gheorghiu and Hoban 2002.12814 study computational entanglement tests."
+ours = "We found no earlier example of either the blocked referee or the LPN bound for this score."
+search = "light"
+searched = "27 December 2026. scoring/PRIOR.md and scoring/REVIEW.md, short searches only."
+paper = "maybe"
+paper_note = "A short note at most."
+notes = "explorations/bell-settings/scoring/EFFICIENT.md"
+
+[[find]]
+id = "N152"
+title = "The charge needed to keep space smooth misses the weak gravity value"
+size = "main"
+results = ["R270", "R271", "R272"]
+use = "People who quote the match as evidence for the weak gravity conjecture. They'd have to explain a near miss, not an equality."
+closest = "Crisford, Horowitz and Santos (1709.07880) found the match. Horowitz and Santos (1901.11096) see solutions turn back only when a dilaton is added."
+ours = "We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md."
+paper = "G32"
+paper_note = "Results 1 and 2."
+tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
+
+[[find]]
+id = "N153"
+title = "Heavy particles run into an endless throat, up to the large black hole charge"
+size = "main"
+results = ["R273", "R274"]
+use = "People deciding which version of the weak gravity rule makes sense in a universe with an edge, and anyone solving for charged stars there."
+closest = "The two charge conditions and their crossing are published (0901.1160, 1509.01647, 2503.05862). Stars that end in a throat are known in other models (1301.2452, 1309.2911, 2610.27246)."
+ours = "We found no earlier example of this range of charges for heavy particles, of what sets the throat's size, or of either under a localised edge field."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md."
+paper = "G32"
+paper_note = "Result 3 and Section 4."
+
+[[find]]
+id = "N154"
+title = "Two published families of charged stars end in endless throats"
+size = "small"
+results = ["R275", "R276"]
+use = "Authors who map charged stars. It says where a curve goes after it seems to stop."
+closest = "2007.15017 has a branch with a finite largest mass in another model. 2209.07978 shows throat-like stars at a smaller charge."
+ours = "We found no earlier explanation of these two curves."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md."
+paper = "G32"
+paper_note = "Section 5."
+tell = "The authors of 1209.2378 and 2209.07978. Neither paper calls its curve a puzzle, so it isn't worth an email on its own."
+
+[[find]]
+id = "N163"
+title = "Why the charge needed sits near the weak gravity value"
+size = "useful"
+results = ["R292", "R293"]
+use = "People asking why hidden singularities and weak gravity seem linked. It's a partial answer to the question that Horowitz and Santos call the main open problem of their paper."
+closest = "1709.07880 suggests small charged black holes as the reason, and 1412.1830 has the hovering condition. 1712.02668 has the equation with no cosmological constant."
+ours = "We found no earlier example of the rule that the trap adds up to 3 for any edge field, or of an estimate of the gap."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/why-close/PRIOR-WORK.md. One 2018 set of talk slides wouldn't download, and three older papers weren't read."
+paper = "G32"
+paper_note = "Section 7."
+
+[[find]]
+id = "N164"
+title = "A published coincidence about charged stars isn't exact"
+size = "small"
+results = ["R294"]
+use = "Specialists in charged stars and hairy black holes in anti-de Sitter space. It settles whether 32/3 needs an explanation."
+closest = "1112.4447 reports the match and says that it may only be close. 1301.2452 has the true value in other units. 1112.3979 has both charges for four dimensions."
+ours = "We found no earlier comparison showing that 32/3 fails, and no earlier heavy-particle law for the gap."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/why-close/star-coincidence/REPORT.md and its referee's report."
+paper = "G32"
+paper_note = "Section 7. The 1 + c/Δ law could carry a short note of its own."
+
+[[find]]
+id = "N165"
+title = "Steady gravity and electric fields can't hold a charge still, even with dark energy"
+size = "small"
+results = ["R295"]
+use = "People who study charged particles near black holes, and static solutions with a cosmological constant."
+closest = "1712.02668, equation 23, for charge equal to mass and no cosmological constant. Rauch 2014 for the instability step. 1809.04616 for round black holes."
+ours = "We found no earlier example of the general statement or of the minimum drift rate."
+search = "full"
+searched = "27 December 2026. See explorations/no-levitation/REPORT.md. Bonnor 1993 and Stuchlik and Hledik 2001 weren't read in full."
+paper = "maybe"
+paper_note = "A short note at most, after reading the papers we couldn't open."
+
+[[find]]
+id = "N178"
+title = "Self-gravity can lower the final absorbed share of the same pulse."
+use = "Scalar scattering calculations on a fixed background cannot be used as universal lower bounds on absorption."
+size = "useful"
+results = ["R322","R323"]
+closest = "Kehrberger 2105.08079 (6.4) and (6.15) gives both moments. Bizoń et al. 0812.4333 (35) give a related cubic tail. Settlement and linear scattering have substantial prior work."
+ours = "We found no earlier example of these strict comparisons or the short-pulse nonlinear coefficient in the sources checked."
+search = "full"
+searched = "27–28 December 2026. Tests p92.md, refshort.md, coefficient.md, scatter.md and refconstant.md cover web, arXiv, references and indexed repositories. Coverage is incomplete."
+paper = "G34"
+paper_note = "An independent comparison of identical pulses. G29 optimises over pulses instead."
+notes = "explorations/horizon-information/tests/README.md"
+
+[[find]]
+id = "N179"
+title = "Matching precision bounds for the other light front on a marked sphere."
+use = "Causal set researchers can distinguish the cost of metric estimation from the cost of supplying side labels."
+size = "useful"
+results = ["R324"]
+closest = "Stone gives the derivative exponent. The marked-tip precision candidate §8 uses smooth bumps and extrapolation. G31 supplies the observable."
+ours = "We found no earlier example of matching rates for this marked expansion with the intrinsic null history fixed in the lower pair."
+search = "full"
+searched = "27–28 December 2026. Tests p108.md, lower.md and refminimax.md. Web, arXiv, tagged manuscripts, indexed GitHub and Zenodo. Several recent deposits were accessible only as abstracts."
+paper = "G31"
+paper_note = "A supplement gives a sharper spherical guarantee for the G31 observable."
+notes = "explorations/horizon-information/tests/lower.md"
+
+[[find]]
+id = "N180"
+title = "Stopping observations at the slice changes the cost of exact horizon labels."
+use = "Simulations that can request exact classifications can budget those requests separately from point counts."
+size = "useful"
+results = ["R325"]
+closest = "Soons and Feelders use the random query rule. Buck et al. (45) give the spacelike coefficient and Rideout and Zohren give square-root null scaling."
+ours = "We found no earlier example of these query costs for both windows and an asymptotically sharp strategy at the truncated face."
+search = "full"
+searched = "27–28 December 2026. Tests adapt.md, refadapt.md, adaptfinal.md. Causal boundaries, monotone learning and order queries on arXiv, web and indexed repositories."
+paper = "maybe"
+paper_note = "Keep as a note until the sign-only question is better understood."
+notes = "explorations/horizon-information/tests/adapt.md"
+
+[[find]]
+id = "N181"
+title = "A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient."
+use = "Scattering calculations can check their sign and energy accounting against a bound valid at arbitrarily late times."
+size = "useful"
+results = ["R326"]
+closest = "Kehrberger (6.4) and (6.15) give the moments. G34 gives the limiting comparison. Sun and Shu give the polynomial energy identity in a numerical setting."
+ours = "We found no earlier example of this explicit finite comparison or the polynomial enclosure for this scattering problem."
+search = "full"
+searched = "28 December 2026. Earlier work, arXiv, web and indexed GitHub and Zenodo results in laws/d135.md and constantcheck.md."
+paper = "G34"
+paper_note = "A proposed quantitative addition to G34. The reviewed PDF is unchanged."
+notes = "explorations/horizon-information/laws/d135.md"
+
+[[find]]
+id = "N182"
+title = "Unlabelled events reduce the sufficient number of horizon side labels."
+use = "Causal set simulations can keep the whole order and use a sparse independent sample of side marks."
+size = "useful"
+results = ["R327"]
+closest = "Barton et al. assume known sides. Sampling weights and correction of predicted labels are established methods. G31 gives the marked contrast."
+ours = "We found no earlier example of the two-pilot passive label bound for this angularly integrated expansion."
+search = "full"
+searched = "28 December 2026. See laws/d136.md, tests/p108.md and tests/lower.md for arXiv, web, recent and indexed repository searches. Access to some recent records was limited."
+paper = "G31"
+paper_note = "Follow-up proof for the G31 supplement. Await sharper bounds before rewriting the paper."
+notes = "explorations/horizon-information/laws/d136.md"
+
+[[find]]
+id = "N183"
+title = "How precisely do local null tests determine a common cosmological term?"
+use = "Researchers testing approximate horizon balance can distinguish an averaged geometric prediction from an unjustified pointwise one."
+size = "small"
+results = ["R328"]
+closest = "Jacobson gives the exact inference. Dymnikova gives the radial identity. Constantin, Chae and Wolf and spherical plasticity precede the static integral calculation. Trace estimates already imply logarithmic order."
+ours = "We found no earlier example of the full two-centre sharp comparison under normalised null tests. The method is an adaptation of known stress identities."
+search = "full"
+searched = "28 December 2026. Horizon thermodynamics, pressure, trace control, anisotropic vacuum and sharp plasticity bounds, including arXiv, web and repository searches. See laws/prior.md, refemerge.md and balancecheck.md."
+paper = "maybe"
+paper_note = "Keep as a note until a microscopic model supplies a specific error and resolution scale."
+notes = "explorations/horizon-information/laws/balance.md"
+
+[[find]]
+id = "N177"
+title = "The fraction of interference recovered by one adaptive angular comparison"
+size = "useful"
+results = ["R319", "R320", "R321"]
+use = "Quantum information researchers can price radiation access for a target joint fringe and distinguish one-sided collection from two-sided collection."
+closest = "Gao and Adesso give the ensemble problem and Gaussian optimum. Chen, Dafnis and Paouris give the Gaussian product inequality. D101 supplied rank orders."
+ours = "We found no earlier example giving the sharp curve for this angular family with arbitrary growing measured subspaces, the one-sided penalty or the bounded-rank construction at the exact opposite-cap target."
+search = "full"
+searched = "28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for the sources, search coverage and gaps."
+paper = "maybe"
+paper_note = "Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist."
+notes = "explorations/joining-up/d118"
+
+[[write]]
+title = "The intermediate free energy of local quadratic field probes"
+finds = ["N184"]
+why = "One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards."
+needs = "Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate."
+
+[[find]]
+id = "N184"
+title = "A vacuum energy test for quadratic field receivers"
+size = "useful"
+results = ["R331", "R332", "R333"]
+use = "Researchers building relativistic field probes can check whether a proposed interaction meets an intermediate free-energy budget and distinguish two momentum cutoffs."
+closest = "Fewster gives the local field rotation. Dereziński studies implementability and related external potentials. The scalar electric logarithm, the covariance equation and averaging with generator primitives have prior work."
+ours = "We found no earlier example of the full contact cancellation test, the cutoff bound uniform in the state or the loss of fixed-code information under spatially controlled rapid switching."
+search = "full"
+searched = "28 December 2026. See d117/PRIOR.md, FINAL-SEARCH.md and EXTRA-SEARCH.md for comparisons and gaps."
+paper = "worth writing"
+paper_note = "A focused mathematical physics note. The original canonical energy convention is essential. No inference of a measurable energy divergence in an actual detector."
+notes = "explorations/joining-up/d117"
+
+[[find]]
+id = "N185"
+title = "What ideal commuting register controls would suffice to collect a pair"
+size = "useful"
+results = ["R334", "R335"]
+use = "Researchers studying relativistic information transfer can isolate the physical primitive an abstract collection protocol assumes."
+closest = "Simmons and collaborators give the pointer phase. Fiurášek gives three-shear swaps. Quadrature compilation, coherent fanout and propagation of field smears are established techniques."
+ours = "We found no earlier example of this combination of delayed collection, fixed massive pair coherence and throughout field-energy control under the stated ideal assumptions."
+search = "full"
+searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.md for prior art and limits."
+paper = "maybe"
+paper_note = "Price the distributed ports and transport before proposing a physical receiver."
+notes = "explorations/joining-up/d117"
+
+[[find]]
+id = "N142"
+title = "Eight active pixels can carry a directional signal from the gap"
+size = "useful"
+results = ["R255"]
+use = "Simulators can test the propagation signal with labelled pixels and a fixed total read noise budget."
+closest = "Quantisation, threshold codes and Gaussian comparison bounds are known. R244 used exact spatial gains at a different noise scale."
+ours = "We found no earlier example of this replicated pixel result with identical endpoint sampling and independent homogeneous calibration for the specified inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR102.md for the search and the check after replication."
+paper = "G21"
+paper_note = "Version 9, Section 21. The primary 75% intervals include 55%."
+tell = "Useful to causal-set simulation researchers, with no physical sensitivity calibration."
+
+[[find]]
+id = "N143"
+title = "Which features of an interior change can a second view recover?"
+size = "useful"
+results = ["R256", "R257", "R258"]
+use = "Wave simulation researchers can target a timing statistic and test ambiguities that survive arbitrary separate viewing angles."
+closest = "Duration and fourth moments, equal-power triples, moment cancellation and imaging from wave correlations have precedents. R247 treats one fixed geometry."
+ours = "We found no earlier example of the two-separation recovery, the ordinary variance distinction for the stated pair or the all-angle ambiguity through the first correction of this inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md on tomography, projected propagation, matched powers, timing and stability."
+paper = "G21"
+paper_note = "Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes."
+tell = "The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open."
+
+[[find]]
+id = "N155"
+title = "The ambiguity survives joint readings of the same spacetime"
+size = "useful"
+results = ["R277"]
+use = "Researchers choosing paired wave measurements can exclude the first mixed covariance correction as a way to distinguish the matched histories."
+closest = "Poisson covariance identities, overlaps of tilted measures and angular correlations are known. R258 treated each view separately."
+ours = "We found no earlier example of the uniform cancellation for two poses of this count inverse on one sample, including axes that approach one another."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR104.md for retarded propagation, shared marks, transmission correlations and the follow-up search."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorem 12. Separate check in REF104."
+tell = "The bound uses earlier estimates for this inverse. A higher correction may separate the histories."
+
+[[find]]
+id = "N156"
+title = "A duration measurement at one separation and its sampling cost"
+size = "useful"
+results = ["R278", "R279", "R280"]
+use = "A simulator with access to transverse shifts can estimate the squared duration using ordinary variances and budget for reference samples."
+closest = "Moment recovery, aperture scans and Gaussian covariance errors are known. R257 recovers more quantities at two separations without propagating sample errors."
+ours = "We found no earlier example of the translated five-setting measurement or a transfer of its sampling law to this inverse with a noisy reference."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md for wave measurements, quadratic statistics, fourth moments and displaced apertures."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorems 13 and 14 and Figure 8. Pointwise estimates only."
+tell = "The numerical costs are conditional on the model and normalisation. No physical sensitivity forecast follows."
+
+[[find]]
+id = "N157"
+title = "A change of duration that can preserve every order reading"
+size = "useful"
+results = ["R281"]
+use = "The coupling specifies why a simulation needs to limit temporal variation before it can promise uniform precision."
+closest = "Failure of uniform quadratic estimation without smoothness control is known. Statistical Lorentzian geometry uses distributions of finite orders."
+ours = "We found no earlier example of this explicit coupling of two specified smooth histories with the same peak and energy, separated squared durations and arbitrarily close laws for the whole count receiver."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md and LIMIT105.md for statistical geometry, mixture lower bounds and order probabilities."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105."
+tell = "The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent."
+
+[[find]]
+id = "N175"
+title = "A wave covariance that misses two separate histories through the second correction"
+size = "useful"
+results = ["R316"]
+use = "A simulator testing whether extra viewing angles reveal a hidden change can rule out a second-order covariance test for this pair."
+closest = "Prouhet power matching, cumulants of paths and permutation identities are known. R277 left a larger remainder."
+ours = "We found no earlier example of this cancellation through the second inverse power for the signed count inverse, including joint angles on one sample."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, additive observables, coded pulses and the follow-up search."
+paper = "G21"
+paper_note = "Version 11, Section 23, Theorem 16. See REF114 for the separate calculation."
+tell = "Specialist interest in limits of reconstruction. Higher orders are open."
+
+[[find]]
+id = "N176"
+title = "A finite duration guarantee for bounded changes in density"
+size = "useful"
+results = ["R317", "R318"]
+use = "A simulation designer can specify a class of time profiles and test a finite design without substituting a limiting normal approximation."
+closest = "Paired characteristic functions, cancellation of common noise and effective compactness have precedents. R281 excludes a guarantee without a common regularity constraint."
+ours = "We found no earlier example combining the uniform count-inverse scan estimate with a terminating single-density test for this duration functional."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for statistical geometry, finite estimation, noise and computation. Follow-up checks covered regularity of the inverse and common noise cancellation."
+paper = "G21"
+paper_note = "Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115."
+tell = "This is a mathematical feasibility result. No practical density or physical sensitivity is established."

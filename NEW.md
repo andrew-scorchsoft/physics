@@ -21,6 +21,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
 | [N173](#n173) | On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | In [G33](PAPERS.md#g33) |
+| [N152](#n152) | The charge needed to keep space smooth misses the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N153](#n153) | Heavy particles run into an endless throat, up to the large black hole charge | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Useful to people in the field
 
@@ -125,6 +127,26 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N186](#n186) | A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N161](#n161) | A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
+| [N166](#n166) | Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs | ✅ Proved | 🔎 Full search | In [F06](PAPERS.md#f06) |
+| [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N163](#n163) | Why the charge needed sits near the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N178](#n178) | Self-gravity can lower the final absorbed share of the same pulse. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
+| [N179](#n179) | Matching precision bounds for the other light front on a marked sphere. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
+| [N180](#n180) | Stopping observations at the slice changes the cost of exact horizon labels. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N181](#n181) | A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
+| [N182](#n182) | Unlabelled events reduce the sufficient number of horizon side labels. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
+| [N177](#n177) | The fraction of interference recovered by one adaptive angular comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N184](#n184) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N185](#n185) | What ideal commuting register controls would suffice to collect a pair | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N142](#n142) | Eight active pixels can carry a directional signal from the gap | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N143](#n143) | Which features of an interior change can a second view recover? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N155](#n155) | The ambiguity survives joint readings of the same spacetime | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N156](#n156) | A duration measurement at one separation and its sampling cost | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N157](#n157) | A change of duration that can preserve every order reading | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N175](#n175) | A wave covariance that misses two separate histories through the second correction | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -179,6 +201,13 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N171](#n171) | A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N172](#n172) | Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round. | 📊 Possible fault in published work | 🔍 Light search | Too small for a paper |
 | [N174](#n174) | Across the real universe, the usual way to send a wave over a random web would leave light from redshift 1 about 7% too weak, and light from the big bang about 200 times too weak. | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N162](#n162) | Independent measurements on small blocks cannot rescue a noisy counter | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
+| [N169](#n169) | Two-setting Bell tests through a noisy counter have a finite critical constant | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N170](#n170) | Blocking the noisy Pauli test makes its evidence efficiently computable | 🔗 Conditional | 🔍 Light search | Maybe a paper |
+| [N154](#n154) | Two published families of charged stars end in endless throats | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N164](#n164) | A published coincidence about charged stars isn't exact | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -186,6 +215,8 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
+| **How much of a Bell experiment must be measured together?** | [N166](#n166) | Settles the order of the block size Bob needs behind a coarse counter, with a matching construction and circuit-depth corollaries. | Draft as Foundations 06, then a fresh referee for the paper text, which changed after the proofs were checked. |
+| **When does a noisy total stay quantum?** | [N167](#n167), [N168](#n168), [N169](#n169) | Three linked thresholds for coarse observers: faulty pairs, mirrored observables and a finite critical constant. | Credit Broidioi, Momont and Verbeure §3 for the scale-invariant fluctuation algebra and Kuperberg for the one-party limit. Open Momont, Verbeure and Zagrebnov 1997 and Verbeure's 2011 chapter 6. Referee the late additions. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -196,6 +227,7 @@ The strongest case comes first. None of these is ready yet.
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 | **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
 | **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
+| **The intermediate free energy of local quadratic field probes** | [N184](#n184) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
 
 ## Details
 
@@ -2265,6 +2297,393 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Hamilton, Cleary and Surya, whose work it bears on. No email: it isn't written up, and few results rest on it.
 - **The full record:** [R336](RESULTS.md#r336), [R337](RESULTS.md#r337), [R338](RESULTS.md#r338)
 - **Working notes:** [explorations/web-waves/README.md](explorations/web-waves/README.md)
+
+<a id="n161"></a>
+### N161 · A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement
+
+✅ Proved · 🔎 Full search · In [F05](PAPERS.md#f05)
+
+- **Who could use it:** Designers of many-pair Bell tests can distinguish the count resolution needed for a signal from the precision needed to resolve individual qubits.
+- **Closest earlier work:** Roditi 2611.07776 uses perpendicular periodic bins for collective spins. Barchielli and Gregoratti 1912.09758 give a spin measurement kernel. Bartlett and Wiseman quant-ph/0303140 decompose the same pair source.
+- **What we add:** Uniform noisy full-record bounds and an unfiltered construction matching the power across the independent Bell-pair ensemble. We found no earlier example in the sources searched.
+- **What we searched:** 27 December 2026. See bell-settings/counts/FINAL-SEARCH.md and both pre-proof reviews, including spin measurements, counting noise, macroscopic locality and periodic binning.
+- **Paper:** The variance-adjusted comparison and a second witness are in the accompanying notes.
+- **The full record:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R291](RESULTS.md#r291)
+- **Working notes:** [explorations/bell-settings/counts](explorations/bell-settings/counts)
+
+<a id="n162"></a>
+### N162 · Independent measurements on small blocks cannot rescue a noisy counter
+
+✅ Proved · 🔎 Full search · In [F05](PAPERS.md#f05)
+
+- **Who could use it:** Bell experiment designers can exclude a restricted readout architecture even when all its raw results are available.
+- **Closest earlier work:** Navascués and Wunderlich 0907.0372 give a limiting classical field. Fang et al. 2610.35354 give the transport estimate.
+- **What we add:** A common simulation with full outcomes on one side and a question-dependent partition. We found no earlier example of this block requirement.
+- **What we searched:** 27 December 2026. See bell-settings/counts/FINAL-SEARCH.md on one-sided approaches, block measurement and Gaussian approximations.
+- **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
+- **Paper:** The main fourth-root bounds do not depend on the recent transport preprint.
+- **The full record:** [R290](RESULTS.md#r290)
+- **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
+
+<a id="n166"></a>
+### N166 · Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs
+
+✅ Proved · 🔎 Full search · In [F06](PAPERS.md#f06)
+
+- **Who could use it:** Designers of many-pair Bell tests with collective readout learn that small quantum processors joined only by classical links cannot see the signal, while a fixed fraction measured jointly can.
+- **Closest earlier work:** Becker, Datta, Lami and Rouzé 1912.06129 Lemma 16 and Miao 2611.14295 Theorem 2 use partial transposes for other tasks. Jiang (Zenodo 25137730) bounds measurement entanglement depth as a fraction for a work meter. Subag et al. 1210.6023 give the rotor identity.
+- **What we add:** We found no earlier example of a block-size requirement linear in n for a Bell test, of the single local model for PPT blocks, or of the matching construction.
+- **What we searched:** 27 December 2026. observers/PRIOR.md and observers/FINAL-SEARCH.md: arXiv including November–December 2026, web, Zenodo and GitHub; citing works of the closest papers. Coverage is incomplete.
+- **Paper:** Main result of a draft Foundations 06.
+- **The full record:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **Working notes:** [explorations/bell-settings/observers/JOINT.md](explorations/bell-settings/observers/JOINT.md)
+
+<a id="n167"></a>
+### N167 · An observer who only counts tolerates about √n faulty pairs, even with a perfect counter
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Experimenters relying on collective spin or photon counts can see that per-pair source quality, not counting precision, sets the limit, and that one clean axis changes the answer.
+- **Closest earlier work:** Bancal et al. 0810.0942 and Poh et al. 1704.00969 give 1/n tolerance for particular two-sided rules. Patrick and Cabello 2004.13443 and Gallego and Dakić 2104.03988 treat other sources.
+- **What we add:** We found no earlier example of the √3/(p√n) bound for a perfect counter facing an unrestricted partner, or of the product rule for two Pauli axes.
+- **What we searched:** 27 December 2026. observers/PRIOR.md, FINAL-SEARCH.md and PAPER-SEARCH.md. Coverage is incomplete.
+- **Paper:** With N168 and N169 as a paper on noise thresholds for coarse observers.
+- **The full record:** [R298](RESULTS.md#r298), [R299](RESULTS.md#r299)
+- **Working notes:** [explorations/bell-settings/observers/ERRORS.md](explorations/bell-settings/observers/ERRORS.md)
+
+<a id="n168"></a>
+### N168 · Mirrored observables decide whether a noisy total keeps a Bell signal
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum foundations researchers get a sharp, checkable version of the decoherence picture for coarse collective readouts: the n^(1/4) window exists only if no record of two incompatible readings reaches the environment.
+- **Closest earlier work:** Kuperberg math-ph/0202035 Theorem 1 gives the one-party classical limit, close to our Theorem 1 part 1. Broidioi, Momont and Verbeure §3 give the scale-invariant fluctuation algebra behind Theorem 2. Herbut and Damnjanović define twin observables. Goderis, Verbeure and Vets give fluctuation algebras. Gu 2611.05955 has a commuting-record analogue.
+- **What we add:** We found no earlier example of the division or of the free-blurring lemma.
+- **What we searched:** 27–28 December 2026. observers/PAPER-SEARCH.md, PAPER-SEARCH-2.md, REVIEW-GENERAL.md and REVIEW-GENERAL-ERRORS-2.md. Broidioi–Momont–Verbeure §3 has the scale-invariant algebra (credited). Momont–Verbeure–Zagrebnov 1997 and Verbeure 2011 ch. 6 could not be opened; second-hand accounts suggest their hypotheses exclude this case. Coverage is incomplete.
+- **Weak point:** Asymptotic, for growth rates only. Mirrored observables are known as twin observables, and the one-party classical limit is Kuperberg's. Isotropic noise on each pair removes the window, but known Pauli errors do not.
+- **Paper:** Centre of a paper on noise thresholds with N167 and N169.
+- **The full record:** [R301](RESULTS.md#r301)
+- **Working notes:** [explorations/bell-settings/observers/GENERAL.md](explorations/bell-settings/observers/GENERAL.md)
+
+<a id="n169"></a>
+### N169 · Two-setting Bell tests through a noisy counter have a finite critical constant
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Shows concretely that losing every two-setting Bell violation is not the same as the readings becoming compatible.
+- **Closest earlier work:** Binned homodyne CHSH thresholds (Munro; Wenger et al.; García-Patrón et al.) use one fixed Planck constant and chosen states. Carmeli, Heinonen and Toigo give sector incompatibility. Pironio 1402.6914 Theorem 1 gives the finite local-model fact.
+- **What we add:** We found no earlier example of a critical constant with a random central commutator.
+- **What we searched:** 27–28 December 2026. observers/PAPER-SEARCH.md, REVIEW-CRITICAL.md and REVIEW-CRITICAL-2.md. Coverage is incomplete.
+- **Weak point:** Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved.
+- **Paper:** Section of the noise-threshold paper.
+- **The full record:** [R302](RESULTS.md#r302)
+- **Working notes:** [explorations/bell-settings/observers/CRITICAL.md](explorations/bell-settings/observers/CRITICAL.md)
+
+<a id="n170"></a>
+### N170 · Blocking the noisy Pauli test makes its evidence efficiently computable
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Gives a concrete case where evidence exists in the data but costs as much as breaking LPN to compute, and shows that a modest redesign removes the gap.
+- **Closest earlier work:** Bankston 2212.09933 checks exact agreement. Arnon, Brakerski and Vidick 2310.02783 and Gheorghiu and Hoban 2002.12814 study computational entanglement tests.
+- **What we add:** We found no earlier example of either the blocked referee or the LPN bound for this score.
+- **What we searched:** 27 December 2026. scoring/PRIOR.md and scoring/REVIEW.md, short searches only.
+- **Paper:** A short note at most.
+- **The full record:** [R303](RESULTS.md#r303), [R304](RESULTS.md#r304)
+- **Working notes:** [explorations/bell-settings/scoring/EFFICIENT.md](explorations/bell-settings/scoring/EFFICIENT.md)
+
+<a id="n152"></a>
+### N152 · The charge needed to keep space smooth misses the weak gravity value
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People who quote the match as evidence for the weak gravity conjecture. They'd have to explain a near miss, not an equality.
+- **Closest earlier work:** Crisford, Horowitz and Santos (1709.07880) found the match. Horowitz and Santos (1901.11096) see solutions turn back only when a dilaton is added.
+- **What we add:** We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md.
+- **Paper:** Results 1 and 2.
+- **Who might want to know:** The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids.
+- **The full record:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272)
+
+<a id="n153"></a>
+### N153 · Heavy particles run into an endless throat, up to the large black hole charge
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People deciding which version of the weak gravity rule makes sense in a universe with an edge, and anyone solving for charged stars there.
+- **Closest earlier work:** The two charge conditions and their crossing are published (0901.1160, 1509.01647, 2503.05862). Stars that end in a throat are known in other models (1301.2452, 1309.2911, 2610.27246).
+- **What we add:** We found no earlier example of this range of charges for heavy particles, of what sets the throat's size, or of either under a localised edge field.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md.
+- **Paper:** Result 3 and Section 4.
+- **The full record:** [R273](RESULTS.md#r273), [R274](RESULTS.md#r274)
+
+<a id="n154"></a>
+### N154 · Two published families of charged stars end in endless throats
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** Authors who map charged stars. It says where a curve goes after it seems to stop.
+- **Closest earlier work:** 2007.15017 has a branch with a finite largest mass in another model. 2209.07978 shows throat-like stars at a smaller charge.
+- **What we add:** We found no earlier explanation of these two curves.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md.
+- **Paper:** Section 5.
+- **Who might want to know:** The authors of 1209.2378 and 2209.07978. Neither paper calls its curve a puzzle, so it isn't worth an email on its own.
+- **The full record:** [R275](RESULTS.md#r275), [R276](RESULTS.md#r276)
+
+<a id="n163"></a>
+### N163 · Why the charge needed sits near the weak gravity value
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People asking why hidden singularities and weak gravity seem linked. It's a partial answer to the question that Horowitz and Santos call the main open problem of their paper.
+- **Closest earlier work:** 1709.07880 suggests small charged black holes as the reason, and 1412.1830 has the hovering condition. 1712.02668 has the equation with no cosmological constant.
+- **What we add:** We found no earlier example of the rule that the trap adds up to 3 for any edge field, or of an estimate of the gap.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/why-close/PRIOR-WORK.md. One 2018 set of talk slides wouldn't download, and three older papers weren't read.
+- **Paper:** Section 7.
+- **The full record:** [R292](RESULTS.md#r292), [R293](RESULTS.md#r293)
+
+<a id="n164"></a>
+### N164 · A published coincidence about charged stars isn't exact
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** Specialists in charged stars and hairy black holes in anti-de Sitter space. It settles whether 32/3 needs an explanation.
+- **Closest earlier work:** 1112.4447 reports the match and says that it may only be close. 1301.2452 has the true value in other units. 1112.3979 has both charges for four dimensions.
+- **What we add:** We found no earlier comparison showing that 32/3 fails, and no earlier heavy-particle law for the gap.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/why-close/star-coincidence/REPORT.md and its referee's report.
+- **Weak point:** What looks like the same value was already in print in other units (1301.2452), with a conversion we had to infer. The heavy expansion is formal, not rigorous.
+- **Paper:** Section 7. The 1 + c/Δ law could carry a short note of its own.
+- **The full record:** [R294](RESULTS.md#r294)
+
+<a id="n165"></a>
+### N165 · Steady gravity and electric fields can't hold a charge still, even with dark energy
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who study charged particles near black holes, and static solutions with a cosmological constant.
+- **Closest earlier work:** 1712.02668, equation 23, for charge equal to mass and no cosmological constant. Rauch 2014 for the instability step. 1809.04616 for round black holes.
+- **What we add:** We found no earlier example of the general statement or of the minimum drift rate.
+- **What we searched:** 27 December 2026. See explorations/no-levitation/REPORT.md. Bonnor 1993 and Stuchlik and Hledik 2001 weren't read in full.
+- **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
+- **Paper:** A short note at most, after reading the papers we couldn't open.
+- **The full record:** [R295](RESULTS.md#r295)
+
+<a id="n178"></a>
+### N178 · Self-gravity can lower the final absorbed share of the same pulse.
+
+✅ Proved · 🔎 Full search · In [G34](PAPERS.md#g34)
+
+- **Who could use it:** Scalar scattering calculations on a fixed background cannot be used as universal lower bounds on absorption.
+- **Closest earlier work:** Kehrberger 2105.08079 (6.4) and (6.15) gives both moments. Bizoń et al. 0812.4333 (35) give a related cubic tail. Settlement and linear scattering have substantial prior work.
+- **What we add:** We found no earlier example of these strict comparisons or the short-pulse nonlinear coefficient in the sources checked.
+- **What we searched:** 27–28 December 2026. Tests p92.md, refshort.md, coefficient.md, scatter.md and refconstant.md cover web, arXiv, references and indexed repositories. Coverage is incomplete.
+- **Paper:** An independent comparison of identical pulses. G29 optimises over pulses instead.
+- **The full record:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **Working notes:** [explorations/horizon-information/tests/README.md](explorations/horizon-information/tests/README.md)
+
+<a id="n179"></a>
+### N179 · Matching precision bounds for the other light front on a marked sphere.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal set researchers can distinguish the cost of metric estimation from the cost of supplying side labels.
+- **Closest earlier work:** Stone gives the derivative exponent. The marked-tip precision candidate §8 uses smooth bumps and extrapolation. G31 supplies the observable.
+- **What we add:** We found no earlier example of matching rates for this marked expansion with the intrinsic null history fixed in the lower pair.
+- **What we searched:** 27–28 December 2026. Tests p108.md, lower.md and refminimax.md. Web, arXiv, tagged manuscripts, indexed GitHub and Zenodo. Several recent deposits were accessible only as abstracts.
+- **Weak point:** Class contains the alternatives, with fixed bounds in adapted charts. At unknown constant density targets are normalised by volume. No optimal passive erasure rate or calibrated experimental sample size.
+- **Paper:** A supplement gives a sharper spherical guarantee for the G31 observable.
+- **The full record:** [R324](RESULTS.md#r324)
+- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
+
+<a id="n180"></a>
+### N180 · Stopping observations at the slice changes the cost of exact horizon labels.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulations that can request exact classifications can budget those requests separately from point counts.
+- **Closest earlier work:** Soons and Feelders use the random query rule. Buck et al. (45) give the spacelike coefficient and Rideout and Zohren give square-root null scaling.
+- **What we add:** We found no earlier example of these query costs for both windows and an asymptotically sharp strategy at the truncated face.
+- **What we searched:** 27–28 December 2026. Tests adapt.md, refadapt.md, adaptfinal.md. Causal boundaries, monotone learning and order queries on arXiv, web and indexed repositories.
+- **Weak point:** Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone.
+- **Paper:** Keep as a note until the sign-only question is better understood.
+- **The full record:** [R325](RESULTS.md#r325)
+- **Working notes:** [explorations/horizon-information/tests/adapt.md](explorations/horizon-information/tests/adapt.md)
+
+<a id="n181"></a>
+### N181 · A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient.
+
+✅ Proved · 🔎 Full search · In [G34](PAPERS.md#g34)
+
+- **Who could use it:** Scattering calculations can check their sign and energy accounting against a bound valid at arbitrarily late times.
+- **Closest earlier work:** Kehrberger (6.4) and (6.15) give the moments. G34 gives the limiting comparison. Sun and Shu give the polynomial energy identity in a numerical setting.
+- **What we add:** We found no earlier example of this explicit finite comparison or the polynomial enclosure for this scattering problem.
+- **What we searched:** 28 December 2026. Earlier work, arXiv, web and indexed GitHub and Zenodo results in laws/d135.md and constantcheck.md.
+- **Weak point:** G34 assumptions. The example uses a smoothed three-slope input. The guaranteed effect is small. No instrumental or astrophysical claim.
+- **Paper:** A proposed quantitative addition to G34. The reviewed PDF is unchanged.
+- **The full record:** [R326](RESULTS.md#r326)
+- **Working notes:** [explorations/horizon-information/laws/d135.md](explorations/horizon-information/laws/d135.md)
+
+<a id="n182"></a>
+### N182 · Unlabelled events reduce the sufficient number of horizon side labels.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal set simulations can keep the whole order and use a sparse independent sample of side marks.
+- **Closest earlier work:** Barton et al. assume known sides. Sampling weights and correction of predicted labels are established methods. G31 gives the marked contrast.
+- **What we add:** We found no earlier example of the two-pilot passive label bound for this angularly integrated expansion.
+- **What we searched:** 28 December 2026. See laws/d136.md, tests/p108.md and tests/lower.md for arXiv, web, recent and indexed repository searches. Access to some recent records was limited.
+- **Weak point:** Known slice, Poisson intensity and full transitive order. Sign guarantee only. No calibrated constants or matching lower bound on labels.
+- **Paper:** Follow-up proof for the G31 supplement. Await sharper bounds before rewriting the paper.
+- **The full record:** [R327](RESULTS.md#r327)
+- **Working notes:** [explorations/horizon-information/laws/d136.md](explorations/horizon-information/laws/d136.md)
+
+<a id="n183"></a>
+### N183 · How precisely do local null tests determine a common cosmological term?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing approximate horizon balance can distinguish an averaged geometric prediction from an unjustified pointwise one.
+- **Closest earlier work:** Jacobson gives the exact inference. Dymnikova gives the radial identity. Constantin, Chae and Wolf and spherical plasticity precede the static integral calculation. Trace estimates already imply logarithmic order.
+- **What we add:** We found no earlier example of the full two-centre sharp comparison under normalised null tests. The method is an adaptation of known stress identities.
+- **What we searched:** 28 December 2026. Horizon thermodynamics, pressure, trace control, anisotropic vacuum and sharp plasticity bounds, including arXiv, web and repository searches. See laws/prior.md, refemerge.md and balancecheck.md.
+- **Weak point:** Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived.
+- **Paper:** Keep as a note until a microscopic model supplies a specific error and resolution scale.
+- **The full record:** [R328](RESULTS.md#r328)
+- **Working notes:** [explorations/horizon-information/laws/balance.md](explorations/horizon-information/laws/balance.md)
+
+<a id="n177"></a>
+### N177 · The fraction of interference recovered by one adaptive angular comparison
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum information researchers can price radiation access for a target joint fringe and distinguish one-sided collection from two-sided collection.
+- **Closest earlier work:** Gao and Adesso give the ensemble problem and Gaussian optimum. Chen, Dafnis and Paouris give the Gaussian product inequality. D101 supplied rank orders.
+- **What we add:** We found no earlier example giving the sharp curve for this angular family with arbitrary growing measured subspaces, the one-sided penalty or the bounded-rank construction at the exact opposite-cap target.
+- **What we searched:** 28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for the sources, search coverage and gaps.
+- **Paper:** Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist.
+- **The full record:** [R319](RESULTS.md#r319), [R320](RESULTS.md#r320), [R321](RESULTS.md#r321)
+- **Working notes:** [explorations/joining-up/d118](explorations/joining-up/d118)
+
+<a id="n184"></a>
+### N184 · A vacuum energy test for quadratic field receivers
+
+🔗 Conditional · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers building relativistic field probes can check whether a proposed interaction meets an intermediate free-energy budget and distinguish two momentum cutoffs.
+- **Closest earlier work:** Fewster gives the local field rotation. Dereziński studies implementability and related external potentials. The scalar electric logarithm, the covariance equation and averaging with generator primitives have prior work.
+- **What we add:** We found no earlier example of the full contact cancellation test, the cutoff bound uniform in the state or the loss of fixed-code information under spatially controlled rapid switching.
+- **What we searched:** 28 December 2026. See d117/PRIOR.md, FINAL-SEARCH.md and EXTRA-SEARCH.md for comparisons and gaps.
+- **Paper:** A focused mathematical physics note. The original canonical energy convention is essential. No inference of a measurable energy divergence in an actual detector.
+- **The full record:** [R331](RESULTS.md#r331), [R332](RESULTS.md#r332), [R333](RESULTS.md#r333)
+- **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
+
+<a id="n185"></a>
+### N185 · What ideal commuting register controls would suffice to collect a pair
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers studying relativistic information transfer can isolate the physical primitive an abstract collection protocol assumes.
+- **Closest earlier work:** Simmons and collaborators give the pointer phase. Fiurášek gives three-shear swaps. Quadrature compilation, coherent fanout and propagation of field smears are established techniques.
+- **What we add:** We found no earlier example of this combination of delayed collection, fixed massive pair coherence and throughout field-energy control under the stated ideal assumptions.
+- **What we searched:** 28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.md for prior art and limits.
+- **Paper:** Price the distributed ports and transport before proposing a physical receiver.
+- **The full record:** [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
+- **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
+
+<a id="n142"></a>
+### N142 · Eight active pixels can carry a directional signal from the gap
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Simulators can test the propagation signal with labelled pixels and a fixed total read noise budget.
+- **Closest earlier work:** Quantisation, threshold codes and Gaussian comparison bounds are known. R244 used exact spatial gains at a different noise scale.
+- **What we add:** We found no earlier example of this replicated pixel result with identical endpoint sampling and independent homogeneous calibration for the specified inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR102.md for the search and the check after replication.
+- **Weak point:** The primary 75% comparison beat chance but both intervals include 55%. Conditional on calibration, separate 99% coverage per family. Only the readout is pixelated. No real instrument sensitivity follows.
+- **Paper:** Version 9, Section 21. The primary 75% intervals include 55%.
+- **Who might want to know:** Useful to causal-set simulation researchers, with no physical sensitivity calibration.
+- **The full record:** [R255](RESULTS.md#r255)
+
+<a id="n143"></a>
+### N143 · Which features of an interior change can a second view recover?
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Wave simulation researchers can target a timing statistic and test ambiguities that survive arbitrary separate viewing angles.
+- **Closest earlier work:** Duration and fourth moments, equal-power triples, moment cancellation and imaging from wave correlations have precedents. R247 treats one fixed geometry.
+- **What we add:** We found no earlier example of the two-separation recovery, the ordinary variance distinction for the stated pair or the all-angle ambiguity through the first correction of this inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR103.md on tomography, projected propagation, matched powers, timing and stability.
+- **Paper:** Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes.
+- **Who might want to know:** The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open.
+- **The full record:** [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258)
+
+<a id="n155"></a>
+### N155 · The ambiguity survives joint readings of the same spacetime
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers choosing paired wave measurements can exclude the first mixed covariance correction as a way to distinguish the matched histories.
+- **Closest earlier work:** Poisson covariance identities, overlaps of tilted measures and angular correlations are known. R258 treated each view separately.
+- **What we add:** We found no earlier example of the uniform cancellation for two poses of this count inverse on one sample, including axes that approach one another.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR104.md for retarded propagation, shared marks, transmission correlations and the follow-up search.
+- **Weak point:** Conditional on the G21 estimates. Fixed separations and smooth transverse gains, poses in a compact set, common interior margin and uncut polynomial near the hulls. No conclusion about higher orders, the complete law or unbounded amplification.
+- **Paper:** Version 10, Section 22, Theorem 12. Separate check in REF104.
+- **Who might want to know:** The bound uses earlier estimates for this inverse. A higher correction may separate the histories.
+- **The full record:** [R277](RESULTS.md#r277)
+
+<a id="n156"></a>
+### N156 · A duration measurement at one separation and its sampling cost
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulator with access to transverse shifts can estimate the squared duration using ordinary variances and budget for reference samples.
+- **Closest earlier work:** Moment recovery, aperture scans and Gaussian covariance errors are known. R257 recovers more quantities at two separations without propagating sample errors.
+- **What we add:** We found no earlier example of the translated five-setting measurement or a transfer of its sampling law to this inverse with a noisy reference.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR105.md for wave measurements, quadratic statistics, fourth moments and displaced apertures.
+- **Paper:** Version 10, Section 22, Theorems 13 and 14 and Figure 8. Pointwise estimates only.
+- **Who might want to know:** The numerical costs are conditional on the model and normalisation. No physical sensitivity forecast follows.
+- **The full record:** [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280)
+
+<a id="n157"></a>
+### N157 · A change of duration that can preserve every order reading
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** The coupling specifies why a simulation needs to limit temporal variation before it can promise uniform precision.
+- **Closest earlier work:** Failure of uniform quadratic estimation without smoothness control is known. Statistical Lorentzian geometry uses distributions of finite orders.
+- **What we add:** We found no earlier example of this explicit coupling of two specified smooth histories with the same peak and energy, separated squared durations and arbitrarily close laws for the whole count receiver.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR105.md and LIMIT105.md for statistical geometry, mixture lower bounds and order probabilities.
+- **Weak point:** The profiles depend on the budget. The gap must contain the four intervals. There is no common derivative bound. The two specified alternatives concern the order and window readings. With all coordinates the worst case argument uses mixtures.
+- **Paper:** Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105.
+- **Who might want to know:** The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent.
+- **The full record:** [R281](RESULTS.md#r281)
+
+<a id="n175"></a>
+### N175 · A wave covariance that misses two separate histories through the second correction
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulator testing whether extra viewing angles reveal a hidden change can rule out a second-order covariance test for this pair.
+- **Closest earlier work:** Prouhet power matching, cumulants of paths and permutation identities are known. R277 left a larger remainder.
+- **What we add:** We found no earlier example of this cancellation through the second inverse power for the signed count inverse, including joint angles on one sample.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, additive observables, coded pulses and the follow-up search.
+- **Weak point:** Conditional on the earlier G21 estimates, with the same margins, polynomial, fixed gains and separations. Does not show a nonzero term at the third inverse power or equality of full laws.
+- **Paper:** Version 11, Section 23, Theorem 16. See REF114 for the separate calculation.
+- **Who might want to know:** Specialist interest in limits of reconstruction. Higher orders are open.
+- **The full record:** [R316](RESULTS.md#r316)
+
+<a id="n176"></a>
+### N176 · A finite duration guarantee for bounded changes in density
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulation designer can specify a class of time profiles and test a finite design without substituting a limiting normal approximation.
+- **Closest earlier work:** Paired characteristic functions, cancellation of common noise and effective compactness have precedents. R281 excludes a guarantee without a common regularity constraint.
+- **What we add:** We found no earlier example combining the uniform count-inverse scan estimate with a terminating single-density test for this duration functional.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for statistical geometry, finite estimation, noise and computation. Follow-up checks covered regularity of the inverse and common noise cancellation.
+- **Paper:** Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115.
+- **Who might want to know:** This is a mathematical feasibility result. No practical density or physical sensitivity is established.
+- **The full record:** [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
 
 ## What we left out, and why
 

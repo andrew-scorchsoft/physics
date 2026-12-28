@@ -43,6 +43,8 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't ask Andrew whether they know a physicist who could check something. Say plainly that no specialist has checked it, and carry on.
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
+- Sign your work, whichever AI you are. End every commit with a `Co-Authored-By:` line naming yourself, even when it goes out under Andrew's name: on 28 December 2026, 291 commits named no AI. For those, the branch in the merge commit is the best clue.
+- Working on a paper? Name yourself in its `ai` line in `registry/papers.toml`, and add an `ai_work` line saying which parts you did. Only log what you did or can see in the record. Never guess what another AI did. Andrew uses both Claude and OpenAI heavily, so if we can't tell who did something, credit both equally and don't make either look like the main one.
 
 **Choosing work**
 - Start from a problem that physicists say is open, from `OPEN-PROBLEMS.md`. Look at the dominoes at the top first: one piece of work that moves several problems. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
@@ -81,6 +83,10 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Physicists are busy people who deserve our respect, and they probably get plenty of AI-written messages already. Only suggest an email if we're very sure and it matters, or if the value to physics clearly outweighs bothering them. The tests and checks are in `OUTBOX.md`, under "Before we email anyone".
 - Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
 - To draft one, use the `draft-email` skill in `.claude/skills/draft-email`. It has Andrew's style, the checks, and how to save it in their Gmail with the paper attached. Never send it: Andrew does that.
+
+**Zenodo**
+- Read `.claude/skills/zenodo/SKILL.md` in this session before anything that signs in to Zenodo or uses its key, and before you suggest or make a GitHub release, because a release can publish to Zenodo on its own. We once published the whole repo before reading Zenodo's AI rules.
+- In sessions with the key, every request to zenodo.org may be signed in without you asking. Searching public records (`GET /api/records`) is fine. Anything else needs the skill.
 
 **Before you finish**
 - If your result would change what a newcomer should read first, update "What we've found so far" in `README.md`. Keep it to about eight, with what matters most at the top, not the newest.

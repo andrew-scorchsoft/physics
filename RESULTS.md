@@ -308,6 +308,57 @@ None of this says whether a result matters, or whether specialists already know 
 | [R336](#r336) | On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space. | 🔢 Numerical |  | [notes](explorations/web-waves) |
 | [R337](#r337) | Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
 | [R338](#r338) | Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
+| [R288](#r288) | On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
+| [R289](#r289) | If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
+| [R290](#r290) | If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | ✅ Proved | 👀 Read only | [F05](PAPERS.md#f05) |
+| [R291](#r291) | At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/counts/BLIND.md) |
+| [R296](#r296) | On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs. | ✅ Proved | ✍️ Worked out again | [F06](PAPERS.md#f06) |
+| [R297](#r297) | For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward. | ✅ Proved | ✍️ Worked out again | [F06](PAPERS.md#f06) |
+| [R298](#r298) | If each of n Bell pairs is depolarised with probability p, an observer reading only one total count, even a perfect one, gives at most √3/(p√n) bits of evidence against every local model, whatever the partner measures. So such an observer tolerates at most of order √n bad pairs. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
+| [R299](#r299) | For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/ERRORS.md) |
+| [R300](#r300) | Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals. | ❌ False |  | [notes](explorations/bell-settings/observers/GENERAL.md) |
+| [R301](#r301) | For n copies of any bipartite state, fixed questions and vanishing mean commutators, a Bell signal survives count noise up to order n^(1/4) exactly when two of Alice's questions are mirrored (Bob can predict each with certainty) and fail to commute. Otherwise every diverging noise removes all evidence, through local hidden state models. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/GENERAL.md) |
+| [R302](#r302) | For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bell-settings/observers/CRITICAL.md) |
+| [R303](#r303) | Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
+| [R304](#r304) | With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard. | 🔗 Conditional |  | [notes](explorations/bell-settings/scoring/EFFICIENT.md) |
+| [R270](#r270) | For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | 🔢 Numerical | 👥 Found twice | [G32](PAPERS.md#g32) |
+| [R271](#r271) | For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R272](#r272) | The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | 🔢 Numerical | 👥 Found twice | [G32](PAPERS.md#g32) |
+| [R273](#r273) | For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R274](#r274) | A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R275](#r275) | The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R276](#r276) | In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R292](#r292) | In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | ✅ Proved | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R293](#r293) | Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | 🔢 Numerical | ⚪ No separate check | [G32](PAPERS.md#g32) |
+| [R294](#r294) | For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R295](#r295) | In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3). | ✅ Proved | ✍️ Worked out again | [notes](explorations/no-levitation/README.md) |
+| [R322](#r322) | Self-gravity can reduce the final fraction absorbed from the same compact incoming spherical scalar pulse. Both fractions tend to one. For one zero-mean profile the coupled deficit has order d³ and the test deficit is O(d⁵). | ✅ Proved | 👥 Found twice | [G34](PAPERS.md#g34) |
+| [R323](#r323) | For the short inputs the limiting deficit divided by d³ tends to κ times the squared mass-weighted moment divided by the fifth power of the limiting switch-off radius. One unit-radius linear problem gives 0 < κ < 3/160. The final deficit equals the escaping-ray energy integral. Either strict fraction ordering is possible, including between two positive strengths. | ✅ Proved | 👀 Read only | [G34](PAPERS.md#g34) |
+| [R324](#r324) | In uniformly smooth spherical slabs with all side marks the minimax mean squared error for the complementary expansion is of order ρ^(-(s−1)/(s+1)) at integer regularity s≥3. For s=3 the density cost to resolve margin m has order m^-4 at fixed small error. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tests/lower.md) |
+| [R325](#r325) | Exact recovery of every side mark from order and adaptive queries on a conformal Einstein cylinder costs order √ρ in expectation on the full window. Stopping at the slice changes this to order ρ^(3/4) with an attainable leading coefficient. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tests/refadapt.md) |
+| [R326](#r326) | A specified smooth spherical scalar input at duration 0.1 reduces the fraction absorbed under self-gravity by more than 4.4 × 10^-12 relative to the test field. The universal short-pulse coefficient lies strictly between 0.00410 and 0.0058. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/laws/d135.md) |
+| [R327](#r327) | At fixed small sign error and expansion margin m, total density of order m^-4 and independently revealed horizon label density of order m^(-8/3) suffice for the past-only spherical experiment with three bounded derivatives. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/laws/d136.md) |
+| [R328](#r328) | Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε). | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/laws/balance.md) |
+| [R319](#r319) | In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count. | 🔗 Conditional | 👥 Found twice | [notes](explorations/joining-up/d118/LIMIT.md) |
+| [R320](#r320) | With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/BAND.md) |
+| [R321](#r321) | With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/ADDENDUM.md) |
+| [R331](#r331) | For finitely many massive real scalars in 3+1 dimensions, no nonzero smooth compact local quadratic control in q, p and spatial gradients of q keeps the original total free energy finite throughout on vacuum. On any interval containing a nonzero control, the output energy integrated over time grows at least logarithmically in the output momentum cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d117/BLIND.md) |
+| [R332](#r332) | Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d117/CONTACT.md) |
+| [R333](#r333) | Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/RAPID.md) |
+| [R334](#r334) | With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/POINTER.md) |
+| [R335](#r335) | In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/SECOND.md) |
+| [R255](#r255) | At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R256](#r256) | After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R257](#r257) | For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R258](#r258) | Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R277](#r277) | For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R278](#r278) | At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R279](#r279) | For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R280](#r280) | At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R281](#r281) | At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R316](#r316) | For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R317](#r317) | The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R318](#r318) | With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -1299,7 +1350,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121), [D125](DIRECTIONS.md#d125), [D126](DIRECTIONS.md#d126), [D131](DIRECTIONS.md#d131)
+- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38), [D121](DIRECTIONS.md#d121), [D125](DIRECTIONS.md#d125), [D143](DIRECTIONS.md#d143), [D131](DIRECTIONS.md#d131)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
@@ -3229,3 +3280,536 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Nothing limits the noise, which grows with the accuracy. It covers the light-cone strength only, not any tail. The average chain counts are Pellegrin's for a class of empty waves (zenodo.23425395), and the approximation method is standard. One agent refereed the proof, and another filled a gap about thin intervals.
 - **Used in:** [D142](DIRECTIONS.md#d142)
 - **Source:** [notes](explorations/web-waves)
+
+<a id="r288"></a>
+### R288 · ✅ Proved
+
+**On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob.**
+
+- **Why:** One spin-coherent measurement supplies a common classical variable. Its simulated component differs from the sharp component by mean square j/3 in sector j, and the mean total spin is at most √(3n)/2.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Noise is added once to the count. This does not model faulty gates or a noisy source.
+- **Used in:** [D122](DIRECTIONS.md#d122)
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r289"></a>
+### R289 · ✅ Proved
+
+**If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit.**
+
+- **Why:** Unbalanced rotations wash out under the normalised trace. Balanced rotations retain a fourth-order term. A cubic response uses three controlled selections of the band reflections.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A sufficient constant only. Assumes ideal gates, clean workspace and joint control on Bob’s side.
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r290"></a>
+### R290 · ✅ Proved
+
+**If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n.**
+
+- **Why:** Condition on block spins, couple conditional spin means and residual fluctuations to a common Gaussian vector, then compare shifted detector laws.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
+- **Used in:** [D120](DIRECTIONS.md#d120), [D122](DIRECTIONS.md#d122)
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r291"></a>
+### R291 · ✅ Proved
+
+**At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats.**
+
+- **Why:** Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c.
+- **Source:** [notes](explorations/bell-settings/counts/BLIND.md)
+
+<a id="r296"></a>
+### R296 · ✅ Proved
+
+**On n Bell pairs with Alice reading one spin count plus Gaussian noise s ≤ n^(1/4), if Bob's measurement is PPT across blocks of at most k qubits (covering adaptive LOCC), the full evidence is at most C(√n/s²)[exp(−cn/k) + n^(−1/6)ln²n]. At s = c₀n^(1/4) a persistent violation needs a block holding a fixed fraction of the pairs.**
+
+- **Why:** A gentle look at each block's direction, then partial time reversal of chosen blocks so their spins nearly cancel. Two nearly opposite spins form a rotor whose difference vector can be read jointly. A blind derivation by another route reached the same conclusion for product blocks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Constants not evaluated. Needs noise of at least order n^(1/6): at almost zero noise, blocks of two qubits violate CHSH using parity. The rotor identity and the partial transpose step are known. No specialist review.
+- **Used in:** [D127](DIRECTIONS.md#d127), [D128](DIRECTIONS.md#d128), [D129](DIRECTIONS.md#d129)
+- **Source:** [F06](PAPERS.md#f06)
+
+<a id="r297"></a>
+### R297 · ✅ Proved
+
+**For every l ≥ 2, if s ≤ l^(−l/2)e^(−6l)n^(1/4), Bob can keep a limiting CHSH value of at least 2 + 2l^(−l/2)e^(−6l) by measuring l blocks of n/l qubits, one after another with classical feedforward.**
+
+- **Why:** Filter the other blocks on a small middle component, read their two counts gently, then run the F05 collective witness on one block with known phase shifts.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Asymptotic only, and convergence is extremely slow: the explicit protocol stays below 2 at 25,600 qubits per block. Each extra block costs about a factor of ten in tolerable noise. Two halves at c=0.05 give only about 2.014 in the limit model.
+- **Used in:** [D127](DIRECTIONS.md#d127)
+- **Source:** [F06](PAPERS.md#f06)
+
+<a id="r298"></a>
+### R298 · ✅ Proved
+
+**If each of n Bell pairs is depolarised with probability p, an observer reading only one total count, even a perfect one, gives at most √3/(p√n) bits of evidence against every local model, whatever the partner measures. So such an observer tolerates at most of order √n bad pairs.**
+
+- **Why:** Give Bob the list of failed pairs. Each perfect Alice qubit then passes through a channel that adds a fair binomial count, which carries at most 1/(M+1) bits per qubit.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Covers independent pairs and unital noise only. The scale is an order of growth: tests found so far work up to about 150–200 bad pairs per million. Collectively entangled sources may behave differently (Gallego and Dakić).
+- **Source:** [notes](explorations/bell-settings/observers/ERRORS.md)
+
+<a id="r299"></a>
+### R299 · ✅ Proved
+
+**For two perpendicular Pauli axes the count-only evidence vanishes exactly when V_xV_z/n diverges, with V_a = s² + np_a/2. With one noiseless axis, dephasing at any rate below one still allows a CHSH violation with a perfect counter.**
+
+- **Why:** A gentle measurement of the cleaner count rotates the other only slightly. Parity on a clean axis anticommutes with the sign of the other count.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The converse joins two regimes by compactness, so its constant is not explicit. The parity test needs a perfect counter.
+- **Source:** [notes](explorations/bell-settings/observers/ERRORS.md)
+
+<a id="r300"></a>
+### R300 · ❌ False
+
+**Conjecture: for any pair state and additive readouts, the noise at which Bell evidence vanishes is set by the typical size of the commutators of Alice's totals.**
+
+- **Why:** Counts along x and z on partially entangled pairs have a commutator of typical size √n/2, yet any growing noise removes the evidence: K ≤ (1−r)/(4r²s² ln 2). The correct criterion is R301.
+- **Source:** [notes](explorations/bell-settings/observers/GENERAL.md)
+
+<a id="r301"></a>
+### R301 · ✅ Proved
+
+**For n copies of any bipartite state, fixed questions and vanishing mean commutators, a Bell signal survives count noise up to order n^(1/4) exactly when two of Alice's questions are mirrored (Bob can predict each with certainty) and fail to commute. Otherwise every diverging noise removes all evidence, through local hidden state models.**
+
+- **Why:** Measuring an unmirrored total kicks a conjugate collective observable whose record sits in Alice's system or its environment, so its fine detail is blurred for free up to noise of order √n.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Asymptotic, for growth rates only. Mirrored observables are known as twin observables, and the one-party classical limit is Kuperberg's. Isotropic noise on each pair removes the window, but known Pauli errors do not.
+- **Source:** [notes](explorations/bell-settings/observers/GENERAL.md)
+
+<a id="r302"></a>
+### R302 · ✅ Proved
+
+**For two binned settings on n Bell pairs with count noise s = c n^(1/4), there is a finite critical constant c*: a CHSH violation persists for c ≤ 0.288 (0.289 also certified), and none is possible for c ≥ 0.55, uniformly over all binning rules. The two unbinned readings stay incompatible at every c.**
+
+- **Why:** In ordinary sectors coarse readings are jointly measurable and lose a product of one factor per rule. Rare sectors gain at most half a commutator, controlled by the same factors. Both numerical ends are computer-assisted proofs with every rounding error bounded, recomputed by a second referee with its own code and ball arithmetic.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Two binned settings only. The statements for spins rest on the limit model (Theorem 1), whose proof is an outline with no rate in n. The conjectured value 0.2909 is not proved.
+- **Used in:** [D126](DIRECTIONS.md#d126)
+- **Source:** [notes](explorations/bell-settings/observers/CRITICAL.md)
+
+<a id="r303"></a>
+### R303 · ✅ Proved
+
+**Splitting F04's collective Pauli test into blocks of b ≈ log₂ n pairs lets a polynomial-time referee reach the rate 1/2 − H₂(p) minus (log₂ C_b)/b bits per pair, with C_b < 6, against every local model.**
+
+- **Why:** A product game lemma bounds the k-block local value with any error shift by C_b^k 2^(−m), so a product of brute-force block likelihoods is a valid test martingale.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The final constant has no non-vacuous numerical test. The deficit is about 0.13 bits per pair at b = 20.
+- **Source:** [notes](explorations/bell-settings/scoring/EFFICIENT.md)
+
+<a id="r304"></a>
+### R304 · 🔗 Conditional
+
+**With F04's fully random settings, a polynomial-time referee holding no secret about the questions keeps fewer than 3 log₂ n bits of evidence, if decisional LPN is hard.**
+
+- **Why:** A referee keeping f bits distinguishes LPN samples from uniform with advantage about f/n.
+- **Weak point:** Assumes LPN hardness and no trapdoor. A trapdoor sampler would give public-key encryption from constant-noise LPN.
+- **Source:** [notes](explorations/bell-settings/scoring/EFFICIENT.md)
+
+<a id="r270"></a>
+### R270 · 🔢 Numerical
+
+**For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12.**
+
+- **Why:** Three programs agree to about one part in ten thousand, and all go round the turning point. Smooth static solutions exist at 0.985 of the weak gravity charge at every strength tried from 6.4 to 18.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Static solutions on one family. Three published curves disagree, probably because of their coordinates. The published peak curvature at strength 8.5 is still unexplained.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r271"></a>
+### R271 · 🔢 Numerical
+
+**For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge.**
+
+- **Why:** Three climbs from very different starts, with up to 18 bumps, stalled at 0.98688, 0.98699 and 0.98704.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** One program, local searches, and only fields that are the same all the way round. A ceiling is a conjecture.
+- **Used in:** [D113](DIRECTIONS.md#d113)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r272"></a>
+### R272 · 🔢 Numerical
+
+**The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field.**
+
+- **Why:** Two programs give 1.002178 and 1.002184, and 1.001785 and 1.001784. The second agent wasn't given the first one's numbers.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Static solutions on the family joined to the onset. The second agent already knew that the branch turns back at lowest energy 7.
+- **Used in:** [C24](CLAIMS.md#c24), [D113](DIRECTIONS.md#d113)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r273"></a>
+### R273 · 🔢 Numerical
+
+**For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35.**
+
+- **Why:** The throats were followed to redshifts of 1e-7 to 1e-16, and settle onto the space inside an extremal charged black hole. A 1/r^3 field gives the same radii at 1.02 and 1.05.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** The full throats come from one program, and the end points are extrapolated. Curvature scalars stay finite, so no singularity is shown.
+- **Used in:** [C24](CLAIMS.md#c24)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r274"></a>
+### R274 · 🔢 Numerical
+
+**A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge.**
+
+- **Why:** Numbers were committed before the full solutions were measured: 0.6215, 0.642, 0.663, 0.863 and, at lowest energy 10, 0.549. A referee's own code gives the same radii.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fails for the largest throats, above about 1.09 times the weak gravity charge, where the space outside also matters.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r275"></a>
+### R275 · 🔢 Numerical
+
+**The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings.**
+
+- **Why:** Predicted first. Two methods agree on the radii to four figures. The branch should start at 0.5576, and the paper plots it from 0.558.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Not refereed as a whole. The plotted masses are about 2% to 5% below the endings.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r276"></a>
+### R276 · 🔢 Numerical
+
+**In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348.**
+
+- **Why:** Two programs, the second a referee's with a different method. Throats exist up to e²/α = 13/6, the large black hole condition, and none was found just above it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Our predicted radius, 6.00, was wrong. With a stronger self-interaction the throats stop at a lower charge, so the condition isn't general.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r292"></a>
+### R292 · ✅ Proved
+
+**In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field.**
+
+- **Why:** Two lines from Maxwell's and Einstein's static equations. Checked with computer algebra and on exact solutions that aren't round.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It doesn't say that each curvature is positive, so a trap has to be checked separately. With no cosmological constant, Kunduri and Lucietti (1712.02668) have an equivalent equation.
+- **Used in:** [D124](DIRECTIONS.md#d124)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r293"></a>
+### R293 · 🔢 Numerical
+
+**Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7.**
+
+- **Why:** By the agent's log, predictions were frozen before any measured peak was opened: 0.9870, 0.9939, 0.9967, 0.9985 and 0.9996 against 0.9822, 0.9857, 0.9951, 0.9999 and 1.0022. Nothing is fitted.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Multiplying the effects is a guess, and the level depends on using the space where a tiny lump hovers. At lowest energy 2 it misses other edge fields by up to 1.6%. It puts the crossing of the weak gravity charge near 8, not just above 6, and its one new test was off by about 1.4 points. It doesn't cover a dilaton.
+- **Used in:** [D124](DIRECTIONS.md#d124)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r294"></a>
+### R294 · 🔢 Numerical
+
+**For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4.**
+
+- **Why:** Shooting and collocation agree to about ten digits, and a referee's own code gives the same. The reduced heavy equations were derived twice and give the same c as the full ones.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** What looks like the same value was already in print in other units (1301.2452), with a conversion we had to infer. The heavy expansion is formal, not rigorous.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r295"></a>
+### R295 · ✅ Proved
+
+**In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3).**
+
+- **Why:** Its energy obeys an elliptic equation with the right sign everywhere, so the strong maximum principle forbids a minimum. Tested on a charged C-metric, a charged Curzon solution and others.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
+- **Source:** [notes](explorations/no-levitation/README.md)
+
+<a id="r322"></a>
+### R322 · ✅ Proved
+
+**Self-gravity can reduce the final fraction absorbed from the same compact incoming spherical scalar pulse. Both fractions tend to one. For one zero-mean profile the coupled deficit has order d³ and the test deficit is O(d⁵).**
+
+- **Why:** Cancel the linear radiation moment while keeping the mass-weighted moment. Control an escaping band for all later times. A separate calculation using r times the radial field gradient variable gives the same obstruction.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Initial Schwarzschild radius one. Short smooth inputs of fixed energy in (0,0.1]. This difference can be tiny and gives no quantitative threshold duration.
+- **Source:** [G34](PAPERS.md#g34)
+
+<a id="r323"></a>
+### R323 · ✅ Proved
+
+**For the short inputs the limiting deficit divided by d³ tends to κ times the squared mass-weighted moment divided by the fifth power of the limiting switch-off radius. One unit-radius linear problem gives 0 < κ < 3/160. The final deficit equals the escaping-ray energy integral. Either strict fraction ordering is possible, including between two positive strengths.**
+
+- **Why:** Linearise on bounded intervals, prove local decay by damped transport and control all later returns from far out. A corrected ray mass identifies the endpoint. Tune either moment to zero.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** R322 setting. Independent coefficient arguments, internal review only. No certified numerical value of κ or rate for the remainder. No global extension theorem.
+- **Source:** [G34](PAPERS.md#g34)
+
+<a id="r324"></a>
+### R324 · ✅ Proved
+
+**In uniformly smooth spherical slabs with all side marks the minimax mean squared error for the complementary expansion is of order ρ^(-(s−1)/(s+1)) at integer regularity s≥3. For s=3 the density cost to resolve margin m has order m^-4 at fixed small error.**
+
+- **Why:** A conformal pair preserves horizon history, side volumes and causal order at fixed locations. Compare Poisson affinities. Use uniform optical cap expansions and s thinning levels for the matching estimate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Class contains the alternatives, with fixed bounds in adapted charts. At unknown constant density targets are normalised by volume. No optimal passive erasure rate or calibrated experimental sample size.
+- **Source:** [notes](explorations/horizon-information/tests/lower.md)
+
+<a id="r325"></a>
+### R325 · ✅ Proved
+
+**Exact recovery of every side mark from order and adaptive queries on a conformal Einstein cylinder costs order √ρ in expectation on the full window. Stopping at the slice changes this to order ρ^(3/4) with an attainable leading coefficient.**
+
+- **Why:** Count extrema compulsory for any monotone completion. Bound the null edge and sample a pilot before a backwards sweep for the truncated window.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone.
+- **Source:** [notes](explorations/horizon-information/tests/refadapt.md)
+
+<a id="r326"></a>
+### R326 · ✅ Proved
+
+**A specified smooth spherical scalar input at duration 0.1 reduces the fraction absorbed under self-gravity by more than 4.4 × 10^-12 relative to the test field. The universal short-pulse coefficient lies strictly between 0.00410 and 0.0058.**
+
+- **Why:** Keep the radial derivative sign on an escaping family and bound the test-field error in energy. Apply a quadratic polynomial to the generator in the limiting energy form and bound the accumulated penalty with rational arithmetic.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** G34 assumptions. The example uses a smoothed three-slope input. The guaranteed effect is small. No instrumental or astrophysical claim.
+- **Source:** [notes](explorations/horizon-information/laws/d135.md)
+
+<a id="r327"></a>
+### R327 · ✅ Proved
+
+**At fixed small sign error and expansion margin m, total density of order m^-4 and independently revealed horizon label density of order m^(-8/3) suffice for the past-only spherical experiment with three bounded derivatives.**
+
+- **Why:** Use two disjoint pilot samples with a fourfold intensity ratio. Their signed combination cancels the leading integrated error. Past-cone overlap controls the correlation left in the inferred side marks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known slice, Poisson intensity and full transitive order. Sign guarantee only. No calibrated constants or matching lower bound on labels.
+- **Source:** [notes](explorations/horizon-information/laws/d136.md)
+
+<a id="r328"></a>
+### R328 · ✅ Proved
+
+**Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε).**
+
+- **Why:** Conservation gives a scale derivative of the mean trace controlled by the anisotropic part. Two separated smooth radial stresses saturate the stationary range. A regular static metric realises the scale obstruction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived.
+- **Used in:** [D139](DIRECTIONS.md#d139)
+- **Source:** [notes](explorations/horizon-information/laws/balance.md)
+
+<a id="r319"></a>
+### R319 · 🔗 Conditional
+
+**In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count.**
+
+- **Why:** Local Gaussian windows give a sharp upper bound even for arbitrary complex mode choices. A pilot measurement and quadrature readout attain it. A blind solution uses angular cells and a Gaussian integral inequality. Both received separate AI checks.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Fixed bounded packet density, real matched displacements and free phase control. No finite-time implementation or convergence rate. D118 concerns joint measurement, not unassisted entanglement.
+- **Used in:** [D137](DIRECTIONS.md#d137)
+- **Source:** [notes](explorations/joining-up/d118/LIMIT.md)
+
+<a id="r320"></a>
+### R320 · 🔗 Conditional
+
+**With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes.**
+
+- **Why:** The two reflected parts have equal displacement Gram matrices. Restricting to one or to a product band splits off an unobserved coherent factor. The local slopes and the pilot strategy scale together.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Both polarisations in a fixed pair-frame aperture. Use α capped at one before applying losses. The ceiling can fail at finite strength.
+- **Source:** [notes](explorations/joining-up/d118/BAND.md)
+
+<a id="r321"></a>
+### R321 · 🔗 Conditional
+
+**With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a.**
+
+- **Why:** Three angular functions approximate the interior residual through first order. The exterior gain on disjoint measurement outcomes exceeds the remaining deficit.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The required mode count is sufficient. The minimum constant rank and the case w=1 at exact equality remain unresolved.
+- **Used in:** [D137](DIRECTIONS.md#d137)
+- **Source:** [notes](explorations/joining-up/d118/ADDENDUM.md)
+
+<a id="r331"></a>
+### R331 · ✅ Proved
+
+**For finitely many massive real scalars in 3+1 dimensions, no nonzero smooth compact local quadratic control in q, p and spatial gradients of q keeps the original total free energy finite throughout on vacuum. On any interval containing a nonzero control, the output energy integrated over time grows at least logarithmically in the output momentum cutoff.**
+
+- **Why:** Two independent covariance calculations force a weighted square-integrability condition on the time-tested pair source. Testing all spatial directions kills every coefficient up to integrated identities. BLIND derives the output bound and pointwise statement, checked separately by an AI referee.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes a bounded weakly continuous symplectic evolution with the specified weak equations. Fixed free canonical variables and vacuum subtraction. The logarithm is an intermediate cost, with no implication of steady emission.
+- **Source:** [notes](explorations/joining-up/d117/BLIND.md)
+
+<a id="r332"></a>
+### R332 · ✅ Proved
+
+**Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff.**
+
+- **Why:** High momentum blocks of the centred covariance admit stronger bounds in terms of free energy. Smoothness suppresses coupling across a wide gap in momentum. This avoids assuming any uniform propagator bound as the cutoff rises.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Sharp momentum compression, fixed coefficients, positive masses and a fixed time interval containing a nonzero interaction. The state-uniform conclusion differs from the vacuum output-only test.
+- **Source:** [notes](explorations/joining-up/d117/CONTACT.md)
+
+<a id="r333"></a>
+### R333 · 🔗 Conditional
+
+**Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior.**
+
+- **Why:** The covariance test kills every weak limiting interaction. Integration of the adjoint dynamics on fixed tests then gives free propagation. All weak limits of bounded probe observables commute with the input source.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Homogeneous quadratic class of R331 with common compact support and uniform bounds on all spatial derivatives, including order zero. Fixed code, fixed duration, vacuum probes. No access to the source in the final decoder.
+- **Used in:** [D141](DIRECTIONS.md#d141)
+- **Source:** [notes](explorations/joining-up/d117/RAPID.md)
+
+<a id="r334"></a>
+### R334 · 🔗 Conditional
+
+**With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy.**
+
+- **Why:** For each fixed list of small quadrature pulses, the packet can be covered at speeds below light. Coherent control labels return before the next pulse. Three-level exchanges on successive pair modes approximate the transfer in the energy form norm.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No energy charged for wires, registers or external control. The elementary source is extended within a cell with only its commuting observable available. No error rate or microscopic local implementation.
+- **Used in:** [D140](DIRECTIONS.md#d140)
+- **Source:** [notes](explorations/joining-up/d117/POINTER.md)
+
+<a id="r335"></a>
+### R335 · 🔗 Conditional
+
+**In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity.**
+
+- **Why:** Sequential rotations within dyadic energy shells keep the weighted excitations bounded. Smaller shear strengths control intermediate energy at high frequency. Finite registers approximate each finite prefix.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin.
+- **Used in:** [D140](DIRECTIONS.md#d140)
+- **Source:** [notes](explorations/joining-up/d117/SECOND.md)
+
+<a id="r255"></a>
+### R255 · 🔢 Numerical
+
+**At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance.**
+
+- **Why:** Independent calibration fixes the total Gaussian noise RMS at 1% of the median homogeneous eight-by-eight norm. Two samplers and solvers give simultaneous lower limits above 55% at 90% contrast for both 4 and 8 pixels per side under the doubling rule.
+- **Weak point:** The primary 75% comparison beat chance but both intervals include 55%. Conditional on calibration, separate 99% coverage per family. Only the readout is pixelated. No real instrument sensitivity follows.
+- **Used in:** [D105](DIRECTIONS.md#d105)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r256"></a>
+### R256 · ✅ Proved
+
+**After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration.**
+
+- **Why:** All straight full-support line integrals agree. Fluctuations away from the line give a quadratic polynomial in the squared transverse coordinate. Its slope distinguishes the pulse spacings. A separate calculation checked the coefficients and the uniform sign bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Ordinary sign bound for the specified turn at R=4 and the stated widths and offsets. Fixed lab quadrupole, centred population comparisons and G21 estimates. No finite rate.
+- **Used in:** [D105](DIRECTIONS.md#d105)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r257"></a>
+### R257 · ✅ Proved
+
+**For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4.**
+
+- **Why:** At the longer separation the extra primitive term drops out of the constant. A cubic gain separates the odd response from the three even coefficients. Two slopes then separate the second moment from the integrated squared primitive. A separate reader checked the inversion and conditioning.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires a common profile and multiplier, the G21 estimates and a homogeneous comparison at each separation. The scaled power basis gives a poorly conditioned system. No finite precision guarantee.
+- **Used in:** [D105](DIRECTIONS.md#d105)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r258"></a>
+### R258 · ✅ Proved
+
+**Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign.**
+
+- **Why:** Permuting homogeneous increments and translating a marked visit cancel the linear term under vanishing moments. A second argument uses independent random labels. The remaining integrals reduce to matched powers of the offsets through degree four.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the G21 estimates. Fixed smooth transverse gains with the full change inside the gap and the spatial polynomial uncut near the hull. Does not compare cross covariances between views, higher orders or complete finite laws.
+- **Used in:** [D104](DIRECTIONS.md#d104)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r277"></a>
+### R277 · ✅ Proved
+
+**For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units.**
+
+- **Why:** Pair the common ordered marks and add the two damping exponents in the rest frame of the sum of the two velocities. Near coincident velocities, permuting increments at fixed total displacement reduces the first correction to a matrix of matched integrals. A separate argument checked the cancellation in the double integral.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the G21 estimates. Fixed separations and smooth transverse gains, poses in a compact set, common interior margin and uncut polynomial near the hulls. No conclusion about higher orders, the complete law or unbounded amplification.
+- **Used in:** [D114](DIRECTIONS.md#d114)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r278"></a>
+### R278 · ✅ Proved
+
+**At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy.**
+
+- **Why:** Translate the pair transversely at two orientations. Matching the squared offsets cancels both the primitive term and the energy in one difference. A separate calculation checked the limit and the end depth error.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses earlier G21 estimates in the logarithmic band. Fixed smooth profile and common multiplier across a wider aperture. The implicit constant is unknown and the ratio requires nonzero energy.
+- **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r279"></a>
+### R279 · ✅ Proved
+
+**For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency.**
+
+- **Why:** A frozen radial approximation has converging fourth moments and O(1/X) root mean square error. A truncated product comparison transfers the centred fluctuations without assuming kurtosis control for the full inverse. A separate review tested the transfer and the estimated divisor.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the G21 estimates and independent realisations within and across groups. Channels on the same draw can be correlated. Independent additive Gaussian read noise has known variance. No finite onset or guarantee for repeated use of one sample.
+- **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r280"></a>
+### R280 · 🔢 Numerical
+
+**At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively.**
+
+- **Why:** Propagate the joint covariance with equal group sizes including the reference. Independent quadrature and a separate high precision calculation reproduced the estimates and the larger costs for unknown moments.
+- **Weak point:** Rounded sufficient multipliers for chosen designs and energy normalisation. No optimisation, full inverse simulation at these sizes or finite density claim. The scan uses wider spatial access.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r281"></a>
+### R281 · ✅ Proved
+
+**At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together.**
+
+- **Why:** Redistribute point times within cells of zero net intensity change. Unless two points nearly meet the light cone the exact causal order, both windows and every count survive both maps. A separate check covered the coupling, a mixture argument for full coordinates and the population ratio.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The profiles depend on the budget. The gap must contain the four intervals. There is no common derivative bound. The two specified alternatives concern the order and window readings. With all coordinates the worst case argument uses mixtures.
+- **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r316"></a>
+### R316 · ✅ Proved
+
+**For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277.**
+
+- **Why:** Order the steps by independent uniform labels. Through the second inverse power every connected term has at most three field factors. The sixth offset powers differ, but the odd pulse cancels their coefficient. Separate readers checked repeated indices, changes within a step and the integrated remainder.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the earlier G21 estimates, with the same margins, polynomial, fixed gains and separations. Does not show a nonzero term at the third inverse power or equality of full laws.
+- **Used in:** [D133](DIRECTIONS.md#d133)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r317"></a>
+### R317 · ✅ Proved
+
+**The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor.**
+
+- **Why:** A weighted Fourier estimate on the average over the causal diamond controls the changes within a step. The endpoint and permutation bounds use fixed windows. The review checks the derivative budget and the extension by mollification.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on G21. This derivative count suffices and may be excessive. The constant and onset remain unknown.
+- **Used in:** [D134](DIRECTIONS.md#d134)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r318"></a>
+### R318 · ✅ Proved
+
+**With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice.**
+
+- **Why:** Two linear combinations of bounded paired cosines cancel the same noise factor in their population ratio. Finite outer grids and labelled Poisson integrals certify strict margins. Separate checks verified closure, sampling, rounding and individual derivative bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** R317 ensures termination. Independent pairs and common independent additive noise up to offsets, with a known variance ceiling. No tractable onset computed. Fixed digitisation and unknown changes in the noise law are outside the proof.
+- **Used in:** [D134](DIRECTIONS.md#d134)
+- **Source:** [G21](PAPERS.md#g21)

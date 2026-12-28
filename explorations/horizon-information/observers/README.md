@@ -1,5 +1,7 @@
 # Four tests of what a horizon reveals
 
+**Update, 28 December.** The [Gravity 31 supplement](../tests/sample-size.pdf) gives sharp spherical rates. [Gravity 34](../tests/short-pulses.pdf) answers the separate question of comparing identical inputs. [Proofs and checks](../tests/README.md).
+
 27 December 2026 · [Plain-language guide](START-HERE.md) · [Original thought experiments](../ORIGINS.md) · [Previous results D81–86](../follow-up/README.md) · [Review and repairs](../independent-review/REPAIRS.md) · [Handover](LOG.md)
 
 These are AI-assisted mathematical drafts. We have written proofs, separate adversarial readings and limited symbolic and numerical checks. No outside specialist has evaluated these additions. An unsuccessful priority search does not establish priority. We make no claim to a real-world detection or to a derivation of gravity from information.

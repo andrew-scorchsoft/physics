@@ -16,16 +16,19 @@ for n in ("papers", "results", "claims", "directions"):
             if n == "directions" and (a in r or "importance" in r) and r.get(a) not in range(1, 6): bad.append(f'{r["id"]}: {a} must be 1 to 5. Score all six or none')
         if n == "results" and (r["status"] == "proved" or "checked" in r) and r.get("checked") not in ("software", "rerun", "blind", "again", "read", "author"): bad.append(f'{r["id"]}: add checked, saying how the proof was checked. RESULTS.md explains the labels')
         if n == "papers" and r["status"] == "current" and not r.get("leaves_open"): bad.append(f'{r["id"]}: add leaves_open, saying what the paper leaves open, and log each question in registry/directions.toml')
+        if n == "papers" and r["date"] > "2026-12-28" and not r.get("ai_work"): bad.append(f'{r["id"]}: add ai_work, saying which AI did which parts. The top of registry/papers.toml shows how')
+        if n == "papers" and not all(re.match(r"[A-Z][^:]{1,40}: \S", w) for w in r.get("ai_work", [])): bad.append(f'{r["id"]}: each ai_work line must read "Name: which parts it did"')
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
-import finds; bad += finds.problems()
+import finds, readiness; bad += finds.problems() + readiness.problems()
 for f in files:
     rel = f.relative_to(ROOT)
     if f.stat().st_size > LIMIT: bad.append(f"{rel}: over {LIMIT:,} bytes")
     if f.suffix not in {".md", ".py", ".tex", ".txt", ".toml", ".csv", ".json", ".yml", ".cff", ".ini", ".dat"}: continue
     t = f.read_text(errors="replace")
-    for m in re.findall(r"(?<![\w.])[\w.+-]+@[\w-]+\.(?:com|org|net|edu|ac\.uk|co\.uk|uk|de)\b", t): bad.append(f"{rel}: email address {m}")
+    for m in re.findall(r"(?<![\w.])[\w.+-]+@[\w-]+\.(?:com|org|net|edu|ac\.uk|co\.uk|uk|de)\b", t):
+        if m != "andrew.research@lee-ward.com": bad.append(f"{rel}: email address {m}")  # Andrew's public contact address, the only one allowed
     if re.search(r"^(<{7}|>{7}) ", t, re.M): bad.append(f"{rel}: unfinished merge")
     if f.name != "check.py":
         for m in set(re.findall(r"/home/user/|/root/|/tmp/claude", t)): bad.append(f"{rel}: private path {m}")

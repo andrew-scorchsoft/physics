@@ -32,6 +32,7 @@ Science moves when people check each other's work. This page records published c
 | [C22](#c22) | Does the finite correction already agree across ranks and series? | Eghrari, Fazzi and Krawczyk (2026) | 🔍 Explained differently |
 | [C23](#c23) | Does strict stability exclude a larger homologous marginal surface? | Sherif and Dunsby (2023) | 🔍 Explained differently |
 | [C25](#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
+| [C24](#c24) | The charge that hides singularities is exactly the weak gravity charge | Crisford, Horowitz and Santos (2017) | ⚠️ Disputed |
 
 ## Details
 
@@ -335,3 +336,17 @@ Science moves when people check each other's work. This page records published c
 - **Evidence:** [R306](RESULTS.md#r306)
 - **Check it yourself:** Put r_min = 12M into F, Ω and M_ADM and compare with Fig. 5 (right), or run `yoshino_check.py` and `yoshino_smooth.py` in [the bubble notes](explorations/shrinking-bubbles/PRIOR-WORK.md). For smoothness, the slope of the sphere's radius at the bubble is (r_B² − r_min²)/(r_B² + Mr_B + r_min²), and it must be zero.
 - **What would change our mind:** A different definition of the area behind the plot, a corrected journal version, or a statement that the bubbles are meant to be singular.
+
+<a id="c24"></a>
+### C24 · The charge that hides singularities is exactly the weak gravity charge
+
+⚠️ Disputed, based on computer calculations
+
+- **Source:** [Crisford, Horowitz and Santos (2017)](https://arxiv.org/abs/1709.07880), Section IV and the discussion, version 3
+- **What they say:** The bound on the charge 'appears to be precisely the weak gravity bound', and is 'both necessary and sufficient to preserve cosmic censorship for this class of examples'.
+- **What we found:** In their own example, the critical charge peaks at 0.982 of the weak gravity charge. For heavier particles the static solutions can run out even at the weak gravity charge.
+- **In fairness:** The match is still close. They say 'strong evidence', not proof, and they worked out the full solutions for a light particle only. Our work covers static solutions, and doesn't show that a singularity is exposed when they run out. The authors themselves say that black holes might form and hide it below the bound.
+- **Earlier work:** Song, Hu and Wang (2008.02513) found that the match fails when the particle interacts with itself. We found nobody disputing it in the original model.
+- **Evidence:** [R270](RESULTS.md#r270), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273)
+- **Check it yourself:** Solve for lowest energy 2, a 1/r^8 field of strength 10 and 0.985 of the weak gravity charge. We say a smooth solution exists. See [the notes](explorations/charge-limit/light/README.md).
+- **What would change our mind:** A converged calculation in other coordinates that finds no smooth solution at that point, or real growth of curvature at 0.995 of the weak gravity charge.

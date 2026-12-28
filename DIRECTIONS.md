@@ -14,7 +14,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102)
+- [D133 · Do four pulse factors break the matched-history ambiguity?](#d133)
+- [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -27,7 +28,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Parked | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
 | 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
-| 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
+| 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Done | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
 | 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Done | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
@@ -38,7 +39,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Done | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
-| 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
+| 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Active | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
@@ -55,23 +56,46 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D100 · How large must a coherent vacuum and pair detector be?](#d100) | Done | For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device? |
 | Not yet | [D101 · How far can access to gravitational radiation reduce the number of angular modes needed?](#d101) | Done | If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows? |
-| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
-| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Done | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
+| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Done | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Done | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
+| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Done | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
 | Not yet | [D106 · When does increasing the size of a Bell experiment wash out the evidence?](#d106) | Done | How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows? |
 | Not yet | [D107 · Can the impulse strength be predicted from the early radiation?](#d107) | Idea | For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge? |
-| Not yet | [D108 · How many events resolve the second expansion?](#d108) | Idea | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
+| Not yet | [D108 · How many events resolve the second expansion?](#d108) | Done | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
 | Not yet | [D109 · What survives a minimum averaging length?](#d109) | Idea | Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L? |
-| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Idea | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
+| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Done | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
+| Not yet | [D113 · Is there a sharp limit on the charge that any edge field can demand?](#d113) | Idea | In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it? |
+| Not yet | [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](#d114) | Done | For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order? |
+| Not yet | [D115 · How fine must the sampling be for a bounded family of time profiles?](#d115) | Done | For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration? |
 | Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
-| Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
-| Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
+| Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Parked | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
+| Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Done | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
+| Not yet | [D119 · When do macroscopic counters hide every Bell signal?](#d119) | Done | Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts? |
+| Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Done | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
 | Not yet | [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](#d121) | Dropped | Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape? |
+| Not yet | [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](#d122) | Done | For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair? |
+| Not yet | [D123 · Does removing heat force every error-corrected machine to grow like its surface?](#d123) | Done | If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape? |
+| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Idea | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
-| Not yet | [D126 · Can a relativistic web of points have a quiet quantum vacuum?](#d126) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
+| Not yet | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](#d126) | Idea | At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows? |
+| Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
+| Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
+| Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
 | Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Done | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
 | Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
+| Not yet | [D133 · Do four pulse factors break the matched-history ambiguity?](#d133) | Next | Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose? |
+| Not yet | [D134 · Can a simulator afford a certified duration measurement?](#d134) | Next | Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations? |
+| Not yet | [D135 · How large can the extra reflection be?](#d135) | Done | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
+| Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Done | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
+| Not yet | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](#d137) | Idea | For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1? |
+| Not yet | [D138 · Does approximate local horizon balance force approximate Einstein dynamics?](#d138) | Done | Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover? |
+| Not yet | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](#d139) | Idea | With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes? |
+| Not yet | [D140 · What does it cost to supply a commuting control inside one small detector cell?](#d140) | Idea | Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport? |
+| Not yet | [D141 · Can fine spatial structure save a quadratic field receiver?](#d141) | Idea | With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout? |
 | Not yet | [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](#d142) | Idea | Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise? |
+| Not yet | [D143 · Can a relativistic web of points have a quiet quantum vacuum?](#d143) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -130,7 +154,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Done | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
 | Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
 | Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
-| Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
+| Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Done | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
 | Not yet | [D93 · When do separate field tests work simultaneously?](#d93) | Done | For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation? |
 | Not yet | [D94 · Does the vacuum–pair interference signal survive gravitational radiation?](#d94) | Parked | For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit? |
 | Not yet | [D95 · Does the sharp absorption bound survive until the hole settles?](#d95) | Done | At prescribed energy do the long-duration minimum fractions for final marginal mass have coefficients 4π² and 16π²? What survives for pulses with a fixed derivative budget? |
@@ -279,13 +303,14 @@ What's the smallest tidal deformability a stable star can have?
 <a id="d15"></a>
 ### D15 · Which charge rule keeps space smooth: small black holes or large ones?
 
-**24 out of 35 · Active**
+**24 out of 35 · Done**
 
 Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two?
 
 - **Why it matters:** Physicists haven't agreed what 'gravity is the weakest force' means in a universe with an edge. If the larger condition is the one that keeps solutions smooth, that favours one version of the rule over another and shows that the famous match was tested only where the two can't be told apart.
 - **First step:** Two runs that the two rules predict differently. A light particle (lowest energy 2) with 0.97 of the weak gravity charge should fail at moderate strength and then come back at high strength. A heavy one (lowest energy 8) with 1.05 and 1.10 times the charge should end, but later than 7.245. Check first which of these runs are already under way.
 - **What would kill it:** A heavy particle between the two charges carries on to very high strength, or the light particle never comes back.
+- **How it ended:** Both, at different points. Near the first peak the charge needed is close to the weak gravity value: 0.987 of it at most for lowest energy 2, and 1.0018 at 6 (R270 to R272). For heavy particles at stronger fields, solutions end in endless throats up to about the large black hole charge (R273). The light particle does come back at 0.97, as predicted.
 - **What we saw:** explorations/charge-limit/why/REPORT.md, questions 2 and 3: the smallest charge that works has two bumps, one near the weak gravity value and, for heavy particles only, a later climb towards the large black hole value. Smooth solutions for the heavy particle ended at strength 7.245 (explorations/charge-limit/README.md, 'How the prediction did').
 - **Closest published work:** arXiv 1709.07880 (opened) tests a light particle (2) in full and a heavier one (4) at one strength, and says other values 'have similar conclusions'. It doesn't test the range above about 5.45, where the two rules swap order. Searched: 27 December 2026, a light search. arXiv abstracts for weak gravity with cosmic censorship, and holographic versions. 2612.08194 (abstract only) ties one version of the rule to the stability of charged stars in the same kind of universe, without the edge field. 2607.16216 was seen by title only. The two conditions themselves are already published, as the folder says. Nobody was found asking which one decides smoothness.
 - **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It would replace 'exactly the same limit' with a statement of where the two limits agree and where they come apart.); [Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?](explorations/open-problems/areas/holography.md#q0882) (narrow it: It gives one physical reason to prefer one of the competing versions of the rule in a universe with an edge.)
@@ -434,7 +459,7 @@ Can computer-assisted proof show that the starting solutions in G06 exist?
 <a id="d16"></a>
 ### D16 · What does a strongly driven charged star turn into when smooth solutions run out?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Active**
 
 As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point?
 
@@ -690,32 +715,66 @@ If the two-path experiment can measure m orthogonal one-graviton modes, what ran
 <a id="d102"></a>
 ### D102 · What contrast can a pixelated receiver detect at a calibrated noise level?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?
 
 - **Why it matters:** First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes.
 - **First step:** Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver.
 - **What would kill it:** If the coupled Gaussian bound excludes 55%, report that exclusion for the chosen budget. Reject an apparent gain that uses endpoint information, extra independent samples per decision or a noise scale chosen after seeing the answers.
+- **How it ended:** R255. At 50% contrast a one-bit rule beat chance. At 75% the primary rule did not establish 55%. At 90% the 4 by 4 and 8 by 8 doubling comparisons cleared 55% twice at a 1% noise budget.
 - **Grows from:** [G21](PAPERS.md#g21), [R244](RESULTS.md#r244)
 - **What we saw:** The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096.
-- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing.
-- **Working notes:** [explorations/detector-threshold/FINITE90.md](explorations/detector-threshold/FINITE90.md)
+- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR102.md for finite readout, calibration and compression, including a follow-up after replication.
+- **Working notes:** [explorations/detector-threshold/PIXELS102.md](explorations/detector-threshold/PIXELS102.md)
 
 <a id="d103"></a>
 ### D103 · Can a second window geometry distinguish changes at different times with the same three statistics?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?
 
 - **Why it matters:** This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply.
 - **First step:** Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting.
 - **What would kill it:** Discard any geometry that samples the perturbation at either end. If the averages and first corrections depend only on the same three statistics throughout the proposed family, state that obstruction.
+- **How it ended:** R256–258. Every straight full-support line average misses the distinction. A quarter turn separates the Figure 6 pair in the first covariance correction. Two separations suffice for the centred axial family. A different pair survives all separate views through this order.
 - **Grows from:** [G21](PAPERS.md#g21), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
 - **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
-- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
-- **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
+- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md on restricted projections, time moments, propagation and ambiguity.
+- **Working notes:** [explorations/detector-threshold/TURN103.md](explorations/detector-threshold/TURN103.md)
+
+<a id="d104"></a>
+### D104 · Can two views of the same random spacetime separate the matched histories?
+
+**Not scored yet · Done**
+
+For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?
+
+- **Why it matters:** First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement.
+- **First step:** Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap.
+- **What would kill it:** An overlap bound of smaller order than 1/X for the changed kernels rules out that angle regime. Reject endpoint leakage, disjoint hulls and mere recombinations of transverse gains in a single view.
+- **How it ended:** R277. The normalised mixed covariance difference is O(X^(-3/2)) for the matched pair even as the axes converge. At fixed different directions or different fixed separations each normalised overlap decays exponentially.
+- **Grows from:** [G21](PAPERS.md#g21), [R258](RESULTS.md#r258)
+- **What we saw:** The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap.
+- **Closest published work:** The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR104.md for the new search on mixed views and tilted transmission correlations.
+- **Working notes:** [explorations/detector-threshold/JOINT104.md](explorations/detector-threshold/JOINT104.md)
+
+<a id="d105"></a>
+### D105 · How many independent samples would resolve the duration of an interior change?
+
+**Not scored yet · Done**
+
+For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?
+
+- **Why it matters:** First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply.
+- **First step:** Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything.
+- **What would kill it:** Do not infer sampling precision from a Gaussian weak limit or a better matrix condition number alone. If finite-X bias can dominate at the proposed scale, report the unresolved bias separately.
+- **How it ended:** R278 to R281. A translated pair of windows at one separation gives five variances. For fixed profiles the scaled bias is O(X^(-1/2)) and independent groups proportional to X squared give fixed limiting precision. At any finite budget smooth histories with the same peak and energy can defeat the measurement.
+- **Grows from:** [G21](PAPERS.md#g21), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257)
+- **What we saw:** A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors.
+- **Closest published work:** Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR105.md for the search on covariance estimation, finite bounds and detection.
+- **Working notes:** [explorations/detector-threshold/DESIGN105.md](explorations/detector-threshold/DESIGN105.md)
 
 <a id="d106"></a>
 ### D106 · When does increasing the size of a Bell experiment wash out the evidence?
@@ -751,17 +810,18 @@ For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse co
 <a id="d108"></a>
 ### D108 · How many events resolve the second expansion?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?
 
 - **Why it matters:** The counts exist in simulation code. Large weights could make sign recovery impractical.
 - **First step:** Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale.
 - **What would kill it:** Check for sign-indistinguishable laws or an irreducible bias before extrapolating.
+- **How it ended:** Gravity 31 supplement. Sharp error rate on fully marked spherical slabs, finite lower bounds, plus sharp past-window cost to query every label.
 - **Grows from:** [R262](RESULTS.md#r262)
 - **What we saw:** The mixed response is nonzero but one coefficient exceeds 270.
 - **Closest published work:** The single-sprinkling candidate treats ordinary counts. Eichhorn et al. 2605.06813 study a two-dimensional ladder model. Searched: 27 December 2026. See observers/orderprior.md and orderfinal.md.
-- **Working notes:** [explorations/horizon-information/observers/geometry.md](explorations/horizon-information/observers/geometry.md)
+- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
 
 <a id="d109"></a>
 ### D109 · What survives a minimum averaging length?
@@ -781,17 +841,66 @@ Does the finite signed focusing test admit an analogue if tests must satisfy ∫
 <a id="d110"></a>
 ### D110 · Can an efficient referee keep the evidence in a noisy Pauli test?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?
 
 - **Why it matters:** It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract.
 - **First step:** Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law.
 - **What would kill it:** A proof in an explicit referee model that all efficient scores lose a positive fraction of the evidence. Slow evaluation of one proposed score alone does not settle it.
+- **How it ended:** R303 and R304. Blocks of log n pairs give an efficient referee at the leading rate. With fully random settings efficient scoring is as hard as LPN.
 - **Grows from:** [F04](PAPERS.md#f04), [R264](RESULTS.md#r264)
 - **What we saw:** The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms.
 - **Closest published work:** Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate. Searched: 27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review.
 - **Working notes:** [explorations/bell-settings/scale/SCORE.md](explorations/bell-settings/scale/SCORE.md)
+
+<a id="d113"></a>
+### D113 · Is there a sharp limit on the charge that any edge field can demand?
+
+**Not scored yet · Idea**
+
+In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it?
+
+- **Why it matters:** The match between hidden singularities and weak gravity is a claim about every edge field, but it has only been tested one shape at a time. A proof that the largest charge isn't the weak gravity one would settle whether the match can ever be exact.
+- **First step:** Repeat the best shape found for lowest energy 2 (0.98704) with a second program. Then look at what the best shapes share close to the star, to see if they approach one local problem that doesn't know about the edge.
+- **What would kill it:** A shape that reaches the weak gravity charge for lowest energy 2. Or the best shapes have nothing in common, so there's no single limit to find.
+- **Grows from:** [G32](PAPERS.md#g32), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272)
+- **What we saw:** explorations/charge-limit/light/README.md: three searches over shapes, from very different starts, stalled at 0.98688, 0.98699 and 0.98704.
+- **Closest published work:** 1709.07880 (opened) treats several rates of fading and says that others have similar conclusions. 1901.11096 (opened) says that a couple of fall-offs leave its results unchanged. Neither searches over shapes. Searched: 27 December 2026. The full search in explorations/charge-limit/light/PRIOR-WORK.md found nobody who says that the match depends on the profile.
+- **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It would turn 'exactly the same limit' into a number that can be compared with a theory.)
+- **Working notes:** [explorations/charge-limit](explorations/charge-limit)
+
+<a id="d114"></a>
+### D114 · Can a higher covariance correction distinguish the Figure 7 pair?
+
+**Not scored yet · Done**
+
+For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?
+
+- **Why it matters:** The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts.
+- **First step:** Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision.
+- **What would kill it:** Reject a formal coefficient if the finite endpoint depths, omitted kernels or conditional moment remainders can be as large. If all tensors reduce to matched powers again, record the cancellation.
+- **How it ended:** R316. The normalised covariance difference is O(X^(-3)) even for two overlapping poses. The unmatched sixth power sum has zero coefficient by pulse parity.
+- **Grows from:** [G21](PAPERS.md#g21), [R277](RESULTS.md#r277)
+- **What we saw:** The first correction only needs a matrix of integrals of gradient primitives. Products of three or four visits could raise the degree in the offsets.
+- **Closest published work:** Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, cumulants and the second search.
+- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
+
+<a id="d115"></a>
+### D115 · How fine must the sampling be for a bounded family of time profiles?
+
+**Not scored yet · Done**
+
+For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?
+
+- **Why it matters:** The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset.
+- **First step:** Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference.
+- **What would kill it:** Reject bounds that hide dependence on the chosen profile, use a known population divisor, assume a fourth moment for the full inverse without proof or permit denominator errors as large as the energy floor.
+- **How it ended:** R317 and R318. Uniform bias control and a strict finite test yield a terminating design search with a common regularity budget, positive energy floor and independent pairs. BUDGET115 separates the amplitude bound from the high derivative bounds.
+- **Grows from:** [G21](PAPERS.md#g21), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R281](RESULTS.md#r281)
+- **What we saw:** The unknown bias constant in the offset calculation and the finite time transport example leave a gap between pointwise recovery and an implementable guarantee.
+- **Closest published work:** Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for the search and follow-up.
+- **Working notes:** [explorations/detector-threshold/CERT115.md](explorations/detector-threshold/CERT115.md)
 
 <a id="d116"></a>
 ### D116 · What energy distribution does a large bounded detector see in a massive field?
@@ -811,32 +920,66 @@ For a massive scalar field and a fixed central signal, what is the best limiting
 <a id="d117"></a>
 ### D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions?
 
 - **Why it matters:** An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices.
 - **First step:** Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff.
 - **What would kill it:** A known finite-energy implementation or a general lower bound preventing every coupling in the specified class.
+- **How it ended:** R331–R335. Smooth compact quadratic contacts fail the free-energy test. Spatially controlled rapid modulation loses fixed-code information. Ideal commuting ports can collect the pair if their machinery is free.
 - **Grows from:** [D100](DIRECTIONS.md#d100), [R283](RESULTS.md#r283), [R284](RESULTS.md#r284)
 - **What we saw:** The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced.
-- **Closest published work:** Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved. Searched: 27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector collection and alternative couplings.
-- **Working notes:** [explorations/joining-up/d100/FINAL-SEARCH.md](explorations/joining-up/d100/FINAL-SEARCH.md)
+- **Closest published work:** Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved. Searched: 28 December 2026. See d117/PRIOR.md, LOOPHOLES.md, FINAL-SEARCH.md and EXTRA-SEARCH.md.
+- **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
 
 <a id="d118"></a>
 ### D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover?
 
 - **Why it matters:** The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent.
 - **First step:** Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality.
 - **What would kill it:** The existing ensemble optimisation yields the limiting fraction explicitly, or sequences with the same exponent give different limiting fractions for the same packet.
+- **How it ended:** R319–R321. The optimal full-sky rank-one limiting fraction is 4α/(1+√α)² for 0≤α≤1. One hemisphere halves the effective exponent. For opposite caps with 0<w<1 rank three suffices to reach w at large finite a with enough modes.
 - **Grows from:** [D101](DIRECTIONS.md#d101), [R286](RESULTS.md#r286), [R287](RESULTS.md#r287)
 - **What we saw:** BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target.
-- **Closest published work:** Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open. Searched: 27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures.
-- **Working notes:** [explorations/joining-up/d101/FINAL-SEARCH.md](explorations/joining-up/d101/FINAL-SEARCH.md)
+- **Closest published work:** Gao and Adesso 2611.33955 give the ensemble optimisation. The angular localisation and optimisation over growing mode spaces are separate steps. Searched: 28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for Gaussian optimisation, soft radiation, erasure and aperture comparisons.
+- **Working notes:** [explorations/joining-up/d118](explorations/joining-up/d118)
+
+<a id="d119"></a>
+### D119 · When do macroscopic counters hide every Bell signal?
+
+**Not scored yet · Done**
+
+Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?
+
+- **Why it matters:** Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this.
+- **First step:** Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence.
+- **What would kill it:** A positive limiting witness under growing count uncertainty disproves uniform washing out. Exact counts retaining parity would disprove dilution by aggregation alone.
+- **How it ended:** R288–291 and F05. The fourth root of the pair count is the resolution scale when one arm has a Gaussian-blurred counter and the other is unrestricted. Independent bounded blocks on the other arm lose the signal at any diverging blur.
+- **Grows from:** [F04](PAPERS.md#f04)
+- **What we saw:** F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector.
+- **Closest published work:** Roditi 2611.07776 uses periodic spin bins and a different source. Barchielli and Gregoratti 1912.09758 compare marginal spin measurements. Poh et al. 1704.00969 use parity. Searched: 27 December 2026. Independent searches of macroscopic locality, spin measurements, periodic bins, covariant comparisons and Gaussian approximation. See bell-settings/counts/FINAL-SEARCH.md.
+- **Working notes:** [explorations/bell-settings/counts](explorations/bell-settings/counts)
+
+<a id="d120"></a>
+### D120 · How many qubits must the other laboratory measure together?
+
+**Not scored yet · Done**
+
+In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?
+
+- **Why it matters:** It would turn an observer limit into a resource estimate for collective readout.
+- **First step:** Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds.
+- **What would kill it:** A uniform divergence bound tending to zero for all sublinear blocks, or one explicit sublinear construction with a fixed positive gap.
+- **How it ended:** R296 and R297, in Foundations 06. Blocks must hold a fixed fraction of the pairs at fourth-root noise, and a fixed fraction suffices at small enough noise. Circuit depth corollaries in observers/SHALLOW.md.
+- **Grows from:** [F05](PAPERS.md#f05), [R290](RESULTS.md#r290)
+- **What we saw:** A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n.
+- **Closest published work:** Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts. Searched: 27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality.
+- **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
 
 <a id="d121"></a>
 ### D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?
@@ -853,6 +996,54 @@ Exact relativity has no fastest boost. Is there one theorem that says when a ran
 - **What we saw:** G13's proof says 'There's always room': the steps of a given length fill a surface of infinite volume, one point for each boost. G23's says that a relativistic average sets the same least noise at every boost, and there's no top boost. Neither paper mentions the other.
 - **Closest published work:** Bombelli, Henson and Sorkin (gr-qc/0605006, Theorem 1) prove the shared lemma for random points. Myrvold (1709.03219, eq. 11) uses it for collapse models. Perez and Sudarsky (2205.08469, p. 40) and Piccione (2610.10980) put the two settings side by side. Searched: 27 December 2026, a full search by a separate agent. INSPIRE, arXiv, Zenodo, GitHub and the web, plus the citation lists of 20 papers. No single theorem or shared list of ways out found, but the shared cause is known.
 - **Working notes:** [explorations/one-cause/README.md](explorations/one-cause/README.md)
+
+<a id="d122"></a>
+### D122 · Is there one law for when a limited observer stops seeing quantum behaviour?
+
+**Not scored yet · Done**
+
+For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair?
+
+- **Why it matters:** It would replace separate limits on counting precision, joint control and pair quality by one resource rule, and say what a Bell experiment on many pairs has to pay for.
+- **First step:** Test the rule in the large-n limit, where the readouts act like position and momentum with a random Planck constant. Try to break it with partially entangled pairs, where the mean commutator is nonzero.
+- **What would kill it:** A persistent violation above the predicted noise, or a pair state whose threshold has a different power. Or the rule is already published in this form.
+- **How it ended:** R300 false, R301 to R302 and observers/ERRORS.md. Mirrored observables, not commutator size, decide the fourth-root window. Two-setting tests have a finite critical constant.
+- **Grows from:** [F05](PAPERS.md#f05), [R288](RESULTS.md#r288), [R290](RESULTS.md#r290)
+- **What we saw:** In F05 the commutator of two spin counts is a third spin of typical size √n, and its square root is the fourth-root law.
+- **Closest published work:** Navascués and Wunderlich 0907.0372, Kofler and Brukner quant-ph/0609079 and Gallego and Dakić 2104.03988. Full search under way. Searched: Started 27 December 2026.
+- **Working notes:** [explorations/bell-settings/observers/README.md](explorations/bell-settings/observers/README.md)
+
+<a id="d123"></a>
+### D123 · Does removing heat force every error-corrected machine to grow like its surface?
+
+**Not scored yet · Done**
+
+If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape?
+
+- **Why it matters:** It would test a scaling limit that does not depend on one code or architecture, and name the exact assumption a machine has to break to avoid it.
+- **First step:** Search reversible computing, heat removal and self-correcting memory. Then try to build a counterexample from a memory in thermal equilibrium.
+- **What would kill it:** Already published for quantum error correction, or a passive or concentrated-entropy design that evades it under the same assumptions.
+- **How it ended:** No new result: the entropy floor per protected qubit is Tripodo's (23 December 2026). Self-correcting memories escape any universal area law.
+- **Grows from:** [F04](PAPERS.md#f04)
+- **What we saw:** FAULTS.md found no size limit that survives a change of design. Entropy leaving through a surface depends on neither the code nor the layout.
+- **Closest published work:** Search under way. Searched: Started 27 December 2026.
+- **Working notes:** [explorations/scaling-limits/README.md](explorations/scaling-limits/README.md)
+
+<a id="d124"></a>
+### D124 · Does a charged star in an uneven, accelerating trap give the exact gap?
+
+**Not scored yet · Idea**
+
+Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?
+
+- **Why it matters:** We can say why the charge needed lands near the weak gravity value, but the size of the gap rests on multiplying two effects with no derivation. Doing it properly would turn a partial reason into a theory of the gap, or show that the reason is wrong.
+- **First step:** Treat the unevenness as a small change to the round star in empty anti-de Sitter space, and work out the first shift in its critical charge. Compare with 0.9857 at lowest energy 4 and 1.0022 at 7.
+- **What would kill it:** The first shift has the wrong sign, or doesn't put the crossing of the weak gravity charge just above 6.
+- **Grows from:** [G32](PAPERS.md#g32), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293)
+- **What we saw:** explorations/charge-limit/why-close/REPORT.md: the leftover error is the same for every edge shape at lowest energy 4 to 6, so it belongs to the star and not to the edge.
+- **Closest published work:** 1709.07880, section V (opened), suggests a small charged black hole as the reason but calculates nothing. 1412.1830 (opened) has the hovering condition. Searched: 27 December 2026. The full search in explorations/charge-limit/why-close/PRIOR-WORK.md.
+- **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It asks why the two limits agree so closely. This would calculate the difference.)
+- **Working notes:** [explorations/charge-limit/why-close](explorations/charge-limit/why-close)
 
 <a id="d125"></a>
 ### D125 · Does empty space light up on a spacetime made of random points?
@@ -871,20 +1062,64 @@ On a random, relativistic web of points, no rule conserves energy and momentum. 
 - **Working notes:** [explorations/points-glow/README.md](explorations/points-glow/README.md)
 
 <a id="d126"></a>
-### D126 · Can a relativistic web of points have a quiet quantum vacuum?
+### D126 · Does a noisy counter have a finite critical constant with three or more settings?
 
-**Not scored yet · Done**
+**Not scored yet · Idea**
 
-Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet?
+At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows?
 
-- **Why it matters:** The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum.
-- **First step:** Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work.
-- **What would kill it:** It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions.
-- **How it ended:** In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand.
-- **Grows from:** [R100](RESULTS.md#r100)
-- **What we saw:** The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps.
-- **Closest published work:** Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened.
-- **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
+- **Why it matters:** If unlimited settings rescue a violation at every c, coarse observers never become fully classical at this scale. If not, there is a sharp operational boundary.
+- **First step:** Extend the two-setting loss and gain comparison to three settings. Test whether Gisin–Gisin style flagged sectors hide the rare nonclassical sectors from all directions.
+- **What would kill it:** A violation at every c with growing m, or a published local model for all settings of Gaussian-blurred spin readouts.
+- **Grows from:** [R302](RESULTS.md#r302)
+- **What we saw:** The two-setting proof uses one factor per rule. The expected 1/m hiding argument does not apply, because Gisin and Gisin hide a flagged sector of weight one half from every direction.
+- **Closest published work:** Pironio 1402.6914 for two settings. Gisin and Gisin quant-ph/9905018 for flagged sectors. Searched: 27 December 2026, observers/PAPER-SEARCH.md.
+- **Working notes:** [explorations/bell-settings/observers/CRITICAL.md](explorations/bell-settings/observers/CRITICAL.md)
+
+<a id="d127"></a>
+### D127 · What fraction of the pairs must Bob join at a given count noise?
+
+**Not scored yet · Idea**
+
+At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05?
+
+- **Why it matters:** R296 and R297 fix the order but not the number. A sharp curve would say what collective control an experiment needs.
+- **First step:** Run the partial-reversal argument for questions in a plane, where the twist is the difference of block spins. Look for a global trade-off argument that gives an exact threshold.
+- **What would kill it:** A proof that no single-sector argument can decide it, together with matching numerics showing the fraction is not monotone in c.
+- **Grows from:** [R296](RESULTS.md#r296), [R297](RESULTS.md#r297)
+- **What we saw:** Sign-cosine answers suggest two halves fail above c ≈ 0.23 while joint control works to about 0.29.
+- **Closest published work:** None found. See observers/FINAL-SEARCH.md. Searched: 27 December 2026.
+- **Working notes:** [explorations/bell-settings/observers/REVIEW-FRACTION.md](explorations/bell-settings/observers/REVIEW-FRACTION.md)
+
+<a id="d128"></a>
+### D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?
+
+**Not scored yet · Idea**
+
+Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter?
+
+- **Why it matters:** Feedback makes constant depth possible, and Clifford strategies never work. The answer says whether real-time classical control is a genuine resource here.
+- **First step:** Study non-Clifford rotations whose signs are randomised by teleportation by-products. Try to prove a frame obstruction, or build a protocol that tolerates the random signs.
+- **What would kill it:** An explicit low-depth protocol, or a proof covering random-sign non-Clifford layers.
+- **Grows from:** [R296](RESULTS.md#r296)
+- **What we saw:** Without feedback a non-Clifford rotation after teleportation acquires a random, known sign of its angle. Every Clifford strategy has an exact local model.
+- **Closest published work:** Zi et al. on constant-depth Hamming weight circuits with feedback. Rethinasamy, LaBorde and Wilde 2404.07151 use resets. Searched: 27 December 2026, short search only.
+- **Working notes:** [explorations/bell-settings/observers/REVIEW-SHALLOW.md](explorations/bell-settings/observers/REVIEW-SHALLOW.md)
+
+<a id="d129"></a>
+### D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?
+
+**Not scored yet · Idea**
+
+If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit?
+
+- **Why it matters:** It is the precise sense in which an observer without quantum memory may pay an exponential price, applied to Bell tests. It tests Wolfram's intuition on firm ground.
+- **First step:** Full prior work search, starting from Chen, Cotler, Huang and Li 2111.05881 Theorem 1.4. Then compare F02's half bit for independent settings with single-pair recording.
+- **What would kill it:** Recording one pair at a time already reaches the collective ceiling, or the tradeoff is published.
+- **Grows from:** [F02](PAPERS.md#f02), [F03](PAPERS.md#f03), [R296](RESULTS.md#r296)
+- **What we saw:** Observers without quantum memory need exponentially more copies for some learning tasks. Bell evidence per pair has a known ceiling.
+- **Closest published work:** Chen, Cotler, Huang and Li 2111.05881. Searched: 27 December 2026, none beyond WOLFRAM.md.
+- **Working notes:** [explorations/bell-settings/observers/WOLFRAM.md](explorations/bell-settings/observers/WOLFRAM.md)
 
 <a id="d130"></a>
 ### D130 · Do negative-energy bubbles of nothing always bounce?
@@ -932,6 +1167,144 @@ We know that a web in the expanding patch of de Sitter space allows finite state
 - **Closest published work:** Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found.
 - **Working notes:** [explorations/no-shared-vacuum/quiet-vacuum/REPORT.md](explorations/no-shared-vacuum/quiet-vacuum/REPORT.md)
 
+<a id="d133"></a>
+### D133 · Do four pulse factors break the matched-history ambiguity?
+
+**Not scored yet · Next**
+
+Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?
+
+- **Why it matters:** R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear.
+- **First step:** Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones.
+- **What would kill it:** Reject a surviving local fourth power alone. Require a remainder smaller than X^(-3) for the full comparison or an explicit restriction to a derivative in intensity.
+- **Grows from:** [G21](PAPERS.md#g21), [R316](RESULTS.md#r316)
+- **What we saw:** Four factors allow even parity, and two occupied intervals can both avoid the singleton cancellation.
+- **Closest published work:** Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for higher connected terms, pulse design and path cumulants. Refresh before proof.
+- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
+
+<a id="d134"></a>
+### D134 · Can a simulator afford a certified duration measurement?
+
+**Not scored yet · Next**
+
+Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations?
+
+- **Why it matters:** The existence proof gives no realistic computational budget. The large derivative ceiling alone should not set the intensity scale.
+- **First step:** Start with the explicit class in BUDGET115. Bound the two signed linear contrasts directly. Compare a truncated path expansion with an independent simulation on a smaller finite family.
+- **What would kill it:** Reject a claimed uniform numerical guarantee based only on a finite profile grid, an unchecked series tail, a small divisor or a pointwise Gaussian limit.
+- **Grows from:** [G21](PAPERS.md#g21), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
+- **What we saw:** Both contrasts cancel the common noise factor. Their difference may admit sharper enclosures than separate bounds on the five readings.
+- **Closest published work:** Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation.
+- **Working notes:** [explorations/detector-threshold/BUDGET115.md](explorations/detector-threshold/BUDGET115.md)
+
+<a id="d135"></a>
+### D135 · How large can the extra reflection be?
+
+**Not scored yet · Done**
+
+Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?
+
+- **Why it matters:** The asymptotic comparison leaves open whether the effect ever competes with ordinary numerical errors.
+- **First step:** Enclose the unit linear problem at a finite time and bound the remaining influx by the corrected ray mass. Optimise pulse shape at fixed energy.
+- **What would kill it:** Require the upper bound for the test deficit to fall below the lower bound for the coupled deficit at a specified duration. A finite-lag point estimate is insufficient.
+- **How it ended:** R326. An explicit smooth input at d=0.1 forces a final fractional difference over 4.4e-12. The universal coefficient lies between 0.00410 and 0.0058.
+- **Grows from:** [G29](PAPERS.md#g29), [D92](DIRECTIONS.md#d92)
+- **What we saw:** The same constant governs every nonzero leading moment. The escaping-ray proof allows a late-time remainder.
+- **Closest published work:** Kehrberger 2105.08079 gives the moment. Trace identities in 2212.03732 have a different spectral weight. Searched: 28 December 2026. See tests/refconstant.md and coefficient.md.
+- **Working notes:** [explorations/horizon-information/laws/d135.md](explorations/horizon-information/laws/d135.md)
+
+<a id="d136"></a>
+### D136 · Can unlabelled events lower the cost of detecting trapping?
+
+**Not scored yet · Done**
+
+On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?
+
+- **Why it matters:** Discarding all unlabelled events might waste most of the experiment.
+- **First step:** Compare a marked estimator on thinned anchors with one using the whole order to estimate cap volumes. Allow an unknown position of the null surface.
+- **What would kill it:** Separate the necessary total density of order m^-4 and labelled density of order m^-1 from the sufficient labelled density of order m^-4. An adaptive oracle solves a different problem.
+- **How it ended:** R327. A sufficient total density of order m^-4 needs only order m^(-8/3) revealed density in the spherical Poisson experiment with known slice.
+- **Grows from:** [G31](PAPERS.md#g31), [D108](DIRECTIONS.md#d108)
+- **What we saw:** The conformal alternatives and displaced cuts give different obstructions.
+- **Closest published work:** G31 needs side marks. The monotone query calculations allow exact answers on demand. Searched: 27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md.
+- **Working notes:** [explorations/horizon-information/laws/d136.md](explorations/horizon-information/laws/d136.md)
+
+<a id="d137"></a>
+### D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?
+
+**Not scored yet · Idea**
+
+For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1?
+
+- **Why it matters:** Knowing when a second comparison changes the best radiation measurement would guide designs for restricted quantum erasure.
+- **First step:** On the local plane compare the two largest conditional eigenvalues after homodyne with non-Gaussian momentum seeds. For the cap boundary compare the leading interior loss with the exterior gain for packets concentrated inside.
+- **What would kill it:** A general Gaussian extremality theorem already gives the sum of the two leading Schmidt weights in the relevant ensembles.
+- **Grows from:** [D118](DIRECTIONS.md#d118), [R319](RESULTS.md#r319), [R321](RESULTS.md#r321)
+- **What we saw:** The rank-one proofs use the largest eigenvalue. The exact cap construction spends one extra dimension for each of two derivatives.
+- **Closest published work:** Gao and Adesso 2611.33955 (S52) give the ensemble objective. Theorem 1 controls individual Rényi orders. Searched: 28 December 2026. See d118/FINAL-SEARCH.md for rank two, dilution and angular recovery.
+- **Working notes:** [explorations/joining-up/d118/README.md](explorations/joining-up/d118/README.md)
+
+<a id="d138"></a>
+### D138 · Does approximate local horizon balance force approximate Einstein dynamics?
+
+**Not scored yet · Done**
+
+Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover?
+
+- **Why it matters:** A microscopic account of gravity needs a stable route from an approximate information law to a macroscopic field equation.
+- **First step:** Test a conserved radial source, then bound the drift of the missing trace without assuming spherical symmetry.
+- **What would kill it:** Try to keep an order-one mismatch with arbitrarily small null residuals, and check the regularity needed to hide it.
+- **How it ended:** R328. Small null errors alone give no uniform pointwise guarantee. Averaged errors cost at most a logarithm in resolution. Sharp stationary comparison.
+- **Grows from:** [G01](PAPERS.md#g01), [G12](PAPERS.md#g12)
+- **What we saw:** The original area-capacity question concerns a dynamical response. Exact Jacobson balance discards a trace and uses conservation to restore it.
+- **Closest published work:** Jacobson gr-qc/9504004, Dymnikova gr-qc/0010016 and Carstensen and Heuer 2403.01291. Searched: 28 December 2026. Horizon thermodynamics, finite null probes, anisotropic pressures, almost-Schur estimates and trace control. See the horizon information notes.
+- **Working notes:** [explorations/horizon-information/laws/balance.md](explorations/horizon-information/laws/balance.md)
+
+<a id="d139"></a>
+### D139 · Can a microscopic model predict a horizon response before seeing the area change?
+
+**Not scored yet · Idea**
+
+With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?
+
+- **Why it matters:** The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts.
+- **First step:** Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data.
+- **What would kill it:** Reject a purported derivation if the update uses the target Einstein equation or the coupling must be fitted separately on each pulse. An exact universal affine readout of relative entropy fails on mixtures.
+- **Grows from:** [R328](RESULTS.md#r328), [G12](PAPERS.md#g12)
+- **What we saw:** Approximate null balance can hide large local errors. Test the response and the physical averaging scale together.
+- **Closest published work:** Dorau and Much 2510.24491 assume a response relation. Sorkin and Yazdi 1611.10281 and Surya et al. 2008.07697 analyse regulated entropy on supplied causal sets. Searched: 28 December 2026. See laws/prior.md and mixtures.md. A follow-up search for causal set response, cutoff, eigenvectors, mixtures and held-out perturbations found no such model test in the sources checked.
+- **Working notes:** [explorations/horizon-information/laws/mixtures.md](explorations/horizon-information/laws/mixtures.md)
+
+<a id="d140"></a>
+### D140 · What does it cost to supply a commuting control inside one small detector cell?
+
+**Not scored yet · Idea**
+
+Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport?
+
+- **Why it matters:** The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells.
+- **First step:** Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling.
+- **What would kill it:** An existing microscopic detector already realises the controlled displacement under a uniform energy bound, or an obstruction covers the chosen matter model.
+- **Grows from:** [D117](DIRECTIONS.md#d117), [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
+- **What we saw:** A fixed commuting pointer avoids a spacelike commutator but leaves the hardware and its energy unspecified.
+- **Closest published work:** Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe. Searched: 28 December 2026. See d117/LOOPHOLES.md and EXTRA-SEARCH.md on local implementations and transfer.
+- **Working notes:** [explorations/joining-up/d117/LOOPHOLES.md](explorations/joining-up/d117/LOOPHOLES.md)
+
+<a id="d141"></a>
+### D141 · Can fine spatial structure save a quadratic field receiver?
+
+**Not scored yet · Idea**
+
+With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?
+
+- **Why it matters:** This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction.
+- **First step:** Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances.
+- **What would kill it:** A uniform energy argument already excludes all such gratings or an existing homogenisation result supplies a working example.
+- **Grows from:** [D117](DIRECTIONS.md#d117), [R333](RESULTS.md#r333)
+- **What we saw:** Both the covariance estimate and the integrated adjoint argument use bounds on spatial derivatives. Neither needs a bound on temporal frequency.
+- **Closest published work:** Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions. Searched: 28 December 2026. See d117/EXTRA-SEARCH.md on fast controls, homogenisation and ultraviolet bounds.
+- **Working notes:** [explorations/joining-up/d117/RAPID.md](explorations/joining-up/d117/RAPID.md)
+
 <a id="d142"></a>
 ### D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?
 
@@ -946,6 +1319,22 @@ Take fixed rules that send waves between two points of a random web using only t
 - **What we saw:** The agent checking our no-go tried to weaken its condition and found that it breaks: just past it, one fixed rule is exactly right.
 - **Closest published work:** Pellegrin (zenodo.23632256) shows how weakly short chains sense the start of a wave. Fathi (zenodo.23678840) bounds how fast a web's order reveals an expansion history. Neither has a response or its noise. Searched: 28 December 2026: explorations/web-waves/PRIOR-WORK.md and section 4 of the notes. arXiv, INSPIRE, Zenodo, GitHub and the web. No earlier example found.
 - **Working notes:** [explorations/web-waves/checks/check-2.md](explorations/web-waves/checks/check-2.md)
+
+<a id="d143"></a>
+### D143 · Can a relativistic web of points have a quiet quantum vacuum?
+
+**Not scored yet · Done**
+
+Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet?
+
+- **Why it matters:** The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum.
+- **First step:** Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work.
+- **What would kill it:** It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions.
+- **How it ended:** In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand.
+- **Grows from:** [R100](RESULTS.md#r100)
+- **What we saw:** The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps.
+- **Closest published work:** Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time. Searched: 27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened.
+- **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
@@ -1872,17 +2261,18 @@ For G equal to a time derivative of a compact bump times the quadrupole, find th
 <a id="d92"></a>
 ### D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?
 
 - **Why it matters:** R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field.
 - **First step:** Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof.
 - **What would kill it:** One finished pulse whose final absorbed fraction falls as its strength rises, confirmed in two codes.
+- **How it ended:** Gravity 34. Both strict orderings occur. The final d³ coefficient follows from one linear problem. See tests/limit.md and flux.md.
 - **Grows from:** [G27](PAPERS.md#g27), [R212](RESULTS.md#r212), [R215](RESULTS.md#r215)
 - **What we saw:** In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption.
 - **Closest published work:** De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse. Searched: 27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully.
-- **Working notes:** [explorations/horizon-information/independent-review/editorial/SENIOR.md](explorations/horizon-information/independent-review/editorial/SENIOR.md)
+- **Working notes:** [explorations/horizon-information/tests/short.md](explorations/horizon-information/tests/short.md)
 
 <a id="d93"></a>
 ### D93 · When do separate field tests work simultaneously?

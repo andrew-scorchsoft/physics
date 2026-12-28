@@ -13,7 +13,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 | [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas of our own | Retired |
 | [next-round](next-round) | Why we retired them: 21 of the best checked, none worth a round | Finished |
-| [charge-limit](charge-limit) | Whether hiding singularities really needs gravity to be the weakest force | In progress |
+| [charge-limit](charge-limit) | Whether hiding singularities really needs gravity to be the weakest force | [Gravity 32](../papers/gravity/gravity-32/README.md): the match is close, not exact, with [a partial reason why](charge-limit/why-close/README.md) |
+| [no-levitation](no-levitation) | Whether steady gravity and electric fields can hold a charge still | No, for every known charged particle. Partly known already |
 | [open-problems](open-problems) | Problems that physicists say are open, in their own words | [Ranked list](../OPEN-PROBLEMS.md) |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | Finished. Mostly closes routes; nothing meets the bar |

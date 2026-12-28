@@ -1,6 +1,6 @@
 # Can a relativistic web of points have a vacuum of its own?
 
-**[D126](../../DIRECTIONS.md#d126) · 27 to 28 December 2026 · Done, and written up as G33. Every main theorem has had a separate AI referee. No specialist has seen it. [Read the paper](../../papers/gravity/gravity-33/README.md).**
+**[D143](../../DIRECTIONS.md#d143) · 27 to 28 December 2026 · Done, and written up as G33. Every main theorem has had a separate AI referee. No specialist has seen it. [Read the paper](../../papers/gravity/gravity-33/README.md).**
 
 Some physicists think spacetime is a random web of points, linked by cause and effect. A big attraction is that it needn't break relativity: the web doesn't pick a preferred frame. People have also built a "vacuum" for quantum fields that uses nothing but the web.
 

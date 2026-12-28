@@ -357,3 +357,19 @@ evidence = ["R306"]
 fair = "The formulas themselves are right, and the strings with no bubble (Section III.A) and the multi-string data (Section IV) aren't affected. The paper asks only for no conical point at the bubble, so the author may accept a weaker singularity. We read the arXiv version, not the journal's."
 check = "Put r_min = 12M into F, Ω and M_ADM and compare with Fig. 5 (right), or run `yoshino_check.py` and `yoshino_smooth.py` in [the bubble notes](explorations/shrinking-bubbles/PRIOR-WORK.md). For smoothness, the slope of the sphere's radius at the bubble is (r_B² − r_min²)/(r_B² + Mr_B + r_min²), and it must be zero."
 change = "A different definition of the area behind the plot, a corrected journal version, or a statement that the bubbles are meant to be singular."
+
+[[claim]]
+id = "C24"
+title = "The charge that hides singularities is exactly the weak gravity charge"
+who = "Crisford, Horowitz and Santos (2017)"
+url = "https://arxiv.org/abs/1709.07880"
+where = "Section IV and the discussion, version 3"
+says = "The bound on the charge 'appears to be precisely the weak gravity bound', and is 'both necessary and sufficient to preserve cosmic censorship for this class of examples'."
+verdict = "disputed"
+strength = "numerical"
+finding = "In their own example, the critical charge peaks at 0.982 of the weak gravity charge. For heavier particles the static solutions can run out even at the weak gravity charge."
+evidence = ["R270", "R272", "R273"]
+fair = "The match is still close. They say 'strong evidence', not proof, and they worked out the full solutions for a light particle only. Our work covers static solutions, and doesn't show that a singularity is exposed when they run out. The authors themselves say that black holes might form and hide it below the bound."
+prior = "Song, Hu and Wang (2008.02513) found that the match fails when the particle interacts with itself. We found nobody disputing it in the original model."
+check = "Solve for lowest energy 2, a 1/r^8 field of strength 10 and 0.985 of the weak gravity charge. We say a smooth solution exists. See [the notes](explorations/charge-limit/light/README.md)."
+change = "A converged calculation in other coordinates that finds no smooth solution at that point, or real growth of curvature at 0.995 of the weak gravity charge."
