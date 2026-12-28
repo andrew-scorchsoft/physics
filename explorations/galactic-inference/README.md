@@ -62,5 +62,5 @@ The lead and a question-only solver separately obtained the optical formula and 
 
 **Readiness.** Exploratory results R386–391. N211 and N212 are possible specialist notes. Known antecedents are close. No priority claim, paper, release or external submission. The paper-only readiness list has no entry for this exploration.
 
-* [D170](../../DIRECTIONS.md#d170). [Answered for supported linear radial perturbations of finite kinetic norm](kinetic/README.md). [Open tests](kinetic/BOUNDS.md) include a sharp coefficient and disturbances that change orbital planes.
+* [D170](../../DIRECTIONS.md#d170). [Answered for supported linear radial perturbations of finite kinetic norm](kinetic/README.md). [D180](quadrupole/README.md) adds a coupled quadrupole bound, including changing orbital planes. The [sharp mass coefficient](kinetic/BOUNDS.md) and [high-degree evolution](quadrupole/LIMIT.md) remain open.
 * [D171](../../DIRECTIONS.md#d171). On independent resolved hydrogen cubes, freeze the beam changes, pipeline and nuisance ranges. Compare the same held-out systems with and without injected halos. Refit inclination and streaming motion. A reproducible large bias surviving those controls would change the empirical conclusion.

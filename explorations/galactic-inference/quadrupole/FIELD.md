@@ -33,7 +33,7 @@ Here are bounds used below, uniform as $d,\kappa,|\epsilon|\to0$ for a fixed con
 
 Write $C'$ for the linear constraints. In auxiliary variables $y=(u,W)$ their derivative is diagonal,
 $$
- C_y(u,W)=\left(\frac{\psi}{2\pi}(\Delta u-Vu),\ 
+ C_y(u,W)=\left(\frac{\psi}{2\pi}(\Delta u-Vu),\quad
  -2\partial_j(\psi^4\mathcal L W^{ij})\right),\qquad
  V=-\Delta\psi/\psi+4\pi\psi^{-6}\int F |p|^2/e_p\,dp .
 $$

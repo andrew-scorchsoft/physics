@@ -431,6 +431,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
 | [R402](#r402) | For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/TWO167.md) |
 | [R403](#r403) | For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/NOISE167.md) |
+| [R427](#r427) | For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/FIELD.md) |
+| [R428](#r428) | For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/LIMIT.md) |
 
 ## Details
 
@@ -4637,3 +4639,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs.
 - **Used in:** [D177](DIRECTIONS.md#d177)
 - **Source:** [notes](explorations/detector-threshold/NOISE167.md)
+
+<a id="r427"></a>
+### R427 · ✅ Proved
+
+**For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together.**
+
+- **Why:** Uniform apsidal splitting cancels the small torque denominator. The limiting translation identity pays for the attractive field with a strict angular margin. Solve the constraints, keep both radiative degrees and conjugate by the positive energy. Independent derivation and separate orbit, field, gauge and combined checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Existential thresholds. The changed core and admissible amplitudes may shrink with m. Excludes dipoles, new particles outside the support and nonlinear stability. The profiles can respond differently if driven.
+- **Used in:** [D187](DIRECTIONS.md#d187)
+- **Source:** [notes](explorations/galactic-inference/quadrupole/FIELD.md)
+
+<a id="r428"></a>
+### R428 · ✅ Proved
+
+**For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs.**
+
+- **Why:** Localise a pure rotation harmonic on either side of a rational value of the ratio from the distribution gradient. The bare constrained field form stays bounded. Independent localisation and review of the degree and parity restrictions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Smooth generators may concentrate on arbitrarily small action sets. This obstructs a particular positive energy argument. It does not prove dynamical instability or nonlinear realisability of every constrained tangent.
+- **Used in:** [D187](DIRECTIONS.md#d187)
+- **Source:** [notes](explorations/galactic-inference/quadrupole/LIMIT.md)

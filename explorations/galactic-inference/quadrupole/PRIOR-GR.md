@@ -6,7 +6,7 @@ Part of the [shared search](SEARCH.md), 28 December 2026. A physical quadrupole 
 
 ## The main precedent
 
-**KNOWN.** Kandrup and O'Neill, [Phys. Rev. D 49, 5115 (1994)](https://doi.org/10.1103/PhysRevD.49.5115), [text checked](https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review%20D/PhysRevD%201982-1994/root/data/PhysRevD%201982-1994/pdf/PRD/v49/i10/PRD_v49_i10_p5115_1.pdf), already treat a stationary, self-consistent kinetic equilibrium with a timelike Killing field. Neither spatial symmetry of the perturbation nor isotropy of the population is required.
+**KNOWN.** Kandrup and O'Neill, [Phys. Rev. D 49, 5115 (1994)](https://doi.org/10.1103/PhysRevD.49.5115), full text checked, already treat a stationary, self-consistent kinetic equilibrium with a timelike Killing field. Neither spatial symmetry of the perturbation nor isotropy of the population is required.
 
 * §§II–III use canonical spatial positions and **covariant** momenta, a dynamical spatial metric and its conjugate momentum. Lapse and shift enforce constraints. Canonical rearrangements of the particles give accessible variations. The constrained energy is stationary. A freely prescribed change of the distribution need not be accessible.
 * §IV (4.20)–(4.23) give the second-order energy. For a generator $h$ the purely orbital term is $-\frac12\int\{h,\mathcal E_0\}\{h,f_0\}\,d\Gamma$. This sign gives a positive square for decreasing energy-only populations, as a direct check. Mixed terms, metric terms and gravitational energy remain. See (4.26)–(4.30) for the constraints. Equation (4.21) alone defines only the gravitational contribution. The scan has imperfect mathematical OCR and we do not import its tensor coefficients.

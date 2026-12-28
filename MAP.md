@@ -364,6 +364,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R410](RESULTS.md#r410) Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | None | [D179](DIRECTIONS.md#d179) |
 | [R402](RESULTS.md#r402) For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | None | [D177](DIRECTIONS.md#d177) |
 | [R403](RESULTS.md#r403) For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | None | [D177](DIRECTIONS.md#d177) |
+| [R427](RESULTS.md#r427) For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together. | None | [D187](DIRECTIONS.md#d187) |
+| [R428](RESULTS.md#r428) For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs. | None | [D187](DIRECTIONS.md#d187) |
 
 ## The thread running through it
 
