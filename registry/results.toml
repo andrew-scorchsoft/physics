@@ -3594,3 +3594,65 @@ checked = "read"
 claim = "Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle."
 why = "Analytic translation traces identify projected endpoint pairs and the signs of their chain sums. In selected nearly null diamonds a single point changes the sign and the averaged field contrast is positive. The bounded statistic has expectation gap above 10⁻¹⁵⁵ a before noise. Separate readers checked the decoder and signed bound. Rational arithmetic checks the constants."
 weak = "An existence proof for two known profiles. The bound is impractically large. It uses almost every choice in tiny shift intervals. Noise thresholds are existential. No two-scalar construction, general reconstruction or specialist review."
+
+[[result]]
+id = "R404"
+status = "proved"
+checked = "blind"
+exploration = "explorations/galactic-inference/kinetic/PAIR.md"
+claim = "Smooth, non-negative compact massive Einstein–Vlasov equilibria can have identical lapse, circular speed and total mass, and identical absolute deflections through any prescribed finite aperture, but different enclosed mass at every positive optical radius inside it."
+why = "Change the optical factor inside the matter and invert two pressures with terms constant and linear in squared angular momentum. Conservation fixes density. A second solver given only the question used a different seed and energy variable. A further check integrated the density separately."
+weak = "Weak fields with the aperture strictly inside the material edge. The exact solutions are given by quadratures and a smallness argument. No largest admissible amplitude is certified."
+
+[[result]]
+id = "R405"
+status = "proved"
+checked = "again"
+exploration = "explorations/galactic-inference/kinetic/STABILITY.md"
+claim = "Both members of the R404 construction can retain a quadratic energy gap of at least 1/32 on zero first-order ADM mass perturbations. Their supported spherical linearised evolution stays uniformly bounded in the stated finite kinetic norm."
+why = "Use the Lin–Wang mass comparison at the index 5/2 limit, then convergence of the field kernel and mass projection in norm. Independent derivations checked the flux cancellation and constants. Controls fail outside the constraint or the kinetic space."
+weak = "The gap bounds relative energy. It gives neither nonlinear nor non-spherical stability and excludes adding new populations in vacuum."
+
+[[result]]
+id = "R406"
+status = "proved"
+checked = "again"
+exploration = "explorations/galactic-inference/kinetic/BOUNDS.md"
+claim = "With non-negative density and pressures in a regular isolated static sphere, (1+q)√(1−2m/r) ≤ cosh Φ for q=rΦ′ and lapse exp Φ. The maximum common-record ambiguity in m/r has quadratic order in a small local depth cap even with R405 stability, at fixed positive interior radius in the scaled experiment."
+why = "Differentiate the signed lapse comparison and use its asymptotic value. A second calculation checked the resulting interval. R404 attains the order with one fixed small exterior bump."
+weak = "An absolute lapse measurement matters. The fractional order needs q comparable to depth. No optimal prefactor or conclusion for discs follows."
+
+[[result]]
+id = "R407"
+status = "proved"
+checked = "read"
+exploration = "explorations/galactic-inference/kinetic/BOUNDS.md"
+claim = "No finite deterministic list of adaptive continuous scalar measurements always identifies the whole interior mass profile in R404–405. With at most k sign changes in the missing deflection difference, k+1 exact interior mass values are sufficient and k can fail."
+why = "The pressure inversion admits a finite ball of any dimension in the missing deflections. Apply Ullrich’s adaptive antipode theorem and the invertible interior matrix of R388. An independent check tested the hypotheses and singular-value bound."
+weak = "The separation can shrink with dimension. One calibrated local probe can still identify a specified mass. Each fixed setting must depend continuously on the coefficients."
+
+[[result]]
+id = "R408"
+status = "proved"
+checked = "again"
+exploration = "explorations/galactic-inference/kinetic/RANGE.md"
+claim = "Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments."
+why = "Invert three radial pressure components in ratios 1, −2, 1. Both stresses and density cancel. Two checks recovered the angular factors and tested the physical mass shell of C26."
+weak = "This changes the population only. Isotropic stress still fixes the mass from a full lapse and asymptotic conditions."
+
+[[result]]
+id = "R409"
+status = "proved"
+checked = "read"
+exploration = "explorations/galactic-inference/kinetic/RANGE.md"
+claim = "Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation."
+why = "Analytic continuation gives uniqueness. Approximate the missing deflection using a polynomial times a faster edge taper than the seed. A separate check tracked derivatives and endpoint signs through inversion."
+weak = "Only linear radial stability in the R405 norm. Analyticity through the vacuum boundary would exclude the nonzero compact seed."
+
+[[result]]
+id = "R410"
+status = "numerical"
+exploration = "explorations/galactic-inference/kinetic/TESTS.md"
+claim = "Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign."
+why = "Compare fractional differences to direct Abel integration, integrate velocity moments and trace rays separately. Increasing the amplitude breaks positivity."
+weak = "Synthetic profiles, no continuum certificate at these amplitudes. An unfiltered derivative changes sign under grid refinement. The analytic existence result does not depend on these samples."

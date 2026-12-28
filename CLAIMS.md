@@ -33,6 +33,7 @@ Science moves when people check each other's work. This page records published c
 | [C23](#c23) | Does strict stability exclude a larger homologous marginal surface? | Sherif and Dunsby (2023) | 🔍 Explained differently |
 | [C25](#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
 | [C24](#c24) | The charge that hides singularities is exactly the weak gravity charge | Crisford, Horowitz and Santos (2017) | ⚠️ Disputed |
+| [C26](#c26) | Does constant pressure anisotropy force a power law in angular momentum? | Gauy and Ramos-Caro, arXiv:1707.08666 | ❌ Counterexample found |
 
 ## Details
 
@@ -350,3 +351,16 @@ Science moves when people check each other's work. This page records published c
 - **Evidence:** [R270](RESULTS.md#r270), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R365](RESULTS.md#r365)
 - **Check it yourself:** Solve for lowest energy 2, a 1/r^8 field of strength 10 and 0.985 of the weak gravity charge. We say a smooth solution exists. See [the notes](explorations/charge-limit/light/README.md), and [what we tested on their curves](explorations/charge-limit/curvature-check/README.md).
 - **What would change our mind:** A converged calculation in other coordinates that finds no smooth solution at that point, or real growth of curvature at 0.995 of the weak gravity charge.
+
+<a id="c26"></a>
+### C26 · Does constant pressure anisotropy force a power law in angular momentum?
+
+❌ Counterexample found, based on a written proof
+
+- **Source:** [Gauy and Ramos-Caro, arXiv:1707.08666](https://arxiv.org/abs/1707.08666), Section III.B, equations (23)–(25) and Proposition 1
+- **What they say:** In a static spherical system a constant ratio of transverse to radial pressure is equivalent to a specified single power of angular momentum times a function of energy.
+- **What we found:** At ratio one the three-term perturbation has equal integrated pressures everywhere and still varies with angular momentum at fixed accessible energy.
+- **In fairness:** The power law suffices. We challenge necessity for the physical integrated stresses in the arXiv text only. We use the mass shell of (14d) and the energy range of (18). Their particular solutions do not need the converse.
+- **Evidence:** [R408](RESULTS.md#r408)
+- **Check it yourself:** In [the check](explorations/galactic-inference/kinetic/PAIR-REVIEW.md), sum the three radial corrections with weights 1,1,1 and then 1,2,3. The fourth angular moment still detects a difference.
+- **What would change our mind:** An additional hypothesis imposing the ratio in each energy slice, a correction of the statement, or a failure of the non-negative inversion on the accessible domain.

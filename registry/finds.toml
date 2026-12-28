@@ -3158,3 +3158,43 @@ searched = "28 December 2026. See PRIOR163.md and FINAL163.md in explorations/de
 paper = "maybe"
 paper_note = "Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case."
 notes = "explorations/detector-threshold/SHARED163.md"
+
+[[find]]
+id = "N216"
+title = "Smooth collisionless spheres can hide different mass profiles even with a radial stability margin"
+size = "useful"
+results = ["R404", "R405", "R406", "R407", "R409"]
+use = "Relativistic stellar dynamicists and inverse-problem researchers deciding which measurements constrain mass in a specified matter theory."
+closest = "Pogorelov and Kandrup reconstruct two-integral distributions. Klann, Quinto and Ramlau give the optical null function. Lin and Wang supply the mass-constrained stability comparison. Ullrich supplies the adaptive theorem."
+ours = "We found no earlier example combining the same full lapse, exact finite-aperture ambiguity, positive smooth Einstein–Vlasov realisation and a uniform linear radial energy estimate. A local clock and orbit bound has matching weak-field order."
+search = "full"
+searched = "28 December 2026. Independent searches and post-derivation checks in kinetic/SEARCH.md, including the limited access to Pogorelov and Kandrup and the preprint status of the closest stability work."
+paper = "worth writing"
+paper_note = "A focused specialist paper with N212. Separate the supported linear theorem from nonlinear stability and the unknown optimal coefficient."
+notes = "explorations/galactic-inference/kinetic"
+
+[[write]]
+title = "Stable radial dynamics and incomplete gravitational reconstruction"
+finds = ["N216", "N212"]
+why = "A single kinetic theory realises the exact optical ambiguity. The lapse bounds its size even without a separate mass cap."
+needs = "Compare the full 1996 inversion, recheck the latest Lin and Wang text, then referee any manuscript independently. State the finite-norm restriction in the title or abstract."
+
+[[find]]
+id = "N217"
+title = "Isotropic pressure does not force an energy-only particle population"
+size = "small"
+results = ["R408"]
+claims = ["C26"]
+use = "Researchers inferring a phase density from an anisotropy parameter."
+closest = "Dejonghe describes Newtonian moment degeneracy. Gauy and Ramos-Caro give a relativistic claim of necessity as well as sufficiency."
+ours = "We found no earlier example of this smooth three-term relativistic counterexample in the search. It preserves the whole stress tensor but changes a fourth moment."
+search = "full"
+searched = "28 December 2026. Read the arXiv proposition and its derivation, checked angular conventions, searched later applications, corrections, related inversions and Newtonian degeneracy. See kinetic/SEARCH.md."
+paper = "maybe"
+paper_note = "Possible short appendix. Check the journal version and earlier moment constructions before drawing wider conclusions."
+tell = "Relevant to users of Proposition 1, with no claim about subsequent revisions. No contact."
+notes = "explorations/galactic-inference/kinetic/PAIR-REVIEW.md"
+
+[[skip]]
+result = "R410"
+why = "Synthetic numerical checks on N216. The amplitudes have no rigorous finite-parameter certificate."
