@@ -3081,7 +3081,7 @@ verdict = "Keep as a map, not a result. The later steps were already joined for 
 [[direction]]
 id = "D196"
 title = "If gravity leaves everything dark, can it be anything but quantum?"
-status = "idea"
+status = "active"
 question = "Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?"
 why = "It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it."
 first = "Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md."
