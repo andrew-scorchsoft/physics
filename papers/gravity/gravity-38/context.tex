@@ -1,0 +1,28 @@
+\section{Relation to earlier work and open questions}
+
+A field exchange can realise a local measurement protocol~\cite{few}. Here the resources include the free energy of all fields throughout the exchange. Separate interaction-leg form factors are familiar~\cite{denk}. Their significance here is that smooth factors can vanish exactly where one would like to infer a coupling from high momenta. The remote-transfer estimate in Section~\ref{sec:rows} avoids inverting them there.
+
+High-momentum Klein--Gordon scattering already gives phases along lines through fixed potentials~\cite{ball}. Here the controls can change with the cutoff. The vacuum bound lets us derive the matrix evolution along rays while retaining time ordering. Transverse position then determines which rays the apparatus can reach. For the missed sector we recover support only in the limit. Assigning an exact aperture to either finite-cutoff model would skip this step.
+
+Analytic dependence on a continuous parameter is familiar in ensemble control, for example for Larmor detuning~\cite{bloch}. The propagation inequality comes from~\cite{kov}, and composite inversion with exponential suppression across a band is established~\cite{kyoseva,low}. Our constructive question is whether such a train fits the same spacetime and instantaneous free-energy budgets as its length increases. The second commutator keeps derivatives of the train out of the leading energy bound at fixed pulse count.
+
+{\small
+\begin{tabularx}{\linewidth}{@{}p{.34\linewidth}X@{}}
+\toprule
+\textbf{What the sender can change} & \textbf{Best accuracy in the cutoff limit}\\
+\midrule
+Packet shape at each cutoff & Vanishing error is possible at a sufficiently large fixed multiple of $\sqrt{L_0}$ in momentum.\\
+\addlinespace
+Only the boost of a fixed pair & Every finite prefactor $C$ leaves positive error. One fixed pair reaches any given tolerance with $C$ of logarithmic order in its inverse.\\
+\addlinespace
+Only the boost, with missed rays & If $p_{\rm hit}<1$, increasing $C$ after the cutoff limit cannot drive the error to zero.\\
+\bottomrule
+\end{tabularx}
+}
+
+\thm{Scope.} This is a flat-space result about a regulated class of controls. It gives no test of gravitational entanglement and no prediction of a vacuum glow. The constants in the error exponents are not optimised. The apparatus bounds omit the energetic cost of transporting the controls and processing the outgoing fields.
+
+\thm{Open questions.} What is the sharp error when the occupied longitudinal fractions extend to zero with a prescribed power law? How slow a decay of the spatial form factor preserves the moving-row estimate? Can one control the error in a joint limit of increasing pulse count and increasing cutoff? The proof of Theorem~2 takes the cutoff limit separately for each count.
+
+\smallskip
+{\small\textbf{Research record.} Andrew Ward directed the investigation. OpenAI Codex agents developed the arguments, wrote the text, checked sources and performed independent calculations and adversarial reviews. No external specialist or proof assistant has verified these results. The research record includes the \repo{explorations/joining-up/d152}{regulator tests} and \repo{explorations/joining-up/d153}{fixed-packet calculations}.}

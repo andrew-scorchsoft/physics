@@ -205,9 +205,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
 | [D133 · Do four pulse factors break the matched-history ambiguity?](DIRECTIONS.md#d133) 🌱 Ours | Not linked to one yet |
 | [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
-| [D152 · Can the moving-band threshold survive a regulator with no hard edge?](DIRECTIONS.md#d152) 🌱 Ours | Not linked to one yet |
-| [D153 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](DIRECTIONS.md#d153) 🌱 Ours | Not linked to one yet |
 | [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
+| [D159 · How fast must a physical form factor decay for the receiver bound?](DIRECTIONS.md#d159) 🌱 Ours | Not linked to one yet |
+| [D160 · How much do low light-front momenta cost in accurate transfer?](DIRECTIONS.md#d160) 🌱 Ours | Not linked to one yet |
 | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](DIRECTIONS.md#d161) 🌱 Ours | [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) |
 
 ## By area

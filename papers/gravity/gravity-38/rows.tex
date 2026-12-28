@@ -1,0 +1,128 @@
+\section{Recovering the low momentum rows}\label{sec:rows}
+
+We need the equation on the output ball even when a solution has visited arbitrarily high momenta. We adapt the shell argument of~\cite[Sections 3 and 7]{g35}. Two features matter here. The same fit must serve every output radius, and the smooth regulator may vanish on part of the data.
+
+\subsection{What the vacuum controls}
+
+For a real linear map $D$ put $D_{\rm anti}=(D+JDJ)/2$. Write
+\[
+ R=(SS^*-I)/2=S_{\rm anti}S^*,\qquad Q=GR+RG^*,\qquad
+ Y=V+V^*=2\dot R-2Q .
+\]
+The first identity uses $SJS^*=J$ and the last follows by differentiation. At fixed cutoff $V$ is continuous in Hilbert--Schmidt norm even with arbitrary powers of $W$ on either side. Its kernel has at most polynomial growth before applying the two legs. In the perturbation series for $S-U$ the weights pass through the free factors to the outermost perturbations. This gives the same regularity for $S-U$, justifies differentiation of the covariance in Hilbert--Schmidt norm and gives implementable symplectic evolution.
+
+For kernel data $D$ use $w=w_i(k)$, $v=w_j(l)$ and define
+\[
+ \|D\|_-^2=\sum_{ij}\int\frac{|D_{ij}(k,l)|^2}{w+v}\dd^3k\dd^3l ,
+\]
+including both phase components. The real trace gives $\|W^{1/2}S_{\rm anti}\|_{\HS}^2=2E(t)$. The linear Bogoliubov coefficient obeys $\alpha\alpha^*=I+\beta\beta^*$, so $\|S\|$ is bounded too. By self-adjointness of $R$ both $\|W^{1/2}R\|_{\HS}$ and $\|RW^{1/2}\|_{\HS}$ are bounded. Each density slot after composition with $W^{-1/2}$ involves only bounded multipliers $I,\Omega^{-1},\nabla\Omega^{-1}$ and the regulator. Hence $\|W^{-1/2}GW^{-1/2}\|\le c$. Factoring $W^{-1/2}GR$ and taking adjoints gives
+\begin{equation}\label{eq:rowbudget}
+ \|S\|+\|S_{\rm anti}\|_{\HS}+\|Q\|_-\le c,\qquad
+ N_R\le c/s,\qquad N_D:=\|HDH\|_-,\quad H={\bf1}_{|k|\ge s/8}.
+\end{equation}
+The second bound uses both frequency weights on this region. In this section $s$ denotes a shell scale. Take
+\[
+ s=\Lambda^{7/8},\qquad a=\Lambda^{19/20},\qquad d=\Lambda^{103/100},
+ \qquad 1\le b\le C_0\sqrt{L_0}
+\]
+for any fixed $C_0$. Constants in the coefficient bounds are independent of $C_0$.
+
+\subsection{Fitting the common coefficients}
+
+Set $u=k-l$, $r=|u|$, $\rho=1+r$, $p=k\cdot l+(m_i^2+m_j^2)/2$ and let $\mu$ denote the product of the two regulator symbols. At fixed $u$ write
+\[
+ \sqrt{wv}\,V=\mu\begin{pmatrix} wK & wv A\\-L&-vD\end{pmatrix},
+ \qquad E=K+D,\qquad F=pA-L .
+\]
+Here $E$ denotes a polynomial, distinct from the vacuum energy $E(t)$. The polynomials $K,D$ in $k$ are affine, $D$ comes from the spatial adjoint of $K$, $L$ is at most quadratic and $A=\widehat A_{\rm raw}(u)$ includes the convolution constant. The top numerators of $Y$ are $\mu(wK+vD)$ and $\mu(wv A-L)$.
+
+Choose fixed $c_0\le1$ so each leg has modulus at least $1/2$ on $|k|\le c_0\Lambda$. For $\delta\le r\le a$, with $\delta>0$ small and fixed, take dyadic radii $\sigma=c_0\Lambda\,2^{-j}\ge a$, $j\ge0$. On $\sigma/8<|k|,|l|<\sigma$ divide the two numerators by $\mu$ and fit in $\xi=k/\sigma$ the expansions
+\[
+ (w/\sigma)[\sigma E]+((v-w)/r)[rD],\qquad
+ ((wv-p)/r^2)[r^2 A]+[F].
+\]
+The brackets are the unknown polynomials. The least-squares inverse in $\D^3\xi$ has bounded norm uniformly for $\delta\le r\le5\sigma/4$ by~\cite[Section 3]{g35}. In particular, when $r/\sigma\to0$, the three nonconstant multipliers tend along subsequences to $|\xi|,-n\cdot e,(1-(n\cdot e)^2)/2$, with $n=\xi/|\xi|$ and $e$ the limiting transfer direction. Separating radial powers and angular dependence gives independence even in this limit.
+
+For arbitrary data $T$ replacing $Y$, let $B_\sigma(u)^2$ be the shell integral of $|T(k,k-u)|^2/(w+v)$ in $\D^3k$, summing all slots. Since $wv(w+v)\asymp\sigma^3$, the numerator norms cost at most $c B_\sigma$. A degree $j$ coefficient in $k$ of $E,D,A,F$ thus costs respectively
+\[
+ c B_\sigma(u)\left(\sigma^{-1-j},\quad r^{-1}\sigma^{-j},\quad
+ r^{-2}\ (j=0),\quad \sigma^{-j}\right).
+\]
+Average these coefficients over the $\asymp L_0$ radii. Bounded shell overlap and Cauchy--Schwarz give $\|B\|_2\le c N_T/\sqrt{L_0}$ for the average $B$ of the $B_\sigma$.
+
+To fill $r<\delta$, each exact coefficient $f$ satisfies $f=\Psi f$ where $\Psi$ convolves with the Fourier kernel $\psi$ of a smooth compact function equal to one near the spatial support. Indeed $f$ is the transform of a distribution supported there, with $|f(u)|\le c\rho^2$ by the density bound. For $D_0={\bf1}_{r<\delta}$ choose $\delta$ so $\|D_0\Psi D_0\|\le |B_\delta|\|\psi\|_\infty<1/2$, where $B_\delta$ is the radius $\delta$ ball. Apply
+\[
+ (I-D_0\Psi D_0)^{-1}D_0\Psi\,{\bf1}_{\delta\le r\le a}
+\]
+to the averaged coefficients. On exact data this misses only a convolution tail of size $O_N(a^{-N})$ in $L^2$ for every $N$. On general data the preceding coefficient bounds hold with $\sigma,r$ replaced by $a,\rho$ and $B_\sigma$ by $B$, enlarging $B$ inside the ball by the absolute fitted coefficients multiplied by the reciprocal scale factors. Boundedness of the fill preserves the $L^2$ estimate. We may average with conjugate reflection in both $k$ and $u$ (including the sign $(-1)^j$ for coefficients of degree $j$ in $k$) to preserve real phase space, adding $B(-u)$ to the majorant.
+
+Denote by $\mathcal E T$ the resulting $A$ coefficient, zero for $r>a$. It is independent of $b$ and time as an extraction map. In particular, with $A_0=-2\mathcal E Q$,
+\begin{equation}\label{eq:rawfit}
+ \|\rho^2 A_0\|_2\le\frac{c}{\sqrt{L_0}},\qquad
+ \|\rho^2\mathcal E R\|_2\le\frac{c}{s\sqrt{L_0}},\qquad
+ \|\mathcal E Y-{\bf1}_{r\le a}\widehat A_{\rm raw}\|_2=O_N(a^{-N}).
+\end{equation}
+All three estimates hold uniformly in time. We have used compact support only before applying the regulator.
+
+\subsection{From coefficients to operators}
+
+Restore both legs, set $K=E-D$, $L=pA-F$ and restrict the output to $|k|\le b$. Call this inner reconstruction $\mathcal A T$. On $r\le a$ it satisfies
+\begin{align*}
+ |(\mathcal A T)(k,l)|&\le c B(u)\left(
+ \frac{\sqrt{wv}}{\rho^2}+\frac1{\sqrt{wv}}+
+ \frac{\sqrt{w/v}+\sqrt{v/w}}{\rho}\right),\\
+ |(\mathcal A T)_{\rm anti}(k,l)|&\le c B(u)/\sqrt{wv}.
+\end{align*}
+Indeed the antilinear top numerators before restoring the legs are $(wE+(v-w)D,(wv-p)A+F)/2$. Use $|w-v|\le c\rho$, $2(wv-p)=r^2-(w-v)^2$, $|p|\le cwv$ and $w\le ca$.
+
+On $r\le2b$ the first and last terms in parentheses are bounded by $cb/\rho^2$ and $c/\sqrt\rho$. Their $L^2(\D^3u)$ norms there are $O(b)$, so Young's inequality gives operator cost $cb\|B\|_2$. For the middle and antilinear terms use $\int_{|k|\le b}(wv)^{-1}\dd^3k\le cb$ by Cauchy--Schwarz on the inverse squares. On $r>2b$ we have $v\asymp r$ and the full kernel costs $cB(u)/\sqrt{wr}$. Since $\int_{|k|\le b}w^{-1}\dd^3k\le cb^2$, this part costs only $c\sqrt b\|B\|_2$ in Hilbert--Schmidt norm. Thus
+\begin{equation}\label{eq:innerrows}
+ \|\mathcal A T\|+\|(\mathcal A T)_{\rm anti}\|_{\HS}
+ \le cbN_T/\sqrt{L_0},\qquad
+ \|(\mathcal A T)W^{1/2}\|_{\HS}\le cb^3N_T .
+\end{equation}
+For the second bound use $cb^{3/2}B(u)$ after weighting on $r\le2b$ and $cB(u)/\sqrt w$ elsewhere.
+
+\subsection{Large transfers and zeros of the regulator}
+
+For $r>a$ call the additional map $\mathcal A_o$. With sharp legs use just $\sigma=\Lambda$ up to $r=\Lambda+b$, restoring both projections. The preceding large-transfer calculation gives costs $cbN_T/\sqrt a$ and $cbN_T$ in full and right-weighted Hilbert--Schmidt norms. Set the map to zero beyond this range.
+
+For smooth legs we fit the products directly on $a<r\le d$. In $\xi=k/s$ the top numerators are
+\[
+ (w/s)[s\mu K]+[\mu vD],\qquad
+ (w/s)[s\mu v A]+[-\mu L].
+\]
+These four terms give the four entries of $\sqrt{wv}\,V$ after changing the sign of the $D$ term and placing them in their slots. Each bracket on $|\xi|\le1$ is a polynomial of degree at most 802 up to absolute error $O(\Lambda^{-12})$. Taylor expand $\mu$ and $v/r$ separately to degree 400 at zero. The remainders cost $c(s/\Lambda)^{401}$ and $c(s/r)^{401}$ by bounded derivatives of the fixed profile and $|k-u|\ge r/2$. The remaining factors cost at most $cd^6$ by the polynomial coefficient bounds, and $s/a=\Lambda^{-3/40}$.
+
+Fit each numerator on $1/2<|\xi|<1$ to $(w/s)P(\xi)+P'(\xi)$ with these degree bounds. The limiting Gram matrix is positive definite since $|\xi|P+P'=0$ on the annulus forces both polynomials to vanish by taking both signs on every line through zero. Thus inversion and evaluation of the separate terms on $|k|\le b$ are uniformly bounded. Divide by $\sqrt{wv}$ there. The approximation costs $O(\Lambda^{-9})$ in Hilbert--Schmidt norm even after integration over both balls.
+
+For general data let $B_o$ be defined like $B_\sigma$ on this annulus. Then $\|B_o\|_2\le N_T$. Since $wv(w+v)\asymp sr^2$, the numerator norm in $\D^3\xi$ costs $c(r/s)B_o(u)$. The fitted kernel costs $c\sqrt r B_o(u)/(s\sqrt w)$, whence
+\[
+ \|\mathcal A_o T\|_{\HS}\le cb\sqrt d\,N_T/s,\qquad
+ \|(\mathcal A_o T)W^{1/2}\|_{\HS}\le cbd\,N_T/s .
+\]
+Beyond $d$ discard the rows of the interaction. The second leg gives a bound $c_N\rho^6(\Lambda/r)^N$ for every $N$, so the integrated error decays faster than any power of $\Lambda^{-1}$.
+
+\subsection{Removing the time derivative}
+
+Set $Z=2(\mathcal A+\mathcal A_o)R$ and $T_b=-2\mathcal A Q$. The maps are time independent, so
+\[
+ P_bV=\dot Z+T_b-2\mathcal A_oQ+O_{\HS}(\Lambda^{-9}).
+\]
+All reconstructed columns lie below $2d$. On the free domain $\|P_{2d}W^{-1/2}G\|\le c\sqrt d$ since $\|W^{-1/2}V\|\le c\|W^{1/2}M\|\le c\sqrt\Lambda$ by the raw form bound. Therefore
+\[
+ \|ZW^{1/2}\|_{\HS}\le c(b^3+bd/s)/s,\qquad
+ \|ZG\|_{\HS}\le c(b^3+bd/s)\sqrt d/s .
+\]
+Integrate $U(-t')\dot Z(t')S(t')$ by parts, first on that domain and then by density. Endpoints and the free derivative cost at most $c(1+b)\|ZW^{1/2}\|_{\HS}$ using the time supremum. The derivative on $S$ costs at most $c\sup_t\|ZG\|_{\HS}$. Both bounds and the outer $Q$ term decay by a power of $\Lambda$ uniformly. Thus for $b=M_0\lambda$ with any fixed $M_0,C>0$,
+\begin{equation}\label{eq:rowevolution}
+ P_b X(t)=P_b+\int_0^t U(-t')T_b(t')U(t')X(t')\dd t'+o_{\Op}(1).
+\end{equation}
+The remainder is uniform in time. By~\eqref{eq:innerrows} $\|T_b\|\le cb/\sqrt{L_0}$, and its part on $r>2b$ costs $O(\sqrt{b/L_0})=o(1)$ in Hilbert--Schmidt norm.
+
+\paragraph{Corollary for pair readout.}
+For $1\le b\le\sqrt{L_0}$ the same argument gives
+\[
+ \|P_b(S-U)\|+\|[P_b(S-U)]_{\rm anti}\|_{\HS}\le cb/\sqrt{L_0}.
+\]
+Indeed the discarded errors were small in full Hilbert--Schmidt norm and $(T_b S)_{\rm anti}=(T_b)_{\rm lin}S_{\rm anti}+(T_b)_{\rm anti}S_{\rm lin}$, with the linear part obtained by subtraction. For any normalised source pair with both legs in the ball, the probe channel on vacuum and pair differs from its vacuum-output constant channel by at most $c\min(1,b^2/L_0)$ in diamond norm. This follows from the double commutator estimate of~\cite[Sections 5 and 7]{g35}. A pulled-back probe contraction commutes with each pulled-back source field. In the two commutators for the code matrix elements one can therefore replace both fields by their changes from free evolution. The operator bound controls the two coefficient maps and the antilinear Hilbert--Schmidt bound controls their contractions against the pair tensor, uniformly in Schmidt rank. For larger $b$ use the trivial channel bound. The Bell test on a constant channel then limits the improvement over half diamond error $3/4$ to the same order.

@@ -1,0 +1,63 @@
+\section{The field evolution seen by a boosted packet}\label{sec:limit}
+
+We show that any sequence of admissible controls at fixed $C$ has a subsequence whose action on moving tests reduces to a matrix evolution on each ray. This step has to allow controls oscillating on scales much shorter than the packet.
+
+\subsection{One coefficient survives}
+Take $b=M_0\lambda$ with $M_0>0$ arbitrary and fixed. In the row equation of Section~\ref{sec:rows} the whole of $T_b$ on $r=|u|>2b$ gives $o(1)$ in operator norm. On $r\le2b$ write $\rho=1+r$. After removing the leg multipliers, keep only
+\begin{equation}\label{eq:lead}
+                  J\sqrt{wv}\,A_0(t,u) .
+\end{equation}
+Here the species matrix acts on both phase coordinates, with the frequencies evaluated entry by entry. To see the size of the error use the inner majorant $B(u)$, with $\|B\|_2\lesssim L_0^{-1/2}$. In the lower left entry replacing the fitted polynomial by $wvA_0$ costs $O(B/\sqrt{wv})$, since the difference of $wv$ and $k\cdot(k-u)+(m_i^2+m_j^2)/2$ is $O(\rho^2)$. For the diagonal terms use
+\[
+ \frac{\sqrt{w/v}+\sqrt{v/w}}{\rho}
+ \le\frac{2}{\rho}+\frac{c}{\sqrt{wv}}
+\]
+by $|w-v|\le c\rho$. Convolution with $B/\rho$ on this ball costs $O(\sqrt{b/L_0})$ by Cauchy--Schwarz. The same bound holds in Hilbert--Schmidt norm for the $B/\sqrt{wv}$ error, since
+$\int_{|k|\le b}(wv)^{-1}\dd^3k\lesssim b$ by Cauchy--Schwarz on balls of radius $3b$. All these errors vanish. On these rows and transfers the leg product is $1+o(1)$ uniformly. Dropping it in~\eqref{eq:lead} costs $o(1)$ by the absolute convolution estimate below.
+
+Write $h_\Lambda=\lambda A_0$, extended by zero outside the inner transfer region. The estimates independent of $M_0$ give
+\begin{equation}\label{eq:tail}
+ \sup_t\|\rho^2 h_\Lambda(t)\|_2\le c C,\qquad
+ \sup_t\int_{|u|>R}|h_\Lambda(t,u)|\dd^3u\le c C R^{-1/2},\qquad R\ge1 .
+\end{equation}
+Indeed $\rho^{-2}\in L^2(\R^3)$. Thus on $R<r\le2b$ the leading kernel costs at most $c M_0 C R^{-1/2}$ in operator norm, since $\sqrt{wv}\lesssim b$. One may first study fixed transfers and only then let $R$ increase.
+\subsection{Why the limiting matrix is symmetric and local}
+Pass to a weak-star limit $h$ in $L^\infty_t L^2(\rho^4\dd^3u)$. Its spatial inverse transform is
+\[
+ \mathsf A(t,x)=\int h(t,u)e^{\ii x\cdot u}\dd^3u .
+\]
+Here and below Fourier constants for multiplication are included in the convolution kernel. The extraction $\mathcal E_\Lambda=\mathcal E$ of~\eqref{eq:rawfit} need not take arbitrary data to symmetric local controls. Its action on the covariance equation is special. In distributions on interior time and in the spatial variable,
+\begin{equation}\label{eq:raw}
+ h_\Lambda=\lambda\mathcal E_\Lambda Y
+       -2\partial_t(\lambda\mathcal E_\Lambda R_{\rm cov})
+       =\lambda\widehat A_{\rm raw}+o_{\mathcal D'}(1),
+\end{equation}
+where $R_{\rm cov}=(SS^*-I)/2$. Indeed $\lambda\mathcal E_\Lambda R_{\rm cov}$ tends to zero in $L^\infty_t L^2_u$ by the high-shell estimate. Move the time derivative to a test function. On the inner ball the fill error on $Y$ decays faster than any inverse power of its radius. Outside it the omitted raw Fourier kernel is uniformly bounded by the amplitude and support assumptions. Its integral against a Schwartz test vanishes even after multiplication by $\lambda$. This proves~\eqref{eq:raw} in transfer coordinates and hence after spatial inversion.
+
+In particular $\mathsf A$ is real symmetric and supported in $\mathcal K$ as a distribution. By~\eqref{eq:tail} its representative is continuous in space for almost every time. Cover the open complement of $\mathcal K$ by countably many product boxes. On each box spatial continuity upgrades vanishing almost everywhere to vanishing at every spatial point for almost every time in the box. The same argument applies to reality and symmetry. Therefore
+\begin{equation}\label{eq:ray}
+ H(t,q)=\mathsf A(t,q,t),\qquad
+ \int_0^T \sup_q\|H(t,q)\|\dd t\le A_* C
+\end{equation}
+is a well-defined real symmetric ray coefficient up to a common null set in time. It vanishes on missed rays. The constant $A_*$ is independent of the selected sequence, $M_0$ and $C$. The identification of this trace uses the spatial regularity of the limit. We have not restricted a distributional convergence statement to a surface.
+\subsection{Time ordering and the weak limit}
+Put $x_\Lambda(t)=D_\lambda X(t)D_\lambda^{-1}f$ for $f\in\mathcal H_+$, in transverse momentum representation and extended by zero at negative $z$ initially. For a smooth compact test on $z>0$ take $M_0$ strictly larger than the maximal $z$ on its support. The test eventually lies in the rescaled row ball. The integrated row equation has a uniformly bounded integrand for fixed $M_0,C$ and a remainder tending to zero uniformly in time. Thus the tested trajectories are uniformly Lipschitz up to a vanishing error. By a diagonal subsequence on countable dense input and test sets, including both complex phases $1$ and $\ii$, they converge weakly on $z>0$, uniformly in time against each fixed test. The propagator bound extends this conclusion by density. Denote the weak limit by $x(t)$.
+
+For fixed $|u|\le R$,~\eqref{eq:lead} acts complex linearly with $J=-\ii$. Tested against $g$, the term multiplying $-\ii h_{\Lambda,ij}(t,u)$ in the integrand is
+\[
+ \int\overline{g_i(p,z)}\frac{\sqrt{wv}}{\lambda}
+ e^{\ii t(w-v)}x_{\Lambda,j}(t,p-u_\perp,z-u_3/\lambda)\dd^2p\dd z,
+ \qquad k=(p,\lambda z),\quad l=k-u .
+\]
+Move the translation to the test. On its enlarged compact support $z$ stays away from zero, $\sqrt{wv}/\lambda\to z$ and $w-v\to u_3$ uniformly. The limiting tests with transverse shift and multiplier $z e^{\ii t u_3}$ form a norm compact family as $t,u$ vary over compact sets. A finite net and the uniform norm bound give uniform convergence of the displayed pairing. We may therefore pass against the weak-star limit of $h_\Lambda$, including the time indicator of $[0,t]$. This step prevents a product of two merely weak limits. Let $R$ increase using~\eqref{eq:tail}.
+
+After inverse transverse Fourier transformation the equation is
+\[
+ x(t,z,q)=f(z,q)-\ii z\int_0^t H(s,q)x(s,z,q)\dd s .
+\]
+On any strip $0<d<z<D<\infty$ it holds by density against all tests and has a unique solution by iteration. Exhausting the positive axis gives $x(t)=\mathsf U(t)f$, where
+\begin{equation}\label{eq:ode}
+ \partial_t\mathsf U(t,z,q)=-\ii z H(t,q)\mathsf U(t,z,q),\qquad
+ \mathsf U(0,z,q)=I .
+\end{equation}
+For almost every $q$ this matrix is unitary for real $z$ and entire in complex $z$. The ordered series is bounded termwise by $(|z|A_* C)^j/j!$. No commutativity in time or bound on derivatives of the controls has been used.

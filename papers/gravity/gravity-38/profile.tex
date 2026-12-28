@@ -1,0 +1,21 @@
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=6.2cm,y=3.3cm,font=\sffamily\footnotesize]
+ \fill[mist] (.75,0) rectangle (1.25,1);
+ \foreach \y in {0,0.5,1}{
+   \draw[ink!20] (0,\y)--(2,\y);
+   \node[left,ink] at (0,\y) {\y};}
+ \draw[ink!55] (0,1)--(0,0)--(2,0);
+ \foreach \x in {0,0.5,0.75,1,1.25,1.5,2}{
+   \draw[ink!55] (\x,0)--++(0,-.035) node[below,ink]{\x};}
+ \node[above right,ink] at (0,1.04) {Probability of remaining in the source};
+ \node[below,ink] at (1,-.22) {Longitudinal fraction $z$};
+ \node[teal] at (1,.77) {Packet band};
+ \foreach \n/\col/\dash in {1/rust/solid,3/ink/dashed,9/teal/solid}{
+  \draw[very thick,\col,\dash] plot[domain=0:2,samples=121] (\x,{(abs(cos(90*\x)))^(2*\n)});}
+ \node[rust,fill=white,inner sep=1pt] at (.515,.57) {$N=1$};
+ \node[ink,fill=white,inner sep=1pt] at (.375,.44) {$N=3$};
+ \node[teal,fill=white,inner sep=1pt] at (.23,.265) {$N=9$};
+\end{tikzpicture}
+\caption{Single-particle survival $\cos^{2N}(\pi z/2)$ in the limiting rotation. At a band edge it falls from about $0.146$ for one pulse to $0.00314$ for three. At zero all trains leave the source untouched. These probabilities describe the pulse, not the decoded qubit error.}
+\end{figure}

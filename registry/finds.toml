@@ -2782,6 +2782,34 @@ paper_note = "Corollary of the two estimates. Revisit if both mechanisms can be 
 notes = "explorations/joining-up/d148/COMPARISON.md"
 
 [[find]]
+id = "N198"
+title = "The pair threshold survives smooth resolution"
+size = "useful"
+results = ["R360", "R361"]
+use = "Field detector designers can compare kinetic and scalar-current models on the same spatial average while counting energy during switching."
+closest = "Denk and collaborators smear each interaction leg. Sachs and collaborators propose separate smearings in detector couplings. G35 uses a sharp ball."
+ours = "We found no earlier example of this uniform moving-pair law for general fixed Schwartz smoothing, including profiles with zeros, or the matched comparison with the reciprocal scalar current."
+search = "full"
+searched = "28 December 2026. See d152/PRIOR.md and FINAL-SEARCH.md for opened sources, coverage and limits."
+paper = "G38"
+paper_note = "Sections 2 and 6. The single-mode comparison uses the reciprocal weak equations in D148."
+notes = "explorations/joining-up/d152"
+
+[[find]]
+id = "N199"
+title = "The price of accurate transfer of a fixed boosted pair"
+size = "useful"
+results = ["R362", "R363", "R364"]
+use = "Relativistic quantum information researchers can distinguish changing the emitted state from improving one receiver's accuracy with increasing incident energy."
+closest = "Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile. Ballesteros and Weder give high-momentum phases along rays."
+ours = "We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus."
+search = "full"
+searched = "28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits."
+paper = "G38"
+paper_note = "Sections 3–5. The paper identifies the full inaccessible subspace by a strong limit of inverse displacement labels. The known pulse and propagation inequality are credited."
+notes = "explorations/joining-up/d153"
+
+[[find]]
 id = "N201"
 title = "The solutions behind M-theory dark bubbles are all unstable"
 size = "useful"
