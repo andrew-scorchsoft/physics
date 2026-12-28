@@ -422,6 +422,15 @@ None of this says whether a result matters, or whether specialists already know 
 | [R401](#r401) | For the truncated compact scalar source against one species, the optimal maximum error in N noiseless controlled phase slots is (1−p)^N/[1+(1−p)^N] with endpoint click probability p in the monotone band. A lower-dimensional tower can reproduce all allowed records. | ✅ Proved | 👀 Read only | [notes](explorations/finite-ads/CIRCLE.md) |
 | [R377](#r377) | Even the complete vector of the five G21 duration readings on one sprinkling needs at least 2 log(1+0.9²)/((5 × 1.149)² a⁴) independent groups for 95% success on both weak alternatives of R375. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/FIVE163.md) |
 | [R378](#r378) | Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/SHARED163.md) |
+| [R404](#r404) | Smooth, non-negative compact massive Einstein–Vlasov equilibria can have identical lapse, circular speed and total mass, and identical absolute deflections through any prescribed finite aperture, but different enclosed mass at every positive optical radius inside it. | ✅ Proved | 👥 Found twice | [notes](explorations/galactic-inference/kinetic/PAIR.md) |
+| [R405](#r405) | Both members of the R404 construction can retain a quadratic energy gap of at least 1/32 on zero first-order ADM mass perturbations. Their supported spherical linearised evolution stays uniformly bounded in the stated finite kinetic norm. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/STABILITY.md) |
+| [R406](#r406) | With non-negative density and pressures in a regular isolated static sphere, (1+q)√(1−2m/r) ≤ cosh Φ for q=rΦ′ and lapse exp Φ. The maximum common-record ambiguity in m/r has quadratic order in a small local depth cap even with R405 stability, at fixed positive interior radius in the scaled experiment. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/BOUNDS.md) |
+| [R407](#r407) | No finite deterministic list of adaptive continuous scalar measurements always identifies the whole interior mass profile in R404–405. With at most k sign changes in the missing deflection difference, k+1 exact interior mass values are sufficient and k can fail. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/kinetic/BOUNDS.md) |
+| [R408](#r408) | Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
+| [R409](#r409) | Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
+| [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
+| [R402](#r402) | For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/TWO167.md) |
+| [R403](#r403) | For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/NOISE167.md) |
 
 ## Details
 
@@ -4192,7 +4201,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent sign mixing preserves each scalar law and removes its linear likelihood term. Condition on eligibility of the endpoint samples and apply a concave bound on testing distance. The raw Poisson affinity keeps the lower-order sensitivity. Separate calculations checked the conditioning, concavity and numerical integrals.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Decreasing energy floors as amplitude decreases. Two alternatives, noiseless raw data. The wave bound does not cover shared geometry, other gains or measurements of the points themselves. No upper rate for the five readings.
-- **Used in:** [D163](DIRECTIONS.md#d163), [D167](DIRECTIONS.md#d167)
+- **Used in:** [D163](DIRECTIONS.md#d163), [D167](DIRECTIONS.md#d167), [D177](DIRECTIONS.md#d177)
 - **Source:** [G21](PAPERS.md#g21)
 
 <a id="r376"></a>
@@ -4532,3 +4541,99 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** An existence proof for two known profiles. The bound is impractically large. It uses almost every choice in tiny shift intervals. Noise thresholds are existential. No two-scalar construction, general reconstruction or specialist review.
 - **Used in:** [D167](DIRECTIONS.md#d167)
 - **Source:** [notes](explorations/detector-threshold/SHARED163.md)
+
+<a id="r404"></a>
+### R404 · ✅ Proved
+
+**Smooth, non-negative compact massive Einstein–Vlasov equilibria can have identical lapse, circular speed and total mass, and identical absolute deflections through any prescribed finite aperture, but different enclosed mass at every positive optical radius inside it.**
+
+- **Why:** Change the optical factor inside the matter and invert two pressures with terms constant and linear in squared angular momentum. Conservation fixes density. A second solver given only the question used a different seed and energy variable. A further check integrated the density separately.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Weak fields with the aperture strictly inside the material edge. The exact solutions are given by quadratures and a smallness argument. No largest admissible amplitude is certified.
+- **Used in:** [D180](DIRECTIONS.md#d180)
+- **Source:** [notes](explorations/galactic-inference/kinetic/PAIR.md)
+
+<a id="r405"></a>
+### R405 · ✅ Proved
+
+**Both members of the R404 construction can retain a quadratic energy gap of at least 1/32 on zero first-order ADM mass perturbations. Their supported spherical linearised evolution stays uniformly bounded in the stated finite kinetic norm.**
+
+- **Why:** Use the Lin–Wang mass comparison at the index 5/2 limit, then convergence of the field kernel and mass projection in norm. Independent derivations checked the flux cancellation and constants. Controls fail outside the constraint or the kinetic space.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The gap bounds relative energy. It gives neither nonlinear nor non-spherical stability and excludes adding new populations in vacuum.
+- **Used in:** [D180](DIRECTIONS.md#d180)
+- **Source:** [notes](explorations/galactic-inference/kinetic/STABILITY.md)
+
+<a id="r406"></a>
+### R406 · ✅ Proved
+
+**With non-negative density and pressures in a regular isolated static sphere, (1+q)√(1−2m/r) ≤ cosh Φ for q=rΦ′ and lapse exp Φ. The maximum common-record ambiguity in m/r has quadratic order in a small local depth cap even with R405 stability, at fixed positive interior radius in the scaled experiment.**
+
+- **Why:** Differentiate the signed lapse comparison and use its asymptotic value. A second calculation checked the resulting interval. R404 attains the order with one fixed small exterior bump.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** An absolute lapse measurement matters. The fractional order needs q comparable to depth. No optimal prefactor or conclusion for discs follows.
+- **Used in:** [D179](DIRECTIONS.md#d179)
+- **Source:** [notes](explorations/galactic-inference/kinetic/BOUNDS.md)
+
+<a id="r407"></a>
+### R407 · ✅ Proved
+
+**No finite deterministic list of adaptive continuous scalar measurements always identifies the whole interior mass profile in R404–405. With at most k sign changes in the missing deflection difference, k+1 exact interior mass values are sufficient and k can fail.**
+
+- **Why:** The pressure inversion admits a finite ball of any dimension in the missing deflections. Apply Ullrich’s adaptive antipode theorem and the invertible interior matrix of R388. An independent check tested the hypotheses and singular-value bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The separation can shrink with dimension. One calibrated local probe can still identify a specified mass. Each fixed setting must depend continuously on the coefficients.
+- **Source:** [notes](explorations/galactic-inference/kinetic/BOUNDS.md)
+
+<a id="r408"></a>
+### R408 · ✅ Proved
+
+**Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments.**
+
+- **Why:** Invert three radial pressure components in ratios 1, −2, 1. Both stresses and density cancel. Two checks recovered the angular factors and tested the physical mass shell of C26.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This changes the population only. Isotropic stress still fixes the mass from a full lapse and asymptotic conditions.
+- **Used in:** [C26](CLAIMS.md#c26)
+- **Source:** [notes](explorations/galactic-inference/kinetic/RANGE.md)
+
+<a id="r409"></a>
+### R409 · ✅ Proved
+
+**Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation.**
+
+- **Why:** Analytic continuation gives uniqueness. Approximate the missing deflection using a polynomial times a faster edge taper than the seed. A separate check tracked derivatives and endpoint signs through inversion.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only linear radial stability in the R405 norm. Analyticity through the vacuum boundary would exclude the nonzero compact seed.
+- **Source:** [notes](explorations/galactic-inference/kinetic/RANGE.md)
+
+<a id="r410"></a>
+### R410 · 🔢 Numerical
+
+**Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign.**
+
+- **Why:** Compare fractional differences to direct Abel integration, integrate velocity moments and trace rays separately. Increasing the amplitude breaks positivity.
+- **Weak point:** Synthetic profiles, no continuum certificate at these amplitudes. An unfiltered derivative changes sign under grid refinement. The analytic existence result does not depend on these samples.
+- **Used in:** [D179](DIRECTIONS.md#d179)
+- **Source:** [notes](explorations/galactic-inference/kinetic/TESTS.md)
+
+<a id="r402"></a>
+### R402 · ✅ Proved
+
+**For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings.**
+
+- **Why:** The two causal hulls overlap off-centre. A common insertion usually adds a two-edge chain to each reading. Controlling the direct counts, extra vertices and changes in the private regions gives a clipped covariance derivative above 10⁻⁵⁰⁰⁴ a along the profile interpolation. Separate reviews checked geometry and the signed estimate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known alternatives, amplitude and separation. The deterministic thresholds are existential. An explicit randomised test and the sample ceiling are impractical. No claim about general duration estimation, gravity or computational limits.
+- **Used in:** [D177](DIRECTIONS.md#d177)
+- **Source:** [notes](explorations/detector-threshold/TWO167.md)
+
+<a id="r403"></a>
+### R403 · ✅ Proved
+
+**For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals.**
+
+- **Why:** Every shared insertion requires twelve pulse factors close to a face. Gaussian smoothing bounds the mixed change of any event by a product of reading changes. A separate resampling argument gives the same obstruction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs.
+- **Used in:** [D177](DIRECTIONS.md#d177)
+- **Source:** [notes](explorations/detector-threshold/NOISE167.md)
