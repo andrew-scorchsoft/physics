@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "./bare/path.py", line 7, in <module>
+    N=int(ARG[0]); tag=ARG[1]; G,q,a,zh=load(ARG[2]); C=dict(s2=-.35,s3=.35,psm=.4,cbl=[.35,1.4,2.4,3.6,5.,7.]); n0=float(ARG[3])
+                                        ~~~~^^^^^^^^
+  File "./bare/hv.py", line 456, in load
+    d=pickle.load(open(fn,'rb')); return build(**d['par']),d['q'],d['a'],d['zh']
+                  ~~~~^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'p_C_n8_R3_N14.pkl'

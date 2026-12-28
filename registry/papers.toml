@@ -461,6 +461,7 @@ checks = "Two fresh AI agents: one refereed the proofs and found a limit on our 
 
 [[paper]]
 id = "G21"
+read = "final"
 title = "When a wave survives on a random spacetime"
 date = "2026-12-28"
 line = "gravity"
@@ -472,7 +473,7 @@ verdict = "A specialist result for one linear rule and a fixed family of smooth 
 leaves_open = "Where does the first cube crossing occur? Can the third covariance correction separate the matched histories? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?"
 builds_on = ["G13"]
 ai = "OpenAI Codex with parallel derivations, searches and separate proof readers"
-checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class."
+checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling. Version 6 adds independent path and sign derivations, AI reviews of the local estimates, path sum, joint limit and design, and two quadratures for each displayed comparison. Version 7 adds a blind derivation of the segment rule, an independent check of the output noise bound, 1,589,248 paired finite draws, full log-domain receiver replay and 320 decisions checked by a separate solver. Version 8 adds an adversarial review of version 7, 116,736 paired draws including training and independent replication, exact transpose checks on 40 samples, a separate derivation of the odd contrast for separable profiles and a review of the projected moments and both proofs. Version 9 adds 1,024 calibration samples, 24,576 paired tests across two independent solvers, two checks of the angular coefficients and conditioning, and a separate random-label argument for the cancellation. Version 10 adds a second derivation of the mixed cancellation, separate checks of the scan, sampling law and finite obstruction, and independent quadrature of the measurement costs. Version 11 adds separate AI checks of the higher cancellation, derivative budget, finite design and a nonempty profile class. A fresh reader checked the manuscript against the new proofs. The paper has no independent human review."
 
 [[paper]]
 id = "G23"
@@ -672,3 +673,19 @@ builds_on = ["F05"]
 ai = "Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees"
 read = "changed"
 checks = "Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee; corrections re-read by a further referee. Lemma S has one reading besides its author; the two-halves bound has none. No specialist or proof assistant."
+
+[[paper]]
+id = "G32"
+title = "How much charge keeps a driven universe smooth?"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-32"
+pdf = "how-much-charge-keeps-a-driven-universe-smooth.pdf"
+summary = "A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field."
+verdict = "The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review."
+builds_on = []
+ai = "Claude"
+read = "changed"
+checks = "The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which."
+leaves_open = "Are these static solutions stable, and what do they turn into when they run out? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?"

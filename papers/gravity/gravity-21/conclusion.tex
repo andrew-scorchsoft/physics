@@ -41,6 +41,7 @@ The second distinction concerns the noise itself. Even on the side where a typic
 \input{interior}
 \input{views}
 \input{scan}
+\input{certificate}
 \clearpage
 \section{Checks, limits and open questions}
 \subsection{What the comparison establishes}
@@ -56,7 +57,7 @@ extra weighted sum at the receiver restores that response. The
 directional component can even remain measurable after noise overwhelms
 the ordinary average. Conversely, a pattern detectable in the points
 can leave every threshold on the standardised wave reading asymptotically
-unchanged. For cubes a change between unchanged windows can appear in the noise. The first correction can retain time ordering even where the leading covariance is blind. Turning the apparatus can reveal the spacing of two changes. Other profiles still agree at this order when the readings share the same points. A scan can estimate squared duration for a fixed smooth pulse. No finite budget covers all smooth time scales.}
+unchanged. For cubes a change between unchanged windows can appear in the noise. The first correction can retain time ordering even where the leading covariance is blind. Turning the apparatus can reveal the spacing of two changes. The Figure~7 pair agrees even through the second correction. A duration scan admits a finite guarantee with derivative bounds and an energy floor. No finite budget covers all smooth time scales.}
 
 \subsection{How to check the result}
 The spectral and coefficient calculations use \sm{MEAN}{ball arithmetic for the mean} and the independent interval calculation \cite{cert}. The finite algebra checks cover 360 contact configurations and 512 four- or six-point configurations. A \prooflink{detector-threshold/check_patterns.py}{separate enumeration} classifies all 177,138 operation patterns at orders 3 through 11. It also evaluates the limiting projected density by a gamma series and angular quadrature. These tests do not establish the infinite-order estimates or the density needed to see the transition.
@@ -66,7 +67,7 @@ OpenAI Codex assisted the derivations, implementation, writing and separate AI r
 The \src{PRIOR}{literature comparison}, \src{PRIOR2}{shape and weight review}, \src{PRIOR3}{finite and angular review}, \src{PRIOR4}{comparison of directional and density tests} and \src{PRIOR5}{path sampling and smooth perturbation review} record prior work, including a related two-dimensional action result, and the limits of the search. We found no earlier example of this joint threshold and distribution for the specified inverse and pulses in the accessible material.
 
 \defn{What remains open.}
-We still lack the full error $\log\sigma_T-\log P_T$ near the cube crossing. Do the Figure~7 histories differ at order $X^{-2}$? For a fixed smoothness budget, at what density does the duration estimate become accurate? The model assumes linear evolution on a fixed flat background.
+We still lack the full error $\log\sigma_T-\log P_T$ near the cube crossing. Do four pulse factors separate the Figure~7 histories at order $X^{-3}$? Can a finite design be certified without enumerating point configurations? The model assumes linear evolution on a fixed flat background.
 
 \clearpage
 \begingroup\small

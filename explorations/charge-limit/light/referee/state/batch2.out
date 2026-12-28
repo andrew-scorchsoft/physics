@@ -1,0 +1,72 @@
+44x80 q_W a 8.2 O2 10.72545 maxK 548.6 y 0.709 xi2 6.1e-10
+44x80 q_W a 8.35 O2 11.40244 maxK 647.8 y 0.709 xi2 8.0e-10
+44x80 q_W a 8.5 O2 12.08848 maxK 763.8 y 0.727 xi2 1.3e-09
+44x80 q_W a 8.6 O2 12.55130 maxK 854.1 y 0.727 xi2 4.6e-09
+44x80 q_W a 8.7 O2 13.01878 maxK 950.0 y 0.727 xi2 2.3e-07
+44x80 q_W a 8.8 O2 13.49113 maxK 1056.5 y 0.744 xi2 4.9e-06
+44x80 q_W a 8.9 O2 13.96858 maxK 1177.3 y 0.744 xi2 7.4e-05
+44x80 q_W a 9.0 O2 14.45131 maxK 1298.1 y 0.744 xi2 8.4e-04
+44x80 q_W a 9.1 O2 14.93953 maxK 1435.1 y 0.761 xi2 7.0e-03
+44x80 q_W a 9.2 O2 15.43339 maxK 1611.8 y 0.761 xi2 4.3e-02
+44x80 q_W a 9.3 O2 15.93302 maxK 1827.5 y 0.761 xi2 1.9e-01
+44x80 q_W a 9.4 O2 16.43808 maxK 2145.6 y 0.761 xi2 4.9e-01
+44x80 q_W: NO CONVERGENCE at a=9.5
+--- 44x80 a=8.5: last converged q/qW 0.9570 fail at 0.9560 (nonconv); maxK first 764 last 4830
+   xi2<0.01: down to q 0.9670 K 1788; linear 1/K extrap (last 4) q_min=0.9445
+   xi2<0.01: down to q 0.9670 K 1788; linear 1/K extrap (last 8) q_min=0.9430
+   xi2<1: down to q 0.9610 K 2530; linear 1/K extrap (last 4) q_min=0.9488
+   xi2<1: down to q 0.9610 K 2530; linear 1/K extrap (last 8) q_min=0.9458
+   xi2<1e+09: down to q 0.9570 K 4830; linear 1/K extrap (last 4) q_min=0.9527
+   xi2<1e+09: down to q 0.9570 K 4830; linear 1/K extrap (last 8) q_min=0.9510
+   t 124
+--- 44x80 a=9.0: last converged q/qW 0.9850 fail at 0.9840 (nonconv); maxK first 1298 last 3016
+   xi2<0.01: down to q 0.9960 K 1491; linear 1/K extrap (last 4) q_min=0.9704
+   xi2<0.01: down to q 0.9960 K 1491; linear 1/K extrap (last 8) q_min=0.9693
+   xi2<1: down to q 0.9850 K 3016; linear 1/K extrap (last 4) q_min=0.9759
+   xi2<1: down to q 0.9850 K 3016; linear 1/K extrap (last 8) q_min=0.9735
+   xi2<1e+09: down to q 0.9850 K 3016; linear 1/K extrap (last 4) q_min=0.9767
+   xi2<1e+09: down to q 0.9850 K 3016; linear 1/K extrap (last 8) q_min=0.9752
+   t 164
+--- 44x80 a=9.4: last converged q/qW 0.9990 fail at 0.9980 (nonconv); maxK first 2146 last 2184
+   t 179
+44x100 q_W a 8.2 O2 10.72545 maxK 548.4 y 0.699 xi2 8.8e-11
+44x100 q_W a 8.35 O2 11.40244 maxK 648.2 y 0.713 xi2 1.2e-10
+44x100 q_W a 8.5 O2 12.08848 maxK 763.8 y 0.727 xi2 1.7e-10
+44x100 q_W a 8.6 O2 12.55130 maxK 854.1 y 0.727 xi2 3.6e-10
+44x100 q_W a 8.7 O2 13.01878 maxK 949.9 y 0.727 xi2 2.5e-09
+44x100 q_W a 8.8 O2 13.49113 maxK 1060.0 y 0.741 xi2 4.6e-08
+44x100 q_W a 8.9 O2 13.96858 maxK 1177.8 y 0.741 xi2 1.1e-06
+44x100 q_W a 9.0 O2 14.45131 maxK 1298.6 y 0.755 xi2 2.4e-05
+44x100 q_W a 9.1 O2 14.93953 maxK 1439.7 y 0.755 xi2 4.6e-04
+44x100 q_W a 9.2 O2 15.43339 maxK 1579.9 y 0.755 xi2 7.4e-03
+44x100 q_W a 9.3 O2 15.93298 maxK 1723.8 y 0.755 xi2 9.8e-02
+44x100 q_W a 9.4 O2 16.43776 maxK 1922.6 y 0.755 xi2 1.2e+00
+44x100 q_W a 9.5 O2 16.94483 maxK 4014.5 y 0.713 xi2 1.6e+01
+44x100 q_W a 9.6 O2 17.46065 maxK 85449.2 y 0.713 xi2 8.5e+01
+44x100 q_W: NO CONVERGENCE at a=9.7
+--- 44x100 a=8.5: last converged q/qW 0.9530 fail at 0.9520 (nonconv); maxK first 764 last 118349
+   xi2<0.01: down to q 0.9640 K 2044; linear 1/K extrap (last 4) q_min=0.9431
+   xi2<0.01: down to q 0.9640 K 2044; linear 1/K extrap (last 8) q_min=0.9433
+   xi2<1: down to q 0.9580 K 3331; linear 1/K extrap (last 4) q_min=0.9502
+   xi2<1: down to q 0.9580 K 3331; linear 1/K extrap (last 8) q_min=0.9475
+   xi2<1e+09: down to q 0.9530 K 118349; linear 1/K extrap (last 4) q_min=0.9533
+   xi2<1e+09: down to q 0.9530 K 118349; linear 1/K extrap (last 8) q_min=0.9533
+   t 184
+--- 44x100 a=9.0: last converged q/qW 0.9820 fail at 0.9810 (nonconv); maxK first 1299 last 4278
+   xi2<0.01: down to q 0.9900 K 1872; linear 1/K extrap (last 4) q_min=0.9671
+   xi2<0.01: down to q 0.9900 K 1872; linear 1/K extrap (last 8) q_min=0.9665
+   xi2<1: down to q 0.9870 K 2188; linear 1/K extrap (last 4) q_min=0.9690
+   xi2<1: down to q 0.9870 K 2188; linear 1/K extrap (last 8) q_min=0.9682
+   xi2<1e+09: down to q 0.9820 K 4278; linear 1/K extrap (last 4) q_min=0.9775
+   xi2<1e+09: down to q 0.9820 K 4278; linear 1/K extrap (last 8) q_min=0.9758
+   t 246
+--- 44x100 a=9.5: last converged q/qW 0.9960 fail at 0.9950 (nonconv); maxK first 4014 last 30001
+   xi2<1e+09: down to q 0.9960 K 30001; linear 1/K extrap (last 4) q_min=0.9942
+   xi2<1e+09: down to q 0.9960 K 30001; linear 1/K extrap (last 8) q_min=0.9962
+   t 270
+44x140 q_W a 8.2 O2 10.72545 maxK 549.0 y 0.707 xi2 5.0e-12
+44x140 q_W a 8.35 O2 11.40244 maxK 647.8 y 0.717 xi2 6.4e-12
+44x140 q_W a 8.5 O2 12.08848 maxK 764.0 y 0.717 xi2 8.9e-12
+44x140 q_W a 8.6 O2 12.55130 maxK 854.1 y 0.727 xi2 1.8e-11
+44x140 q_W a 8.7 O2 13.01878 maxK 951.2 y 0.737 xi2 4.8e-11
+ALLDONE

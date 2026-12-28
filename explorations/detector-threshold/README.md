@@ -1,8 +1,12 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104 and D105 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104, D105, D114 and D115 · 28 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
+
+**Version 11.** The [plan](PLAN114.md) tests two limits of reconstruction. The [second correction](BLIND114.md) also cancels for the Figure 7 pair on one shared sample. See the [review](REF114.md) and [prior work](PRIOR114.md). Whether a difference survives at order $X^{-3}$ is open.
+
+The [uniform bias estimate](UNIFORM115.md) permits a [finite search](CERT115.md) under a common regularity budget and an energy floor. The [example](BUDGET115.md) and [arithmetic checks](check_budget115.py) separate peak and derivative bounds. See the reviews of [regularity](REFUNIFORM115.md), [finite precision](REFCERT115.md) and the [example](REFBUDGET115.md), and the searches on [estimation](PRIOR115.md) and [characteristic functions](COSPRIOR115.md).
 
 **Version 10.** The [test plan](PLAN104.md) covers joint observations and the cost of a duration measurement. The [mixed covariance](JOINT104.md) agrees for the Figure 7 pair through the first correction, even with both views on one sample. See the [independent argument](REF104.md) and [literature search](PRIOR104.md).
 

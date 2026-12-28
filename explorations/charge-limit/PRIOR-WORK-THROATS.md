@@ -1,5 +1,7 @@
 # Has anyone already said that charged stars end in a throat, and that the planar charge decides it?
 
+**There is a later search,** of the final claim, which found papers this one missed: [PRIOR-WORK-FINAL.md](PRIOR-WORK-FINAL.md).
+
 Searched on 27 December 2026. This is a literature check, with some short arithmetic of ours. No new physics is claimed and nothing here was refereed.
 
 **Units.** L = 1 and the action of 1709.07880, so the weak gravity charge is q = Δ, and the large flat black hole ("planar") value is q² = 2Δ(Δ - 3) + 3. The two cross at Δ = 3 + √6, about 5.45. "Heavy" means above that, "light" below it.
@@ -10,7 +12,7 @@ Searched on 27 December 2026. This is a literature check, with some short arithm
 |---|---|
 | (a) Charged stars in this theory end in an endless AdS2 × S2 throat, for charges between the small and planar values | **Partly known.** Smooth stars turning into an extremal hole seen from outside is KNOWN in at least five related settings, one of them charged boson stars in AdS5. Critical charges for charged stars in AdS are KNOWN for light scalars. We found nobody who tied the throat to this window for heavy scalars |
 | (b) The throat's radius is bounded below by near-horizon stability, and goes to infinity at the planar value | **Partly known.** The stability formula, for every radius, and its planar limit are KNOWN. We found nobody using it to say where a star can end. **As worded it needs a fix,** see below |
-| (c) The planar condition decides whether smooth solutions exist at every strength of a localised field, and otherwise hovering holes hide things | **No earlier example found** for localised fields. The hiding half is raised in print by the original authors. A close relative for a uniform chemical potential and a massless scalar is published |
+| (c) The planar condition may decide whether smooth solutions exist at every strength of a localised field, and otherwise hovering holes hide things | **No earlier example found** for localised fields. The hiding half is raised in print by the original authors. A close relative for a uniform chemical potential and a massless scalar is published |
 
 **The three findings that matter most**
 
@@ -45,7 +47,7 @@ Searched on 27 December 2026. This is a literature check, with some short arithm
 | 0.584 | 1.005 | about 6.0 | 5.2 |
 | 0.60 | 1.033 | 6.8 to 7.8 (last points plotted) | 6.9 |
 
-- These are close, which suggests that their unexplained largest masses *are* the throat endings. It isn't proof: the points were read by eye, and at 0.56 theirs is slightly too small, though the two ends of the branch meet there.
+- These are close, which suggests that their largest masses, which aren't explained there, *are* the throat endings. It isn't proof: the points were read by eye, and at 0.56 theirs is slightly too small, though the two ends of the branch meet there.
 - *What's missing.* No throat, extremal hole, planar condition or weak gravity bound is mentioned. They say only that a maximum charge "above which no regular solution exists" seems to exist, and will be discussed "elsewhere". We found no such follow-up.
 
 **0902.4799, Kleihaus, Kunz, Lämmerzahl and List (2009), the parts on throats read.** Charged boson stars in flat space, with a V-shaped self-interaction. Abstract: "When mass and charge become equal, the space-times develop a throat." Section 3: "Thus a throat is formed, when in a set of solutions the value b(0) of the gauge field function tends to zero", and outside it is "an extremal Reissner-Nordström (RN) black hole". They call it "for boson stars [a] new phenomenon". No AdS, and the scalar there has a sharp edge.
@@ -125,7 +127,7 @@ So the thought that censorship may be about hiding, not smoothness, is theirs. T
 
 ## What would be left to claim
 
-1. **The window for heavy scalars.** Between the weak gravity charge and the planar charge, the main branch of charged stars in AdS4 ends in a throat instead of growing for ever. That would explain the unexplained largest masses in 1209.2378.
+1. **The window for heavy scalars.** Between the weak gravity charge and the planar charge, the main branch of charged stars in AdS4 ends in a throat instead of growing for ever. That would explain the largest masses, which aren't explained there, in 1209.2378.
 2. **The throat's radius as a function of charge and mass,** with the smallest size and its growth to infinity at the planar value, once the small-radius gap is dealt with.
 3. **The same ending for a localised source,** so that for heavy scalars the planar bound, not q = Δ, is needed for smooth solutions at every strength.
 
@@ -133,7 +135,7 @@ Items 1 and 2 on their own are a modest extension of well-studied phase diagrams
 
 **Who would care:** the authors of 1709.07880 and 1901.11096, people working on the weak gravity conjecture in AdS (2503.05862 and 2402.04552), and the small group that studies charged stars in AdS. Physicists outside those groups probably wouldn't change what they do.
 
-**A cheap test.** Repeat the uniform-source problem at mL = 10 and q = 0.584 and 0.60 in the units of 1209.2378. If its largest masses turn out to be throat endings, that links the new claim to published numbers.
+**A cheap test.** Repeat the uniform-source problem at mL = 10 and q = 0.584 and 0.60 in the units of 1209.2378. If its largest masses turn out to be throat endings, that links the new claim to published numbers. **Done on 27 December 2026: they are.** [Report](paper-2012/REPORT.md), and [how the prediction did](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026).
 
 **What a referee would say we should have cited**
 

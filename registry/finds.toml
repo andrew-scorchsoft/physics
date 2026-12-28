@@ -2332,6 +2332,86 @@ paper_note = "A short note at most."
 notes = "explorations/bell-settings/scoring/EFFICIENT.md"
 
 [[find]]
+id = "N152"
+title = "The charge needed to keep space smooth misses the weak gravity value"
+size = "main"
+results = ["R270", "R271", "R272"]
+use = "People who quote the match as evidence for the weak gravity conjecture. They'd have to explain a near miss, not an equality."
+closest = "Crisford, Horowitz and Santos (1709.07880) found the match. Horowitz and Santos (1901.11096) see solutions turn back only when a dilaton is added."
+ours = "We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md."
+paper = "G32"
+paper_note = "Results 1 and 2."
+tell = "The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids."
+
+[[find]]
+id = "N153"
+title = "Heavy particles run into an endless throat, up to the large black hole charge"
+size = "main"
+results = ["R273", "R274"]
+use = "People deciding which version of the weak gravity rule makes sense in a universe with an edge, and anyone solving for charged stars there."
+closest = "The two charge conditions and their crossing are published (0901.1160, 1509.01647, 2503.05862). Stars that end in a throat are known in other models (1301.2452, 1309.2911, 2610.27246)."
+ours = "We found no earlier example of this range of charges for heavy particles, of what sets the throat's size, or of either under a localised edge field."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md."
+paper = "G32"
+paper_note = "Result 3 and Section 4."
+
+[[find]]
+id = "N154"
+title = "Two published families of charged stars end in endless throats"
+size = "small"
+results = ["R275", "R276"]
+use = "Authors who map charged stars. It says where a curve goes after it seems to stop."
+closest = "2007.15017 has a branch with a finite largest mass in another model. 2209.07978 shows throat-like stars at a smaller charge."
+ours = "We found no earlier explanation of these two curves."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md."
+paper = "G32"
+paper_note = "Section 5."
+tell = "The authors of 1209.2378 and 2209.07978. Neither paper calls its curve a puzzle, so it isn't worth an email on its own."
+
+[[find]]
+id = "N163"
+title = "Why the charge needed sits near the weak gravity value"
+size = "useful"
+results = ["R292", "R293"]
+use = "People asking why hidden singularities and weak gravity seem linked. It's a partial answer to the question that Horowitz and Santos call the main open problem of their paper."
+closest = "1709.07880 suggests small charged black holes as the reason, and 1412.1830 has the hovering condition. 1712.02668 has the equation with no cosmological constant."
+ours = "We found no earlier example of the rule that the trap adds up to 3 for any edge field, or of an estimate of the gap."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/why-close/PRIOR-WORK.md. One 2018 set of talk slides wouldn't download, and three older papers weren't read."
+paper = "G32"
+paper_note = "Section 7."
+
+[[find]]
+id = "N164"
+title = "A published coincidence about charged stars isn't exact"
+size = "small"
+results = ["R294"]
+use = "Specialists in charged stars and hairy black holes in anti-de Sitter space. It settles whether 32/3 needs an explanation."
+closest = "1112.4447 reports the match and says that it may only be close. 1301.2452 has the true value in other units. 1112.3979 has both charges for four dimensions."
+ours = "We found no earlier comparison showing that 32/3 fails, and no earlier heavy-particle law for the gap."
+search = "full"
+searched = "27 December 2026. See explorations/charge-limit/why-close/star-coincidence/REPORT.md and its referee's report."
+paper = "G32"
+paper_note = "Section 7. The 1 + c/Δ law could carry a short note of its own."
+
+[[find]]
+id = "N165"
+title = "Steady gravity and electric fields can't hold a charge still, even with dark energy"
+size = "small"
+results = ["R295"]
+use = "People who study charged particles near black holes, and static solutions with a cosmological constant."
+closest = "1712.02668, equation 23, for charge equal to mass and no cosmological constant. Rauch 2014 for the instability step. 1809.04616 for round black holes."
+ours = "We found no earlier example of the general statement or of the minimum drift rate."
+search = "full"
+searched = "27 December 2026. See explorations/no-levitation/REPORT.md. Bonnor 1993 and Stuchlik and Hledik 2001 weren't read in full."
+paper = "maybe"
+paper_note = "A short note at most, after reading the papers we couldn't open."
+
+[[find]]
 id = "N142"
 title = "Eight active pixels can carry a directional signal from the gap"
 size = "useful"

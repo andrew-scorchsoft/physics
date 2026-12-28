@@ -7,7 +7,7 @@
 {\sffamily\fontsize{14}{18}\selectfont\color{teal}A sharp smearing threshold for a sampled causal-set inverse\par}
 \vspace{3mm}
 {\large Andrew Ward\par}
-{\small Version 10, 27 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
+{\small Version 11, 28 December 2026\enspace $\cdot$\enspace AI-assisted research, awaiting specialist review\par}
 \vspace{3mm}
 {\color{teal}\hrule height 1pt}
 
@@ -16,7 +16,7 @@ Does averaging a wave over a smooth detector recover the continuum signal on one
 
 In window units let $\ell$ be the spacing, $h$ the smearing length, $T=1/h$ and $X=\ell^2/h^3$. For cubical supports and fixed smooth pulses centred a null separation $(R,R,0,0)$ apart, the unit standard deviation crossing is asymptotic to $\log T/(2\sqrt R\,\lambda_*)$, with $\lambda_*\simeq1.259324$. We locate it to additive $o(1)$ by a formula involving the signed endpoint response. Across bounded offsets from this crossing the reading has a Gaussian limit. Recovery in probability and in mean square are equivalent. For $h=\ell^\alpha$ the boundary is $\alpha=2/3$, with recovery at equality.
 
-For a pulse with one quartic direction, turning the receiver can restore recovery with the longest proper time fixed. Turning both windows together preserves the target. Angular averaging can then recover a signal that one orientation loses. For cubes the covariance samples a density change along timelike segments. A second axis can reveal a spacing that the original covariance misses through its first correction. Five ordinary variances give the squared duration of a time-odd quadrupole at one separation. Other histories agree through the first covariance correction even when views share a sample. In a finite simulation at high contrast, a digitised $4\times4$ receiver identifies the denser axis about 56\% of the time from one sample.
+For a pulse with one quartic direction, turning the receiver can restore recovery with the longest proper time fixed. Turning both windows together preserves the target. Angular averaging can then recover a signal that one orientation loses. For cubes the covariance samples a density change along timelike segments. A second axis can reveal a spacing that the original covariance misses through its first correction. Five ordinary variances give the squared duration of a time-odd quadrupole at one separation. For a matched pair the joint covariance difference is $O(X^{-3})$ in homogeneous units. With derivative bounds and an energy floor we give a finite search for a duration measurement. In a finite simulation at high contrast, a digitised $4\times4$ receiver identifies the denser axis about 56\% of the time from one sample.
 
 \take{\textbf{How to reduce the noise on one sample.} Keep the points and all interval counts. Turn the source and receiver together, compute each paired reading and average. For the quartic pulse in the logarithmic band, $\lceil X^{1/4}\rceil$ equally spaced orientations on a half-turn match the leading variance of continuous rotation.}
 
@@ -24,10 +24,10 @@ For a pulse with one quartic direction, turning the receiver can restore recover
 For cubes in the logarithmic band, replacing counts by true volumes preserves the mean and reduces the limiting standard deviation by a factor between $5.23$ and $5.46$. Separate computer-assisted bounds prove a factor above two on a small finite parameter range. For $R=4$ a unit crossing is excluded at $1\le T\le2.5$ and guaranteed at $T\ge10^5$. For quartic windows at $R=4,T=1,L=2$, the best deterministic linear angular average of total mass one saves $8.91$--$9.082\%$ of variance at 99\% confidence. Two orientations capture over $97.3\%$ of that saving.
 
 \medskip
-{\small\sffamily\color{teal}\textbf{Guide}\enspace
-\hyperref[sec:average]{Rotation, \S\ref{sec:average}}\enspace
+{\footnotesize\sffamily\color{teal}\textbf{Guide}\enspace
+\hyperref[sec:average]{Turns, \S\ref{sec:average}}\enspace
 \hyperref[sec:experiment]{Trials, \S\ref{sec:experiment}}\enspace
-\hyperref[sec:response]{Response, \S\ref{sec:response}}\enspace\hyperref[sec:interior]{Interior, \S\ref{sec:interior}}\enspace\hyperref[sec:moments]{Moments, \S\ref{sec:moments}}\enspace\hyperref[sec:views]{Views, \S\ref{sec:views}}\enspace\hyperref[sec:scan]{Timing, \S\ref{sec:scan}}\par}
+\hyperref[sec:response]{Response, \S\ref{sec:response}}\enspace\hyperref[sec:interior]{Interior, \S\ref{sec:interior}}\enspace\hyperref[sec:moments]{Moments, \S\ref{sec:moments}}\enspace\hyperref[sec:views]{Views, \S\ref{sec:views}}\enspace\hyperref[sec:scan]{Timing, \S\ref{sec:scan}}\enspace\hyperref[sec:certificate]{Bounds, \S\ref{sec:certificate}}\par}
 
 \newpage
 \section{A wave measured on one sample}

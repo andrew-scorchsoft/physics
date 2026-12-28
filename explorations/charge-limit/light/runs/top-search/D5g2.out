@@ -1,0 +1,5 @@
+A 1.000000 q 0.995126 dq/dlna -0.00217 K 1.662e+04
+  0 a 1.000000 rq 0.995126 Phi 0.67927 @1.586 Q0 0.00708 K 16616 @1.597 xi2 1.3e-09/1.3e-09 tl -1.65e-03 g 124x50 top
+FOLD top q 0.995126 tl -1.6e-03 K 1.662e+04 Phi 0.6793 xi2b 1.3e-09 nodes 0.0e+00 
+   spec [[7.6038, 1.0, 8]]
+TOP q 0.995126 at factor 0.99993; first coefficient 7.60328; grid 124x50

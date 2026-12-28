@@ -1,0 +1,21 @@
+psi0=0.100 closes for 19 of 45 | b0=1.33309 x=40.0000 w=5.5e-01 psi=1.25e+00 nu2=-11.756 exit=0
+psi0=0.250 closes for 15 of 45 | b0=0.570375 x=6.0837 w=4.0e-13 psi=-6.25e-17 nu2=-11.891 exit=2
+psi0=0.400 closes for 14 of 45 | b0=0.46047 x=4.6355 w=3.2e-13 psi=1.25e-16 nu2=-11.892 exit=2
+psi0=0.550 closes for 13 of 45 | b0=0.400747 x=3.9012 w=4.4e-14 psi=-1.39e-17 nu2=-11.837 exit=2
+psi0=0.700 closes for 12 of 45 | b0=0.365203 x=3.4118 w=1.7e-13 psi=-4.16e-17 nu2=-11.735 exit=2
+psi0=0.850 closes for 12 of 45 | b0=0.348339 x=3.0299 w=2.0e-13 psi=-1.94e-16 nu2=-11.579 exit=2
+psi0=1.000 closes for 12 of 45 | b0=0.351155 x=2.6961 w=1.6e-12 psi=2.78e-17 nu2=-11.346 exit=2
+psi0=1.250 closes for 13 of 45 | b0=0.415665 x=2.1781 w=2.7e-13 psi=0.00e+00 nu2=-10.661 exit=2
+psi0=1.500 closes for 15 of 45 | b0=0.591831 x=1.7031 w=1.4e-13 psi=-2.22e-16 nu2=-9.398 exit=2
+psi0=1.750 closes for 17 of 45 | b0=0.908197 x=1.3209 w=1.5e-13 psi=-3.68e-16 nu2=-7.650 exit=2
+psi0=2.000 closes for 19 of 45 | b0=1.36425 x=1.0456 w=2.3e-13 psi=-2.78e-17 nu2=-5.891 exit=2
+psi0=2.250 closes for 20 of 45 | b0=1.95581 x=0.8539 w=1.4e-13 psi=-1.28e-16 nu2=-4.456 exit=2
+psi0=2.500 closes for 22 of 45 | b0=2.69141 x=0.7206 w=1.1e-13 psi=-1.05e-16 nu2=-3.407 exit=2
+psi0=2.750 closes for 23 of 45 | b0=3.59828 x=0.6282 w=2.7e-15 psi=-4.16e-17 nu2=-2.686 exit=2
+psi0=3.000 closes for 25 of 45 | b0=4.73234 x=0.5659 w=5.0e-14 psi=2.08e-17 nu2=-2.215 exit=2
+psi0=3.750 closes for 29 of 45 | b0=11.2198 x=0.5075 w=7.4e-14 psi=5.55e-17 nu2=-1.791 exit=2
+psi0=4.500 closes for 35 of 45 | b0=39.9954 x=0.5385 w=2.4e-13 psi=-9.37e-17 nu2=-2.013 exit=2
+psi0=5.250 closes for 42 of 45 | b0=188.486 x=0.5333 w=4.2e-13 psi=8.33e-17 nu2=-1.976 exit=2
+psi0=6.000 closes for 45 of 45 | 
+psi0=6.750 closes for 45 of 45 | 
+psi0=7.500 closes for 45 of 45 | 
