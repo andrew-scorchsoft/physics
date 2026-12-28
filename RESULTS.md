@@ -429,6 +429,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R408](#r408) | Even an isotropic pressure tensor in a smooth massive Einstein–Vlasov sphere permits angular-momentum dependence at fixed energy. There are distinct populations with identical entire metric and different fourth moments. | ✅ Proved | ✍️ Worked out again | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
 | [R409](#r409) | Analytic optical differences throughout a common open material interior with identical exterior forbid exact finite-aperture ambiguity. Without uniform analytic bounds radially stable examples in this class can nevertheless approach identical records at a nonvanishing interior mass separation. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/kinetic/RANGE.md) |
 | [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
+| [R402](#r402) | For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/TWO167.md) |
+| [R403](#r403) | For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/NOISE167.md) |
 
 ## Details
 
@@ -4199,7 +4201,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent sign mixing preserves each scalar law and removes its linear likelihood term. Condition on eligibility of the endpoint samples and apply a concave bound on testing distance. The raw Poisson affinity keeps the lower-order sensitivity. Separate calculations checked the conditioning, concavity and numerical integrals.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Decreasing energy floors as amplitude decreases. Two alternatives, noiseless raw data. The wave bound does not cover shared geometry, other gains or measurements of the points themselves. No upper rate for the five readings.
-- **Used in:** [D163](DIRECTIONS.md#d163), [D167](DIRECTIONS.md#d167)
+- **Used in:** [D163](DIRECTIONS.md#d163), [D167](DIRECTIONS.md#d167), [D177](DIRECTIONS.md#d177)
 - **Source:** [G21](PAPERS.md#g21)
 
 <a id="r376"></a>
@@ -4613,3 +4615,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Synthetic profiles, no continuum certificate at these amplitudes. An unfiltered derivative changes sign under grid refinement. The analytic existence result does not depend on these samples.
 - **Used in:** [D179](DIRECTIONS.md#d179)
 - **Source:** [notes](explorations/galactic-inference/kinetic/TESTS.md)
+
+<a id="r402"></a>
+### R402 · ✅ Proved
+
+**For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings.**
+
+- **Why:** The two causal hulls overlap off-centre. A common insertion usually adds a two-edge chain to each reading. Controlling the direct counts, extra vertices and changes in the private regions gives a clipped covariance derivative above 10⁻⁵⁰⁰⁴ a along the profile interpolation. Separate reviews checked geometry and the signed estimate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known alternatives, amplitude and separation. The deterministic thresholds are existential. An explicit randomised test and the sample ceiling are impractical. No claim about general duration estimation, gravity or computational limits.
+- **Used in:** [D177](DIRECTIONS.md#d177)
+- **Source:** [notes](explorations/detector-threshold/TWO167.md)
+
+<a id="r403"></a>
+### R403 · ✅ Proved
+
+**For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals.**
+
+- **Why:** Every shared insertion requires twelve pulse factors close to a face. Gaussian smoothing bounds the mixed change of any event by a product of reading changes. A separate resampling argument gives the same obstruction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs.
+- **Used in:** [D177](DIRECTIONS.md#d177)
+- **Source:** [notes](explorations/detector-threshold/NOISE167.md)
