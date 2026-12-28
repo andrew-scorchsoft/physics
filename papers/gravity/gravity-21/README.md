@@ -1,14 +1,44 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 8 · 27 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 11 · 28 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90 and D91. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104, D105, D114 and D115. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 11
+
+[Section 23](certificate.tex) answers two questions left by [version 10](https://github.com/andrew-scorchsoft/physics/blob/d148fd7885c6aff707ccd0b76091930c7241b74a/papers/gravity/gravity-21/when-a-wave-survives.pdf).
+
+* **What if the detector measures the next correction?** The pulse offsets in Figure 7 have different sixth power sums. The [higher-order argument](../../../explorations/detector-threshold/BLIND114.md) shows that the coefficient multiplying that difference cancels. The two normalised covariances differ by at most order $X^{-3}$ even on a common sample. We do not know if the coefficient at that order is nonzero.
+* **When can one put a finite budget on a duration measurement?** With a common gap margin, derivative bounds and an energy floor, a [uniform approximation](../../../explorations/detector-threshold/UNIFORM115.md) gives a [terminating design search](../../../explorations/detector-threshold/CERT115.md). The measurement uses independent pairs at five settings. Two combinations of bounded cosine measurements share a noise factor that cancels in their population ratio. The argument requires a common additive noise law up to offsets and a variance ceiling. We have no numerical density at which the experiment is practical.
+* **Which bounds matter?** The [example](../../../explorations/detector-threshold/BUDGET115.md) separates the peak from the higher derivative bounds. The arithmetic script checks the example and noise cancellation on discrete test distributions. It does not simulate the full inverse.
+
+## What changed in version 10
+
+[Version 9](https://github.com/andrew-scorchsoft/physics/blob/405203c05b30e590c4c5088cb548f60c701b39f1/papers/gravity/gravity-21/when-a-wave-survives.pdf) left open what happens when two views share all the same random points. [Section 22](scan.tex), pp. 47–50, answers that question through the first correction. It also gives a simpler way to estimate one timing statistic.
+
+* **Joint readings.** The Figure 7 histories agree through order $1/X$ even in the [mixed covariance](../../../explorations/detector-threshold/JOINT104.md) of two poses on one sample. This includes axes approaching each other, with the full perturbation inside both gaps. A higher order or a different statistic might distinguish them.
+* **One separation.** [Five ordinary variances](../../../explorations/detector-threshold/SCAN105.md) at three offsets along one orientation and two along the other recover the squared rms duration of a fixed time-odd quadrupole in the limit. Figure 8 shows where to place the windows.
+* **Precision.** The [sampling proof](../../../explorations/detector-threshold/SAMPLING105.md) and [numerical comparison](../../../explorations/detector-threshold/DESIGN105.md) count independent samples, including calibration. At 1% relative read noise this scan reaches 95% limiting accuracy between the two known Figure 6 alternatives at about $166 X^2$ independent samples. The single turned variance reaches it at about $314 X^2$. These are sufficient budgets for the specified decision rules. Estimating an unknown duration is harder. The onset of these estimates remains unknown.
+* **A finite limit.** For any fixed finite budget, [two smooth histories](../../../explorations/detector-threshold/LIMIT105.md) with the same peak and energy and different squared durations can have arbitrarily close reading laws. Their time scales shrink as the budget grows.
+
+The [proof index](../../../explorations/detector-threshold) links the separate AI checks, literature comparisons and test plan. No independent specialist has reviewed these claims.
+
+## What changed in version 9
+
+[Version 8](https://github.com/andrew-scorchsoft/physics/blob/b7787f4fa1340fdc5c76068938e1a84d52647869/papers/gravity/gravity-21/when-a-wave-survives.pdf) left two specific histories indistinguishable in the first correction to the covariance. [Section 21](views.tex), pp. 44–46, gives a measurement that separates them and an example of what that measurement still misses.
+
+* **A quarter turn reveals a spacing.** Keep the density profile fixed in lab coordinates and turn both windows together. For the pair in Figure 6 even the ordinary population variance separates the two histories for sufficiently large parameters. [Theorem 10](../../../explorations/detector-threshold/TURN103.md) gives the sign of the difference. A cross covariance with a weighted reading accesses the second moment of the squared profile.
+* **Two separations give six measurements.** At one specially chosen separation a term drops out and the fourth moment becomes accessible. [Six calibrated quantities](../../../explorations/detector-threshold/TWO103.md) determine the first corrections for centred coordinate-axis views. The raw power basis can be badly conditioned. This reconstruction needs repeated measurements and has no finite precision guarantee.
+* **Every separate angle can still miss a difference.** [Theorem 11](../../../explorations/detector-threshold/ALLVIEWS103.md) constructs two other disjoint time histories. They agree through the first covariance correction at any fixed viewing angle if the entire change stays in the gap. Figure 7 shows the two sets of pulse locations. The theorem leaves open cross covariances between views on the same sample.
+* **A finite receiver can work with eight contributing pixels.** In a [separate simulation](../../../explorations/detector-threshold/PIXELS102.md) with 90% contrast and a 1% total noise budget relative to a homogeneous reference, the 4 by 4 doubling rule scored 56.08% and [replicated at 56.48%](../../../explorations/detector-threshold/REPLICA102.md). A nonuniform four-bit score per contributing pixel suffices. Both intervals for the primary 8 by 8 comparison at 75% contrast include 55%.
+
+See the [simulation and inversion checks](../../../explorations/detector-threshold/REF102.md), [quarter-turn review](../../../explorations/detector-threshold/REF103.md), [separate cancellation argument](../../../explorations/detector-threshold/ALLREF103.md) and searches on [pixel decisions](../../../explorations/detector-threshold/PRIOR102.md) and [timing](../../../explorations/detector-threshold/PRIOR103.md). The mathematical results use the earlier G21 estimates. All reviews so far are internal AI checks.
 
 ## What changed in version 8
 
@@ -113,6 +143,11 @@ python explorations/detector-threshold/check_harmonics.py --check
 python explorations/detector-threshold/check_tilt.py
 python explorations/detector-threshold/check_response.py
 python explorations/detector-threshold/check_noise87.py
+python explorations/detector-threshold/check_views103.py
+python explorations/detector-threshold/check_design105.py
+python explorations/detector-threshold/check_budget115.py
+python explorations/detector-threshold/check_pixels102.py
+python explorations/detector-threshold/replicate102.py
 python explorations/detector-threshold/check_odd91.py
 python explorations/detector-threshold/check_interior.py
 python explorations/detector-threshold/check_higher.py
@@ -135,4 +170,4 @@ Separate AI readers considered the arguments, including a final review of the as
 
 ## What remains open
 
-The next simulation should [test finite pixels and calibrated noise](../../../DIRECTIONS.md#d102). In parallel, [a second geometry](../../../DIRECTIONS.md#d103) might distinguish the two histories in Figure 6. The first cube crossing and the approach of the finite angular gain to the transition remain unresolved. This model gives no direct astronomical prediction.
+The next questions concern [joint observations of different views](../../../DIRECTIONS.md#d104) and [the finite sample cost of resolving a duration](../../../DIRECTIONS.md#d105). The first cube crossing and the approach of the finite angular gain to the transition remain unresolved. This model gives no direct astronomical prediction.

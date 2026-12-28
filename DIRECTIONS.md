@@ -14,7 +14,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102)
+- [D133 · Do four pulse factors break the matched-history ambiguity?](#d133)
+- [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -55,14 +56,18 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D100 · How large must a coherent vacuum and pair detector be?](#d100) | Done | For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device? |
 | Not yet | [D101 · How far can access to gravitational radiation reduce the number of angular modes needed?](#d101) | Done | If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows? |
-| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
-| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Done | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
+| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Done | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
+| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Done | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
+| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Done | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
 | Not yet | [D106 · When does increasing the size of a Bell experiment wash out the evidence?](#d106) | Done | How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows? |
 | Not yet | [D107 · Can the impulse strength be predicted from the early radiation?](#d107) | Idea | For fixed G30 profiles and λ/ε tending to a limit, does the angular impulse coefficient converge? |
 | Not yet | [D108 · How many events resolve the second expansion?](#d108) | Done | Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels? |
 | Not yet | [D109 · What survives a minimum averaging length?](#d109) | Idea | Does the finite signed focusing test admit an analogue if tests must satisfy ∫u′²≤L⁻²∫u² for fixed L? |
 | Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Done | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
 | Not yet | [D113 · Is there a sharp limit on the charge that any edge field can demand?](#d113) | Idea | In a box-like universe with a charged particle, take every shape of electric field at the edge. Is there a largest critical charge near the weak gravity value, and can it be proved to be different from it? |
+| Not yet | [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](#d114) | Done | For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order? |
+| Not yet | [D115 · How fine must the sampling be for a bounded family of time profiles?](#d115) | Done | For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration? |
 | Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
 | Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Parked | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Done | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
@@ -75,6 +80,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
 | Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
 | Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
+| Not yet | [D133 · Do four pulse factors break the matched-history ambiguity?](#d133) | Next | Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose? |
+| Not yet | [D134 · Can a simulator afford a certified duration measurement?](#d134) | Next | Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations? |
 | Not yet | [D135 · How large can the extra reflection be?](#d135) | Done | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
 | Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Done | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
 | Not yet | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](#d137) | Idea | For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1? |
@@ -700,32 +707,66 @@ If the two-path experiment can measure m orthogonal one-graviton modes, what ran
 <a id="d102"></a>
 ### D102 · What contrast can a pixelated receiver detect at a calibrated noise level?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?
 
 - **Why it matters:** First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes.
 - **First step:** Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver.
 - **What would kill it:** If the coupled Gaussian bound excludes 55%, report that exclusion for the chosen budget. Reject an apparent gain that uses endpoint information, extra independent samples per decision or a noise scale chosen after seeing the answers.
+- **How it ended:** R255. At 50% contrast a one-bit rule beat chance. At 75% the primary rule did not establish 55%. At 90% the 4 by 4 and 8 by 8 doubling comparisons cleared 55% twice at a 1% noise budget.
 - **Grows from:** [G21](PAPERS.md#g21), [R244](RESULTS.md#r244)
 - **What we saw:** The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096.
-- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing.
-- **Working notes:** [explorations/detector-threshold/FINITE90.md](explorations/detector-threshold/FINITE90.md)
+- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR102.md for finite readout, calibration and compression, including a follow-up after replication.
+- **Working notes:** [explorations/detector-threshold/PIXELS102.md](explorations/detector-threshold/PIXELS102.md)
 
 <a id="d103"></a>
 ### D103 · Can a second window geometry distinguish changes at different times with the same three statistics?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?
 
 - **Why it matters:** This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply.
 - **First step:** Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting.
 - **What would kill it:** Discard any geometry that samples the perturbation at either end. If the averages and first corrections depend only on the same three statistics throughout the proposed family, state that obstruction.
+- **How it ended:** R256–258. Every straight full-support line average misses the distinction. A quarter turn separates the Figure 6 pair in the first covariance correction. Two separations suffice for the centred axial family. A different pair survives all separate views through this order.
 - **Grows from:** [G21](PAPERS.md#g21), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
 - **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
-- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
-- **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
+- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md on restricted projections, time moments, propagation and ambiguity.
+- **Working notes:** [explorations/detector-threshold/TURN103.md](explorations/detector-threshold/TURN103.md)
+
+<a id="d104"></a>
+### D104 · Can two views of the same random spacetime separate the matched histories?
+
+**Not scored yet · Done**
+
+For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?
+
+- **Why it matters:** First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement.
+- **First step:** Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap.
+- **What would kill it:** An overlap bound of smaller order than 1/X for the changed kernels rules out that angle regime. Reject endpoint leakage, disjoint hulls and mere recombinations of transverse gains in a single view.
+- **How it ended:** R277. The normalised mixed covariance difference is O(X^(-3/2)) for the matched pair even as the axes converge. At fixed different directions or different fixed separations each normalised overlap decays exponentially.
+- **Grows from:** [G21](PAPERS.md#g21), [R258](RESULTS.md#r258)
+- **What we saw:** The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap.
+- **Closest published work:** The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR104.md for the new search on mixed views and tilted transmission correlations.
+- **Working notes:** [explorations/detector-threshold/JOINT104.md](explorations/detector-threshold/JOINT104.md)
+
+<a id="d105"></a>
+### D105 · How many independent samples would resolve the duration of an interior change?
+
+**Not scored yet · Done**
+
+For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?
+
+- **Why it matters:** First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply.
+- **First step:** Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything.
+- **What would kill it:** Do not infer sampling precision from a Gaussian weak limit or a better matrix condition number alone. If finite-X bias can dominate at the proposed scale, report the unresolved bias separately.
+- **How it ended:** R278 to R281. A translated pair of windows at one separation gives five variances. For fixed profiles the scaled bias is O(X^(-1/2)) and independent groups proportional to X squared give fixed limiting precision. At any finite budget smooth histories with the same peak and energy can defeat the measurement.
+- **Grows from:** [G21](PAPERS.md#g21), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257)
+- **What we saw:** A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors.
+- **Closest published work:** Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR105.md for the search on covariance estimation, finite bounds and detection.
+- **Working notes:** [explorations/detector-threshold/DESIGN105.md](explorations/detector-threshold/DESIGN105.md)
 
 <a id="d106"></a>
 ### D106 · When does increasing the size of a Bell experiment wash out the evidence?
@@ -820,6 +861,38 @@ In a box-like universe with a charged particle, take every shape of electric fie
 - **Closest published work:** 1709.07880 (opened) treats several rates of fading and says that others have similar conclusions. 1901.11096 (opened) says that a couple of fall-offs leave its results unchanged. Neither searches over shapes. Searched: 27 December 2026. The full search in explorations/charge-limit/light/PRIOR-WORK.md found nobody who says that the match depends on the profile.
 - **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It would turn 'exactly the same limit' into a number that can be compared with a theory.)
 - **Working notes:** [explorations/charge-limit](explorations/charge-limit)
+
+<a id="d114"></a>
+### D114 · Can a higher covariance correction distinguish the Figure 7 pair?
+
+**Not scored yet · Done**
+
+For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?
+
+- **Why it matters:** The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts.
+- **First step:** Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision.
+- **What would kill it:** Reject a formal coefficient if the finite endpoint depths, omitted kernels or conditional moment remainders can be as large. If all tensors reduce to matched powers again, record the cancellation.
+- **How it ended:** R316. The normalised covariance difference is O(X^(-3)) even for two overlapping poses. The unmatched sixth power sum has zero coefficient by pulse parity.
+- **Grows from:** [G21](PAPERS.md#g21), [R277](RESULTS.md#r277)
+- **What we saw:** The first correction only needs a matrix of integrals of gradient primitives. Products of three or four visits could raise the degree in the offsets.
+- **Closest published work:** Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, cumulants and the second search.
+- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
+
+<a id="d115"></a>
+### D115 · How fine must the sampling be for a bounded family of time profiles?
+
+**Not scored yet · Done**
+
+For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?
+
+- **Why it matters:** The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset.
+- **First step:** Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference.
+- **What would kill it:** Reject bounds that hide dependence on the chosen profile, use a known population divisor, assume a fourth moment for the full inverse without proof or permit denominator errors as large as the energy floor.
+- **How it ended:** R317 and R318. Uniform bias control and a strict finite test yield a terminating design search with a common regularity budget, positive energy floor and independent pairs. BUDGET115 separates the amplitude bound from the high derivative bounds.
+- **Grows from:** [G21](PAPERS.md#g21), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R281](RESULTS.md#r281)
+- **What we saw:** The unknown bias constant in the offset calculation and the finite time transport example leave a gap between pointwise recovery and an implementable guarantee.
+- **Closest published work:** Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for the search and follow-up.
+- **Working notes:** [explorations/detector-threshold/CERT115.md](explorations/detector-threshold/CERT115.md)
 
 <a id="d116"></a>
 ### D116 · What energy distribution does a large bounded detector see in a massive field?
@@ -1007,6 +1080,36 @@ If Bob must record each pair, or each group of k pairs, classically before the n
 - **What we saw:** Observers without quantum memory need exponentially more copies for some learning tasks. Bell evidence per pair has a known ceiling.
 - **Closest published work:** Chen, Cotler, Huang and Li 2111.05881. Searched: 27 December 2026, none beyond WOLFRAM.md.
 - **Working notes:** [explorations/bell-settings/observers/WOLFRAM.md](explorations/bell-settings/observers/WOLFRAM.md)
+
+<a id="d133"></a>
+### D133 · Do four pulse factors break the matched-history ambiguity?
+
+**Not scored yet · Next**
+
+Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?
+
+- **Why it matters:** R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear.
+- **First step:** Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones.
+- **What would kill it:** Reject a surviving local fourth power alone. Require a remainder smaller than X^(-3) for the full comparison or an explicit restriction to a derivative in intensity.
+- **Grows from:** [G21](PAPERS.md#g21), [R316](RESULTS.md#r316)
+- **What we saw:** Four factors allow even parity, and two occupied intervals can both avoid the singleton cancellation.
+- **Closest published work:** Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for higher connected terms, pulse design and path cumulants. Refresh before proof.
+- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
+
+<a id="d134"></a>
+### D134 · Can a simulator afford a certified duration measurement?
+
+**Not scored yet · Next**
+
+Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations?
+
+- **Why it matters:** The existence proof gives no realistic computational budget. The large derivative ceiling alone should not set the intensity scale.
+- **First step:** Start with the explicit class in BUDGET115. Bound the two signed linear contrasts directly. Compare a truncated path expansion with an independent simulation on a smaller finite family.
+- **What would kill it:** Reject a claimed uniform numerical guarantee based only on a finite profile grid, an unchecked series tail, a small divisor or a pointwise Gaussian limit.
+- **Grows from:** [G21](PAPERS.md#g21), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
+- **What we saw:** Both contrasts cancel the common noise factor. Their difference may admit sharper enclosures than separate bounds on the five readings.
+- **Closest published work:** Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation.
+- **Working notes:** [explorations/detector-threshold/BUDGET115.md](explorations/detector-threshold/BUDGET115.md)
 
 <a id="d135"></a>
 ### D135 · How large can the extra reflection be?

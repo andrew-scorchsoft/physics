@@ -189,8 +189,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
 | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
-| [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
-| [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
@@ -205,6 +203,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
 | [D141 · Can fine spatial structure save a quadratic field receiver?](DIRECTIONS.md#d141) 🌱 Ours | Not linked to one yet |
 | [D140 · What does it cost to supply a commuting control inside one small detector cell?](DIRECTIONS.md#d140) 🌱 Ours | Not linked to one yet |
+| [D133 · Do four pulse factors break the matched-history ambiguity?](DIRECTIONS.md#d133) 🌱 Ours | Not linked to one yet |
+| [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -333,6 +333,18 @@ None of this says whether a result matters, or whether specialists already know 
 | [R333](#r333) | Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/RAPID.md) |
 | [R334](#r334) | With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/POINTER.md) |
 | [R335](#r335) | In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/SECOND.md) |
+| [R255](#r255) | At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R256](#r256) | After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R257](#r257) | For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R258](#r258) | Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R277](#r277) | For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R278](#r278) | At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R279](#r279) | For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R280](#r280) | At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
+| [R281](#r281) | At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R316](#r316) | For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R317](#r317) | The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R318](#r318) | With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -3509,3 +3521,132 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin.
 - **Used in:** [D140](DIRECTIONS.md#d140)
 - **Source:** [notes](explorations/joining-up/d117/SECOND.md)
+
+<a id="r255"></a>
+### R255 · 🔢 Numerical
+
+**At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance.**
+
+- **Why:** Independent calibration fixes the total Gaussian noise RMS at 1% of the median homogeneous eight-by-eight norm. Two samplers and solvers give simultaneous lower limits above 55% at 90% contrast for both 4 and 8 pixels per side under the doubling rule.
+- **Weak point:** The primary 75% comparison beat chance but both intervals include 55%. Conditional on calibration, separate 99% coverage per family. Only the readout is pixelated. No real instrument sensitivity follows.
+- **Used in:** [D105](DIRECTIONS.md#d105)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r256"></a>
+### R256 · ✅ Proved
+
+**After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration.**
+
+- **Why:** All straight full-support line integrals agree. Fluctuations away from the line give a quadratic polynomial in the squared transverse coordinate. Its slope distinguishes the pulse spacings. A separate calculation checked the coefficients and the uniform sign bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Ordinary sign bound for the specified turn at R=4 and the stated widths and offsets. Fixed lab quadrupole, centred population comparisons and G21 estimates. No finite rate.
+- **Used in:** [D105](DIRECTIONS.md#d105)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r257"></a>
+### R257 · ✅ Proved
+
+**For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4.**
+
+- **Why:** At the longer separation the extra primitive term drops out of the constant. A cubic gain separates the odd response from the three even coefficients. Two slopes then separate the second moment from the integrated squared primitive. A separate reader checked the inversion and conditioning.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires a common profile and multiplier, the G21 estimates and a homogeneous comparison at each separation. The scaled power basis gives a poorly conditioned system. No finite precision guarantee.
+- **Used in:** [D105](DIRECTIONS.md#d105)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r258"></a>
+### R258 · ✅ Proved
+
+**Two disjoint time profiles multiplying the same spatial quadrupole can agree through order 1/X in the normalised covariance for every fixed full-support cube view separately, including oblique axes, at either physical sign.**
+
+- **Why:** Permuting homogeneous increments and translating a marked visit cancel the linear term under vanishing moments. A second argument uses independent random labels. The remaining integrals reduce to matched powers of the offsets through degree four.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the G21 estimates. Fixed smooth transverse gains with the full change inside the gap and the spatial polynomial uncut near the hull. Does not compare cross covariances between views, higher orders or complete finite laws.
+- **Used in:** [D104](DIRECTIONS.md#d104)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r277"></a>
+### R277 · ✅ Proved
+
+**For the Figure 7 pair, the difference of the mixed covariances of two readings on one random spacetime is O(X^(-3/2)) in ordinary homogeneous standard deviation units. This holds even for axes approaching one another. At fixed distinct directed axes or different fixed separations each mixed covariance is exponentially small in those units.**
+
+- **Why:** Pair the common ordered marks and add the two damping exponents in the rest frame of the sum of the two velocities. Near coincident velocities, permuting increments at fixed total displacement reduces the first correction to a matrix of matched integrals. A separate argument checked the cancellation in the double integral.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the G21 estimates. Fixed separations and smooth transverse gains, poses in a compact set, common interior margin and uncut polynomial near the hulls. No conclusion about higher orders, the complete law or unbounded amplification.
+- **Used in:** [D114](DIRECTIONS.md#d114)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r278"></a>
+### R278 · ✅ Proved
+
+**At one separation, four ordinary population variances isolate the second moment of the squared time profile of an odd quadrupole after calibration. A fifth gives its energy. Their ratio recovers squared rms duration with O(X^(-1/2)) bias for a fixed profile of positive energy.**
+
+- **Why:** Translate the pair transversely at two orientations. Matching the squared offsets cancels both the primitive term and the energy in one difference. A separate calculation checked the limit and the end depth error.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses earlier G21 estimates in the logarithmic band. Fixed smooth profile and common multiplier across a wider aperture. The implicit constant is unknown and the ratio requires nonzero energy.
+- **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r279"></a>
+### R279 · ✅ Proved
+
+**For fixed gains and a fixed first covariance correction, independent signal and reference groups proportional to X squared give a joint Gaussian limit for the scaled estimated correction. Faster growth gives consistency.**
+
+- **Why:** A frozen radial approximation has converging fourth moments and O(1/X) root mean square error. A truncated product comparison transfers the centred fluctuations without assuming kurtosis control for the full inverse. A separate review tested the transfer and the estimated divisor.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the G21 estimates and independent realisations within and across groups. Channels on the same draw can be correlated. Independent additive Gaussian read noise has known variance. No finite onset or guarantee for repeated use of one sample.
+- **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r280"></a>
+### R280 · 🔢 Numerical
+
+**At one per cent relative read noise the five-setting scan and a single turned variance reach 95 per cent limiting accuracy between the two specified Figure 6 alternatives at about 166 and 314 times X squared independent realisations respectively.**
+
+- **Why:** Propagate the joint covariance with equal group sizes including the reference. Independent quadrature and a separate high precision calculation reproduced the estimates and the larger costs for unknown moments.
+- **Weak point:** Rounded sufficient multipliers for chosen designs and energy normalisation. No optimisation, full inverse simulation at these sizes or finite density claim. The scan uses wider spatial access.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r281"></a>
+### R281 · ✅ Proved
+
+**At any finite sample budget two smooth odd profiles with the same peak and energy and squared durations 0.9821 apart can give arbitrarily close laws for every reading of the specified finite apparatus together.**
+
+- **Why:** Redistribute point times within cells of zero net intensity change. Unless two points nearly meet the light cone the exact causal order, both windows and every count survive both maps. A separate check covered the coupling, a mixture argument for full coordinates and the population ratio.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The profiles depend on the budget. The gap must contain the four intervals. There is no common derivative bound. The two specified alternatives concern the order and window readings. With all coordinates the worst case argument uses mixtures.
+- **Used in:** [D115](DIRECTIONS.md#d115)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r316"></a>
+### R316 · ✅ Proved
+
+**For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277.**
+
+- **Why:** Order the steps by independent uniform labels. Through the second inverse power every connected term has at most three field factors. The sixth offset powers differ, but the odd pulse cancels their coefficient. Separate readers checked repeated indices, changes within a step and the integrated remainder.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the earlier G21 estimates, with the same margins, polynomial, fixed gains and separations. Does not show a nonzero term at the third inverse power or equality of full laws.
+- **Used in:** [D133](DIRECTIONS.md#d133)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r317"></a>
+### R317 · ✅ Proved
+
+**The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor.**
+
+- **Why:** A weighted Fourier estimate on the average over the causal diamond controls the changes within a step. The endpoint and permutation bounds use fixed windows. The review checks the derivative budget and the extension by mollification.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on G21. This derivative count suffices and may be excessive. The constant and onset remain unknown.
+- **Used in:** [D134](DIRECTIONS.md#d134)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r318"></a>
+### R318 · ✅ Proved
+
+**With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice.**
+
+- **Why:** Two linear combinations of bounded paired cosines cancel the same noise factor in their population ratio. Finite outer grids and labelled Poisson integrals certify strict margins. Separate checks verified closure, sampling, rounding and individual derivative bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** R317 ensures termination. Independent pairs and common independent additive noise up to offsets, with a known variance ceiling. No tractable onset computed. Fixed digitisation and unknown changes in the noise law are outside the proof.
+- **Used in:** [D134](DIRECTIONS.md#d134)
+- **Source:** [G21](PAPERS.md#g21)

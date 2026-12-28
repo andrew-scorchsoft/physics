@@ -2542,3 +2542,101 @@ searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.m
 paper = "maybe"
 paper_note = "Price the distributed ports and transport before proposing a physical receiver."
 notes = "explorations/joining-up/d117"
+
+[[find]]
+id = "N142"
+title = "Eight active pixels can carry a directional signal from the gap"
+size = "useful"
+results = ["R255"]
+use = "Simulators can test the propagation signal with labelled pixels and a fixed total read noise budget."
+closest = "Quantisation, threshold codes and Gaussian comparison bounds are known. R244 used exact spatial gains at a different noise scale."
+ours = "We found no earlier example of this replicated pixel result with identical endpoint sampling and independent homogeneous calibration for the specified inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR102.md for the search and the check after replication."
+paper = "G21"
+paper_note = "Version 9, Section 21. The primary 75% intervals include 55%."
+tell = "Useful to causal-set simulation researchers, with no physical sensitivity calibration."
+
+[[find]]
+id = "N143"
+title = "Which features of an interior change can a second view recover?"
+size = "useful"
+results = ["R256", "R257", "R258"]
+use = "Wave simulation researchers can target a timing statistic and test ambiguities that survive arbitrary separate viewing angles."
+closest = "Duration and fourth moments, equal-power triples, moment cancellation and imaging from wave correlations have precedents. R247 treats one fixed geometry."
+ours = "We found no earlier example of the two-separation recovery, the ordinary variance distinction for the stated pair or the all-angle ambiguity through the first correction of this inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md on tomography, projected propagation, matched powers, timing and stability."
+paper = "G21"
+paper_note = "Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes."
+tell = "The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open."
+
+[[find]]
+id = "N155"
+title = "The ambiguity survives joint readings of the same spacetime"
+size = "useful"
+results = ["R277"]
+use = "Researchers choosing paired wave measurements can exclude the first mixed covariance correction as a way to distinguish the matched histories."
+closest = "Poisson covariance identities, overlaps of tilted measures and angular correlations are known. R258 treated each view separately."
+ours = "We found no earlier example of the uniform cancellation for two poses of this count inverse on one sample, including axes that approach one another."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR104.md for retarded propagation, shared marks, transmission correlations and the follow-up search."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorem 12. Separate check in REF104."
+tell = "The bound uses earlier estimates for this inverse. A higher correction may separate the histories."
+
+[[find]]
+id = "N156"
+title = "A duration measurement at one separation and its sampling cost"
+size = "useful"
+results = ["R278", "R279", "R280"]
+use = "A simulator with access to transverse shifts can estimate the squared duration using ordinary variances and budget for reference samples."
+closest = "Moment recovery, aperture scans and Gaussian covariance errors are known. R257 recovers more quantities at two separations without propagating sample errors."
+ours = "We found no earlier example of the translated five-setting measurement or a transfer of its sampling law to this inverse with a noisy reference."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md for wave measurements, quadratic statistics, fourth moments and displaced apertures."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorems 13 and 14 and Figure 8. Pointwise estimates only."
+tell = "The numerical costs are conditional on the model and normalisation. No physical sensitivity forecast follows."
+
+[[find]]
+id = "N157"
+title = "A change of duration that can preserve every order reading"
+size = "useful"
+results = ["R281"]
+use = "The coupling specifies why a simulation needs to limit temporal variation before it can promise uniform precision."
+closest = "Failure of uniform quadratic estimation without smoothness control is known. Statistical Lorentzian geometry uses distributions of finite orders."
+ours = "We found no earlier example of this explicit coupling of two specified smooth histories with the same peak and energy, separated squared durations and arbitrarily close laws for the whole count receiver."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md and LIMIT105.md for statistical geometry, mixture lower bounds and order probabilities."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105."
+tell = "The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent."
+
+[[find]]
+id = "N175"
+title = "A wave covariance that misses two separate histories through the second correction"
+size = "useful"
+results = ["R316"]
+use = "A simulator testing whether extra viewing angles reveal a hidden change can rule out a second-order covariance test for this pair."
+closest = "Prouhet power matching, cumulants of paths and permutation identities are known. R277 left a larger remainder."
+ours = "We found no earlier example of this cancellation through the second inverse power for the signed count inverse, including joint angles on one sample."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR114.md for bridges, additive observables, coded pulses and the follow-up search."
+paper = "G21"
+paper_note = "Version 11, Section 23, Theorem 16. See REF114 for the separate calculation."
+tell = "Specialist interest in limits of reconstruction. Higher orders are open."
+
+[[find]]
+id = "N176"
+title = "A finite duration guarantee for bounded changes in density"
+size = "useful"
+results = ["R317", "R318"]
+use = "A simulation designer can specify a class of time profiles and test a finite design without substituting a limiting normal approximation."
+closest = "Paired characteristic functions, cancellation of common noise and effective compactness have precedents. R281 excludes a guarantee without a common regularity constraint."
+ours = "We found no earlier example combining the uniform count-inverse scan estimate with a terminating single-density test for this duration functional."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for statistical geometry, finite estimation, noise and computation. Follow-up checks covered regularity of the inverse and common noise cancellation."
+paper = "G21"
+paper_note = "Version 11, Section 23, Theorems 17 and 18. See REFUNIFORM115, REFCERT115 and REFBUDGET115."
+tell = "This is a mathematical feasibility result. No practical density or physical sensitivity is established."

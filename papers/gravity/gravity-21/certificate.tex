@@ -1,0 +1,93 @@
+\clearpage
+\section{The second correction and a finite guarantee}\label{sec:certificate}
+
+\subsection{The first unmatched power cancels}
+
+The two rows of Figure~7 agree in their offset powers through degree five. At degree six they disagree. In fact, with $C_1,C_2$ in the order of Theorem~11,
+\[
+ \sum_{d\in C_1}d^6-\sum_{d\in C_2}d^6
+ =\frac{2}{4^3}\big[(1+125+216)-(8+27+343)\big]=-\frac98 .
+\]
+A product of three quadrupoles can see degree six. Does this reveal which row was used?
+
+\defn{Theorem 16 (second correction).}
+Under the assumptions of Theorem~12, with the odd individual pulse $h=\varphi'$ of Figure~7, the two normalised mixed covariances satisfy
+\[
+                    K_{C_1}-K_{C_2}=O(X^{-3}) .
+\]
+This includes one fixed oblique view and two views whose axes approach one another. The estimate does not assert a nonzero coefficient at order $X^{-3}$.
+
+\defn{Proof outline.}
+The \src{BLIND114}{step expansion} keeps the signed end contributions. In the interior retain the first two changes of the squared step density relative to freezing the local field at the start of a visit. A term of degree three in this difference gains a further inverse power because the field changes by only a step length across the visit. This saving is needed after summing over order $X$ possible positions.
+
+Give each displacement an independent uniform label and sort. Mark those carrying field factors. Conditional on a marked label $a$, each unmarked displacement precedes it with probability $a$. For labels $a,c$, the two indicators for the same unmarked step have covariance
+\[
+ \min(a,c)-ac=\tfrac12(a+c)-ac-\tfrac12|a-c|.
+\]
+The polynomial terms combine into derivatives of a common auxiliary line's intercept and slope, with the actual end factors held fixed. This uses all label indices, including repeats. The last term connects labels and is unchanged by a common shift. The third cumulant gives an analogous three-label term. Integrated sixth moments control the remainder.
+
+Each connection of two marks costs one inverse power. Putting $r$ field factors on one mark costs at least $r-1$ powers. Thus through order $X^{-2}$ a connected group contains at most three factors. If these occupy different pulse intervals, one interval carries a single factor. Differentiating its vanishing line integral kills the contribution. Separate groups sum independently, even when they occupy the same interval.
+
+On one pulse a group with three factors can reach degree six only if all spatial powers survive. The remaining integral vanishes by reflection of the odd pulse. In particular the three-way minimum reduces to a multiple of
+\[
+ \int_{\mathbb R}\left(\int_z^\infty h'(u)\,du\right)^3 dz=-\int_{\mathbb R}h(z)^3\,dz=0 .
+\]
+The \src{REF114}{separate check} covers the other connections. This explains why the unequal sixth powers do not yet distinguish the two histories.
+
+\clearpage
+\subsection{Restricting the time scales}
+
+Theorem~15 varies the profile as the budget increases. Each new profile has finer structure. A bound on the derivatives excludes this construction. To make that restriction useful, one must control the error for every allowed profile at the same density.
+
+\defn{Theorem 17 (uniform timing estimate).}
+Use Figure~8 with $F=bH$ odd and supported in $[-A,A]$, $0<A<3/2$. Suppose the weak derivatives on the real line satisfy $\|F^{(j)}\|_\infty\le M_j$ for $0\le j\le37$. With $a_j=\int s^j F(s)^2\,ds$, the two population estimates in Theorem~13 obey
+\[
+ \sup_F |a_{j,X}-a_j|\le C X^{-1/2},\qquad j=0,2 ,
+\]
+for sufficiently large $X$ in the logarithmic band. With $a_0\ge E>0$, the ratio estimates $r=a_2/a_0$ with uniform error at most $2(1+A^2)C/(E\sqrt X)$. The derivative count is sufficient. Its necessity is unknown.
+
+\defn{Where the regularity enters.}
+In the \src{UNIFORM115}{uniform estimate}, the compactly extended field has bounded Sobolev norm of order 37 in four dimensions. Cauchy--Schwarz then gives an integrable Fourier transform with weight $(1+|\xi|)^{34}$. Each derivative of the extended diamond average with respect to either tip costs at most two powers. This gives 17 derivatives in eight dimensions and hence an integrable Fourier transform with weight of order 12. The same weight controls products by convolution. These bounds control the changes of the inverse in Theorem~13 with constants independent of the profile. The end windows are fixed. The \src{REFUNIFORM115}{review} checks these uses and the passage to weak derivatives by smoothing before dividing the moments.
+
+\subsection{Why separate bounds matter}
+
+In window units the derivatives through order 36 vanish at either support edge. Integrating the last derivative from the nearer edge and then integrating the square gives
+\[
+ |F(s)|\le M_{37}\frac{(A-|s|)^{37}}{37!}\quad (|s|\le A),\qquad
+ E\le\frac{2M_{37}^2 A^{75}}{75(37!)^2}.
+\]
+Even with unit energy the last derivative bound must exceed $2.10\times10^{37}$. Using this number to bound the peak would make the positivity test on the intensity unnecessarily restrictive.
+
+\defn{A nonempty example.}
+Take $A=1$ and $F(s)=32s(1-s^2)^{37}$ on the interval, zero outside. The peak is about $2.249$ and the energy is about $1.390$. Hence $M_0=4$ and $E=1$ work with higher bounds from the differentiated polynomial. The \src{BUDGET115}{calculation} and \src{REFBUDGET115}{independent recurrence} agree.
+
+\take{The peak controls positivity. The derivative bounds control how much the profile can vary between samples of a time grid. Neither calculation tells us at what density the scan becomes accurate.}
+
+\clearpage
+\subsection{How to certify an experiment before collecting data}
+
+\defn{Theorem 18 (finite design).}
+Under Theorem~17 with a positive energy floor, give rational bounds on the class and choose an absolute tolerance $\epsilon_r>0$ and failure probability $0<p<1$, both rational. Use independent pairs of readings at each of the five settings with independent additive noise. At each density the noise law is common up to fixed offsets within settings, with a supplied computable variance ceiling $D_X$. A terminating search gives one finite density, frequency and sample count attaining the tolerance with probability at least $1-p$ for every profile in the class. Observations must be accessible to the required precision.
+
+\defn{Remove the common noise factor.}
+For independent copies $S_i,S_i'$ at setting $i$, and their noisy versions $Y_i,Y_i'$, define
+\[
+ c_i=1-\E\cos(w(S_i-S_i')),\qquad d_i=1-\E\cos(w(Y_i-Y_i')).
+\]
+Let $L_0,L_2$ be the rows in Theorem~13 taking the five variances to the two moments, omitting the common factor $X/(\alpha\sigma_0^2)$. They annihilate constants. If $Z$ denotes the additive noise, independence gives
+\[
+ d=(1-g)\mathbf1+gc,\qquad g=|\E e^{iwZ}|^2\ge1-w^2D_X .
+\]
+Both contrasts acquire the same factor, so it cancels in the population ratio. Equal noise variances alone would not suffice. The \src{COSPRIOR115}{literature comparison} records earlier uses of paired cosines and noise cancellation.
+
+\defn{Find a margin.}
+Take integer $X$, $T=2^X$, with positive intensity throughout a common box. Search over $X$, positive dyadic $w$ with $w^2D_X<1/2$, positive rational $m$ and grid refinements. Require uniformly
+\[
+ L_0c>m,\qquad |L_2c-rL_0c|<(\epsilon_r/2)L_0c .
+\]
+Theorem~17 gives ratio error below $\epsilon_r/4$ at some fixed $X$. At that density $c_i/w^2$ tends uniformly to the signal variance as $w\to0$, by the finite fourth moment bound from the Poisson count. Thus strict margins exist. The \src{CERT115}{finite test} encloses profiles by rounded grids with difference bounds, truncates both counts and encloses the configuration integrals. Any sequence of failing grid cells at a design with uniform slack would have a subsequence converging to an admissible counterexample.
+
+\defn{Count the readings.}
+Choose $\eta>0$ with $K_0\eta<m/4$ and $(K_2+(A^2+\epsilon_r)K_0)\eta<\epsilon_r m/4$, where $K_j\ge\|L_j\|_1$. With $n\ge2\log(10/p)/\eta^2$ independent pairs per setting, Hoeffding's inequality puts all five sample means $\widehat d_i$ within $\eta$ of $d_i$ except with probability at most $p$. Then $L_0\widehat d>m/4$ and the ratio has error below $\epsilon_r$. Use the divisor $\max(m/4,L_0\widehat d)$ and clip to $[0,A^2]$. The \src{REFCERT115}{rounding check} gives precision requirements.
+
+\take{The finite test can certify a proposed design without knowing the asymptotic constants. Exhaustive integration may be prohibitive. We have not computed a practical density.}
