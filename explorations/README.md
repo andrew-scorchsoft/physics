@@ -8,6 +8,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | Done. The result is in [G21](../papers/gravity/gravity-21) |
 | [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Probability extension](typical-smearing) |
 | [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Changing smearing](smearing-limit) |
+| [persistent-histories](persistent-histories) | Whether keeping a lasting record makes the world look classical | D181 and D194. It sets a price, and doesn't force it. [Proofs, failures and limits](persistent-histories/README.md) |
 | [observer-budgets](observer-budgets) | What a finite observer can learn from Bell records, light rays and a random web | D129 and D156–158. [Proofs and limits](observer-budgets/README.md) |
 | [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Written up as Foundations 03 to 06. [Next test](../DIRECTIONS.md#d99) |
 | [gravity-from-information](gravity-from-information) | Can information force gravity? | D139. What probe records miss, two interiors behind one growing horizon and limits on hidden pressure |
