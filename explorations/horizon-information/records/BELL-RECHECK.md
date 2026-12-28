@@ -1,4 +1,4 @@
-# D150 · Independent check of the Bell example and the F06 corrections
+# D155 · Independent check of the Bell example and the F06 corrections
 
 The question for a finite observer is whether any calculation on a saved record can replace a joint measurement. An incorrect noise scale, an implicit high-precision record or a local strategy winning the same test would spoil the comparison.
 

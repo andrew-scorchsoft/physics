@@ -53,6 +53,7 @@ flowchart TD
     G33["G33<br/>No quiet state on an endless web"]
     G32["G32<br/>Charge that keeps space smooth"]
     G34["G34<br/>Short pulses"]
+    G35["G35<br/>The cost of reading a fast pair"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -305,6 +306,10 @@ Red outline: failed. Dashed outline: superseded.
 | [R333](RESULTS.md#r333) Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | None | [D141](DIRECTIONS.md#d141) |
 | [R334](RESULTS.md#r334) With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | None | [D140](DIRECTIONS.md#d140) |
 | [R335](RESULTS.md#r335) In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | None | [D140](DIRECTIONS.md#d140) |
+| [R339](RESULTS.md#r339) For arbitrary local matter contractions of radius r averaged against a fixed bounded compact spatial weight in three dimensions, the change from vacuum at mean energy E is O(r√E) as r tends to zero. The power is sharp, even with free scalar matter. | None | [D148](DIRECTIONS.md#d148) |
+| [R340](RESULTS.md#r340) With a bounded matter source resolved at radius r in a fixed pulse, the sum of the two label runs’ time-integrated matter energies must grow at least as r⁻² to approximate two coherent outputs within fixed half trace error less than half their half trace distance. | None | [D148](DIRECTIONS.md#d148) |
+| [R341](RESULTS.md#r341) R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order. | None | [D148](DIRECTIONS.md#d148), [D144](DIRECTIONS.md#d144) |
+| [R342](RESULTS.md#r342) In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs. | None | [D144](DIRECTIONS.md#d144) |
 | [R255](RESULTS.md#r255) At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | None | [D105](DIRECTIONS.md#d105) |
 | [R256](RESULTS.md#r256) After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | None | [D105](DIRECTIONS.md#d105) |
 | [R257](RESULTS.md#r257) For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | None | [D105](DIRECTIONS.md#d105) |
@@ -316,6 +321,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R316](RESULTS.md#r316) For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | None | [D133](DIRECTIONS.md#d133) |
 | [R317](RESULTS.md#r317) The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | None | [D134](DIRECTIONS.md#d134) |
 | [R318](RESULTS.md#r318) With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | None | [D134](DIRECTIONS.md#d134) |
+| [R350](RESULTS.md#r350) With the bounded vacuum energy of R341 and both incoming momenta below b≥1 in mass units, the improvement over 3/4 half diamond error is at most order min(1,b²/log Λ), uniformly over all vacuum–pair codes in that band. The order is attainable with an equal-mass probe and choice of packet. | None | [D149](DIRECTIONS.md#d149) |
+| [R351](RESULTS.md#r351) At a sufficiently large constant times √log Λ, an incoming pair chosen at each cutoff transfers its qubit coherently with half diamond error tending to zero, under any fixed positive ceiling on the vacuum run. | None | [D149](DIRECTIONS.md#d149) |
+| [R352](RESULTS.md#r352) For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually. | None | [D150](DIRECTIONS.md#d150) |
+| [R353](RESULTS.md#r353) For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | None | [D151](DIRECTIONS.md#d151) |
+| [R354](RESULTS.md#r354) Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | None | [D151](DIRECTIONS.md#d151) |
 
 ## The thread running through it
 

@@ -1,4 +1,4 @@
-# D150 · What can a Bell record tell a finite observer?
+# D155 · What can a Bell record tell a finite observer?
 
 Use the two Bell papers to separate an inaccessible measurement from an expensive calculation. First try to invalidate the comparison by changing the target, allowing joint operations between trials or treating an analogue reading as a finite string.
 

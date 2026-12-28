@@ -203,10 +203,11 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
 | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
-| [D141 · Can fine spatial structure save a quadratic field receiver?](DIRECTIONS.md#d141) 🌱 Ours | Not linked to one yet |
-| [D140 · What does it cost to supply a commuting control inside one small detector cell?](DIRECTIONS.md#d140) 🌱 Ours | Not linked to one yet |
 | [D133 · Do four pulse factors break the matched-history ambiguity?](DIRECTIONS.md#d133) 🌱 Ours | Not linked to one yet |
 | [D134 · Can a simulator afford a certified duration measurement?](DIRECTIONS.md#d134) 🌱 Ours | Not linked to one yet |
+| [D149 · Can the moving-band threshold survive a regulator with no hard edge?](DIRECTIONS.md#d149) 🌱 Ours | Not linked to one yet |
+| [D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](DIRECTIONS.md#d150) 🌱 Ours | Not linked to one yet |
+| [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -1,0 +1,32 @@
+# D140. Independent check of ARRAY and GATE
+
+28 December 2026. OpenAI Codex, after reading the proposed proofs. I checked the arguments mathematically, including the revised accuracy argument. I did not check priority, construct a propagator for the formal interaction or review a physical device.
+
+**Verdict.** I found no counterexample to ARRAY (1) or to GATE (1) under the stated weak evolution assumption. The resulting lower bound is positive for one fixed distinguishing Weyl test with target gap Δ and half trace error ε < Δ/4. With the full smooth Weyl family the argument extends to 2ε < d, where d is the half trace distance of the two target signal states. The estimate prices the reference matter energy integrated over time. It gives no matching construction of a gate.
+
+## Checks on the array
+
+* **Generator domains.** Norm smoothness of the translates of C gives a bounded commutator and invariance of the domain of G under C and exp(itC), by differentiating the translated operator acting on a domain vector. The second derivative of the energy along this unitary orbit is bounded by the double commutator norm times the squared vector norm. The quadratic upper bound must be nonnegative for all real t. The zero-curvature case forces zero slope. Spectral truncation passes the result to the form domain. For spatial derivatives take half the difference of the two commutators for H±P_j, using the triangle inequality and 0 ≤ H±P_j ≤ 2H.
+* **Irregular arrays.** No spatial derivative of x ↦ A_x is needed. Smoothing acts on the common translation argument. A derivative of the bump has L¹ norm of order 1/s and the same support bound. Local commutation passes to weak integrals by separate weak continuity of multiplication with a fixed bounded operator. One can estimate the double commutator by iterated weak integrals against vectors, then integrate the scalar majorant. This avoids assuming joint norm measurability of the operator products. The volume of overlapping centres is O(r³), including at s much smaller than r. At dyadic scale s the expectation cost is O(r^(3/2) √s), apart from the vector and weight factors. Its sum is O(r²).
+* **Large distances.** The radial field has L¹ norm growing with R. Using that norm in the last estimate would lose uniformity. Instead the convolution of the two inverse-square majorants is finite off the diagonal and proportional to inverse distance. The diagonal has zero product measure and the resulting kernel is locally integrable for bounded compact weights. Thus the double commutator costs O(r³/r) times D, uniformly in R. For each fixed r the smeared array has bounded spacetime support. Every sufficiently distant translate commutes with each fixed local operator. Weak cluster points are scalar on the matter space by irreducibility, and the vacuum fixes the same scalar for all of them. Tensoring the limit with the spectator identity follows by approximation by finite sums of simple tensors.
+* **Correlated spectators.** For a spectator contraction S, every vector ψ + i^k S*ψ has norm at most 2‖ψ‖ and energy seminorm at most 2‖√H ψ‖. Polarisation therefore controls the required matrix element even for entangled inputs. This argument fails for a multiplier acting on matter with no energy bound.
+* **Sharpness.** Changing momentum to p = r k cancels the r² factor in the variance against the scaled measure and dispersion. The limiting integrand is bounded by |η̂(p)|²/(2|p|), integrable in three dimensions. A fixed compact plateau contains the translated test supports for all x in supp g at sufficiently small r. The integrated expectation thus has the claimed order for either choice of amplitude. The example only tests a single time slice.
+
+## Checks on the gate
+
+Use the weak identity with the actual endpoint expectations in the absolutely continuous representative, measurable vacuum phase rate and measurable energies. A formal commutator on a dense domain alone would not justify this step. A common classical force linear in the free field contributes only a common phase to each Weyl expectation. An arbitrary common signal Hamiltonian need not do so. Any other interaction must preserve the weak identity for the tests used.
+
+For r ≤ r₀ put K(t) = √D(|g_t|) + r₀ ‖g_t‖₂, or use the corresponding common majorant. The two inputs start with the same signal expectation. After removing the common phase, the actual final gap is bounded by
+
+    C r ∫ K(t) [√E₀(t) + √E₁(t)] dt
+    ≤ √2 C r ‖K‖₂ [∫ (E₀ + E₁) dt]^(1/2).
+
+Each output can change a contraction expectation from its target by at most 2ε. This gives the factor 4ε in the statement. If K vanishes almost everywhere a positive required gap is impossible at any finite energy. Neither rapid changes of the local contractions nor brief high-energy spikes evade the integrated bound.
+
+For the full family, the smooth Weyls generate the irreducible free field algebra in the strong closure. Kaplansky density therefore approximates the sign contraction on the two target vectors to any fixed tolerance. A subsequent norm approximation with error δ by a finite sum has norm at most 1+δ. Dividing by 1+δ costs at most another δ in norm. Since 2d exceeds 4ε strictly, choose these tolerances once. For the resulting sum Σ c_j W_j use the preceding gap estimate with Σ |c_j| K_j in place of K. The phases may differ between terms but agree between inputs for each term. No convergence of the coefficient sums along an improving sequence is needed. At equality the midpoint mixture is within ε of both targets, so separation by the two diagonal trace constraints alone fails. This does not establish physical attainability of that mixture.
+
+A label outside the irreducible net could multiply the identity by a conserved two-valued register operator and drive two distinct classical displacements at zero register energy. This breaks the local matter hypothesis. A shared central variable in a reducible representation would also invalidate the scalar limit at infinity. These are real restrictions on the scope of the conclusion.
+
+## What remains open
+
+The calculation leaves open whether an unbounded matter current can implement the delayed coherent operation at bounded throughout energy. Even for bounded local contractions it leaves open whether order r⁻² matter energy suffices to realise the gate, including preparation, transport, coherent return and control of the signal fluctuations.

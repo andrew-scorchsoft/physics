@@ -1,4 +1,4 @@
-"""D150. Two exact traces for the 14-pair example and a separate parity control."""
+"""D155. Two exact traces for the 14-pair example and a separate parity control."""
 from fractions import Fraction as F
 from itertools import product
 from math import comb, factorial

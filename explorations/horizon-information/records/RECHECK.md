@@ -1,4 +1,4 @@
-# D150 · Independent check of Gravity 33, version 3
+# D155 · Independent check of Gravity 33, version 3
 
 28 December 2026. I compared the [manuscript](../../../papers/gravity/gravity-33/manuscript.tex) and [PDF](../../../papers/gravity/gravity-33/endless-web-no-quiet-state.pdf) with version 2 at 4f7fb58, the earlier referee reports and the [revision note](G33.md). I checked the changed arguments. I did not repeat the priority search, rerun the large simulations or independently reconstruct every unchanged proof. This is an AI check. No specialist has reviewed it.
 

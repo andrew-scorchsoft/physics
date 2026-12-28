@@ -2223,30 +2223,66 @@ searched = "28 December 2026. See laws/prior.md and mixtures.md. A follow-up sea
 [[direction]]
 id = "D141"
 title = "Can fine spatial structure save a quadratic field receiver?"
-status = "idea"
+status = "done"
 question = "With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?"
 why = "This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction."
 first = "Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances."
 kill = "A uniform energy argument already excludes all such gratings or an existing homogenisation result supplies a working example."
 from = ["D117", "R333"]
-notes = "explorations/joining-up/d117/RAPID.md"
+notes = "explorations/joining-up/d141"
 spark = "Both the covariance estimate and the integrated adjoint argument use bounds on spatial derivatives. Neither needs a bound on temporal frequency."
 closest = "Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions."
-searched = "28 December 2026. See d117/EXTRA-SEARCH.md on fast controls, homogenisation and ultraviolet bounds."
+searched = "28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the initial and final comparisons."
+outcome = "R341–R342. Arbitrarily fine spatial structure fails at bounded strength. Fixed-band response falls at least as fast as 1/√log Λ and the best improvement over trivial vacuum–pair error as 1/log Λ. Both orders are attained."
+verdict = "Done for sharply compressed quadratic massive scalar dynamics with a uniform intermediate vacuum energy budget. Worth writing with D117. No experimental inference or entanglement witness."
 
 [[direction]]
 id = "D140"
 title = "What does it cost to supply a commuting control inside one small detector cell?"
-status = "idea"
+status = "parked"
 question = "Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport?"
 why = "The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells."
 first = "Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling."
 kill = "An existing microscopic detector already realises the controlled displacement under a uniform energy bound, or an obstruction covers the chosen matter model."
 from = ["D117", "R334", "R335"]
-notes = "explorations/joining-up/d117/LOOPHOLES.md"
+notes = "explorations/joining-up/d140"
 spark = "A fixed commuting pointer avoids a spacelike commutator but leaves the hardware and its energy unspecified."
 closest = "Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe."
-searched = "28 December 2026. See d117/LOOPHOLES.md and EXTRA-SEARCH.md on local implementations and transfer."
+searched = "28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md for the initial and final comparisons."
+outcome = "R339–R340. A fixed spatial average of bounded radius-r matter controls has contrast at most of order r√E. For a fixed distinguishable displacement the required time-integrated matter energy grows at least as r⁻²."
+verdict = "The microscopic gate remains open. This excludes bounded-strength controls in a specified vacuum net as local resolution shrinks. It leaves unbounded currents and fixed-size ports open."
+
+[[direction]]
+id = "D148"
+title = "Can an unbounded matter current operate a coherent detector at finite energy?"
+status = "parked"
+question = "Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout?"
+why = "The first scale that evades the bounded array estimate includes the strength of a canonical scalar field. It could distinguish physical detector models from ideal controls."
+first = "Try a scaled sine of a smeared field divided by r. Separate vacuum fluctuations that average out from pair creation during the interaction. Check the free linear limit against the quadratic obstruction."
+kill = "An existing confined-field implementation gives uniform control through the pulse or a domain estimate excludes all such currents under explicit energy assumptions."
+from = ["D140", "R339", "R340", "R341"]
+notes = "explorations/joining-up/d148"
+spark = "The bounded sine observable saturates the spatial array power. Dividing by r restores a fixed expectation but destroys the norm bound. A linear current runs into the quadratic energy test."
+closest = "Perche, Pitelli and Vanzella 2411.09732 price confinement. Shaibat 2612.03016 treats bounded observables."
+searched = "28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits."
+outcome = "R353–R354. A fixed pulse acting through a uniformly Lipschitz function of one smeared field, scaled by inverse radius, cannot give a fixed coherent control at bounded energy. Even the sine incurs a logarithmic cost on every input."
+verdict = "The scaled current test fails under the reciprocal weak equations. A broader matter model and the true cost of delivering its label remain open. This was D143 before main used that number for web waves."
+
+[[direction]]
+id = "D144"
+title = "How fast can the input momenta rise before a field probe can read them?"
+status = "done"
+question = "In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage?"
+why = "A relativistic boost moves the input packet. A bound for a fixed packet cannot be used unchanged in a sum over boosts."
+first = "Keep the band radius explicit in the shell inversion. Compare the resulting bound with packets moved near the diameter grating and with resonant internal rotations."
+kill = "An existing uniform frequency conversion estimate or a grating with bounded total intermediate energy already determines the threshold."
+from = ["D141", "R341", "R342"]
+notes = "explorations/joining-up/d144"
+spark = "The sharp fixed-band argument has constants depending on the output ball. The numerical diameter grating mixes high modes yet misses fixed inputs."
+closest = "Lin Tao 2612.08104 uses fixed scattering bands and first-order kernels. The moving grating precedents do not impose this total intermediate vacuum energy bound."
+searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits."
+outcome = "R350–R352. Sharp momentum scale √log Λ. A moving pair can transfer coherently above it. Boosting one fixed rest packet can meet any prescribed tolerance if the packet and apparatus are tailored to that tolerance."
+verdict = "Written into G35. The vacuum budget allows input energy to grow. A uniform sum over boosts does not follow."
 
 [[direction]]
 id = "D104"
@@ -2342,6 +2378,48 @@ notes = "explorations/detector-threshold/BUDGET115.md"
 
 [[direction]]
 id = "D149"
+title = "Can the moving-band threshold survive a regulator with no hard edge?"
+status = "idea"
+question = "Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?"
+why = "A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection."
+first = "Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail."
+kill = "A multiplier comparison preserves the sharp orders, or a high-transfer tail transmits a fixed signal below threshold."
+from = ["R350", "R351"]
+spark = "The upper proof recovers low rows from overlap of two projected shells. The exact outer radius enters the integration by parts."
+closest = "Tao, Hexagon 2612.08104, treats two fixed finite bands in the first Born approximation."
+searched = "28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers."
+notes = "explorations/joining-up/d144"
+
+[[direction]]
+id = "D150"
+title = "Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?"
+status = "idea"
+question = "At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?"
+why = "Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion."
+first = "Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum."
+kill = "A robust pulse works on a fixed continuum of input momenta with bounded support and strength, or an analytic continuation argument forbids this even for rapidly varying controls."
+from = ["R352"]
+spark = "The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance."
+closest = "Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics."
+searched = "28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases."
+notes = "explorations/joining-up/d144/BOOST.md"
+
+[[direction]]
+id = "D151"
+title = "Can a detector use several local matter observables to cancel its pair source?"
+status = "idea"
+question = "Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included?"
+why = "This would test a detector with its own internal dynamics and conjugate variables."
+first = "Start with two commuting averages with different bumps. Test whether cancelling the first Gaussian coefficients also cancels the useful signal. Then try a symmetrised momentum coupling in the mixed moment equation."
+kill = "A complete controlled displacement at finite energy, or an existing vector-valued estimate already excluding it with the same transport assumptions."
+from = ["D140", "R353", "R354"]
+spark = "D148 controls the derivative of one local average. The force on the carrier itself is essential in the high-momentum identity."
+closest = "Xu 1810.03850 treats Gaussian scaling limits. Confined detector constructions are compared in d148/PRIOR.md."
+searched = "28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md plus searches on nonlinear and multiple-smearing probes."
+notes = "explorations/joining-up/d148"
+
+[[direction]]
+id = "D154"
 title = "What can finite stretches of a horizon test about Einstein's equation?"
 status = "active"
 question = "Can finite affine records, without access to pointwise null projections or shorter and shorter probes, control the averaged Einstein defect up to one constant? Which optical data and windows are sufficient?"
@@ -2355,14 +2433,14 @@ closest = "R328 and its prior search cover trace drift, directional sampling and
 searched = "28 December 2026. Repository screen and laws/prior.md. Targeted literature comparison in progress."
 
 [[direction]]
-id = "D150"
+id = "D155"
 title = "When do observer limits come from missing information and when from the cost of processing it?"
 status = "active"
 question = "Can one give a finite test that separates indistinguishability, sample budget and processing cost across finite horizon records, noisy Bell counts and random web fluctuations?"
 why = "Predictions for a measurement are useful only if the observer can extract a distinction from the recorded data. A growing variance alone may not buy a detectable effect."
-first = "Audit the source claims in F05, F06 and G33. Use G10 as a control for computational certification. Test finite observations in D149 against the limits that survive arbitrary post-processing."
+first = "Audit the source claims in F05, F06 and G33. Use G10 as a control for computational certification. Test finite observations in D154 against the limits that survive arbitrary post-processing."
 kill = "Reject a common threshold if the targets, permitted measurement channels or available states differ. A variance bound by itself need not provide a finite test."
-from = ["D122", "G33", "F05", "F06", "D149"]
+from = ["D122", "G33", "F05", "F06", "D154"]
 notes = "explorations/horizon-information/records/README.md"
 spark = "Andrew suggested testing finite information and finite computation separately, and checking which source results can support the comparison."
 closest = "D122 already breaks a universal commutator rule. Use the existing source searches before adding any further lookup."
