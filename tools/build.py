@@ -136,6 +136,8 @@ def page_map():
     short["F04"] = "Noisy Pauli tests"
     short["F05"] = "Counting resolution"
     short["F06"] = "Block measurements"
+    short["F07"] = "Multipath boundary"
+    short["F08"] = "Record survival"
     short.update({"G24": "Radial clocks and waves", "G25": "Magnetic expansion limits",
                   "G26": "Matching horizon histories", "G27": "Finite-time absorption",
                   "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
