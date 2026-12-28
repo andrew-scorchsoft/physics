@@ -184,6 +184,8 @@ Our code is under the [MIT licence](LICENSE). Our papers, notes and figures are 
 
 **Want to publish something from here?** If you're a physicist and a paper looks worth taking to a journal, you're welcome to. See [PUBLISHING.md](PUBLISHING.md) for what's here, what we'd ask, and how to tell us.
 
+**Questions or corrections?** [Open an issue](../../issues/new/choose) or email [andrew.research@lee-ward.com](mailto:andrew.research@lee-ward.com).
+
 ## The story behind it
 
 - [How it started, and the gravity papers](https://www.andrewleeward.com/blog/quantum-information-and-gravity/)
