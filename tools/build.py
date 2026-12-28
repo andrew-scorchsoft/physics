@@ -54,7 +54,7 @@ def page_papers():
         if p.get("leaves_open"): o.append(f'- **What it leaves open:** {p["leaves_open"]}')
         asks = [d["id"] for d in dirs if p["id"] in d["from"] and d["status"] not in ("done", "dropped")]
         if asks: o.append(f'- **Questions it raised:** {refs(asks)}')
-        o += [f'- **AI used:** {p["ai"]}', f'- **Checks so far:** {p["checks"]}\n']
+        o += [f'- **AI used:** {p["ai"]}'] + [f'  - {w}' for w in p.get("ai_work", [])] + [f'- **Checks so far:** {p["checks"]}\n']
     return "\n".join(o)
 
 def page_results():
