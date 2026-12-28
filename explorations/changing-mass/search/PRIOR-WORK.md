@@ -61,7 +61,7 @@ with V = μ²(1 − cos χ). **Small ripples on a kink see a mass squared of μ�
 ### Two ways the geometry can carry a changing mass
 
 - **Uneven density, in 1+1.** Every 1+1D spacetime is flat apart from a local stretch Ω. X, Dowker and Surya propose their flat rule (eq. 42) for all those of simple shape, calling the general argument "formal" and checking it to first order in curvature. **Our inference:** in flat coordinates that field obeys □φ + m²Ω²φ = 0. So a changing mass can be swapped for a changing density of points. The rule still adds mass step by step, so it should still be noisy.
-- **Curvature, with exp(link).** Kastrati finds "this coupling is not inserted by hand but emerges from the link-based path sum itself". He treats constant curvature only, and derives the coupling to leading order. It's the one published case we found where a quiet kind of rule picks up a mass from its surroundings. The mass is tied to the curvature, not free.
+- **Curvature, with exp(link).** Kastrati finds "this coupling is not inserted by hand but emerges from the link-based path sum itself". He treats constant curvature only, and derives the coupling to leading order. It's the one published case we found where a quiet kind of rule picks up a mass from its surroundings. We've only proved exp(link) quiet in flat space, so its noise with curvature is unchecked. The mass is tied to the curvature, not free.
 
 ### Spin, gauge fields and the Higgs field
 
