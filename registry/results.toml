@@ -3139,3 +3139,12 @@ checked = "read"
 claim = "For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error)."
 why = "Kovrijkine's analytic estimate controls survival on an occupied orbital. A known broadband inversion train can be embedded in real kinetic couplings. A second commutator division bounds transient vacuum energy independently of the pulse count in the iterated limit."
 weak = "First send Λ to infinity at fixed C. Different C allow different controls and output modes. Constants need not match. The upper example has a disc of transverse support and a longitudinal band bounded away from zero."
+
+[[result]]
+id = "R364"
+exploration = "explorations/joining-up/d153/TAIL-BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4."
+why = "Distributional reconstruction recovers the spatial support despite nonlocal cutoff legs. The vacuum energy bound makes the missed source displacements converge strongly. Limiting probe observables commute with them, so only the exterior-vacuum component contributes to the coherence. Independent orbital and commutant proofs were checked together."
+weak = "Use transverse position after the longitudinal light-front coordinate change. The bound need not be sharp for partial loss. It persists on increasing C after the cutoff limit. No joint limit or causal finite-cutoff statement follows."

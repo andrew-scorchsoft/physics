@@ -373,6 +373,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R361](#r361) | With identical smooth compact spatial averaging on both fields, a fixed pre-decoder displacement contrast at boosted momentum of order √L, L=log Λ, is attainable at bounded vacuum cost and O(√L) integrated pair energy by kinetic exchange. The R355 scalar current needs at least order L^(3/2) pair energy at bounded vacuum cost. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d152/PROOF.md) |
 | [R362](#r362) | At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d153/BLIND.md) |
 | [R363](#r363) | For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d153/COST.md) |
+| [R364](#r364) | Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d153/TAIL-BLIND.md) |
 
 ## Details
 
@@ -3979,3 +3980,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** First send Λ to infinity at fixed C. Different C allow different controls and output modes. Constants need not match. The upper example has a disc of transverse support and a longitudinal band bounded away from zero.
 - **Used in:** [D160](DIRECTIONS.md#d160)
 - **Source:** [notes](explorations/joining-up/d153/COST.md)
+
+<a id="r364"></a>
+### R364 · 🔗 Conditional
+
+**Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4.**
+
+- **Why:** Distributional reconstruction recovers the spatial support despite nonlocal cutoff legs. The vacuum energy bound makes the missed source displacements converge strongly. Limiting probe observables commute with them, so only the exterior-vacuum component contributes to the coherence. Independent orbital and commutant proofs were checked together.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Use transverse position after the longitudinal light-front coordinate change. The bound need not be sharp for partial loss. It persists on increasing C after the cutoff limit. No joint limit or causal finite-cutoff statement follows.
+- **Source:** [notes](explorations/joining-up/d153/TAIL-BLIND.md)

@@ -1418,7 +1418,7 @@ At exp(y) proportional to √log Λ, can the reference-sensitive error tend to z
 - **Why it matters:** Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion.
 - **First step:** Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum.
 - **What would kill it:** A robust pulse works on a fixed continuum of input momenta with bounded support and strength, or an analytic continuation argument forbids this even for rapidly varying controls.
-- **How it ended:** R362–R363. No fixed C gives vanishing error at boost C√log Λ for a fixed rest pair. The necessary C grows at least logarithmically in inverse error. One fixed four-field example attains that order in the iterated limit.
+- **How it ended:** R362–R364. No fixed C gives vanishing error at boost C√log Λ for a fixed rest pair. The necessary C grows at least logarithmically in inverse error. One fixed four-field example attains that order in the iterated limit. Rays missing the laboratory impose a separate floor.
 - **Grows from:** [R352](RESULTS.md#r352)
 - **What we saw:** The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance.
 - **Closest published work:** Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics. Searched: 28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases.

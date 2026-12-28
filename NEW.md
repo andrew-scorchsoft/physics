@@ -2777,11 +2777,11 @@ The strongest case comes first. None of these is ready yet.
 🔗 Conditional · 🔎 Full search · Worth a paper
 
 - **Who could use it:** Relativistic quantum information researchers can distinguish changing the emitted state from improving one receiver's accuracy with increasing incident energy.
-- **Closest earlier work:** Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile.
-- **What we add:** We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example.
-- **What we searched:** 28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md and COST-SEARCH.md, including access limits.
+- **Closest earlier work:** Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile. Ballesteros and Weder give high-momentum phases along rays.
+- **What we add:** We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus.
+- **What we searched:** 28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits.
 - **Paper:** Make the order of limits, source witness and transient energy estimate central. Credit the known pulse and propagation inequality.
-- **The full record:** [R362](RESULTS.md#r362), [R363](RESULTS.md#r363)
+- **The full record:** [R362](RESULTS.md#r362), [R363](RESULTS.md#r363), [R364](RESULTS.md#r364)
 - **Working notes:** [explorations/joining-up/d153](explorations/joining-up/d153)
 
 ## What we left out, and why

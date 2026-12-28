@@ -2405,7 +2405,7 @@ spark = "The phase dispersion stays fixed even as central momentum diverges. The
 closest = "Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics."
 searched = "28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases."
 notes = "explorations/joining-up/d153"
-outcome = "R362–R363. No fixed C gives vanishing error at boost C√log Λ for a fixed rest pair. The necessary C grows at least logarithmically in inverse error. One fixed four-field example attains that order in the iterated limit."
+outcome = "R362–R364. No fixed C gives vanishing error at boost C√log Λ for a fixed rest pair. The necessary C grows at least logarithmically in inverse error. One fixed four-field example attains that order in the iterated limit. Rays missing the laboratory impose a separate floor."
 verdict = "Done in the quadratic receiver model for sharp and smooth legs. Composite pulses help, but the vacuum ceiling bounds the available rotation at each fixed C."
 
 [[direction]]
