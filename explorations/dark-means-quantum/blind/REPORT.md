@@ -148,7 +148,18 @@ All in `scripts/`, with outputs beside them.
 
 `b_sdp.py`, largest ‖L′ − L‖ found (random directions, so a lower bound on the true maximum):
 
-SDPTABLE
+| Law L | δ = 10⁻² | 10⁻⁴ | 10⁻⁶ | Reading |
+|---|---|---|---|---|
+| Two qubits, both lowering, overlap 0 | 0.80 | 0.079 | 0.017 | unique |
+| Same, overlap 0.5 | 0.69 | 0.083 | 0.012 | unique |
+| Same, overlap 1 (the graviton-like case) | 0.21 | 0.002 | 0.000 | unique |
+| Only species 2 lowering, species 1 gets unitary kicks | 1.32 | 0.16 | 0.034 | unique: one dark species is enough |
+| Qutrit and qubit, both lowering, overlap 0.6 | 1.04 | 0.10 | 0.011 | unique |
+| Neither lowering (unitary kicks) | 7.8 | 8.0 | 8.0 | **not unique** |
+| Thermal glow n = 0.01 | 0.30 | 0.12 | 0.15 | not unique, spread about 14n |
+| Thermal glow n = 0.1 | 1.2 | 1.4 | 1.4 | not unique, spread about 14n |
+
+The unique cases shrink towards zero, roughly as √δ, as expected when the legal set is a single point. The others don't. A second solver on the qutrit case (`b_qutrit.py`) gives 1.13, 0.29 and 0.084 at δ = 10⁻², 10⁻³, 10⁻⁴, and about 16.5 for a case where neither species is lowering. NUMERICAL.
 
 ## Weakest steps
 
