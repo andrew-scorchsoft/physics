@@ -24,7 +24,7 @@ The claims come from [blind/PROOF.md](../blind/PROOF.md), [build/PROOF.md](../bu
 - Section 1: "in short time the diffusion X_t(x_0) is close to the diffusion with coefficients 'frozen' in the starting point x_0."
 - Equation (1.6) is our identity for diffusions: P_t f − P^x_t f = ∫ P^x_{t−s}(L − L^x)P_s f ds. The frozen operator sits at x, and only the difference L − L^x is inserted. Equation (1.7) calls it a Volterra equation, and it's then iterated, so the freezing point moves to each stop.
 - Equation (1.5) samples the stops from a Poisson process, "with no approximation error".
-- **Noise:** Section 6 says "the representations presented here have a theoretical infinite variance although the mean is finite."
+- **Noise:** Section 8 says "the representations presented here have a theoretical infinite variance although the mean is finite."
 - **Not covered:** waves, a zeroth-order coefficient such as a mass, or a fixed set of points shared by every pair x, y. They choose the Poisson times afresh, and simulate the path between them.
 
 **Henry-Labordère, Tan and Touzi, "Unbiased simulation of stochastic differential equations"** ([arXiv:1504.06107](https://arxiv.org/abs/1504.06107)). Opened. **This is the closest in shape.**
@@ -83,11 +83,11 @@ What isn't in those papers is the *lower bound*. For them the noise is given. He
 
 - **Bhatt, "The retarded Dirac propagator as a sprinkling mean"** ([zenodo.23029357](https://doi.org/10.5281/zenodo.23029357), September 2026). Opened, Section 10. **New to our search, and it must be cited.** Proposition 10.1: every interior chain order of his spin-½ rule has infinite variance at every density. Proposition 10.2: any modification "supported on the event that an all-link two-chain exists" that keeps the average has relative variance of at least about N/4 − 1, by Cauchy–Schwarz. So a published no-go of the kind "right on average forces noise" already exists for causal sets.
 - **How ours differs:** his is for one family of rules, constant mass and spin ½, and grows as a power of the number of points. Ours is for any rule, a changing mass and spin 0, and grows exponentially in time.
-- **Agnese** ([zenodo.25634202](https://doi.org/10.5281/zenodo.25634202), 25 December 2026, abstract and introduction read) gives the exact noise of the smeared causal-set wave operator at one point in four dimensions. It has no mass and no long-time growth. It's useful background for a four-dimensional test.
+- **Agnese** ([zenodo.25634202](https://doi.org/10.5281/zenodo.25634202), 25 December 2026, abstract read) gives the exact noise of the smeared causal-set wave operator at one point in four dimensions. It has no mass and no long-time growth. It's useful background for a four-dimensional test.
 
 ## D. Exact rules by random splitting
 
-**Oates, Girolami and Chopin, "Control functionals for Monte Carlo integration"** ([arXiv:1410.2392](https://arxiv.org/abs/1410.2392)). Opened. They split the samples into D₀ and D₁, learn the control from D₀ and estimate with D₁, which is unbiased because the two are independent. Then: "Several randomly chosen splits of the samples D into subsets D₀ and D₁ may be averaged over to reduce estimator variance. We note that a multi-splitting estimator remains unbiased." **That's rule U's construction**, for ordinary integrals.
+**Oates, Girolami and Chopin, "Control functionals for Monte Carlo integration"** ([arXiv:1410.2392](https://arxiv.org/abs/1410.2392)). Opened. They split the samples into D₀ and D₁, learn the control from D₀ and estimate with D₁, which is unbiased because the two are independent (Section 2). Section 2.3.4 adds: "Several randomly chosen splits of the samples D into subsets D₀ and D₁ may be averaged over to reduce estimator variance. We note that a multi-splitting estimator remains unbiased." **That's rule U's construction**, for ordinary integrals.
 
 - Chernozhukov et al. ([arXiv:1608.00060](https://arxiv.org/abs/1608.00060), passages read) named the K-fold version "cross-fitting". Their aim is small bias, not none.
 - Neufeld et al. ([arXiv:2207.00554](https://arxiv.org/abs/2207.00554), passages read) split Poisson counts into independent parts by thinning, which is the other half of the trick.
@@ -107,16 +107,16 @@ What isn't in those papers is the *lower bound*. For them the noise is given. He
 
 - **arXiv, to 28 December 2026.** The latest causal-set papers are 2612.35925, 2612.31963, 2612.06899, 2611.38386, 2611.09056 and 2611.06102. By title and abstract, none has a changing mass, apart from Hawkins et al. (2611.38386), which PRIOR-WORK.md covers. The latest "hyperbolic Anderson" papers (2612.23779, 2612.17288, 2611.37647, 2611.37469) show no mass in their titles. 2611.37647 is on super-exponential growth, for a different noise.
 - **2612.37980** (22 December, first pages read) uses control variates and random debiasing for transmittance. **2612.28523** (17 December, passages read) uses cross-fitting. Neither touches A to D.
-- **Zenodo, to 28 December 2026.** Six causal-set records are dated 27 or 28 December. By title they're about dimension, distance, action algorithms and rigidity. Nothing on a changing mass.
+- **Zenodo, to 28 December 2026.** At least seven causal-set records are dated 27 or 28 December. By title they're about dimension, distance, action algorithms and rigidity. Nothing on a changing mass.
 - **INSPIRE full text.** "Causal set" with "varying mass" or "position-dependent mass": nothing relevant, by title.
 
 ## Search log
 
 All on 28 December 2026.
 
-- **arXiv API**, about 45 queries: parametrix with unbiased, Monte Carlo, probabilistic, wave equation, random, causal set. Unbiased with Volterra, Dyson, wave equation, product integral, transmittance. Null-collision, local majorant. Hyperbolic Anderson, Klein-Gordon with noise terms, telegraph. Lossy population recovery. Cross-fitting with control variate. Causal set, newest first.
+- **arXiv API**, about 60 queries: parametrix with unbiased, Monte Carlo, probabilistic, wave equation, random, causal set. Unbiased with Volterra, Dyson, wave equation, product integral, transmittance. Null-collision, local majorant. Hyperbolic Anderson, Klein-Gordon with noise terms, telegraph. Lossy population recovery. Cross-fitting with control variate. Causal set, newest first.
 - **Zenodo**, 7 public searches, newest first. **INSPIRE**, 4 searches. **Crossref**, 2 look-ups.
-- **Web**, about 18 searches, one of them for code on GitHub. That one found no repository with a changing mass, but it's a weak check.
+- **Web**, about 20 searches, one of them for code on GitHub. That one found no repository with a changing mass, but it's a weak check.
 
 ## Gaps
 
