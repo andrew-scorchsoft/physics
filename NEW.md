@@ -24,6 +24,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N152](#n152) | The charge needed to keep space smooth misses the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N153](#n153) | Heavy particles run into an endless throat, up to the large black hole charge | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N202](#n202) | Empty space is the most entangled state once gravitons count, if you fix spacetime volume | ✅ Proved | 🔎 Full search | In [G37](PAPERS.md#g37) |
+| [N225](#n225) | A vacuum from the order on a whole expanding patch | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Useful to people in the field
 
@@ -172,6 +173,11 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N218](#n218) | The exact multipath boundary for two trace distances | ✅ Proved | 🔎 Full search | In [F07](PAPERS.md#f07) |
 | [N219](#n219) | A final readout and a protected witness allow different interference tests | ✅ Proved | 🔎 Full search | In [F08](PAPERS.md#f08) |
+| [N224](#n224) | Hidden collisionless mass survives finite shape tests, with a limit to the energy argument | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N226](#n226) | A finite causal set can choose the conformal vacuum by counting predecessors | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N227](#n227) | When a point has only finitely many links into its past | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N228](#n228) | Two stresses that destabilise the proposed slow-sound law | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N229](#n229) | How much spectral weight a quiet classical record needs | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N221](#n221) | How fast a chain can reveal an interference signal across one contact | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N222](#n222) | When two continuously coupled detectors lose sensitivity to fine phase structure | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N223](#n223) | Two radii can cancel a divergence that survives averaging over directions | ✅ Proved | 🔍 Light search | Maybe a paper |
@@ -270,6 +276,8 @@ The strongest case comes first. None of these is ready yet.
 | **A finite light-ray budget for a moving conserved field** | [N209](#n209) | Matching uniform costs give a precise inverse problem with a reproducible upper construction. | Check the full-field proof with an inverse-problems specialist if possible. Keep the single average and one-length companion separate from the sharp target. |
 | **A finite detector for the random web** | [N210](#n210) | The result addresses rare events, correlated sites and the cost of having only one history. | Compare with the existing unitary hierarchy, quantify geometric onset and examine causal measurement implementations. No natural-world prediction yet. |
 | **Stable radial dynamics and incomplete gravitational reconstruction** | [N216](#n216), [N212](#n212) | A single kinetic theory realises the exact optical ambiguity. The lapse bounds its size even without a separate mass cap. | Compare the full 1996 inversion, recheck the latest Lin and Wang text, then referee any manuscript independently. State the finite-norm restriction in the title or abstract. |
+| **Linear shape stability and a high-degree obstruction for weak Einstein–Vlasov spheres** | [N224](#n224) | Resolves a quadrupole test for the hidden pair and identifies exactly where the positive generated energy strategy fails. | Check the older sources in full, get a fresh specialist review of the constraint lift and state the finite-band quantifiers explicitly. No inference of growth from the sign. |
+| **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 
@@ -3164,6 +3172,85 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison.
 - **Paper:** Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review.
 - **The full record:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
+
+<a id="n224"></a>
+### N224 · Hidden collisionless mass survives finite shape tests, with a limit to the energy argument
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Stellar dynamicists testing nonspherical stability and researchers asking whether a stability requirement can restore gravitational reconstruction.
+- **Closest earlier work:** Kandrup and O’Neill formulate the relativistic test. Lau and Binney give the Fourier energy. Palmer and Papaloizou study the radial resonance. Perez and Aly report unrestricted Newtonian negative directions.
+- **What we add:** We found no earlier example combining a uniform orbit estimate with the constrained radiative evolution for these anisotropic pairs, or showing both unbounded energy ratios within each sufficiently high degree and parity.
+- **What we searched:** 28 December 2026. Four independent screens and repeat searches in quadrupole/SEARCH.md. The older Ipser and Semenzato scans and Perez thesis remain access gaps.
+- **Paper:** A focused stability paper. Seek specialist assessment of the Hamiltonian reduction and domain before submission and check historical sources.
+- **The full record:** [R427](RESULTS.md#r427), [R428](RESULTS.md#r428)
+- **Working notes:** [explorations/galactic-inference/quadrupole](explorations/galactic-inference/quadrupole)
+
+<a id="n225"></a>
+### N225 · A vacuum from the order on a whole expanding patch
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Field theorists can ask for a state on the entire random order and check how far back a finite calculation must go.
+- **Closest earlier work:** G33 supplied the target in Theorem 9. Volume time, the de Sitter volume increment, purification and past-horizon selection in smooth spacetime are known.
+- **What we add:** We found no earlier example of using differences of infinite predecessor sets to partition and purify the web, restore cross links and obtain this smeared limit, or of the sharp continuum cutoff condition.
+- **What we searched:** 28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete.
+- **Paper:** Keep the whole-patch existence result distinct from uncut purification.
+- **The full record:** [R429](RESULTS.md#r429), [R432](RESULTS.md#r432)
+- **Working notes:** [explorations/quiet-tests/CLOCK.md](explorations/quiet-tests/CLOCK.md)
+
+<a id="n226"></a>
+### N226 · A finite causal set can choose the conformal vacuum by counting predecessors
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** A causal-set simulation can calculate the covariance with no time coordinates and has controls that fail on exactly the same orders.
+- **Closest earlier work:** Generalised inner products are known. Aslanbeigi and Buck analyse ordinary SJ. Surya and collaborators simulate global slabs.
+- **What we add:** We found no earlier example of this count threshold and joint high-density and large-region limit for the singular four-dimensional link kernel.
+- **What we searched:** 28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete.
+- **Paper:** A separate finite recipe, with the cost of the ideal bounded readout stated.
+- **The full record:** [R430](RESULTS.md#r430), [R431](RESULTS.md#r431)
+- **Working notes:** [explorations/quiet-tests/COUNTS.md](explorations/quiet-tests/COUNTS.md)
+
+<a id="n227"></a>
+### N227 · When a point has only finitely many links into its past
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Check link rules on an expansion history before choosing a vacuum. Test rare events separately from typical samples.
+- **Closest earlier work:** Borde uses a finite cone difference. Hamilton and the earlier web-waves notes give the optical mismatch.
+- **What we add:** We found no earlier example of the exact link criterion and whole-past mean-square criterion with a smooth counterexample separating them.
+- **What we searched:** 28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete.
+- **Paper:** Use alongside the state constructions.
+- **The full record:** [R433](RESULTS.md#r433), [R434](RESULTS.md#r434)
+- **Working notes:** [explorations/quiet-tests/GEOMETRY.md](explorations/quiet-tests/GEOMETRY.md)
+
+<a id="n228"></a>
+### N228 · Two stresses that destabilise the proposed slow-sound law
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Require stability after returning the field to its source when testing a classical filter.
+- **Closest earlier work:** R222 flagged both signs of work. Photon and gravitational wave mixing and passive feedback tests are known.
+- **What we add:** We found no earlier example of the conserved-load tests including the light-pole splitting and opposite spacelike work signs for this filter.
+- **What we searched:** 28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete.
+- **Weak point:** Universal stability fails even though each driven stage is causal. Losses, a changed response and the gravity of a material background matter. No stellar instability is inferred.
+- **Paper:** Include a finite damped medium or a stronger class theorem before a separate paper.
+- **The full record:** [R435](RESULTS.md#r435)
+- **Working notes:** [explorations/quiet-tests/MEDIUM.md](explorations/quiet-tests/MEDIUM.md)
+
+<a id="n229"></a>
+### N229 · How much spectral weight a quiet classical record needs
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Restricts preferred-frame passive response models and prevents extrapolating the obstruction to a finite mass band.
+- **Closest earlier work:** G23 gives the independent-record inequality. Positive-real sum rules and Stieltjes asymptotics are known.
+- **What we add:** We found no earlier example of the smooth-window Maxwell bound, the linear strength requirement with friction subtraction and the band counterexample together.
+- **What we searched:** 28 December 2026. See the prior work and final checks linked in explorations/quiet-tests. Recent coverage and some archive access are incomplete.
+- **Paper:** A scalar response floor is only one test of a complete theory.
+- **The full record:** [R436](RESULTS.md#r436), [R437](RESULTS.md#r437)
+- **Working notes:** [explorations/quiet-tests/SPECTRUM.md](explorations/quiet-tests/SPECTRUM.md)
 
 <a id="n221"></a>
 ### N221 · How fast a chain can reveal an interference signal across one contact
