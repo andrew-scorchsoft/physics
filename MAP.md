@@ -54,6 +54,8 @@ flowchart TD
     G32["G32<br/>Charge that keeps space smooth"]
     G34["G34<br/>Short pulses"]
     G35["G35<br/>The cost of reading a fast pair"]
+    G36["G36<br/>Unstable flag spaces"]
+    G37["G37<br/>Most entangled ball"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -329,6 +331,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R360](RESULTS.md#r360) G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | None | [D159](DIRECTIONS.md#d159) |
 | [R362](RESULTS.md#r362) At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | None | [D160](DIRECTIONS.md#d160) |
 | [R363](RESULTS.md#r363) For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | None | [D160](DIRECTIONS.md#d160) |
+| [R369](RESULTS.md#r369) In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | None | [D161](DIRECTIONS.md#d161) |
+| [R370](RESULTS.md#r370) With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | None | [D161](DIRECTIONS.md#d161) |
 
 ## The thread running through it
 
