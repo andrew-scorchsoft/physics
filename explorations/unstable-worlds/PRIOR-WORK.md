@@ -151,3 +151,12 @@ This is one agent's judgement.
 - **Opened in full or in the parts quoted:** every paper linked above. We only skimmed 2112.11966, 2107.00354, 2411.09833, 2304.10607 and hep-th/9912107, and read only the abstract of 2212.01135.
 - **Not opened:** Pope and van Nieuwenhuizen (1989, abstract only), Dolan (1984 and 1985), Nilsson and Pope (1984), Gasqui and Goldschmidt (1996), Yamaguchi's "Spectra of flag manifolds", and Romans (1986). We rely on later papers for what they say. The Yamaguchi paper is the likeliest place for an even earlier flag result.
 - **Theses:** only those INSPIRE lists as citing the papers above, by title.
+
+## Added later on 28 December 2026: the torus solution with unequal fluxes is KNOWN
+
+This search missed a paper. A later reader of Gravity 36 found it ([check-2.md](../../papers/gravity/gravity-36/reviews/check-2.md)), and the paper's drafter opened it.
+
+- **[hep-th/0108239](https://arxiv.org/abs/hep-th/0108239)** (Gubser and Mitra, "Some interesting violations of the Breitenlohner-Freedman bound", JHEP 07 (2002) 044). The abstract says: "We demonstrate that AdS5 × T^pq is unstable, in the sense of Breitenlohner and Freedman, for unequal p and q." Section 3 has the argument, and its end covers p and q with a common factor.
+- **Why it covers ours.** AdS5 × T^pq is dual to AdS5 × S2 × S2 × T2 with p and q units of flux, and the unstable mode is uniform, so the duality keeps it. Masses worked out separately on the two sides agree.
+- **What changes.** "Unequal fluxes on S2 × S2 × T2 break the bound" is KNOWN, not our numerical finding.
+- **What it doesn't cover.** It says nothing about the flag space, or about S2 × S2 × S2 and CP2 × S2 with unequal fluxes.

@@ -1,6 +1,6 @@
 # The flag-space solutions behind M-theory dark bubbles are unstable
 
-**Gravity 36 · Version 2, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 36 · Version 3, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](flag-space-solutions-are-unstable.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/unstable-worlds/README.md)
 
@@ -10,7 +10,7 @@ A "dark bubble" is a model in which our universe rides on the wall of a bubble, 
 
 - **Every solution in their family has a vibration that grows.** In technical terms, a scalar in the 8 of SU(3) always has m²L² below −4.45, and the stability limit is −4. That includes the solutions near the two dark bubble points.
 - **Two exact values.** The lowest mass in the 8 is 30 − 6√33 at the most symmetric point, and 40 − 8√33 at (4, 4).
-- **Other symmetric spaces.** A table gives low modes for the other seven we know of, with a label for what's known and what's only numerical. Four are unstable everywhere we looked. CP3 and two families with a flat torus sit exactly on the limit, one of them only when the torus is small.
+- **Other symmetric spaces.** A table gives low modes for the other seven we know of, with a label for what's known and what's only numerical. Four are unstable everywhere we looked. CP3 and two families with a flat torus sit exactly on the limit, one of them only when its fluxes are equal and the torus is small.
 
 The proof uses computer algebra for one large determinant. It isn't a hand proof.
 
@@ -19,6 +19,7 @@ The proof uses computer algebra for one large determinant. It isn't a hand proof
 - Martin and Reall asked the question in 2008 for the symmetric point, and found the test we use there. Ooguri and Spodyneiko showed in 2017 that this point decays another way, and that CP3 does too.
 - The family, its equations and the dark bubble points are from Menet, Tomasiello and Van Hemelryck. They also found that some solutions near the tip of one region are unstable.
 - Duff, Lü and Pope wrote down the two families with a flat torus in 1998. Horowitz, Orgera and Polchinski found numerically in 2007 that some spaces decay which, on our reading, are the first family in another form.
+- Gubser and Mitra showed in 2001, in the dual picture, that the second torus family is unstable whenever its two fluxes differ. Version 2 wrongly gave this as our own numerical finding.
 - The number behind the symmetric point can be read off a 1999 paper by Termonia, on our reading. The one behind the quadric is in a 2004 paper by Cao, Hamilton and Ilmanen, who credit Gasqui and Goldschmidt.
 
 For the rest of the family we found no earlier example. We searched arXiv, INSPIRE, Zenodo, GitHub and the web on 28 December 2026. [PRIOR-WORK.md](../../../explorations/unstable-worlds/PRIOR-WORK.md) has the details and the gaps.
@@ -30,7 +31,8 @@ For the rest of the family we found no earlier example. We searched arXiv, INSPI
 - All of them share one choice of gauge, so they aren't fully independent.
 - The agent that drafted the paper [rechecked its numbers](reviews/drafter-numbers.py), with [this output](reviews/drafter-numbers.txt).
 - [A fresh AI referee](reviews/referee-1.md) then read version 1. It found that the theorem holds, reran the determinant, matched the masses with its own program, and confirmed the list of spaces after repairing one step. It asked for changes to the credit, the set-up and one short proof.
-- Version 2 makes those changes. Nobody has refereed the new wording.
+- Version 2 made those changes. [A second fresh reader](reviews/check-2.md) checked each of them and read the whole paper once. It confirmed the set-up, the short proof and the uniform vibrations, and found the 2001 result we'd missed. It didn't recheck the determinant, the other vibrations or the condition on the torus size.
+- Nobody has checked the changes in version 3, listed below.
 - No specialist has checked any of it.
 
 ## What it doesn't show
@@ -48,5 +50,15 @@ Run `bash build.sh` to rebuild the PDF. The scripts for the proof are in [explor
 
 - Why does the 8 always fail? Is there one trial vibration that breaks the limit along the whole curve?
 - With the bubble's wall in place, does the vibration still grow, does it outrun the bubble, and where does it end?
-- One solution with a flat torus, S² × S² × T², sits exactly on the limit when the torus is small. With three or more units of flux, do quantum corrections push it over, and can it decay through a bubble of nothing?
+- One solution with a flat torus, S² × S² × T², sits exactly on the limit when the torus is small. With equal fluxes of more than one unit, do quantum corrections push it over, and can it decay through a bubble of nothing? For two units, is its dual supersymmetric? That depends on a choice we haven't settled.
 - Is there an M-theory dark bubble whose parent space has no growing vibration?
+
+## What changed in version 3
+
+The theorem and its proof are the same as in version 2.
+
+- The result for unequal fluxes on S² × S² × T² is now marked KNOWN and credited to [Gubser and Mitra](https://arxiv.org/abs/hep-th/0108239).
+- Version 2 said the dual keeps some supersymmetry with two units of flux. It has two spin structures, and only one of them does that. We now say we haven't settled which one applies, and the open question says so too.
+- Section 2 gives the signs of the three two-forms, and says why their combination must be closed.
+- A footnote says where we differ from a remark in a 1998 paper about T¹,¹.
+- The status lines say what each reader checked.
