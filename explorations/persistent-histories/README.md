@@ -1,7 +1,92 @@
-# Must a record be lost before interference can be seen?
+# Does keeping a history make the world look classical?
 
-28 December 2026 · D181 and D194 · Claude for Andrew Ward's research programme · Claimed, work in progress. Nothing here is a result yet.
+28 December 2026 · D181 and D194 · Claude for Andrew Ward's research programme. AI derivations and AI reviews. No specialist has checked any of it, and there is no laboratory data.
 
-This follows [record-survival](../record-survival/README.md). F08 found that a record checked only at the end can be accurate to one part in five hundred while interference stays fully visible. A sealed witness of the same accuracy removes almost all of it. We ask what happens in between, when the record must stay readable at every step.
+**No, not by itself.** A long record can stay almost perfectly readable at every moment while a test still sees the quantum superposition of everything it might have said. With 1,000 independent bits, the whole word can be read correctly 99.75% of the time after every step, and a superposition of all the words still stands out from an ordinary mixture almost perfectly.
 
-**What would kill it.** A published bound of the same kind. Or a short circuit that keeps every word readable throughout and still sees large interference.
+**But lasting records do set a price.** Seeing that superposition disturbs the record a little. We worked out how much, and showed with explicit circuits that the price is close to the lowest possible. Records that are made one event at a time, each in its own place, and then left alone do better. Their errors add up over the number of *events*, not the far larger number of possible *histories*.
+
+None of this explains why one outcome happens, where the Born rule comes from, or why time has a direction. **Nothing here meets the project's bar for a step forward in fundamental physics.**
+
+[Definitions, assumptions and failed ideas](FRAMEWORK.md) · [Proofs](THEOREM.md) · [The case against](ADVERSARY.md) · [Experiment](EXPERIMENT.md)
+
+## The idea in everyday terms
+
+Think of a diary with one page. A quantum diary could hold a superposition of many different entries. To an ordinary reader it looks like one definite entry that we just don't know. A cleverer test could reveal the superposition.
+
+[F08](../record-survival/README.md) found that if you only check the diary at the end, it can pass with 99.8% accuracy even though the test saw nearly everything. The test briefly scrambles the diary and puts it back. So we asked: **what if the diary has to be readable the whole time?**
+
+The scrambling trick then fails. What remains is a gentler one. Nudge every letter a tiny amount, too little to spoil any one entry. On a superposition of all entries the nudges add up in step, and the total shows. For $n$ letters and $T$ steps, seeing a clear effect costs a chance of a wrong entry of about $1/(nT^2)$, up to logarithms. That is small, but nothing like the $1/2^n$ that is enough when you only look at the end.
+
+## What we found
+
+| Finding | Status |
+| --- | --- |
+| **A price for each look.** Compare a run where someone reads the record after every gate with one where nobody does. They differ by at most $\sqrt{WQ}+Q/2$. $Q$ is the chance the reader ever sees the record change. $W$ adds up, gate by gate, how many different words could be turned into the *same* wrong one. The leading term can't be improved | PROVED. The method is mostly known: see below |
+| **Nobody has to look.** If the word is merely *readable* to error $e$ after every one of $T$ layers, interference is at most about $\sqrt n\,T\sqrt e$ | PROVED |
+| **Circuits that nearly reach it.** One shared nudge, spread nudges and repeated nudges cover short and long times, up to logarithms | PROVED, and simulated |
+| **How often to check.** If checks are $\tau$ steps apart, the bits of reliability needed grow as the volume a signal can cross between them | PROVED |
+| **Histories.** Records written as events happen obey the same limit, however many histories are possible. *When* an entry was written has to be on the record too | PROVED, after two false versions |
+| **Imperfect records add over events.** For $L$ yes-or-no events, each kept in its own place, the number of copies needed grows only as $\log L$ | PROVED, [separately reviewed](KEPT-REVIEW.md) |
+| **Lasting records force a classical world** | FALSE |
+| **Record-keeping gives time a direction** | FALSE. The condition reads the same backwards |
+| **Checks can prove a record lasted, rather than being wiped and rebuilt** | FALSE for any fixed list of check times |
+
+The proofs were written out by one agent. Two others derived the main bounds after being given only the question. A hostile referee checked the text twice and broke the histories theorem both times. The repairs are in the version you'll read, and the [failures are kept](FRAMEWORK.md#ideas-that-failed).
+
+## What was known already
+
+* Exact records and exactly classical histories are [equivalent](https://arxiv.org/pdf/gr-qc/9210010), and have been since 1993.
+* The skeleton of the first finding is [Mulherkar's Lemma 8](https://arxiv.org/pdf/2609.04503) from September 2026. [Lin and Lin](https://arxiv.org/pdf/1410.0932) and cryptography's ["one-way to hiding" lemma](https://arxiv.org/pdf/1904.11477) have close relatives. Ours covers a record whose content is unknown. It's a short extension.
+* In continuous time the first finding turns into the ordinary strength of the interaction with the record, added up over time. So it isn't a new principle.
+* Ordinary decoherence hides large superpositions far sooner than any of these limits.
+
+We found no earlier example of the unwatched limit with its matching circuits, the check-spacing rule, or the event-by-event result. The searches, and what they couldn't open, are in the [index below](#index).
+
+## Who might use it
+
+**People who use records to define histories in quantum theory.** [Strasberg's recent paper](https://arxiv.org/pdf/2610.09845) asks for far more redundancy than the number of possible histories. That is the price when records are checked only at the end. If each record is known to have been made and kept separately, a few more copies per event are enough. This is modest, and depends on knowing the dynamics.
+
+**People testing quantum computers.** The [experiment](EXPERIMENT.md) compares gentle nudges with a control that has the same readout error but no coherence.
+
+We looked for uses in error correction, sensing, cryptography, black holes, area laws and real memory chips. [None held up](SIDEWAYS.md).
+
+## Plain answers
+
+| Question | Answer |
+| --- | --- |
+| Do lasting histories limit coherence that an observer can reach? | Yes, by the amounts above, and never to zero at a fixed error |
+| Can we tell preservation from replacement? | Not from checks at fixed times. A check at a random time catches a blank gap in proportion to how long it lasts |
+| Can observers see coherence between alternative histories of themselves? | They can, but not while keeping a sharp record of which one happened. For one bit the limit is $\sqrt{e(1-e)}$, whoever does the test. [Details](ARROW-AND-SELF.md) |
+| Can different observers have different effective realities? | Only in the sense of having different measurements available. If both hold perfect records in separate places, those records can't contradict each other |
+| Does the comparison with relativity hold? | No. There's no general rule for turning one observer's description into another's |
+| Do physical limits constrain every observer? | Copying needs blank memory: $\log_2d$ bits for each extra perfect copy of a $d$-way record. That is close to known results. We found no universal ceiling |
+| Is there a link to spacetime or gravity? | None that survived |
+
+## Index
+
+| Page | What it is |
+| --- | --- |
+| [FRAMEWORK.md](FRAMEWORK.md) | Seven meanings of "lasted", assumption ledger, failed ideas, comparison with F08, links to other work |
+| [THEOREM.md](THEOREM.md) | Statements and proofs |
+| [BLIND.md](BLIND.md), [BLIND-WATCHED.md](BLIND-WATCHED.md) | Two derivations by agents not shown the answer |
+| [REVIEW.md](REVIEW.md), [KEPT-REVIEW.md](KEPT-REVIEW.md) | Hostile reviews of Theorems 1 to 4, and of Theorem 5 |
+| [ADVERSARY.md](ADVERSARY.md) | The strongest case against the whole idea |
+| [ARROW-AND-SELF.md](ARROW-AND-SELF.md) | Arrow of time, self-observation, and lasting against rebuilt |
+| [PRIOR-PERSISTENCE.md](PRIOR-PERSISTENCE.md), [PRIOR-HISTORIES.md](PRIOR-HISTORIES.md) | Literature index, with places in each paper. Continues [the F08 index](../record-survival/SEARCH.md) |
+| [SIDEWAYS.md](SIDEWAYS.md) | Who else could use it, and dead ends |
+| [EXPERIMENT.md](EXPERIMENT.md) | A test on quantum hardware, with a prediction fixed in advance |
+
+**Reproduce it.** Python 3 with NumPy and SciPy, from the project root. Each takes about a minute or less.
+
+```sh
+export OPENBLAS_NUM_THREADS=1
+for f in circuits blind_check watched_check adversary_check arrow_check kept_check kept_review experiment; do
+  python explorations/persistent-histories/$f.py
+done
+for m in lemmas factor2 clock pulses sharp fanin pairs continuous steered; do
+  python explorations/persistent-histories/review_check.py $m
+done
+```
+
+Simulations here check the algebra. They aren't independent evidence about nature.
