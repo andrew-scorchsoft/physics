@@ -2775,7 +2775,7 @@ verdict = "PROVED in the model. The constants are impractical. Two individual sc
 [[direction]]
 id = "D167"
 title = "Can two ordinary readings alone reveal the weak duration contrast?"
-status = "active"
+status = "done"
 question = "Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?"
 why = "A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan."
 first = "Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator."
@@ -2783,5 +2783,21 @@ kill = "A reversal preserving both labelled outputs kills the linear signal. An 
 from = ["R375", "R377", "R378"]
 spark = "The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown."
 closest = "Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast."
-searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found."
-notes = "explorations/detector-threshold/SIGN163.md"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR167.md and FINAL167.md."
+notes = "explorations/detector-threshold/TWO167.md"
+outcome = "R402 and R403. Two ordinary scalar poses suffice, even after thresholding. Their regions of influence overlap away from the centre of the pulse. The resulting gain is negligible for this geometry at the stated read noise and finite budgets."
+verdict = "PROVED for the two-setting existence and the noise obstruction in this design. A useful pair remains open."
+
+[[direction]]
+id = "D177"
+title = "Can two overlapping wave measurements give a usable advantage?"
+status = "next"
+question = "For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?"
+why = "Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan."
+first = "Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound."
+kill = "Reject covariance at a single field, thresholds chosen on the evaluation draws or a nonzero derivative without a controlled finite-amplitude comparison. Check the total variation ceiling from NOISE167 before simulation."
+from = ["R375", "R402", "R403"]
+spark = "At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent."
+closest = "Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse."
+searched = "28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found."
+notes = "explorations/detector-threshold/NOISE167.md"

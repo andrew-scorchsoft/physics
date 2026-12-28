@@ -168,6 +168,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N213](#n213) | Which points can two fixed interval lengths see? | ✅ Proved | 🔎 Full search | In [G39](PAPERS.md#g39) |
 | [N214](#n214) | A finite error budget for checking radial gravity | ✅ Proved | 🔎 Full search | In [G40](PAPERS.md#g40) |
 | [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3083,6 +3084,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case.
 - **The full record:** [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
 - **Working notes:** [explorations/detector-threshold/SHARED163.md](explorations/detector-threshold/SHARED163.md)
+
+<a id="n215"></a>
+### N215 · Two readings recover the weak wave signal, with a severe cost at finite precision
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulators can separate the minimum number of shared channels from their usable precision, and reject an almost touching design before investing in a large simulation.
+- **Closest earlier work:** R378 required 2,402 settings. Crossed-beam covariance, Poisson interpolation, threshold integration and dithering are known.
+- **What we add:** We found no earlier example of the two-pose signed test for the G21 count inverse, including a noise bound on the advantage of sharing valid for every decision rule.
+- **What we searched:** 28 December 2026. See PRIOR167.md and FINAL167.md in explorations/detector-threshold for propagation, shared points, crossed beams and thresholds. Some archives unavailable.
+- **Paper:** Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper.
+- **The full record:** [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
+- **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
 
 ## What we left out, and why
 

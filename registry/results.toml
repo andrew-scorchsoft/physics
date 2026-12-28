@@ -3594,3 +3594,21 @@ checked = "read"
 claim = "Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle."
 why = "Analytic translation traces identify projected endpoint pairs and the signs of their chain sums. In selected nearly null diamonds a single point changes the sign and the averaged field contrast is positive. The bounded statistic has expectation gap above 10⁻¹⁵⁵ a before noise. Separate readers checked the decoder and signed bound. Rational arithmetic checks the constants."
 weak = "An existence proof for two known profiles. The bound is impractically large. It uses almost every choice in tiny shift intervals. Noise thresholds are existential. No two-scalar construction, general reconstruction or specialist review."
+
+[[result]]
+id = "R402"
+exploration = "explorations/detector-threshold/TWO167.md"
+status = "proved"
+checked = "read"
+claim = "For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings."
+why = "The two causal hulls overlap off-centre. A common insertion usually adds a two-edge chain to each reading. Controlling the direct counts, extra vertices and changes in the private regions gives a clipped covariance derivative above 10⁻⁵⁰⁰⁴ a along the profile interpolation. Separate reviews checked geometry and the signed estimate."
+weak = "Known alternatives, amplitude and separation. The deterministic thresholds are existential. An explicit randomised test and the sample ceiling are impractical. No claim about general duration estimation, gravity or computational limits."
+
+[[result]]
+id = "R403"
+exploration = "explorations/detector-threshold/NOISE167.md"
+status = "proved"
+checked = "again"
+claim = "For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals."
+why = "Every shared insertion requires twelve pulse factors close to a face. Gaussian smoothing bounds the mixed change of any event by a product of reading changes. A separate resampling argument gives the same obstruction."
+weak = "Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs."

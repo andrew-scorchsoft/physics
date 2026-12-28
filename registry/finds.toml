@@ -3158,3 +3158,17 @@ searched = "28 December 2026. See PRIOR163.md and FINAL163.md in explorations/de
 paper = "maybe"
 paper_note = "Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case."
 notes = "explorations/detector-threshold/SHARED163.md"
+
+[[find]]
+id = "N215"
+title = "Two readings recover the weak wave signal, with a severe cost at finite precision"
+size = "useful"
+results = ["R402", "R403"]
+use = "Simulators can separate the minimum number of shared channels from their usable precision, and reject an almost touching design before investing in a large simulation."
+closest = "R378 required 2,402 settings. Crossed-beam covariance, Poisson interpolation, threshold integration and dithering are known."
+ours = "We found no earlier example of the two-pose signed test for the G21 count inverse, including a noise bound on the advantage of sharing valid for every decision rule."
+search = "full"
+searched = "28 December 2026. See PRIOR167.md and FINAL167.md in explorations/detector-threshold for propagation, shared points, crossed beams and thresholds. Some archives unavailable."
+paper = "maybe"
+paper_note = "Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper."
+notes = "explorations/detector-threshold/TWO167.md"
