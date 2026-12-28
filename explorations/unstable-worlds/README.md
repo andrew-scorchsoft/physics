@@ -32,8 +32,9 @@ Written on 28 December 2026, before any check began.
 
 **What stands now**
 
-- **Every solution in the flag family has a growing vibration**, with a mode always below −4.45. The referee has a computer-assisted proof for the whole curve. Its key formula was fitted to exact values and then tested, and nobody has checked it yet. The blind scan agrees: its highest value is −4.4528.
-- **The eigenvalue at the symmetric point is exactly 9 − √33**, so the mass is 30 − 6√33. The referee has a proof in exact arithmetic, unchecked, and the number also fits a 1999 table.
+- **Every solution in the flag family has a growing vibration. PROVED, with computer algebra.** There's always a mode below −4.45, and the closest approach is −4.4528 (NUMERICAL). [A second referee](checks/referee-2.md) replaced the fitted formula with an exact symbolic one and closed the gap. All 15 masses match the blind agent's code at 30 points. It isn't a hand proof: the key determinant has 35,460 terms.
+- **The eigenvalue at the symmetric point is exactly 9 − √33**, so the mass is 30 − 6√33. PROVED with computer algebra, two ways. At s = (4,4) the mass is exactly 40 − 8√33.
+- **The October paper's own conclusions near p1 and p2 stand.** Its three uniform modes leave out a fourth, but no sign changes.
 - **Dividing the space by a symmetry doesn't rescue it.** Only a few such divisions are allowed, and every one stays unstable (NUMERICAL).
 - **CP3 passes the vibration test exactly on the bound, but it's already known to decay** through a bubble ([1703.03105](https://arxiv.org/abs/1703.03105)).
 - **Not settled:** how the two torus solutions decay, if they do, and how the mode behaves in the full dark bubble set-up with its wall.
