@@ -85,9 +85,9 @@ Nothing is broken. What needs changing is how some of it is described.
 
 - The plain sum's error grows roughly exponentially and passes the wave everywhere. At density 4 it starts more slowly.
 - X and M show no such growth out to τ = 80 for these steps.
-- **Does noise stay below signal? Not always at density 1.** M's error is 0.3 to 1.5 times the wave. X's is 0.7 to 3.6 times. At density 4, M's is 0.13 to 0.4 times for steps and the one-way change. X's is 0.2 to 0.7 times.
+- **Does noise stay below signal? Not always at density 1.** M's error is 0.3 to 1.6 times the wave. X's is 0.7 to 3.6 times. At density 4, M's is 0.13 to 0.4 times for steps and the one-way change. X's is 0.2 to 0.7 times.
 - **That's about what the known fixed-mass rule gives.** At density 1 its late ratio is about 0.8 for m² = 1 and 0.36 for m² = 0.25 (from Gravity 13, Theorem 1). So the rebuilt rule is about as quiet as a uniform mass allows, and no quieter.
-- Four times the density cuts M's error by 1.8 to 3 times, and by about 2.4 typically. That fits falling at least as fast as ρ^(−1/2).
+- Four times the density cuts M's error by 1.8 to 3 times, and by about 2.4 typically. That fits an error falling like ρ^(−1/2) or a little faster.
 
 ## Against the builder's table
 
