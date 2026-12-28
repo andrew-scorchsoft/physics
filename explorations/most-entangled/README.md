@@ -53,6 +53,8 @@ Written on 28 December 2026, before any check began.
 - **It isn't because gravitons lack conformal symmetry.** In four dimensions they have it. The area treats electric and magnetic waves differently, and the entanglement doesn't.
 - **It's tiny.** Up to l = 200 the gain is about 4.4 units of entropy.
 
+**A second referee has now checked the earlier proofs** ([referee-2](checks/referee-2.md)). With the volume of the *slice* held fixed, the mismatch is proved by hand for every pattern, and so is the missing "most entropic" state, after repairs. Two things in the first referee's report needed fixing: its claim that a clock changes nothing is FALSE as written, and its "no upper limit" argument had holes. The replacement proofs are the second referee's own, so nobody has checked those yet.
+
 **The "most entropic" state.** The referee has a proof that the thermal state built from Q isn't in empty space's Hilbert space, for odd gravitons on an ordinary slice. This is for the version with V₃ held fixed. On a light cone the question is still open.
 
 **One correction so far.** The scout's figures for how far empty space is from the "best" state were too small, because they left out a zero-point energy. The conclusion got stronger. See the note in [A.md](../open-problems/screen-2/A.md).
@@ -79,6 +81,8 @@ A small ball of space, together with everything that can only be affected by it,
 
 If that's right, empty space is the most entangled state after all, for gravitons and light, as long as the right thing is held fixed. The states that beat it do so only at fixed V₃.
 
+The second referee has a written proof of the same thing for odd waves, for every pattern. It had seen an early note of this result, so it isn't a blind check. It didn't check the even waves.
+
 **It also changes what we say about [2306.01837](https://arxiv.org/abs/2306.01837).** That paper leaves open how the region is fixed. With V₃, its assumption about a "most entropic" state seems to fail. With V₄ it holds, and that state is empty space. So "an assumption of that paper fails" was too strong, and we've dropped it.
 
 ### What would kill it
@@ -96,6 +100,6 @@ Written on 28 December 2026, before any check of this claim began.
 
 Written on 28 December 2026, before either check began.
 
-1. **A fresh referee for the earlier proofs** (Theorems A to D). Running. The result shrinks to the plain mismatch if Theorem B or D fails.
+1. **A fresh referee for the earlier proofs** (Theorems A to D). Done: they stand after repairs. The result shrinks to the plain mismatch if Theorem B or D fails.
 2. **The two gaps.** Done, and the answer is in the section above.
 3. **Tests V1 to V4.** Running.
