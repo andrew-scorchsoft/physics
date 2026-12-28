@@ -3,8 +3,9 @@
 //  R  rebuild: ranks in the two light-cone directions, labels interpolated, one solve
 //  X  exact rule: points split in two, half set the reference, half do an unbiased estimate
 //  U  as X, but the reference is one number (the median label of the first half)
+//  M  as R, with the rebuilt background made monotone in one light-cone direction (Theorem 5)
 // usage: ./sim bg tau rho reps seed rules p1 p2 p3 p4 [order]
-//  bg: uni a | step a b x0 vel | flip a b frac (jump at a fixed time) | cosx m2 eps q | costx m2 eps q | slope m2 eps q (tanh)
+//  bg: uni a | step a b x0 vel | flip a b frac (jump at a fixed time) | cosx m2 eps q | bcos m2 eps q vel (the same, seen from a moving interval) | costx m2 eps q | slope m2 eps q (tanh)
 //      iid m2 D (label m2+D or m2-D at random, point by point: the limit of a very rough background)
 //  order=1: R reads left and right off the order matrix, never off the coordinates
 #include <bits/stdc++.h>
@@ -15,6 +16,7 @@ D mu(D u,D v){ D t=(u+v)/sqrt(2.),x=(v-u)/sqrt(2.);
  if(bg=="uni")return P1; if(bg=="iid")return P1+(U01()<.5?-P2:P2); if(bg=="step")return x-P3-P4*(t-tau_/2)<0?P1:P2;
  if(bg=="flip")return t<P3*tau_?P1:P2; if(bg=="cosx")return P1*(1+P2*cos(P3*x+0.7));
  if(bg=="costx")return P1*(1+P2*cos(P3*x+0.7)*cos(0.6*P3*t+0.3));
+ if(bg=="bcos"){D g=1/sqrt(1-P4*P4);return P1*(1+P2*cos(P3*g*(x-P4*(t-tau_/2))+0.7));}
  if(bg=="slope")return P1*(1+P2*tanh(P3*x)); abort();}
 D truth(int N){ D L=tau_/sqrt(2.),h=L/N; VD f(N+1,1.),g(N+1); for(int i=0;i<N;i++){g[0]=1; for(int j=0;j<N;j++){
   D m=mu((i+.5)*h,(j+.5)*h); D k=m*h*h/8; g[j+1]=((g[j]+f[j+1])*(1-k)-f[j]*(1+k))/(1+k);} swap(f,g);} return f[N]/2;}
@@ -46,6 +48,10 @@ D chain(const Web&w,const VD&lab,D rho){ int n=w.n; VI o(n); for(int i=0;i<n;i++
 vector<float> nearest(const Web&w,int g,D off,D scale){ int n=w.n; vector<float> out((size_t)g*g); int B=max(1,(int)sqrt(n/2.)); D bs=(D)n/B; vector<VI> bin(B*B); for(int i=0;i<n;i++)bin[min(B-1,(int)(w.ru[i]/bs))*B+min(B-1,(int)(w.rv[i]/bs))].push_back(i);
  for(int i=0;i<g;i++)for(int j=0;j<g;j++){ D a=i*scale+off,b=j*scale+off; int bi=min(B-1,max(0,(int)(a/bs))),bj=min(B-1,max(0,(int)(b/bs))); D best=1e300;int bk=-1; for(int r=0;r<B;r++){ if(bk>=0&&(r-1)*bs>sqrt(best))break; for(int p=max(0,bi-r);p<=min(B-1,bi+r);p++)for(int q=max(0,bj-r);q<=min(B-1,bj+r);q++){ if(max(abs(p-bi),abs(q-bj))!=r)continue; for(int k:bin[p*B+q]){D d=(w.ru[k]-a)*(w.ru[k]-a)+(w.rv[k]-b)*(w.rv[k]-b); if(d<best){best=d;bk=k;}}}} out[(size_t)i*g+j]=w.m[bk]; } return out;}
 D rebuild(const Web&w,D rho){ int n=w.n; if(!n)return .5; auto f=nearest(w,n,0,1); return shuffle_avg(n,rho,[&](int i,int j){return (D)f[(size_t)i*n+j];}); }
+// M: as R, but every row of the rebuilt background is made monotone (max over later columns), in whichever of the four directions changes it least
+D rebuild_mono(const Web&w,D rho){ int n=w.n; if(!n)return .5; auto f=nearest(w,n,0,1); int bd=0; D bc=1e300; auto at=[&](int d,int i,int j)->float&{int a=i,b=j; if(d&1)swap(a,b); if(d&2){a=n-1-a;b=n-1-b;} return f[(size_t)a*n+b];};
+ for(int d=0;d<4;d++){D c=0; for(int i=0;i<n;i++){float m=-1e30; for(int j=n-1;j>=0;j--){float x=at(d,i,j); if(x>m)m=x; c+=m-x;}} if(c<bc){bc=c;bd=d;}}
+ for(int i=0;i<n;i++){float m=-1e30; for(int j=n-1;j>=0;j--){float&x=at(bd,i,j); if(x>m)m=x; x=m;}} return shuffle_avg(n,rho,[&](int i,int j){return (D)f[(size_t)i*n+j];}); }
 int last_ins;
 D exact_rule(const Web&w,D rho,bool uniform_ref){ Web A,B; for(int i=0;i<w.n;i++){Web&t=(rng()&1)?A:B; t.u.push_back(w.u[i]);t.v.push_back(w.v[i]);t.m.push_back(w.m[i]);} A.n=A.u.size();B.n=B.u.size(); ranks(A.u,A.ru);ranks(A.v,A.rv);ranks(B.u,B.ru);ranks(B.v,B.rv); D rb=rho/2; if(!A.n)return chain(B,B.m,rb);
  int g=A.n+1; vector<float> ref; if(uniform_ref){VD s=A.m;sort(s.begin(),s.end());ref.assign((size_t)g*g,s[A.n/2]);} else ref=nearest(A,g,-.5,1);
@@ -62,6 +68,6 @@ D exact_rule(const Web&w,D rho,bool uniform_ref){ Web A,B; for(int i=0;i<w.n;i++
 int main(int c,char**a){ bg=a[1];tau_=atof(a[2]);rho_=atof(a[3]);int reps=atoi(a[4]);rng.seed(atoi(a[5]));string rules=a[6]; P1=c>7?atof(a[7]):0;P2=c>8?atof(a[8]):0;P3=c>9?atof(a[9]):0;P4=c>10?atof(a[10]):0; bool ord=c>11&&atoi(a[11]);
  D L=tau_/sqrt(2.); string b0=bg; if(bg=="iid")bg="uni"; D G=truth(3000); bg=b0; int NR=rules.size(); vector<VD> r(NR); D ins=0;
  for(int t=0;t<reps;t++){ Web w; w.n=poisson_distribution<int>(rho_*L*L)(rng); for(int i=0;i<w.n;i++){w.u.push_back(U01()*L);w.v.push_back(U01()*L);w.m.push_back(mu(w.u[i],w.v[i]));} ranks(w.u,w.ru);ranks(w.v,w.rv); Web wo=w; if(ord)order_only(wo);
-  for(int k=0;k<NR;k++){ D K=0; if(rules[k]=='C')K=chain(w,w.m,rho_); if(rules[k]=='R')K=rebuild(wo,rho_); if(rules[k]=='X'){K=exact_rule(w,rho_,false);ins+=last_ins;} if(rules[k]=='U')K=exact_rule(w,rho_,true); r[k].push_back(K);} }
+  for(int k=0;k<NR;k++){ D K=0; if(rules[k]=='C')K=chain(w,w.m,rho_); if(rules[k]=='R')K=rebuild(wo,rho_); if(rules[k]=='M')K=rebuild_mono(wo,rho_); if(rules[k]=='X'){K=exact_rule(w,rho_,false);ins+=last_ins;} if(rules[k]=='U')K=exact_rule(w,rho_,true); r[k].push_back(K);} }
  for(int k=0;k<NR;k++){ D s=0,s2=0,e2=0,e4=0; VD ab,ae; for(D x:r[k]){s+=x;s2+=x*x;D e=(x-G)*(x-G);e2+=e;e4+=e*e;ab.push_back(fabs(x));ae.push_back(fabs(x-G));} int n=r[k].size(); s/=n;s2/=n;e2/=n;e4/=n; nth_element(ae.begin(),ae.begin()+n/2,ae.end());
   printf("%s a=%g b=%g c=%g d=%g rho=%g tau=%g %c%s n=%d G=%.5f mean=%.5f +- %.5f rmsK=%.4g rms_err=%.4g +- %.2g med_err=%.4g",bg.c_str(),P1,P2,P3,P4,rho_,tau_,rules[k],ord&&rules[k]=='R'?"(order)":"",n,G,s,sqrt(max(0.,(s2-s*s))/n),sqrt(s2),sqrt(e2),sqrt(max(0.,e4-e2*e2)/n)/(2*sqrt(e2)),ae[n/2]); if(rules[k]=='X')printf(" inserted=%.1f",ins/reps); puts("");} fflush(stdout);}
