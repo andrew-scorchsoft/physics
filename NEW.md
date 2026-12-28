@@ -168,7 +168,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N213](#n213) | Which points can two fixed interval lengths see? | ✅ Proved | 🔎 Full search | In [G39](PAPERS.md#g39) |
 | [N214](#n214) | A finite error budget for checking radial gravity | ✅ Proved | 🔎 Full search | In [G40](PAPERS.md#g40) |
 | [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N216](#n216) | Smooth collisionless spheres can hide different mass profiles even with a radial stability margin | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N220](#n220) | Even perfect access to the sampled wave paths leaves a million pairs near chance | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -237,6 +239,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N193](#n193) | The least integrated null curvature deficit for a concealed clock change | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N208](#n208) | The boundary cost of using one length on a flat patch | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N217](#n217) | Isotropic pressure does not force an energy-only particle population | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -259,6 +262,7 @@ The strongest case comes first. None of these is ready yet.
 | **How much evidence can a sequential Bell detector record?** | [N207](#n207) | The detector pays a separate price from the settings and from the analyst’s memory. | Compare the finite bound with block constructions and strong simulation bounds. Seek a matching design and a separate check of the condensed proof. |
 | **A finite light-ray budget for a moving conserved field** | [N209](#n209) | Matching uniform costs give a precise inverse problem with a reproducible upper construction. | Check the full-field proof with an inverse-problems specialist if possible. Keep the single average and one-length companion separate from the sharp target. |
 | **A finite detector for the random web** | [N210](#n210) | The result addresses rare events, correlated sites and the cost of having only one history. | Compare with the existing unitary hierarchy, quantify geometric onset and examine causal measurement implementations. No natural-world prediction yet. |
+| **Stable radial dynamics and incomplete gravitational reconstruction** | [N216](#n216), [N212](#n212) | A single kinetic theory realises the exact optical ambiguity. The lapse bounds its size even without a separate mass cap. | Compare the full 1996 inversion, recheck the latest Lin and Wang text, then referee any manuscript independently. State the finite-norm restriction in the title or abstract. |
 
 ## Details
 
@@ -3085,6 +3089,35 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
 - **Working notes:** [explorations/detector-threshold/SHARED163.md](explorations/detector-threshold/SHARED163.md)
 
+<a id="n216"></a>
+### N216 · Smooth collisionless spheres can hide different mass profiles even with a radial stability margin
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Relativistic stellar dynamicists and inverse-problem researchers deciding which measurements constrain mass in a specified matter theory.
+- **Closest earlier work:** Pogorelov and Kandrup reconstruct two-integral distributions. Klann, Quinto and Ramlau give the optical null function. Lin and Wang supply the mass-constrained stability comparison. Ullrich supplies the adaptive theorem.
+- **What we add:** We found no earlier example combining the same full lapse, exact finite-aperture ambiguity, positive smooth Einstein–Vlasov realisation and a uniform linear radial energy estimate. A local clock and orbit bound has matching weak-field order.
+- **What we searched:** 28 December 2026. Independent searches and post-derivation checks in kinetic/SEARCH.md, including the limited access to Pogorelov and Kandrup and the preprint status of the closest stability work.
+- **Paper:** A focused specialist paper with N212. Separate the supported linear theorem from nonlinear stability and the unknown optimal coefficient.
+- **The full record:** [R404](RESULTS.md#r404), [R405](RESULTS.md#r405), [R406](RESULTS.md#r406), [R407](RESULTS.md#r407), [R409](RESULTS.md#r409)
+- **Working notes:** [explorations/galactic-inference/kinetic](explorations/galactic-inference/kinetic)
+
+<a id="n217"></a>
+### N217 · Isotropic pressure does not force an energy-only particle population
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers inferring a phase density from an anisotropy parameter.
+- **Closest earlier work:** Dejonghe describes Newtonian moment degeneracy. Gauy and Ramos-Caro give a relativistic claim of necessity as well as sufficiency.
+- **What we add:** We found no earlier example of this smooth three-term relativistic counterexample in the search. It preserves the whole stress tensor but changes a fourth moment.
+- **What we searched:** 28 December 2026. Read the arXiv proposition and its derivation, checked angular conventions, searched later applications, corrections, related inversions and Newtonian degeneracy. See kinetic/SEARCH.md.
+- **Weak point:** This changes the population only. Isotropic stress still fixes the mass from a full lapse and asymptotic conditions.
+- **Paper:** Possible short appendix. Check the journal version and earlier moment constructions before drawing wider conclusions.
+- **Who might want to know:** Relevant to users of Proposition 1, with no claim about subsequent revisions. No contact.
+- **The full record:** [R408](RESULTS.md#r408)
+- **The full record:** [C26](CLAIMS.md#c26)
+- **Working notes:** [explorations/galactic-inference/kinetic/PAIR-REVIEW.md](explorations/galactic-inference/kinetic/PAIR-REVIEW.md)
+
 <a id="n215"></a>
 ### N215 · Two readings recover the weak wave signal, with a severe cost at finite precision
 
@@ -3097,6 +3130,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper.
 - **The full record:** [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
 - **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
+
+<a id="n220"></a>
+### N220 · Even perfect access to the sampled wave paths leaves a million pairs near chance
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulators can reject an expensive threshold search for these two weak profiles before choosing the overlap, read precision or decision rule.
+- **Closest earlier work:** D90 already bounds information using reachable points. Poisson affinity, adaptive testing and common-point interpolation are known.
+- **What we add:** We found no earlier example of the uniform seven-moment bound for these poses or the four-window bound on dependence at substantial overlap.
+- **What we searched:** 28 December 2026. See PRIOR177.md and FINAL177.md in explorations/detector-threshold. Some archives were inaccessible.
+- **Paper:** Combine with R375 and the shared tests of R378 and R402 in a future G21 revision. The finite bound explains what their exponents mean for simulations.
+- **The full record:** [R418](RESULTS.md#r418), [R419](RESULTS.md#r419)
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 ## What we left out, and why
 
@@ -3136,4 +3182,5 @@ Every result that still stands is either above or here.
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
 | [R400](RESULTS.md#r400) | A deliberately restricted combination of the known Thue–Morse peak, power-sum collisions and binary testing. A local implementation would be a different question. |
 | [R401](RESULTS.md#r401) | The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point. |
+| [R410](RESULTS.md#r410) | Synthetic numerical checks on N216. The amplitudes have no rigorous finite-parameter certificate. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

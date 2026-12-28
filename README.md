@@ -35,13 +35,13 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 **Two analysts can receive exactly the same data and reach different limits.** Imagine reading a long string of spin results and only then learning which one counts in a Bell test. In [a one-pass experiment](explorations/observer-budgets/STREAM.md), an analyst who can remember a tenth as many results needs roughly ten times as many trials in scaling terms. Even a quantum memory faces that limit. Let the analyst look back once and the argument breaks. This is a way for a quantum signal to look like independent local noise to a whole class of observers.
 
-**Two readings of the same random spacetime can reveal a signal that five miss at leading order.** In our [wave model](explorations/detector-threshold/TWO167.md), the original five settings share a symmetry that hides the leading change. We found two settings that recover it. As the signal weakens, distinguishing two known pulses costs order $1/a^2$ samples at amplitude $a$. Using fresh points for each reading costs at least order $1/a^4$. The gain is [too small to use at the tested noise levels](explorations/detector-threshold/NOISE167.md).
+**Two readings of the same random spacetime can reveal a signal that five miss at leading order.** In our [wave model](explorations/detector-threshold/TWO167.md), the original five settings share a symmetry that hides the leading change. We found two settings that recover it. As the signal weakens, distinguishing two known pulses costs order $1/a^2$ samples at amplitude $a$. Using fresh points for each reading costs at least order $1/a^4$. The gain is [tiny at the tested noise levels](explorations/detector-threshold/NOISE167.md). Even allowing any overlap in the [tested range of placements](explorations/detector-threshold/REACH177.md), a million pairs at amplitude 0.001 give at most 50.47% success with equal priors and perfect readings.
 
 **Measurement limits have their own costs.** In a [flat model with a bounded rate of change](explorations/observer-budgets/FIELD.md), halving the worst-case error across an entire moving field costs a factor of 16 in the number of light-ray readings and a factor of four in their accuracy, up to constants. A [separate random-web test](explorations/observer-budgets/ONE.md) shows what a finite array could detect in one history, provided its instruments and quiet reference meet specific conditions.
 
 [What the observer results mean](explorations/observer-budgets/README.md) · Restrictions can hide a signal even after it has been recorded. We still have no shared physical mechanism explaining classical reality or the laws of gravity.
 
-**Could missing information explain missing mass?** We built [two spherical models](explorations/galactic-inference/README.md) with different amounts of mass inside the same radius. They give exactly the same circular speeds and bend all the light rays in a limited field by the same angles. Both require a source of gravity. In the same spherical setting, an [independent limit on the total mass](explorations/galactic-inference/EXTERIOR.md) can leave very little room for pressure to imitate extra mass, provided the transverse pressure stays non-negative all the way out.
+**Two clouds made of the same kind of particle can hide where their mass is.** In [two spherical models](explorations/galactic-inference/kinetic), clocks tick at the same rates, circular orbits have the same speeds and all light rays in a limited field bend by the same angles. Yet different amounts of mass lie inside each observed radius. Both clouds pass a test for small spherical disturbances under the linearised equations. Larger disturbances and changes of shape remain open. [The difference is tightly limited](explorations/galactic-inference/kinetic/BOUNDS.md). With circular speed 200 km/s and escape speed 600 km/s, it is at most 4.3 parts per million of the mass inferred by ignoring radial pressure. Both models need real matter.
 
 We also tried letting each galaxy mix the speeds predicted from its visible matter in whatever proportions helped most. Even using every measured radius, 99 of 129 galaxies still turned too fast at the outer edge. [That test](explorations/galactic-inference/SPARC.md) covers one kind of blurring. We have no evidence here that lost information supplies the missing gravity.
 
@@ -156,6 +156,7 @@ We also tried letting each galaxy mix the speeds predicted from its visible matt
 | [C23](CLAIMS.md#c23) | Does strict stability exclude a larger homologous marginal surface? | Sherif and Dunsby (2023) | 🔍 Explained differently |
 | [C25](CLAIMS.md#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
 | [C24](CLAIMS.md#c24) | The charge that hides singularities is exactly the weak gravity charge | Crisford, Horowitz and Santos (2017) | ⚠️ Disputed |
+| [C26](CLAIMS.md#c26) | Does constant pressure anisotropy force a power law in angular momentum? | Gauy and Ramos-Caro, arXiv:1707.08666 | ❌ Counterexample found |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
@@ -224,7 +225,7 @@ Our code is under the [MIT licence](LICENSE). Our papers, notes and figures are 
 
 **Want to publish something from here?** If you're a physicist and a paper looks worth taking to a journal, you're welcome to. See [PUBLISHING.md](PUBLISHING.md) for what's here, what we'd ask, and how to tell us.
 
-**Questions or corrections?** [Open an issue](../../issues/new/choose) or email [andrew.research@lee-ward.com](mailto:andrew.research@lee-ward.com).
+**Questions or corrections?** [Open an issue](../../issues/new/choose) or [contact Andrew privately](CONTRIBUTING.md).
 
 ## The story behind it
 

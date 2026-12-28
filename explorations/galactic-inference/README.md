@@ -4,7 +4,7 @@
 
 Incomplete observations can hide **where mass is**. We found no mechanism by which incomplete information supplies the gravitational pull missing from the visible matter. Two tests make that distinction concrete.
 
-* [A pair of exact spherical models](OPTICS.md) differs in the mass inside every positive radius in the observed optical region. Both give exactly the same circular speeds and bend every tested ray by the same angle. Both satisfy Einstein's equations, conserve stress and can have non-negative density and pressures satisfying the dominant energy condition. The difference can be very small. Both models contain gravitating energy. We have not shown that they arise from the same stable matter.
+* [A pair of exact spherical models](OPTICS.md) differs in the mass inside every positive radius in the observed optical region. Both give exactly the same circular speeds and bend every tested ray by the same angle. Both satisfy Einstein's equations, conserve stress and can have non-negative density and pressures satisfying the dominant energy condition. The difference can be very small. Both models contain gravitating energy. That seed has no smooth kinetic exterior. [D170](kinetic/README.md) now realises the same ambiguity on a different seed using one massive particle species, with a linear radial stability estimate in a specified norm.
 * [The SPARC test](SPARC.md) lets each galaxy use its most favourable positive average of visible-matter speeds. In 128 of 129 eligible galaxies even the fastest such input over the outer fifth of the measured radius falls short after subtracting twice the listed speed error. The median shortfall is 41.87 km/s. Allowing the whole tabulated curve leaves 99. The true telescope and fitting pipeline can do more than average listed speeds.
 
 ## The strongest restriction on pressure
@@ -34,7 +34,7 @@ An actual survey often measures reduced shear or image positions, not absolute b
 
 | Hypothesis | Classification and limitation |
 | --- | --- |
-| H1. Admissible alternatives imitate halos | **Established for restricted records, open for a realistic replacement.** The circular particle pair agrees outside a shell. The stronger common-lapse pair passes equilibrium and energy checks. No demonstration with one stable matter theory and survey likelihoods. |
+| H1. Admissible alternatives imitate halos | **Established for restricted records, open for a realistic replacement.** The circular particle pair agrees outside a shell. The stronger common-lapse pair passes equilibrium and energy checks. D170 adds a common kinetic law and a restricted linear radial bound. No demonstration with one stable matter theory and survey likelihoods. |
 | H2. More measurements resolve ambiguity | **Established under stated assumptions.** The point count is exact. The Gaussian test is pair-specific. Arbitrary noisy shear inversion remains open. |
 | H3. Averaging creates cold matter | **Known in scalar equations, disproved for a specified weak-limit correction, otherwise open.** In the Buchert closure $W=3Q<0$ the extra scalar density scales as dust. This supplies no perturbations, lensing or realisation. The Green–Wald correction has zero trace under its assumptions. |
 | H4. Inferred mass depends on scale | **Established for the ambiguity bound. Numerically supported for the discrete speed test.** Enlarging the allowed input set can only lower the minimum residual. This does not measure how an actual inferred halo changes with telescope resolution. |
@@ -62,5 +62,5 @@ The lead and a question-only solver separately obtained the optical formula and 
 
 **Readiness.** Exploratory results R386–391. N211 and N212 are possible specialist notes. Known antecedents are close. No priority claim, paper, release or external submission. The paper-only readiness list has no entry for this exploration.
 
-* [D170](../../DIRECTIONS.md#d170). Can both hidden equilibria come from smooth, non-negative, radially stable particle distributions in the same Einstein–Vlasov theory? Test the moment constraints before any simulation.
+* [D170](../../DIRECTIONS.md#d170). [Answered for supported linear radial perturbations of finite kinetic norm](kinetic/README.md). [Open tests](kinetic/BOUNDS.md) include a sharp coefficient and disturbances that change orbital planes.
 * [D171](../../DIRECTIONS.md#d171). On independent resolved hydrogen cubes, freeze the beam changes, pipeline and nuisance ranges. Compare the same held-out systems with and without injected halos. Refit inclination and streaming motion. A reproducible large bias surviving those controls would change the empirical conclusion.
