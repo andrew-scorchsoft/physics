@@ -21,6 +21,15 @@ Written on 28 December 2026, before any check began.
 | **U3. The list** | There's another symmetric six-dimensional space that carries the flux, and it's stable. Then "only CP3 is left" is false |
 | **U4. Already known** | A paper or record has the flag-space answer already |
 
+### Results so far
+
+| Test | Result |
+| --- | --- |
+| **U1** | **Passed.** NUMERICAL. A [blind agent](checks/blind.md) gets the same eigenvalue, (9 − √33)c², and the same mass, −4.4674 |
+| **U2** | **Passed.** NUMERICAL. The lowest modes found are −6.251 at p1 and −7.200 at p2, and the 8 is below −4.45 at all 46 points it tried. It wrote its own equations and froze its answers before it saw ours. Both calculations fix the gauge the same way, so they aren't fully independent |
+| **U3** | With the referee |
+| **U4** | The symmetric point is partly known. We found no earlier answer for the rest of the family. See below |
+
 ## What the search changed
 
 **28 December 2026.** [A full search by a separate agent](PRIOR-WORK.md) made this smaller. It didn't check the maths.

@@ -36,6 +36,8 @@ NUMERICAL:
 | p2, the other one | **−6.774** | **−7.200** | 2.112 |
 | All 387 points sampled on the curve | between −6.93 and **−4.453** | between −7.23 and −2.37 | between −7.97 and 8.00 |
 
+**Corrected on 28 December 2026.** The scan steps over the sharp tip of the curve. A [blind recalculation](../../unstable-worlds/checks/blind.md) finds the lowest values are −6.94 in the 8 and −8.08 for the uniform mode. The conclusion doesn't change.
+
 - So the mode in the 8 of SU(3) is below the bound at every point sampled, by at least 0.45. No gap appears in the scan. The members that resist brane decay go too, so none of them is a counterexample.
 - At the Kähler-Einstein point the eigenvalue is 3.255437 c², which matches 9 − √33. That sits inside Martin and Reall's window. The closed form is a match to six decimals, not a derivation.
 - **[B_cosets.py](B_cosets.py) does the other symmetric spaces.** The quadric is unstable (−4.329, in the 5 of SO(5), which means an eigenvalue of 8/3 c² by their formula), which fills Martin and Reall's other symmetric "?". The squashed CP3 of 1205.1349 is unstable (−16/3, in the 14 of Sp(2)); 1707.00435 had called it stable after testing only breathing and squashing. CP2 x S2 and S2 x S2 x S2 are unstable at every flux ratio sampled (14 and about 30 points).
