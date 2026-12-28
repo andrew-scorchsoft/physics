@@ -60,7 +60,7 @@ At fixed V₃ the answer is K for all matter (KNOWN: Jacobson). So
 
 **Does the trace matter?** For matter with a trace, K isn't the vacuum's modular Hamiltonian anyway. Jacobson's 2015 paper needs an extra scalar for such fields too. For a massless scalar without the conformal coupling, (1) gives Q = K_vac − (2π/R²)∫_D φ² d⁴x, against K_vac − (π/R)∫φ² d³x at fixed V₃. So neither rule makes empty space a maximum for that field.
 
-**Does Jacobson's derivation survive? ARGUMENT.** Yes, for conformal matter. For tiny balls at fixed V₄, δA = −4πR⁴(R₀₀/15 + 2R_s/45), with R_s the scalar curvature. Comparing with a maximally symmetric space of curvature λ, for every direction, gives R_ab − (2/3)R_s g_ab + (5/3)λg_ab = 8πG T_ab. The trace forces R_s = 4λ, the Bianchi identity makes λ constant, and that is Einstein's equation with a cosmological constant.
+*[Added 28 December 2026: the tiny-ball step below is KNOWN. See van den Berg, [Zenodo 24712926](https://zenodo.org/records/24712926), and Vi, [Zenodo 25110976](https://zenodo.org/records/25110976).]* **Does Jacobson's derivation survive? ARGUMENT.** Yes, for conformal matter. For tiny balls at fixed V₄, δA = −4πR⁴(R₀₀/15 + 2R_s/45), with R_s the scalar curvature. Comparing with a maximally symmetric space of curvature λ, for every direction, gives R_ab − (2/3)R_s g_ab + (5/3)λg_ab = 8πG T_ab. The trace forces R_s = 4λ, the Bianchi identity makes λ constant, and that is Einstein's equation with a cosmological constant.
 
 ## Gap 1: gravitational waves
 
@@ -102,6 +102,8 @@ So the integral over D becomes a slice term and a cone term. Its P²/r part on t
 **Tiny balls.** At fixed T, δA = Ω₂R⁶ (2/135)E² and δV₄ = Ω₂R⁸ (17E²/3780 + B²/1260). With the stationary edge and V₄ fixed, δA = −Ω₂R⁶(E² + B²)/420 = −4GK, proportional to the Bel-Robinson energy. With tips, the B² part is right and the E² part is −5/9 of K.
 
 ## The clash with 1904.01034
+
+> **Added 28 December 2026: KNOWN.** Pellegrin ([Zenodo 22051160](https://zenodo.org/records/22051160), 22 August 2026) found both slips before us, with the same numbers. The 0.4% we couldn't trace is a sign in one equation. See [PRIOR-WORK-V4](../PRIOR-WORK-V4.md).
 
 Its area results, and its V₃ for two tips, agree with mine. Its 4-volume (last formula of section V, arXiv version) doesn't. In D = 4 it has H²/1260 and I get H²/2520. **Putting the paper's own cone radius and √g into its own integral gives 1/2700 + 1/37800 = 1/2520**, so for H² this looks like a slip of 2 in the last line. The E² part differs by 0.4% (0.0044797 against 0.0044974), and I haven't traced why. The plane wave confirms only the sum. Taken at face value, the printed formula makes V₄ look like a failure, with twice K for magnetic data. I haven't checked the journal version or an erratum.
 
