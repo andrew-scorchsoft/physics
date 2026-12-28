@@ -212,12 +212,13 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D162 · Does changing direction reveal more than total pair distance?](DIRECTIONS.md#d162) 🌱 Ours | Not linked to one yet |
 | [D168 · Can a small sequential quantum register approach the full Bell rate?](DIRECTIONS.md#d168) 🌱 Ours | Not linked to one yet |
 | [D169 · Can a local field probe implement the bounded one-history test?](DIRECTIONS.md#d169) 🌱 Ours | Not linked to one yet |
-| [D170 · Can two stable collisionless halos hide the same optical difference?](DIRECTIONS.md#d170) 🌱 Ours | Not linked to one yet |
 | [D171 · How far can refitting inclination after beam smoothing move the outer speed?](DIRECTIONS.md#d171) 🌱 Ours | Not linked to one yet |
 | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](DIRECTIONS.md#d172) 🌱 Ours | Not linked to one yet |
 | [D173 · How costly is the first departure from radial symmetry?](DIRECTIONS.md#d173) 🌱 Ours | Not linked to one yet |
 | [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
 | [D167 · Can two ordinary readings alone reveal the weak duration contrast?](DIRECTIONS.md#d167) 🌱 Ours | Not linked to one yet |
+| [D180 · Does the ambiguity survive perturbations that change orbital planes?](DIRECTIONS.md#d180) 🌱 Ours | Not linked to one yet |
+| [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

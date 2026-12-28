@@ -70,3 +70,13 @@ For an explicit lower bound fix $m$ different optical radii strictly inside $B$.
 ## What stability tells the observer
 
 The family retains arbitrary finite-dimensional ambiguity and the same weak-field **order** even with a uniform radial energy margin. In particular neither a positive margin alone nor any fixed finite collection of continuous extra readings guarantees full recovery. This is a quantitative obstruction to the proposed stability mechanism. It permits improvements of constants or effects near instability. For the common-record experiment every algorithm has identical transcript laws on a pair, so unlimited computing and memory leave equal-prior error $1/2$. The Gaussian experiment above has a different, nonzero separation. No extra coupling of matter to information follows from either statement.
+
+## Refinement for one absolute flight time
+
+With the same full lapse, a single invertible optical branch and probes at distinct optical radii $0<R_i<B$, for a **compactly supported** missing deflection difference with at most $k$ sign changes, a common calibrated time at any one inner impact saves exactly one of the $k+1$ point probes. This is a statement about the additional area datum and distinct positive interior mass queries. As always take common exterior endpoints at fixed radii.
+
+Indeed the time condition imposes zero area. For $k=0$ this alone rules out a nonzero one-sign difference. For $k>0$ write $u=b^2-B^2$ and $F_\nu(x)=\int_B^\infty\Delta\alpha(b)(x+u)^{-\nu}db$. Agreement at $k$ interior masses gives $k$ distinct zeros of $F_{3/2}$ at $x=B^2-R_i^2>0$. Choose a switch $c$ in $u$. By zero area, $(x+c)^{3/2}F_{3/2}(x)\to0$ as $x\to\infty$. Its derivative has at least $k$ distinct zeros, one between each consecutive pair and one after the last. For the latter, a nonzero value beyond the last zero forces an interior extremum before the function tends to zero, and an identically vanishing interval already suffices. The derivative is
+$$
+ \tfrac32(x+c)^{1/2}\int_B^\infty(u-c)\Delta\alpha(b)(x+u)^{-5/2}db .
+$$
+The integrand's numerator has one fewer switch. The [Rolle proof](../OPTICS-REVIEW.md) for positive exponent now rules out those $k$ zeros unless the difference is zero. If there was no switch, zero area already sufficed. Conversely, with $k\ge1$, area and $k-1$ point probes give at most $k$ homogeneous constraints on $k+1$ disjoint bumps. As before the kinetic construction works and a nonzero difference must survive somewhere inside. The absolute clock matters. Differential times cannot buy this saving.

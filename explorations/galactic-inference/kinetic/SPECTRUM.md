@@ -51,4 +51,4 @@ $$
 $$
 The boundary term vanishes at both ends. The reciprocal root is 0.8819449342 at both velocity orders, matching the largest projected eigenvalue. The two methods share the background. Their agreement supplies a numerical cross-check without rigorous error bounds.
 
-The finite-amplitude question remains open for this check. To assign a gap to a particular corrected star one would need to recompute $B$ with its full angular and energy dependence and to use its changed radial metric. The existence argument covers sufficiently small parameters without specifying a numerical neighbourhood.
+The [finite-amplitude check](PERTURBED.md) recomputes both the susceptibility and the changed radial metric for the two sampled profiles. Neither numerical calculation certifies a continuum sign or stability interval.
