@@ -1,0 +1,30 @@
+\clearpage
+\section{Model and results}
+Set $\hbar=c=1$ and use the smallest mass as unit. Write $\Omega$ for the diagonal operator with entries $w_i(k)=(|k|^2+m_i^2)^{1/2}$, $m_i\ge1$, for a fixed finite list of real fields on $\R^3$. Write $P_s$ for restriction to $|k|\le s$ in every component, extended by zero. In the Hamiltonian
+\[
+ H=\half(p,p)+\half(q,\Omega^2q)+\half(p,Ap)+(p,Kq)+\half(q,Lq)
+\]
+the last three terms come from a real homogeneous quadratic density in $q,p,\nabla q$. Before integration by parts its coefficients are smooth, bounded by a common constant and supported in a common compact subset of $(0,T)\times\R^3$. No uniform bounds on derivatives are imposed. Thus $A=A^*$ is a multiplier, $K$ has order at most one and $L=L^*$ order at most two. Adjoints include species transposition. We compress each interaction leg with $P_\Lambda$. The complement evolves freely. This sharp projection is nonlocal at finite cutoff.
+
+Use the real scaled coordinates $X=(\Omega^{1/2}q,\Omega^{-1/2}p)$ on $L^2$, $W=\mathrm{diag}(\Omega,\Omega)$ and $JX=(X_2,-X_1)$. Denote the evolution by $S(t)$, $S(0)=I$, and the free evolution by $U(t)=e^{tJW}$. Then $\dot S=GS$, where $G=JW+V$ and
+\begin{equation}\label{eq:gen}
+ V=P_\Lambda
+ \begin{pmatrix}
+ \Omega^{1/2}K\Omega^{-1/2}&\Omega^{1/2}A\Omega^{1/2}\\
+ -\Omega^{-1/2}L\Omega^{-1/2}&-\Omega^{-1/2}K^*\Omega^{1/2}
+ \end{pmatrix}P_\Lambda .
+\end{equation}
+At finite cutoff the perturbation is continuous in Hilbert--Schmidt norm. Evolution on the ball is a bounded symplectic ODE. Its difference from the free map is Hilbert--Schmidt by Duhamel's formula, so the Fock implementation exists by the bosonic implementability criterion~\cite{ns}. Use the normal ordered free energy $E(t)=\langle d\Gamma(\Omega)\rangle_t$.
+
+\thm{Theorem 1 (a fixed coupling).} Suppose the integrated quadratic form is independent of $\Lambda$ before projection and is nonzero somewhere on an open time interval $I\subset(0,T)$. Then, for all sufficiently large cutoffs and every normal initial state,
+\[
+                 \int_I E(t)\dd t\ \ge\ c_I\log\Lambda,\qquad c_I>0.
+\]
+The state may change with the cutoff. A continuum version under weak moment hypotheses is given in Section~\ref{sec:fixed}.
+
+\thm{Theorem 2 (varying controls).} Allow the density to depend on $\Lambda$. Suppose on vacuum input $\sup_{\Lambda,t} E(t)<\infty$. For each fixed $b>0$,
+\begin{equation}\label{eq:rows}
+   \sup_{0\le t\le T}\norm{P_b(S(t)-U(t))}_{\HS}
+                 \le C_b(\log\Lambda)^{-1/2}.
+\end{equation}
+The exponent is sharp even in operator norm. Here and below constants may depend on the fixed masses, bounds, support and duration. Theorem~3 in Section~\ref{sec:qubit} gives the sharp readout error. We prove Theorem~2 first because it explains the role of spatial locality.

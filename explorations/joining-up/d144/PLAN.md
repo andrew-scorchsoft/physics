@@ -1,0 +1,3 @@
+# D144. How high must the incoming momentum be?
+
+28 December 2026. Keep the controls, compact region and vacuum energy budget of D141. Allow both legs of the normalised pair to move in a ball of growing radius b. Try to disprove uniform loss of information before seeking any threshold. Test a moving packet in a local multiple of the free energy density, rapid gratings near the regulator, repeated frequency shifts, and accumulation from infinitely many Schmidt modes. A successful classical mode transfer must actually improve the reference-sensitive qubit error. Conversely a loss bound with constants depending on b cannot decide this. A freely chosen moving code need not be a Lorentz boost of a fixed packet.

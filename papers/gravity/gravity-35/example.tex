@@ -1,0 +1,33 @@
+\section{A rotation attaining both orders}\label{sec:rotation}
+Take two equal-mass fields, $m=1$. Use the local rotation of Fewster~\cite{few} at small amplitude. Add
+\[
+ \eps f(t)\int \chi(x)\, p(x)^t J_2 q(x)\dd^3x,\qquad
+ J_2=\begin{pmatrix}0&-1\\1&0\end{pmatrix}
+\]
+with fixed smooth real compact profiles and $f$ supported inside the pulse. Here $\eps=(\log\Lambda)^{-1/2}$, optionally multiplied by a fixed small constant. Project both legs as before.
+
+In $(\Omega^{1/2}q\pm\ii\Omega^{-1/2}p)/\sqrt2$, with the same Fourier convention for both signs, write $\dot S=(L_0+D+B)S$, $L_0=\mathrm{diag}(-\ii w,\ii w)$. The lower component is conjugated at reversed momentum. Put $a(u)=(2\pi)^{-3}\int e^{-\ii u\cdot x}\chi(x)\dd^3x$. Substitution gives identical diagonal perturbation blocks and identical off-diagonal blocks respectively,
+\[
+ D_{++}=\eps f a(k-l)J_2\frac{w+v}{2\sqrt{wv}},\qquad
+ B_{+-}=\eps f a(k-l)J_2\frac{w-v}{2\sqrt{wv}},
+ \qquad w=w_k,\quad v=w_l .
+\]
+Write $\mathcal K_j$ for kernels bounded by $C_N w^{-j}(1+|k-l|)^{-N}$ for every $N$. Products add orders by convolution and $w/v,v/w\le1+|k-l|$. The projected products have the same bounds since taking absolute values permits enlarging the integration region. These estimates also give boundedness after conjugation by any fixed power of $w$. Thus $D\in\eps\mathcal K_0$, $B\in\eps\mathcal K_1$ by $|w-v|\le|k-l|$, including their time derivatives. In particular $S$ is uniformly bounded and the diagonal propagator of $L_0+D$ is uniformly bounded in the norm weighted by $w^{1/2}$.
+
+Define off-diagonal $X$ by $[X,L_0]=B$, dividing the two blocks by $\pm\ii(w+v)$. Then $X,\dot X\in\eps\mathcal K_2$, and
+\[
+ \partial_t[(I-X)S]=(L_0+D)(I-X)S+
+                 ([D,X]-\dot X-XB)S .
+\]
+The parenthesised remainder is in $\eps\mathcal K_2$ as well. Each such kernel has squared $w^{1/2}$-weighted Hilbert--Schmidt norm at most
+$C\eps^2\int_0^\Lambda r^2(1+r^2)^{-3/2}\dd r$.
+Integrate the identity from $X(0)=0$ and add $XS$ back. The homogeneous diagonal evolution has zero creation block, hence
+\[
+       \sup_t E_{\rm vac}(t)=\sup_t\norm{w^{1/2}S_{+-}(t)}_{\HS}^2
+                       \le C\eps^2(1+\log\Lambda).
+\]
+After undoing the free output phase, the first-order positive-frequency transfer coefficient between species is, up to sign,
+\begin{equation}\label{eq:linear}
+ a(k-l)\frac{w+v}{2\sqrt{wv}}\int f(t)e^{\ii(w-v)t}\dd t .
+\end{equation}
+The remainder after multiplying this by $\eps$ is $O(\eps^2)$ in operator norm by the convergent interaction-picture series with bounded perturbation. Between fixed balls the coefficient is cutoff independent for large $\Lambda$. Choose both profile integrals nonzero. The continuous kernel is then nonzero at $k=l=0$, so has a nonzero matrix element between fixed normalised packets. Complexification preserves the real operator norm. This proves sharpness in Theorem~2 and supplies the expansion used in Theorem~3.\done
