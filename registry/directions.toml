@@ -2610,20 +2610,6 @@ searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLL
 notes = "explorations/detector-threshold/MARKS133.md"
 
 [[direction]]
-id = "D163"
-title = "Can shared readings escape the fourth-power cost?"
-status = "next"
-question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
-why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
-first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
-kill = "Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints."
-from = ["G21", "R375"]
-spark = "The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points."
-closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
-searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver."
-notes = "explorations/detector-threshold/COST134.md"
-
-[[direction]]
 id = "D168"
 title = "Can a small sequential quantum register approach the full Bell rate?"
 status = "idea"
@@ -2769,3 +2755,33 @@ spark = "Two durations identify a gap in the first accessible band but the free 
 closest = "hep-th/0212144 addresses inverse compactification and 1112.5631 describes coupling corrections. A sharp cost must include a specified competitor."
 searched = "28 December 2026. KK spectra, probes, deconstruction, dimensional reconstruction and corrected couplings in SEARCH.md and CIRCLE.md."
 notes = "explorations/finite-ads/CIRCLE.md"
+
+[[direction]]
+id = "D163"
+title = "Can shared readings escape the fourth-power cost?"
+status = "done"
+question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
+why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
+first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
+kill = "Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints."
+from = ["G21", "R375"]
+spark = "The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points."
+closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR163.md and FINAL163.md."
+notes = "explorations/detector-threshold/SHARED163.md"
+outcome = "R377 and R378. The original five share a reversal. A finite design with 2,402 ordinary scalar readings at two tilts attains the quadratic rate for the two profiles."
+verdict = "PROVED in the model. The constants are impractical. Two individual scalar views remain open."
+
+[[direction]]
+id = "D167"
+title = "Can two ordinary readings alone reveal the weak duration contrast?"
+status = "next"
+question = "Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?"
+why = "A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan."
+first = "Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator."
+kill = "A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain."
+from = ["R375", "R377", "R378"]
+spark = "The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown."
+closest = "Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast."
+searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found."
+notes = "explorations/detector-threshold/SIGN163.md"

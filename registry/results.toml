@@ -3576,3 +3576,21 @@ checked = "read"
 claim = "For the truncated compact scalar source against one species, the optimal maximum error in N noiseless controlled phase slots is (1−p)^N/[1+(1−p)^N] with endpoint click probability p in the monotone band. A lower-dimensional tower can reproduce all allowed records."
 why = "The null produces only zeros. Randomising on that path equalises the errors. The Fourier modes with their weights and phases supply the simulator."
 weak = "Independent preparations with a specified cutoff. A model count for fixed-duration binary records grows as √N only on a fixed first-shell band with nonzero angular range. This does not count string vacua."
+
+[[result]]
+id = "R377"
+exploration = "explorations/detector-threshold/FIVE163.md"
+status = "proved"
+checked = "again"
+claim = "Even the complete vector of the five G21 duration readings on one sprinkling needs at least 2 log(1+0.9²)/((5 × 1.149)² a⁴) independent groups for 95% success on both weak alternatives of R375."
+why = "One reversal swaps both ends of every labelled setting. Sign mixing once per group therefore removes all odd orders. A separate calculation checked the reversal, squared norm and testing bound."
+weak = "This rules out a quadratic sample cost for the original five. It gives no achievable rate for those settings."
+
+[[result]]
+id = "R378"
+exploration = "explorations/detector-threshold/SHARED163.md"
+status = "proved"
+checked = "read"
+claim = "Two tilted scans of 1,201 ordinary G21 readings each on a shared sample suffice to distinguish the R375 pair with order a⁻² independent samples at unit density. Fresh samples per scalar at these same poses need at least order a⁻⁴. The quadratic rate survives fixed additive Gaussian noise in principle."
+why = "Analytic translation traces identify projected endpoint pairs and the signs of their chain sums. In selected nearly null diamonds a single point changes the sign and the averaged field contrast is positive. The bounded statistic has expectation gap above 10⁻¹⁵⁵ a before noise. Separate readers checked the decoder and signed bound. Rational arithmetic checks the constants."
+weak = "An existence proof for two known profiles. The bound is impractically large. It uses almost every choice in tiny shift intervals. Noise thresholds are existential. No two-scalar construction, general reconstruction or specialist review."

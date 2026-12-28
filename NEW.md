@@ -167,6 +167,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N211](#n211) | How much positive radial pressure can an isolated exterior support? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N213](#n213) | Which points can two fixed interval lengths see? | ✅ Proved | 🔎 Full search | In [G39](PAPERS.md#g39) |
 | [N214](#n214) | A finite error budget for checking radial gravity | ✅ Proved | 🔎 Full search | In [G40](PAPERS.md#g40) |
+| [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3069,6 +3070,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A conditional quantitative refinement. It does not certify a full solution from finitely many samples.
 - **The full record:** [R396](RESULTS.md#r396), [R397](RESULTS.md#r397)
 - **Working notes:** [explorations/finite-ads/TRANSFER.md](explorations/finite-ads/TRANSFER.md)
+
+<a id="n206"></a>
+### N206 · Sharing a random spacetime changes the sample cost for some wave scans
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** A simulator can test for a common reversal before investing in joint measurements, and can separate loss due to independent samples from loss in the underlying field.
+- **Closest earlier work:** R375 covers independent scalar readings. Sontag gives generic finite sampling of analytic families. Poisson perturbation, hidden joint information and Gaussian injectivity are known.
+- **What we add:** We found no earlier example of this separation for the ordinary count inverse. The original five share a reversal. Two tilted scans instead identify signed contributions from nearly null pairs.
+- **What we searched:** 28 December 2026. See PRIOR163.md and FINAL163.md in explorations/detector-threshold for detector correlations, sampling, tomography, quantisation and noise. Some archives unavailable.
+- **Paper:** Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case.
+- **The full record:** [R377](RESULTS.md#r377), [R378](RESULTS.md#r378)
+- **Working notes:** [explorations/detector-threshold/SHARED163.md](explorations/detector-threshold/SHARED163.md)
 
 ## What we left out, and why
 
