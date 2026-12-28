@@ -368,7 +368,7 @@ cites = 0
 settled_by = "An explicit solution with a full check of small vibrations showing none grow, and bubble formation as the fastest decay."
 also = []
 state = "partly"
-state_note = "2610.08939 gives a flag-space model that decays by five-brane bubbles, and its simplest vibrations are stable. The authors say the full vibration check has not been done."
+state_note = "2610.08939 gives a flag-space model that decays by five-brane bubbles. Our Gravity 36 (R366) shows that every solution in that family has a growing vibration, so it fails. Whether any other example with very small extra dimensions passes is still open."
 looked = "2026-12-26"
 context = "The simplest fully controlled scale-separated examples are perturbatively unstable"
 latest = ["2610.08939"]
@@ -376,6 +376,8 @@ flag = "October 2026 preprint"
 scores = [3, 3, 4, 2, 3, 4, 3]
 scorers = 1
 score_note = "First calculation: vibration spectrum of the published October 2026 flag-space model, which its authors left undone."
+status = "done"
+outcome = "Answered in part by us (R366). Every solution in the October 2026 flag-space family has a growing vibration, so the best published M-theory candidate fails. Whether an example with very small extra dimensions can pass is still open. [Full account](../../unstable-worlds/README.md)"
 
 [[problem]]
 id = "Q0185"

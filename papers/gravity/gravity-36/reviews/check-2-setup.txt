@@ -1,0 +1,14 @@
+invariant symmetric two-tensors: 3, largest entry between different pairs 3e-16
+invariant antisymmetric two-tensors: 3, largest entry between different pairs 2e-16
+invariant one-forms: 0
+d of the three area forms (same orientation convention for every root): differences 0e+00, size 1.000
+sizes A, fluxes f (adding up to zero): one-forms in the 8, lost constraint directions, Killing vectors, |d(i_xi G)|
+   [1 1 2] 6 1 1 1e-15
+   [1 1 1] 6 1 1 7e-15
+   [1 1 4] 6 1 1 8e-16
+   [1 2 3] 6 1 1 7e-16
+   [1.    1.    5.784] 6 1 1 1e-15
+   [1.    2.877 6.653] 6 1 1 6e-16
+   [1.382 1.563 4.09 ] 6 1 1 5e-16
+   [0.55 3.04 3.67] 6 1 1 1e-15
+   control, a random one-form instead of the Killing vector: |d(i_xi G)| = 2.94
