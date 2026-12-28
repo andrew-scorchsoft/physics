@@ -44,4 +44,4 @@ Parallel AI agents worked on derivations, counterexamples, calculations and revi
 
 ## What remains open
 
-Can nonnegativity of the scalar form replace the pointwise inequality in the finiteness result? What recovery rate can a prescribed set of ramps achieve with a time budget and errors in raw work?
+[Gravity 15](../gravity-15/) has since proposed that nonnegativity of the scalar form can't replace the pointwise inequality in the finiteness result. What recovery rate can a prescribed set of ramps achieve with a time budget and errors in raw work?

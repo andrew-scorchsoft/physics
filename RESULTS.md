@@ -462,6 +462,17 @@ None of this says whether a result matters, or whether specialists already know 
 | [R441](#r441) | The full single-step ladder optimum of R421 equals the alternating grid functional of the sensor, times the optimised finite reference cosine. After division by this nonzero factor it differs exponentially little from the continuous sensor optimum throughout 2A/d ≤ 3−η for fixed η>0, including odd d. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/REF185.md) |
 | [R442](#r442) | For a sharp ball window on the five normalised annular quadrupoles of R423, the optimal squared vacuum transition error with an independent continuous clock band of width B and invariant joint readout is asymptotic to f₅(r)√k̄/(π√B). Here r is the window radius, f₅ the chi density and k̄ the mode mean frequency. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/SHARP.md) |
 | [R443](#r443) | In the infinite-volume free model a pure point clock gives no vacuum-to-radiation interference with exact time invariance. Under all four translations a freely moving reference with countably many rest masses still cannot access the non-vacuum part of this even window on vacuum. A continuous four-momentum box permits order B^(−1/4) transition error in norm. | ✅ Proved | 👀 Read only | [notes](explorations/observer-limits/CLOCK.md) |
+| [R444](#r444) | Run a circuit with a record read after every gate, and again with no reading until the end. The two final states, record included, differ in trace distance by at most √(WQ)+Q/2. Q is the probability that the logged word ever changes, and W adds, over gates, the largest number of different words one gate can turn into the same wrong word. The leading term is sharp as Q→0 at fixed W. | ✅ Proved | 👥 Found twice | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R445](#r445) | If every word of an n-bit record is readable with error at most e after each of T layers of one- and two-qubit gates, with nobody reading, then any test that also reads the word at the end tells a coherent superposition from its dephased version with trace distance at most (2√(3n/2)+1)T√e+e/2. | ✅ Proved | 👥 Found twice | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R446](#r446) | For a gap of one half in C log₂n layers, with C large and fixed, the least per-word error of an n-bit record at every layer lies between c₁/(C²n log₂²n) and c₂/(Cn log₂n). At the error of about 2/2ⁿ that F08 allows when only the end is checked, the gap is exponentially small. | ✅ Proved | ✍️ Worked out again | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R447](#r447) | If an n-bit word need only be readable after every τ layers, the same bound holds with √n replaced by n·2^((b−1)/2), where b is the number of record qubits that can influence one record qubit in τ layers, classical messages included. For nearest-neighbour gates in D dimensions the bits of reliability needed to exclude the endpoint trick grow as τ^D, up to constants and logarithms. | ✅ Proved | 👀 Read only | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R448](#r448) | For records written as events happen, on a schedule fixed in advance or decided only by earlier entries, the watched and unwatched runs differ by at most √(WQ)+Q/2 whatever the number of possible histories, adaptive experiments included. W counts only changes to entries already written. | ✅ Proved | ✍️ Worked out again | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R449](#r449) | If no written entry is ever seen to change, the unread and the watched histories agree, whatever decides when the entries are written. | ❌ False |  | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R450](#r450) | Let each event in a multi-step quantum process write an imperfect record into its own fresh fragment, with chance at most ε_k that a fresh record is misread. The whole process, records included, is within √(Σε_k)+√(WQ)+Q/2 of one with an ordinary probability for every history. Pure records with overlaps at most B_k allow ε_k≤(m_k−1)B_k². For undisturbed fragments the growth as √L over L events can't be improved. | ✅ Proved | ✍️ Worked out again | [notes](explorations/persistent-histories/THEOREM.md) |
+| [R451](#r451) | Records that are lasting, redundant and checkable at every moment force every record-keeping experiment to look classical. | ❌ False |  | [notes](explorations/persistent-histories/ADVERSARY.md) |
+| [R452](#r452) | Requiring records to last picks out a direction of time. | ❌ False |  | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
+| [R453](#r453) | Every set of statistics from interventions at fixed times on given registers has one mechanism in which the record was left alone between those times and another in which it was blanked and rebuilt. No later test at those times tells them apart. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
+| [R454](#r454) | If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 
 ## Details
 
@@ -2081,7 +2092,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems.
-- **Used in:** [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89)
+- **Used in:** [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89), [D196](DIRECTIONS.md#d196)
 - **Source:** [notes](explorations/joining-up/no-entangling)
 
 <a id="r177"></a>
@@ -2092,7 +2103,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The flashes here are built from whole wave packets. R220 has causal ones. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating.
-- **Used in:** [D65](DIRECTIONS.md#d65)
+- **Used in:** [D65](DIRECTIONS.md#d65), [D196](DIRECTIONS.md#d196)
 - **Source:** [notes](explorations/joining-up/no-entangling/joint-kicks)
 
 <a id="r219"></a>
@@ -2103,7 +2114,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
-- **Used in:** [D89](DIRECTIONS.md#d89), [D121](DIRECTIONS.md#d121)
+- **Used in:** [D89](DIRECTIONS.md#d89), [D121](DIRECTIONS.md#d121), [D195](DIRECTIONS.md#d195), [D196](DIRECTIONS.md#d196)
 - **Source:** [notes](explorations/joining-up/exact)
 
 <a id="r220"></a>
@@ -3277,6 +3288,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened.
+- **Used in:** [D195](DIRECTIONS.md#d195)
 - **Source:** [G33](PAPERS.md#g33)
 
 <a id="r309"></a>
@@ -4169,7 +4181,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** R369 turns the change in total entropy into minus a relative entropy, which is never positive. One referee wrote the proof and another redid every step.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Assumes the usual formula for the entropy, and an edge that follows the wave as a quantum object. States that are singular at the edge aren't covered. If the cosmological constant is negative, the winner isn't the usual anti-de Sitter vacuum. The effect is tiny.
-- **Used in:** [D161](DIRECTIONS.md#d161)
+- **Used in:** [D161](DIRECTIONS.md#d161), [D195](DIRECTIONS.md#d195)
 - **Source:** [G37](PAPERS.md#g37)
 
 <a id="r371"></a>
@@ -4997,3 +5009,111 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Exact translation symmetry without extra clocks or momentum sources. Kinematic reference model. Recoil alone does not model a dynamical gravitational dressing.
 - **Used in:** [D193](DIRECTIONS.md#d193)
 - **Source:** [notes](explorations/observer-limits/CLOCK.md)
+
+<a id="r444"></a>
+### R444 · ✅ Proved
+
+**Run a circuit with a record read after every gate, and again with no reading until the end. The two final states, record included, differ in trace distance by at most √(WQ)+Q/2. Q is the probability that the logged word ever changes, and W adds, over gates, the largest number of different words one gate can turn into the same wrong word. The leading term is sharp as Q→0 at fixed W.**
+
+- **Why:** Leaked amplitudes from different words can only add up where they reach the same wrong word. Cauchy–Schwarz over those words and over gates does the rest. Two agents given only the question found it.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The skeleton is Mulherkar's Lemma 8, with relatives in Lin and Lin and in one-way-to-hiding. In continuous time it reduces to the integrated strength of the coupling that changes the record.
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r445"></a>
+### R445 · ✅ Proved
+
+**If every word of an n-bit record is readable with error at most e after each of T layers of one- and two-qubit gates, with nobody reading, then any test that also reads the word at the end tells a coherent superposition from its dephased version with trace distance at most (2√(3n/2)+1)T√e+e/2.**
+
+- **Why:** The part of the state with a wrong word can only grow from leaks that a reading of definite words would show. A blind derivation found a bound of the same form.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The final reading is needed. Good readings of definite words say nothing about a record rotated at the very end.
+- **Used in:** [D198](DIRECTIONS.md#d198)
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r446"></a>
+### R446 · ✅ Proved
+
+**For a gap of one half in C log₂n layers, with C large and fixed, the least per-word error of an n-bit record at every layer lies between c₁/(C²n log₂²n) and c₂/(Cn log₂n). At the error of about 2/2ⁿ that F08 allows when only the end is checked, the gap is exponentially small.**
+
+- **Why:** The lower limit is R445. The upper is a circuit coupling different pairs of record qubits in each layer to a cat state. A referee checked it by proof and by simulation for n=4 and 6.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A factor of order C log n remains. With one real audit at a random layer the lower limit holds for averaged quantities.
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r447"></a>
+### R447 · ✅ Proved
+
+**If an n-bit word need only be readable after every τ layers, the same bound holds with √n replaced by n·2^((b−1)/2), where b is the number of record qubits that can influence one record qubit in τ layers, classical messages included. For nearest-neighbour gates in D dimensions the bits of reliability needed to exclude the endpoint trick grow as τ^D, up to constants and logarithms.**
+
+- **Why:** Localise each flip to its light cone. The converse runs the endpoint trick on a block that fits between two checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** With free messages and shared entanglement the trick fits in a time logarithmic in the block size, so the volume law needs the limit on messages.
+- **Used in:** [D198](DIRECTIONS.md#d198)
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r448"></a>
+### R448 · ✅ Proved
+
+**For records written as events happen, on a schedule fixed in advance or decided only by earlier entries, the watched and unwatched runs differ by at most √(WQ)+Q/2 whatever the number of possible histories, adaptive experiments included. W counts only changes to entries already written.**
+
+- **Why:** Different histories differ in an entry of the same cell, so they stay orthogonal and only later changes to old entries can interfere.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It covers questions put to the records and compares with the watched process. The schedule condition is needed: see R449.
+- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r449"></a>
+### R449 · ❌ False
+
+**If no written entry is ever seen to change, the unread and the watched histories agree, whatever decides when the entries are written.**
+
+- **Why:** Let a superposed qubit decide whether the entry is written now or one step later. No entry changes and the end record is always the same, but looking in between gives distance 1/2. It survived one repair, where the note that nothing was written went into a shared cell. Each step needs its own cell.
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r450"></a>
+### R450 · ✅ Proved
+
+**Let each event in a multi-step quantum process write an imperfect record into its own fresh fragment, with chance at most ε_k that a fresh record is misread. The whole process, records included, is within √(Σε_k)+√(WQ)+Q/2 of one with an ordinary probability for every history. Pure records with overlaps at most B_k allow ε_k≤(m_k−1)B_k². For undisturbed fragments the growth as √L over L events can't be improved.**
+
+- **Why:** Outcomes are orthogonal, so replacing one write by an ideal one lowers the overlap of the two runs by second order in the error, and these losses add. Theorem 3 handles later disturbance. The lead had a weaker linear form. Its referee found and proved this one, and the lead checked the proof and ran separate code.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Needs a separate fragment for each event and knowledge of when it was written. The linear form follows from Strasberg's (39) once fragments are separate. The method follows adaptive channel discrimination.
+- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Source:** [notes](explorations/persistent-histories/THEOREM.md)
+
+<a id="r451"></a>
+### R451 · ❌ False
+
+**Records that are lasting, redundant and checkable at every moment force every record-keeping experiment to look classical.**
+
+- **Why:** One weak pulse shared by n independent bits leaves every word readable with error about π²/(4n) after every step, and shows the superposition of all words with gap tending to one. At n=1,000 that is 99.75% and 0.9975. A nine-qubit code also holds two incompatible facts, each three times over.
+- **Source:** [notes](explorations/persistent-histories/ADVERSARY.md)
+
+<a id="r452"></a>
+### R452 · ❌ False
+
+**Requiring records to last picks out a direction of time.**
+
+- **Why:** The condition that a word is readable at every step is unchanged by time reversal. An explicit reversible circuit has one observer who holds every past event and another who holds every future one. Blank memory at one end supplies the arrow.
+- **Source:** [notes](explorations/persistent-histories/ARROW-AND-SELF.md)
+
+<a id="r453"></a>
+### R453 · ✅ Proved
+
+**Every set of statistics from interventions at fixed times on given registers has one mechanism in which the record was left alone between those times and another in which it was blanked and rebuilt. No later test at those times tells them apart.**
+
+- **Why:** Swap the register with a blank one out of reach and swap back. The global state afterwards is identical.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Follows directly from known results on quantum combs. One check at a random time catches a blank lasting a fraction f of the run with probability f(1−1/d).
+- **Source:** [notes](explorations/persistent-histories/ARROW-AND-SELF.md)
+
+<a id="r454"></a>
+### R454 · ✅ Proved
+
+**If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory.**
+
+- **Why:** Perfect reading makes supports orthogonal in every register. Unitarity and Hölder's inequality give the count.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** A short step from Debarba, Huber and Friis. The best accuracy of a single copy for any starting spectrum is in the same note.
+- **Source:** [notes](explorations/persistent-histories/ARROW-AND-SELF.md)

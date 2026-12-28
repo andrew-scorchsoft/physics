@@ -215,7 +215,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
 | [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
-| [D181 · Can a randomly timed check catch a record rewrite during an interference test?](DIRECTIONS.md#d181) 🌱 Ours | Not linked to one yet |
 | [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
 | [D187 · Do the opposite energy signs on fine angular scales actually couple?](DIRECTIONS.md#d187) 🌱 Ours | Not linked to one yet |
 | [D190 · Can a hidden collisionless cloud develop an internal dipole?](DIRECTIONS.md#d190) 🌱 Ours | Not linked to one yet |
@@ -224,7 +223,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](DIRECTIONS.md#d191) 🌱 Ours | Not linked to one yet |
 | [D192 · What common contrast curve do the ladder and continuous sensor approach?](DIRECTIONS.md#d192) 🌱 Ours | Not linked to one yet |
 | [D193 · Can a pair of mobile clocks implement an annular measurement?](DIRECTIONS.md#d193) 🌱 Ours | Not linked to one yet |
-| [D194 · Do records that stay readable make a many-step quantum process look classical?](DIRECTIONS.md#d194) 🌱 Ours | Not linked to one yet |
+| [D196 · If gravity leaves everything dark, can it be anything but quantum?](DIRECTIONS.md#d196) 🌱 Ours | Not linked to one yet |
+| [D198 · What does a readable record cost when time is continuous?](DIRECTIONS.md#d198) 🌱 Ours | Not linked to one yet |
+| [D199 · Do records still add up safely when events share the same fragment?](DIRECTIONS.md#d199) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
