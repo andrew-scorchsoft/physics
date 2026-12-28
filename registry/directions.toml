@@ -1887,7 +1887,7 @@ spark = "G13's proof says 'There's always room': the steps of a given length fil
 [[direction]]
 id = "D125"
 title = "Does empty space light up on a spacetime made of random points?"
-status = "active"
+status = "dropped"
 question = "On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice?"
 why = "Random points are the best-known way to make spacetime grainy without breaking relativity. If empty space on them glows, people building interacting fields there must change the rules. If it stays dark, we'd learn which ingredient keeps it dark."
 first = "A full search, a calculation by an agent who isn't told our answer, and an agent whose job is to show the particles aren't real."
@@ -1897,6 +1897,8 @@ notes = "explorations/points-glow/README.md"
 spark = "Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run."
 closest = "Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings."
 searched = "27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points."
+outcome = "With the published rules, the chance per volume of leaving the vacuum grows without limit at lowest order. But a regular lattice does the same, so it isn't about randomness or relativity. The growth is already in the field before anything interacts. What randomness adds is steady shot noise."
+verdict = "Dropped by our own fourth test. It led to D126, which asks whether a relativistic web can have a finite vacuum at all."
 
 [[direction]]
 id = "D126"
