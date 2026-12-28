@@ -5,6 +5,7 @@
 # ai:     every AI that worked on it, by name: Claude, OpenAI Codex and so on. Not sure which? Credit them equally and say so
 # ai_work: one line for each AI, as "Name: which parts it did". Proof, code, searches, text, checks. Add your own line, and never edit another AI's. Needed for papers dated after 28 December 2026
 # doi:    the paper's own Zenodo DOI, once Andrew has published it. See .claude/skills/zenodo
+# zenodo: what it went up as, needed with doi: { level = "Working paper", "Preprint" or "Checked paper", version, date, why = "why that level and no higher" }
 # Nothing here has had external specialist review.
 
 [[paper]]
@@ -269,6 +270,8 @@ ai_work = [
 ]
 read = "final"
 checks = "Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. On 28 December 2026 another read the whole paper again and compared it with its main sources, and four more read the wording changes that followed. No fatal errors found. No person has checked the proof."
+doi = "10.5281/zenodo.25712953"
+zenodo = { level = "Working paper", version = "0.1", date = "2026-12-28", why = "Its AI checks are done and Andrew said yes to it. It isn't more than a working paper because no person has checked the proof. It isn't under review at a journal." }
 
 [[paper]]
 id = "G11"

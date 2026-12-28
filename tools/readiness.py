@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 load = lambda n, k: tomllib.loads((ROOT / f"registry/{n}.toml").read_text())[k]
 PAPERS, RESULTS, FINDS = load("papers", "paper"), load("results", "result"), load("finds", "find")
 READ = {"final": "✅ Final text", "changed": "🟠 Changed since", None: "⚪ Not recorded"}
+LEVELS = ("Working paper", "Preprint", "Checked paper")
 STAGE = {0: "⚫ Not for sharing", 1: "🟠 AI checks incomplete", 2: "🔵 AI checks done", 3: "🟢 A person has checked it"}
 
 def look(p):
@@ -33,6 +34,9 @@ def problems():
         if p.get("read") not in READ: bad.append(f'{p["id"]}: read must be "final" or "changed". Leave it out if nobody read the finished paper')
         if "human" in p and len(p["human"]) < 40: bad.append(f'{p["id"]}: human must say who checked what, and when')
         if "doi" in p and look(p)["stage"] < 2: bad.append(f'{p["id"]}: has a DOI but its checks aren\'t complete')
+        z = p.get("zenodo", {})
+        if ("doi" in p or z) and not ("doi" in p and z.get("level") in LEVELS and all(z.get(k) for k in ("version", "date", "why"))): bad.append(f'{p["id"]}: a paper on Zenodo needs doi, and zenodo with level, version, date and why. The top of registry/papers.toml shows how')
+        if z.get("level") in LEVELS[1:] and not p.get("human"): bad.append(f'{p["id"]}: only a working paper can be on Zenodo until a person has checked it')
     return bad
 
 def pages():
@@ -47,8 +51,12 @@ def pages():
     o += ["\n## The papers\n", "| Paper | Stage | Search for earlier work | Results checked separately | Finished paper read | Checked by a person | Zenodo |", "| --- | --- | --- | --- | --- | --- | --- |"]
     for p, l in sorted(rows, key=lambda x: -x[1]["stage"]):
         if l["stage"]:
-            doi = f'[{p["doi"]}](https://doi.org/{p["doi"]})' if p.get("doi") else "No"
+            doi = f'[{p["zenodo"]["level"]}, v{p["zenodo"]["version"]}](https://doi.org/{p["doi"]})' if p.get("doi") else "No"
             o.append(f'| **[{p["id"]}](PAPERS.md#{p["id"].lower()})** {p["title"]} | {STAGE[l["stage"]]} | {l["search"]} | {l["proofs"]} | {READ[p.get("read")]} | {"✅ Yes" if p.get("human") else "No"} | {doi} |')
+    o += ["\n## What's on Zenodo, and why\n", "Each paper listed here has its own public entry. A working paper is out for anyone to read, but it isn't finished, peer reviewed or waiting on a journal.\n"]
+    o += [f'- **{p["id"]}, {p["zenodo"]["level"].lower()}, version {p["zenodo"]["version"]}**, {p["zenodo"]["date"]}, [{p["doi"]}](https://doi.org/{p["doi"]}). {p["zenodo"]["why"]}' for p, l in rows if p.get("doi")]
+    waiting = [p["id"] for p, l in rows if l["stage"] >= 2 and not p.get("doi")]
+    o.append("\nEvery other paper has no entry of its own. " + (f'Checked, but Andrew hasn\'t said yes to them yet: {", ".join(waiting)}. ' if waiting else "") + "The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).")
     o += ["\n## What each one still needs\n"]
     o += [f'- **{p["id"]}:** {"; ".join(l["miss"])}.' for p, l in rows if l["stage"] and l["miss"]]
     o.append("\nNot for sharing: " + ", ".join(p["id"] for p, l in rows if not l["stage"]) + ".")
