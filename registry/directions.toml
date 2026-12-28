@@ -2055,3 +2055,17 @@ notes = "explorations/horizon-information/tests/lower.md"
 spark = "The conformal alternatives and displaced cuts give different obstructions."
 closest = "G31 needs side marks. The monotone query calculations allow exact answers on demand."
 searched = "27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md."
+
+[[direction]]
+id = "D138"
+title = "Does approximate local horizon balance force approximate Einstein dynamics?"
+status = "active"
+question = "Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover?"
+why = "A microscopic account of gravity needs a stable route from an approximate information law to a macroscopic field equation."
+first = "Test a conserved radial source, then bound the drift of the missing trace without assuming spherical symmetry."
+kill = "Try to keep an order-one mismatch with arbitrarily small null residuals, and check the regularity needed to hide it."
+from = ["G01", "G12"]
+notes = "explorations/horizon-information/ORIGINS.md"
+spark = "The original area-capacity question concerns a dynamical response. Exact Jacobson balance discards a trace and uses conservation to restore it."
+closest = "Jacobson gr-qc/9504004, Dymnikova gr-qc/0010016 and Carstensen and Heuer 2403.01291."
+searched = "28 December 2026. Horizon thermodynamics, finite null probes, anisotropic pressures, almost-Schur estimates and trace control. See the horizon information notes."
