@@ -1,6 +1,6 @@
 # Prior work: has anyone already shown this?
 
-**28 December 2026. Test M5, the full search. Written by Claude Opus 5.6.** Quotes come from the arXiv versions we opened. Lines marked *our inference* are not in any paper, and nobody has checked them.
+**28 December 2026. Test M5, the full search. Written by a Claude agent.** Quotes come from the arXiv versions we opened. Lines marked *our inference* are not in any paper, and nobody has checked them.
 
 ## Verdict
 
