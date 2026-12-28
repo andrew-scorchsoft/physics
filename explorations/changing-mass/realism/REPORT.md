@@ -20,7 +20,7 @@ This doesn't meet the project's bar. It narrows the main question: **the hard ca
 | --- | --- | --- | --- |
 | 1 | The rate behind "2.7 times every four minutes" is right: 242 s, for the root mean square of a classical scalar, with Johnston's link sum in D = 4 | Leading order: CONJECTURE, as in the paper's own notes. Arithmetic checked | `rates.py`, a fresh derivation |
 | 2 | On any web, a growing commutator forces growing vacuum fluctuations in every state | PROVED (one line). The inequality is KNOWN | Section 2, `quantum.py` |
-| 3 | Rescaling the field, or picking another state, can't remove it without spoiling the average | PROVED | Section 2 |
+| 3 | Picking another state can't remove it. Rescaling the field by fixed factors can't either, without spoiling the average | PROVED | Section 2 |
 | 4 | Blurring leaves the rate alone and shrinks the start by about (ℓ/L)³ in D = 4 | Rate: NUMERICAL in D = 2, PROVED only as "still grows". Start: CONJECTURE, leading order | `smear2d.py` |
 | 5 | In D = 2 typical webs grow too, at about the rate of the root mean square | NUMERICAL | 0.112 to 0.123 against 0.124 |
 | 6 | Spin-1/2 toy, mean square: rate m/√2 in D = 2 at any density, and about 0.84√(m/ℓ) in D = 4 | Leading order from an exact equation for the toy. NUMERICAL | `dirac2d.py`, `dirac4d.py`. Nothing fitted |
@@ -51,7 +51,7 @@ The standard construction ([Johnston, 0909.0944](https://arxiv.org/abs/0909.0944
 
 **PROVED.** The commutator is iΔ. Any state has a positive W with W − Wᵀ = iΔ, so |Δ_xy|² ≤ 4W_xx W_yy. This is the uncertainty principle. If Δ grows, W grows in every state. Also, Δ is what a classical source does to the average field, and no state enters that.
 
-- **Rescaling** φ_x by λ_x multiplies Δ_xy by λ_xλ_y. To cancel growth in |x − y| at all pairs, λ would have to shrink, and then the average is wrong.
+- **Rescaling** φ_x by a fixed λ_x multiplies Δ_xy, and its average, by λ_xλ_y. The average is only right if every λ is the same. (We didn't treat a λ that depends on the web.)
 - **What does average away:** the average of Δ over webs is exactly right. The trouble is only in things quadratic in Δ, such as a probability.
 
 Runs in D = 2 (m = ρ = 1, blurred by 1.5 in space and 0.4 in time, two blobs T/2 apart):
@@ -105,7 +105,7 @@ So growth in a spin-1/2 rule doesn't mean that electrons blow up. It means that 
 
 Relative noise for source and detector of size L ≥ 1/m, D = 4: Var/signal² ≈ m²ℓ⁴ sinh(sT)/(2sL³), which is about **(ℓ/L)³e^(sT)**. So noise beats signal at T ≈ 3 ln(L/ℓ)/s. Blurring over a metre instead of a Compton length costs only half as long again.
 
-D = 2 runs, 60 inserted-mass webs or so per point (m = ρ = 1), rms and median of the blurred response:
+D = 2 runs with 300, 200, 120 and 70 webs (m = ρ = 1), rms and median of the blurred response:
 
 | T | Blur 0.7 | Blur 3 | Blur 3, mass in the kernel |
 | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ D = 2 runs, 60 inserted-mass webs or so per point (m = ρ = 1), rms and median o
 | 36 | 2.80, 1.13 | 1.61, 0.55 | 0.057, 0.047 |
 | 48 | 35, 4.0 | 6.6, 2.4 | 0.051, 0.044 |
 
-The rate for rms×√T is 0.13 to 0.14 at blurs of 1.5 and 3, and 0.11 to 0.12 for the median. Theory for the rms is 0.124. Rare webs push the rms up at the narrowest blur.
+With 40 more webs at T = 60, the rate for rms×√T is 0.13 to 0.14 at all three blurs, and 0.11 to 0.12 for the median. Theory for the rms is 0.124. Rare webs make the rms jumpy, above all at the narrowest blur.
 
 **Mean square or typical?** Gravity 13 proves typical growth for a different class of rule in D = 4. For the link rule in D = 4, a step of duration 1/s chooses among about 1/(sℓ)² points, or 10⁹⁰ for the electron. So we expect nearly Gaussian noise and typical growth at the same rate. CONJECTURE.
 
@@ -151,7 +151,7 @@ D = 2, ρ = 1, m² from 0.49 to 1.44 half way:
 
 The reason is simple. In the radiation era T²t is about 1/ℓ, so m²ℓt is about (m/T)² divided by a large number. **When a mass turns on, the universe is always too young for its noise to grow.** So the early universe isn't where a changing mass hurts most. The danger is a small offset that lasts: today the exponent would pass 1 if δm²/m² stayed above 3×10⁻¹⁶ (electron) or 5×10⁻²⁷ (Higgs) across the whole universe for its whole age.
 
-**Localised changes** near atoms or stars are smaller than the 1/s wavelength of the growing mode. So this channel leaks away. The slow growth in wells that bind (Gravity 13) is separate.
+**Localised changes** near atoms or stars are smaller than the 1/s wavelength of the growing mode. So we expect this channel to leak away (CONJECTURE). The slow growth in wells that bind (Gravity 13) is separate.
 
 ## 6. The fixed web
 
