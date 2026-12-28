@@ -2143,7 +2143,7 @@ verdict = "The microscopic gate remains open. This excludes bounded-strength con
 [[direction]]
 id = "D143"
 title = "Can an unbounded matter current operate a coherent detector at finite energy?"
-status = "idea"
+status = "active"
 question = "Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout?"
 why = "The first scale that evades the bounded array estimate includes the strength of a canonical scalar field. It could distinguish physical detector models from ideal controls."
 first = "Try a scaled sine of a smeared field divided by r. Separate vacuum fluctuations that average out from pair creation during the interaction. Check the free linear limit against the quadratic obstruction."
@@ -2157,7 +2157,7 @@ searched = "28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md and d141/PRI
 [[direction]]
 id = "D144"
 title = "How fast can the input momenta rise before a field probe can read them?"
-status = "idea"
+status = "active"
 question = "In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage?"
 why = "A relativistic boost moves the input packet. A bound for a fixed packet cannot be used unchanged in a sum over boosts."
 first = "Keep the band radius explicit in the shell inversion. Compare the resulting bound with packets moved near the diameter grating and with resonant internal rotations."
