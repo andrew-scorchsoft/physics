@@ -184,6 +184,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N230](#n230) | One contact permits a growing head start, smaller than any power | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N231](#n231) | A positive time penalty for high contrast in two distinct detectors | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3332,6 +3334,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R442](RESULTS.md#r442), [R443](RESULTS.md#r443)
 - **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
 
+<a id="n233"></a>
+### N233 · What it costs to see interference while a record stays readable
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Anyone testing coherence of a multi-qubit register can say how often a record must be readable, and to what error, before a classical account of that register is safe. Our own paper F08 left this open.
+- **Closest earlier work:** Mulherkar, Lemma 8 (arXiv 2609.04503) has the skeleton for one fixed target. Lin and Lin (1410.0932) have the bomb-query form with matching rotations. One-way-to-hiding (1904.11477, Theorem 10) covers a marked set. Renes, Scholz and Huber (1612.02051, §5.1) show that testing definite words alone costs a factor of the dimension.
+- **What we add:** We found no earlier example of the bound for a word nobody reads, the circuits that match it up to logarithms, or the rule linking check spacing to a light-cone volume. R444 is a short extension of known methods.
+- **What we searched:** 28 December 2026. About 90 arXiv queries, 11 web searches, citation lists, Zenodo and GitHub, in explorations/persistent-histories/PRIOR-PERSISTENCE.md, plus a sideways search that added the one-way-to-hiding lemma. Some papers couldn't be opened.
+- **Paper:** A short note with N234 if the remaining factor of order log n is closed or continuous time is handled. No specialist has read it.
+- **The full record:** [R444](RESULTS.md#r444), [R445](RESULTS.md#r445), [R446](RESULTS.md#r446), [R447](RESULTS.md#r447)
+- **Working notes:** [explorations/persistent-histories/README.md](explorations/persistent-histories/README.md)
+
+<a id="n234"></a>
+### N234 · Records kept one event at a time: errors grow only as the square root of the number of events
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who define decoherent histories through records. With a separate fragment for each of L events, about ln L copies per event are enough, against a number proportional to L when records are judged only at the end. The ln L scaling already follows from Strasberg's (39). The square root is what we add.
+- **Closest earlier work:** Strasberg (2610.09845, (39)) gives a plain sum over events once fragments are separate. Riedel, Zurek and Zwolak (1312.0331, §V) describe the setting with no total bound. The method follows adaptive channel discrimination (2511.10832, Theorem 19) and gentle sequential measurement.
+- **What we add:** We found no earlier example of the square-root bound for histories, with its matching growth and an allowance for records that are later disturbed.
+- **What we searched:** 28 December 2026. PRIOR-HISTORIES.md and KEPT-REVIEW.md in explorations/persistent-histories. Dowker and Halliwell 1992 and Finkelstein 1993 couldn't be opened, and imperfect-detection papers were searched only lightly.
+- **Paper:** See N233.
+- **The full record:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
+- **Working notes:** [explorations/persistent-histories/THEOREM.md](explorations/persistent-histories/THEOREM.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3373,4 +3401,6 @@ Every result that still stands is either above or here.
 | [R410](RESULTS.md#r410) | Synthetic numerical checks on N216. The amplitudes have no rigorous finite-parameter certificate. |
 | [R424](RESULTS.md#r424) | Specific obstruction using known Hamiltonian and stationary-action arguments. No no-go for a count with independent evolution. |
 | [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
+| [R453](RESULTS.md#r453) | A direct consequence of known results on quantum combs, phrased for records. |
+| [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

@@ -22,6 +22,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P14](#p14) | On a quantum computer with more than 98 qubits, running a circuit forwards and back shows no extra loss that grows with entanglement | ⏳ Waiting | T11-108 |
 | [P18](#p18) | If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion | ⏳ Waiting | R312 |
 | [P21](#p21) | Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness | ⏳ Waiting | R413, R414 |
+| [P24](#p24) | An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words | ⏳ Waiting | R444, R445 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
@@ -46,6 +47,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P16](#p16): DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters
 - [P19](#p19): A large outer speed excess survives even an optimally chosen local average in SPARC
 - [P21](#p21): Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
+- [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
 
 ## What the labels mean
 
@@ -342,3 +344,15 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any resolved absolute gap error above 1e-10, including nonzero contrast above that tolerance on turning off the long drive.
 - **Who else would predict it:** Exact unitary evolution must agree. This tests a finite construction only. It cannot prove an asymptotic optimum or establish a laboratory noise model.
 - **What happened (2026-12-28):** P23 frozen at 422b090b. All nine passed in simulation. Direct evolution differed by less than 8.89 × 10⁻¹⁶ from the formula. Separate quadrature agreed. The first 64-mode gap was below the predeclared tolerance but resolved. See explorations/observer-limits/TEST.md.
+
+<a id="p24"></a>
+### P24 · An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
+
+**⏳ Waiting** · written down 2026-12-28
+
+- **What we'd expect:** On a trapped-ion machine with the assumed error rates: gap 0.61 ± 0.10 with no reading and 0.61 ± 0.10 with a real reading at a hidden random time after the pulse. Gap 0 ± 0.07 with a reading before the pulse or a sealed copy. Final word error 0.10 ± 0.05. Unread against watched distance 0.61 ± 0.10, chance of a seen change 0.11 ± 0.05. Split pulse: word error 0.31 ± 0.09 unwatched and 0.16 ± 0.06 watched.
+- **Why:** R444 to R446 with eight weak gates of angle π/32 between eight record qubits and an eight-qubit cat state. Exact ideal law, then Monte Carlo with average error rates from arXiv 2511.05465, Table II, treated as random Pauli errors. No hardware data seen.
+- **Follows from:** [R444](RESULTS.md#r444), [R445](RESULTS.md#r445)
+- **Where to look:** explorations/persistent-histories/EXPERIMENT.md. 18 settings, 4,000 shots each, secret interleaving, phase setting fixed beforehand, no discarded runs. Tolerances are simultaneous 99% margins plus calibration allowances, which are a judgement.
+- **We'd be wrong if:** On a calibrated device, the lower limit on the gap doesn't exceed the sealed-record ceiling S₂₅₆ at the upper limit on word error, unread or with the random reader. Or a gap beyond 0.07 appears with a reading before the pulse. Or watching doesn't lower the split-pulse error. If calibration misses its allowances, report unclear.
+- **Who else would predict it:** Ordinary quantum theory predicts all of it, so passing supports nothing new. It would rule out the blunt rule that a word which could be read has lost its coherence. The inequality in R444 is not seriously tested at this noise. Collapse models make no useful prediction for these qubits.
