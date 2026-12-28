@@ -2629,3 +2629,39 @@ checked = "again"
 claim = "In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3)."
 why = "Its energy obeys an elliptic equation with the right sign everywhere, so the strong maximum principle forbids a minimum. Tested on a charged C-metric, a charged Curzon solution and others."
 weak = "Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold."
+
+[[result]]
+id = "R322"
+paper = "G34"
+status = "proved"
+checked = "blind"
+claim = "Self-gravity can reduce the final fraction absorbed from the same compact incoming spherical scalar pulse. Both fractions tend to one. For one zero-mean profile the coupled deficit has order d³ and the test deficit is O(d⁵)."
+why = "Cancel the linear radiation moment while keeping the mass-weighted moment. Control an escaping band for all later times. A separate calculation using r times the radial field gradient variable gives the same obstruction."
+weak = "Initial Schwarzschild radius one. Short smooth inputs of fixed energy in (0,0.1]. This difference can be tiny and gives no quantitative threshold duration."
+
+[[result]]
+id = "R323"
+paper = "G34"
+status = "proved"
+checked = "read"
+claim = "For the short inputs the limiting deficit divided by d³ tends to κ times the squared mass-weighted moment divided by the fifth power of the limiting switch-off radius. One unit-radius linear problem gives 0 < κ < 3/160. The final deficit equals the escaping-ray energy integral. Either strict fraction ordering is possible, including between two positive strengths."
+why = "Linearise on bounded intervals, prove local decay by damped transport and control all later returns from far out. A corrected ray mass identifies the endpoint. Tune either moment to zero."
+weak = "R322 setting. Independent coefficient arguments, internal review only. No certified numerical value of κ or rate for the remainder. No global extension theorem."
+
+[[result]]
+id = "R324"
+exploration = "explorations/horizon-information/tests/lower.md"
+status = "proved"
+checked = "read"
+claim = "In uniformly smooth spherical slabs with all side marks the minimax mean squared error for the complementary expansion is of order ρ^(-(s−1)/(s+1)) at integer regularity s≥3. For s=3 the density cost to resolve margin m has order m^-4 at fixed small error."
+why = "A conformal pair preserves horizon history, side volumes and causal order at fixed locations. Compare Poisson affinities. Use uniform optical cap expansions and s thinning levels for the matching estimate."
+weak = "Class contains the alternatives, with fixed bounds in adapted charts. At unknown constant density targets are normalised by volume. No optimal passive erasure rate or calibrated experimental sample size."
+
+[[result]]
+id = "R325"
+exploration = "explorations/horizon-information/tests/refadapt.md"
+status = "proved"
+checked = "read"
+claim = "Exact recovery of every side mark from order and adaptive queries on a conformal Einstein cylinder costs order √ρ in expectation on the full window. Stopping at the slice changes this to order ρ^(3/4) with an attainable leading coefficient."
+why = "Count extrema compulsory for any monotone completion. Bound the null edge and sample a pilot before a backwards sweep for the truncated window."
+weak = "Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone."

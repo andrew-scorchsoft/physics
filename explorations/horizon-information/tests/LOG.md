@@ -18,3 +18,7 @@ For D108 start with lower.md. G31's two-level bias bound is insufficient for the
 Use D135 for quantitative reflection, D136 for passive erasure. Keep G29 and G31 unchanged. No empirical test or external contact. Before assigning further numbers, recheck all branches. G32 and G33 were already taken elsewhere.
 
 The central direction records carry the outcomes. Proposed paper, finding and result entries are in [registers.toml](registers.toml) pending integration. Check IDs before transferring them to the corresponding central files and giving G34 a short label in tools/build.py. The paper and both proofs are available directly from this folder.
+
+## Index update, 28 December
+
+The later branch moves the entries above into the central registers as G34, R322–325 and N178–180. Earlier provisional IDs overlapped with another programme.

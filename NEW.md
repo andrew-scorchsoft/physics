@@ -130,6 +130,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N163](#n163) | Why the charge needed sits near the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N178](#n178) | Self-gravity can lower the final absorbed share of the same pulse. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
+| [N179](#n179) | Matching precision bounds for the other light front on a marked sphere. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
+| [N180](#n180) | Stopping observations at the slice changes the cost of exact horizon labels. | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -2374,6 +2377,47 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
 - **Paper:** A short note at most, after reading the papers we couldn't open.
 - **The full record:** [R295](RESULTS.md#r295)
+
+<a id="n178"></a>
+### N178 · Self-gravity can lower the final absorbed share of the same pulse.
+
+✅ Proved · 🔎 Full search · In [G34](PAPERS.md#g34)
+
+- **Who could use it:** Scalar scattering calculations on a fixed background cannot be used as universal lower bounds on absorption.
+- **Closest earlier work:** Kehrberger 2105.08079 (6.4) and (6.15) gives both moments. Bizoń et al. 0812.4333 (35) give a related cubic tail. Settlement and linear scattering have substantial prior work.
+- **What we add:** We found no earlier example of these strict comparisons or the short-pulse nonlinear coefficient in the sources checked.
+- **What we searched:** 27–28 December 2026. Tests p92.md, refshort.md, coefficient.md, scatter.md and refconstant.md cover web, arXiv, references and indexed repositories. Coverage is incomplete.
+- **Paper:** An independent comparison of identical pulses. G29 optimises over pulses instead.
+- **The full record:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **Working notes:** [explorations/horizon-information/tests/README.md](explorations/horizon-information/tests/README.md)
+
+<a id="n179"></a>
+### N179 · Matching precision bounds for the other light front on a marked sphere.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal set researchers can distinguish the cost of metric estimation from the cost of supplying side labels.
+- **Closest earlier work:** Stone gives the derivative exponent. The marked-tip precision candidate §8 uses smooth bumps and extrapolation. G31 supplies the observable.
+- **What we add:** We found no earlier example of matching rates for this marked expansion with the intrinsic null history fixed in the lower pair.
+- **What we searched:** 27–28 December 2026. Tests p108.md, lower.md and refminimax.md. Web, arXiv, tagged manuscripts, indexed GitHub and Zenodo. Several recent deposits were accessible only as abstracts.
+- **Weak point:** Class contains the alternatives, with fixed bounds in adapted charts. At unknown constant density targets are normalised by volume. No optimal passive erasure rate or calibrated experimental sample size.
+- **Paper:** A supplement gives a sharper spherical guarantee for the G31 observable.
+- **The full record:** [R324](RESULTS.md#r324)
+- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
+
+<a id="n180"></a>
+### N180 · Stopping observations at the slice changes the cost of exact horizon labels.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulations that can request exact classifications can budget those requests separately from point counts.
+- **Closest earlier work:** Soons and Feelders use the random query rule. Buck et al. (45) give the spacelike coefficient and Rideout and Zohren give square-root null scaling.
+- **What we add:** We found no earlier example of these query costs for both windows and an asymptotically sharp strategy at the truncated face.
+- **What we searched:** 27–28 December 2026. Tests adapt.md, refadapt.md, adaptfinal.md. Causal boundaries, monotone learning and order queries on arXiv, web and indexed repositories.
+- **Weak point:** Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone.
+- **Paper:** Keep as a note until the sign-only question is better understood.
+- **The full record:** [R325](RESULTS.md#r325)
+- **Working notes:** [explorations/horizon-information/tests/adapt.md](explorations/horizon-information/tests/adapt.md)
 
 ## What we left out, and why
 

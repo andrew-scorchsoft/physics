@@ -684,3 +684,18 @@ A charged particle can stop an unhidden singularity from forming in a box-like u
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
 - **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
+
+<a id="g34"></a>
+## G34 · When self-gravity reduces absorption
+
+🟢 Current · 2026-12-28 · [PDF](explorations/horizon-information/tests/short-pulses.pdf) · [Source and files](explorations/horizon-information/tests)
+
+If the incoming wave also gravitates, does a black hole always absorb a larger fraction of it?
+
+**Verdict:** No. Short spherical scalar pulses give both strict orderings at identical input. A known mass-weighted moment controls the leading energy that escapes. The absolute difference tends to zero.
+
+- **Builds on:** [G27](PAPERS.md#g27), [G29](PAPERS.md#g29)
+- **Results:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **What it leaves open:** Can we certify the universal coefficient and quantify the effect at moderate duration? What is the next term at cancellation?
+- **AI used:** OpenAI Codex with parallel AI calculations and adversarial checks
+- **Checks so far:** Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review.

@@ -51,6 +51,7 @@ flowchart TD
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
     G32["G32<br/>Charge that keeps space smooth"]
+    G34["G34<br/>Short pulses"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -122,6 +123,8 @@ flowchart TD
   G26 --> G31
   F04 --> F05
   F05 --> F06
+  G27 --> G34
+  G29 --> G34
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed

@@ -75,8 +75,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
 | Not yet | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](#d128) | Idea | Without mid-circuit feedback but with unlimited clean ancillas, can a constant or logarithmic depth circuit on a grid keep a Bell violation through a fourth-root noisy counter? |
 | Not yet | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](#d129) | Idea | If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit? |
-| Not yet | [D135 · How large can the extra reflection be?](#d135) | Idea | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
-| Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Idea | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
+| Not yet | [D135 · How large can the extra reflection be?](#d135) | Active | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
+| Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Active | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1004,7 +1004,7 @@ If Bob must record each pair, or each group of k pairs, classically before the n
 <a id="d135"></a>
 ### D135 · How large can the extra reflection be?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?
 
@@ -1019,7 +1019,7 @@ Can one certify the limiting coefficient and a finite-duration absorption revers
 <a id="d136"></a>
 ### D136 · Can unlabelled events lower the cost of detecting trapping?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?
 

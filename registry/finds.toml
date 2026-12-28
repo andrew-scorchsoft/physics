@@ -2410,3 +2410,45 @@ search = "full"
 searched = "27 December 2026. See explorations/no-levitation/REPORT.md. Bonnor 1993 and Stuchlik and Hledik 2001 weren't read in full."
 paper = "maybe"
 paper_note = "A short note at most, after reading the papers we couldn't open."
+
+[[find]]
+id = "N178"
+title = "Self-gravity can lower the final absorbed share of the same pulse."
+use = "Scalar scattering calculations on a fixed background cannot be used as universal lower bounds on absorption."
+size = "useful"
+results = ["R322","R323"]
+closest = "Kehrberger 2105.08079 (6.4) and (6.15) gives both moments. Bizoń et al. 0812.4333 (35) give a related cubic tail. Settlement and linear scattering have substantial prior work."
+ours = "We found no earlier example of these strict comparisons or the short-pulse nonlinear coefficient in the sources checked."
+search = "full"
+searched = "27–28 December 2026. Tests p92.md, refshort.md, coefficient.md, scatter.md and refconstant.md cover web, arXiv, references and indexed repositories. Coverage is incomplete."
+paper = "G34"
+paper_note = "An independent comparison of identical pulses. G29 optimises over pulses instead."
+notes = "explorations/horizon-information/tests/README.md"
+
+[[find]]
+id = "N179"
+title = "Matching precision bounds for the other light front on a marked sphere."
+use = "Causal set researchers can distinguish the cost of metric estimation from the cost of supplying side labels."
+size = "useful"
+results = ["R324"]
+closest = "Stone gives the derivative exponent. The marked-tip precision candidate §8 uses smooth bumps and extrapolation. G31 supplies the observable."
+ours = "We found no earlier example of matching rates for this marked expansion with the intrinsic null history fixed in the lower pair."
+search = "full"
+searched = "27–28 December 2026. Tests p108.md, lower.md and refminimax.md. Web, arXiv, tagged manuscripts, indexed GitHub and Zenodo. Several recent deposits were accessible only as abstracts."
+paper = "G31"
+paper_note = "A supplement gives a sharper spherical guarantee for the G31 observable."
+notes = "explorations/horizon-information/tests/lower.md"
+
+[[find]]
+id = "N180"
+title = "Stopping observations at the slice changes the cost of exact horizon labels."
+use = "Simulations that can request exact classifications can budget those requests separately from point counts."
+size = "useful"
+results = ["R325"]
+closest = "Soons and Feelders use the random query rule. Buck et al. (45) give the spacelike coefficient and Rideout and Zohren give square-root null scaling."
+ours = "We found no earlier example of these query costs for both windows and an asymptotically sharp strategy at the truncated face."
+search = "full"
+searched = "27–28 December 2026. Tests adapt.md, refadapt.md, adaptfinal.md. Causal boundaries, monotone learning and order queries on arXiv, web and indexed repositories."
+paper = "maybe"
+paper_note = "Keep as a note until the sign-only question is better understood."
+notes = "explorations/horizon-information/tests/adapt.md"
