@@ -37,7 +37,7 @@ You don't have to do any of this. The papers are under [CC BY 4.0](LICENSE-TEXT.
 ## How to get in touch
 
 - [Open an issue](../../issues/new?template=publishing.md) on this repo. That's public, which is fine for "I'd like to take F06 further".
-- Or reach me through [my website](https://www.andrewleeward.com) if you'd rather talk privately.
+- Or email me at [andrew.research@lee-ward.com](mailto:andrew.research@lee-ward.com) if you'd rather talk privately.
 
 If you find a mistake but don't want to publish anything, [CONTRIBUTING.md](CONTRIBUTING.md) explains how to tell us. That's just as useful.
 
