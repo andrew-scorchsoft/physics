@@ -340,6 +340,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R369](RESULTS.md#r369) In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | None | [D161](DIRECTIONS.md#d161) |
 | [R370](RESULTS.md#r370) With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | None | [D161](DIRECTIONS.md#d161) |
 | [R365](RESULTS.md#r365) For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | [C24](CLAIMS.md#c24) | None |
+| [R373](RESULTS.md#r373) For Figure 7 at R=4 in the original ordinary x pose, the first normalised variance minus the second is a strictly negative constant times X^(-3) plus o(X^(-3)), at fixed nonzero amplitude. | None | [D162](DIRECTIONS.md#d162) |
+| [R375](RESULTS.md#r375) For the two profiles a f37 and a f50 at T=X=1, 0<a≤1, error 0.002 in squared duration at 95% success needs more than 3.36/a^4 fresh ordinary readings, even adaptively among the five poses. Direct access to a fixed subregion of the potential hull suffices with order 1/a² samples. | None | [D163](DIRECTIONS.md#d163) |
 
 ## The thread running through it
 

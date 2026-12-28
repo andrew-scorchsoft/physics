@@ -2884,3 +2884,35 @@ search = "full"
 searched = "28 December 2026. See explorations/charge-limit/stability/PRIOR-WORK.md."
 paper = "G32"
 paper_note = "Result 4, Section 6. A supporting check, not worth a paper on its own."
+
+[[find]]
+id = "N204"
+title = "Pairwise pulse gaps separate the two histories missed by lower covariance corrections"
+size = "useful"
+results = ["R373"]
+use = "A simulator can target the first surviving population contrast at a single orientation and test more demanding matched histories."
+closest = "Equal-power pulse trains, connected path expansions and fourth-order temporal weighting in diffusion studies are known. R316 only bounds the size of the remaining signal."
+ours = "We found no earlier example of this signed third-order coefficient in the ordinary variance of the six-layer count inverse."
+search = "full"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search, follow-up and inaccessible records."
+paper = "G21"
+paper_note = "Version 12, Theorem 19. Conditional on the earlier inverse estimates."
+tell = "Narrow theoretical result awaiting specialist review. No direct observation proposed."
+
+[[find]]
+id = "N205"
+title = "Independent wave readings lose a power of intensity information under reversal"
+size = "useful"
+results = ["R374", "R375"]
+use = "A simulator choosing between recording points and retaining one scalar per realisation can compare budgets, and test a signed likelihood truncation before attempting a duration scan."
+closest = "Poisson likelihoods, symmetry-induced loss of moments, testing bounds and simulation extension are known. R318 gives existence without an affordable onset."
+ours = "We found no earlier example of this finite comparison of ordinary readings and raw subregion observations in G21, or the signed uniform tail bound for the stated weak family."
+search = "full"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for Poisson experiments, symmetry, wave operators and characteristic functions."
+paper = "G21"
+paper_note = "Version 12, Section 24 including Theorem 20. No practical duration design certified."
+tell = "Useful for planning simulations. The results concern a specified observation model."
+
+[[skip]]
+result = "R376"
+why = "A numerical stress test of R374 with an unresolved denominator. No independent positive finding."

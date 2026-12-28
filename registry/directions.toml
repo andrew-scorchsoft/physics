@@ -2351,7 +2351,7 @@ verdict = "PROVED as computability under the stated G21 assumptions. No practica
 [[direction]]
 id = "D133"
 title = "Do four pulse factors break the matched-history ambiguity?"
-status = "next"
+status = "done"
 question = "Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?"
 why = "R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear."
 first = "Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones."
@@ -2359,8 +2359,10 @@ kill = "Reject a surviving local fourth power alone. Require a remainder smaller
 from = ["G21", "R316"]
 spark = "Four factors allow even parity, and two occupied intervals can both avoid the singleton cancellation."
 closest = "Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR114.md for higher connected terms, pulse design and path cumulants. Refresh before proof."
-notes = "explorations/detector-threshold/BLIND114.md"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search and follow-up."
+notes = "explorations/detector-threshold/MARKS133.md"
+outcome = "R373. In the original x view the normalised variance difference has a strictly negative coefficient at order X^(-3). Two pairs of pulse factors couple through their separation."
+verdict = "PROVED conditional on the earlier G21 estimates. No usable density of onset or finite discrimination rule follows."
 
 [[direction]]
 id = "D134"
@@ -2373,8 +2375,10 @@ kill = "Reject a claimed uniform numerical guarantee based only on a finite prof
 from = ["G21", "R317", "R318"]
 spark = "Both contrasts cancel the common noise factor. Their difference may admit sharper enclosures than separate bounds on the five readings."
 closest = "Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation."
-notes = "explorations/detector-threshold/BUDGET115.md"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search and follow-up."
+notes = "explorations/detector-threshold/FINITE134.md"
+outcome = "R374–376. Positivity excludes affordable explicit simulation on the original example and schedule. A signed expansion controls truncation uniformly on a weaker class. Independent simulations leave the denominator unresolved. A separate lower bound quantifies information lost by reversal."
+verdict = "PARTIAL. Explicit finite inequalities and a measurement obstruction. Practical certification still open. Condition the scores on reachable diamonds and check adaptive or joint designs separately."
 
 [[direction]]
 id = "D152"
@@ -2538,6 +2542,34 @@ spark = "Gravitons fit exactly at fixed spacetime volume and fail at fixed volum
 closest = "Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball."
 searched = "28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball."
 helps = [{ id = "Q0855", how = "narrows", why = "It would say which volume is the right one to hold fixed." }]
+
+[[direction]]
+id = "D162"
+title = "Does changing direction reveal more than total pair distance?"
+status = "idea"
+question = "For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)?"
+why = "A positive answer would identify independent timing information available to a detector with more than one orientation."
+first = "Construct matched lists, then retain the transverse slope in MARKS133 and check the single-interval terms as well as ordered pairs."
+kill = "A difference of bare polynomial moments does not suffice. Require a signed coefficient with the full remainder for a specific pose."
+from = ["G21", "R373"]
+spark = "The third-order proof discards constant local terms because the original axis has zero transverse slope. A turn removes that simplification."
+closest = "Known equal-power designs and fourth-order waveform comparisons do not give the coefficient of this inverse."
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Repeat the search on the chosen lists."
+notes = "explorations/detector-threshold/MARKS133.md"
+
+[[direction]]
+id = "D163"
+title = "Can shared readings escape the fourth-power cost?"
+status = "next"
+question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
+why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
+first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
+kill = "Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints."
+from = ["G21", "R375"]
+spark = "The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points."
+closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver."
+notes = "explorations/detector-threshold/COST134.md"
 
 [[direction]]
 id = "D164"

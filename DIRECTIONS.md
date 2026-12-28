@@ -14,8 +14,8 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D133 · Do four pulse factors break the matched-history ambiguity?](#d133)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
+- [D163 · Can shared readings escape the fourth-power cost?](#d163)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -85,7 +85,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
 | Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Done | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
 | Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
-| Not yet | [D133 · Do four pulse factors break the matched-history ambiguity?](#d133) | Next | Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose? |
+| Not yet | [D133 · Do four pulse factors break the matched-history ambiguity?](#d133) | Done | Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose? |
 | Not yet | [D134 · Can a simulator afford a certified duration measurement?](#d134) | Next | Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations? |
 | Not yet | [D135 · How large can the extra reflection be?](#d135) | Done | Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars? |
 | Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Done | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
@@ -109,6 +109,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D159 · How fast must a physical form factor decay for the receiver bound?](#d159) | Idea | Does R360 survive a multiplier (1+|k/Λ|²)^(−α/2) down to the threshold for finite energy of the evolution? Keep the free dynamics unchanged. |
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
 | Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
+| Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
+| Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Next | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1183,17 +1185,18 @@ We know that a web in the expanding patch of de Sitter space allows finite state
 <a id="d133"></a>
 ### D133 · Do four pulse factors break the matched-history ambiguity?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?
 
 - **Why it matters:** R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear.
 - **First step:** Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones.
 - **What would kill it:** Reject a surviving local fourth power alone. Require a remainder smaller than X^(-3) for the full comparison or an explicit restriction to a derivative in intensity.
+- **How it ended:** R373. In the original x view the normalised variance difference has a strictly negative coefficient at order X^(-3). Two pairs of pulse factors couple through their separation.
 - **Grows from:** [G21](PAPERS.md#g21), [R316](RESULTS.md#r316)
 - **What we saw:** Four factors allow even parity, and two occupied intervals can both avoid the singleton cancellation.
-- **Closest published work:** Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR114.md for higher connected terms, pulse design and path cumulants. Refresh before proof.
-- **Working notes:** [explorations/detector-threshold/BLIND114.md](explorations/detector-threshold/BLIND114.md)
+- **Closest published work:** Known connected expansions for additive paths and equal-power codes do not determine this inverse coefficient. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search and follow-up.
+- **Working notes:** [explorations/detector-threshold/MARKS133.md](explorations/detector-threshold/MARKS133.md)
 
 <a id="d134"></a>
 ### D134 · Can a simulator afford a certified duration measurement?
@@ -1205,10 +1208,11 @@ Can the finite inequalities of R318 be certified at useful density for a specifi
 - **Why it matters:** The existence proof gives no realistic computational budget. The large derivative ceiling alone should not set the intensity scale.
 - **First step:** Start with the explicit class in BUDGET115. Bound the two signed linear contrasts directly. Compare a truncated path expansion with an independent simulation on a smaller finite family.
 - **What would kill it:** Reject a claimed uniform numerical guarantee based only on a finite profile grid, an unchecked series tail, a small divisor or a pointwise Gaussian limit.
+- **How it ended:** R374–376. Positivity excludes affordable explicit simulation on the original example and schedule. A signed expansion controls truncation uniformly on a weaker class. Independent simulations leave the denominator unresolved. A separate lower bound quantifies information lost by reversal.
 - **Grows from:** [G21](PAPERS.md#g21), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318)
 - **What we saw:** Both contrasts cancel the common noise factor. Their difference may admit sharper enclosures than separate bounds on the five readings.
-- **Closest published work:** Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR115.md and COSPRIOR115.md for computational and statistical bounds. Refresh on signed integral enclosures before calculation.
-- **Working notes:** [explorations/detector-threshold/BUDGET115.md](explorations/detector-threshold/BUDGET115.md)
+- **Closest published work:** Rigorous simulation envelopes and common-noise characteristic function ratios are known. The direct finite search still has enormous configuration dimension. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md for the search and follow-up.
+- **Working notes:** [explorations/detector-threshold/FINITE134.md](explorations/detector-threshold/FINITE134.md)
 
 <a id="d135"></a>
 ### D135 · How large can the extra reflection be?
@@ -1552,6 +1556,36 @@ Is there a path integral, or an algebra of measurements, that counts the states 
 - **Closest published work:** Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball. Searched: 28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball.
 - **Published problems it would move:** [Q0855 · Is empty space the most entangled it can be once gravitons count?](explorations/open-problems/areas/quantum-gravity.md#q0855) (narrow it: It would say which volume is the right one to hold fixed.)
 - **Working notes:** [explorations/most-entangled/README.md](explorations/most-entangled/README.md)
+
+<a id="d162"></a>
+### D162 · Does changing direction reveal more than total pair distance?
+
+**Not scored yet · Idea**
+
+For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)?
+
+- **Why it matters:** A positive answer would identify independent timing information available to a detector with more than one orientation.
+- **First step:** Construct matched lists, then retain the transverse slope in MARKS133 and check the single-interval terms as well as ordered pairs.
+- **What would kill it:** A difference of bare polynomial moments does not suffice. Require a signed coefficient with the full remainder for a specific pose.
+- **Grows from:** [G21](PAPERS.md#g21), [R373](RESULTS.md#r373)
+- **What we saw:** The third-order proof discards constant local terms because the original axis has zero transverse slope. A turn removes that simplification.
+- **Closest published work:** Known equal-power designs and fourth-order waveform comparisons do not give the coefficient of this inverse. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Repeat the search on the chosen lists.
+- **Working notes:** [explorations/detector-threshold/MARKS133.md](explorations/detector-threshold/MARKS133.md)
+
+<a id="d163"></a>
+### D163 · Can shared readings escape the fourth-power cost?
+
+**Not scored yet · Next**
+
+Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?
+
+- **Why it matters:** Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry.
+- **First step:** Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density.
+- **What would kill it:** Separate sign symmetries do not by themselves imply joint symmetry. Reject an asymptotic derivative without a finite bound, or a change that exposes the field directly at the endpoints.
+- **Grows from:** [G21](PAPERS.md#g21), [R375](RESULTS.md#r375)
+- **What we saw:** The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points.
+- **Closest published work:** Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver.
+- **Working notes:** [explorations/detector-threshold/COST134.md](explorations/detector-threshold/COST134.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

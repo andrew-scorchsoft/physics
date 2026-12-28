@@ -262,3 +262,16 @@ rivals = "General relativity expects exactly 1, and that's what we expect to be 
 status = "waiting"
 date = "2026-12-28"
 by = "real-universe agent"
+
+[[prediction]]
+id = "P19"
+title = "A large outer speed excess survives even an optimally chosen local average in SPARC"
+expect = "At least half the eligible galaxies still exceed the fastest permitted baryonic speed after subtracting twice the listed speed error. This is a catalogue stress test with fixed mass calibration, not a significance test."
+because = "R50 suggests an excess in weak fields. A08 leaves blurring open for small bumps. A positive average of speeds, or a root mean square, cannot exceed the maximum in its support. The fraction is a forecast, not a theorem."
+from = ["R50", "A08"]
+where = "SPARC 2016 tables. Q=1 or 2, inclination at least 30 degrees. Take the outermost row (before speed cuts), require V>0, eV/V<=0.1. Use all tabulated rows at radii >=0.8 times that radius in that galaxy. Maximum speed is the square root of the largest of zero and the signed-square gas + 0.5 disc + 0.7 bulge sum over those rows. Use nominal distances, inclinations and deprojected speeds."
+fails_if = "Fewer than half have V minus 2 eV strictly above that maximum. Report the same count at radius fractions 1, 0.5 and 0, plus a sensitivity at 0.8 allowing the largest component-wise contributions over disc 0.3 to 0.8, bulge 0.5 to 1.0, gas 0.9 to 1.1 and distance up to 1.2 times nominal. No sensitivity decides the test."
+rivals = "Both a gravitating halo and modified dynamics can give an excess. The discrete support model assumes no faster hidden peak, exterior contaminant, inclination error or pipeline bias."
+status = "ready"
+date = "2026-12-28"
+by = "D164 lead. Already seen R50, A08, the one-force summary of outer excess and published scaling relations. No row-level test yet."
