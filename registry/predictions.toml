@@ -278,3 +278,16 @@ by = "D164 lead. Already seen R50, A08, the one-force summary of outer excess an
 tested_on = "2026-12-28"
 tested_by = "Independent D164 SPARC tester"
 outcome = "128 of 129 passed. The wider mass and distance allowance left 112. Using the whole tabulated curve at nominal calibration left 99. One nominal miss was within 0.012 km/s of a tie. The test uses processed, deprojected curves and excludes neither arbitrary beam effects nor inclination errors. See explorations/galactic-inference/SPARC.md."
+
+[[prediction]]
+id = "P20"
+title = "A spin sensing a random field phase should lose high harmonics below a fixed interaction time"
+expect = "Simulation only. For d = 4, 8, 16, 32, two phase laws (1 ± cos(d phi))/(2 pi), one draw per run, the acceptance gap stays below exp[-d(acosh(2) - sqrt(3)/2)] at time d/4. The commuting control should give |J_d(d/2)| and recover at least 0.2 at d=8, time 4. Check a noncommuting control too."
+because = "Test whether the nearest-sector bound motivated by D178 transfers from a quantum charge ladder to a classical random drive. Only first harmonics enter the Hamiltonian, with maximum derivative norm at most one. No parameters fitted."
+from = ["D178"]
+where = "Numerically evolve a spin prepared and read in +X, hbar=1. Use Z cos(phi) throughout, then in a separate experiment use Z cos(phi) for T/3 and X sin(phi) + Y cos(phi)/2 for the remaining 2T/3. Integrate the two laws independently over the circle. See FREEZE.md."
+fails_if = "Any ceiling exceeded or Bessel check missed by more than 1e-10, or the d=8 recovery gap below 0.2. Resolve numerical error first. A simulation tests the mathematical mapping, not a physical law."
+rivals = "Direct two-level dynamics must agree. Higher harmonics in the drive or a free phase estimate would defeat the stated premises."
+status = "waiting"
+date = "2026-12-28"
+by = "D178 lead, before simulation. Standard Fourier expansion used to choose the commuting control."
