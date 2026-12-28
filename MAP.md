@@ -56,6 +56,7 @@ flowchart TD
     G35["G35<br/>The cost of reading a fast pair"]
     G36["G36<br/>Unstable flag spaces"]
     G37["G37<br/>Most entangled ball"]
+    G38["G38<br/>Boost and accuracy"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -129,6 +130,7 @@ flowchart TD
   F05 --> F06
   G27 --> G34
   G29 --> G34
+  G35 --> G38
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -328,6 +330,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R352](RESULTS.md#r352) For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually. | None | [D153](DIRECTIONS.md#d153) |
 | [R353](RESULTS.md#r353) For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | None | [D151](DIRECTIONS.md#d151) |
 | [R354](RESULTS.md#r354) Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | None | [D151](DIRECTIONS.md#d151) |
+| [R360](RESULTS.md#r360) G35's optimal improvement over half diamond error 3/4 retains order min(1,b²/log Λ) for a common real even Schwartz interaction multiplier m(k/Λ) with m(0)=1. The moving coherent construction survives. | None | [D159](DIRECTIONS.md#d159) |
+| [R362](RESULTS.md#r362) At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | None | [D160](DIRECTIONS.md#d160) |
+| [R363](RESULTS.md#r363) For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | None | [D160](DIRECTIONS.md#d160) |
 | [R369](RESULTS.md#r369) In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | None | [D161](DIRECTIONS.md#d161) |
 | [R370](RESULTS.md#r370) With the spacetime volume fixed, the vacuum has more total entropy than any other state of gravitons in the ball that differs smoothly from it, at leading order. | None | [D161](DIRECTIONS.md#d161) |
 | [R365](RESULTS.md#r365) For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | [C24](CLAIMS.md#c24) | None |

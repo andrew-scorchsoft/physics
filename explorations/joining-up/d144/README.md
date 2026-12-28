@@ -10,6 +10,6 @@ The improvement over half diamond error 3/4 has sharp order min(1, b²/log Λ) o
 * [Genuine Lorentz boost](BOOST.md) and [audit](REF-BOOST.md). We can meet a chosen tolerance with one packet fixed before boosting. We choose its relative width and the apparatus after specifying the tolerance.
 * [Final comparison](FINAL-SEARCH.md). All reviews are by AI.
 
-**What stays open.** Can one fixed rest packet and apparatus reach vanishing error? Does a different regulator preserve the threshold? This does not supply a single response uniform over a boost orbit, an exactly local finite-cutoff apparatus or an experimental prediction.
+**Follow-up.** [D152](../d152/README.md) retains the threshold under smooth resolution. [D153](../d153/README.md) excludes vanishing error at fixed boost prefactor for every fixed rest pair. This does not supply a single response uniform over a boost orbit, an exactly local finite-cutoff apparatus or an experimental prediction.
 
-The [comparison with the scaled matter current](../d148/COMPARISON.md) counts the incident energy as well, for one prescribed output mode. The two ultraviolet regulators differ.
+The [comparison with the scaled matter current](../d148/COMPARISON.md) counts the incident energy as well, for one prescribed output mode. The original two regulators differ. D152 repeats the comparison with identical smooth spatial averaging.

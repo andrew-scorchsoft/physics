@@ -152,6 +152,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N176](#n176) | A finite duration guarantee for bounded changes in density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N194](#n194) | When a fast pair can carry a qubit through a weak field interaction | 🔗 Conditional | 🔎 Full search | In [G35](PAPERS.md#g35) |
 | [N195](#n195) | Reciprocal forces obstruct a scaled local detector current | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N198](#n198) | The pair threshold survives smooth resolution | 🔗 Conditional | 🔎 Full search | In [G38](PAPERS.md#g38) |
+| [N199](#n199) | The price of accurate transfer of a fixed boosted pair | 🔗 Conditional | 🔎 Full search | In [G38](PAPERS.md#g38) |
 | [N201](#n201) | The solutions behind M-theory dark bubbles are all unstable | 🔢 Numerical | 🔎 Full search | In [G36](PAPERS.md#g36) |
 | [N203](#n203) | States of gravity's waves that beat empty space when you fix the volume of space | ✅ Proved | 🔎 Full search | In [G37](PAPERS.md#g37) |
 
@@ -2758,6 +2760,32 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Corollary of the two estimates. Revisit if both mechanisms can be treated with the same regulator.
 - **The full record:** [R355](RESULTS.md#r355)
 - **Working notes:** [explorations/joining-up/d148/COMPARISON.md](explorations/joining-up/d148/COMPARISON.md)
+
+<a id="n198"></a>
+### N198 · The pair threshold survives smooth resolution
+
+🔗 Conditional · 🔎 Full search · In [G38](PAPERS.md#g38)
+
+- **Who could use it:** Field detector designers can compare kinetic and scalar-current models on the same spatial average while counting energy during switching.
+- **Closest earlier work:** Denk and collaborators smear each interaction leg. Sachs and collaborators propose separate smearings in detector couplings. G35 uses a sharp ball.
+- **What we add:** We found no earlier example of this uniform moving-pair law for general fixed Schwartz smoothing, including profiles with zeros, or the matched comparison with the reciprocal scalar current.
+- **What we searched:** 28 December 2026. See d152/PRIOR.md and FINAL-SEARCH.md for opened sources, coverage and limits.
+- **Paper:** Sections 2 and 6. The single-mode comparison uses the reciprocal weak equations in D148.
+- **The full record:** [R360](RESULTS.md#r360), [R361](RESULTS.md#r361)
+- **Working notes:** [explorations/joining-up/d152](explorations/joining-up/d152)
+
+<a id="n199"></a>
+### N199 · The price of accurate transfer of a fixed boosted pair
+
+🔗 Conditional · 🔎 Full search · In [G38](PAPERS.md#g38)
+
+- **Who could use it:** Relativistic quantum information researchers can distinguish changing the emitted state from improving one receiver's accuracy with increasing incident energy.
+- **Closest earlier work:** Beauchard, Coron and Rouchon use analytic dependence in ensemble control. Kovrijkine gives the analytic inequality. Kyoseva and Vitanov give the broadband inversion profile. Ballesteros and Weder give high-momentum phases along rays.
+- **What we add:** We found no earlier example of the reduction from varying field controls under an intermediate vacuum ceiling to an analytic transfer matrix with this lower error bound and an attaining exponential order for a fixed example. The limiting support also gives a separate lower bound from rays missing the apparatus.
+- **What we searched:** 28 December 2026. See d153/PRIOR.md, FINAL-SEARCH.md, COST-SEARCH.md and TAIL-SEARCH.md, including access limits.
+- **Paper:** Sections 3–5. The paper identifies the full inaccessible subspace by a strong limit of inverse displacement labels. The known pulse and propagation inequality are credited.
+- **The full record:** [R362](RESULTS.md#r362), [R363](RESULTS.md#r363), [R364](RESULTS.md#r364)
+- **Working notes:** [explorations/joining-up/d153](explorations/joining-up/d153)
 
 <a id="n201"></a>
 ### N201 · The solutions behind M-theory dark bubbles are all unstable

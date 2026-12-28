@@ -1,0 +1,35 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 38\quad / \quad RESEARCH DRAFT}
+\vspace{8mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}The cost of transferring a boosted pair\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}How accurately can a fixed laboratory receive a qubit?\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 28 December 2026\enspace $\cdot$\enspace AI-assisted research draft for specialist review\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+A receiver couples massive scalar fields for a fixed time in a bounded region of space. On vacuum input the total free energy must stay bounded throughout the interaction. On a separate run the receiver must transfer a qubit encoded in the vacuum and a Lorentz boost of one fixed two-particle state. The probe decoder has access to every outgoing probe mode. We ask how much the incoming boost can buy.
+
+At boost factor $\exp y=C\sqrt{\log\Lambda}$, with $\Lambda$ the ultraviolet scale in mass units, every fixed normalisable pair has a strictly positive limiting lower error at fixed $C>0$. For large $C$ this error is bounded below by $c\exp(-KC)$. One fixed pair and four fields achieve an upper error of order at most $\exp(-kC)$. The constants need not agree. We take the cutoff limit at each fixed $C$. If a fraction of the transverse packet misses the laboratory, a separate geometric bound survives even as $C$ subsequently increases.
+
+The interaction is quadratic and can change with the cutoff without uniform derivative bounds. We treat both sharp projection and smooth spatial averaging. In a moving frame the energy ceiling leaves a bounded matrix evolution along rays. Its analytic dependence on longitudinal momentum limits broadband transfer. For the converse we embed a known composite pulse train and control the original vacuum energy through every switch.
+
+\take{\textbf{The distinction.} A packet chosen afresh at each boost can become nearly monochromatic in relative terms. Boosting one fixed packet retains its spread of momentum fractions. A device that exchanges the central frequency perfectly may leave information about the qubit in the source.}
+
+\section{Which resources stay fixed?}
+In the preceding study~\cite{g35}, a moving pair can carry a qubit with vanishing error at a sufficiently large multiple of $\sqrt{\log\Lambda}$. The construction changes the shape of the packet. For a genuine boost it attains any prescribed tolerance by choosing the rest packet and apparatus after the tolerance is given. Here we fix both the rest state and the laboratory bounds before specifying the accuracy. We allow the receiver to retune its controls and its final readout.
+\input{model}
+\input{rows}
+\input{limit}
+\input{loss}
+\input{train}
+\input{comparison}
+\input{context}
+\clearpage\input{references}
+\end{document}

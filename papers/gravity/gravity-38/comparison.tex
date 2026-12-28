@@ -1,0 +1,28 @@
+\section{What changes with spatial averaging?}\label{sec:compare}
+
+\subsection{When the packet can be chosen afresh}
+The smooth-leg upper bound in Section~\ref{sec:rows} has matching order. Optimising over the pair, controls and decoder with both incident legs below $b\ge1$, the optimal improvement over error $3/4$ has order $\min(1,b^2/L_0)$ when an equal-mass probe is available, the budgets are positive and the laboratory contains an open patch. Here the packet need not be a boost of a fixed one. We give the regulator checks for the two-field constructions of~\cite[Sections 7--8]{g35}.
+
+Use the matrix exchanging the two species in one kinetic pulse of strength $\eta/\sqrt{L_0}$ with a fixed smooth time profile of integral one. The estimates in Section~\ref{sec:train} give the ceiling for small fixed $\eta>0$. For $b\le\sqrt{L_0}$ test transfer in the free interaction picture between identical small balls about $(b/2)e_3$, using the same smooth nonnegative normalised translated packet on both sides. The first-order passive matrix element has modulus at least $c\eta b/\sqrt{L_0}$. Indeed the two factors $M$ converge uniformly to one there, $(wv+d)/(2\sqrt{wv})\gtrsim b$, and the real part of the product of the spatial and temporal Fourier profiles stays positive near zero shift for nonnegative nonzero bumps. Two Duhamel iterations with the full propagator on the left give a remainder $O(\eta^2b^2/L_0)$ by
+$\|V W^{-1}\|+\|W V W^{-2}\|\lesssim\eta/\sqrt{L_0}$
+from the same rapid shift estimates. Take $\eta$ small once. One of the two probe phases $1,\ii$ retains at least the passive overlap in the inverse displacement, since the antilinear terms have opposite relative signs. The vacuum--double-occupation element of its real part has modulus $e^{-\|y\|^2/2}|\langle u,y\rangle|^2/\sqrt2$ for input mode $u$ and pulled-back label $y$ of bounded norm. Measuring the centred contraction and preparing the corresponding eigenstate gives improvement at least one eighth of this modulus~\cite[Section 5]{g35}. For larger $b$ the smaller band already gives constant improvement.
+
+For vanishing error at sufficiently large multiple of $\sqrt{L_0}$ take carrier $P_*=\pi\sqrt{L_0}/(2\eta)$ and width $P_*^{1/4}$ in a smooth compact packet, with a spatial plateau along the central ray. The free phase differs across its support from the translating phase by $O_T(P_*^{-1/2})$. Thus the packet $v_t$ concentrates inside the plateau during the pulse. Since $M$ approaches one uniformly on its support and $K-\chi w$ is bounded, the estimate
+$\|(MKM-P_*)v_t\|=o(P_*)$
+follows by inserting $M\chi w M$ as in Section~\ref{sec:train}. The residual argument now gives a $\pi/2$ exchange with error tending to zero. Relative bandwidth and transverse width both shrink. This explains why Theorem~1 does not apply.
+\subsection{A different test on the same spatial average}
+For clarity we isolate a conditional comparison that does \emph{not} optimise a decoder. Use a compact even smooth unit-integral bump of radius $r=1/\Lambda$ on each leg. In two equal-mass fields require a gap of at least $1/2$ in the real unit displacement of one specified freely propagated signal mode, before any decoding. The inputs are vacuum and double occupation of the corresponding boosted source mode. Write $X_0,X_2$ for the time integrals of total original free energy on the two runs, including the incident energy.
+
+Choose the narrow, compact momentum support in rest light-front variables and fixed plateau for a sufficiently small \emph{fixed} tolerance in~\cite[Section 9]{g35}. The same tolerance construction works for smooth legs. On the free packet of carrier $\lambda=C\sqrt{L_0}$ the extra input error $MK(M-I)v_t$ is $o(\lambda)$ by $\|Kw^{-1}\|<\infty$, and the output error is controlled by
+\[
+ (MKM-\lambda)v_t=M(K-\lambda)v_t+MK(M-I)v_t+\lambda(M-I)v_t.
+\]
+Choose the width and plateau accounting for $\|M\|$, then choose the strength for the ceiling. Ideal transfer gives gap $3e^{-1/2}/2$, so a small fixed error suffices. The kinetic pulse gives $X_0=O(1)$ and $X_2=O(\lambda)$. Indeed conjugating the off-diagonal generator by $w^{1/2}$ also leaves it bounded by the shift estimate. Thus the weighted full propagator is bounded. The energy increment on double occupation of $u$ is
+$2\|w^{1/2}\alpha u\|^2+2\|w^{1/2}\beta\bar u\|^2$, since the input has no anomalous moment.
+
+Compare the two-field current $\int j(t,x)r^{-1}F_r(r\varphi_r(x))\phi_r(x)\dd^3x$, with $\phi$ the signal, fixed nonzero smooth compact $j$, the same bump and uniformly Lipschitz real $F_r$. We invoke the estimates of the accompanying calculation~\cite[Eqns.~(5), (9)--(10)]{current} under its reciprocal weak equations for first and mixed second field moments and freely tracked signal Weyl expectations on normal states. Existence for arbitrary profiles is not asserted. For $c_r$ the free vacuum mean of $F'_r(r\varphi_r)$ and $Y_*=X_0+X_2$, these give
+\[
+ |c_r|\sqrt{L_0}\lesssim\sqrt{X_0}+r^{1/4}X_0,\qquad
+ \sqrt\lambda\lesssim |c_r|\sqrt{Y_*}+\sqrt r(\sqrt{Y_*}+Y_*).
+\]
+In the second estimate retain the spatial weight norm in the Weyl commutator. It is $O(\lambda^{-1/2})$ by the field factor $1/\sqrt{2w}$ on the moving mode, whose support has $w\gtrsim\lambda$. The bump multiplier and $j$ are bounded and no derivative of the mode occurs. If $X_0=O(1)$, then $|c_r|=O(L_0^{-1/2})$. For $Y_*\le\lambda L_0$ the last term vanishes, forcing $X_2\gtrsim\lambda L_0$. Larger $Y_*$ suffices already. The same spatial average therefore permits a contrast at cost $O(\sqrt{L_0})$ for kinetic exchange that requires at least order $L_0^{3/2}$ for this scalar current. This comparison prices a single prescribed output test.

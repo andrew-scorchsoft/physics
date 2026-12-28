@@ -1,0 +1,114 @@
+\section{A pulse train for one fixed packet}\label{sec:train}
+We prove Theorem~2 by constructing a single rest pair for which
+$\limsup_{\Lambda\to\infty}e_\Lambda(C)\le c'\exp(-k_*C)$
+for all sufficiently large $C$. The two source and two probe fields all have mass one. We can prescribe any positive coefficient bound and vacuum energy ceiling. We fix the spatial support below. Throughout this section $o_C(1)$ tends to zero as $\Lambda\to\infty$ at fixed $C$.
+
+\subsection{A rotation across a band}
+Order the fields as source, probe, source, probe. For $b\in\mathbb C^2$ put $Eb=\binom{b}{-\ii b}/\sqrt2$. The matrices
+\[
+ J_\phi=\begin{pmatrix}0&e^{\ii\phi}\\ e^{-\ii\phi}&0\end{pmatrix},
+ \qquad R_\phi=\begin{pmatrix}\re J_\phi&-\im J_\phi\\
+                                \im J_\phi&\re J_\phi\end{pmatrix}
+\]
+satisfy $R_\phi E=EJ_\phi$. Thus real symmetric couplings implement the rotations
+$V_\phi(z)=\exp(-\ii\pi z J_\phi/2)$ on this complex subspace of the positive-frequency amplitudes.
+
+We use the broadband survival law of Kyoseva and Vitanov~\cite[Sec.~II, (6)--(8)]{kyoseva}. Here is a recursion sufficient for lengths $N=3^j$. Start with $V_0(z)$. Play the current sequence, repeat it with all phases increased by $2\pi/3$, then play the original again. If its product has rows $(a,b)$ and $(-\bar b,a)$ with $a$ real, diagonal conjugation multiplies $b$ by $e^{2\pi\ii/3}$ in the middle copy. Both diagonal entries of the triple product are
+\[
+ a^3-a|b|^2(1+2\cos(2\pi/3))=a^3 .
+\]
+Starting in $Ee_1$, the amplitude remaining in that source polarisation is therefore $\cos^N(\pi z/2)$. Its modulus is at most $r_*^N$, $r_*=\sin(\pi/8)$, throughout $3/4<z<5/4$.
+
+\input{profile}
+Choose a smooth unit envelope $h(q,z)$ compactly supported in a transverse disc and this band. Write $\widehat h(p,z)$ for its unitary transverse Fourier transform. In the rest variables $s=(w+k_3)/2$, $p=k_\perp$, use the invariant amplitude
+$\sqrt{2s}\,\widehat h(p,s)Ee_1$ in measure $\D^2p\,\D s/(2s)$.
+Its mean energy is finite since $w=s+(1+|p|^2)/(4s)$ and the transverse tails decrease rapidly. Our pair is the normalised double occupation of this mode. Fix a closed interval $I\subset(0,T)$ of positive length and a real smooth compactly supported $\chi$ equal to one in a neighbourhood of the disc along $x_3=t$, $t\in I$.
+
+Take $N$ the largest power of three at most $\kappa C$, with $\kappa>0$ to be chosen. Divide $I$ into $N$ equal slots. Rescale a fixed smooth nonnegative interior bump to each slot, giving functions $f_j$ of integral one. For the phases in chronological order set
+\[
+ \eps=L_0^{-1/2},\qquad F(t)=\frac{\pi}{2C}\sum_{j=1}^N f_j(t)R_{\phi_j},
+ \qquad \sup_t\norm{F(t)}\le cN/C\le c\kappa .
+\]
+Before applying $M$ to each leg we add to the Hamiltonian the term
+\[
+ \frac{\eps}2\int\chi(x)\Big(\pi^t F\pi
+ +\sum_{a=1}^3(\partial_a\varphi)^t F\partial_a\varphi
+ +\varphi^t F\varphi\Big)\dd^3x .
+\]
+The coefficients eventually meet the prescribed bound. Time derivatives can grow with $C$.
+
+\subsection{Energy through every switch}
+We need a bound on the original free energy independent of pulse count after the cutoff limit. We extend the kinetic exchange estimate of~\cite[Sec.~8]{g35} by a second commutator. The idea of gaining decay at the cost of time derivatives also occurs in external-field diagonalisation~\cite[Lemma~2.12]{lang}.
+
+Use the doubled amplitudes $(w^{1/2}\varphi\pm\ii w^{-1/2}\pi)/\sqrt2$, with the same Fourier convention for both signs. In this section alone write $L=\mathrm{diag}(-\ii w,\ii w)$,
+$\dot S=(L+D+B_1)S$, with $D$ diagonal and $B_1$ off-diagonal in the signs. We use $K,H$ here for the two scalar kernels of this perturbation. With $a(k-l)$ the Fourier kernel of $\chi$, $w=w_k$, $v=w_l$, $d=1+k\cdot l$, Hamilton's equations give
+\[
+ K(k,l)=a(k-l)\frac{wv+d}{2\sqrt{wv}},\qquad
+ H(k,l)=a(k-l)\frac{d-wv}{2\sqrt{wv}},
+\]
+\[
+ D_{++}=-\ii\eps F MKM,\quad (B_1)_{+-}=-\ii\eps F MHM .
+\]
+The lower blocks have the opposite signs. Since $2(wv-d)=|k-l|^2-(w-v)^2$ and $w/v,v/w\le1+|k-l|$, for $\rho(u)=(1+|u|)^{-n}$ with any fixed large $n$,
+\[
+ |H(k,l)|\le c w^{-1}\rho(k-l),\quad
+ |K(k,l)|\le c\min(w,v)\rho(k-l),\quad
+ |K(k,l)-a(k-l)v|\le c\rho(k-l).
+\]
+The last estimate uses $K=a\sqrt{wv}+H$. Thus $\norm{B_1}\le c\eps\kappa$. The diagonal generator $A=L+D$ is skew-adjoint. Conjugating it by $w^{1/2}$ changes the perturbation by the factor $\sqrt{w/v}-1$ times its kernel, giving a bounded difference of norm $O(\eps\kappa)$. Hence the full two-time propagator in ordinary norm and the diagonal one in $w^{1/2}$-weighted norm are bounded by $\exp(cT\eps\kappa)$.
+
+For off-diagonal $Z$ let $[\mathcal I Z,L]=Z$ by division by $\pm\ii(w+v)$ and write $|Z|_\sigma=\norm{w^\sigma Z}_{\HS}$, $\sigma=0,1/2$. Then
+\[
+ |\mathcal I[D,Z]|_\sigma\le c\eps\kappa |Z|_\sigma,\qquad
+ |\mathcal I B_1|_\sigma^2\le c\eps^2\kappa^2\!
+ \int_0^\infty r^2(1+r^2)^{\sigma-2}(1+r/\Lambda)^{-4}\dd r .
+\]
+Indeed, division absorbs $w$ in the left product and $v$ in the right. Weight ratios cost only a polynomial in the shift, so convolution with an integrable majorant on either variable gives the first bound. For the second retain the output leg, whose square is at most $c(1+|k|/\Lambda)^{-4}$ for either regulator. The integral costs $O(1)$ or $O(1+L_0)$ respectively.
+
+With $X,Y$ now denoting off-diagonal corrections, solve $[X,A]=B_1$ by contracting $X=\mathcal I B_1+\mathcal I[D,X]$ in both norms. The same bounds hold for differentiated data with $\kappa$ replaced by a constant depending on the fixed train. Differentiating twice in the unweighted space gives
+\[
+ |X|_{1/2}\le c\eps\kappa\sqrt{1+L_0},\qquad
+ |X|_0+|\dot X|_0+|\ddot X|_0\le c_C\eps .
+\]
+Now solve $[Y,A]=\dot X$. Since $|\mathcal I Z|_{1/2}\le |Z|_0$, the weighted contraction gives $|Y|_{1/2}+|\dot Y|_{1/2}\le c_C\eps$, using $\mathcal I(\ddot X+[\dot D,Y])$ as the differentiated forcing. At finite cutoff the perturbations map into the free domain, hence both propagators preserve it by Duhamel's formula. Division of Hilbert--Schmidt data gives Hilbert--Schmidt products with $w$ on either side, so we may differentiate on that domain and integrate by density. We obtain
+\[
+ (\partial_t-A)\big[(1-X+Y)S\big]=\big[\dot Y+(Y-X)B_1\big]S .
+\]
+Both corrections start at zero since the controls vanish near $t=0$. The weighted Hilbert--Schmidt norm of the integrated remainder is bounded by
+$cT e^{cT\eps\kappa}[c_C\eps+(c_C\eps+c\eps\kappa\sqrt{1+L_0})\eps\kappa]=o_C(1)$.
+The homogeneous evolution has no creation block. Adding $(X-Y)S$ back, and using the unweighted bounds too, gives
+\[
+ \limsup_{\Lambda\to\infty}\sup_t\norm{w^{1/2}S_{+-}(t)}_{\HS}\le c\kappa,
+ \qquad \sup_t\norm{S_{+-}(t)}_{\HS}=o_C(1).
+\]
+Choose $\kappa$ once so that $(c\kappa)^2$ lies strictly below the vacuum ceiling. For each $C$ leave the control off until both budgets hold. The cutoff needed may depend on $C$.
+
+\subsection{The packet and the reference}
+Evolve $h_0=hEe_1$ by $\dot h_t=-\ii CzF(t)h_t$. Each slot implements exactly the specified rotation. With $D_\lambda u(p,z)=\sqrt\lambda\,u(p,\lambda z)$ use the trial upper amplitude
+$u_t=U(t)D_\lambda^{-1}\widehat h_t$ and its reflected conjugate below. The actual boosted mode $u_\lambda^{\rm in}$ differs from $u_0$ by $o_C(1)$ in norm by the boost formula of~\cite[Sec.~9]{g35}, first truncating the transverse tails and then using unitarity.
+
+On the original momentum space write $Z=k_3/\lambda$. Uniformly on $I$,
+\[
+ \norm{(w/\lambda-Z)u_t}+\norm{(\chi-1)Zu_t}
+ +\norm{(M-1)Zu_t}+\norm{(w/\lambda)(M-1)u_t}=o_C(1).
+\]
+Indeed the transverse tails remain rapidly decreasing. On bounded transverse momenta $w-k_3=O(1/\lambda)$ on the band and $M\to1$ uniformly. Replacing the free phase by translation therefore costs $o_C(1)$ in norm. The translated envelope stays in the disc and contracts in $x_3-t$ by $1/\lambda$. Its rescaled tails are uniformly tight by norm continuity on $I$, also after multiplication by $z$. This proves the plateau estimate. Since $K-\chi w$ is bounded, these four estimates give
+$MKM u_t/\lambda=Zu_t+o_C(1)$ by expanding the two legs in turn. Since $\eps\lambda=C$, the upper residual before the off-diagonal term is
+\[
+ (\partial_t+\ii w-D_{++})u_t
+ =\ii C F(t)(MKM/\lambda-Z)u_t.
+\]
+The lower equation follows by reflected conjugation. With $\norm{B_1}=O(\eps\kappa)$ the full integrated residual is $o_C(1)$, also when we first multiply the upper amplitude by any phase and the lower by its conjugate. Variation of constants yields
+$S(T)(e^{\ii\gamma}u_\lambda^{\rm in})=e^{\ii\gamma}u_T+o_C(1)$
+on upper amplitudes uniformly in the incident phase $\gamma$.
+
+Normalise the probe part of $u_T$ to a mode $g$, retaining its phase at each momentum. Then $\norm{u_T-g}\le2r_*^N$. The expected particle number on vacuum input tends to zero, so choose the implementer's phase for vacuum convergence in norm. Weyl covariance and the coherent-state overlap formula on a bounded ball give
+\[
+ \sup_\gamma\norm{\mathcal U D(e^{\ii\gamma}u_\lambda^{\rm in})\ket{0}-D(e^{\ii\gamma}g)\ket{0}}\le c r_*^N+o_C(1).
+\]
+Extract the pair using
+\[
+ \ket{2_u}=\sqrt{2e}\int_0^{2\pi}e^{-2\ii\gamma}
+ D(e^{\ii\gamma}u)\ket{0}\,\frac{\D\gamma}{2\pi}.
+\]
+The two output columns are therefore within $O(r_*^N)+o_C(1)$ in operator norm of the isometry sending the code to probe vacuum and $\ket{2_g}$ with the source in vacuum. Tensoring with a reference preserves this bound. Discard the source and invert the probe encoding on its range, preparing a fixed answer on the complement. Trace distance contracts, so the same bound holds for half diamond error with an absolute leading constant. Since $N>\kappa C/3$, this proves the claim with $k_*=(\kappa/3)\log(1/r_*)$.\done
