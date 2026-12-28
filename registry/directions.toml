@@ -2099,7 +2099,7 @@ searched = "27 December 2026, short search only."
 [[direction]]
 id = "D129"
 title = "How much Bell evidence per pair can an observer with k qubits of quantum memory collect?"
-status = "idea"
+status = "active"
 question = "If Bob must record each pair, or each group of k pairs, classically before the next, how much evidence per pair can the two parties extract, compared with the collective ceiling of one bit?"
 why = "It is the precise sense in which an observer without quantum memory may pay an exponential price, applied to Bell tests. It tests Wolfram's intuition on firm ground."
 first = "Full prior work search, starting from Chen, Cotler, Huang and Li 2111.05881 Theorem 1.4. Then compare F02's half bit for independent settings with single-pair recording."
@@ -2457,7 +2457,7 @@ verdict = "PARTIAL. Missing data and inadequate samples can defeat unlimited pro
 [[direction]]
 id = "D156"
 title = "How far past a target must a single ramp see?"
-status = "idea"
+status = "active"
 question = "For conserved tensors bounded by Q and a single ramp of length L tested to ε through a strip of N extra lengths, what is the optimal decay of the boundary uncertainty in a fixed interior mean?"
 why = "This would tell an observer when moving one instrument can replace changing its weighting."
 first = "Compare the delay equation for homogeneous pressure to the Neumann tail in INDEPENDENT.md. Separate the zero-data exponent from amplification of measurement noise."
@@ -2471,7 +2471,7 @@ searched = "28 December 2026. Targeted searches on weighted moving averages, fin
 [[direction]]
 id = "D157"
 title = "How many finite light segments are needed for a time-dependent field?"
-status = "idea"
+status = "active"
 question = "For unit-bounded Lipschitz conserved tensors on a flat laboratory, what deterministic query rate controls a fixed four-ball mean modulo the metric from two-length rays in nine fixed directions?"
 why = "A four-dimensional grid may be wasteful if a line measurement already integrates one coordinate."
 first = "Compare direct integration along a foliation with a lower bound from divergence-free examples. Fix the noise and ball before optimising."
@@ -2485,7 +2485,7 @@ searched = "28 December 2026. Line queries, optimal integration of Lipschitz fun
 [[direction]]
 id = "D158"
 title = "Can a finite random sample of web measurements reveal the noise floor?"
-status = "idea"
+status = "active"
 question = "In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors?"
 why = "The growth of an average does not yet tell a finite observer what can be detected."
 first = "Start with Gaussian states, a fixed compact real profile and independent preparations. Bound the fraction of useful centres before counting repetitions. Keep web and state randomness separate."
