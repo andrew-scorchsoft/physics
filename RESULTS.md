@@ -3942,4 +3942,5 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal.
+- **Used in:** [C24](CLAIMS.md#c24)
 - **Source:** [G32](PAPERS.md#g32)

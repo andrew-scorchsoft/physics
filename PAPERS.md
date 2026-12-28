@@ -700,6 +700,7 @@ A charged particle can stop an unhidden singularity from forming in a box-like u
 - **What it leaves open:** What do these static solutions turn into when they run out, and can anything grow slowly before that? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
+  - Claude: Wrote and ran the programs, did the searches, the stability test, the trap rule and the text. Separate Claude agents did the repeats, the refereeing and the final read.
 - **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. The stability test was refereed with separate code at one strength and past two turns. Some numbers rest on one program, and the paper says which.
 
 <a id="g34"></a>

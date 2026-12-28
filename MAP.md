@@ -326,6 +326,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R352](RESULTS.md#r352) For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually. | None | [D150](DIRECTIONS.md#d150) |
 | [R353](RESULTS.md#r353) For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | None | [D151](DIRECTIONS.md#d151) |
 | [R354](RESULTS.md#r354) Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | None | [D151](DIRECTIONS.md#d151) |
+| [R365](RESULTS.md#r365) For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | [C24](CLAIMS.md#c24) | None |
 
 ## The thread running through it
 
