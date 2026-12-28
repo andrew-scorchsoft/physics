@@ -2672,7 +2672,7 @@ closest = "Einstein clusters and static inverse problems in PRIOR-STRESS.md. The
 searched = "28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See kinetic/SEARCH.md and its three independent registers."
 notes = "explorations/galactic-inference/kinetic"
 outcome = "R404–410 and C26. A smooth compact pair with a shared lapse and restricted deflections, a supported radial linear bound, and a local mass ceiling with matching weak-field order."
-verdict = "YES for the specified linear radial test. Nonlinear and non-spherical stability remain open. A small ambiguity in the distribution of real mass supplies no extra force."
+verdict = "YES for the specified linear radial test. D180 extends this to selected linear shape tests. Nonlinear stability remains open. A small ambiguity in the distribution of real mass supplies no extra force."
 
 [[direction]]
 id = "D171"
@@ -2811,7 +2811,7 @@ notes = "explorations/detector-threshold/NOISE167.md"
 [[direction]]
 id = "D180"
 title = "Does the ambiguity survive perturbations that change orbital planes?"
-status = "idea"
+status = "done"
 question = "Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm?"
 why = "A growing shape mode could invalidate the physical interpretation even with a radial gap. Q0002 asks the distinct nonlinear spherical question."
 first = "Derive the even quadrupole equations and gauge constraints for the smooth seed. Test the angular correction on resonant orbits before asserting continuity of stability."
@@ -2820,7 +2820,9 @@ from = ["R404","R405"]
 spark = "The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof."
 closest = "See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature."
 searched = "28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found."
-notes = "explorations/galactic-inference/kinetic/STABILITY.md"
+notes = "explorations/galactic-inference/quadrupole"
+outcome = "R427–428. Coupled linear stability in both quadrupole parities and any preselected finite band starting at two for suitably chosen pairs. For a fixed changed star the generated energy takes both signs in every sufficiently high degree."
+verdict = "YES for the stated gauge and supported energy space. Indefinite high-degree energy leaves actual growth undecided."
 
 [[direction]]
 id = "D179"
@@ -2895,6 +2897,34 @@ spark = "The unrestricted edge has pure maximisers with known populations, inclu
 closest = "Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md."
 searched = "28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md."
 notes = "explorations/record-survival/NEXT.md"
+
+[[direction]]
+id = "D187"
+title = "Do the opposite energy signs on fine angular scales actually couple?"
+status = "idea"
+question = "For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow?"
+why = "An instability could exclude that population as a lasting source of the gravitational ambiguity. Boundedness would require an argument beyond positivity of its generated energy."
+first = "Project the two signs near a rational value of the distribution gradient ratio in LIMIT.md onto stress moments. Test the coupled resolvent with the outgoing gravitational field and track its bounds in degree."
+kill = "A sign change without growth, a gauge signal, a bound for each degree with divergent constants, or a different background for every degree cannot decide this."
+from = ["R427", "R428"]
+spark = "A tailored cloud passes every preselected finite band, yet a fixed changed cloud has unbounded energy quotients of both signs in each sufficiently high degree."
+closest = "Kandrup and O’Neill §V distinguish negative energy from instability. See quadrupole/PRIOR-LIMIT.md and PRIOR-GR.md."
+searched = "28 December 2026. High harmonics, resonant response, kinetic sign criteria, radiation and nonradial Einstein–Vlasov stability. No applicable dynamical resolution found."
+notes = "explorations/galactic-inference/quadrupole/LIMIT.md"
+
+[[direction]]
+id = "D190"
+title = "Can a hidden collisionless cloud develop an internal dipole?"
+status = "idea"
+question = "For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion?"
+why = "Even a bound on all higher angular degrees would leave a possible internal sloshing instability. A drifting centre by itself tells us nothing about the viability of the mass ambiguity."
+first = "Fix the asymptotic frame and a class with well-defined momentum and centre of mass. Identify the translation and boost solutions, then test coercivity on the remaining data and recheck the low-frequency constraint lift for vector potentials."
+kill = "Moving the entire cloud or changing coordinates cannot establish instability. A physical growing internal dipole would refute boundedness."
+from = ["R404", "R427"]
+spark = "The translation profile saturates the limiting field inequality exactly in degree one. The angular gap and the vector mean argument in R427 both start at degree two."
+closest = "Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test."
+searched = "28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found."
+notes = "explorations/galactic-inference/quadrupole/REVIEW.md"
 
 [[direction]]
 id = "D188"

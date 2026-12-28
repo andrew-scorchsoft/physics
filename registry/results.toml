@@ -3740,6 +3740,24 @@ claim = "Size, rates, volume, energy and memory alone determine whether a finite
 why = "Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary."
 
 [[result]]
+id = "R427"
+status = "proved"
+checked = "read"
+exploration = "explorations/galactic-inference/quadrupole/FIELD.md"
+claim = "For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together."
+why = "Uniform apsidal splitting cancels the small torque denominator. The limiting translation identity pays for the attractive field with a strict angular margin. Solve the constraints, keep both radiative degrees and conjugate by the positive energy. Independent derivation and separate orbit, field, gauge and combined checks."
+weak = "Existential thresholds. The changed core and admissible amplitudes may shrink with m. Excludes dipoles, new particles outside the support and nonlinear stability. The profiles can respond differently if driven."
+
+[[result]]
+id = "R428"
+status = "proved"
+checked = "read"
+exploration = "explorations/galactic-inference/quadrupole/LIMIT.md"
+claim = "For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs."
+why = "Localise a pure rotation harmonic on either side of a rational value of the ratio from the distribution gradient. The bare constrained field form stays bounded. Independent localisation and review of the degree and parity restrictions."
+weak = "Smooth generators may concentrate on arbitrarily small action sets. This obstructs a particular positive energy argument. It does not prove dynamical instability or nonlinear realisability of every constrained tangent."
+
+[[result]]
 id = "R429"
 exploration = "explorations/quiet-tests/CLOCK.md"
 status = "proved"

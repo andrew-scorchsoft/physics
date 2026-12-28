@@ -173,6 +173,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N218](#n218) | The exact multipath boundary for two trace distances | ✅ Proved | 🔎 Full search | In [F07](PAPERS.md#f07) |
 | [N219](#n219) | A final readout and a protected witness allow different interference tests | ✅ Proved | 🔎 Full search | In [F08](PAPERS.md#f08) |
+| [N224](#n224) | Hidden collisionless mass survives finite shape tests, with a limit to the energy argument | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N226](#n226) | A finite causal set can choose the conformal vacuum by counting predecessors | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N227](#n227) | When a point has only finitely many links into its past | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N228](#n228) | Two stresses that destabilise the proposed slow-sound law | ✅ Proved | 🔎 Full search | Maybe a paper |
@@ -269,6 +270,7 @@ The strongest case comes first. None of these is ready yet.
 | **A finite light-ray budget for a moving conserved field** | [N209](#n209) | Matching uniform costs give a precise inverse problem with a reproducible upper construction. | Check the full-field proof with an inverse-problems specialist if possible. Keep the single average and one-length companion separate from the sharp target. |
 | **A finite detector for the random web** | [N210](#n210) | The result addresses rare events, correlated sites and the cost of having only one history. | Compare with the existing unitary hierarchy, quantify geometric onset and examine causal measurement implementations. No natural-world prediction yet. |
 | **Stable radial dynamics and incomplete gravitational reconstruction** | [N216](#n216), [N212](#n212) | A single kinetic theory realises the exact optical ambiguity. The lapse bounds its size even without a separate mass cap. | Compare the full 1996 inversion, recheck the latest Lin and Wang text, then referee any manuscript independently. State the finite-norm restriction in the title or abstract. |
+| **Linear shape stability and a high-degree obstruction for weak Einstein–Vlasov spheres** | [N224](#n224) | Resolves a quadrupole test for the hidden pair and identifies exactly where the positive generated energy strategy fails. | Check the older sources in full, get a fresh specialist review of the constraint lift and state the finite-band quantifiers explicitly. No inference of growth from the sign. |
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 
 ## Details
@@ -3162,6 +3164,19 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison.
 - **Paper:** Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review.
 - **The full record:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
+
+<a id="n224"></a>
+### N224 · Hidden collisionless mass survives finite shape tests, with a limit to the energy argument
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Stellar dynamicists testing nonspherical stability and researchers asking whether a stability requirement can restore gravitational reconstruction.
+- **Closest earlier work:** Kandrup and O’Neill formulate the relativistic test. Lau and Binney give the Fourier energy. Palmer and Papaloizou study the radial resonance. Perez and Aly report unrestricted Newtonian negative directions.
+- **What we add:** We found no earlier example combining a uniform orbit estimate with the constrained radiative evolution for these anisotropic pairs, or showing both unbounded energy ratios within each sufficiently high degree and parity.
+- **What we searched:** 28 December 2026. Four independent screens and repeat searches in quadrupole/SEARCH.md. The older Ipser and Semenzato scans and Perez thesis remain access gaps.
+- **Paper:** A focused stability paper. Seek specialist assessment of the Hamiltonian reduction and domain before submission and check historical sources.
+- **The full record:** [R427](RESULTS.md#r427), [R428](RESULTS.md#r428)
+- **Working notes:** [explorations/galactic-inference/quadrupole](explorations/galactic-inference/quadrupole)
 
 <a id="n225"></a>
 ### N225 · A vacuum from the order on a whole expanding patch

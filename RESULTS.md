@@ -438,6 +438,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R415](#r415) | For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
 | [R416](#r416) | Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected. | ❌ False |  | [notes](explorations/record-survival/SEALED-BLIND.md) |
 | [R417](#r417) | Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state. | ❌ False |  | [notes](explorations/record-survival/PHYSICAL.md) |
+| [R427](#r427) | For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/FIELD.md) |
+| [R428](#r428) | For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/LIMIT.md) |
 | [R429](#r429) | On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/CLOCK.md) |
 | [R430](#r430) | On a specified growing family of finite de Sitter regions, weighting the link commutator by the exponential of minus one third the standardised predecessor count before taking the SJ positive part recovers the conformal vacuum with mean absolute error O(1/log density) on each fixed smooth compact test pair. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/COUNTS.md) |
 | [R431](#r431) | In that finite count family the critical amplitude coefficient is 1/6. Larger fixed coefficients give the conformal vacuum, equality retains the relative cutoff rate and smaller coefficients make some fixed variances diverge in probability. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/DETECTOR.md) |
@@ -4567,7 +4569,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Change the optical factor inside the matter and invert two pressures with terms constant and linear in squared angular momentum. Conservation fixes density. A second solver given only the question used a different seed and energy variable. A further check integrated the density separately.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Weak fields with the aperture strictly inside the material edge. The exact solutions are given by quadratures and a smallness argument. No largest admissible amplitude is certified.
-- **Used in:** [D180](DIRECTIONS.md#d180)
+- **Used in:** [D180](DIRECTIONS.md#d180), [D190](DIRECTIONS.md#d190)
 - **Source:** [notes](explorations/galactic-inference/kinetic/PAIR.md)
 
 <a id="r405"></a>
@@ -4723,6 +4725,28 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary.
 - **Source:** [notes](explorations/record-survival/PHYSICAL.md)
+
+<a id="r427"></a>
+### R427 · ✅ Proved
+
+**For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together.**
+
+- **Why:** Uniform apsidal splitting cancels the small torque denominator. The limiting translation identity pays for the attractive field with a strict angular margin. Solve the constraints, keep both radiative degrees and conjugate by the positive energy. Independent derivation and separate orbit, field, gauge and combined checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Existential thresholds. The changed core and admissible amplitudes may shrink with m. Excludes dipoles, new particles outside the support and nonlinear stability. The profiles can respond differently if driven.
+- **Used in:** [D187](DIRECTIONS.md#d187), [D190](DIRECTIONS.md#d190)
+- **Source:** [notes](explorations/galactic-inference/quadrupole/FIELD.md)
+
+<a id="r428"></a>
+### R428 · ✅ Proved
+
+**For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs.**
+
+- **Why:** Localise a pure rotation harmonic on either side of a rational value of the ratio from the distribution gradient. The bare constrained field form stays bounded. Independent localisation and review of the degree and parity restrictions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Smooth generators may concentrate on arbitrarily small action sets. This obstructs a particular positive energy argument. It does not prove dynamical instability or nonlinear realisability of every constrained tangent.
+- **Used in:** [D187](DIRECTIONS.md#d187)
+- **Source:** [notes](explorations/galactic-inference/quadrupole/LIMIT.md)
 
 <a id="r429"></a>
 ### R429 · ✅ Proved
