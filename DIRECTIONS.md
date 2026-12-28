@@ -69,7 +69,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
 | Not yet | [D126 · Can a relativistic web of points have a quiet quantum vacuum?](#d126) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
-| Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Idea | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
+| Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Active | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
 | Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -903,7 +903,7 @@ Take a smooth, round bubble of nothing in empty five-dimensional space with ener
 <a id="d131"></a>
 ### D131 · Is there a rule for waves on a random web that works in an expanding universe?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?
 
