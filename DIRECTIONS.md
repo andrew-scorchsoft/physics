@@ -98,9 +98,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D143 · Can a relativistic web of points have a quiet quantum vacuum?](#d143) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
 | Not yet | [D144 · How fast can the input momenta rise before a field probe can read them?](#d144) | Done | In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage? |
 | Not yet | [D148 · Can an unbounded matter current operate a coherent detector at finite energy?](#d148) | Parked | Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout? |
-| Not yet | [D149 · Can the moving-band threshold survive a regulator with no hard edge?](#d149) | Idea | Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff? |
-| Not yet | [D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](#d150) | Idea | At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls? |
 | Not yet | [D151 · Can a detector use several local matter observables to cancel its pair source?](#d151) | Idea | Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included? |
+| Not yet | [D152 · Can the moving-band threshold survive a regulator with no hard edge?](#d152) | Idea | Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff? |
+| Not yet | [D153 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](#d153) | Idea | At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1375,36 +1375,6 @@ Can a local current with vacuum fluctuations of order 1/r at resolution r drive 
 - **Closest published work:** Perche, Pitelli and Vanzella 2411.09732 price confinement. Shaibat 2612.03016 treats bounded observables. Searched: 28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits.
 - **Working notes:** [explorations/joining-up/d148](explorations/joining-up/d148)
 
-<a id="d149"></a>
-### D149 · Can the moving-band threshold survive a regulator with no hard edge?
-
-**Not scored yet · Idea**
-
-Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?
-
-- **Why it matters:** A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection.
-- **First step:** Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail.
-- **What would kill it:** A multiplier comparison preserves the sharp orders, or a high-transfer tail transmits a fixed signal below threshold.
-- **Grows from:** [R350](RESULTS.md#r350), [R351](RESULTS.md#r351)
-- **What we saw:** The upper proof recovers low rows from overlap of two projected shells. The exact outer radius enters the integration by parts.
-- **Closest published work:** Tao, Hexagon 2612.08104, treats two fixed finite bands in the first Born approximation. Searched: 28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers.
-- **Working notes:** [explorations/joining-up/d144](explorations/joining-up/d144)
-
-<a id="d150"></a>
-### D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?
-
-**Not scored yet · Idea**
-
-At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?
-
-- **Why it matters:** Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion.
-- **First step:** Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum.
-- **What would kill it:** A robust pulse works on a fixed continuum of input momenta with bounded support and strength, or an analytic continuation argument forbids this even for rapidly varying controls.
-- **Grows from:** [R352](RESULTS.md#r352)
-- **What we saw:** The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance.
-- **Closest published work:** Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics. Searched: 28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases.
-- **Working notes:** [explorations/joining-up/d144/BOOST.md](explorations/joining-up/d144/BOOST.md)
-
 <a id="d151"></a>
 ### D151 · Can a detector use several local matter observables to cancel its pair source?
 
@@ -1419,6 +1389,36 @@ Do the D148 lower bounds survive a local control made from several differently s
 - **What we saw:** D148 controls the derivative of one local average. The force on the carrier itself is essential in the high-momentum identity.
 - **Closest published work:** Xu 1810.03850 treats Gaussian scaling limits. Confined detector constructions are compared in d148/PRIOR.md. Searched: 28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md plus searches on nonlinear and multiple-smearing probes.
 - **Working notes:** [explorations/joining-up/d148](explorations/joining-up/d148)
+
+<a id="d152"></a>
+### D152 · Can the moving-band threshold survive a regulator with no hard edge?
+
+**Not scored yet · Idea**
+
+Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?
+
+- **Why it matters:** A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection.
+- **First step:** Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail.
+- **What would kill it:** A multiplier comparison preserves the sharp orders, or a high-transfer tail transmits a fixed signal below threshold.
+- **Grows from:** [R350](RESULTS.md#r350), [R351](RESULTS.md#r351)
+- **What we saw:** The upper proof recovers low rows from overlap of two projected shells. The exact outer radius enters the integration by parts.
+- **Closest published work:** Tao, Hexagon 2612.08104, treats two fixed finite bands in the first Born approximation. Searched: 28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers.
+- **Working notes:** [explorations/joining-up/d144](explorations/joining-up/d144)
+
+<a id="d153"></a>
+### D153 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?
+
+**Not scored yet · Idea**
+
+At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?
+
+- **Why it matters:** Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion.
+- **First step:** Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum.
+- **What would kill it:** A robust pulse works on a fixed continuum of input momenta with bounded support and strength, or an analytic continuation argument forbids this even for rapidly varying controls.
+- **Grows from:** [R352](RESULTS.md#r352)
+- **What we saw:** The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance.
+- **Closest published work:** Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics. Searched: 28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases.
+- **Working notes:** [explorations/joining-up/d144/BOOST.md](explorations/joining-up/d144/BOOST.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
