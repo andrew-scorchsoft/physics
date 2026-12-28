@@ -134,6 +134,7 @@ def page_map():
     short["F03"] = "Shared Bell settings"
     short["F04"] = "Noisy Pauli tests"
     short["F05"] = "Counting resolution"
+    short["F06"] = "Block measurements"
     short.update({"G24": "Radial clocks and waves", "G25": "Magnetic expansion limits",
                   "G26": "Matching horizon histories", "G27": "Finite-time absorption",
                   "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
@@ -183,7 +184,7 @@ def readme():
 if __name__ == "__main__":
     pages = {"PAPERS.md": page_papers(), "RESULTS.md": page_results(), "CLAIMS.md": page_claims(), "DIRECTIONS.md": page_directions(), "MAP.md": page_map(), "DATA.md": page_data(), "README.md": readme(), **ideas.pages(), **problems.pages()}
     stale = []
-    import finds; pages |= finds.pages()
+    import finds, readiness; pages |= finds.pages() | readiness.pages()
     for name, text in pages.items():
         text = text.rstrip() + "\n"; f = ROOT / name
         if not f.exists() or f.read_text() != text:

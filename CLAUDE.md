@@ -74,6 +74,10 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
 - To draft one, use the `draft-email` skill in `.claude/skills/draft-email`. It has Andrew's style, the checks, and how to save it in their Gmail with the paper attached. Never send it: Andrew does that.
 
+**Zenodo**
+- Read `.claude/skills/zenodo/SKILL.md` in this session before anything that signs in to Zenodo or uses its key, and before you suggest or make a GitHub release, because a release can publish to Zenodo on its own. We once published the whole repo before reading Zenodo's AI rules.
+- In sessions with the key, every request to zenodo.org may be signed in without you asking. Searching public records (`GET /api/records`) is fine. Anything else needs the skill.
+
 **Before you finish**
 - Edit `registry/*.toml`, not the pages built from it.
 - Run `python tools/build.py`, then `python tools/check.py`.

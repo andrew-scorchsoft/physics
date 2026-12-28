@@ -7,6 +7,8 @@ The most useful thing you can do is break something here. You don't need to be p
 - **Did we get your paper wrong?** Tell us what we misread. We'll fix [the record](CLAIMS.md) and say so.
 - **Have a better direction?** Score it with [the guide](DIRECTIONS.md#how-scoring-works) and say what would kill it.
 
+If you'd rather not post in public, email Andrew at [andrew.research@lee-ward.com](mailto:andrew.research@lee-ward.com).
+
 ## House rules
 
 1. **Say how you know.** Is it proved, calculated, measured or guessed?
