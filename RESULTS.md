@@ -386,6 +386,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R371](#r371) | With the volume of space fixed instead, gravity's waves don't fit, and some states of gravitons have more total entropy than the vacuum, with no upper limit at leading order. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R372](#r372) | At fixed volume of space, no rule that adds up over separate parts of the slice fixes the gap, and with every wave counted the state that rule would favour isn't in the vacuum's space of states. | ✅ Proved | 👀 Read only | [G37](PAPERS.md#g37) |
 | [R365](#r365) | For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R373](#r373) | For Figure 7 at R=4 in the original ordinary x pose, the first normalised variance minus the second is a strictly negative constant times X^(-3) plus o(X^(-3)), at fixed nonzero amplitude. | 🔗 Conditional | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R374](#r374) | The BUDGET115 profile forces X > 109.8 by positivity inside the x(1) hull, hence density above 3.95 × 10^194 on the integer T = 2^X schedule. At unit density for the weaker convex family in FINITE134, degree 20 per copy bounds the truncation error in either signed cosine contrast by 1.4 × 10^(-9). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R375](#r375) | For the two profiles a f37 and a f50 at T=X=1, 0<a≤1, error 0.002 in squared duration at 95% success needs more than 3.36/a^4 fresh ordinary readings, even adaptively among the five poses. Direct access to a fixed subregion of the potential hull suffices with order 1/a² samples. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R376](#r376) | At T=X=1 and frequency 2^28 neither direct thinning nor truncated likelihood sampling established a positive duration denominator in the two batches. The weighted estimates had larger empirical standard errors. | 🔢 Numerical | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -4125,3 +4129,45 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal.
 - **Used in:** [C24](CLAIMS.md#c24)
 - **Source:** [G32](PAPERS.md#g32)
+
+<a id="r373"></a>
+### R373 · 🔗 Conditional
+
+**For Figure 7 at R=4 in the original ordinary x pose, the first normalised variance minus the second is a strictly negative constant times X^(-3) plus o(X^(-3)), at fixed nonzero amplitude.**
+
+- **Why:** The two histories match through the second correction. At third order, linking two factors in each of two intervals weights the squared transverse gradient of the one-pulse response by the sum of pair distances. This sum differs by about 0.116530106. A separate calculation checked the unsplit minimum, multiplicity, order limits and eighth-moment remainder.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the earlier G21 signed inverse, projected step and endpoint estimates. One fixed pose suffices. No practical onset, general reconstruction or full-law expansion. AI review only.
+- **Used in:** [D162](DIRECTIONS.md#d162)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r374"></a>
+### R374 · ✅ Proved
+
+**The BUDGET115 profile forces X > 109.8 by positivity inside the x(1) hull, hence density above 3.95 × 10^194 on the integer T = 2^X schedule. At unit density for the weaker convex family in FINITE134, degree 20 per copy bounds the truncation error in either signed cosine contrast by 1.4 × 10^(-9).**
+
+- **Why:** A strict interior point gives the first obstruction. Reversal removes odd likelihood orders. Poisson orthogonality bounds the remaining tail uniformly. A signed norm and an endpoint event bound the denominator by 0.05244, so even if the margins hold the R318 rule costs over 3.9 trillion readings at error 0.002 and failure 0.05. Separate review and rational checks cover the inequalities.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The two examples have different amplitudes and schedules. Tail error excludes sampling and roundoff. The rule-specific cost is not a universal lower bound. Neither example certifies affordable recovery.
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r375"></a>
+### R375 · ✅ Proved
+
+**For the two profiles a f37 and a f50 at T=X=1, 0<a≤1, error 0.002 in squared duration at 95% success needs more than 3.36/a^4 fresh ordinary readings, even adaptively among the five poses. Direct access to a fixed subregion of the potential hull suffices with order 1/a² samples.**
+
+- **Why:** Independent sign mixing preserves each scalar law and removes its linear likelihood term. Condition on eligibility of the endpoint samples and apply a concave bound on testing distance. The raw Poisson affinity keeps the lower-order sensitivity. Separate calculations checked the conditioning, concavity and numerical integrals.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Decreasing energy floors as amplitude decreases. Two alternatives, noiseless raw data. The wave bound does not cover shared geometry, other gains or measurements of the points themselves. No upper rate for the five readings.
+- **Used in:** [D163](DIRECTIONS.md#d163)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r376"></a>
+### R376 · 🔢 Numerical
+
+**At T=X=1 and frequency 2^28 neither direct thinning nor truncated likelihood sampling established a positive duration denominator in the two batches. The weighted estimates had larger empirical standard errors.**
+
+- **Why:** The two methods used independent seeds for the two endpoint profiles. A repeat with four times as many pairs followed a 2.49 standard error discrepancy. A separate solver checked supplied configurations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Exploratory floating-point simulations with common random numbers across settings. No simultaneous confidence statement, bias certificate or conclusion about the sign of the exact denominator.
+- **Source:** [G21](PAPERS.md#g21)

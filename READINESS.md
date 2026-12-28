@@ -56,7 +56,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G22](PAPERS.md#g22)** Charged horizons with identical response | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | ⚪ Not recorded | No | No |
 | **[F01](PAPERS.md#f01)** The price of a conspiracy | 🟠 AI checks incomplete | 🟠 Light | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[F02](PAPERS.md#f02)** Independent settings cost at least half | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
-| **[G21](PAPERS.md#g21)** When a wave survives on a random spacetime | 🟠 AI checks incomplete | ✅ Full | 🟠 31 of 39 | ✅ Final text | No | No |
+| **[G21](PAPERS.md#g21)** When a wave survives on a random spacetime | 🟠 AI checks incomplete | ✅ Full | 🟠 35 of 43 | ✅ Final text | No | No |
 | **[G23](PAPERS.md#g23)** A quiet vacuum or a relativistic average | 🟠 AI checks incomplete | ✅ Full | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[G24](PAPERS.md#g24)** What can radial clocks, light and waves say about expansion? | 🟠 AI checks incomplete | 🟠 Light | ⚪ Not recorded | 🟠 Changed since | No | No |
 | **[G26](PAPERS.md#g26)** When can a growing black hole copy a cosmological event horizon? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 1 | ⚪ Not recorded | No | No |

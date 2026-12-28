@@ -3270,3 +3270,43 @@ checked = "again"
 claim = "For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested."
 why = "Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn."
 weak = "Small disturbances only, at sampled points. Growing oscillations are excluded elsewhere by a formal argument that nobody has checked. Slow growth and growth at the horizon are untested, so this isn't a claim that they're stable. The throat ends rest on one agent and are marginal."
+
+[[result]]
+id = "R373"
+paper = "G21"
+exploration = "explorations/detector-threshold/MARKS133.md"
+status = "conditional"
+checked = "read"
+claim = "For Figure 7 at R=4 in the original ordinary x pose, the first normalised variance minus the second is a strictly negative constant times X^(-3) plus o(X^(-3)), at fixed nonzero amplitude."
+why = "The two histories match through the second correction. At third order, linking two factors in each of two intervals weights the squared transverse gradient of the one-pulse response by the sum of pair distances. This sum differs by about 0.116530106. A separate calculation checked the unsplit minimum, multiplicity, order limits and eighth-moment remainder."
+weak = "Uses the earlier G21 signed inverse, projected step and endpoint estimates. One fixed pose suffices. No practical onset, general reconstruction or full-law expansion. AI review only."
+
+[[result]]
+id = "R374"
+paper = "G21"
+exploration = "explorations/detector-threshold/FINITE134.md"
+status = "proved"
+checked = "read"
+claim = "The BUDGET115 profile forces X > 109.8 by positivity inside the x(1) hull, hence density above 3.95 × 10^194 on the integer T = 2^X schedule. At unit density for the weaker convex family in FINITE134, degree 20 per copy bounds the truncation error in either signed cosine contrast by 1.4 × 10^(-9)."
+why = "A strict interior point gives the first obstruction. Reversal removes odd likelihood orders. Poisson orthogonality bounds the remaining tail uniformly. A signed norm and an endpoint event bound the denominator by 0.05244, so even if the margins hold the R318 rule costs over 3.9 trillion readings at error 0.002 and failure 0.05. Separate review and rational checks cover the inequalities."
+weak = "The two examples have different amplitudes and schedules. Tail error excludes sampling and roundoff. The rule-specific cost is not a universal lower bound. Neither example certifies affordable recovery."
+
+[[result]]
+id = "R375"
+paper = "G21"
+exploration = "explorations/detector-threshold/COST134.md"
+status = "proved"
+checked = "read"
+claim = "For the two profiles a f37 and a f50 at T=X=1, 0<a≤1, error 0.002 in squared duration at 95% success needs more than 3.36/a^4 fresh ordinary readings, even adaptively among the five poses. Direct access to a fixed subregion of the potential hull suffices with order 1/a² samples."
+why = "Independent sign mixing preserves each scalar law and removes its linear likelihood term. Condition on eligibility of the endpoint samples and apply a concave bound on testing distance. The raw Poisson affinity keeps the lower-order sensitivity. Separate calculations checked the conditioning, concavity and numerical integrals."
+weak = "Decreasing energy floors as amplitude decreases. Two alternatives, noiseless raw data. The wave bound does not cover shared geometry, other gains or measurements of the points themselves. No upper rate for the five readings."
+
+[[result]]
+id = "R376"
+paper = "G21"
+exploration = "explorations/detector-threshold/TRIAL134.md"
+status = "numerical"
+checked = "read"
+claim = "At T=X=1 and frequency 2^28 neither direct thinning nor truncated likelihood sampling established a positive duration denominator in the two batches. The weighted estimates had larger empirical standard errors."
+why = "The two methods used independent seeds for the two endpoint profiles. A repeat with four times as many pairs followed a 2.49 standard error discrepancy. A separate solver checked supplied configurations."
+weak = "Exploratory floating-point simulations with common random numbers across settings. No simultaneous confidence statement, bias certificate or conclusion about the sign of the exact denominator."
