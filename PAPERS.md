@@ -231,7 +231,9 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Builds on:** [G07](PAPERS.md#g07)
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **What it leaves open:** The exact limit was proved only when the squared speed of sound is capped at a third of light's. The later paper G10 deals with the other caps. Stars whose matter changes form slowly, stars that spin, and stars with magnetic fields or solid crusts are still open.
-- **AI used:** Claude
+- **AI used:** Claude and, it seems, OpenAI Codex
+  - Claude: the proof, programs, paper and version 2
+  - OpenAI Codex: it seems, one round of fixes to the computer check's boxes, barrier slope and surface margin (commit fc541f7c). The commit names no AI, but its branch was called codex/gravity-08-verify-section-4
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
 
 <a id="g09"></a>
@@ -256,13 +258,15 @@ Can two charged horizons obey the same analytic laws and give the same readings,
 
 Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star.
 
-**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes.
+**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No person has checked ours. It assumes no rotation and fast phase changes.
 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
 - **What it leaves open:** The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open.
-- **AI used:** Claude
-- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found.
+- **AI used:** Claude, OpenAI's models or both. Andrew was using both, and we can't say for certain whether one or both worked on it
+  - Claude: signed the saved changes to the proof, both programs, the paper and its reviews
+  - OpenAI: in heavy use over the same days, but any part it had in this paper wasn't recorded. Its Codex seems to have fixed part of G08, which this builds on
+- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. On 28 December 2026 another read the whole paper again and compared it with its main sources, and four more read the wording changes that followed. No fatal errors found. No person has checked the proof.
 
 <a id="g11"></a>
 ## G11 · How tightly can a gas cloud be packed?
@@ -291,7 +295,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46), [D139](DIRECTIONS.md#d139)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -574,7 +578,6 @@ How much of a spherical pulse must a Schwarzschild hole absorb by a chosen deadl
 - **Builds on:** [G27](PAPERS.md#g27)
 - **Results:** [R233](RESULTS.md#r233)
 - **What it leaves open:** [Supplement](explorations/horizon-information/observers/final-absorption.pdf) R259–260 covers final marginal mass and derivative constraints. How does the final gain of a given waveform compare with its linear prediction?
-- **Questions it raised:** [D135](DIRECTIONS.md#d135)
 - **AI used:** OpenAI Codex with parallel AI derivation, searches and critical review
 - **Checks so far:** Independent AI moving-sphere argument recovered the fixed-sphere limits. Separate adversarial readings checked the uniform bounds, restart and exact energy tuning. Root and variational solvers agree. A two-resolution coupled trial tests a nonoptimal waveform.
 
@@ -636,7 +639,6 @@ Do relations between the successors of a marked point reveal whether a second li
 - **Builds on:** [G26](PAPERS.md#g26)
 - **Results:** [R262](RESULTS.md#r262)
 - **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
-- **Questions it raised:** [D136](DIRECTIONS.md#d136)
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
 
@@ -684,3 +686,18 @@ A charged particle can stop an unhidden singularity from forming in a box-like u
 - **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
 - **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
+
+<a id="g34"></a>
+## G34 · When self-gravity reduces absorption
+
+🟢 Current · 2026-12-28 · [PDF](explorations/horizon-information/tests/short-pulses.pdf) · [Source and files](explorations/horizon-information/tests)
+
+If the incoming wave also gravitates, does a black hole always absorb a larger fraction of it?
+
+**Verdict:** No. Short spherical scalar pulses give both strict orderings at identical input. A known mass-weighted moment controls the leading energy that escapes. The absolute difference tends to zero.
+
+- **Builds on:** [G27](PAPERS.md#g27), [G29](PAPERS.md#g29)
+- **Results:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **What it leaves open:** Can we certify the universal coefficient and quantify the effect at moderate duration? What is the next term at cancellation?
+- **AI used:** OpenAI Codex with parallel AI calculations and adversarial checks
+- **Checks so far:** Separate short-pulse derivation, two simulations, three routes to the coefficient and a fresh reading of the final PDF including the radiation integral. No specialist review.

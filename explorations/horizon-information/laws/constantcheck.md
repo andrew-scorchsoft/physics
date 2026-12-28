@@ -1,0 +1,28 @@
+# D135 referee
+
+Try to break the argument through loss of the incoming condition on differentiation, a missing horizon contribution to the late bilinear form, an error from polynomial cancellation, and a failure of uniform sign or the Jacobian estimate. A finite-time numerical evolution cannot certify this bound.
+## Polynomial certificate
+
+Both bounds stand. On the test exterior in x=1/r use Gf = (x²(1−x) f' − ∫₀ˣ zf(z) dz)/2 and Q(f) = ∫₀¹ (1−x)((xf)')² dx/4. The transport flow has smooth coefficients and tangent endpoints. The integral operator is bounded on every finite differentiability class. Thus polynomials vanishing at zero give smooth solutions through each finite time. Differentiation in time preserves zero incoming data and gives exactly the solution from Gf.
+
+A shorter argument is available. By polarisation F_t(a,Ga) has a limit, since the separate energies of a±Ga are decreasing and bounded below. But 2F_t(a,Ga)=dF_t(a,a)/dt, and a function with a finite limit whose derivative has a limit must have derivative tending to zero. The draft's trace argument works too. Polarising the resulting zero gives skew symmetry, including F∞(a,G²a)=−F∞(Ga,Ga), so expansion cancels through cubic order. The remainder h⁴F∞(G²a,G²a)/4 has the required sign. Replacing the increments by their upper bounds when subtracting them from the final trial energy gives a valid lower estimate.
+
+I computed G by formal differentiation and antidifferentiation over the rationals, then integrated the squared polynomial instead of constructing the Gram matrix. For k=20, h=1/2 the energy of the degree 82 polynomial is 0.0059888079184785866524178630037518… . For k=30, h=1/3 the degree 122 polynomial has energy 0.0057912537074845232230041937886847… . A second integration by Gauss–Legendre quadrature at 100 decimal digits agreed through all digits shown.
+
+I checked the Bernstein conversion independently by taking coefficients of (1+t)^n f((a+bt)/(1+t)) and dividing by binomial(n,i). The extrema for the value are −.2299817241 and −.1111389684 (the right endpoint), and for the derivative −1.934110586 and 0. Hence the negative sign holds on the required interval 0<x≤1/2. Monotonicity and the strictly negative leading coefficient at degree two handle 0<x≤1/4. Avoid asserting a global sign outside this domain. The sign-free Gronwall estimate works on every subwedge since its minimal radius is the boundary ray and ∫dt/(4r²)=log(y/(y−1))/2 up to infinite time. Thus the relative error is at most sqrt(2)−1 for y≥4 and the absolute error below .096 for 2≤y≤4. Once negativity holds the field increases along outgoing rays.
+
+For the corrected energy the difference between the full exterior integral starting at r and the modified integral is cψ²/(2r). Applying L to that term plus the aspect gives (Lψ)²/2 + cψ²/(4r³), with the sign reversed for the modified integral. Integration uses ∫₂^∞dr/(r³(r−1))=log(2)−5/8. Direct polynomial integration of ((1−x)x²a'²+xa²)/4 from 0 to 1/2 gives .0047336349896927154. The telescoping penalty is .00001134886558807958, the leak bound .00061731161572631918, leaving .00410497450837831665. I also ran polynomial.py successfully, with a rational lower bound rounding to .004104974508372075.
+
+## Finite comparison
+
+Compression gives s^(5/2) for A and s^(3/2) for B, as corrected. Exact integration of the three primitives gives sqrt(20) A=1/25, sqrt(20) B=1/125 before compression. Convolution preserves the integral of the compact primitive on the enlarged interior support. The wedge's backwards domain is closed under larger radii and backwards propagation. The Z bound has coefficient .00222671524 or less and the total replacement error is .00353719215d or less. N_r follows by cancelling D_r m with the negative mass term of D m_r. The sign margin is .00029 at K and therefore uniform. The post-pulse source is bounded in the weighted sup norm on finite time intervals even as y grows. One factor P remains downstairs in the energy, so the comparison holds at arbitrary delay. Exact integration gave 6.50774542275579 × 10⁻¹³ and the 100-cell lower sum gave 6.32889660187792 × 10⁻¹³. The unit integral reduces to log(5)/64 − 3521/150000. The test-field remainder is homogeneous at infinity and the forcing has the stated sign. The test upper bound is 1.55378069196429 × 10⁻¹³. No further correction found.
+
+## Analogues checked
+
+I searched for Runge–Kutta energy growth and stability for skew and seminegative generators, contraction asymptotes, and Schwarzschild backscatter and trace inequalities, including arXiv and web-indexed Zenodo and GitHub. I opened the following sources.
+
+* [Kérchy, pp. 443–444](https://acta.hu/download.phtml?id=2312#page=2) constructs the isometric asymptote from a discrete contraction's limiting form.
+* [Sun and Shu, Lemma 2.3](https://arxiv.org/pdf/1811.10680#page=5) gives the energy expansion for explicit Runge–Kutta methods. See also [the general discrete energy law, Theorem 3.4](https://arxiv.org/pdf/2201.06501). The positive fourth-order term here is the familiar |1+iz−z²/2|²=1+z⁴/4 in bilinear form. The elementary argument avoids importing any bounded-generator assumption.
+* [Theorem 2 for electromagnetic backscatter](https://arxiv.org/pdf/gr-qc/0005130#page=5) deals with an outgoing dipole. [The black-hole trace identities, p. 9](https://arxiv.org/pdf/2212.03732#page=9) connect KdV integrals and frequency-dependent scattering data through a Hamburger moment problem. Neither passage gives this initial-value energy certificate.
+
+I found no earlier example of this particular application in these sources. The abstract ingredients are known. This is a focused referee search. The gap between .00410 and .0058 remains open.

@@ -2631,6 +2631,69 @@ why = "Its energy obeys an elliptic equation with the right sign everywhere, so 
 weak = "Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold."
 
 [[result]]
+id = "R322"
+paper = "G34"
+status = "proved"
+checked = "blind"
+claim = "Self-gravity can reduce the final fraction absorbed from the same compact incoming spherical scalar pulse. Both fractions tend to one. For one zero-mean profile the coupled deficit has order d³ and the test deficit is O(d⁵)."
+why = "Cancel the linear radiation moment while keeping the mass-weighted moment. Control an escaping band for all later times. A separate calculation using r times the radial field gradient variable gives the same obstruction."
+weak = "Initial Schwarzschild radius one. Short smooth inputs of fixed energy in (0,0.1]. This difference can be tiny and gives no quantitative threshold duration."
+
+[[result]]
+id = "R323"
+paper = "G34"
+status = "proved"
+checked = "read"
+claim = "For the short inputs the limiting deficit divided by d³ tends to κ times the squared mass-weighted moment divided by the fifth power of the limiting switch-off radius. One unit-radius linear problem gives 0 < κ < 3/160. The final deficit equals the escaping-ray energy integral. Either strict fraction ordering is possible, including between two positive strengths."
+why = "Linearise on bounded intervals, prove local decay by damped transport and control all later returns from far out. A corrected ray mass identifies the endpoint. Tune either moment to zero."
+weak = "R322 setting. Independent coefficient arguments, internal review only. No certified numerical value of κ or rate for the remainder. No global extension theorem."
+
+[[result]]
+id = "R324"
+exploration = "explorations/horizon-information/tests/lower.md"
+status = "proved"
+checked = "read"
+claim = "In uniformly smooth spherical slabs with all side marks the minimax mean squared error for the complementary expansion is of order ρ^(-(s−1)/(s+1)) at integer regularity s≥3. For s=3 the density cost to resolve margin m has order m^-4 at fixed small error."
+why = "A conformal pair preserves horizon history, side volumes and causal order at fixed locations. Compare Poisson affinities. Use uniform optical cap expansions and s thinning levels for the matching estimate."
+weak = "Class contains the alternatives, with fixed bounds in adapted charts. At unknown constant density targets are normalised by volume. No optimal passive erasure rate or calibrated experimental sample size."
+
+[[result]]
+id = "R325"
+exploration = "explorations/horizon-information/tests/refadapt.md"
+status = "proved"
+checked = "read"
+claim = "Exact recovery of every side mark from order and adaptive queries on a conformal Einstein cylinder costs order √ρ in expectation on the full window. Stopping at the slice changes this to order ρ^(3/4) with an attainable leading coefficient."
+why = "Count extrema compulsory for any monotone completion. Bound the null edge and sample a pilot before a backwards sweep for the truncated window."
+weak = "Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone."
+
+[[result]]
+id = "R326"
+exploration = "explorations/horizon-information/laws/d135.md"
+status = "proved"
+checked = "read"
+claim = "A specified smooth spherical scalar input at duration 0.1 reduces the fraction absorbed under self-gravity by more than 4.4 × 10^-12 relative to the test field. The universal short-pulse coefficient lies strictly between 0.00410 and 0.0058."
+why = "Keep the radial derivative sign on an escaping family and bound the test-field error in energy. Apply a quadratic polynomial to the generator in the limiting energy form and bound the accumulated penalty with rational arithmetic."
+weak = "G34 assumptions. The example uses a smoothed three-slope input. The guaranteed effect is small. No instrumental or astrophysical claim."
+
+[[result]]
+id = "R327"
+exploration = "explorations/horizon-information/laws/d136.md"
+status = "proved"
+checked = "read"
+claim = "At fixed small sign error and expansion margin m, total density of order m^-4 and independently revealed horizon label density of order m^(-8/3) suffice for the past-only spherical experiment with three bounded derivatives."
+why = "Use two disjoint pilot samples with a fourfold intensity ratio. Their signed combination cancels the leading integrated error. Past-cone overlap controls the correlation left in the inferred side marks."
+weak = "Known slice, Poisson intensity and full transitive order. Sign guarantee only. No calibrated constants or matching lower bound on labels."
+
+[[result]]
+id = "R328"
+exploration = "explorations/horizon-information/laws/balance.md"
+status = "proved"
+checked = "again"
+claim = "Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε)."
+why = "Conservation gives a scale derivative of the mean trace controlled by the anisotropic part. Two separated smooth radial stresses saturate the stationary range. A regular static metric realises the scale obstruction."
+weak = "Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived."
+
+[[result]]
 id = "R319"
 exploration = "explorations/joining-up/d118/LIMIT.md"
 status = "conditional"
@@ -2658,7 +2721,7 @@ why = "Three angular functions approximate the interior residual through first o
 weak = "The required mode count is sufficient. The minimum constant rank and the case w=1 at exact equality remain unresolved."
 
 [[result]]
-id = "R326"
+id = "R331"
 exploration = "explorations/joining-up/d117/BLIND.md"
 status = "proved"
 checked = "read"
@@ -2667,7 +2730,7 @@ why = "Two independent covariance calculations force a weighted square-integrabi
 weak = "Assumes a bounded weakly continuous symplectic evolution with the specified weak equations. Fixed free canonical variables and vacuum subtraction. The logarithm is an intermediate cost, with no implication of steady emission."
 
 [[result]]
-id = "R327"
+id = "R332"
 exploration = "explorations/joining-up/d117/CONTACT.md"
 status = "proved"
 checked = "read"
@@ -2676,16 +2739,16 @@ why = "High momentum blocks of the centred covariance admit stronger bounds in t
 weak = "Sharp momentum compression, fixed coefficients, positive masses and a fixed time interval containing a nonzero interaction. The state-uniform conclusion differs from the vacuum output-only test."
 
 [[result]]
-id = "R328"
+id = "R333"
 exploration = "explorations/joining-up/d117/RAPID.md"
 status = "conditional"
 checked = "read"
 claim = "Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior."
 why = "The covariance test kills every weak limiting interaction. Integration of the adjoint dynamics on fixed tests then gives free propagation. All weak limits of bounded probe observables commute with the input source."
-weak = "Homogeneous quadratic class of R326 with common compact support and uniform bounds on all spatial derivatives, including order zero. Fixed code, fixed duration, vacuum probes. No access to the source in the final decoder."
+weak = "Homogeneous quadratic class of R331 with common compact support and uniform bounds on all spatial derivatives, including order zero. Fixed code, fixed duration, vacuum probes. No access to the source in the final decoder."
 
 [[result]]
-id = "R329"
+id = "R334"
 exploration = "explorations/joining-up/d117/POINTER.md"
 status = "conditional"
 checked = "read"
@@ -2694,10 +2757,10 @@ why = "For each fixed list of small quadrature pulses, the packet can be covered
 weak = "No energy charged for wires, registers or external control. The elementary source is extended within a cell with only its commuting observable available. No error rate or microscopic local implementation."
 
 [[result]]
-id = "R330"
+id = "R335"
 exploration = "explorations/joining-up/d117/SECOND.md"
 status = "conditional"
 checked = "read"
 claim = "In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity."
 why = "Sequential rotations within dyadic energy shells keep the weighted excitations bounded. Smaller shear strengths control intermediate energy at high frequency. Finite registers approximate each finite prefix."
-weak = "As in R329 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin."
+weak = "As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin."

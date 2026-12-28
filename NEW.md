@@ -130,9 +130,14 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N168](#n168) | Mirrored observables decide whether a noisy total keeps a Bell signal | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N163](#n163) | Why the charge needed sits near the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N178](#n178) | Self-gravity can lower the final absorbed share of the same pulse. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
+| [N179](#n179) | Matching precision bounds for the other light front on a marked sphere. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
+| [N180](#n180) | Stopping observations at the slice changes the cost of exact horizon labels. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N181](#n181) | A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
+| [N182](#n182) | Unlabelled events reduce the sufficient number of horizon side labels. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N177](#n177) | The fraction of interference recovered by one adaptive angular comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
-| [N181](#n181) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
-| [N182](#n182) | What ideal commuting register controls would suffice to collect a pair | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N184](#n184) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N185](#n185) | What ideal commuting register controls would suffice to collect a pair | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -190,6 +195,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N154](#n154) | Two published families of charged stars end in endless throats | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N164](#n164) | A published coincidence about charged stars isn't exact | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N165](#n165) | Steady gravity and electric fields can't hold a charge still, even with dark energy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N183](#n183) | How precisely do local null tests determine a common cosmological term? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -209,7 +215,7 @@ The strongest case comes first. None of these is ready yet.
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 | **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
 | **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
-| **The intermediate free energy of local quadratic field probes** | [N181](#n181) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
+| **The intermediate free energy of local quadratic field probes** | [N184](#n184) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
 
 ## Details
 
@@ -2379,6 +2385,89 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short note at most, after reading the papers we couldn't open.
 - **The full record:** [R295](RESULTS.md#r295)
 
+<a id="n178"></a>
+### N178 · Self-gravity can lower the final absorbed share of the same pulse.
+
+✅ Proved · 🔎 Full search · In [G34](PAPERS.md#g34)
+
+- **Who could use it:** Scalar scattering calculations on a fixed background cannot be used as universal lower bounds on absorption.
+- **Closest earlier work:** Kehrberger 2105.08079 (6.4) and (6.15) gives both moments. Bizoń et al. 0812.4333 (35) give a related cubic tail. Settlement and linear scattering have substantial prior work.
+- **What we add:** We found no earlier example of these strict comparisons or the short-pulse nonlinear coefficient in the sources checked.
+- **What we searched:** 27–28 December 2026. Tests p92.md, refshort.md, coefficient.md, scatter.md and refconstant.md cover web, arXiv, references and indexed repositories. Coverage is incomplete.
+- **Paper:** An independent comparison of identical pulses. G29 optimises over pulses instead.
+- **The full record:** [R322](RESULTS.md#r322), [R323](RESULTS.md#r323)
+- **Working notes:** [explorations/horizon-information/tests/README.md](explorations/horizon-information/tests/README.md)
+
+<a id="n179"></a>
+### N179 · Matching precision bounds for the other light front on a marked sphere.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal set researchers can distinguish the cost of metric estimation from the cost of supplying side labels.
+- **Closest earlier work:** Stone gives the derivative exponent. The marked-tip precision candidate §8 uses smooth bumps and extrapolation. G31 supplies the observable.
+- **What we add:** We found no earlier example of matching rates for this marked expansion with the intrinsic null history fixed in the lower pair.
+- **What we searched:** 27–28 December 2026. Tests p108.md, lower.md and refminimax.md. Web, arXiv, tagged manuscripts, indexed GitHub and Zenodo. Several recent deposits were accessible only as abstracts.
+- **Weak point:** Class contains the alternatives, with fixed bounds in adapted charts. At unknown constant density targets are normalised by volume. No optimal passive erasure rate or calibrated experimental sample size.
+- **Paper:** A supplement gives a sharper spherical guarantee for the G31 observable.
+- **The full record:** [R324](RESULTS.md#r324)
+- **Working notes:** [explorations/horizon-information/tests/lower.md](explorations/horizon-information/tests/lower.md)
+
+<a id="n180"></a>
+### N180 · Stopping observations at the slice changes the cost of exact horizon labels.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulations that can request exact classifications can budget those requests separately from point counts.
+- **Closest earlier work:** Soons and Feelders use the random query rule. Buck et al. (45) give the spacelike coefficient and Rideout and Zohren give square-root null scaling.
+- **What we add:** We found no earlier example of these query costs for both windows and an asymptotically sharp strategy at the truncated face.
+- **What we searched:** 27–28 December 2026. Tests adapt.md, refadapt.md, adaptfinal.md. Causal boundaries, monotone learning and order queries on arXiv, web and indexed repositories.
+- **Weak point:** Fixed independent supplied fraction below one. Exact oracle. Correctness required for every future set. The lower bound does not apply to deciding the sign alone.
+- **Paper:** Keep as a note until the sign-only question is better understood.
+- **The full record:** [R325](RESULTS.md#r325)
+- **Working notes:** [explorations/horizon-information/tests/adapt.md](explorations/horizon-information/tests/adapt.md)
+
+<a id="n181"></a>
+### N181 · A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient.
+
+✅ Proved · 🔎 Full search · In [G34](PAPERS.md#g34)
+
+- **Who could use it:** Scattering calculations can check their sign and energy accounting against a bound valid at arbitrarily late times.
+- **Closest earlier work:** Kehrberger (6.4) and (6.15) give the moments. G34 gives the limiting comparison. Sun and Shu give the polynomial energy identity in a numerical setting.
+- **What we add:** We found no earlier example of this explicit finite comparison or the polynomial enclosure for this scattering problem.
+- **What we searched:** 28 December 2026. Earlier work, arXiv, web and indexed GitHub and Zenodo results in laws/d135.md and constantcheck.md.
+- **Weak point:** G34 assumptions. The example uses a smoothed three-slope input. The guaranteed effect is small. No instrumental or astrophysical claim.
+- **Paper:** A proposed quantitative addition to G34. The reviewed PDF is unchanged.
+- **The full record:** [R326](RESULTS.md#r326)
+- **Working notes:** [explorations/horizon-information/laws/d135.md](explorations/horizon-information/laws/d135.md)
+
+<a id="n182"></a>
+### N182 · Unlabelled events reduce the sufficient number of horizon side labels.
+
+✅ Proved · 🔎 Full search · In [G31](PAPERS.md#g31)
+
+- **Who could use it:** Causal set simulations can keep the whole order and use a sparse independent sample of side marks.
+- **Closest earlier work:** Barton et al. assume known sides. Sampling weights and correction of predicted labels are established methods. G31 gives the marked contrast.
+- **What we add:** We found no earlier example of the two-pilot passive label bound for this angularly integrated expansion.
+- **What we searched:** 28 December 2026. See laws/d136.md, tests/p108.md and tests/lower.md for arXiv, web, recent and indexed repository searches. Access to some recent records was limited.
+- **Weak point:** Known slice, Poisson intensity and full transitive order. Sign guarantee only. No calibrated constants or matching lower bound on labels.
+- **Paper:** Follow-up proof for the G31 supplement. Await sharper bounds before rewriting the paper.
+- **The full record:** [R327](RESULTS.md#r327)
+- **Working notes:** [explorations/horizon-information/laws/d136.md](explorations/horizon-information/laws/d136.md)
+
+<a id="n183"></a>
+### N183 · How precisely do local null tests determine a common cosmological term?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing approximate horizon balance can distinguish an averaged geometric prediction from an unjustified pointwise one.
+- **Closest earlier work:** Jacobson gives the exact inference. Dymnikova gives the radial identity. Constantin, Chae and Wolf and spherical plasticity precede the static integral calculation. Trace estimates already imply logarithmic order.
+- **What we add:** We found no earlier example of the full two-centre sharp comparison under normalised null tests. The method is an adaptation of known stress identities.
+- **What we searched:** 28 December 2026. Horizon thermodynamics, pressure, trace control, anisotropic vacuum and sharp plasticity bounds, including arXiv, web and repository searches. See laws/prior.md, refemerge.md and balancecheck.md.
+- **Weak point:** Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived.
+- **Paper:** Keep as a note until a microscopic model supplies a specific error and resolution scale.
+- **The full record:** [R328](RESULTS.md#r328)
+- **Working notes:** [explorations/horizon-information/laws/balance.md](explorations/horizon-information/laws/balance.md)
+
 <a id="n177"></a>
 ### N177 · The fraction of interference recovered by one adaptive angular comparison
 
@@ -2392,8 +2481,8 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R319](RESULTS.md#r319), [R320](RESULTS.md#r320), [R321](RESULTS.md#r321)
 - **Working notes:** [explorations/joining-up/d118](explorations/joining-up/d118)
 
-<a id="n181"></a>
-### N181 · A vacuum energy test for quadratic field receivers
+<a id="n184"></a>
+### N184 · A vacuum energy test for quadratic field receivers
 
 🔗 Conditional · 🔎 Full search · Worth a paper
 
@@ -2402,11 +2491,11 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of the full contact cancellation test, the cutoff bound uniform in the state or the loss of fixed-code information under spatially controlled rapid switching.
 - **What we searched:** 28 December 2026. See d117/PRIOR.md, FINAL-SEARCH.md and EXTRA-SEARCH.md for comparisons and gaps.
 - **Paper:** A focused mathematical physics note. The original canonical energy convention is essential. No inference of a measurable energy divergence in an actual detector.
-- **The full record:** [R326](RESULTS.md#r326), [R327](RESULTS.md#r327), [R328](RESULTS.md#r328)
+- **The full record:** [R331](RESULTS.md#r331), [R332](RESULTS.md#r332), [R333](RESULTS.md#r333)
 - **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
 
-<a id="n182"></a>
-### N182 · What ideal commuting register controls would suffice to collect a pair
+<a id="n185"></a>
+### N185 · What ideal commuting register controls would suffice to collect a pair
 
 🔗 Conditional · 🔎 Full search · Maybe a paper
 
@@ -2415,7 +2504,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of this combination of delayed collection, fixed massive pair coherence and throughout field-energy control under the stated ideal assumptions.
 - **What we searched:** 28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.md for prior art and limits.
 - **Paper:** Price the distributed ports and transport before proposing a physical receiver.
-- **The full record:** [R329](RESULTS.md#r329), [R330](RESULTS.md#r330)
+- **The full record:** [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
 - **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
 
 ## What we left out, and why

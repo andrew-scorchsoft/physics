@@ -51,6 +51,7 @@ flowchart TD
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
     G32["G32<br/>Charge that keeps space smooth"]
+    G34["G34<br/>Short pulses"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -122,6 +123,8 @@ flowchart TD
   G26 --> G31
   F04 --> F05
   F05 --> F06
+  G27 --> G34
+  G29 --> G34
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -284,11 +287,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
 | [R292](RESULTS.md#r292) In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | None | [D124](DIRECTIONS.md#d124) |
 | [R293](RESULTS.md#r293) Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | None | [D124](DIRECTIONS.md#d124) |
+| [R328](RESULTS.md#r328) Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε). | None | [D139](DIRECTIONS.md#d139) |
 | [R319](RESULTS.md#r319) In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count. | None | [D137](DIRECTIONS.md#d137) |
 | [R321](RESULTS.md#r321) With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | None | [D137](DIRECTIONS.md#d137) |
-| [R328](RESULTS.md#r328) Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | None | [D139](DIRECTIONS.md#d139) |
-| [R329](RESULTS.md#r329) With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | None | [D140](DIRECTIONS.md#d140) |
-| [R330](RESULTS.md#r330) In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | None | [D140](DIRECTIONS.md#d140) |
+| [R333](RESULTS.md#r333) Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | None | [D141](DIRECTIONS.md#d141) |
+| [R334](RESULTS.md#r334) With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | None | [D140](DIRECTIONS.md#d140) |
+| [R335](RESULTS.md#r335) In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | None | [D140](DIRECTIONS.md#d140) |
 
 ## The thread running through it
 

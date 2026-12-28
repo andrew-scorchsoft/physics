@@ -16,7 +16,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | Stage | Papers |
 | --- | --- |
 | 🟢 A person has checked it | 0 |
-| 🔵 AI checks done | 1 |
+| 🔵 AI checks done | 2 |
 | 🟠 AI checks incomplete | 38 |
 | ⚫ Not for sharing | 6 |
 
@@ -25,6 +25,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | Paper | Stage | Search for earlier work | Results checked separately | Finished paper read | Checked by a person | Zenodo |
 | --- | --- | --- | --- | --- | --- | --- |
 | **[G10](PAPERS.md#g10)** The most compact stable star is made of the stiffest matter | 🔵 AI checks done | ✅ Full | ✅ All 1 | ✅ Final text | No | No |
+| **[G34](PAPERS.md#g34)** When self-gravity reduces absorption | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
 | **[DS12](PAPERS.md#ds12)** Can entanglement link dark matter and dark energy? (v12) | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 2 | ⚪ Not recorded | No | No |
 | **[G01](PAPERS.md#g01)** Can entanglement recover gravity? | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
 | **[G02](PAPERS.md#g02)** The energy of a quantum signal and a gravitational wave | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |

@@ -1815,7 +1815,7 @@ notes = "explorations/joining-up/d117"
 spark = "The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced."
 closest = "Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved."
 searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md, FINAL-SEARCH.md and EXTRA-SEARCH.md."
-outcome = "R326–R330. Smooth compact quadratic contacts fail the free-energy test. Spatially controlled rapid modulation loses fixed-code information. Ideal commuting ports can collect the pair if their machinery is free."
+outcome = "R331–R335. Smooth compact quadratic contacts fail the free-energy test. Spatially controlled rapid modulation loses fixed-code information. Ideal commuting ports can collect the pair if their machinery is free."
 verdict = "Parked at the microscopic receiver. The quadratic obstruction merits a focused note. The conditional circuits do not establish a physical implementation or a gravitational radiation measurement."
 
 [[direction]]
@@ -2049,40 +2049,74 @@ searched = "28 December 2026. See d118/FINAL-SEARCH.md for rank two, dilution an
 [[direction]]
 id = "D135"
 title = "How large can the extra reflection be?"
-status = "idea"
+status = "done"
 question = "Can one certify the limiting coefficient and a finite-duration absorption reversal with explicit error bars?"
 why = "The asymptotic comparison leaves open whether the effect ever competes with ordinary numerical errors."
 first = "Enclose the unit linear problem at a finite time and bound the remaining influx by the corrected ray mass. Optimise pulse shape at fixed energy."
 kill = "Require the upper bound for the test deficit to fall below the lower bound for the coupled deficit at a specified duration. A finite-lag point estimate is insufficient."
 from = ["G29", "D92"]
-notes = "explorations/horizon-information/tests/limit.md"
+notes = "explorations/horizon-information/laws/d135.md"
 spark = "The same constant governs every nonzero leading moment. The escaping-ray proof allows a late-time remainder."
 closest = "Kehrberger 2105.08079 gives the moment. Trace identities in 2212.03732 have a different spectral weight."
 searched = "28 December 2026. See tests/refconstant.md and coefficient.md."
+outcome = "R326. An explicit smooth input at d=0.1 forces a final fractional difference over 4.4e-12. The universal coefficient lies between 0.00410 and 0.0058."
+verdict = "PROVED finite reversal. Whether the extra reflection becomes large remains open."
 
 [[direction]]
 id = "D136"
 title = "Can unlabelled events lower the cost of detecting trapping?"
-status = "idea"
+status = "done"
 question = "On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained?"
 why = "Discarding all unlabelled events might waste most of the experiment."
 first = "Compare a marked estimator on thinned anchors with one using the whole order to estimate cap volumes. Allow an unknown position of the null surface."
 kill = "Separate the necessary total density of order m^-4 and labelled density of order m^-1 from the sufficient labelled density of order m^-4. An adaptive oracle solves a different problem."
 from = ["G31", "D108"]
-notes = "explorations/horizon-information/tests/lower.md"
+notes = "explorations/horizon-information/laws/d136.md"
 spark = "The conformal alternatives and displaced cuts give different obstructions."
 closest = "G31 needs side marks. The monotone query calculations allow exact answers on demand."
 searched = "27–28 December 2026. See tests/lower.md, p108.md and adaptfinal.md."
+outcome = "R327. A sufficient total density of order m^-4 needs only order m^(-8/3) revealed density in the spherical Poisson experiment with known slice."
+verdict = "PARTIAL. The lower obstruction has labelled exponent one. No optimality claim."
+
+[[direction]]
+id = "D138"
+title = "Does approximate local horizon balance force approximate Einstein dynamics?"
+status = "done"
+question = "Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover?"
+why = "A microscopic account of gravity needs a stable route from an approximate information law to a macroscopic field equation."
+first = "Test a conserved radial source, then bound the drift of the missing trace without assuming spherical symmetry."
+kill = "Try to keep an order-one mismatch with arbitrarily small null residuals, and check the regularity needed to hide it."
+from = ["G01", "G12"]
+notes = "explorations/horizon-information/laws/balance.md"
+spark = "The original area-capacity question concerns a dynamical response. Exact Jacobson balance discards a trace and uses conservation to restore it."
+closest = "Jacobson gr-qc/9504004, Dymnikova gr-qc/0010016 and Carstensen and Heuer 2403.01291."
+searched = "28 December 2026. Horizon thermodynamics, finite null probes, anisotropic pressures, almost-Schur estimates and trace control. See the horizon information notes."
+outcome = "R328. Small null errors alone give no uniform pointwise guarantee. Averaged errors cost at most a logarithm in resolution. Sharp stationary comparison."
+verdict = "PROVED for the stated tests. No microscopic derivation. The universal one-copy relative-entropy rule also fails on mixtures by a known identity."
 
 [[direction]]
 id = "D139"
+title = "Can a microscopic model predict a horizon response before seeing the area change?"
+status = "idea"
+question = "With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?"
+why = "The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts."
+first = "Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data."
+kill = "Reject a purported derivation if the update uses the target Einstein equation or the coupling must be fitted separately on each pulse. An exact universal affine readout of relative entropy fails on mixtures."
+from = ["R328", "G12"]
+notes = "explorations/horizon-information/laws/mixtures.md"
+spark = "Approximate null balance can hide large local errors. Test the response and the physical averaging scale together."
+closest = "Dorau and Much 2510.24491 assume a response relation. Sorkin and Yazdi 1611.10281 and Surya et al. 2008.07697 analyse regulated entropy on supplied causal sets."
+searched = "28 December 2026. See laws/prior.md and mixtures.md. A follow-up search for causal set response, cutoff, eigenvectors, mixtures and held-out perturbations found no such model test in the sources checked."
+
+[[direction]]
+id = "D141"
 title = "Can fine spatial structure save a quadratic field receiver?"
 status = "idea"
 question = "With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?"
 why = "This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction."
 first = "Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances."
 kill = "A uniform energy argument already excludes all such gratings or an existing homogenisation result supplies a working example."
-from = ["D117", "R328"]
+from = ["D117", "R333"]
 notes = "explorations/joining-up/d117/RAPID.md"
 spark = "Both the covariance estimate and the integrated adjoint argument use bounds on spatial derivatives. Neither needs a bound on temporal frequency."
 closest = "Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions."
@@ -2096,7 +2130,7 @@ question = "Can point-local matter realise a coherent controlled displacement wi
 why = "The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells."
 first = "Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling."
 kill = "An existing microscopic detector already realises the controlled displacement under a uniform energy bound, or an obstruction covers the chosen matter model."
-from = ["D117", "R329", "R330"]
+from = ["D117", "R334", "R335"]
 notes = "explorations/joining-up/d117/LOOPHOLES.md"
 spark = "A fixed commuting pointer avoids a spacelike commutator but leaves the hardware and its energy unspecified."
 closest = "Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe."
