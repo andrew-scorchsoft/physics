@@ -193,8 +193,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](DIRECTIONS.md#d99) 🌱 Ours | Not linked to one yet |
 | [D116 · What energy distribution does a large bounded detector see in a massive field?](DIRECTIONS.md#d116) 🌱 Ours | Not linked to one yet |
-| [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](DIRECTIONS.md#d117) 🌱 Ours | Not linked to one yet |
-| [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](DIRECTIONS.md#d118) 🌱 Ours | Not linked to one yet |
 | [D107 · Can the impulse strength be predicted from the early radiation?](DIRECTIONS.md#d107) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](DIRECTIONS.md#d126) 🌱 Ours | Not linked to one yet |
@@ -203,7 +201,10 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D129 · How much Bell evidence per pair can an observer with k qubits of quantum memory collect?](DIRECTIONS.md#d129) 🌱 Ours | Not linked to one yet |
 | [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
 | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](DIRECTIONS.md#d139) 🌱 Ours | Not linked to one yet |
+| [D141 · Can fine spatial structure save a quadratic field receiver?](DIRECTIONS.md#d141) 🌱 Ours | Not linked to one yet |
+| [D140 · What does it cost to supply a commuting control inside one small detector cell?](DIRECTIONS.md#d140) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

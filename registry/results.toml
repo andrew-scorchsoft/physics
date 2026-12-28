@@ -2692,3 +2692,75 @@ checked = "again"
 claim = "Uniformly small normalised null residuals do not force a small pointwise Einstein residual for one constant. Coordinate averages lose at most a logarithm of inverse resolution, sharp in order. In the stationary flat class with unit density Lipschitz bound and readings between zero and ε the sharp leading minimax error is 2ε log(1/ε)."
 why = "Conservation gives a scale derivative of the mean trace controlled by the anisotropic part. Two separated smooth radial stresses saturate the stationary range. A regular static metric realises the scale obstruction."
 weak = "Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived."
+
+[[result]]
+id = "R319"
+exploration = "explorations/joining-up/d118/LIMIT.md"
+status = "conditional"
+checked = "blind"
+claim = "In the matched full-band model with full sky and log m/log a → α in [0,1], the optimal joint fringe fraction with one adaptive angular comparison tends to 4α/(1+√α)². All outcomes count."
+why = "Local Gaussian windows give a sharp upper bound even for arbitrary complex mode choices. A pilot measurement and quadrature readout attain it. A blind solution uses angular cells and a Gaussian integral inequality. Both received separate AI checks."
+weak = "Fixed bounded packet density, real matched displacements and free phase control. No finite-time implementation or convergence rate. D118 concerns joint measurement, not unassisted entanglement."
+
+[[result]]
+id = "R320"
+exploration = "explorations/joining-up/d118/BAND.md"
+status = "conditional"
+checked = "read"
+claim = "With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes."
+why = "The two reflected parts have equal displacement Gram matrices. Restricting to one or to a product band splits off an unobserved coherent factor. The local slopes and the pilot strategy scale together."
+weak = "Both polarisations in a fixed pair-frame aperture. Use α capped at one before applying losses. The ceiling can fail at finite strength."
+
+[[result]]
+id = "R321"
+exploration = "explorations/joining-up/d118/ADDENDUM.md"
+status = "conditional"
+checked = "read"
+claim = "With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a."
+why = "Three angular functions approximate the interior residual through first order. The exterior gain on disjoint measurement outcomes exceeds the remaining deficit."
+weak = "The required mode count is sufficient. The minimum constant rank and the case w=1 at exact equality remain unresolved."
+
+[[result]]
+id = "R331"
+exploration = "explorations/joining-up/d117/BLIND.md"
+status = "proved"
+checked = "read"
+claim = "For finitely many massive real scalars in 3+1 dimensions, no nonzero smooth compact local quadratic control in q, p and spatial gradients of q keeps the original total free energy finite throughout on vacuum. On any interval containing a nonzero control, the output energy integrated over time grows at least logarithmically in the output momentum cutoff."
+why = "Two independent covariance calculations force a weighted square-integrability condition on the time-tested pair source. Testing all spatial directions kills every coefficient up to integrated identities. BLIND derives the output bound and pointwise statement, checked separately by an AI referee."
+weak = "Assumes a bounded weakly continuous symplectic evolution with the specified weak equations. Fixed free canonical variables and vacuum subtraction. The logarithm is an intermediate cost, with no implication of steady emission."
+
+[[result]]
+id = "R332"
+exploration = "explorations/joining-up/d117/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff."
+why = "High momentum blocks of the centred covariance admit stronger bounds in terms of free energy. Smoothness suppresses coupling across a wide gap in momentum. This avoids assuming any uniform propagator bound as the cutoff rises."
+weak = "Sharp momentum compression, fixed coefficients, positive masses and a fixed time interval containing a nonzero interaction. The state-uniform conclusion differs from the vacuum output-only test."
+
+[[result]]
+id = "R333"
+exploration = "explorations/joining-up/d117/RAPID.md"
+status = "conditional"
+checked = "read"
+claim = "Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior."
+why = "The covariance test kills every weak limiting interaction. Integration of the adjoint dynamics on fixed tests then gives free propagation. All weak limits of bounded probe observables commute with the input source."
+weak = "Homogeneous quadratic class of R331 with common compact support and uniform bounds on all spatial derivatives, including order zero. Fixed code, fixed duration, vacuum probes. No access to the source in the final decoder."
+
+[[result]]
+id = "R334"
+exploration = "explorations/joining-up/d117/POINTER.md"
+status = "conditional"
+checked = "read"
+claim = "With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy."
+why = "For each fixed list of small quadrature pulses, the packet can be covered at speeds below light. Coherent control labels return before the next pulse. Three-level exchanges on successive pair modes approximate the transfer in the energy form norm."
+weak = "No energy charged for wires, registers or external control. The elementary source is extended within a cell with only its commuting observable available. No error rate or microscopic local implementation."
+
+[[result]]
+id = "R335"
+exploration = "explorations/joining-up/d117/SECOND.md"
+status = "conditional"
+checked = "read"
+claim = "In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity."
+why = "Sequential rotations within dyadic energy shells keep the weighted excitations bounded. Smaller shear strengths control intermediate energy at high frequency. Finite registers approximate each finite prefix."
+weak = "As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin."

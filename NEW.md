@@ -135,6 +135,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N180](#n180) | Stopping observations at the slice changes the cost of exact horizon labels. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N181](#n181) | A finite pulse with rigorously less absorption and explicit bounds on the limiting coefficient. | ✅ Proved | 🔎 Full search | In [G34](PAPERS.md#g34) |
 | [N182](#n182) | Unlabelled events reduce the sufficient number of horizon side labels. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
+| [N177](#n177) | The fraction of interference recovered by one adaptive angular comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N184](#n184) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N185](#n185) | What ideal commuting register controls would suffice to collect a pair | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -212,6 +215,7 @@ The strongest case comes first. None of these is ready yet.
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 | **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
 | **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
+| **The intermediate free energy of local quadratic field probes** | [N184](#n184) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
 
 ## Details
 
@@ -2463,6 +2467,45 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep as a note until a microscopic model supplies a specific error and resolution scale.
 - **The full record:** [R328](RESULTS.md#r328)
 - **Working notes:** [explorations/horizon-information/laws/balance.md](explorations/horizon-information/laws/balance.md)
+
+<a id="n177"></a>
+### N177 · The fraction of interference recovered by one adaptive angular comparison
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum information researchers can price radiation access for a target joint fringe and distinguish one-sided collection from two-sided collection.
+- **Closest earlier work:** Gao and Adesso give the ensemble problem and Gaussian optimum. Chen, Dafnis and Paouris give the Gaussian product inequality. D101 supplied rank orders.
+- **What we add:** We found no earlier example giving the sharp curve for this angular family with arbitrary growing measured subspaces, the one-sided penalty or the bounded-rank construction at the exact opposite-cap target.
+- **What we searched:** 28 December 2026. See d118/PRIOR.md and FINAL-SEARCH.md for the sources, search coverage and gaps.
+- **Paper:** Assess with N160 and D94 as a measurement problem. Check physical mode access and have the angular limit reviewed by a specialist.
+- **The full record:** [R319](RESULTS.md#r319), [R320](RESULTS.md#r320), [R321](RESULTS.md#r321)
+- **Working notes:** [explorations/joining-up/d118](explorations/joining-up/d118)
+
+<a id="n184"></a>
+### N184 · A vacuum energy test for quadratic field receivers
+
+🔗 Conditional · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers building relativistic field probes can check whether a proposed interaction meets an intermediate free-energy budget and distinguish two momentum cutoffs.
+- **Closest earlier work:** Fewster gives the local field rotation. Dereziński studies implementability and related external potentials. The scalar electric logarithm, the covariance equation and averaging with generator primitives have prior work.
+- **What we add:** We found no earlier example of the full contact cancellation test, the cutoff bound uniform in the state or the loss of fixed-code information under spatially controlled rapid switching.
+- **What we searched:** 28 December 2026. See d117/PRIOR.md, FINAL-SEARCH.md and EXTRA-SEARCH.md for comparisons and gaps.
+- **Paper:** A focused mathematical physics note. The original canonical energy convention is essential. No inference of a measurable energy divergence in an actual detector.
+- **The full record:** [R331](RESULTS.md#r331), [R332](RESULTS.md#r332), [R333](RESULTS.md#r333)
+- **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
+
+<a id="n185"></a>
+### N185 · What ideal commuting register controls would suffice to collect a pair
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers studying relativistic information transfer can isolate the physical primitive an abstract collection protocol assumes.
+- **Closest earlier work:** Simmons and collaborators give the pointer phase. Fiurášek gives three-shear swaps. Quadrature compilation, coherent fanout and propagation of field smears are established techniques.
+- **What we add:** We found no earlier example of this combination of delayed collection, fixed massive pair coherence and throughout field-energy control under the stated ideal assumptions.
+- **What we searched:** 28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.md for prior art and limits.
+- **Paper:** Price the distributed ports and transport before proposing a physical receiver.
+- **The full record:** [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
+- **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
 
 ## What we left out, and why
 
