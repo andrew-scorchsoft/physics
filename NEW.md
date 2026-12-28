@@ -138,6 +138,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N177](#n177) | The fraction of interference recovered by one adaptive angular comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N184](#n184) | A vacuum energy test for quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
 | [N185](#n185) | What ideal commuting register controls would suffice to collect a pair | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N187](#n187) | A spatial array bound on the matter energy of a detector control | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N188](#n188) | Sharp rates for finely patterned quadratic field receivers | 🔗 Conditional | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -215,7 +217,7 @@ The strongest case comes first. None of these is ready yet.
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
 | **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
 | **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
-| **The intermediate free energy of local quadratic field probes** | [N184](#n184) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
+| **The intermediate free energy of local quadratic field probes** | [N184](#n184), [N188](#n188) | One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards. | Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate. |
 
 ## Details
 
@@ -2506,6 +2508,32 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Price the distributed ports and transport before proposing a physical receiver.
 - **The full record:** [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
 - **Working notes:** [explorations/joining-up/d117](explorations/joining-up/d117)
+
+<a id="n187"></a>
+### N187 · A spatial array bound on the matter energy of a detector control
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Relativistic measurement theorists can test whether an assumed commuting label can be supplied by bounded local matter controls at increasing resolution.
+- **Closest earlier work:** Shaibat gives the positive-generator comparison for small measurements. Herdegen and Dybalski treat related averaged observables and energy restrictions.
+- **What we add:** We found no earlier example of this mean-energy estimate for an arbitrary spatial array with the stated Coulomb weight or its application to coherent displacement with the matter included.
+- **What we searched:** 28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md, including the December preprints and search limits.
+- **Paper:** A narrow result. Check the comparison with Shaibat independently and test unbounded sources or a matching implementation before making a physical detector claim.
+- **The full record:** [R339](RESULTS.md#r339), [R340](RESULTS.md#r340)
+- **Working notes:** [explorations/joining-up/d140](explorations/joining-up/d140)
+
+<a id="n188"></a>
+### N188 · Sharp rates for finely patterned quadratic field receivers
+
+🔗 Conditional · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers designing relativistic probes can distinguish fixed-packet information from large mixing near the regulator and price even a joint quantum readout.
+- **Closest earlier work:** Lin Tao relates two scattering bands at first order in one spatial dimension. Fewster gives the rotation. The pair power for an attenuator and Pauli discrimination have prior work.
+- **What we add:** We found no earlier example of a sharp logarithmic rate at bounded intermediate energy across this class of three-dimensional controls, or the matching error advantage for the vacuum–pair code.
+- **What we searched:** 28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the two searches and coverage gaps.
+- **Paper:** Combine with N184. Lead with the rates and conditions on the regulator, then separate the operational meaning from entanglement transfer.
+- **The full record:** [R341](RESULTS.md#r341), [R342](RESULTS.md#r342)
+- **Working notes:** [explorations/joining-up/d141](explorations/joining-up/d141)
 
 ## What we left out, and why
 

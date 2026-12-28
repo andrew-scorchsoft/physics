@@ -2511,7 +2511,7 @@ notes = "explorations/joining-up/d118"
 
 [[write]]
 title = "The intermediate free energy of local quadratic field probes"
-finds = ["N184"]
+finds = ["N184", "N188"]
 why = "One test covers mass mixing, current couplings, changes in propagation and rapid temporal control. It separates the cost during the interaction from the energy left afterwards."
 needs = "Specialist scrutiny of the moment and propagator domains and comparison with external-field renormalisation. Keep the ideal circuit separate."
 
@@ -2542,3 +2542,31 @@ searched = "28 December 2026. See d117/PRIOR.md, LOOPHOLES.md and EXTRA-SEARCH.m
 paper = "maybe"
 paper_note = "Price the distributed ports and transport before proposing a physical receiver."
 notes = "explorations/joining-up/d117"
+
+[[find]]
+id = "N187"
+title = "A spatial array bound on the matter energy of a detector control"
+size = "useful"
+results = ["R339", "R340"]
+use = "Relativistic measurement theorists can test whether an assumed commuting label can be supplied by bounded local matter controls at increasing resolution."
+closest = "Shaibat gives the positive-generator comparison for small measurements. Herdegen and Dybalski treat related averaged observables and energy restrictions."
+ours = "We found no earlier example of this mean-energy estimate for an arbitrary spatial array with the stated Coulomb weight or its application to coherent displacement with the matter included."
+search = "full"
+searched = "28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md, including the December preprints and search limits."
+paper = "maybe"
+paper_note = "A narrow result. Check the comparison with Shaibat independently and test unbounded sources or a matching implementation before making a physical detector claim."
+notes = "explorations/joining-up/d140"
+
+[[find]]
+id = "N188"
+title = "Sharp rates for finely patterned quadratic field receivers"
+size = "useful"
+results = ["R341", "R342"]
+use = "Researchers designing relativistic probes can distinguish fixed-packet information from large mixing near the regulator and price even a joint quantum readout."
+closest = "Lin Tao relates two scattering bands at first order in one spatial dimension. Fewster gives the rotation. The pair power for an attenuator and Pauli discrimination have prior work."
+ours = "We found no earlier example of a sharp logarithmic rate at bounded intermediate energy across this class of three-dimensional controls, or the matching error advantage for the vacuum–pair code."
+search = "full"
+searched = "28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the two searches and coverage gaps."
+paper = "worth writing"
+paper_note = "Combine with N184. Lead with the rates and conditions on the regulator, then separate the operational meaning from entanglement transfer."
+notes = "explorations/joining-up/d141"

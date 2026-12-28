@@ -333,6 +333,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R333](#r333) | Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/RAPID.md) |
 | [R334](#r334) | With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/POINTER.md) |
 | [R335](#r335) | In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/SECOND.md) |
+| [R339](#r339) | For arbitrary local matter contractions of radius r averaged against a fixed bounded compact spatial weight in three dimensions, the change from vacuum at mean energy E is O(r√E) as r tends to zero. The power is sharp, even with free scalar matter. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d140/ARRAY.md) |
+| [R340](#r340) | With a bounded matter source resolved at radius r in a fixed pulse, the sum of the two label runs’ time-integrated matter energies must grow at least as r⁻² to approximate two coherent outputs within fixed half trace error less than half their half trace distance. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d140/GATE.md) |
+| [R341](#r341) | R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d141/BLIND.md) |
+| [R342](#r342) | In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d141/PAIR-BLIND.md) |
 
 ## Details
 
@@ -3509,3 +3513,47 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin.
 - **Used in:** [D140](DIRECTIONS.md#d140)
 - **Source:** [notes](explorations/joining-up/d117/SECOND.md)
+
+<a id="r339"></a>
+### R339 · ✅ Proved
+
+**For arbitrary local matter contractions of radius r averaged against a fixed bounded compact spatial weight in three dimensions, the change from vacuum at mean energy E is O(r√E) as r tends to zero. The power is sharp, even with free scalar matter.**
+
+- **Why:** A positive-generator comparison applied to the entire array bounds nearby contributions by locality and distant ones by a Coulomb integral. Two calculations recover the power. A separate review checked the weighted estimate and spectator extension.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Translation covariant local net in its irreducible vacuum representation with the spectrum condition, normal states. Matching example for the averaged observable alone.
+- **Used in:** [D143](DIRECTIONS.md#d143)
+- **Source:** [notes](explorations/joining-up/d140/ARRAY.md)
+
+<a id="r340"></a>
+### R340 · 🔗 Conditional
+
+**With a bounded matter source resolved at radius r in a fixed pulse, the sum of the two label runs’ time-integrated matter energies must grow at least as r⁻² to approximate two coherent outputs within fixed half trace error less than half their half trace distance.**
+
+- **Why:** Test a common signal input against a finite sum of Weyl observables. The scalar drive cancels between inputs and R339 bounds the remainder even during entanglement. An independent calculation gives a single-test version. The full accuracy argument received separate review.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** R339 assumptions, fixed bounded envelope, linear signal coupling and the stated weak Weyl evolution. No construction of a returning control, exclusion of unbounded currents, or identification of carried energy with radiation.
+- **Used in:** [D143](DIRECTIONS.md#d143)
+- **Source:** [notes](explorations/joining-up/d140/GATE.md)
+
+<a id="r341"></a>
+### R341 · 🔗 Conditional
+
+**R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order.**
+
+- **Why:** Recover the generator from its symmetric part on overlapping high shells and integrate the covariance derivative before evolving the test. A separate argument excludes repeated excursions into higher modes. Review caught and corrected a missing angular constant, then rechecked both bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Finitely many massive scalar species in three spatial dimensions, common compact support and duration, bounded raw quadratic coefficients, sharply compressed dynamics and bounded original free energy throughout the vacuum run. Fixed finite source code, independent vacuum probe and no source access for decoding.
+- **Used in:** [D143](DIRECTIONS.md#d143), [D144](DIRECTIONS.md#d144)
+- **Source:** [notes](explorations/joining-up/d141/BLIND.md)
+
+<a id="r342"></a>
+### R342 · 🔗 Conditional
+
+**In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs.**
+
+- **Why:** Double commutators cost two row errors even for infinite Schmidt rank. A second expansion checks the entire channel against its constant approximation. A centred binary measurement gives a Pauli channel with matching advantage. Both arguments received a separate review.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Vacuum probes and deterministic readout with all probe species available. Measurement and preparation suffice for the example. No entanglement transmission, optimal leading constant or rate for arbitrary codes is inferred.
+- **Used in:** [D144](DIRECTIONS.md#d144)
+- **Source:** [notes](explorations/joining-up/d141/PAIR-BLIND.md)

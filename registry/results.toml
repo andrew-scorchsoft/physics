@@ -2764,3 +2764,39 @@ checked = "read"
 claim = "In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity."
 why = "Sequential rotations within dyadic energy shells keep the weighted excitations bounded. Smaller shear strengths control intermediate energy at high frequency. Finite registers approximate each finite prefix."
 weak = "As in R334 the auxiliaries and their transport have zero assigned free energy. This construction gives a uniform bound without claiming an arbitrarily small energy margin."
+
+[[result]]
+id = "R339"
+exploration = "explorations/joining-up/d140/ARRAY.md"
+status = "proved"
+checked = "read"
+claim = "For arbitrary local matter contractions of radius r averaged against a fixed bounded compact spatial weight in three dimensions, the change from vacuum at mean energy E is O(r√E) as r tends to zero. The power is sharp, even with free scalar matter."
+why = "A positive-generator comparison applied to the entire array bounds nearby contributions by locality and distant ones by a Coulomb integral. Two calculations recover the power. A separate review checked the weighted estimate and spectator extension."
+weak = "Translation covariant local net in its irreducible vacuum representation with the spectrum condition, normal states. Matching example for the averaged observable alone."
+
+[[result]]
+id = "R340"
+exploration = "explorations/joining-up/d140/GATE.md"
+status = "conditional"
+checked = "read"
+claim = "With a bounded matter source resolved at radius r in a fixed pulse, the sum of the two label runs’ time-integrated matter energies must grow at least as r⁻² to approximate two coherent outputs within fixed half trace error less than half their half trace distance."
+why = "Test a common signal input against a finite sum of Weyl observables. The scalar drive cancels between inputs and R339 bounds the remainder even during entanglement. An independent calculation gives a single-test version. The full accuracy argument received separate review."
+weak = "R339 assumptions, fixed bounded envelope, linear signal coupling and the stated weak Weyl evolution. No construction of a returning control, exclusion of unbounded currents, or identification of carried energy with radiation."
+
+[[result]]
+id = "R341"
+exploration = "explorations/joining-up/d141/BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order."
+why = "Recover the generator from its symmetric part on overlapping high shells and integrate the covariance derivative before evolving the test. A separate argument excludes repeated excursions into higher modes. Review caught and corrected a missing angular constant, then rechecked both bounds."
+weak = "Finitely many massive scalar species in three spatial dimensions, common compact support and duration, bounded raw quadratic coefficients, sharply compressed dynamics and bounded original free energy throughout the vacuum run. Fixed finite source code, independent vacuum probe and no source access for decoding."
+
+[[result]]
+id = "R342"
+exploration = "explorations/joining-up/d141/PAIR-BLIND.md"
+status = "conditional"
+checked = "read"
+claim = "In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs."
+why = "Double commutators cost two row errors even for infinite Schmidt rank. A second expansion checks the entire channel against its constant approximation. A centred binary measurement gives a Pauli channel with matching advantage. Both arguments received a separate review."
+weak = "Vacuum probes and deterministic readout with all probe species available. Measurement and preparation suffice for the example. No entanglement transmission, optimal leading constant or rate for arbitrary codes is inferred."

@@ -80,8 +80,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](#d137) | Idea | For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1? |
 | Not yet | [D138 · Does approximate local horizon balance force approximate Einstein dynamics?](#d138) | Done | Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover? |
 | Not yet | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](#d139) | Idea | With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes? |
-| Not yet | [D140 · What does it cost to supply a commuting control inside one small detector cell?](#d140) | Idea | Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport? |
-| Not yet | [D141 · Can fine spatial structure save a quadratic field receiver?](#d141) | Idea | With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout? |
+| Not yet | [D140 · What does it cost to supply a commuting control inside one small detector cell?](#d140) | Parked | Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport? |
+| Not yet | [D141 · Can fine spatial structure save a quadratic field receiver?](#d141) | Done | With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout? |
+| Not yet | [D143 · Can an unbounded matter current operate a coherent detector at finite energy?](#d143) | Idea | Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout? |
+| Not yet | [D144 · How fast can the input momenta rise before a field probe can read them?](#d144) | Idea | In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1089,32 +1091,64 @@ With a fixed microscopic evolution and independently chosen cutoff, can one pred
 <a id="d140"></a>
 ### D140 · What does it cost to supply a commuting control inside one small detector cell?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport?
 
 - **Why it matters:** The ideal distributed receivers assume this elementary operation in every cell. A positive result would still have to control the total cost of all cells.
 - **First step:** Price one compact smooth source and the return of its control label. Test causal access to the conjugate observable and vacuum disturbances during the coupling.
 - **What would kill it:** An existing microscopic detector already realises the controlled displacement under a uniform energy bound, or an obstruction covers the chosen matter model.
+- **How it ended:** R339–R340. A fixed spatial average of bounded radius-r matter controls has contrast at most of order r√E. For a fixed distinguishable displacement the required time-integrated matter energy grows at least as r⁻².
 - **Grows from:** [D117](DIRECTIONS.md#d117), [R334](RESULTS.md#r334), [R335](RESULTS.md#r335)
 - **What we saw:** A fixed commuting pointer avoids a spacelike commutator but leaves the hardware and its energy unspecified.
-- **Closest published work:** Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe. Searched: 28 December 2026. See d117/LOOPHOLES.md and EXTRA-SEARCH.md on local implementations and transfer.
-- **Working notes:** [explorations/joining-up/d117/LOOPHOLES.md](explorations/joining-up/d117/LOOPHOLES.md)
+- **Closest published work:** Simmons and collaborators 2511.21644 use an abstract pointer. Fewster 2508.21426 uses a field probe. Searched: 28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md for the initial and final comparisons.
+- **Working notes:** [explorations/joining-up/d140](explorations/joining-up/d140)
 
 <a id="d141"></a>
 ### D141 · Can fine spatial structure save a quadratic field receiver?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout?
 
 - **Why it matters:** This tests whether spatial microstructure supplies a real escape from the rapid-control obstruction.
 - **First step:** Try momentum gratings coupling low modes to a high shell. Bound the returning signal using the high-shell energy and test mixed temporal and spatial resonances.
 - **What would kill it:** A uniform energy argument already excludes all such gratings or an existing homogenisation result supplies a working example.
+- **How it ended:** R341–R342. Arbitrarily fine spatial structure fails at bounded strength. Fixed-band response falls at least as fast as 1/√log Λ and the best improvement over trivial vacuum–pair error as 1/log Λ. Both orders are attained.
 - **Grows from:** [D117](DIRECTIONS.md#d117), [R333](RESULTS.md#r333)
 - **What we saw:** Both the covariance estimate and the integrated adjoint argument use bounds on spatial derivatives. Neither needs a bound on temporal frequency.
-- **Closest published work:** Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions. Searched: 28 December 2026. See d117/EXTRA-SEARCH.md on fast controls, homogenisation and ultraviolet bounds.
-- **Working notes:** [explorations/joining-up/d117/RAPID.md](explorations/joining-up/d117/RAPID.md)
+- **Closest published work:** Burgarth and collaborators 2605.23734 give an averaging identity for unbounded operators, with domain assumptions. Searched: 28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md for the initial and final comparisons.
+- **Working notes:** [explorations/joining-up/d141](explorations/joining-up/d141)
+
+<a id="d143"></a>
+### D143 · Can an unbounded matter current operate a coherent detector at finite energy?
+
+**Not scored yet · Idea**
+
+Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout?
+
+- **Why it matters:** The first scale that evades the bounded array estimate includes the strength of a canonical scalar field. It could distinguish physical detector models from ideal controls.
+- **First step:** Try a scaled sine of a smeared field divided by r. Separate vacuum fluctuations that average out from pair creation during the interaction. Check the free linear limit against the quadratic obstruction.
+- **What would kill it:** An existing confined-field implementation gives uniform control through the pulse or a domain estimate excludes all such currents under explicit energy assumptions.
+- **Grows from:** [D140](DIRECTIONS.md#d140), [R339](RESULTS.md#r339), [R340](RESULTS.md#r340), [R341](RESULTS.md#r341)
+- **What we saw:** The bounded sine observable saturates the spatial array power. Dividing by r restores a fixed expectation but destroys the norm bound. A linear current runs into the quadratic energy test.
+- **Closest published work:** Perche, Pitelli and Vanzella 2411.09732 price confinement. Shaibat 2612.03016 treats bounded observables. Searched: 28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md and d141/PRIOR.md. A further search on unbounded field probes and controlled displacements found no full implementation.
+- **Working notes:** [explorations/joining-up/d140](explorations/joining-up/d140)
+
+<a id="d144"></a>
+### D144 · How fast can the input momenta rise before a field probe can read them?
+
+**Not scored yet · Idea**
+
+In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage?
+
+- **Why it matters:** A relativistic boost moves the input packet. A bound for a fixed packet cannot be used unchanged in a sum over boosts.
+- **First step:** Keep the band radius explicit in the shell inversion. Compare the resulting bound with packets moved near the diameter grating and with resonant internal rotations.
+- **What would kill it:** An existing uniform frequency conversion estimate or a grating with bounded total intermediate energy already determines the threshold.
+- **Grows from:** [D141](DIRECTIONS.md#d141), [R341](RESULTS.md#r341), [R342](RESULTS.md#r342)
+- **What we saw:** The sharp fixed-band argument has constants depending on the output ball. The numerical diameter grating mixes high modes yet misses fixed inputs.
+- **Closest published work:** Lin Tao 2612.08104 uses fixed scattering bands and first-order kernels. The moving grating precedents do not impose this total intermediate vacuum energy bound. Searched: 28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md. Checked moving-band and resonant detector searches again.
+- **Working notes:** [explorations/joining-up/d141](explorations/joining-up/d141)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
