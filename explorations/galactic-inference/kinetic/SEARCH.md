@@ -10,3 +10,11 @@ Search allocations under this claim
 * C/F/G · rigidity, optics, mass bounds, complementary observations
 * D · radial, nonlinear and non-spherical kinetic stability, with a separate check of Q0002
 * E · reproduction and synthetic controls only. No observational data fitting
+
+## What the initial screen ruled out
+
+* [Inverse](PRIOR-INVERSE.md). Credit the moment method, including the close 1996 two-integral result. No reliance on the converse of the constant-anisotropy assertion. A flat energy edge needs its own finite-radius argument.
+* [Rigidity](PRIOR-RIGIDITY.md). Full data and isotropic reconstruction are known. Test the freedom in the angular distribution. Grazing rays are missing.
+* [Stability](PRIOR-STABILITY.md). Credit the recent mass-constrained Newtonian comparison and linear energy machinery. Verify the smooth anisotropic limit, without transferring a stability statement for an isotropic sequence on trust.
+
+These separate screens preceded the construction. Starting with the question alone, a second solver used a different energy variable and also found a local pressure comparison. [Independent calculation](INDEPENDENT.md) · [Construction](PAIR.md) · [Energy estimate](STABILITY.md). The latter uses the argument at [Lin and Wang, §7.3](https://zga-arxiv.unionpdf.com/pdf/2612.26846#page=92), including (7.4), rather than lifting the explicit King estimate of their Theorem 10.5 to a different matter family.
