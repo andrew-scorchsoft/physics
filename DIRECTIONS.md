@@ -21,6 +21,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181)
 - [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
 - [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188)
+- [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
+- [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192)
+- [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -116,7 +119,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D158 · Can a finite random sample of web measurements reveal the noise floor?](#d158) | Done | In a fixed large four-dimensional link slab, which state or moment assumptions let finitely many random centres discriminate a specified low-variance alternative with controlled errors? |
 | Not yet | [D159 · How fast must a physical form factor decay for the receiver bound?](#d159) | Idea | Does R360 survive a multiplier (1+|k/Λ|²)^(−α/2) down to the threshold for finite energy of the evolution? Keep the free dynamics unchanged. |
 | Not yet | [D160 · How much do low light-front momenta cost in accurate transfer?](#d160) | Idea | For a fixed double-occupation packet with longitudinal probability below z of order z^α near zero, bounded upper band and compact transverse support, what is the sharp large-C error after taking the cutoff limit? |
-| Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Idea | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
+| Not yet | [D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?](#d161) | Parked | Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G? |
 | Not yet | [D162 · Does changing direction reveal more than total pair distance?](#d162) | Idea | For two symmetric lists of separated pulses matching powers through five and total pair distance, can a fixed turned pose still separate them at order X^(-3)? |
 | Not yet | [D163 · Can shared readings escape the fourth-power cost?](#d163) | Done | Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples? |
 | Not yet | [D164 · How much gravitating mass can pressure and incomplete galaxy records hide?](#d164) | Done | Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law? |
@@ -133,15 +136,23 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D175 · How much interference can an observer see while a measurement record survives?](#d175) | Done | Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared? |
 | Not yet | [D176 · Does the trace-distance wave and particle circle hold in four and five paths?](#d176) | Done | Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension? |
 | Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
+| Not yet | [D178 · How much phase reference can reach a coherence test in time?](#d178) | Done | Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Done | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
 | Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Next | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
+| Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Done | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
+| Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Done | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
+| Not yet | [D186 · Can a finite quantum reference read a relative diamond size?](#d186) | Done | Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size? |
 | Not yet | [D187 · Do the opposite energy signs on fine angular scales actually couple?](#d187) | Idea | For one fixed optically changed R404 star, is linear evolution bounded in all degrees from two upwards in the R427 norm, or does a physical disturbance grow? |
 | Not yet | [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188) | Next | On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule? |
 | Not yet | [D189 · Can an oscillator continuum implement a classical record with finite stress?](#d189) | Idea | Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy? |
 | Not yet | [D190 · Can a hidden collisionless cloud develop an internal dipole?](#d190) | Idea | For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolution bounded after removing translations and uniform centre-of-mass motion? |
-| Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Active | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
+| Not yet | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191) | Next | Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate? |
+| Not yet | [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192) | Next | Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0. |
+| Not yet | [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193) | Next | Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance? |
+| Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
+| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Idea | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1626,13 +1637,14 @@ For a fixed double-occupation packet with longitudinal probability below z of or
 <a id="d161"></a>
 ### D161 · Can you count a ball's quantum states while holding its spacetime volume fixed?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Is there a path integral, or an algebra of measurements, that counts the states of a small ball of space with the volume of its causal diamond held fixed, and does it give the area divided by 4G?
 
 - **Why it matters:** Fixing the spacetime volume is what makes empty space the most entangled state once gravitons count. A count would show whether that's how gravity defines a region, or only a rule that works. It would also answer the published objection that a limit on size should apply at one time.
 - **First step:** Take the 2212.10607 path integral, which fixes the volume of space at one time. Replace that with the Lorentzian spacetime volume, written as a non-local quantity on one slice, and see whether a saddle point survives and which edge it picks.
 - **What would kill it:** The constraint has no consistent quantum version, or the saddle point gives something other than the area divided by 4G at leading order.
+- **How it ended:** R423–425. The direct Lorentzian history replacement changes the lapse equation. An angularly resolved relative radius survives the sharp-centre divergence. See explorations/diamond-observers/README.md and D186.
 - **Grows from:** [R369](RESULTS.md#r369), [R370](RESULTS.md#r370)
 - **What we saw:** Gravitons fit exactly at fixed spacetime volume and fail at fixed volume of space, but the one published count of a ball's states fixes the volume of space and argues against the other choice.
 - **Closest published work:** Jacobson and Visser (2212.10607) count states at fixed volume of space, and say that fixing the Euclidean spacetime volume isn't a valid way to set a ball's size. Fiol and Garriga (0809.1371) fix the spacetime volume in black hole and de Sitter path integrals, not in a ball. Searched: 28 December 2026: explorations/most-entangled/PRIOR-WORK-V4.md. arXiv, INSPIRE, Zenodo, GitHub and the web. No count found for a ball.
@@ -1888,6 +1900,22 @@ For the weak G21 pair at unit density, can an appreciable overlap give a certifi
 - **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found.
 - **Working notes:** [explorations/detector-threshold/NOISE167.md](explorations/detector-threshold/NOISE167.md)
 
+<a id="d178"></a>
+### D178 · How much phase reference can reach a coherence test in time?
+
+**Not scored yet · Done**
+
+Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier?
+
+- **Why it matters:** A finite detector has to bring its phase standard as well as its evidence. This tests which observer limits have a physical cause and which depend on the encoding.
+- **First step:** Allow arbitrary prior apparatus states on a charged lattice, controls and neutral memory. Compare an absolute charge gap with a relational encoding and repeated preparations. Price the readout as well as the measurement.
+- **What would kill it:** A free external phase, a cheap joint or upstream comparison, a hidden record, or an existing theorem giving the full operational cost. Reject any transfer requiring a fitted exponent.
+- **How it ended:** R420–422. Single-step ladders and first-harmonic sensors share a sharp onset. Exclusion in a spin chain changes both time and suppression. P20 and P22 passed as simulations.
+- **Grows from:** [R380](RESULTS.md#r380), [R359](RESULTS.md#r359), [D166](DIRECTIONS.md#d166)
+- **What we saw:** The live D175 study allows a known phase reference. The earlier transfer theorem uses the response order as input. Can one predict a cost directly from transport and a symmetry?
+- **Closest published work:** Skotiniotis, Dür and Sekatski on macroscopic coherence and reference frames, and the observer and record-survival prior-work registers. Check optimal quantum references before claiming a gain. Searched: 28 December 2026. Registry, observer-budgets/CLASSICAL-PRIOR and live record-survival screen. Dedicated comparisons to precede derivations.
+- **Working notes:** [explorations/diamond-observers/README.md](explorations/diamond-observers/README.md)
+
 <a id="d179"></a>
 ### D179 · How large is the leading mass ambiguity at a fixed aperture?
 
@@ -1949,6 +1977,54 @@ At fixed global population bias and dimension, maximise the accessible wave scor
 - **Closest published work:** Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md. Searched: 28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md.
 - **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
 
+<a id="d184"></a>
+### D184 · How much exchange time can a spin detector save near half a mirror transfer?
+
+**Not scored yet · Done**
+
+At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)?
+
+- **Why it matters:** This tests whether the onset for a many-body detector follows the same law as the ladder.
+- **First step:** Fix the open 2d-site geometry. Optimise a terminal layer of bond controls and bound the singular values of the transmitted occupied subspace.
+- **What would kill it:** One tagged-particle velocity, an extra charged path or a protocol needing a phase read after time T misses the problem.
+- **How it ended:** R438–439. At fixed gap the best saving lies between a positive multiple of √log d and a constant times log d. The excess mean charge transfer has logarithmic order.
+- **Grows from:** [R420](RESULTS.md#r420), [R421](RESULTS.md#r421)
+- **What we saw:** A tapered bound permits a growing saving. The mirror saves only a constant and misses the finite-size optimum.
+- **Closest published work:** Uniform domain-wall current and mirror transfer are known. The open question optimises over controls. Searched: 28 December 2026. See CHAIN-PRIOR in explorations/diamond-observers.
+- **Working notes:** [explorations/diamond-observers/CHAIN.md](explorations/diamond-observers/CHAIN.md)
+
+<a id="d185"></a>
+### D185 · What can a continuous sensor resolve exactly at a harmonic threshold?
+
+**Not scored yet · Done**
+
+For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate?
+
+- **Why it matters:** This would turn the onset into a calibrated target at a finite deadline.
+- **First step:** Optimise the paid estimate and final rotation, then seek a matching bound on the Fourier coefficient.
+- **What would kill it:** An uncharged angle estimate, a refreshed drive or higher harmonics change the experiment.
+- **How it ended:** R440–441 and P23. High contrast costs positive cube-root extra time, even with a matching five-setting construction. A folded grid transports the first window to a charge ladder.
+- **Grows from:** [R421](RESULTS.md#r421), [R422](RESULTS.md#r422)
+- **What we saw:** Two constructions retain a signal at the threshold. The optimal constant is missing even though both adjacent regimes are understood.
+- **Closest published work:** Discrete phase classification and ballistic transfer supply ingredients but price different resources. Searched: 28 December 2026. See PRIOR-FINAL in explorations/diamond-observers.
+- **Working notes:** [explorations/diamond-observers/SENSOR-BLIND.md](explorations/diamond-observers/SENSOR-BLIND.md)
+
+<a id="d186"></a>
+### D186 · Can a finite quantum reference read a relative diamond size?
+
+**Not scored yet · Done**
+
+Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size?
+
+- **Why it matters:** A count needs a region observable. Absolute proper radii already fail mode by mode for a sharp centre.
+- **First step:** Specify a smeared worldline and angular resolution independently of the wave. Compute the two-cut covariance including the dressing.
+- **What would kill it:** A residual divergence, assuming the target field equation or imposing a window on a mean instead of the operator.
+- **How it ended:** R442–443. A shared spherical reference preserves the cancellation at linear order. The clock spectrum determines whether the vacuum transitions can be recovered.
+- **Grows from:** [D161](DIRECTIONS.md#d161), [R423](RESULTS.md#r423), [R424](RESULTS.md#r424), [R425](RESULTS.md#r425)
+- **What we saw:** The relative radius is an annular curvature measurement with fixed external frame. The history constraint changes the lapse equation.
+- **Closest published work:** Quantum time delays and proper-distance renormalisation address related ultraviolet problems. Some recent texts were inaccessible. Searched: 28 December 2026. See COUNT-PRIOR and CHALLENGE in explorations/diamond-observers.
+- **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
+
 <a id="d187"></a>
 ### D187 · Do the opposite energy signs on fine angular scales actually couple?
 
@@ -2009,20 +2085,81 @@ For a fixed weak R404 pair, is the degree-one linearised Einstein–Vlasov evolu
 - **Closest published work:** Weinberg, arXiv:2209.06846, studies dipole instabilities in spherical stellar models. The coupled relativistic pair and its gauge constraints need a separate test. Searched: 28 December 2026. Reviewed quadrupole/PRIOR-KINETIC.md and PRIOR-GR.md and searched for Einstein–Vlasov dipole stability with translations and boosts. No result settling this pair found.
 - **Working notes:** [explorations/galactic-inference/quadrupole/REVIEW.md](explorations/galactic-inference/quadrupole/REVIEW.md)
 
+<a id="d191"></a>
+### D191 · Can the logarithmic current gain preserve a fixed interference signal?
+
+**Not scored yet · Next**
+
+Is the optimal fixed-gap saving in R438 of order √log d, log d or strictly intermediate?
+
+- **Why it matters:** This would separate the cost of carrying mean charge from that of preserving interference, or identify a common scale.
+- **First step:** In the quadratic subclass compare the product of occupied transmission singular values with accumulated excess charge. Then test whether conditioning a hopping on the configuration can evade that inequality.
+- **What would kill it:** Loss of order log d in mean is compatible with a vanishing determinant. A bound on one tagged excitation cannot resolve this.
+- **Grows from:** [R438](RESULTS.md#r438), [R439](RESULTS.md#r439)
+- **What we saw:** The two pulse strengths give different guarantees even though they use the same contacts.
+- **Closest published work:** Static mirror transfer and free counting statistics under different control and input assumptions. Searched: 28 December 2026. PRIOR184 and AFTER184 in explorations/observer-limits.
+- **Working notes:** [explorations/observer-limits/REF184.md](explorations/observer-limits/REF184.md)
+
+<a id="d192"></a>
+### D192 · What common contrast curve do the ladder and continuous sensor approach?
+
+**Not scored yet · Next**
+
+Prove or disprove convergence and determine the optimal gap for 2A=d−L d^(1/3) at fixed L, starting with L=0.
+
+- **Why it matters:** One profile would calibrate the two different experiments thanks to the alternating grid.
+- **First step:** Optimise the current factorisation in SENSOR under positivity, retaining its complex tilt constraints. Compare with the restricted Airy operator and try to bound the gap to its norm.
+- **What would kill it:** An uncharged estimate, a higher harmonic or a limit justified only at the level of pointwise amplitudes misses the optimisation.
+- **Grows from:** [R440](RESULTS.md#r440), [R441](RESULTS.md#r441)
+- **What we saw:** A characteristic function cannot attain the formal bound even at zero deficit.
+- **Closest published work:** Optimal Airy concentration, discrete phase queries and fixed-Hamiltonian fronts. Searched: 28 December 2026. PRIOR185 and COMPARE in explorations/observer-limits.
+- **Working notes:** [explorations/observer-limits/SENSOR.md](explorations/observer-limits/SENSOR.md)
+
+<a id="d193"></a>
+### D193 · Can a pair of mobile clocks implement an annular measurement?
+
+**Not scored yet · Next**
+
+Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance?
+
+- **Why it matters:** This tests whether the abstract continuum reference has a physical implementation.
+- **First step:** Give the two particles a relative wave packet of controlled spread, resolve their total four-momentum and compare the overlap construction with a coupling confined to the sampling region.
+- **What would kill it:** A prescribed classical trajectory or an uncounted external switching clock supplies the resource. A single sharp mass shell already fails.
+- **Grows from:** [R442](RESULTS.md#r442), [R443](RESULTS.md#r443)
+- **What we saw:** A moving particle can have continuous energy without enough independent four-momentum to couple the vacuum to even radiation.
+- **Closest published work:** Covariant reference localisation excludes single mass shells. The abstract box gives no control of relative localisation or gravitational dressing. Searched: 28 December 2026. PRIOR186 in explorations/observer-limits, subject to its access limits.
+- **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
+
 <a id="d195"></a>
 ### D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together?
 
 - **Why it matters:** Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs.
 - **First step:** Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them.
 - **What would kill it:** A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published.
+- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed.
 - **Grows from:** [R219](RESULTS.md#r219), [R308](RESULTS.md#r308), [R370](RESULTS.md#r370)
 - **What we saw:** Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two.
-- **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Being searched now. Searched: 28 December 2026: our own repo only so far. A full search is under way.
+- **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Bianchi (1211.0522) and Chirco, Haggard, Riello and Rovelli (1401.5262) join gravitons, thermality and area over 4G for a flat horizon. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed.
 - **Working notes:** [explorations/quiet-principle/README.md](explorations/quiet-principle/README.md)
+
+<a id="d196"></a>
+### D196 · If gravity leaves everything dark, can it be anything but quantum?
+
+**Not scored yet · Idea**
+
+Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?
+
+- **Why it matters:** It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it.
+- **First step:** Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md.
+- **What would kill it:** A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise.
+- **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177), [R219](RESULTS.md#r219)
+- **What we saw:** The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem.
+- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof.
+- **Working notes:** [explorations/quiet-principle/BREAK.md](explorations/quiet-principle/BREAK.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

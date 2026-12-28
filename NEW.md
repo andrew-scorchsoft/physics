@@ -178,6 +178,12 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N227](#n227) | When a point has only finitely many links into its past | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N228](#n228) | Two stresses that destabilise the proposed slow-sound law | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N229](#n229) | How much spectral weight a quiet classical record needs | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N221](#n221) | How fast a chain can reveal an interference signal across one contact | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N222](#n222) | When two continuously coupled detectors lose sensitivity to fine phase structure | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N223](#n223) | Two radii can cancel a divergence that survives averaging over directions | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N230](#n230) | One contact permits a growing head start, smaller than any power | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N231](#n231) | A positive time penalty for high contrast in two distinct detectors | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -272,6 +278,8 @@ The strongest case comes first. None of these is ready yet.
 | **Stable radial dynamics and incomplete gravitational reconstruction** | [N216](#n216), [N212](#n212) | A single kinetic theory realises the exact optical ambiguity. The lapse bounds its size even without a separate mass cap. | Compare the full 1996 inversion, recheck the latest Lin and Wang text, then referee any manuscript independently. State the finite-norm restriction in the title or abstract. |
 | **Linear shape stability and a high-degree obstruction for weak Einstein–Vlasov spheres** | [N224](#n224) | Resolves a quadrupole test for the hidden pair and identifies exactly where the positive generated energy strategy fails. | Check the older sources in full, get a fresh specialist review of the constraint lift and state the finite-band quantifiers explicitly. No inference of growth from the sign. |
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
+| **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
+| **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 
 ## Details
 
@@ -3244,6 +3252,86 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R436](RESULTS.md#r436), [R437](RESULTS.md#r437)
 - **Working notes:** [explorations/quiet-tests/SPECTRUM.md](explorations/quiet-tests/SPECTRUM.md)
 
+<a id="n221"></a>
+### N221 · How fast a chain can reveal an interference signal across one contact
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** A spin-chain experimenter can bound what even adaptive controls can gain by taking readings earlier, and can implement a matching leading-time protocol.
+- **Closest earlier work:** Moriya et al. give the uniform current and large deviations. Faupin et al. bound transport over distance. Mirror transfer and its static endpoint speed are known.
+- **What we add:** We found no earlier example combining the exclusion bound on many cuts for arbitrary bounded exchange blocks with a matching single-bit interference test. At any fixed positive fraction below threshold even the best contrast is exponentially suppressed in the squared length.
+- **What we searched:** 28 December 2026. See CHAIN-PRIOR and PRIOR in explorations/diamond-observers. Two recent full texts unavailable.
+- **Weak point:** Independent d-spin reference optimised, neutral processing unrestricted. The sharp coefficient excludes delivery of the final bit. Extra charged links or prior input access change the model.
+- **Paper:** The sharp clock, near-threshold converse and failed finite-size optimum form one specialist question. Keep collection latency separate.
+- **The full record:** [R420](RESULTS.md#r420)
+- **Working notes:** [explorations/diamond-observers/CHAIN.md](explorations/diamond-observers/CHAIN.md)
+
+<a id="n222"></a>
+### N222 · When two continuously coupled detectors lose sensitivity to fine phase structure
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum sensing groups can tell when a stronger phase standard is insufficient and how a paid rough estimate helps.
+- **Closest earlier work:** Known finite batteries, Jacobi-chain tails, discrete phase classification and amplifier extremisers supply important parts of the argument.
+- **What we add:** We found no earlier example of the full optimised vanishing criterion in both continuous experiments, or the reduction and attainment of the discrete response optimum at fixed continuous budgets between odd thresholds.
+- **What we searched:** 28 December 2026. See PHASE-PRIOR, PRIOR and PRIOR-FINAL in explorations/diamond-observers for sensor, transport and approximation searches and limits.
+- **Paper:** Review beside the discrete Bayes and extremal waveform literature. The exact critical response remains open.
+- **The full record:** [R421](RESULTS.md#r421), [R422](RESULTS.md#r422)
+- **Working notes:** [explorations/diamond-observers/SENSOR-BLIND.md](explorations/diamond-observers/SENSOR-BLIND.md)
+
+<a id="n223"></a>
+### N223 · Two radii can cancel a divergence that survives averaging over directions
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers defining quantum regions can test a relative edge observable before interpreting a fixed volume as a constraint on states.
+- **Closest earlier work:** G37 treats coordinate fluctuations. Prior work on geodesic measurements already identifies sensitivity to short wavelengths.
+- **What we add:** For the specified stationary edge we found no earlier example of both the exact zero-sum condition for radii and the angular regularity threshold on their difference.
+- **What we searched:** 28 December 2026. CHALLENGE and EDGE-BLIND in explorations/diamond-observers. Some recent work on quantum lengths and earlier Zenodo notes could not be reopened.
+- **Weak point:** Fixed external centre and frame, linearised gravity, stipulated radiative algebra. This concerns a different observable from G37’s coordinate position. A dynamical reference or nonlinear area projector requires separate work.
+- **Paper:** Check related dressing calculations and a dynamical reference before considering a separate paper. G37 itself has not been revised.
+- **The full record:** [R423](RESULTS.md#r423)
+- **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
+
+<a id="n230"></a>
+### N230 · One contact permits a growing head start, smaller than any power
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum transport and control groups can bound transfer in a specified wire and distinguish a population signal from coherent detection.
+- **Closest earlier work:** Static mirror inversion, particle propagation bounds and homogeneous counting statistics. AFTER184 shows that existing counting results already imply a logarithmic excess with freely chosen initial states.
+- **What we add:** We found no earlier example of the all-control logarithmic converse, attaining that order in mean starting from the prescribed filled half, or the unbounded saving for fixed interference gap.
+- **What we searched:** 28 December 2026. PRIOR184, AFTER184 and CONTACT-INDEPENDENT in explorations/observer-limits, with two recent texts inaccessible.
+- **Paper:** A short transport paper together with R420. Exact growth for the interference experiment remains open.
+- **The full record:** [R438](RESULTS.md#r438), [R439](RESULTS.md#r439)
+- **Working notes:** [explorations/observer-limits/README.md](explorations/observer-limits/README.md)
+
+<a id="n231"></a>
+### N231 · A positive time penalty for high contrast in two distinct detectors
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** A continuous sensing calculation can bound charge-ladder discrimination before the next odd harmonic becomes accessible.
+- **Closest earlier work:** Fourier queries, static front broadening, finite batteries, phase discrimination and extremal trigonometric polynomials all have antecedents.
+- **What we add:** We found no earlier example in this search of the strict critical loss from positivity of a reweighted law and its transfer by a folded phase grid under these continuous control budgets.
+- **What we searched:** 28 December 2026. See PRIOR185 and the comparison review in explorations/observer-limits and the R422 screens.
+- **Paper:** Compare the two optima in one manuscript if the exact limiting profile or a usable separation constant can be secured.
+- **The full record:** [R440](RESULTS.md#r440), [R441](RESULTS.md#r441)
+- **Working notes:** [explorations/observer-limits/SENSOR.md](explorations/observer-limits/SENSOR.md)
+
+<a id="n232"></a>
+### N232 · A sharp geometrical decision costs more than a smooth distance reading
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Quantum reference and gravitational observable calculations can specify an operational error before treating a sharp window as measurable.
+- **Closest earlier work:** Compression by a clock spectrum, Gaussian boundary noise and restrictions on single mass shells are established.
+- **What we add:** We found no earlier example in the checked sources of the leading optimal vacuum transition error for a sharp annular quadrupole window with finite energy bandwidth.
+- **What we searched:** 28 December 2026. See PRIOR186 and the scope of SHARP in explorations/observer-limits. Some recent geometric observable papers could not be read.
+- **Paper:** A physical reference, gravitational dressing of transitions and a finite-time local instrument remain outstanding.
+- **The full record:** [R442](RESULTS.md#r442), [R443](RESULTS.md#r443)
+- **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3283,4 +3371,6 @@ Every result that still stands is either above or here.
 | [R400](RESULTS.md#r400) | A deliberately restricted combination of the known Thue–Morse peak, power-sum collisions and binary testing. A local implementation would be a different question. |
 | [R401](RESULTS.md#r401) | The claim is an elementary binary decision calculation and Fourier decomposition. The measurement specification is the point. |
 | [R410](RESULTS.md#r410) | Synthetic numerical checks on N216. The amplitudes have no rigorous finite-parameter certificate. |
+| [R424](RESULTS.md#r424) | Specific obstruction using known Hamiltonian and stationary-action arguments. No no-go for a count with independent evolution. |
+| [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
