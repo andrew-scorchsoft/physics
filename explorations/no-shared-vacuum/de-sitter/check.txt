@@ -1,0 +1,13 @@
+D=4 m=1.41 N=1031: max|Re W difference|=2.0e-10, max|Im P - Delta/2|=9.3e-15; explicit state: least eigenvalue 1.4e-07, commutator error 0.0e+00
+D=4 m=0.00 N=1017: max|Re W difference|=2.0e-10, max|Im P - Delta/2|=1.2e-14; explicit state: least eigenvalue 3.0e-10, commutator error 0.0e+00
+D=2 m=2.30 N=377: max|Re W difference|=1.7e-08, max|Im P - Delta/2|=1.2e-14; explicit state: least eigenvalue 3.0e-07, commutator error 0.0e+00
+D=2 m=0.00 N=389: max|Re W difference|=2.2e-09, max|Im P - Delta/2|=1.3e-14; explicit state: least eigenvalue 1.3e-15, commutator error 0.0e+00
+T | tan T | N | links of o | W(o,o) | lower bound | upper bound | mean links of o's neighbours   (4 webs each)
+0.6 | 0.68 | 62 | 0.8 | 0.0275 | 0.0274 | 0.0345 | 3.7
+0.8 | 1.03 | 108 | 3.8 | 0.0635 | 0.0252 | 0.0884 | 12.9
+1 | 1.56 | 220 | 19.2 | 0.1269 | 0.0372 | 0.2004 | 29.0
+1.15 | 2.23 | 466 | 55.5 | 0.2212 | 0.0466 | 0.3418 | 53.9
+1.25 | 3.01 | 948 | 153.0 | 0.3868 | 0.0668 | 0.5677 | 72.3
+1.32 | 3.90 | 1864 | 328.5 | 0.5977 | 0.0874 | 0.8319 | 90.8
+1.37 | 4.91 | 3496 | 541.8 | 0.8159 | 0.1046 | 1.0693 | 104.5
+1.4 | 5.80 | 5570 | 881.5 | 1.0451 | 0.1243 | 1.3618 | 120.2

@@ -8,7 +8,7 @@ Some physicists think spacetime is a random web of points, linked by cause and e
 
 **The ways out.** Pick a special moment, such as a beginning of time. Let the rules themselves pick a frame. Or add up over many webs, which this doesn't cover.
 
-**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. It also says nothing about curved space, and we don't yet know if everyday low-energy physics would notice.
+**What it doesn't say.** It doesn't rule out quantum fields on relativistic webs. Our universe has a beginning, so its state needn't look the same at all times. Expanding space seems to have a way out too (not refereed yet). And we don't yet know if everyday low-energy physics would notice.
 
 **What it feeds:** whether space can be grainy and still obey relativity. That's one of the main hopes for joining gravity and quantum theory.
 
@@ -31,6 +31,8 @@ Written down on 27 December 2026, before any check.
 | [Referee: break the proof, line by line](referee/REPORT.md) | Yes. **It holds**, after three repairs to step 3. [The new proof](referee/PROOF.md) says more, and has a much shorter version for the usual rules |
 | [Answer the question from scratch](blind/REPORT.md) | No. **Same answer, by a different and simpler proof, and it goes further.** It covers two dimensions and every rule that respects cause and effect. Even a preferred frame doesn't help: the state must also pick a moment in time |
 | [Full search](PRIOR-WORK.md) | Yes. **No earlier example found.** The recipe for the usual vacuum was already known to be in doubt on endless webs. The search came before the stronger version, so it needs repeating |
-| [Expanding space](de-sitter/REPORT.md): does it hold there too, against what a 2018 paper reports? | Yes |
+| [Expanding space](de-sitter/REPORT.md): does it hold there too, against what a 2018 paper reports? | Yes. **It holds for the full symmetry of de Sitter space, but not for an expanding universe,** where a finite state exists that looks the same everywhere in space. In the middle of the 2018 paper's slab the field's spread keeps growing. Their plotted averages stand. No referee yet: [in progress](referee-3/REPORT.md) |
+| [Second search](PRIOR-WORK-2.md), for the stronger version | Yes |
+| [Referee for the added theorems](referee-4/REPORT.md) | Yes |
 | [Fresh referee for the blind proof](referee-2/REPORT.md) | Yes. **It holds.** Repairs to details, none to a statement. Its own additions haven't been checked |
 | [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |
