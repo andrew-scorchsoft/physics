@@ -2,7 +2,7 @@
 
 Andrew Lee Ward · 26 December 2026, wording revised 28 December · Working paper written by AI
 
-[Gravity 10 (PDF)](the-most-compact-stable-star.pdf)
+[Gravity 10 (PDF)](the-most-compact-stable-star.pdf) · [On Zenodo, as a working paper](https://doi.org/10.5281/zenodo.25712953)
 
 How tightly can a star be packed before it collapses? In 2018 [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) conjectured a simple rule. Whatever limit you put on the speed of sound, the most compact stable star is made of the stiffest matter that limit allows. We have a computer-assisted proof for every limit up to the speed of light.
 
