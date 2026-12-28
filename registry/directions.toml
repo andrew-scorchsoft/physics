@@ -2207,7 +2207,7 @@ verdict = "PROVED as computability under the stated G21 assumptions. No practica
 [[direction]]
 id = "D133"
 title = "Do four pulse factors break the matched-history ambiguity?"
-status = "next"
+status = "active"
 question = "Does the normalised covariance contrast of the Figure 7 pair have a nonzero term of order X^(-3) for some fixed pose?"
 why = "R316 excludes any larger signal in this covariance. A nonzero coefficient would locate the first scale where the distinction could appear."
 first = "Isolate the fourth intensity coefficient and retain all connected terms with four factors. Include assignments with two factors in each of two intervals. Check the leading offset powers before evaluating lower ones."
@@ -2221,7 +2221,7 @@ notes = "explorations/detector-threshold/BLIND114.md"
 [[direction]]
 id = "D134"
 title = "Can a simulator afford a certified duration measurement?"
-status = "next"
+status = "active"
 question = "Can the finite inequalities of R318 be certified at useful density for a specified profile class without integrating over full point configurations?"
 why = "The existence proof gives no realistic computational budget. The large derivative ceiling alone should not set the intensity scale."
 first = "Start with the explicit class in BUDGET115. Bound the two signed linear contrasts directly. Compare a truncated path expansion with an independent simulation on a smaller finite family."
