@@ -11,7 +11,7 @@ A record is a register $R$ with orthogonal words $P_x$. "Gap" is how much better
 | 1. Good at the end | For each definite input $x$, a final reading gives $x$ except with probability $e$ | At most about $\sqrt{2^ne}$ for $n$ bits. An error of $2/2^n$ still allows almost everything ([F08](../../papers/foundations/foundations-08/record-survival.pdf)) |
 | 2. Good every $\tau$ steps | The same after every $\tau$-th layer of gates | The needed reliability, in bits, grows as the volume a signal can cross in $\tau$ (Theorem 4) |
 | 3. Good at every step | The same after every layer, with nobody reading | At most about $\sqrt n\,T\sqrt e$ after $T$ layers (Theorem 2) |
-| 4. Never seen to change | Someone reads after every gate. The logged word ever changes with probability $Q$ | Watched and unwatched runs differ by at most $\sqrt{WQ}+Q/2$ (Theorem 1) |
+| 4. Never seen to change | Someone reads after every gate. The logged word ever changes with probability $Q$ | At most $2\sqrt{WQ}+Q$. Watched and unwatched runs differ by at most $\sqrt{WQ}+Q/2$ (Theorem 1) |
 | 5. Written event by event and kept | Each event goes to its own cell, on a schedule that is itself recorded | The same bound, whatever the number of histories (Theorem 3). Imperfect writing adds $\sqrt{\sum_k\varepsilon_k}$, where $\varepsilon_k$ is the chance of misreading a fresh record of event $k$ (Theorem 5) |
 | 6. Good on superposed inputs too | The reading matches for every input, including halves of entangled pairs | Nothing left to see. This *is* dephasing, so it assumes the answer |
 | 7. The same physical record all along | The register was never emptied and refilled | Not testable from any fixed list of check times ([proof](ARROW-AND-SELF.md)) |
@@ -39,7 +39,7 @@ Two further properties are separate from all seven. **Redundant** means several 
 | Claim | Verdict | Why |
 | --- | --- | --- |
 | Lasting, redundant, checkable records force a classical world | **FALSE** | A 1,000-bit word can be 99.75% readable after every step while a test sees its superposition with gap 0.9975 |
-| Only the entries matter, not when they were written | **FALSE** | A superposed choice of writing time gives gap 1/2 with no entry ever seen to change. Our first two versions of Theorem 3 both fell to this |
+| Only the entries matter, not when they were written | **FALSE** | A superposed choice of writing time gives gap 1/2 with no entry ever seen to change. Our first three wordings of Theorem 3 all fell to this |
 | Good reading at every step rules out seeing interference | **FALSE** | It sets a price. An error of about $1/(nT^2)$ per word, up to logarithms, is enough to see it |
 | Record-keeping gives time a direction | **FALSE** | The condition reads the same backwards. We built an observer who remembers the future beside one who remembers the past |
 | An observer inside the system faces a different limit from one outside | **FALSE** | Once you list which registers each can reach, the limits are the same |

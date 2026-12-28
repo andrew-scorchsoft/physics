@@ -3339,7 +3339,7 @@ The strongest case comes first. None of these is ready yet.
 
 ✅ Proved · 🔎 Full search · Maybe a paper
 
-- **Who could use it:** Anyone testing coherence of a multi-qubit register can say how often a record must be readable, and to what error, before a classical account of that register is safe. F08's authors asked this in their paper.
+- **Who could use it:** Anyone testing coherence of a multi-qubit register can say how often a record must be readable, and to what error, before a classical account of that register is safe. Our own paper F08 left this open.
 - **Closest earlier work:** Mulherkar, Lemma 8 (arXiv 2609.04503) has the skeleton for one fixed target. Lin and Lin (1410.0932) have the bomb-query form with matching rotations. One-way-to-hiding (1904.11477, Theorem 10) covers a marked set. Renes, Scholz and Huber (1612.02051, §5.1) show that testing definite words alone costs a factor of the dimension.
 - **What we add:** We found no earlier example of the bound for a word nobody reads, the circuits that match it up to logarithms, or the rule linking check spacing to a light-cone volume. R444 is a short extension of known methods.
 - **What we searched:** 28 December 2026. About 90 arXiv queries, 11 web searches, citation lists, Zenodo and GitHub, in explorations/persistent-histories/PRIOR-PERSISTENCE.md, plus a sideways search that added the one-way-to-hiding lemma. Some papers couldn't be opened.
@@ -3352,7 +3352,7 @@ The strongest case comes first. None of these is ready yet.
 
 ✅ Proved · 🔎 Full search · Maybe a paper
 
-- **Who could use it:** People who define decoherent histories through records. With a separate fragment for each of L events, about ln L copies per event are enough, against a number proportional to L when records are judged only at the end.
+- **Who could use it:** People who define decoherent histories through records. With a separate fragment for each of L events, about ln L copies per event are enough, against a number proportional to L when records are judged only at the end. The ln L scaling already follows from Strasberg's (39). The square root is what we add.
 - **Closest earlier work:** Strasberg (2610.09845, (39)) gives a plain sum over events once fragments are separate. Riedel, Zurek and Zwolak (1312.0331, §V) describe the setting with no total bound. The method follows adaptive channel discrimination (2511.10832, Theorem 19) and gentle sequential measurement.
 - **What we add:** We found no earlier example of the square-root bound for histories, with its matching growth and an allowance for records that are later disturbed.
 - **What we searched:** 28 December 2026. PRIOR-HISTORIES.md and KEPT-REVIEW.md in explorations/persistent-histories. Dowker and Halliwell 1992 and Finkelstein 1993 couldn't be opened, and imperfect-detection papers were searched only lightly.

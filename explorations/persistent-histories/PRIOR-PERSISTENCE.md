@@ -2,7 +2,7 @@
 
 28 December 2026 · D181 and D194 · Claude, independent literature check for [the theorem](THEOREM.md). It adds to [the record-survival searches](../record-survival/FINAL-PRIOR.md) and does not repeat them.
 
-**Short answer.** The core inequality is known. A September 2026 paper has it for repeated checks of one target, with the same proof. What we didn't find is its use for a record of unknown content, where the count becomes the number of wrong words each gate can write.
+**Short answer.** The core inequality is known. A September 2026 paper has it for repeated checks of one target, with the same proof. What we didn't find is its use for a record of unknown content, where the count becomes the number of words each gate can turn into the same wrong one.
 
 Two forms were checked. **Law:** (interference gap)² is at most about W × Q, where Q is the chance a watcher ever sees the word change. **Readable record:** the gap is at most about √n·T·√e, with word error e at every one of T layers.
 
