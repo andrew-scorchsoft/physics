@@ -1,0 +1,58 @@
+\section{What the probe cannot recover}\label{sec:loss}
+The probe measurement may change with $\Lambda$ and use modes outside every moving test window. Weak convergence of one-particle matrix elements alone would leave this loophole open. We close it using the vacuum energy bound once more.
+
+\subsection{Pulling back the discarded observables}
+Work in rescaled coordinates, silently including the transverse Fourier transform. For $g\in\mathcal H_+$ in the source, the output source displacement with label $g_\lambda=U(T)D_\lambda^{-1}g$ has rescaled input label
+\[
+ y_\lambda=D_\lambda X(T)^{-1}D_\lambda^{-1}g .
+\]
+By $X^{-1}=-JX^*J$ for the real adjoint, the compression of $y_\lambda$ to $\mathcal H_+$ converges weakly to $\mathsf U(T)^*g$. Indeed test the inverse against a fixed vector and use the preceding forward limit on that vector and its $\ii$ multiple. The complex-linear limit commutes with $J$.
+
+This convergence is strong on the full one-particle space. Writing $\mathfrak c$ for conjugation, $S^{-1}g_\lambda=\alpha^*g_\lambda-\mathfrak c\beta^*g_\lambda$. The norm of the antilinear term is at most
+\[
+  \|\Omega^{1/2}\beta\|_{\HS}\|\Omega^{-1/2}g_\lambda\|=o(1).
+\]
+The second factor tends to zero by dominated convergence since $\lambda z$ tends to infinity at every $z>0$. The linear term has squared norm $\|g\|^2+\|\beta^*g_\lambda\|^2$ by $\alpha\alpha^*=I+\beta\beta^*$. Thus $\|y_\lambda\|\to\|g\|=\|\mathsf U(T)^*g\|$. Convergence of the overlap with this limit proves norm convergence, including the untested negative fractions.
+Let $\Pi$ be projection onto the source species in $\mathcal H_+$. Put
+\[
+ \mathcal L=\mathsf U(T)^*\Pi\mathcal H_+,\qquad
+ Q_{\rm keep}=I-\operatorname{proj}_{\mathcal L}
+ \quad\text{on the full rescaled space}.
+\]
+Pull a decoded qubit observable back to the input Fock space, including the unitary coordinate changes. For a contraction this gives a contraction. Take a common weak operator subsequence for the four matrix units, possible by separability. Linearity gives convergence on every qubit contraction along this same subsequence, and the operator unit ball is weakly closed. At every cutoff the pulled-back operators commute with all the pulled-back source displacements. Since $D(y_\lambda)$ and its adjoint converge strongly, the limiting contractions commute with every displacement on $\mathcal L$. This reasoning works for each $g$ on the same subsequence.
+
+Under the Fock splitting over $\mathcal L\oplus\mathcal L^\perp$ these limits act as identity on the first factor times a contraction on the second. Indeed, take matrix elements between spectator vectors and use irreducibility of the Weyl representation on the first factor. An operator commuting with all the one-parameter groups commutes with their generators on their domains, so maps the common annihilator kernel to itself and is scalar on the vacuum and its dense displacement orbit span.
+
+The rescaled incident pair converges strongly. In the vacuum--pair matrix element only its component in the vacuum of $\mathcal L$ can therefore contribute. By trace duality the limiting decoded image of the off-diagonal code unit has trace norm at most
+\[
+ \sqrt{p_{\rm keep}}=\|(Q_{\rm keep}\otimes Q_{\rm keep})\Phi\|.
+\]
+The ideal image has norm one. Testing the diamond norm on this unit gives error at least $(1-\sqrt{p_{\rm keep}})/2$. This is the usual loss of coherence upon tracing out modes (compare the attenuator in~\cite[Eq.~(4.6)]{ivan}). The field argument identifies the modes that no decoder can use.
+On missed rays $\mathsf U(T)=I$. Thus $\mathcal L$ contains the missed source subspace and $p_{\rm keep}\le p_{\rm hit}$. When both particles always miss, the two inputs have identical marginals on $\mathcal L^\perp$ and their off-diagonal marginal vanishes. The limiting channel is constant. This proves the geometric assertions of Theorem~1 by taking controls and decoders arbitrarily close to the infimum along a liminf sequence.
+
+\subsection{The analytic cost on rays that do reach the receiver}
+The preceding argument also accounts for incomplete exchange. Write $\gamma$ for the trace-one marginal on one leg of $\Phi$ and $N=\Pi\mathsf U(T)\Pi$ on source species. The probability of losing at least one leg bounds the probability of losing the first, so along our subsequence
+\begin{equation}\label{eq:orbital}
+ \frac{1-\sqrt{p_{\rm keep}}}{2}
+ \ \ge\ \frac{1-p_{\rm keep}}4
+ \ \ge\ \frac14\,\tr(\gamma N^*N)
+ \ \ge\ \frac{\eta}4\|Nf\|^2 ,
+\end{equation}
+where $f$ is any normalised eigenvector of $\gamma$ with eigenvalue $\eta>0$. Such an orbital exists even for infinite Schmidt rank.
+
+At each transverse point outside the common exceptional set, $N(\zeta,q)$ is an entire $n$-by-$n$ matrix for $n$ source species. The series after~\eqref{eq:ode} gives
+\[
+ N(0,q)=I_n,\qquad |\det N(\zeta,q)|\le\exp(nA_* C|\zeta|).
+\]
+For real $z$ all singular values are at most one, so the least is at least $|\det N(z,q)|$. In particular $N$ has trivial kernel on the packet space, since for each $q$ the zeros of the determinant are isolated. We need a bound uniform over the different limits the controls can produce.
+There exist $D,h_0,\delta>0$ and a transverse set of finite area $a_*>0$ on each of whose slices $\|f(z,q)\|\ge h_0$ on a subset of $(0,D)$ of length at least $\delta$. Exhaust the nonzero set by bounded boxes and levels, then apply Fubini. For fixed such $q$ apply Kovrijkine's analytic estimate~\cite[Lemma~1, (8)]{kov} to $\psi(w)=\det N(Dw,q)$. With $M_\psi=\max_{|w|\le4}|\psi(w)|$, it gives for any measurable $E\subset[0,1]$ of positive measure
+\[
+ 1\le \sup_{[0,1]}|\psi|
+ \le (c_1/|E|)^{\log M_\psi/\log 2}\sup_E|\psi|,
+ \qquad \log M_\psi\le4nA_* C D .
+\]
+Here $\psi(0)=1$ and analyticity on the radius-five disc is automatic. Enlarge $c_1$ to at least two. Taking $K_0=4nA_*D\log(2Dc_1/\delta)/\log 2$, no subset of $(0,D)$ of length $\delta/2$ can have $|\det N|< e^{-K_0 C}/2$ throughout. On at least $\delta/2$ of each occupied slice the least singular value is therefore at least $e^{-K_0 C}/2$. We conclude
+\[
+ \|Nf\|^2\ge \frac{a_*\delta h_0^2}{8}\,e^{-2K_0 C}.
+\]
+The orbital and its level sets depend only on the packet. Insert this in~\eqref{eq:orbital} along a liminf sequence of near optimisers. This proves~\eqref{eq:floor}, increasing the exponent to a positive constant if needed.\done
