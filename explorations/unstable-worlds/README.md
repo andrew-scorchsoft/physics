@@ -21,10 +21,19 @@ Written on 28 December 2026, before any check began.
 | **U3. The list** | There's another symmetric six-dimensional space that carries the flux, and it's stable. Then "only CP3 is left" is false |
 | **U4. Already known** | A paper or record has the flag-space answer already |
 
-## Part 2: does anything survive in type IIA string theory?
+## What the search changed
 
-Only starts if U1 and U2 pass and a full search finds nobody has done it. Here the scout's partial test left some solutions standing, so we don't know the answer.
+**28 December 2026.** [A full search by a separate agent](PRIOR-WORK.md) made this smaller. It didn't check the maths.
 
-- **The question:** does any AdS4 solution on CP3, the flag space or the quadric have no growing vibration of any kind, and pass every published brane test?
-- **What counts as surviving:** every mode, for every representation, at or above the bound of −9/4, not just the kinds of mode that are easy to compute. It must also lie away from the point where stability is inherited from supersymmetry.
-- **Either answer is worth having.** A survivor would be a candidate counterexample to the conjecture. No survivors would be a clean pattern that someone could try to prove.
+- **Survivors of the vibration test are already in print in type IIA**, on the six-dimensional sphere. One passed the vibration and brane tests, and then a bubble was found that destroys it. So surviving our tests wouldn't put the conjecture in trouble by itself.
+- **The scout's window for the flag space in type IIA was published in 2010** ([1001.0003](https://arxiv.org/abs/1001.0003), eq. 4.4). KNOWN.
+- **The number behind the quadric's instability is published** ([math/0404165](https://arxiv.org/abs/math/0404165)). We found nobody who had applied it to this question.
+- **The symmetric flag point may follow from a 1999 spectrum** ([hep-th/9909137](https://arxiv.org/abs/hep-th/9909137)). Someone has to check that the right vibration is in it.
+- **What's left in part 1:** the family with unequal fluxes, which is the one the dark bubble papers use. We found no earlier answer.
+
+## Part 2: how far does stability reach in type IIA string theory?
+
+Narrowed on 28 December 2026, after the search and before any new calculation. It only starts if U1 and U2 pass, and only if it still looks better than our other work.
+
+- **The question:** for AdS4 solutions on the quadric and on CP3, how far from the point z = −1/3 does every vibration stay at or above the bound of −9/4? CP3 is expected to be stable close to that point, because stability there is inherited from supersymmetry. The quadric is the more interesting case, because the searcher knows of no bubble that destroys it.
+- **What counts as surviving:** every mode, for every representation, not just the kinds that are easy to compute.
