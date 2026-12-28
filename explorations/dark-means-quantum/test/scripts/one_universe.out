@@ -1,0 +1,16 @@
+RANDOM CONSTANT. State (|0>+e^{i xi}|1>)/sqrt2, xi ~ N(0,1), read by X or Y
+  one run, averaged over universes: coherence |<X>+i<Y>| = 0.607 (1 = pure)
+  after      0 runs, coherence of the next run given the record: 0.6091
+  after     10 runs, coherence of the next run given the record: 0.9394
+  after    100 runs, coherence of the next run given the record: 0.9940
+  after   1000 runs, coherence of the next run given the record: 0.9995
+  after  10000 runs, coherence of the next run given the record: 0.9999
+
+TWO PATH QUBITS. E = negativity, S = <X Z>+<Z X> type signed signal, best over local phases fixed at 0
+  definite phase 0.1 on ZZ (gravity-like)                    E=0.0993  S=+0.3973
+  same, sign flipped                                         E=0.0993  S=-0.3973
+  zero-mean noise on ZZ, variance 0.01                       E=0.0000  S=+0.0000
+  zero-mean noise when both are in the near path, var 0.04   E=0.0025  S=+0.0000
+  phase 0.1 plus near-pair noise, var 0.01                   E=0.0985  S=+0.3963
+  phase 0.1 plus near-pair noise, var 0.04                   E=0.0960  S=+0.3934
+  phase 0.1 plus near-pair noise, var 0.2                    E=0.0856  S=+0.3784
