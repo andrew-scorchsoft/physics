@@ -68,7 +68,7 @@ If the last check is over a month old, search again first. If a check fails, sto
 1. The question, what the paper shows, and who got there first.
 2. How anyone can check it: the code, proofs and review reports, with a link.
 3. What it doesn't cover, and its weakest point.
-4. How it was made, in three or four plain sentences: what Andrew did, which AI it was and what it did (from `ai` and `ai_work` in `papers.toml`; if the record isn't clear, say so), whether a person has checked it, and "not peer reviewed". Point to the paper for the detail.
+4. How it was made, in three or four plain sentences: what Andrew did, which AI it was and what it did (from `ai` and `ai_work` in `papers.toml`; if we can't tell which AI did something, credit them equally and say so), whether a person has checked it, and "not peer reviewed". Point to the paper for the detail.
 
 Part 4 always stays in the description, even when the paper says it too. Zenodo's AI policy asks for it there: which tools, what for, and which parts of the work. If AI developed the argument, say so. Don't soften that to "AI-assisted" or "helped with", and never word it so that a moderator might miss it. If we're worried a paper would be turned down, the answer is to ask Zenodo, not to say less.
 

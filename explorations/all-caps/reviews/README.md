@@ -1,6 +1,6 @@
 # Who checked it, and what they found
 
-All of these were AI agents. The commits credit Claude. No person has checked it.
+All of these were AI agents. No person has checked it.
 
 | Check | What they were given | Result |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ All of these were AI agents. The commits credit Claude. No person has checked it
 | Reader of the 28 December changes | The changed text, against these records | No false statement. Nine small wording points |
 | Second reader of those changes | The changed text after those points were dealt with, against these records and two Zenodo records | No false or misleading statement |
 | Third reader | The wording about which AI did what | One misleading sentence, about who fixed part of G08, and one that clashed with what the commits record. Both fixed, then read again by the same reader |
+| Fourth reader | The wording that names both AIs equally | One sentence in the paper and two in our records treated a guess as fact. All three now use the reader's wording |
 
 The numbering carries on from [critical-cloud](../../critical-cloud/reviews), where referees 1 to 3 worked. The last rewording of that remark hasn't been read again. The scripts are in [`referee-4`](referee-4).
 

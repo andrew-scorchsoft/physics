@@ -36,7 +36,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 - Sign your work, whichever AI you are. End every commit with a `Co-Authored-By:` line naming yourself, even when it goes out under Andrew's name: on 28 December 2026, 291 commits named no AI. For those, the branch in the merge commit is the best clue.
-- Working on a paper? Name yourself in its `ai` line in `registry/papers.toml`, and add an `ai_work` line saying which parts you did. Only log what you did or can see in the record. Never guess what another AI did.
+- Working on a paper? Name yourself in its `ai` line in `registry/papers.toml`, and add an `ai_work` line saying which parts you did. Only log what you did or can see in the record. Never guess what another AI did. Andrew uses both Claude and OpenAI heavily, so if we can't tell who did something, credit both equally and don't make either look like the main one.
 
 **Choosing work**
 - Start from a problem that physicists say is open, from `OPEN-PROBLEMS.md`. Look at the dominoes at the top first: one piece of work that moves several problems. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.

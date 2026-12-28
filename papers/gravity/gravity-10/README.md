@@ -10,7 +10,7 @@ Read backwards, a star's size and mass give a minimum speed of sound inside it. 
 
 **Yukie Maeda got to the light-speed case first**, with [much the same main ideas](https://zenodo.org/records/25660854). What we add is every other limit. Our [G08](../gravity-08) had done one third only.
 
-**No person has checked this proof.** AI systems (Claude, and possibly OpenAI's) developed the argument, wrote the code and the paper, and did the checking. The checkers were all AI, so they may share blind spots. Andrew chose the questions and steered the work. The proof covers stars that don't rotate, made of a perfect fluid, whose phase changes are fast. We couldn't open Hartle's 1978 review, which may cover some of this ground.
+**No person has checked this proof.** AI systems (Claude, OpenAI's models or both) developed the argument, wrote the code and the paper, and did the checking. The checkers were all AI, so they may share blind spots. Andrew chose the questions and steered the work. The proof covers stars that don't rotate, made of a perfect fluid, whose phase changes are fast. We couldn't open Hartle's 1978 review, which may cover some of this ground.
 
 ## Check it
 

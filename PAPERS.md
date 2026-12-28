@@ -231,7 +231,7 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Builds on:** [G07](PAPERS.md#g07)
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **What it leaves open:** The exact limit was proved only when the squared speed of sound is capped at a third of light's. The later paper G10 deals with the other caps. Stars whose matter changes form slowly, stars that spin, and stars with magnetic fields or solid crusts are still open.
-- **AI used:** Claude, and it seems OpenAI Codex
+- **AI used:** Claude and, it seems, OpenAI Codex
   - Claude: the proof, programs, paper and version 2
   - OpenAI Codex: it seems, one round of fixes to the computer check's boxes, barrier slope and surface margin (commit fc541f7c). The commit names no AI, but its branch was called codex/gravity-08-verify-section-4
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
@@ -263,10 +263,10 @@ Whatever limit you put on the speed of sound, the stiffest matter allowed makes 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
 - **What it leaves open:** The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open.
-- **AI used:** Claude, and possibly OpenAI's systems
-  - Claude: every recorded change to the proof, both programs, the paper and its reviews. The 28 December wording changes and the reads that followed
-  - OpenAI: nothing recorded in the repo for this paper, but Andrew also uses it and it may have contributed. It seems to have fixed part of G08, which this builds on
-- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. On 28 December 2026 another read the whole paper again and compared it with its main sources, and three more read the wording changes that followed. No fatal errors found. No person has checked the proof.
+- **AI used:** Claude, OpenAI's models or both. Andrew was using both, and we can't say for certain whether one or both worked on it
+  - Claude: signed the saved changes to the proof, both programs, the paper and its reviews
+  - OpenAI: in heavy use over the same days, but any part it had in this paper wasn't recorded. Its Codex seems to have fixed part of G08, which this builds on
+- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. On 28 December 2026 another read the whole paper again and compared it with its main sources, and four more read the wording changes that followed. No fatal errors found. No person has checked the proof.
 
 <a id="g11"></a>
 ## G11 · How tightly can a gas cloud be packed?
