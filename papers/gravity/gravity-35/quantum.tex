@@ -1,0 +1,38 @@
+\section{What the probe can read}\label{sec:qubit}
+The source consists of a subset of the species. All other species start in vacuum and form the probe. Discard the entire source after the pulse. The decoder may use any deterministic channel on the whole probe and may depend on the cutoff. We measure error by half the diamond distance from the identity, so the input can be entangled with a reference.
+
+\thm{Theorem 3 (readout).} Under Theorem~2, on any fixed finite-dimensional source code the probe channel approaches a constant channel in diamond norm. On the span of vacuum and a normalised pair with both legs in a fixed momentum ball the distance to the channel always returning the vacuum-input output is $O_b(1/\log\Lambda)$, uniformly in the pair. Thus the error of any qubit decoder is at least $3/4-C_b/\log\Lambda$. For any one fixed such pair of a single species, a suitably chosen equal-mass probe and fixed profiles attain an improvement of order $1/\log\Lambda$ over $3/4$.
+
+\ssec{Fixed codes}
+By~\eqref{eq:rows}, density and uniform boundedness, $S(T)^*-U(T)^*$ tends strongly to zero. Pulled-back source Weyl unitaries and their adjoints converge strongly to their free counterparts. Any weak operator limit of pulled-back probe contractions commutes with the latter, since the commutations are exact before taking the limit. The source Weyl algebra acts irreducibly on the source, so the limit acts as identity there. Compressing to the input probe vacuum and the finite code gives a scalar. This is uniform over contractions, since otherwise a violating sequence would have a weakly convergent subsequence by separability and boundedness. Subtract the scalar given by the expectation on one fixed codeword. Trace duality on the finitely many matrix units now gives convergence to the corresponding constant channel. The same conclusion holds with any reference because each reference block has trace norm bounded by the trace norm of the full input.
+
+Put $\varepsilon=(\log\Lambda)^{-1/2}$. To obtain the quantitative statement, a separate estimate must control infinitely many possible Schmidt modes of the pair.
+\subsection{Two small factors even for a rough measurement}\label{two-small-factors-even-for-a-rough-measurement}
+
+Use an orthonormal basis of the input band, annihilators \(a_i\), joint vacuum \(\ket{0}\) and \[
+ |p\rangle=P^\dagger\ket{0},\qquad
+ P^\dagger=2^{-1/2}\sum c_{ij}a_i^\dagger a_j^\dagger,
+ \qquad c=c^t,\quad \|c\|_{\rm HS}=1 .
+\] A pulled-back probe contraction \(B\) commutes with the Weyl groups of the pulled-back output source modes \(A_i=a_i+d_i\) (undo free phases in the choice of output basis). Write \(s_i\) for the sum of the two one-particle coefficient norms of the linear field \(d_i\). The real Hilbert--Schmidt row bound of Theorem~2 gives \(\sum s_i^2=O(\varepsilon^2)\) by splitting into linear and antilinear parts.
+
+For each occurrence of \(x_i\) choose \(a_i\) or \(a_i^\dagger\) independently and write \(e_i=d_i\) or \(d_i^\dagger\) correspondingly. Then \[
+ [[B,x_i],x_j]=[[B,e_i],e_j].
+\] Indeed the first commutator permits \(x_i\mapsto-e_i\), and the two commutators commute as derivations since field brackets are scalar. This is a form identity on finite-particle vectors. Differentiate Weyl commutation between such vectors and expand each bracket with all fields acting on the bra or ket. No field ever needs to act on \(B\) applied to a vector. Between unit vectors of at most two particles the right side costs \(C s_i s_j\) by the creation and annihilation bounds.
+
+For finite matrices first, symmetry gives \[
+ [B,P^\dagger]=2^{-1/2}\sum c_{ij}
+ \left([[B,a_i^\dagger],a_j^\dagger]+2a_j^\dagger[B,a_i^\dagger]\right).
+\] Take the vacuum ket. With vacuum bra the second term vanishes. With pair bra use \[
+ \langle p|a_j^\dagger[B,a_i^\dagger]\ket{0}
+ =\sqrt2\sum_k\bar c_{jk}\bra{0}[a_k,[B,a_i^\dagger]]\ket{0} .
+\] Thus the two matrix elements of \([B,P^\dagger]\) are \(\bra{0}B|p\rangle\) and \(\langle p|B|p\rangle-\bra{0}B\ket{0}\), since \(P|p\rangle=\ket{0}\). Both are \(O(\varepsilon^2)\) by Cauchy--Schwarz against \(s\otimes s\), as \(c\) and \(c\bar c\) have Hilbert--Schmidt norm at most one. Apply also to \(B^*\) and pass to normalised finite-rank approximants.
+
+Thus every decoded channel differs from the constant channel at its vacuum output by \(O(\varepsilon^2)\) in diamond norm (trace duality on four matrix units, then expand any reference input into four blocks). Testing a Bell state against its projector gives half diamond error at least \(3/4\) for every constant channel. The maximally mixed constant channel attains this by its uniform Pauli mixture.
+
+\subsection{A matching measurement}\label{a-matching-measurement}
+
+Use the rotation of Section~\ref{sec:rotation} below. For a fixed probe displacement \(D(g)=\exp(a^\dagger(g)-a(g))\), its pullback is \(D(h)\) with \(\|h\|=O(1)\) and source band component \(z=\varepsilon z_1+O(\varepsilon^2)\). Choose profiles and \(g\) so \(a(z_1)|p\rangle\ne0\). Indeed choose a nonzero band vector \(v\) from a one-leg contraction of \(p\). The positive-frequency first-order kernel in~\eqref{eq:linear} maps \(v\) to a nonzero probe packet for some profiles. At output momentum zero and fixed pulse time the spatial integrand multiplying \(\chi\) is the Fourier transform of a weighted \(v\) (the weight includes a phase and never vanishes). It is analytic and cannot vanish throughout an open spatial patch. Localise smooth positive bumps there and in time, then use continuity in output momentum. Pair with a suitable \(g\) and vary its phase to separate the linear and antilinear coefficients of the pullback. This ensures \(\langle v,z_1\rangle\ne0\).
+
+Normal ordering gives the pair minus vacuum expectation of \(\operatorname{Re}D(g)\) on the probe as \[
+ e^{-\|h\|^2/2}\left(-\|a(z)p\|^2+\tfrac14\|a(z)^2p\|^2\right).
+\] Its magnitude is \(\Theta(\varepsilon^2)\). Write the logical compression of the observable as \(tI+\mathbf r\cdot\boldsymbol\sigma\), so \(|\mathbf r|\) is at least half this magnitude. Measure the probe contraction \((\operatorname{Re}D(g)-tI)/2\) with outcomes \(\pm1\) and prepare the corresponding eigenstate of \(\mathbf r\cdot\boldsymbol\sigma\). In this basis the channel has Bloch multipliers \((0,0,|\mathbf r|/2)\). Its identity Pauli weight is \((1+|\mathbf r|/2)/4\), hence its half diamond error is \(3/4-|\mathbf r|/8\) by the Pauli mixture upper bound and Bell test~\cite{sacchi}. This is a measure-and-prepare decoder. It transmits no entanglement.\done
