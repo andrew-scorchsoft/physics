@@ -2234,6 +2234,82 @@ paper_note = "Keep as a note until the smearing class or a matter model supplies
 notes = "explorations/horizon-information/observers/signed.md"
 
 [[find]]
+id = "N171"
+title = "A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle."
+use = "The few people who study these bubbles can stop looking for a proof that they all grow at first, and look instead at whether they always bounce."
+size = "small"
+results = ["R305", "R306", "R307"]
+closest = "Sarbach and Lehner (hep-th/0308116) showed negative-energy bubbles that start by shrinking and bounce, held by a gauge field. Corley and Jacobson (gr-qc/9403017) raised the empty-space question in 1994, and Horowitz and Lu (2507.22120) called it open in 2025."
+ours = "We found no earlier example in empty space, and no written proof of the horizon bound. Its tools are standard."
+search = "full"
+searched = "27 December 2026. INSPIRE citation lists of the five closest papers, arXiv, Zenodo, GitHub and the web. Four older papers couldn't be opened: Witten 1982, Brill and Pfister 1989, Brill and Horowitz 1991, and Gibbons, Hawking, Horowitz and Perry 1983."
+paper = "maybe"
+paper_note = "A short note at most. A proof that they always bounce would make it worth writing."
+tell = "Horowitz and Lu, who asked. No email for now: it doesn't touch their results, and what they care about, naked singularities, is still open."
+notes = "explorations/shrinking-bubbles/NOTE.md"
+
+[[find]]
+id = "N172"
+title = "Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round."
+use = "Anyone building on these solutions can keep to the smooth ones, which all have positive energy and no horizon round the bubble."
+size = "small"
+results = []
+claims = ["C25"]
+closest = "Yoshino (2501.11642), the paper itself."
+ours = "We found no earlier mention. INSPIRE lists no papers citing it."
+search = "light"
+searched = "27 December 2026. INSPIRE citations and the arXiv listing, which shows one version. The journal version hasn't been opened."
+paper = "no"
+paper_note = "A note on one paper. It's in our bubble notes."
+tell = "Hirotaka Yoshino. No email for now. We'd need to read the journal version first, and few results rest on it."
+notes = "explorations/shrinking-bubbles/PRIOR-WORK.md"
+
+[[find]]
+id = "N173"
+title = "On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape."
+use = "People building quantum fields on causal sets learn what has to give in the infinite version of the theory: sameness in time, the fixed web, or a finite field at a point."
+size = "main"
+results = ["R308", "R309", "R310", "R311", "R313", "R314", "R315"]
+closest = "Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the theory works on infinite sets. Bombelli, Henson and Sorkin (gr-qc/0605006) show that a web can't pick a frame. Wizimirski's theorem covers smooth spacetime."
+ours = "We found no earlier example of the theorem, of the growth laws, or of the finite states in an expanding universe."
+search = "full"
+searched = "27 and 28 December 2026. Four searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened."
+paper = "G33"
+paper_note = "Read the 1988 exchange before it goes out."
+tell = "Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed."
+notes = "explorations/no-shared-vacuum/README.md"
+
+[[find]]
+id = "N174"
+title = "Across the real universe, the usual way to send a wave over a random web would leave light from redshift 1 about 7% too weak, and light from the big bang about 200 times too weak."
+use = "Anyone thinking of using causal-set links for light or gravitational waves across the universe can see how big the known error gets."
+size = "small"
+results = ["R312"]
+closest = "Hamilton (zenodo.23851814, 1 November 2026, not refereed), equation 23 and section 8, has the error for any small curved region, and our formula is a special case. X, Dowker and Surya (1701.07212) have the pieces of the first correction."
+ours = "The short formula for an expanding universe, the fact that it holds over cosmic distances, and its size. We found no earlier example of those."
+search = "full"
+searched = "28 December 2026. arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web, with the closest papers opened. See explorations/no-shared-vacuum/PRIOR-WORK-4.md. The first, light search missed Hamilton, so an earlier version of this entry claimed too much."
+paper = "no"
+paper_note = "A remark in the paper on N173 at most, with credit to Hamilton."
+tell = "Tsilioukas and co-authors (2612.35925), who use a link rule for gravitational waves in flat space. No email for now: they don't claim it for an expanding universe."
+notes = "explorations/no-shared-vacuum/real-universe/REPORT.md"
+
+[[find]]
+id = "N186"
+title = "A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature."
+use = "People building fields on causal sets get a working repair for expanding universes, its price in noise, and a clear limit on what any such rule can do."
+size = "useful"
+results = ["R336", "R337", "R338"]
+closest = "Cleary (zenodo.25296412) has order-dependent weights in a wave operator. Hamilton (zenodo.23851814) shows that counting points can't fix the strength. Pellegrin (zenodo.23425395) has the average chain counts for empty plane waves. Fathi (zenodo.23678840) uses the no-go's mechanism for another question."
+ours = "Using such weights to repair a response in curved spacetime, the no-go at first order, and the proof that chains alone are enough. We found no earlier example of those."
+search = "full"
+searched = "28 December 2026. arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web, with the closest papers opened, then a second search on the no-go. Bai (zenodo.22810458) is locked. See explorations/web-waves/PRIOR-WORK.md."
+paper = "maybe"
+paper_note = "A short paper for specialists, better once D142 is settled. It needs a fresh search first, because this corner moves weekly."
+tell = "Hamilton, Cleary and Surya, whose work it bears on. No email: it isn't written up, and few results rest on it."
+notes = "explorations/web-waves/README.md"
+
+[[find]]
 id = "N161"
 title = "A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement"
 size = "useful"

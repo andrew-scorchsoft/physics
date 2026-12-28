@@ -210,7 +210,7 @@ Two measurements limit both the size of a horizon and how much of its energy is 
 
 In a family of black hole models, stability forces chaos to spread faster than sound.
 
-**Verdict:** Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature.
+**Verdict:** A proof with an exact limit, for idealised uncharged models. It isn't a law of nature.
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R19](RESULTS.md#r19), [R20](RESULTS.md#r20)
@@ -643,6 +643,19 @@ Do relations between the successors of a marked point reveal whether a second li
 - **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
+
+<a id="g33"></a>
+## G33 · An endless flat random web has no quiet state
+
+🟢 Current · 2026-12-28 · [PDF](papers/gravity/gravity-33/endless-web-no-quiet-state.pdf) · [Source and files](papers/gravity/gravity-33)
+
+If spacetime is a random web of points that obeys relativity, can empty space on it be quiet?
+
+**Verdict:** Not in endless flat space. No state is finite at each point and the same everywhere and at all times. In four dimensions, with the usual rule, even smooth averages get noisier, at least in proportion to how long the web lasts, once you average over position. In an expanding (de Sitter) universe finite states exist, but we had to put the ordinary vacuum in by hand. It gives no number for our universe.
+
+- **What it leaves open:** Can the web pick its own quiet vacuum in an expanding universe? Does the growth of the noise hold evenly for blobs of every size, so that it gives a number for our universe?
+- **AI used:** Claude, with parallel agents for proofs, searches, simulations and checks
+- **Checks so far:** A fresh AI referee found every numbered theorem proved, and four false side remarks, now corrected. A second AI reader checked every citation that could be opened. A third checked the changes and found two more false sentences, now corrected. The two 1988 notes on the subject couldn't be. No specialist has reviewed it.
 
 <a id="f05"></a>
 ## F05 · How precisely must one count to see a Bell violation?

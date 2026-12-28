@@ -20,6 +20,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
+| [N173](#n173) | On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape. | ✅ Proved | 🔎 Full search | In [G33](PAPERS.md#g33) |
 | [N152](#n152) | The charge needed to keep space smooth misses the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 | [N153](#n153) | Heavy particles run into an endless throat, up to the large black hole charge | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
@@ -125,6 +126,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N186](#n186) | A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 | [N161](#n161) | A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
 | [N166](#n166) | Seeing a Bell violation through a coarse counter needs a joint measurement on a fixed fraction of the pairs | ✅ Proved | 🔎 Full search | In [F06](PAPERS.md#f06) |
 | [N167](#n167) | An observer who only counts tolerates about √n faulty pairs, even with a perfect counter | ✅ Proved | 🔎 Full search | Worth a paper |
@@ -196,6 +198,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N171](#n171) | A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N172](#n172) | Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round. | 📊 Possible fault in published work | 🔍 Light search | Too small for a paper |
+| [N174](#n174) | Across the real universe, the usual way to send a wave over a random web would leave light from redshift 1 about 7% too weak, and light from the big bang about 200 times too weak. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N162](#n162) | Independent measurements on small blocks cannot rescue a noisy counter | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
 | [N169](#n169) | Two-setting Bell tests through a noisy counter have a finite critical constant | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N170](#n170) | Blocking the noisy Pauli test makes its evidence efficiently computable | 🔗 Conditional | 🔍 Light search | Maybe a paper |
@@ -2221,6 +2226,77 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep as a note until the smearing class or a matter model supplies a direct application.
 - **The full record:** [R263](RESULTS.md#r263)
 - **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
+
+<a id="n171"></a>
+### N171 · A bubble of nothing with negative energy doesn't have to start by growing. In empty space it can start by shrinking, though it still can't become a black string if it's round and the same all along its circle.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** The few people who study these bubbles can stop looking for a proof that they all grow at first, and look instead at whether they always bounce.
+- **Closest earlier work:** Sarbach and Lehner (hep-th/0308116) showed negative-energy bubbles that start by shrinking and bounce, held by a gauge field. Corley and Jacobson (gr-qc/9403017) raised the empty-space question in 1994, and Horowitz and Lu (2507.22120) called it open in 2025.
+- **What we add:** We found no earlier example in empty space, and no written proof of the horizon bound. Its tools are standard.
+- **What we searched:** 27 December 2026. INSPIRE citation lists of the five closest papers, arXiv, Zenodo, GitHub and the web. Four older papers couldn't be opened: Witten 1982, Brill and Pfister 1989, Brill and Horowitz 1991, and Gibbons, Hawking, Horowitz and Perry 1983.
+- **Paper:** A short note at most. A proof that they always bounce would make it worth writing.
+- **Who might want to know:** Horowitz and Lu, who asked. No email for now: it doesn't touch their results, and what they care about, naked singularities, is still open.
+- **The full record:** [R305](RESULTS.md#r305), [R306](RESULTS.md#r306), [R307](RESULTS.md#r307)
+- **Working notes:** [explorations/shrinking-bubbles/NOTE.md](explorations/shrinking-bubbles/NOTE.md)
+
+<a id="n172"></a>
+### N172 · Some published black strings with a bubble hidden inside look singular at the bubble, and one plot of their size seems to have a sign the wrong way round.
+
+📊 Possible fault in published work · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone building on these solutions can keep to the smooth ones, which all have positive energy and no horizon round the bubble.
+- **Closest earlier work:** Yoshino (2501.11642), the paper itself.
+- **What we add:** We found no earlier mention. INSPIRE lists no papers citing it.
+- **What we searched:** 27 December 2026. INSPIRE citations and the arXiv listing, which shows one version. The journal version hasn't been opened.
+- **Paper:** A note on one paper. It's in our bubble notes.
+- **Who might want to know:** Hirotaka Yoshino. No email for now. We'd need to read the journal version first, and few results rest on it.
+- **The full record:** [C25](CLAIMS.md#c25)
+- **Working notes:** [explorations/shrinking-bubbles/PRIOR-WORK.md](explorations/shrinking-bubbles/PRIOR-WORK.md)
+
+<a id="n173"></a>
+### N173 · On an endless flat random web that obeys relativity, a quantum field can't be both finite at each point and the same everywhere and at all times. In four dimensions even its smooth averages get noisier for ever. An expanding universe can escape.
+
+✅ Proved · 🔎 Full search · In [G33](PAPERS.md#g33)
+
+- **Who could use it:** People building quantum fields on causal sets learn what has to give in the infinite version of the theory: sameness in time, the fixed web, or a finite field at a point.
+- **Closest earlier work:** Johnston's thesis (1010.5514) and Sorkin (1107.0698) ask whether the theory works on infinite sets. Bombelli, Henson and Sorkin (gr-qc/0605006) show that a web can't pick a frame. Wizimirski's theorem covers smooth spacetime.
+- **What we add:** We found no earlier example of the theorem, of the growth laws, or of the finite states in an expanding universe.
+- **What we searched:** 27 and 28 December 2026. Four searches by separate agents: arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web. Moore's 1988 comment, the reply to it, and Wizimirski's 1966 paper couldn't be opened.
+- **Paper:** Read the 1988 exchange before it goes out.
+- **Who might want to know:** Sorkin, Johnston, Surya, Yazdi and Zalel, whose work it bears on. No email until the paper has been refereed.
+- **The full record:** [R308](RESULTS.md#r308), [R309](RESULTS.md#r309), [R310](RESULTS.md#r310), [R311](RESULTS.md#r311), [R313](RESULTS.md#r313), [R314](RESULTS.md#r314), [R315](RESULTS.md#r315)
+- **Working notes:** [explorations/no-shared-vacuum/README.md](explorations/no-shared-vacuum/README.md)
+
+<a id="n174"></a>
+### N174 · Across the real universe, the usual way to send a wave over a random web would leave light from redshift 1 about 7% too weak, and light from the big bang about 200 times too weak.
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Anyone thinking of using causal-set links for light or gravitational waves across the universe can see how big the known error gets.
+- **Closest earlier work:** Hamilton (zenodo.23851814, 1 November 2026, not refereed), equation 23 and section 8, has the error for any small curved region, and our formula is a special case. X, Dowker and Surya (1701.07212) have the pieces of the first correction.
+- **What we add:** The short formula for an expanding universe, the fact that it holds over cosmic distances, and its size. We found no earlier example of those.
+- **What we searched:** 28 December 2026. arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web, with the closest papers opened. See explorations/no-shared-vacuum/PRIOR-WORK-4.md. The first, light search missed Hamilton, so an earlier version of this entry claimed too much.
+- **Weak point:** Mostly known: Hamilton (zenodo.23851814, 1 November 2026, not refereed) gives the mismatch for any small curved region, and this formula follows from it. X, Dowker and Surya (1701.07212) claim the rule only where the curvature is like de Sitter space, and have the pieces of the first correction. Khedayr (zenodo.25056533, December 2026) has the average along the ray, used for something else. What's left is the short form, that it holds over cosmic distances, and its size. It's for the average of the massless field that couples to curvature in the conformal way. An agent given only the question proved the same formula and matched it with direct sprinklings out to redshift 2.
+- **Paper:** A remark in the paper on N173 at most, with credit to Hamilton.
+- **Who might want to know:** Tsilioukas and co-authors (2612.35925), who use a link rule for gravitational waves in flat space. No email for now: they don't claim it for an expanding universe.
+- **The full record:** [R312](RESULTS.md#r312)
+- **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
+
+<a id="n186"></a>
+### N186 · A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People building fields on causal sets get a working repair for expanding universes, its price in noise, and a clear limit on what any such rule can do.
+- **Closest earlier work:** Cleary (zenodo.25296412) has order-dependent weights in a wave operator. Hamilton (zenodo.23851814) shows that counting points can't fix the strength. Pellegrin (zenodo.23425395) has the average chain counts for empty plane waves. Fathi (zenodo.23678840) uses the no-go's mechanism for another question.
+- **What we add:** Using such weights to repair a response in curved spacetime, the no-go at first order, and the proof that chains alone are enough. We found no earlier example of those.
+- **What we searched:** 28 December 2026. arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web, with the closest papers opened, then a second search on the no-go. Bai (zenodo.22810458) is locked. See explorations/web-waves/PRIOR-WORK.md.
+- **Paper:** A short paper for specialists, better once D142 is settled. It needs a fresh search first, because this corner moves weekly.
+- **Who might want to know:** Hamilton, Cleary and Surya, whose work it bears on. No email: it isn't written up, and few results rest on it.
+- **The full record:** [R336](RESULTS.md#r336), [R337](RESULTS.md#r337), [R338](RESULTS.md#r338)
+- **Working notes:** [explorations/web-waves/README.md](explorations/web-waves/README.md)
 
 <a id="n161"></a>
 ### N161 · A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement

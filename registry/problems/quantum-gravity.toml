@@ -1739,13 +1739,15 @@ cites = 1
 settled_by = "A proof that negative energy forces outward acceleration, or an explicit bubble that starts by contracting."
 also = []
 state = "partly"
-state_note = "hep-th/0308116 gives negative-energy bubbles, held at rest with a magnetic-type field, that start by shrinking. In its simulations they bounce back with no naked singularity. We found no answer for completely empty space."
+state_note = "hep-th/0308116 gives negative-energy bubbles, held at rest with a magnetic-type field, that start by shrinking. In its simulations they bounce back with no naked singularity. In completely empty space one of our own sessions found an explicit example that starts by shrinking (R305). Whether one can form a naked singularity is still open."
 looked = "2026-12-26"
 latest = ["hep-th/0308116", "gr-qc/9403017", "hep-th/0003066", "2507.22120"]
 flag = "False as worded once such a field is allowed (known since 2003; the source doesn't cite it); the empty-space case is a small calculation"
 scores = [2, 4, 5, 2, 3, 4, 3]
 scorers = 1
 score_note = "First calculation: search time-symmetric empty-space bubble data for negative energy with inward acceleration. False already with magnetic fields, so only that case is left."
+status = "done"
+outcome = "Answered in part by us (R305 to R307). They don't all start by growing. A round one that is the same all along the circle can't become a black string, and every one we ran bounced, but nobody has proved that they must. [Full account](../../shrinking-bubbles/README.md)"
 
 [[problem]]
 id = "Q0883"

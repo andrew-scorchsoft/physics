@@ -1,0 +1,2 @@
+release 7: -6.46 +/- 1.65 km/s (by cluster 1.65, by sky pixel 1.50), 1901 centres, 7540 pairs, 3.9 errors below zero: NO RESULT
+release 18: -4.15 +/- 1.38 km/s (by cluster 1.38, by sky pixel 1.28), 1889 centres, 7482 pairs, 3.0 errors below zero: NO RESULT

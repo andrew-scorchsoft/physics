@@ -1,0 +1,4 @@
+N 500 rms lam 0.317 lammax 1.95 modes above edge: 26 (0.052 of all), share of W trace 0.226, smoothness 0.67 | bulk smoothness 0.227, random vector would give 0.250 | bulk only: W_xx 0.0809 of 0.1045
+N 1000 rms lam 0.387 lammax 2.79 modes above edge: 54 (0.054 of all), share of W trace 0.226, smoothness 0.49 | bulk smoothness 0.105, random vector would give 0.126 | bulk only: W_xx 0.0996 of 0.1287
+N 2000 rms lam 0.486 lammax 4.24 modes above edge: 102 (0.051 of all), share of W trace 0.207, smoothness 0.33 | bulk smoothness 0.048, random vector would give 0.063 | bulk only: W_xx 0.1311 of 0.1652
+N 3500 rms lam 0.566 lammax 5.64 modes above edge: 174 (0.050 of all), share of W trace 0.200, smoothness 0.24 | bulk smoothness 0.026, random vector would give 0.036 | bulk only: W_xx 0.1558 of 0.1947

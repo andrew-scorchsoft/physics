@@ -476,15 +476,16 @@
 <a id="q0871"></a>
 ### Q0871 · Does every negative-energy bubble of nothing start by growing?
 
-**65 out of 100 · rank 192 · Partly solved · Not started**
+**65 out of 100 · rank 192 · Partly solved · Done**
 
 - **The question:** If space has a curled-up extra dimension, it can hold a bubble where that dimension shrinks away and space simply ends. Such bubbles can have total energy below zero, as low as you like. Do all of them, starting at rest, begin by expanding, or can one start by shrinking and form a naked singularity?
 - **In the authors' words:** "It remains an open question whether any time-symmetric Kaluza-Klein bubble spacetime with a negative energy always starts out expanding." [2507.22120](https://arxiv.org/abs/2507.22120) (2025), subsec:Acceleration.
 - **What would settle it:** A proof that negative energy forces outward acceleration, or an explicit bubble that starts by contracting.
-- **Is it still open?** hep-th/0308116 gives negative-energy bubbles, held at rest with a magnetic-type field, that start by shrinking. In its simulations they bounce back with no naked singularity. We found no answer for completely empty space. Looked on 2026-12-26.
+- **Is it still open?** hep-th/0308116 gives negative-energy bubbles, held at rest with a magnetic-type field, that start by shrinking. In its simulations they bounce back with no naked singularity. In completely empty space one of our own sessions found an explicit example that starts by shrinking (R305). Whether one can form a naked singularity is still open. Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 3. First calculation: search time-symmetric empty-space bubble data for negative energy with inward acceleration. False already with magnetic fields, so only that case is left.
 - **Later papers opened:** [hep-th/0308116](https://arxiv.org/abs/hep-th/0308116), [gr-qc/9403017](https://arxiv.org/abs/gr-qc/9403017), [hep-th/0003066](https://arxiv.org/abs/hep-th/0003066), [2507.22120](https://arxiv.org/abs/2507.22120)
 - **Note from the check:** False as worded once such a field is allowed (known since 2003; the source doesn't cite it); the empty-space case is a small calculation.
+- **What happened:** Answered in part by us (R305 to R307). They don't all start by growing. A round one that is the same all along the circle can't become a black string, and every one we ran bounced, but nobody has proved that they must. [Full account](../../shrinking-bubbles/README.md)
 
 <a id="q0957"></a>
 ### Q0957 · Can any realistic collapsing matter avoid a singularity in covariant loop gravity?

@@ -1,0 +1,9 @@
+D=2: commutator error 0.0e+00, 6.9e-15; least eigenvalue 2.2e-06, -4.0e-15; change under de Sitter time step+rotation+shift 8.9e-16, 2.2e-14
+   Theorem 3 state: largest |Re W| over causally related pairs 0.0e+00; mended state never larger on the diagonal: True; rank of mended 125 = half rank of Delta 125.0
+D=4: commutator error 0.0e+00, 2.5e-14; least eigenvalue 5.8e-04, -1.5e-14; change under de Sitter time step+rotation+shift 3.6e-15, 2.0e-14
+   Theorem 3 state: largest |Re W| over causally related pairs 0.0e+00; mended state never larger on the diagonal: True; rank of mended 124 = half rank of Delta 124.0
+Nested regions, rho=9 D=4, 20 points nearest the middle: mean W(x,x), mended / SJ
+  r<1.5 N=96: 0.1896 / 0.2083
+  r<2.5 N=395: 0.2624 / 0.3157
+  r<3.5 N=1033: 0.3054 / 0.3387
+  r<4.5 N=2201: 0.3389 / 0.3413

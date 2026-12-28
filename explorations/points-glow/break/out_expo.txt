@@ -1,0 +1,26 @@
+N=500 T=7.86 w_mid~0.244
+   g=  0.3  -ln(survival): exact     0.007  lowest order     0.007  point-by-point     0.011
+   g=  1.0  -ln(survival): exact     0.080  lowest order     0.080  point-by-point     0.122
+   g=  3.0  -ln(survival): exact     0.795  lowest order     0.719  point-by-point     1.079
+   g= 10.0  -ln(survival): exact     8.656  lowest order     7.984  point-by-point    10.222
+   g= 30.0  -ln(survival): exact    48.908  lowest order    71.859  point-by-point    52.295
+N=1000 T=9.35 w_mid~0.301
+   g=  0.3  -ln(survival): exact     0.031  lowest order     0.032  point-by-point     0.038
+   g=  1.0  -ln(survival): exact     0.348  lowest order     0.351  point-by-point     0.423
+   g=  3.0  -ln(survival): exact     3.124  lowest order     3.155  point-by-point     3.707
+   g= 10.0  -ln(survival): exact    28.361  lowest order    35.055  point-by-point    33.065
+   g= 30.0  -ln(survival): exact   141.072  lowest order   315.491  point-by-point   151.313
+N=2000 T=11.12 w_mid~0.401
+   g=  0.3  -ln(survival): exact     0.077  lowest order     0.077  point-by-point     0.111
+   g=  1.0  -ln(survival): exact     0.876  lowest order     0.861  point-by-point     1.228
+   g=  3.0  -ln(survival): exact     7.907  lowest order     7.749  point-by-point    10.558
+   g= 10.0  -ln(survival): exact    74.605  lowest order    86.098  point-by-point    86.054
+   g= 30.0  -ln(survival): exact   342.033  lowest order   774.879  point-by-point   353.999
+one point, phi^4: a=lam w^2 : exact, lowest order a^2/24
+      0.1 0.0004 0.0004
+      0.5 0.0081 0.0104
+      1.0 0.0256 0.0417
+      3.0 0.1638 0.3750
+     10.0 1.7546 4.1667
+     30.0 3.4437 37.5000
+    100.0 3.9536 416.6667

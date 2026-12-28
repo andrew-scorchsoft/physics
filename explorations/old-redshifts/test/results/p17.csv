@@ -1,0 +1,2 @@
+band,km_s,err_galaxy,err_sky,galaxies,verdict
+i,0.042,0.251,0.256,172781,"PASS (inside the range), and cleared"

@@ -435,7 +435,7 @@ was = "T11-107"   # its number on the retired list
 [[direction]]
 id = "D24"
 title = "Does a redshift fault hide part of gravity's pull on light in galaxy clusters?"
-status = "idea"
+status = "parked"
 importance = 3
 tractable = 3
 checkable = 4
@@ -443,8 +443,8 @@ data = 5
 novel = 3
 fit = 4
 question = "Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars?"
-why = "The signal is about 10 km/s, and the error is 10 to 20 km/s for exactly the kind of galaxy that sits at a cluster's centre. These measurements are used to test Einstein's gravity against rivals. If the correction is large, the published agreement was partly luck and the tests need redoing."
-first = "Build a correction from star age and star speed using galaxies that have both old Sloan and newer MaNGA or DESI redshifts. Freeze it, then repeat one published stacking with and without it."
+why = "The published signal is about 8 to 11 km/s. Correcting for star age should move it by about 3 to 6 km/s, because most other cluster galaxies are old too and much of the error cancels. That would make the 2011 measurement larger. These measurements are used to test Einstein's gravity against rivals."
+first = "Check whether Sloan release 7 has the fault. The 2011 paper (1109.6571) used it, and its redshifts came from different software. Then freeze the prediction in explorations/look-sideways/real-world/REPORT.md and compare Sloan with DESI for the same cluster galaxies."
 kill = "The published samples mostly use newer redshifts without the error, or the correction moves the result by less than 3 km/s."
 from = ["A03", "P05"]
 notes = "explorations/data-anomalies"
@@ -452,6 +452,8 @@ spark = "explorations/data-anomalies/galaxies/README.md, section 2: old Sloan re
 closest = "arXiv 1410.5262 (read) measures -11 km/s and suspects the spectrum-fitting step of a bias of a few km/s between data releases, but doesn't tie it to star age. arXiv 2206.05313 (parts read) tests cluster choices, not this. arXiv 2505.01710 (parts read) finds redshift offsets between two surveys that come from the reference spectra."
 searched = "27 December 2026, a light search. The web and arXiv for cluster gravitational redshift with Sloan, DESI, template and star-population errors, including 2603.25339 and 2612.15641 (parts read). No correction for star age found."
 was = "T13-103"   # its number on the retired list
+outcome = "Release 7 has the fault. Against DESI, cluster centres and their neighbours shift by -6.5 +/- 1.65 km/s, as the galaxies' ages predict, but the error missed our own limit, so P16 is no result. The 2017 BOSS paper is cleared of the fault (P17)."
+verdict = "Parked. Even a clean measurement couldn't correct the 2011 number, because the paper doesn't say which list of Sloan redshifts it used, and the two lists move it in opposite directions. Finding that out would bring us back, as would a bigger DESI release."
 
 [[direction]]
 id = "D25"
@@ -1881,6 +1883,112 @@ notes = "explorations/horizon-information/observers/signed.md"
 spark = "The optimiser in the full test probes slopes on the scale of the readings."
 closest = "Fliss and Rolph 2610.38713 discuss smearing and spectral comparisons."
 searched = "27 December 2026. See observers/signprior.md and lastprior.md."
+
+[[direction]]
+id = "D121"
+title = "Is one cause behind the noise on random spacetimes and the glow of classical gravity?"
+status = "dropped"
+question = "Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape?"
+why = "People who build discrete spacetimes and people who build non-quantum gravity seem to hit the same wall. One theorem with a full list of ways out would tell both what to give up, and let each borrow the other's repairs."
+first = "Full search for the general statement. Then give one agent only the question, and another the job of breaking the link."
+kill = "It's already published in general form. Or the only shared part is one line (an even spread over all boosts is infinite) and it predicts nothing that the two separate proofs don't. Or a repair that works in one setting has no meaning in the other."
+from = ["R100", "R164", "R219"]
+closest = "Bombelli, Henson and Sorkin (gr-qc/0605006, Theorem 1) prove the shared lemma for random points. Myrvold (1709.03219, eq. 11) uses it for collapse models. Perez and Sudarsky (2205.08469, p. 40) and Piccione (2610.10980) put the two settings side by side."
+searched = "27 December 2026, a full search by a separate agent. INSPIRE, arXiv, Zenodo, GitHub and the web, plus the citation lists of 20 papers. No single theorem or shared list of ways out found, but the shared cause is known."
+outcome = "Three agents agree: what the two share is one known line, that nothing finite can be spread evenly over all boosts. The noise can grow with no boosts at all, and the ways out don't match."
+verdict = "Killed. All three kill conditions were met, in whole or in part. It gave us a wording fix and a missing credit for Gravity 13, and a missing credit for Gravity 23."
+notes = "explorations/one-cause/README.md"
+spark = "G13's proof says 'There's always room': the steps of a given length fill a surface of infinite volume, one point for each boost. G23's says that a relativistic average sets the same least noise at every boost, and there's no top boost. Neither paper mentions the other."
+
+[[direction]]
+id = "D125"
+title = "Does empty space light up on a spacetime made of random points?"
+status = "dropped"
+question = "On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice?"
+why = "Random points are the best-known way to make spacetime grainy without breaking relativity. If empty space on them glows, people building interacting fields there must change the rules. If it stays dark, we'd learn which ingredient keeps it dark."
+first = "A full search, a calculation by an agent who isn't told our answer, and an agent whose job is to show the particles aren't real."
+kill = "Someone has the rate already. Or it comes from switching on and off, is only a change of description, or happens on a regular lattice too. Thresholds are frozen in the notes."
+from = ["R100", "R101", "R166"]
+notes = "explorations/points-glow/README.md"
+spark = "Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run."
+closest = "Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings."
+searched = "27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points."
+outcome = "With the published rules, the chance per volume of leaving the vacuum grows without limit at lowest order. But a regular lattice does the same, so it isn't about randomness or relativity. The growth is already in the field before anything interacts. What randomness adds is steady shot noise."
+verdict = "Dropped by our own fourth test. It led to D143, which asks whether a relativistic web can have a finite vacuum at all."
+
+[[direction]]
+id = "D143"
+title = "Can a relativistic web of points have a quiet quantum vacuum?"
+status = "done"
+question = "Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet?"
+why = "The best-known way to make spacetime grainy without breaking relativity uses such a web. If it has no quiet vacuum, something has to give: sameness in time, the fixed web, or the link between the web and the vacuum."
+first = "Three agents at once. One tries to break the draft proof, one answers the question without seeing it, and one searches for earlier work."
+kill = "It's published, a step fails, someone finds a finite vacuum fixed by the web alone, or no rule that people use fits the assumptions."
+from = ["R100"]
+notes = "explorations/no-shared-vacuum/README.md"
+spark = "The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps."
+closest = "Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time."
+searched = "27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened."
+outcome = "In flat space, no. No state is finite at each point and the same everywhere and at all times, for any rule that respects relativity and cause and effect (R308, R311). In four dimensions with the usual rule, even smooth averages get noisier in step with the region's duration, in every state (R309, R314). An expanding universe can escape (R310, R315), but the good state is put in by hand."
+verdict = "Holds, and worth a paper. It doesn't meet the bar: it matters to people who study causal sets, and it doesn't rule their approach out. Two questions carry on: D131 (sending waves) and D132 (can the web pick its own vacuum?)."
+
+[[direction]]
+id = "D130"
+title = "Do negative-energy bubbles of nothing always bounce?"
+status = "idea"
+question = "Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity?"
+why = "It can't become a black string, so if one did collapse, nothing would hide the singularity. That would be a clean failure of cosmic censorship in smooth empty space. A proof that they bounce would close off a place people have looked for one."
+first = "Look for a quantity that stops the bubble's radius reaching zero while the energy is negative. Or push the search towards zero energy, where the shrinking was still getting deeper."
+kill = "An earlier proof, or a run with negative energy that reaches zero radius and holds up on finer grids and in a second code."
+from = ["R305", "R306", "R307"]
+notes = "explorations/shrinking-bubbles/NOTE.md"
+spark = "All 2,670 or so of our negative-energy runs bounced, even the ones chosen to shrink furthest, and we have a proof only that they can't form a black string."
+closest = "Sarbach and Lehner (hep-th/0308116) saw charged ones bounce in simulations. Copsey and Mann (0803.3801) argue that collapse seems unlikely in a related setting, without a proof."
+searched = "27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, as part of the bubble search. We found no proof and no counterexample."
+
+[[direction]]
+id = "D131"
+title = "Is there a rule for waves on a random web that works in an expanding universe?"
+status = "done"
+question = "In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?"
+why = "Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. Hamilton (zenodo.23851814) shows that reweighting pairs by how many points lie between them can't fix it. The other published route, which steps a wave forward point by point, has the right average for short waves in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100)."
+first = "Chains of points inside thin intervals that hold many points do carry the missing factor, on paper. Build a rule from them and sprinkle it. See section (e) of explorations/no-shared-vacuum/blind-signal/REPORT.md. A rough version gives 0.990 of the right strength from redshift 1, against 0.926 for plain links, but it needs a great many points."
+kill = "A published rule that already does this, or a proof that no quantity on the web near a link can see the factor. Counts of points between the pair are already ruled out, and so are corrections that use only the web near the two ends. A chain rule dies if its noise has to grow faster than the plain rule's."
+from = ["R312", "R100", "R309"]
+notes = "explorations/web-waves/README.md"
+outcome = "Partly. A rule that also reads how the points in between are ordered gives the right light-cone strength in flat and de Sitter space, and is off by 0.22% at redshift 1 and 2.75% at redshift 2 on a dense enough web (R336). But it uses seven fixed numbers where we'd allowed two, it's about 3 to 30 times noisier, and it has no tail inside the light cone. No fixed rule with weights of finite sum can be right even at first order in curvature for every tide (R337), though one can be as accurate as you like over a chosen range (R338)."
+verdict = "A small step for causal set theorists, and a clear limit on what such rules can do. It failed one of our own tests as written. Not a breakthrough. No specialist has checked it."
+spark = "While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour."
+closest = "Hamilton (zenodo.23851814), section 8, shows the mismatch in general and rules out the simplest fixes. Boguna and Krioukov (2506.18745) build a wave operator from distances on the web, shown to work in flat space."
+searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No corrected link rule found."
+
+[[direction]]
+id = "D132"
+title = "In an expanding universe, can a random web pick its own quiet vacuum?"
+status = "idea"
+question = "We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser?"
+why = "The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe."
+first = "Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong."
+kill = "At high density the state differs from the usual vacuum by a fixed amount whatever a does, or a published paper has a state like this."
+from = ["R310", "R315"]
+notes = "explorations/no-shared-vacuum/quiet-vacuum/REPORT.md"
+spark = "With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall."
+closest = "Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch."
+searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found."
+
+[[direction]]
+id = "D142"
+title = "On a random web, must a wave rule that's exactly right also be hopelessly noisy?"
+status = "idea"
+question = "Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise?"
+why = "If it can, a web of points can carry waves through curved spacetime with a known price in noise. If it can't, exact waves and quiet webs exclude each other, which would limit any theory of fields on causal sets."
+first = "The no-go in R337 needs weights with a finite sum. An unchecked construction (Theorem 3 in the notes) gets round it with weights that die away slowly. Check it, then work out its scatter in flat space, or find a lower bound on the scatter of any exact rule from the noise needed to see a thin sheet of matter near one end."
+kill = "A published trade-off of this kind, or a short argument that the noise is always finite or always infinite."
+from = ["R337", "R338"]
+notes = "explorations/web-waves/checks/check-2.md"
+spark = "The agent checking our no-go tried to weaken its condition and found that it breaks: just past it, one fixed rule is exactly right."
+closest = "Pellegrin (zenodo.23632256) shows how weakly short chains sense the start of a wave. Fathi (zenodo.23678840) bounds how fast a web's order reveals an expansion history. Neither has a response or its noise."
+searched = "28 December 2026: explorations/web-waves/PRIOR-WORK.md and section 4 of the notes. arXiv, INSPIRE, Zenodo, GitHub and the web. No earlier example found."
 
 [[direction]]
 id = "D119"

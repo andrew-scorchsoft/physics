@@ -1,0 +1,8 @@
+radiation rho t^4=1e+04 N=2403: links/(sqrt(rho) t^2) = 2.521 +- 0.032   my limit 2.785, report's 3.078
+radiation rho t^4=1e+05 N=23901: links/(sqrt(rho) t^2) = 2.660 +- 0.031   my limit 2.785, report's 3.078
+radiation rho t^4=1e+06 N=240467: links/(sqrt(rho) t^2) = 2.757 +- 0.040   my limit 2.785, report's 3.078
+matter rho t^4=1e+04 N=1759: links/(sqrt(rho) t^2) = 1.987 +- 0.028   my limit 2.224, report's 2.473
+matter rho t^4=1e+05 N=17069: links/(sqrt(rho) t^2) = 2.094 +- 0.031   my limit 2.224, report's 2.473
+matter rho t^4=1e+06 N=170924: links/(sqrt(rho) t^2) = 2.097 +- 0.025   my limit 2.224, report's 2.473
+radiation {'1e+03': 2.168, '1e+04': 2.522, '1e+05': 2.681, '1e+06': 2.746, '1e+08': 2.781, '1e+10': 2.785}
+matter {'1e+03': 1.673, '1e+04': 1.983, '1e+05': 2.127, '1e+06': 2.187, '1e+08': 2.22, '1e+10': 2.225}

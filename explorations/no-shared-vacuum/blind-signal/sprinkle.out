@@ -1,0 +1,44 @@
+LCDM z=2, rho 2e8
+  whole cone: theory 0.9488 sprinkled 0.9463 +- 0.0007 pull -3.4 (400 runs)
+points 133106 links 22604 s2max/S2 0.691 S2 0.0015567496094317
+  zmid 0.076  theory 0.9990  sprinkled 0.9759 +- 0.0025  pull -9.2
+  zmid 0.238  theory 0.9943  sprinkled 0.9919 +- 0.0014  pull -1.7
+  zmid 0.416  theory 0.9842  sprinkled 0.9831 +- 0.0011  pull -0.9
+  zmid 0.615  theory 0.9677  sprinkled 0.9677 +- 0.0010  pull -0.0
+  zmid 0.841  theory 0.9442  sprinkled 0.9430 +- 0.0009  pull -1.4
+  zmid 1.104  theory 0.9132  sprinkled 0.9136 +- 0.0010  pull 0.4
+  zmid 1.414  theory 0.8744  sprinkled 0.8742 +- 0.0010  pull -0.2
+  zmid 1.785  theory 0.8278  sprinkled 0.8274 +- 0.0011  pull -0.3
+Minkowski
+  whole cone: theory 1.0000 sprinkled 0.9979 +- 0.0022 pull -1.0 (12 runs)
+points 287706 links 77124 s2max/S2 0.886 S2 0.0009166995688475057
+  zmid 0.000  theory 1.0000  sprinkled 0.9653 +- 0.0188  pull -1.8
+  zmid 0.000  theory 1.0000  sprinkled 1.0015 +- 0.0070  pull 0.2
+  zmid 0.000  theory 1.0000  sprinkled 0.9943 +- 0.0070  pull -0.8
+  zmid 0.000  theory 1.0000  sprinkled 0.9984 +- 0.0034  pull -0.5
+  zmid 0.000  theory 1.0000  sprinkled 0.9986 +- 0.0044  pull -0.3
+  zmid 0.000  theory 1.0000  sprinkled 0.9960 +- 0.0026  pull -1.5
+  zmid 0.000  theory 1.0000  sprinkled 0.9985 +- 0.0026  pull -0.6
+  zmid 0.000  theory 1.0000  sprinkled 1.0006 +- 0.0027  pull 0.2
+de Sitter
+  whole cone: theory 1.0000 sprinkled 0.9984 +- 0.0035 pull -0.5 (12 runs)
+points 164837 links 32464 s2max/S2 0.699 S2 0.0010585134856802424
+  zmid 0.062  theory 1.0000  sprinkled 0.9849 +- 0.0162  pull -0.9
+  zmid 0.188  theory 1.0000  sprinkled 1.0020 +- 0.0060  pull 0.3
+  zmid 0.312  theory 1.0000  sprinkled 0.9908 +- 0.0069  pull -1.3
+  zmid 0.438  theory 1.0000  sprinkled 0.9976 +- 0.0065  pull -0.4
+  zmid 0.562  theory 1.0000  sprinkled 1.0083 +- 0.0053  pull 1.6
+  zmid 0.688  theory 1.0000  sprinkled 0.9935 +- 0.0055  pull -1.2
+  zmid 0.812  theory 1.0000  sprinkled 1.0030 +- 0.0037  pull 0.8
+  zmid 0.938  theory 1.0000  sprinkled 0.9987 +- 0.0037  pull -0.4
+LCDM to z=2, T= 1.1940688724394874
+  whole cone: theory 0.9488 sprinkled 0.9467 +- 0.0019 pull -1.2 (20 runs)
+points 423646 links 72307 s2max/S2 0.861 S2 0.0004922874512381715
+  zmid 0.076  theory 0.9990  sprinkled 0.9862 +- 0.0080  pull -1.6
+  zmid 0.238  theory 0.9943  sprinkled 0.9932 +- 0.0027  pull -0.4
+  zmid 0.416  theory 0.9842  sprinkled 0.9791 +- 0.0034  pull -1.5
+  zmid 0.615  theory 0.9677  sprinkled 0.9661 +- 0.0026  pull -0.6
+  zmid 0.841  theory 0.9442  sprinkled 0.9459 +- 0.0028  pull 0.6
+  zmid 1.104  theory 0.9132  sprinkled 0.9136 +- 0.0021  pull 0.2
+  zmid 1.414  theory 0.8744  sprinkled 0.8751 +- 0.0026  pull 0.3
+  zmid 1.785  theory 0.8278  sprinkled 0.8250 +- 0.0032  pull -0.9

@@ -1,0 +1,7 @@
+om : m1 0:8.1143 0.25:7.5656 0.5:6.2560 0.75:4.8175 1:3.6341 1.25:2.7785 1.5:2.1935 1.75:1.7999 2:1.5330 2.25:1.3483 2.5:1.2166 2.75:1.1199 3:1.0465 3.5:0.9435 4:0.8752 5:0.7914 6:0.7435 8:0.6938 12:0.6569 20:0.6376 40:0.6294
+minimum over 0<=om<=10: 0.6700  limit at large om: sqrt(pi/8) = 0.6267
+at S->0 the defect vanishes only if i om(1-i om) = -6, impossible for real om
+  r=1 s=1, r'=s'=1, theta=0: cosh eta 1.000, bound with L=distance 2.000, bound with L=time 1.000
+  r=0.1 s=1, r'=s'=1, theta=0: cosh eta 1.321, bound with L=distance 10.100, bound with L=time 1.059
+  r=0.01 s=1, r'=s'=1, theta=0: cosh eta 1.404, bound with L=distance 100.010, bound with L=time 1.061
+  r=0.001 s=1, r'=s'=1, theta=0: cosh eta 1.413, bound with L=distance 1000.001, bound with L=time 1.061

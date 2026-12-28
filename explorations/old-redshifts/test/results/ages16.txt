@@ -1,0 +1,73 @@
+x7 mean DESI minus Sloan; rows D4000 from [0.8, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0] columns redshift from [0, 0.05, 0.08, 0.11, 0.14, 0.18, 0.23, 0.3]
+[[ -8.2  -8.2  -9.3  -8.2  -6.6  -6.6  -1.3 -12.7]
+ [-12.8 -15.2 -21.9 -21.2 -19.4 -18.9 -14.3 -12.7]
+ [-12.1 -18.3 -22.3 -24.3 -26.3 -25.6 -23.6 -17.5]
+ [ -9.5 -15.5 -15.2 -18.2 -20.9 -20.8 -20.6 -13.8]
+ [ -5.2  -7.8  -7.7  -9.8 -12.6 -14.1 -15.3 -11.3]
+ [  0.6  -0.6  -0.8  -2.1  -5.1  -6.8  -7.7  -8.9]
+ [  3.9   5.2   4.2   2.2   0.8  -3.2  -5.4  -6.4]
+ [  5.9   7.6   6.2   3.7   3.3  -0.6  -5.5  -4.2]
+ [  7.3   8.8   5.4   4.3   2.8   1.   -3.5  -5.3]]
+galaxies per cell
+[[11155  9244  7384  4681  2435  1215   454   253]
+ [ 3596  5709  5070  3599  2255   838   198   165]
+ [ 2153  3863  3911  3125  2323   920   177   258]
+ [ 1503  2880  2999  2640  2157   900   201   565]
+ [ 1398  2525  2995  2686  2152  1045   314  1258]
+ [ 1566  3113  4233  3934  2778  1439   737  2687]
+ [ 1912  4037  5836  5234  4385  2452  1537  4342]
+ [ 1475  3755  4181  3706  3960  2564  1650  4121]
+ [  280  1207  1009   990  1603  1066   887  4499]]
+x18 mean DESI minus Sloan; rows D4000 from [0.8, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0] columns redshift from [0, 0.05, 0.08, 0.11, 0.14, 0.18, 0.23, 0.3]
+[[ 0.6 -0.2 -1.  -2.1 -1.9 -2.2 -1.9 -7.4]
+ [ 0.1 -0.7 -1.6 -2.8 -3.4 -3.8 -3.5 -2.2]
+ [ 0.9 -0.4 -0.9 -2.8 -3.7 -4.6 -4.4 -8.1]
+ [ 2.   0.6  1.2 -0.5 -2.  -2.3 -3.6 -6.2]
+ [ 5.3  3.7  4.2  3.4  1.3  0.3 -2.8 -3.1]
+ [ 8.   6.7  7.2  6.5  4.9  3.   1.4 -1.1]
+ [10.2  9.6 10.   8.4  7.7  4.8  2.2 -0.8]
+ [11.6 10.9 11.   8.8  8.7  6.1  1.8  1.5]
+ [12.9 11.4 10.3  9.6  7.9  7.7  3.5  1.2]]
+galaxies per cell
+[[11134  9228  7360  4668  2427  1204   449   234]
+ [ 3593  5705  5069  3597  2254   837   198   152]
+ [ 2149  3860  3913  3123  2324   918   177   248]
+ [ 1503  2879  2998  2640  2157   900   200   553]
+ [ 1397  2522  2996  2687  2153  1045   314  1246]
+ [ 1564  3112  4231  3933  2775  1439   737  2677]
+ [ 1912  4037  5832  5234  4384  2450  1537  4329]
+ [ 1475  3754  4180  3704  3959  2564  1649  4109]
+ [  280  1207  1008   990  1603  1066   886  4471]]
+
+share of galaxies with D4000 1.0-1.4, 1.4-1.6, 1.6-1.8, 1.8-1.9, over 1.9 (weighted by pairs)
+  tested pairs   centres [0.011 0.022 0.098 0.2   0.669] mean D4000 1.929  others [0.135 0.12  0.196 0.214 0.336] 1.757  centre redshift 0.198  clusters 1901 pairs 7540
+  all pairs      centres [0.015 0.025 0.073 0.169 0.719] mean D4000 1.93  others [0.137 0.12  0.196 0.224 0.323] 1.749  centre redshift 0.174  clusters 14502 pairs 113267
+measured, tested pairs with a D4000                                release 7    -6.44 +/- 1.68  7432
+expected from star age and redshift, same pairs                    release 7    -5.76 +/- 0.35  7432
+measured less expected                                             release 7    -0.68 +/- 1.69  7432
+expected from star age and redshift, every GMBCG pair              release 7    -5.81 +/- 0.14  111563
+  the same, clusters with four or more others                      release 7    -6.59  96244
+  the same, centre redshift above 0.2                              release 7    -1.19  27997
+measured, tested pairs with a D4000                                release 18   -4.12 +/- 1.36  7418
+expected from star age and redshift, same pairs                    release 18   -2.96 +/- 0.18  7418
+measured less expected                                             release 18   -1.17 +/- 1.37  7418
+expected from star age and redshift, every GMBCG pair              release 18   -2.99 +/- 0.07  111563
+  the same, clusters with four or more others                      release 18   -3.38  96244
+  the same, centre redshift above 0.2                              release 18   -0.72  27997
+mixed: centres from release 7, others from release 18              mixed        +1.85 +/- 1.52  7507
+both on the same Sloan plate                                       release 7    -7.41 +/- 1.54  4964
+on different Sloan plates                                          release 7    -4.62 +/- 2.65  2576
+good single-tile redshifts 6291771  targets on more than one tile 97271
+DESI repeats on two tiles: mean difference 0.00, scatter of one redshift 24.3 km/s (robust 13.1), pairs 96635
+both on the same DESI tile                                         release 7    -6.36 +/- 2.08  3095
+both on the same tile and petal (spectrograph)                     release 7    -6.94 +/- 1.94  1921
+on different tiles, or on several                                  release 7    -6.53 +/- 1.77  4445
+both on the same DESI tile                                         release 18   -4.11 +/- 1.77  3069
+both on the same tile and petal (spectrograph)                     release 18   -5.33 +/- 1.57  1900
+on different tiles, or on several                                  release 18   -4.17 +/- 1.48  4413
+DESI tile: 1176 groups of 10 or more, real spread in their mean offsets 1.08 km/s after removing star age (noise expected 2.0)
+DESI tile and petal: 8218 groups of 10 or more, real spread in their mean offsets 1.82 km/s after removing star age (noise expected 5.3)
+Sloan plate: 1246 groups of 10 or more, real spread in their mean offsets 1.25 km/s after removing star age (noise expected 2.0)
+Sloan release 18 repeats: scatter of one redshift 17.9 km/s (robust 9.3), pairs 114657
+both with only one Sloan spectrum                                  release 7    -6.61 +/- 1.77  6409
+at least one with repeat Sloan spectra                             release 7    -5.61 +/- 2.75  1131

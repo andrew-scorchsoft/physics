@@ -1,0 +1,10 @@
+V4(Z) against 4pi/3 ln Z: [(1.5, 0.0969, -0.3823), (3, 0.8091, -0.9055), (10, 3.7136, -1.416), (100, 12.3225, -1.6634), (10000.0, 31.4892, -1.6928)]
+small Z check, V4/(pi tau^4/24): 0.9998333701306189
+D=4 links rho=0.5: links nearer (whole space) 132.113, in the expanding patch 3.451; sqrt m = bound on mean W(x,x): 0.5281, patch 0.0853
+D=4 links rho=2: links nearer (whole space) 68.216, in the expanding patch 7.429; sqrt m = bound on mean W(x,x): 0.7589, patch 0.2504
+D=4 links rho=9: links nearer (whole space) 106.623, in the expanding patch 17.497; sqrt m = bound on mean W(x,x): 2.0128, patch 0.8153
+D=4 links rho=25: links nearer (whole space) 164.484, in the expanding patch 31.095; sqrt m = bound on mean W(x,x): 4.1665, patch 1.8116
+Mean links of a point at mid-slab, D=4 rho=2, from the volume element used in PROOF.md (compare check.txt):
+1 18.5
+1.25 154.4
+1.4 876.6

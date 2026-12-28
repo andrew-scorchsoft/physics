@@ -1,0 +1,30 @@
+D=2 N=1000 T=44.7 width=6.0 webs=12 w=1.062
+   E=0.75: side A 1.104+-0.104  side B 1.019+-0.082 | ordinary vacuum: emit 0.002 click 4.2e-08
+   E=1.0: side A 1.045+-0.091  side B 1.139+-0.107 | ordinary vacuum: emit 0.000 click 3.5e-15
+   E=1.5: side A 1.102+-0.123  side B 1.019+-0.086 | ordinary vacuum: emit 0.000 click 3.4e-35
+   E=2.0: side A 1.138+-0.068  side B 1.079+-0.114 | ordinary vacuum: emit 0.000 click 5.0e-63
+   E=3.0: side A 1.081+-0.105  side B 1.114+-0.112 | ordinary vacuum: emit 0.000 click 3.9e-142
+D=2 N=4000 T=89.4 width=6.0 webs=6 w=1.318
+   E=0.75: side A 1.336+-0.236  side B 1.329+-0.177 | ordinary vacuum: emit 0.002 click 4.2e-08
+   E=1.0: side A 1.590+-0.284  side B 1.482+-0.270 | ordinary vacuum: emit 0.000 click 3.5e-15
+   E=1.5: side A 1.189+-0.113  side B 1.057+-0.069 | ordinary vacuum: emit 0.000 click 3.4e-35
+   E=2.0: side A 1.274+-0.194  side B 1.586+-0.196 | ordinary vacuum: emit 0.000 click 5.0e-63
+   E=3.0: side A 1.162+-0.149  side B 1.313+-0.188 | ordinary vacuum: emit 0.000 click 3.9e-142
+D=4 N=4000 T=13.2 width=2.5 webs=4 w=0.254
+   E=0.75: side A 0.357+-0.004  side B 4.036+-0.044 | ordinary vacuum: emit 5.097 click 3.2e-02 | white noise + wrong-sign part: 2.311
+   E=1.0: side A 0.805+-0.013  side B 2.058+-0.013 | ordinary vacuum: emit 1.722 click 1.4e-03 | white noise + wrong-sign part: 2.043
+   E=1.5: side A 1.255+-0.018  side B 0.146+-0.008 | ordinary vacuum: emit 0.052 click 2.9e-07 | white noise + wrong-sign part: 1.433
+   E=2.0: side A 0.825+-0.015  side B 0.135+-0.002 | ordinary vacuum: emit 0.000 click 3.0e-12 | white noise + wrong-sign part: 0.871
+   E=3.0: side A 0.319+-0.005  side B 0.242+-0.005 | ordinary vacuum: emit 0.000 click 4.0e-26 | white noise + wrong-sign part: 0.268
+D=4 N=16000 T=18.7 width=2.5 webs=2 w=0.397
+   E=0.75: side A 0.879+-0.003  side B 4.660+-0.030 | ordinary vacuum: emit 5.097 click 3.2e-02 | white noise + wrong-sign part: 2.454
+   E=1.0: side A 1.439+-0.006  side B 1.640+-0.031 | ordinary vacuum: emit 1.722 click 1.4e-03 | white noise + wrong-sign part: 2.186
+   E=1.5: side A 1.448+-0.002  side B 0.188+-0.002 | ordinary vacuum: emit 0.052 click 2.9e-07 | white noise + wrong-sign part: 1.576
+   E=2.0: side A 0.954+-0.006  side B 0.230+-0.006 | ordinary vacuum: emit 0.000 click 3.0e-12 | white noise + wrong-sign part: 1.014
+   E=3.0: side A 0.461+-0.006  side B 0.396+-0.006 | ordinary vacuum: emit 0.000 click 4.0e-26 | white noise + wrong-sign part: 0.411
+D=4 N=32000 T=22.2 width=2.5 webs=1 w=0.500
+   E=0.75: side A 1.152+-0.000  side B 4.637+-0.000 | ordinary vacuum: emit 5.097 click 3.2e-02 | white noise + wrong-sign part: 2.558
+   E=1.0: side A 1.624+-0.000  side B 1.630+-0.000 | ordinary vacuum: emit 1.722 click 1.4e-03 | white noise + wrong-sign part: 2.290
+   E=1.5: side A 1.521+-0.000  side B 0.267+-0.000 | ordinary vacuum: emit 0.052 click 2.9e-07 | white noise + wrong-sign part: 1.680
+   E=2.0: side A 1.016+-0.000  side B 0.311+-0.000 | ordinary vacuum: emit 0.000 click 3.0e-12 | white noise + wrong-sign part: 1.118
+   E=3.0: side A 0.542+-0.000  side B 0.498+-0.000 | ordinary vacuum: emit 0.000 click 4.0e-26 | white noise + wrong-sign part: 0.515
