@@ -3375,6 +3375,121 @@ why = "The affine integral becomes the squared line derivative times two. A conv
 weak = "Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim."
 
 [[result]]
+id = "R379"
+exploration = "explorations/observer-budgets/STREAM.md"
+status = "proved"
+checked = "blind"
+claim = "With n Bell pairs per trial and a late independent index into Alice’s recorded answers, an analyst retaining m bits or qubits across a one-pass stream has at most Tm/n bits of relative entropy from a single fair local model after T trials. At fixed error, order max(1,n/m) trials suffice against all sequential local strategies with fixed memory overhead."
+why = "Charge the random indexed bit to the information left in the analyst’s register. For the converse retain a fixed subset and test CHSH on hits. A second derivation used the same chain rule, followed by an adversarial check."
+weak = "Scheduled stream with no side storage. A second pass, addressed input or earlier index breaks the comparison. An application of random access bounds."
+
+[[result]]
+id = "R380"
+exploration = "explorations/observer-budgets/ENDPOINT-CHECK.md"
+status = "proved"
+checked = "again"
+claim = "With n Bell pairs, any collective Alice and Bob reading each qubit once with m coherent qubits between steps, the deficit below n bits of evidence against locality is at least n log₂(1+2⁻ᵐ/12). Disjoint adaptive groups of at most k qubits without coherent carry lose at least ceil(n/k) log₂(4/3)."
+why = "One separable Pauli comparison handles every path. Schmidt ranks of the refined effects obey tensor cut bounds. Moving intervals and a separate all-cuts recursion give the same dependence on register dimension. Two readers checked the recursion."
+weak = "Arbitrary finite setting law independent of the devices. Count all returning quantum storage and forbid reuse or modifying future sites. No matching attainment or optimal constants."
+
+[[result]]
+id = "R381"
+exploration = "explorations/observer-budgets/STRIP.md"
+status = "proved"
+checked = "blind"
+claim = "In a fixed flat laboratory with null contractions bounded by Q, translated one-length ramps through m extra lengths and errors ε ≤ Q, the worst ambiguity of a fixed interior tensor mean up to a constant metric term has order ε + Q exp(−2.088843… m)."
+why = "Subtract the limiting density in the known uniform renewal expansion. A separate stopped renewal proof and the invisible pressure give the same exponent. A further reader checked both boundary coverage and the absence of zeros of the averaging factor."
+weak = "Continuous translations, fixed geometry, signed conserved tensors. The scalar exponent is known. No claim about the exact minimax prefactor."
+
+[[result]]
+id = "R382"
+exploration = "explorations/observer-budgets/DYNAMIC-INDEPENDENT.md"
+status = "proved"
+checked = "read"
+claim = "For the D157 unit four-ball mean of a bounded Lipschitz conserved tensor modulo the metric, deterministic two-length error is at most C(N^(−2/5)+δ) and at least c(N^(−1/2)+δ), even allowing genuinely moving lower examples."
+why = "Flux through a null slice has a derivative of bounded variation. A geometric net uses two transverse coordinates and one longitudinal sample per cell. Two moving densities hide between projected segments. A blind calculation got the weaker three-coordinate rate, and the improved proof was checked separately."
+weak = "Fixed flat chart, nine directions and fixed length with continuation. Exponents differ. A full-field rate is a different target."
+
+[[result]]
+id = "R383"
+exploration = "explorations/observer-budgets/WEB.md"
+status = "proved"
+checked = "blind"
+claim = "A weighted phase matrix gives a positive state-independent lower bound on a bounded two-copy Weyl score. On almost every four-dimensional link web, at a fixed compact profile and sufficiently large integer durations then spatial boxes, finite menus can keep the gap positive against fixed quiet variance without tail assumptions on the Weyl state."
+why = "Compare two Gram matrices by trace norm, then trim extreme centres. An independent polar-factor argument also gives a fixed frequency option and an isolated-point route around the G33 shifted loop estimate. Both calculations underwent separate review."
+weak = "Requires Weyl relations, certified geometry, controlled measurements and independent preparations on the same web for this score. No practical onset, width-uniform bound or physical signal inferred."
+
+[[result]]
+id = "R384"
+exploration = "explorations/observer-budgets/ONE.md"
+status = "proved"
+checked = "read"
+claim = "A finite array can test a single link-field history against a calibrated quiet comparison without independent outcomes. Three spacelike regions per group can cancel an unknown shared offset, even if only one region per group has a passing phase certificate. Unrestricted offsets can defeat the test."
+why = "Independent choices turn each group’s averaged effect into an operator lower bound. Two derivations agree for known means. The second uses signed sums of squared coefficients to isolate one region’s commutation phases. Separate review included the Gaussian table obstruction."
+weak = "Specified Weyl and joint measurement statistics. Price includes spatial extent, reference constraints, common future readout and calibration. Arbitrarily small errors may require a larger physical scale."
+
+[[result]]
+id = "R385"
+exploration = "explorations/observer-budgets/FIELD.md"
+status = "proved"
+checked = "blind"
+claim = "The deterministic uniform reconstruction error for a whole bounded Lipschitz conserved tensor on a flat four-cube, modulo one constant metric term, is of order N^(−1/4)+√δ from N two-length null ramps with absolute errors δ in [0,1]."
+why = "Recover trace changes on a hierarchy of cells. Axial smoothing pays for higher accuracy on coarse levels without a logarithmic loss. Compact conserved stresses force both costs. An independent multiscale interpolation argument recovers the same order."
+weak = "Nine directions, lengths one and two, padded laboratory, supplied metric and corrected readings. The rate concerns uniform error, not one integral. The bit-cost construction is separate from the independent query proof."
+
+[[result]]
+id = "R386"
+status = "conditional"
+checked = "again"
+exploration = "explorations/galactic-inference/EXTERIOR.md"
+claim = "In an isolated static sphere with mass between zero and M and non-negative transverse pressure from r>2M outwards, (1+rΦ′)√(1−2m/r) ≤ (1−M/r)/√(1−2M/r). Equality requires the Schwarzschild exterior. Positive radial pressure contributes at most second order in M/r to the dimensionless radial field equation."
+why = "The angular equation gives a signed differential comparison with vacuum. A positive excess would force an unbounded log lapse. G-REVIEW.md checks it independently with a weighted lapse and tests a thin shell."
+weak = "One-sided. The mass cap and transverse pressure sign must hold everywhere outside. Radial tension can act at first order. There is no disc or cosmological version here."
+
+[[result]]
+id = "R387"
+status = "conditional"
+checked = "again"
+exploration = "explorations/galactic-inference/PRESSURE.md"
+claim = "Over a decade in radius at exactly 200 km/s, the dominant energy condition and non-negative enclosed mass require at least 49.50% of the outer mass inferred for zero radial pressure in static spherical GR. For a kinetic population capped at 300 km/s in radial speed, the floor exceeds 99.99989%."
+why = "Integrate the radial Einstein equation with the upper stress bound. Separate kernel bounds handle positive radial averages. G-REVIEW.md checks signs, the annulus extremiser and the regular-core obstruction."
+weak = "A true circular speed profile across the annulus is much stronger than a sample of noisy gas speeds. These bounds are on total energy. The kinetic ceiling is illustrative."
+
+[[result]]
+id = "R388"
+status = "conditional"
+checked = "again"
+exploration = "explorations/galactic-inference/OPTICS.md"
+claim = "Regular isolated static spheres satisfying the dominant energy condition with non-negative pressures can agree on the whole lapse and all absolute deflections up to B while differing in enclosed mass throughout the optical interior. If the missing deflection difference has at most k sign changes, exactly k+1 distinct interior mass values suffice in the worst case."
+why = "Realise the known interior tomography kernel as a small change in radial geometry. Alternating minors give indistinguishable examples. OPTICS-REVIEW.md uses a separate Rolle argument. NUMERICS.md checks cancellation and energy inequalities."
+weak = "Exact profiles, untrapped single branch, known calibration and pointwise mass queries. No common constitutive law or collective stability proof. The missing tail can have arbitrarily many sign changes."
+
+[[result]]
+id = "R389"
+status = "conditional"
+checked = "read"
+exploration = "explorations/galactic-inference/BUDGET.md"
+claim = "In R388 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor."
+why = "Integrate the tail kernel, expand in squared optical radius and interpolate. F-REVIEW.md redoes the estimate and gives a persistent small signal under bounded errors."
+weak = "The common inner angular record and lapse are exact. No general optimal noisy inversion rate or computational separation."
+
+[[result]]
+id = "R390"
+status = "numerical"
+checked = "again"
+exploration = "explorations/galactic-inference/SPARC.md"
+claim = "In 128 of 129 eligible SPARC systems the outer speed less twice its listed error exceeds every nominal baryonic speed tabulated over the outer fifth in radius. Even the whole tabulated curve leaves 99 excesses."
+why = "P19 was pushed before the new row test. A positive average cannot exceed the fastest permitted input. Separate parsing, optimisation and a rational recount agree."
+weak = "R50 and the literature already showed the excess. This only tests discrete mixing of a fixed baryonic model, with no confidence-level interpretation. No raw cube or inclination refit."
+
+[[result]]
+id = "R391"
+status = "false"
+exploration = "explorations/galactic-inference/SCALE.md"
+claim = "Extending the observed range by one universal finite factor always reveals a fixed positive fraction of an invisible interior mass change, as doubling the horizon ramp does in the R356 example."
+why = "Place the smooth exterior perturbation beyond the proposed extension. The entire enlarged record still agrees. Its possible absolute mass effect can shrink. Separately, scale-covariant reconstruction cannot select a fixed acceleration across a homologous family."
+
+[[result]]
 id = "R392"
 paper = "G39"
 status = "false"

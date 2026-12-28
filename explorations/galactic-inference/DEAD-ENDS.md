@@ -1,0 +1,10 @@
+# What failed and what could change it
+
+* **Turn the invisible horizon pressure into matter.** The example is a sign-changing conserved defect. NEC, full coverage and positive weights leave only vacuum stress when the null signal vanishes. A difference can evade positivity. [Proof](PRESSURE.md).
+* **Use large positive radial stress for free.** Zero enclosed mass on the flat interval violates DEC. With finite mass and transverse pressure non-negative everywhere outside, a large positive pressure contribution needs a large independent mass budget. A diverging lapse or transverse tension defeats the comparison. [Counterexamples](EXTERIOR.md).
+* **Use a stable orbit to certify stable matter.** Even both pressure signs and DEC do not supply a constitutive law. Enlarging the optical perturbation tenfold already makes one transverse pressure negative in [the numerical test](NUMERICS.md). Reject an arbitrary exotic stress as a baryonic explanation.
+* **Double the aperture.** A tail can lie farther out than any chosen enlargement. The useful guarantee bounds the absolute size given a tail prior. [Range test](SCALE.md).
+* **Beat bounded errors by taking more samples.** A small fixed physical perturbation can lie inside every tolerance simultaneously. Repetitions help under different assumptions such as independent noise. [Counterexample](F-REVIEW.md).
+* **Blur the listed rotation curve.** Even a global positive average falls short in 99 of 129 systems with the nominal calibration and P19 error allowance. Reopen with emission cubes and a refitted geometry. This does not close A08 on small local features.
+* **Label a scalar average as cosmological dark matter.** The known dust closure leaves its amplitude, realisation, perturbations and light propagation unspecified. The separate short-wave weak-limit correction is traceless. Reopen only with an evolution and an observation map.
+* **Obtain a fixed acceleration from dimensionless loss.** Homologous systems with scaled observing procedures refute that inference. A proposed dimensional mechanism must predict the scale, scatter and redshift behaviour before the data comparison.

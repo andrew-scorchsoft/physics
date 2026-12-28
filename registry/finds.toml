@@ -2991,6 +2991,116 @@ paper = "no"
 paper_note = "A short geometric estimate. It lacks a self-consistent stress law."
 notes = "explorations/gravity-from-information/foundations/README.md"
 
+[[skip]]
+result = "R379"
+why = "A useful controlled example of the known random access information bound and sequential CHSH test. We do not claim a new streaming principle."
+
+[[find]]
+id = "N207"
+title = "A detector that reads each qubit once loses Bell evidence even with unlimited classical storage"
+size = "useful"
+results = ["R380"]
+use = "Designers can rule out near-unit evidence rates with a fixed coherent register, independently of the cost of choosing the questions."
+closest = "Schmidt reduction, tensor cuts, clipped random walks and path spectra have published precedents. F03 limits the settings budget."
+ours = "We found no earlier example of the finite evidence deficit n log₂(1+2⁻ᵐ/12) for a one-pass m-qubit detector or this adaptive block comparison."
+search = "full"
+searched = "28 December 2026. See explorations/observer-budgets/COMPUTE-PRIOR.md, BLOCKS-AUDIT.md and RECURSION-AUDIT.md."
+paper = "worth writing"
+paper_note = "A focused detector bound alongside F03 and F06. Separate the online detector from the analyst in R379."
+
+[[find]]
+id = "N208"
+title = "The boundary cost of using one length on a flat patch"
+size = "small"
+results = ["R381"]
+use = "Compare extending a laboratory with changing the measurement length."
+closest = "Dombry and Rabehasaina give the uniform renewal spectrum including the exponent. R357 has a sufficient truncation estimate."
+ours = "We found no earlier example of the sharp order with a bounded field and bounded ramp errors for this conserved tensor mean."
+search = "full"
+searched = "28 December 2026. See explorations/observer-budgets/RAYS-PRIOR.md and SEARCH.md."
+paper = "maybe"
+paper_note = "A useful companion to the two-length result. Credit the scalar renewal theorem."
+
+[[find]]
+id = "N209"
+title = "Finite light segments can reconstruct a moving conserved tensor up to one constant"
+size = "useful"
+results = ["R382", "R385"]
+use = "A simulation can budget probes for the worst local error and spend fewer when only one regional average matters."
+closest = "Trace stability, scalar differentiation, linear information lower bounds and geometric nets are known. R357 assumes continuous starts."
+ours = "We found no earlier example here of matching uniform bounds N^(−1/4)+√δ with the specified two ramp lengths and one trace fit, or the separate conserved flux upper bound for a ball."
+search = "full"
+searched = "28 December 2026. See explorations/observer-budgets/RAYS-PRIOR.md, AUDIT.md and FIELD-PRIOR.md."
+paper = "worth writing"
+paper_note = "The uniform theorem stands alone. The one-ball query gap should remain explicit."
+
+[[find]]
+id = "N210"
+title = "A bounded field test can survive rare outcomes and arbitrary correlations across regions"
+size = "useful"
+results = ["R383", "R384"]
+use = "Researchers can check whether one finite link web certifies a measurable contrast before assuming that an averaged variance predicts a signal."
+closest = "Multi-unitary uncertainty optimisation, Weyl algebras, single-copy witnesses and products of commuting effects are known. G33 gives a variance floor."
+ours = "We found no earlier example of this trace-norm field guarantee and its one-history test with cancellation of a common displacement using three regions."
+search = "full"
+searched = "28 December 2026. See explorations/observer-budgets/WEB-PRIOR.md, ONE-PRIOR.md, ONE-AUDIT.md and SEARCH.md."
+paper = "worth writing"
+paper_note = "An operational companion to G33. Price the detector assumptions and the onset before suggesting an experiment."
+
+[[write]]
+title = "How much evidence can a sequential Bell detector record?"
+finds = ["N207"]
+why = "The detector pays a separate price from the settings and from the analyst’s memory."
+needs = "Compare the finite bound with block constructions and strong simulation bounds. Seek a matching design and a separate check of the condensed proof."
+
+[[write]]
+title = "A finite light-ray budget for a moving conserved field"
+finds = ["N209"]
+why = "Matching uniform costs give a precise inverse problem with a reproducible upper construction."
+needs = "Check the full-field proof with an inverse-problems specialist if possible. Keep the single average and one-length companion separate from the sharp target."
+
+[[write]]
+title = "A finite detector for the random web"
+finds = ["N210"]
+why = "The result addresses rare events, correlated sites and the cost of having only one history."
+needs = "Compare with the existing unitary hierarchy, quantify geometric onset and examine causal measurement implementations. No natural-world prediction yet."
+
+[[find]]
+id = "N211"
+title = "How much positive radial pressure can an isolated exterior support?"
+size = "useful"
+results = ["R386"]
+use = "Relativists checking whether pressure can account for a large orbital mass without a large reservoir outside the orbit."
+closest = "Karageorgis and Stalker give the key differential identity. Yang and Lü compare the optical potential outside a photon sphere under different energy assumptions."
+ours = "We found no earlier example of this signed derivative bound from an exterior mass cap, finite asymptotic lapse and non-negative transverse pressure alone."
+search = "full"
+searched = "28 December 2026. Anisotropic equilibrium, orbital and redshift bounds, Schwarzschild and photon comparisons, references and later applications. See EXTERIOR.md and SEARCH.md. Some recent texts unavailable."
+paper = "maybe"
+paper_note = "Check for equivalence with older comparison principles and test finite outer boundary data before a standalone note."
+notes = "explorations/galactic-inference/EXTERIOR.md"
+
+[[find]]
+id = "N212"
+title = "How many local mass readings compensate for missing light deflections?"
+size = "small"
+results = ["R388", "R389"]
+use = "Researchers testing joint spherical recovery from orbital motion and light with incomplete angular coverage."
+closest = "Klann, Quinto and Ramlau give the interior null kernel. Abel inversion, sign changes of Chebyshev systems, local epicyclic probes and analytic interpolation are known."
+ours = "We found no earlier example combining the regular Einstein realisation with positive pressures, the sharp point-measurement count and an interior precision bound."
+search = "full"
+searched = "28 December 2026. Deflection inversion, lensing, tomography, sign changes, frequency inversion and equilibrium sources, including arXiv, GitHub and Zenodo indexing. See PRIOR-OPTICS.md, PRIOR-TAIL.md and SEARCH.md."
+paper = "maybe"
+paper_note = "A material model with a common evolution law or a stability result for actual shear data would make a stronger case."
+notes = "explorations/galactic-inference/OPTICS.md"
+
+[[skip]]
+result = "R387"
+why = "Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget."
+
+[[skip]]
+result = "R390"
+why = "A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights."
+
 [[find]]
 id = "N213"
 title = "Which points can two fixed interval lengths see?"

@@ -463,7 +463,7 @@ What Bell tests lose when the two sides choose their settings independently, and
 
 - **Builds on:** [F01](PAPERS.md#f01)
 - **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
-- **Questions it raised:** [D23](DIRECTIONS.md#d23), [D129](DIRECTIONS.md#d129)
+- **Questions it raised:** [D23](DIRECTIONS.md#d23)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
 
@@ -612,7 +612,7 @@ Can a Bell test approach a bit of evidence per entangled pair with only a fixed 
 - **Builds on:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02)
 - **Results:** [R248](RESULTS.md#r248), [R249](RESULTS.md#r249), [R250](RESULTS.md#r250), [R251](RESULTS.md#r251)
 - **What it leaves open:** Can the deficit be logarithmic, and can the shared cost then match the necessary order n²/log n? D99.
-- **Questions it raised:** [D99](DIRECTIONS.md#d99), [D129](DIRECTIONS.md#d129)
+- **Questions it raised:** [D99](DIRECTIONS.md#d99)
 - **AI used:** OpenAI Codex with independent AI literature searches, derivations and critical reviews
 - **Checks so far:** Two separate checks of the path argument, a separate check of the general-state comparison, and an independent flat-basis proof. The public script checks 60 small cases. A referee separately checked 96 cases. No proof assistant or external specialist review.
 
