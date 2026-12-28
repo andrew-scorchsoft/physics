@@ -1,9 +1,9 @@
 # Table of errors against the PDE solve. Columns: rms and median |error|; ratio to the local size of the true wave.
 import numpy as np, glob, os, sys
-D=sys.argv[1]; names={'A':'step at rest, wall in the middle','B':'step at rest, wall at 0.15 tau','C':'step, interval moving at 0.6c','D':'slow in space, tanh((x-5)/20)','E':'slow in time, up and down, period 40','F':'uniform'}
+D=sys.argv[1]; names={'A':'step at rest, wall in the middle','B':'step at rest, wall at 0.15 tau','C':'step, interval moving at 0.6c','D':'slow in space, tanh((x-5)/20)','E':'slow in time, up and down, period 40','P':"step at rest, wall at 0.3 (builder's case)",'F':'uniform'}
 print("rho=density. size = rms of the true wave over the last 7 time units before the end point. n = webs (chain and M / X).")
 print("%-38s %3s %3s %9s %8s | %19s | %19s | %19s | %19s | %s"%("case","tau","rho","true","size","chain rms  median","X rms  median","M rms  median","M without envelope","n; mean error of X, M"))
-for c in 'ABCDE':
+for c in 'ABCDEP':
   for t in (20,40,80):
     for r in (1,4):
       rows=[];head=None

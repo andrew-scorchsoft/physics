@@ -23,7 +23,7 @@ static char CASE; static double TAU,RHO,Lu,Lv,X0;
 double mu(double U,double V){
   double u=Lu*U,v=Lv*V,t=(u+v)/M_SQRT2,x=(v-u)/M_SQRT2;
   switch(CASE){
-    case 'A': case 'B': case 'C': return x<X0?0.25:1.0;
+    case 'A': case 'B': case 'C': case 'P': return x<X0?0.25:1.0;
     case 'D': return 0.625+0.375*tanh((x-5)/20.);
     case 'E': return 0.625*(1+0.6*sin(2*M_PI*t/40.));
     case 'F': return 1.0;
@@ -32,6 +32,7 @@ double mu(double U,double V){
   } return 0;}
 void setup(){ double L=TAU/M_SQRT2,lam=1; X0=0;
   if(CASE=='B')X0=0.15*TAU;
+  if(CASE=='P')X0=0.3; // the builder's own wall position, added after reading its table
   if(CASE=='C'){lam=2;X0=0.25*TAU;}
   Lu=L/lam;Lv=L*lam;}
 // ---------- Gauss nodes for density s^n e^-s/n!
