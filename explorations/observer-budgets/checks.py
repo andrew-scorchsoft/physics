@@ -94,6 +94,9 @@ def web():
         assert .02 < d < 1-exp(-strength/2)
         if n == 1:
             assert abs(s-2*sin(.25)) < 1e-12
+            arrays = ceil(4*log(100)/d)
+            assert arrays == 388
+            assert max(arrays*strength*1e-4/4, (1-d/4)**arrays) < .01
             gap = (d-strength*.01)/2
             print("two quadratures", s, d, "quiet variance .01, 1% trials",
                   ceil(2*log(100)/gap**2))
@@ -142,6 +145,70 @@ def dynamic(level, swap=False):
     return abs(result-1/96)
 
 
+def cut_recursion():
+    """Compare the tilted walk to direct maximisation over all 2^n path cuts."""
+    from fractions import Fraction as Q
+    for m in range(5):
+        table = {d: 2**max(d, 0) for d in range(-m, m+1)}
+        for n in range(1, 9):
+            table = {d: sum(p * 2**max(0, d+w-m) * table[max(-m, min(m, d+w))]
+                            for w, p in [(-1, 2), (1, 1)]) for d in table}
+            weights = np.array(list(product([-1, 1], repeat=n)))
+            z = (weights+1)//2
+            charge = m*np.abs(np.diff(z, axis=1)).sum(axis=1)
+            best = (weights@z.T-charge).max(axis=1)
+            direct = sum(2**int(n-size+gain) for size, gain in zip(z.sum(axis=1), best))
+            assert direct == table[0]
+            assert Q(direct, 3**n) >= (1+Q(1, 12*2**m))**n
+    print("exact cut sums agree in 40 cases")
+
+
+def one_history():
+    """Check the signed anchor identity and correlated clicks with Pauli probes."""
+    from fractions import Fraction as Q
+    rows = [[1, -Q(1, 2), -Q(1, 2)], [0, Q(1, 2), -Q(1, 2)]]
+    assert all(sum(row) == 0 for row in rows)
+    assert [a*a-b*b for a, b in zip(*rows)] == [1, 0, 0]
+    assert sum(sum(map(abs, row))**2 for row in rows)/8 == Q(5, 8)
+    X = np.array([[0., 1.], [1., 0.]])
+    Z = np.diag([1., -1.])
+    phi = np.eye(2).flatten()/sqrt(2)
+    no = (2*np.eye(2)+X+Z)/4
+    correlated = phi @ np.kron(no, no) @ phi
+    assert abs(correlated-3/8) < 1e-14
+    assert correlated > .25 and np.linalg.eigvalsh(no).max() <= 1-.5/4
+    assert (1+2**-6)/2 > (7/8)**6
+    print("shared offset cancelled, correlated no-click probability", correlated)
+
+
+def field_cells():
+    """Integrate trace increments for a conserved quadratic pressure in time."""
+    # In the cube proof change the time factor first. Integrals in the three
+    # spatial variables then drop out because pressure depends only on time.
+    # phi is the normalised degree-eight polynomial bump in FIELD.md.
+    from numpy.polynomial import Polynomial as P
+    z = P([0., 1.])
+    raw = (1-4*z*z)**4
+
+    def integrate(poly, lo, hi):
+        prim = poly.integ()
+        return prim(hi)-prim(lo)
+
+    phi = raw/integrate(raw, -.5, .5)
+    parent = (z+.5)**2/16
+    for sign in (-1, 1):
+        child = ((.5+sign*.25)+.5*z)**2/16
+        target = .75*integrate((child-parent)*phi, -.5, .5)
+        flux = 0.
+        for half in (-1, 1):
+            lo, hi = sorted((0, half*.5))
+            diff = (2*phi(2*z-sign*.5) if sign == half else P([0.])) - phi
+            # S^0_0=-3p/4, H'=child weight minus parent weight.
+            flux -= integrate(diff*(-.75*parent), lo, hi)
+        assert abs(target-flux) < 1e-12
+    print("trace increments agree for both halves")
+
+
 if __name__ == "__main__":
     strip()
     stream()
@@ -153,3 +220,6 @@ if __name__ == "__main__":
     print("swapped quadrant labels", [float(x) for x in second])
     assert abs(second[-1] - 8.93854646e-5) < 1e-12
     assert errors[-1] < errors[0] and errors[-1] < .0002
+    cut_recursion()
+    one_history()
+    field_cells()

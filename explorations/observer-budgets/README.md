@@ -28,6 +28,10 @@ This is the cleanest answer to the question raised in [#85](https://github.com/a
 
 The detector in R380 performs the quantum measurement. The analyst in R379 receives only classical results. Their memory costs answer different questions. In the two web derivations the symbol $\lambda$ denotes frequency in [one](WEB.md) and squared frequency in [the other](WEB-INDEPENDENT.md). The certificates are sufficient, potentially very conservative, and require access to extended observables. No realistic slab size or physical implementation follows.
 
+### What a finite certificate looks like
+
+Take 388 spacelike-separated regions, each with two events joined by a single link of strength $\kappa$. Choose compact profiles selecting those events individually with weight one, pick either with equal probability and take squared frequency $1/(2\kappa)$. The finite certificate gives $d>0.04748$ in each region. Against a quiet mean squared deviation at most $10^{-4}\kappa$ about the supplied references, the probability of any click is at most $0.00485$. Under the Weyl model the probability of no clicks is below $0.0098$, even for correlated regions. This deliberately simple calibration uses strong pairwise phases. The large-web proofs address the harder situation where individual phases can shrink. Neither example supplies evidence that our universe follows a link rule.
+
 ## How these results fit together
 
 [Operational framework](FRAMEWORK.md) · [Assumptions, including the separate gravity test](ASSUMPTIONS.md) · [Shared literature index](SEARCH.md) · [Adversarial history and counterexamples](CLASSICAL-REVIEW.md)
@@ -38,7 +42,7 @@ The detector in R380 performs the quantum measurement. The analyst in R379 recei
 
 ## Checks and significance
 
-From the repository root run `python explorations/observer-budgets/checks.py` with NumPy and mpmath. The script checks the renewal root by two methods, integrates ramps, compares the renewal tail with a finite sum, enumerates small Bell records and deterministic local strategies, checks Pauli dephasing, evaluates bounded phase tests and compares a moving-field quadrature with an exact polynomial mean. Two quadrant labellings give different finite errors, as expected. [Code](checks.py). These are synthetic checks of selected steps. They neither validate a field apparatus nor replace the analytical proofs.
+From the repository root run `python explorations/observer-budgets/checks.py` with NumPy and mpmath. The script checks the renewal root by two methods, integrates ramps, compares the renewal tail with a finite sum, enumerates small Bell records and deterministic local strategies, checks Pauli dephasing, evaluates bounded phase tests and checks the all-cuts recursion by direct enumeration, cancels a common offset, and compares both a moving-field quadrature and trace increments with polynomial integrals. Two quadrant labellings give different finite errors, as expected. [Code](checks.py). These are synthetic checks of selected steps. They neither validate a field apparatus nor replace the analytical proofs.
 
 The strongest candidates for focused papers are the [uniform inverse problem](FIELD-FINAL.md), the coherent detector bound and the bounded web test. The scalar spectrum, random access inequalities, tensor cuts, geometric integration nets and general unitary uncertainty problem are established. The possible contributions lie in the precise finite bounds and their hypotheses. Searches do not establish priority. Blind derivations were given the question and sources. Some extensions came from the referees themselves. The later review files identify what was checked again. No outside specialist or formal proof checker has validated the programme.
 
