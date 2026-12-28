@@ -376,6 +376,7 @@ flag = "October 2026 preprint"
 scores = [3, 3, 4, 2, 3, 4, 3]
 scorers = 1
 score_note = "First calculation: vibration spectrum of the published October 2026 flag-space model, which its authors left undone."
+status = "active"
 
 [[problem]]
 id = "Q0185"

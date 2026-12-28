@@ -614,7 +614,7 @@
 <a id="q0182"></a>
 ### Q0182 · Can small extra dimensions stay stable without supersymmetry until a bubble forms?
 
-**62 out of 100 · rank 293 · Partly solved · Not started**
+**62 out of 100 · rank 293 · Partly solved · Active**
 
 - **The question:** The dark bubble picture needs a five-dimensional space with very small extra dimensions and no supersymmetry. It must decay by making bubbles, and not by some faster instability. The simplest controlled examples fail this test. Does any other pass?
 - **In the authors' words:** "The simplest fully controlled scale-separated examples are perturbatively unstable" ... "so it is an open question whether more elaborate ones can be stable enough for brane nucleation to remain the dominant decay channel" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Co-dimensionality.
