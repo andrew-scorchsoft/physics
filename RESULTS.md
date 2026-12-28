@@ -369,7 +369,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R353](#r353) | For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R354](#r354) | Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R355](#r355) | At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/COMPARISON.md) |
-| [R365](#r365) | For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops changing. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R365](#r365) | For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested. | 🔢 Numerical | ✍️ Worked out again | [G32](PAPERS.md#g32) |
 
 ## Details
 
@@ -3937,7 +3937,7 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r365"></a>
 ### R365 · 🔢 Numerical
 
-**For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops changing.**
+**For the static charged stars of G32, no growing disturbance was found before a family turns back or on the way to a throat, at the solutions sampled. Past a turn one appears, and it starts slightly after the turn, where the total charge stops responding to a small change in the particle's frequency. Only lowest energies 2 and 8, with one edge field, were tested.**
 
 - **Why:** Two methods, with solutions from two programs, for lowest energies 2 and 8 and up to three shapes of disturbance. A referee's separate code found nothing growing faster than 0.04 per unit of edge time at strength 9.8 for frequencies up to 1, and got the same growth rate past a turn.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed

@@ -1,5 +1,7 @@
 # Where 407, 618, 870 and 1547 come from (arXiv:1709.07880, K figure)
 
+**Corrected after refereeing.** Read "solved" as "very likely", and "73 points" as "81". That a setting was left over is our inference: we haven't seen the authors' code. [The referee's report](referee/REPORT.md).
+
 ## Verdict
 
 **Solved (NUMERICAL). Our K is right. The published K figure comes from a K formula still set up for Delta = 4 while the solutions were Delta = 2.**

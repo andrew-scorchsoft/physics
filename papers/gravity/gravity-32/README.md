@@ -10,12 +10,12 @@ In 2017, physicists found that a charged particle can stop an unhidden singulari
 
 **We also have a partial reason for the closeness.** The field holds a tiny charged lump in a kind of bowl. At the balance point, the bowl's steepness in three directions adds up to exactly 3, whatever the field. That puts the charge needed near the weak gravity value, and we can roughly estimate the gap. One step of that estimate is a guess, and [its referee](../../../explorations/charge-limit/why-close/referee/REPORT.md) set out its weak points.
 
-**The solutions don't seem to fall apart first.** We found no small disturbance that grows before they run out. There are things that test can't see, so we don't call them stable. [How we tested it](../../../explorations/charge-limit/stability/README.md).
+**The solutions don't seem to fall apart first.** For the two particles we tested, with lowest energies 2 and 8, we found no small disturbance that grows before they run out. There are things that test can't see, so we don't call them stable. [How we tested it](../../../explorations/charge-limit/stability/README.md).
 
 ## What changed in version 2
 
 - **A stability test** (Section 6). It was the biggest gap in version 1.
-- **Why one of our numbers differs from the 2017 paper's.** We get a peak curvature of 765 where their figure reads 407. It's [very likely a setting kept from their first version](../../../explorations/charge-limit/curvature-check/README.md). It doesn't change what their figure shows, or our main result.
+- **Why one of our numbers differs from the 2017 paper's.** We get a peak curvature of 765 where their figure reads 407. We can reproduce their curve [if one setting was kept from their first version](../../../explorations/charge-limit/curvature-check/README.md). That's our inference, and we haven't seen their code. It doesn't change what their figure shows, or our main result.
 
 The main results haven't changed. [Version 1](https://github.com/andrew-scorchsoft/physics/blob/536a6b7/papers/gravity/gravity-32/how-much-charge-keeps-a-driven-universe-smooth.pdf) is still there to read.
 
@@ -37,7 +37,8 @@ The main results haven't changed. [Version 1](https://github.com/andrew-scorchso
 | Why they're close: predictions, tests and a referee | [why-close](../../../explorations/charge-limit/why-close/README.md) |
 | Stability: the test, its referee and the search | [stability](../../../explorations/charge-limit/stability/README.md) |
 | The 407 against 765 | [curvature-check](../../../explorations/charge-limit/curvature-check/README.md) |
-| The referee of the whole paper | [report](../../../explorations/charge-limit/paper-referee/REPORT.md) |
+| The referee of version 1 | [report](../../../explorations/charge-limit/paper-referee/REPORT.md) |
+| The reader of version 2 | [report](../../../explorations/charge-limit/paper-referee/VERSION-2.md) |
 | The searches for earlier work | [the last one](../../../explorations/charge-limit/PRIOR-WORK-FINAL.md) |
 
 ## What to try to break

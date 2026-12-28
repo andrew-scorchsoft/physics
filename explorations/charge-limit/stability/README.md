@@ -8,10 +8,10 @@
 | --- | --- |
 | Lightest particle (lowest energy 2), before its family turns back | Nothing grows |
 | Heavy particle (lowest energy 8), before its family turns back at the weak gravity charge | Nothing grows |
-| Heavy particle, on the way to an endless throat | Nothing grows, but it's marginal at the very end |
+| Heavy particle, on the way to an endless throat | Nothing grows. Only one charge was followed right to the end, where it's marginal |
 | Either one, well past the turning point | One disturbance grows, as it should |
 
-**Growth doesn't start exactly at the turning point.** It starts slightly after, when the total charge stops falling. That rule is known for other kinds of waves, and for round stars.
+**Growth doesn't start exactly at the turning point.** It starts slightly after, where the total charge stops responding to a small change in the particle's frequency. That rule is known for lumps without an electric field, and for round stars.
 
 ## Two ways to grow
 

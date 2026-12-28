@@ -6,7 +6,7 @@ We solve the same equations as [Crisford, Horowitz and Santos (2017)](https://ar
 
 **Our number holds up.** Four separate programs give it, and the part of the curvature that comes from the fields alone already reaches 753.
 
-**What reproduces their curve.** The first version of the paper studied a heavier particle, with lowest energy 4. Later versions moved to 2. If the curvature is worked out from the field equations with the particle's settings still at 4, all 81 plotted points from 0.96 to 1 come out to about 0.01%, and so do the curve's small kinks.
+**What reproduces their curve.** The first version of the paper studied a heavier particle, with lowest energy 4. Later versions moved to 2. If the curvature is worked out from the field equations with the particle's settings still at 4, all 81 plotted points from 0.96 to 1 come out to about 0.01% on average and 0.11% at worst, and so do the curve's small kinks. That uses a grid of 151 points, which we inferred. Without it, the match is within 0.4%.
 
 | Charge ÷ weak gravity charge | Their figure | Settings for 4 | Settings for 2 |
 | --- | --- | --- | --- |
