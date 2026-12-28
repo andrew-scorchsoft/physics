@@ -23,6 +23,14 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 - **A well-known clue about quantum gravity is close, but not exact.** The charge that keeps a model universe smooth was reported to equal the one that makes gravity the weakest force. We get 0.98 of it for a light particle, and more than 1 for heavy ones. It's numerical, and only for solutions that don't change with time. [Read G32](papers/gravity/gravity-32/how-much-charge-keeps-a-driven-universe-smooth.pdf)
 - **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
 
+### What can an observer miss?
+
+**A changing pressure can give a perfect zero reading.** In a [mathematical example in flat spacetime](explorations/horizon-information/records/README.md), each reading follows a light ray and gives steadily less weight to later points. At one fixed length, every reading in the laboratory is zero, wherever the observer starts and whichever direction they choose. Double the length and one reading gives exactly half the starting pressure. No amount of calculation on the original readings could reveal the difference between that pressure and zero.
+
+**Entangled pairs can also look classical to a particular experiment.** In our [noisy counting model](papers/foundations/foundations-06/README.md), each lab holds one half of every pair. One lab counts how many of its spins point up. Suppose the standard deviation of its Gaussian counting error grows as a small fixed multiple of the fourth root of the number of pairs. If the other lab measures its spins in separate blocks, each holding a vanishing fraction of the total, the evidence per trial against a local model tends to zero. [A joint measurement can keep a Bell violation visible](papers/foundations/foundations-05/README.md) at the same noise level.
+
+**Open question.** Could some of the apparent differences between quantum and classical reality emerge from limits on what an observer can measure or compute? Both examples show how the choice of measurement can hide a signal. We have yet to show that limited computing power alone has the same effect on a fixed record, or that the two examples share a physical mechanism. [See the tests and what remains open](explorations/horizon-information/records/README.md#checks-and-remaining-questions).
+
 ## Find your way around
 
 | If you want to | Go to |
