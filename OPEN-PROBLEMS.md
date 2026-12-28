@@ -218,6 +218,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D180 · Does the ambiguity survive perturbations that change orbital planes?](DIRECTIONS.md#d180) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
+| [D181 · Can a randomly timed check catch a record rewrite during an interference test?](DIRECTIONS.md#d181) 🌱 Ours | Not linked to one yet |
+| [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
 | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](DIRECTIONS.md#d184) 🌱 Ours | Not linked to one yet |
 | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](DIRECTIONS.md#d185) 🌱 Ours | Not linked to one yet |
 | [D186 · Can a finite quantum reference read a relative diamond size?](DIRECTIONS.md#d186) 🌱 Ours | Not linked to one yet |

@@ -2851,6 +2851,66 @@ searched = "28 December 2026. Aperture-limited inversion, velocity dispersion, k
 notes = "explorations/galactic-inference/kinetic/BOUNDS.md"
 
 [[direction]]
+id = "D175"
+title = "How much interference can an observer see while a measurement record survives?"
+status = "done"
+question = "Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared?"
+why = "A laboratory can check the record cost of a phase test. This tests the interpretation of R379–380 and the comparison question behind Q0756, without claiming the quantum frame problem."
+first = "Search record disturbance, many copies, observer changes, physical and processing bounds separately. Try erasure, phase parity and a correlated environment before seeking a bound."
+kill = "A known duality may subsume the optimum. A substitute record may pass a weak check. A cheap strategy or a single inaccessible copy can defeat a universal resource law."
+from = ["R379", "R380", "R359"]
+spark = "The late Bell label tests a saved stream. A friend experiment instead tests an off-diagonal term while the observer may itself be a record."
+closest = "See observer-budgets/CLASSICAL-PRIOR.md and Q0756 for the initial screen. Dedicated searches precede proofs."
+searched = "28 December 2026. Registry, open problems, observer-budgets and related failed tests screened. See record-survival/SEARCH.md for search assignments."
+notes = "explorations/record-survival"
+outcome = "F08, R413–417 and P21. Sharp competing tests of record survival. Physical and computational cutoffs hold under specific restrictions. No general observer transformation."
+verdict = "The endpoint and outside witness differ sharply. The surviving mathematics describes experimental constraints. No mechanism for individual outcomes, no derivation of Born probabilities or observer-independent ceiling."
+
+[[direction]]
+id = "D176"
+title = "Does the trace-distance wave and particle circle hold in four and five paths?"
+status = "done"
+question = "Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension?"
+why = "Interferometry researchers distinguishing a phase test from path bias need to know when a common complementarity plot is valid."
+first = "Check for a published answer. Attack with two levels of unequal populations, mixed inputs and the exact trace norm."
+kill = "Earlier solution or a counterexample. Do not silently substitute an external witness for population bias."
+from = ["D175"]
+spark = "The same off-diagonal trace distance occurs in D175. Sun et al. explicitly leave d=4 and d=5 open after their d=6 violation."
+closest = "Sun et al. 2609.24074 Theorems 3–5, section IV, checked 28 December 2026."
+searched = "28 December 2026. Registry and source check. Dedicated second screen before proof in record-survival/FINAL-PRIOR.md."
+notes = "explorations/record-survival"
+outcome = "F07 and R411–412 give the complete attainable region, dimensions and equality conditions. Both open cases obey the circle."
+verdict = "A focused answer for these scores. The general reduction and possible jump sites are known. The search found no earlier example of this specific solution. No implication for collapse."
+
+[[direction]]
+id = "D181"
+title = "Can a randomly timed check catch a record rewrite during an interference test?"
+status = "next"
+question = "In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth?"
+why = "Intermediate availability is closer to a laboratory’s notion of record persistence than a single endpoint. A sharp cost would say what monitoring to install."
+first = "Try moving the flag into an uninspected meter before the read. Compare the F08 saturation error at a fixed logarithmic depth with an early causal cut."
+kill = "An immediate transfer or free global operation could bypass the audit. Reject clocks with unlimited padding. Do not confuse one random intervention with continuous protection."
+from = ["F08", "R416"]
+spark = "An endpoint test can pass even when all the rare positive calibration verdicts nearly erase the label."
+closest = "Schild and Emary, Knee et al. and Wang et al. on blind interventions and coherence controls. See NEXT.md for the different task."
+searched = "28 December 2026. Intervention, disturbance and witness sources, including recent preprints and public archives in explorations/record-survival/NEXT.md."
+notes = "explorations/record-survival/NEXT.md"
+
+[[direction]]
+id = "D182"
+title = "How many paths must interfere together to exceed the trace-distance circle?"
+status = "next"
+question = "At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation?"
+why = "A limited interferometer needs the observable boundary, even if the input is capable of more under a global test."
+first = "Concentrate the state inside one group, then vary the mass in a second. Keep the full dimension for normalisation and count every port."
+kill = "Check whether restricting support already gives the complete envelope. A cascade mixing different partitions is outside the question."
+from = ["F07", "R411", "R412"]
+spark = "The unrestricted edge has pure maximisers with known populations, including empty paths at each jump."
+closest = "Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md."
+searched = "28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md."
+notes = "explorations/record-survival/NEXT.md"
+
+[[direction]]
 id = "D184"
 title = "How much exchange time can a spin detector save near half a mirror transfer?"
 status = "next"
