@@ -296,7 +296,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D46](DIRECTIONS.md#d46), [D139](DIRECTIONS.md#d139)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -479,7 +479,7 @@ For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averag
 - **Builds on:** [G13](PAPERS.md#g13)
 - **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226), [R244](RESULTS.md#r244), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257), [R258](RESULTS.md#r258), [R277](RESULTS.md#r277), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R280](RESULTS.md#r280), [R281](RESULTS.md#r281), [R316](RESULTS.md#r316), [R317](RESULTS.md#r317), [R318](RESULTS.md#r318), [R373](RESULTS.md#r373), [R374](RESULTS.md#r374), [R375](RESULTS.md#r375), [R376](RESULTS.md#r376)
 - **What it leaves open:** Where does the first cube crossing occur? Can a turn distinguish histories that also match total pair distance? Can joint readings escape the independent reversal cost? Can we certify a practical density without enumerating point configurations? How do finite rotation gains evolve towards the transition?
-- **Questions it raised:** [D134](DIRECTIONS.md#d134), [D162](DIRECTIONS.md#d162), [D163](DIRECTIONS.md#d163)
+- **Questions it raised:** [D134](DIRECTIONS.md#d134), [D162](DIRECTIONS.md#d162)
 - **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
   - OpenAI Codex: Worked on the joint covariance and duration proofs, the finite design and the version 11 manuscript. Separate agents checked the proofs, example and final text.
   - OpenAI Codex: Derived and reviewed the pair-distance coefficient, finite likelihood estimates and sampling comparison. Wrote and tested the simulation and version 12, including a separate final reading.
@@ -508,6 +508,7 @@ Which measurements along one radial line can tell an expanding universe from a t
 **Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
 
 - **What it leaves open:** Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?
+- **Questions it raised:** [D147](DIRECTIONS.md#d147)
 - **AI used:** OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2
 - **Checks so far:** AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md.
 

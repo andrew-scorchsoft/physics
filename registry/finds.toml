@@ -2916,3 +2916,91 @@ tell = "Useful for planning simulations. The results concern a specified observa
 [[skip]]
 result = "R376"
 why = "A numerical stress test of R374 with an unresolved denominator. No independent positive finding."
+
+[[find]]
+id = "N189"
+title = "What a fully controlled thermal probe can still miss"
+size = "useful"
+results = ["R343", "R344"]
+use = "Quantum thermodynamics researchers testing whether system measurements identify a nonlinear receiver observable, including under repeated contact."
+closest = "Vom Ende gives thermal qubit block sums. Owari et al. describe equivalent controlled systems. The instability of Laplace inversion is established."
+ours = "We found no earlier example combining a directly readable flag for the whole controlled process with the monotone counting construction and sharp temperature-band testing cost."
+search = "full"
+searched = "28 December 2026. Thermal operations, inverse problems, hidden environments and multitime access. See exchange/PRIOR.md and quantum/identification.md."
+paper = "maybe"
+paper_note = "A short inverse problem. A bound without isolated exchange sectors would materially increase its scope."
+notes = "explorations/gravity-from-information/exchange/RESPONSE.md"
+
+[[find]]
+id = "N190"
+title = "The sharp price of hiding radial scalar pressure in unstable modes"
+size = "useful"
+results = ["R345"]
+use = "Researchers testing which near-vacuum sources are compatible with stability, or studying finite-index semilinear equations."
+closest = "Cabré and Capella give the derivative trial function. Villegas and Martínez-Baena study stable radial bounds and finite index with different norm ratios."
+ours = "We found no earlier example of the sharp pressure intercept and cost per negative mode with a pointwise gradient cap and potentials allowed to vary."
+search = "full"
+searched = "28 December 2026. Stable elliptic equations, weighted phase and string optimisation, Sturm bounds. See thermo/PRIOR.md and reviews/PRIOR-FINAL.md."
+paper = "maybe"
+paper_note = "Consider an atomic analysis note after checking equivalent optimisation problems. It would not be a derivation of gravity."
+notes = "explorations/gravity-from-information/thermo/DRIFT.md"
+
+[[skip]]
+result = "R346"
+why = "A discriminating check for one artificial link rule. Known environment rotations, transfer matrices and polygon bounds. The worst volume is too specific to this experiment."
+
+[[find]]
+id = "N191"
+title = "Exactly how many phase comparisons suffice even for degenerate tables"
+size = "small"
+results = ["R347"]
+use = "Interferometer designers deciding which pairs of paths to compare when only the entanglement spectrum is available."
+closest = "Tillmann et al. already count this many optical data. Dhand et al. select a favourable reference. Damaschke gives the corresponding point-placement adversary."
+ours = "We found no earlier example of the full deterministic worst-case theorem on unrestricted rectangular phase tables with the matching adaptive lower bound and uniform noise exponent."
+search = "full"
+searched = "28 December 2026. Optical tomography, distance queries, phase retrieval, integer cosine queries and references in reviews/PRIOR-FINAL.md."
+paper = "no"
+paper_note = "Keep the generalisation with its optical and distance-geometry precedents. No shot-noise model."
+notes = "explorations/gravity-from-information/quantum/rectangles.md"
+
+[[find]]
+id = "N192"
+title = "Different trapping behind the same growing event horizon"
+size = "useful"
+results = ["R348"]
+use = "Relativists testing what initial-data and exterior assumptions remove an ambiguity in radial measurements."
+closest = "Lechner et al. already have the two local metrics, D84 the local match, and the Vaidya growth mechanism is standard. Kehle and Unger treat a stronger collapse problem with other matter."
+ours = "We found no earlier example combining the short radial match with both regular centres, the same map degree and a shared accreting future end in one theory."
+search = "full"
+searched = "28 December 2026. Spherical constraints, sigma models, collapse and characteristic gluing, null dust and exterior matching. See horizons/PRIOR.md and GROWTH.md."
+paper = "maybe"
+paper_note = "Consider as a separate extension of the radial inverse problem if the preparation question advances. Do not revise G24 silently."
+notes = "explorations/gravity-from-information/horizons/GROWTH.md"
+
+[[find]]
+id = "N193"
+title = "The least integrated null curvature deficit for a concealed clock change"
+size = "small"
+results = ["R349"]
+use = "Researchers comparing the conformal ambiguity of massless measurements with independent focusing constraints."
+closest = "Pinamonti gives conformal field covariance. Conformal rigidity from focusing covers the pointwise obstruction. The single-ray energy bound is elementary."
+ours = "We found no earlier example of simultaneous sharpness for every direction and offset with arbitrary bounded convex support."
+search = "full"
+searched = "28 December 2026. Conformal inverse problems, averaged convergence, extremal chord and line bounds. Several recent texts unavailable. See foundations/PRIOR.md."
+paper = "no"
+paper_note = "A short geometric estimate. It lacks a self-consistent stress law."
+notes = "explorations/gravity-from-information/foundations/README.md"
+
+[[find]]
+id = "N206"
+title = "Sharing a random spacetime changes the sample cost for some wave scans"
+size = "useful"
+results = ["R377", "R378"]
+use = "A simulator can test for a common reversal before investing in joint measurements, and can separate loss due to independent samples from loss in the underlying field."
+closest = "R375 covers independent scalar readings. Sontag gives generic finite sampling of analytic families. Poisson perturbation, hidden joint information and Gaussian injectivity are known."
+ours = "We found no earlier example of this separation for the ordinary count inverse. The original five share a reversal. Two tilted scans instead identify signed contributions from nearly null pairs."
+search = "full"
+searched = "28 December 2026. See PRIOR163.md and FINAL163.md in explorations/detector-threshold for detector correlations, sampling, tomography, quantisation and noise. Some archives unavailable."
+paper = "maybe"
+paper_note = "Consider alongside R375 in a future version of G21. A substantially smaller design or a usable precision bound would strengthen the case."
+notes = "explorations/detector-threshold/SHARED163.md"

@@ -29,7 +29,9 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 **Entangled pairs can also look classical to a particular experiment.** In our [noisy counting model](papers/foundations/foundations-06/README.md), each lab holds one half of every pair. One lab counts how many of its spins point up. Suppose the standard deviation of its Gaussian counting error grows as a small fixed multiple of the fourth root of the number of pairs. If the other lab measures its spins in separate blocks, each holding a vanishing fraction of the total, the evidence per trial against a local model tends to zero. [A joint measurement can keep a Bell violation visible](papers/foundations/foundations-05/README.md) at the same noise level.
 
-**Open question.** Could some of the apparent differences between quantum and classical reality emerge from limits on what an observer can measure or compute? Both examples show how the choice of measurement can hide a signal. We have yet to show that limited computing power alone has the same effect on a fixed record, or that the two examples share a physical mechanism. [See the tests and what remains open](explorations/horizon-information/records/README.md#checks-and-remaining-questions).
+**Reusing the same sample can change how quickly a weak signal becomes visible.** In our [wave model on a random spacetime](explorations/detector-threshold/SHARED163.md), the original five readings share a symmetry that hides the leading change even when taken together. Two tilted scans of the same points recover it. For two known pulses, the required number of independent samples then scales with the inverse square of the signal strength. Taking each reading on fresh points costs at least the inverse fourth power. The scans use 2,402 readings per sample and the proven budget is far too large for practical use.
+
+**Open question.** Could some of the apparent differences between quantum and classical reality emerge from limits on what an observer can measure or compute? These examples show how the choice of measurement can hide a signal. We have yet to show that limited computing power alone has the same effect on a fixed record, or that the examples share a physical mechanism. [See the tests and what remains open](explorations/horizon-information/records/README.md#checks-and-remaining-questions).
 
 ## Find your way around
 
@@ -145,6 +147,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
 
 ## What we might try next
+
+**Possible long-term goal.** [Can limits on observation give rise to apparent physical laws?](explorations/joining-up/OBSERVER-GOAL.md) We could test whether the same rule predicts what observers can recover from quantum experiments, galaxy measurements and models of spacetime in string theory. The harder question is why observers with different resources might agree on the same large-scale laws.
 
 We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). Our own work raises questions too, and we log those as we go, the way papers end by saying what they leave open. These are the highest scores out of 35 among the ones still open.
 

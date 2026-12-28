@@ -2209,16 +2209,60 @@ verdict = "PROVED for the stated tests. No microscopic derivation. The universal
 [[direction]]
 id = "D139"
 title = "Can a microscopic model predict a horizon response before seeing the area change?"
-status = "idea"
+status = "done"
 question = "With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?"
 why = "The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts."
 first = "Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data."
 kill = "Reject a purported derivation if the update uses the target Einstein equation or the coupling must be fitted separately on each pulse. An exact universal affine readout of relative entropy fails on mixtures."
 from = ["R328", "G12"]
-notes = "explorations/horizon-information/laws/mixtures.md"
+notes = "explorations/gravity-from-information/README.md"
 spark = "Approximate null balance can hide large local errors. Test the response and the physical averaging scale together."
 closest = "Dorau and Much 2510.24491 assume a response relation. Sorkin and Yazdi 1611.10281 and Surya et al. 2008.07697 analyse regulated entropy on supplied causal sets."
 searched = "28 December 2026. See laws/prior.md and mixtures.md. A follow-up search for causal set response, cutoff, eigenvectors, mixtures and held-out perturbations found no such model test in the sources checked."
+outcome = "R343–349. State counting and thermal transfer leave the response ambiguous. Equal-energy holdouts falsify a tagged-cut rule. Independent work bounds scalar drift, resolves phase queries and constructs a shared growing exterior with inequivalent interior trapping."
+verdict = "PARTIAL. Explicit failures and conditional classifications. The physical horizon response remains open. No model here independently produces gravitational dynamics."
+
+[[direction]]
+id = "D145"
+title = "Can a rapidly relaxing receiver still hide a change of area?"
+status = "idea"
+question = "In a finite energy-conserving ladder experiment, can a pair of primitive bath channels with polynomial trace-distance mixing times retain an order-one difference in log-multiplicity response per quantum while all polynomial-length probe protocols have exponentially small distinguishing advantage?"
+why = "A general inference from probe to receiver must survive removal of exact hidden sectors."
+first = "Impose a common lower heat transfer and a fixed temperature band. Define the mixing experiment by repeated fresh Gibbs qubits. Test weak connections between the isolated pairs against a fixed contact budget."
+kill = "Reject exponentially weak bridges if the mixing time also becomes exponential. Look for a probe protocol measuring the hidden observable indirectly."
+from = ["D139", "R344"]
+notes = "explorations/gravity-from-information/exchange/RESPONSE.md"
+spark = "The two-component process argument uses invariant sectors, while exact temperature data resolve the finite family."
+closest = "Vom Ende 2207.11189 gives one-use qubit channels. Owari et al. 1301.2152 study system-only control. Neither imposes this mixing bound and cost."
+searched = "28 December 2026. Thermal operations, repeated probes, Hamiltonian identification, primitive channels, mixing gaps and reservoir spectroscopy. See exchange/PRIOR.md."
+
+[[direction]]
+id = "D146"
+title = "Can stable scalar matter hide a large pressure change without spherical symmetry?"
+status = "idea"
+question = "For a smooth static canonical scalar in a flat three-ball with gradient squared bounded by ε and full Dirichlet Morse index at most m, is the oscillation of its potential on the inner half bounded by C(m) ε uniformly over smooth potentials?"
+why = "The finite-index bound would become a genuine restriction on a larger physical matter class in the approximate horizon argument."
+first = "Try neutral angular modes or nested concentrations at index zero. Compare radial pressure averaged on spheres with the stability test for a spatial dilation."
+kill = "A stable smooth family with divergent normalised oscillation breaks the desired implication. A fixed potential derivative bound would answer a weaker question."
+from = ["R345", "D138"]
+notes = "explorations/gravity-from-information/thermo/DRIFT.md"
+spark = "Tangential gradients destroy the radial pressure identity used for the exact sharp constant."
+closest = "Cabré et al. 1907.09403 treat regularity of stable solutions. The finite radial index counterexamples in 2404.06944 concern different norms."
+searched = "28 December 2026. Stable elliptic solutions, Modica pressure, tangential gradients, finite Morse index and scalar oscillation. See reviews/PRIOR-FINAL.md."
+
+[[direction]]
+id = "D147"
+title = "Can the two indistinguishable interior records be prepared by collapse?"
+status = "idea"
+question = "Can one fixed smooth Einstein–matter action support the D84 radial match and a common future exterior when both solutions extend back to complete regular initially untrapped and non-antitrapped spherical slices?"
+why = "Preparing already trapped data leaves open whether the comparison can be realised by black hole formation."
+first = "Track both expansions backwards, checking degree, focusing, asymptotic data and available infall before trying characteristic gluing."
+kill = "A past obstruction under the stated energy and regularity assumptions, or independent observation of the transverse derivative forced by the preparation. Identical full Cauchy data would make the question empty."
+from = ["R348", "D84", "G24"]
+notes = "explorations/gravity-from-information/horizons/GROWTH.md"
+spark = "The explicit construction puts the common incoming pulse after the short laboratory record, with a trapped sphere already on each initial slice."
+closest = "Kehle and Unger 2211.15742 obtain collapse by characteristic gluing for charged scalar matter. The local experiment and fixed sigma model are different requirements."
+searched = "28 December 2026. Trapped data, gluing to Schwarzschild, regular collapse, equivariant wave maps, Vaidya and de Sitter patches. See horizons/PRIOR.md."
 
 [[direction]]
 id = "D141"
@@ -2560,7 +2604,7 @@ notes = "explorations/detector-threshold/MARKS133.md"
 [[direction]]
 id = "D163"
 title = "Can shared readings escape the fourth-power cost?"
-status = "active"
+status = "done"
 question = "Can a bounded observable of joint views on a single sample distinguish the two weak G21 duration profiles with order a^(-2) independent samples?"
 why = "Ordinary independent measurements require at least order a^(-4). A joint design could close a demonstrated information gap with raw geometry."
 first = "Specify a common nonnegative intensity for the two hulls. Seek a pair with no simultaneous reversal and certify a nonzero first derivative of the difference in bounded expectations at finite density."
@@ -2568,5 +2612,21 @@ kill = "Separate sign symmetries do not by themselves imply joint symmetry. Reje
 from = ["G21", "R375"]
 spark = "The cost proof uses independent sign randomisation on each draw. It cannot apply that operation to two views of the same points."
 closest = "Information loss under symmetries is known. The G21 mixed covariance bound concerns a different family at large density."
-searched = "28 December 2026. See explorations/detector-threshold/PRIOR-G21-FOLLOWUP.md. Refresh for the chosen receiver."
-notes = "explorations/detector-threshold/COST134.md"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR163.md and FINAL163.md."
+notes = "explorations/detector-threshold/SHARED163.md"
+outcome = "R377 and R378. The original five share a reversal. A finite design with 2,402 ordinary scalar readings at two tilts attains the quadratic rate for the two profiles."
+verdict = "PROVED in the model. The constants are impractical. Two individual scalar views remain open."
+
+[[direction]]
+id = "D167"
+title = "Can two ordinary readings alone reveal the weak duration contrast?"
+status = "next"
+question = "Do two labelled rigid poses, each separately reversal-blind, give a nonzero linear contrast between the two R375 profiles at unit density? Can a threshold pair do so at useful noise and positioning precision?"
+why = "A two-channel design with a quantitative margin would tell simulators whether sharing is useful without reconstructing endpoint pairs from an exceptionally fine scan."
+first = "Take two tilted poses without a common reversal. Condition the joint threshold event on the sampled endpoints and bound the add-one effect in the reachable diamonds, including the compensator."
+kill = "A reversal preserving both labelled outputs kills the linear signal. An unbounded statistic, a correlation at zero field alone or an uncalibrated numerical difference does not certify the proposed gain."
+from = ["R375", "R377", "R378"]
+spark = "The finite decoder uses 2,402 readings and shifts within 10⁻¹⁸⁰ of each central setting. A binary statistic exists under Gaussian noise but its thresholds and margin are unknown."
+closest = "Generic analytic sampling and Gaussian injectivity do not establish a useful two-channel contrast."
+searched = "28 December 2026. See explorations/detector-threshold/FINAL163.md. No such two-scalar design found."
+notes = "explorations/detector-threshold/SIGN163.md"
