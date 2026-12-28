@@ -3375,7 +3375,7 @@ why = "The affine integral becomes the squared line derivative times two. A conv
 weak = "Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim."
 
 [[result]]
-id = "R379"
+id = "R386"
 status = "conditional"
 checked = "again"
 exploration = "explorations/galactic-inference/EXTERIOR.md"
@@ -3384,7 +3384,7 @@ why = "The angular equation gives a signed differential comparison with vacuum. 
 weak = "One-sided. The mass cap and transverse pressure sign must hold everywhere outside. Radial tension can act at first order. There is no disc or cosmological version here."
 
 [[result]]
-id = "R380"
+id = "R387"
 status = "conditional"
 checked = "again"
 exploration = "explorations/galactic-inference/PRESSURE.md"
@@ -3393,7 +3393,7 @@ why = "Integrate the radial Einstein equation with the upper stress bound. Separ
 weak = "A true circular speed profile across the annulus is much stronger than a sample of noisy gas speeds. These bounds are on total energy. The kinetic ceiling is illustrative."
 
 [[result]]
-id = "R381"
+id = "R388"
 status = "conditional"
 checked = "again"
 exploration = "explorations/galactic-inference/OPTICS.md"
@@ -3402,16 +3402,16 @@ why = "Realise the known interior tomography kernel as a small change in radial 
 weak = "Exact profiles, untrapped single branch, known calibration and pointwise mass queries. No common constitutive law or collective stability proof. The missing tail can have arbitrarily many sign changes."
 
 [[result]]
-id = "R382"
+id = "R389"
 status = "conditional"
 checked = "read"
 exploration = "explorations/galactic-inference/BUDGET.md"
-claim = "In R381 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor."
+claim = "In R388 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor."
 why = "Integrate the tail kernel, expand in squared optical radius and interpolate. F-REVIEW.md redoes the estimate and gives a persistent small signal under bounded errors."
 weak = "The common inner angular record and lapse are exact. No general optimal noisy inversion rate or computational separation."
 
 [[result]]
-id = "R383"
+id = "R390"
 status = "numerical"
 checked = "again"
 exploration = "explorations/galactic-inference/SPARC.md"
@@ -3420,7 +3420,7 @@ why = "P19 was pushed before the new row test. A positive average cannot exceed 
 weak = "R50 and the literature already showed the excess. This only tests discrete mixing of a fixed baryonic model, with no confidence-level interpretation. No raw cube or inclination refit."
 
 [[result]]
-id = "R384"
+id = "R391"
 status = "false"
 exploration = "explorations/galactic-inference/SCALE.md"
 claim = "Extending the observed range by one universal finite factor always reveals a fixed positive fraction of an invisible interior mass change, as doubling the horizon ramp does in the R356 example."

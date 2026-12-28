@@ -2995,7 +2995,7 @@ notes = "explorations/gravity-from-information/foundations/README.md"
 id = "N207"
 title = "How much positive radial pressure can an isolated exterior support?"
 size = "useful"
-results = ["R379"]
+results = ["R386"]
 use = "Relativists checking whether pressure can account for a large orbital mass without a large reservoir outside the orbit."
 closest = "Karageorgis and Stalker give the key differential identity. Yang and Lü compare the optical potential outside a photon sphere under different energy assumptions."
 ours = "We found no earlier example of this signed derivative bound from an exterior mass cap, finite asymptotic lapse and non-negative transverse pressure alone."
@@ -3009,7 +3009,7 @@ notes = "explorations/galactic-inference/EXTERIOR.md"
 id = "N208"
 title = "How many local mass readings compensate for missing light deflections?"
 size = "small"
-results = ["R381", "R382"]
+results = ["R388", "R389"]
 use = "Researchers testing joint spherical recovery from orbital motion and light with incomplete angular coverage."
 closest = "Klann, Quinto and Ramlau give the interior null kernel. Abel inversion, sign changes of Chebyshev systems, local epicyclic probes and analytic interpolation are known."
 ours = "We found no earlier example combining the regular Einstein realisation with positive pressures, the sharp point-measurement count and an interior precision bound."
@@ -3020,9 +3020,9 @@ paper_note = "A material model with a common evolution law or a stability result
 notes = "explorations/galactic-inference/OPTICS.md"
 
 [[skip]]
-result = "R380"
+result = "R387"
 why = "Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget."
 
 [[skip]]
-result = "R383"
+result = "R390"
 why = "A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights."

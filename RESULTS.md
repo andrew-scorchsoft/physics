@@ -397,12 +397,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R347](#r347) | For unrestricted m by n diagonal interaction phases, m,n at least two, exact rectangle cosines recover the table up to local phases and conjugation. All rectangles are necessary for a fixed design. Exactly 2(m−1)(n−1)−1 suffice and are necessary adaptively in the deterministic worst case, with sharp uniform square-root stability exponent. | 🔗 Conditional | 👀 Read only | [notes](explorations/gravity-from-information/quantum/rectangles.md) |
 | [R348](#r348) | Two complete regular one-ended spherical preparations in a fixed Einstein–map theory with null dust can have the same growing outer event horizon and future exterior. Short radial, optical, reduced-wave and intrinsic null-sheet data agree inside although the marked sphere is future trapped in only one solution. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/horizons/GROWTH.md) |
 | [R349](#r349) | A compact conformal change g=u^−2 η in a bounded convex region is invisible to the specified exterior free-field tests. For u(p)=1+A, the sharp infimum of the largest negative signed integrated null Ricci contraction is 2A² max(1/h+ + 1/h−), using forward and backward flat null exit times at p. At the centre of a diamond of half-duration T it is 8A²/T. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/gravity-from-information/foundations/README.md) |
-| [R379](#r379) | In an isolated static sphere with mass between zero and M and non-negative transverse pressure from r>2M outwards, (1+rΦ′)√(1−2m/r) ≤ (1−M/r)/√(1−2M/r). Equality requires the Schwarzschild exterior. Positive radial pressure contributes at most second order in M/r to the dimensionless radial field equation. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/galactic-inference/EXTERIOR.md) |
-| [R380](#r380) | Over a decade in radius at exactly 200 km/s, the dominant energy condition and non-negative enclosed mass require at least 49.50% of the outer mass inferred for zero radial pressure in static spherical GR. For a kinetic population capped at 300 km/s in radial speed, the floor exceeds 99.99989%. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/galactic-inference/PRESSURE.md) |
-| [R381](#r381) | Regular isolated static spheres satisfying the dominant energy condition with non-negative pressures can agree on the whole lapse and all absolute deflections up to B while differing in enclosed mass throughout the optical interior. If the missing deflection difference has at most k sign changes, exactly k+1 distinct interior mass values suffice in the worst case. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/galactic-inference/OPTICS.md) |
-| [R382](#r382) | In R381 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor. | 🔗 Conditional | 👀 Read only | [notes](explorations/galactic-inference/BUDGET.md) |
-| [R383](#r383) | In 128 of 129 eligible SPARC systems the outer speed less twice its listed error exceeds every nominal baryonic speed tabulated over the outer fifth in radius. Even the whole tabulated curve leaves 99 excesses. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/galactic-inference/SPARC.md) |
-| [R384](#r384) | Extending the observed range by one universal finite factor always reveals a fixed positive fraction of an invisible interior mass change, as doubling the horizon ramp does in the R356 example. | ❌ False |  | [notes](explorations/galactic-inference/SCALE.md) |
+| [R386](#r386) | In an isolated static sphere with mass between zero and M and non-negative transverse pressure from r>2M outwards, (1+rΦ′)√(1−2m/r) ≤ (1−M/r)/√(1−2M/r). Equality requires the Schwarzschild exterior. Positive radial pressure contributes at most second order in M/r to the dimensionless radial field equation. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/galactic-inference/EXTERIOR.md) |
+| [R387](#r387) | Over a decade in radius at exactly 200 km/s, the dominant energy condition and non-negative enclosed mass require at least 49.50% of the outer mass inferred for zero radial pressure in static spherical GR. For a kinetic population capped at 300 km/s in radial speed, the floor exceeds 99.99989%. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/galactic-inference/PRESSURE.md) |
+| [R388](#r388) | Regular isolated static spheres satisfying the dominant energy condition with non-negative pressures can agree on the whole lapse and all absolute deflections up to B while differing in enclosed mass throughout the optical interior. If the missing deflection difference has at most k sign changes, exactly k+1 distinct interior mass values suffice in the worst case. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/galactic-inference/OPTICS.md) |
+| [R389](#r389) | In R388 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor. | 🔗 Conditional | 👀 Read only | [notes](explorations/galactic-inference/BUDGET.md) |
+| [R390](#r390) | In 128 of 129 eligible SPARC systems the outer speed less twice its listed error exceeds every nominal baryonic speed tabulated over the outer fifth in radius. Even the whole tabulated curve leaves 99 excesses. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/galactic-inference/SPARC.md) |
+| [R391](#r391) | Extending the observed range by one universal finite factor always reveals a fixed positive fraction of an invisible interior mass change, as doubling the horizon ramp does in the R356 example. | ❌ False |  | [notes](explorations/galactic-inference/SCALE.md) |
 
 ## Details
 
@@ -4259,8 +4259,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Four-dimensional Minkowski background, entry time component one, free conformal scalar with a common initial state. No matter equation, massive clock readout or quantum backreaction. Positive background null curvature allows a counterexample to a broader rigidity claim.
 - **Source:** [notes](explorations/gravity-from-information/foundations/README.md)
 
-<a id="r379"></a>
-### R379 · 🔗 Conditional
+<a id="r386"></a>
+### R386 · 🔗 Conditional
 
 **In an isolated static sphere with mass between zero and M and non-negative transverse pressure from r>2M outwards, (1+rΦ′)√(1−2m/r) ≤ (1−M/r)/√(1−2M/r). Equality requires the Schwarzschild exterior. Positive radial pressure contributes at most second order in M/r to the dimensionless radial field equation.**
 
@@ -4269,8 +4269,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** One-sided. The mass cap and transverse pressure sign must hold everywhere outside. Radial tension can act at first order. There is no disc or cosmological version here.
 - **Source:** [notes](explorations/galactic-inference/EXTERIOR.md)
 
-<a id="r380"></a>
-### R380 · 🔗 Conditional
+<a id="r387"></a>
+### R387 · 🔗 Conditional
 
 **Over a decade in radius at exactly 200 km/s, the dominant energy condition and non-negative enclosed mass require at least 49.50% of the outer mass inferred for zero radial pressure in static spherical GR. For a kinetic population capped at 300 km/s in radial speed, the floor exceeds 99.99989%.**
 
@@ -4279,38 +4279,41 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A true circular speed profile across the annulus is much stronger than a sample of noisy gas speeds. These bounds are on total energy. The kinetic ceiling is illustrative.
 - **Source:** [notes](explorations/galactic-inference/PRESSURE.md)
 
-<a id="r381"></a>
-### R381 · 🔗 Conditional
+<a id="r388"></a>
+### R388 · 🔗 Conditional
 
 **Regular isolated static spheres satisfying the dominant energy condition with non-negative pressures can agree on the whole lapse and all absolute deflections up to B while differing in enclosed mass throughout the optical interior. If the missing deflection difference has at most k sign changes, exactly k+1 distinct interior mass values suffice in the worst case.**
 
 - **Why:** Realise the known interior tomography kernel as a small change in radial geometry. Alternating minors give indistinguishable examples. OPTICS-REVIEW.md uses a separate Rolle argument. NUMERICS.md checks cancellation and energy inequalities.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Exact profiles, untrapped single branch, known calibration and pointwise mass queries. No common constitutive law or collective stability proof. The missing tail can have arbitrarily many sign changes.
+- **Used in:** [D168](DIRECTIONS.md#d168)
 - **Source:** [notes](explorations/galactic-inference/OPTICS.md)
 
-<a id="r382"></a>
-### R382 · 🔗 Conditional
+<a id="r389"></a>
+### R389 · 🔗 Conditional
 
-**In R381 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor.**
+**In R388 a uniform tail difference cap η limits interior compactness differences by η[(1−R²/B²)^(−1/2)−1]/π. On R²/B² ≤ ζ < 1, n exact mass samples at shifted Chebyshev nodes reduce the sufficient bound to nηζ^(n+1)/[π(1−ζ)]. Fixed bounded errors can leave a nonzero floor.**
 
 - **Why:** Integrate the tail kernel, expand in squared optical radius and interpolate. F-REVIEW.md redoes the estimate and gives a persistent small signal under bounded errors.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The common inner angular record and lapse are exact. No general optimal noisy inversion rate or computational separation.
+- **Used in:** [D168](DIRECTIONS.md#d168)
 - **Source:** [notes](explorations/galactic-inference/BUDGET.md)
 
-<a id="r383"></a>
-### R383 · 🔢 Numerical
+<a id="r390"></a>
+### R390 · 🔢 Numerical
 
 **In 128 of 129 eligible SPARC systems the outer speed less twice its listed error exceeds every nominal baryonic speed tabulated over the outer fifth in radius. Even the whole tabulated curve leaves 99 excesses.**
 
 - **Why:** P19 was pushed before the new row test. A positive average cannot exceed the fastest permitted input. Separate parsing, optimisation and a rational recount agree.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** R50 and the literature already showed the excess. This only tests discrete mixing of a fixed baryonic model, with no confidence-level interpretation. No raw cube or inclination refit.
+- **Used in:** [D169](DIRECTIONS.md#d169)
 - **Source:** [notes](explorations/galactic-inference/SPARC.md)
 
-<a id="r384"></a>
-### R384 · ❌ False
+<a id="r391"></a>
+### R391 · ❌ False
 
 **Extending the observed range by one universal finite factor always reveals a fixed positive fraction of an invisible interior mass change, as doubling the horizon ramp does in the R356 example.**
 

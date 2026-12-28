@@ -2618,7 +2618,7 @@ notes = "explorations/detector-threshold/COST134.md"
 [[direction]]
 id = "D164"
 title = "How much gravitating mass can pressure and incomplete galaxy records hide?"
-status = "active"
+status = "done"
 question = "Which mass bounds survive finite radial coverage of rotation and lensing, and can loss of information alone supply the acceleration law?"
 why = "Observers need to know when matching profiles reflect a physical source and when several sources give the same record. This tests one route towards Q0555 and Q0596."
 first = "Search joint reconstruction and pressure bounds. Test a positive source separately from differences between two sources. Attack the mass budget before fitting curves."
@@ -2628,3 +2628,34 @@ notes = "explorations/galactic-inference"
 spark = "A pressure defect escaped the one-length laboratory test. Galaxy orbits and light sample different combinations, and a positive source may have no such freedom."
 closest = "See the search register. Q0555, Q0596 and Q0556 motivate the physical tests. No claim on the parent problems."
 searched = "28 December 2026. Initial screen of the registry, one-force, A08 and 1112.3960 section 4.3.1. Full screen assigned before proof."
+outcome = "R386–391 and P19. A one-sided exterior pressure constraint, a conserved optical ambiguity with an exact count of extra mass readings, and a catalogue test of positive radial averaging. See the guide for H1–H8."
+verdict = "PARTIAL. Restricted observations hide real differences. The tested mechanisms do not produce the missing mass or set a universal acceleration."
+helps = [{ id = "Q0596", how = "narrows", why = "Homologous observations and a scale-covariant decoder alone cannot produce a fixed acceleration." }]
+
+[[direction]]
+id = "D168"
+title = "Can two stable collisionless halos hide the same optical difference?"
+status = "idea"
+question = "Can two non-negative, smooth distribution functions in the same massive Einstein–Vlasov theory yield a common full lapse and equal deflection through B but distinct interior masses, with controlled radial stability?"
+why = "This would turn a stress reconstruction into an ambiguity within one causal matter theory, or show how dynamics restores uniqueness."
+first = "Linearise about a compact equilibrium and test whether the moment map reaches an exterior deflection bump at fixed lapse. Check positivity at the energy cutoff before a continuation argument."
+kill = "A rigidity identity, positivity or unavoidable instability eliminates the mode. A formal stress perturbation by itself does not qualify."
+from = ["R388", "R389"]
+spark = "The energy inequalities have slack in R388, but its two perturbed tensors have no common evolution law. The explicit particle pair only matches exterior orbits."
+closest = "Einstein clusters and static inverse problems in PRIOR-STRESS.md. The scalar tomography kernel alone supplies no particle distribution."
+searched = "28 December 2026. Einstein–Vlasov, orbital anisotropy, equilibrium inversion and exact deflection. See SEARCH.md. Refresh the kinetic search before work."
+notes = "explorations/galactic-inference/OPTICS.md"
+
+[[direction]]
+id = "D169"
+title = "How far can refitting inclination after beam smoothing move the outer speed?"
+status = "idea"
+question = "Can a bound fixed from resolved gas emission and held-out beam changes predict the outer-speed bias of a three-dimensional ring fit without fitting a discrepancy to each galaxy?"
+why = "P19 limits averaging of a tabulated curve. Refitting geometry can leave that class and affect real halo estimates."
+first = "Freeze an independent sample of resolved neutral hydrogen cubes and degradation factors. Predict a bias interval before running identical fits on held-out views, with noise-only and injected-halo controls."
+kill = "Reject a catalogue-only proxy, shared-noise leakage or an interval too wide to distinguish a factor-of-two discrepancy. Check published cube benchmarks first."
+from = ["R390", "P19"]
+spark = "The full tabulated curve fails to supply the speed for 99 galaxies, but the instrument sees projected gas and the analyst also estimates inclination."
+closest = "3D-Barolo fits cubes with instrumental effects. P19 did not use raw intensity, orientation changes or velocity extraction."
+searched = "28 December 2026. SPARC, beam smearing, inclination, mock neutral hydrogen rotation curves and forward modelling in SEARCH.md. No matching held-out bound found in this screen."
+notes = "explorations/galactic-inference/SPARC.md"

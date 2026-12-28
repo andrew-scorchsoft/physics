@@ -2969,7 +2969,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 28 December 2026. Anisotropic equilibrium, orbital and redshift bounds, Schwarzschild and photon comparisons, references and later applications. See EXTERIOR.md and SEARCH.md. Some recent texts unavailable.
 - **Weak point:** One-sided. The mass cap and transverse pressure sign must hold everywhere outside. Radial tension can act at first order. There is no disc or cosmological version here.
 - **Paper:** Check for equivalence with older comparison principles and test finite outer boundary data before a standalone note.
-- **The full record:** [R379](RESULTS.md#r379)
+- **The full record:** [R386](RESULTS.md#r386)
 - **Working notes:** [explorations/galactic-inference/EXTERIOR.md](explorations/galactic-inference/EXTERIOR.md)
 
 <a id="n208"></a>
@@ -2982,7 +2982,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example combining the regular Einstein realisation with positive pressures, the sharp point-measurement count and an interior precision bound.
 - **What we searched:** 28 December 2026. Deflection inversion, lensing, tomography, sign changes, frequency inversion and equilibrium sources, including arXiv, GitHub and Zenodo indexing. See PRIOR-OPTICS.md, PRIOR-TAIL.md and SEARCH.md.
 - **Paper:** A material model with a common evolution law or a stability result for actual shear data would make a stronger case.
-- **The full record:** [R381](RESULTS.md#r381), [R382](RESULTS.md#r382)
+- **The full record:** [R388](RESULTS.md#r388), [R389](RESULTS.md#r389)
 - **Working notes:** [explorations/galactic-inference/OPTICS.md](explorations/galactic-inference/OPTICS.md)
 
 ## What we left out, and why
@@ -3015,7 +3015,7 @@ Every result that still stands is either above or here.
 | [R358](RESULTS.md#r358) | Application of grid quadrature and the classical missed-support construction. A calibration example for the observer comparison. |
 | [R359](RESULTS.md#r359) | A finite check of existing Bell strategies and concentration bounds. The parity control cautions against interpreting the score as a block certificate. |
 | [R376](RESULTS.md#r376) | A numerical stress test of R374 with an unresolved denominator. No independent positive finding. |
-| [R380](RESULTS.md#r380) | Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget. |
-| [R383](RESULTS.md#r383) | A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights. |
+| [R387](RESULTS.md#r387) | Direct comparison from the radial field equation, close to existing constant equation-of-state solutions. Useful as a mass budget. |
+| [R390](RESULTS.md#r390) | A predeclared stress test on a known galaxy discrepancy. The bound follows from positivity of the weights. |
 | [R40](RESULTS.md#r40) | The deciding step was published in 2010 (arXiv:1009.0743), and the rest is one line. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
