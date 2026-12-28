@@ -51,6 +51,7 @@ We don't store big datasets. We link to the source and keep small extracts where
 | [CAPD::DynSys](https://github.com/CAPDGroup/CAPD) | Tomasz Kapela, Marian Mrozek, Daniel Wilczak and Piotr Zgliczyński | Software: the independent rebuild of the G08 proof | Nothing | GPL |
 | [SPARC galaxy rotation curves](https://doi.org/10.5281/zenodo.16284118) | Federico Lelli, Stacy McGaugh and James Schombert | Testing what sorts missing mass in galaxies | Nothing | CC BY 4.0 |
 | [University of Washington short-range gravity test](http://hdl.handle.net/1773/45542) | J. G. Lee, E. G. Adelberger, T. S. Cook, S. M. Fleischer and B. R. Heckel | Limiting the size of a fat graviton | Nothing | Not stated |
+| [SPARC mass models and galaxy properties, Tables 1 and 2](https://astroweb.case.edu/SPARC/) | Federico Lelli, Stacy McGaugh and James Schombert | P19 outer speed test with variable radial coverage | Nothing | Public research tables. Cite the authors. |
 
 ## What to cite, and where we used it
 
@@ -99,6 +100,7 @@ Version numbers and commits are in [registry/data.toml](registry/data.toml).
 - **CAPD::DynSys:** Kapela, Mrozek, Wilczak & Zgliczyński 2021, arXiv:2010.07097. Used in [gravity/gravity-08/rebuild](papers/gravity/gravity-08/rebuild).
 - **SPARC galaxy rotation curves:** Lelli, McGaugh & Schombert 2016, AJ 152, 157. Used in [explorations/one-force](explorations/one-force).
 - **University of Washington short-range gravity test:** Lee, Adelberger, Cook, Fleischer & Heckel 2020, arXiv:2002.11761. Used in [explorations/fat-graviton](explorations/fat-graviton).
+- **SPARC mass models and galaxy properties, Tables 1 and 2:** Lelli, McGaugh & Schombert 2016, AJ 152, 157. Used in [explorations/galactic-inference](explorations/galactic-inference).
 
 ## Sources listed elsewhere
 

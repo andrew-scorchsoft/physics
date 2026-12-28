@@ -1,0 +1,225 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS \hfill GRAVITY 39\quad / \quad WORKING PAPER}
+\vspace{7mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Recovering chiral stress from\\two interval lengths\par}
+\vspace{3mm}
+{\sffamily\large\color{teal}Exact coverage and the price of finite precision\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 28 December 2026\par}
+{\small Research, proofs, text and checks by OpenAI Codex. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\ssec{Abstract}
+Which local stresses can an observer infer by sliding an interval along a finite line segment and reading its entanglement entropy? We restrict the states to smooth reparametrisations of one chiral sector of a two-dimensional conformal vacuum. With a single interval length, a non-vacuum state can give exactly the vacuum record at every allowed position. Adding twice that length recovers the stress at all three vertices of every continuously translated triple of equally spaced points. A construction inside the gaps shows the coverage is sharp.
+
+For a fixed positive range of translations and a stress profile with H\"older regularity $s>0$, the optimal uniform error on the recoverable set has order
+$N^{-s}+\eps^{s/(s+2)}$ from $N$ entropy values with absolute errors bounded by $\eps$. The lower bounds allow arbitrary interval lengths and deterministic adaptation. These results concern the cost in supplied entropy values. A physical protocol to obtain those values requires a separate analysis.
+
+\section{Where can the observer recover stress?}
+Suppose both ends of every interval must lie in $[0,W]$. The observer knows all single-interval entropies at lengths $L$ and $2L$, where $L>0$. A point is identifiable if every two admissible states with matching records have the same stress there.
+
+\take{\textbf{Theorem 1.} For $W>2L$ the exact identifiable set is
+$\displaystyle E=\bigcup_{j=0}^{2}[jL,jL+W-2L]$.
+For $W\le 2L$ no point is identifiable. Thus the full segment is recoverable exactly when $W\ge 3L$. A single length alone never suffices on a bounded segment.}
+
+\begin{center}
+\begin{tikzpicture}[x=3.8cm,y=1cm,font=\sffamily\small]
+\foreach \y/\w/\lab in {1.05/2.5/2.5,0/3/3}{
+\node[anchor=east,ink] at (-.12,\y) {$W=\lab L$};
+\draw[rust!45,line width=5pt] (0,\y)--(\w,\y);
+\foreach \j in {0,1,2}{
+\draw[teal,line width=5pt] (\j,\y)--({\j+\w-2},\y);
+\fill[teal] (\j,\y) circle (2.8pt) ({\j+\w-2},\y) circle (2.8pt);
+}
+\foreach \j/\label in {0/0,1/L,2/2L,\w/W}{
+\node[below,ink] at (\j,{\y-.06}) {$\label$};}
+}
+\node[rust,font=\sffamily\footnotesize] at (.75,1.32) {gap};
+\node[rust,font=\sffamily\footnotesize] at (1.75,1.32) {gap};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} Teal bands trace the left, middle and right vertices as the triple slides. The two gaps in the upper row survive even with unlimited precision.}
+\newpage
+\section{The state and the measurement}
+Take the vacuum on the real line in a unitary, diffeomorphism-covariant two-dimensional conformal field theory (CFT). Let $f$ be a smooth increasing diffeomorphism equal to the identity outside a compact set. Apply it in just one chiral sector, with known central charge $c>0$. Use the convention where the fields are evaluated at $f(x)$ and $x$ increases from left to right on the observation slice. Leave the other sector in the vacuum. The support of the change need not fit in the observed segment.
+
+For distinct $a,b$ use the signed quantity
+\begin{equation}
+ D_{ab}=\frac{f(b)-f(a)}{\sqrt{f'(a)f'(b)}} .
+\end{equation}
+We assume the usual vacuum-subtracted entropy $\Delta S_{ab}$ of one connected interval at equal time and the chiral stress expectation in the conventions
+\begin{align}
+ \Delta S_{ab}&=\frac c6\log\frac{D_{ab}}{b-a},\label{eq:entropy}\\
+ q(x)&=\frac{12\pi}{c}\langle T_{++}(x)\rangle_f
+ =-\frac{f'''(x)}{2f'(x)}+\frac34\left(\frac{f''(x)}{f'(x)}\right)^2 .\label{eq:stress}
+\end{align}
+Both formulae are physical inputs \cite{SY,Ecker,Panebianco}. In \eqref{eq:entropy} use the same local endpoint cutoffs in the two states and take the continuum limit. The chiral replica twist of weight $h_n=c(n-1/n)/24$ \cite{Castro} multiplies the vacuum two-point function by $(D_{ab}/(b-a))^{-2h_n}$ under the map. Taking the negative derivative of its logarithm at $n=1$ gives \eqref{eq:entropy} under the usual replica prescription. We do not assume that an unregulated region has finite absolute entropy.
+
+In a semiclassical Ba\~nados description \cite{Ecker}, $q$ is one of the two functions specifying the metric in a chosen boundary frame. These metrics are locally anti-de Sitter. A boundary transformation can change a stress measurement while preserving local curvature invariants. Our calculation neither detects a failure of Einstein's equations nor identifies every state from its entropies.
+
+\ssec{The linear precedent for the width}
+For $f(x)=x+\lambda v(x)$ write $Q=-v'''/2$, the first variation of $q$. Integration by parts gives
+\begin{equation}
+ \left.\partial_\lambda\frac{6\Delta S_{t-r,t+r}}c\right|_0
+ =\frac{v(t+r)-v(t-r)}{2r}-\frac{v'(t-r)+v'(t+r)}2
+ =\frac1{2r}\int_{-r}^r(r^2-u^2)Q(t+u)\,du .
+\end{equation}
+Slice a three-dimensional Euclidean ball of radius $r$ at first coordinate $t+u$. Its cross-section has area $\pi(r^2-u^2)$. The integral of $Q(x_1)$ over this ball is therefore $2\pi r$ times the displayed reading. Inside a ball of radius $W/2$ centred at $(W/2,0,0)$ the two scans give all such integrals for $r=L/2,L$.
+
+The local two-radii theorem already gives uniqueness for these smooth tangents for $W>3L$ \cite{BG} and also at equality \cite{Vol}. Indeed the positive zeros of $J_{3/2}$ solve $\sin x-x\cos x=0$. At any such root $\sin(2x)-2x\cos(2x)=2x\sin^2x\ne0$, excluding the exceptional ratio. Our question concerns finite changes of state, including pointwise ambiguity below the threshold.
+\newpage
+\section{A local inverse from three translated intervals}
+Take distinct vertices $a,b,d$ and translate all three by the same parameter. Suppose we know the entropies of all three pairs throughout a non-degenerate range of this translation. Write $\ell_{ab}=\log |D_{ab}|$, using the fixed coordinate unit, and denote common translation derivatives by dots. Equation \eqref{eq:entropy} supplies $\ell_{ab}$ and the ordering supplies the sign of each $D_{ab}$. Define
+\begin{equation}
+ r_a=\frac12\left(\dot\ell_{ab}+\dot\ell_{ad}-\dot\ell_{bd}
+       +\frac{D_{ab}^2-D_{ad}^2}{D_{ab}D_{ad}D_{bd}}\right).
+\end{equation}
+Then the desired stress variable is
+\begin{equation}
+ \boxed{q(a)=\dot r_a+r_a^2+\frac{D_{bd}^2}{4D_{ab}^2D_{ad}^2}
+                 -\frac12\left(D_{ab}^{-2}+D_{ad}^{-2}\right).}\label{eq:inverse}
+\end{equation}
+Permute the vertices to recover $q$ at the other two points. The signed denominator in $r_a$ matters when $a$ lies between $b$ and $d$.
+
+\boldlead{Proof.} Introduce $p_{ab}=\partial_a\ell_{ab}$ as a formal derivative. The observer cannot vary $a$ alone. Direct differentiation yields
+\begin{align}
+ p_{ab}&=-\frac{f'(a)}{f(b)-f(a)}-\frac{f''(a)}{2f'(a)},\\
+ p_{ab}-p_{ad}&=-\frac{D_{bd}}{D_{ab}D_{ad}},
+ \qquad \partial_b p_{ab}=D_{ab}^{-2}.
+\end{align}
+In the expression for $r_a$, replace $\dot\ell_{ab}$ by $p_{ab}+p_{ba}$ and likewise for the other pairs. Applying the difference identity at $b$ and $d$ cancels the rational term and leaves $r_a=(p_{ab}+p_{ad})/2$.
+
+The functions $1/\sqrt{f'}$ and $f/\sqrt{f'}$ solve $y''=qy$ by \eqref{eq:stress}. Their determinant at the two endpoints is $D_{ab}$, so $\partial_a^2 D_{ab}=q(a)D_{ab}$. In particular
+\[
+ \dot p_{ab}=q(a)-p_{ab}^2+D_{ab}^{-2}.
+\]
+Average this equation with its counterpart for $d$. The average of the two squares is $r_a^2+(p_{ab}-p_{ad})^2/4$. Substitution proves \eqref{eq:inverse}. At the ends of the translation range one-sided derivatives suffice. \done
+
+\ssec{From an inverse to a map of the accessible region}
+Set $(a,b,d)=(t,t+L,t+2L)$ for $0\le t\le W-2L$. For $W>2L$ these triples sweep out $E$ and require only the two permitted lengths. This proves the positive claim in Theorem 1. For example, the vacuum $f(x)=x$ has $D_{ab}=b-a$ and $q=0$. On a patch with $f(x)=e^{2kx}$, $k>0$, the chords are $\sinh(k(b-a))/k$ and the reconstructed $q$ is $k^2$.
+
+The determinant method has close precedents. Continuous friezes \cite{OT} encode Hill data in a full two-argument function. Bialy, Bor and Tabachnikov \cite{BBT} use three vectors and differentiation in a rigidity argument for constant shifted determinants on an antiperiodic lift. Here the determinants vary and the observer knows just three functions of one common translation.
+
+\newpage
+\section{Why the other points remain ambiguous}
+\ssec{One length can miss any chosen point}
+Fix $x_*\in[0,W]$. On a tile of length $L$ centred at $x_*$ choose $f(x)=x+u(x)$ with $u$ supported in the interior. Require $u,u',u''$ to vanish at $x_*$. A cubic times a smooth cut-off can prescribe $u'''(x_*)$ while making the $C^1$ norm arbitrarily small by shrinking the support. The value $q(x_*)=-u'''(x_*)/2$ is then arbitrary.
+
+Given $a(t)=f(t)$ on this tile, solve for $b(t)=f(t+L)$ on the next, starting with the inherited value at the common boundary. The equation
+\begin{equation}
+ b'(t)=\frac{(b(t)-a(t))^2}{L^2 a'(t)}\label{eq:step}
+\end{equation}
+enforces $D_{t,t+L}=L$ whenever the map is increasing. The identity near the seed endpoints ensures smooth gluing at the first join. At later joins the same equation holds on the preceding side with smoothly continued coefficients. Uniqueness gives smooth gluing. Extend to the left by reflection $f(x)\mapsto-f(-x)$.
+
+For $a$ close to identity in $C^1$, the right side of \eqref{eq:step} is locally Lipschitz in $b$ uniformly near the identity solution $b(t)=t+L$. Continuous dependence gives existence and $C^1$ closeness on a whole tile. Only finitely many steps are needed to cover the measured patch and an extra margin. Cut off $f(x)-x$ smoothly there. A sufficiently small initial $C^1$ perturbation ensures $f'>0$ throughout. All observed length-$L$ entropies agree with vacuum. For a fixed bump, decreasing the amplitude also gives nonzero examples in any positive finite-order H\"older ball about vacuum by differentiating the step equation.
+
+\ssec{Two lengths when the width lies strictly between two and three lengths}
+For $2L<W<3L$ the complement of $E$ consists of $(W-2L,L)$ and its translate by $L$. Reflection about $W/2$ exchanges them. For a target in the lower gap, choose a small closed interval $[v,e]$ around it inside that gap and set $a(t)=t+\delta\phi(t)+\lambda\psi(t)$. Both bumps have interior support, $\phi$ is a centred cubic near the target and $\psi$ is non-negative, nonzero and supported away from it. Solve \eqref{eq:step} from $b(v)=v+L$. At $(\delta,\lambda)=(0,0)$ the derivative $w=\partial_\lambda b$ satisfies
+\begin{equation}
+ w'-2w/L=-\psi'-2\psi/L,\qquad
+ w(e)=-\frac4L\int_v^e e^{2(e-t)/L}\psi(t)\,dt\ne0 .\label{eq:ift}
+\end{equation}
+The second identity follows by the integrating factor and integration by parts. The implicit function theorem gives a small $\lambda(\delta)$ with $b(e)=e+L$. Uniqueness makes $b(t)=t+L$ near both ends. Put $f$ equal to the identity elsewhere. Only paired short intervals can have changed endpoints, and \eqref{eq:step} preserves their chords. No permitted long interval has an endpoint in either gap. The target stress changes for every sufficiently small nonzero $\delta$.
+\newpage
+\ssec{The borderline case of a single long interval}
+When $W<2L$ only the one-length obstruction is needed. At $W=2L$ the paired construction just given covers $(0,L)$ and $(L,2L)$, but the one long chord has no translation derivative. To treat $0,L,2L$ choose $0<\rho<L/2$ and set $a(t)=f(L+t)$ on $[-\rho,0]$ to $L+t$ plus a small pure cubic $\delta t^3$ near zero, cut off near $-\rho$, with a control bump strictly between these neighbourhoods. Solve \eqref{eq:step} for $b(t)=f(2L+t)$ starting at $b(-\rho)=2L-\rho$. Equation \eqref{eq:ift} again permits the correction $b(0)=2L$.
+
+Use identity on $[L+\rho,2L-\rho]$ and fill the remaining pieces by $f(L-t)=2L-f(L+t)$. The cubic is odd, so the join at $L$ is smooth. Reflection preserves the short chords, while $f'$ equals one at $0,L,2L$, preserving the long chord too. Differentiating \eqref{eq:step} gives $b''(0)=0$ and $b'''(0)=-a'''(0)\ne0$. Thus stress changes at all three points. Continue the equation a little beyond zero, extend the reflection and taper to identity as before. This completes Theorem 1. \done
+
+\section{Finite samples and bounded errors}
+\boldlead{Theorem 2.} Fix $W>2L$, $L,c,M>0$, an integer $m\ge0$ and $0<\beta\le1$. Set $s=m+\beta$ and restrict the smooth maps by $\norm{q}_{C^{m,\beta}([0,W])}\le M$, bounding the sup norms through order $m$ and the $\beta$-H\"older seminorm at order $m$. Each of $N$ entropy queries has additive error at most $\eps$ in absolute value. Let $e_N$ be the infimum over deterministic adaptive protocols at lengths $L,2L$ of their worst-case uniform error for $q$ on $E$, over all maps and errors. For large $N$ and small $\eps$,
+\begin{equation}
+ e_N\asymp N^{-s}+\eps^{s/(s+2)}.\label{eq:rate}
+\end{equation}
+The constants depend only on the fixed parameters. The lower bound still holds with arbitrary lengths. No uniform constant is asserted as $W$ decreases to $2L$.
+
+\ssec{Uniform control of the measured quantities}
+Solve $y''=qy$ using the two columns of the identity matrix as initial data $(y,y')$ at zero. The determinant of the two solutions' values at $a,b$ equals $D_{ab}$ since both solve the equation in $b$ with value zero and slope one at $b=a$. Gr\"onwall's inequality applied to the first-order system bounds both solutions and their derivatives. Repeated differentiation of $y''=qy$ then gives uniform $C^{m+2,\beta}$ bounds, including for the translated chords.
+
+The measured absolute chords are uniformly separated from zero. Otherwise equicontinuity gives a uniformly convergent subsequence of potentials and compactness gives convergent endpoints. The limiting determinant is non-negative for all ordered pairs by continuous dependence. If a chord of length $L$ or $2L$ vanished, at least one endpoint would be interior since $W>2L$. Varying this endpoint gives a non-negative solution with an interior zero, hence zero derivative there. Uniqueness contradicts the unit slope in magnitude at coincidence. The log chords therefore inherit the uniform regularity.
+
+\newpage
+\ssec{An attaining design}
+Use $\lfloor N/3\rfloor$ equally spaced translations of the three chords on $[0,W-2L]$. Log chord errors are bounded by $6\eps/c$. Take the larger of the lattice spacing and $\eps^{1/(s+2)}$, rounding up to a lattice multiple $h$. At a target translation use $m+3$ lattice points spaced by $h$ within distance $O_m(h)$, choosing one-sided points near either edge. For the stated asymptotic range these fit inside the translation interval.
+
+Interpolate each log chord by a polynomial of degree $m+2$. The Taylor remainder on the stencil is $O(h^{s+2})$ and the differentiated interpolation weights of order $j$ scale as $h^{-j}$. Exactness on Taylor polynomials gives errors
+\[
+ O\big(h^{s+2-j}+\eps h^{-j}\big),\qquad j=0,1,2 .
+\]
+The inverse \eqref{eq:inverse} depends smoothly on these bounded quantities, with signed chords obtained by exponentiating and restoring orientation. The rate follows from the largest error, at $j=2$. For fixed regularity, the algorithm stores $O(N)$ numbers and uses a bounded number of real operations per target after selecting the stencil. This counts elementary functions at unit cost and treats the records as supplied.
+
+\ssec{Two obstructions that hold even with arbitrary intervals}
+Take a smooth bump $\phi$ supported inside $(-1,1)$ equal to $z^3/6$ near zero. For small $u>0$ set
+\begin{equation}
+ f_u(x)=x+\kappa u^{s+3}\phi((x-x_*)/u).
+\end{equation}
+Fix $\kappa>0$ sufficiently small. These are increasing diffeomorphisms. In \eqref{eq:stress} the third derivative term is $O(\kappa u^s)$ and the squared second derivative term is $O(\kappa^2u^{2s+2})$. The denominators stay smooth and uniformly positive in rescaled coordinates. Returning to $x$ costs at most a constant times $u^{-s}$ in the prescribed norm, so the maps are admissible. At $x_*$ the stress variable is exactly $-\kappa u^s/2$.
+
+\boldlead{Precision.} Every secant slope is an average of $f'_u$. The slope and both endpoint derivatives differ from one by $O(\kappa u^{s+2})$, uniformly in the interval. Thus $|\Delta S|\lesssim c\kappa u^{s+2}$. With $x_*$ interior to $E$ and $u$ a sufficiently small multiple of $\eps^{1/(s+2)}$, bounded errors can return the whole vacuum record.
+
+\boldlead{Sampling.} Run the algorithm on vacuum. Its at most $2N$ endpoints leave a gap of length at least $(W-2L)/(2N+1)$ in $[0,W-2L]$. Centre the bump in that gap with $u$ a fixed fraction of the lower bound. Values and slopes agree with identity at every queried endpoint. All replies therefore match exactly, even for an interval containing the whole bump. Induction preserves the adaptive choices.
+
+Each common record forces uniform error at least half the stress separation in one of its two states. The larger lower bound is at least half their sum, proving \eqref{eq:rate}. \done
+\newpage
+\section{Checks, scope and open questions}
+
+\ssec{A numerical example}
+For $L=1$ and $W=3$ start with
+$f(t)=t+10^{-3}\exp(4-1/[z(1-z)])$ for $z=(t-0.1)/0.8\in(0,1)$, using identity elsewhere on the seed. The scaled stress at $t=0.4$ is about $0.20274$. Extend twice using \eqref{eq:step}. The table compares direct integration with integrating the reciprocal $v=1/(b-a)$, for which $v'=a'v^2-1/a'$. The residual column uses the largest sampled absolute normalised entropy difference $|6\Delta S/c|$ across both schemes at length one. The last column uses the direct computation.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Cells per tile & Unit residual & $6\Delta S_{0.5,2.5}/c$\\
+\midrule
+128 & $1.21\times10^{-8}$ & $-0.00174386891$\\
+256 & $2.25\times10^{-9}$ & $-0.00174386923$\\
+512 & $2.62\times10^{-10}$ & $-0.00174386925$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two length-two readings differed by about $2.4\times10^{-11}$ on the finest grid. These are synthetic checks without certified numerical error bounds. The exact unit cancellation follows from \eqref{eq:step}. The accompanying script \texttt{explorations/finite-ads/intervals.py} also tests the signs at all three vertices and the convergence of noisy reconstructions.
+
+\ssec{What controls the inference?}
+The exponent in \eqref{eq:rate} reflects familiar noisy second differentiation \cite{Seeber}. The lower bound realises that difficulty inside the state family. At Lipschitz regularity the error has order $N^{-1}+\eps^{1/3}$. Once the two terms balance, improving the error by another factor of ten in this scaling requires roughly ten times the samples and a thousandfold reduction in the tolerance.
+
+Without a regularity budget, even a specified point can carry arbitrary stress after finitely many exact queries. Centre a cut-off cubic there and avoid all other queried endpoints. The cubic preserves value and slope even if the point itself was queried. With a positive tolerance, a sufficiently small $C^1$ perturbation also hides arbitrary third derivative at that point from all intervals. Conversely, on the full line a known identity tail lets the observer advance \eqref{eq:step} with the measured $D_{t,t+L}^2$ replacing $L^2$. The finite patch matters.
+
+If both sectors vary with equal central charges, exchanging their oriented spatial profiles preserves the sum of their equal-time entropies whenever both maps are allowed. Additional lengths alone cannot distinguish the exchange. Nor does this analysis supply a number of copies of a quantum state needed to estimate the entropies.
+
+\ssec{Open questions}
+With no known vacuum reference interval, can finitely many tilted scans separate both chiral stresses stably? How do the stability constants deteriorate as $W$ approaches $2L$? Can one translate the worst-case entropy tolerance into a resource bound for a specified physical estimation protocol?
+
+\newpage
+\begin{thebibliography}{99}
+\bibitem{SY} M.\,M. Sheikh-Jabbari and H. Yavartanoo.
+\emph{Excitation Entanglement Entropy in 2d Conformal Field Theories}.
+\arx{1605.00341}, equations (16)--(20) and (34)--(39).
+\bibitem{Ecker} C. Ecker, D. Grumiller, W. van der Schee, S. Sheikh-Jabbari and P. Stanzer.
+\emph{Quantum Null Energy Condition and its (non)saturation in 2d CFTs}.
+\arx{1901.04499}, sections 2--3, particularly (2.4)--(2.10).
+\bibitem{Panebianco} L. Panebianco.
+\emph{A formula for the relative entropy in chiral CFT}.
+\arx{1911.10136}, section 2, equation (7).
+\bibitem{Castro} A. Castro, S. Detournay, N. Iqbal and E. Perlmutter.
+\emph{Holographic entanglement entropy and gravitational anomalies}.
+\arx{1405.2792}, equations (2.15)--(2.17).
+\bibitem{BG} C.\,A. Berenstein and R. Gay.
+\emph{A Local Version of the Two-Circles Theorem}.
+\href{https://api.drum.lib.umd.edu/server/api/core/bitstreams/a207ab9b-ea94-44a9-be74-539a1e8ad7c5/content}{University of Maryland copy}, p.~268.
+\bibitem{Vol} V.\,V. Volchkov.
+\emph{A definitive version of the local two-radii theorem}.
+\href{https://www.mathnet.ru/eng/sm43}{Sbornik Mathematics 186 (1995), 783--802}, Theorem 1.
+\bibitem{OT} V. Ovsienko and S. Tabachnikov.
+\emph{Coxeter's frieze patterns and discretization of the Virasoro orbit}.
+\arx{1312.3021}, section 3, Theorem 2.
+\bibitem{BBT} M. Bialy, G. Bor and S. Tabachnikov.
+\emph{Self-B\"acklund curves in centroaffine geometry and Lam\'e's equation}.
+\arx{2010.02719}, section 3.2, Theorem 4.
+\bibitem{Seeber} R. Seeber.
+\emph{Proper Implicit Discretization of Arbitrary-Order Robust Exact Differentiators}.
+\arx{2404.02770}, Theorem 3.8.
+\end{thebibliography}
+\end{document}
