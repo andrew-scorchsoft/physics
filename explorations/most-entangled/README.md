@@ -71,7 +71,7 @@ From [the full search](PRIOR-WORK.md), 28 December 2026. It didn't check the mat
 
 ## The answer may be: hold the volume of spacetime fixed, not space
 
-**28 December 2026. One agent, not refereed. Don't rely on this yet.** [The full report](checks/gaps.md).
+**28 December 2026. Found by one agent ([full report](checks/gaps.md)) and matched by a blind one. The logic is still being refereed.**
 
 A small ball of space, together with everything that can only be affected by it, makes a diamond in spacetime. Jacobson's rule fixes V₃, the volume of space in the ball. The agent tried fixing V₄, the diamond's volume in space *and* time, with the edge where A − (3/R²)V₄ is stationary. Then:
 
@@ -95,6 +95,17 @@ Written on 28 December 2026, before any check of this claim began.
 | **V2. The clash** | The published 4-volume in [1904.01034](https://arxiv.org/abs/1904.01034) is right and ours is wrong. The two disagree, and taken as printed it would sink the rule |
 | **V3. The logic** | Q = K at fixed V₄ doesn't make empty space a maximum, or V₄ was picked to fit and has no reason behind it |
 | **V4. Already known** | Someone has already held V₄ fixed and got this for gravitons |
+
+### Results so far
+
+| Test | Result |
+| --- | --- |
+| **V1** | **Passed.** [A blind agent](checks/blind-v4.md) finds that the area change at fixed V₄ is exactly K, for both parities and both kinds of wave. It used exact fractions for l = 2 to 12. The proofs for every l are in [gaps](checks/gaps.md) (unrefereed) and, for odd waves only, [referee-2](checks/referee-2.md) |
+| **V2** | **Passed.** The arXiv version of 1904.01034 has two wrong coefficients in its 4-volume formula. Two exact solutions of Einstein's equations agree with our values, and one of them has only electric curvature, so each part is tested. Its area formula is right. We couldn't open the journal version |
+| **V3** | With the referee |
+| **V4** | Being searched |
+
+**A gap the blind agent found.** With V₄ fixed, moving the edge in time costs nothing at second order. Waves don't push it that way, but matter can, even light. Then no stationary edge exists. So for matter and gravitons *together*, the rule needs one more condition to fix the edge in time.
 
 ## Next
 
