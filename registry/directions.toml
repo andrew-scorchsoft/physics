@@ -2341,7 +2341,7 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR115.md an
 notes = "explorations/detector-threshold/BUDGET115.md"
 
 [[direction]]
-id = "D148"
+id = "D149"
 title = "What can finite stretches of a horizon test about Einstein's equation?"
 status = "active"
 question = "Can finite affine records, without access to pointwise null projections or shorter and shorter probes, control the averaged Einstein defect up to one constant? Which optical data and windows are sufficient?"
@@ -2353,3 +2353,17 @@ notes = "explorations/horizon-information/records/README.md"
 spark = "R328 starts with pointwise leading coefficients and explicitly leaves their extraction and instrumental averaging separate."
 closest = "R328 and its prior search cover trace drift, directional sampling and exact optical balance. Check weighted segment data separately."
 searched = "28 December 2026. Repository screen and laws/prior.md. Targeted literature comparison in progress."
+
+[[direction]]
+id = "D150"
+title = "When do observer limits come from missing information and when from the cost of processing it?"
+status = "active"
+question = "Can one give a finite test that separates indistinguishability, sample budget and processing cost across finite horizon records, noisy Bell counts and random web fluctuations?"
+why = "Predictions for a measurement are useful only if the observer can extract a distinction from the recorded data. A growing variance alone may not buy a detectable effect."
+first = "Audit the source claims in F05, F06 and G33. Use G10 as a control for computational certification. Test finite observations in D149 against the limits that survive arbitrary post-processing."
+kill = "Reject a common threshold if the targets, permitted measurement channels or available states differ. A variance bound by itself need not provide a finite test."
+from = ["D122", "G33", "F05", "F06", "D149"]
+notes = "explorations/horizon-information/records/README.md"
+spark = "Andrew suggested testing finite information and finite computation separately, and checking which source results can support the comparison."
+closest = "D122 already breaks a universal commutator rule. Use the existing source searches before adding any further lookup."
+searched = "28 December 2026. Repository screen of D122, the Bell counter work, the random web proof, G10 and R328. Cross-check under way."

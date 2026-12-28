@@ -1,4 +1,4 @@
-# D148 · What can finite stretches of a horizon test?
+# D149 · What can finite stretches of a horizon test?
 
 A model that predicts balance to instrumental accuracy needs a way to say what that accuracy buys for the field equation. This is one diagnostic for the dynamics sought in [Q0857](../../open-problems/areas/quantum-gravity.md#q0857). We do not propose a fluid model.
 
