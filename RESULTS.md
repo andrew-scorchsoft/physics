@@ -297,14 +297,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R305](#r305) | A bubble of nothing in empty five-dimensional space can have negative energy, start at rest and begin by shrinking. It can be done for every bubble size, every circle size and energies as low as you like. | ✅ Proved | 👥 Found twice | [notes](explorations/shrinking-bubbles) |
 | [R306](#r306) | If a trapped surface surrounds a bubble of nothing that is round and the same all along the circle, the energy is at least half the horizon's radius, measured in the four-dimensional view. So a negative-energy one can't end as a black string. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shrinking-bubbles) |
 | [R307](#r307) | In about 2,670 runs that searched for failures, every round bubble with negative energy bounced. The deepest reached 60% of its starting radius from rest, and 20% when it started by moving inwards. | 🔢 Numerical |  | [notes](explorations/shrinking-bubbles) |
-| [R308](#r308) | Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum) |
-| [R309](#r309) | For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/growth) |
-| [R310](#r310) | No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/de-sitter) |
-| [R311](#r311) | On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/referee-6) |
+| [R308](#r308) | Put a quantum field on a random web of points (a sprinkling) in endless flat spacetime, with a commutator that the web fixes by a rule that respects relativity and cause and effect. If the rule isn't zero, no finite state looks the same everywhere and at all times, even one that picks a preferred frame. In every state, on almost every web, the average of the field squared at a point grows without limit with the region, and at least half the points pass any bound. | ✅ Proved | 👥 Found twice | [G33](PAPERS.md#g33) |
+| [R309](#r309) | For the four-dimensional massless link rule on a flat slab, the infimum of the average point second moment has linear order in the duration. The lower bound applies to every state. | ✅ Proved | 👥 Found twice | [G33](PAPERS.md#g33) |
+| [R310](#r310) | For the four-dimensional link rule on whole de Sitter space, a measurable state fixed by the web alone and covariant under the connected isometry group has infinite point values almost surely. The expanding patch admits a finite state covariant under its flat-slice symmetries. | ✅ Proved | 👀 Read only | [G33](PAPERS.md#g33) |
+| [R311](#r311) | On a random web of points in flat spacetime with three or more dimensions, take any rule fixed by the web that respects relativity and cause and effect and isn't zero. In every state, on almost every web, the share of points where the field squared stays below any chosen limit falls to zero as the region grows. In a state that looks the same everywhere and at all times, it is infinite at every point. | ✅ Proved | 👀 Read only | [G33](PAPERS.md#g33) |
 | [R312](#r312) | In an expanding, spatially flat universe, the usual four-dimensional link rule for fields on a random web gives signals the wrong strength on average at high density. The factor is the product of the universe's sizes at the two ends, divided by the square root of the average of size to the fourth power along the ray, weighted by 6x(1−x). It is exactly 1 for every pair only in flat and de Sitter space, about 0.93 from redshift 1 in our universe, and 0.005 from the cosmic microwave background. | ✅ Proved | 👥 Found twice | [notes](explorations/no-shared-vacuum/real-universe) |
 | [R313](#r313) | In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/growth) |
-| [R314](#r314) | With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
-| [R315](#r315) | On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
+| [R314](#r314) | With the four-dimensional link rule in flat space, the infimum of the position-averaged variance of each fixed compact continuous unit-integral profile grows linearly in order with slab duration. Every state obeys the lower bound. | ✅ Proved | 👀 Read only | [G33](PAPERS.md#g33) |
+| [R315](#r315) | For the four-dimensional link rule on the expanding de Sitter patch, finite states with flat-slice symmetries converge in mean on each fixed smooth compact test pair to the supplied Bunch–Davies vacuum of the conformally coupled massless field at high density. | ✅ Proved | 👀 Read only | [G33](PAPERS.md#g33) |
 | [R336](#r336) | On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space. | 🔢 Numerical |  | [notes](explorations/web-waves) |
 | [R337](#r337) | Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
 | [R338](#r338) | Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
@@ -369,6 +369,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R353](#r353) | For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R354](#r354) | Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
 | [R355](#r355) | At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/COMPARISON.md) |
+| [R356](#r356) | In a finite laboratory, translated one-sided linear ramps of a single fixed affine length determine a smooth conserved tensor up to a constant times the metric. | ❌ False |  | [notes](explorations/horizon-information/records/INDEPENDENT.md) |
+| [R357](#r357) | On the specified curved patch, corrected null ramp records at lengths L and 2L bounded by ε control the averaged conserved defect up to one common metric term with sharp worst-case order ε[1+log(R/r)+L/r]. Opposite weights on one segment also suffice. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/records/LOCAL.md) |
+| [R358](#r358) | For a stationary unit-Lipschitz density in [0,1] the optimal deterministic worst-case error in the unit cube mean from N unit ramp readings with bounded error δ in [0,1] has order N^(-1/2)+δ. Without regularity or amplitude control, finite rays can miss an arbitrarily large mean. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/records/SAMPLES.md) |
+| [R359](#r359) | With 14 ideal Bell pairs per trial, Gaussian count noise 0.09 and four-bit rounded counts, both the collective example and an alternative separate parity protocol permit a 24,000-trial test with each error below 1%. | ✅ Proved | ✍️ Worked out again | [notes](explorations/horizon-information/records/BELL.md) |
 
 ## Details
 
@@ -3184,29 +3188,29 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosting forwards and boosting backwards average to the same thing. A point's boosted neighbours then fail to commute only with its own past, and a second average pushes those points out of reach. Averaging over boosts removes the preferred frame.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Free fields at single points in flat, unchanging spacetime. It doesn't cover sums over many webs. Finite states exist if they single out a time or an origin. 'At least half' was added by a referee, and another referee checked it. Two papers from 1988 on infinite neighbours couldn't be opened.
-- **Source:** [notes](explorations/no-shared-vacuum)
+- **Source:** [G33](PAPERS.md#g33)
 
 <a id="r309"></a>
 ### R309 · ✅ Proved
 
-**For the published four-dimensional link rule with no mass, the average of the field squared at a point grows in step with how long the region lasts, in every state. It lies between constant multiples of the duration.**
+**For the four-dimensional massless link rule on a flat slab, the infimum of the average point second moment has linear order in the duration. The lower bound applies to every state.**
 
 - **Why:** Each point's number of links grows as the square of the duration, and closed walks of four links are few enough that the sum of absolute eigenvalues has to keep up.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat spacetime. Two agents proved the growth separately by the same method. A referee rederived the constants, 0.0226 and 0.0736 at density 1. The growth in link numbers was stated in 1988.
 - **Used in:** [D131](DIRECTIONS.md#d131)
-- **Source:** [notes](explorations/no-shared-vacuum/growth)
+- **Source:** [G33](PAPERS.md#g33)
 
 <a id="r310"></a>
 ### R310 · ✅ Proved
 
-**No finite state on a random web shares all the symmetries of de Sitter space, for the usual rules. But for the link rule, an expanding patch of it allows a finite state that is the same everywhere in space and at all times once you allow for the stretching. The web in the patch fixes that state.**
+**For the four-dimensional link rule on whole de Sitter space, a measurable state fixed by the web alone and covariant under the connected isometry group has infinite point values almost surely. The expanding patch admits a finite state covariant under its flat-slice symmetries.**
 
 - **Why:** A past horizon leaves each point only a few past links, about 17 on average in four dimensions at density 9. So each point can carry a little noise for each one.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The state shows only that a finite one exists. It has far too much noise to be a usable vacuum. The referee read the proof and recounted the links with separate code.
 - **Used in:** [D132](DIRECTIONS.md#d132)
-- **Source:** [notes](explorations/no-shared-vacuum/de-sitter)
+- **Source:** [G33](PAPERS.md#g33)
 
 <a id="r311"></a>
 ### R311 · ✅ Proved
@@ -3216,7 +3220,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Long links spread so evenly that no set holding a fixed share of the points can avoid having a linked pair. Two points with finite values can't be linked in the averaged state.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It improves 'at least half' in R308. The rule must depend on the web alone: if points carry extra random marks, it fails. In two dimensions we have it only for links, from published work (2501.12373). No rate is known.
-- **Source:** [notes](explorations/no-shared-vacuum/referee-6)
+- **Source:** [G33](PAPERS.md#g33)
 
 <a id="r312"></a>
 ### R312 · ✅ Proved
@@ -3242,23 +3246,24 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r314"></a>
 ### R314 · ✅ Proved
 
-**With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state.**
+**With the four-dimensional link rule in flat space, the infimum of the position-averaged variance of each fixed compact continuous unit-integral profile grows linearly in order with slab duration. Every state obeys the lower bound.**
 
 - **Why:** Far up the light cone, two blobs share about one link or none. So their links act like single random events and never average out, and the uncertainty relation turns them into noise.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Proved for each fixed size as the duration grows, not evenly for all sizes. So it says nothing firm yet about everyday sizes in a universe as old as ours. A state can still be quiet for a chosen stretch of time. The referee's webs show the predicted growth to within about 20% for blobs one point-spacing wide.
-- **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
+- **Used in:** [D158](DIRECTIONS.md#d158)
+- **Source:** [G33](PAPERS.md#g33)
 
 <a id="r315"></a>
 ### R315 · ✅ Proved
 
-**On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser.**
+**For the four-dimensional link rule on the expanding de Sitter patch, finite states with flat-slice symmetries converge in mean on each fixed smooth compact test pair to the supplied Bunch–Davies vacuum of the conformally coupled massless field at high density.**
 
 - **Why:** Expansion thins out the distant past, so the web's response settles down to the smooth one even with an endless past. In flat space it doesn't.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair.
+- **Weak point:** The target vacuum is supplied. Version 3 clarifies symmetry and regularity restrictions. A separate AI reader checked the changed steps, including the remote past estimate. No specialist review.
 - **Used in:** [D132](DIRECTIONS.md#d132)
-- **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
+- **Source:** [G33](PAPERS.md#g33)
 
 <a id="r336"></a>
 ### R336 · 🔢 Numerical
@@ -3607,7 +3612,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Conservation gives a scale derivative of the mean trace controlled by the anisotropic part. Two separated smooth radial stresses saturate the stationary range. A regular static metric realises the scale obstruction.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Bounded chart and specified observer. The metric example tests an inference and need not solve a field equation. Stress-estimation identities have prior art. No microscopic entropy law derived.
-- **Used in:** [D139](DIRECTIONS.md#d139)
+- **Used in:** [D139](DIRECTIONS.md#d139), [D154](DIRECTIONS.md#d154)
 - **Source:** [notes](explorations/horizon-information/laws/balance.md)
 
 <a id="r319"></a>
@@ -3932,3 +3937,45 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts.
 - **Source:** [notes](explorations/joining-up/d148/COMPARISON.md)
+
+<a id="r356"></a>
+### R356 · ❌ False
+
+**In a finite laboratory, translated one-sided linear ramps of a single fixed affine length determine a smooth conserved tensor up to a constant times the metric.**
+
+- **Why:** A spatially uniform pressure with a complex exponential time profile in the window kernel is invisible even with every direction. Cutting it off beyond all sampled segments preserves conservation. Taking twice the length at time zero yields exactly half the starting pressure.
+- **Weak point:** Global translated data with a growth condition change this answer. A box alone also fails.
+- **Used in:** [D156](DIRECTIONS.md#d156)
+- **Source:** [notes](explorations/horizon-information/records/INDEPENDENT.md)
+
+<a id="r357"></a>
+### R357 · ✅ Proved
+
+**On the specified curved patch, corrected null ramp records at lengths L and 2L bounded by ε control the averaged conserved defect up to one common metric term with sharp worst-case order ε[1+log(R/r)+L/r]. Opposite weights on one segment also suffice.**
+
+- **Why:** Combine shifted ramps to recover a box average. Transfer derivatives onto the test function. Integrating in scale before estimating separates the trace drift and the resolution penalty. Flat examples force both terms.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uniformly controlled affine tangents, connection, inverse and required derivatives. Continuous coverage or an external interpolation budget. A separate calculation recovered the flat result. No inference of the cosmological constant or a microscopic law.
+- **Used in:** [D156](DIRECTIONS.md#d156), [D157](DIRECTIONS.md#d157)
+- **Source:** [notes](explorations/horizon-information/records/LOCAL.md)
+
+<a id="r358"></a>
+### R358 · ✅ Proved
+
+**For a stationary unit-Lipschitz density in [0,1] the optimal deterministic worst-case error in the unit cube mean from N unit ramp readings with bounded error δ in [0,1] has order N^(-1/2)+δ. Without regularity or amplitude control, finite rays can miss an arbitrarily large mean.**
+
+- **Why:** Average opposite ramps on a transverse grid. The tubes near any finite family of queried lines leave room for a smooth density that vanishes on the entire zero transcript.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The matching exponents apply to this scalar subclass. No lower bound on decoding time or randomised integration with continuous seeds.
+- **Used in:** [D157](DIRECTIONS.md#d157)
+- **Source:** [notes](explorations/horizon-information/records/SAMPLES.md)
+
+<a id="r359"></a>
+### R359 · ✅ Proved
+
+**With 14 ideal Bell pairs per trial, Gaussian count noise 0.09 and four-bit rounded counts, both the collective example and an alternative separate parity protocol permit a 24,000-trial test with each error below 1%.**
+
+- **Why:** Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block.
+- **Source:** [notes](explorations/horizon-information/records/BELL.md)

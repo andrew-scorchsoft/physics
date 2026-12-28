@@ -3109,3 +3109,38 @@ checked = "read"
 claim = "At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run."
 why = "The moving field commutator has spatial norm of order at most the inverse square root of the carrier momentum. Keeping this factor in the nonlinear estimate and propagating the input energy through the quadratic pulse gives the comparison."
 weak = "Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts."
+
+[[result]]
+id = "R356"
+exploration = "explorations/horizon-information/records/INDEPENDENT.md"
+status = "false"
+claim = "In a finite laboratory, translated one-sided linear ramps of a single fixed affine length determine a smooth conserved tensor up to a constant times the metric."
+why = "A spatially uniform pressure with a complex exponential time profile in the window kernel is invisible even with every direction. Cutting it off beyond all sampled segments preserves conservation. Taking twice the length at time zero yields exactly half the starting pressure."
+weak = "Global translated data with a growth condition change this answer. A box alone also fails."
+
+[[result]]
+id = "R357"
+exploration = "explorations/horizon-information/records/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "On the specified curved patch, corrected null ramp records at lengths L and 2L bounded by ε control the averaged conserved defect up to one common metric term with sharp worst-case order ε[1+log(R/r)+L/r]. Opposite weights on one segment also suffice."
+why = "Combine shifted ramps to recover a box average. Transfer derivatives onto the test function. Integrating in scale before estimating separates the trace drift and the resolution penalty. Flat examples force both terms."
+weak = "Uniformly controlled affine tangents, connection, inverse and required derivatives. Continuous coverage or an external interpolation budget. A separate calculation recovered the flat result. No inference of the cosmological constant or a microscopic law."
+
+[[result]]
+id = "R358"
+exploration = "explorations/horizon-information/records/SAMPLES.md"
+status = "proved"
+checked = "read"
+claim = "For a stationary unit-Lipschitz density in [0,1] the optimal deterministic worst-case error in the unit cube mean from N unit ramp readings with bounded error δ in [0,1] has order N^(-1/2)+δ. Without regularity or amplitude control, finite rays can miss an arbitrarily large mean."
+why = "Average opposite ramps on a transverse grid. The tubes near any finite family of queried lines leave room for a smooth density that vanishes on the entire zero transcript."
+weak = "The matching exponents apply to this scalar subclass. No lower bound on decoding time or randomised integration with continuous seeds."
+
+[[result]]
+id = "R359"
+exploration = "explorations/horizon-information/records/BELL.md"
+status = "proved"
+checked = "again"
+claim = "With 14 ideal Bell pairs per trial, Gaussian count noise 0.09 and four-bit rounded counts, both the collective example and an alternative separate parity protocol permit a 24,000-trial test with each error below 1%."
+why = "Exact rational trace calculations and a Gaussian tail bound put CHSH above 2.16654 and 2.33423 respectively. At least 18,240 wins rejects locality for independent trials with uniform questions."
+weak = "A model calculation with ideal gates. The two strategies use different axes. This low-noise test cannot certify a large joint block."

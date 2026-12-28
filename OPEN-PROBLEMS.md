@@ -208,6 +208,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D149 · Can the moving-band threshold survive a regulator with no hard edge?](DIRECTIONS.md#d149) 🌱 Ours | Not linked to one yet |
 | [D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](DIRECTIONS.md#d150) 🌱 Ours | Not linked to one yet |
 | [D151 · Can a detector use several local matter observables to cancel its pair source?](DIRECTIONS.md#d151) 🌱 Ours | Not linked to one yet |
+| [D156 · How far past a target must a single ramp see?](DIRECTIONS.md#d156) 🌱 Ours | Not linked to one yet |
+| [D157 · How many finite light segments are needed for a time-dependent field?](DIRECTIONS.md#d157) 🌱 Ours | Not linked to one yet |
+| [D158 · Can a finite random sample of web measurements reveal the noise floor?](DIRECTIONS.md#d158) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
