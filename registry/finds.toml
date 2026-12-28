@@ -3214,10 +3214,10 @@ paper_note = "Consider with R375 and R377–378 in a future G21 revision. A usef
 notes = "explorations/detector-threshold/TWO167.md"
 
 [[find]]
-id = "N224"
+id = "N225"
 title = "A vacuum from the order on a whole expanding patch"
 size = "main"
-results = ["R427", "R430"]
+results = ["R429", "R432"]
 use = "Field theorists can ask for a state on the entire random order and check how far back a finite calculation must go."
 closest = "G33 supplied the target in Theorem 9. Volume time, the de Sitter volume increment, purification and past-horizon selection in smooth spacetime are known."
 ours = "We found no earlier example of using differences of infinite predecessor sets to partition and purify the web, restore cross links and obtain this smeared limit, or of the sharp continuum cutoff condition."
@@ -3228,10 +3228,10 @@ paper_note = "Keep the whole-patch existence result distinct from uncut purifica
 notes = "explorations/quiet-tests/CLOCK.md"
 
 [[find]]
-id = "N225"
+id = "N226"
 title = "A finite causal set can choose the conformal vacuum by counting predecessors"
 size = "useful"
-results = ["R428", "R429"]
+results = ["R430", "R431"]
 use = "A causal-set simulation can calculate the covariance with no time coordinates and has controls that fail on exactly the same orders."
 closest = "Generalised inner products are known. Aslanbeigi and Buck analyse ordinary SJ. Surya and collaborators simulate global slabs."
 ours = "We found no earlier example of this count threshold and joint high-density and large-region limit for the singular four-dimensional link kernel."
@@ -3242,10 +3242,10 @@ paper_note = "A separate finite recipe, with the cost of the ideal bounded reado
 notes = "explorations/quiet-tests/COUNTS.md"
 
 [[find]]
-id = "N226"
+id = "N227"
 title = "When a point has only finitely many links into its past"
 size = "useful"
-results = ["R431", "R432"]
+results = ["R433", "R434"]
 use = "Check link rules on an expansion history before choosing a vacuum. Test rare events separately from typical samples."
 closest = "Borde uses a finite cone difference. Hamilton and the earlier web-waves notes give the optical mismatch."
 ours = "We found no earlier example of the exact link criterion and whole-past mean-square criterion with a smooth counterexample separating them."
@@ -3256,10 +3256,10 @@ paper_note = "Use alongside the state constructions."
 notes = "explorations/quiet-tests/GEOMETRY.md"
 
 [[find]]
-id = "N227"
+id = "N228"
 title = "Two stresses that destabilise the proposed slow-sound law"
 size = "useful"
-results = ["R433"]
+results = ["R435"]
 use = "Require stability after returning the field to its source when testing a classical filter."
 closest = "R222 flagged both signs of work. Photon and gravitational wave mixing and passive feedback tests are known."
 ours = "We found no earlier example of the conserved-load tests including the light-pole splitting and opposite spacelike work signs for this filter."
@@ -3270,10 +3270,10 @@ paper_note = "Include a finite damped medium or a stronger class theorem before 
 notes = "explorations/quiet-tests/MEDIUM.md"
 
 [[find]]
-id = "N228"
+id = "N229"
 title = "How much spectral weight a quiet classical record needs"
 size = "useful"
-results = ["R434", "R435"]
+results = ["R436", "R437"]
 use = "Restricts preferred-frame passive response models and prevents extrapolating the obstruction to a finite mass band."
 closest = "G23 gives the independent-record inequality. Positive-real sum rules and Stieltjes asymptotics are known."
 ours = "We found no earlier example of the smooth-window Maxwell bound, the linear strength requirement with friction subtraction and the band counterexample together."
@@ -3285,6 +3285,6 @@ notes = "explorations/quiet-tests/SPECTRUM.md"
 
 [[write]]
 title = "Can predecessor counts select a vacuum on an expanding causal set?"
-finds = ["N224", "N225"]
+finds = ["N225", "N226"]
 why = "Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch."
 needs = "Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof."

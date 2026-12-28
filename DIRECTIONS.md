@@ -18,7 +18,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
 - [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
-- [D187 · Can the uncut infinite web give a pure conformal vacuum?](#d187)
+- [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -131,8 +131,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
-| Not yet | [D187 · Can the uncut infinite web give a pure conformal vacuum?](#d187) | Next | On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule? |
-| Not yet | [D188 · Can an oscillator continuum implement a classical record with finite stress?](#d188) | Idea | Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy? |
+| Not yet | [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188) | Next | On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule? |
+| Not yet | [D189 · Can an oscillator continuum implement a classical record with finite stress?](#d189) | Idea | Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1200,7 +1200,7 @@ We know that a web in the expanding patch of de Sitter space allows finite state
 - **Why it matters:** The hope behind fields on causal sets is that the web fixes the vacuum. In endless flat space that fails. This is the most natural place left where it might work, and it's closer to our own universe.
 - **First step:** Take the state built from links to the past, with its one free number a, and purify it. Counting powers suggests that it works if a grows faster than the density to the power 3/4 but slower than the density. Try to prove it, or find where the count goes wrong.
 - **What would kill it:** At high density the state differs from the usual vacuum by a fixed amount whatever a does, or a published paper has a state like this.
-- **How it ended:** R427–R432. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests.
+- **How it ended:** R429–R434. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests.
 - **Grows from:** [R310](RESULTS.md#r310), [R315](RESULTS.md#r315)
 - **What we saw:** With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall.
 - **Closest published work:** Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found.
@@ -1877,8 +1877,8 @@ Can the weak collisionless pair remain bounded under the coupled quadrupole evol
 - **Closest published work:** See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature. Searched: 28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found.
 - **Working notes:** [explorations/galactic-inference/kinetic/STABILITY.md](explorations/galactic-inference/kinetic/STABILITY.md)
 
-<a id="d187"></a>
-### D187 · Can the uncut infinite web give a pure conformal vacuum?
+<a id="d188"></a>
+### D188 · Can the uncut infinite web give a pure conformal vacuum?
 
 **Not scored yet · Next**
 
@@ -1887,13 +1887,13 @@ On the whole expanding de Sitter order, does direct purification of the original
 - **Why it matters:** This would remove the artificial cuts and mixture from the whole-patch construction.
 - **First step:** Test for vertical directions in the closed graph. Use compact sources with cancelled future trace, then check whether cancellation survives the random links.
 - **What would kill it:** A persistent excess on two fixed compact profiles, a collapsed graph projection, or earlier work giving the limit.
-- **Grows from:** [R427](RESULTS.md#r427), [R430](RESULTS.md#r430)
+- **Grows from:** [R429](RESULTS.md#r429), [R432](RESULTS.md#r432)
 - **What we saw:** A slowly moving boundary suffices but the failure at T of order √b shows that taking limits in a different order needs a proof.
 - **Closest published work:** G33, the graph argument and cutoff analysis in PAST and BLIND-PAST. Searched: 28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found.
 - **Working notes:** [explorations/quiet-tests/PAST.md](explorations/quiet-tests/PAST.md)
 
-<a id="d188"></a>
-### D188 · Can an oscillator continuum implement a classical record with finite stress?
+<a id="d189"></a>
+### D189 · Can an oscillator continuum implement a classical record with finite stress?
 
 **Not scored yet · Idea**
 
@@ -1902,7 +1902,7 @@ Can a causal reciprocal tensor model with the linear spectral tail, no subsonic 
 - **Why it matters:** The scalar example evades the photon floor but supplies neither autonomous noise nor the other stresses.
 - **First step:** Complete the infinite-strength example with a positive bath Hamiltonian, couple both conserved shear ports and compute the stationary noise and energy.
 - **What would kill it:** A growing pole, divergent required energy or a failure of positivity in the record instrument.
-- **Grows from:** [R433](RESULTS.md#r433), [R434](RESULTS.md#r434), [R435](RESULTS.md#r435)
+- **Grows from:** [R435](RESULTS.md#r435), [R436](RESULTS.md#r436), [R437](RESULTS.md#r437)
 - **What we saw:** The positive bath has finite minimum photon production. The original universal multiplier is unstable against conservative loads.
 - **Closest published work:** G23, the sound-cone tests and the finite-band construction. Searched: 28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found.
 - **Working notes:** [explorations/quiet-tests/LOOPHOLES.md](explorations/quiet-tests/LOOPHOLES.md)
@@ -2774,7 +2774,7 @@ Is there a medium with its own energy and equations of motion that softens the p
 - **Why it matters:** It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know.
 - **First step:** Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter.
 - **What would kill it:** The medium has runaway solutions for every choice of sound speed, or the leak into matter beats the published limits.
-- **How it ended:** R433–R435. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests.
+- **How it ended:** R435–R437. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests.
 - **Grows from:** [R222](RESULTS.md#r222), [R223](RESULTS.md#r223)
 - **What we saw:** The sound-cone referee found that the filter gives energy to some sources and takes it from others, and couldn't tell whether matter plus medium is stable.
 - **Closest published work:** Pospelov and Shang (1010.5249) work out the leak into matter when only quantum gravity breaks relativity. Pearle (0804.3427) has collapse noise that carries energy, but with no equation of motion. Einstein-aether and superfluid models are real media, but none is joined to a classical-record theory. Searched: 27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No example and no no-go found.

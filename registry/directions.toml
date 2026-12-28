@@ -960,7 +960,7 @@ searched = "27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No 
 helps = [
   { id = "Q0285", how = "narrows", why = "It would add a working classical theory to the list, or cross one route off it." },
 ]
-outcome = "R433–R435. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests."
+outcome = "R435–R437. The R222 filter has growing modes with conservative loads. Even with a preferred frame a passive diagonal record with finite oscillator strength fails the unlimited photon test. A continuum evades that floor. See explorations/quiet-tests."
 verdict = "PROVED under the stated assumptions. No complete gravitating medium and no general exclusion of classical gravity. Reopen for a specified reciprocal completion."
 
 [[direction]]
@@ -1977,7 +1977,7 @@ notes = "explorations/no-shared-vacuum/quiet-vacuum/REPORT.md"
 spark = "With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall."
 closest = "Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch."
 searched = "28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found."
-outcome = "R427–R432. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests."
+outcome = "R429–R434. Yes for a conformally coupled massless scalar on the given expanding de Sitter patch. One construction uses past-count differences on the entire web, another uses predecessor counts in finite regions. See explorations/quiet-tests."
 verdict = "PROVED for these prescriptions. FALSE that the density window alone suffices along every exhaustion. No selection of cosmological dynamics."
 
 [[direction]]
@@ -2837,7 +2837,7 @@ searched = "28 December 2026. Aperture-limited inversion, velocity dispersion, k
 notes = "explorations/galactic-inference/kinetic/BOUNDS.md"
 
 [[direction]]
-id = "D187"
+id = "D188"
 title = "Can the uncut infinite web give a pure conformal vacuum?"
 status = "next"
 question = "On the whole expanding de Sitter order, does direct purification of the original past-link form tend to Bunch–Davies on every compact smooth test, for any explicit density schedule?"
@@ -2848,10 +2848,10 @@ spark = "A slowly moving boundary suffices but the failure at T of order √b sh
 closest = "G33, the graph argument and cutoff analysis in PAST and BLIND-PAST."
 searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
 notes = "explorations/quiet-tests/PAST.md"
-from = ["R427", "R430"]
+from = ["R429", "R432"]
 
 [[direction]]
-id = "D188"
+id = "D189"
 title = "Can an oscillator continuum implement a classical record with finite stress?"
 status = "idea"
 question = "Can a causal reciprocal tensor model with the linear spectral tail, no subsonic drag and the static pole meet the record bound without instability or infinite energy?"
@@ -2862,4 +2862,4 @@ spark = "The positive bath has finite minimum photon production. The original un
 closest = "G23, the sound-cone tests and the finite-band construction."
 searched = "28 December 2026. See explorations/quiet-tests searches on vacuum selection and passive response. No matching solution found."
 notes = "explorations/quiet-tests/LOOPHOLES.md"
-from = ["R433", "R434", "R435"]
+from = ["R435", "R436", "R437"]

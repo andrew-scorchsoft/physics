@@ -217,8 +217,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D180 · Does the ambiguity survive perturbations that change orbital planes?](DIRECTIONS.md#d180) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
-| [D187 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d187) 🌱 Ours | Not linked to one yet |
-| [D188 · Can an oscillator continuum implement a classical record with finite stress?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
+| [D188 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
+| [D189 · Can an oscillator continuum implement a classical record with finite stress?](DIRECTIONS.md#d189) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
