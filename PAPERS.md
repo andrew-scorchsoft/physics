@@ -296,7 +296,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
-- **Questions it raised:** [D46](DIRECTIONS.md#d46), [D139](DIRECTIONS.md#d139)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
@@ -508,6 +508,7 @@ Which measurements along one radial line can tell an expanding universe from a t
 **Verdict:** Matching clocks, light focusing and reduced waves leaves one stress component free. With the size of the sphere it says whether the sphere is trapped or the time-reverse of trapped. Ambiguity needs a symmetry of the radial metric. The de Sitter examples are known dilaton solutions. They need sideways tension, and the largest laboratory that can be fooled is the diameter of one observer's event horizon, 2c/H. Version 2 merges Gravity 24, 25 and 28 after an AI review found that much of them follows from known results. A caution and teaching note, not an advance. No specialist has checked it.
 
 - **What it leaves open:** Which matter theories fix the missing component? Can one source and one receiver outside supply the missing reading? In quantum two-dimensional gravity, can an insider tell growing spheres from shrinking ones?
+- **Questions it raised:** [D147](DIRECTIONS.md#d147)
 - **AI used:** OpenAI Codex with parallel AI derivation and search for version 1. Claude review agents and rewrite for version 2
 - **Checks so far:** AI review of the three parent drafts and a symbolic check of the main identity. A fresh AI referee rederived every numbered result of version 2, and its two corrections to the discussion were made. See independent-review/REPAIRS.md.
 

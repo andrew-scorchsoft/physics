@@ -91,12 +91,15 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D136 · Can unlabelled events lower the cost of detecting trapping?](#d136) | Done | On a marked spherical slab at uniform C³ regularity, what passive label probability p suffices for sign margin m when all order relations are retained? |
 | Not yet | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](#d137) | Idea | For the D118 matched cloud at fixed 0<α<1, what is the limiting optimal fraction with two adaptive angular comparison modes? At full opposite-cap access does rank two always reach the exact target w for 0<w<1? |
 | Not yet | [D138 · Does approximate local horizon balance force approximate Einstein dynamics?](#d138) | Done | Can small errors in every observer-normalised null projection hide a large failure for any single cosmological constant? What does a fixed resolution recover? |
-| Not yet | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](#d139) | Idea | With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes? |
+| Not yet | [D139 · Can a microscopic model predict a horizon response before seeing the area change?](#d139) | Done | With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes? |
 | Not yet | [D140 · What does it cost to supply a commuting control inside one small detector cell?](#d140) | Parked | Can point-local matter realise a coherent controlled displacement with delayed input and output, while counting the energy of the matter and its transport? |
 | Not yet | [D141 · Can fine spatial structure save a quadratic field receiver?](#d141) | Done | With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout? |
 | Not yet | [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](#d142) | Idea | Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise? |
 | Not yet | [D143 · Can a relativistic web of points have a quiet quantum vacuum?](#d143) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
 | Not yet | [D144 · How fast can the input momenta rise before a field probe can read them?](#d144) | Done | In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage? |
+| Not yet | [D145 · Can a rapidly relaxing receiver still hide a change of area?](#d145) | Idea | In a finite energy-conserving ladder experiment, can a pair of primitive bath channels with polynomial trace-distance mixing times retain an order-one difference in log-multiplicity response per quantum while all polynomial-length probe protocols have exponentially small distinguishing advantage? |
+| Not yet | [D146 · Can stable scalar matter hide a large pressure change without spherical symmetry?](#d146) | Idea | For a smooth static canonical scalar in a flat three-ball with gradient squared bounded by ε and full Dirichlet Morse index at most m, is the oscillation of its potential on the inner half bounded by C(m) ε uniformly over smooth potentials? |
+| Not yet | [D147 · Can the two indistinguishable interior records be prepared by collapse?](#d147) | Idea | Can one fixed smooth Einstein–matter action support the D84 radial match and a common future exterior when both solutions extend back to complete regular initially untrapped and non-antitrapped spherical slices? |
 | Not yet | [D148 · Can an unbounded matter current operate a coherent detector at finite energy?](#d148) | Parked | Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout? |
 | Not yet | [D151 · Can a detector use several local matter observables to cancel its pair source?](#d151) | Idea | Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included? |
 | Not yet | [D152 · Can the moving-band threshold survive a regulator with no hard edge?](#d152) | Done | Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff? |
@@ -1280,17 +1283,18 @@ Can small errors in every observer-normalised null projection hide a large failu
 <a id="d139"></a>
 ### D139 · Can a microscopic model predict a horizon response before seeing the area change?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With a fixed microscopic evolution and independently chosen cutoff, can one predict the area response to a held-out perturbation with one universal coupling across probes?
 
 - **Why it matters:** The entropy of a resting horizon alone does not select an evolution law. A successful response prediction could discriminate microscopic accounts.
 - **First step:** Specify the microscopic state, dynamics and independent area observable. Check the hidden-mixture identity. Use a matched-spectrum control and a cutoff fixed from non-gravitational data.
 - **What would kill it:** Reject a purported derivation if the update uses the target Einstein equation or the coupling must be fitted separately on each pulse. An exact universal affine readout of relative entropy fails on mixtures.
+- **How it ended:** R343–349. State counting and thermal transfer leave the response ambiguous. Equal-energy holdouts falsify a tagged-cut rule. Independent work bounds scalar drift, resolves phase queries and constructs a shared growing exterior with inequivalent interior trapping.
 - **Grows from:** [R328](RESULTS.md#r328), [G12](PAPERS.md#g12)
 - **What we saw:** Approximate null balance can hide large local errors. Test the response and the physical averaging scale together.
 - **Closest published work:** Dorau and Much 2510.24491 assume a response relation. Sorkin and Yazdi 1611.10281 and Surya et al. 2008.07697 analyse regulated entropy on supplied causal sets. Searched: 28 December 2026. See laws/prior.md and mixtures.md. A follow-up search for causal set response, cutoff, eigenvectors, mixtures and held-out perturbations found no such model test in the sources checked.
-- **Working notes:** [explorations/horizon-information/laws/mixtures.md](explorations/horizon-information/laws/mixtures.md)
+- **Working notes:** [explorations/gravity-from-information/README.md](explorations/gravity-from-information/README.md)
 
 <a id="d140"></a>
 ### D140 · What does it cost to supply a commuting control inside one small detector cell?
@@ -1370,6 +1374,51 @@ In R341 how fast must the radius of the allowed source band grow with Λ before 
 - **What we saw:** The sharp fixed-band argument has constants depending on the output ball. The numerical diameter grating mixes high modes yet misses fixed inputs.
 - **Closest published work:** Lin Tao 2612.08104 uses fixed scattering bands and first-order kernels. The moving grating precedents do not impose this total intermediate vacuum energy bound. Searched: 28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits.
 - **Working notes:** [explorations/joining-up/d144](explorations/joining-up/d144)
+
+<a id="d145"></a>
+### D145 · Can a rapidly relaxing receiver still hide a change of area?
+
+**Not scored yet · Idea**
+
+In a finite energy-conserving ladder experiment, can a pair of primitive bath channels with polynomial trace-distance mixing times retain an order-one difference in log-multiplicity response per quantum while all polynomial-length probe protocols have exponentially small distinguishing advantage?
+
+- **Why it matters:** A general inference from probe to receiver must survive removal of exact hidden sectors.
+- **First step:** Impose a common lower heat transfer and a fixed temperature band. Define the mixing experiment by repeated fresh Gibbs qubits. Test weak connections between the isolated pairs against a fixed contact budget.
+- **What would kill it:** Reject exponentially weak bridges if the mixing time also becomes exponential. Look for a probe protocol measuring the hidden observable indirectly.
+- **Grows from:** [D139](DIRECTIONS.md#d139), [R344](RESULTS.md#r344)
+- **What we saw:** The two-component process argument uses invariant sectors, while exact temperature data resolve the finite family.
+- **Closest published work:** Vom Ende 2207.11189 gives one-use qubit channels. Owari et al. 1301.2152 study system-only control. Neither imposes this mixing bound and cost. Searched: 28 December 2026. Thermal operations, repeated probes, Hamiltonian identification, primitive channels, mixing gaps and reservoir spectroscopy. See exchange/PRIOR.md.
+- **Working notes:** [explorations/gravity-from-information/exchange/RESPONSE.md](explorations/gravity-from-information/exchange/RESPONSE.md)
+
+<a id="d146"></a>
+### D146 · Can stable scalar matter hide a large pressure change without spherical symmetry?
+
+**Not scored yet · Idea**
+
+For a smooth static canonical scalar in a flat three-ball with gradient squared bounded by ε and full Dirichlet Morse index at most m, is the oscillation of its potential on the inner half bounded by C(m) ε uniformly over smooth potentials?
+
+- **Why it matters:** The finite-index bound would become a genuine restriction on a larger physical matter class in the approximate horizon argument.
+- **First step:** Try neutral angular modes or nested concentrations at index zero. Compare radial pressure averaged on spheres with the stability test for a spatial dilation.
+- **What would kill it:** A stable smooth family with divergent normalised oscillation breaks the desired implication. A fixed potential derivative bound would answer a weaker question.
+- **Grows from:** [R345](RESULTS.md#r345), [D138](DIRECTIONS.md#d138)
+- **What we saw:** Tangential gradients destroy the radial pressure identity used for the exact sharp constant.
+- **Closest published work:** Cabré et al. 1907.09403 treat regularity of stable solutions. The finite radial index counterexamples in 2404.06944 concern different norms. Searched: 28 December 2026. Stable elliptic solutions, Modica pressure, tangential gradients, finite Morse index and scalar oscillation. See reviews/PRIOR-FINAL.md.
+- **Working notes:** [explorations/gravity-from-information/thermo/DRIFT.md](explorations/gravity-from-information/thermo/DRIFT.md)
+
+<a id="d147"></a>
+### D147 · Can the two indistinguishable interior records be prepared by collapse?
+
+**Not scored yet · Idea**
+
+Can one fixed smooth Einstein–matter action support the D84 radial match and a common future exterior when both solutions extend back to complete regular initially untrapped and non-antitrapped spherical slices?
+
+- **Why it matters:** Preparing already trapped data leaves open whether the comparison can be realised by black hole formation.
+- **First step:** Track both expansions backwards, checking degree, focusing, asymptotic data and available infall before trying characteristic gluing.
+- **What would kill it:** A past obstruction under the stated energy and regularity assumptions, or independent observation of the transverse derivative forced by the preparation. Identical full Cauchy data would make the question empty.
+- **Grows from:** [R348](RESULTS.md#r348), [D84](DIRECTIONS.md#d84), [G24](PAPERS.md#g24)
+- **What we saw:** The explicit construction puts the common incoming pulse after the short laboratory record, with a trapped sphere already on each initial slice.
+- **Closest published work:** Kehle and Unger 2211.15742 obtain collapse by characteristic gluing for charged scalar matter. The local experiment and fixed sigma model are different requirements. Searched: 28 December 2026. Trapped data, gluing to Schwarzschild, regular collapse, equivariant wave maps, Vaidya and de Sitter patches. See horizons/PRIOR.md.
+- **Working notes:** [explorations/gravity-from-information/horizons/GROWTH.md](explorations/gravity-from-information/horizons/GROWTH.md)
 
 <a id="d148"></a>
 ### D148 · Can an unbounded matter current operate a coherent detector at finite energy?
