@@ -1,0 +1,5 @@
+# Transferred to the central paper, result and find registers on 28 December 2026.
+# The following IDs replace the provisional numbers in the previous revision.
+paper = "G34"
+results = ["R322","R323","R324","R325"]
+finds = ["N178","N179","N180"]

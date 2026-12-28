@@ -9,7 +9,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Stars and gravity}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 10}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026, wording revised 28 December\quad\textperiodcentered\quad Working paper written by AI}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
 \setlength{\emergencystretch}{1.6em}
@@ -28,7 +28,7 @@
 \newcommand{\zen}[1]{\href{https://zenodo.org/records/#1}{Zenodo #1}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 10\quad / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}WORKING PAPER, WRITTEN BY AI\hfill GRAVITY 10\quad / \quad DECEMBER 2026}
 
 \vspace{10mm}
 {\sffamily\bfseries\fontsize{28}{32}\selectfont\color{ink}
@@ -46,9 +46,9 @@ It covers every limit up to the speed of light. Let $C=GM/Rc^2$ be the compactne
 \]
 and only that one star, up to its overall scale, reaches the limit. Our previous paper~\cite{g08} had this at $s=\tfrac13$ only, with a separate computation for each value of $s$. Here one argument covers them all.
 
-Read backwards, $C_\ast$ turns a star's size and mass into a minimum speed of sound. For the heavy pulsar PSR~J0740+6620, the measured central values mean that sound reaches at least about half the speed of light somewhere inside (Section~6).
+Read backwards, $C_\ast$ turns a star's size and mass into a minimum speed of sound. For the heavy pulsar PSR~J0740+6620, the measured central values mean that sound reaches at least about half the speed of light somewhere inside, if we ignore its spin and take any phase change to be fast (Section~6).
 
-\tagline{\textbf{Status.} AI systems developed the argument, wrote the code and checked the proof. No specialist has reviewed it. The star must be a perfect fluid that doesn't rotate, and any phase change must be fast. The case $s=1$ was proved first by Yukie Maeda~\cite{maeda}, using much the same two ideas. We found no earlier proof for any other $s$ except our own at $\tfrac13$, but our search can't rule one out.}
+\tagline{\textbf{Status.} AI systems (Claude, OpenAI's models or both) developed the argument, wrote the code and this paper, and did the checking. Andrew Ward chose the questions and steered the work, but hasn't checked the proof. No person has, and it hasn't been peer reviewed. The star must be a perfect fluid that doesn't rotate, and any phase change must be fast. The case $s=1$ was proved first by Yukie Maeda~\cite{maeda}, using much the same two ideas. We found no earlier proof for any other $s$ except our own at $\tfrac13$, but our search can't rule one out.}
 
 \newpage
 \section{The result}
@@ -262,7 +262,7 @@ Against ordinary numerics&31,512 state values, all inside the enclosures&42,740 
 \end{minipage}
 
 
-The author of the second program had only the statement of the condition, and finished before opening the first program. The theorem needs only one of the two. The second is the simpler one to trust, because it needs none of the first one's hand steps. It has one short written argument of its own, about the centre. Its author later reviewed the first program, and checked two of that program's six hand steps numerically, not by proof. The numbers suggest the sharper statements $c\ge\tfrac12$ and $h\ge1/(1+3s)$, with the worst case at the centre. We haven't proved those.
+The author of the second program had only the statement of the condition, and finished before opening the first program. The theorem needs only one of the two. The second is the simpler one to trust, because it needs none of the first one's hand steps. It has one short written argument of its own, about the centre. Its author later reviewed the first program and found no gap in it or in its six hand steps, two of which it checked numerically, not by proof. We've rerun the main run of the first program in full, but only the cover check and 2 of the 256 parts of the second. (By the author of a program we mean the AI agent that wrote it.) The numbers suggest the sharper statements $c\ge\tfrac12$ and $h\ge1/(1+3s)$, with the worst case at the centre. We haven't proved those.
 
 \section{What it says about real stars}
 \sub{A star's compactness sets a minimum speed of sound}
@@ -271,7 +271,7 @@ A star with cap $s$ also obeys every larger cap, so $C_\ast(s)$ rises with $s$. 
 PSR~J0740+6620 has a mass of $2.073\pm0.069$ Suns and a radius of $12.49^{+1.28}_{-0.88}$~km~\cite{salmi}. The central values give $C=0.245$, which needs $s\ge0.255$. If the central values are right, \textbf{sound reaches at least $0.505$ of the speed of light} somewhere in that star. Across the 68\% range of radius, at fixed mass, the figure runs from $0.45$ to $0.56$. Our earlier table~\cite{g08} started at $s=\tfrac13$ and said nothing about this star. Three cautions apply. The pulsar spins quickly, which we ignore. We assume that any phase change is fast. And work that adds what is known about nuclear matter already argues for more: Bedaque and Steiner~\cite{bs} find that heavy neutron stars are in strong tension with a limit of $1/\sqrt3=0.577$. What our figure adds is that it uses no nuclear physics.
 
 \sub{Light rings}
-Light can circle outside a star only if $C\ge\tfrac13$. The curve crosses that value at $s\approx0.7211$. So a stable star that sits inside its own light ring must contain matter with a squared sound speed of at least $0.7211$. Maeda's files~\cite{maeda} list the same crossing, $0.721149$, for stable linear stars. Without the stability condition the threshold is $0.6235$, proved for smooth matter~\cite{cab2}.
+Light can circle outside a star only if $C\ge\tfrac13$. The curve crosses that value at $s\approx0.7211$. So a stable star that sits inside its own light ring must contain matter with a squared sound speed of at least $0.7211$. Maeda's files~\cite{maeda} list the same crossing, $0.721149$, for stable linear stars. Without the stability condition, Cabrera Iglesias~\cite{cab2} gives a threshold of $0.6235$ for smooth matter.
 
 \sub{Gas clouds}
 As $s\to0$ gravity becomes Newtonian, and the critical linear star becomes the critical Bonnor--Ebert sphere, the standard model of a gas cloud on the point of collapse. The companion paper~\cite{g11} proves that case by hand, and that proof led to this one.
@@ -280,17 +280,18 @@ As $s\to0$ gravity becomes Newtonian, and the critical linear star becomes the c
 One stable, non-rotating star of ordinary fluid with fast phase changes and $C>C_\ast(s)$ would do it. Anyone can search for one with a short program. A star in the sky that broke the rule could also point to slow phase changes, dark matter in its core, or gravity that isn't Einstein's.
 
 \section{How we checked it}
-All the checkers were AI agents. None of them is a specialist, and nobody but the author has checked the hand proof and the programs together. The first two referees read the longer proof in the repository. Sections~2 to~4 here are a shortened version of it, which the cold reader checked.
+No person has checked the proof. The hand proof is written out in full rather than computed, but AI wrote it, not a person. Every checker below was an AI agent, so they may share blind spots. Andrew Ward used both Anthropic's Claude and OpenAI's models heavily while this work was being done, and we can't say for certain whether one or both worked on this paper, so we name both. The saved changes to this paper and its proof are signed by Claude, and a round of fixes to the earlier paper~\cite{g08} seems to be by OpenAI's Codex, but those records may not show everything. None of the checkers went through the hand proof and the programs together. The hostile referee read the longer proof in the repository, and the second referee read the changes made to it. Sections~2 to~4 here are a shortened version of that proof, which the cold reader checked.
 \begin{center}\small
 \begin{tabular}{@{}p{.24\linewidth}p{.70\linewidth}@{}}\toprule
 Check&Result\\\midrule
 Hostile referee&Re-derived every step of the longer hand proof and checked the pulsation equation against~\cite{kr}. No fatal error and no gap. It corrected a side remark and some wording.\\
 Second referee&Read only what changed after that. Every proof step is right. A side remark that isn't in this paper was still partly wrong.\\
-Attack&400 random layered stars at each of 5 caps, 3,000 with very soft cores at each of 3 caps, and hill climbs. None passed $C_\ast$. The climbs came within about $2\times10^{-6}$.\\
-Stability test&A separate discretised calculation agreed about which stars are unstable in 240 of 240 cases.\\
+Attack, by the hostile referee&400 random layered stars at each of 5 caps, 3,000 with very soft cores at each of 3 caps, and hill climbs. None passed $C_\ast$. The climbs came within about $2\times10^{-6}$.\\
+Stability test, by the hostile referee&A separate discretised calculation agreed about which stars are unstable in 240 of 240 cases.\\
 Blind rebuild&The second program of Table~2. Its author then reviewed the first program, tested its interval arithmetic 19.6 million times against higher precision, and found no gap.\\
 Known values&The curve gives $0.27073365$ at $s=\tfrac13$ and $0.354042$ at $s=1$, matching~\cite{g08} and~\cite{maeda}.\\
-Cold reader&Given only this paper, it re-derived every equation and lemma and found nothing fatal. It found six errors outside the main argument, the worst of them unfair to Maeda, five steps cut too short, and some overclaiming. We've fixed them. Another fresh reader then checked only the new text, found no error in the proof steps and corrected some wording.\\\bottomrule
+Cold reader&Given only this paper, it re-derived every equation and lemma and found nothing fatal. It found six errors outside the main argument, the worst of them unfair to Maeda, five steps cut too short, and some overclaiming. We've fixed them. Another fresh reader then checked only the new text, found no error in the proof steps and corrected some wording.\\
+Final reader&Read the whole paper on 28 December 2026, re-derived most of the hand proof, and compared what we say about eight of our main sources with the sources themselves. It found no error in the maths. It didn't rerun the programs. It did find that our wording suggested the author had checked the proof, which isn't so, and that we hadn't named the AI. This version corrects both.\\\bottomrule
 \end{tabular}
 \end{center}
 
@@ -304,11 +305,13 @@ Cold reader&Given only this paper, it re-derived every equation and lemma and fo
 \end{itemize}
 
 \section{Earlier work}
-\textbf{The conjecture.} Urbano and Veerm\"ae~\cite{uv} state it for every cap, in their Eqs.~20 to~22, and support it with calculations. For $s=1$ the idea goes back to Koranda, Stergioulas and Friedman~\cite{ksf}. Drischler and co-authors~\cite{dris} (Appendix~A) take the smallest radius at each mass from the linear law, which they call a conjecture and credit to~\cite{ksf}. They give numbers for five caps from $\tfrac13$ to 1. Haensel, Lasota and Zdunik~\cite{hlz} also used the linear law to describe the most compact neutron stars.
+\textbf{The conjecture.} Urbano and Veerm\"ae~\cite{uv} state it for every cap, in their Eqs.~20 to~22, and support it with calculations. Drischler and co-authors~\cite{dris} (Appendix~A) take the smallest radius at each mass from the linear law, which they call a conjecture and credit to Koranda, Stergioulas and Friedman~\cite{ksf}. They give numbers for five caps from $\tfrac13$ to 1. Haensel, Lasota and Zdunik~\cite{hlz} also used the linear law to describe the most compact neutron stars.
 
-\textbf{Maeda's proof at $s=1$.} Maeda~\cite{maeda} posted a computer-assisted proof of the exact limit in December 2026. It has a mode equation with no derivative of the density in it, and it compares each star with the linear star that has the same $2m/r$ and $4\pi r^2p$. Those are the two main ideas used here, and Maeda had both first. At $s=1$ Maeda's result also reaches further, because it covers slow phase changes. For perturbations that follow the star's own $p(\eps)$, Maeda's Theorem~V, parts (a) and (c), gives the limit from the same energy test of stability as ours and needs no extra condition. So at $s=1$ our theorem adds nothing to Maeda's. Our variables come from~\cite{g08} and need no fitted correction near the centre. Maeda's files tabulate $C_\ast(s)$ for 11 caps and list other caps as a later theme. We haven't checked Maeda's proof.
+\textbf{Maeda's proof at $s=1$.} Maeda~\cite{maeda} posted a computer-assisted proof of the exact limit in December 2026. It has a mode equation with no derivative of the density in it, and it compares each star with the linear star that has the same $2m/r$ and $4\pi r^2p$. Those are the two main ideas used here, and Maeda had both first. At $s=1$ Maeda's result also reaches further, because it covers slow phase changes. For perturbations that follow the star's own $p(\eps)$, Maeda's Theorem~V, parts (a) and (c), gives the limit from the same energy test of stability as ours and needs no extra condition. So at $s=1$ our theorem adds nothing to Maeda's. Our variables come from~\cite{g08} and need no fitted correction near the centre. Maeda's files tabulate $C_\ast(s)$ for 11 caps and list other caps as a later theme. Maeda's record says that no human mathematician has refereed it, and we haven't checked the proof. It also says that Claude models wrote the proofs and programs, so the match between Maeda's numbers and ours is weaker evidence than it looks.
 
-\textbf{Without stability.} Cabrera Iglesias~\cite{cab2} finds the exact sound speed at which light rings become possible, for smooth matter.
+\textbf{Without stability.} Cabrera Iglesias~\cite{cab2} finds the exact sound speed at which light rings become possible, for smooth matter. We haven't checked that proof either, and its Zenodo record claims no specialist review.
+
+\textbf{Our own earlier papers}~\cite{g08,g11} were also produced with AI, and no specialist has checked them.
 
 \textbf{What we add} is the proof for every cap below 1, apart from $\tfrac13$, which was in~\cite{g08}. For caps between $\tfrac13$ and 1, that paper already gave proved limits within $0.0072$ of the best possible. We searched Zenodo, arXiv, INSPIRE, OpenAlex, GitHub and the web on 26 December 2026. We couldn't open Hartle's 1978 review of limits on neutron stars, or the 1974 paper by Rhoades and Ruffini. If either has this proof, the credit is theirs.
 
@@ -329,7 +332,7 @@ The \TeX{} source is at \href{https://github.com/andrew-scorchsoft/physics/tree/
 \bibitem{kr} K. D. Kokkotas and J. Ruoff, \emph{Radial oscillations of relativistic stars}. \arx{gr-qc/0011093}.
 \bibitem{capd} T. Kapela, M. Mrozek, D. Wilczak and P. Zgliczy\'nski, \emph{CAPD::DynSys: a flexible C++ toolbox for rigorous numerical analysis of dynamical systems}. \arx{2010.07097}.
 \bibitem{bs} P. Bedaque and A. W. Steiner, \emph{Sound velocity bound and neutron stars}. \arx{1408.5116}.
-\bibitem{cab2} E. Cabrera Iglesias, \emph{The sharp universal sound-speed threshold for light rings in relativistic perfect-fluid stars}. \href{https://doi.org/10.5281/zenodo.25060332}{Zenodo 25060332}.
+\bibitem{cab2} E. Cabrera Iglesias, \emph{The sharp universal sound-speed threshold for light rings in relativistic perfect-fluid stars: affine equation-of-state extremality and a computer-assisted proof}. \href{https://doi.org/10.5281/zenodo.25060332}{Zenodo 25060332}.
 \bibitem{g11} A. Ward, \emph{How tightly can a gas cloud be packed?}, Gravity 11. \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-11}{github.com/andrew-scorchsoft/physics}.
 \bibitem{dris} C. Drischler, S. Han, J. M. Lattimer, M. Prakash, S. Reddy and T. Zhao, \emph{Limiting masses and radii of neutron stars and their implications}. \arx{2009.06441}.
 \bibitem{ksf} S. Koranda, N. Stergioulas and J. L. Friedman, \emph{Upper limits set by causality on the rotation and mass of uniformly rotating relativistic stars}, Astrophys. J. \textbf{488}, 799 (1997).

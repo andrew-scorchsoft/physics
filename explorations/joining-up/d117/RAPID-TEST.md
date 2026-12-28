@@ -1,0 +1,5 @@
+# Can rapid modulation beat the argument?
+
+Failure test before the extension. Try two out-of-phase noncommuting rotations of increasing frequency. Test bounded amplitude and square-root growth in amplitude for a commutator effect. A periodic finite chain tests mixing between fixed low modes, not a continuum energy bound.
+
+Run `OPENBLAS_NUM_THREADS=1 python rapid.py`. The signal starts at central momentum in species 1. Measure the final oscillator amplitude in species 3 at that momentum. At frequencies 4,16,64,256 the two truncations (4 and 8 sidebands either way) agreed to the printed nine decimals. At fixed amplitude the signal fell from 0.003812 to 0.0000583. With growing amplitude it changed from 0.01524 to 0.01492. **NUMERICAL** only. A separate high-frequency check of the latter scale uses the leading commutator. The time average of the squared envelope is 3/8, the central matrix element of cos² z is 1/2, and the circular drive gives 1/(4π) after multiplying by frequency. Their product 3/(64π) is about 0.01492. This is a leading small-angle estimate.

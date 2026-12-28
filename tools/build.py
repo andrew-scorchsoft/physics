@@ -54,7 +54,8 @@ def page_papers():
         if p.get("leaves_open"): o.append(f'- **What it leaves open:** {p["leaves_open"]}')
         asks = [d["id"] for d in dirs if p["id"] in d["from"] and d["status"] not in ("done", "dropped")]
         if asks: o.append(f'- **Questions it raised:** {refs(asks)}')
-        o += [f'- **AI used:** {p["ai"]}', f'- **Checks so far:** {p["checks"]}\n']
+        if p.get("doi"): o.append(f'- **On Zenodo:** {p["zenodo"]["level"].lower()}, version {p["zenodo"]["version"]}, [{p["doi"]}](https://doi.org/{p["doi"]}). [Why that level](READINESS.md)')
+        o += [f'- **AI used:** {p["ai"]}'] + [f'  - {w}' for w in p.get("ai_work", [])] + [f'- **Checks so far:** {p["checks"]}\n']
     return "\n".join(o)
 
 def page_results():
@@ -138,7 +139,7 @@ def page_map():
     short.update({"G24": "Radial clocks and waves", "G25": "Magnetic expansion limits",
                   "G26": "Matching horizon histories", "G27": "Finite-time absorption",
                   "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
-                  "G30": "Retimed pulses", "G31": "Second expansion", "G32": "Charge that keeps space smooth"})
+                  "G30": "Retimed pulses", "G31": "Second expansion", "G32": "Charge that keeps space smooth", "G34": "Short pulses"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity"), ("foundations", "Quantum foundations")):
