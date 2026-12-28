@@ -7,6 +7,7 @@
 **There is such a rule, for the strength on the light cone, and also a limit on how good any one rule can be. Corrected: it doesn't meet kill test W1 as we froze it.**
 
 - **No fixed rule is exact everywhere. PROVED**, for rules that use only the points between x and y (**corrected:** and whose weights die away fast enough, such as any rule with a largest n). For any such rule there's an expanding universe where it's wrong, and in any big-bang universe it fails completely for sources close enough to the bang.
+- **No fixed rule is right even at first order in curvature for every tide. PROVED (added)**, if its weights add up to something finite. A thin sheet of matter close enough to either end always fools it. The referee found this and a second agent strengthened it: Theorem D in PROOF.md.
 - **A fixed rule can be as accurate as you like over any chosen range. PROVED**, for the strength on the light cone, in any smooth curved spacetime where the light ray is the only causal route from x to y (**corrected** from "without focal points"). It's exact in flat and de Sitter space as the web gets denser.
 - **A simple example works in simulation. NUMERICAL.** We call it G4. At redshift 1 it's 0.2% off (links: 7%). At redshift 2 it's 2.8% off (links: 20%). **Corrected:** we said that it's right to second order in curvature in any smooth spacetime. That's **FALSE**. It's right to fourth order in the length of the ray (PROVED by exact algebra). If the tide varies along the ray, it's wrong at first order in curvature with matter, and at second order in empty space.
 - **It's noisier.** For a smooth source its scatter is 14 to 22 times the plain rule's, with windows of 40 points or more. **Corrected:** that depends on the window and the source. The blind check found about 31 for a window of 20 to 40 points, and about 3.5 for a source that oscillates several times. The ratio climbs until the web is dense enough, then levels off.
@@ -35,7 +36,7 @@ Take x before y, with n web points between them. For each point z between them, 
 | **W1. Uses only the web** | **Not passed as written. Corrected** | It uses nothing but the web. But the test allows one or two fixed numbers, and G4 has seven: n0, n1 and five fractions. Algebra sets the fractions once the patterns are chosen, so it would pass if the test said "adjustable". We'd be making that change after seeing the rule, so it isn't a pass |
 | **W2. Right in flat and de Sitter space** | **Pass, for a scalar with conformal coupling** | Exact on the light cone at high density, for any window: PROVED. An ordinary massless scalar in de Sitter space has a tail, which this misses. The width in s^2 shrinks like rho^(-1/2), so nothing is left inside the cone. Simulated flat intervals: 0.9966 +- 0.0015 (2.2 sigma low, which we put down to chance) |
 | **W3. Right when space expands** | **Pass, but only in the limit of high density** | Two agents reproduced the limits. At the density we simulated, the referee expects 1.03% and 3.27%, just outside. About five times the density should pass, and nobody has run it. In the limit: off by 0.22% at z = 1 (limit 1%) and 2.75% at z = 2 (limit 3%). A sixth-order version is 1.1% off at z = 2, at four times G4's noise |
-| **W4. Noise under control** | **Pass in flat space**, if the referee's lower bound holds (being checked). Not proved in an expanding universe | We had only proved upper bounds. In an expanding universe there's an upper bound and steady simulations. The constant cost is large |
+| **W4. Noise under control** | **Pass in flat space**, now that the referee's lower bound has been checked. Not proved in an expanding universe | We had only proved upper bounds. In an expanding universe there's an upper bound and steady simulations. The constant cost is large |
 | **W5. Not already out there** | **We found no earlier example** | A separate agent has now done [a full search](../PRIOR-WORK.md). Most of the parts are already published |
 
 ## Numbers
@@ -132,7 +133,7 @@ The Zenodo papers aren't refereed. One paper on noise, by Bai (Zenodo 22810458),
 
 ## What this leaves open
 
-1. **Can a rule that sets its own window be exact in the limit?** Theorem A allows it. The window could grow with something the web can count, such as the number of points in y's past.
+1. **Can a rule that sets its own window be exact in the limit?** Theorem A allows it. The window could grow with something the web can count, such as the number of points in y's past. **Added:** check 2 finds that a fixed rule can be exact for all gentle tides if its weights die away slowly. The question is now whether its noise can stay under control. That's [D142](../../../DIRECTIONS.md#d142).
 2. **How little noise is possible?** What's the smallest scatter for a rule that's right to fourth order in the length of the ray? We tried 11 patterns and found nothing much better than G4.
 3. **A vacuum state built on it.** The Sorkin-Johnston state starts from the link rule. Does it still work with G4, whose weights are sometimes negative?
 4. **The tail, light and gravitational waves.** Can the part of a wave inside the light cone be added using only the web? Without it, this rule can't carry an ordinary massless scalar or a gravitational wave across our universe.
@@ -143,7 +144,7 @@ The Zenodo papers aren't refereed. One paper on noise, by Bai (Zenodo 22810458),
 
 ## What would change our mind
 
-- A hole in the referee's repairs, which are being checked now.
+- A hole in the parts of [check 2](../checks/check-2.md) marked new, which nobody has checked.
 - A denser simulation where G4's far bins drift from the predicted 0.98.
 - An earlier paper with an order-weighted response.
 

@@ -69,8 +69,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
 | Not yet | [D126 · Can a relativistic web of points have a quiet quantum vacuum?](#d126) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
 | Not yet | [D130 · Do negative-energy bubbles of nothing always bounce?](#d130) | Idea | Take a smooth, round bubble of nothing in empty five-dimensional space with energy below zero. If it starts by shrinking, does it always turn round, or can it shrink to a naked singularity? |
-| Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Active | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
+| Not yet | [D131 · Is there a rule for waves on a random web that works in an expanding universe?](#d131) | Done | In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control? |
 | Not yet | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](#d132) | Idea | We know that a web in the expanding patch of de Sitter space allows finite states close to the usual vacuum. Does a recipe that uses only the web and cosmic time, with nothing ordinary put in, tend to that vacuum as the points get denser? |
+| Not yet | [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](#d142) | Idea | Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -903,17 +904,18 @@ Take a smooth, round bubble of nothing in empty five-dimensional space with ener
 <a id="d131"></a>
 ### D131 · Is there a rule for waves on a random web that works in an expanding universe?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 In four dimensions, the usual link rule gives waves the wrong strength across an expanding universe. Is there a rule, built from the web alone, that gives the right strength on average and keeps the noise under control?
 
 - **Why it matters:** Without one, this kind of grainy spacetime can't carry light or gravitational waves across the real universe. Hamilton (zenodo.23851814) shows that reweighting pairs by how many points lie between them can't fix it. The other published route, which steps a wave forward point by point, has the right average for short waves in curved space, but we proved that its noise grows exponentially for a wide class of such rules (R100).
 - **First step:** Chains of points inside thin intervals that hold many points do carry the missing factor, on paper. Build a rule from them and sprinkle it. See section (e) of explorations/no-shared-vacuum/blind-signal/REPORT.md. A rough version gives 0.990 of the right strength from redshift 1, against 0.926 for plain links, but it needs a great many points.
 - **What would kill it:** A published rule that already does this, or a proof that no quantity on the web near a link can see the factor. Counts of points between the pair are already ruled out, and so are corrections that use only the web near the two ends. A chain rule dies if its noise has to grow faster than the plain rule's.
+- **How it ended:** Partly. A rule that also reads how the points in between are ordered gives the right light-cone strength in flat and de Sitter space, and is off by 0.22% at redshift 1 and 2.75% at redshift 2 on a dense enough web (R336). But it uses seven fixed numbers where we'd allowed two, it's about 3 to 30 times noisier, and it has no tail inside the light cone. No fixed rule with weights of finite sum can be right even at first order in curvature for every tide (R337), though one can be as accurate as you like over a chosen range (R338).
 - **Grows from:** [R312](RESULTS.md#r312), [R100](RESULTS.md#r100), [R309](RESULTS.md#r309)
 - **What we saw:** While sizing the field's jitters today, an agent found that light on the plain link rule would make the cosmic microwave background 45,000 times too dim for its colour.
 - **Closest published work:** Hamilton (zenodo.23851814), section 8, shows the mismatch in general and rules out the simplest fixes. Boguna and Krioukov (2506.18745) build a wave operator from distances on the web, shown to work in flat space. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No corrected link rule found.
-- **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
+- **Working notes:** [explorations/web-waves/README.md](explorations/web-waves/README.md)
 
 <a id="d132"></a>
 ### D132 · In an expanding universe, can a random web pick its own quiet vacuum?
@@ -929,6 +931,21 @@ We know that a web in the expanding patch of de Sitter space allows finite state
 - **What we saw:** With a in step with the density, the web's extra noise fell from 22% to 13% to 10% as the density rose sixteenfold. That was predicted before the run. With the choice used before, it didn't fall.
 - **Closest published work:** Surya, X and Yazdi (1812.10228) study the standard state on webs in a finite slab of de Sitter space. Aslanbeigi and Buck (1306.3231) show that it fails for light fields in the smooth expanding patch. Searched: 28 December 2026, a full search: explorations/no-shared-vacuum/PRIOR-WORK-4.md. No earlier example found.
 - **Working notes:** [explorations/no-shared-vacuum/quiet-vacuum/REPORT.md](explorations/no-shared-vacuum/quiet-vacuum/REPORT.md)
+
+<a id="d142"></a>
+### D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?
+
+**Not scored yet · Idea**
+
+Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise?
+
+- **Why it matters:** If it can, a web of points can carry waves through curved spacetime with a known price in noise. If it can't, exact waves and quiet webs exclude each other, which would limit any theory of fields on causal sets.
+- **First step:** The no-go in R337 needs weights with a finite sum. An unchecked construction (Theorem 3 in the notes) gets round it with weights that die away slowly. Check it, then work out its scatter in flat space, or find a lower bound on the scatter of any exact rule from the noise needed to see a thin sheet of matter near one end.
+- **What would kill it:** A published trade-off of this kind, or a short argument that the noise is always finite or always infinite.
+- **Grows from:** [R337](RESULTS.md#r337), [R338](RESULTS.md#r338)
+- **What we saw:** The agent checking our no-go tried to weaken its condition and found that it breaks: just past it, one fixed rule is exactly right.
+- **Closest published work:** Pellegrin (zenodo.23632256) shows how weakly short chains sense the start of a wave. Fathi (zenodo.23678840) bounds how fast a web's order reveals an expansion history. Neither has a response or its noise. Searched: 28 December 2026: explorations/web-waves/PRIOR-WORK.md and section 4 of the notes. arXiv, INSPIRE, Zenodo, GitHub and the web. No earlier example found.
+- **Working notes:** [explorations/web-waves/checks/check-2.md](explorations/web-waves/checks/check-2.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

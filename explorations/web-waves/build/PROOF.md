@@ -1,6 +1,6 @@
 # Proofs
 
-Written by the builder, 28 December 2026. **One separate agent has since refereed it**: see [the referee's report](../checks/referee-1.md). Its corrections are marked "Corrected" below. The repairs it supplied have not been checked by anyone else, and no specialist has read any of this.
+Written by the builder, 28 December 2026. **One separate agent has since refereed it**: see [the referee's report](../checks/referee-1.md). A second agent then checked the referee's repairs, filled the gap in one and strengthened another: see [check 2](../checks/check-2.md). Corrections are marked "Corrected" below. Parts marked "new" in check 2 have been checked by nobody. No specialist has read any of this.
 
 **Three conditions apply throughout (added after refereeing):**
 
@@ -27,7 +27,7 @@ Written by the builder, 28 December 2026. **One separate agent has since referee
 
 and given n the points of I(x,y) are n independent points of a fixed plane-wave interval, whatever tau is.
 
-*Why.* Boost along the ray while shrinking the thin directions. The metric tends to the Penrose limit of the ray, a plane wave, which has a scaling symmetry that changes tau and nothing else in the order. In the plane wave the condition "z lies between x and y" at affine position w reads: a quadratic form Q(z_perp) + (null offset) lies in an interval of length proportional to tau^2, with det Q proportional to [b(1,0) / (b(1,w) b(w,0))]^2. This is the composition rule for Jacobi matrices. Integrating over offset and z_perp gives weight b(1,w)b(w,0)/b(1,0). The volume formula is Hamilton's (zenodo 23851814, needle factor c), but Hamilton proves the limit only for small regions. **Corrected:** along a whole ray it needs the one-route condition above and the argument sketched in the referee's report. A determinant formula of this kind for every chain count is in Pellegrin (zenodo 23425395, eq. 3.10) for fixed-polarisation vacuum waves. ∎
+*Why.* Boost along the ray while shrinking the thin directions. The metric tends to the Penrose limit of the ray, a plane wave, which has a scaling symmetry that changes tau and nothing else in the order. In the plane wave the condition "z lies between x and y" at affine position w reads: a quadratic form Q(z_perp) + (null offset) lies in an interval of length proportional to tau^2, with det Q proportional to [b(1,0) / (b(1,w) b(w,0))]^2. This is the composition rule for Jacobi matrices. Integrating over offset and z_perp gives weight b(1,w)b(w,0)/b(1,0). The volume formula is Hamilton's (zenodo 23851814, needle factor c), but Hamilton proves the limit only for small regions. **Corrected:** along a whole ray it needs the one-route condition above and the argument in section 3 of check 2. A determinant formula of this kind for every chain count is in Pellegrin (zenodo 23425395, eq. 3.10) for fixed-polarisation vacuum waves. ∎
 
 **Proposition 1.** As rho grows, the mean response of the rule F tends to delta(tau^2)/(2 pi) times
 
@@ -37,7 +37,7 @@ where E[.|n] is over n independent points of the plane-wave interval. The true r
 
     **strength = R * sum_n g_n E[F|n],   R = b(1,0) / sqrt(c),   and a right rule needs  sum_n g_n E[F|n] = X := 1/R.**
 
-*Proof.* n is Poisson with mean mu = rho (pi/24) c tau^4, and int d(tau^2) e^(-mu) mu^n / n! = (1/2) sqrt(24/(pi rho c)) Gamma(n+1/2)/n!. The rest is the constant in the link rule. The limit under the integral over x is dominated: |F| is bounded and vanishes for n >= n1, and near y the measure is of order r dr. (**Gap, fixable:** this needs volume >= const * tau^4 for every x in the source at once. See the referee's report.) ∎
+*Proof.* n is Poisson with mean mu = rho (pi/24) c tau^4, and int d(tau^2) e^(-mu) mu^n / n! = (1/2) sqrt(24/(pi rho c)) Gamma(n+1/2)/n!. The rest is the constant in the link rule. The limit under the integral over x is dominated: |F| is bounded and vanishes for n >= n1, and near y the measure is of order r dr. (**Gap, now filled:** this needs volume >= const * tau^4 for every x in the source at once. See section 3 of check 2.) ∎
 
 For a flat expanding universe b, c reduce to R = a_x a_y / sqrt A. For a straight ray in flat or de Sitter space the plane wave is flat, so **every interval rule fixed in flat space is exactly right in de Sitter space (PROVED).**
 
@@ -51,7 +51,20 @@ For a flat expanding universe b, c reduce to R = a_x a_y / sqrt A. For a straigh
 - **Corollary (PROVED).** In any big-bang universe with a_x -> 0 and A staying finite and positive, a fixed rule with sum g_n sup|F_n| finite has strength at most R times that sum. So it tends to **zero** for sources near the bang. No fixed rule works at every redshift.
 - **What this doesn't cover.** Rules that look outside I(x,y), rules whose sum S diverges, and rules whose window grows with something the web can count, such as the number of points in the past of y.
 
-**First order in curvature (the referee's addition, checked by nobody else).** No rule with S finite is right even at first order in curvature for every tide along the ray. The argument is in the referee's report.
+**Weaker condition (added by the second check).** Theorem A needs only sum g_n sup|F_n| finite, and it holds in empty space too. The proof is in [check 2](../checks/check-2.md), and nobody else has read that part.
+
+## 2b. No fixed rule is right at first order in curvature (PROVED)
+
+*Argued by the referee, then proved again in a stronger form by a separate agent. The full proof is Theorem 1 in [check 2](../checks/check-2.md).*
+
+**Theorem D.** Let F be a fixed interval rule with sum_n sup|F_n| finite and strength not zero in flat space. Then there's a u_0 > 0 such that F is wrong at first order in curvature for every thin sheet of matter within a fraction u_0 of either end of the ray. The universes can be smooth, flat and expanding, and obey the null and dominant energy conditions.
+
+*Why.* A sheet at a fraction u along the ray changes the strength needed by an amount proportional to u. Only a fraction 3u^2 of the points lie on its near side, and the rest hardly notice it. By Cauchy-Schwarz the rule's response is at most 2 sqrt(2) M u^2, with M = sum sqrt(n) g_n sup|F_n|. For small u that's too little.
+
+**Read it carefully:**
+
+- It says that each rule has a tide it gets wrong. It doesn't say that one tide beats every rule: for any one tide from ordinary matter, a three-point rule can be right at first order.
+- **The condition can't be dropped.** With weights that die away more slowly (only sum g_n sup|F_n| finite), a single fixed rule can be *exactly* right on every ray whose tides are gentle and vary slowly. That's Theorem 3 in check 2. Nobody has checked it, and its noise may be unbounded.
 
 ## 3. A fixed rule can be as good as you like (PROVED)
 
@@ -73,13 +86,13 @@ and c is itself read off from the growth rate of Phi.
 
 There's no bias from non-linear functions of noisy counts, because F is linear in the unbiased estimates.
 
-## 4. Scatter (upper bound PROVED after repair; the rest rests on the referee's unchecked addition)
+## 4. Scatter (upper bound PROVED after repair; the fixed ratio PROVED with the referee's lower bound, since checked)
 
 **Corrected.** As first written, three things here were wrong or missing:
 
 - The bound fails for a source that vanishes on the cone but not inside it. J^2 should be its largest value across the thickness, at each time and direction. The limit needs J continuous at the cone.
 - Step 3 is false near the observer. L and L' should be times back from y, not distances.
-- Two upper bounds say nothing about a ratio. The referee supplies the missing lower bound for links, so the fixed ratio follows, for a source of a given shape on a dense enough web.
+- Two upper bounds say nothing about a ratio. The referee supplied the missing lower bound for links, and check 2 confirmed it with a cleaner proof. So the fixed ratio follows, for a source of a given shape on a dense enough web.
 
 **Theorem C.** In flat space let F be bounded by B and zero for n >= n1, and let J be bounded, supported within duration T. Then
 

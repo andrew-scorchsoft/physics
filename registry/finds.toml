@@ -2281,3 +2281,18 @@ paper = "no"
 paper_note = "A remark in the paper on N173 at most, with credit to Hamilton."
 tell = "Tsilioukas and co-authors (2612.35925), who use a link rule for gravitational waves in flat space. No email for now: they don't claim it for an expanding universe."
 notes = "explorations/no-shared-vacuum/real-universe/REPORT.md"
+
+[[find]]
+id = "N186"
+title = "A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature."
+use = "People building fields on causal sets get a working repair for expanding universes, its price in noise, and a clear limit on what any such rule can do."
+size = "useful"
+results = ["R336", "R337", "R338"]
+closest = "Cleary (zenodo.25296412) has order-dependent weights in a wave operator. Hamilton (zenodo.23851814) shows that counting points can't fix the strength. Pellegrin (zenodo.23425395) has the average chain counts for empty plane waves. Fathi (zenodo.23678840) uses the no-go's mechanism for another question."
+ours = "Using such weights to repair a response in curved spacetime, the no-go at first order, and the proof that chains alone are enough. We found no earlier example of those."
+search = "full"
+searched = "28 December 2026. arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web, with the closest papers opened, then a second search on the no-go. Bai (zenodo.22810458) is locked. See explorations/web-waves/PRIOR-WORK.md."
+paper = "maybe"
+paper_note = "A short paper for specialists, better once D142 is settled. It needs a fresh search first, because this corner moves weekly."
+tell = "Hamilton, Cleary and Surya, whose work it bears on. No email: it isn't written up, and few results rest on it."
+notes = "explorations/web-waves/README.md"

@@ -305,6 +305,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R313](#r313) | In the standard (Sorkin-Johnston) state with the four-dimensional link rule and no mass, the noise in any one smooth average of the field, held at a fixed size, grows without limit as the region of flat spacetime around it grows. Some other state can keep any fixed, finite list of averages quiet. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/growth) |
 | [R314](#r314) | With the four-dimensional link rule on a random web in flat spacetime, no choice of state avoids noisy smooth averages. For a blob of any one fixed size, the variance averaged over every place and time in the region grows in step with the region's duration, in every state. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
 | [R315](#r315) | On a random web in the expanding patch of de Sitter space, with the four-dimensional link rule, there are finite states that look the same everywhere in space and tend to the usual vacuum (Bunch-Davies) as the points get denser. | ✅ Proved | 👀 Read only | [notes](explorations/no-shared-vacuum/quiet-vacuum) |
+| [R336](#r336) | On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space. | 🔢 Numerical |  | [notes](explorations/web-waves) |
+| [R337](#r337) | Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
+| [R338](#r338) | Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough. | ✅ Proved | 👀 Read only | [notes](explorations/web-waves) |
 
 ## Details
 
@@ -3195,3 +3198,34 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The usual vacuum is put in by hand, and the same trick reaches any ordinary state. So the web allows a good state but doesn't pick one. The referee filled a gap in the proof, and nobody has checked that repair.
 - **Used in:** [D132](DIRECTIONS.md#d132)
 - **Source:** [notes](explorations/no-shared-vacuum/quiet-vacuum)
+
+<a id="r336"></a>
+### R336 · 🔢 Numerical
+
+**On a random web in our universe, a rule that weights each pair by how the points between them are ordered gives waves nearly the right strength on the light cone. At high density it's off by 0.22% from redshift 1 and 2.75% from redshift 2, where plain links are off by 7% and 20%. It's exact in flat and de Sitter space.**
+
+- **Why:** Counting the points between two events gives only the volume. Their order also shows how the focusing is spread along the ray, and four patterns of it can cancel the error to fourth order in the ray's length.
+- **Weak point:** An agent given only the rule derived and simulated the same strengths. The rule has seven fixed numbers. No simulated web in our universe has been dense enough to pass at redshift 2. It's about 3 to 30 times noisier than links, depending on the source and the window. It gives only the light-cone part, so it's complete only for a field with conformal coupling. Cleary (zenodo.25296412) had this kind of weight first, in a wave operator.
+- **Source:** [notes](explorations/web-waves)
+
+<a id="r337"></a>
+### R337 · ✅ Proved
+
+**Take any fixed rule that sends waves between two points of a random web using only the points between them, with weights whose largest sizes add up to something finite. It can't give the right strength on the light cone even at first order in curvature for every spacetime. A thin sheet of matter close enough to either end of the ray always fools it.**
+
+- **Why:** A sheet a small fraction u along the ray changes the right answer in proportion to u. But only about 3u^2 of the points lie on its near side, so the rule's response is at most of order u^2.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Each rule has a sheet that fools it, but no one sheet fools them all. If the weights die away more slowly, one fixed rule seems able to be exact for all gentle curvature, though nobody has checked that proof. One agent argued it, and another proved it afresh in a stronger form. The method is standard in statistics.
+- **Used in:** [D142](DIRECTIONS.md#d142)
+- **Source:** [notes](explorations/web-waves)
+
+<a id="r338"></a>
+### R338 · ✅ Proved
+
+**Over any chosen range of smooth curved spacetimes where light has only one route, some fixed rule using only the points between two events gives waves on a random web the right light-cone strength, to within any error you like. Counts of chains between the two points are enough.**
+
+- **Why:** As chains get longer, their average numbers in a thin interval settle on the exact focusing factor. So a finite set of them can match it as closely as you like.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Nothing limits the noise, which grows with the accuracy. It covers the light-cone strength only, not any tail. The average chain counts are Pellegrin's for a class of empty waves (zenodo.23425395), and the approximation method is standard. One agent refereed the proof, and another filled a gap about thin intervals.
+- **Used in:** [D142](DIRECTIONS.md#d142)
+- **Source:** [notes](explorations/web-waves)

@@ -124,6 +124,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N186](#n186) | A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -2250,6 +2251,20 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Tsilioukas and co-authors (2612.35925), who use a link rule for gravitational waves in flat space. No email for now: they don't claim it for an expanding universe.
 - **The full record:** [R312](RESULTS.md#r312)
 - **Working notes:** [explorations/no-shared-vacuum/real-universe/REPORT.md](explorations/no-shared-vacuum/real-universe/REPORT.md)
+
+<a id="n186"></a>
+### N186 · A random web can carry a wave's light-cone strength across an expanding universe almost correctly, if the rule reads how the points in between are ordered. But no fixed rule of finite total weight can be right for every spacetime, even for slight curvature.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People building fields on causal sets get a working repair for expanding universes, its price in noise, and a clear limit on what any such rule can do.
+- **Closest earlier work:** Cleary (zenodo.25296412) has order-dependent weights in a wave operator. Hamilton (zenodo.23851814) shows that counting points can't fix the strength. Pellegrin (zenodo.23425395) has the average chain counts for empty plane waves. Fathi (zenodo.23678840) uses the no-go's mechanism for another question.
+- **What we add:** Using such weights to repair a response in curved spacetime, the no-go at first order, and the proof that chains alone are enough. We found no earlier example of those.
+- **What we searched:** 28 December 2026. arXiv, INSPIRE citation lists, Zenodo, GitHub, theses and the web, with the closest papers opened, then a second search on the no-go. Bai (zenodo.22810458) is locked. See explorations/web-waves/PRIOR-WORK.md.
+- **Paper:** A short paper for specialists, better once D142 is settled. It needs a fresh search first, because this corner moves weekly.
+- **Who might want to know:** Hamilton, Cleary and Surya, whose work it bears on. No email: it isn't written up, and few results rest on it.
+- **The full record:** [R336](RESULTS.md#r336), [R337](RESULTS.md#r337), [R338](RESULTS.md#r338)
+- **Working notes:** [explorations/web-waves/README.md](explorations/web-waves/README.md)
 
 ## What we left out, and why
 

@@ -201,8 +201,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D108 · How many events resolve the second expansion?](DIRECTIONS.md#d108) 🌱 Ours | Not linked to one yet |
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D130 · Do negative-energy bubbles of nothing always bounce?](DIRECTIONS.md#d130) 🌱 Ours | Not linked to one yet |
-| [D131 · Is there a rule for waves on a random web that works in an expanding universe?](DIRECTIONS.md#d131) 🌱 Ours | Not linked to one yet |
 | [D132 · In an expanding universe, can a random web pick its own quiet vacuum?](DIRECTIONS.md#d132) 🌱 Ours | Not linked to one yet |
+| [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](DIRECTIONS.md#d142) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
