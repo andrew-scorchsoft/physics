@@ -1912,7 +1912,7 @@ from = ["R100"]
 notes = "explorations/no-shared-vacuum/README.md"
 spark = "The agent breaking D125 found that the field's average square rises with the size of the region for every rule it tried, on random points and on lattices, and that no other choice of vacuum helps."
 closest = "Johnston's thesis (1010.5514, section 4.8.2): on infinite sets the sums for the usual vacuum may not converge. Wizimirski's theorem (as proved in math-ph/0602036, Theorem 6.10): a relativistic field with a value at each point and a finite mean square is constant. Bombelli, Henson and Sorkin (gr-qc/0605006): a sprinkling can't pick a direction in time."
-searched = "27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. The stronger version needs its own search."
+searched = "27 December 2026. A full search for the first version of the claim, by a separate agent, found no earlier example. Johnston's thesis (1010.5514, section 4.8.2) already doubts that the usual vacuum exists on infinite sets. A second full search, on 28 December, for the stronger version found no earlier example either. Moore's 1988 comment and the reply to it couldn't be opened."
 
 
 [[direction]]

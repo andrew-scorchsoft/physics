@@ -32,7 +32,7 @@ Written down on 27 December 2026, before any check.
 | [Answer the question from scratch](blind/REPORT.md) | No. **Same answer, by a different and simpler proof, and it goes further.** It covers two dimensions and every rule that respects cause and effect. Even a preferred frame doesn't help: the state must also pick a moment in time |
 | [Full search](PRIOR-WORK.md) | Yes. **No earlier example found.** The recipe for the usual vacuum was already known to be in doubt on endless webs. The search came before the stronger version, so it needs repeating |
 | [Expanding space](de-sitter/REPORT.md): does it hold there too, against what a 2018 paper reports? | Yes. **It holds for the full symmetry of de Sitter space, but not for an expanding universe,** where a finite state exists that looks the same everywhere in space. In the middle of the 2018 paper's slab the field's spread keeps growing. Their plotted averages stand. No referee yet: [in progress](referee-3/REPORT.md) |
-| [Second search](PRIOR-WORK-2.md), for the stronger version | Yes |
+| [Second search](PRIOR-WORK-2.md), for the stronger version | Yes. **No earlier example found of the theorem.** The question is known: Johnston and Sorkin both raise it. So is the growth in links, from 1988. Two 1988 papers still need reading before we publish |
 | [Referee for the added theorems](referee-4/REPORT.md) | Yes |
 | [Fresh referee for the blind proof](referee-2/REPORT.md) | Yes. **It holds.** Repairs to details, none to a statement. Its own additions haven't been checked |
 | [Growth](growth/REPORT.md): must the average spread grow without limit in every state, even one with a preferred frame? | Yes |
