@@ -42,3 +42,7 @@ Two December arXiv preprints were accessible via mirrors. The following identifi
 * Andrea Pistolesi, [Relative Entropy for Quasi-free Bosonic States](https://zga-arxiv.unionpdf.com/pdf/2612.27574), arXiv:2612.27574v1, 16 December. The abstract describes relative entropy for a perturbed bosonic KMS state compared with a reference KMS state.
 
 A comparable estimate on the full low-frequency rows for varying rough coefficients, or a general theorem implying the state-uniform cost for projected evolution, would change this assessment. That first comparison concerned Theorems 1–3. For the moving-band law in Theorem 4 and the boost corollary see the [initial search](../../../explorations/joining-up/d144/PRIOR.md) and the [comparison after solving](../../../explorations/joining-up/d144/FINAL-SEARCH.md).
+
+## A related moving-packet calculation
+
+A [further comparison](../../../explorations/joining-up/d148/COMPARISON-SEARCH.md) for the detector application found [Tao, Hexagon 2612.06884v1](https://hexagonmath.org/pdf/2612.06884v1), Sections 1.3–1.5. A two-field packet undergoes a rotation through a matrix potential. That calculation keeps the carrier fixed while the laboratory grows, and estimates the energy after switching off. Section 8 here uses a growing carrier in a fixed region and bounds the original free energy during the pulse. The dependence of the phase on carrier momentum has well-known precedents in wave propagation.

@@ -343,14 +343,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R320](#r320) | With opposite caps the R319 limit is multiplied by incident axis mass w. Keeping fraction λ of the logarithmic band replaces α by λα. A single cap costs another factor of two in the exponent, giving a hemisphere limit of 68.63% with unlimited modes. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/BAND.md) |
 | [R321](#r321) | With two opposite caps of incident mass 0<w<1 and full band, rank at most three and O(a ln a) radiation modes suffice for a joint fraction at least w+c/ln a for some c>0 at all sufficiently large a. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d118/ADDENDUM.md) |
 | [R331](#r331) | For finitely many massive real scalars in 3+1 dimensions, no nonzero smooth compact local quadratic control in q, p and spatial gradients of q keeps the original total free energy finite throughout on vacuum. On any interval containing a nonzero control, the output energy integrated over time grows at least logarithmically in the output momentum cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d117/BLIND.md) |
-| [R332](#r332) | Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d117/CONTACT.md) |
-| [R333](#r333) | Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/RAPID.md) |
+| [R332](#r332) | Cutting off the dynamics itself in the same quadratic class also forces at least a logarithmic time-integrated cost at fixed nonzero control, uniformly over the initial state, even if the state changes with cutoff. | ✅ Proved | 👀 Read only | [G35](PAPERS.md#g35) |
+| [R333](#r333) | Even with arbitrarily rapid changes in time, a bounded total vacuum free energy throughout forces the probe output to lose all information about every fixed finite source code as the momentum cutoff rises. For a qubit the worst half trace error with reference is at least 3/4 in the limit inferior. | 🔗 Conditional | 👀 Read only | [G35](PAPERS.md#g35) |
 | [R334](#r334) | With ideal degenerate registers and delayed commuting ports, a massive scalar vacuum and fixed Schwartz pair can be collected into a central qubit with vanishing reference-sensitive error in time O(R), keeping the field energy within any fixed margin above the maximum input energy. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/POINTER.md) |
 | [R335](#r335) | In the ideal distributed port model, a fixed pair with finite mean free energy suffices for transfer with uniformly bounded field energy, without Schwartz regularity. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d117/SECOND.md) |
 | [R339](#r339) | For arbitrary local matter contractions of radius r averaged against a fixed bounded compact spatial weight in three dimensions, the change from vacuum at mean energy E is O(r√E) as r tends to zero. The power is sharp, even with free scalar matter. | ✅ Proved | 👀 Read only | [notes](explorations/joining-up/d140/ARRAY.md) |
 | [R340](#r340) | With a bounded matter source resolved at radius r in a fixed pulse, the sum of the two label runs’ time-integrated matter energies must grow at least as r⁻² to approximate two coherent outputs within fixed half trace error less than half their half trace distance. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d140/GATE.md) |
-| [R341](#r341) | R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d141/BLIND.md) |
-| [R342](#r342) | In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d141/PAIR-BLIND.md) |
+| [R341](#r341) | R333 still holds with no uniform derivative bounds in space or time. On every fixed momentum ball the change in the classical output rows is O(1/√log Λ) even in Hilbert–Schmidt norm. A weak two-field rotation matches the order. | 🔗 Conditional | 👀 Read only | [G35](PAPERS.md#g35) |
+| [R342](#r342) | In R341 the improvement over 3/4 half diamond error for a vacuum–pair qubit is at most O(1/log Λ), uniformly for pairs in a fixed band. For any fixed such pair of one species a suitable equal-mass probe and tailored profiles attain this order. Even the interference signal attains it for some pairs. | 🔗 Conditional | 👀 Read only | [G35](PAPERS.md#g35) |
 | [R255](#r255) | At density 64 and 90% peak contrast strictly in the gap, a 4 by 4 array with just eight contributing pixels reached 56.08% and 56.48% in a separate replication. The decision uses ten nonuniform magnitude levels per contributing pixel. At 50% contrast a single bit per contributing pixel suffices to beat chance. | 🔢 Numerical |  | [G21](PAPERS.md#g21) |
 | [R256](#r256) | After turning both windows through 90 degrees, the two time histories in Figure 6 of G21 differ in their first covariance correction even for the ordinary variance. A centred squared-coordinate gain separates the second moment of the squared time profile after calibration. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R257](#r257) | For a smooth time-odd quadrupole, six calibrated population quantities at separations 4 and 5+2√6 on the turned axis determine all first covariance corrections of centred coordinate-axis views at fixed separations of at least 4. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
@@ -363,6 +363,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R316](#r316) | For the two Figure 7 histories, the normalised covariance difference on one shared sample is O(X^(-3)), including the two moving poses allowed by R277. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R317](#r317) | The five-setting population estimates at R=4 have uniform O(X^(-1/2)) bias for odd profiles with a common gap margin and bounded weak derivatives through order 37, also for the squared duration under a positive energy floor. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R318](#r318) | With a positive energy floor and the bounds of R317, a terminating search gives one finite density, frequency and sample count for any prescribed absolute accuracy in squared duration and confidence. Five ordinary poses suffice. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R350](#r350) | With the bounded vacuum energy of R341 and both incoming momenta below b≥1 in mass units, the improvement over 3/4 half diamond error is at most order min(1,b²/log Λ), uniformly over all vacuum–pair codes in that band. The order is attainable with an equal-mass probe and choice of packet. | 🔗 Conditional | 👀 Read only | [G35](PAPERS.md#g35) |
+| [R351](#r351) | At a sufficiently large constant times √log Λ, an incoming pair chosen at each cutoff transfers its qubit coherently with half diamond error tending to zero, under any fixed positive ceiling on the vacuum run. | 🔗 Conditional | 👀 Read only | [G35](PAPERS.md#g35) |
+| [R352](#r352) | For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually. | 🔗 Conditional | 👀 Read only | [G35](PAPERS.md#g35) |
+| [R353](#r353) | For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
+| [R354](#r354) | Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ². | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/PROOF.md) |
+| [R355](#r355) | At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run. | 🔗 Conditional | 👀 Read only | [notes](explorations/joining-up/d148/COMPARISON.md) |
 
 ## Details
 
@@ -3654,7 +3660,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** High momentum blocks of the centred covariance admit stronger bounds in terms of free energy. Smoothness suppresses coupling across a wide gap in momentum. This avoids assuming any uniform propagator bound as the cutoff rises.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Sharp momentum compression, fixed coefficients, positive masses and a fixed time interval containing a nonzero interaction. The state-uniform conclusion differs from the vacuum output-only test.
-- **Source:** [notes](explorations/joining-up/d117/CONTACT.md)
+- **Source:** [G35](PAPERS.md#g35)
 
 <a id="r333"></a>
 ### R333 · 🔗 Conditional
@@ -3665,7 +3671,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Homogeneous quadratic class of R331 with common compact support and uniform bounds on all spatial derivatives, including order zero. Fixed code, fixed duration, vacuum probes. No access to the source in the final decoder.
 - **Used in:** [D141](DIRECTIONS.md#d141)
-- **Source:** [notes](explorations/joining-up/d117/RAPID.md)
+- **Source:** [G35](PAPERS.md#g35)
 
 <a id="r334"></a>
 ### R334 · 🔗 Conditional
@@ -3720,7 +3726,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Finitely many massive scalar species in three spatial dimensions, common compact support and duration, bounded raw quadratic coefficients, sharply compressed dynamics and bounded original free energy throughout the vacuum run. Fixed finite source code, independent vacuum probe and no source access for decoding.
 - **Used in:** [D148](DIRECTIONS.md#d148), [D144](DIRECTIONS.md#d144)
-- **Source:** [notes](explorations/joining-up/d141/BLIND.md)
+- **Source:** [G35](PAPERS.md#g35)
 
 <a id="r342"></a>
 ### R342 · 🔗 Conditional
@@ -3731,7 +3737,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Vacuum probes and deterministic readout with all probe species available. Measurement and preparation suffice for the example. No entanglement transmission, optimal leading constant or rate for arbitrary codes is inferred.
 - **Used in:** [D144](DIRECTIONS.md#d144)
-- **Source:** [notes](explorations/joining-up/d141/PAIR-BLIND.md)
+- **Source:** [G35](PAPERS.md#g35)
 
 <a id="r255"></a>
 ### R255 · 🔢 Numerical
@@ -3861,3 +3867,68 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** R317 ensures termination. Independent pairs and common independent additive noise up to offsets, with a known variance ceiling. No tractable onset computed. Fixed digitisation and unknown changes in the noise law are outside the proof.
 - **Used in:** [D134](DIRECTIONS.md#d134)
 - **Source:** [G21](PAPERS.md#g21)
+
+<a id="r350"></a>
+### R350 · 🔗 Conditional
+
+**With the bounded vacuum energy of R341 and both incoming momenta below b≥1 in mass units, the improvement over 3/4 half diamond error is at most order min(1,b²/log Λ), uniformly over all vacuum–pair codes in that band. The order is attainable with an equal-mass probe and choice of packet.**
+
+- **Why:** Shell inversion bounds the full rows in operator norm and the antilinear part in Hilbert–Schmidt norm. These different estimates close the commutators even at unbounded Schmidt rank. Two pulse calculations give the matching order. The proof and the manuscript received independent checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Sharp momentum compression, fixed spacetime support and bounded coefficients of the quadratic density. Independent vacuum probe. Deterministic probe-only decoding.
+- **Used in:** [D149](DIRECTIONS.md#d149)
+- **Source:** [G35](PAPERS.md#g35)
+
+<a id="r351"></a>
+### R351 · 🔗 Conditional
+
+**At a sufficiently large constant times √log Λ, an incoming pair chosen at each cutoff transfers its qubit coherently with half diamond error tending to zero, under any fixed positive ceiling on the vacuum run.**
+
+- **Why:** A local coupling of the two energy densities through cross terms gives a carrier-dependent rotation. A divided commutator equation controls all intermediate creation blocks and the phase integral of a coherent packet recovers the pair with a reference. Both arguments were checked.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Equal masses and a moving packet of diverging incident energy. The phase convention is known to the decoder. The cutoff is nonlocal at finite Λ and the final decoder is unrestricted.
+- **Used in:** [D149](DIRECTIONS.md#d149)
+- **Source:** [G35](PAPERS.md#g35)
+
+<a id="r352"></a>
+### R352 · 🔗 Conditional
+
+**For any fixed pair the probe loses its advantage when both legs are boosted by rapidity y with exp(y)=o(√log Λ). At exp(y)=C√log Λ one can choose one fixed rest packet and receiver profiles to meet each prescribed positive error tolerance eventually.**
+
+- **Why:** Truncation before boosting gives necessity. Invariant longitudinal momentum and the transverse envelope give a uniform propagation estimate. An independent calculation checked the phase and norm errors.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The rest packet, apparatus and constant C may depend on the tolerance. This does not prove vanishing error for one fixed design or performance over a simultaneous orbit of inputs.
+- **Used in:** [D150](DIRECTIONS.md#d150)
+- **Source:** [G35](PAPERS.md#g35)
+
+<a id="r353"></a>
+### R353 · 🔗 Conditional
+
+**For a fixed pulse coupling a massive signal field to F(rq_r)/r in three spatial dimensions, if the mean Gaussian derivative stays bounded away from zero, time-integrated free energy grows at least as log(1/r) on every input. This covers the scaled sine.**
+
+- **Why:** The mixed pair equation retains a source proportional to the expected derivative. A Gaussian gradient estimate controls the forces on arbitrary states, and disjoint high momenta cost a logarithm. A separate sine calculation and adversarial review checked the mechanism.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Two massive free reference fields with the stated reciprocal evolution and normal states. The matter average has radius r and the signal smearing is no wider. Existence of dynamics is assumed through weak equations.
+- **Used in:** [D151](DIRECTIONS.md#d151)
+- **Source:** [notes](explorations/joining-up/d148/PROOF.md)
+
+<a id="r354"></a>
+### R354 · 🔗 Conditional
+
+**Even for a varying uniformly Lipschitz profile in R353, a fixed distinguishable controlled displacement costs at least order √log(1/r) in the sum of the two runs’ integrated free energies. A fixed profile with vanishing limiting Gaussian derivative costs at least order r⁻¹ᐟ².**
+
+- **Why:** After removing the common scalar and linear parts of the current, a weighted Gaussian integration by parts bounds the remaining signal. A separate referee checked the derivative estimates and the weak equations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One scalar average per point with fixed envelope. Does not price general control networks, prove attainability or imply energy dissipation.
+- **Used in:** [D151](DIRECTIONS.md#d151)
+- **Source:** [notes](explorations/joining-up/d148/PROOF.md)
+
+<a id="r355"></a>
+### R355 · 🔗 Conditional
+
+**At boosted momentum of order √L with L=log(1/r), a fixed contrast in the specified outgoing mode costs at least order L^(3/4) across two runs of the scaled-current model. With bounded vacuum cost, the pair run alone costs at least order L^(3/2). The kinetic example at Λ=1/r has bounded vacuum cost and order √L as an upper bound on its pair run.**
+
+- **Why:** The moving field commutator has spatial norm of order at most the inverse square root of the carrier momentum. Keeping this factor in the nonlinear estimate and propagating the input energy through the quadratic pulse gives the comparison.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed test gap on one freely propagated mode, before decoding. Compares spatial smearing with sharp momentum projection at nominally matched resolution. It does not isolate the interaction from the regulator or exclude other readouts.
+- **Source:** [notes](explorations/joining-up/d148/COMPARISON.md)

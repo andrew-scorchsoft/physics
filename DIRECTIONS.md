@@ -96,8 +96,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D141 · Can fine spatial structure save a quadratic field receiver?](#d141) | Done | With fixed support, bounded coefficients but increasing spatial derivatives, can a cutoff-dependent quadratic scalar probe retain any fixed-code signal while the vacuum free energy stays bounded throughout? |
 | Not yet | [D142 · On a random web, must a wave rule that's exactly right also be hopelessly noisy?](#d142) | Idea | Take fixed rules that send waves between two points of a random web using only the points between them. Can one be exactly right, for the strength on the light cone, in every gently curved spacetime and still have bounded noise? |
 | Not yet | [D143 · Can a relativistic web of points have a quiet quantum vacuum?](#d143) | Done | Scatter points at random in spacetime, with no preferred frame, and put a quantum field on them. Can any state be finite at each point and look the same everywhere and at all times? If not, can smooth, everyday averages still be quiet? |
-| Not yet | [D144 · How fast can the input momenta rise before a field probe can read them?](#d144) | Active | In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage? |
-| Not yet | [D148 · Can an unbounded matter current operate a coherent detector at finite energy?](#d148) | Active | Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout? |
+| Not yet | [D144 · How fast can the input momenta rise before a field probe can read them?](#d144) | Done | In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage? |
+| Not yet | [D148 · Can an unbounded matter current operate a coherent detector at finite energy?](#d148) | Parked | Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout? |
+| Not yet | [D149 · Can the moving-band threshold survive a regulator with no hard edge?](#d149) | Idea | Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff? |
+| Not yet | [D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?](#d150) | Idea | At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls? |
+| Not yet | [D151 · Can a detector use several local matter observables to cancel its pair source?](#d151) | Idea | Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1343,32 +1346,79 @@ Scatter points at random in spacetime, with no preferred frame, and put a quantu
 <a id="d144"></a>
 ### D144 · How fast can the input momenta rise before a field probe can read them?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 In R341 how fast must the radius of the allowed source band grow with Λ before some moving bandlimited vacuum–pair code has a nonvanishing readout advantage?
 
 - **Why it matters:** A relativistic boost moves the input packet. A bound for a fixed packet cannot be used unchanged in a sum over boosts.
 - **First step:** Keep the band radius explicit in the shell inversion. Compare the resulting bound with packets moved near the diameter grating and with resonant internal rotations.
 - **What would kill it:** An existing uniform frequency conversion estimate or a grating with bounded total intermediate energy already determines the threshold.
+- **How it ended:** R350–R352. Sharp momentum scale √log Λ. A moving pair can transfer coherently above it. Boosting one fixed rest packet can meet any prescribed tolerance if the packet and apparatus are tailored to that tolerance.
 - **Grows from:** [D141](DIRECTIONS.md#d141), [R341](RESULTS.md#r341), [R342](RESULTS.md#r342)
 - **What we saw:** The sharp fixed-band argument has constants depending on the output ball. The numerical diameter grating mixes high modes yet misses fixed inputs.
-- **Closest published work:** Lin Tao 2612.08104 uses fixed scattering bands and first-order kernels. The moving grating precedents do not impose this total intermediate vacuum energy bound. Searched: 28 December 2026. See d141/PRIOR.md and FINAL-SEARCH.md. Checked moving-band and resonant detector searches again.
-- **Working notes:** [explorations/joining-up/d141](explorations/joining-up/d141)
+- **Closest published work:** Lin Tao 2612.08104 uses fixed scattering bands and first-order kernels. The moving grating precedents do not impose this total intermediate vacuum energy bound. Searched: 28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits.
+- **Working notes:** [explorations/joining-up/d144](explorations/joining-up/d144)
 
 <a id="d148"></a>
 ### D148 · Can an unbounded matter current operate a coherent detector at finite energy?
 
-**Not scored yet · Active**
+**Not scored yet · Parked**
 
 Can a local current with vacuum fluctuations of order 1/r at resolution r drive a fixed controlled displacement, return its label and keep the original matter and field energy bounded throughout?
 
 - **Why it matters:** The first scale that evades the bounded array estimate includes the strength of a canonical scalar field. It could distinguish physical detector models from ideal controls.
 - **First step:** Try a scaled sine of a smeared field divided by r. Separate vacuum fluctuations that average out from pair creation during the interaction. Check the free linear limit against the quadratic obstruction.
 - **What would kill it:** An existing confined-field implementation gives uniform control through the pulse or a domain estimate excludes all such currents under explicit energy assumptions.
+- **How it ended:** R353–R354. A fixed pulse acting through a uniformly Lipschitz function of one smeared field, scaled by inverse radius, cannot give a fixed coherent control at bounded energy. Even the sine incurs a logarithmic cost on every input.
 - **Grows from:** [D140](DIRECTIONS.md#d140), [R339](RESULTS.md#r339), [R340](RESULTS.md#r340), [R341](RESULTS.md#r341)
 - **What we saw:** The bounded sine observable saturates the spatial array power. Dividing by r restores a fixed expectation but destroys the norm bound. A linear current runs into the quadratic energy test.
-- **Closest published work:** Perche, Pitelli and Vanzella 2411.09732 price confinement. Shaibat 2612.03016 treats bounded observables. Searched: 28 December 2026. See d140/PRIOR.md and FINAL-SEARCH.md and d141/PRIOR.md. A further search on unbounded field probes and controlled displacements found no full implementation.
-- **Working notes:** [explorations/joining-up/d140](explorations/joining-up/d140)
+- **Closest published work:** Perche, Pitelli and Vanzella 2411.09732 price confinement. Shaibat 2612.03016 treats bounded observables. Searched: 28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md for both literature searches and access limits.
+- **Working notes:** [explorations/joining-up/d148](explorations/joining-up/d148)
+
+<a id="d149"></a>
+### D149 · Can the moving-band threshold survive a regulator with no hard edge?
+
+**Not scored yet · Idea**
+
+Does G35 retain its √log Λ momentum threshold if each interaction leg is smoothly smeared at length 1/Λ with no exact momentum cutoff?
+
+- **Why it matters:** A threshold stable under a change of ultraviolet regulator would say more about detector design than one for a single projection.
+- **First step:** Use Gaussian multipliers. Compare low-to-high rows with pairs sharing the same transfer across the two legs. Check extreme transfers and weighted evolution before truncating a tail.
+- **What would kill it:** A multiplier comparison preserves the sharp orders, or a high-transfer tail transmits a fixed signal below threshold.
+- **Grows from:** [R350](RESULTS.md#r350), [R351](RESULTS.md#r351)
+- **What we saw:** The upper proof recovers low rows from overlap of two projected shells. The exact outer radius enters the integration by parts.
+- **Closest published work:** Tao, Hexagon 2612.08104, treats two fixed finite bands in the first Born approximation. Searched: 28 December 2026. See d144/PRIOR.md and FINAL-SEARCH.md, plus searches for smooth ultraviolet regulation and pair receivers.
+- **Working notes:** [explorations/joining-up/d144](explorations/joining-up/d144)
+
+<a id="d150"></a>
+### D150 · Can one apparatus exchange a fixed rest packet perfectly in the large-boost limit?
+
+**Not scored yet · Idea**
+
+At exp(y) proportional to √log Λ, can the reference-sensitive error tend to zero for one normalisable rest packet and one fixed laboratory, using only the allowed controls?
+
+- **Why it matters:** Choosing a different apparatus for each tolerance may hide a real limit from transverse extent and longitudinal dispersion.
+- **First step:** Test broadband rotations that compensate the spread of the integrated phase. Separate compact transverse localisation from analyticity of the limiting angle in light-front momentum.
+- **What would kill it:** A robust pulse works on a fixed continuum of input momenta with bounded support and strength, or an analytic continuation argument forbids this even for rapidly varying controls.
+- **Grows from:** [R352](RESULTS.md#r352)
+- **What we saw:** The phase dispersion stays fixed even as central momentum diverges. The tube and packet in G35 are chosen after the tolerance.
+- **Closest published work:** Hoffmann 1806.08913 describes the boost and relative width. The energy-constrained transfer problem needs explicit dynamics. Searched: 28 December 2026. See d144/FINAL-SEARCH.md on scalar packets, channel capacity and weak propagation phases.
+- **Working notes:** [explorations/joining-up/d144/BOOST.md](explorations/joining-up/d144/BOOST.md)
+
+<a id="d151"></a>
+### D151 · Can a detector use several local matter observables to cancel its pair source?
+
+**Not scored yet · Idea**
+
+Do the D148 lower bounds survive a local control made from several differently smeared field and momentum averages, with matter transport and control energy included?
+
+- **Why it matters:** This would test a detector with its own internal dynamics and conjugate variables.
+- **First step:** Start with two commuting averages with different bumps. Test whether cancelling the first Gaussian coefficients also cancels the useful signal. Then try a symmetrised momentum coupling in the mixed moment equation.
+- **What would kill it:** A complete controlled displacement at finite energy, or an existing vector-valued estimate already excluding it with the same transport assumptions.
+- **Grows from:** [D140](DIRECTIONS.md#d140), [R353](RESULTS.md#r353), [R354](RESULTS.md#r354)
+- **What we saw:** D148 controls the derivative of one local average. The force on the carrier itself is essential in the high-momentum identity.
+- **Closest published work:** Xu 1810.03850 treats Gaussian scaling limits. Confined detector constructions are compared in d148/PRIOR.md. Searched: 28 December 2026. See d148/PRIOR.md and FINAL-SEARCH.md plus searches on nonlinear and multiple-smearing probes.
+- **Working notes:** [explorations/joining-up/d148](explorations/joining-up/d148)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
