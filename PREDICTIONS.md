@@ -27,6 +27,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
 | [P20](#p20) | A spin sensing a random field phase should lose high harmonics below a fixed interaction time | ✅ Came true | R421 |
 | [P22](#p22) | An engineered spin chain should turn a charge cat into a parity signal at half the mirror time | ✅ Came true | R420 |
+| [P23](#p23) | A bounded five-setting sensor keeps contrast at the first harmonic deadline | ✅ Came true | R422 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -328,3 +329,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any error exceeds 1e-10 after resolving numerical precision. Test without using a one-body determinant for at least one method. Also try dephasing the reference, which should give zero.
 - **Who else would predict it:** The mirror construction is based on known state transfer. Passing only checks this protocol, never optimality over all controls.
 - **What happened (2026-12-28):** All nine passed, maximum gap error below 1.72 × 10⁻¹⁵. The dephased reference gave zero to numerical accuracy. See explorations/diamond-observers/CHAIN-TEST.md. Simulation only, frozen at 1620fd58.
+
+<a id="p23"></a>
+### P23 · A bounded five-setting sensor keeps contrast at the first harmonic deadline
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** Simulated phase law acceptance gap equals abs(sum of J_(d−j+k)(z) over j,k from −n to n)/(2(2n+1)). Test d=64,125,216 with n=4,5,6 respectively, z=d−6π−πn. Also set z=d by extending the deadline. With the long drive disabled the gap vanishes.
+- **Why:** D185 sensor formula (7) before optimising the label vectors, using uniform weights and the same positive phase basis on both branches.
+- **Follows from:** [R422](RESULTS.md#r422)
+- **Where to look:** See explorations/observer-limits/SENSOR.md. Q=2d+1, equal label vectors, three basis changes of time π each and s=πn/2. Integrate the two input laws and simulate the label readout, allowing only one first-harmonic drive at a time. Minimum dwell one. Unit operator and phase derivative bounds. No fitting.
+- **We'd be wrong if:** Any resolved absolute gap error above 1e-10, including nonzero contrast above that tolerance on turning off the long drive.
+- **Who else would predict it:** Exact unitary evolution must agree. This tests a finite construction only. It cannot prove an asymptotic optimum or establish a laboratory noise model.
+- **What happened (2026-12-28):** P23 frozen at 422b090b. All nine passed in simulation. Direct evolution differed by less than 8.89 × 10⁻¹⁶ from the formula. Separate quadrature agreed. The first 64-mode gap was below the predeclared tolerance but resolved. See explorations/observer-limits/TEST.md.

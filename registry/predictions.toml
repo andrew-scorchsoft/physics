@@ -323,3 +323,19 @@ by = "D178 lead, before any chain simulation, after the distinct P20 sensor test
 tested_on = "2026-12-28"
 tested_by = "Separate D178 chain simulation agent"
 outcome = "All nine passed, maximum gap error below 1.72 × 10⁻¹⁵. The dephased reference gave zero to numerical accuracy. See explorations/diamond-observers/CHAIN-TEST.md. Simulation only, frozen at 1620fd58."
+
+[[prediction]]
+id = "P23"
+title = "A bounded five-setting sensor keeps contrast at the first harmonic deadline"
+expect = "Simulated phase law acceptance gap equals abs(sum of J_(d−j+k)(z) over j,k from −n to n)/(2(2n+1)). Test d=64,125,216 with n=4,5,6 respectively, z=d−6π−πn. Also set z=d by extending the deadline. With the long drive disabled the gap vanishes."
+because = "D185 sensor formula (7) before optimising the label vectors, using uniform weights and the same positive phase basis on both branches."
+from = ["R422"]
+where = "See explorations/observer-limits/SENSOR.md. Q=2d+1, equal label vectors, three basis changes of time π each and s=πn/2. Integrate the two input laws and simulate the label readout, allowing only one first-harmonic drive at a time. Minimum dwell one. Unit operator and phase derivative bounds. No fitting."
+fails_if = "Any resolved absolute gap error above 1e-10, including nonzero contrast above that tolerance on turning off the long drive."
+rivals = "Exact unitary evolution must agree. This tests a finite construction only. It cannot prove an asymptotic optimum or establish a laboratory noise model."
+status = "passed"
+date = "2026-12-28"
+by = "D184–186 lead, before any five-setting simulation. The earlier P20 used different apparatus."
+tested_on = "2026-12-28"
+tested_by = "Independent D185 protocol tester"
+outcome = "P23 frozen at 422b090b. All nine passed in simulation. Direct evolution differed by less than 8.89 × 10⁻¹⁶ from the formula. Separate quadrature agreed. The first 64-mode gap was below the predeclared tolerance but resolved. See explorations/observer-limits/TEST.md."

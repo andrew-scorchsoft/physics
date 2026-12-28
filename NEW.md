@@ -181,6 +181,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N221](#n221) | How fast a chain can reveal an interference signal across one contact | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N222](#n222) | When two continuously coupled detectors lose sensitivity to fine phase structure | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N223](#n223) | Two radii can cancel a divergence that survives averaging over directions | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N230](#n230) | One contact permits a growing head start, smaller than any power | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N231](#n231) | A positive time penalty for high contrast in two distinct detectors | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -276,6 +279,7 @@ The strongest case comes first. None of these is ready yet.
 | **Linear shape stability and a high-degree obstruction for weak Einstein–Vlasov spheres** | [N224](#n224) | Resolves a quadrupole test for the hidden pair and identifies exactly where the positive generated energy strategy fails. | Check the older sources in full, get a fresh specialist review of the constraint lift and state the finite-band quantifiers explicitly. No inference of growth from the sign. |
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
+| **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 
 ## Details
 
@@ -3288,6 +3292,45 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Check related dressing calculations and a dynamical reference before considering a separate paper. G37 itself has not been revised.
 - **The full record:** [R423](RESULTS.md#r423)
 - **Working notes:** [explorations/diamond-observers/CHALLENGE.md](explorations/diamond-observers/CHALLENGE.md)
+
+<a id="n230"></a>
+### N230 · One contact permits a growing head start, smaller than any power
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum transport and control groups can bound transfer in a specified wire and distinguish a population signal from coherent detection.
+- **Closest earlier work:** Static mirror inversion, particle propagation bounds and homogeneous counting statistics. AFTER184 shows that existing counting results already imply a logarithmic excess with freely chosen initial states.
+- **What we add:** We found no earlier example of the all-control logarithmic converse, attaining that order in mean starting from the prescribed filled half, or the unbounded saving for fixed interference gap.
+- **What we searched:** 28 December 2026. PRIOR184, AFTER184 and CONTACT-INDEPENDENT in explorations/observer-limits, with two recent texts inaccessible.
+- **Paper:** A short transport paper together with R420. Exact growth for the interference experiment remains open.
+- **The full record:** [R438](RESULTS.md#r438), [R439](RESULTS.md#r439)
+- **Working notes:** [explorations/observer-limits/README.md](explorations/observer-limits/README.md)
+
+<a id="n231"></a>
+### N231 · A positive time penalty for high contrast in two distinct detectors
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** A continuous sensing calculation can bound charge-ladder discrimination before the next odd harmonic becomes accessible.
+- **Closest earlier work:** Fourier queries, static front broadening, finite batteries, phase discrimination and extremal trigonometric polynomials all have antecedents.
+- **What we add:** We found no earlier example in this search of the strict critical loss from positivity of a reweighted law and its transfer by a folded phase grid under these continuous control budgets.
+- **What we searched:** 28 December 2026. See PRIOR185 and the comparison review in explorations/observer-limits and the R422 screens.
+- **Paper:** Compare the two optima in one manuscript if the exact limiting profile or a usable separation constant can be secured.
+- **The full record:** [R440](RESULTS.md#r440), [R441](RESULTS.md#r441)
+- **Working notes:** [explorations/observer-limits/SENSOR.md](explorations/observer-limits/SENSOR.md)
+
+<a id="n232"></a>
+### N232 · A sharp geometrical decision costs more than a smooth distance reading
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Quantum reference and gravitational observable calculations can specify an operational error before treating a sharp window as measurable.
+- **Closest earlier work:** Compression by a clock spectrum, Gaussian boundary noise and restrictions on single mass shells are established.
+- **What we add:** We found no earlier example in the checked sources of the leading optimal vacuum transition error for a sharp annular quadrupole window with finite energy bandwidth.
+- **What we searched:** 28 December 2026. See PRIOR186 and the scope of SHARP in explorations/observer-limits. Some recent geometric observable papers could not be read.
+- **Paper:** A physical reference, gravitational dressing of transitions and a finite-time local instrument remain outstanding.
+- **The full record:** [R442](RESULTS.md#r442), [R443](RESULTS.md#r443)
+- **Working notes:** [explorations/observer-limits/CLOCK.md](explorations/observer-limits/CLOCK.md)
 
 ## What we left out, and why
 

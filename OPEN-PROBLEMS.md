@@ -221,9 +221,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D190 · Can a hidden collisionless cloud develop an internal dipole?](DIRECTIONS.md#d190) 🌱 Ours | Not linked to one yet |
 | [D188 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
 | [D189 · Can an oscillator continuum implement a classical record with finite stress?](DIRECTIONS.md#d189) 🌱 Ours | Not linked to one yet |
-| [D184 · How much exchange time can a spin detector save near half a mirror transfer?](DIRECTIONS.md#d184) 🌱 Ours | Not linked to one yet |
-| [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](DIRECTIONS.md#d185) 🌱 Ours | Not linked to one yet |
-| [D186 · Can a finite quantum reference read a relative diamond size?](DIRECTIONS.md#d186) 🌱 Ours | Not linked to one yet |
+| [D191 · Can the logarithmic current gain preserve a fixed interference signal?](DIRECTIONS.md#d191) 🌱 Ours | Not linked to one yet |
+| [D192 · What common contrast curve do the ladder and continuous sensor approach?](DIRECTIONS.md#d192) 🌱 Ours | Not linked to one yet |
+| [D193 · Can a pair of mobile clocks implement an annular measurement?](DIRECTIONS.md#d193) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

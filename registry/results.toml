@@ -3898,3 +3898,57 @@ exploration = "explorations/diamond-observers/CHAIN-TEST.md"
 status = "false"
 claim = "The mirror profile giving the sharp leading threshold in R420 also maximises the finite-length acceptance gap at every earlier exchange time."
 why = "For d≥2 a short increase of the hopping next to the centre improves contrast at every strictly positive subthreshold time. A separate argument in CHAIN-REVIEW uses a constant perturbation. Optimality of the leading logarithmic rate remains open."
+
+[[result]]
+id = "R438"
+exploration = "explorations/observer-limits/PULSE.md"
+status = "proved"
+checked = "read"
+claim = "In the single-contact spin chain of R420, fix an acceptance gap strictly between zero and 1/4. In units 1/J the best saving below πd/4 grows at least as c times √log d and at most as √(π/32) log d + O((log d)^(1/3)), with c positive depending on the target."
+why = "Two independently derived widening current tests limit even interacting controls. A timed speed-up of the unsaturated mirror links accumulates savings across scales. In the rotating frame a Fourier difference estimate keeps total leakage small. REF184 checks the finite-chain error."
+weak = "The exact growth remains open. The construction converges slowly and assumes ideal control, a phase-aligned reference and unpriced final parity collection."
+
+[[result]]
+id = "R439"
+exploration = "explorations/observer-limits/REF184.md"
+status = "proved"
+checked = "read"
+claim = "With unit hopping block cap, the supremum mean charge transfer through one bond on a finite open exclusion chain, optimising length and controls, is 2t/π + Θ(log t) at large time t. Even starting completely filled on the left and empty on the right attains this order. The upper bound allows arbitrary inputs."
+why = "The spreading Gaussian cut bounds the integrated current in operator norm. A stronger pulse followed in reverse order leaves O(κ² log d) particles misplaced for a time saving proportional to κ log d. Choose small fixed κ. TEST checks the argument."
+weak = "An optimised input can already exploit current fluctuations of a uniform wire. The universal converse and the construction for a fixed initial step matter here. Mean transport does not control a product of many overlaps."
+
+[[result]]
+id = "R440"
+exploration = "explorations/observer-limits/SENSOR.md"
+status = "proved"
+checked = "read"
+claim = "The sensor of R422 has limiting upper gap strictly below exp[−(2√2/3)L^(3/2)]/2 at 2T=d−L d^(1/3) for every fixed L≥0. For any fixed target sufficiently close to 1/2 from below the minimum budget is d/2 + Θ(d^(1/3)). Five bounded settings suffice even at fixed minimum dwell time."
+why = "Saturating the exponential moment would force a cubic phase of modulus one as a characteristic function. A paid coherent phase estimate followed by one conditional rotation gives the upper time bound. P23 tests the finite schedule."
+weak = "The strict loss is not quantified usefully. Arbitrary known matrices on growing registers are allowed. The optimised Airy integral concerns a particular protocol family."
+
+[[result]]
+id = "R441"
+exploration = "explorations/observer-limits/REF185.md"
+status = "proved"
+checked = "read"
+claim = "The full single-step ladder optimum of R421 equals the alternating grid functional of the sensor, times the optimised finite reference cosine. After division by this nonzero factor it differs exponentially little from the continuous sensor optimum throughout 2A/d ≤ 3−η for fixed η>0, including odd d."
+why = "Fold a 2d-cycle onto charge levels 0 through d. The signed shift is unitary, so the current cap is respected. In the opposite direction conjugation produces a pure d harmonic. Higher odd aliases are exponentially suppressed."
+weak = "Requires freely programmable ladder blocks and enough neutral memory. This does not identify a spin chain with the ladder or settle the exact critical profile."
+
+[[result]]
+id = "R442"
+exploration = "explorations/observer-limits/SHARP.md"
+status = "proved"
+checked = "read"
+claim = "For a sharp ball window on the five normalised annular quadrupoles of R423, the optimal squared vacuum transition error with an independent continuous clock band of width B and invariant joint readout is asymptotic to f₅(r)√k̄/(π√B). Here r is the window radius, f₅ the chi density and k̄ the mode mean frequency."
+why = "A common spherical Coulomb field gives no quadrupole. Gaussian boundary crossings determine the high-energy tail of the projected vacuum. Energy support forces the loss. Amplifying the accessible transition amplitudes compensates clock overlap. REF186 checks a projection implementation."
+weak = "Free linear radiation, static prescribed source, no local control restriction. The limit may leave the weak-field range for a physical clock. Uniform operator norm error is at least 1/2. No state count follows."
+
+[[result]]
+id = "R443"
+exploration = "explorations/observer-limits/CLOCK.md"
+status = "proved"
+checked = "read"
+claim = "In the infinite-volume free model a pure point clock gives no vacuum-to-radiation interference with exact time invariance. Under all four translations a freely moving reference with countably many rest masses still cannot access the non-vacuum part of this even window on vacuum. A continuous four-momentum box permits order B^(−1/4) transition error in norm."
+why = "The paired radiation has absolutely continuous four-momentum. The vacuum with a countable mass-shell reference has singular total spectrum. An invariant readout preserves the support. Overlaps of translated boxes give the contrasting estimate."
+weak = "Exact translation symmetry without extra clocks or momentum sources. Kinematic reference model. Recoil alone does not model a dynamical gravitational dressing."
