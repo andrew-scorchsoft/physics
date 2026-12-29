@@ -1,0 +1,52 @@
+\section{A mass that changes}
+The cure in Section~6 builds in one mass that never changes. Most known elementary masses come from a Higgs field, which can change. From here on $\mu(z)\ge0$ is the mass \emph{squared} at the element $z$ (in Section~3, $\mu$ was $m^2/2\rho$). A rule may use only the causal order and the values of $\mu$ on the elements. The continuum response is $G_\mu(y,x)$, the retarded solution of $(\Box+\mu)G=\delta$. All of this is in flat spacetime, up to the warnings at the end. Others already let a coupling differ from element to element~\cite{albertini,hrz}. They add it by repeated insertion, and don't study the noise.
+
+\sub{Take the mass where you are, and pay only for changes}
+In $D=2$ let $k_\mu(n)=\frac12L_n(\mu/2\rho)$, the quiet kernel for a uniform mass squared $\mu$. Write $n(z,x)$ for the number of elements strictly between $z$ and $x$, and define step by step
+\[
+ K(y,x)=k_{\mu(x)}(n(y,x))-\frac1\rho\sum_{y\prec z\prec x}\big(\mu(z)-\mu(x)\big)\,k_{\mu(x)}(n(z,x))\,K(y,z).
+\]
+If the mass is uniform the sum vanishes, and this is the quiet field of Theorem~1. Freezing a coefficient at the end point and inserting only the differences is the \emph{parametrix method}. Bally and Kohatsu-Higa~\cite{bally} and Henry-Labord\`ere, Tan and Touzi~\cite{hltt} have it with random stops, for diffusions. We found no earlier example on a causal set.
+
+\thm{Theorem 16.} \lab{PROVED} \emph{Let $D=2$ and let $\mu$ be measurable with $0\le\mu\le\mu_{\max}$.}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(a)] \emph{$\E K(y,x)=G_\mu(y,x)$ for all $y\prec x$, at every density.}
+\item[(b)] \emph{Suppose $\mu$ takes one value before some spacelike line and another after it, and they differ by $r$. Then, with $C=\frac12e^{\mu_{\max}/4\rho}$ and $V$ the volume between $y$ and $x$,} $(\E K^2)^{1/2}\le C+\frac{C^2r}{\rho}(\rho V+\rho^2V^2)^{1/2}.$
+\end{enumerate}
+
+\emph{Proof.} (a) The factorial moments of a Poisson count give $\E k_\mu(n)=\frac12\sum_j(-\mu V/2)^j/j!^2=\frac12J_0(\sqrt{\mu}\,\tau)$, the response at uniform $\mu$. Given $z$, the count $n(z,x)$ and $K(y,z)$ depend on disjoint regions, so they're independent. Mecke's formula turns the rule into $\E K(y,x)=G_{\mu(x)}(y,x)-\int(\mu(z)-\mu(x))\,G_{\mu(x)}(z,x)\,\E K(y,z)\,d^2z$, where $G_{\mu(x)}$ is the response at the uniform value $\mu(x)$. $\E K$ is bounded, since $|k_\mu|\le C$ gives $\E|K|\le C\sum_j(C\mu_{\max}V)^j/j!^2$, with $C$ as in (b). $G_\mu$ solves the same Volterra equation, and its bounded solution is unique. (b) $|k_\mu|\le C$, since $|L_n(s)|\le e^{s/2}$ for $s\ge0$. A term in the sum is non-zero only if $z$ lies before the line and $x$ after it. For such $z$ every element between $y$ and $z$ has the label of $z$, so $K(y,z)=k_{\mu(z)}(n(y,z))$. So $|K|\le C+(C^2r/\rho)N$, with $N$ Poisson of mean $\rho V$. \qed
+
+So after a switch in time the noise grows no faster than a power of $\tau$. The same holds for any fixed number of switches. For a steady drift in one direction the noise stays below every exponential (\href{https://github.com/andrew-scorchsoft/physics/blob/main/explorations/changing-mass/check-repairs/THEOREMS.md}{proof in the records}). \lab{PROVED} Quiet doesn't mean accurate. After a switch, noise between two single elements can still outlast the signal.
+
+\textbf{It fails if the mass keeps going back and forth.} What counts is how much $\mu$ changes in total along a chain. If the mass differs between two regions of \emph{space}, a chain can cross the wall between them again and again. If it goes up and down in \emph{time} for ever, a long chain can meet every change. In our runs the noise grows with time in both cases. At $\rho=1$, with $\mu$ switching between 1 and 2 every 6 units of time, the root mean square passes 60 by $\tau=48$, where the true wave is about 0.05 (\href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/changing-mass/oscillating}{two programs}). \lab{NUMERICAL} Whether some other rule that uses only the order can be exact and quiet at a wall is open.
+
+\sub{Four dimensions: only roughly right}
+With $K_m$ from~(\ref{k4}) in place of $k_{\mu(x)}$, and $m^2=\mu(x)$, the same formula runs in $D=4$. We tried one switch and one drift that double the mass squared, with a smeared source and detector. Two programs that share no code agree on the size of the average's error, and on the noise up to $m\tau=20$ for the switch and 16 for the drift. The rest of the list comes from one program. \lab{NUMERICAL}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item The average is wrong at fixed density. Once $m\ell$ is below about 0.5 the error falls roughly as $\rho^{-1/2}$. With a switch from $m$ to $\sqrt2\,m$ half way, it's 1.8 times the signal at $m\ell=1$, 0.16 times at $m\ell=0.5$ and 0.046 times at $m\ell=0.25$, at $m\tau=12$. It's worse sooner after a switch: with the switch at $mt=20$ and $m\ell=0.5$, it's 0.83 times the signal at $m\tau=30$ and 0.25 times at 40.
+\item After a switch, noise passes the signal 5 to 10 times later than if the mass is added step by step. The later times come from a formula for the main part of the noise, not from runs. At the densities tried, the error in the average passes the signal sooner still.
+\item At $m\ell=1$ it's no use. A single kernel with the average mass does better.
+\item Accuracy fades with time, and for a wall standing still even the average grows.
+\end{itemize}
+
+\sub{Why not ask for more?}
+In $D=2$, suppose a rule for $K(y,x)$ sees $\mu$ only at $y$, at $x$ and on the elements between them, but may also know every position. Ask that its average be exactly right for \emph{every} smooth $\mu$ with $|\mu-\mu_0|\le A$, where $0<A\le\mu_0$. Then for every $s<\kk$ there's one such mass for which the mean square, divided by 1 plus the largest $G_\mu^2$ between $y$ and $x$, is at least $e^{s\tau}$ at a sequence of ever later times, where
+\[
+ \kk\sqrt{\kk^2+4\mu_0}=\frac{A^2}{2\rho}.
+\]
+\lab{PROVED}, in the \href{https://github.com/andrew-scorchsoft/physics/blob/main/explorations/changing-mass/check-repairs/THEOREMS.md}{records}, Theorem~C. The reason is simple. A mass that flickers between the elements can't be seen by them, so it acts as random labels. The rate at $\mu_0=0$ is Chen and Dalang's~\cite{chen}, for a wave in space-time white noise. Bhatt~\cite[Proposition~10.2]{bhatt} has a different result of the same kind, on what a correct average costs in noise.
+
+The rule of Theorem~16 is exact for all these masses, so it's noisy for some of them too. \textbf{This is not a no-go for grainy spacetime.} The theorem doesn't apply if you accept a small error in the average, ask only for masses that vary slowly (whether an exact quiet rule exists for those is open), use points that aren't scattered as a Poisson process, or let them carry more than the mass.
+
+\sub{Two warnings about our own kernels}
+\textbf{They need flat spacetime.} In the expanding universes we checked, $\frac12L_n$ and $K_m$ have the wrong average, however dense the sprinkling. \lab{NUMERICAL} (For $\frac12L_n$ in de~Sitter space it's \lab{PROVED}.) They read time from volume. For two events at rest in the expansion, a time $\tau$ apart, the time they infer is $\tau(1+cH^2\tau^2)$ to leading order, with $H$ taken half way and
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+ & $D=2$, de Sitter & $D=2$, $a\propto t^{1/2}$ & $D=4$, de Sitter & $D=4$, radiation & $D=4$, matter\\\midrule
+$c$ & $-1/48$ & $+1/48$ & $-1/24$ & $+1/40$ & $+1/120$\\\bottomrule
+\end{tabular}\end{center}
+The volumes are Gibbons and Solodukhin's~\cite[eq.~73]{gs}. When $H\tau\ll1$ and $m\tau$ is well above 5, the wave inside the light cone is out of phase by about $mcH^2\tau^3$. With matter or radiation in $D=4$, the strength of the link term is wrong too, as X, Dowker and Surya's calculation shows~\cite[eq.~64]{xds}. Telling the rule $H$ helps less than it seems. In two-dimensional de~Sitter space exactly one kernel of the count and $H$ has the right average, and only while $H\tau$ is below about 7.6. Its values grow like a factorial of the count, so strictly its mean square is infinite. Repeated insertion doesn't need $H$ in $D=2$, because each step uses the local density~\cite[Section~3.1]{xds}, but its noise grows. There's a reason. In $D=2$, a rule whose average is exactly right on \emph{every} nearly flat spacetime has to be repeated insertion (\lab{PROVED}, in the \href{https://github.com/andrew-scorchsoft/physics/blob/main/explorations/changing-mass/referee-4/REPORT.md}{records}). So a quiet one must accept some error.
+
+\textbf{In $D=4$ the average drifts, even in flat spacetime.} At long wavelengths the average of $K_m$ contains an extra massless wave, of strength $-\delta$ relative to the link term's, with $\delta\approx(m\ell)^4[0.1174+\frac{3}{64\pi}\ln(m\ell)^{-4}]$. \lab{NUMERICAL} For a field that's kicked everywhere at once, the error grows in proportion to time. At $m\ell=0.3$ it's 15\% of the signal at $mt=100$, and would pass the signal at $mt\approx650$. Multiplying the link term by $1+\delta$ cancels this wave, and cuts the 15\% to 0.07\%. It doesn't help with sharp fronts or at early times, and we haven't put it in the rules above.
+
+\tagline{\textbf{In short.} A mass that switches a few times, or drifts one way, can be handled quietly in flat spacetime. The average is exact in $D=2$ and rough in $D=4$. A mass that goes up and down for ever, in time or from place to place, makes this rule noisy.}

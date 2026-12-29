@@ -1,0 +1,42 @@
+2D dS solver vs (1/2)P_nu(cosh H tau): [(1.162, 0.345043, 0.345043), (3.406, -0.177619, -0.177619), (10.73, -0.089078, -0.089078)]
+4D flat solver vs Bessel: [-0.02294719  0.00366964  0.00159156] [-0.02294715  0.00366963  0.00159155]
+
+Phase of the averaged rule minus phase of the true wave, read at the zeros of the true wave (radians).
+lead = m c H^2 tau^3;  full = lead + (1/6-xi) R tau/(2m);  exact V = m(tau_V-tau)
+2D dS: H=0.02 at the start, m=1
+   m tau=  2.40  measured +0.00004  lead -0.00012  full +0.00004  exact V -0.00012
+   m tau=  8.65  measured -0.00482  lead -0.00540  full -0.00482  exact V -0.00539
+   m tau= 14.93  measured -0.02662  lead -0.02774  full -0.02675  exact V -0.02761
+   m tau= 21.21  measured -0.07735  lead -0.07955  full -0.07813  exact V -0.07875
+2D rad: H=0.02 at the start, m=1
+   m tau=  2.40  measured -0.00004  lead +0.00011  full -0.00004  exact V +0.00011
+   m tau=  8.65  measured +0.00353  lead +0.00397  full +0.00354  exact V +0.00397
+   m tau= 14.93  measured +0.01625  lead +0.01690  full +0.01629  exact V +0.01689
+   m tau= 21.21  measured +0.04022  lead +0.04105  full +0.04032  exact V +0.04101
+   m tau= 27.49  measured +0.07600  lead +0.07702  full +0.07621  exact V +0.07691
+   m tau= 33.77  measured +0.12350  lead +0.12473  full +0.12386  exact V +0.12450
+2D mat: H=0.02 at the start, m=1
+   m tau=  2.40  measured -0.00002  lead +0.00005  full -0.00002  exact V +0.00005
+   m tau=  8.65  measured +0.00189  lead +0.00213  full +0.00191  exact V +0.00213
+   m tau= 14.93  measured +0.00906  lead +0.00947  full +0.00913  exact V +0.00941
+   m tau= 21.21  measured +0.02312  lead +0.02381  full +0.02339  exact V +0.02357
+   m tau= 27.49  measured +0.04481  lead +0.04604  full +0.04556  exact V +0.04534
+   m tau= 33.78  measured +0.07439  lead +0.07656  full +0.07602  exact V +0.07498
+4D dS: H=0.02 at the start, m=1
+   m tau=  3.83  measured +0.00059  lead -0.00094  full +0.00059  exact V -0.00094
+   m tau= 10.18  measured -0.01344  lead -0.01757  full -0.01350  exact V -0.01752
+   m tau= 16.48  measured -0.06736  lead -0.07456  full -0.06797  exact V -0.07396
+4D rad: H=0.02 at the start, m=1
+   m tau=  3.83  measured +0.00048  lead +0.00049  full +0.00049  exact V +0.00049
+   m tau= 10.17  measured +0.00736  lead +0.00738  full +0.00738  exact V +0.00737
+   m tau= 16.47  measured +0.02603  lead +0.02609  full +0.02609  exact V +0.02604
+   m tau= 22.76  measured +0.05839  lead +0.05858  full +0.05858  exact V +0.05841
+   m tau= 29.05  measured +0.10483  lead +0.10529  full +0.10529  exact V +0.10486
+   m tau= 35.33  measured +0.16508  lead +0.16600  full +0.16600  exact V +0.16512
+4D mat: H=0.02 at the start, m=1
+   m tau=  3.83  measured +0.00051  lead +0.00017  full +0.00051  exact V +0.00017
+   m tau= 10.17  measured +0.00344  lead +0.00267  full +0.00345  exact V +0.00267
+   m tau= 16.47  measured +0.01086  lead +0.00984  full +0.01092  exact V +0.00977
+   m tau= 22.76  measured +0.02391  lead +0.02284  full +0.02416  exact V +0.02257
+   m tau= 29.05  measured +0.04307  lead +0.04225  full +0.04376  exact V +0.04154
+   m tau= 35.33  measured +0.06851  lead +0.06835  full +0.06999  exact V +0.06682

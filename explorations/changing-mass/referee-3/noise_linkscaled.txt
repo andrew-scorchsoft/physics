@@ -1,0 +1,27 @@
+
+blur rho=1 T=12 switch=6 webs=200 points~9482 signal amp=2.742e-03 true=-2.719e-03 averaged frozen rule (modes)=-4.739e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.879e-03      0.333 ±  0.020      0.318      0.452   0.35
+  sender        -2.269e-03      0.340 ±  0.021      0.344      0.377   0.33
+  new only       3.787e-04      0.089 ±  0.006      0.077      1.133   0.41
+  old only       1.286e-03      0.155 ±  0.009      0.148      1.469   0.31
+  mean label    -1.025e-03      0.138 ±  0.008      0.121      0.633   0.34
+  average mass  -1.231e-03      0.154 ±  0.009      0.149      0.564   0.32
+
+blur rho=1 T=20 switch=10 webs=150 points~46746 signal amp=1.701e-03 true=5.999e-04 averaged frozen rule (modes)=2.349e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         6.675e-04      0.317 ±  0.019      0.263      0.319   0.27
+  sender         8.719e-04      0.301 ±  0.019      0.271      0.340   0.27
+  new only      -4.682e-04      0.093 ±  0.005      0.090      0.635   0.26
+  old only      -1.760e-04      0.047 ±  0.003      0.049      0.459   0.31
+  mean label     5.400e-04      0.101 ±  0.005      0.115      0.107   0.22
+  average mass   6.079e-04      0.111 ±  0.006      0.122      0.111   0.22
+
+blur rho=1 T=28 switch=14 webs=60 points~145725 signal amp=1.076e-03 true=8.807e-04 averaged frozen rule (modes)=1.962e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         6.726e-04      0.474 ±  0.056      0.376      0.508   0.36
+  sender         7.774e-04      0.386 ±  0.031      0.387      0.395   0.24
+  new only      -3.219e-04      0.099 ±  0.009      0.084      1.122   0.26
+  old only      -3.313e-04      0.096 ±  0.008      0.095      1.131   0.23
+  mean label    -3.470e-04      0.103 ±  0.009      0.098      1.146   0.25
+  average mass  -3.418e-04      0.101 ±  0.008      0.101      1.141   0.23

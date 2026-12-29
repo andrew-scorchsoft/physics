@@ -1,0 +1,14 @@
+(a) mu0=1, A=1
+  tau=4.2 cells 4x4: E(G-g)^2 = 0.01734   bound 2.8923
+  tau=4.2 cells 8x8: E(G-g)^2 = 0.00454   bound 0.22072
+  tau=4.2 cells 16x16: E(G-g)^2 = 0.00099   bound 0.042851
+  tau=8.5 cells 16x16: E(G-g)^2 = 0.00490   bound 2.8923
+(b) one cell, mu = 1 +- 1/2, tau=3, rho=.2
+  rule K=G read off the label at x: E K^2 = 0.02276;  bound counting that cell as hidden: 0.03581;  with q=1 for it: 0.02276
+(c) frozen rule, labels 1 and 2, rho=1
+  tau=  5 switches=1: rms 0.2755  short bound 9.652   mean 0.0420+-0.0043
+  tau=  5 switches=2: rms 0.3287  short bound 37.89   mean -0.0072+-0.0052
+  tau= 10 switches=1: rms 0.2965  short bound 35.14   mean -0.0082+-0.0066
+  tau= 10 switches=2: rms 0.4438  short bound 412.5   mean 0.0048+-0.0099
+  tau= 20 switches=1: rms 0.2924  short bound 137.1   mean 0.0058+-0.0169
+  tau= 20 switches=2: rms 0.6618  short bound 5850   mean -0.0488+-0.0381

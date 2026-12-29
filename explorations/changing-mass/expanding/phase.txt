@@ -1,0 +1,29 @@
+1. Small-time coefficient c in tauV = tau(1 + c H^2 tau^2), H at the middle. Numerical against the paper value
+  de Sitter  2D -0.02082 (-1/48=-0.02083)   4D -0.04164 (-1/24=-0.04167)
+  radiation  2D 0.02094 (+1/48=0.02083)   4D 0.02512 (+1/40=0.02500)
+  matter     4D 0.00836 (+1/120=0.00833)
+  general 4D, Gibbons-Solodukhin: V = V_flat[1 - R tau^2/180 + R00 tau^2/30]; today (Om=.315): c = -0.0259
+
+2. Long times: tauV/tau
+  de Sitter H tau=   1   2D 0.9803   4D 0.9612
+  de Sitter H tau=   2   2D 0.9314   4D 0.8708
+  de Sitter H tau=   3   2D 0.8720   4D 0.7704
+  de Sitter H tau=   5   2D 0.7618   4D 0.6071
+  de Sitter H tau=  10   2D 0.5870   4D 0.3951
+  de Sitter H tau=  20   2D 0.4314   4D 0.2436
+  radiation t2/t1=     2    2D 1.0025   4D 1.0029
+  radiation t2/t1=    10    2D 1.0222   4D 1.0262
+  radiation t2/t1=   100    2D 1.0543   4D 1.0624
+  radiation t2/t1= 10000    2D 1.0771   4D 1.0873
+  radiation t2/t1= 1e+08    2D 1.0801   4D 1.0905
+
+3. Time for the phase to be 1 radian out, 4D, m|c|H^2 tau^3 = 1
+  electron today, c=0.0259: 2.17e+05 s = 2.52 days
+  top quark mass today: 3.12e+03 s
+  electron mass inside matter, water, 1000 kg/m3: 6.5e-05 s, light crosses 19.5 km
+  electron mass inside matter, Earth's mean density: 3.7e-05 s, light crosses 11.1 km
+  Electroweak switch-on, T=160 GeV, g*=106.75:
+    H=5.46e+10 /s, age t=9.15e-12 s
+    Higgs     at its final mass: 1 rad out after 4.1e-16 s = 4.5e-05 of the age then; after one age (t to 2t) the phase is out by 5.1e+12 rad
+    top       at its final mass: 1 rad out after 3.7e-16 s = 4.1e-05 of the age then; after one age (t to 2t) the phase is out by 7e+12 rad
+    electron  at its final mass: 1 rad out after 2.6e-14 s = 0.0028 of the age then; after one age (t to 2t) the phase is out by 2.1e+07 rad

@@ -1,0 +1,21 @@
+=== de Sitter: constant mass, then a switch, with the exact kernel
+geo 1 t 0..2 m 10->10 at 9 rho 400: N=694 tau=2 tauV=1.863  EXACT 0.06277 (grid change -5.8e-06)  flat-size amp 0.0892
+  step by step                       mean   0.06387 +- 0.00078   rms  0.12739  sd/|amp|   1.236
+  frozen, counts only                mean   0.04854 +- 0.00020   rms  0.05597  sd/|amp|   0.312
+  frozen, chain clock                mean   0.05243 +- 0.00030   rms  0.06742  sd/|amp|   0.475
+  frozen, chain clock + volume       mean   0.04261 +- 0.00023   rms  0.05370  sd/|amp|   0.366
+  frozen, exact de Sitter kernel     mean   0.06287 +- 0.00009   rms  0.06426  sd/|amp|   0.149
+  longest-chain time/true time       mean   0.99869 +- 0.00035   rms  0.99994  sd/|amp|   0.050
+geo 1 t 0..2 m 7->10 at 1 rho 400: N=694 tau=2 tauV=1.863  EXACT -0.07175 (grid change 7.8e-06)  flat-size amp 0.0892
+  step by step                       mean  -0.07135 +- 0.00058   rms  0.10880  sd/|amp|   0.921
+  frozen, counts only                mean  -0.19030 +- 0.00038   rms  0.19761  sd/|amp|   0.597
+  frozen, chain clock                mean  -0.04697 +- 0.00059   rms  0.09574  sd/|amp|   0.935
+  frozen, chain clock + volume       mean  -0.04692 +- 0.00057   rms  0.09276  sd/|amp|   0.897
+  frozen, exact de Sitter kernel     mean  -0.07156 +- 0.00033   rms  0.08550  sd/|amp|   0.525
+  longest-chain time/true time       mean   0.99876 +- 0.00036   rms  1.00006  sd/|amp|   0.051
+geo 1 t 0..2 m 0.01->10 at 1 rho 400: N=694 tau=2 tauV=1.863  EXACT -0.26460 (grid change 2.8e-05)  flat-size amp 0.0892
+  step by step                       mean  -0.26332 +- 0.00521   rms  0.35162  sd/|amp|   2.612
+  frozen, counts only                mean  -0.36868 +- 0.00565   rms  0.44704  sd/|amp|   2.834
+  frozen, chain clock                mean  -0.20063 +- 0.00673   rms  0.36164  sd/|amp|   3.373
+  frozen, chain clock + volume       mean  -0.23095 +- 0.00709   rms  0.39233  sd/|amp|   3.555
+  longest-chain time/true time       mean   1.00000 +- 0.00114   rms  1.00131  sd/|amp|   0.051

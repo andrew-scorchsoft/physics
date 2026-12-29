@@ -1,0 +1,13 @@
+n 3 all permutations -0.22505669797747938 formula -0.22505669797747951
+n 5 all permutations -0.318317861366723 formula -0.3183178613667226
+n 7 all permutations -0.305369125782399 formula -0.30536912578239817
+uniform n 25 0.19145177507762023 Laguerre 0.19145177507761715
+uniform n 26 0.18647490459830132 Laguerre 0.18647484940589656
+uniform n 200 0.10623232812592723 Laguerre 0.10623232812605665
+step2 tau 4.0 true -0.2453 mean X -0.24551 +- 0.00311
+switch tau 5.0 true -0.29979 mean X -0.29782 +- 0.00159
+wave tau 4.0 true -0.16598 mean X -0.16649 +- 0.00131
+step tau 20.0 n 200 G -0.00436 rms error C,R,X [0.4089 0.0168 0.0403] median error [0.1628 0.0127 0.0253]
+switch tau 20.0 n 200 G 0.05082 rms error C,R,X [0.4302 0.0668 0.1513] median error [0.1899 0.0439 0.0953]
+step tau 40.0 n 60 G 0.00194 rms error C,R,X [2.8929 0.0029 0.013 ] median error [1.0812 0.0017 0.0058]
+switch tau 40.0 n 60 G -0.05338 rms error C,R,X [1.2187 0.0528 0.0973] median error [0.7751 0.0383 0.0684]

@@ -1,0 +1,12 @@
+switch@T/2  T=  8: old mass 0.48, new mass 1.73, mean mu=1.5 1.00, mean of sqrt(mu) over time 0.91
+drift       T=  8: old mass 0.81, new mass 1.26, mean mu=1.5 0.43, mean of sqrt(mu) over time 0.40
+switch@T/2  T= 12: old mass 1.12, new mass 1.53, mean mu=1.5 0.60, mean of sqrt(mu) over time 0.54
+drift       T= 12: old mass 1.28, new mass 1.78, mean mu=1.5 0.44, mean of sqrt(mu) over time 0.39
+switch@T/2  T= 16: old mass 2.03, new mass 1.84, mean mu=1.5 1.00, mean of sqrt(mu) over time 1.11
+drift       T= 16: old mass 1.97, new mass 1.95, mean mu=1.5 0.47, mean of sqrt(mu) over time 0.41
+switch@T/2  T= 20: old mass 1.47, new mass 0.95, mean mu=1.5 1.34, mean of sqrt(mu) over time 1.15
+drift       T= 20: old mass 1.80, new mass 1.86, mean mu=1.5 0.59, mean of sqrt(mu) over time 0.49
+switch@T/2  T= 28: old mass 1.07, new mass 1.61, mean mu=1.5 1.10, mean of sqrt(mu) over time 1.25
+drift       T= 28: old mass 1.19, new mass 0.86, mean mu=1.5 0.67, mean of sqrt(mu) over time 0.53
+switch@T/2  T= 40: old mass 1.54, new mass 0.54, mean mu=1.5 1.02, mean of sqrt(mu) over time 1.37
+drift       T= 40: old mass 1.25, new mass 1.33, mean mu=1.5 0.62, mean of sqrt(mu) over time 0.42

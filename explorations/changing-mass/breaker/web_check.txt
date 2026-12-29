@@ -1,0 +1,3 @@
+e=0.0: mean f 0.09996+-0.00012, sd 0.00660, sqrt(4 zeta/N) 0.00667, N 899
+e=0.02: mean f 0.09903+-0.00014, sd 0.00763, sqrt(4 zeta/N) 0.00766, N 682
+first-order prediction of the shift: -0.001378

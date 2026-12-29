@@ -1,0 +1,17 @@
+H=0.25 tau=6.0: true wave +0.0560; predicted count-rule average, every density +0.0379; tau_V=5.750; flat J0(m tau)/2 +0.0753
+   rho=  1  mean N    16.5 (rho V    16.5)   count rule +0.0377+-0.0015   stepped rule +0.0504+-0.0034
+   rho=  4  mean N    65.9 (rho V    66.1)   count rule +0.0362+-0.0011   stepped rule +0.0545+-0.0017
+   rho= 16  mean N   265.8 (rho V   264.5)   count rule +0.0403+-0.0012   stepped rule +0.0575+-0.0017
+   rho=100  mean N  1650.8 (rho V  1652.9)   count rule +0.0374+-0.0006
+H=0.25 tau=9.0: true wave -0.0236; predicted count-rule average, every density +0.0543; tau_V=8.252; flat J0(m tau)/2 -0.0452
+   rho=  1  mean N    34.1 (rho V    34.1)   count rule +0.0535+-0.0012   stepped rule -0.0227+-0.0042
+   rho=  4  mean N   136.0 (rho V   136.2)   count rule +0.0553+-0.0010   stepped rule -0.0225+-0.0018
+   rho= 16  mean N   542.7 (rho V   544.8)   count rule +0.0563+-0.0016   stepped rule -0.0230+-0.0024
+   rho=100  mean N  3406.1 (rho V  3405.2)   count rule +0.0541+-0.0005
+
+A count-only rule with H built in CAN be right in de Sitter: true wave is an entire function of V,
+so weights f(n)=sum_j binom(n,j) j! c_j/rho^j have it as exact average. Check at H=0.25, rho=1:
+   tau=3: Poisson average -0.119029, true wave -0.119029
+   tau=6: Poisson average +0.055977, true wave +0.055977
+   tau=9: Poisson average -0.023567, true wave -0.023567
+   largest |f(n)|, n<140: 0.5
