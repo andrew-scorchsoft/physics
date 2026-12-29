@@ -61,6 +61,7 @@ flowchart TD
     G40["G40<br/>Finite boundary balls"]
     G41["G41<br/>Exterior forces from extended sources"]
     G42["G42<br/>Clock shifts and slow radiation"]
+    G43["G43<br/>Bound modes of a plucked sphere"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -157,6 +158,7 @@ flowchart TD
   G41 --> G42
   F15 --> F20
   F16 --> F20
+  G42 --> G43
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -487,6 +489,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R606](RESULTS.md#r606) For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies. | None | [D253](DIRECTIONS.md#d253) |
 | [R608](RESULTS.md#r608) For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2). | None | [D254](DIRECTIONS.md#d254) |
 | [R609](RESULTS.md#r609) K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model. | None | [D254](DIRECTIONS.md#d254) |
+| [R613](RESULTS.md#r613) For one heavy field at fixed nonzero weight, changing the initial velocity to follow the static dressing changes the coupled high-band energy fraction from order m⁻³ to m⁻⁷, with explicit constants. | None | [D255](DIRECTIONS.md#d255) |
+| [R614](RESULTS.md#r614) For a tuned ground level in the same weak sphere, the bare bound field can take a fraction tending to one of a velocity pluck as coupling vanishes, then return it. | None | [D255](DIRECTIONS.md#d255) |
+| [R615](RESULTS.md#r615) In the acoustic model, the bound field projector gives a finite-time speed limit including resonances. An exterior clock layer with probability of gap below h comparable to h^η gives sharp high-band order δ^min(1,3/(2+η)) with a coupling cap. | None | [D255](DIRECTIONS.md#d255) |
 
 ## The thread running through it
 

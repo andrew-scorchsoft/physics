@@ -628,6 +628,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R609](#r609) | K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model. | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/CONTACT.md) |
 | [R610](#r610) | In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail. | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/MACHINE.md) |
 | [R611](#r611) | P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time. | ❌ False |  | [notes](explorations/physical-observer/TESTS.md) |
+| [R612](#r612) | For a velocity pluck of the sharp acoustic sphere, the worst energy fraction in coupled discrete modes above fixed W greater than the acoustic frequency and below all escape thresholds is asymptotic to an explicit constant times log⁻³(1/δ) at static error δ and fixed positive gap with a squared-coupling cap. The order is δ at contact, and log⁻² at a gap with stability alone. | ✅ Proved | 👀 Read only | [G43](PAPERS.md#g43) |
+| [R613](#r613) | For one heavy field at fixed nonzero weight, changing the initial velocity to follow the static dressing changes the coupled high-band energy fraction from order m⁻³ to m⁻⁷, with explicit constants. | ✅ Proved | 👀 Read only | [G43](PAPERS.md#g43) |
+| [R614](#r614) | For a tuned ground level in the same weak sphere, the bare bound field can take a fraction tending to one of a velocity pluck as coupling vanishes, then return it. | ✅ Proved | ✍️ Worked out again | [G43](PAPERS.md#g43) |
+| [R615](#r615) | In the acoustic model, the bound field projector gives a finite-time speed limit including resonances. An exterior clock layer with probability of gap below h comparable to h^η gives sharp high-band order δ^min(1,3/(2+η)) with a coupling cap. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bound-energy/WINDOW.md) |
+| [R616](#r616) | P53 passed its three one-node forecasts. The excited-to-ground ratios were 0.125, 0.125 and 0.0078125 to the displayed precision. All finite-core shift coefficients fell within 0.005% of 0.8. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/bound-energy/TESTS.md) |
+| [R617](#r617) | With the stated spherical geometry and baryonic mass ceilings raised by 0.2 dex, matching the four reduced weak-lensing targets requires a total initial depletion allowance of at least 29.8% to 67.0% even at perfect retention. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/bound-energy/BUDGET.md) |
+| [R618](#r618) | Zero asymptotic momentum alone forces zero physical current at the mass threshold in the attractive exterior. | ❌ False |  | [notes](explorations/bound-energy/TESTS.md) |
 
 ## Details
 
@@ -6832,3 +6839,74 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The delivery probability is between 0.9946473704 and 0.9946473707 by an integer enclosure. The 32-hop port is below threshold. All 480 ideal packet cuts passed their separate forecast.
 - **Source:** [notes](explorations/physical-observer/TESTS.md)
+
+<a id="r612"></a>
+### R612 · ✅ Proved
+
+**For a velocity pluck of the sharp acoustic sphere, the worst energy fraction in coupled discrete modes above fixed W greater than the acoustic frequency and below all escape thresholds is asymptotic to an explicit constant times log⁻³(1/δ) at static error δ and fixed positive gap with a squared-coupling cap. The order is δ at contact, and log⁻² at a gap with stability alone.**
+
+- **Why:** The moving surface gives the leading resolvent weight. The scaled spectral measure includes the accumulated levels at threshold with no limiting atom. A single heavy field attains the mixture constant. Separate reviewers checked the threshold, the light species and the matching cases.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Lossless linear radial truncation, a sharp edge, calibrated log lapse and preparation at zero displacement. This counts invariant spectral energy, without a prediction for its spatial extent.
+- **Source:** [G43](PAPERS.md#g43)
+
+<a id="r613"></a>
+### R613 · ✅ Proved
+
+**For one heavy field at fixed nonzero weight, changing the initial velocity to follow the static dressing changes the coupled high-band energy fraction from order m⁻³ to m⁻⁷, with explicit constants.**
+
+- **Why:** The stiffness maps that direction onto the material coordinate. In the selected band the squared-frequency measure acquires an extra inverse square.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The second preparation includes field momentum and has a different energy normalisation. Neither preparation models the release mechanism.
+- **Used in:** [D255](DIRECTIONS.md#d255)
+- **Source:** [G43](PAPERS.md#g43)
+
+<a id="r614"></a>
+### R614 · ✅ Proved
+
+**For a tuned ground level in the same weak sphere, the bare bound field can take a fraction tending to one of a velocity pluck as coupling vanishes, then return it.**
+
+- **Why:** Two readers independently obtained the nonzero trace overlap and split pair. The relative phase changes by π on a time scale inverse in the coupling.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires an exact bare crossing, no damping and arbitrarily long coherence. This transfers the initial mechanical energy only.
+- **Used in:** [D255](DIRECTIONS.md#d255)
+- **Source:** [G43](PAPERS.md#g43)
+
+<a id="r615"></a>
+### R615 · ✅ Proved
+
+**In the acoustic model, the bound field projector gives a finite-time speed limit including resonances. An exterior clock layer with probability of gap below h comparable to h^η gives sharp high-band order δ^min(1,3/(2+η)) with a coupling cap.**
+
+- **Why:** The Coulomb energy inequality bounds point evaluation on the entire negative spectral subspace. The radial equation controls the trace cancellation. Combine the high-band inequality with the exterior comparison and one-species witnesses.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The two bounds concern different observables. Absolute calibration, a specified fixed layer, nonnegative weights and a known material mode are essential.
+- **Used in:** [D255](DIRECTIONS.md#d255)
+- **Source:** [notes](explorations/bound-energy/WINDOW.md)
+
+<a id="r616"></a>
+### R616 · 🔢 Numerical
+
+**P53 passed its three one-node forecasts. The excited-to-ground ratios were 0.125, 0.125 and 0.0078125 to the displayed precision. All finite-core shift coefficients fell within 0.005% of 0.8.**
+
+- **Why:** Exterior special functions and independently integrated radial equations agree after refinement. The second protocol was posted before its holdouts.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Synthetic leading coefficients after eight cycles. The earlier ground-only protocol was frozen locally before computation. A stronger physical interpretation of its threshold control fails.
+- **Source:** [notes](explorations/bound-energy/TESTS.md)
+
+<a id="r617"></a>
+### R617 · 🔢 Numerical
+
+**With the stated spherical geometry and baryonic mass ceilings raised by 0.2 dex, matching the four reduced weak-lensing targets requires a total initial depletion allowance of at least 29.8% to 67.0% even at perfect retention.**
+
+- **Why:** At every radius use the full allowed mass inside 50 kpc and preserve the speed ceiling through both positive-weight averages. Use all four published all-type stacks and their means minus twice the statistical errors.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A scale comparison, without a joint confidence claim or an independent bound on missing baryons. The ceiling assumes no incoming energy, weak stresses and the indicated mapping from mass to lensing.
+- **Source:** [notes](explorations/bound-energy/BUDGET.md)
+
+<a id="r618"></a>
+### R618 · ❌ False
+
+**Zero asymptotic momentum alone forces zero physical current at the mass threshold in the attractive exterior.**
+
+- **Why:** The threshold outgoing Hankel solution has constant nonzero radial current. A fixed far-field amplitude is an additional condition. The threshold solution is not square integrable.
+- **Source:** [notes](explorations/bound-energy/TESTS.md)

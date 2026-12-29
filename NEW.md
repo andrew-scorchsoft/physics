@@ -217,6 +217,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N272](#n272) | How many settings can imitate a slower clock with several tuned modes? | ✅ Proved | 🔎 Full search | In [F19](PAPERS.md#f19) |
 | [N273](#n273) | When does a static clock comparison limit the production of slow scalar waves? | ✅ Proved | 🔎 Full search | In [G42](PAPERS.md#g42) |
 | [N275](#n275) | The all-input cost of one fixed two-field verifier | ✅ Proved | 🔎 Full search | In [F20](PAPERS.md#f20) |
+| [N277](#n277) | How strongly can a clock constrain energy that stays in bound vibrations? | ✅ Proved | 🔎 Full search | In [G43](PAPERS.md#g43) |
 
 ## Small, but we found nobody who'd done it
 
@@ -3947,6 +3948,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
 - **Working notes:** [explorations/physical-observer/CONTACT.md](explorations/physical-observer/CONTACT.md)
 
+<a id="n277"></a>
+### N277 · How strongly can a clock constrain energy that stays in bound vibrations?
+
+✅ Proved · 🔎 Full search · In [G43](PAPERS.md#g43)
+
+- **Who could use it:** Researchers distinguishing source-driven bound populations from static dressing, especially when the source has a moving interface and the clock samples an extended region.
+- **Closest earlier work:** Stellar basins, acoustic antennas, Friedrichs–Lee resolvents, local spectral projectors and finite-size Coulomb corrections all have precedents.
+- **What we add:** We found no earlier example of the sharp multi-species separated-clock constant for the discrete coupled band in this model, together with its change under a different initial field velocity.
+- **What we searched:** 29 December 2026. Initial and follow-up web and arXiv searches, citations and indexed GitHub and Zenodo. Stellar basins, pressure-led modes, resonant exchange, Yukawa probes, spectral weights, threshold and shell asymptotics. See SEARCH.md.
+- **Paper:** Conditional weak-field working paper. Its high-band result does not exclude coherent exchange at resonance.
+- **The full record:** [R612](RESULTS.md#r612), [R613](RESULTS.md#r613), [R615](RESULTS.md#r615)
+- **Working notes:** [explorations/bound-energy/SEARCH.md](explorations/bound-energy/SEARCH.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4030,3 +4044,6 @@ Every result that still stands is either above or here.
 | [R600](RESULTS.md#r600) | A conditional corollary combining the independent-boson line formula with the comparison in G42. Separate priority is uncertain. |
 | [R602](RESULTS.md#r602) | The propagation of deterministic errors is a method for testing G41. The prospective test has no outcome yet. |
 | [R610](RESULTS.md#r610) | Conditional application of the established weighted computation path and an explicitly supplied receiver. This tests a proposed mechanism without claiming a new clock construction. |
+| [R614](RESULTS.md#r614) | An application of resonant splitting and reversible beating to this particular trace. Prior work already treats avoided crossings in related systems. |
+| [R616](RESULTS.md#r616) | A synthetic test of line projections using established Coulomb and finite-size effects. |
+| [R617](RESULTS.md#r617) | A conditional mass and energy comparison with published measurements, without a new observation. |

@@ -1113,3 +1113,20 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: search, paired occupation construction, trimmed lower bound, control analysis, numerical tests, writing and independent internal proof reviews. Andrew Ward set the physical question and requested the fixed and late-choice comparisons."]
 read = "final"
 checks = "Separate AI readers checked the derivations and final manuscript. Independent packet and clock replays retain the failed P51 delivery forecast. No external specialist review."
+
+[[paper]]
+id = "G43"
+title = "Which part of a pluck stays bound?"
+date = "2026-12-29"
+line = "gravity"
+status = "current"
+folder = "explorations/bound-energy"
+pdf = "persistent.pdf"
+summary = "How much vibration energy can stay in discrete modes of a body and its fields when the same interaction shifts a remote clock?"
+verdict = "Above a fixed frequency higher than the material line, the worst discrete fraction falls as the inverse cube of a logarithm at positive separation under a coupling cap. Exact resonance outside that band allows reversible exchange but supplies no extra energy."
+leaves_open = "Does a finite release with a resolved interface keep appreciable energy outside a chosen radius after damping and frequency drift (D255)?"
+builds_on = ["G42"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: prior-art searches, elastic model, spectral proofs, two solvers, hostile checks, astronomical budgets and manuscript. Andrew Ward posed the production question and specified a closed budget and retention test."]
+read = "final"
+checks = "Independent high-band and resonance derivations, separate checks of the mixture limit, preparation law and complete manuscript, two line solvers and finite-box diagnostics. No external specialist review."

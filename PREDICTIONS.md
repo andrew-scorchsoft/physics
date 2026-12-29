@@ -50,6 +50,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P48](#p48) | Can a well calibrated array miss a whole coherent packet? | ✅ Came true | R564, R561 |
 | [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
 | [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | ✅ Came true | R589, R590 |
+| [P53](#p53) | Does the second radial line see the same temporal zero? | ✅ Came true | R597 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -734,3 +735,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any frozen threshold fails, or an amplitude, marker, allocation or delivery check misses its stated tolerance.
 - **Who else would predict it:** Known perfect transfer explains the clock. An unlocked cut-dependent programme would test a different question.
 - **What happened (2026-12-29):** Pushed at f5c42eeb before testing. Both long-chain ports exceeded 63/64. The late port gave 0.994647370578, contrary to the forecast. The packet and formula checks passed. See explorations/physical-observer/TESTS.md.
+
+<a id="p53"></a>
+### P53 · Does the second radial line see the same temporal zero?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For three fixed eight-cycle plucks, second-to-first bound line energy ratios within 1% of 1/8, 1/8 and 1/128, and a resolved core shift coefficient within 1% of 0.8.
+- **Why:** The point density scales as n⁻³ and the binding detuning as n⁻². At a temporal zero the latter enters quadratically. The finite core shifts the frequencies.
+- **Follows from:** [R597](RESULTS.md#r597)
+- **Where to look:** explorations/bound-energy/SECOND.md. Synthetic matched field modes and numerical integration.
+- **We'd be wrong if:** Any ratio or shift misses the tolerance. Refinement and independent agreement to 0.5% are required for a resolved test.
+- **Who else would predict it:** A changed time history, surface trace, detuning or gravitational profile can change the result.
+- **What happened (2026-12-29):** Posted at aa6da19c before the three new cases. Largest relative errors 1.37e−7 and 4.25e−5 respectively. See TESTS.md for the distinct local-only initial freeze and threshold qualification.

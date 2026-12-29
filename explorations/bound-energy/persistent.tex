@@ -1,0 +1,166 @@
+\PassOptionsToClass{12pt}{article}
+\def\running{Which part of a pluck stays bound?}
+\input{../common-modes/style}
+\newcommand{\mi}{m_{\min}}
+\newcommand{\spec}{\mathcal A}
+\newcommand{\ind}{\mathbf 1}
+\begin{document}
+\heading{Which part of a pluck stays bound?}{A sharp clock bound for a sphere coupled to massive fields}
+\lead{Abstract}How much of one initial vibration can enter persistent modes of a gravitating body and its fields? In a passive radial model we bound the energy fraction in the discrete spectrum above a fixed frequency higher than the acoustic mode and below every escape threshold. With a cap on total squared coupling, a clock at a positive gap with residual at most $\delta$ allows a worst fraction asymptotic to an explicit constant times $\log^{-3}(1/\delta)$. One heavy field attains the constant. A surface comparison gives linear control. Stability alone changes the gap exponent to two. A different preparation changes fixed-weight decay from $m^{-3}$ to $m^{-7}$. At exact resonance the field can take almost all the mechanical energy and later return it. The closed system provides no energy beyond its initial budget.
+
+\section{One source and one calibration}
+Use $c=\hbar=1$ and a linear universal vertex $\sigma=\sum_j g_j\phi_j$ in the matter metric $e^{2\sigma}g_{\mu\nu}$. Metric variation gives interaction energy $\int\sigma J$ with $J=-T^\mu{}_\mu$. Einstein gravity and time at infinity are inputs. Scale lengths and times by radius $R$ and energies by rest mass $M$. Below, $m_j$ denotes inverse Compton length times $R$, $C=GM/R$ and $w_j=g_j^2 M/R=4\pi C\alpha_j$ with $\alpha_j$ the point potential strength relative to Einstein gravity. Fix $0<C<1/3$. Physical interpretation requires weak gravity.
+
+\lead{Elastic approximation}Take a stress-free uniform compressible sphere of density $\rho=3\ind_{r<1}/(4\pi)$ and sound speed $s\ll1$, $C\ll s^2$. Retain the radial displacement $q\,j_1(\pi r)/j_1(\pi)$, with spherical Bessel functions $j_l$. Its divergence is $q\pi^2 j_0(\pi r)$, vanishing at the free surface. The linear pressure is minus density times $s^2$ times divergence. Continuity transports the boundary. Integrating the squared velocity gives modal mass $M_a=3/2$ and the compression energy gives frequency $\Omega=\pi s$. Thus $\delta J=q F$ with
+\[
+ F[h]=3\left(h(1)-(1-3s^2)\int_0^1\pi r\sin(\pi r)h(r)\,dr\right).
+\]
+In particular $F[1]=9s^2$. Both bulk and boundary matter. The kinetic preparation has zero total momentum. The companion source note gives the constitutive law, units and stress conservation. Scalar monopole response itself is established [1,2].
+\newpage
+\section{What counts as persistent}
+Use radial scalar fields on $\R^3$ with standard volume, and
+\[
+ H_m=-\Delta+m^2 V,\qquad V=1-C(3-r^2)\ (r\le1),\qquad V=1-2C/r\ (r\ge1).
+\]
+This defines a quadratic model retaining the Newtonian binding term near threshold. Use the same operator for static comparisons. We omit quadratic material contact terms in the scalar, equilibrium shifts and perturbations of the gravitational well. The model has no uniform accuracy claim for full curved-space dynamics. Set $a=1-3C$, $v=1-2C$. Then $0<a\le V\le1$. The essential spectrum starts at $m^2$ by relative compactness of the decaying potential difference. Infinitely many radial levels approach it from below. Disjoint test functions on shells $[L,2L]$ have kinetic cost of order $L^{-2}$ against attraction of order $-m^2 C/L$. A level of angular frequency $\omega<m$ has positive energy and negative binding shift $\omega-m$ per quantum. Small positive asymptotic momentum does not select a discrete state.
+
+Let $H=\bigoplus H_{m_j}$ for a finite set of positive masses with $w_j>0$. In mass-normalised coordinate $x=\sqrt{M_a}q$, set $f_j=\sqrt{w_j/M_a}\,F$, absorbing signs into fields. The field increment $\phi$ is $\sqrt{R/M}$ times the physical change from equilibrium. We assume first variations balance internally and use the uncompressed profile for the coefficients. Write $X=(x,\phi)$ and
+\[
+ \ddot X+\spec X=0,\qquad
+ \spec=\begin{pmatrix}\Omega^2& f^*\\ f&H\end{pmatrix},\qquad
+ D_0=\langle f,H^{-1}f\rangle<\Omega^2 .
+\]
+This is a form sum on the scalar $H^1$ domain. The shell is a bounded trace there. Completing the square gives the conserved energy
+\[
+ 2E=|\dot x|^2+(\Omega^2-D_0)|x|^2+\|\dot\phi\|^2+
+ \|H^{1/2}\phi+H^{-1/2}f x\|^2 .
+\]
+The form is closed and positive, hence defines a self-adjoint stiffness. The interaction and change in static binding enter once. The resolvent differs from the decoupled one by finite rank, by block inversion at a negative spectral parameter [3]. Write $e=(1,0)$, $X(0)=0$, $\dot X(0)=u e$, $E_0=u^2/2$. For fixed $W>\Omega$ our observable is
+\[
+ p=\mu([W^2,\mi^2)),\qquad
+ \mu(I)=\langle e,\ind_I(\spec)e\rangle,\qquad \mi=\min_j m_j .
+\]
+Take $p=0$ for an empty band. By the spectral theorem $pE_0$ is the energy of this part of the solution at every time. It counts discrete coupled modes, excluding the uncoupled frequency $\Omega$ and any embedded level. At zero coupling the band receives no energy.
+\newpage
+\section{A sharp separated-clock theorem}
+A supported comparison with infinity, after independently subtracting the Einstein lapse, gives at linear order the positive residual magnitude
+\[
+ S_d=\sum_j w_j K_d(m_j),\qquad K_d(m)=(H_m^{-1}\rho)(1+d),\qquad
+ \ell=\int_1^{1+d}\sqrt{V(r)}\,dr .
+\]
+The reference state has $x=0$ and includes the static field. Assume known geometry, background and trace. Keep $C,s,W$ fixed. Take the supremum over all such finite multiplets with $S_d\le\delta$ and $\sum w_j\le B$, where $0<B<\infty$ is fixed.
+
+\lead{Theorem}For $d>0$, writing $L=\log(1/\delta)$,
+\[
+ \boxed{\displaystyle
+ \lim_{\delta\downarrow0} L^3\sup p
+ =\frac{9 B\ell^3}{4\pi^2 M_a}
+ \int_0^{\sqrt{2C}}\frac{dk}{(k^2+v)^2}.}
+\]
+One species attains the asymptotic constant. At $d=0$ the order is $\Theta(\delta)$. For $d>0$ without the independent cap, retaining only stability, the order is $\Theta(L^{-2})$. This last comparison need not be physical at arbitrarily strong coupling.
+
+\lead{Static estimate}By elliptic comparison the surface value lies between the flat Yukawa values at masses $m$ and $m\sqrt a$. The former is $3[1-1/m+(1+1/m)e^{-2m}]/(8\pi m^2)$ by angular integration. Hence $K_0\asymp m^{-2}$ for $m\ge W$. Outside, $rH_m^{-1}\rho$ solves the one-dimensional homogeneous equation with potential $m^2 V$. With its boundary value divided out, $\exp(-m\int_1^r\sqrt V)$ is a supersolution since $(\sqrt V)'\ge0$. Replacing $m$ in the exponent by $m+c_0$ gives a subsolution for all large $m$ if $2c_0 a>\sup(\sqrt V)'$. Both vanish at infinity. Thus $K_d\asymp m^{-2}e^{-\ell m}$, extending to $[W,\infty)$ by positivity and continuity. A flat static calibration as in G42 replaces $\ell$ by $d$. Expanding a small change of exponent at arbitrarily large mass would be unsafe.
+
+\lead{A coarse bound}Set $P=\ind_{[W^2,\mi^2)}(\spec)$. For $h=(1,-H^{-1}f)$ one has $\spec h=(\Omega^2-D_0)e$ in the form sense and thus also in operator sense. Hence
+\[
+ \sqrt p\,(1-\Omega^2/W^2)\le \|e-h\|=\|H^{-1}f\|.
+\]
+This comparison is for a frequency band above the material resonance. It does not assume a hard cutoff on finite-time motion.
+\newpage
+\section{The shell and the spectral measure}
+Pass to $u(r)=\sqrt{4\pi}\,r\phi(r)$ on the Dirichlet half-line. Then $F=A\delta_1+F_b$ with $A=3/\sqrt{4\pi}$ and $F_b\in L^2$. For $z\ge0$, $t\to\infty$, $m/t\to y\in(0,\infty)$,
+\[
+ t\langle F,(H_m+zt^2)^{-1}F\rangle\longrightarrow
+ \frac{A^2}{2\sqrt{z+v y^2}}. \tag{1}
+\]
+Indeed the constant potential $v m^2+zt^2=h_0^2$ gives Green function
+$(e^{-h_0|r-1|}-e^{-h_0(r+1)})/(2h_0)$ at the shell. The true positive Green function is bounded by the same expression with $a$ in place of $v$. The resolvent identity for the difference from the frozen kernel at the diagonal involves the product of the two kernels times $m^2(V(r)-v)$. Its integral is $O(t^{-2})$ by Lipschitz continuity and exponential localisation. The bulk quadratic term is $O(t^{-2})$ and the mixed term is $O(t^{-3/2})$ by Cauchy--Schwarz. These estimates are uniform for $y$ in compact positive intervals. More generally the unscaled form is $O_W((m^2+zt^2)^{-1/2})$ for $m\ge W$. This local spectral argument is related to [4,5].
+
+Taking $z=0,t=m$ gives $\langle F,H_m^{-1}F\rangle\asymp m^{-1}$ for $m\ge W$ by continuity and strict positivity. Here we restrict to $\mi\ge W$. Then $H_m\ge a m^2$ gives
+\[
+ p\le c_1\sum_j w_j/m_j^3,\qquad
+ \sum_j w_j/m_j\le c_2\Omega^2. \tag{2}
+\]
+Here and below take $\mi>W$ whenever $p>0$. Constants may depend on fixed parameters. Equation (2) already gives linear contact control. For $d>0$ split at $m=L/(2\ell)$. Below this the total weight is $O(L^2 e^{-L/2})$. Above it use either cap to obtain the claimed upper orders.
+
+\lead{Exact constant}Put $t=L/\ell$. Along any sequence with $p>0$ pass to a subsequence with $\mi/t\to h_*\in[0,\infty]$ and
+$\sum w_j\delta_{m_j/t}\Rightarrow \nu$ on $[0,\infty]$. The static estimate forces $\nu$ to be supported on $[\max(1,h_*),\infty]$, since for any fixed $0<\epsilon<1$ the total weight below $(1-\epsilon)t$ is exponentially small. A species with tiny weight that lowers the escape threshold still counts in $h_*$.
+\newpage
+\section{Passing through the escape threshold}
+Let $D_t(z)=\langle f,(H+zt^2)^{-1}f\rangle$. For $z>0$ the scalar resolvent on $e$ is $(\Omega^2+zt^2-D_t(z))^{-1}$. Since $\int\lambda\,d\mu=\Omega^2$, polynomial division yields
+\[
+ t\int\frac{(\lambda-\Omega^2)^2}{\lambda+zt^2}\,d\mu
+ = tD_t(z)\frac{\Omega^2+zt^2}{\Omega^2+zt^2-D_t(z)}
+ \longrightarrow \frac{A^2}{2M_a}\int\frac{d\nu(y)}{\sqrt{z+v y^2}}. \tag{3}
+\]
+Equation (1) and its bound justify this even for masses tending to infinity relative to $t$. The left side is the Stieltjes transform of
+$d\eta_t(u)=t^3(u-\Omega^2/t^2)^2 d\mu(t^2u)$, using pushforward notation. The limit is the transform of
+\[
+ \int F_0\,d\eta=\frac{A^2}{\pi M_a}\int_{y<\infty}
+ \int_0^\infty F_0(k^2+v y^2)\,dk\,d\nu(y).
+\]
+For precision, tilt by $(1+u)^{-1}$ and compactify at infinity. The total masses converge by (3) at $z=1$. The functions $(1+u)/(u+z)$ determine the tilted measure by partial fractions, uniform limits for repeated poles and Stone--Weierstrass. Hence the tilted measures converge weakly with no mass lost at infinity. The limit has no atoms.
+
+On the band $c\le u<(\mi/t)^2$, $0<c<v$, one may now divide out the weight in $\eta_t$. In the tilted variables the multipliers $(1+u)/(u-\Omega^2/t^2)^2$ converge uniformly there and decay at infinity. It remains to exclude the intermediate range $W^2\le\lambda<ct^2$. Choose $c<a/4$. Split off light fields $m<t/2$ with force $f_l$ and operator $H_l$. For each normalised discrete eigenvector $(x_i,\phi_i)$ in that range below threshold, eliminate the heavy fields. This gives
+\[
+ (\lambda_i-\Omega^2+\langle f_h,(H_h-\lambda_i)^{-1}f_h\rangle)x_i
+ =\langle f_l,\phi_{l,i}\rangle .
+\]
+The added form is nonnegative. Since $D_0=O(1/t)$, the form $\spec$ dominates half the uncoupled form for large $t$. Bessel's inequality in the energy form gives $\sum_i |\langle f_l,\phi_{l,i}\rangle|^2/\lambda_i\le2\|H_l^{-1/2}f_l\|^2$ for an orthonormal eigenbasis. Thus $\sum_i|x_i|^2$ is exponentially small, using bounded $\lambda/(\lambda-\Omega^2)^2$ for $\lambda\ge W^2$.
+\newpage
+\section{Sharpness and preparation}
+It follows that $t^3 p$ tends along the subsequence to
+\[
+ \frac{A^2}{\pi M_a}\int_{y<\infty}\!d\nu(y)
+ \int_{k\ge0,\ k^2+v y^2<h_*^2}\frac{dk}{(k^2+v y^2)^2}.
+\]
+When $h_*=\infty$ the finite part of $\nu$ is empty. Otherwise $h_*\le y$ on its support. Substituting $k=y p'$ bounds the inner integral by $y^{-3}\int_0^{\sqrt{2C}}(p'^2+v)^{-2}dp'$. Since $y\ge1$, the theorem follows by the mass cap and the witness $m=t$, $w=B$. Its static cost is $O(\delta/t^2)$ and it is stable for large $t$. The proof allows infinitely many levels near escape.
+
+\lead{Other lower bounds}Without the cap, use $m=t,w=\epsilon t$ with fixed sufficiently small $\epsilon>0$. By (1) stability holds. Divide both sides of (3) by $t$ and use the same argument on $c\le u<1$ to get a positive limit for $t^2$ times this band's fraction. For contact, fix a sufficiently large single mass with $a m^2>W^2$ and a discrete level having nonzero overlap. Such a mass exists by (1) applied directly to the bare measure of $F$: rescale by $m^{-1}$ and use the same tilted-transform argument on any closed nontrivial interior subinterval of $(v,1)$. Here the measure is defined by the form functional, finite on compact bands. For small $w$, the spectral weight of the isolated radial level is $w|F[\psi]|^2/(M_a(\omega^2-\Omega^2)^2)+O(w^2)$. Expand the scalar resolvent on a fixed small contour around the level and integrate. Set $w=\delta/K_0(m)$. This proves the contact lower order. \hfill$\square$
+
+\lead{A change of preparation}For one fixed weight $w$ and $m\to\infty$, suppose the initial velocity follows the static field, in direction $h/\|h\|$ instead of $e$. This costs field kinetic energy. Since $\spec h=(\Omega^2-D_0)e$, the fraction is
+\[
+ p_h=\frac{(\Omega^2-D_0)^2}{\|h\|^2}\int_{[W^2,m^2)}\lambda^{-2}\,d\mu,\qquad
+ \lim m^7p_h=\frac{9w\Omega^4}{4\pi^2 M_a}\int_0^{\sqrt{2C}}\frac{dk}{(k^2+v)^4}.
+\]
+Indeed below $am^2$ there is at most one eigenvalue by restricting to pure fields, and the trial vector $e$ places it below $W^2$ for large $m$. Use (3) with the extra inverse square on $u\ge a/2$. A velocity change of norm $O(m^{-3/2})$ alters the exponent. The sharp pluck is an initial condition, not a guarantee about a slow actuator.
+\newpage
+\section{A resonant exception in the same sphere}
+Take one field, $3s^2<1$ and $0<C<6/(\pi^2+18)$. There exists $m$ with lowest radial field level $\lambda_1(m)=\Omega^2<m^2$. Indeed the lowest level increases continuously with slopes in $[a,1]$ as a function of $m^2$, by the variational principle. It is strictly below threshold by the shell test and above $am^2$. Its positive $L^2$-normalised ground state $\psi$ decreases radially. The derivative of $r^2\psi'$ is $r^2(m^2V-\lambda_1)\psi$, changing sign once, and $r^2\psi'$ vanishes at both ends. In the body integration gives $\psi(1)\ge(1-C m^2/2)\psi(0)$. Thus
+\[
+ c_1=F[\psi]\ge3\psi(0)(3s^2-Cm^2/2)>0
+\]
+by $m^2\le\Omega^2/a$. The equality of the uncoupled frequencies is an exact tuning condition.
+
+Write $\beta=\sqrt{w/M_a}$. Remove the ground state to obtain $H_\perp,F_\perp$. At fixed $C,s$ there is a gap to the next level. Eliminating the complementary field near $\lambda=\Omega^2+z$ gives
+\[
+ z^2+\beta^2 z\langle F_\perp,(H_\perp-\Omega^2-z)^{-1}F_\perp\rangle
+ -\beta^2 c_1^2=0.
+\]
+The reduced form is analytic and bounded near zero. Put $z=\beta u$ and apply the implicit function theorem at $u=\pm c_1$. The split roots are $z_\pm=\pm\beta c_1+O(\beta^2)$. For elastic component one the ground components are $\beta c_1/z_\pm$ and the remaining fields are $O(\beta)$ in form norm by the reduced resolvent. Both roots stay discrete for sufficiently small coupling. The normalised eigenvectors are $(e\pm(0,\psi))/\sqrt2+O(\beta)$ up to signs.
+
+Adding the normalised vectors approximates $\sqrt2\,e$ to $O(\beta)$. The pluck has energy fraction $1-O(\beta^2)$ in the pair. The other modes have energy norm $O(\beta)$ uniformly in time. Writing $\omega_\pm=\sqrt{\Omega^2+z_\pm}$, the ground fraction $(|\langle\psi,\dot\phi\rangle|^2+|\Omega\langle\psi,\phi\rangle+\beta c_1x/\Omega|^2)/u^2$ is
+\[
+ \sin^2((\omega_+-\omega_-)T/2)+O(\beta).
+\]
+This follows by adding the squared half-differences of the cosines and sines. Replacing $\Omega/\omega_\pm$ by one and removing the $O(\beta)$ dressing term cost $O(\beta)$ uniformly. Both lines eventually lie below $W$. The first beat antinode at $\pi/(\omega_+-\omega_-)$ is asymptotic to $\pi\Omega/(\beta c_1)$. Arbitrarily tight static calibration therefore permits near-complete \emph{reversible} transfer if time is unlimited. It transfers the initial vibration energy. A stable halo does not follow.
+\newpage
+\section{What the comparison changes}
+The selected high part of the solution has constant energy. Within that part alone the mechanical energy in the completed square is at most $p$ times its energy. Indeed $\|Pe\|=\sqrt p$ bounds projection onto the material coordinate, and displacement costs at least $W^2$ in this band. The high modes are predominantly field-like at small error. Other parts can interfere with them in local energy measurements. Energies in two different decompositions cannot be added.
+
+G42 allowed a prescribed stress with its time scale adjusted to each mass. It gave an inverse-square logarithmic optimum for slow free energy at a positive gap. Here the moving boundary supplies a shell term. Its resolvent cost scales as $1/m$, with a further $1/m^2$ from velocity preparation and projection away from the material line. Finite interface thickness, a mass cutoff or higher acoustic overtones can change the result. Take infinitesimal amplitude before large mass. The calculation supplies neither a diffuse profile nor a survival time in a changing well. The spectral calculation does not give a lensing signal.
+
+\lead{Prior work and status}Stellar basins [6], sourced plus ambient fields [7], and hydrogenic gravitational trapping [8] have precedents. So do the elastic antenna, block resolvent and local spectral methods. We found no earlier example of the precise coupled pluck and clock optimum in the searches recorded with this paper. Priority remains uncertain. Andrew Lee Ward posed the production and retention question and required a closed budget. OpenAI Codex agents developed the model, arguments, searches, tests and manuscript. No external specialist review.
+
+\small
+\PlaneRef{1}{Bianchi et al., \arx{gr-qc/9709045}, \S3.2, (3.54)--(3.57).}
+\PlaneRef{2}{Wang et al., \arx{0905.0706}, \S3, (10)--(19), imposed pulsation with a different coupling.}
+\PlaneRef{3}{Facchi, Ligabò and Lonigro, \arx{1910.05957}, Theorem 3.2(ii) and (60), singular Friedrichs--Lee resolvent.}
+\PlaneRef{4}{Deleporte and Lambert, \arx{2109.02121}, Definition 1.1 and Theorem II.1. Their smooth confining setting differs at threshold.}
+\PlaneRef{5}{Wyman and Xi, \arx{2204.13525}, (1.1), compact-manifold spectral sums over submanifolds.}
+\PlaneRef{6}{Van Tilburg, \href{https://doi.org/10.1103/PhysRevD.104.023019}{Phys. Rev. D 104, 023019}, (3)--(6).}
+\PlaneRef{7}{Hees et al., \arx{1807.04512}, (19), \S V.}
+\PlaneRef{8}{Budker et al., \arx{2306.12477}, \S\S3--4, capture with an incoming population.}
+\normalsize
+\lead{Open question}Can a resolved interface and a finite preparation time maintain a resonance within its mixing width despite mechanical damping? A physical test needs the pressure spectrum and the energy outside a specified radius.
+\end{document}
