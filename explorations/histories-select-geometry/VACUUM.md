@@ -4,7 +4,7 @@ OpenAI Codex, 29 December 2026. Mathematical result in a supplied spacetime. The
 
 ## Result
 
-**PROVED within the model.** Given any finite binary $m\times n$ matrix, there is an analytic Ricci-flat Lorentz metric in four dimensions, as close to Minkowski as desired in the smooth topology on a fixed bounded patch, and two antichains of sizes $m,n$ whose strict timelike cross-pairs are exactly the ones. Every other pair is spacelike. All signs persist on explicit open sets. Even the event centres can be fixed before choosing the matrix. There is also **one smooth vacuum patch** containing all finite two-layer orders, with no uniform margin. The construction allows isolated elements. It does not assert an extension to arbitrary heights.
+**PROVED within the model.** Given any finite binary $m\times n$ matrix, there is an analytic Ricci-flat Lorentz metric in four dimensions, as close to Minkowski as desired in the compact-open smooth topology (any prescribed finite set of derivative bounds) on a fixed bounded patch, and two antichains of sizes $m,n$ whose strict timelike cross-pairs are exactly the ones. Every other pair is spacelike. All signs persist on explicit open sets. Even the event centres can be fixed before choosing the matrix. There is also **one smooth vacuum patch** containing all finite two-layer orders, with no uniform margin. The construction allows isolated elements. It does not assert an extension to arbitrary heights.
 
 Use six anchors and the 56 columns consisting of all subsets of sizes 2 through 5. Finding those profiles anywhere in an induced order rules out every single causally convex conformal Minkowski chart of spacetime dimension at most four. The construction supplies a vacuum alternative where this becomes overwhelmingly likely with increasing density under any independent measurable thinning above a floor. No point needs to be exactly null in the observed data.
 
@@ -33,7 +33,7 @@ Write $\zeta_i=\exp(2\pi \mathrm i\,i/m)$ for the $m$ roots of unity (index $i=0
 $$
  A_i=(0,0,\zeta_i),\qquad B_j=(U_j,1/(2U_j),0).
 $$
-This generalises the cross-null circle and hyperbola of [Nenashev and Baranovskii, Fig. 5a, (27)–(28)](https://arxiv.org/pdf/2302.12209#page=9). The straight flat transverse paths are $z_{ij}(u)=(1-u/U_j)\zeta_i$. Let $s_{ij}=-1$ for an edge and $+1$ otherwise.
+This generalises the cross-null circle and hyperbola of [Nenashev and Baranovskii, Fig. 5a, (27)–(28)](https://arxiv.org/pdf/2302.12209#page=8). The straight flat transverse paths are $z_{ij}(u)=(1-u/U_j)\zeta_i$. Let $s_{ij}=-1$ for an edge and $+1$ otherwise.
 
 ## 3. Prescribe all the line integrals in vacuum
 
@@ -82,9 +82,9 @@ For the six-anchor alternative each ball has volume $v_*=\pi^2 b^4/2$ since $|\d
 $$
  (1-e^{-\rho p_0 v_*})^{62}\ \ge\ 1-62e^{-\rho p_0 v_*}.
 $$
-Thus $\rho\ge\log(62/\beta)/(p_0v_*)$ suffices for miss probability $\beta$. Conditional on $N$ retained points replace the exponent in the union bound by $Np_0v_*/\mathrm{vol}(D)$. With an additional smooth rescaling $\Omega^2 g_a$ bounded below by $\Omega_{\min}^2>0$, replace the volume floor by $\Omega_{\min}^4 v_*$ and use the rescaled total volume. The estimator reads no coordinates, gate, density, scale or curvature units. This sufficient density can be fantastically large. No guarantee of useful power on a generic astrophysical wave follows.
+Thus $\rho\ge\log(62/\beta)/(p_0v_*)$ suffices for miss probability $\beta$. Conditional on $N$ retained points replace the exponent in the union bound by $Np_0v_*/\mathrm{vol}(D)$. With an additional smooth, finite-total-volume rescaling $\Omega^2 g_a$ bounded below by $\Omega_{\min}^2>0$, replace the volume floor by $\Omega_{\min}^4 v_*$ and use the rescaled total volume. The estimator reads no coordinates, gate, density, scale or curvature units. This sufficient density can be fantastically large. No guarantee of useful power on a generic astrophysical wave follows.
 
-At fixed $N$ couple all $a$ by the same uniform coordinates and take $p=1$. A flat timelike pair remains timelike using its straight path. A flat spacelike pair stays outside the slightly enlarged speed cone as $a\to0$ (the speed bound tends to 1). Almost surely all finitely many comparisons eventually agree. Total variation goes to zero by this coupling. The Poisson version follows with the same count since the determinant is fixed. Thus **uniform power above size over all nonzero waves at fixed exposure is false**, even in vacuum.
+At fixed $N$ couple all $a$ by the same uniform coordinates and take $p=1$. For each fixed flat timelike pair the separation eventually stays timelike using its straight path. A flat spacelike pair stays outside the slightly enlarged speed cone as $a\to0$ (the speed bound tends to 1). Almost surely all finitely many comparisons eventually agree. Total variation goes to zero by this coupling. The Poisson version follows with the same count since the determinant is fixed. Thus **uniform power above size over all nonzero waves at fixed exposure is false**, even in vacuum.
 
 ## 6. One smooth example, with quantifiers in the opposite order
 
@@ -94,7 +94,7 @@ $$
 $$
 Indeed integration against $(1-u/U)^k$ gives $b_i(U)$ by repeated integration by parts. Scale this profile by composing with the inverse primed coordinates. On $|u|,|z|\le12$ make its positive amplitude so small that every derivative up to order $l$ of that term has supremum below $2^{-l-5}$. Also meet the local bounds of §4 using the **primed** gradient taken on the entire scaled-back transverse range $|z'|\le36/h_l$. These are finitely many finite bounds at each step. All derivative series converge uniformly, including at the accumulation surface. The sum is smooth and transversely harmonic. Additional finitely many norm bounds can make it lie in any prescribed smooth neighbourhood of flat space.
 
-The metric in primed variables within a band is its single-wave metric times a constant. Every competing timelike path between the cross-pairs stays in the band by increasing $u$, so §4 applies. The anchors lie at the left endpoint of a band. Their mutual separation follows from the common speed bound. The receivers have the same separation proof as before. Openness gives boxes inside the patch for every finite experiment. For each *fixed* matrix, the probability of seeing it tends to one under floor thinning. This is neither a common finite density for all matrices nor a typicality assertion about waves.
+The metric in primed variables within a band is its single-wave metric times a constant. Every competing timelike path between the cross-pairs stays in the band by increasing $u$, so §4 applies. The anchors lie at the left endpoint of a band. Their mutual separation follows from the common speed bound. The receivers have the same separation proof as before. For a cross nonedge enlarge just the receiver slightly to its timelike future inside the band. A causal path to the original receiver would then give a timelike one, already excluded by the strict action gap. Closedness of the causal relation in the globally hyperbolic patch gives open spacelike boxes even across the band boundary. For each *fixed* matrix, the probability of seeing it tends to one under floor thinning. This is neither a common finite density for all matrices nor a typicality assertion about waves.
 
 ## What remains open
 

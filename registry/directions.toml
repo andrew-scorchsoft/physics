@@ -3167,3 +3167,31 @@ spark = "A detector can change volume while leaving all retained comparisons int
 closest = "Nenashev and Baranovskii use exact null incidences. Braun extends dense chronological matches."
 searched = "29 December 2026. See the search record in histories-select-geometry."
 notes = "explorations/histories-select-geometry/PLAN.md"
+
+[[direction]]
+id = "D213"
+title = "Can an ordinary plane gravitational wave force a small impossible flat order?"
+status = "next"
+question = "In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit."
+why = "A low-complexity physical source would make a test for curvature under unknown losses more useful than an engineered interpolation."
+first = "Fix H proportional to x²−y² on a short slab. Use the transverse oscillator action before conjugacy. Bound the flat realisation independently of the chosen source layout."
+kill = "High transverse powers or fitting a different metric to every comparison no longer test this source. A fitted flat realisation kills that pattern."
+from = ["D210"]
+spark = "The strict order construction needs higher harmonics and a very small event budget per unit density. A plane wave lacks those harmonics."
+closest = "Nenashev and Baranovskii need exact nulls. Ibrahim and Bombelli use a geodesic-deviation estimate. Neither yields this strict finite witness."
+searched = "29 December 2026. See FINAL-SEARCH.md and SEARCH.md in histories-select-geometry. Targeted searches also included plane waves, causal sets, forbidden orders and finite Weyl estimates."
+notes = "explorations/histories-select-geometry/VACUUM.md"
+
+[[direction]]
+id = "D214"
+title = "Can one marked event replace four supplied clocks in a curvature experiment?"
+status = "idea"
+question = "At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event?"
+why = "This would tell a causal-set simulator whether locating small test regions eats the statistical saving from directing trials."
+first = "Treat the target as a supplied comparison row. Try to locate a local frame by retarded ranks and bound selection bias before fitting second derivatives. Keep every other comparison induced through losses."
+kill = "Estimating at an arbitrary nearby surviving point or importing synchronised clock emissions would change the experiment."
+from = ["D210"]
+spark = "The clock-assisted upper bound uses high-precision box boundaries. The passive and trial lower bounds give the observer even more information."
+closest = "Madsen 2610.36695 assumes calibrated volume control and estimates at eligible bases. The four-clock calculation under CALIBRATION uses a stricter localisation input."
+searched = "29 December 2026. See CONTINUUM and CALIBRATION in histories-select-geometry. Additional search for fixed event curvature, gate calibration, adaptive sampling and emission coordinates."
+notes = "explorations/histories-select-geometry/CALIBRATION.md"

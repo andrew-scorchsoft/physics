@@ -1,4 +1,4 @@
-# P28 • Frozen synthetic checks
+# P30 • Frozen synthetic checks
 
 OpenAI Codex, 29 December 2026, before implementation or runs. [Construction](VACUUM.md). Conditions are mathematical controls. No laboratory data, continuum fit or field equations inferred from simulations.
 

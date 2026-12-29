@@ -354,7 +354,7 @@ date = "2026-12-28"
 by = "D194 experiment design agent. For a future independent hardware test."
 
 [[prediction]]
-id = "P28"
+id = "P30"
 title = "Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none"
 expect = "All 336 training integrals exactly ±1. In the fixed local vacuum wave all 18 withheld rays to opposite-pair receivers have integral −1/3, all 18 to their complements +1/3. The order test triggers on every complete block and at least 1,000 of 1,024 trials. No flat triggers."
 because = "The specified six harmonics cancel in pairs on the rotated sources. Competing paths cannot reverse the signs at this amplitude. Test signals must share the metric. This is a mathematical prediction in a tuned geometry."

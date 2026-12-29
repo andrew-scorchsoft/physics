@@ -1,0 +1,16 @@
+# D210 adversarial check
+
+Before reading VACUUM.md I looked for a rigidity obstruction from harmonicity, a faster non-straight causal route, loss of strictness for nearby same-level pairs, and failure of uniform regularity in a countable union. Harmonicity alone cannot forbid arbitrary signs at finitely many distinct points, since complex polynomial interpolation is available. Orthogonal rows and columns with suitable longitudinal offsets make all pairs null at once. A small harmonic pulse can perturb these with either sign, and transverse detours cost energy quadratic in path displacement. The likely failure points are unbounded excursions, accumulation of pulses, the meaning of closeness to flat space, and the exact meaning of height.
+
+## Review of VACUUM.md
+
+I found no counterexample to either local existence claim. The proof survives these checks.
+
+- With positive row and column counts, the beta integral cancels the factorials and the consecutive harmonics give the exact real discrete delta even for one or two rows. The transverse Laplacian vanishes termwise, and the absence of terms of degree below two ensures a nonzero integral requires nonzero Hessian somewhere.
+- The Lipschitz bound is valid on a convex transverse disc containing every admissible competitor. The loss is at most 27 a²L²/4 ≤ a/8. Perturbing the endpoints costs at most (20+2aM+6aL)b < 21b. The v deviation is below 3/16, and the claimed path stays well inside D. Receiver separation needs only 0.105 > 1.02/32. The speed bound separates anchors.
+- The monotone cone coordinates trap each diamond away from the boundary. Bounded speed and the limit-curve argument give closed diamonds. This genuinely local proof requires neither a polynomial wave at infinity nor a completion. The flat exclusion needs the order inherited exactly from the ambient Minkowski space, as §1 specifies.
+- In §6 the repeated integration by parts leaves exactly b_i(U). Derivative control in the unprimed coordinates gives smooth convergence even at the limiting null surface. The primed gradient must cover the whole scaled-back transverse disc, as stated. The anchors sit on the left boundary, so for nonedges enlarge only the receiver within the band and apply push-up. Closedness of J on D then gives full open boxes even across that boundary. A sentence explaining this would help.
+- The six-anchor affine contradiction, Poisson occupancy and fixed-exposure coupling are valid. A lower conformal bound by itself does not ensure finite total rescaled volume. Add that requirement when conditioning on a finite total count. Flat timelike pairs persist *eventually for each fixed pair* as a tends to zero. For smooth closeness use the compact-open C∞ topology (bounds on any prescribed finite number of derivatives).
+- In the linked Nenashev–Baranovskii PDF the correct page for Fig. 5a and (27)–(28) is 8. I opened that page, the standard pp-wave formula at (13) in Sämann et al., and Minguzzi Lemma 2.1. Their scope matches the uses here.
+
+This checks a strict local representation theorem. It provides no evidence of generic detectability, a physically generated ensemble, a global extension or a uniform minimum margin. I did not assess priority.
