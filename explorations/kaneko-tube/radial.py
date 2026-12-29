@@ -43,7 +43,7 @@ def spectral(dir):
     return s,r
 
 
-def propagate(s,res,k,n,eps,nk):
+def propagate(s,res,k,n,eps,nk,mean_only=False):
     # Coordinates u=t-r and v=t+r. Extend r times every radial field oddly.
     ngrid = 16*n+1
     x = np.arange(ngrid)/n
@@ -72,6 +72,9 @@ def propagate(s,res,k,n,eps,nk):
     f = np.exp(-v)*sum(ak*v**j/math.factorial(j) for j,ak in enumerate(A[:,k]))/F[k]
     j = (rad-conv(f)(cap*rad))*cap
     m = conv(res[:,k])(j)
+    if mean_only:
+        yield m
+        return
     # Only values at and above the right limit t=1 are needed.
     m2 = m*m/np.where(rad==0,1,rad)
     K = conv(eps*res[:,k]**2)

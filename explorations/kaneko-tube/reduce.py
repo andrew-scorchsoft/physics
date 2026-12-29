@@ -37,9 +37,12 @@ def summarise(t,r,val,nk,mask):
     for x in start:
         a,b = np.searchsorted(ti,[x,x+1.25])
         y = np.abs(f[a:b])
-        assert b>a and np.isfinite(y).all()
+        assert np.isfinite(y).all()
         counts.append(b-a)
         zeros.append((y==0).sum(axis=0))
+        if b==a:
+            rows.append(np.full((2,18),np.nan))
+            continue
         rows.append([np.exp(np.log(np.maximum(1e-100,y)).mean(axis=0)),
                      np.sqrt((y*y).mean(axis=0))])
     return dict(med=med,occ=np.diff(idx),raw=np.array(rows),n=np.array(counts),
