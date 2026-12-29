@@ -354,7 +354,7 @@ date = "2026-12-28"
 by = "D194 experiment design agent. For a future independent hardware test."
 
 [[prediction]]
-id = "P29"
+id = "P31"
 title = "Shared loss changes the chance that every learner answers correctly"
 expect = "Exact repetition, shared gate, isolated and parity hub probabilities in explorations/requirements-for-complexity/FREEZE.md. In particular the hub predicts p 2^(−k) + (1−p)(1−p/2)^(k−1)."
 because = "D212. Faults on separate cells are independent, repeated uses of one cell share a fault."
@@ -368,3 +368,16 @@ by = "D212 lead before testing"
 tested_on = "2026-12-29"
 tested_by = "Independent D212 enumeration agent"
 outcome = "All 98 exact comparisons passed across 62 distinct settings. Frozen as P28 at 447593fd, renumbered after a simultaneous allocation. See explorations/requirements-for-complexity/TEST.md."
+
+[[prediction]]
+id = "P32"
+title = "Two banks relearn triangular rules after a sensor change"
+expect = "Every forecast and committed answer is correct and both checks pass on every bounded-fault trial. Reversing one communicated output triggers exactly one peer alarm. Inverting a strict majority of the first own coefficient flips at least the first output and triggers the honest peer."
+because = "D212. The triangular rule can be inverted from a single full labelled example. One active pilot reveals whether a route works. Majority corrects each protected block."
+from = ["D212"]
+where = "Simulation only. The exact design, trials and negative controls in explorations/requirements-for-complexity/LEARN.md. No fitted parameters."
+fails_if = "Any discrepancy in the deterministic grid, including either missing alarm. Treat violated fault limits separately."
+rivals = "Elementary circuit logic also predicts these results. A remote cache could do the same with paid traffic."
+status = "ready"
+date = "2026-12-29"
+by = "D212 lead before running the additional learner trials"
