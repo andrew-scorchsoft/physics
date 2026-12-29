@@ -42,13 +42,13 @@ The points of a random web bunch up by chance. Extra points in a patch look the 
 
 **Check. NUMERICAL** ([flicker.py](flicker.py), [flicker.txt](flicker.txt)). We solved the ordinary wave equation, with no web, while a² flickered at random by ±A in cells of area v. The claim is that its mean square equals the step-by-step rule's on a web of density 1/(A²v).
 
-| Mass, time, density | Web | Flickering geometry, 100 then 200 cells across |
-| --- | --- | --- |
-| 3, 4, 20 | 0.192 | 0.195(4), 0.195(3) |
-| 3, 4, 100 | 0.0641 | 0.0610(7), 0.0620(7) |
-| 3, 8, 20 | 0.329 | 0.304(5), 0.334(5) |
+| Mass, time, density | Exact W | Web | Flickering geometry: 100, 200, 400 cells across |
+| --- | --- | --- | --- |
+| 3, 4, 20 | 0.1928 | 0.192 | 0.186(3), 0.187(3), 0.193(2) |
+| 3, 4, 100 | 0.0639 | 0.0641 | 0.0643(7), 0.0643(7), 0.0640(5) |
+| 3, 8, 20 | 0.3248 | 0.329 | 0.294(5), 0.305(5), 0.311(4), still rising |
 
-The middle row is still 3% low and closing. The cells there are the coarsest against the wave.
+The last row hasn't converged. The first version of this check also let a cell's flicker act twice inside the same cell, which the theorem's limit doesn't allow. It came out 3% low in the middle row, and that's how we found the slip.
 
 ## Theorem 2. Four dimensions: no exact rule between two points. PROVED (one author, unchecked)
 
