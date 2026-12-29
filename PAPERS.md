@@ -972,7 +972,7 @@ Can a finite modular experiment hide forward errors while the same verifier cons
 
 - **Builds on:** [F15](PAPERS.md#f15)
 - **Results:** [R572](RESULTS.md#r572), [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
-- **What it leaves open:** Is the fixed-verifier exponent optimal? Can a propagating device provide these calibrations while restricting the reusable operations?
+- **What it leaves open:** F20 later matches the fixed-verifier exponent for refined copies. Can a propagating device provide these calibrations while restricting the reusable operations?
 - **AI used:** OpenAI Codex
   - OpenAI Codex: under Andrew Ward’s direction the agents supplied the derivations, literature comparison, counterexamples, experiments, manuscript and internal checks.
 - **Checks so far:** Separate AI readers checked the programmable coupling, fixed-input estimate, physical interfaces and revised manuscript. No human specialist review.
@@ -1055,3 +1055,19 @@ Can a bound on a static clock shift limit the energy the same source puts into s
 - **AI used:** OpenAI Codex
   - OpenAI Codex: common-field model, source calculations, literature comparisons, independent derivations and criticisms, computation, manuscript and internal review. Andrew Ward supplied the common-interaction question.
 - **Checks so far:** Rechecked the stress example, energy normalisation and translation term. Independent derivation of the aperture criterion and rates. Final reader checked the proofs. No specialist validation or measured halo.
+
+<a id="f20"></a>
+## F20 · The optimal error for a fixed verifier
+
+🟢 Current · 2026-12-29 · [PDF](explorations/physical-observer/fixed-observer.pdf) · [Source and files](explorations/physical-observer)
+
+How well can a translation pass every single-operation test when one prepared state and one right operation must expose the reverse error at a time chosen later?
+
+**Verdict:** A tapered test of two nearby occupations attains the fixed-probability bound. For the full binomial window the power of log M is 1/12 with refined copies and 1/3 with equal copies. The specified right control action has a matching order.
+
+- **Builds on:** [F15](PAPERS.md#f15), [F16](PAPERS.md#f16)
+- **Results:** [R606](RESULTS.md#r606), [R607](RESULTS.md#r607)
+- **What it leaves open:** What if the success probability must approach one (D253)? Can finite-range spin controls reach this cost, and can a common physical apparatus keep every alternative comparison inaccessible (D240, D254)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: search, paired occupation construction, trimmed lower bound, control analysis, numerical tests, writing and independent internal proof reviews. Andrew Ward set the physical question and requested the fixed and late-choice comparisons.
+- **Checks so far:** Separate AI readers checked the derivations and final manuscript. Independent packet and clock replays retain the failed P51 delivery forecast. No external specialist review.

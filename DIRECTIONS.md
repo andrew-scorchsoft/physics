@@ -29,6 +29,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
+- [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -199,9 +200,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
 | Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Done | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Done | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
-| Not yet | [D238 · How much does one fixed reverse comparison cost?](#d238) | Idea | For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability? |
+| Not yet | [D238 · How much does one fixed reverse comparison cost?](#d238) | Done | For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability? |
 | Not yet | [D239 · Can a local controller build the long branches it can exploit?](#d239) | Idea | Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs? |
-| Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Idea | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
+| Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Next | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
 | Not yet | [D245 · Can transfer to hidden oscillations imitate the slowing of every clock?](#d245) | Done | When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions? |
 | Not yet | [D246 · How much control of a second mode defeats the clock test?](#d246) | Done | With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution? |
 | Not yet | [D247 · What can a finite pulse reveal about a hidden spatial direction?](#d247) | Done | For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration? |
@@ -209,6 +210,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](#d249) | Idea | For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy? |
 | Not yet | [D250 · What is the scan length near both spectral thresholds with bounded energy?](#d250) | Idea | How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached? |
 | Not yet | [D251 · Can one short unsigned aperture test exclude the planar rival?](#d251) | Idea | Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay? |
+| Not yet | [D253 · How much does a nearly perfect fixed comparison cost?](#d253) | Idea | For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0? |
+| Not yet | [D254 · When does leakage from a recorder restore a dark packet?](#d254) | Idea | What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2866,17 +2869,18 @@ Can a non-parity coupling or physically restricted set of verifier inputs beat t
 <a id="d238"></a>
 ### D238 · How much does one fixed reverse comparison cost?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?
 
 - **Why it matters:** It decides whether an apparent interval can be tested without manufacturing a different witness for each cut.
 - **First step:** Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts.
 - **What would kill it:** A construction exceeds the forward budget on a high-occupation input, or a stronger paired-field inequality closes the gap.
+- **How it ended:** F20 and R606–607. The matching full-window powers on log M are 1/12 for refined copies and 1/3 for equal copies. The same construction covers shrinking uniform windows and has a matching right action cost.
 - **Grows from:** [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
 - **What we saw:** The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost.
 - **Closest published work:** Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate. Searched: 29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses.
-- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
+- **Working notes:** [explorations/physical-observer/README.md](explorations/physical-observer/README.md)
 
 <a id="d239"></a>
 ### D239 · Can a local controller build the long branches it can exploit?
@@ -2896,17 +2900,18 @@ Can bounded local memory selecting the next roles from earlier pilot records ach
 <a id="d240"></a>
 ### D240 · Can the transport hardware enforce an asymmetric choice of controls?
 
-**Not scored yet · Idea**
+**Not scored yet · Next**
 
 Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?
 
 - **Why it matters:** Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction.
 - **First step:** Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input.
 - **What would kill it:** Both single-operation calibrations and the joint comparison can be implemented at the verification budget, or the only visible history lies in a spectator degree of freedom.
+- **How it ended:** R608–611. A sharp contact law and a shared autonomous processor exclude this explanation for calibrated direct writes and the specified source. A single forward translation per shot also suffices with the two reusable transports.
 - **Grows from:** [R572](RESULTS.md#r572), [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
 - **What we saw:** F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases.
 - **Closest published work:** Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader. Searched: 29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found.
-- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
+- **Working notes:** [explorations/physical-observer/README.md](explorations/physical-observer/README.md)
 
 <a id="d245"></a>
 ### D245 · Can transfer to hidden oscillations imitate the slowing of every clock?
@@ -3016,6 +3021,36 @@ Can two gates within twenty travel units using the same nonnegative spatial mask
 - **What we saw:** Increasing the gate delay from 0.01 to 0.05 already erases the unit-budget exclusion.
 - **Closest published work:** Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open. Searched: 29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination.
 - **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
+<a id="d253"></a>
+### D253 · How much does a nearly perfect fixed comparison cost?
+
+**Not scored yet · Idea**
+
+For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0?
+
+- **Why it matters:** A fixed positive probability and a near-perfect comparison could require different interaction costs, even though both directions already have large operator distance.
+- **First step:** Optimise the width and spectral taper of a localised packet frame as the required missed weight shrinks. Compare it with the common parity construction on the entire interval.
+- **What would kill it:** A fixed-probability construction has a uniform error constant at vanishing defect, or an existing time-band theorem already gives the sharp high-confidence order.
+- **Grows from:** [D238](DIRECTIONS.md#d238), [R606](RESULTS.md#r606)
+- **What we saw:** The localisation constants in the matched fixed-p proof deteriorate when more and more packet mass must be captured. The suffix controls operator distance only.
+- **Closest published work:** F15 Theorem 6 treats common parity. R574 and F20 use a single fixed pair without that assumption. Searched: 29 December 2026. Physical-observer PRIOR and UPPER, including the paired-field, block sensitivity, localisation and time-band checks. No general high-confidence law located.
+- **Working notes:** [explorations/physical-observer/LOWER.md](explorations/physical-observer/LOWER.md)
+
+<a id="d254"></a>
+### D254 · When does leakage from a recorder restore a dark packet?
+
+**Not scored yet · Idea**
+
+What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder?
+
+- **Why it matters:** A hidden phase programme can defeat all calibrated dark effects, while a fully disclosed programme can let a collective detector undo the operation.
+- **First step:** Use an even flat bank, direct occupation contacts and a binary noisy side channel of measured trace-distance leakage. Calibrate named, quiet and packet inputs with the same spectator and require two separately readable acquisitions.
+- **What would kill it:** A general instrument trade-off already fixes the full value, or the best countertest needs neither the records nor the hidden phases and reaches the same deadline.
+- **Grows from:** [D240](DIRECTIONS.md#d240), [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
+- **What we saw:** A private mask gives an exactly invertible hit curve, but the very clock that delivers the answer could disclose the mask. A marginal return test does not detect this.
+- **Closest published work:** Bagan et al. 1708.03968 Theorem 2 covers path and phase discrimination. It does not include the apparatus contact budget or partial leakage to this adversarial effect. Searched: 29 December 2026. Physical-observer PRIOR, CONTACT and PHYSICAL-REVIEW include coherent recovery, reference return, multipath marking and quantum speed limits. No solution for this joint score located.
+- **Working notes:** [explorations/physical-observer/CONTACT.md](explorations/physical-observer/CONTACT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

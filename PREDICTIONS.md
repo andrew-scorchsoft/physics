@@ -55,6 +55,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
 | [P40](#p40) | Can an arbitrary qubit readout beat the five-path rotating analyser? | ❌ Wrong | R508, P39 |
 | [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
+| [P51](#p51) | Will a fixed neighbourhood of packet pairs survive a late choice of cut? | ❌ Wrong | R572, R574, R575 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -86,6 +87,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P40](#p40): Can an arbitrary qubit readout beat the five-path rotating analyser?
 - [P48](#p48): Can a well calibrated array miss a whole coherent packet?
 - [P50](#p50): Can a two-channel beam preserve an exterior force exclusion?
+- [P51](#p51): Will a fixed neighbourhood of packet pairs survive a late choice of cut?
 
 ## What the labels mean
 
@@ -719,3 +721,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any lower bound misses its threshold, either control excludes, or an interval misses the truth.
 - **Who else would predict it:** A separately populated component could give the same positive sign. Failure to exclude does not confirm a static model.
 - **What happened (2026-12-29):** Pushed at 20eaecef. Flat and synthetic hold-out lower limits 80017.80 and 54546.11. Both controls inconclusive. All intervals covered truth. See explorations/common-modes/TESTS.md. No observed galaxy tested.
+
+<a id="p51"></a>
+### P51 · Will a fixed neighbourhood of packet pairs survive a late choice of cut?
+
+**❌ Wrong** · written down 2026-12-29
+
+- **What we'd expect:** Range two exceeds 0.80 at every frozen cut, range zero dips below 0.65 in each series. At five sixths of the transfer time the two 128-hop port locations straddle 63/64.
+- **Why:** The binomial packet stays concentrated in a nearby band of the orthogonalised frame. The paid delivery stage spreads over a binomial clock distribution.
+- **Follows from:** [R572](RESULTS.md#r572), [R574](RESULTS.md#r574), [R575](RESULTS.md#r575)
+- **Where to look:** explorations/physical-observer/FREEZE.md. Ideal synthetic sector and clock controls.
+- **We'd be wrong if:** Any frozen threshold fails, or an amplitude, marker, allocation or delivery check misses its stated tolerance.
+- **Who else would predict it:** Known perfect transfer explains the clock. An unlocked cut-dependent programme would test a different question.
+- **What happened (2026-12-29):** Pushed at f5c42eeb before testing. Both long-chain ports exceeded 63/64. The late port gave 0.994647370578, contrary to the forecast. The packet and formula checks passed. See explorations/physical-observer/TESTS.md.

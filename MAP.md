@@ -82,6 +82,7 @@ flowchart TD
     F17["F17<br/>A tunable clock and hidden modes"]
     F18["F18<br/>Planar spectral weight"]
     F19["F19<br/>A second tuned mode"]
+    F20["F20<br/>Optimal error for a fixed verifier"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -154,6 +155,8 @@ flowchart TD
   F15 --> F16
   F17 --> F19
   G41 --> G42
+  F15 --> F20
+  F16 --> F20
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -477,6 +480,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R599](RESULTS.md#r599) For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2. | None | [D249](DIRECTIONS.md#d249) |
 | [R601](RESULTS.md#r601) For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass. | None | [D251](DIRECTIONS.md#d251) |
 | [R605](RESULTS.md#r605) For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | None | [D250](DIRECTIONS.md#d250) |
+| [R606](RESULTS.md#r606) For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies. | None | [D253](DIRECTIONS.md#d253) |
+| [R608](RESULTS.md#r608) For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2). | None | [D254](DIRECTIONS.md#d254) |
+| [R609](RESULTS.md#r609) K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model. | None | [D254](DIRECTIONS.md#d254) |
 
 ## The thread running through it
 
