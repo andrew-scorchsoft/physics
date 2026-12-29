@@ -1,0 +1,207 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,tikz}
+\usepackage[margin=26mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[unicode,colorlinks]{hyperref}
+\definecolor{ink}{HTML}{14354A}
+\definecolor{sea}{HTML}{006D6B}
+\definecolor{rust}{HTML}{A44920}
+\definecolor{mist}{HTML}{DDEFEF}
+\hypersetup{urlcolor=sea,linkcolor=sea,citecolor=sea,
+ pdftitle={Can a spectrum of attractive forces imitate a galactic halo?},
+ pdfauthor={Andrew Lee Ward}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\sffamily\small\color{sea}GRAVITY\enspace /\enspace WORKING PAPER}
+\fancyhead[R]{\sffamily\small\color{ink}Exterior force bounds}
+\fancyfoot[L]{\sffamily\small\color{ink}Andrew Lee Ward\qquad 29 December 2026}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\newcommand{\head}[1]{\par\vspace{.45em}{\sffamily\bfseries\large\color{ink}#1\par}\nobreak\vspace{.15em}}
+\newcommand{\lead}[1]{\textcolor{sea}{\sffamily\bfseries #1}\enspace}
+\newcommand{\mean}[1]{\left\langle #1\right\rangle}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv #1}}
+\newcommand{\dd}{\,\mathrm{d}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.45em}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{.5em}
+\setlength{\belowdisplayskip}{.5em}
+\raggedbottom
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{sea}GRAVITY\enspace /\enspace WORKING PAPER\hfill 29 DECEMBER 2026\par}
+\vspace{5mm}
+{\sffamily\bfseries\fontsize{25}{28}\selectfont\color{ink}
+Can a spectrum of attractive forces\\
+imitate a galactic halo?\par}
+\vspace{2mm}
+{\sffamily\large Andrew Lee Ward\par}
+\vspace{2mm}
+{\color{sea}\hrule height .8pt}
+\vspace{2mm}
+
+\lead{Abstract}A compact source attracts a test particle through any positive mixture of Newtonian and Yukawa potentials. How slowly can the mean radial pull decline beyond the source? For a source inside a cylinder of radius $A$ and half-height $H$, we prove that
+\[
+ R^2(1+H^2/R^2)^{3/2}\,g(R)
+ \quad\text{is non-increasing for } R>A,\quad R-A\ge 3H,
+\]
+where $g$ is the azimuthal mean inward acceleration in the midplane. Both the correction and the universal factor three are sharp. A second sharp bound controls contamination by arbitrary extra mass when the measurements use smooth radial weights and the total kernel strength over a disk is calibrated. These are static tests. A separately populated massive field can evade them.
+
+\head{1\quad What an extra gravitational mode would have to do}
+
+If ordinary matter excites other fields, a galaxy might attract distant test particles more strongly than its visible mass suggests. But a larger force and a flatter rotation curve are different requirements. A point source with one attractive finite-range correction gains the most relative to Newtonian gravity at small separations. Can a spread of source positions and ranges reverse that trend?
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.90cm,font=\small]
+ \fill[mist] (-2,-1) rectangle (2,1);
+ \draw[sea,thick] (-2,-1) rectangle (2,1);
+ \draw[ink!65,dashed] (0,-1.17) -- (0,1.16);
+ \draw[ink!70,->] (-2.45,0) -- (11.1,0) node[right] {$R$};
+ \draw[sea,<->] (0,-.66) -- (2,-.66) node[midway,fill=mist] {$A$};
+ \draw[sea,<->] (-1.45,0) -- (-1.45,1) node[midway,fill=mist] {$H$};
+ \draw[thin,ink!50] (5,-.20) -- (5,1.05) (10,-.20) -- (10,1.05);
+ \draw[<->,rust,thick] (2,.67) -- (5,.67) node[midway,fill=white] {$3H$};
+ \draw[<->,ink] (5,.67) -- (10,.67) node[midway,fill=white] {$5H$};
+ \fill[sea] (5,0) circle(2.7pt) (10,0) circle(2.7pt);
+ \node[anchor=north,text=ink] at (5,-.13) {$R_1=5H$};
+ \node[anchor=north,text=ink] at (10,-.13) {$R_2=10H$};
+ \node[text=sea,anchor=west,font=\sffamily\footnotesize] at (.08,.5) {source};
+\end{tikzpicture}
+
+{\small\color{ink}Figure 1. A section through the cylinder for $A=2H$. The marked radii stand for full circles in the midplane. The mass may be distributed unevenly within the rectangle.\par}
+\end{center}
+
+\lead{Idealised test}In an axisymmetric field with circular orbits in the midplane, $v_c^2=Rg$. Between the two circles in Figure 1, the bound gives
+\[
+ \frac{v_c(10H)}{v_c(5H)} \le
+ \frac{1}{\sqrt{2}}\left(\frac{104}{101}\right)^{3/4}
+ \simeq 0.723 .
+\]
+A flat speed would give one. This calculation uses no galaxy data. Establishing where the gravitating source ends is a substantial observational requirement.
+
+\newpage
+\head{2\quad The exterior test}
+
+Use three-dimensional Euclidean distances and linear superposition. Let the core mass be a nonzero finite positive measure supported at cylindrical radii $a\le A$ and heights $|z|\le H$. Take the potential per unit source mass at separation $s>0$ to be
+\begin{equation}
+ -G\int_{[0,\infty)} \frac{e^{-ms}}{s}\dd\nu(m),
+ \qquad G>0,\quad \nu\ge0 .
+ \label{eq:pot}
+\end{equation}
+Here $m$ is an inverse range and an atom at zero gives a Newtonian term. Assume that the measure is nonzero and its Laplace transform is finite for every positive separation. This allows continuous spectra. Derivatives at a positive gap are dominated by the transform at a smaller gap.
+
+For the resulting potential $\Phi$, write $g(R)=\partial_R\overline\Phi(R,0)$, where the bar denotes a uniform angular average. Every contribution to $g$ is positive at $R>A$. Put $F=R^2g$. For general sources the experiment measures a mean force. A rotation speed requires the additional orbital assumptions on page 1.
+
+\lead{Theorem 1}If $R>A$ and $R-A\ge3H$, then
+\begin{equation}
+ \frac{R F'(R)}{F(R)}\le \frac{3H^2}{R^2+H^2},
+ \qquad
+ \frac{F(R_2)}{F(R_1)}\le
+ \left(\frac{1+H^2/R_1^2}{1+H^2/R_2^2}\right)^{3/2}
+ \label{eq:main}
+\end{equation}
+for any two such radii $R_1<R_2$. The second inequality follows by integration. A Newtonian pair of equal masses on the axis at $z=\pm H$ attains both bounds, since $g$ is proportional to $R/(R^2+H^2)^{3/2}$. The coefficient three in the clearance condition is optimal for this ceiling over the full class of cylinders.
+
+When $H=0$, $F$ cannot grow anywhere beyond the edge. Even at the largest allowed $H/R$, the right side of the differential bound is at most $3/10$. A flat circular speed requires a logarithmic slope of one for $F$.
+
+\head{Why a point-source calculation is insufficient}
+
+For one point at the origin and one inverse range $m$, the circular-speed slope is $-1/2-(mR)^2/[2(1+mR)]$. This is the outer-slope calculation of Dhiman and Sharma \cite{ds}. Positive spectra for specified weak exchange channels are familiar \cite{dfg,banks,matsui}. The exterior form factor of a non-uniform sphere is positive for each range \cite{fayet}. Those cases therefore need no thickness correction.
+
+Disk calculations include the use of $Rv_c^2/G$ to test sphericity \cite{bratek}, a Yukawa model for an exponential disk \cite{araujo} and numerical Newtonian inversions \cite{feng}. For a general finite cylinder we need an inequality on each ring at finite radius. It matters that we average. A Newtonian point on the opposite ray at radius $A>0$ gives $F\propto R^2/(R+A)^2$ along the chosen ray, increasing even for a thin source.
+
+\newpage
+\head{3\quad Proof and sharpness of Theorem 1}
+
+Averaging over the observation angle turns each source point into a ring. The differential inequality is linear after multiplication by $F$, and its right-hand coefficient grows with $|z|$ when $H$ is replaced by $|z|$. It suffices to prove the stronger individual bound for each ring and each $m$. Set
+\[
+ q=a/R,\quad t=z^2/R^2,\quad h=1+t,\quad x=q\cos\theta,\quad u=1-x,
+ \qquad D=h+q^2,\quad d^2=D-2x .
+\]
+The separation is $Rd$. With $b=mR$ and $w=(1+bd)e^{-bd}$, the ring contributes $F=\mean{u d^{-3}w}$ up to a positive constant. Brackets denote angular means. At fixed $a,z,m$ the operator $R\partial_R$ sends $u,d^2,w$ to $x,2(u-d^2),-b^2u e^{-bd}$ respectively. Hence
+\begin{align}
+ hRF'-3tF &= \mean{wP(x)d^{-5}}-hb^2\mean{u^2 e^{-bd}d^{-3}},\label{eq:p}\\
+ P(x)&=[h+(2-t)u]d^2-3hu^2=3q^2-Bx+(1-5t)x^2,\notag\\
+ B&=2+2q^2-(5+q^2)t-t^2.\notag
+\end{align}
+At $q=0$ the polynomial term vanishes. For $0<q<1$, first set $w=1$. Write $X=\mean{x d^{-5}}$, $Y=\mean{x^2 d^{-5}}$ and $Z=\mean{x d^{-3}}=DX-2Y$. Integrating the derivative of $q\sin\theta\, d^{-k}$ over the circle gives
+\[
+ \mean{x d^{-k}}=k\mean{(q^2-x^2)d^{-k-2}}.
+\]
+Thus $Z=3q^2\mean{d^{-5}}-3Y$, $X>0$, and $Z/X$ is $3/5$ times the mean of $d^2$ weighted by $(q^2-x^2)d^{-7}$. Using $d^2\ge(1-q)^2+t$ gives
+\begin{align}
+ \mean{P d^{-5}}&=\tfrac32 t(3-q^2-t)X-\tfrac12(2-5t)Z\notag\\
+ &\le\tfrac35 X\big[(9-5q)t-(1-q)^2\big]\le0,\label{eq:step}
+\end{align}
+since $t\le(1-q)^2/9$. This settles the Newtonian case.
+
+For every range, $B>0$, $1-5t>0$, $P(0)>0$ and
+\[
+ P(q)/q=-2(1-q)^2+t(5-5q+q^2+t)<0 .
+\]
+Thus $P$ changes sign exactly once on $[-q,q]$, from positive to negative at $x_0$. Since $w$ is non-decreasing in $x$, $wP\le w(x_0)P$ throughout. Equations \eqref{eq:p} and \eqref{eq:step} finish the proof.\hfill$\square$
+
+\lead{Optimal clearance}Use the equality in \eqref{eq:step} before imposing any clearance. As $q\downarrow0$ at fixed $t$, the weighted mean gives $Z/X\to3(1+t)/5$, so $\mean{Pd^{-5}}/X\to3(9t-1)/5$. For $0\le c<3$ choose $H/R>1/3$ with $cH/R<1$. Two small equal Newtonian rings at $\pm H$ with radius $A=qR$ then satisfy $R-A>cH$ for small enough $q>0$, yet violate the slope ceiling. Continuity gives a two-radius violation too.
+
+\newpage
+\head{4\quad A test that tolerates unmodelled mass}
+
+Put $J(R)=R^2(1+H^2/R^2)^{3/2}$. Choose two disjoint compact intervals of positive length $I_1,I_2$ in increasing order in the region of Theorem 1. Let $p_i\ge0$ be continuously differentiable on the line, supported in $I_i$ and normalised to integrate to one in radius. Form the difference of their readings of $Jg$,
+\[
+ D_{\rm obs}=\int k(R)g(R)\dd R,\qquad k=J(p_2-p_1).
+\]
+The core alone contributes at most zero. Allow extra positive mass totalling at most $M$ anywhere. At singular sources use weak differentiation, so the reading is $-\int k'\overline\Phi\dd R$. Define $\pi L^2$ as the total area of the two annuli in the plane. Assume an independent calibration of
+\[
+ W_L=\int h_L(m)\dd\nu(m)<\infty,
+ \qquad h_L(m)=\frac{1-e^{-mL}}{m},\quad h_L(0)=L.
+\]
+This is the positive kernel in \eqref{eq:pot}, stripping off $-G$, integrated over a centred disk of radius $L$ and divided by $2\pi$. It can be finite even when $\int\dd\nu$ is infinite.
+
+\lead{Theorem 2}For the given windows and known $W_L$, the sharp one-sided bound is
+\begin{equation}
+ D_{\rm obs}\le GM W_L C,\qquad C=\max_{R>0} [k'(R)/R] >0 .
+ \label{eq:tail}
+\end{equation}
+
+\lead{Proof}For unit extra mass at $y\in\mathbb R^3$, the reading divided by $G$ equals
+\[
+ \int\dd\nu(m)\int_{\mathbb R^2}
+ \frac{k'(|x|)}{|x|}\,\frac{e^{-m|(x,0)-y|}}{2\pi |(x,0)-y|}\dd^2 x.
+\]
+Projecting $y$ onto the plane increases the unsigned kernel. Its integral over the annuli is at most its integral over a disk of equal area centred at the projection. Every point removed is farther away than every point added. Polar integration gives $h_L(m)$. Replacing the first factor by its maximum proves \eqref{eq:tail} after integrating the mass. Using the absolute maximum also proves absolute integrability.
+
+For sharpness, concentrate the spectrum at $m$ with weight $W_L/h_L(m)$ and let $m\to\infty$. After division by $h_L(m)$, the planar kernel integrates to $1/(1-e^{-mL})\to1$, and its integral beyond any $\delta>0$ is $e^{-m\delta}/(1-e^{-mL})\to0$. Put mass $M$ in the plane at a maximiser of $k'/R$. Continuity gives the stated supremum. The contribution from a fixed finite core tends to zero by its positive gap to both windows. This argument allows the spectrum to vary without a minimum Newtonian atom or separate cap on total weight.\hfill$\square$
+
+\newpage
+\head{5\quad Where the tests stop}
+
+\lead{Abrupt bins can fail}Take a constant positive outer weight with an abrupt left edge. Place an arbitrarily light Newtonian ring just inside that edge, between the windows. At $R=a+\epsilon$, with ring radius $a$ and $0<\epsilon<a$, restrict the angular average to $|\theta|\le\epsilon/a$. The inward projected separation is at least $\epsilon$ and the squared separation is at most $3\epsilon^2$. The mean inward pull per unit mass is at least $G/(3^{3/2}\pi a\epsilon)$. As the gap closes, the positive outer reading diverges at least logarithmically and the inner reading stays bounded. Smooth radial weighting in Theorem 2 controls precisely this risk. Compensated filters also occur in lensing \cite{schneider}, for a different observable.
+
+\lead{Physical limits}The sign assumption applies to the entire static interaction. A model with a repulsive term \cite{mog} or nonlinear screening is outside this test. Extra fields may also have their own populations. A rapidly oscillating massive spin-2 field with an initial displacement can dilute like matter \cite{spin}. Such a field supplies additional stress and energy. Its abundance and clustering require separate dynamics. We derive neither dark matter nor a change in clock rate from these bounds.
+
+\lead{Open question}Can resolved emission and a known instrumental beam bound the difference between the observed, brightness-weighted velocities and the radial force averages in \eqref{eq:tail}? Squaring an averaged velocity generally gives the wrong quantity. A separate challenge is to constrain $W_L$ and the mass outside the core independently.
+
+\lead{Status and credit}A web and arXiv search through 29 December 2026, including indexed GitHub and Zenodo material, found no earlier example of the sharp clearance and smooth-window bounds stated here. Priority remains uncertain. Andrew Lee Ward posed the physical question. OpenAI Codex agents carried out the searches, derivations, internal checks and writing. No external specialist has reviewed this working paper.
+
+\vspace{1mm}
+{\small
+\renewcommand{\refname}{\sffamily\large\color{ink}References}
+\begin{thebibliography}{11}
+\setlength{\itemsep}{1.4pt}
+\setlength{\parskip}{0pt}
+\bibitem{ds} L. Dhiman and R. Sharma, outer slopes in Yukawa gravity, sections 2.1--2.3, \href{https://doi.org/10.1088/1674-4527/ae7407}{doi 10.1088/1674-4527/ae7407}.
+\bibitem{dfg} G. Dvali, S. Folkerts and C. Germani, equations (13)--(15), \arx{1006.0984}.
+\bibitem{banks} H. Banks and M. McCullough, section 2.2, \arx{2009.12399}.
+\bibitem{matsui} H. Matsui, section III, equations (7)--(8), \arx{2610.25994}.
+\bibitem{fayet} P. Fayet, non-uniform spheres, section IV, \arx{2507.02723}.
+\bibitem{bratek} Ł. Bratek, J. Jałocha and M. Kutschera, section 2, \arx{0809.3135}.
+\bibitem{araujo} J. C. N. de Araujo and O. D. Miranda, equation (13), \arx{gr-qc/0702092}.
+\bibitem{feng} J. Q. Feng and C. F. Gallo, equations (9)--(15), \arx{1212.5317}.
+\bibitem{schneider} P. Schneider, \href{https://ned.ipac.caltech.edu/level5/Sept19/Schneider/paper.pdf}{weak gravitational lensing, section 5.7}.
+\bibitem{mog} J. W. Moffat and S. Rahvar, introduction and weak-field analysis, \arx{1306.6383}.
+\bibitem{spin} L. Marzola, M. Raidal and F. R. Urban, equations (14)--(17), \arx{1708.04253}.
+\end{thebibliography}
+}
+\end{document}

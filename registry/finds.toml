@@ -4015,3 +4015,49 @@ why = "Applies outside-witness, voting and operator-norm estimates. Useful for s
 [[skip]]
 result = "R529"
 why = "The prescribed simulations check the device formulas and the search procedures. The stronger P41 witness has its own exact verification."
+
+[[find]]
+id = "N269"
+title = "How often a frequency shift can keep enough signal"
+size = "useful"
+results = ["R583","R584","R585","R586","R587"]
+use = "Spectroscopists and designers of quantum simulators who can tune one bare transition and measure the normalised spectral return of that same mode."
+closest = "Bolotnikov and Sakhnovich give the two boundary interpolation forms. De Snoo, Winkler and Wojtylak describe cubic contact for a generalised Nevanlinna function. Fixed-band spectral averaging is standard."
+ours = "We found no earlier example of this scan law. The optimised length has exponent 1/3 through the threshold and 1 above it, even for unresolved mixtures. We also give the exact weakest line, uniform grid orders and a finite mode cost."
+search = "full"
+searched = "29 December 2026. Initial and final work on rank-one perturbations, passivity, moment and interpolation theory, zeros, spectral averaging, finite baths, arXiv, web, indexed Zenodo and GitHub. See CLOCK-SEARCH, FINAL-CLOCK and DISTRIBUTION-SEARCH. Coverage is incomplete."
+paper = "F17"
+paper_note = "A mathematical working paper. The mapping to any particular physical clock needs independent justification."
+notes = "explorations/clock-mode-transfer/FRACTION.md"
+
+[[skip]]
+result = "R588"
+why = "A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17."
+
+[[find]]
+id = "N270"
+title = "A sharp exterior slope test for thick sources and a tolerance for stray mass"
+size = "useful"
+results = ["R589","R590"]
+use = "Researchers testing positive spectral changes of the static force or modelling forces outside a disc of known thickness."
+closest = "Dhiman and Sharma use a point Yukawa source. Banks and McCullough discuss spectral mixtures. Fayet treats spherical form factors. Compensated filters and decreasing rearrangements are established tools."
+ours = "We found no earlier example of the sharp uniform clearance of three half-heights for this slope bound or the sharp cost of arbitrary extra mass for these smooth force averages at fixed integrated coupling."
+search = "full"
+searched = "29 December 2026. Point and extended sources, rings, monotonicity, disc thickness, spiral rotation curves, weak derivatives and aperture tails. Includes arXiv and indexed GitHub and Zenodo. See HALO-SEARCH and APERTURE."
+paper = "G41"
+paper_note = "A conditional result. The observational question still needs beam and tracer modelling."
+notes = "explorations/clock-mode-transfer/HALO.md"
+
+[[find]]
+id = "N271"
+title = "A noisy static and pulsed test for a planar field"
+size = "small"
+results = ["R591"]
+use = "Researchers comparing a reduced field with a higher-dimensional scalar channel using a calibrated total coupling."
+closest = "The defect continuum is known. The logarithmic bandwidth and zero terms are classical Bode–Fano matching costs. Positive-real interpolation is established."
+ours = "We found no earlier example of this specific dimension test, including the finite static error bars, realisation of the residual, coupling normalisation and sharp endpoint distinction. General matching theory receives the mathematical credit."
+search = "full"
+searched = "29 December 2026. Reduced electrodynamics, defect fields, passive matching and boundary interpolation, with reference checks, arXiv and web-indexed Zenodo and GitHub. See PLANE-SEARCH."
+paper = "F18"
+paper_note = "An application of known theory. It does not count hidden dimensions."
+notes = "explorations/clock-mode-transfer/PLANE.md"
