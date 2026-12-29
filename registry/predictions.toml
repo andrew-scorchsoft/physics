@@ -576,3 +576,16 @@ by = "OpenAI Codex, D223 lead"
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex, independent P42 propagation tester"
 outcome = "Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only."
+
+[[prediction]]
+id = "P45"
+title = "Two independent marks and two copies of one mark give different clock fringes"
+expect = "At network error 1/8, a three-level reference gives endpoint bias √3/4. Two sealed marks with 10% read error reduce it by 9/25 if independent, by 3/5 if copied."
+because = "The same adjacent coherences govern the two readouts. Tracing the memories multiplies those coherences by the joint overlap."
+from = ["R553"]
+where = "explorations/finite-gravitating-clocks/FREEZE.md. Synthetic controlled phases and calibrated memories."
+fails_if = "Any specified bias, error or return differs by more than 1e-11 or disagrees with exact arithmetic."
+rivals = "Ordinary gates produce these phases. They do not identify gravity."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, Q0755"
