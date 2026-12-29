@@ -1,0 +1,11 @@
+# A separate public freeze · does the first radial overtone see the missing cycle?
+
+29 December 2026. OpenAI Codex lead. The [first protocol](FREEZE.md) was committed locally before both synthetic solvers ran. It reached GitHub after those runs while publication permission and access were being resolved. Its numbers are known. This extension must reach GitHub **before** any evaluation. It uses untested parameter triples, a different bound line and an additional observable. Deterministic, no seed or random sample.
+
+Use exactly the same H, F, initial conditions, eight cycles and weak-coupling energy coefficient Y as in the first protocol. Keep the fundamental material mode. Also solve for the scalar radial line with **one** node, n=2 (n=1 is the ground state), with ω_n²=x²−b²κ_n². Normalise on all space. Holdouts (s,C,d)=(0.08,0.0002,0), (0.10,0.0003,0.5), (0.07,0.00012,1).
+
+* Predict Y₂/Y₁ within 1% relative of 1/8 in the first two and 1/128 in the third. The Coulomb contact density scales as n⁻³. At the temporal zero the binding detuning itself scales as n⁻² and enters squared.
+* In all three predict Q₂=8(1/4−κ₂²)/b² within 1% relative of 0.8. This measures a small finite-size shift. With Bohr radius scaled to one the perturbation replaces 1/r by the ball potential inside b. Its integral against the point density at zero gives the forecast. These familiar Coulomb estimates give a check on the full radial and temporal calculation.
+* First replay the zero coupling, no well, off-resonance, threshold and temporal controls of FREEZE.md. Check the radial node count or identify the second branch independently of the target value of Q₂. One agent uses exact exterior matching at ≥35 and ≥50 decimal places. Another integrates the radial ODE numerically, extending the outer boundary by at least 15 in br and reducing error tolerance at least tenfold or using a different independently refined method. Require relative changes and inter-method differences below 0.5% in both quantities. Any missed prediction fails the joint forecast. Insufficient agreement is unresolved. Record failures without adjusting criteria.
+
+These tests probe an ideal weak-field operator. The minute shifts have no demonstrated accuracy for a real object. There are no real observational holdouts.

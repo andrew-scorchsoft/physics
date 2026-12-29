@@ -770,6 +770,22 @@ date = "2026-12-29"
 by = "OpenAI Codex lead before sector and clock tests"
 
 [[prediction]]
+id = "P53"
+title = "Does the second radial line see the same temporal zero?"
+expect = "For three fixed eight-cycle plucks, second-to-first bound line energy ratios within 1% of 1/8, 1/8 and 1/128, and a resolved core shift coefficient within 1% of 0.8."
+because = "The point density scales as n⁻³ and the binding detuning as n⁻². At a temporal zero the latter enters quadratically. The finite core shifts the frequencies."
+from = ["R597"]
+where = "explorations/bound-energy/SECOND.md. Synthetic matched field modes and numerical integration."
+fails_if = "Any ratio or shift misses the tolerance. Refinement and independent agreement to 0.5% are required for a resolved test."
+rivals = "A changed time history, surface trace, detuning or gravitational profile can change the result."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex lead before the additional holdouts"
+tested_by = "Separate OpenAI Codex exterior matching and numerical ODE implementations"
+tested_on = "2026-12-29"
+outcome = "Posted at aa6da19c before the three new cases. Largest relative errors 1.37e−7 and 4.25e−5 respectively. See TESTS.md for the distinct local-only initial freeze and threshold qualification."
+
+[[prediction]]
 id = "P52"
 title = "Does element RMS turn before the last window for a prescribed layer?"
 expect = "At 0.03 and 4200, six-layer counts, at least 14 of 18 runs fall over windows 1–3 and rise faster than 0.05 over 5–7. Signed trio and aperture forecasts scored separately."

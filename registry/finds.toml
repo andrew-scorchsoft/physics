@@ -4232,3 +4232,29 @@ notes = "explorations/physical-observer/CONTACT.md"
 [[skip]]
 result = "R610"
 why = "Conditional application of the established weighted computation path and an explicitly supplied receiver. This tests a proposed mechanism without claiming a new clock construction."
+
+[[find]]
+id = "N277"
+title = "How strongly can a clock constrain energy that stays in bound vibrations?"
+size = "useful"
+results = ["R612","R613","R615"]
+use = "Researchers distinguishing source-driven bound populations from static dressing, especially when the source has a moving interface and the clock samples an extended region."
+closest = "Stellar basins, acoustic antennas, Friedrichs–Lee resolvents, local spectral projectors and finite-size Coulomb corrections all have precedents."
+ours = "We found no earlier example of the sharp multi-species separated-clock constant for the discrete coupled band in this model, together with its change under a different initial field velocity."
+search = "full"
+searched = "29 December 2026. Initial and follow-up web and arXiv searches, citations and indexed GitHub and Zenodo. Stellar basins, pressure-led modes, resonant exchange, Yukawa probes, spectral weights, threshold and shell asymptotics. See SEARCH.md."
+paper = "G43"
+paper_note = "Conditional weak-field working paper. Its high-band result does not exclude coherent exchange at resonance."
+notes = "explorations/bound-energy/SEARCH.md"
+
+[[skip]]
+result = "R614"
+why = "An application of resonant splitting and reversible beating to this particular trace. Prior work already treats avoided crossings in related systems."
+
+[[skip]]
+result = "R616"
+why = "A synthetic test of line projections using established Coulomb and finite-size effects."
+
+[[skip]]
+result = "R617"
+why = "A conditional mass and energy comparison with published measurements, without a new observation."
