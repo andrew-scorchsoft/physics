@@ -858,9 +858,12 @@ from = ["R637","R638"]
 where = "explorations/same-mass-clocks/FREEZE.md, frozen there as P57 and renumbered because a parallel branch used the number first. An independent lattice code, and the latest published frame-dragging result using LARES 2."
 fails_if = "Harmonic numbers off by over 2%, shift and noise differing by over three standard errors, a non-positive spin response, or any resolved like-pair violation. The mechanism survives the data if the measured dragging is within five sigma of zero or negative."
 rivals = "Einstein's gravity gives +1 because the field enforces a constraint. It ties no noise to the steady shift."
-status = "ready"
+status = "passed"
 date = "2026-12-29"
 by = "Claude Code, lead, before any holdout"
+outcome = "Passed on every part. New lattice code gave −0.2620 and −8.496, noise fixed the shift at 33 separations, and 1,360 like pairs showed no violation. LARES 2 gives 1.001 ± 0.001 ± 0.002, which excludes such a medium as all of gravity. The synthetic parts test our algebra, and the data exclude a rival that others had already argued against."
+tested_on = "2026-12-29"
+tested_by = "a separate Claude Code tester agent with its own code, after the freeze was pushed at 1337d204"
 
 [[prediction]]
 id = "P60"

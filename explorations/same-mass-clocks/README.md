@@ -48,7 +48,20 @@ Frequencies do show when something disturbs the body. A body that rings more slo
 
 ## Predictions
 
-RESULTS_PLACEHOLDER
+We pushed both forecasts at commit `1337d204` before anyone opened a holdout. Different agents then tested them with their own code. The [freeze file](FREEZE.md) calls them P57 and P58. A parallel branch used those numbers first, so the registry has them as P59 and P60.
+
+| Forecast | Test | Outcome |
+|---|---|---|
+| **P59** Harmonic medium: dragging −0.26116, $\alpha_1=-8.4893$ | Synthetic, new code | **Passed.** −0.2620 and −8.496 |
+| Interacting medium: clock noise fixes the clock shift with nothing fitted | Synthetic, $12^3$ sites, 33 separations | **Passed.** Worst miss 1.1 standard errors. The interactions change the shift by 31% |
+| Interacting medium: reversed current gives a positive response | Synthetic, four strengths | **Passed**, even where the response is half the linear one |
+| Like pairs: parallel spins lower when the drag field is even | Synthetic, 900 classical and 460 quantum systems | **Passed**, no violation. Breaking the hypothesis gave violations in over 90% |
+| Real data: a settling medium can't be all of gravity | [LARES 2, Nature, July 2026](https://www.nature.com/articles/s41586-026-10715-0): dragging is $1.001\pm0.001\pm0.002$ of Einstein's | **Medium excluded** by this dataset alone, given our four assumptions. At most 0.3% of the static pull could come from an unmixed one, or about 3% if [Iorio's criticism](https://arxiv.org/abs/2503.07264) holds |
+| **P60** Moon's slowest shape mode 918 to 1070 s | Published models | Passed, 952 to 980 s. Not blind |
+| Mars 2280 to 2730 s | Published models | **Failed.** 2260, 2267 and 2742 s |
+| Two exact star limits | New mode code | **Passed.** 2.14198 and 7.82640 |
+
+P60 counts as failed overall. The range was wrong. The sum rule behind it was not. Details, including runs that didn't converge: [TEST-P57](TEST-P57.md) and [TEST-P58](TEST-P58.md). The real-data test excludes a rival. It doesn't support anything new of ours.
 
 ## How our work compares with what was known
 
@@ -81,7 +94,9 @@ Searches: [first](PRIOR.md) (40 sources), [spin](PRIOR-SPIN.md), [final](FINAL-S
 
 ## What this leaves open
 
-- Can a local model whose matter is made of the medium's own excitations give a true $1/r$ field, Einstein's frame dragging and one speed of light for everything, without putting them in? This is the calculation that would most change what we say about the *origin* of the field.
+- Can a local model whose matter is made of the medium's own excitations give a true $1/r$ field, Einstein's frame dragging and one speed of light for everything, without putting them in? This is the calculation that would most change what we say about the *origin* of the field ([D260](../../DIRECTIONS.md#d260)).
+- In our random tests, unlike pairs showed Einstein's sign only when the mass flow multiplied the field that mass drives. It never happened in 520 systems without that term. Is there a theorem?
+- One published Mars model is said to match the measured tide, yet rings at 2260 s, faster than our limit for that tide. Does its elastic tide alone differ, or does it have a slower mode? Computing both from one stiffness table would settle it.
 - Can any body-dependent medium, like the flipping one, fit satellite, lunar and pulsar orbits at once?
 
 ## Run it

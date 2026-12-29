@@ -222,7 +222,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](#d256) | Idea | Find a matching upper time for the D252 return bound and predict the distribution of the first sustained local rise under the finite signed measurement. |
 | Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
-| Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Active | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
+| Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Done | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
 | Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Idea | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -3225,16 +3225,17 @@ Do calibrated proper accelerations and finite two-way optical links at three rad
 <a id="d259"></a>
 ### D259 · At fixed total energy, does a body's inner motion change the passage of time around it?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed?
 
 - **Why it matters:** It separates an explanation of gravitational time dilation from a small extra effect and from a rewording of known gravity. A theorem or a measurable correction would tell people testing clocks and the equivalence principle which source swaps are worth making.
 - **First step:** Derive the static charge, the propagator pole, the clock response and the light response from one explicit action. Compare a bound quantum system, a radiation cavity with dynamical walls, the G43 sphere and a structureless source at equal energy.
 - **What would kill it:** If a structureless source of equal energy gives every prediction, the oscillation adds nothing to the universal law. If the inverse-distance pole, the universal coupling or the light cone enters as an input, it isn't derived. A published equivalent ends any priority claim.
+- **How it ended:** At fixed total energy the inner frequencies drop out of the steady field in every mechanism that passes the tests. They return in tides, waves and noise. An isotropic medium that settles around matter is excluded by frame dragging. P59 passed and P60 failed on Mars.
 - **Grows from:** [D257](DIRECTIONS.md#d257), [G45](PAPERS.md#g45), [G43](PAPERS.md#g43), [R631](RESULTS.md#r631), [R635](RESULTS.md#r635)
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The equilibrium field in G45 stayed when the vibration stopped. Could the dynamics that lets matter exist also make a field that sets its own rate of time, even in a ground state?
-- **Closest published work:** G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone. Searched: 29 December 2026. Repository search only at the time of the claim. The full literature search is wave zero of this work.
+- **Closest published work:** G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone. Searched: 29 December 2026. Forty sources at the start, then separate searches on source swaps, tides and spin, and a final one. GitHub barely searched.
 - **Working notes:** [explorations/same-mass-clocks/README.md](explorations/same-mass-clocks/README.md)
 
 <a id="d260"></a>

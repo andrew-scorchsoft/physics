@@ -66,7 +66,7 @@ The restriction is real. Reflection positivity holds for many classical media wi
 
 | Candidate | Why it escapes or fails |
 |---|---|
-| Any medium meeting A1–A4 as the whole of gravity | **Excluded.** Needs $\mu\le0$. Gravity Probe B gives $0.95\pm0.18$ ([1105.3456](https://arxiv.org/abs/1105.3456)) and LAGEOS with LARES $0.991\pm0.02$ ([1910.09908](https://arxiv.org/abs/1910.09908)) |
+| Any medium meeting A1–A4 as the whole of gravity | **Excluded.** Needs $\mu\le0$. Gravity Probe B gives $0.95\pm0.18$ ([1105.3456](https://arxiv.org/abs/1105.3456)) and LAGEOS with LARES $0.991\pm0.02$ ([1910.09908](https://arxiv.org/abs/1910.09908)). LARES 2 gives $1.001\pm0.001\pm0.002$, found after the [freeze](TEST-P57.md) |
 | Response that depends on the body (breaks A4) | A big source and a small gyroscope can show Einstein's sign. Theorem 2 forbids it for like pairs if the medium is reflection positive with $h_{0x}$, $h_{0y}$ even. No orbit fit has been done |
 | Anisotropic medium (breaks A4) | Can fool one polar orbit. Not the averaged node rates in the model tried |
 | Medium that turns with the body (breaks A3) | Can show Einstein's sign |

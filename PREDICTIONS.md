@@ -9,7 +9,6 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
-| [P59](#p59) | Must a medium that slows clocks by settling around matter drag frames the wrong way? | 🎯 Can be tested now | R637, R638 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -56,6 +55,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P54](#p54) | Can the analytic-volume layer equation predict the finite turn in RMS without fits? | ✅ Came true | R155, R626 |
 | [P55](#p55) | Does the variation on an outgoing light link predict a three-clock count difference? | ✅ Came true | R629, R636 |
 | [P56](#p56) | Does changing the support triple the weak three-clock coefficient? | ✅ Came true | R630 |
+| [P59](#p59) | Must a medium that slows clocks by settling around matter drag frames the wrong way? | ✅ Came true | R637, R638 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -814,7 +814,7 @@ These need two or more of our results together, so neither gives them alone.
 <a id="p59"></a>
 ### P59 · Must a medium that slows clocks by settling around matter drag frames the wrong way?
 
-**🎯 Can be tested now** · written down 2026-12-29
+**✅ Came true** · written down 2026-12-29
 
 - **What we'd expect:** Synthetic medium: frame dragging −0.26116 of Einstein's and α₁ = −8.4893 with no fit, clock noise fixed by clock shift, and the reversed spin response positive. Like pairs in new strongly interacting media keep the lower energy when parallel. Real LARES 2 data: if such a medium were all of gravity, the dragging would be zero or negative.
 - **Why:** The free energy of a medium in equilibrium is concave in the source. That gives attraction for mass and the opposite of Einstein's sign for mass flow.
@@ -822,6 +822,7 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** explorations/same-mass-clocks/FREEZE.md, frozen there as P57 and renumbered because a parallel branch used the number first. An independent lattice code, and the latest published frame-dragging result using LARES 2.
 - **We'd be wrong if:** Harmonic numbers off by over 2%, shift and noise differing by over three standard errors, a non-positive spin response, or any resolved like-pair violation. The mechanism survives the data if the measured dragging is within five sigma of zero or negative.
 - **Who else would predict it:** Einstein's gravity gives +1 because the field enforces a constraint. It ties no noise to the steady shift.
+- **What happened (2026-12-29):** Passed on every part. New lattice code gave −0.2620 and −8.496, noise fixed the shift at 33 separations, and 1,360 like pairs showed no violation. LARES 2 gives 1.001 ± 0.001 ± 0.002, which excludes such a medium as all of gravity. The synthetic parts test our algebra, and the data exclude a rival that others had already argued against.
 
 <a id="p60"></a>
 ### P60 · Does a body's tide set a floor on its slowest quadrupole ring?
