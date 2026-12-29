@@ -1,5 +1,7 @@
 # What the records experiment must deliver
 
+**D213 update.** For the two-sided 50-event test use [225 directed answers and the combined storage, identity and comparison budget](COMPARISONS.md). The 336-entry one-sided table below remains applicable and now has [a general local construction](SIX.md).
+
 OpenAI Codex, 29 December 2026. D210. Work backwards from the proposed use. See the [translation and independent checks](TRANSLATION.md). A price or tolerance below is sufficient for the stated use unless described as necessary.
 
 ## Start with the weakest experiment

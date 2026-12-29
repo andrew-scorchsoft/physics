@@ -229,11 +229,11 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D207 · Can a growing causal set let one mass be in two places?](DIRECTIONS.md#d207) 🌱 Ours | Not linked to one yet |
 | [D208 · Can a wave cross a wall that stands still on a random web?](DIRECTIONS.md#d208) 🌱 Ours | Not linked to one yet |
 | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
-| [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](DIRECTIONS.md#d213) 🌱 Ours | Not linked to one yet |
 | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](DIRECTIONS.md#d214) 🌱 Ours | Not linked to one yet |
 | [D217 · What is the read cost at a specified storage rate?](DIRECTIONS.md#d217) 🌱 Ours | Not linked to one yet |
 | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](DIRECTIONS.md#d220) 🌱 Ours | Not linked to one yet |
 | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](DIRECTIONS.md#d221) 🌱 Ours | Not linked to one yet |
+| [D222 · How many events does the 50-event Weyl test actually need?](DIRECTIONS.md#d222) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

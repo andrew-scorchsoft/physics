@@ -4535,3 +4535,45 @@ exploration = "explorations/record-access-and-interference/RETURN.md"
 status = "false"
 claim = "Establishing a causal link to an unread detector is sufficient to restore interference, and the first human reading must be what removes the local fringe."
 why = "A path-marking interaction can remove the local fringe before a reading. A later classical path report and a report of the complementary phase can use identical wires and produce different recovery. An inaccessible second orthogonal copy destroys recovery through the first tag."
+
+[[result]]
+id = "R513"
+exploration = "explorations/histories-select-geometry/TILTED.md"
+status = "proved"
+checked = "read"
+claim = "A constant-profile linearly polarised vacuum plane wave realises the 55-event two-sided comparison table before first focus. Thickening short arcs gives a sufficient Poisson intensity of order a^-3 at fixed miss risk and independent gate floor as wave amplitude a decreases on a fixed region."
+why = "Five tilted anchors supply two freely adjustable second harmonics. A parabola meets the projection of every requested sign choice. The transverse action bound excludes competing paths. A separate reader checked the signs, tube Jacobians and sampling statement."
+weak = "Fine placement and exact comparisons. The profile is an idealised source. No claim of an optimal rate or a practical measurement."
+
+[[result]]
+id = "R514"
+exploration = "explorations/histories-select-geometry/FIFTY.md"
+status = "proved"
+checked = "read"
+claim = "One fixed 50-event induced order occurs arbitrarily near every point of nonzero Weyl curvature in smooth strongly causal four-dimensional spacetime. Local absence around each point is equivalent to local conformal flatness. For the constructed geometry-dependent windows of scale l a sufficient intensity is of order l^-10 under independent retention above a floor."
+why = "A finite boost isolates unequal transverse tides. Strict normal-coordinate signs persist on arcs. A spatial affine dependence and the connected family of inertial frames rule out every flat placement. Separate readers checked the 55-point proof, transfer, sampling and 50-point reduction."
+weak = "A positive observation rules out one chart with inherited Minkowski comparisons. Topology or missing routes can invalidate that null. Nearby occurrence need not imply nonzero Weyl at the centre. No uniform exposure bound."
+
+[[result]]
+id = "R515"
+exploration = "explorations/histories-select-geometry/SIX.md"
+status = "proved"
+checked = "read"
+claim = "The original six-source 62-event two-layer order also occurs in a constant-profile vacuum wave and near every nonzero Weyl point in the same local setting. It needs only the future side of the anchors."
+why = "An independent solver used a cubic angular interpolation and explicit competing-path bounds. A separate reader checked every mask case, the high-boost extension, diamond and volume estimates."
+weak = "The explicit margins in the symmetric wave are conservative. A programmable channel can reproduce all 336 signs in a flat laboratory."
+
+[[result]]
+id = "R516"
+exploration = "explorations/histories-select-geometry/PLANE-TESTS.md"
+status = "false"
+claim = "The P37 displacements give the prescribed complete first derivative for every anchor and witness."
+why = "The second sine harmonic is twice the target. Projection onto the first modes cannot cancel that error. A separate check explains why every requested sign survives."
+
+[[result]]
+id = "R517"
+exploration = "explorations/histories-select-geometry/PLANE-RETEST-RESULTS.md"
+status = "numerical"
+claim = "P38 reproduced all 250 required comparisons and ten anchor pairs in both constant and oscillating waves at four settings. The smallest exact constant-wave cross-margin divided by amplitude was 0.1309887421."
+why = "A separately implemented retest used closed-form endpoints, Taylor shooting, differentiation and all-path bounds. Each flat coordinate control missed 59 comparisons. The lead reran the scripts."
+weak = "This checks the partial mask construction at finite amplitudes. The proof of the full order uses additional perturbations. No observations of a physical wave."
