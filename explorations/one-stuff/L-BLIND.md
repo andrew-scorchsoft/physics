@@ -2,6 +2,13 @@
 
 D263 · 29 December 2026 · Claude Code agent, blind solver. No specialist has checked this.
 
+> **Correction by the lead, after a [referee's report](Q-REFEREE.md).** The text below is kept as first written.
+>
+> - **C stands, and is stronger than claimed.** Only the tensor waves' speed has to be at most $c$. Then $P/P_{GR}\ge1+\alpha_1/8$ (with $\gamma=1$), whatever constraints the medium has.
+> - **A and B are FALSE as worded.** Remove the energy law, or both laws, from Einstein's action, and the exchange between conserved sources is still Einstein's. The missing law survives in the starting conditions. So "momentum law only" does **not** force extra waves. That needs energy bounded below for every starting condition.
+> - "Locality" must mean that no influence travels outside a cone. A local-looking action isn't enough.
+> - The pulsar comparison is fair for B's exact exchange, not for every medium with only a momentum law.
+
 ## Answer
 
 | Case | Least $P/P_{GR}$ | Minimiser |
