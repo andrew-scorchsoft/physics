@@ -3167,3 +3167,17 @@ spark = "A protected logical register and many separately challenged learners ne
 closest = "The heat calculation in explorations/scaling-limits concerns protected qubits. Check prior work on ordinary bits and independent audits."
 searched = "29 December 2026. Initial repository check. External screen pending."
 notes = "explorations/requirements-for-complexity/README.md"
+
+[[direction]]
+id = "D216"
+title = "Does using only linear storage double the best read budget?"
+status = "active"
+question = "With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips?"
+why = "A bound on the price of sharing would tell memory designers what happens when they remove the huge private repetition banks."
+first = "Test whether the number of distinct cells plus the sum of output support sizes has to reach twice the leading private cost. Compare with very low positive rates."
+kill = "A hub or sparse parity code below that trade-off, or a prior rate versus neighbourhood theorem with the same block guarantee."
+from = ["D212"]
+spark = "Near-minimum rows in the sharp independent proof almost repeat their target. A cell cannot look like many unrelated targets at once."
+closest = "Grover and Sahai Theorem 5 on average bit error, Lu, He and Tang 2612.37062 on degree and positive-rate codes, Tanabe 2611.35518 on disjoint blocks."
+searched = "29 December 2026. Initial check against all three, with a separate search on the final claim."
+notes = "explorations/requirements-for-complexity/BOUND.md"
