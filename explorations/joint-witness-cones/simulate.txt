@@ -1,0 +1,53 @@
+U cones [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9]] miss counts Counter({(0, 0): 961, (0, 1): 31, (1, 0): 31, (1, 1): 1})
+AX=AY mask 0011011111 size 7 BX neighbours [1, 2, 3, 4] BY counts {0: 4, 3: 3, 4: 3, 6: 1, 7: 1, 1: 2, 2: 2}
+Public routing laws equal. Tap 03 direct/fixed 1 1
+LP 2 w 1 1 y 1 0 0 0 0 1 0 0 0 0
+V cones [[0, 1, 2, 4, 8], [5, 6, 7, 8, 9]] miss counts Counter({(0, 0): 962, (0, 1): 30, (1, 0): 30, (1, 1): 2})
+AX=AY mask 1111111111 size 10 BX neighbours [1, 2, 4, 8] BY counts {0: 4, 9: 1, 5: 1, 7: 2, 3: 3, 4: 2, 6: 1, 1: 1, 2: 1}
+Public routing laws equal. Tap 03 direct/fixed 0 1
+LP 1 w 1/2 1/2 y 0 0 0 0 0 0 0 0 1 0
+sites state affinities (joint,split) [(Fraction(1, 1024), Fraction(1, 1024)), (Fraction(1, 512), Fraction(1, 1024))]
+sites open joint affinity 3/2048 toggle U,V,mean 1/1024 1/512 3/2048 fresh given initial U,V,mean 1025/1048576 1023/524288 3071/2097152 pU,size,hit 1025/2048 17405/2048 1023/32768
+    fresh given toggle = 0 3067/2094080
+    fresh given toggle = 1 1/768
+sites open split affinity 1/1024 toggle U,V,mean 1/1024 1/1024 1/1024 fresh given initial U,V,mean 1025/1048576 2047/1048576 3/2048 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 3/2048
+    fresh given toggle = 1 3/2048
+    joint minus split U pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split V pU,fresh,size,hit,tap03 direct,fixed 1/1024 -1/1048576 -3/1024 -1/16384 1/1024 0
+    joint minus split mean pU,fresh,size,hit,tap03 direct,fixed 1/2048 -1/2097152 -3/2048 -1/32768 1/2048 0
+sites locked joint affinity 3/2048 toggle U,V,mean 0 0 0 fresh given initial U,V,mean 1/1024 1/512 3/2048 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 3/2048
+sites locked split affinity 1/1024 toggle U,V,mean 0 0 0 fresh given initial U,V,mean 1/1024 1/512 3/2048 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 3/2048
+    joint minus split U pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split V pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split mean pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+private state affinities (joint,split) [(Fraction(1, 1024), Fraction(1, 1024)), (Fraction(1, 1024), Fraction(1, 1024))]
+private open joint affinity 1/1024 toggle U,V,mean 1/1024 1/1024 1/1024 fresh given initial U,V,mean 1/1024 1/1024 1/1024 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 1/1024
+    fresh given toggle = 1 1/1024
+private open split affinity 1/1024 toggle U,V,mean 1/1024 1/1024 1/1024 fresh given initial U,V,mean 1/1024 1/1024 1/1024 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 1/1024
+    fresh given toggle = 1 1/1024
+    joint minus split U pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split V pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split mean pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+private locked joint affinity 1/1024 toggle U,V,mean 0 0 0 fresh given initial U,V,mean 1/1024 1/1024 1/1024 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 1/1024
+private locked split affinity 1/1024 toggle U,V,mean 0 0 0 fresh given initial U,V,mean 1/1024 1/1024 1/1024 pU,size,hit 1/2 17/2 1/32
+    fresh given toggle = 0 1/1024
+    joint minus split U pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split V pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+    joint minus split mean pU,fresh,size,hit,tap03 direct,fixed 0 0 0 0 0 0
+Per pair directed slots 160 latches 60 two stored masks 20 random bits active or all 4 40
+Octahedral LP, primal and dual all 1/5 6/5
+all-six affinity 1/64
+refresh 0 0 vs 1 0.29581219555217912280943436921049719807471502686872 = 2 sqrt(81/131072) + 14 sqrt(81/262144)
+refresh 0 0 vs 2 0.001953125 = 1 sqrt(1/262144)
+refresh 1/2 0 vs 1 0.20434162852072040820254994245208105742286639107922 = 2 sqrt(2187/8388608) + 6 sqrt(729/4194304) + 4 sqrt(1215/8388608) + 2 sqrt(2025/16777216) + 2 sqrt(2187/16777216)
+refresh 1/2 0 vs 2 0.000823974609375 = 1 sqrt(729/1073741824)
+refresh 1 0 vs 1 0.1406250000 = 16 sqrt(81/1048576)
+refresh 1 0 vs 2 0.000244140625 = 1 sqrt(1/16777216)
+copy 0 vs 1 0.61237243569579452454932101867647284799148687016416 = 2 sqrt(3/32)
+copy 0 vs 2 0.125 = 1 sqrt(1/64)

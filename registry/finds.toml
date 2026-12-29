@@ -3799,3 +3799,47 @@ why = "Known optical-metric degeneracy plus conditional coupling. A control agai
 [[skip]]
 result = "R535"
 why = "Frozen synthetic verification of the arrival construction. No independent observation."
+
+[[find]]
+id = "N256"
+size = "useful"
+title = "The price of many separate witnesses and the shape of their neighbourhoods"
+results = ["R537","R538","R539"]
+use = "Random graph researchers can compare packing and covering costs. A detector designer can turn trusted source limits into a worst-case interference ceiling."
+closest = "Dankelmann and Erwin give the deterministic covering bound. Benjamini and Hutchcroft obtain local line limits for graphs of linear diameter. Renou and colleagues give the simultaneous-event extremiser. D223 counts small balls."
+ours = "We found no earlier example of this sharp common probability rate for diverging sublinear radii with a prescribed local scale, fraction and volume coefficient under the two packing events. The record calculation applies known probability inequalities."
+search = "full"
+searched = "29 December 2026. Separate network, graph enumeration, extremal distance, local metric limit and record screens, then the finished paper search. Coverage limits in paper_prior.md."
+paper = "F13"
+paper_note = "The seven-page draft includes the general degree proof and the conditional interval limit. No external review."
+notes = "explorations/joint-witness-cones/README.md"
+
+[[find]]
+id = "N257"
+size = "small"
+title = "A hidden memory rate and a five-dimensional coherent return"
+results = ["R540"]
+use = "Interference experiments that see guesses but cannot read a detector's memory."
+closest = "Hidden Markov rate theory, the least disturbing channel and the pure-state distance formula give the starting ingredients."
+ours = "An explicit observable renewal sum, leading coefficient and compression for the particular five-path response. We found no earlier example of the combined calculation."
+search = "light"
+searched = "29 December 2026. Hidden Markov affinity, record complementarity and channel compatibility in priorA.md and final_search.md. Incomplete comparison with recent deposits."
+paper = "maybe"
+paper_note = "Separate from the graph paper. A useful further test would constrain irreversible loss in the detector."
+notes = "explorations/joint-witness-cones/BLIND.md"
+
+[[skip]]
+result = "R541"
+why = "Explicit constants for a path-flip instance of the graph grammar count of Sleator, Tarjan and Thurston."
+
+[[skip]]
+result = "R542"
+why = "A direct product and waiting-time obstruction for this specific noise process."
+
+[[skip]]
+result = "R543"
+why = "A pilot illustrating the coupling and a finite-time application of jump-chain weighting."
+
+[[skip]]
+result = "R544"
+why = "Independent checks of the finite model, without empirical data."
