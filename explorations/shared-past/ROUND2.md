@@ -21,3 +21,12 @@
 * Lines 1 and 2 start with a full search next to numerical kill tests. No proofs until the search reports.
 * A separate referee reads the unrefereed notes of round one, MESSAGES and STABILITY, because line 2 builds on them.
 * Not touched: D260 and D263, which another session has claimed, and the gravitational clock, halo and D239 programmes.
+
+## Progress
+
+| Line | State, 29 December 2026 |
+|---|---|
+| 3. Bulk meeting point | **Dead as asked.** Shared entanglement can replace a meeting, so success certifies nothing ([note](round2/SCOUT-BULK.md)). A lead about what messages can read inside a connected wedge is parked |
+| 5. Order from checkability | **Dead.** A three-party loop survives any number of copies ([note](round2/SCOUT-ORDER.md)) |
+| 6. Sideways | 20 of 21 ideas killed ([note](round2/SIDEWAYS.md)). One goes on as line 7 |
+| 7. Many branches | Taylor and McCulloch ([2308.04494](https://arxiv.org/abs/2308.04494)) test whether branches of a quantum state have split by comparing them in pairs. Can every pair be hard to interfere while the whole state is easy to undo? **Dies if** some pair is always cheap, if their paper already limits the claim, or if someone has answered it |
