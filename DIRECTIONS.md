@@ -23,6 +23,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
 - [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192)
 - [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
+- [D203 · How much calibration buys curvature alone?](#d203)
+- [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -153,9 +155,16 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D194 · Do records that stay readable make a many-step quantum process look classical?](#d194) | Done | If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential? |
 | Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
 | Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Done | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
+| Not yet | [D197 · When can separate quantum records certify the same distances?](#d197) | Done | Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then? |
 | Not yet | [D198 · What does a readable record cost when time is continuous?](#d198) | Idea | For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t? |
 | Not yet | [D199 · Do records still add up safely when events share the same fragment?](#d199) | Idea | If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events? |
+| Not yet | [D200 · Can two incomplete orders calibrate diamonds with unseen tips?](#d200) | Done | Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates? |
+| Not yet | [D201 · Which independent checks can distinguish shared loss from weak curvature?](#d201) | Done | Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response? |
 | Not yet | [D202 · Is there a dark law that isn't the shadow of a quantum field?](#d202) | Idea | Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle? |
+| Not yet | [D203 · How much calibration buys curvature alone?](#d203) | Next | What is the minimax replay cost for scalar curvature to stated accuracy at the same designated interior targets, under quantitative smoothness and unknown shared losses? |
+| Not yet | [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204) | Next | How accurately do repeat trials at previously successful addresses measure ordinary joint detection when a common transport gate has memory? |
+| Not yet | [D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?](#d205) | Idea | Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor? |
+| Not yet | [D206 · Does the volume fit survive focused null cones?](#d206) | Parked | Can order-only positive weights reach the R464 guarantee in a general four-dimensional sampling diamond with caustics and no outside anchors? |
 | Not yet | [D207 · Can a growing causal set let one mass be in two places?](#d207) | Idea | Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all? |
 | Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
 | Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
@@ -2187,6 +2196,22 @@ Suppose gravity acts linearly on quantum matter, to first order in Newton's cons
 - **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026, full: explorations/dark-means-quantum/search/SEARCH.md and test/REPORT.md. arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web. Three passivity and detailed-balance papers were blocked.
 - **Working notes:** [explorations/dark-means-quantum/README.md](explorations/dark-means-quantum/README.md)
 
+<a id="d197"></a>
+### D197 · When can separate quantum records certify the same distances?
+
+**Not scored yet · Done**
+
+Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then?
+
+- **Why it matters:** An experimenter comparing archives needs to know whether their agreement tests a path, the record channel or the physical geometry.
+- **First step:** Separate a physical signal from a common cause. Try to make two different propagation times or geometries give exactly the same entire accessible record process. Compare the causal cut for retaining a witness with that for learning a delay.
+- **What would kill it:** The reconstruction reads hidden coordinates or a synchronised clock, presumes the paths it claims to learn, or uses a later comparison as a verdict available earlier.
+- **How it ended:** R455–460, P25 and P26. Two matched, independently incomplete orders identify a fixed metric in law with full overlap support. A finite pair gives a sharp rate for volume under stronger restrictions. Shared omissions can exactly imitate a change of scale.
+- **Grows from:** [F08](PAPERS.md#f08), [R413](RESULTS.md#r413), [R420](RESULTS.md#r420), [R429](RESULTS.md#r429), [R442](RESULTS.md#r442), [D139](DIRECTIONS.md#d139)
+- **What we saw:** Protection of a record restricts who can compare it by a deadline. Neither that protection nor a count says which physical distance or size the record measures.
+- **Closest published work:** Riedel, Zurek and Zwolak on redundant records, Giarmatzi and Costa on causal discovery, and arXiv:2607.13096 on events. Check the full assumptions and finite timing bounds. Searched: Initial search 28 December 2026. See the five source notes including PRIOR-FINAL under explorations/shared-geometry.
+- **Working notes:** [explorations/shared-geometry](explorations/shared-geometry)
+
 <a id="d198"></a>
 ### D198 · What does a readable record cost when time is continuous?
 
@@ -2217,6 +2242,38 @@ If several events write imperfect records into one shared environment that is ne
 - **Closest published work:** Riedel, Zurek and Zwolak on several events in separate sub-environments, and Strasberg on redundant records. Searched: 28 December 2026. KEPT-REVIEW.md in explorations/persistent-histories. Imperfect-detection and collision-model papers were searched only lightly.
 - **Working notes:** [explorations/persistent-histories/KEPT-REVIEW.md](explorations/persistent-histories/KEPT-REVIEW.md)
 
+<a id="d200"></a>
+### D200 · Can two incomplete orders calibrate diamonds with unseen tips?
+
+**Not scored yet · Done**
+
+Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates?
+
+- **Why it matters:** A positive answer would remove one obstruction to using curvature reconstruction methods with missing events.
+- **First step:** Test bounded Lipschitz efficiencies on a fixed Minkowski diamond. Try controlling the empirical process of boundary crossings for a single fit. Compare to equal profiles near null edges.
+- **What would kill it:** Using ground-truth tips in the fit, or replacing a fixed window by a nearest observed one at a cost greater than the tolerance. A counterexample should defeat all order-based weights.
+- **How it ended:** R464–465, F09. One bounded fit controls all regular diamonds even at unseen tips on a four-dimensional conformal Minkowski diamond. An ordinary subset meets the deterministic curvature count tests.
+- **Grows from:** [R457](RESULTS.md#r457)
+- **What we saw:** The fitted measure controls all intervals with matched tips. Sampled tips can be spaced much further apart than the required error on a large interval.
+- **Closest published work:** Madsen 2610.36695 Definition 2.1, homogeneous counts. Approximate balancing on measured features is known. Searched: 28 December 2026. See PRIOR-FINAL in explorations/shared-geometry.
+- **Working notes:** [explorations/shared-geometry/calibration/WINDOWS.md](explorations/shared-geometry/calibration/WINDOWS.md)
+
+<a id="d201"></a>
+### D201 · Which independent checks can distinguish shared loss from weak curvature?
+
+**Not scored yet · Done**
+
+Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response?
+
+- **Why it matters:** Two accurate records can share a common gate that hides a genuine geometric signal.
+- **First step:** Use the shell in R459. Fix the injection budget and place ports by the observed order alone. Seek two matched laws including the calibration traffic, or derive a coverage guarantee from a physical lower bound on transport.
+- **What would kill it:** Access to all positions or missed-event counters changes the problem. A gate responding differently to calibrations destroys the inference.
+- **How it ended:** R466–468, P27, F09. Matched replays certify worst loss under lower mass and regularity assumptions. At counting precision simultaneous volume recovery has linear worst-case cost. Both frozen shell contrasts passed.
+- **Grows from:** [R458](RESULTS.md#r458), [R459](RESULTS.md#r459), [P26](PREDICTIONS.md#p26)
+- **What we saw:** The present calibration bound needs an independently certified cover. Even known total dark counts would not certify each location.
+- **Closest published work:** Conditional capture–recapture and coefficient-of-dependence sensitivity analyses use additional calibration or covariates. Searched: 28 December 2026. See REVIEW-LOSS, PRIOR-COUNTS and PRIOR-FINAL in explorations/shared-geometry.
+- **Working notes:** [explorations/shared-geometry/calibration/GATE.md](explorations/shared-geometry/calibration/GATE.md)
+
 <a id="d202"></a>
 ### D202 · Is there a dark law that isn't the shadow of a quantum field?
 
@@ -2231,6 +2288,66 @@ Swap two packets of matter into a memory inside the past light cone, test them, 
 - **What we saw:** One swap event was proved exactly dark and causal, but it picks out a place, so it isn't a law. The checker could neither prove nor break the sum.
 - **Closest published work:** Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses. Searched: 28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting.
 - **Working notes:** [explorations/dark-means-quantum/counterexample/REPORT.md](explorations/dark-means-quantum/counterexample/REPORT.md)
+
+<a id="d203"></a>
+### D203 · How much calibration buys curvature alone?
+
+**Not scored yet · Next**
+
+What is the minimax replay cost for scalar curvature to stated accuracy at the same designated interior targets, under quantitative smoothness and unknown shared losses?
+
+- **Why it matters:** A curvature measurement may need far fewer repeat observations than an accurate volume map of every region.
+- **First step:** Compare uniform thinning with a local experiment on conformal perturbations in four dimensions. Fix the target points, derivative bounds and tolerance before varying the budget.
+- **What would kill it:** Moving the targets to whatever survives thinning, or inferring a curvature gap from a volume gap alone.
+- **Grows from:** [F09](PAPERS.md#f09), [R465](RESULTS.md#r465), [R466](RESULTS.md#r466)
+- **What we saw:** The linear lower bound in R466 recovers many volume bits. Its bumps can have vanishing curvature.
+- **Closest published work:** Madsen 2610.36695 Corollary 4.11 gives a sufficient rate for a homogeneous sampling model. It does not price replays at fixed targets. Searched: 28 December 2026. FOLLOWUP and PRIOR-FINAL under shared-geometry/calibration.
+- **Working notes:** [explorations/shared-geometry/calibration/FOLLOWUP.md](explorations/shared-geometry/calibration/FOLLOWUP.md)
+
+<a id="d204"></a>
+### D204 · Can a scheduled pulse certify the losses of ordinary events?
+
+**Not scored yet · Next**
+
+How accurately do repeat trials at previously successful addresses measure ordinary joint detection when a common transport gate has memory?
+
+- **Why it matters:** A repeatable local recording probability is the critical extra input in the calibration argument.
+- **First step:** Interleave upstream pulses under varying load with a withheld independent trial log. Include long outages and downstream injections. Compare the error with the smaller P27 contrast.
+- **What would kill it:** A control bypassing the gate passes undetected, or differential bias could account for the contrast.
+- **Grows from:** [F09](PAPERS.md#f09), [R467](RESULTS.md#r467), [P27](PREDICTIONS.md#p27)
+- **What we saw:** Perfectly regular passive histories can remain indistinguishable during declared calibration if the gate treats tests differently.
+- **Closest published work:** Abe et al. hep-ph/9802357 measure pair live time. Kornilov 1311.4827 tests dead time under load. Neither certifies these replay addresses. Searched: 28 December 2026. See FOLLOWUP under shared-geometry/calibration.
+- **Working notes:** [explorations/shared-geometry/calibration/FOLLOWUP.md](explorations/shared-geometry/calibration/FOLLOWUP.md)
+
+<a id="d205"></a>
+### D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?
+
+**Not scored yet · Idea**
+
+Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor?
+
+- **Why it matters:** This could distinguish a genuine geometric effect without trusting a calibration pulse or inferring local scale.
+- **First step:** Seek a stable curved order witness impossible by ball inclusion in three-space. Compare with reconstruction on the conformally rescaled metric for smooth gates.
+- **What would kill it:** A flat realisation defeats a proposed witness. Empty sampled intervals do not certify exact null relations.
+- **Grows from:** [R458](RESULTS.md#r458), [R465](RESULTS.md#r465), [F09](PAPERS.md#f09)
+- **What we saw:** The common gate rescales volume within one conformal class, while vanishing of the Weyl tensor is conformally invariant.
+- **Closest published work:** Nenashev and Baranovskii 2302.12209 require exact lightlike incidence, absent almost surely in this sample. Searched: 28 December 2026. See FOLLOWUP under shared-geometry/calibration.
+- **Working notes:** [explorations/shared-geometry/calibration/FOLLOWUP.md](explorations/shared-geometry/calibration/FOLLOWUP.md)
+
+<a id="d206"></a>
+### D206 · Does the volume fit survive focused null cones?
+
+**Not scored yet · Parked**
+
+Can order-only positive weights reach the R464 guarantee in a general four-dimensional sampling diamond with caustics and no outside anchors?
+
+- **Why it matters:** A group requiring accurate boundary volumes could use a general fit. For interior curvature, check the local chart route first.
+- **First step:** Test a regular sampling diamond approaching an antipodal focus in the Einstein static universe. Verify the window and domain assumptions separately.
+- **What would kill it:** Failure of the centroid proof alone would not rule out another estimator.
+- **Grows from:** [F09](PAPERS.md#f09), [R464](RESULTS.md#r464)
+- **What we saw:** A widening boundary strip cancels a small comparison probability in flat coordinates. The comparison geometry can change at a focus.
+- **Closest published work:** Madsen 2610.36695 Lemma 2.11 needs an interior point for its inverse comparison. Chruściel, Grant and Minguzzi 1301.2909 treat weighted volume regularity. Searched: 28 December 2026. See FOLLOWUP and SEARCH-CURVATURE under shared-geometry/calibration.
+- **Working notes:** [explorations/shared-geometry/calibration/FOLLOWUP.md](explorations/shared-geometry/calibration/FOLLOWUP.md)
 
 <a id="d207"></a>
 ### D207 · Can a growing causal set let one mass be in two places?

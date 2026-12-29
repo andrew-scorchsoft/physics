@@ -1,0 +1,32 @@
+# What a shared recording failure can hide
+
+[D200](../../../DIRECTIONS.md#d200) and [D201](../../../DIRECTIONS.md#d201) · [Foundations 09](../../../papers/foundations/foundations-09/causal-archives.pdf) · OpenAI Codex · 28 December 2026. Working results for review. No specialist validation or laboratory measurement.
+
+**Two incomplete records can support a curvature estimate even when nobody recorded the endpoints of the counting windows.** The useful input is that each recorder can compare every event it kept to the events both kept. A sufficiently regular pair of independently operating detectors can correct for events both missed. When the two readers share an unknown gate, an entire family of curved metrics and gates gives the same passive record law. A separate calibration experiment changes what can be learnt.
+
+## How much can each experiment establish?
+
+| Data and physical assumptions | Finding | Limit and check |
+|---|---|---|
+| Exact induced orders, known event density, true matches, independent capture given position, joint floor and regular visible probabilities in comparison distance. Four-dimensional Minkowski sampling diamond with smooth positive conformal change allowed. | **Proved in the model, R464.** One positive measure on matches estimates every contained regular interval at counting precision including a log factor, even with unobserved tips. | A fit on an embedded sample gives no address for an arbitrary unobserved point. Two derivations, [polynomial](WINDOWS.md) and [clipped Chapman](BLIND-ORDER.md). [Alternate check](REVIEW-ALTERNATIVE.md). |
+| Same data, appropriate interior bases and fixed geometric thresholds. | **Conditional on a preprint, R465.** Randomly thinning the weighted matches gives an ordinary induced order meeting [Madsen's deterministic tests](SEARCH-CURVATURE.md). The curvature bound at eligible retained bases is $O((\log\rho/\rho)^{1/32})$. | [Separate reduction check](REVIEW-WINDOWS.md). The subset need not be Poisson. With each reader at least 50% efficient the conservative subset density is $\rho/5929$. No practical accuracy claim. |
+| Shared loss allowed. Every match gives access to independent representative replays with a known joint floor and a trusted attempt log. | **Proved in the model, R466.** A [known reciprocal coin construction](REPLAY.md) gives a genuinely homogeneous Poisson sample before a cap. For simultaneous volume accuracy the worst-case replay budget grows linearly in density. | [Independent argument](BLIND-REPLAY.md) includes a stronger fixed-model qualification. [Check](REVIEW-REPLAY.md). Cost counts attempts only. Curvature alone may need fewer. |
+| Same replay model in the stated non-degenerate classes. Lower mass near maximal loss for the worst-value certificate. | **Proved in the model, R467.** At fixed confidence one fixed volume to absolute error $e$ needs order $e^{-2}$ matches and attempts. The worst absolute log dependence to width $e$ can need $e^{-4}$ matches and $e^{-6}$ attempts. | [Proof](GATE.md) and [check](REVIEW-GATE.md). These are different targets. The lower bounds allow a varying volume and a joint floor strictly below one. A downloaded log alone cannot certify representative replays. |
+| Equal-mass shells with different radii at two clock durations. | **Numerical, R468.** In [P27](FREEZE.md) a gate faked the same passive contrasts. Repeating through the next joint success separated the explanations at both durations. | [Every seed and control](TEST-SHELL.md). Synthetic volume laws and detector physics. No simulation of curvature recovery or test of a gravitational field equation. |
+
+## Where the inference still stops
+
+The [earlier evidence ledger](../BRIDGE.md) remains in force. The first two rows above extend its fourth and fifth steps. They presuppose a source process, dimension, order and sampling scale. A unitary memory can keep an accurate history while supplying none of these. Even exact geometry in a vacuum need not tell us how it responds to a shell. The [two response laws](../REVIEW-METRIC.md#a-held-out-test-with-one-clock) remain distinct. No dynamical bridge to an entropy constraint, field equation or collapse follows.
+
+Near a small fixed-clock diamond of duration $T$ in four dimensions, a nonzero fractional volume response of order $T^2$ can exceed the simultaneous count error if $\rho T^8/\log\rho\to\infty$. Divide (1) in [WINDOWS](WINDOWS.md) by $v\asymp T^4$ and then by $T^2$. This assumes a controlled expansion, negligible relative clock and intensity error at that scale and either conditional independence or reliable calibration. Even a precise fitted visible volume cannot certify those premises.
+
+## Reproduction and restart
+
+* Start from the [preflight](PLAN.md). The branch builds on [#102 at a7b330ba](https://github.com/andrew-scorchsoft/physics/commit/a7b330bab11f5c2ed616e680ffca67e098404f6e). [Claims](https://github.com/andrew-scorchsoft/physics/commit/1e4ae336b7190912f96c3fd877c57fff09521c0c) and [P27 freeze](https://github.com/andrew-scorchsoft/physics/commit/46642736eca05abc0e81f2e1e593ac0102bcfd42) predate the test. D196, D17/124 and other live branches are separate.
+* [Initial order search](SEARCH-ORDER.md), [geometry](SEARCH-CURVATURE.md), [losses](SEARCH-GATE.md) and [closing search](PRIOR-FINAL.md). Existing work supplies key parts. We found no earlier example of the stated combination in the sources checked. Inaccessible texts and recent indexing limit the search. [Manuscript review](READ-F09.md).
+* In this directory run `python fit.py` for deterministic checks on hand-built orders, `python polynomial.py` for exact algebra and `python shell.py` for the frozen simulation. Dependencies are NumPy, SymPy and SciPy. The [paper folder](../../../papers/foundations/foundations-09/) has the build command. A formal proof checker was not used.
+* For a fresh session, fetch main, inspect the status of the stacked work, run `python tools/active.py` and check current claims before taking a direction. Keep the passive, representative-replay and adversarial-gate experiments separate.
+
+## What remains open
+
+[Follow-up tests and kill criteria](FOLLOWUP.md). D203 fixes the same interior targets at every budget and asks what scalar curvature alone costs. D204 tests whether representative pulses can survive shared outages and load. D205 seeks a finite witness for nonzero Weyl curvature under rough losses without using a volume calibration. D206 parks the general caustic case pending a use for boundary volumes.

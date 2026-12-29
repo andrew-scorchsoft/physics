@@ -877,6 +877,23 @@ read = "final"
 checks = "Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review."
 
 [[paper]]
+id = "F09"
+title = "Recovering geometry from two incomplete causal orders"
+date = "2026-12-28"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-09"
+pdf = "causal-archives.pdf"
+summary = "Two observers keep different lists of events. Can they estimate curvature if they recognise common entries but have no coordinates?"
+verdict = "Yes under explicit capture and geometry assumptions. One fit controls regular windows even with unseen tips. A shared gate can fake a volume change. Representative replays recover a homogeneous sample. No specialist review."
+leaves_open = "Can the passive fit survive caustics? How many probes suffice for curvature alone? How can real probes certify their own representativeness?"
+builds_on = []
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: literature searches, proofs, independent constructions, adversarial checks, code, simulation, manuscript and final reading"]
+read = "final"
+checks = "Two order estimators and two replay derivations, separate checks of the geometry, statistics and calibration costs, exact polynomial tests and a frozen simulation. See explorations/shared-geometry/calibration. No human review."
+
+[[paper]]
 id = "F10"
 title = "Shared storage and the cost of simultaneous decoding"
 date = "2026-12-29"
