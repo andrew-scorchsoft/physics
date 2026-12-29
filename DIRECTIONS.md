@@ -223,6 +223,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
 | Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Active | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
+| Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Idea | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3234,6 +3235,21 @@ Can the dynamics that binds matter generate a persistent equilibrium field that 
 - **Grows from:** [D257](DIRECTIONS.md#d257), [G45](PAPERS.md#g45), [G43](PAPERS.md#g43), [R631](RESULTS.md#r631), [R635](RESULTS.md#r635)
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The equilibrium field in G45 stayed when the vibration stopped. Could the dynamics that lets matter exist also make a field that sets its own rate of time, even in a ground state?
 - **Closest published work:** G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone. Searched: 29 December 2026. Repository search only at the time of the claim. The full literature search is wave zero of this work.
+- **Working notes:** [explorations/same-mass-clocks/README.md](explorations/same-mass-clocks/README.md)
+
+<a id="d260"></a>
+### D260 · Do lattice models with emergent gravitons drag frames Einstein's way?
+
+**Not scored yet · Idea**
+
+In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?
+
+- **Why it matters:** Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing.
+- **First step:** Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality.
+- **What would kill it:** The model's matter can't move or carries no momentum charge, the pull isn't 1/r, or someone has already computed the sign.
+- **Grows from:** [D259](DIRECTIONS.md#d259), [R637](RESULTS.md#r637)
+- **What we saw:** The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards.
+- **Closest published work:** Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone. Searched: 29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search.
 - **Working notes:** [explorations/same-mass-clocks/README.md](explorations/same-mass-clocks/README.md)
 
 <a id="d31"></a>

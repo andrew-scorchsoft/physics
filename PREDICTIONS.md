@@ -9,8 +9,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
-| [P57](#p57) | Must a medium that slows clocks by settling around matter drag frames the wrong way? | 🎯 Can be tested now | R637, R638 |
-| [P58](#p58) | Does a body's tide set a floor on its slowest quadrupole ring? | 🎯 Can be tested now | R643 |
+| [P59](#p59) | Must a medium that slows clocks by settling around matter drag frames the wrong way? | 🎯 Can be tested now | R637, R638 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -63,6 +62,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P40](#p40) | Can an arbitrary qubit readout beat the five-path rotating analyser? | ❌ Wrong | R508, P39 |
 | [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
 | [P51](#p51) | Will a fixed neighbourhood of packet pairs survive a late choice of cut? | ❌ Wrong | R572, R574, R575 |
+| [P60](#p60) | Does a body's tide set a floor on its slowest quadrupole ring? | ❌ Wrong | R643 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -98,7 +98,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P52](#p52): Does element RMS turn before the last window for a prescribed layer?
 - [P54](#p54): Can the analytic-volume layer equation predict the finite turn in RMS without fits?
 - [P55](#p55): Does the variation on an outgoing light link predict a three-clock count difference?
-- [P57](#p57): Must a medium that slows clocks by settling around matter drag frames the wrong way?
+- [P59](#p59): Must a medium that slows clocks by settling around matter drag frames the wrong way?
 
 ## What the labels mean
 
@@ -811,26 +811,27 @@ These need two or more of our results together, so neither gives them alone.
 - **Who else would predict it:** Neglecting scattering drops the odd part. Fixed Einstein radius alone omits the physical support factor.
 - **What happened (2026-12-29):** Pushed at 04d2adea before testing. Both pulse parities, both support rules and link predictions passed after fixing an interpolation error. Failed refinement and finite-amplitude sign reversal retained in explorations/oscillating-phase/REPLAY.md. Synthetic only.
 
-<a id="p57"></a>
-### P57 · Must a medium that slows clocks by settling around matter drag frames the wrong way?
+<a id="p59"></a>
+### P59 · Must a medium that slows clocks by settling around matter drag frames the wrong way?
 
 **🎯 Can be tested now** · written down 2026-12-29
 
 - **What we'd expect:** Synthetic medium: frame dragging −0.26116 of Einstein's and α₁ = −8.4893 with no fit, clock noise fixed by clock shift, and the reversed spin response positive. Like pairs in new strongly interacting media keep the lower energy when parallel. Real LARES 2 data: if such a medium were all of gravity, the dragging would be zero or negative.
 - **Why:** The free energy of a medium in equilibrium is concave in the source. That gives attraction for mass and the opposite of Einstein's sign for mass flow.
 - **Follows from:** [R637](RESULTS.md#r637), [R638](RESULTS.md#r638)
-- **Where to look:** explorations/same-mass-clocks/FREEZE.md. An independent lattice code, and the latest published frame-dragging result using LARES 2.
+- **Where to look:** explorations/same-mass-clocks/FREEZE.md, frozen there as P57 and renumbered because a parallel branch used the number first. An independent lattice code, and the latest published frame-dragging result using LARES 2.
 - **We'd be wrong if:** Harmonic numbers off by over 2%, shift and noise differing by over three standard errors, a non-positive spin response, or any resolved like-pair violation. The mechanism survives the data if the measured dragging is within five sigma of zero or negative.
 - **Who else would predict it:** Einstein's gravity gives +1 because the field enforces a constraint. It ties no noise to the steady shift.
 
-<a id="p58"></a>
-### P58 · Does a body's tide set a floor on its slowest quadrupole ring?
+<a id="p60"></a>
+### P60 · Does a body's tide set a floor on its slowest quadrupole ring?
 
-**🎯 Can be tested now** · written down 2026-12-29
+**❌ Wrong** · written down 2026-12-29
 
 - **What we'd expect:** Published models put the Moon's fundamental quadrupole mode between 918 and 1070 s and Mars's between 2280 and 2730 s. Polytropes give weighted mean squares 2.1420 and 7.826.
 - **Why:** The tidal response is the moment of inertia times the average of one over the squared mode frequency. The sum rule is Reisenegger's (1994).
 - **Follows from:** [R643](RESULTS.md#r643)
-- **Where to look:** explorations/same-mass-clocks/FREEZE.md. Published normal-mode calculations and an independent polytrope mode code.
+- **Where to look:** explorations/same-mass-clocks/FREEZE.md, frozen there as P58 and renumbered. Published normal-mode calculations and an independent polytrope mode code.
 - **We'd be wrong if:** A published fundamental period outside its range, or a converged polytrope average off by more than 1%.
 - **Who else would predict it:** No rival theory of gravity. This tests ordinary dynamics and whether the bound is tight enough to be useful.
+- **What happened (2026-12-29):** Failed on Mars. Published models gave 2742 s, 12 s too long, and 2260 and 2267 s, up to 20 s too short. The Moon passed at 952 to 980 s in three tabulated models, but it wasn't blind. The polytropes passed at 2.14198 and 7.82640. The miss refutes our range, not the sum rule. One Mars model said to match the measured tide rings faster than our floor, and we couldn't check its stiffness table.

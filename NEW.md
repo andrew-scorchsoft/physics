@@ -302,6 +302,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N280](#n280) | Count and analytic-volume discrepancies for a clamped causal-set field | ✅ Proved | 🔎 Full search | In [G44](PAPERS.md#g44) |
 | [N281](#n281) | Three clocks distinguish a reversed pulse from its curvature tail | 🔗 Conditional | 🔎 Full search | In [G45](PAPERS.md#g45) |
 | [N282](#n282) | How much contamination lets local wave power imitate inverse-radius clock differences? | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N283](#n283) | How could a settling medium still drag a small gyroscope Einstein's way? | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -4034,6 +4035,20 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R631](RESULTS.md#r631)
 - **Working notes:** [explorations/oscillating-phase/ATTACK.md](explorations/oscillating-phase/ATTACK.md)
 
+<a id="n283"></a>
+### N283 · How could a settling medium still drag a small gyroscope Einstein's way?
+
+🔢 Numerical · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** People arguing that frame dragging rules out gravity as the response of a medium. The argument needs one response for every body.
+- **Closest earlier work:** Suassuna, Zenodo 25295497, says any substrate with an ordinary response fails. Ogden and others 1707.06458 have a small body repelled near a large one in a scalar field.
+- **What we add:** A stable, local, isotropic medium with a 1/r field, in which a large body flips the medium inside itself. Small bodies near it then feel the opposite sign. No earlier example with frame dragging found.
+- **What we searched:** 29 December 2026. Final search on nonlinear media, screened bodies and frame dragging: arXiv, Zenodo, INSPIRE and the web. GitHub barely searched.
+- **Weak point:** One 48³ lattice model with a chosen potential. Like pairs still show the wrong sign, so three bodies can't all look like Einstein's. No orbit has been fitted.
+- **Paper:** A contrived model. It narrows a published argument and hasn't been fitted to orbits.
+- **The full record:** [R644](RESULTS.md#r644)
+- **Working notes:** [explorations/same-mass-clocks/BREAK.md](explorations/same-mass-clocks/BREAK.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4126,3 +4141,9 @@ Every result that still stands is either above or here.
 | [R634](RESULTS.md#r634) | Synthetic test of R630 under P56, including the failed refinement. |
 | [R635](RESULTS.md#r635) | Specialisation of conformal scalar gravity and rapid-motion averaging to this comparison. |
 | [R636](RESULTS.md#r636) | Benchmark scale using G43 and the stated clock law. No material second-order calibration. |
+| [R637](RESULTS.md#r637) | Known. Suassuna posted the argument on 16 December 2026, and the equality is in Will and Nordtvedt 1972. |
+| [R638](RESULTS.md#r638) | Follows at once from Bachas 2006. Beig, Gibbons and Schoen 2009 drew the same even and odd distinction for Einstein's equations. |
+| [R640](RESULTS.md#r640) | The core is in Matsui 2611.40160. Our version for mixtures and unbounded energies is a technical extension. |
+| [R641](RESULTS.md#r641) | Textbook ingredients put together. No priority claimed. |
+| [R642](RESULTS.md#r642) | A numerical check of the known charge rule for broken scale symmetry. |
+| [R643](RESULTS.md#r643) | The sum rule is Reisenegger's from 1994 and the link to inertia is in Chan and others 2014. |

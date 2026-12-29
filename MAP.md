@@ -505,6 +505,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R630](RESULTS.md#r630) At fixed radii a, 2a and 4a, the quiet-subtracted log count combination with weights 1, −3, 2 averaged over reversed leading histories of zero gate mean is 3 Var(Q)/(16a²) through second weak order. Holding physical circumference instead of Einstein radius triples it. | None | [D258](DIRECTIONS.md#d258) |
 | [R631](RESULTS.md#r631) For a positive quadratic full-sphere response diagonal in frequency and mass to free outgoing or decaying Klein–Gordon fields, the two successive radial drops at r, qr, q²r have first at least q² times second for q>1. Faking a positive inverse-radius law requires a relative correction of at least (q−1)²/(q²+1) somewhere. This is sharp. | None | [D259](DIRECTIONS.md#d259) |
 | [R635](RESULTS.md#r635) In a flat variable-mass scalar model with matched rapid motion, the averaged force on a slow free body has an extra positive gradient-energy contribution to its effective potential compared with the held clock. A common scalar mass scaling still yields no vacuum light bending. | None | [D259](DIRECTIONS.md#d259) |
+| [R637](RESULTS.md#r637) Known. If gravity were an isotropic, stable medium settling into equilibrium around matter that it doesn't contain, then 4γ+4+α₁ ≤ 0. Bodies would attract and clocks would run slow, but frame dragging would be zero or opposite to Einstein's. | None | [D260](DIRECTIONS.md#d260) |
 
 ## The thread running through it
 

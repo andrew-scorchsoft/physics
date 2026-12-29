@@ -5691,3 +5691,12 @@ checked = "blind"
 claim = "For a slow, non-rotating spherical body the static tidal response is its moment of inertia times the average of one over its squared quadrupole frequencies. So some mode that carries the tide has squared frequency at most 3GI/(k₂R⁵). Doubling every inner frequency at fixed mass and density cuts the tidal change in nearby clock rates to a quarter."
 why = "The double commutator, or the norm of the tidal displacement, fixes the total strength. A mean of inverse squares is no larger than its largest term."
 weak = "The sum rule is Reisenegger's (1994) and the relation to inertia is in Chan and others (2014). Rotation, strong gravity and velocity-dependent forces change it."
+
+[[result]]
+id = "R644"
+exploration = "explorations/same-mass-clocks/BREAK.md"
+status = "numerical"
+checked = "author"
+claim = "A stable, local, isotropic medium with a 1/r field can drag a small gyroscope Einstein's way near a large body. The large body flips the medium inside itself in the true ground state, and the small one can't."
+why = "The long-range charge is a product of two signs, one from each body. A body's sign depends on whether it is large and dense enough to flip the medium."
+weak = "One 48³ lattice model with a chosen potential. Like pairs still show the wrong sign, so three bodies can't all look like Einstein's. No orbit has been fitted."

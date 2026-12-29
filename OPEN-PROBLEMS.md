@@ -250,6 +250,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
 | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](DIRECTIONS.md#d259) 🌱 Ours | Not linked to one yet |
+| [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](DIRECTIONS.md#d260) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

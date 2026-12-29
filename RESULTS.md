@@ -654,12 +654,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R635](#r635) | In a flat variable-mass scalar model with matched rapid motion, the averaged force on a slow free body has an extra positive gradient-energy contribution to its effective potential compared with the held clock. A common scalar mass scaling still yields no vacuum light bending. | 🔗 Conditional | 👀 Read only | [notes](explorations/oscillating-phase/GEOMETRY.md) |
 | [R636](#r636) | A 0.75 mJ acoustic pluck of the specified 10 kg sphere gives a 25 kHz fractional link amplitude of 1.97 × 10⁻⁴⁷ at 0.2 and 0.4 m for relative scalar strength 10⁻⁶. The direct exponential mean alone is −2.92 × 10⁻⁹⁴. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/oscillating-phase/SOURCE.md) |
 | [R637](#r637) | Known. If gravity were an isotropic, stable medium settling into equilibrium around matter that it doesn't contain, then 4γ+4+α₁ ≤ 0. Bodies would attract and clocks would run slow, but frame dragging would be zero or opposite to Einstein's. | ✅ Proved | 👥 Found twice | [notes](explorations/same-mass-clocks/THEOREM.md) |
-| [R638](#r638) | In a reflection-positive medium whose coupled operators are even under the mirror, a body and its mirror image spinning the same way about a common axis have no higher free energy than when they spin opposite ways, at any interaction strength, size or separation. Einstein's gravity has the opposite order. | ✅ Proved | ⚪ No separate check | [notes](explorations/same-mass-clocks/THEOREM.md) |
+| [R638](#r638) | Follows from Bachas (2006). In a reflection-positive medium, take a body and its mirror image on a common spin axis. If the drag field is even under the mirror, spinning the same way costs no more free energy than spinning opposite ways, at any interaction strength. If it is odd, the order reverses, as in Einstein's gravity. | ✅ Proved | 👀 Read only | [notes](explorations/same-mass-clocks/THEOREM.md) |
 | [R639](#r639) | A stable, local, isotropic medium outside matter always gives a small gyroscope near a large body zero or reversed frame dragging, whatever its internal interactions. | ❌ False | ⚪ No separate check | [notes](explorations/same-mass-clocks/BREAK.md) |
-| [R640](#r640) | For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b. | ✅ Proved | ⚪ No separate check | [notes](explorations/same-mass-clocks/CHARGE.md) |
+| [R640](#r640) | Partly known. For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b. | ✅ Proved | 👀 Read only | [notes](explorations/same-mass-clocks/CHARGE.md) |
 | [R641](#r641) | In a Lorentz-invariant theory with positive norm, static exchange through a scalar operator has a true 1/r tail exactly when that operator creates a massless one-particle state from the vacuum. | ✅ Proved | ⚪ No separate check | [notes](explorations/same-mass-clocks/POLE.md) |
 | [R642](#r642) | In a flat-space model where scale symmetry supplies the field, four self-bound clouds of equal total energy, with internal frequencies differing by 12%, had the same static charge to one part in 10¹². A control with its own mass scale was 22% lower. | 🔢 Numerical | ⚪ No separate check | [notes](explorations/same-mass-clocks/POLE.md) |
 | [R643](#r643) | For a slow, non-rotating spherical body the static tidal response is its moment of inertia times the average of one over its squared quadrupole frequencies. So some mode that carries the tide has squared frequency at most 3GI/(k₂R⁵). Doubling every inner frequency at fixed mass and density cuts the tidal change in nearby clock rates to a quarter. | ✅ Proved | 👥 Found twice | [notes](explorations/same-mass-clocks/TIDE.md) |
+| [R644](#r644) | A stable, local, isotropic medium with a 1/r field can drag a small gyroscope Einstein's way near a large body. The large body flips the medium inside itself in the true ground state, and the small one can't. | 🔢 Numerical | ⚪ No separate check | [notes](explorations/same-mass-clocks/BREAK.md) |
 
 ## Details
 
@@ -7125,16 +7126,17 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The free energy is concave in the source, so the medium answers mass and mass flow with the same sign. Einstein's field answers flow with the other sign because it enforces a constraint. Measured frame dragging is Einstein's.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The argument was published by Suassuna on 16 December 2026 and the equality by Will and Nordtvedt in 1972. It needs one response for all bodies, isotropy, equilibrium at fixed flow and no large contact term. It doesn't apply if matter is part of the medium.
+- **Used in:** [D260](DIRECTIONS.md#d260)
 - **Source:** [notes](explorations/same-mass-clocks/THEOREM.md)
 
 <a id="r638"></a>
 ### R638 · ✅ Proved
 
-**In a reflection-positive medium whose coupled operators are even under the mirror, a body and its mirror image spinning the same way about a common axis have no higher free energy than when they spin opposite ways, at any interaction strength, size or separation. Einstein's gravity has the opposite order.**
+**Follows from Bachas (2006). In a reflection-positive medium, take a body and its mirror image on a common spin axis. If the drag field is even under the mirror, spinning the same way costs no more free energy than spinning opposite ways, at any interaction strength. If it is odd, the order reverses, as in Einstein's gravity.**
 
-- **Why:** Reflection positivity is a Schwarz inequality between a body and its mirror image. Apply it to the same body with its two spin directions.
-- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
-- **Weak point:** Reflection positivity and mirror-even couplings are real restrictions. A curl coupling breaks the second and reverses the sign. The matter flow is held fixed.
+- **Why:** Reflection positivity is a Schwarz inequality between a body and its mirror image. Apply it to the same body with its two spin directions. The mirror either keeps the drag source or flips it.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A referee checked the even case and found the odd one, which nobody has checked a third time. A Lorentz-covariant medium is odd, so this doesn't rule one out. Reflection positivity is a real restriction, above all for quantum media. Matter flow is held fixed.
 - **Source:** [notes](explorations/same-mass-clocks/THEOREM.md)
 
 <a id="r639"></a>
@@ -7149,11 +7151,11 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r640"></a>
 ### R640 · ✅ Proved
 
-**For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b.**
+**Partly known. For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b.**
 
 - **Why:** Mixtures force the average to be affine in energy. The rest is a limit of commutators with the Hamiltonian. First-order perturbation theory gives the clock statement.
-- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
-- **Weak point:** Most of the physics is known, and only a short search was made for this exact form. The massless field and the coupling are inputs. No second agent has checked the infinite-dimensional step.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Matsui posted the finite-level core on 29 November 2026. Only the mixed-state and unbounded-energy version is ours. The massless field and the coupling are inputs. One second agent has checked the proof.
 - **Source:** [notes](explorations/same-mass-clocks/CHARGE.md)
 
 <a id="r641"></a>
@@ -7185,3 +7187,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The sum rule is Reisenegger's (1994) and the relation to inertia is in Chan and others (2014). Rotation, strong gravity and velocity-dependent forces change it.
 - **Source:** [notes](explorations/same-mass-clocks/TIDE.md)
+
+<a id="r644"></a>
+### R644 · 🔢 Numerical
+
+**A stable, local, isotropic medium with a 1/r field can drag a small gyroscope Einstein's way near a large body. The large body flips the medium inside itself in the true ground state, and the small one can't.**
+
+- **Why:** The long-range charge is a product of two signs, one from each body. A body's sign depends on whether it is large and dense enough to flip the medium.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** One 48³ lattice model with a chosen potential. Like pairs still show the wrong sign, so three bodies can't all look like Einstein's. No orbit has been fitted.
+- **Source:** [notes](explorations/same-mass-clocks/BREAK.md)

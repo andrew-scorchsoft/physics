@@ -4095,3 +4095,17 @@ spark = "Andrew Ward, 29 December 2026 (paraphrase). The equilibrium field in G4
 closest = "G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone."
 searched = "29 December 2026. Repository search only at the time of the claim. The full literature search is wave zero of this work."
 notes = "explorations/same-mass-clocks/README.md"
+
+[[direction]]
+id = "D260"
+title = "Do lattice models with emergent gravitons drag frames Einstein's way?"
+status = "idea"
+question = "In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?"
+why = "Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing."
+first = "Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality."
+kill = "The model's matter can't move or carries no momentum charge, the pull isn't 1/r, or someone has already computed the sign."
+from = ["D259","R637"]
+spark = "The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards."
+closest = "Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone."
+searched = "29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search."
+notes = "explorations/same-mass-clocks/README.md"
