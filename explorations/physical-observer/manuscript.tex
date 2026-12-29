@@ -1,0 +1,217 @@
+\input{style}
+\newcommand{\M}{\mathcal M}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\F}{\mathcal F}
+\newcommand{\A}{\mathcal A}
+\newcommand{\ad}{\operatorname{Ad}}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill FOUNDATIONS 20\quad / \quad WORKING PAPER}
+\vspace{6mm}
+
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\color{ink}The optimal error for a fixed verifier\par}
+\vspace{2mm}
+{\sffamily\large\color{teal}Two fermion fields, one preparation and a late choice of cut\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 29 December 2026\par}
+{\small Andrew Ward set the questions and scope. OpenAI Codex agents carried out the literature comparisons, derivations, numerical checks, writing and internal reviews. No external specialist has checked the result.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+A verifier prepares one state and chooses one operation before learning the translation parameter, or cut. The verifier wants to distinguish two orders of operations even though every allowed forward test has small error on every input. For the binomial packets of Foundations 15 [1] we determine the smallest possible error in the class of Foundations 16 [2]. The lower bound uses the field paths of [2]. We match it by testing for two nearby occupied modes and reducing the response at high occupation. The construction also gives a sharp bound on the total interaction required by the verifier in a specified control model.
+
+\section{The cost of keeping the comparison fixed}
+Let $M$ count the independently addressed groups, $r$ the binomial degree and $\beta$ the largest packet amplitude in any one group. Section 2 specifies the experiment. Choose a uniform cut in an interval of length $\ell$ in $[1,2]$, with $\ell=0$ denoting one prescribed cut. Fix $0<p<1$ independently of size.
+
+\boldlead{Theorem 1.} For either allocation in Section 2, consider translations agreeing with free evolution on the whole vacuum column before the standard rotation. The infimum of the one-letter forward error for mean reverse probability at least $p$ satisfies
+\[
+ \boxed{\qquad \theta_p(\ell)\asymp_p \beta(1+\ell\sqrt r)^{1/6} .\qquad}
+\]
+The same order holds for probability at least $p$ at every cut of the chosen interval, even with the additional distance requirement of Section 2 throughout $[1,2]$. Constants are uniform in the interval at fixed admissible growth rate.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Group allocation & One prescribed cut & Full interval $[1,2]$\\
+\midrule
+Refined & $M^{-1/2}$ & $M^{-1/2}(\log M)^{1/12}$\\
+Equal & $M^{-1/2}(\log M)^{1/4}$ & $M^{-1/2}(\log M)^{1/3}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The entries give asymptotic orders. The extra cost starts when the interval exceeds the width of one packet, of order $r^{-1/2}$. Over the full interval this adds a factor $r^{1/12}$ to both rows. Equal copies already cost more at a known cut because they concentrate the packet on fewer groups.
+
+\clearpage
+\section{The finite experiment}
+Set $g=\lceil e^{cr}\rceil$, $M=(r+1)g$ for a small fixed $c>0$. Give energy $E_j=1+j\pi/4$ a total of $g_j$ groups, $0\le j\le r$. Each group contains two flavours A and C, with one calibrated mode in each. Write $e_j$ for the normalised sum of the calibrated modes of one flavour at that energy. Both flavours use
+\[
+ p_j=2^{-r}\binom rj,\qquad v_t=\sum_j\sqrt{p_j}\,e^{itE_j}e_j,\qquad
+ \beta=\max_j\sqrt{p_j/g_j}.
+\]
+Equal copies have $g_j=g$. Refined copies have $g_j\ge\lfloor g/2\rfloor+\lfloor Mp_j/2\rfloor$, distributing the remainder arbitrarily. Then $M^{-1/2}\le\beta\le\sqrt{2/M}$ in the refined case. The binomial theorem gives $|\langle v_t,v_u\rangle|=|\cos(\pi(t-u)/8)|^r$. Since $2+2e<8$, take $c$ small enough that the overlap of any times in $[-2,-1]$ and $[0,2e]$ is at most $\eps=M^{-8}$ for large $r$.
+
+\ssec{The two laboratories}
+On the fermionic Fock space $\F$ use $\gamma(u)=c^*(u)+c(u)$ for creation plus annihilation. These real-linear fields obey $\{\gamma(u),\gamma(v)\}=2\operatorname{Re}\langle u,v\rangle I$ and $\norm{\gamma(u)}=\norm u$. Define $Z_t=i\gamma_A(v_t)\gamma_C(v_t)$ and $Z=Z_0$. On Hilbert--Schmidt matrices on $\F$, the left factor $\M$ acts by $L_A X=AX$ and its commutant by $R_A X=XA$. Identify fields with their left actions. Put $JX=X^*$, $o=|0\rangle\langle0|$ for vacuum $|0\rangle$, and
+\[
+ F_aX=e^{iaH}Xe^{iaH},\quad H=d\Gamma(h),\quad
+ \Omega=\sqrt\rho,\quad To=\Omega,\quad \tau=4\norm{T-I}=O(M^{-6}).
+\]
+Here $h\ge0$ preserves groups and flavours, with the given calibrated eigenvalues and one spare C eigenmode in each group. The operator $d\Gamma$ sums over occupied particles. The faithful density matrix $\rho$ has vacuum probability at least $1-M^{-12}$. Rotate $o$ to $\Omega$ in their real plane, extend complex linearly and fix its orthogonal complement to obtain $T$. These assumptions include the modular clock in [1, §§3,6,11].
+
+\ssec{The two tests}
+Require $U(a)=e^{iaP}$, $P\ge0$, $JPJ=P$, $P\Omega=0$ and $T^*U(a)T=F_a$ on every $|z\rangle\langle0|$. A letter $V$ is any contraction in one group's field algebra (including odd fields), either packet field or $Z_t$ for $0\le t\le e$. With $\M_1$ the left contraction ball, put
+\[
+ \theta=\sup_{0\le a\le e,\,V}\dist(U(a)VU(a)^*,\M_1),\qquad
+ B(a)=U(a)^*ZU(a),\qquad P_-(a)=\tfrac14\norm{[B(a),Y]x}^2 .
+\]
+The first norm tests every input. The second uses one unit vector $x$ and one right unitary $Y$ across all cuts. In a balanced coherent comparison the two arms give $B(a)Yx$ and $YB(a)x$. The minus port receives half their difference in amplitude, so $P_-(a)$ counts the probability of detecting the change in order.
+
+We minimise over $U,x,Y$ subject to $\E P_-\ge p$. The optional requirement is $\dist(B(a),\M)\ge1-O_p(M^{-6})$ for all $1\le a\le2$. By unitary conjugation this is the distance of $Z$ to $U(a)\M U(a)^*$. Its norm witnesses may vary with $a$.
+
+\clearpage
+\section{Why the error cannot be smaller}
+Put $D_a=F_{-a}T^*U(a)T$ and $\delta=\theta+\tau$. Removing $T$ and undoing free evolution puts $D_aVD_a^*$ within $\delta$ of a left contraction. On the entire vacuum column this conjugate equals $V$. Since that column measures the full norm of any left difference, the contraction is within $\delta$ of $V$. Thus $\norm{[D_a,V]}\le2\delta$. For $1\le a\le2$, the group law gives $D=D_2=F_{-a}D_{2-a}F_aD_a$. Using the test of $Z$ at $2-a$ yields
+\[
+ \norm{B(a)-D^*Z_{-a}D}\le \tau+2\delta,\qquad
+ 2\sqrt{P_-(a)}\le2\tau+4\delta+\sum_{y=x,Yx}\norm{[D,Z_{-a}]y}.
+\]
+The sum counts both inputs, even if equal. Here $Y$ commutes with $Z_{-a}=F_{-a}ZF_a$.
+
+\ssec{Field paths after discarding weak lines}
+Discard energy lines of total probability $u<1$, leaving $m'$ groups. Project $v_{-a}$ onto the retained lines and normalise to obtain $v$. Put $H_{\rm m}=\E vv^{\mathsf T}$ in real coordinates and $\lambda=\norm{H_{\rm m}}$. Replacing both fields in the last sum costs at most $8\sqrt{2u}$ since $\norm{v-v_{-a}}^2=2-2\sqrt{1-u}$. We recall the path argument of [2, Theorem 3] on this smaller space. The projected packet need not itself be a tested letter.
+
+For either flavour and any fixed unit $z$, the map $v\mapsto[D,\gamma(v)]z$ has squared Hilbert--Schmidt norm at most $b^2=2m'(2\delta)^2$ by the two field quadratures per group. Taking a trace against the second moment bounds the mean square by $b^2\lambda$. This also holds conditionally for an input fixed by the conditioning and a moment of norm at most $\lambda$.
+
+For fixed $y$, a left field step $Q\mapsto GQ$ changes $Q^*DQy$ by norm $\norm{[D,G]Qy}$. Draw $k$ independent directions $v_j$ as above, their fields $A_j,C_j$, and an independent uniform index $i$. We compare three paths in root mean square.
+
+\boldlead{Independent steps.} From $I$ to $Q=A_k\cdots A_1$ the cost is at most $kb\sqrt\lambda$.
+
+\boldlead{Insert a specified pair.} From $A_iC_i$ to $QC_i$ left multiply in ascending order by $A_i A_j A_i$ for $j<i$, then $A_j$ for $j>i$. The initial factors telescope. Conditional on $i,v_i$, conjugation sends $v_j$ to $2\operatorname{Re}\langle v_i,v_j\rangle v_i-v_j$. This orthogonal reflection preserves the moment norm. Each next draw is independent of the preceding steps, so this costs at most $(k-1)b\sqrt\lambda$.
+
+\boldlead{Choose the last step.} Finally $QC_i$ equals $C_iQ$ up to sign. Conditional on the whole list, $i$ remains uniform. The step from $Q$ costs at most $b^2\norm{\sum_jv_jv_j^{\mathsf T}}/k$ in mean square. The sum has the norm of the real Gram matrix, whose off-diagonal has expected squared Frobenius norm $k(k-1)\tr H_{\rm m}^2\le k(k-1)\lambda$. Hence this last cost in root mean square is at most $b\sqrt{1/k+\sqrt\lambda}$.
+
+The distance between the values at $I$ and $A_iC_i$ is exactly $\norm{[D,A_iC_i]y}$. The chosen direction still has the prescribed law. With $k=\lfloor\lambda^{-1/3}\rfloor\ge\lambda^{-1/3}/2$, the three costs sum to at most $(2+\sqrt3)b\lambda^{1/6}$ for the commutator with the matched pair. Summing over both inputs proves
+\[
+ 2\sqrt{\E P_-}\le 2\tau+4\delta+8\sqrt{2u}+24\sqrt{m'}\,\delta\,\lambda^{1/6}. \tag{1}
+\]
+
+\clearpage
+\ssec{Completing the lower bound for both allocations}
+Before projection the real moment has the norm of the real Gram kernel, by factoring through $f\mapsto\E f(a)v_{-a}$. The absolute kernel is at most $e^{-r\pi^2(a-t)^2/128}$. Integrating each row and column, then compressing the moment and renormalising, gives
+\[
+ \lambda\le \min\{1,\sqrt{128/\pi}/((1-u)\ell\sqrt r)\}
+\]
+with bound one at an atom. For refined copies take $u=0$ and $m'=M$. For equal copies retain $|j-r/2|\le B_0\sqrt r$, $B_0=16/\sqrt p$. Chebyshev gives $u\le1/(4B_0^2)$, so $8\sqrt{2u}\le\sqrt p/2$ and $m'\le(2B_0\sqrt r+1)g$. Stirling gives $\max_j p_j\asymp r^{-1/2}$, hence $\beta\asymp r^{1/4}/\sqrt M$ here. In both cases $1/\sqrt{m'}\gtrsim_p\beta$. The moment has trace one and rank at most $2(r+1)$, so $\sqrt{m'}\lambda^{1/6}$ grows. Solving (1) for $\theta$ now proves the lower bound, since $\tau=O(M^{-6})$.
+
+\section{A list of localised packet modes}
+Choose $N=\lceil C\sqrt r\rceil$ with $C$ large enough that $d=\sqrt{1-(\pi/(16C))^2}>p^{1/4}$. Among $a_i=1+i/N$, $0\le i\le N$, retain the $K$ centres whose closed nearest-point cells meet the target interval. Only the two end cells can contribute less than $1/N$, so $\max\{1,N\ell\}\le K\le2+N\ell$. Form the matrix $V$ with columns $u_i=v_{-a_i}$ and set $G=V^*V$. We need an orthonormal list that keeps each centre near its own index.
+
+The entries satisfy $|G_{ij}|\le e^{-b(i-j)^2}$ with $b=\pi^2/(128(C+1)^2)$, giving $G\le B I$ for a constant $B$ by row sums. Complete the grid to $L=8N$ successive times. Removing the carrier of frequency one by diagonal conjugation gives Fourier eigenvalues $L\sum_{j\equiv s\bmod L}p_j$ by the geometric sum. Every residue occurs among the $L$ indices starting at $\lfloor r/2\rfloor$. The modal mass is of order $r^{-1/2}$ and successive ratios at step $i\le L$ are at least $(1-2i/r)/(1+2i/r)\ge e^{-8i/r}$ for large $r$. The smallest eigenvalue is therefore bounded below by a constant times $L e^{-4L(L+1)/r}/\sqrt r$. Restriction gives $G\ge\alpha I$ for some fixed $\alpha>0$.
+
+For index $l$ put $D_l=\operatorname{diag}(e^{s|i-l|})$. Choose $s>0$ so that
+$2\sum_{n\ge1}e^{-bn^2}(e^{sn}-1)\le\alpha/2$. This bounds both absolute row and column sums of $D_lGD_l^{-1}-G$. Thus $\norm{D_l(I-G/B)D_l^{-1}}\le1-\alpha/(2B)$. The positive binomial series for $(1-z)^{-1/2}$ gives
+\[
+ \norm{D_lG^{-1/2}D_l^{-1}}\le\sqrt{2/\alpha},\qquad
+ \norm{D_lG^{1/2}D_l^{-1}}\le H_1=(B+\alpha/2)\sqrt{2/\alpha}.
+\]
+For the second inequality multiply by the conjugate of $G$. This direct proof covers the dense complex Gram matrix. Compare the banded real case in [3].
+
+Cauchy--Schwarz with weights $e^{-s|i-l|}$ bounds every absolute column sum of $G^{-1/2}$ by a constant $A$ depending only on $C$. The orthonormal columns $q_i$ of $VG^{-1/2}$ therefore have projection norm at most $A\beta$ in any one group and overlap at most $A\eps$ with each forward packet in $[0,2e]$.
+
+At any target cut $a$ choose the nearest centre $a_l$. The squared overlap with $u_l$ is at least $1-r(\pi/(16N))^2\ge d^2$ by Bernoulli's inequality. The coefficients of $u_l$ in the list form column $l$ of $G^{1/2}$. Their norm outside $|i-l|\le w$ is at most $H_1 e^{-s(w+1)}$. Choose a fixed integer $w$ so that $d_*=d-H_1 e^{-s(w+1)}>p^{1/4}$. By Cauchy--Schwarz the projection of $v_{-a}$ onto this neighbourhood has norm at least $d_*$.
+
+\clearpage
+\section{A pair test with a bound on every input}
+Use the same list in each flavour. Let $N_*$ count occupied list modes across both. Let $D_*$ project onto configurations containing an occupied A mode $q_i$ and an occupied C mode $q_j$ with $|i-j|\le2w$. Put
+\[
+ m=\lceil K^{1/3}\rceil,\qquad \chi(n)=(1-(n-2)_+/m)_+,\qquad H_*=D_*\chi(N_*).
+\]
+On $Z_{-a}|0\rangle$ there are just two particles. The two flavours give product probabilities, allowing a residual outside the list. Consequently
+\[
+ \norm{D_*Z_{-a}|0\rangle}^2
+ =\sum_{|i-j|\le2w}|\langle q_i,v_{-a}\rangle|^2|\langle q_j,v_{-a}\rangle|^2
+ \ge d_*^4 .
+\]
+All pairs in the neighbourhood of $l$ qualify. On this state the phase $e^{i\pi H_*}$ acts as $I-2D_*$.
+
+\boldlead{Lemma.} For a single-flavour direction $u$ with $|\langle q_i,u\rangle|\le Az$,
+\[
+ \norm{[H_*,\gamma(u)]}\le Az\left(2\sqrt K/m+\sqrt{(4w+1)(m+2)}\right)=:b_*(z).
+\]
+Split creation and annihilation. Each shifts the list count by one on the list, while the complement commutes with the count. Its commutator with $\chi$ costs at most the list projection norm divided by $m$. In the remaining term $\chi(N_*)[D_*,\gamma_A(u)]$ fix every C occupation in the list. These blocks are invariant. At $m+2$ or more occupied C modes the multiplier vanishes. Otherwise the test sees at most $(4w+1)(m+2)$ A slots next to occupied C modes. Only the field projected onto those slots contributes. For a projection and a self-adjoint field the commutator norm is at most the field norm, by the off-diagonal blocks. Exchange A and C to finish. \done
+
+Without the taper, one block with many C occupations could expose the entire A list. Scalar sensitivity bounds such as [4] sum absolute edge changes. Here the field bound has to hold for a coherent sum on every occupied input.
+
+\take{The two terms explain the sixth root. As $m$ grows, a single change in the occupation count costs less, of order $\sqrt K/m$ in units of the overlap. More occupied modes can then matter to the pair test, costing order $\sqrt m$. Balancing them gives $m\asymp K^{1/3}$ and $b_*(z)=O_p(zK^{1/6})$.}
+
+\ssec{All contractions of one group}
+For a group contraction the lemma costs at most $4b_*(\beta)$. Average $H_*$ over conjugation by the 16 ordered subset products of the four calibrated field quadratures in that group. Multiplication permutes products up to sign. The average commutes with all four fields and still commutes with orthogonal modes in the group, since $H_*$ is even and conjugation only changes their signs. The mean product length is two, so the average moves $H_*$ by at most $2b_*(\beta)$. Taking a commutator doubles this bound.
+
+\clearpage
+\section{One translation for all the cuts}
+Use the spare C occupations as programme bits, with string projections $P_b$. Let $f(b)$ be the occupied fraction of the first $h_*=\lceil(\beta K^{1/6})^{-1}\rceil$ bits. For the additional distance test adapt the code in [2, §4]. Label the $M^8+1$ equally spaced centres $t_j$ in $[1,2]$ by distinct $q=1+\lceil\log_2(M^8+1)\rceil$ bit strings starting with one. Repeat each bit $h_0=\lfloor(M-h_*)/q\rfloor$ times and pad with zeros to obtain suffixes $b^j$. Their mutual and zero Hamming distances are at least $h_0$. With $b'$ the suffix and $n_{A,u}=c_A^*(u)c_A(u)$, put
+\begin{align*}
+ H_b&=f(b)H_*+(1-f(b))\sum_j(1-4d_H(b',b^j)/h_0)_+\,n_{A,v_{-t_j}},\\
+ S&=\sum_b L_{H_b}R_{P_b},\qquad W=e^{i\pi(S-JSJ)},\qquad U(a)=TWF_aW^*T^* .
+\end{align*}
+At most one suffix coefficient is positive. A bit flip changes $H_b$ by at most $2/h_*+8/h_0$, comparing the active terms before and after. All $H_b$ commute with every $P_{b'}$, so $S$ commutes with $JSJ$. Anti-linearity gives $JWJ=W$. As $H_0$ for the zero string vanishes and every $H_b$ kills vacuum, $W$ fixes all vacuum rows and columns. This proves the column property, positivity and $J$ symmetry of the generator, and stationarity of $\Omega$. For the clock in [1] both $T,W$ fix positive-particle vacuum columns even after modular evolution. The calibrated comparison of [1, §3] therefore retains error at most $j/M$ on exterior degree $j$.
+
+\ssec{Forward and reverse estimates}
+In $S$ take the maximum over right blocks. The number term also obeys the lemma's bound since its field commutator costs at most the overlap. In $JSJ$ set the addressed left bit to zero when evaluating $H_b$. The resulting operator commutes with the group, so the commutator costs at most twice the bit change. For forward packet letters $JSJ$ commutes exactly and $S$ costs at most $2b_*(\eps)$ by the two fields. Free translation preserves groups and keeps the packet times in $[0,2e]$. Integrate the exponential and move $W$ past the letter and its free image, a left contraction, to obtain
+\[
+ \theta\le\tau+2\pi\max\{4b_*(\beta)+4/h_*+16/h_0,\ 2b_*(\eps)\}
+ =O_p(\beta K^{1/6}).
+\]
+Here $h_*\le\sqrt M+1$ and $1/h_0=O((\log M)/M)$.
+
+For the reverse comparison move the inner $W$ past $Z$ and use $[JSJ,Z_{-a}]=0$. This gives
+\[
+ \norm{B(a)-e^{i\pi S}Z_{-a}e^{-i\pi S}}\le d_0=\tau+2\pi b_*(\eps).
+\]
+Let $Y$ be right multiplication by the product of one field on each prefix bit in fixed order. On $o$ this flips the prefix, with the same occupation sign in both paths. The all-zero block has no dressing, while the flipped block uses $H_*$. Both fix vacuum. The phase difference on the pair is $-2D_*$. Hence for the single preparation $x=\Omega$,
+\[
+ \tfrac12\norm{[B(a),Y]\Omega}\ge d_*^2-d_0-\norm{\Omega-o}>\sqrt p
+\]
+on the chosen interval for large $r$. Separately, take zero prefix and the nearest code suffix at any $a\in[1,2]$. Its phase $I-2n_{A,v_{-t_j}}$ reflects the A field to within $2E_r M^{-8}$ of its negative since $\norm{v_t'}\le E_r$. Every left approximant acts identically on this and the zero block. Half the norm difference gives distance at least $1-d_0-E_rM^{-8}$. With $K\le 2+N\ell$ and $r\asymp\log M$ Theorem~1 follows. \done
+
+\clearpage
+\section{How much interaction must the verifier supply?}
+Let an integrable Hamiltonian $H_{\rm c}$ generate $Y$ from the identity on the right with an auxiliary system of arbitrary finite dimension. Charge each term touching a right group, allowing the whole auxiliary algebra in the same term. In physical time $t$ write
+\[
+ H_{\rm c}(t)=I\otimes H_{\rm aux}(t)+\sum_j H_j(t),\qquad
+ \A=\hbar^{-1}\sum_j\int_0^{t_f}\norm{H_j(t)}\,dt .
+\]
+Each $H_j$ belongs to one right group algebra tensored with the auxiliary algebra. The sum uses a specified decomposition. It measures total interaction action in units of $\hbar$.
+
+\boldlead{Proposition 2.} At every cut $\norm{[B(a)\otimes I,Y]}\le2\tau+8\delta\A$. Thus mean probability at least $p$ requires $\A\ge(\sqrt p-\tau)/(4\delta)$ when $\delta>0$.
+
+For any right group unitary $R$ set $V=F_{-a}(JRJ)F_a$, a left group unitary. Since $JD_aJ=D_{-a}=F_aD_a^*F_{-a}$, Section 3 gives
+\[
+ \norm{[D_a,R]}=\norm{[D_a^*,V]}=\norm{[D_a,V]}\le 2\delta .
+\]
+Haar averaging $R D_a R^*$ over that group moves $D_a$ by at most $2\delta$ into its commutant [5]. Tensor this average with the auxiliary identity. Subtraction gives $\norm{[D_a\otimes I,H_j(t)]}\le4\delta\norm{H_j(t)}$. Integrate the derivative of $Y(t)^*(D_a\otimes I)Y(t)$ and use $[Z_{-a}\otimes I,Y]=0$. Replacing $B(a)$ by $D_a^*Z_{-a}D_a$ costs at most $\tau$ before taking the commutator. This proves the claim. \done
+
+Each prefix field $G$ obeys $G^2=I$. A pulse of strength $J_0$ for time $\pi\hbar/(2J_0)$ implements it up to a common phase. Serial prefix pulses cost $\pi h_*/2$, attaining order $1/\theta_p(\ell)$ at the optimal forward scale. Bounding the sum of strengths by $J_0$ gives the matching time order $\hbar/(J_0\theta_p(\ell))$. This assumes access to odd fields. It leaves routing, state preparation, translation and readout unpriced.
+
+\ssec{When the laboratory can perform the mirror operation}
+For the witness in Section 6 set $V=F_{-a}(JYJ)F_a$, $A=JZJ$, $A'=F_a A F_{-a}$. Before rotation the two transports are exact on the vacuum dyad by free action on columns and rows. Restoring $T$ gives
+\[
+ \norm{U(a)V\Omega-(JYJ)\Omega}+\norm{U(a)A\Omega-A'\Omega}=O(M^{-6}).
+\]
+If the laboratory supplies these linear operations and can reuse $V$, [2, Proposition 1] gives $\dist(U(a)VU(a)^*,\M)\ge\sqrt p-O(M^{-6})$ on the chosen interval. The product $V$ generally lies outside the one-letter test. The identification $J$ supplies no physical gate.
+
+{\footnotesize
+\boldlead{References}\par
+[1] \href{https://github.com/andrew-scorchsoft/physics/tree/8ade613c80c013cb371e0e7aa78f6918772b55ab/explorations/joint-network-limit}{Foundations 15, \emph{How access limits a finite interval}}, §§3, 4, 6, 11.\\
+{}[2] \href{https://github.com/andrew-scorchsoft/physics/tree/ec94dd63fee0344c96fb8fc6dd2e048edc8b42f8/explorations/records-and-access}{Foundations 16, \emph{What a fixed verifier can see}}, Proposition 1, §4 and Theorem 3.\\
+{}[3] \href{https://www.cs.emory.edu/~benzi/Web_papers/BITBenziGolub.pdf}{M. Benzi and G. H. Golub, \emph{BIT} 39 (1999), 417--438}, Theorem 2.2.\\
+{}[4] \href{https://www.ias.edu/sites/default/files/math/csdm/16-17/Tal2016.pdf}{A. Tal, \emph{On the Sensitivity Conjecture} (2016)}, §4, Theorems 4.1 and 4.3.\\
+{}[5] B. Nachtergaele, V. B. Scholz and R. F. Werner, \arx{1103.5663}, §1, (1.1)--(1.2).\par}
+
+\ssec{Open questions}
+How does the optimum change if $p$ tends to one with $M$? The localisation constants depend on $p$. Can a finite-range spin controller attain the same action and deadline when one interaction can touch several groups and odd fields require strings?
+\end{document}
