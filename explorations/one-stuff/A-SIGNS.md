@@ -39,7 +39,7 @@ Antiparallel spins flip sign. Here $c_L=(A+3B)/(A+2B)$.
 **Lemma 2 (PROVED).** Take $V$ local, quadratic in $h$, with two derivatives, unchanged by $h_{ij}\to h_{ij}+\partial_i\xi_j+\partial_j\xi_i$. It is unique up to scale, even with no lattice symmetry. (Rank computation: one invariant out of 126 coefficients.) For $k\parallel z$,
 $$V=v k^2\left(h_+^2+h_\times^2-\tfrac14T^2\right),\qquad T=h_{xx}+h_{yy}.$$
 
-The minus sign is the conformal mode. It gives the attraction, and it is tied to the waves' own stiffness. Adding a penalty $UC^2$ for breaking the mass constraint adds $Uk^4T^2$, which loses at long wavelength. On our lattice with $U=v$ the vacuum is stable up to $L=8$ and unstable from $L=9$, as predicted.
+The minus sign is the conformal mode. It gives the attraction, and it is tied to the waves' own stiffness. A penalty $\frac12UC^2$ for breaking the mass constraint adds $\frac12Uk^4T^2$, which loses at long wavelength. On our lattice with $U=v$ the vacuum is stable up to $L=8$ and unstable from $L=9$, as predicted.
 
 So if $V$ is bounded, $v=0$, and one helicity-2 wave has $\omega=O(k^2)$ or slower. This assumes any extra fields don't transform under $\xi$. [Xu and Hořava](https://arxiv.org/abs/1003.0009) say a local theory giving $\omega\propto k$ "is still unavailable", and blame gauge invariance that holds only up to a boundary term. Lemma 2 adds that boundedness fails too.
 
@@ -49,7 +49,7 @@ If masses come in lumps of cost $U/2$, the vacuum is only locally stable. A ball
 
 **In (iii) it isn't free (PROVED at linear order).** The two constraints fit together only at $B=-A/2$. Then the mass constraint obeys $\dot\rho=-\partial_iP_i$ by itself, which fixes its normalisation. The result is
 $$8\pi G_{\rm spin}=A,\qquad G_{\rm mass}=G_{\rm spin}\,c_g^2 .$$
-One number is left: the wave speed $c_g$. If matter and light read $h$ as the metric, $\gamma=c^2/c_g^2$ and $\alpha_1=4(\gamma-1)$. Both are right only if $c_g=c$. That is an input.
+One number is left: the wave speed $c_g$. If matter and light read $h$ as the metric (our own reading, not refereed), $\gamma=c^2/c_g^2$ and $\alpha_1=4(\gamma-1)$. Both are right only if $c_g=c$. That is an input.
 
 **In the hybrid it is free.** Boost symmetry needs $G_{\rm spin}=G_{\rm mass}(1+\gamma)/2$ and the $n\!\cdot\!p$ term equal to $\frac12G$. We got this by solving the Poincaré algebra at order $1/c^2$.
 
@@ -95,7 +95,7 @@ The equal-energy test isn't derived. It holds only if the charges are total ener
 - Does Lemma 3 survive general non-local residues, mixed charge-and-settled mass, and gravity's own stress?
 - Is there a bounded lattice model where the mass constraint becomes exact at low energy and the collapse stops by itself?
 
-Search: short, by design. Six papers opened, ten arXiv queries and one web search. Several queries returned nothing. No claim about priority.
+Search: short, by design. About ten papers opened, mostly read in part, ten arXiv queries and one web search. Several queries returned nothing. No claim about priority.
 
 ## Verdict
 
