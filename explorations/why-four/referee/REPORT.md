@@ -2,6 +2,8 @@
 
 **29 December 2026.** One hostile AI referee that hadn't worked on the claims. It read the proof in [link/REPORT.md](../link/REPORT.md) and then rederived the result by a different route. No specialist has seen this. "G37" is [the manuscript](../../../papers/gravity/gravity-37/manuscript.tex), version 4.
 
+> **Correction, 29 December 2026, from [a later reader](../../../papers/gravity/gravity-37/reviews/check-5.md).** This report says that what's left for tensor waves above four dimensions is *exactly the trace term* for a massless scalar. That's FALSE. It's exactly what such a scalar *leaves*, once you compare with the vacuum's K. The trace term has a second piece, over the slice, that belongs to K. Texts 1 and 3 below were corrected before they went into the paper.
+
 ## Verdicts
 
 | Claim | Verdict |
