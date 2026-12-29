@@ -50,6 +50,8 @@ So by the letter, mass isn't a local gauge charge. In spirit it's arguable: tota
 
 ## 3. What survives: a light-speed theorem
 
+> **Correction by the lead, after a [referee's report](L-REFEREE.md).** The theorem below is **FALSE** as stated. Its assumptions allow instantaneous $1/k^2$ terms, and then the tensor waves can be turned down freely without spoiling the first post-Newtonian match. Turned right down, that is Isenberg's known [waveless theory](https://arxiv.org/abs/gr-qc/0702113). It needs one more assumption: no response outside the light cone. "Gauge redundancy" at the end also claims too much. [L-BLIND.md](L-BLIND.md) has a stronger version that already includes this assumption. The text below is kept as first written.
+
 **PROVED** (short, unrefereed). Assume:
 
 1. isotropy and mirror symmetry, and every radiating mode has $\omega=ck$;
