@@ -200,7 +200,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
-| Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Active | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
+| Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Done | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
 | Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Active | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
 | Not yet | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](#d243) | Active | In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
@@ -2874,17 +2874,18 @@ Suppose energy in any region can always be read from outside, no operation insid
 <a id="d241"></a>
 ### D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase?
 
 - **Why it matters:** Planned experiments rest on treating the two masses and the field as separate systems. Our own G23 may do the same.
 - **First step:** Two agents who can't see each other's work compare the entangling phase for two masses with the size of the correction from the constraints. A third searches. A fourth checks what G23 assumes.
 - **What would kill it:** Already done for gravity, the correction is negligible in every formulation, or its size depends only on convention.
+- **How it ended:** The experiments keep their meaning: the correction is about 1e-25 rad against a phase of 0.25. A classical field with its own state still cannot entangle two masses. One fixed entirely by the masses can. The attack on G23 found its theorems sound and its headline too strong.
 - **Grows from:** [R568](RESULTS.md#r568), [G23](PAPERS.md#g23)
 - **What we saw:** The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems.
-- **Closest published work:** Spalvieri, Garmier and Giacomini 2512.19806 on lattice electromagnetism. Boulle and Franzmann 2512.17024. Opening pages only so far. Searched: 29 December 2026. A quick look by one agent. A full search is under way.
-- **Working notes:** [explorations/entangling-without-parts/QUESTION.md](explorations/entangling-without-parts/QUESTION.md)
+- **Closest published work:** Spalvieri, Garmier and Giacomini 2512.19806, Di Biagio 2511.02683, Boulle and Franzmann 2512.17024, Xu 2612.42534. Searched: 29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web. No theorem or counterexample found for gravity itself.
+- **Working notes:** [explorations/entangling-without-parts/README.md](explorations/entangling-without-parts/README.md)
 
 <a id="d242"></a>
 ### D242 · Does exact agreement on a network always stop signals?

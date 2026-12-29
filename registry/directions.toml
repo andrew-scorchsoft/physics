@@ -3761,16 +3761,18 @@ verdict = "Failed as a route to Einstein's equations. It produced D241 and D242.
 [[direction]]
 id = "D241"
 title = "Does entanglement through gravity prove as much if matter and field aren't separate systems?"
-status = "active"
+status = "done"
 question = "With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase?"
 why = "Planned experiments rest on treating the two masses and the field as separate systems. Our own G23 may do the same."
 first = "Two agents who can't see each other's work compare the entangling phase for two masses with the size of the correction from the constraints. A third searches. A fourth checks what G23 assumes."
 kill = "Already done for gravity, the correction is negligible in every formulation, or its size depends only on convention."
 from = ["R568", "G23"]
 spark = "The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems."
-closest = "Spalvieri, Garmier and Giacomini 2512.19806 on lattice electromagnetism. Boulle and Franzmann 2512.17024. Opening pages only so far."
-searched = "29 December 2026. A quick look by one agent. A full search is under way."
-notes = "explorations/entangling-without-parts/QUESTION.md"
+closest = "Spalvieri, Garmier and Giacomini 2512.19806, Di Biagio 2511.02683, Boulle and Franzmann 2512.17024, Xu 2612.42534."
+searched = "29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web. No theorem or counterexample found for gravity itself."
+notes = "explorations/entangling-without-parts/README.md"
+outcome = "The experiments keep their meaning: the correction is about 1e-25 rad against a phase of 0.25. A classical field with its own state still cannot entangle two masses. One fixed entirely by the masses can. The attack on G23 found its theorems sound and its headline too strong."
+verdict = "Harmless for experiments, and the caveat is mostly published. Parked."
 
 [[direction]]
 id = "D242"

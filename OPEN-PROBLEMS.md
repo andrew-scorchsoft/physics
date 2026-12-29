@@ -242,7 +242,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D224 · Can realistic calibration certify how fast records hide a fringe?](DIRECTIONS.md#d224) 🌱 Ours | Not linked to one yet |
 | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](DIRECTIONS.md#d225) 🌱 Ours | Not linked to one yet |
 | [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
-| [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](DIRECTIONS.md#d241) 🌱 Ours | Not linked to one yet |
 | [D242 · Does exact agreement on a network always stop signals?](DIRECTIONS.md#d242) 🌱 Ours | Not linked to one yet |
 | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](DIRECTIONS.md#d243) 🌱 Ours | Not linked to one yet |
 
