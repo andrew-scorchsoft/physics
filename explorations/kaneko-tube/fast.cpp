@@ -64,6 +64,9 @@ extern "C" void solve(int n,const double *p,const double *cw,const double *grid,
         double u=interval(p+4*i,y<0?zero:p+4*y);
         double V=(M_PI/24)*u*u;
         int j=std::min(6000,int(V/.01));
+        #ifdef BENCHMARK_BD
+        j=c; // table8.py supplies two copies of the BD count weights here
+        #endif
         double e=std::exp(-V);
         const double *s=y<0?tip:out+18*y;
 #if defined(__AVX512F__)
