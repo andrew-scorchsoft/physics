@@ -1,0 +1,198 @@
+\input{style}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\Prb}{\mathbb P}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}INFORMATION THEORY \hfill FOUNDATIONS 10\quad / \quad WORKING PAPER}
+\vspace{7mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Shared storage and the cost\\of simultaneous decoding\par}
+\vspace{3mm}
+{\sffamily\large\color{teal}A trade-off for overlapping sets of noisy inputs\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 29 December 2026\par}
+{\small Research, proofs, text and checks by OpenAI Codex. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+Consider $k$ independent fair bits and $b$ protected bits of arbitrary side information. A joint encoder writes binary cells subject to independent erasures or flips. Each answer can depend on a fixed set of the noisy cells. Write $m$ for the size of the union and $L$ for the sum of the sizes. For $n=k-b\to\infty$, a fixed positive chance of recovering the entire message requires
+\[
+             L+m\ \ge\ (2-o(1))\,\HH,\qquad
+             \HH=\frac{n\ln n}{A},
+\]
+where $A$ is the binary repetition error exponent. At linear noisy storage the leading cost in $L$ is therefore at least twice the unrestricted minimum. The factor two is sharp as an infimum over positive rates. The converse allows arbitrary overlap, including cells used by every output.
+
+\begin{center}
+\begin{tikzpicture}[x=6.6cm,y=2.35cm,font=\sffamily\small]
+\fill[mist] (0,2)--(1,1)--(1,2.33)--(0,2.33)--cycle;
+\draw[->,ink] (0,0.64)--(0,2.42) node[left] {$L/\HH$};
+\draw[->,ink] (0,0.67)--(1.14,0.67) node[right] {$m/\HH$};
+\foreach \y in {1,1.5,2}{\draw[ink!30] (0,\y)--(1,\y);\node[left] at (0,\y) {\y};}
+\foreach \x in {0,0.5,1}{\draw[ink!25] (\x,.67)--(\x,2.33);\node[below] at (\x,.67) {\x};}
+\draw[very thick,teal] (0,2)--(1,1);
+\fill[teal] (1,1) circle(2pt);
+\draw[teal,thick,fill=white] (0,2) circle(2pt);
+\node[right,ink] at (0.04,2.18) {Small shared blocks, low rate};
+\node[right,ink] at (1.02,1) {Private copies};
+\node[rust] at (.28,1.15) {Excluded};
+\end{tikzpicture}
+\end{center}
+{\small\color{ink}\textbf{Figure 1.} Leading lower boundary for $0\le m/\HH\le1$. The open end denotes a limit over rates. For example, allowing half the private storage at leading order raises the minimum total support to one and a half times the private cost.}
+
+\take{Each use of a shared cell pays a baseline cost. The variance of the stored bit bounds the cell's total extra contribution across all answers.}
+
+\newpage
+\section{The experiment and the assertion}
+
+Let $X$ be uniform on $\{-1,1\}^k$. The encoder produces protected information $Z$ with at most $2^b$ values and a fixed bank of signs $Y_j$ before the faults. All cells see the same channel type with independent faults, unknown to the encoder. The two choices and their exponents are
+\[
+\begin{array}{lll}
+\text{erasure with a visible flag} & 0<p<1 & A=-\ln p,\\
+\text{unflagged sign flip} & 0<p<1/2 & A=-\ln(2\sqrt{p(1-p)}).
+\end{array}
+\]
+The probability $p$ is fixed. Decoder $i$ receives $Z$ and the corrupted values on a set $S_i$ chosen before the message and faults. Every reader of a cell sees the same outcome. The decoder may use arbitrary logic. A shared circuit contributes all of its possible noisy inputs to each dependent output. A missed answer is an error. Let
+\[
+      L=\sum_{i=1}^k |S_i|,\qquad m=\Big|\bigcup_{i=1}^k S_i\Big|.
+\]
+For random designs independent of message and faults use worst-case budgets. Charge information conveyed by any other clean path to $Z$. Put $n=k-b\to\infty$ and $\HH=n\ln n/A$.
+
+\boldlead{Theorem 1.} For fixed $\sigma>0$, success $\Prb(\widehat X=X)\ge\sigma$ implies
+\begin{equation}
+       L+m\ \ge\ \frac{2n}{A}\,[\ln n-5\ln\ln n-O_{p,\sigma}(1)].
+       \label{eq:bound}
+\end{equation}
+Consequently $L\ge(1-o(1))\HH$ since $m\le L$, and $L\ge(2-o(1))\HH$ if $m=o(\HH)$. For each $0\le u\le1$, $0<\sigma<1$ and $\eps>0$, one can achieve success at least $\sigma$ with
+\[
+       m\le u\HH+O_{p,\sigma,\eps}(n), \qquad
+       L\le [u+(2+\eps)(1-u)+o(1)]\HH .
+\]
+The logarithmic correction in (\ref{eq:bound}) is a proof allowance. We do not claim its optimality.
+
+\section{From joint success to local distances}
+
+Put $h=\ln n$ and assume $L\le2\HH$, since otherwise the lower bound holds. Fix random coins by averaging. This includes encoder randomness sampled independently before encoding. A missed answer may be replaced by a fixed sign for the converse. Call a cell heavy when it belongs to more than $D=\lceil h^2\rceil$ sets. At most $L/D=O_p(n/h)$ cells are heavy.
+
+Fix their \emph{fault pattern} to one for which mean success is still at least $\sigma$. This fixes neither their written values nor the message. The remaining faults are independent with their original laws. At least a fraction $\sigma/(2-\sigma)$ of messages have conditional success at least $\sigma/2$. Keep these messages. Write $R_i$ for the non-heavy part of $S_i$.
+
+\newpage
+\section*{From joint success to local distances, continued}
+For a retained message write $e_i$ for the remaining error probability of answer $i$. Every residual fault occurs in at most $D$ success indicators. Integrating their product one fault at a time and applying H\"older with exponent $D$ to its incident factors, padded with ones, gives
+\[
+ \sigma/2\ \le\ \Prb(\text{all correct}\mid X)\ \le\
+ \prod_i(1-e_i)^{1/D}\ \le\ \exp\big(-\textstyle\sum_i e_i/D\big).
+\]
+Indeed each affected function is replaced by its $D$-norm in that coordinate. The successive norms give the $D$-norm of each original indicator. This is the product form of the read-$D$ inequality (compare [1], Theorem 1.2 for equal marginals).
+
+List the indices $B$ with $e_i>h^4/n$. There are $O_\sigma(n/h^2)$ of them. A row with $R_i$ empty is deterministic and correct for each retained message. Thus only the fixed list of at most $L$ nonempty rows needs indexing, even if $k$ is much larger than $n$. A padded list costs $O_{p,\sigma}(n/h)$ bits.
+
+Group the retained messages by this list, the protected value and the true values of all heavy cells. Some class $G$ satisfies
+\begin{equation}
+     \log_2|G|\ \ge\ n-O_{p,\sigma}(n/h).                 \label{eq:size}
+\end{equation}
+This grouping uses probabilities of error. It does not select on realised residual faults.
+
+\boldlead{Distance lemma.} For each $i\notin B$, any two words in $G$ with opposite $i$th signs have encodings on $R_i$ separated by at least
+\[
+       s=(h-5\ln h-C_p)/A
+\]
+positions, for some constant $C_p$ and all sufficiently large $n$.
+
+\emph{Proof.} Test the two words with equal prior probabilities. Their side information and observed heavy cells agree. Decoder $i$ has error at most $h^4/n$ on each. If their residual Hamming distance is $t$, agreeing cells have identical independent laws. The differing cells amount to $t$ repetitions after relabelling. The best error is $p^t/2$ for erasures and the majority error with fair ties for flips. In both cases the error is at least $c_p e^{-At}/(t+1)$ for some $c_p>0$. For flips retain just half the term at $\lceil t/2\rceil$ and use $\binom{t}{\lceil t/2\rceil}\ge2^t/(t+1)$. If $t>2h/A$ the claim follows. Otherwise taking logarithms proves the stated bound. \done
+
+\take{The distance bound holds for every opposite pair in the class. We may therefore insist that a pair also agrees on an arbitrary prefix of its source bits.}
+
+\newpage
+\section{One cell contributes at most one extra unit}
+
+Take $X$ uniform on $G$ for this part of the proof. The $X_i$ can now be strongly dependent. We use the entropy chain rule in the same order as a sequence of conditional variance calculations.
+
+Fix $i\notin B$ and a prefix $P=X_{<i}$ of positive probability. Let
+\[
+ a=\E[X_i\mid P], \qquad w=h_2((1+a)/2),
+\]
+where $h_2$ denotes binary entropy in bits. If both signs occur, draw two independent words conditional on this prefix and opposite $i$th signs. For $j\in R_i$ let $u_j,v_j$ be the two corresponding conditional means of the noiseless sign $Y_j$, and let $z_j=(u_j-v_j)/2$. The probability of disagreement on cell $j$ is $(1-u_jv_j)/2\le(1+z_j^2)/2$.
+
+The distance lemma and weighting by $w$ give
+\begin{equation}
+ 2sw \ \le\ \sum_{j\in R_i} w(1+z_j^2)
+       \ \le\ \sum_{j\in R_i}\big[1+(1-a^2)z_j^2\big].      \label{eq:prefix}
+\end{equation}
+For the second inequality use $1-w\ge a^2/(2\ln2)\ge a^2/2$, by differentiating twice, and $|z_j|\le1$. If the next sign is fixed then $w=0$ and we put $z_j=0$.
+
+Write $M_{ij}=\E[Y_j\mid X_1,\ldots,X_i]$, with $M_{0j}=\E Y_j$. At the chosen prefix the two conditional means have weights $(1+a)/2$ and $(1-a)/2$. Consequently
+\[
+   (1-a^2)z_j^2=\E[(M_{ij}-M_{i-1,j})^2\mid P].
+\]
+Average (\ref{eq:prefix}) over prefixes and sum over the unlisted rows. Each noisy cell contributes at most one through the quadratic terms, because
+\[
+  \sum_{i=1}^k \E[(M_{ij}-M_{i-1,j})^2]
+   =\E M_{kj}^2-\E M_{0j}^2=\Var(Y_j)\le1 .
+\]
+Here the full source determines the encoded signs. Omitting rows can only decrease this sum. The constant terms cost at most $L$. The entropy chain rule on the left loses at most one bit per omitted row. We obtain
+\[
+              2s(\log_2|G|-|B|)\le L+m .
+\]
+Substitute (\ref{eq:size}) and $|B|=O_\sigma(n/h^2)$ to prove (\ref{eq:bound}). \done
+
+\boldlead{Why prefixes matter.} Protected information could specify relations between many answers. Comparing each pair after fixing its prefix charges only the residual entropy of that answer. No independence assumption on the conditioned targets is required.
+
+\newpage
+\section{Attaining the leading boundary}
+
+Protect $b$ raw bits. For private storage, repeat each remaining bit $\lceil(\ln n+C)/A\rceil$ times. Read a survivor or use majority. The error per bit is at most $e^{-A d}$ for $d$ copies, by the all-erased event or the exponential Markov bound at the likelihood midpoint. A fixed $C$ makes the sum of these errors less than $(1-\sigma)/2$.
+
+For a shared design choose
+\[
+ d=\lceil (2+\eps)\ln n/A\rceil,\qquad a=\lfloor c d\rfloor .
+\]
+Take $0<\delta<1/2$ sufficiently close to $1/2$, then $c>0$ so small that
+\[
+      c<1-h_2(\delta),\qquad (2+\eps)(\delta-c\ln2/A)>1 .
+\]
+Greedily choose $2^a$ binary words of length $d$ separated by at least $\lceil\delta d\rceil$. Each choice excludes at most $2^{d h_2(\delta)}$ words by the Hamming ball bound. Use one such code per group of $a$ source bits and pad a short final group. Maximum likelihood ignores flagged erasures. Against a rival differing in $t$ positions, a tie or loss has probability at most $e^{-At}$. The block error over all groups is therefore at most
+\[
+   \lceil n/a\rceil\, 2^a e^{-A\delta d}=o(1)
+\]
+uniformly in the source. This uses $O_{p,\eps}(n)$ cells and at most $nd$ dependencies. Since $d=O(\ln n)$, even enumerating codewords and comparing all distances takes polynomial work. Its large constants need not be practical.
+
+Use private banks for $\lfloor un\rfloor$ bits and groups for the rest. The claimed costs follow by addition. Let $\eps$ decrease only after taking the large-$n$ limit. \done
+
+\section{What the bound says about a device}
+
+A circuit may decode a whole group once. Charging its support to every answer need not describe the number of memory transactions. For example, a reader can stop at the first unerased copy. The expected number inspected per private bank is at most $1/(1-p)$, even though every copy may matter. A bound on actual transactions requires a different model.
+
+If each cell can affect at most $w$ answers, then $L\le wm$, so $(w+1)m\ge(2-o(1))\HH$. If instead the only restriction is fan-in $g\ge2$ and depth $t$, then $L\le kg^t$. When $b=0$ and $m=O(k)$, this forces $g^t\ge(2-o(1))\ln k/A$. Neither corollary supplies a distance, a heat cost or a speed limit without a physical implementation.
+
+\newpage
+\section{Comparison with prior work}
+
+\boldlead{What is known.} Bri\"et et al. [2] proved vanishing success for fixed-depth $\mathrm{NC}^0[\oplus]$ decoders under independent flips. Lu, He and Tang [3] proved exponential decay for bounded degree and logarithmic degree requirements for reliable decoding. In the unprotected binary flip case put $s=p/(1-p)$. Since the degree of output $i$ is at most $|S_i|$, their Theorem 1 and Jensen's inequality give
+\[
+  \Prb(\widehat X=X)\le\prod_i(1+s^{|S_i|})^{-1}
+            \le(1+s^{L/k})^{-k}.
+\]
+This already forces the logarithmic order. Their Theorem 10 gives short shared blocks at positive rates. The direct coefficient from the display is $1/\ln(1/s)$, smaller than $1/A$. Their polynomial degree can be far smaller than support size.
+
+Grover and Sahai [4, Theorem 5] bound average bit error for independent flips using average neighbourhood size. A fixed whole-word error of $0.1$ only implies mean bit error at most $0.1$. It does not by itself imply mean error of order $1/k$. Tanabe [5, Supplementary Note 2] obtains a logarithmic average block length for disjoint nonconstant one-bit decoders, including dynamical and thermal settings we do not treat. The classical zero-rate reliability exponent [6] is $A/2$ for both channels. It explains the shared upper construction.
+
+\boldlead{What we add.} Our search on 29 December 2026 found no earlier example of the matching lower trade-off for arbitrary overlapping supports with protected advice. The argument uses a common class of reliable messages followed by a prefix variance bound. The accompanying search notes compare the stronger joint-degree test of [3] and record retrieval gaps. Priority remains provisional.
+
+\section{Open question}
+
+Fix the noisy storage rate $n/m$ at a specified positive value below capacity. What is the best leading constant for $L/(n\ln n)$? Can arbitrary overlap beat separate short blocks at that rate? Theorem 1 permits a stricter bound there. Its factor two is an infimum over positive rates.
+
+\ssec{Sources and checks}
+{\small
+{}[1] Gavinsky, Lovett, Saks and Srinivasan, read-$k$ inequalities, \arx{1205.1478}.\\
+{}[2] Bri\"et, Buhrman, Castro-Silva and Neumann, \href{https://homepages.cwi.nl/~jop/qccodes.pdf}{full text}, Theorem 2.1.\\
+{}[3] Lu, He and Tang, \arx{2612.37062}, Theorems 1, 3 and 10.\\
+{}[4] Grover and Sahai, \href{https://users.ece.cmu.edu/~pgrover/papers/ComplexityITPaper.pdf}{message-passing decoding}, Eq.\ (34).\\
+{}[5] Tanabe, \arx{2611.35518}, Eqs.\ (S7)--(S8).\\
+{}[6] Merhav, \arx{1406.7092}, pp.\ 3--4, reviewing the memoryless case.\par}
+\smallskip
+{\footnotesize\href{https://github.com/andrew-scorchsoft/physics/tree/research/requirements-for-complexity/explorations/requirements-for-complexity}{Research notes, separate calculations, referee checks and reproducible examples.} No experimental data enter this theorem. All checks to date are by AI.}
+\end{document}

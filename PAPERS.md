@@ -866,3 +866,18 @@ Two observers keep different lists of events. Can they estimate curvature if the
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, proofs, independent constructions, adversarial checks, code, simulation, manuscript and final reading
 - **Checks so far:** Two order estimators and two replay derivations, separate checks of the geometry, statistics and calibration costs, exact polynomial tests and a frozen simulation. See explorations/shared-geometry/calibration. No human review.
+
+<a id="f10"></a>
+## F10 · Shared storage and the cost of simultaneous decoding
+
+🟢 Current · 2026-12-29 · [PDF](explorations/requirements-for-complexity/shared-storage.pdf) · [Source and files](explorations/requirements-for-complexity)
+
+With arbitrary joint encoding, how many noisy cells must be able to affect each answer if all answers must be right together?
+
+**Verdict:** At linear noisy storage the leading dependency cost is at least twice the unrestricted minimum. Separate short codes approach the factor as the rate goes to zero. This is a coding constraint under independent faults.
+
+- **Results:** [R497](RESULTS.md#r497)
+- **What it leaves open:** At a prescribed positive rate, can overlaps beat the best separate blocks? See D217.
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: searches, derivations, independent calculations, proof checks, text, figure and final reading
+- **Checks so far:** Converse derived by separate arguments. Protected-information extension checked independently. Fresh reader checked the revised six-page paper and references. See explorations/requirements-for-complexity/PAPER-CHECK.md. No outside specialist review.
