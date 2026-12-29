@@ -118,7 +118,7 @@ Error of the average, then scatter, both over the size of the true wave. Eight e
 **In four dimensions, on paper:**
 
 - **The phase is right.** The averaged chain rule changes sign where the true wave does, in de Sitter and radiation universes. The count's phase is out by 6.9 and 1.85 radians by the end ([four_d.txt](four_d.txt)). NUMERICAL, one constant mass, infinite density.
-- **The size is wrong.** After about 2 Hubble times in de Sitter space it's nearly 3 times too big. In the radiation run it's about 1.7 times too small.
+- **The size is wrong.** After about 2 Hubble times in de Sitter space it's nearly 3 times too big. In the radiation run it's about 1.8 times too small.
 - **The jitter is tiny.** The spread of the longest chain grows roughly as time^0.17 ([K03](../../dominoes/k03/REPORT.md)). Stretched by 30 powers of ten at Planck density, that's about 10⁻¹² radians for the Higgs at the switch-on, and 5×10⁻¹³ for an electron over the age of the universe. **CONJECTURE.** The step-by-step rule lasts minutes.
 - **Nobody has run it on a web in 4D**, or worked out its average after a switch. The part on the light cone still has the strength error found in [web-waves](../../web-waves/README.md).
 
