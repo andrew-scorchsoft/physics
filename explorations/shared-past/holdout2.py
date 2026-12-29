@@ -248,12 +248,12 @@ def toep(al):   # al: (n,M) -> sum_g al_{i+g} conj al_{j+g}
     M = al.shape[1]; idx = (np.arange(M)[:, None]+np.arange(M)) % M
     Q = al[:, idx]; return np.einsum("nig,njg->nij", Q, Q.conj())
 
-def colgen(c0, c1, d, rng, rounds=60, n=120):
+def colgen(c0, c1, d, rng, rounds=80, n=120):
     """Search over ALL separable instruments up to the exact local averaging above.  Columns are
     product effects s,al,be; the LP mixes them with exact completeness; new columns by see-saw."""
     M = len(c0); p = (abs(c0)**2+abs(c1)**2)/2; De = np.outer(c1, c1.conj())-np.outer(c0, c0.conj())
     iu = np.triu_indices(M, 1); I = np.eye(M, dtype=complex)
-    S = I.copy(); A = np.tile(I[0], (M, 1)); B = A.copy(); q = np.zeros(M, int)
+    S = np.r_[I, I]; A = np.tile(I[0], (2*M, 1)); B = A.copy(); q = np.arange(2*M)//M   # start: read everything, G=D_rec
     def cols(S, A, B, q):
         T = np.einsum("ni,nj->nij", S, S.conj())*toep(A)*toep(B)
         E = np.concatenate([np.einsum("nii->ni", T).real, T[:, iu[0], iu[1]].real, T[:, iu[0], iu[1]].imag], 1).T
@@ -264,7 +264,7 @@ def colgen(c0, c1, d, rng, rounds=60, n=120):
     for it in range(rounds):
         E, g, ka, kb = cols(S, A, B, q)
         # slack on the off-diagonal rows at price 0.6 keeps the dual tame; the last solve has no slack
-        fin = stall >= 8 or it == rounds-1; ns = 0 if fin else M*(M-1); Sl = np.vstack([np.zeros((M, ns)), np.eye(M*(M-1), ns)])
+        fin = stall >= 14 or it == rounds-1; ns = 0 if fin else M*(M-1); Sl = np.vstack([np.zeros((M, ns)), np.eye(M*(M-1), ns)])
         r = linprog(np.r_[-g, np.full(2*ns, .6)], A_ub=-np.vstack([np.r_[k_, np.zeros(2*ns)] for k_ in (ka, kb)]), b_ub=[d-1, d-1],
                     A_eq=np.hstack([E, Sl, -Sl]), b_eq=rhs, method="highs"); r.x = r.x[:len(g)]
         val = -r.fun; y = -r.eqlin.marginals; lA, lB = -r.ineqlin.marginals
@@ -372,6 +372,7 @@ def pairs3():
     for k in range(4):      # harder, not frozen: same uneven address law, only the phases differ
         a = abs(rng.normal(size=M))+.2; a /= np.linalg.norm(a); L.append(("extra", a*np.exp(2j*np.pi*rng.random((2, M)))))
     a = np.array([1, 2, 1.5, 1, 2, 1.5]); a = a/np.linalg.norm(a); L.append(("extra", np.array([a, a*[1, 1, 1, -1, -1, -1]])))
+    a = np.ones(M)/M**.5; L.append(("flat", np.array([a, a*[1, 1, 1, -1, -1, -1]])+0j))   # control: 0.19 is attained
     return L
 
 def item3_one(k):
@@ -379,7 +380,7 @@ def item3_one(k):
     Dr = abs(abs(c0)**2-abs(c1)**2).sum()/2; D = (1-abs(c0.conj() @ c1)**2)**.5
     v, ins, gap = colgen(c0, c1, d, rng); t1 = time.time()
     comp, Gf, e = fullcheck(ins, c0, c1); t2 = time.time()
-    l = locc(c0, c1, d, rng, starts=3 if kind == "frozen" else 3); t3 = time.time()
+    l = locc(c0, c1, d, rng, starts=3); t3 = time.time()
     _, u = ppt_reduced(c0, c1, d, d, cx=True)
     b = Dr+phi(d)
     return (f"  {k:2d} {kind:6s} {Dr:.4f} {b:8.4f} {D:8.4f} | {l:8.4f} {v:8.4f} {u:8.4f} | {max(l,v)-b:+.4f} {u-b:+.4f} | "
@@ -437,27 +438,27 @@ def ppt_imperfect(z, r, dl):
     return pr.value, best, trF
 
 def item4_one(a):
-    z, dl = a; z = np.array(z); v = .2; r = np.sqrt(1+2*v*np.cos(2*np.pi*np.arange(4)/4)); rng = np.random.default_rng([SEED, int(1000*dl)])
+    z, dl, v2 = a; z = np.array(z); v = .2; r = np.sqrt(1+2*v*np.cos(np.pi/2*np.arange(4))+v2*(-1.)**np.arange(4)); rng = np.random.default_rng([SEED, int(1000*dl)])
     pv, u, tr = ppt_imperfect(z, r, dl); assert abs(tr-2) < 1e-6
     l = locc(np.ones(4)/2+0j, z/2+0j, dl, rng, starts=3, r=r)
-    return f"  {''.join('+-'[int(k<0)] for k in z)}  {dl:.2f}  {phi(dl):.4f} | {l:.5f} {pv:.5f} {u:.5f} | {u-phi(dl):+.5f}"
+    return f"  {''.join('+-'[int(k<0)] for k in z)}  {dl:.2f}  {v2:.2f}  {phi(dl):.4f} | {l:.5f} {pv:.5f} {u:.5f} | {u-phi(dl):+.5f}"
 def head4():
     r = np.sqrt(1+.4*np.cos(np.pi/2*np.arange(4)))
-    return ("ITEM 4. M=4, cyclic neighbour overlap 0.2, second neighbours 0. Untouched row's best reading error "
-            f"{1-r.mean()**2:.5f}. Frozen: G <= 4d(1-d)\n  sign   d     bound  | messages  PPT     PPT dual | dual-bound")
-ARGS4 = [((1, 1, -1, -1), d) for d in (.03, .05, .1, .2)]+[((1, -1, 1, -1), d) for d in (.05, .1)]
+    return ("ITEM 4. M=4, cyclic neighbour overlap 0.2, second neighbours v2. Untouched row's best reading error (v2=0) "
+            f"{1-r.mean()**2:.5f}. Frozen: G <= 4d(1-d)\n  sign   d     v2    bound  | messages  PPT     PPT dual | dual-bound")
+ARGS4 = [((1, 1, -1, -1), d, 0.) for d in (.03, .05, .1, .2)]+[((1, -1, 1, -1), d, 0.) for d in (.05, .1)]+[((1, 1, -1, -1), d, .04) for d in (.05, .1)]
 
 # ---------------------------------------------------------------- unfrozen extra
 def extra(out):
     print("UNFROZEN EXTRA (not part of P58). 'Ask before erasing', every branch from its Kraus operators", file=out)
-    print("   M    y    | shifts on calibration only: G, 4d(1-d) at worst d | shifts on every run: G as written, G best relabelled, "
-          "D over shifts known | errors: equal, worst, average | 4d(1-d) at average d", file=out)
+    print("   M    y    | shifts on calibration only: G, 4d(1-d) at worst d | shifts on every run: G as written, G with best guess rule | "
+          "errors: equal, worst, average | 4d(1-d) at average d", file=out)
     y6 = brentq(lambda y: y*y/(1+y)-.1, .1, .9)
     for M, y in ((4, 1/9), (4, .5), (6, .1), (6, y6), (6, 1.)):
         z = np.array([1]*(M//2)+[-1]*(M//2)); plus, minus = range(M//2), range(M//2, M); I = np.eye(M)
         Four = np.exp(2j*np.pi*np.outer(range(M), range(M))/M)/M**.5
         ms = list(permutations(minus)); cs = [np.ones(M)/M**.5, z/M**.5]
-        P0 = np.zeros((2, 2)); Pv = np.zeros((2, 2)); err = np.zeros((M, M, 2)); tv = 0; norm = 0
+        P0 = np.zeros((2, 2)); Pv = np.zeros((2, 2)); err = np.zeros((M, M, 2)); tv = 0
         V = [states(c, M).reshape(-1, M, M, M) for c in cs]
         for m in ms:
             prs = [(a, b) for a, b in zip(plus, m)]; pr_of = {q: n for n, t in enumerate(prs) for q in t}
@@ -478,8 +479,6 @@ def extra(out):
                         gs = int(sa*sb < 0)
                         for x in (0, 1): P0[x, gs] += pb[x][0]; Pv[x, gs] += pb[x].mean()
                         tv += max(0, pb[1].mean()-pb[0].mean())
-            # branches without a test: pair outcomes and exact readings
-            for x in (0, 1): norm += 0
         # non-test branches carry only diagonal label data, the same for both settings
         w, av = err.max(), err.mean(); eq = max(err[i, i].max() for i in range(M))
         G0, G1 = P0[1, 1]-P0[0, 1], Pv[1, 1]-Pv[0, 1]
@@ -496,7 +495,7 @@ if __name__ == "__main__":
         n = sys.argv[1]; k = int(sys.argv[2]) if len(sys.argv) > 2 else None
         s, t = call((n, k)); print(s, f"{t:.1f}s"); sys.exit()
     import multiprocessing as mp
-    t0 = time.time(); jobs = [("item3_one", k) for k in range(15)]+[("item4_one", k) for k in range(len(ARGS4))]+[("part1", 0), ("part2", 0), ("extra", 0)]
+    t0 = time.time(); jobs = [("item3_one", k) for k in range(16)]+[("item4_one", k) for k in range(len(ARGS4))]+[("part1", 0), ("part2", 0), ("extra", 0)]
     with mp.Pool(4) as P: R = dict(zip(jobs, P.map(call, jobs, chunksize=1)))
     g = lambda n: "".join(R[j][0] for j in jobs if j[0] == n)
     txt = "\n".join([g("part1"), g("part2"), HEAD3+"\n"+g("item3_one"), head4()+"\n"+g("item4_one"), g("extra")])

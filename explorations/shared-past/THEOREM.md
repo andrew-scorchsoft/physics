@@ -37,6 +37,10 @@ Finally $G\le1-\sum_m\min(X^0_m,X^1_m)\le1-\sum_m\min(w^0_m,w^1_m)\,[1-\phi(d_{A
 
 *Attained.* Label the addresses so that $z_{i+M/2}=-z_i$. The shift $\mathrm{Swap}:l\to l+M/2$ commutes with every secret shift. Alice and Bob each apply $K_\pm=(\cos\vartheta\,1\pm\sin\vartheta\,\mathrm{Swap})/\sqrt2$, S measures Swap, and the guess is the product of the three signs. Then $\delta=\sin^2\vartheta$ and $G=\sin^22\vartheta$.
 
+## What is known already
+
+For $M=2$ this is a short corollary of published trade-offs. [Vaseghi, Zenodo 24217280](https://zenodo.org/records/24217280), Theorem 1, bounds coherence by $[2\sqrt{\delta(1-\delta)}]^R$ for $R$ independent records of two paths, which is $4\delta(1-\delta)$ at $R=2$. It treats passive records, without messages or shifts. [Mordarski and Akhalwaya, 2612.39952](https://arxiv.org/abs/2612.39952), Theorem 4, gives one factor per keeper. Our own [F12](../causal-classicality/) has the same product. For $M>2$, with a constant that does not depend on $M$ and any influence on S, we found no earlier example ([searches of 29 December 2026](FINAL-SEARCH.md)). The proof is short and uses standard tools. Call it a lemma.
+
 ## Every premise is needed
 
 At full gap $G=1$, on the same flat packet:
