@@ -1,0 +1,10 @@
+(i) cut family, L=16, ramp, block 1 advance: tail at 64 and 128 sites past the cut, and largest entry left of block
+   v*tilt=0.7: 2.2e-07 1.0e-12   left 0e+00   anti-Hermitian part 1e-06
+   v*tilt=0.8: 7.7e-05 7.6e-08   left 0e+00   anti-Hermitian part 1e-06
+   v*tilt=0.9: 5.9e-03 3.3e-04   left 0e+00   anti-Hermitian part 1e-06
+   v*tilt=1.1: 4.7e-01 4.6e-01   left 0e+00   anti-Hermitian part 1e-06
+   equal clocks: |U - exp(-iHt)| = 1.2759565557116104e-06
+
+real	0m35.185s
+user	0m31.700s
+sys	0m3.371s
