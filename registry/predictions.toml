@@ -704,3 +704,16 @@ tested_on = "2026-12-29"
 outcome = "Frozen at 2398c380. All 64 endpoints exceeded the threshold on every edge. A rational certificate gives a fixed minimum above 0.8676175501519871. See MIN-TESTS.md."
 date = "2026-12-29"
 by = "OpenAI Codex, lead after the mean search and before the fixed-minimum search"
+
+[[prediction]]
+id = "P48"
+title = "Can a well calibrated array miss a whole coherent packet?"
+expect = "At block size 64 the first cut is completely dark but the withheld 7/5 cut gives over 98% hits. Largest local miss at most 1/64. Both delivery routes and masked signs follow FREEZE."
+because = "Coherently losing one direction in a block costs only its diagonal mass on each named input."
+from = ["R564","R561"]
+where = "explorations/records-and-access/FREEZE.md. Synthetic readout, routing and inverse column tests."
+fails_if = "Any specified identity fails at 1e-10, including the delivery rounds, or either packet threshold fails."
+rivals = "No natural medium is inferred. Reader phases are supplied."
+status = "untested"
+date = "2026-12-29"
+by = "OpenAI Codex, access investigation"
