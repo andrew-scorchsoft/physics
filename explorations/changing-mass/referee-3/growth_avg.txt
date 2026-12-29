@@ -22,3 +22,9 @@ scaled 16 12 err=3.40e-04 sig=1.62e-03 ratio=0.209
 scaled 16 20 err=1.84e-04 sig=7.41e-04 ratio=0.249
 scaled 16 28 err=1.21e-04 sig=4.32e-04 ratio=0.279
 scaled 16 40 err=6.80e-05 sig=2.13e-04 ratio=0.320
+scaled 16 60 err=3.45e-05 sig=7.08e-05 ratio=0.488
+scaled 256 12 err=1.52e-04 sig=1.62e-03 ratio=0.094
+scaled 256 20 err=7.60e-05 sig=7.41e-04 ratio=0.103
+scaled 256 28 err=5.53e-05 sig=4.32e-04 ratio=0.128
+scaled 256 40 err=2.84e-05 sig=2.13e-04 ratio=0.133
+scaled 256 60 err=2.91e-05 sig=7.08e-05 ratio=0.412

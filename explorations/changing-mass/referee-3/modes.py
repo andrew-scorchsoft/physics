@@ -11,7 +11,7 @@ FIX = False   # True: scale the link term by (1 - kappa), which removes the fals
 def kprime(tau, mu, rho, link=True):
     """d kbar/d tau and kbar(0); d/dlam E g(N) = E[g(N+1)-g(N)]"""
     lam = np.pi*rho*tau**4/24; dl = np.pi*rho*tau**3/6; A = np.sqrt(rho)/(2*np.pi*np.sqrt(6))
-    if FIX: from kappa import kappa; A *= 1-kappa(mu, rho)
+    if FIX: from kappa import kappa_log; A *= 1-kappa_log(mu, rho)
     out = np.zeros_like(tau); lo = lam <= 100
     n = np.arange(0, 260.); g = f(np.arange(0, 261.), mu, rho); L = lam[lo][:, None]
     P = np.exp(n*np.log(np.maximum(L, 1e-300)) - L - gammaln(n+1)); P[lam[lo] == 0] = 0; P[lam[lo] == 0, 0] = 1

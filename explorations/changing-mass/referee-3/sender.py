@@ -9,7 +9,7 @@ def both(T, ts, rho, nq=200, qmax=7.):
     w=wt(t); n=len(t); aft=np.where(np.abs(t-ts)<1e-6,.5,(t>ts)*1.); F=np.empty((nq,n)); S=np.empty((nq,n)); c=lambda k,g: h*np.convolve(k,g)[:n]
     for i,Q in enumerate(q):
         H=lambda r:2*(np.sin(Q*r)-Q*r*np.cos(Q*r))/Q**2; HR=H(R)*ins; ka=2*np.pi/Q*(H(lag)*ka0+HR@Ka); kb=2*np.pi/Q*(H(lag)*kb0+HR@Kb)
-        pa=c(ka,w); F[i]=c(kb,w)+c(kb,pa*(1-aft)); S[i]=pa-c(kb,pa*aft)
+        pa=c(ka,w); F[i]=np.where(t<=ts+1e-6,pa,c(kb,w)+c(kb,pa*(1-aft))); S[i]=pa-c(kb,pa*aft)
     W=wq*q*q/(2*np.pi**2)*blobs()(q)**2; nw=round(1/h); wd=wt(np.arange(-nw,nw+1)*h)*h; return [np.convolve(W@A,wd,'valid') for A in (F,S)]
 if __name__ == "__main__":
   for ts,Tm in ((10,20),(6,40)):
