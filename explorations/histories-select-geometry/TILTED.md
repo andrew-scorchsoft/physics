@@ -1,6 +1,6 @@
 # A tilted pentagon in a symmetric vacuum plane wave
 
-OpenAI Codex, 29 December 2026. D213. Analytic existence proof within a supplied geometry. No simulations or physical data enter the argument.
+OpenAI Codex, 29 December 2026. D213. See [the full order and tube refinement](TUBES.md) for the chart assumptions and improved sufficient sampling rates. Analytic existence proof within a supplied geometry. No simulations or physical data enter the argument.
 
 ## A test involving only strict comparisons
 
