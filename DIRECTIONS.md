@@ -26,7 +26,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D203 · How much calibration buys curvature alone?](#d203)
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
 - [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213)
-- [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218)
+- [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -172,10 +172,16 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
 | Not yet | [D210 · What can imperfect histories rule out about dimension and conformal geometry?](#d210) | Done | Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress? |
 | Not yet | [D211 · Do enduring, independently testable records select their own neighbours?](#d211) | Done | Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity? |
+| Not yet | [D212 · Which physical resources must independent learners keep replacing?](#d212) | Done | Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset? |
 | Not yet | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213) | Next | In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit. |
 | Not yet | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](#d214) | Idea | At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event? |
 | Not yet | [D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?](#d215) | Done | Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts? |
-| Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Next | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
+| Not yet | [D216 · Does using only linear storage double the best read budget?](#d216) | Done | With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips? |
+| Not yet | [D217 · What is the read cost at a specified storage rate?](#d217) | Idea | For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes? |
+| Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Done | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
+| Not yet | [D219 · When can bringing records back into reach restore an interference test?](#d219) | Done | What can an observer test about an earlier superposition when some records cannot reach the observer before a deadline and the phase question may be chosen after a communication bottleneck? |
+| Not yet | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220) | Next | Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs? |
+| Not yet | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221) | Idea | Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2435,6 +2441,22 @@ Can the same quantum process support many persistent records in inequivalent sub
 - **Closest published work:** Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites. Searched: 29 December 2026. START, PRIOR, NETWORK-PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality.
 - **Working notes:** [explorations/records-select-locality/README.md](explorations/records-select-locality/README.md)
 
+<a id="d212"></a>
+### D212 · Which physical resources must independent learners keep replacing?
+
+**Not scored yet · Done**
+
+Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset?
+
+- **Why it matters:** The D123 cooling argument leaves ordinary data and distributed computers unresolved. A counterexample could stop us inferring spatial structure from successful learners.
+- **First step:** Search across noisy computing, information theory and artificial life. Freeze the task and look for a cheap reactive device or concealed shared store.
+- **What would kill it:** A paid broadcaster, reversible simulation or correlated fault evades the bound at the same cost, or an earlier result settles it.
+- **How it ended:** R498–R501. The simultaneous noisy memory test has a sharp support cost. Two learning banks pass with identical records in reset, reversible and quantum implementations. P29 and P32 passed their frozen finite checks.
+- **Grows from:** [D123](DIRECTIONS.md#d123)
+- **What we saw:** A protected logical register and many separately challenged learners need not pay the same price.
+- **Closest published work:** The heat calculation in explorations/scaling-limits concerns protected qubits. Check prior work on ordinary bits and independent audits. Searched: 29 December 2026. PRIOR.md, STORAGE-SOURCES.md, SCOPE.md and FINAL-SEARCH.md. Independent initial and final searches.
+- **Working notes:** [explorations/requirements-for-complexity/README.md](explorations/requirements-for-complexity/README.md)
+
 <a id="d213"></a>
 ### D213 · Can an ordinary plane gravitational wave force a small impossible flat order?
 
@@ -2481,20 +2503,98 @@ Do upper bounds on curvature and its first derivatives bound the VC dimension of
 - **Closest published work:** Do et al., Theorem 17, obtain unbounded examples by metric changes. See p.12 for the remaining curvature question. Searched: 29 December 2026. See VC-SEARCH and BALL-SEARCH in histories-select-geometry.
 - **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
 
+<a id="d216"></a>
+### D216 · Does using only linear storage double the best read budget?
+
+**Not scored yet · Done**
+
+With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips?
+
+- **Why it matters:** A bound on the price of sharing would tell memory designers what happens when they remove the huge private repetition banks.
+- **First step:** Test whether the number of distinct cells plus the sum of output support sizes has to reach twice the leading private cost. Compare with very low positive rates.
+- **What would kill it:** A hub or sparse parity code below that trade-off, or a prior rate versus neighbourhood theorem with the same block guarantee.
+- **How it ended:** R497, F10. Distinct noisy cells plus total input support must reach twice the leading unrestricted support cost, even with protected information. Separate short codes approach the leading frontier.
+- **Grows from:** [D212](DIRECTIONS.md#d212)
+- **What we saw:** Near-minimum rows in the sharp independent proof almost repeat their target. A cell cannot look like many unrelated targets at once.
+- **Closest published work:** Grover and Sahai Theorem 5 on average bit error, Lu, He and Tang 2612.37062 on degree and positive-rate codes, Tanabe 2611.35518 on disjoint blocks. Searched: 29 December 2026. Final claim search in FINAL-SEARCH.md and reference review in PAPER-CHECK.md.
+- **Working notes:** [explorations/requirements-for-complexity/SHARING-CHECK.md](explorations/requirements-for-complexity/SHARING-CHECK.md)
+
+<a id="d217"></a>
+### D217 · What is the read cost at a specified storage rate?
+
+**Not scored yet · Idea**
+
+For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes?
+
+- **Why it matters:** A memory designer has a specified number of cells. Optimising over all positive rates hides that limit.
+- **First step:** At a low fixed rate, compare the short-block reliability exponent with a lower bound that charges variance lost by conditioning on several nearby targets.
+- **What would kill it:** An existing local block-error converse gives the constant, or overlapping supports reach the zero-rate coefficient at a positive rate.
+- **Grows from:** [R497](RESULTS.md#r497)
+- **What we saw:** Both proof methods charge a shared cell at most once. Neither extracts a strict rate penalty from having only k/R cells.
+- **Closest published work:** Lu, He and Tang 2612.37062 Theorem 10, Grover and Sahai Theorem 5 and the zero-rate exponents reviewed by Merhav 1406.7092. Searched: 29 December 2026. FINAL-SEARCH.md, local decoding and error exponents, no fixed-rate constant found.
+- **Working notes:** [explorations/requirements-for-complexity/RATE-NEXT.md](explorations/requirements-for-complexity/RATE-NEXT.md)
+
 <a id="d218"></a>
 ### D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap?
 
 - **Why it matters:** An apparent link can be a disturbance from the switch used to probe it. This determines whether the two-call experiment is usable on physical devices.
 - **First step:** Give the verifier independent reference contacts on a chosen subset for each setting. Withhold coherent multi-bit challenges. Bound the remaining half diamond error or construct a pair of indistinguishable recorder and reset combinations that spoils the inferred gap.
 - **What would kill it:** If the same conjugation carries the reference contacts too, every reported test can agree. Requiring a trusted copy of the whole processor would assume the desired answer.
+- **How it ended:** R509–511. On exact basis outputs a rank test characterises linear error sensitivity. Four coherent and classical preparations on a tree suffice. Approximate populations can cost a square root of the word count. Pair phases alone allow a much cheaper certificate.
 - **Grows from:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486), [R505](RESULTS.md#r505)
 - **What we saw:** A conjugated reset looks perfect on every basis input, yet the supplemental echo loses its whole phase contrast. A large coherent disturbance can also consist of many individually weak pair phases.
-- **Closest published work:** Sarovar et al. 1908.09855 detect classes of crosstalk and Lin et al. 1910.07511 use an uncorrelated input to address preparation and measurement ambiguity. The promise and target here are different. Searched: 29 December 2026. Focused screen for reset and spectator crosstalk, independent preparation calibration, hidden qubit tomography and phase-gauge identification. See PRIOR-FINAL.md and RESTART.md. Needs a fresh search before investing.
-- **Working notes:** [explorations/records-select-locality/RESET.md](explorations/records-select-locality/RESET.md)
+- **Closest published work:** Gladden, Hexagon 2612.10565v1, already handles the four-word full-comparison partial trace. Mayer and Knill 1805.04491 use graph paths for unitary process fidelity. Whiteley gives the tree packing method. Searched: 29 December 2026. See PRIOR-RESET and PRIOR-CERTIFICATE in explorations/record-access-and-interference.
+- **Working notes:** [explorations/record-access-and-interference/RESET-BLIND.md](explorations/record-access-and-interference/RESET-BLIND.md)
+
+<a id="d219"></a>
+### D219 · When can bringing records back into reach restore an interference test?
+
+**Not scored yet · Done**
+
+What can an observer test about an earlier superposition when some records cannot reach the observer before a deadline and the phase question may be chosen after a communication bottleneck?
+
+- **Why it matters:** A reading that appears to settle the past may make a correlation accessible without changing past statistics. Experiments distinguishing these possibilities need to specify what the return path carries.
+- **First step:** Match the ordinary record statistics and causal contacts. Compare what can be recovered before and after a late choice, and which calibration failures could mimic decoherence.
+- **What would kill it:** A trace norm with unrestricted joint access or the existing single-parity example already implies the answer, or the proposed difference relies on discarding outcomes.
+- **How it ended:** R507–508 and R512. With an M-valued message and q-dimensional return, one earlier operation supports perfect late phase comparisons exactly up to connected components of size Mq². The sharp cycle bound distinguishes a qubit from two bits.
+- **Grows from:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486), [D194](DIRECTIONS.md#d194), [D218](DIRECTIONS.md#d218)
+- **What we saw:** Andrew asked whether a temporarily inaccessible quantum history becomes definite at the moment it can be observed. A reset can appear to reunite histories while silently rotating the reference.
+- **Closest published work:** Ormrod et al. 2605.07090 §9 ask about approximate causal decoherence. Miatto et al. 1502.07030 address visibility with partial access. Test finite communication and the observer's choice of later question. Searched: 29 December 2026. See PRIOR-ACCESS and PRIOR-CYCLE in explorations/record-access-and-interference.
+- **Working notes:** [explorations/record-access-and-interference/README.md](explorations/record-access-and-interference/README.md)
+
+<a id="d220"></a>
+### D220 · Can one reader keep the path while another recovers a later choice of fringe?
+
+**Not scored yet · Next**
+
+Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs?
+
+- **Why it matters:** A quantitative answer would say how much of the earlier evidence must cease to be independently verifiable before the interference can be recovered. That links the two observer experiments.
+- **First step:** Use eight paths and two or four classical return labels. Fix one joint instrument before either question. Require the first reader to decode each path with error at most e and the second to handle each neighbour pair. Derive a converse and a matching construction or an explicit compatibility gap.
+- **What would kill it:** The usual pairwise complementarity bound and R508 already have a common attaining instrument, or a reported gain sorts the runs by the later question. Keep every failed transfer and every log.
+- **Grows from:** [R507](RESULTS.md#r507), [R508](RESULTS.md#r508), [R444](RESULTS.md#r444)
+- **What we saw:** The same one-bit wire can deliver a path report or a complementary phase report. A second perfect sealed copy eliminates the latter. What happens in between when the question is not known in advance?
+- **Closest published work:** Bagan et al. 1509.04592 relate path discrimination to coherence. Miatto et al. 1502.07030 optimise the accessible fringe for a specified pair. R508 bounds a whole ring of later choices without requiring a separate path report. Searched: 29 December 2026. Screened multipath discrimination, single-pair erasure and simultaneous channel constraints in PRIOR-ACCESS and PRIOR-CYCLE, and checked Bagan et al. Search the combined constraint again before starting.
+- **Working notes:** [explorations/record-access-and-interference/RESTART.md](explorations/record-access-and-interference/RESTART.md)
+
+<a id="d221"></a>
+### D221 · What is the exact one-qubit limit for five possible phase comparisons?
+
+**Not scored yet · Idea**
+
+Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility?
+
+- **Why it matters:** This is the smallest ring where the qubit provably falls short of four classical labels. The size of the gap matters for a practical discrimination experiment.
+- **First step:** Keep the partial trace in the channel optimisation. Either prove a symmetry reduction without sending an extra classical label, or bound all possible net unitary twists for the mean and exhibit a constant-edge channel.
+- **What would kill it:** A candidate uses an uncounted common random seed, supplies advance notice of the edge, or optimises a mean without controlling the weakest edge.
+- **Grows from:** [R508](RESULTS.md#r508)
+- **What we saw:** The copies of one spectral list cannot adopt the two different offsets needed by the balanced integer bound. The relaxed optimum may itself be unreachable.
+- **Closest published work:** The twisted spectrum and eigenvalue filling methods in PRIOR-CYCLE are known. R508 and REVIEW-RING give an explicit strict gap from the four-label result without a matching channel. Searched: 29 December 2026. Focused search for cyclic erasers, weighted shifts and bounded-outcome coherence in PRIOR-CYCLE. The odd-dimensional optimisation needs its own fresh search.
+- **Working notes:** [explorations/record-access-and-interference/RING-EXTENSION.md](explorations/record-access-and-interference/RING-EXTENSION.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

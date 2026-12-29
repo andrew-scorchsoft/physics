@@ -33,11 +33,16 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P26](#p26) | A timed interference test separates two matching passive histories | ✅ Came true | R413, R414 |
 | [P27](#p27) | At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events | ✅ Came true | R458, R459 |
 | [P28](#p28) | Resetting one archive bit between two copies reveals a hidden pair phase | ✅ Came true | R414, R485 |
+| [P29](#p29) | Shared loss changes the chance that every learner answers correctly | ✅ Came true | R501 |
 | [P30](#p30) | Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none | ✅ Came true | R491, R492 |
+| [P32](#p32) | Two banks relearn triangular rules after a sensor change | ✅ Came true | R501 |
 | [P33](#p33) | Weak phase links give different contrasts with blank and freely prepared memories | ✅ Came true | R485, R486 |
+| [P35](#p35) | An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit | ✅ Came true | R485, R507, R508 |
+| [P36](#p36) | Two resets that agree on classical-input spectator fringes can have different coherent errors | ✅ Came true | R486, R509 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
+| [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
 ## Where results combine
 
@@ -59,6 +64,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P30](#p30): Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
 - [P28](#p28): Resetting one archive bit between two copies reveals a hidden pair phase
 - [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
+- [P35](#p35): An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit
+- [P36](#p36): Two resets that agree on classical-input spectator fringes can have different coherent errors
 
 ## What the labels mean
 
@@ -445,3 +452,68 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any absolute error above 1e-10 in the added distance tests.
 - **Who else would predict it:** Standard unitary discrimination predicts the same answers. These are checks of the model only.
 - **What happened (2026-12-29):** Frozen as P29 at 3696ea64 before the supplement, renamed P33 after a branch collision. All 26 distances passed with largest absolute error below 3.34e-16. Integer enumeration independently reproduced P28 endpoint coverage.
+
+<a id="p29"></a>
+### P29 · Shared loss changes the chance that every learner answers correctly
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** Exact repetition, shared gate, isolated and parity hub probabilities in explorations/requirements-for-complexity/FREEZE.md. In particular the hub predicts p 2^(−k) + (1−p)(1−p/2)^(k−1).
+- **Why:** D212. Faults on separate cells are independent, repeated uses of one cell share a fault.
+- **Follows from:** [R501](RESULTS.md#r501)
+- **Where to look:** Simulation only. Enumerate erasures and flips on the fixed grids including the separate 6-port and parity tests in FREEZE.md.
+- **We'd be wrong if:** Any exact difference on the grid, including the negative controls.
+- **Who else would predict it:** Elementary probability predicts all of these. No test of an asymptotic converse or of real hardware.
+- **What happened (2026-12-29):** All 98 exact comparisons passed across 62 distinct settings. Frozen as P28 at 447593fd, renumbered after a simultaneous allocation. See explorations/requirements-for-complexity/TEST.md.
+
+<a id="p32"></a>
+### P32 · Two banks relearn triangular rules after a sensor change
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** Every forecast and committed answer is correct and both checks pass on every bounded-fault trial. Reversing one communicated output triggers exactly one peer alarm. Inverting a strict majority of the first own coefficient flips at least the first output and triggers the honest peer.
+- **Why:** D212. The triangular rule can be inverted from a single full labelled example. One active pilot reveals whether a route works. Majority corrects each protected block.
+- **Follows from:** [R501](RESULTS.md#r501)
+- **Where to look:** Simulation only. The exact design, trials and negative controls in explorations/requirements-for-complexity/LEARN.md. No fitted parameters.
+- **We'd be wrong if:** Any discrepancy in the deterministic grid, including either missing alarm. Treat violated fault limits separately.
+- **Who else would predict it:** Elementary circuit logic also predicts these results. A remote cache could do the same with paid traffic.
+- **What happened (2026-12-29):** All 33,322 epochs per condition matched. One flip per triple caused no error. Both controls raised only the predicted peer alarm every time. Frozen at 7d350210. See explorations/requirements-for-complexity/LEARN-TEST.md.
+
+<a id="p34"></a>
+### P34 · After-the-fact arithmetic check of the shared-cell inequality
+
+**🕰️ Already seen** · written down 2026-12-29
+
+- **What we'd expect:** The sum of the positive excesses in the three-bit cube does not exceed the cell variance. Recorded after the calculation.
+- **Why:** R497. The proof bounds those excesses by successive conditional variance increments.
+- **Follows from:** [R497](RESULTS.md#r497)
+- **Where to look:** All 6,560 nonempty subsets with one sign per included point in explorations/requirements-for-complexity/prefix_check.py.
+- **We'd be wrong if:** An excess above variance by more than 1e-13 requires investigation.
+- **Who else would predict it:** An algebra audit of a deterministic inequality, with no empirical claim. Exclude from prospective evidence.
+- **What happened (2026-12-29):** No violation in the enumeration. 338 nonconstant cases reached equality within tolerance. The checker ran it without preregistration. See PREFIX-CHECK.md.
+
+<a id="p35"></a>
+### P35 · An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For comparisons around the ring, one classical bit reaches visibility 1/(4 sin(π/8)), one qubit reaches sin(π/4)/(2 sin(π/8)), and a full return gives one. The signed amplitude is one quarter of each value. A hidden full copy eliminates the response.
+- **Why:** D219. The same channel has to support every neighbouring phase question. Its Choi trace and spectrum limit those contrasts simultaneously.
+- **Follows from:** [R485](RESULTS.md#r485), [R507](RESULTS.md#r507), [R508](RESULTS.md#r508)
+- **Where to look:** explorations/record-access-and-interference/FREEZE.md. Fourier bins, hybrid Bell returns, hidden copies and seeded isometries.
+- **We'd be wrong if:** Any equality or positive bound excess exceeds 1e-9 on the prescribed channel, fringe and control cases in FREEZE.md, including the closing edges.
+- **Who else would predict it:** Ordinary unitary theory gives these predictions. The calculations test channel and control accounting. They cannot establish a unique outcome.
+- **What happened (2026-12-29):** Frozen at 77932fc3. The independent script passed all 188 cyclic edges in the three constructed families and nine seeded channel controls. Eight paths gave 0.65328148 and 0.92387953 for the bit and qubit. See TESTS.md.
+
+<a id="p36"></a>
+### P36 · Two resets that agree on classical-input spectator fringes can have different coherent errors
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At edge angle θ a discarded-qubit rotation and an extra waste flag both return cos θ on classical reset inputs. The plus probe sees exp(iθ) and cos θ. Endpoint distances are sin(Dθ/2) and its square.
+- **Why:** D218. A first-order rotation can hide from the two classical qubit preparations. Coherent tests expose its generator.
+- **Follows from:** [R486](RESULTS.md#r486), [R509](RESULTS.md#r509)
+- **Where to look:** explorations/record-access-and-interference/FREEZE.md. Three chain lengths, three angles, control resets and two rank checks.
+- **We'd be wrong if:** Any prescribed complex fringe or endpoint error exceeds 1e-9, or either anchored rank differs using the 1e-8 singular-value cutoff in FREEZE.md.
+- **Who else would predict it:** Standard quantum channels predict the difference. These tests concern a promised model, with no experimental calibration.
+- **What happened (2026-12-29):** Frozen at 77932fc3. All 45 endpoint distances passed. The anchored ranks were 28 with four probes and 14 with two. See TESTS.md.

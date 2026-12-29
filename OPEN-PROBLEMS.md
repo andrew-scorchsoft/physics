@@ -231,7 +231,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
 | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](DIRECTIONS.md#d213) 🌱 Ours | Not linked to one yet |
 | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](DIRECTIONS.md#d214) 🌱 Ours | Not linked to one yet |
-| [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](DIRECTIONS.md#d218) 🌱 Ours | Not linked to one yet |
+| [D217 · What is the read cost at a specified storage rate?](DIRECTIONS.md#d217) 🌱 Ours | Not linked to one yet |
+| [D220 · Can one reader keep the path while another recovers a later choice of fringe?](DIRECTIONS.md#d220) 🌱 Ours | Not linked to one yet |
+| [D221 · What is the exact one-qubit limit for five possible phase comparisons?](DIRECTIONS.md#d221) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

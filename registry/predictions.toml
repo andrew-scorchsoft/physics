@@ -450,7 +450,58 @@ tested_by = "D211 separate unitary-dilation tester"
 outcome = "Frozen as P29 at 3696ea64 before the supplement, renamed P33 after a branch collision. All 26 distances passed with largest absolute error below 3.34e-16. Integer enumeration independently reproduced P28 endpoint coverage."
 
 [[prediction]]
+id = "P29"
+title = "Shared loss changes the chance that every learner answers correctly"
+expect = "Exact repetition, shared gate, isolated and parity hub probabilities in explorations/requirements-for-complexity/FREEZE.md. In particular the hub predicts p 2^(−k) + (1−p)(1−p/2)^(k−1)."
+because = "D212. Faults on separate cells are independent, repeated uses of one cell share a fault."
+from = ["R501"]
+where = "Simulation only. Enumerate erasures and flips on the fixed grids including the separate 6-port and parity tests in FREEZE.md."
+fails_if = "Any exact difference on the grid, including the negative controls."
+rivals = "Elementary probability predicts all of these. No test of an asymptotic converse or of real hardware."
+status = "passed"
+date = "2026-12-29"
+by = "D212 lead before testing"
+tested_on = "2026-12-29"
+tested_by = "Independent D212 enumeration agent"
+outcome = "All 98 exact comparisons passed across 62 distinct settings. Frozen as P28 at 447593fd, renumbered after a simultaneous allocation. See explorations/requirements-for-complexity/TEST.md."
+
+[[prediction]]
+id = "P32"
+title = "Two banks relearn triangular rules after a sensor change"
+expect = "Every forecast and committed answer is correct and both checks pass on every bounded-fault trial. Reversing one communicated output triggers exactly one peer alarm. Inverting a strict majority of the first own coefficient flips at least the first output and triggers the honest peer."
+because = "D212. The triangular rule can be inverted from a single full labelled example. One active pilot reveals whether a route works. Majority corrects each protected block."
+from = ["R501"]
+where = "Simulation only. The exact design, trials and negative controls in explorations/requirements-for-complexity/LEARN.md. No fitted parameters."
+fails_if = "Any discrepancy in the deterministic grid, including either missing alarm. Treat violated fault limits separately."
+rivals = "Elementary circuit logic also predicts these results. A remote cache could do the same with paid traffic."
+status = "passed"
+date = "2026-12-29"
+by = "D212 lead before running the additional learner trials"
+tested_on = "2026-12-29"
+tested_by = "Independent D212 learner tester"
+outcome = "All 33,322 epochs per condition matched. One flip per triple caused no error. Both controls raised only the predicted peer alarm every time. Frozen at 7d350210. See explorations/requirements-for-complexity/LEARN-TEST.md."
+
+[[prediction]]
+id = "P34"
+title = "After-the-fact arithmetic check of the shared-cell inequality"
+expect = "The sum of the positive excesses in the three-bit cube does not exceed the cell variance. Recorded after the calculation."
+because = "R497. The proof bounds those excesses by successive conditional variance increments."
+from = ["R497"]
+where = "All 6,560 nonempty subsets with one sign per included point in explorations/requirements-for-complexity/prefix_check.py."
+fails_if = "An excess above variance by more than 1e-13 requires investigation."
+rivals = "An algebra audit of a deterministic inequality, with no empirical claim. Exclude from prospective evidence."
+status = "late"
+date = "2026-12-29"
+by = "D216 lead after the independent proof check"
+tested_on = "2026-12-29"
+tested_by = "D216 prefix reviewer"
+outcome = "No violation in the enumeration. 338 nonconstant cases reached equality within tolerance. The checker ran it without preregistration. See PREFIX-CHECK.md."
+
+[[prediction]]
 id = "P35"
+tested_by = "OpenAI Codex, independent numerical implementation after the public freeze at 77932fc3"
+tested_on = "2026-12-29"
+fails_if = "Any equality or positive bound excess exceeds 1e-9 on the prescribed channel, fringe and control cases in FREEZE.md, including the closing edges."
 title = "An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit"
 expect = "For comparisons around the ring, one classical bit reaches visibility 1/(4 sin(π/8)), one qubit reaches sin(π/4)/(2 sin(π/8)), and a full return gives one. The signed amplitude is one quarter of each value. A hidden full copy eliminates the response."
 because = "D219. The same channel has to support every neighbouring phase question. Its Choi trace and spectrum limit those contrasts simultaneously."
@@ -464,6 +515,9 @@ outcome = "Frozen at 77932fc3. The independent script passed all 188 cyclic edge
 
 [[prediction]]
 id = "P36"
+tested_by = "OpenAI Codex, independent numerical implementation after the public freeze at 77932fc3"
+tested_on = "2026-12-29"
+fails_if = "Any prescribed complex fringe or endpoint error exceeds 1e-9, or either anchored rank differs using the 1e-8 singular-value cutoff in FREEZE.md."
 title = "Two resets that agree on classical-input spectator fringes can have different coherent errors"
 expect = "At edge angle θ a discarded-qubit rotation and an extra waste flag both return cos θ on classical reset inputs. The plus probe sees exp(iθ) and cos θ. Endpoint distances are sin(Dθ/2) and its square."
 because = "D218. A first-order rotation can hide from the two classical qubit preparations. Coherent tests expose its generator."
