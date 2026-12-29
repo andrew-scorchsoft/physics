@@ -1,4 +1,4 @@
-"""Compare both independent reports against the pre-registered P43 conjunction."""
+"""Compare both independent reports against the pre-registered P44 conjunction."""
 
 import json
 import math

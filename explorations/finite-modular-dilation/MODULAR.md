@@ -24,6 +24,8 @@ Identify the matrix unit in row $i$ of the first and column $j$ of the second wi
 
 ## 2. The cost of preparing both probes through one side
 
+The one-contraction modular bound is KNOWN. See [Blanco-Romero and Almenares Mendoza, Corollary 2, (15)](https://arxiv.org/pdf/2605.18640). Here the dilation requirement forces the relevant tail on at least one member of a specified pair.
+
 Suppose a successful preparation on $\Omega$ uses a left contraction $C$ so that $C\sqrt\rho=\sqrt q\,\psi$. Allow a different contraction for $J\psi$ with success probability $q'$. Set $L=\pi F/16$. At least one of the probes has squared mass above $1/8$ on units with $p_i>e^L p_j$ (use the central interval in the bandwidth estimate and transpose if needed). For that probe, say the former,
 
 $$
