@@ -249,8 +249,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](DIRECTIONS.md#d266) 🌱 Ours | Not linked to one yet |
 | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](DIRECTIONS.md#d267) 🌱 Ours | Not linked to one yet |
 | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
-| [D268 · Does gravity force everything to share one top speed?](DIRECTIONS.md#d268) 🌱 Ours | Not linked to one yet |
-| [D269 · Can space made of finite bits have one top speed without tuning?](DIRECTIONS.md#d269) 🌱 Ours | Not linked to one yet |
+| [D271 · Must a grainy universe with equal steps slow high-energy light down?](DIRECTIONS.md#d271) 🌱 Ours | Not linked to one yet |
+| [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

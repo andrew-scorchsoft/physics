@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **41 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **42 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
 | Held up | 12 | 61.2 | 4.1 | 2.7 |
 | Wrong as written, but a corrected version holds | 10 | 69.4 | 3.7 | 2.9 |
-| False | 12 | 57.8 | 4.2 | 2.0 |
+| False | 13 | 58.0 | 4.1 | 2.1 |
 | Already published | 6 | 64.3 | 3.5 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -53,6 +53,7 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](../../explorations/thousand-directions/territories/T15.md#t15-25) | 63 | 4 | 3 | No answer |
 | [T15-48 · When does the lightest merger beat the loudest one?](../../explorations/thousand-directions/territories/T15.md#t15-48) | 62 | 4 | 3 | False |
 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](../../explorations/thousand-directions/territories/T05.md#t05-16) | 61 | 4 | 2 | False |
+| [T10-20 · Reflection-positive lattices can only slow high-energy light down](../../explorations/thousand-directions/territories/T10.md#t10-20) | 61 | 3 | 3 | False |
 | [T19-04 · D04: no stable causal star is harder to squeeze than tidal deformability 2.18](../../explorations/thousand-directions/territories/T19.md#t19-04) | 60 | 4 | 3 | Already published |
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |

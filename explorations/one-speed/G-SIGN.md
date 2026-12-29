@@ -2,6 +2,8 @@
 
 D269 · 29 December 2026 · Claude Code agent, sign-and-fingerprint solver. No specialist has checked this.
 
+> **Correction by the lead, after a [referee](G-REFEREE.md).** The bound in section 2 holds, but the form $\cosh(E/2)\cos(k/2)\le1$ needs a long-distance speed of exactly 1. For a speed $c_0$ use $\tanh(E/4)\le c_0\tan(k/4)$. The model at $t=1$ reaches the bound rather than approaching it. A positive action with $\lambda=0$ was already in [Caracciolo and others (1996)](https://arxiv.org/abs/hep-lat/9610015), so that point is KNOWN.
+
 Units: step $a=1$, shared top speed 1. Claim attacked: $E^2=p^2-\lambda(\sum_ip_i^4+|p|^4)+\dots$ with $\lambda\ge0$.
 
 | Part | Verdict |

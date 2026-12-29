@@ -692,7 +692,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 431 | 61 | [T06-50 · An extremal five-dimensional horizon with only one rotational symmetry](explorations/thousand-directions/territories/T06.md#t06-50) | Core bet | Not started |
 | 432 | 61 | [T07-14 · Can a unified symmetry stay broken in a hot universe once loops are done properly?](explorations/thousand-directions/territories/T07.md#t07-14) | Core bet | Not started |
 | 433 | 61 | [T07-54 · Extra-dimensional SU(5): how much matter to reach our vacuum?](explorations/thousand-directions/territories/T07.md#t07-54) | Quick win | Not started |
-| 434 | 61 | [T10-20 · Reflection-positive lattices can only slow high-energy light down](explorations/thousand-directions/territories/T10.md#t10-20) | Core bet | Not started |
+| 434 | 61 | [T10-20 · Reflection-positive lattices can only slow high-energy light down](explorations/thousand-directions/territories/T10.md#t10-20) | Core bet | Done |
 | 435 | 61 | [T12-02 · Do charged black holes still merge reversibly?](explorations/thousand-directions/territories/T12.md#t12-02) | Quick win | Not started |
 | 436 | 61 | [T12-22 · When quantum focusing fails, does the second law fail with it?](explorations/thousand-directions/territories/T12.md#t12-22) | Quick win | Not started |
 | 437 | 61 | [T13-10 · A dark force that switches off by today still leaves a lensing scar](explorations/thousand-directions/territories/T13.md#t13-10) | Quick win | Not started |

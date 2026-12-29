@@ -230,8 +230,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](#d265) | Idea | In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened? |
 | Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Idea | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
 | Not yet | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](#d267) | Idea | Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole? |
-| Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Active | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
-| Not yet | [D269 · Can space made of finite bits have one top speed without tuning?](#d269) | Active | Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned? |
+| Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Done | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
+| Not yet | [D269 · Can space made of finite bits have one top speed without tuning?](#d269) | Done | Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned? |
+| Not yet | [D271 · Must a grainy universe with equal steps slow high-energy light down?](#d271) | Idea | On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed? |
+| Not yet | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](#d272) | Idea | For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3376,32 +3378,64 @@ Outside a charged, non-spinning hole, light and gravity mix. For the true mixed 
 <a id="d268"></a>
 ### D268 · Does gravity force everything to share one top speed?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast?
 
 - **Why it matters:** Theories that build space from finite pieces break relativity at the smallest scale, and quantum effects usually carry that break up to everyday energies. If gravity's own consistency removes it, such theories get their missing protection. If not, they need fine tuning.
 - **First step:** Search for both halves: whether massless gravitons can couple to matter with two speeds, and whether a phase with massless gravitons survives small breaks. Then find the simplest model in which the mismatch can be followed to long distances.
 - **What would kill it:** Both halves are already answered in print, or a simple consistent model has two matter speeds and only the two graviton modes.
+- **How it ended:** Not by itself. Gravity's rules force one speed only if nothing acts instantly, which was published in 2017. A 2020 theory has two matter speeds. Weak gravity doesn't pull speeds together.
 - **Grows from:** [D263](DIRECTIONS.md#d263), [D29](DIRECTIONS.md#d29), [R98](RESULTS.md#r98), [R655](RESULTS.md#r655)
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else in the repo lined up with the open question from D263. The blurry-network and finite-states results turned out to be two halves of it.
 - **Closest published work:** Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states. Searched: 29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches.
-- **Working notes:** [explorations/one-speed/START.md](explorations/one-speed/START.md)
+- **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
 
 <a id="d269"></a>
 ### D269 · Can space made of finite bits have one top speed without tuning?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned?
 
 - **Why it matters:** A widely used argument says a smallest length with a preferred frame clashes with experiment unless the theory is tuned or supersymmetric. A plain counterexample would tell people building discrete spacetime which models escape it, and a failure would close the gap.
 - **First step:** Search replies to Polchinski 1106.6346. Then test in small coupled models how fast the terms of the Hamiltonian fall with distance, and whether the speeds agree.
 - **What would kill it:** The Hamiltonian isn't short-range once species interact, equal steps count as tuning in any fair sense, or it's already in print.
+- **How it ended:** Yes, for light particles and under three conditions beyond equal steps. Kulkarni published the argument on 21 December 2026. We add a counterexample without the conditions and a limit on how fast waves can go on such a lattice (R686).
 - **Grows from:** [D29](DIRECTIONS.md#d29), [D268](DIRECTIONS.md#d268), [R655](RESULTS.md#r655)
 - **What we saw:** Polchinski says an equal-step lattice can't be unitary, yet Luscher built a positive one-step operator for Wilson's lattice in 1977.
 - **Closest published work:** Gambini, Rastgoo and Pullin 1106.1417 use equal-step lattices. Polchinski 1106.6346 replies that they don't describe a unitary Lorentzian theory. Searched: 29 December 2026. J-JITTER.md's search, which wasn't aimed at this. A dedicated search starts with the round.
-- **Working notes:** [explorations/one-speed/EQUAL-STEPS.md](explorations/one-speed/EQUAL-STEPS.md)
+- **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
+
+<a id="d271"></a>
+### D271 · Must a grainy universe with equal steps slow high-energy light down?
+
+**Not scored yet · Idea**
+
+On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed?
+
+- **Why it matters:** The limits on faster and slower light differ a lot in strength, so a fixed sign would tell astronomers which ones apply to this kind of lattice. A counterexample would warn that they must quote both.
+- **First step:** Take the general positive action linking neighbouring time slices, not only the four-number family, and test the polarisation at momentum (pi, pi, 0) that forced the sign there.
+- **What would kill it:** A positive equal-step gauge action whose leading correction speeds light up.
+- **Grows from:** [D269](DIRECTIONS.md#d269), [R685](RESULTS.md#r685), [R687](RESULTS.md#r687)
+- **What we saw:** Positivity failed to fix the sign for scalars. But every positive gauge action we could build still slowed light, so gauge symmetry seems to demand more.
+- **Closest published work:** Beane, Davoudi and Savage 1210.1847 have the sign for the standard action. We found no general statement. Searched: 29 December 2026. G-SIGN.md and G-REFEREE.md. Positive improved gauge actions, as in hep-lat/9610015, need checking first.
+- **Working notes:** [explorations/one-speed/G-SIGN.md](explorations/one-speed/G-SIGN.md)
+
+<a id="d272"></a>
+### D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?
+
+**Not scored yet · Idea**
+
+For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum?
+
+- **Why it matters:** Quantum simulations tune the speed of light by hand. A short-ranged Hamiltonian with equal steps built in would remove that step, and would settle whether the known protection of one top speed works in an ordinary local quantum system.
+- **First step:** In one space dimension, remove the single logarithm that spoils the flow argument in C-BUILD.md, using the light-cone bounds for spin chains.
+- **What would kill it:** An interacting model whose one-step operator stays clear of zero but whose Hamiltonian has terms with slowly falling tails, or a published proof.
+- **Grows from:** [D269](DIRECTIONS.md#d269), [R684](RESULTS.md#r684)
+- **What we saw:** Small interacting chains lose a factor of about six per site, as cleanly as free ones, yet the proof fails by one logarithm.
+- **Closest published work:** 1709.07691, conjecture 26, poses a nearby statement as a conjecture. Searched: 29 December 2026. Q-SEARCH.md, C-BUILD.md and D-BLIND.md. No theorem found.
+- **Working notes:** [explorations/one-speed/C-BUILD.md](explorations/one-speed/C-BUILD.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

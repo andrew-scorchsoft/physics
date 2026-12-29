@@ -313,6 +313,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N289](#n289) | A self-adjusting-vacuum model of dark energy with no free shape is excluded by DESI and the CMB. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N290](#n290) | How badly must phone calls alone disturb two records? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N293](#n293) | What does a small shared phase reference cost a readable record? | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N295](#n295) | A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly. | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4196,6 +4197,20 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R669](RESULTS.md#r669)
 - **Working notes:** [explorations/shared-past/round2/REFERENCE.md](explorations/shared-past/round2/REFERENCE.md)
 
+<a id="n295"></a>
+### N295 · A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing improved lattice actions. An energy above the curve shows at once that the action has lost positivity.
+- **Closest earlier work:** Heller and others 2212.07434 and Creminelli and others 2611.17407 bound real dispersion laws from a light cone. Caracciolo and others hep-lat/9610015 have positive improved actions but no bound.
+- **What we add:** The bound, the action that reaches it, and the weaker version when only one kind of reflection is positive. We found no earlier example.
+- **What we searched:** 29 December 2026. G-SIGN.md and G-REFEREE.md: arXiv, INSPIRE both ways, Zenodo and the web. Luscher and Weisz 1984 was read as an abstract only.
+- **Weak point:** Free fields. The versions with interactions have had less checking. A positive action with no leading error was already known (Caracciolo and others 1996).
+- **Paper:** A four-page note at most. It first needs Luscher and Weisz read in full and a fresh referee for the interacting version.
+- **The full record:** [R686](RESULTS.md#r686)
+- **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4302,3 +4317,8 @@ Every result that still stands is either above or here.
 | [R661](RESULTS.md#r661) | The core lemma is Kirzhnits's and the ground-state case is Suassuna's. Our repaired wording has no fresh referee. |
 | [R662](RESULTS.md#r662) | One evaluation with no referee. Useful as a warning about that model's vacuum. |
 | [R663](RESULTS.md#r663) | Largely implied by earlier work, and it doesn't cover the authors' final model. |
+| [R680](RESULTS.md#r680) | A model calculation with no referee, for a route that fails anyway. |
+| [R681](RESULTS.md#r681) | Elementary, and experts would probably call it obvious. |
+| [R683](RESULTS.md#r683) | Known. Kulkarni published the argument on 21 December 2026, and lattice theorists have had the parts since 1977 to 1984. |
+| [R684](RESULTS.md#r684) | A short calculation with no referee. The useful case, with interactions near the continuum, is still open. |
+| [R687](RESULTS.md#r687) | A count with no referee, and close to standard lattice knowledge. It feeds the question in D271. |

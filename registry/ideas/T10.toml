@@ -223,6 +223,7 @@ scorer_notes = ["Order (ka)^2 splitting matches existing dimension-six birefring
 
 [[idea]]
 id = "T10-20"
+status = "done"
 title = "Reflection-positive lattices can only slow high-energy light down"
 claim = "In any lattice theory with emergent relativity that is reflection positive about both sites and bonds, the first lattice correction lowers the speed of a stable gapless particle along the lattice axes as its momentum rises. Faster-than-light corrections need couplings that break reflection positivity."
 why = "Astrophysical limits on faster-than-light photons are far stronger than on slower ones. A sign theorem would tell us which lattices the strong limits actually touch."
@@ -233,6 +234,10 @@ descendant = false
 helps = ["T01", "T16", "T04"]
 scores = [2, 3, 4, 4, 3, 3, 3, 2]
 scorer_notes = ["Free case is immediate and a spatial spectral representation suggests an interacting proof. Search found no prior statement; clean counterexample test.", "Free case holds; interacting proof is unclear because the spatial transfer matrix fixes residues, not the curvature of the pole. Closest 1201.3415 on lattice spectral representations. A real theorem would interest several fields.", "Free case is a one-line moment argument. Interacting case is the real claim and has no route beyond small chains, where the gapless branch isn't a stable particle. No earlier sign theorem found."]
+verdict = "false"
+outcome = "FALSE as worded. A positive lattice with diagonal links speeds waves up, so positivity doesn't fix the sign. It does cap the speed-up (R686). For light the sign is still open (D271). See explorations/one-speed/G-SIGN.md."
+prior_check = "Searched on 29 December 2026: arXiv, INSPIRE, Zenodo and the web. We found no earlier example of the sign claim or of the cap."
+no_prediction = "The sign isn't fixed, so it gives no forecast. The published limits were already known when we looked."
 
 [[idea]]
 id = "T10-21"

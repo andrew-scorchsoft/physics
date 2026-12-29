@@ -690,6 +690,15 @@ None of this says whether a result matters, or whether specialists already know 
 | [R671](#r671) | If two rows are shifted by partly known secret offsets, the gap found by messages stays below D_rec + 1 − (√(1−η−2δ) − √(NCδ))₊², where N counts translates that cover the packet, C bounds how uneven the shift law is and η is the chance of a bad shift. It holds for a pure sign under any shift law, and for any influence if the common shift is uniform and independent of the signal. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/PARTIAL-SHIFTS.md) |
 | [R672](#r672) | A single mass held split along the sphere outside a Schwarzschild hole loses coherence at the same rate as in uniform acceleration at the same proper acceleration. | ❌ False |  | [notes](explorations/shared-past/round2/WHY-HORIZON.md) |
 | [R673](#r673) | If an influence counts only when many observers can each check it, the relation of influence must be a partial order. | ❌ False |  | [notes](explorations/shared-past/round2/SCOUT-ORDER.md) |
+| [R679](#r679) | If gravity's waves have only two polarisations, every kind of matter must share one top speed. | ❌ False |  | [notes](explorations/one-speed/K-KILL.md) |
+| [R680](#r680) | In a one-loop model of a scalar and a fermion, a cut-off that only falls and whose rest frame is random in space leaves at least half of the scalar's speed shift, for jitter much finer or much coarser than the cut-off. | ✅ Proved | ⚪ No separate check | [notes](explorations/one-speed/J-JITTER.md) |
+| [R681](#r681) | On a lattice with q states per site, matter whose sound never outruns light can't be a relativistic fluid above a temperature of 2W/ln q. W is the average energy per site over all states, measured from the ground state. | ✅ Proved | ⚪ No separate check | [notes](explorations/one-speed/T-CEILING.md) |
+| [R682](#r682) | Equal steps in space and imaginary time, with a positive one-step operator, are enough to give every kind of particle one top speed. | ❌ False |  | [notes](explorations/one-speed/F-BREAK.md) |
+| [R683](#r683) | A lattice with equal steps in space and imaginary time and a positive one-step operator is an ordinary quantum system. If the quarter-turn acts on each species separately and isn't broken, and the long-distance theory is rotation-symmetric, light particles share one top speed with nothing tuned. | 🔗 Conditional |  | [notes](explorations/one-speed/D-BLIND.md) |
+| [R684](#r684) | For a free scalar or Wilson fermion on an equal-step lattice, the Hamiltonian from the one-step operator has couplings that fall exponentially with distance, even with no mass. With diagonal links that make the operator touch zero, they can fall only as 2/x. | ✅ Proved | ⚪ No separate check | [notes](explorations/one-speed/C-BUILD.md) |
+| [R685](#r685) | On an equal-step lattice with a positive one-step operator, high-energy particles can only be slower than the shared top speed. | ❌ False |  | [notes](explorations/one-speed/G-SIGN.md) |
+| [R686](#r686) | In a free finite-range lattice theory whose one-step operator is positive along time and along x, a wave with long-distance speed c obeys tanh(E/4) ≤ c tan(k/4), in units of the lattice step. | ✅ Proved | ✍️ Worked out again | [notes](explorations/one-speed/G-REFEREE.md) |
+| [R687](#r687) | On an equal-step lattice one number fixes the leading change in light's speed in every direction. It is 3:2 between a lattice axis and a body diagonal, and doesn't split the polarisations. | 🔢 Numerical |  | [notes](explorations/one-speed/G-SIGN.md) |
 
 ## Details
 
@@ -7506,3 +7515,88 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A loop of three parties survives with any number of checkable copies.
 - **Source:** [notes](explorations/shared-past/round2/SCOUT-ORDER.md)
+
+<a id="r679"></a>
+### R679 · ❌ False
+
+**If gravity's waves have only two polarisations, every kind of matter must share one top speed.**
+
+- **Why:** A theory published in 2020 has two graviton polarisations and two matter speeds. It has a built-in slicing of time and a field that acts instantly. Ban instant action and the claim is true, which was published in 2017.
+- **Source:** [notes](explorations/one-speed/K-KILL.md)
+
+<a id="r680"></a>
+### R680 · ✅ Proved
+
+**In a one-loop model of a scalar and a fermion, a cut-off that only falls and whose rest frame is random in space leaves at least half of the scalar's speed shift, for jitter much finer or much coarser than the cut-off.**
+
+- **Why:** Every term in the averaged sum is positive once the cut-off only falls, and the first is half the original.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** One loop, one model, no referee. In between those limits it's numerical. The half refers to a Gaussian cut-off.
+- **Source:** [notes](explorations/one-speed/J-JITTER.md)
+
+<a id="r681"></a>
+### R681 · ✅ Proved
+
+**On a lattice with q states per site, matter whose sound never outruns light can't be a relativistic fluid above a temperature of 2W/ln q. W is the average energy per site over all states, measured from the ground state.**
+
+- **Why:** Averaging over all states gives a least pressure, and a fluid's entropy can't pass ln q per site.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Three lines, elementary and no referee. It assumes no conserved charge that is kept in balance, and sound no faster than light at every temperature. For simple hopping matter it's about nine times looser than where relativity really fails.
+- **Source:** [notes](explorations/one-speed/T-CEILING.md)
+
+<a id="r682"></a>
+### R682 · ❌ False
+
+**Equal steps in space and imaginary time, with a positive one-step operator, are enough to give every kind of particle one top speed.**
+
+- **Why:** With two Ising spins per site, a quarter-turn can swap the species. At one coupling their speeds are 0.525 and 1.904.
+- **Source:** [notes](explorations/one-speed/F-BREAK.md)
+
+<a id="r683"></a>
+### R683 · 🔗 Conditional
+
+**A lattice with equal steps in space and imaginary time and a positive one-step operator is an ordinary quantum system. If the quarter-turn acts on each species separately and isn't broken, and the long-distance theory is rotation-symmetric, light particles share one top speed with nothing tuned.**
+
+- **Why:** The symmetry leaves one kinetic term per species, and the logarithm of the one-step operator is a proper Hamiltonian. A blind solver found the same construction.
+- **Weak point:** Known: Kulkarni, December 2026, and lattice work since 1977. A small generic change to the Hamiltonian brings the split back. Gravity isn't included.
+- **Source:** [notes](explorations/one-speed/D-BLIND.md)
+
+<a id="r684"></a>
+### R684 · ✅ Proved
+
+**For a free scalar or Wilson fermion on an equal-step lattice, the Hamiltonian from the one-step operator has couplings that fall exponentially with distance, even with no mass. With diagonal links that make the operator touch zero, they can fall only as 2/x.**
+
+- **Why:** The logarithm stays analytic while the one-step operator is clear of zero.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** No referee, though a blind solver found the scalar case too. With interactions it's proved only for weak links in space.
+- **Used in:** [D272](DIRECTIONS.md#d272)
+- **Source:** [notes](explorations/one-speed/C-BUILD.md)
+
+<a id="r685"></a>
+### R685 · ❌ False
+
+**On an equal-step lattice with a positive one-step operator, high-energy particles can only be slower than the shared top speed.**
+
+- **Why:** A free action with diagonal links is positive and speeds waves up.
+- **Used in:** [D271](DIRECTIONS.md#d271)
+- **Source:** [notes](explorations/one-speed/G-SIGN.md)
+
+<a id="r686"></a>
+### R686 · ✅ Proved
+
+**In a free finite-range lattice theory whose one-step operator is positive along time and along x, a wave with long-distance speed c obeys tanh(E/4) ≤ c tan(k/4), in units of the lattice step.**
+
+- **Why:** Positivity along both axes traps the level curve between two harmonic functions. One action reaches the bound exactly. A referee derived it separately and tested 204,184 random levels.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Free fields. The versions with interactions have had less checking. A positive action with no leading error was already known (Caracciolo and others 1996).
+- **Source:** [notes](explorations/one-speed/G-REFEREE.md)
+
+<a id="r687"></a>
+### R687 · 🔢 Numerical
+
+**On an equal-step lattice one number fixes the leading change in light's speed in every direction. It is 3:2 between a lattice axis and a body diagonal, and doesn't split the polarisations.**
+
+- **Why:** A computer count of every gauge-invariant term the lattice symmetry allows finds one.
+- **Weak point:** No referee. For the standard action, published gamma-ray timing needs a step below about 8e-28 m.
+- **Used in:** [D271](DIRECTIONS.md#d271)
+- **Source:** [notes](explorations/one-speed/G-SIGN.md)
