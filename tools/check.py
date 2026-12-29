@@ -21,6 +21,8 @@ for n in ("papers", "results", "claims", "directions"):
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
+table = (ROOT / "explorations/README.md").read_text(encoding="utf-8")
+bad += [f"explorations/{d.name}: add a row to explorations/README.md saying what it asks and what it found" for d in sorted((ROOT / "explorations").iterdir()) if d.is_dir() and any(d.rglob("*.md")) and f"]({d.name}" not in table]
 import finds, readiness; bad += finds.problems() + readiness.problems()
 for f in files:
     rel = f.relative_to(ROOT)
