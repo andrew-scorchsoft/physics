@@ -3153,3 +3153,17 @@ spark = "One swap event was proved exactly dark and causal, but it picks out a p
 closest = "Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses."
 searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting."
 notes = "explorations/dark-means-quantum/counterexample/REPORT.md"
+
+[[direction]]
+id = "D210"
+title = "What can imperfect histories rule out about dimension and conformal geometry?"
+status = "active"
+question = "Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress?"
+why = "A causal-set experiment needs a test of geometric consistency before it interprets clocks or fits curvature."
+first = "Test the Weyl question of PR #103 (D205), with fixed-target replay and pulse controls (D203–204). Keep record generation separate."
+kill = "A flat realisation, hidden timing or unjustified sampling destroys a proposed certificate. Test on a second family of signals."
+from = ["D132","D139","D161","D186"]
+spark = "A detector can change volume while leaving all retained comparisons intact."
+closest = "Nenashev and Baranovskii use exact null incidences. Braun extends dense chronological matches."
+searched = "29 December 2026. See the search record in histories-select-geometry."
+notes = "explorations/histories-select-geometry/PLAN.md"
