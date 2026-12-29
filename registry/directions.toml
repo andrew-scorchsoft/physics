@@ -298,7 +298,7 @@ spark = "explorations/named-problems/q0031/escape/REPORT.md, section 5: a unifor
 closest = "arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this."
 searched = "27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found."
 was = "T04-107"   # its number on the retired list
-outcome = "Yes for a mass that changes in time, no simple rule yet for a wall standing still in space. In two dimensions the rule is exact on average and proved quiet for a switch or a steady drift (R469). In four it's approximate and useful only when the mass is well below the grain scale (R473). It fails in an expanding universe, because counting points is a poor clock (R474). Asking to be exact for every mass or every nearly flat web forces growing noise (R471, R475)."
+outcome = "Yes for a mass that switches a few times or drifts one way in time. No simple rule yet for one that goes up and down for ever, or for a wall standing still in space (R484). In two dimensions the rule is exact on average and proved quiet for a switch or a steady drift (R469). In four it's approximate and useful only when the mass is well below the grain scale (R473). It fails in an expanding universe, because counting points is a poor clock (R474). Asking to be exact for every mass or every nearly flat web forces growing noise (R471, R475)."
 verdict = "A narrow step for people who put fields on causal sets, not a breakthrough. The method is known in other fields. Carries on as D208 and D209."
 
 [[direction]]
@@ -3160,11 +3160,11 @@ searched = "29 December 2026, light: arXiv, INSPIRE, Zenodo and the web, by the 
 id = "D208"
 title = "Can a wave cross a wall that stands still on a random web?"
 status = "idea"
-question = "Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions?"
+question = "Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever."
 why = "A mass that differs from place to place for ever is the hard case that our rule for a changing mass can't handle. Without it, a random web can't hold matter in a background that varies in space."
 first = "Try the referee's two cheap changes in four dimensions: scale the link term by the one number that removes a false massless wave, and treat the mass at both ends alike. See whether the average at a wall stops growing."
 kill = "A proof that every exact rule using order and local masses grows at a wall standing still, or a published rule that already copes."
-from = ["R469", "R472", "R473"]
+from = ["R469", "R472", "R473", "R484"]
 notes = "explorations/changing-mass/referee-3/REPORT.md"
 spark = "The same rule is quiet for a switch in time and grows at a wall. In four dimensions even its average grows there, and the referee traced much of the error elsewhere to one false massless wave with a one-number fix."
 closest = "Šikula (zenodo.24427611, section 25) evolves a field with a kink on a web, step by step. Pellegrin (zenodo.23007130) rebuilds positions for one constant mass."

@@ -63,7 +63,7 @@ and ‖N_j‖ is at most a polynomial of degree j in V.
 
 **B2:** each product is at most (B/j)^j. Put l = j−i, X = CBV and Y = C²B²V/ρ. Since j^j ≥ j! ≥ l!i!, the i-th term contributes at most 2^{l+i}X^{2l}Y^i/(l!⁶i!⁴) to the square of the j-th norm. Take roots, add over j, and use Σa^l/l!³ ≤ exp(3a^{1/3}) and Σb^i/i!² ≤ exp(2√b). ∎
 
-**Covered:** any fixed number of switches in time (B1), and any bounded mass that only rises, or only falls, towards the future (B2). **Not covered:** a wall standing still, where B is infinite, or a slow, steady variation in space, where B grows like τ. In those cases this rule's noise does grow in our runs (NUMERICAL).
+**Covered:** any fixed number of switches in time (B1), and any bounded mass that only rises, or only falls, towards the future (B2). **Not covered:** a wall standing still, or [a mass that oscillates for ever](../oscillating/README.md), where B is infinite, or a slow, steady variation in space, where B grows like τ. In those cases this rule's noise does grow in our runs (NUMERICAL).
 
 ---
 

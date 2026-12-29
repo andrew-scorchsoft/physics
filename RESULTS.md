@@ -473,12 +473,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R452](#r452) | Requiring records to last picks out a direction of time. | ❌ False |  | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R453](#r453) | Every set of statistics from interventions at fixed times on given registers has one mechanism in which the record was left alone between those times and another in which it was blanked and rebuilt. No later test at those times tells them apart. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R454](#r454) | If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
-| [R469](#r469) | On a random web in flat two-dimensional spacetime, one rule using only causal order and the mass at each point has exactly the right average for every bounded, non-negative mass. Its noise grows more slowly than any exponential when the mass changes by a limited total amount along every causal chain, as with a switch in time or a steady one-way drift. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/check-repairs/THEOREMS.md) |
+| [R469](#r469) | On a random web in flat two-dimensional spacetime, one rule using only causal order and the mass at each point has exactly the right average for every bounded, non-negative mass. Its noise grows more slowly than any exponential when the mass changes by a limited total amount along every causal chain, as with a switch in time or a steady one-way drift. | ✅ Proved | ✍️ Worked out again | [G13](PAPERS.md#g13) |
 | [R470](#r470) | In two dimensions a rule using only order and local masses can be exactly right on average for every bounded mass, and quiet at every uniform mass at once. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/build/PROOF.md) |
-| [R471](#r471) | In two dimensions, no rule that sees the mass only at a random web's points can be exactly right on average for every bounded mass near a given value and also keep its noise in proportion to the signal. The noise must grow exponentially for some mass that flickers below the point spacing, even if the rule knows every position. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/check-repairs/THEOREMS.md) |
+| [R471](#r471) | In two dimensions, no rule that sees the mass only at a random web's points can be exactly right on average for every bounded mass near a given value and also keep its noise in proportion to the signal. The noise must grow exponentially for some mass that flickers below the point spacing, even if the rule knows every position. | ✅ Proved | 👥 Found twice | [G13](PAPERS.md#g13) |
 | [R472](#r472) | In two dimensions a wave can cross a wall between two masses standing still in space without growing noise, if small errors in the average are allowed. The rule reads positions off the causal order and then solves the ordinary wave equation. At one point per unit volume its error is 0.3 to 1.6 times the wave, and at four it is 0.13 to 0.4 times. | 🔢 Numerical |  | [notes](explorations/changing-mass/referee-2/REPORT.md) |
-| [R473](#r473) | In four flat dimensions, the rule of R469 built on Gravity 13's kernel carries one classical wave through a switch in time or a steady drift. Its average error shrinks roughly as one over the square root of density. For a blurred source and detector, noise passes signal about 5 to 10 times later than when mass is added step by step. | 🔢 Numerical |  | [notes](explorations/changing-mass/referee-3/REPORT.md) |
-| [R474](#r474) | Quiet wave rules that read only the number of points between two events, including Gravity 13's, get a massive wave's phase wrong in an expanding universe. The error is about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era, and more points don't cure it. | 🔢 Numerical |  | [notes](explorations/changing-mass/expanding/REPORT.md) |
+| [R473](#r473) | In four flat dimensions, the rule of R469 built on Gravity 13's kernel carries one classical wave through a switch in time or a steady drift. Its average error shrinks roughly as one over the square root of density. For a blurred source and detector, noise passes signal about 5 to 10 times later than when mass is added step by step. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R474](#r474) | Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
 | [R475](#r475) | In two dimensions, a rule for a massive scalar wave that is exactly right on average on every nearly flat random web must be Johnston's sum over chains, whose noise grows exponentially. It holds even if the rule knows all the coordinates. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/expanding/THEOREM.md) |
 | [R476](#r476) | For a massive scalar with conformal coupling in four dimensions, no rule on a random web with a finite mean square is exactly right on average for every nearly flat conformal geometry. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/referee-4/REPORT.md) |
 | [R477](#r477) | On a fixed random web, a quantum scalar field can't escape growing noise in its commutator by a choice of state, because the vacuum's own spread must grow with it. Johnston's square-root rule for spin-1/2 contains the same growing part. | ✅ Proved | ⚪ No separate check | [notes](explorations/changing-mass/realism/REPORT.md) |
@@ -486,6 +486,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R479](#r479) | Four dimensions turns up in two of our calculations, the most entangled state at fixed spacetime volume and the wobble of a ball's edge on a random web, for one shared reason. | ❌ False |  | [notes](explorations/why-four/link/REPORT.md) |
 | [R480](#r480) | For a very heavy particle, lowest energy 16, and a 1/r⁸ edge field, the critical charge peaks at 1.00309 of the weak gravity charge. That was predicted beforehand as 1.0032 ± 0.0003 from the limit where the two charges meet. | 🔢 Numerical |  | [notes](explorations/charge-limit/exact-reason/test/RESULT.md) |
 | [R481](#r481) | One exact identity or simple formula explains why the critical charge is so close to the weak gravity charge. | ❌ False |  | [notes](explorations/charge-limit/exact-reason/REPORT.md) |
+| [R482](#r482) | In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
+| [R483](#r483) | In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
 
 ## Details
 
@@ -5137,10 +5139,10 @@ None of this says whether a result matters, or whether specialists already know 
 **On a random web in flat two-dimensional spacetime, one rule using only causal order and the mass at each point has exactly the right average for every bounded, non-negative mass. Its noise grows more slowly than any exponential when the mass changes by a limited total amount along every causal chain, as with a switch in time or a steady one-way drift.**
 
 - **Why:** At every stop it uses the quiet kernel for the mass at that point, and inserts only the changes. A blind agent proved it and a referee rederived it with separate code.
-- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The idea is known in probability as the parametrix method. It isn't quiet for a wall standing still in space. For single points, noise outlasts the signal until the receiver has waited about twice the switch time.
 - **Used in:** [D208](DIRECTIONS.md#d208)
-- **Source:** [notes](explorations/changing-mass/check-repairs/THEOREMS.md)
+- **Source:** [G13](PAPERS.md#g13)
 
 <a id="r470"></a>
 ### R470 · ✅ Proved
@@ -5158,9 +5160,9 @@ None of this says whether a result matters, or whether specialists already know 
 **In two dimensions, no rule that sees the mass only at a random web's points can be exactly right on average for every bounded mass near a given value and also keep its noise in proportion to the signal. The noise must grow exponentially for some mass that flickers below the point spacing, even if the rule knows every position.**
 
 - **Why:** The points can't show flicker finer than their spacing, so it acts as random labels. Two agents proved it separately, one of them blind, and two referees repaired small gaps.
-- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** It says nothing about a wall, a smooth mass or a rule with a small error. The massless growth rate is in Chen and Dalang (1401.6506). The last rewrite has parts that nobody has checked.
-- **Source:** [notes](explorations/changing-mass/check-repairs/THEOREMS.md)
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It says nothing about a wall, a smooth mass or a rule with a small error. The massless growth rate is in Chen and Dalang (1401.6506).
+- **Source:** [G13](PAPERS.md#g13)
 
 <a id="r472"></a>
 ### R472 · 🔢 Numerical
@@ -5180,17 +5182,17 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two agents with separate programs agree. A short proof, read by a referee, shows that noise after one switch can't grow exponentially.
 - **Weak point:** It isn't useful with mass times spacing near 1, where one kernel with the average mass does better. Accuracy fades with time, single points don't work, and a wall standing still makes even the average grow. One pair of masses and one blur.
 - **Used in:** [D208](DIRECTIONS.md#d208)
-- **Source:** [notes](explorations/changing-mass/referee-3/REPORT.md)
+- **Source:** [G13](PAPERS.md#g13)
 
 <a id="r474"></a>
 ### R474 · 🔢 Numerical
 
-**Quiet wave rules that read only the number of points between two events, including Gravity 13's, get a massive wave's phase wrong in an expanding universe. The error is about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era, and more points don't cure it.**
+**Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era.**
 
 - **Why:** A count measures volume, and in curved spacetime volume and elapsed time drift apart. Webs in two dimensions show the wrong average.
-- **Weak point:** The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. One agent, no referee.
+- **Weak point:** The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. A counting rule that's told a constant expansion rate can be exact in two dimensions, so this isn't about every counting rule. A referee rederived the numbers and ran new webs in two dimensions.
 - **Used in:** [D209](DIRECTIONS.md#d209)
-- **Source:** [notes](explorations/changing-mass/expanding/REPORT.md)
+- **Source:** [G13](PAPERS.md#g13)
 
 <a id="r475"></a>
 ### R475 · ✅ Proved
@@ -5257,3 +5259,22 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The gap changes with the shape of the edge field, and for a heavy star the first correction changes sign with the number of dimensions. The derived formula misses the measured peaks by 0.5 to 4.3 points, worse than assuming no gap.
 - **Source:** [notes](explorations/charge-limit/exact-reason/REPORT.md)
+
+<a id="r482"></a>
+### R482 · ✅ Proved
+
+**In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension.**
+
+- **Why:** Two agents proved it by different routes. Exact fractions agree for 70 random sources in three to seven dimensions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** First order and flat space only. Erices has it for tiny balls (Zenodo 25606173, equation 4). Nobody has searched for the full version, so we don't say it's ours.
+- **Source:** [G37](PAPERS.md#g37)
+
+<a id="r483"></a>
+### R483 · 🔢 Numerical
+
+**In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%.**
+
+- **Why:** Two agents found the same strength by different methods. One derived the logarithm in it exactly.
+- **Weak point:** The fix doesn't help sharp fronts or early times. It was tried on four-dimensional webs at one density only.
+- **Source:** [G13](PAPERS.md#g13)

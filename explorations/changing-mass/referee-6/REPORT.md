@@ -2,6 +2,8 @@
 
 *29 December 2026. AI work by one fresh agent with its own programs. I derived both results before opening the reports they came from. No specialist has checked anything here.*
 
+> **Correction, 29 December 2026.** Fix 1 below calls a counting rule with H built in "exactly right". It's right only for Hτ below about 7.67, and the line in sim.txt calling the true wave "an entire function of V" is FALSE: [it has a branch point](../oscillating/README.md#the-de-sitter-kernel-isnt-exact-for-ever-or-quiet). The rest stands.
+
 | Claim | Verdict | Label |
 | --- | --- | --- |
 | 1a. The two rules have the wrong average in an expanding universe, at any density | **STANDS WITH A FIX.** Say "these two rules", not "any rule that reads only the count" | PROVED for the 2D rule in de Sitter space, and for the 4D rule there at infinite density. NUMERICAL for the other cases |

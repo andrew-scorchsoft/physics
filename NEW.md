@@ -186,7 +186,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
-| [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
@@ -285,7 +285,6 @@ The strongest case comes first. None of these is ready yet.
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
-| **Gravity 13, next version: a section on masses that change, and a caveat on curved space** | [N238](#n238), [N239](#n239) | Gravity 13 leaves this question open, and its quiet rules get the phase wrong in an expanding universe, which readers should be told. One or two pages would hold the rule, the no-go with its ways out, and the wall as open. | A fresh referee for the parts marked [NEW] in explorations/changing-mass/check-repairs/THEOREMS.md, for the curved-space drift, and for the scaled link. Open Liu and Brown 1993, and the locked Zenodo record 22810458 after 7 March 2027. A new version, never a quiet edit. |
 
 ## Details
 
@@ -3367,13 +3366,13 @@ The strongest case comes first. None of these is ready yet.
 <a id="n238"></a>
 ### N238 · Letting a wave's mass change on a random spacetime
 
-🔢 Numerical · 🔎 Full search · Maybe a paper
+🔢 Numerical · 🔎 Full search · In [G13](PAPERS.md#g13)
 
 - **Who could use it:** People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass changes in time.
 - **Closest earlier work:** Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts.
 - **What we add:** We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one.
 - **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
-- **Paper:** A new section for Gravity 13. A separate paper needs a longer four-dimensional study and a test of the referee's scaled link.
+- **Paper:** Section 9 of version 11.
 - **The full record:** [R469](RESULTS.md#r469), [R470](RESULTS.md#r470), [R472](RESULTS.md#r472), [R473](RESULTS.md#r473)
 - **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
 
@@ -3386,7 +3385,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** The statistics is textbook (Last and Penrose, 0909.3205). Bhatt (zenodo.23029357, section 10) bounds the noise of one family of average-preserving rules. Chen and Dalang (1401.6506) have the massless rate.
 - **What we add:** We found no earlier use on causal sets showing that an exact average on every nearly flat web forces the step-by-step rule.
 - **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
-- **Paper:** Short. It could join N238 in Gravity 13.
+- **Paper:** R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook.
 - **The full record:** [R471](RESULTS.md#r471), [R475](RESULTS.md#r475), [R476](RESULTS.md#r476)
 - **Working notes:** [explorations/changing-mass/expanding/THEOREM.md](explorations/changing-mass/expanding/THEOREM.md)
 
@@ -3450,4 +3449,6 @@ Every result that still stands is either above or here.
 | [R474](RESULTS.md#r474) | The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13. |
 | [R477](RESULTS.md#r477) | The first half is the known uncertainty bound, and the second is one line of algebra on a published rule. |
 | [R480](RESULTS.md#r480) | A check of a limit we argued for. Nobody has searched for it separately. |
+| [R482](RESULTS.md#r482) | A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest. |
+| [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

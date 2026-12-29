@@ -6,13 +6,13 @@
 
 ## The short answer
 
-**Yes for a mass that changes in time, if you accept limits. Not yet for a wall standing still in space.** All of it is for random webs in flat spacetime. No specialist has checked it, and it isn't a breakthrough.
+**Yes for a mass that switches a few times or drifts one way, if you accept limits. Not yet for a wall standing still in space, or a mass that goes up and down for ever.** (This page first said "yes for a mass that changes in time". That was too wide: [an oscillating mass breaks the rule](oscillating/README.md).) All of it is for random webs in flat spacetime. No specialist has checked it, and it isn't a breakthrough.
 
 In four dimensions, there's a rule using only causal order and the local mass that lets one classical wave cope with a mass that switches once in time, or drifts steadily. Its average gets closer to the right one as the points get closer, and after a switch its noise can't grow exponentially. In our runs it's useful only when the mass is well below the grain scale and the source and detector are spread out, and its accuracy fades with time.
 
 | Finding | State |
 | --- | --- |
-| **The frozen rule in two dimensions.** Exact average for every bounded mass, and quiet for a switch in time or a steady drift. Not quiet for a wall at rest | [R469](../../RESULTS.md), PROVED, refereed. [Proofs](check-repairs/THEOREMS.md) |
+| **The frozen rule in two dimensions.** Exact average for every bounded mass, and quiet for a switch in time or a steady drift. Not quiet for a wall at rest, or for [a mass that oscillates for ever](oscillating/README.md) (R484) | [R469](../../RESULTS.md), PROVED, refereed. [Proofs](check-repairs/THEOREMS.md) |
 | **An exact rule that's quiet at every uniform mass**, by splitting the points at random | [R470](../../RESULTS.md), PROVED, refereed. [Proof](build/PROOF.md) |
 | **A no-go.** Exactly right for every mass, including flicker finer than the points, forces exponential noise | [R471](../../RESULTS.md), PROVED twice, refereed |
 | **A wall at rest can be crossed** by rebuilding positions, with errors of about the size of the wave. That's a cheap yes (K1) | [R472](../../RESULTS.md), NUMERICAL, two programs |
@@ -26,9 +26,11 @@ In four dimensions, there's a rule using only causal order and the local mass th
 
 **Which kill tests fired.** K1 fired for the rebuilt rule. K2 fired, but only if the class includes flicker finer than the grain, or every nearly flat web. K3 didn't fire for the whole, though the parts are known. K4 and K5 didn't.
 
+**Where it's written up.** Section 9 of [Gravity 13](../../papers/gravity/gravity-13/README.md), version 11. A [fifth referee](referee-5/REPORT.md) checked the last unread proof steps, and a [sixth](referee-6/REPORT.md) the two warnings.
+
 ## Ways out of the no-go
 
-It isn't a no-go for grainy spacetimes. It says that some mass, flickering finer than the points, defeats every exact rule, ours included. It doesn't touch a slow change in time, where ours stays quiet. You escape it by any one of these:
+It isn't a no-go for grainy spacetimes. It says that some mass, flickering finer than the points, defeats every exact rule, ours included. It doesn't touch a one-way drift, where ours stays quiet. You escape it by any one of these:
 
 - Accept a small fixed error in the average.
 - Ask for fewer backgrounds, such as smooth ones.
@@ -39,10 +41,9 @@ It isn't a no-go for grainy spacetimes. It says that some mass, flickering finer
 
 ## What it leaves open
 
-- **A wall standing still.** Is there an order-only rule that's right on average and quiet? [D208](../../DIRECTIONS.md#d208)
+- **A wall standing still, or a mass that oscillates for ever.** Is there an order-only rule that's right on average and quiet? [D208](../../DIRECTIONS.md#d208)
 - **An expanding universe.** Does the longest chain of points make a good enough clock? [D209](../../DIRECTIONS.md#d209)
 - **A mass in two places.** Which quantum rule for growing a web allows it? [D207](../../DIRECTIONS.md#d207)
-- **Unchecked parts.** The steps marked [NEW] in [THEOREMS.md](check-repairs/THEOREMS.md), and the referee's scaled link, need a fresh reader before any paper.
 
 What failed is in [DEAD-ENDS.md](DEAD-ENDS.md).
 
@@ -80,7 +81,7 @@ Written on 28 December 2026, before any work.
 | Blind no-go | No, only the question | `blind` |
 | Realism | Yes | `realism` |
 | Full search | Yes | `search` |
-| Referees, one job each | Only the claim | `referee-1` to `referee-4` |
+| Referees, one job each | Only the claim | `referee-1` to `referee-6` |
 | Repairs checked | Yes | `check-repairs` |
 | Judge | All seven reports | `judge` |
 | Four dimensions, expanding universe | Yes | `four-d`, `expanding` |
@@ -94,7 +95,7 @@ Written on 28 December 2026, after [the judge's report](judge/REPORT.md) and bef
 
 K(y, x) = k_μ(x)(y, x) − (1/ρ) Σ_z (μ(z) − μ(x)) k_μ(x)(z, x) K(y, z), summed over the points z between y and x.
 
-It uses the local mass at every stop and pays only for changes. We call it the frozen rule. In two dimensions it's exact on average for every bounded mass, and quiet for a change in time.
+It uses the local mass at every stop and pays only for changes. We call it the frozen rule. In two dimensions it's exact on average for every bounded mass, and quiet for a switch in time.
 
 **Cases:** a switch in time, a steady one-way drift, and a wall standing still in space, which we expect to fail. The source and detector are blurred, and the step-by-step rule runs beside it on the same webs.
 

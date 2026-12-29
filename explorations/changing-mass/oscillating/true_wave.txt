@@ -1,0 +1,6 @@
+check, uniform mass 1, tau 16: -0.08744661300863306 exact .5 J0(16) = -0.08745
+oscillating every 6, tau 8 [np.float64(-0.03913), np.float64(-0.03914)]
+oscillating every 6, tau 16 [np.float64(0.04141), np.float64(0.04127)]
+oscillating every 6, tau 24 [np.float64(-0.05493), np.float64(-0.05419)]
+oscillating every 6, tau 32 [np.float64(0.01049), np.float64(0.00978)]
+oscillating every 6, tau 48 [np.float64(0.0488), np.float64(0.0503)]

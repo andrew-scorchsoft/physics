@@ -3481,13 +3481,13 @@ id = "N238"
 title = "Letting a wave's mass change on a random spacetime"
 size = "useful"
 results = ["R469", "R470", "R472", "R473"]
-use = "People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass changes in time."
+use = "People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way."
 closest = "Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts."
 ours = "We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one."
 search = "full"
 searched = "28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened."
-paper = "maybe"
-paper_note = "A new section for Gravity 13. A separate paper needs a longer four-dimensional study and a test of the referee's scaled link."
+paper = "G13"
+paper_note = "Section 9 of version 11."
 notes = "explorations/changing-mass/README.md"
 
 [[find]]
@@ -3501,7 +3501,7 @@ ours = "We found no earlier use on causal sets showing that an exact average on 
 search = "full"
 searched = "28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened."
 paper = "maybe"
-paper_note = "Short. It could join N238 in Gravity 13."
+paper_note = "R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook."
 notes = "explorations/changing-mass/expanding/THEOREM.md"
 
 [[find]]
@@ -3530,8 +3530,14 @@ why = "The first half is the known uncertainty bound, and the second is one line
 result = "R480"
 why = "A check of a limit we argued for. Nobody has searched for it separately."
 
-[[write]]
-title = "Gravity 13, next version: a section on masses that change, and a caveat on curved space"
-finds = ["N238", "N239"]
-why = "Gravity 13 leaves this question open, and its quiet rules get the phase wrong in an expanding universe, which readers should be told. One or two pages would hold the rule, the no-go with its ways out, and the wall as open."
-needs = "A fresh referee for the parts marked [NEW] in explorations/changing-mass/check-repairs/THEOREMS.md, for the curved-space drift, and for the scaled link. Open Liu and Brown 1993, and the locked Zenodo record 22810458 after 7 March 2027. A new version, never a quiet edit."
+[[skip]]
+result = "R482"
+why = "A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest."
+
+[[skip]]
+result = "R483"
+why = "A flaw in one of our own rules, with a fix. It matters only to people who use that rule."
+
+[[skip]]
+result = "R484"
+why = "A limit on our own rule in N238. The paper states it next to the rule."
