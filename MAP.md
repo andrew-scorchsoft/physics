@@ -454,6 +454,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R522](RESULTS.md#r522) Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D. | None | [D224](DIRECTIONS.md#d224) |
 | [R527](RESULTS.md#r527) Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | None | [D225](DIRECTIONS.md#d225) |
 | [R528](RESULTS.md#r528) On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | None | [D225](DIRECTIONS.md#d225) |
+| [R578](RESULTS.md#r578) On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed. | None | [D244](DIRECTIONS.md#d244) |
+| [R579](RESULTS.md#r579) Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ). | None | [D244](DIRECTIONS.md#d244) |
 
 ## The thread running through it
 

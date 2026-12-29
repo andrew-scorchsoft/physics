@@ -207,6 +207,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N250](#n250) | How accurate an archive can be at the maximum late-choice fringe | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N251](#n251) | When independence changes the decay rate of recoverable interference | ✅ Proved | 🔎 Full search | In [F12](PAPERS.md#f12) |
 | [N253](#n253) | Bits and qubits become equivalent for a single late phase question on a large block | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N266](#n266) | Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N267](#n267) | A preferred frame in the noise doesn't keep empty space dark in a published classical gravity | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3745,6 +3747,34 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Separate technical note. Seek a further priority check against quantum source coding and an efficient implementation before proposing another paper.
 - **The full record:** [R527](RESULTS.md#r527), [R528](RESULTS.md#r528)
 - **Working notes:** [explorations/causal-classicality/ASYMPTOTIC.md](explorations/causal-classicality/ASYMPTOTIC.md)
+
+<a id="n266"></a>
+### N266 · Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People building canonical gravity on lattices or tetrahedra, who want constraints that close exactly. It says which condition to relax, and by how little.
+- **Closest earlier work:** Wall 1201.2489 and Smolin gr-qc/9609034 on ultralocal constraints. Bahr, Dittrich and He 1011.3667 suggest non-local theories may be needed. Lemm and Wessel 2411.19241 for commuting quantum terms. Haah and others 1801.03922 for commutators and tails.
+- **What we add:** We found no earlier example of a proof without site clocks, of analyticity as the deciding condition, or of the pair of results together.
+- **What we searched:** 29 December 2026. A full round for the first version of the claim. One short round for these sharper versions. Zenodo record 24561963 was restricted.
+- **Paper:** A short note for the lattice gravity community. It first needs a full search on the sharper claims, a referee for the final wording and a worked gravity example.
+- **The full record:** [R578](RESULTS.md#r578), [R579](RESULTS.md#r579)
+- **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
+
+<a id="n267"></a>
+### N267 · A preferred frame in the noise doesn't keep empty space dark in a published classical gravity
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Groups building classical, noisy theories of gravity. The next version has to change gravity's average response to matter above some energy, because no choice of noise is enough.
+- **Closest earlier work:** Oppenheim 1811.03116 eqs 129-130 and Diosi 2404.07723 eq 29 already have infinite heating from local noise. Our Gravity 23 implies the infinity.
+- **What we add:** We found no earlier example of the rate for this kernel, or of a floor for gravity that no coupling can beat.
+- **What we searched:** 29 December 2026. arXiv, INSPIRE with citing papers, and the web, by two agents. Zenodo search was of no use.
+- **Weak point:** Lowest order. It takes the smallest decoherence the paper allows, which the paper doesn't state for this kernel. The authors expect couplings to change with energy. That can't help, but a change in the average response could.
+- **Paper:** It could go into the next version of Gravity 23, which needs nine repairs anyway.
+- **Who might want to know:** It bears on Oppenheim and Sajjad's Appendix C, which they call brief and leave for future work. Andrew hasn't written to them. Not yet worth an email: it needs a fresh referee and a check of the sky limit first.
+- **The full record:** [R580](RESULTS.md#r580)
+- **Working notes:** [explorations/preferred-frame-glow/README.md](explorations/preferred-frame-glow/README.md)
 
 ## What we left out, and why
 

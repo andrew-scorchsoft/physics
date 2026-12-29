@@ -2,6 +2,8 @@
 
 29 December 2026. Worked from scratch by a Claude agent. No specialist has checked it and no second agent has refereed the proofs.
 
+> **Corrected after [a second referee](../referee-2/REPORT.md), 29 December 2026.** Four sentences below are wrong as written. (1) Lemma 1's "weak closure is enough" is FALSE: the brackets must close with smooth coefficients, or the constraints must be independent. Theorem 1 and the short answer need the same condition. (2) "Cannot carry any signal" is too strong: equations between local records are protected, but far data can set how long a local clock runs. (3) In Theorem 3, C isn't constant: it's J exp(σ²/2δ²)/(1 − δ/δ*). (4) In 3d, the small disagreement holds only for small enough tilt. The [README](../README.md) has the repaired statements.
+
 ## Short answer
 
 On a lattice, these four things cannot all hold together:

@@ -201,8 +201,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Done | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
-| Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Active | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
+| Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Done | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
 | Not yet | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](#d243) | Done | In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable? |
+| Not yet | [D244 · Does the best way of slicing time reveal the signal speed?](#d244) | Active | For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2890,17 +2891,18 @@ With gravity's constraints imposed, so that a mass can't be separated from its f
 <a id="d242"></a>
 ### D242 · Does exact agreement on a network always stop signals?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock?
 
 - **Why it matters:** Lattice and loop approaches to quantum gravity want that freedom to hold exactly. If exactness, local rules and signals can't coexist, those programmes have to choose one to give up.
 - **First step:** One agent referees the short proof from the claim alone. One searches the loop quantum gravity work on propagation. One tries to remove the clock condition or build a counterexample.
 - **What would kill it:** The general statement is already published, the proof fails, or a local network with exact agreement and travelling signals exists once the clock condition goes.
+- **How it ended:** Yes for strictly local, analytic rules that close exactly with smooth coefficients (R578). No once the rules have exponentially small tails (R579), or sudden pulses. The hoped-for light cone from agreement fails as worded.
 - **Grows from:** [R568](RESULTS.md#r568)
 - **What we saw:** A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead.
-- **Closest published work:** Bahr, Dittrich and He 1011.3667 expect perfect lattice actions to be non-local. Wieland 2305.01803 leaves many cells open. Searched: 29 December 2026. arXiv and web by one agent. Zenodo, GitHub and the loop quantum gravity propagation papers still to do.
-- **Working notes:** [explorations/exact-agreement/QUESTION.md](explorations/exact-agreement/QUESTION.md)
+- **Closest published work:** Wall 1201.2489, Smolin gr-qc/9609034, Bahr, Dittrich and He 1011.3667, Lemm and Wessel 2411.19241, Haah and others 1801.03922. Searched: 29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web for the first claim. One short round for the sharper ones.
+- **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
 
 <a id="d243"></a>
 ### D243 · Does empty space shine in a published classical gravity with a preferred frame?
@@ -2917,6 +2919,21 @@ In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empt
 - **What we saw:** A fresh referee of Gravity 23 found that this row of its table could be settled by a direct calculation.
 - **Closest published work:** Oppenheim 1811.03116 eqs 129-130 and Diosi 2404.07723 eq 29 on local noise heating the vacuum. Oppenheim and Sajjad 2605.05375. Gravity 23, Theorem 3. Searched: 29 December 2026. arXiv, INSPIRE with citing papers, and the web, by two agents. Zenodo search was of no use.
 - **Working notes:** [explorations/preferred-frame-glow/README.md](explorations/preferred-frame-glow/README.md)
+
+<a id="d244"></a>
+### D244 · Does the best way of slicing time reveal the signal speed?
+
+**Not scored yet · Active**
+
+For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v?
+
+- **Why it matters:** For one chosen family the answer is no. If it holds for the best family, the light cone would follow from asking observers to agree, which is the step the records programme needs.
+- **First step:** Take free fermions on a chain, where v is known exactly. Search over switching rules for the largest clock difference that keeps the tails exponential, and compare it with 1/v.
+- **What would kill it:** A system where every family needs a much smaller clock difference than 1/v, or a published theorem on switched evolutions that already settles it.
+- **Grows from:** [R578](RESULTS.md#r578), [R579](RESULTS.md#r579)
+- **What we saw:** A referee showed that wasteful pulses can shrink the allowed clock difference without changing the physics, so only the best family could carry meaning. The free-fermion tails stopped being exponential near clock difference times speed equal to 1.
+- **Closest published work:** Petrat and Tumulka 1308.1065, Theorem 8. Haah and others 1801.03922. Space-time meshing, cs/0206002. Searched: 29 December 2026. One short round during D242.
+- **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

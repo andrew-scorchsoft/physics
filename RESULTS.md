@@ -586,6 +586,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R527](#r527) | Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/BLOCK.md) |
 | [R528](#r528) | On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | ✅ Proved | ✍️ Worked out again | [notes](explorations/causal-classicality/COMPOSITE.md) |
 | [R529](#r529) | P39 passed two implementations on all 67 specified devices and 600 edges. P41 beat the fixed rotating benchmark at all 64 endpoints. | 🔢 Numerical |  | [notes](explorations/causal-classicality/TESTS.md) |
+| [R578](#r578) | On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/README.md) |
+| [R579](#r579) | Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ). | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/clock-free/REPORT.md) |
+| [R580](#r580) | In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG. | ✅ Proved | 👥 Found twice | [notes](explorations/preferred-frame-glow/README.md) |
+| [R581](#r581) | An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity. | ❌ False |  | [notes](explorations/unerasable-energy/README.md) |
 
 ## Details
 
@@ -6362,3 +6366,44 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The replication used path-basis diagonalisation and FFTs. P40 failed separately. P41’s strongest lower bound has a rational certificate.
 - **Weak point:** Synthetic tests of quantum channels only.
 - **Source:** [notes](explorations/causal-classicality/TESTS.md)
+
+<a id="r578"></a>
+### R578 · ✅ Proved
+
+**On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed.**
+
+- **Why:** Closure lets the constraints that touch the distant data be moved to where they act trivially. Every derivative along the history then agrees, and analyticity carries that along the whole history. A second agent proved a repaired version their own way.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Far data can still set how long a local clock runs. It doesn't cover the continuum, changing lattices, finite moves or approximate closure. The moral is close to folklore.
+- **Used in:** [D244](DIRECTIONS.md#d244)
+- **Source:** [notes](explorations/exact-agreement/README.md)
+
+<a id="r579"></a>
+### R579 · ✅ Proved
+
+**Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ).**
+
+- **Why:** Switch each term off smoothly according to its own clock. The advances are then a change of basis of independent clock derivatives, and a Lieb-Robinson sum bounds their reach. A second agent rederived the constant and supplied the correct prefactor.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The prefactor grows quickly when the switching is slower than the clock difference. Infinite systems are only sketched. The ingredients are known. It doesn't cover gravity's own constraints.
+- **Used in:** [D244](DIRECTIONS.md#d244)
+- **Source:** [notes](explorations/exact-agreement/clock-free/REPORT.md)
+
+<a id="r580"></a>
+### R580 · ✅ Proved
+
+**In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG.**
+
+- **Why:** The tensor part of the noise is the same for every observer and acts at every timelike momentum. Its two parts scale as the coupling and its inverse, so they can't both be small. Two agents agree, one of them given only the source paper.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Lowest order. It takes the smallest decoherence the paper allows, which the paper doesn't state for this kernel. The authors expect couplings to change with energy. That can't help, but a change in the average response could.
+- **Source:** [notes](explorations/preferred-frame-glow/README.md)
+
+<a id="r581"></a>
+### R581 · ❌ False
+
+**An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity.**
+
+- **Why:** Scalar-tensor gravity and other rivals pass. An extra field can absorb the difference between kinds of energy. A scalar alone gives a record that is right eventually. Agreement gives general relativity only with extra inputs, and that is published.
+- **Weak point:** In a simple linear setting, an exact and prompt record does need a massless graviton. That proof has had no fresh referee.
+- **Source:** [notes](explorations/unerasable-energy/README.md)

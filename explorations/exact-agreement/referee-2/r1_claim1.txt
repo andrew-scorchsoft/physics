@@ -1,0 +1,12 @@
+ATTACK 1: brackets vanish on Sigma but do not close with smooth structure functions
+ {Ca,Cb} = -2*a*m*pb ; on Sigma (pb=0): 0
+ flow of Cb fixes pb; {Ca,pb} = 0  -> Sigma={pb=0, pu+a pm=0} smooth and invariant
+ record a=0.0: after flows of Ca, Cb, b=0.000000, constraints 0.0 0.0
+ record a=1.0: after flows of Ca, Cb, b=1.000000, constraints 0.0 0.0
+ATTACK 2: polynomial, abelian, independent, incomplete flows; an inequality carries a signal
+ {Ca,Cb} = 0  gradients independent: Ca has dpu, Cb has dpb
+ a=0.0: clock b reached 1.5708  (pi/2=1.5708)
+ a=1.0: clock b reached 40.0000  (pi/2=1.5708)
+CHECK 3: structure functions, analytic, regular: C = M(q) K, K_x=p_x+q_x q_{x+1}-type commuting energies
+ records changed at sites 4,5; worst breach of site-1 relation (using clocks 0,1) over 24 orbit points: 1.7763568394002505e-15
+exit 0

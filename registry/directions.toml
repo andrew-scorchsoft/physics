@@ -3777,16 +3777,18 @@ verdict = "Harmless for experiments, and the caveat is mostly published. Parked.
 [[direction]]
 id = "D242"
 title = "Does exact agreement on a network always stop signals?"
-status = "active"
+status = "done"
 question = "If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock?"
 why = "Lattice and loop approaches to quantum gravity want that freedom to hold exactly. If exactness, local rules and signals can't coexist, those programmes have to choose one to give up."
 first = "One agent referees the short proof from the claim alone. One searches the loop quantum gravity work on propagation. One tries to remove the clock condition or build a counterexample."
 kill = "The general statement is already published, the proof fails, or a local network with exact agreement and travelling signals exists once the clock condition goes."
 from = ["R568"]
 spark = "A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead."
-closest = "Bahr, Dittrich and He 1011.3667 expect perfect lattice actions to be non-local. Wieland 2305.01803 leaves many cells open."
-searched = "29 December 2026. arXiv and web by one agent. Zenodo, GitHub and the loop quantum gravity propagation papers still to do."
-notes = "explorations/exact-agreement/QUESTION.md"
+closest = "Wall 1201.2489, Smolin gr-qc/9609034, Bahr, Dittrich and He 1011.3667, Lemm and Wessel 2411.19241, Haah and others 1801.03922."
+searched = "29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web for the first claim. One short round for the sharper ones."
+notes = "explorations/exact-agreement/README.md"
+outcome = "Yes for strictly local, analytic rules that close exactly with smooth coefficients (R578). No once the rules have exponentially small tails (R579), or sudden pulses. The hoped-for light cone from agreement fails as worded."
+verdict = "A useful no-go for lattice gravity with its way out, close to folklore. Not a breakthrough."
 
 [[direction]]
 id = "D243"
@@ -3803,3 +3805,17 @@ searched = "29 December 2026. arXiv, INSPIRE with citing papers, and the web, by
 notes = "explorations/preferred-frame-glow/README.md"
 outcome = "It shines for every allowed coupling, at an infinite rate as written, and no choice of noise helps while the average pull is Einstein's. Two derivations agree, one of them blind."
 verdict = "Settles this row of Gravity 23's table. The next version of the theory has to change its average response, not its noise."
+
+[[direction]]
+id = "D244"
+title = "Does the best way of slicing time reveal the signal speed?"
+status = "active"
+question = "For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v?"
+why = "For one chosen family the answer is no. If it holds for the best family, the light cone would follow from asking observers to agree, which is the step the records programme needs."
+first = "Take free fermions on a chain, where v is known exactly. Search over switching rules for the largest clock difference that keeps the tails exponential, and compare it with 1/v."
+kill = "A system where every family needs a much smaller clock difference than 1/v, or a published theorem on switched evolutions that already settles it."
+from = ["R578", "R579"]
+spark = "A referee showed that wasteful pulses can shrink the allowed clock difference without changing the physics, so only the best family could carry meaning. The free-fermion tails stopped being exponential near clock difference times speed equal to 1."
+closest = "Petrat and Tumulka 1308.1065, Theorem 8. Haah and others 1801.03922. Space-time meshing, cs/0206002."
+searched = "29 December 2026. One short round during D242."
+notes = "explorations/exact-agreement/README.md"
