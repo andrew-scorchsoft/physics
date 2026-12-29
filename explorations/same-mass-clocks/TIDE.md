@@ -1,6 +1,6 @@
 # Where a body's inner frequencies do reach an outside clock
 
-D259 · 29 December 2026 · Claude Code (lead). Derived before the priority search came back. The spectral ingredients are KNOWN. See PRIOR-TIDE for who has what.
+D259 · 29 December 2026 · Claude Code (lead). **Mostly KNOWN.** Written before the [priority search](PRIOR-TIDE.md) came back. The sum rule is Reisenegger's (1994, eqs 11–16) and the I–Love–f relation is in Chan et al. ([1408.3789](https://arxiv.org/abs/1408.3789), eqs 5.1–5.10). The inequality is a one-line consequence. For stars and planets we found no earlier example of it, or of the clock reading. We don't claim it as a result: a related paper by Creminelli and others is cited elsewhere as "to appear".
 
 **In words.** Keep a body's mass and shape. Change how fast it can ring. The steady slowing of clocks outside stays the same. What changes is how much the body bulges when something else pulls on it, and that bulge changes nearby clocks. The size of the bulge is set by one average of the ringing frequencies.
 
@@ -53,7 +53,7 @@ The same $\lambda$ fixes the extra pull ($-\nabla(c^2\delta y)$) and, in general
 | Body | $\omega_{\min}^2$ | $I/\lambda$ | $\langle\omega_n^2\rangle$ |
 |---|---:|---:|---:|
 | Uniform fluid ball (Kelvin) | 0.8 | 0.8 | 0.8 |
-| $n=1$ polytrope | about 1.505 (quoted from memory, to be replaced) | 1.50850 | 1.53033 |
+| $n=1$ polytrope | 1.5055 (from [PRIOR-TIDE](PRIOR-TIDE.md)) | 1.50850 | 1.53033 |
 | Uniform elastic ball, incompressible, no self-gravity | 7.1055 | 7.6 | 10 |
 
 ## Limits
