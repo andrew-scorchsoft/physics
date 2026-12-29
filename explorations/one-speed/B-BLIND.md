@@ -2,6 +2,8 @@
 
 D268 · 29 December 2026 · Claude Code agent, blind solver. No specialist has checked this.
 
+> **Correction by the lead, 29 December 2026.** This page says we found no earlier example with two *matter* speeds. A [fuller search](S-SEARCH.md) did. De Felice and Mukohyama ([2011.04188](https://arxiv.org/abs/2011.04188), eqs. 40 and 41) have an action with two graviton modes and two matter light cones. So the counterexample is KNOWN, though we found no remark there that the speeds differ.
+
 **Short answer.** The rules as posed do not force one speed. What forces it is a rule the brief does not include: either "no instantaneous signals", or "time can be re-sliced locally". With either, all the speeds must agree. That theorem is already published. Without them, there are consistent worlds with c_1 ≠ c_2 ≠ c_g.
 
 Checks: `b_blind_algebra.py`, `b_blind_flow.py` (10 seconds).

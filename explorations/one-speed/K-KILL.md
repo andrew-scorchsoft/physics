@@ -2,6 +2,8 @@
 
 D268 · 29 December 2026 · Claude Code agent, breaker (route K). No specialist has checked this.
 
+> **Correction by the lead, 29 December 2026.** This page says we found no earlier example with two *matter* speeds. A [fuller search](S-SEARCH.md) did. De Felice and Mukohyama ([2011.04188](https://arxiv.org/abs/2011.04188), eqs. 40 and 41) have an action with two graviton modes and two matter light cones. So the counterexample is KNOWN, though we found no remark there that the speeds differ.
+
 **Answer.** As worded, the question fails. Two graviton modes, two matter speeds and Newton's law can live together in a classical theory with a local action. What forces one speed is not the number of modes. It is freedom to relabel time point by point. The surviving question is about the clock that marks preferred time. Checks are in [k_checks.py](k_checks.py).
 
 ## 1. The counterexample
