@@ -2468,7 +2468,7 @@ In a causally convex patch of a linearly polarised quadratic vacuum wave before 
 - **Why it matters:** A low-complexity physical source would make a test for curvature under unknown losses more useful than an engineered interpolation.
 - **First step:** Fix H proportional to x²−y² on a short slab. Use the transverse oscillator action before conjugacy. Bound the flat realisation independently of the chosen source layout.
 - **What would kill it:** High transverse powers or fitting a different metric to every comparison no longer test this source. A fitted flat realisation kills that pattern.
-- **How it ended:** R513–517. A fixed 50-event order occurs in a symmetric plane wave and near every nonzero Weyl point. It excludes a single flat chart with inherited comparisons. The first coordinate prescription failed an identity. The corrected one passed a separate test.
+- **How it ended:** Foundations 11, R513–517. A fixed 50-event order occurs in a symmetric plane wave and near every nonzero Weyl point. It excludes a single flat chart with inherited comparisons. The first coordinate prescription failed an identity. The corrected one passed a separate test.
 - **Grows from:** [D210](DIRECTIONS.md#d210)
 - **What we saw:** The strict order construction needs higher harmonics and a very small event budget per unit density. A plane wave lacks those harmonics.
 - **Closest published work:** Nenashev and Baranovskii need exact nulls. Ibrahim and Bombelli use a geodesic-deviation estimate. Neither yields this strict finite witness. Searched: 29 December 2026. See FINAL-SEARCH.md and SEARCH.md in histories-select-geometry. Targeted searches also included plane waves, causal sets, forbidden orders and finite Weyl estimates.
@@ -2608,7 +2608,7 @@ For the symmetric plane wave in a fixed bounded pre-focus window, what retained 
 - **Why it matters:** A detector proposal needs a rate for finding any copy in a complete sample. The cost of occupying a prescribed set of tubes can greatly overstate that rate.
 - **First step:** Fix the window, count model and error budget, then compare the tube upper bound with a coupling to flat order. Count overlaps of candidate certificates before using a rare-event approximation.
 - **What would kill it:** Targeting only the winning labels, treating overlapping subsets as independent or deleting unrecorded paths changes the problem.
-- **Grows from:** [D213](DIRECTIONS.md#d213), [R514](RESULTS.md#r514)
+- **Grows from:** [D213](DIRECTIONS.md#d213), [R514](RESULTS.md#r514), [F11](PAPERS.md#f11)
 - **What we saw:** Varying one parameter at each event already improved the sufficient intensity from fourth to third inverse power of the wave amplitude.
 - **Closest published work:** Meyer counts flat profiles. Nenashev and Baranovskii use exact nulls. The D213 power guarantee needs only one product of arcs. Searched: 29 December 2026. PLANE-PRIOR and WEYL-PRIOR cover partial-order support, local Weyl tests and plane waves. No rate for this fixed certificate found.
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)

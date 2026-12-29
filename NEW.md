@@ -196,7 +196,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N245](#n245) | One working recorder can have many quantum neighbourhoods | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
 | [N247](#n247) | How many interference questions can one detector message keep open? | ✅ Proved | 🔎 Full search | Maybe a paper |
-| [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
 
 ## Small, but we found nobody who'd done it
 
@@ -298,7 +298,6 @@ The strongest case comes first. None of these is ready yet.
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 | **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
 | **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
-| **A finite strict-order criterion for local conformal flatness** | [N249](#n249) | A single forbidden order in dimension four has positive-volume realisations near every nonzero Weyl point without requiring an exact null pair. | External mathematical review and a fresh priority check on both flat exclusions and local transfer. State chart and comparison assumptions alongside the theorem. |
 
 ## Details
 
@@ -3552,13 +3551,13 @@ The strongest case comes first. None of these is ready yet.
 <a id="n249"></a>
 ### N249 · A strict 50-event order distinguishes local conformal flatness in four dimensions
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [F11](PAPERS.md#f11)
 
 - **Who could use it:** Causal-set and Lorentzian geometry researchers can test failure of conformal flatness using open sets of events under independent losses. The one-sided version fits the earlier six-anchor interface.
 - **Closest earlier work:** Nenashev and Baranovskii, 2302.12209, Theorems 1–2 use exact null incidence. Meyer counts flat profiles. D210 used a wave tailored to the order.
 - **What we add:** We found no earlier example of one fixed strict induced order forbidden in a flat chart yet present near every nonzero Weyl point. There are two constructions and geometry-dependent bounds on sufficient exposure.
-- **What we searched:** 29 December 2026. PLANE-PRIOR and WEYL-PRIOR include primary papers, recent preprints, adjacent terminology and repository searches. Indexing is incomplete.
-- **Paper:** Combine the five-anchor proof with the independent one-sided proof. Obtain a specialist check of the local quantifiers, full induced order and comparison with exact null incidence.
+- **What we searched:** 29 December 2026. PLANE-PRIOR, WEYL-PRIOR and PAPER-SEARCH include primary papers, recent preprints, adjacent terminology and repository searches. Indexing is incomplete.
+- **Paper:** Theorems 1 and 5 give the 50-event and one-sided criteria. Sections 6 and 7 give sufficient sampling rates. Section 10 separates ideal comparisons from detector records.
 - **The full record:** [R513](RESULTS.md#r513), [R514](RESULTS.md#r514), [R515](RESULTS.md#r515)
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 

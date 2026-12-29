@@ -4538,6 +4538,7 @@ why = "A path-marking interaction can remove the local fringe before a reading. 
 
 [[result]]
 id = "R513"
+paper = "F11"
 exploration = "explorations/histories-select-geometry/TILTED.md"
 status = "proved"
 checked = "read"
@@ -4547,6 +4548,7 @@ weak = "Fine placement and exact comparisons. The profile is an idealised source
 
 [[result]]
 id = "R514"
+paper = "F11"
 exploration = "explorations/histories-select-geometry/FIFTY.md"
 status = "proved"
 checked = "read"
@@ -4556,6 +4558,7 @@ weak = "A positive observation rules out one chart with inherited Minkowski comp
 
 [[result]]
 id = "R515"
+paper = "F11"
 exploration = "explorations/histories-select-geometry/SIX.md"
 status = "proved"
 checked = "read"
