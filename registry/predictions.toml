@@ -720,3 +720,16 @@ by = "OpenAI Codex, D245 lead before numerical spectra"
 tested_by = "OpenAI Codex, separate full diagonalisation and rational quadratic form"
 tested_on = "2026-12-29"
 outcome = "Pushed at 558ef804. Minimum weights 0.711449, 0.577598 and 0.810425. The proposed 72% band retention would force negative energy by an exact rational certificate. See TESTS.md. No external measurements."
+
+[[prediction]]
+id = "P50"
+title = "Can a two-channel beam preserve an exterior force exclusion?"
+expect = "Synthetic lower bounds above 30000 for flat and held-out gently declining speeds. No exclusion of the point source or of the flat case with widened errors."
+because = "R589 and R590 have an observable sign only after flux, beam, inclination, support, distance and tail errors are propagated."
+from = ["R589","R590"]
+where = "explorations/common-modes/FREEZE.md. Synthetic protocol with explicit observational cuts."
+fails_if = "Any lower bound misses its threshold, either control excludes, or an interval misses the truth."
+rivals = "A separately populated component could give the same positive sign. Failure to exclude does not confirm a static model."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D248 lead before evaluation"
