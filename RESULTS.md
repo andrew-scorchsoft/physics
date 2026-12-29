@@ -586,6 +586,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R527](#r527) | Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/BLOCK.md) |
 | [R528](#r528) | On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | ✅ Proved | ✍️ Worked out again | [notes](explorations/causal-classicality/COMPOSITE.md) |
 | [R529](#r529) | P39 passed two implementations on all 67 specified devices and 600 edges. P41 beat the fixed rotating benchmark at all 64 endpoints. | 🔢 Numerical |  | [notes](explorations/causal-classicality/TESTS.md) |
+| [R570](#r570) | The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/SWITCH.md) |
+| [R571](#r571) | On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/ALTERNATIVES.md) |
+| [R572](#r572) | In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation. | ✅ Proved | 👀 Read only | [F16](PAPERS.md#f16) |
+| [R573](#r573) | For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes. | ✅ Proved | 👀 Read only | [F16](PAPERS.md#f16) |
+| [R574](#r574) | For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M. | ✅ Proved | 👀 Read only | [F16](PAPERS.md#f16) |
+| [R575](#r575) | A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/ACCESS.md) |
+| [R576](#r576) | With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/MASKS.md) |
+| [R577](#r577) | P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128. | 🔢 Numerical |  | [notes](explorations/records-and-access/TESTS.md) |
 | [R583](#r583) | For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2. | ✅ Proved | 👥 Found twice | [F17](PAPERS.md#f17) |
 | [R584](#r584) | Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
 | [R585](#r585) | For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
@@ -6384,6 +6392,92 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The replication used path-basis diagonalisation and FFTs. P40 failed separately. P41’s strongest lower bound has a rational certificate.
 - **Weak point:** Synthetic tests of quantum channels only.
 - **Source:** [notes](explorations/causal-classicality/TESTS.md)
+
+<a id="r570"></a>
+### R570 · ✅ Proved
+
+**The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step.**
+
+- **Why:** Summing inverse masks cancels forest terms. Short physical cycles control high moments of incoming probability. Iteration preserves small probabilities of bad cuts. The independent review also finds a real move with no reverse path.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uniform initial four-regular graph, prearranged roles, fresh fair pilots, real or split law. The core can vary. Sparse adaptive changes are covered separately.
+- **Used in:** [D239](DIRECTIONS.md#d239)
+- **Source:** [notes](explorations/records-and-access/SWITCH.md)
+
+<a id="r571"></a>
+### R571 · ✅ Proved
+
+**On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail.**
+
+- **Why:** A matched cover and disjoint tip balls give the exact packing in every orientation. The independent check covers the graph completion and the shared shuffle.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The prepared geometry and matching schedule supply the long arms at the start.
+- **Used in:** [D239](DIRECTIONS.md#d239)
+- **Source:** [notes](explorations/records-and-access/ALTERNATIVES.md)
+
+<a id="r572"></a>
+### R572 · ✅ Proved
+
+**In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation.**
+
+- **Why:** The reverse and forward order vectors both reduce up to calibration error to one measured joint comparison with a single forward call per trial.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The corresponding linear gates, reusable control and order-sensitive phase calibration must actually be available. The antiunitary is never a gate.
+- **Used in:** [D240](DIRECTIONS.md#d240)
+- **Source:** [F16](PAPERS.md#f16)
+
+<a id="r573"></a>
+### R573 · ✅ Proved
+
+**For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes.**
+
+- **Why:** Subset averaging and an amplified address block give lower bounds. Separated programs with smooth coefficients control rank-one packet phases and match both orders.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** F15 words, one outer translation, calibrated lines and cut-dependent norm witnesses. F15 Theorem 6 still holds for common parity.
+- **Used in:** [D238](DIRECTIONS.md#d238)
+- **Source:** [F16](PAPERS.md#f16)
+
+<a id="r574"></a>
+### R574 · ✅ Proved
+
+**For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M.**
+
+- **Why:** Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires a full free column, all-input norm estimates and uniform cuts. The exponent is a lower bound only.
+- **Used in:** [D238](DIRECTIONS.md#d238)
+- **Source:** [F16](PAPERS.md#f16)
+
+<a id="r575"></a>
+### R575 · ✅ Proved
+
+**A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound.**
+
+- **Why:** Within a colour, replacing joint miss by a smaller list of required misses kills off-diagonal contributions, up to explicit false counts. A retained pointer certifies an order discrepancy.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Same apparatus and spectator, causal exclusions on the full implementation. The channel need not be an available unitary letter.
+- **Used in:** [D240](DIRECTIONS.md#d240)
+- **Source:** [notes](explorations/records-and-access/ACCESS.md)
+
+<a id="r576"></a>
+### R576 · ✅ Proved
+
+**With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error.**
+
+- **Why:** Large energy and XOR classes support a blind projection. A known phase design instead leaves classes of size at most two.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The bank cannot be given the secret setting. The blind example requires collective circuitry.
+- **Used in:** [D240](DIRECTIONS.md#d240)
+- **Source:** [notes](explorations/records-and-access/MASKS.md)
+
+<a id="r577"></a>
+### R577 · 🔢 Numerical
+
+**P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128.**
+
+- **Why:** Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings.
+- **Weak point:** Synthetic controls only.
+- **Source:** [notes](explorations/records-and-access/TESTS.md)
 
 <a id="r583"></a>
 ### R583 · ✅ Proved

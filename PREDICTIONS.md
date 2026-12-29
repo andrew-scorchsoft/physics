@@ -47,6 +47,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
 | [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
 | [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
+| [P48](#p48) | Can a well calibrated array miss a whole coherent packet? | ✅ Came true | R564, R561 |
 | [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
 | [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | ✅ Came true | R589, R590 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
@@ -83,6 +84,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P47](#p47): A hidden sheet and a coherent choice of detector
 - [P39](#p39): A permanent path guess and a later phase test can share a finite detector message
 - [P40](#p40): Can an arbitrary qubit readout beat the five-path rotating analyser?
+- [P48](#p48): Can a well calibrated array miss a whole coherent packet?
 - [P50](#p50): Can a two-channel beam preserve an exterior force exclusion?
 
 ## What the labels mean
@@ -678,6 +680,19 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** No prescribed endpoint beats the benchmark by at least 1e-5 on its weakest edge. Report scoring and feasibility errors over 1e-9.
 - **Who else would predict it:** A strategy that improves the mean only can equalise the edges with a free random rotation. That resource is excluded here.
 - **What happened (2026-12-29):** Frozen at 2398c380. All 64 endpoints exceeded the threshold on every edge. A rational certificate gives a fixed minimum above 0.8676175501519871. See MIN-TESTS.md.
+
+<a id="p48"></a>
+### P48 · Can a well calibrated array miss a whole coherent packet?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At block size 64 the first cut is completely dark but the withheld 7/5 cut gives over 98% hits. Largest local miss at most 1/64. Both delivery routes and masked signs follow FREEZE.
+- **Why:** Coherently losing one direction in a block costs only its diagonal mass on each named input.
+- **Follows from:** [R564](RESULTS.md#r564), [R561](RESULTS.md#r561)
+- **Where to look:** explorations/records-and-access/FREEZE.md. Synthetic readout, routing and inverse column tests.
+- **We'd be wrong if:** Any specified identity fails at 1e-10, including the delivery rounds, or either packet threshold fails.
+- **Who else would predict it:** No natural medium is inferred. Reader phases are supplied.
+- **What happened (2026-12-29):** Frozen at a9f1033c. All 45 detector and 16 graph rows passed, together with all small masks and both exact column calculations. See R577.
 
 <a id="p49"></a>
 ### P49 · How much of a tuned oscillator survives a common fractional shift?

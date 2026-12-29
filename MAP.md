@@ -78,6 +78,7 @@ flowchart TD
     F14["F14<br/>The finite cost of modular dilation"]
     F15["F15<br/>Access to a finite interval"]
     F12["F12<br/>One bit after many path records"]
+    F16["F16<br/>What a fixed verifier can see"]
     F17["F17<br/>A tunable clock and hidden modes"]
     F18["F18<br/>Planar spectral weight"]
     F19["F19<br/>A second tuned mode"]
@@ -150,6 +151,7 @@ flowchart TD
   F08 --> F13
   F14 --> F15
   F08 --> F12
+  F15 --> F16
   F17 --> F19
   G41 --> G42
   classDef failed stroke:#c0392b,stroke-width:2px
@@ -460,6 +462,13 @@ Red outline: failed. Dashed outline: superseded.
 | [R522](RESULTS.md#r522) Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D. | None | [D224](DIRECTIONS.md#d224) |
 | [R527](RESULTS.md#r527) Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | None | [D225](DIRECTIONS.md#d225) |
 | [R528](RESULTS.md#r528) On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | None | [D225](DIRECTIONS.md#d225) |
+| [R570](RESULTS.md#r570) The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step. | None | [D239](DIRECTIONS.md#d239) |
+| [R571](RESULTS.md#r571) On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail. | None | [D239](DIRECTIONS.md#d239) |
+| [R572](RESULTS.md#r572) In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation. | None | [D240](DIRECTIONS.md#d240) |
+| [R573](RESULTS.md#r573) For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes. | None | [D238](DIRECTIONS.md#d238) |
+| [R574](RESULTS.md#r574) For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M. | None | [D238](DIRECTIONS.md#d238) |
+| [R575](RESULTS.md#r575) A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound. | None | [D240](DIRECTIONS.md#d240) |
+| [R576](RESULTS.md#r576) With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error. | None | [D240](DIRECTIONS.md#d240) |
 | [R586](RESULTS.md#r586) For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a. | None | [D246](DIRECTIONS.md#d246) |
 | [R590](RESULTS.md#r590) Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge. | None | [D248](DIRECTIONS.md#d248) |
 | [R591](RESULTS.md#r591) In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars. | None | [D247](DIRECTIONS.md#d247) |

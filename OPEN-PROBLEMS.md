@@ -237,11 +237,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D228 · Can a physical receiver bound the delay of a first front?](DIRECTIONS.md#d228) 🌱 Ours | Not linked to one yet |
 | [D233 · How much does a finite energy width reduce the cost of a boost?](DIRECTIONS.md#d233) 🌱 Ours | Not linked to one yet |
 | [D234 · How much shared phase reference does a collective clock test consume?](DIRECTIONS.md#d234) 🌱 Ours | Not linked to one yet |
-| [D235 · Can a changing socket schedule generate the required packing?](DIRECTIONS.md#d235) 🌱 Ours | Not linked to one yet |
-| [D236 · Does the cost of a visible interval survive a change of interaction?](DIRECTIONS.md#d236) 🌱 Ours | Not linked to one yet |
 | [D224 · Can realistic calibration certify how fast records hide a fringe?](DIRECTIONS.md#d224) 🌱 Ours | Not linked to one yet |
 | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](DIRECTIONS.md#d225) 🌱 Ours | Not linked to one yet |
 | [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
+| [D238 · How much does one fixed reverse comparison cost?](DIRECTIONS.md#d238) 🌱 Ours | Not linked to one yet |
+| [D239 · Can a local controller build the long branches it can exploit?](DIRECTIONS.md#d239) 🌱 Ours | Not linked to one yet |
+| [D240 · Can the transport hardware enforce an asymmetric choice of controls?](DIRECTIONS.md#d240) 🌱 Ours | Not linked to one yet |
 | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](DIRECTIONS.md#d249) 🌱 Ours | Not linked to one yet |
 | [D250 · What is the scan length near both spectral thresholds with bounded energy?](DIRECTIONS.md#d250) 🌱 Ours | Not linked to one yet |
 | [D251 · Can one short unsigned aperture test exclude the planar rival?](DIRECTIONS.md#d251) 🌱 Ours | Not linked to one yet |
