@@ -1,4 +1,4 @@
-"""Checks for STABILITY.md.  Run: python stability.py   (about a minute; numpy, scipy)"""
+"""Checks for STABILITY.md.  Run: python stability.py   (about 15 seconds; numpy, scipy)"""
 import itertools
 import numpy as np
 from scipy.optimize import linprog, minimize
