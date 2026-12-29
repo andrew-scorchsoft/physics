@@ -594,6 +594,22 @@ tested_by = "OpenAI Codex, blind enumerator and separate forward-filter tester"
 outcome = "Frozen at f7045d4e. Both implementations matched the three gaps, zero-shift controls, octahedron and all four-write overlaps. See TESTS.md. Synthetic only."
 
 [[prediction]]
+id = "P44"
+title = "A small change of state destroys an accurate finite modular clock"
+expect = "On all five fixed sizes the scaled peak lies between 0.1 and 3π/2 plus tolerance and the peak falls within each family. An exp(−16) mixture takes it above 0.7 in unscaled units. See FREEZE for all controls."
+because = "Reversing the question behind R285, a finite clock can track an exponential through a broad log spectrum. The mixture hides most of this spectrum."
+from = ["R285"]
+where = "explorations/finite-modular-dilation/FREEZE.md and MENU.md. Designed finite matrices, two held-out sizes."
+fails_if = "Any bound, control, monotonicity or independent implementation tolerance fails."
+rivals = "An externally programmed boost can keep working after changing the state. This tests the boost computed from the reference."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D230 lead"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate blind spectral and power-series implementations"
+outcome = "Frozen as P43 at 80ad03d0 and renumbered to avoid the earlier D229 reservation. Five cases passed, including both held-out sizes. Scaled peaks 0.9716 to 0.9969 (outward rounded). The mixture gave peaks above 1.29. Independent reports agreed within 1.1e−13. Synthetic only."
+
+[[prediction]]
 id = "P45"
 title = "Two independent marks and two copies of one mark give different clock fringes"
 expect = "At network error 1/8, a three-level reference gives endpoint bias √3/4. Two sealed marks with 10% read error reduce it by 9/25 if independent, by 3/5 if copied."

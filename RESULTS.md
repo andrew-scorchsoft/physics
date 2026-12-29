@@ -550,6 +550,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R543](#r543) | A paid simultaneous check changes the unconditional graph and fresh pair affinity under a fixed reversible proposal. Positive activation from O(N) fair bits alone cannot make the R537 event typical at any predetermined epoch. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/FEEDBACK.md) |
 | [R544](#r544) | P43 passed. On the two-state fixture, paired checking reduces the fresh affinity by 1/2097152 and the held-out walk probability by 1/32768. | 🔢 Numerical |  | [notes](explorations/joint-witness-cones/TESTS.md) |
 | [R545](#r545) | Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed. | ❌ False |  | [notes](explorations/joint-witness-cones/AUDIT.md) |
+| [R546](#r546) | For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F. | ✅ Proved | 👥 Found twice | [F14](PAPERS.md#f14) |
+| [R547](#r547) | In the standard representation of a matrix factor, size of order √(SF) and log condition number of order F suffice and are necessary, even with vacuum and reflection. Certifying the promised phase error from copies alone costs at least exp(πF/32)/(3d) copies for d no larger than exp(πF/32). | ✅ Proved | 👀 Read only | [F14](PAPERS.md#f14) |
+| [R548](#r548) | Under positive translations, vacuum invariance, modular reflection, one-sided whole-factor near inclusion and left preparation of success at least one half, the minimum translation cap approaches twice E exp(S) as both errors vanish. | ✅ Proved | ✍️ Worked out again | [F14](PAPERS.md#f14) |
+| [R549](#r549) | In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap. | ✅ Proved | 👀 Read only | [F14](PAPERS.md#f14) |
+| [R550](#r550) | A contraction in a finite factor has normalised trace variance at most its mean half squared commutator with a translated factor plus twice the mean leakage of that factor back out of the original. | ✅ Proved | 👀 Read only | [notes](explorations/finite-modular-dilation/NEAR.md) |
+| [R551](#r551) | P44 passed all five frozen clock cases. In the largest hold-out a trace-distance perturbation below 1.1 times ten to the minus seven took the peak phase comparison error from 0.0183 to 1.904. | 🔢 Numerical |  | [notes](explorations/finite-modular-dilation/RESTART.md) |
+| [R552](#r552) | Matching controlled dilation tests on a fixed code for two species determines whether they travel equally far in one tick on the marked network. | ❌ False |  | [notes](explorations/finite-modular-dilation/TWINS.md) |
 | [R553](#r553) | For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/FRONTIER.md) |
 | [R554](#r554) | Without the network cap a path with cosine edge weights gives the exact two-setting bias. Across an interval of small shear h, the large-ladder bias deficit crosses from π²/(2M²) to h/4 through a Dirichlet oscillator at fixed hM², with M two above maximum occupation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/LADDER.md) |
 | [R555](#r555) | At bounded scaled shear and scaled network width and tolerance in compact positive ranges, the prescribed and adjustable optima coincide exactly for all sufficiently large finite ladders. The common bias deficit is the constrained Dirichlet energy divided by M² with uniform O(M⁻⁴) error. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/EQUALITY.md) |
@@ -5967,6 +5974,75 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two four-regular blocks differ in triangle count. Their gateway distances and long-radius balls agree. A common gate hides the changed bonds from every public policy. A trusted one-hop bypass detects them.
 - **Source:** [notes](explorations/joint-witness-cones/AUDIT.md)
+
+<a id="r546"></a>
+### R546 · ✅ Proved
+
+**For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F.**
+
+- **Why:** Transport a terminal family of orthogonal approximants to disjoint earlier bands by the same group. A sine clock with a compressed positive readout matches both orders. An independent solver received only the problem and a fresh reader checked the corrected estimates.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** A phase-sensitive comparison with fixed groups and a sharp input. Boosted vectors can leave the original code. The exact finite obstruction and clock ingredients are known.
+- **Used in:** [D233](DIRECTIONS.md#d233)
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r547"></a>
+### R547 · ✅ Proved
+
+**In the standard representation of a matrix factor, size of order √(SF) and log condition number of order F suffice and are necessary, even with vacuum and reflection. Certifying the promised phase error from copies alone costs at least exp(πF/32)/(3d) copies for d no larger than exp(πF/32).**
+
+- **Why:** Two blocks encode consecutive log differences. A small admixture of the flat state forces failure at double the tolerance. A hostile read checked both blocks, the promise, the spectral floor and the worse-of-two preparation penalty.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No inclusion is imposed. Other operations are held fixed in the copy test. Direct access to the true modular flow or a restricted state family changes that experiment.
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r548"></a>
+### R548 · ✅ Proved
+
+**Under positive translations, vacuum invariance, modular reflection, one-sided whole-factor near inclusion and left preparation of success at least one half, the minimum translation cap approaches twice E exp(S) as both errors vanish.**
+
+- **Why:** Taking a short-step logarithm isolates two equal one-sided terms. The accessible input can barely excite the right term. A rotated heavy-level construction attains the bound. A separate reader derived the mechanism independently and checked the constants.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires uniform operator accuracy on a whole finite factor at the stated times. The generator norm is not a heat or gravitational energy prediction.
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r549"></a>
+### R549 · ✅ Proved
+
+**In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap.**
+
+- **Why:** Correct each half-time unitary to a product, use reflection and the vacuum, then replace the right marginal before counting left effects. A fresh reader checked the product correction, transpose, two error transfers and trace bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only the calibrated probe is required. The result does not settle larger relative tolerances or bounded-degree implementation.
+- **Used in:** [D233](DIRECTIONS.md#d233)
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r550"></a>
+### R550 · ✅ Proved
+
+**A contraction in a finite factor has normalised trace variance at most its mean half squared commutator with a translated factor plus twice the mean leakage of that factor back out of the original.**
+
+- **Why:** The commutator and its adjoint preserve the original operator space. Trace against its projection and bound the lost block by the norm. Two readers checked the normalisation and the finite Weyl test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known averaged commutator geometry. A witness supported on a vanishing trace fraction can escape.
+- **Source:** [notes](explorations/finite-modular-dilation/NEAR.md)
+
+<a id="r551"></a>
+### R551 · 🔢 Numerical
+
+**P44 passed all five frozen clock cases. In the largest hold-out a trace-distance perturbation below 1.1 times ten to the minus seven took the peak phase comparison error from 0.0183 to 1.904.**
+
+- **Why:** Separate blind implementations using Hermitian diagonalisation and matrix-free propagation agreed on all reported values within 1.1 times ten to the minus thirteen.
+- **Weak point:** Designed matrices and finite grids only. No certified rounding, device measurements or test of a gravitational effect.
+- **Source:** [notes](explorations/finite-modular-dilation/RESTART.md)
+
+<a id="r552"></a>
+### R552 · ❌ False
+
+**Matching controlled dilation tests on a fixed code for two species determines whether they travel equally far in one tick on the marked network.**
+
+- **Why:** Two fixed successor dynamics agree exactly on every permitted transcript including controlled words. A localised input in the previously uniform coordinate gives different verified displacements. A separate near-inclusion construction can pass in both directions at once.
+- **Source:** [notes](explorations/finite-modular-dilation/TWINS.md)
 
 <a id="r553"></a>
 ### R553 · ✅ Proved

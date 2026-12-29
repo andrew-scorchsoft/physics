@@ -28,6 +28,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
 - [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
+- [D231 · Can a local finite simulator keep a nontrivial interval as the modular error shrinks?](#d231)
 - [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
@@ -46,6 +47,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Done | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 23 | [D230 · What does a finite test of modular dilation cost?](#d230) | Done | Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify? |
 | 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Done | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
@@ -189,7 +191,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221) | Idea | Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility? |
 | Not yet | [D222 · How many events does the 50-event Weyl test actually need?](#d222) | Next | For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor? |
 | Not yet | [D228 · Can a physical receiver bound the delay of a first front?](#d228) | Idea | With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null? |
+| Not yet | [D231 · Can a local finite simulator keep a nontrivial interval as the modular error shrinks?](#d231) | Next | For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states? |
 | Not yet | [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232) | Next | Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control? |
+| Not yet | [D233 · How much does a finite energy width reduce the cost of a boost?](#d233) | Idea | At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests? |
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -288,6 +292,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D15](#d15) | 3 | 4 | 4 | 1 | 4 | 5 | **24** |
 | [D22](#d22) | 2 | 4 | 5 | 3 | 3 | 5 | **24** |
 | [D11](#d11) | 2 | 4 | 5 | 2 | 3 | 5 | **23** |
+| [D230](#d230) | 3 | 4 | 5 | 1 | 3 | 4 | **23** |
 | [D49](#d49) | 3 | 3 | 4 | 1 | 4 | 5 | **23** |
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
@@ -473,6 +478,22 @@ If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the
 - **What would kill it:** A stable cloud above 2.4345, or an earlier proof.
 - **Grows from:** [G08](PAPERS.md#g08), [R28](RESULTS.md#r28)
 - **Working notes:** [explorations/critical-cloud](explorations/critical-cloud)
+
+<a id="d230"></a>
+### D230 · What does a finite test of modular dilation cost?
+
+**23 out of 35 · Done**
+
+Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify?
+
+- **Why it matters:** A bottom-up model needs a falsifiable relativistic target that distinguishes a code from a whole observable algebra.
+- **First step:** Audit modular reconstruction and finite approximations. Try spectral obstructions and hidden implementations before testing a construction.
+- **What would kill it:** Existing approximation theory settles the resource trade-off, or a free phase, suppressed input or relabelled generator explains the pass.
+- **How it ended:** F14, R546–552 and P44. Matched dimension, translation cap and conditioning bounds. Two independent numerical checks. A test on both species still admits unequal propagation.
+- **Grows from:** [D116](DIRECTIONS.md#d116), [D213](DIRECTIONS.md#d213)
+- **What we saw:** Andrew proposed working backwards from the continuum signature, separately from the investigation of records and reach.
+- **Closest published work:** Half-sided modular inclusions and geometric modular action. See the search in the linked exploration. Searched: 29 December 2026. See PRIOR and FINAL-SEARCH for independent initial and claim-specific searches.
+- **Working notes:** [explorations/finite-modular-dilation/README.md](explorations/finite-modular-dilation/README.md)
 
 <a id="d49"></a>
 ### D49 · Can changing the smearing recover a reliable wave?
@@ -2687,6 +2708,21 @@ With finite bandwidth, energy and integration time, can independent calibration 
 - **Closest published work:** Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law. Searched: 29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located.
 - **Working notes:** [explorations/records-complexity-spacetime-synthesis/RESTART.md](explorations/records-complexity-spacetime-synthesis/RESTART.md)
 
+<a id="d231"></a>
+### D231 · Can a local finite simulator keep a nontrivial interval as the modular error shrinks?
+
+**Not scored yet · Next**
+
+For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states?
+
+- **Why it matters:** Faithful simulation of a proper interval needs an observable that is not washed out by treating the two algebras as the same. Uniform whole-factor tests obstruct that limit.
+- **First step:** Fix the range, total pulse budget, preparation probability and word length. Seek a lower bound on how many independent excitations must be inaccessible. Compare the heavy-level clock with a local thermal chain at matched generator width.
+- **What would kill it:** An existing local approximation meets the same sharp input and budgets, or the chosen ensemble is rich enough that the whole-factor variance obstruction already rules out the interval.
+- **Grows from:** [D230](DIRECTIONS.md#d230)
+- **What we saw:** The constructed clock passes arbitrarily accurate algebra tests in both directions at once. The finite average test exposes this failure of properness.
+- **Closest published work:** Christensen near inclusions, Zanardi and Lewis on algebra leakage, local Gibbs learning and lattice modular models. See FINAL-SEARCH. Searched: 29 December 2026. Two sweeps including finite-N inclusions, clocks, locality, quantum state learning and relative commutants. No matching result located.
+- **Working notes:** [explorations/finite-modular-dilation/NEAR.md](explorations/finite-modular-dilation/NEAR.md)
+
 <a id="d232"></a>
 ### D232 · Can the identity of a failed witness steer local rewiring at scale?
 
@@ -2701,6 +2737,21 @@ Can a fixed reversible parallel controller use which independently challenged re
 - **What we saw:** The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost.
 - **Closest published work:** Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison. Searched: 29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located.
 - **Working notes:** [explorations/joint-witness-cones/RESTART.md](explorations/joint-witness-cones/RESTART.md)
+
+<a id="d233"></a>
+### D233 · How much does a finite energy width reduce the cost of a boost?
+
+**Not scored yet · Idea**
+
+At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests?
+
+- **Why it matters:** A continuum field may not supply the normalisable eigenvector used for the finite clock. A broad probe can wash out the very phase that drives the lower bound.
+- **First step:** Fix a measured spectral band and lower bound on the weight surviving coherent filtering. Charge the preparation and compare the entire controlled translation on that packet. Vary the near-inclusion time interval separately.
+- **What would kill it:** A prior estimation theorem already gives the matching two-resource law, or energy filtering necessarily makes the tested component inaccessible at the quoted budget.
+- **Grows from:** [D230](DIRECTIONS.md#d230), [R546](RESULTS.md#r546), [R549](RESULTS.md#r549)
+- **What we saw:** The scalar replacement loses up to A exp(S) times the rms energy error. The uncapped row count uses near-inclusion error at most one part in 160 of the phase tolerance.
+- **Closest published work:** Yang et al. bound clock memory, while the present proofs transport the terminal resolution of a sharp reference and use a fixed right marginal. Searched: 29 December 2026. PRIOR and FINAL-SEARCH include quantum clocks, nonlinear readout, near inclusions and the stronger cap-free estimate. No complete trade-off located.
+- **Working notes:** [explorations/finite-modular-dilation/RESTART.md](explorations/finite-modular-dilation/RESTART.md)
 
 <a id="d234"></a>
 ### D234 · How much shared phase reference does a collective clock test consume?

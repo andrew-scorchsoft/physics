@@ -1,0 +1,271 @@
+\input{style}
+\newcommand{\M}{\mathcal M}
+\newcommand{\sH}{\mathcal H}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\paperref}[2]{\par\smallskip\hangindent=2.4em\noindent\makebox[2.4em][l]{\color{teal}\textbf{[#1]}}#2\par}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS \hfill FOUNDATIONS 14\quad / \quad WORKING PAPER}
+\vspace{6mm}
+
+{\sffamily\bfseries\fontsize{26}{29}\selectfont\color{ink}The finite cost of modular dilation\par}
+\vspace{2mm}
+{\sffamily\large\color{teal}A sharp probe, an accessible algebra and a factor of two\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 29 December 2026\par}
+{\small Question and steering by Andrew Ward. OpenAI Codex performed the research,\\ calculations, writing and internal checks. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+A relativistic boost rescales a null translation. How large must a finite device be to reproduce this relation on one sharp probe? We prove matching orders for the dimension and boost bandwidth over a continuous window. In standard matrix form, a second requirement changes the answer. If positive translations nearly preserve the whole observable algebra in one direction and the probe is readily prepared from the vacuum on that side, the smallest translation cap approaches \emph{twice} the terminal target. Under tighter control the required matrix side length also increases. Explicit clocks attain the bounds. They can make both directions of the inclusion test pass at once. No proper spacetime interval follows.
+
+\section{One fixed comparison}
+Let $U(a)=e^{iaP}$, $P\ge0$, $B(s)=e^{-isK}$ with $K=K^*$ on one finite Hilbert space. Fix a unit vector $\psi$ with $P\psi=E\psi$, $E>0$. Assume $AE\ge1$, $S\ge1$, $0<\eps\le1/768$. Define
+\[
+ H=Ee^S,\qquad F=AH/\eps,\qquad
+ \sup_{\substack{0\le s\le S\\ |a|\le A}}
+ \norm{U(a)B(s)\psi-B(s)U(ae^s)\psi}\le\eps .                 \tag{1}
+\]
+The same generators act throughout. Interfering the two controlled arms gives a minus outcome with probability one quarter of the squared error. Independently varying the phase convention would invalidate this test. $P$ is a calibrated translation generator. It need not be the Hamiltonian of a laboratory.
+
+\smallskip
+{\small\begin{tabularx}{\linewidth}{@{}Xll@{}}
+\toprule
+\textbf{Requirements} & \textbf{Size needed} & \textbf{Least cap $\norm P$}\\
+\midrule
+One fixed probe & $\dim\sH=\Theta(SF)$ & $(1+o(1))H$\\
+Standard matrix form, vacuum and reflection & $d=\Theta(\sqrt{SF})$ & $(1+o(1))H$\\
+Also near inclusion and accessible input & $d=\Theta(SF)$ & $(2+o(1))H$\\
+\bottomrule
+\end{tabularx}}
+
+{\footnotesize The matrix algebra is $M_d$ on a $d^2$-dimensional space. The last size comparison uses $\delta\le\eps/160$ with no cap imposed. The cap comparison only needs $\delta,\eps\to0$. All errors refer to the stated finite tests.\par}
+\take{The resolution at the end of the boost costs order $F$ distinguishable states. The group law makes the device pay for that resolution throughout the earlier interval, even where a direct energy measurement is much less informative.}
+
+\clearpage
+\section{Transport of the final resolution}
+\boldlead{Theorem 1.} Under (1), $\dim\sH\ge9SF/(16\cdot768)$ and $\norm P\ge H-32\eps/A$. Every interval of $K$-frequencies of width $F/16$ carries less than three quarters of the probe probability. Dimension $O(SF)$ and bandwidth $O(F)$ suffice together.
+
+\ssec{Proof of the lower bounds}
+Put $v_s=B(s)\psi$ and $T=AH$. The second vector in (1) is $e^{iaEe^s}v_s$. Averaging the square over $[-A,A]$ gives the expectation on $v_s$ of $2(1-\operatorname{sinc}(AP-AEe^s))$. For real $x$,
+\[
+ 2(1-\operatorname{sinc} x)\ge\tfrac18\min(x^2,1).
+\]
+For $|x|\le\pi$ integrate $4\sin^2(tx/2)\ge4t^2x^2/\pi^2$ over $0\le t\le1$. Outside, use $|\operatorname{sinc}x|\le1/\pi$. Hence outside the spectral window of $AP$ of radius $R=32\eps$ about $AEe^s$, the norm of $v_s$ is at most $\tau=\sqrt8/32$. This proves the cap bound.
+
+In $[S-1/2,S]$ choose times $s_j$ with $AEe^{s_j}=T-96j\eps$, starting at $j=0$ and taking all that fit. Their number $m$ is at least $F/288$. Project each $v_{s_j}$ into its window and normalise to obtain orthonormal $\phi_j$ with $\norm{\phi_j-v_{s_j}}\le\sqrt2\tau$. For each integer $0\le k\le S-1/2$ transport this family back by $B(-k)$. Let $\Pi_k$ be the spectral projection of $AP$ on
+\[
+ [T e^{-k-1/2}-R,\ T e^{-k}+R].
+\]
+These bands are disjoint since $T e^{-k}\ge AE\ge384\eps$ and $384(e^{-1/2}-e^{-1})>64$. Thus $w_{kj}=\Pi_k B(-k)\phi_j$ satisfy
+\[
+ \norm{w_{kj}-v_{s_j-k}}\le(1+\sqrt2)\tau<1/4,\qquad
+ \sum_{k,j}|w_{kj}\rangle\langle w_{kj}|\le\sum_k\Pi_k\le I . \tag{2}
+\]
+There are at least $S/2$ bands. Taking traces proves the stated lower bound, with room in the constant. More generally a projection capturing norm $b\ge1/4$ at all these times needs rank at least $(b-1/4)^2$ times the number of vectors. The bound applies to the occupied orbit.
+
+\begin{center}
+\begin{tikzpicture}[x=3.65cm,y=1cm,font=\sffamily\footnotesize]
+\draw[->,ink] (-.18,0)--(3.45,0) node[right] {$s$};
+\foreach \a/\b/\c in {0/{S-5/2}/{S-2},1/{S-3/2}/{S-1},2/{S-1/2}/S}{
+\fill[mist] (\a,0) rectangle (\a+.5,.43);
+\draw[teal,line width=.8pt] (\a,.43)--(\a+.5,.43);
+\foreach \x in {0,.11,.215,.315,.41,.5}{\fill[teal] (\a+\x,.43) circle[radius=1.6pt];}
+\node[below] at (\a,0) {$\b$};
+\node[below] at (\a+.5,0) {$\c$};}
+\foreach \a in {1,2}{\draw[->,ink] (\a+.25,.56) to[bend right=22] node[above] {$B(-1)$} (\a-.75,.56);}
+\node[text=teal,align=left,anchor=west] at (2.64,.53) {Terminal family\\before transport};
+\end{tikzpicture}
+
+{\footnotesize Three bands when $S\ge5/2$, shown schematically. The same fine family fits each band.}
+\end{center}
+\ssec{Frequencies that cannot be discarded}
+For $h=-\log(1-8/F)\le16/F$, compare $S-h$ with $S$ at $a=A$. The target phases differ by $8\eps$. Unitarity and the two errors imply
+\[
+ |\langle\psi,B(h)\psi\rangle|\le 2\eps/(2\sin(4\eps))\le\pi/8.
+\]
+If an interval centred at $c$ of width $F/16$ has weight $p$, the real part after multiplication by $e^{ihc}$ is at least $p\cos(1/2)-(1-p)$. Hence $p<3/4$. A few outliers of negligible total weight cannot supply the bandwidth.\done
+
+\clearpage
+\section{A clock with exact input calibration}
+Take $n\ge\lceil3\pi SF/2\rceil$, circumference $L=2S$, positions $x_j=jL/n$ and circular distance $r$. In the discrete Fourier basis $f_k(j)=e^{2\pi i k j/n}/\sqrt n$, $0\le j,k<n$, set
+\[
+ K f_k=(2\pi k/L)f_k,\quad
+ \psi=\sum_k c_k f_k,\quad c_k=\sqrt{2/n}\sin(\pi k/n),\qquad
+ D_{jj}=E e^{r(x_j,0)} .
+\]
+The sine window is standard clock technology [4]. With $c_0=c_n=0$, multiplying the packet by $e^{2\pi i(x_j-s)/L}-1$ shifts its frequency by one and subtracts the original vector. There is no cross term at the wrap. Parseval and the sine recurrence give
+\[
+ \sum_j4\sin^2(\pi(x_j-s)/L)|v_s(j)|^2
+ =\sum_{k=0}^{n-1}|c_{k+1}-c_k|^2=4\sin^2(\pi/(2n)).
+\]
+The root mean square distance from $s$ is at most $\pi L/(4n)$ by the chord bound. Since $Ee^{r(x,0)}$ is $H$-Lipschitz and equals $Ee^s$ on the tested arc, $\norm{(D-Ee^s)v_s}\le H\pi L/(4n)=u$. Write $Q=I-|\psi\rangle\langle\psi|$ and set
+\[
+ P=E(I-Q)+QDQ .
+\]
+Then $P\psi=E\psi$ and $EI\le P\le HI$. Expanding $D-P=(I-Q)(D-EI)+Q(D-EI)(I-Q)$ gives $\norm{D-P}\le2u$ using $s=0$. The spectral theorem bounds (1) by $3Au\le\eps$. Taking the smallest such $n$ proves the upper bounds of Theorem 1.\done
+
+\section{A boost that is genuinely modular}
+Use $\sH=M_d$ with Hilbert--Schmidt inner product, $\M$ acting by left multiplication, a faithful density matrix $\rho$, $\Omega=\sqrt\rho$, $JX=X^*$ and
+\[
+ B(s)X=\rho^{is/(2\pi)}X\rho^{-is/(2\pi)},\qquad P\Omega=0,\quad JPJ=P .
+\]
+Thus $B(s)^*U(a)B(s)$ uses modular time $-s/(2\pi)$ in the expanding direction [1]. We allow $P$ on the joint space. A translation need not be an automorphism of $\M$.
+
+\boldlead{Theorem 2.} The optimal $d$ is $\Theta(\sqrt{SF})$ and the optimal log condition number is $\Theta(F)$. Indeed $d^2=\dim\sH$ and the bandwidth is $\log\kappa(\rho)/\pi>F/16$ by Theorem 1, with $\kappa=p_{\max}/p_{\min}$. For attainment take $n=m^2$ by rounding the required square root up, $d=2m$. Give two blocks unnormalised log weights $-2\pi^2mi/S$ and $2\pi^2j/S$, $0\le i,j<m$. The matrix unit from column $j$ of the second block to row $i$ of the first has frequency $\pi(mi+j)/S$. This is sparse-ruler arithmetic [5]. Put the preceding clock there, its $J$-conjugate on the adjoint rectangle, and zero elsewhere for $P$. The log condition number is $2\pi^2(n-1)/S$. Since $JB(s)J=B(s)$ and $JU(a)J=U(-a)$, the bound holds on the span of $\Omega,\psi,J\psi$ by orthogonality.\done
+
+\clearpage
+\section{Why the accessible cap doubles}
+Write $L_x X=xX$, $R_yX=Xy$ and $G=\norm P$. Require that for every $0\le a\le A/2$, every contraction of $U(a)\M U(a)^*$ lies within operator distance $\delta$ of $\M$. This is only one direction. Assume $\psi=C\Omega/\sqrt q$ for a left contraction $C$ with $q\ge1/2$. We write $C$ also for its multiplying matrix. The same is true of $v_s$ with $C_s=\rho^{is/(2\pi)}C\rho^{-is/(2\pi)}$.
+
+\boldlead{Theorem 3.} If $0<\delta\le1/32$, then
+\[
+ \frac{G}{2H}\ \ge\
+ \frac{1-8\eps^2-\sqrt8/F}{1+96\delta},\qquad
+ p_{\min}\le\left(\frac{16\delta}{1-16\delta}\right)^2 .       \tag{3}
+\]
+There are examples with $G\le2H$, $d=O(SF)$ and $\log\kappa=O(F+\log(1/\delta))$. If $\delta\le\eps/160$, then $d=\Omega(SF)$ even with no cap imposed.
+
+\ssec{Recovering a sum from one short step}
+Let $\mathcal E_L,\mathcal E_R$ project onto left and right multiplications by averaging over opposite unitaries. Their product is normalised joint trace $\tau_*$ times identity. Use $t=1/(4G)\le A/2$ and $D=\Ad_{U(t)}-I$ on joint operators. Centring $P$ at $G/2$ and integrating shows $\norm D\le tG=1/4$. Subtracting an approximant in $\M$ gives $\norm{(I-\mathcal E_L)D\mathcal E_L}\le2\delta$. For $X$ in the unit ball of $\M$ set $z_j=\norm{(I-\mathcal E_L)D^jX}$. Splitting before the final $D$ gives $z_0=0$ and
+\[
+ z_j\le2\delta(1/4)^{j-1}+\tfrac12 z_{j-1}
+ \le2\delta j(1/2)^{j-1}.
+\]
+The logarithm series of $I+D$ recovers $it[P,\cdot]$, since in an eigenbasis all difference angles are at most $1/4$ in magnitude. Summing $z_j/j$ gives
+$\norm{[P-\mathcal E_L P,X]}\le16\delta G=r$
+by the bimodule property. Multiply by $X^*$ for unitary $X$ and Haar average to get
+\[
+ \norm{P-(\mathcal E_L P+\mathcal E_R P-\tau_*(P)I)}\le r .
+\]
+Reflection pairs the two expectations. The expression in parentheses is $L_h+R_h$ for the same Hermitian $h$ on both sides. Its spectrum consists of pairwise sums, so
+$-rI/2\le h\le(G+r)I/2$ and $2\norm h\ge G-r$.
+
+\ssec{Vacuum suppression on the right}
+Since $P\Omega=0$, $\norm{h\Omega+\Omega h}_F\le r$, where the subscript denotes the Frobenius norm. Each entry of $h$ is weighted by $\sqrt{p_i}+\sqrt{p_j}$ in the eigenbasis of $\rho$, so $r\ge\sqrt{p_{\min}}(G-r)$. Moreover $\tr(\rho h)\le r/2$. As $v_s^*v_s\le\rho/q$, applying this order to $h+rI/2\ge0$ gives $\langle R_h\rangle_{v_s}\le r/q-r/2$. Including the left term and the approximation error yields $\langle P\rangle_{v_s}\le G/2+3r$.
+
+\clearpage
+\ssec{The terminal energy and the attaining construction}
+At $s=S$, the truncated second moment in Section 2 bounds the probability outside $|AP-AH|\le1$ by $8\eps^2$. Inside, Cauchy--Schwarz bounds the mean absolute deviation including the indicator by $\sqrt8\eps$. Positivity elsewhere gives
+\[
+ G/2+3r\ \ge\ H(1-8\eps^2)-\sqrt8\eps/A .
+\]
+This proves (3). In particular for $d$ at most polynomial in $F$, $p_{\max}\ge1/d$ and Theorem 2 imply $\log\kappa=\Omega(F+\log(1/\delta))$.
+
+Give one heavy level $o$ weight one. Give $n=\lceil3\pi SF/2\rceil$ further levels weights
+$\delta^2 e^{-2\pi^2k/S}/(32n)$, $0\le k<n$, before normalisation. Thus $1-p_o\le\delta^2/32$. On the latter levels use the clock generator $h=P_{\rm clock}$ of Section 3 and its input $w$ in the frequency basis. Extend $h$ by zero on $o$. Start with $P_0=L_h+R_h$. Its group normalises $\M$ and $0\le P_0\le2HI$. On the rectangle $|v\rangle\langle o|$ the modular group acts by the clock up to a scalar. Left multiplication by $\psi=|w\rangle\langle o|$ prepares the probe with probability $p_o$.
+
+To fix the vacuum rotate $|o\rangle\langle o|$ to $\Omega$ by a real rotation $W$ in the plane of the heavy projector and the normalised remaining diagonal of $\Omega$, extended complex linearly and by identity outside. It commutes with $J$ and fixes both off-diagonal rectangles pointwise. Put $P=WP_0W^*$. It kills $\Omega$ and leaves the clock comparison intact, including the reflected probe. Uniformly in $a$, $\norm{U(a)-e^{iaP_0}}\le2\norm{W-I}$, so the distance between corresponding contractions under the two conjugations is at most
+\[
+ 4\norm{W-I}=4\sqrt{2(1-\sqrt{p_o})}\le\delta.
+\]
+This gives the stated upper bounds, with approximate containment \emph{in both directions}. In the limit $\delta\to0$ at fixed clock size the state loses faithfulness.
+
+\section{Counting the levels on one side}
+To finish Theorem 3 we remove the cap entirely from the dimension lower bound. A product approximation for each individual time suffices. We include the finite argument to specify the constants in the spirit of near-inclusion theory [6].
+
+\ssec{A product approximation}
+If a joint unitary $D$ has the required one-sided defect at most $\delta$, then $\norm{D-L_uR_v}\le7\delta$ for some unitaries $u,v$. To see this let $Y=D L_x D^*$ for unitary $x$ and $L_{\Phi(x)}=\mathcal E_L Y$. The norm of $Y-\mathcal E_L Y$ is at most $2\delta$. Applying $\mathcal E_L$ to its squared modulus gives $I-\Phi(x)^*\Phi(x)\le4\delta^2 I$ in the left factor.
+
+\clearpage
+Write $\Phi(x)=V^*(x\otimes I)V$ by adjoining a maximally entangled pair and applying $D^*$ to the input and the first added register. With $Q=VV^*$ the variance bound gives $\norm{(I-Q)(x\otimes I)Q}\le2\delta$. Applying it to $x^*$ controls the opposite block, hence $\norm{[Q,x\otimes I]}\le2\delta$. Averaging $Q$ gives $I\otimes b$ within $2\delta$. Cutting $b$ at $1/2$ yields a projection $p$ with $\norm{I\otimes p-Q}\le4\delta$. The ranks coincide, so $p$ has rank one.
+
+The component $c$ of $V$ along this direction satisfies $I-c^*c\le16\delta^2 I$. Its polar unitary $z$ is within $16\delta^2$. The remaining component contributes at most $16\delta^2$ to $\Phi$, so $\norm{\Phi(x)-z^*xz}\le48\delta^2$. Hence $L_zD$ commutes with each $L_x$ to $2\delta+48\delta^2\le7\delta/2$. Average again to get a right multiplication this close. Its polar correction costs at most the same by the singular values. Taking $u=z^*$ proves the product estimate.
+
+\ssec{Replacing the right marginal}
+Take $D=U(a/2)$ for $0\le a\le A$. Reflection gives $JDJ=D^*$, so $\norm{L_vR_u-L_uR_v}\le14\delta$. Consequently
+$\norm{u^*vX-Xvu^*}_F\le14\delta\norm X_F$.
+Taking $X=|f\rangle\langle e|$ with $e$ a unit eigenvector of $vu^*$ of eigenvalue $\lambda$ gives $\norm{v-\lambda u}\le14\delta$. For $w=\sqrt\lambda\,u$ we have
+\[
+ \norm{D-L_wR_w}\le21\delta,\qquad
+ \norm{U(a)-L_{w^2}R_{w^2}}\le42\delta .
+\]
+Since $D\Omega=\Omega$, $\norm{w\Omega-\Omega w^*}_F\le21\delta$. Write $w=c+ib$ with commuting Hermitian $b,c$. The squared norm splits into the squared norms of $[c,\Omega]$ and $b\Omega+\Omega b$, since the mixed trace vanishes by commutation. The latter square is at least $2\norm{\Omega b}_F^2$ by positivity of $\tr((\Omega^{1/2}b\Omega^{1/2})^2)$. Now $w^2-I=2ibw$, so
+\[
+ \norm{\Omega(w^2-I)}_F\le21\sqrt2\,\delta,\qquad
+ \norm{v_s(w^2-I)}_F\le42\delta
+\]
+using the one-sided preparation. No consistency between different choices of $w$ is needed.
+
+Vectorise matrix units as $|i\rangle\otimes|j\rangle$. Put $\xi_s=v_s v_s^*\otimes\rho^{\mathsf T}$. For any operator $Y$ write $\norm Y_{\xi_s}^2=\tr(\xi_sY^*Y)$. Replacing $U(a)$ by $L_{w^2}$ on $v_s$ costs at most $84\delta$. Its phase error is unchanged on $\xi_s$ since the left marginal agrees. Reversing the replacement on $\xi_s$ costs at most $(42+21\sqrt2)\delta$ by the vacuum estimate. For $\delta\le\eps/160$ this proves
+\[
+ \norm{U(a)-e^{iaEe^s}I}_{\xi_s}\le\eps+(126+21\sqrt2)\delta\le2\eps .      \tag{4}
+\]
+The squared error is even in $a$. The right side of this product state is now fixed across the whole experiment.
+
+\clearpage
+\ssec{Counting rows with a single measurement}
+Transfer each spectral projection $\id_D(AP)$ to the left effect
+\[
+ Q_D=\tr_R[(I\otimes\sqrt{\rho^{\mathsf T}})\id_D(AP)(I\otimes\sqrt{\rho^{\mathsf T}})] .
+\]
+The partial trace is unnormalised. These effects sum to at most identity for disjoint sets and reproduce the probabilities in (4) on the left marginal. Repeat the concentration and packing at tolerance $\eps'=2\eps$ and parameter $F/2$. Only $AE\ge384\eps'$ and $32\eps'\le1$ are needed here. A set $D$ containing the corresponding window obeys $\norm{(I-Q_D)v_s}_F\le\tau$ since $(I-Q_D)^2\le I-Q_D$.
+
+Write $D_j$ for the terminal windows and $D'_k$ for the broader bands. Take $\phi_j=Q_{D_j}v_{s_j}$ without normalisation. Then
+$\sum_j\phi_j\phi_j^*\le\sum_j Q_{D_j}^2\le I_d$.
+Conjugation by $B(-k)$, meaning its action on probe matrices, preserves the sum bound for each $k$. Set $w_{kj}=Q_{D'_k}B(-k)\phi_j$. The same estimate now gives
+\[
+ \sum_{k,j} w_{kj}w_{kj}^*\le I_d,\qquad
+ \norm{w_{kj}-v_{s_j-k}}_F\le2\tau<1/4 .
+\]
+The ordinary matrix trace counts $d$, not $d^2$. There are at least $SF/1536$ terms, so $d\ge9SF/(16\cdot1536)$. This completes Theorem 3.\done
+
+
+\section{What a gate test misses}
+\boldlead{State certification.} Suppose $P,\psi$ and the factor are known. Only copies of the unknown faithful state vary. Distinguish true modular error at most $\eps$ from error above $2\eps$ with probability at least $2/3$ in each case. This promise concerns (1) alone. The rival need not satisfy $P\sqrt\sigma=0$. For every passing reference with $d\le e^{\pi F/32}$ put
+\[
+ \eta=d e^{-\pi F/32},\qquad \sigma=(1-\eta)\rho+\eta I/d .
+\]
+Then $\log\kappa(\sigma)\le\pi F/32$, contradicting the bandwidth requirement for a pass at $2\eps$ (the two-time estimate still applies). Trace distance on $N$ copies is at most $N\eta$ by telescoping. The required gap forces $N\ge e^{\pi F/32}/(3d)$ even if both devices supply identical advertised gates. This is a copy test, distinct from implementing flow with purified or block-encoding access [7]. Without a floor, pad a passing clock with one heavy level and give the whole old block mass $u$. Replacing that block by the flat state of mass $u$ kills its modular motion, at distance at most $u$, arbitrarily small. On the flat block $s=S$, $a=\min(A,\pi/(H-E))$ give error greater than one.
+
+\boldlead{Reflected preparation.} The bandwidth proof forces more than a quarter of the probe mass onto $|\log(p_i/p_j)|>\pi F/16$. Thus at least one of $\psi,J\psi$ has more than an eighth on $p_i>e^{\pi F/16}p_j$. A left contraction $C$ preparing that member has success at most $8e^{-\pi F/16}$, since the corresponding sum of $|C_{ij}|^2p_j$ is at most $e^{-\pi F/16}\tr(\rho CC^*)$. This is an application of the known one-contraction bound [8]. The construction of Theorem 3 promises cheap preparation on only one side of the pair.
+
+\clearpage
+\section{Checks, interpretation and open questions}
+Two blind programs compared a dense eigendecomposition with a Fourier transform and a centred degree-36 exponential series. The synthetic menu and thresholds were pushed before implementation.\footnote{\href{https://github.com/andrew-scorchsoft/physics/commit/80ad03d0a86795c8c8a47892d65349376c7674d4}{Frozen commit 80ad03d0}, renumbered P44 for registry coordination. The directory contains both scripts, reports and the comparison.} We used the two-block construction at prescribed sizes, independently of the theorem's small-error regime. The last two sizes and additional off-grid settings were held out. The table gives peak vector error over the sampled rectangle, before and after mixing the reference with $e^{-16}$ of the maximally mixed state. The translation generator stayed fixed.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$S$ & $AE$ & $n$ & Original & Mixed & Trace distance\\
+\midrule
+1 & 1 & 64 & 0.04127 & 1.2980 & $1.0550\cdot10^{-7}$\\
+1 & 1 & 144 & 0.01860 & 1.3726 & $1.0785\cdot10^{-7}$\\
+1 & 1 & 256 & 0.01052 & 1.4090 & $1.0902\cdot10^{-7}$\\
+1.4 & 1.3 & 225 & 0.03270 & 1.8706 & $1.0878\cdot10^{-7}$\\
+1.4 & 1.3 & 400 & 0.01826 & 1.9035 & $1.0972\cdot10^{-7}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All controls passed. The two reports agreed within $1.1\cdot10^{-13}$ on the original machine. Neither floating-point agreement nor a finite grid proves a continuum bound.
+
+\ssec{Limits of the inference}
+The exact finite obstruction is known [2]. A sharp input in (1) is an additional experimental premise. A continuum representation may have no such normalisable vector. For $\norm{(P-E)\psi}\le b$, replacing the target by a scalar adds at most $Ae^S b$ to the lower-bound tolerance. On the whole Hilbert space a top eigenvector would require $AG(e^S-1)\le32\eps$ by Section 2. At $s=S$ the boosted probe has norm at most $\tau$ in any energy window disjoint from $[H-32\eps/A,H+32\eps/A]$.
+
+The final resolution argument builds on dimension bounds for clocks [3]. The extra step is forcing that resolution into each earlier band by a single group. The algebra result adds an accessible preparation and uses both reflection and the vacuum to put the readout on one side. The examples are designed devices with unrestricted joint control. In particular a near inclusion at equal finite dimension can be almost equality. If two nested finite-dimensional algebras share a cyclic separating vector, evaluation on that vector is a linear bijection for each, so they coincide. No Lorentzian dimension, common causal cone or gravitational field equation follows.
+
+\ssec{What remains open}
+Can bounded local interactions attain these rates while preserving a nontrivial interval witness on the physically reached states? How does the size bound change for broad wave packets or when the algebra tolerance greatly exceeds the phase tolerance? A comparison in a concrete field regulator would have to identify the preparations and propagate the regulator error through (1).
+
+\clearpage
+\section*{Sources and scope of the priority check}
+The searches of 29 December 2026 covered half-sided inclusions, finite symmetry obstructions, approximate representations, clocks, state learning and perturbations of observable algebras. We found no earlier example of the combined finite-window estimates or the matching accessible cap in the sources examined. Search coverage is incomplete. The accompanying research notes list the wider search, its limitations and the individual proof checks.
+
+\paperref{1}{H. Araki and L. Zsid\'o, \emph{Extension of the structure theorem of Borchers and its application to half-sided modular inclusions}, \arx{math/0412061}, Theorems 2.1--2.2 and Section 7. The inputs there are exact modular data.}
+\paperref{2}{D. Guido and R. Longo, \arx{hep-th/9505059}, Proposition B.3. See also N. Goheer, M. Kleban and L. Susskind, \arx{hep-th/0212209}, Section 3, on recurrence and exponential rescaling.}
+\paperref{3}{Y. Yang, G. Chiribella and M. Hayashi, \emph{Quantum Stopwatch\,---\,How To Store Time in a Quantum Memory}, \arx{1703.05876}, equation (2). The packing bound applies once a uniformly accurate readout has been established.}
+\paperref{4}{V. Bu\v zek, R. Derka and S. Massar, \arx{quant-ph/9808042}, equations (6)--(10). The periodic clock window precedes our use of it with a calibrated exponential observable.}
+\paperref{5}{Y. C. Eldar, J. Li, C. Musco and C. Musco, \arx{1905.05643}, Definition 2.1 and Claim 2.5, on difference covers.}
+\paperref{6}{E. Christensen, \emph{Near inclusions of C*-algebras}, \href{https://doi.org/10.1007/BF02392125}{Acta Mathematica 144 (1980)}, Corollary 4.2(e) and Theorem 4.3. For the averaging method see also \href{https://doi.org/10.1007/s11511-012-0075-5}{Christensen et al., Acta Mathematica 208 (2012)}, introduction.}
+\paperref{7}{I. T. Lim and I. H. Kim, \emph{A quantum algorithm for modular flow}, \arx{2508.16826}, Theorem 1 and the discussion after (35). Their parameter uses an inverse spectral floor.}
+\paperref{8}{J. Blanco-Romero and F. Almenares Mendoza, \emph{Modular Lower Bounds on Reeh-Schlieder State Preparation}, \arx{2605.18640}, Corollary 2.}
+
+\ssec{What would change our assessment?}
+A prior clock theorem giving the transported resolution with the same assumptions would reduce the first contribution to a translation between problems. A perturbation theorem controlling the one-sided readout and cap with the same preparation and vacuum premises would similarly narrow the second. The exact dilation law, sine profile, difference arithmetic, close-algebra correction and general preparation inequality are earlier results.
+
+\end{document}
