@@ -3555,3 +3555,17 @@ spark = "The static optical twin matches every scheduled stationary probe. The p
 closest = "Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law."
 searched = "29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located."
 notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
+
+[[direction]]
+id = "D230"
+title = "What does a finite test of modular dilation cost?"
+status = "active"
+question = "Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify?"
+why = "A bottom-up model needs a falsifiable relativistic target that distinguishes a code from a whole observable algebra."
+first = "Audit modular reconstruction and finite approximations. Try spectral obstructions and hidden implementations before testing a construction."
+kill = "Existing approximation theory settles the resource trade-off, or a free phase, suppressed input or relabelled generator explains the pass."
+from = ["Q0011","D116","D213"]
+spark = "Andrew proposed working backwards from the continuum signature, separately from the investigation of records and reach."
+closest = "Half-sided modular inclusions and geometric modular action. See the search in the linked exploration."
+searched = "29 December 2026. Initial repository and source check. Independent priority review under way."
+notes = "explorations/finite-modular-dilation/START.md"
