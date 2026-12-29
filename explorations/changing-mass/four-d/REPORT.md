@@ -2,6 +2,8 @@
 
 *28 December 2026. One AI tester with new code, who didn't build or referee the rule. No specialist has checked this. The rule, the cases and tests F1 to F3 were frozen in [the README](../README.md) first, and the extra tests in [KILL.md](KILL.md) before any run.*
 
+> **Added 29 December 2026, after [the referee's report](../referee-3/REPORT.md).** The numbers here hold up in a second program. Two conclusions were too strong. At density 1 the rule loses to one kernel with the average mass, so "it works in four dimensions" needs its conditions. And the judge wasn't wrong that noise outlasts the signal: that's true for a receiver that reads before twice the switch time, and this report is right for one that waits longer.
+
 ## Verdict
 
 **The rule passes all three tests for a switch in time and a steady drift. It fails for a wall at rest, as expected, and worse than expected.** Flat space, one classical wave, masses rising from 1 to √2 (mass squared 1 to 2, in units of M²).

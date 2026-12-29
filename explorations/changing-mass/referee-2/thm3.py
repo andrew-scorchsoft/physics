@@ -23,5 +23,5 @@ for t,nw in ((10,1500),(20,300)):
     x=np.array(x);y=np.array(y); X=math.sqrt(.625)*t; kap=(.0625+1)/2/(2*.625)
     ms=.25*sum(kap**j/math.factorial(j)*jv(j,X)**2 for j in range(40))
     print("tau",t,"light-ray step: true %.5f mean %.5f+-%.5f | mean square theory %.5f sim %.5f+-%.5f"%(.5*j0(X),x.mean(),x.std()/nw**.5,ms,(x**2).mean(),(x**2).std()/nw**.5))
-    G=float(subprocess.run(['/tmp/claude-0/s/766337036446/scratchpad/referee2/ref2h','A',str(t),'1','0','1','0','0'],capture_output=True,text=True).stdout.split()[8])
+    G=float(subprocess.run(['./ref2h','A',str(t),'1','0','1','0','0'],capture_output=True,text=True).stdout.split()[8])
     print("        control, step at rest: true %.5f mean %.5f+-%.5f"%(G,y.mean(),y.std()/nw**.5))

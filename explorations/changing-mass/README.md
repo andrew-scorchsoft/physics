@@ -1,8 +1,50 @@
 # Can a random spacetime carry a wave whose mass changes from place to place?
 
-**[D17](../../DIRECTIONS.md#d17) · Started 28 December 2026 · In progress**
+**[D17](../../DIRECTIONS.md#d17) · Started 28 December 2026 · Finished 29 December 2026**
 
 **What it feeds:** whether ordinary matter can live on a causal set (a spacetime made of random points and their order of cause and effect). Particles get their mass from a background field, the Higgs field, and nobody has a quiet rule for a background that changes.
+
+## The short answer
+
+**Yes for a mass that changes in time, if you accept limits. Not yet for a wall standing still in space.** All of it is for random webs in flat spacetime. No specialist has checked it, and it isn't a breakthrough.
+
+In four dimensions, there's a rule using only causal order and the local mass that lets one classical wave cope with a mass that switches once in time, or drifts steadily. Its average gets closer to the right one as the points get closer, and after a switch its noise can't grow exponentially. In our runs it's useful only when the mass is well below the grain scale and the source and detector are spread out, and its accuracy fades with time.
+
+| Finding | State |
+| --- | --- |
+| **The frozen rule in two dimensions.** Exact average for every bounded mass, and quiet for a switch in time or a steady drift. Not quiet for a wall at rest | [R469](../../RESULTS.md), PROVED, refereed. [Proofs](check-repairs/THEOREMS.md) |
+| **An exact rule that's quiet at every uniform mass**, by splitting the points at random | [R470](../../RESULTS.md), PROVED, refereed. [Proof](build/PROOF.md) |
+| **A no-go.** Exactly right for every mass, including flicker finer than the points, forces exponential noise | [R471](../../RESULTS.md), PROVED twice, refereed |
+| **A wall at rest can be crossed** by rebuilding positions, with errors of about the size of the wave. That's a cheap yes (K1) | [R472](../../RESULTS.md), NUMERICAL, two programs |
+| **The frozen rule in four dimensions** passes F1, F2 and F3 for a switch and a drift, and fails for a wall | [R473](../../RESULTS.md), NUMERICAL, two programs. [Test](four-d/REPORT.md), [referee](referee-3/REPORT.md) |
+| **It fails in an expanding universe.** Counting points is a poor clock there. This hits Gravity 13's own quiet kernels too | [R474](../../RESULTS.md), NUMERICAL, not refereed. [Report](expanding/REPORT.md) |
+| **Exactly right on every nearly flat web** forces the step-by-step rule, and its noise | [R475](../../RESULTS.md) and [R476](../../RESULTS.md), PROVED, refereed. [Referee](referee-4/REPORT.md) |
+| **A quantum field or a spin-1/2 particle doesn't escape** the step-by-step noise | [R477](../../RESULTS.md), PROVED, not refereed |
+| **A definite web would give away where an atom is** | [R478](../../RESULTS.md), CONDITIONAL. [Breaker's report](breaker/REPORT.md) |
+
+**What's known already.** The frozen rule is the parametrix method from probability (Bally and Kohatsu-Higa, [1510.06909](https://arxiv.org/abs/1510.06909)). The uniqueness proof is textbook statistics. We found no earlier example of either on a causal set. [Full search](search/PRIOR-WORK-FINAL.md).
+
+**Which kill tests fired.** K1 fired for the rebuilt rule. K2 fired, but only if the class includes flicker finer than the grain, or every nearly flat web. K3 didn't fire for the whole, though the parts are known. K4 and K5 didn't.
+
+## Ways out of the no-go
+
+It isn't a no-go for grainy spacetimes. It says that some mass, flickering finer than the points, defeats every exact rule, ours included. It doesn't touch a slow change in time, where ours stays quiet. You escape it by any one of these:
+
+- Accept a small fixed error in the average.
+- Ask for fewer backgrounds, such as smooth ones.
+- Let the points carry more than the mass.
+- Use a web that isn't a Poisson sprinkling.
+- Say that detail finer than the points means nothing.
+- Spread out the source and detector (this softens it, and we haven't proved how much).
+
+## What it leaves open
+
+- **A wall standing still.** Is there an order-only rule that's right on average and quiet? [D208](../../DIRECTIONS.md#d208)
+- **An expanding universe.** Does the longest chain of points make a good enough clock? [D209](../../DIRECTIONS.md#d209)
+- **A mass in two places.** Which quantum rule for growing a web allows it? [D207](../../DIRECTIONS.md#d207)
+- **Unchecked parts.** The steps marked [NEW] in [THEOREMS.md](check-repairs/THEOREMS.md), and the referee's scaled link, need a fresh reader before any paper.
+
+What failed is in [DEAD-ENDS.md](DEAD-ENDS.md).
 
 ## The question
 
@@ -38,6 +80,11 @@ Written on 28 December 2026, before any work.
 | Blind no-go | No, only the question | `blind` |
 | Realism | Yes | `realism` |
 | Full search | Yes | `search` |
+| Referees, one job each | Only the claim | `referee-1` to `referee-4` |
+| Repairs checked | Yes | `check-repairs` |
+| Judge | All seven reports | `judge` |
+| Four dimensions, expanding universe | Yes | `four-d`, `expanding` |
+| Joining the dots, then breaking it | Yes | `joining`, `breaker` |
 
 ## The one follow-up: four dimensions
 

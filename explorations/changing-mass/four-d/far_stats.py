@@ -1,6 +1,6 @@
 """True single-point wave for a switch at ts, and the noise of the long runs. Regulated mode sum exp(-(k eps)^2)."""
 import numpy as np, sys
-O='/tmp/claude-0/s/766337036446/scratchpad/fourd/'
+O='./runs/'  # where the raw runs go; they aren't kept in the repo
 def G(T,ts,a=1.,b=2.,eps=.06):
     k=np.linspace(0,90,900001); wa,wb=np.sqrt(k*k+a),np.sqrt(k*k+b); u=T-ts
     g=np.sin(wa*ts)*np.cos(wb*u)/wa+np.cos(wa*ts)*np.sin(wb*u)/wb

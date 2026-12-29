@@ -15,7 +15,7 @@ for t,nw,nx in ((12,2000,1000),(20,1500,400),(30,1000,150)):
         A[c]=.5*j0(np.sqrt(2*m2*du[c]*dv[c])); a=.5*j0(np.sqrt(2*m2*u*v)); b=.5*j0(np.sqrt(2*m2*(L-u)*(L-v)))
         psi=np.linalg.solve(np.eye(n)+(A*d[:,None]).T,a); s.append(.5*j0(m2**.5*t)-(psi*d)@b)
     s=np.array(s)**2
-    o=subprocess.run(['/tmp/claude-0/s/766337036446/scratchpad/referee2/ref2h','H',str(t),'1',str(nx),'9','1','1'],capture_output=True,text=True).stdout
+    o=subprocess.run(['./ref2h','H',str(t),'1',str(nx),'9','1','1'],capture_output=True,text=True).stdout
     d=np.array([[float(y) for y in l.split()] for l in o.splitlines() if l[0]!='#'])
     f=lambda x:"%.4g+-%.2g"%(x.mean(),x.std()/len(x)**.5)
     print("tau %d bound M=%.5f  wave^2 %.5f | mean squares: K0 %s  chain %s  X %s  M %s  Mraw %s"%(t,Mexact(t,D*D,1,m2),.25*j0(m2**.5*t)**2,f(s),f(d[:,1]**2),f(d[:,2]**2),f(d[:,3]**2),f(d[:,4]**2)))

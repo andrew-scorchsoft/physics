@@ -2,7 +2,7 @@
 import numpy as np, subprocess, itertools, math
 from scipy.special import jv, i0, eval_laguerre
 from scipy.integrate import quad
-R='/tmp/claude-0/s/766337036446/scratchpad/referee2/ref2'
+R='./ref2'
 def run(*a):
     o=subprocess.run([R]+[str(x) for x in a],capture_output=True,text=True); 
     return o.stderr, np.array([[float(y) for y in l.split()] for l in o.stdout.splitlines() if l[0]!='#'])

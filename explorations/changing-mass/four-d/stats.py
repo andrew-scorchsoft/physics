@@ -1,6 +1,6 @@
 """usage: stats.py runfile rho Tmax [every]. Noise = sd over webs about the web mean. Signal = envelope of the true wave (blurred)."""
 import numpy as np, sys, os
-O='/tmp/claude-0/s/766337036446/scratchpad/fourd/'
+O='./runs/'  # where the raw runs go; they aren't kept in the repo
 from blur import envelope
 F={'const':(0,4,None,3),'switch':(1,5,8,3),'drift':(2,6,9,3),'wall':(3,7,10,0)}
 def load(fn):
