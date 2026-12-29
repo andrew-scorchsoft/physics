@@ -14,6 +14,8 @@ He then reversed the usual question about three dimensions. Could the way a grav
 
 Those questions led to three separate tests. We kept the distinction between a shared intuition and a shared physical law. No equation in this work identifies the spectrum of the clock with the spectrum of the spatial force or with a population of particles.
 
+After the [isolated source calculation](../bound-energy/README.md), Andrew returned to the clock question. [Could the field change what a clock counts?](FIELD-QUESTION.md) follows that change of emphasis and records what would count against it.
+
 ## What the string gets right
 
 A pluck can put a finite amount of energy into several modes. In the linear approximation, plucking harder mostly changes amplitude. Tension, length and mass per unit length determine the [mode frequencies](https://dbauer.physics.ucla.edu/5b/25-standing-waves-on-a-string/). An ideal [quantum oscillator](https://www.physicsbook.gatech.edu/Quantum_Harmonic_Oscillator) has levels $E_n=\hbar\omega(n+1/2)$, with no top level. More energy can increase occupation at the same frequency. A particular excitation budget, a maximum possible excitation and a frequency are three different constraints.
