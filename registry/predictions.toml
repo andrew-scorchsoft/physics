@@ -704,3 +704,16 @@ tested_on = "2026-12-29"
 outcome = "Frozen at 2398c380. All 64 endpoints exceeded the threshold on every edge. A rational certificate gives a fixed minimum above 0.8676175501519871. See MIN-TESTS.md."
 date = "2026-12-29"
 by = "OpenAI Codex, lead after the mean search and before the fixed-minimum search"
+
+[[prediction]]
+id = "P49"
+title = "How much of a tuned oscillator survives a common fractional shift?"
+expect = "For the specified three settings and factor 4/5 the design retains between 71.0% and 71.3% at its weakest target. Even an unresolved band of half-width 0.0001 cannot reach 72% everywhere in this class. Two further devices should meet the formula."
+because = "D245 changes the interaction of the clock problem. One positive energy form must accommodate every setting, including the clock before mixing."
+from = ["R553"]
+where = "explorations/clock-mode-transfer/FREEZE.md. Synthetic spectra and interval exclusion."
+fails_if = "Any missed threshold, eigenvalue or spectral weight outside the specified tolerances, or failure of the interval certificate."
+rivals = "This is a check on a passive device design. A direct change of frequency can retain all the weight."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D245 lead before numerical spectra"
