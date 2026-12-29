@@ -3228,3 +3228,17 @@ spark = "Near-minimum rows in the sharp independent proof almost repeat their ta
 closest = "Grover and Sahai Theorem 5 on average bit error, Lu, He and Tang 2612.37062 on degree and positive-rate codes, Tanabe 2611.35518 on disjoint blocks."
 searched = "29 December 2026. Initial check against all three, with a separate search on the final claim."
 notes = "explorations/requirements-for-complexity/BOUND.md"
+
+[[direction]]
+id = "D217"
+title = "What is the read cost at a specified storage rate?"
+status = "idea"
+question = "For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes?"
+why = "A memory designer has a specified number of cells. Optimising over all positive rates hides that limit."
+first = "At a low fixed rate, compare the short-block reliability exponent with a lower bound that charges variance lost by conditioning on several nearby targets."
+kill = "An existing local block-error converse gives the constant, or overlapping supports reach the zero-rate coefficient at a positive rate."
+from = ["R497"]
+spark = "Both proof methods charge a shared cell at most once. Neither extracts a strict rate penalty from having only k/R cells."
+closest = "Lu, He and Tang 2612.37062 Theorem 10, Grover and Sahai Theorem 5 and the zero-rate exponents reviewed by Merhav 1406.7092."
+searched = "29 December 2026. FINAL-SEARCH.md, local decoding and error exponents, no fixed-rate constant found."
+notes = "explorations/requirements-for-complexity/SHARING.md"

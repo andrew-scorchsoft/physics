@@ -3550,3 +3550,21 @@ why = "A flaw in one of our own rules, with a fix. It matters only to people who
 [[skip]]
 result = "R484"
 why = "A limit on our own rule in N238. The paper states it next to the rule."
+
+[[find]]
+id = "N242"
+title = "When linear storage doubles the leading cost of reliable decoding"
+size = "useful"
+results = ["R497", "R498", "R499"]
+use = "Coding theorists and memory designers can separate the number of distinct cells from the number of noisy inputs each output may depend on."
+closest = "Lu, He and Tang (2612.37062) give a logarithmic degree requirement. Tanabe (2611.35518) treats disjoint blocks. The classical zero-rate exponent explains the upper construction with separate blocks."
+ours = "We found no earlier example of the matching lower trade-off across arbitrary overlapping supports, the second term with unrestricted space or the growing error allowance with a conditional noise floor."
+search = "full"
+searched = "29 December 2026. PRIOR.md, STORAGE-SOURCES.md and FINAL-SEARCH.md in explorations/requirements-for-complexity. Recent preprints can be poorly indexed."
+paper = "maybe"
+paper_note = "Independent review supports a focused coding theory note on R497."
+notes = "explorations/requirements-for-complexity/SHARING.md"
+
+[[skip]]
+result = "R501"
+why = "The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify."

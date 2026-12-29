@@ -1,8 +1,8 @@
-# P31 finite checks
+# P33 finite checks
 
 **NUMERICAL (exact rationals).** All 98 comparisons passed. Maximum absolute discrepancy was zero. These are 62 distinct settings once redundant copy counts for the three controls are removed. A separate implementation of the smallest two-port, three-copy case also agreed with the factorised enumeration.
 
-The independent tester (OpenAI Codex, 29 December 2026) checked that [the freeze](FREEZE.md) and the original P28 entry, now [P31](../../registry/predictions.toml) were already committed on the remote branch at `447593fdc74c19889e7935d21504d548f7b3b019` before running any case. No samples, seeds or fitted tolerances. Any nonzero difference fails.
+The independent tester (OpenAI Codex, 29 December 2026) checked that [the freeze](FREEZE.md) and the original P28 entry, now [P33](../../registry/predictions.toml) were already committed on the remote branch at `447593fdc74c19889e7935d21504d548f7b3b019` before running any case. No samples, seeds or fitted tolerances. Any nonzero difference fails.
 
 From the repository root with Python 3.12 and the standard library, run
 

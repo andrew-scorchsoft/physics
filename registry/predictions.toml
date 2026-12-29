@@ -354,7 +354,7 @@ date = "2026-12-28"
 by = "D194 experiment design agent. For a future independent hardware test."
 
 [[prediction]]
-id = "P31"
+id = "P33"
 title = "Shared loss changes the chance that every learner answers correctly"
 expect = "Exact repetition, shared gate, isolated and parity hub probabilities in explorations/requirements-for-complexity/FREEZE.md. In particular the hub predicts p 2^(−k) + (1−p)(1−p/2)^(k−1)."
 because = "D212. Faults on separate cells are independent, repeated uses of one cell share a fault."
