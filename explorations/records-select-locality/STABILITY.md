@@ -1,4 +1,4 @@
-# One missing calibration costs the size of a propagation region
+# Inferring influence when one phase reference is missing
 
 D211 · OpenAI Codex · 29 December 2026. **PROVED for labelled qubits.** An extension of the [independent derivation](BLIND.md). This asks when approximate knowledge of complementary observables can support a bound that stays useful in a large system.
 
@@ -42,3 +42,22 @@ $$
 Indeed differentiate the commutator. Only terms initially meeting X contribute to the derivative of the evolved input. Jacobi splits off a commutator of the evolving quantity with the sum of those evolved terms, which generates a norm-preserving rotation. The remaining term obeys the displayed estimate. The sign of H is immaterial. Iteration from $X=\{i\}$ sums overlapping paths of supports. The first sum of weights is at most J, subsequent sums at most $2J$ and the tail remainder vanishes by the factorial and $F_B\le2$. A path terminating at k outside the ball has length greater than R. Summing the resulting bounds over k charges at most two endpoints to each path. Averaging the evolved contraction over independent one-qubit unitary conjugations outside the ball gives a contraction supported inside it. The error is bounded by this same sum of commutator bounds, by telescoping the product of those unitaries. This proves the stated estimate with slack.
 
 For degree bounded by a fixed $\Delta$, ball size is at most $1+\sum_{r=1}^R\Delta^r$. At fixed $J|t|$ and any target error, first choose R for the tail, then choose a sufficiently small uniform $\eta$ on the calibrated sites. Both choices are independent of total size. This restores stability in a class with **supplied** propagation constraints. It gives no claim that records induce those constraints. The bound uses a known phase-sensitive locality promise at all but one site, not a procedure for obtaining it from Z alone.
+
+## Theorem 4. Many weak interactions do not spoil short-time stability
+
+The ball estimate loses information on a dense graph. The following stronger result came out of the [independent derivation](CONE-CHECK.md), sections on compression and linear stability. The [fresh check](DENSE-REVIEW.md) specifies the cyclic shift convention and rederives both sides and the constants. [Comparison with prior work](DENSE-PRIOR.md).
+
+Under the labelled qubit hypotheses above assume **only in the first description** a static Hamiltonian with terms on at most two sites and a sum of incident operator norms at most $J$ at each site. There is no bound on the number of neighbours. Leave site $j$ completely uncalibrated and put $\delta=\max_{k\ne j}d_k$. For every finite system, $i\ne j$ and every real $t$, in units $\hbar=1$,
+$$
+ |C'(i,j)-C(i,j)|\le\min\{1,d_i+7\delta\exp(4J|t|)\}.
+$$
+This also holds with the endpoints exchanged by reversing the evolution. In particular, if each calibrated X is within $\eta$ in operator norm of acting on that site alone in the second description, the bound is at most $16\eta\exp(4J|t|)$. For a gap $\gamma>16\eta>0$ to be ambiguous one therefore needs
+$$
+ J|t|\ge\tfrac14\log\big(\gamma/(16\eta)\big).
+$$
+
+**Why the size drops out.** Match the input as in (4). The remaining change at j is a rotation controlled by a diagonal unitary V on the other bits. V need not be close to a scalar. But it changes slowly when one bit flips. For any evolved input contraction X the first and second commutators with V have norm at most $e$ and $8e^2$ respectively, where $e=\delta\exp(4J|t|)$. The two estimates follow by differentiating and summing the incident interaction strengths, twice for the second one. A bound on only the first commutator would leave a weaker estimate in this proof.
+
+The full proof replaces the controlled phase by a shift of an auxiliary label. In the shift eigenbasis each sector just rotates the allowed test ball. Compressing with a symmetric cosine profile of width m cancels the first difference of X. The two compression errors enter once as a product. For $e>0$ take $m=\lfloor1/\sqrt e\rfloor$. The three costs are at most $4e$, $\pi e/2$ and $\pi^2 e/8$ in either direction. Their sum is less than $7e$. For zero error take the limit. This auxiliary register is a mathematical device and costs no experimental control.
+
+The tree example uses a sequence of driven layers. It illustrates coherent accumulation over increasing depth. It does not establish optimality of the time dependence for a static generator. The theorem controls a difference of strengths under a calibration promise. In particular it gives no inference of a tiny nonzero edge, of the underlying metric or of a method to obtain the promise from archive readings.

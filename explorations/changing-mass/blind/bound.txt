@@ -1,0 +1,8 @@
+kappa (any rule, exact formula) = 0.06246953445620366  small-noise formula 0.0625
+tau=  5  W(lower bound)=0.019209  exact E K_m0^2 (order only)=0.046047  chain rule=0.12466  G^2=0.00789
+tau= 10  W(lower bound)=0.02576  exact E K_m0^2 (order only)=0.051714  chain rule=0.3954  G^2=0.0151
+tau= 15  W(lower bound)=0.015504  exact E K_m0^2 (order only)=0.056974  chain rule=1.4767  G^2=5.06e-05
+tau= 20  W(lower bound)=0.025406  exact E K_m0^2 (order only)=0.083493  chain rule=5.968  G^2=0.00697
+tau= 30  W(lower bound)=0.032347  exact E K_m0^2 (order only)=0.17229  chain rule=106.67  G^2=0.00186
+tau= 40  W(lower bound)=0.049859  exact E K_m0^2 (order only)=0.39225  chain rule=2031.7  G^2=1.36e-05
+fitted growth rate, tau 30-40: 0.04326872337863048 0.08227057836240971

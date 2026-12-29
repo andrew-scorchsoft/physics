@@ -1,0 +1,18 @@
+switch@10 rho= 1 receiver label avg error/signal: 12:1.287 14:3.562 16:3.925 18:1.747 20:1.643
+switch@10 rho= 1 sender label   avg error/signal: 12:0.108 14:0.868 16:1.597 18:2.741 20:1.883
+switch@10 rho= 4 receiver label avg error/signal: 12:0.433 14:0.967 16:0.912 18:0.386 20:0.289
+switch@10 rho= 4 sender label   avg error/signal: 12:0.098 14:0.577 16:0.962 18:1.179 20:0.823
+switch@10 rho=16 receiver label avg error/signal: 12:0.232 14:0.497 16:0.439 18:0.295 20:0.140
+switch@10 rho=16 sender label   avg error/signal: 12:0.076 14:0.354 16:0.563 18:0.548 20:0.385
+switch@6 rho= 1 receiver label avg error/signal: 9:1.156 12:1.793 16:0.678 20:0.904 30:2.347 40:1.701
+switch@6 rho= 1 sender label   avg error/signal: 9:0.556 12:0.900 16:0.980 20:4.432 30:11.874 40:13.639
+switch@6 rho= 4 receiver label avg error/signal: 9:0.330 12:0.417 16:0.236 20:0.369 30:1.105 40:0.858
+switch@6 rho= 4 sender label   avg error/signal: 9:0.272 12:0.279 16:0.168 20:0.797 30:1.543 40:1.252
+switch@6 rho=16 receiver label avg error/signal: 9:0.143 12:0.156 16:0.139 20:0.215 30:0.539 40:0.440
+switch@6 rho=16 sender label   avg error/signal: 9:0.139 12:0.123 16:0.124 20:0.443 30:0.660 40:0.351
+single points, inserted-point noise over free-wave size, switch at 6 (receiver label, sender label)
+9 ['rho=1: 1.73, 0.22', 'rho=16: 3.46, 0.22', 'rho=256: 4.33, 0.14']
+12 ['rho=1: 2.20, 1.89', 'rho=16: 4.04, 3.56', 'rho=256: 4.78, 4.68']
+20 ['rho=1: 0.68, 6.72', 'rho=16: 0.53, 11.73', 'rho=256: 0.29, 14.42']
+40 ['rho=1: 0.49, 20.17', 'rho=16: 0.38, 33.48', 'rho=256: 0.21, 40.86']
+80 ['rho=1: 0.46, 58.56', 'rho=16: 0.36, 95.09', 'rho=256: 0.20, 115.68']

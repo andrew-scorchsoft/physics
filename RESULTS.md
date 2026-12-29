@@ -476,6 +476,28 @@ None of this says whether a result matters, or whether specialists already know 
 | [R461](#r461) | If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else. | ❌ False |  | [notes](explorations/dark-means-quantum) |
 | [R462](#r462) | If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dark-means-quantum) |
 | [R463](#r463) | Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added. | ✅ Proved | ⚪ No separate check | [notes](explorations/dark-means-quantum/check/REPORT.md) |
+| [R469](#r469) | On a random web in flat two-dimensional spacetime, one rule using only causal order and the mass at each point has exactly the right average for every bounded, non-negative mass. Its noise grows more slowly than any exponential when the mass changes by a limited total amount along every causal chain, as with a switch in time or a steady one-way drift. | ✅ Proved | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R470](#r470) | In two dimensions a rule using only order and local masses can be exactly right on average for every bounded mass, and quiet at every uniform mass at once. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/build/PROOF.md) |
+| [R471](#r471) | In two dimensions, no rule that sees the mass only at a random web's points can be exactly right on average for every bounded mass near a given value and also keep its noise in proportion to the signal. The noise must grow exponentially for some mass that flickers below the point spacing, even if the rule knows every position. | ✅ Proved | 👥 Found twice | [G13](PAPERS.md#g13) |
+| [R472](#r472) | In two dimensions a wave can cross a wall between two masses standing still in space without growing noise, if small errors in the average are allowed. The rule reads positions off the causal order and then solves the ordinary wave equation. At one point per unit volume its error is 0.3 to 1.6 times the wave, and at four it is 0.13 to 0.4 times. | 🔢 Numerical |  | [notes](explorations/changing-mass/referee-2/REPORT.md) |
+| [R473](#r473) | In four flat dimensions, the rule of R469 built on Gravity 13's kernel carries one classical wave through a switch in time or a steady drift. Its average error shrinks roughly as one over the square root of density. For a blurred source and detector, noise passes signal about 5 to 10 times later than when mass is added step by step. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R474](#r474) | Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R475](#r475) | In two dimensions, a rule for a massive scalar wave that is exactly right on average on every nearly flat random web must be Johnston's sum over chains, whose noise grows exponentially. It holds even if the rule knows all the coordinates. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/expanding/THEOREM.md) |
+| [R476](#r476) | For a massive scalar with conformal coupling in four dimensions, no rule on a random web with a finite mean square is exactly right on average for every nearly flat conformal geometry. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/referee-4/REPORT.md) |
+| [R477](#r477) | On a fixed random web, a quantum scalar field can't escape growing noise in its commutator by a choice of state, because the vacuum's own spread must grow with it. Johnston's square-root rule for spin-1/2 contains the same growing part. | ✅ Proved | ⚪ No separate check | [notes](explorations/changing-mass/realism/REPORT.md) |
+| [R478](#r478) | Suppose each run of the world has one definite random web, matter's place shapes it as Einstein's weak field would, and the law is linear in matter's quantum state. Then at Planck density a rubidium atom held half a metre apart loses its coherence within nanoseconds, so the points would have to be at least about 10¹⁰ Planck lengths apart. Adding webs in amplitudes doesn't help if different webs never interfere and past points never change. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/changing-mass/breaker/REPORT.md) |
+| [R479](#r479) | Four dimensions turns up in two of our calculations, the most entangled state at fixed spacetime volume and the wobble of a ball's edge on a random web, for one shared reason. | ❌ False |  | [notes](explorations/why-four/link/REPORT.md) |
+| [R480](#r480) | For a very heavy particle, lowest energy 16, and a 1/r⁸ edge field, the critical charge peaks at 1.00309 of the weak gravity charge. That was predicted beforehand as 1.0032 ± 0.0003 from the limit where the two charges meet. | 🔢 Numerical |  | [notes](explorations/charge-limit/exact-reason/test/RESULT.md) |
+| [R481](#r481) | One exact identity or simple formula explains why the critical charge is so close to the weak gravity charge. | ❌ False |  | [notes](explorations/charge-limit/exact-reason/REPORT.md) |
+| [R482](#r482) | In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
+| [R483](#r483) | In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R484](#r484) | The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R485](#r485) | A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/ECHO.md) |
+| [R486](#r486) | In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/RESET.md) |
+| [R487](#r487) | For any fixed degree r ≥ 3, one time-independent two-body Hamiltonian admits subsystem descriptions indexed by simple r-regular graphs on the sources. All give the same independently writable and readable copies, time and strength budgets. Their full one-step influence graphs recover the indexing graphs, so non-isomorphic choices remain different under every dynamical symmetry. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/BLIND.md) |
+| [R488](#r488) | In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/NETWORK.md) |
+| [R489](#r489) | Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation. | ❌ False |  | [notes](explorations/records-select-locality/TIME.md) |
+| [R502](#r502) | For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/STABILITY.md) |
 
 ## Details
 
@@ -5063,7 +5085,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Different histories differ in an entry of the same cell, so they stay orthogonal and only later changes to old entries can interfere.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It covers questions put to the records and compares with the watched process. The schedule condition is needed: see R449. Its present wording came from the last reader and only the lead has checked it since.
-- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Used in:** [D199](DIRECTIONS.md#d199), [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r449"></a>
@@ -5072,6 +5094,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If no written entry is ever seen to change, the unread and the watched histories agree, whatever decides when the entries are written.**
 
 - **Why:** Let a superposed qubit decide whether the entry is written now or one step later. No entry changes and the end record is always the same, but looking in between gives distance 1/2. It survived one repair, where the note that nothing was written went into a shared cell. It survived a second, where each step only noted that it was done. Each such step needs its own cell saying exactly which cells it wrote.
+- **Used in:** [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r450"></a>
@@ -5082,7 +5105,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Outcomes are orthogonal, so replacing one write by an ideal one lowers the overlap of the two runs by second order in the error, and these losses add. Theorem 3 handles later disturbance. The lead had a weaker linear form. Its referee found and proved this one, and the lead checked the proof and ran separate code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Needs a separate fragment for each event and knowledge of when it was written. The linear form follows from Strasberg's (39) once fragments are separate. The method follows adaptive channel discrimination.
-- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Used in:** [D199](DIRECTIONS.md#d199), [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r451"></a>
@@ -5150,3 +5173,220 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation.
 - **Used in:** [D202](DIRECTIONS.md#d202)
 - **Source:** [notes](explorations/dark-means-quantum/check/REPORT.md)
+
+<a id="r469"></a>
+### R469 · ✅ Proved
+
+**On a random web in flat two-dimensional spacetime, one rule using only causal order and the mass at each point has exactly the right average for every bounded, non-negative mass. Its noise grows more slowly than any exponential when the mass changes by a limited total amount along every causal chain, as with a switch in time or a steady one-way drift.**
+
+- **Why:** At every stop it uses the quiet kernel for the mass at that point, and inserts only the changes. A blind agent proved it and a referee rederived it with separate code.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The idea is known in probability as the parametrix method. It isn't quiet for a wall standing still in space, or for a mass that goes up and down for ever (R484). For single points, noise outlasts the signal until the receiver has waited about twice the switch time.
+- **Used in:** [D208](DIRECTIONS.md#d208)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r470"></a>
+### R470 · ✅ Proved
+
+**In two dimensions a rule using only order and local masses can be exactly right on average for every bounded mass, and quiet at every uniform mass at once.**
+
+- **Why:** Half the points choose a reference mass, the other half carry the unbiased sum, and the result is averaged over all splits.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Sample splitting is known in statistics. The rule isn't shown to be quiet at a step.
+- **Source:** [notes](explorations/changing-mass/build/PROOF.md)
+
+<a id="r471"></a>
+### R471 · ✅ Proved
+
+**In two dimensions, no rule that sees the mass only at a random web's points can be exactly right on average for every bounded mass near a given value and also keep its noise in proportion to the signal. The noise must grow exponentially for some mass that flickers below the point spacing, even if the rule knows every position.**
+
+- **Why:** The points can't show flicker finer than their spacing, so it acts as random labels. Two agents proved it separately, one of them blind, and two referees repaired small gaps.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** It says nothing about a wall, a smooth mass or a rule with a small error. The massless growth rate is in Chen and Dalang (1401.6506).
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r472"></a>
+### R472 · 🔢 Numerical
+
+**In two dimensions a wave can cross a wall between two masses standing still in space without growing noise, if small errors in the average are allowed. The rule reads positions off the causal order and then solves the ordinary wave equation. At one point per unit volume its error is 0.3 to 1.6 times the wave, and at four it is 0.13 to 0.4 times.**
+
+- **Why:** Two programs by different agents agree. Out to τ = 80 the error doesn't grow, while the step-by-step rule's reaches the hundreds.
+- **Weak point:** It assumes a flat two-dimensional web from the start, so it isn't a law. Rebuilding positions is well published. Four times the density was only run to τ = 40.
+- **Used in:** [D208](DIRECTIONS.md#d208)
+- **Source:** [notes](explorations/changing-mass/referee-2/REPORT.md)
+
+<a id="r473"></a>
+### R473 · 🔢 Numerical
+
+**In four flat dimensions, the rule of R469 built on Gravity 13's kernel carries one classical wave through a switch in time or a steady drift. Its average error shrinks roughly as one over the square root of density. For a blurred source and detector, noise passes signal about 5 to 10 times later than when mass is added step by step.**
+
+- **Why:** Two agents with separate programs agree. A short proof, read by a referee, shows that noise after one switch can't grow exponentially.
+- **Weak point:** It isn't useful with mass times spacing near 1, where one kernel with the average mass does better. Accuracy fades with time, single points don't work, and a wall standing still makes even the average grow. One pair of masses and one blur.
+- **Used in:** [D208](DIRECTIONS.md#d208)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r474"></a>
+### R474 · 🔢 Numerical
+
+**Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era.**
+
+- **Why:** A count measures volume, and in curved spacetime volume and elapsed time drift apart. Webs in two dimensions show the wrong average.
+- **Weak point:** The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. A counting rule that's told a constant expansion rate does better in two dimensions, for a while, so this isn't about every counting rule. A referee rederived the numbers and ran new webs in two dimensions.
+- **Used in:** [D209](DIRECTIONS.md#d209)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r475"></a>
+### R475 · ✅ Proved
+
+**In two dimensions, a rule for a massive scalar wave that is exactly right on average on every nearly flat random web must be Johnston's sum over chains, whose noise grows exponentially. It holds even if the rule knows all the coordinates.**
+
+- **Why:** Chance bunching of points looks the same as real extra volume, so only one unbiased answer exists.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The uniqueness is textbook statistics. Exact means right to every order in the curvature, and a small error in the average lets a rule out. Random webs only.
+- **Source:** [notes](explorations/changing-mass/expanding/THEOREM.md)
+
+<a id="r476"></a>
+### R476 · ✅ Proved
+
+**For a massive scalar with conformal coupling in four dimensions, no rule on a random web with a finite mean square is exactly right on average for every nearly flat conformal geometry.**
+
+- **Why:** The mass grows as the square root of the density, and no function of a random count averages to a square root.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Nearly immediate. The part for a blurred source and detector is the referee's own and nobody has checked it. Approximate rules are untouched.
+- **Source:** [notes](explorations/changing-mass/referee-4/REPORT.md)
+
+<a id="r477"></a>
+### R477 · ✅ Proved
+
+**On a fixed random web, a quantum scalar field can't escape growing noise in its commutator by a choice of state, because the vacuum's own spread must grow with it. Johnston's square-root rule for spin-1/2 contains the same growing part.**
+
+- **Why:** The first is the uncertainty principle. The second is one line of algebra.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** One agent, no referee. It applies to mass added step by step, not to every rule.
+- **Source:** [notes](explorations/changing-mass/realism/REPORT.md)
+
+<a id="r478"></a>
+### R478 · 🔗 Conditional
+
+**Suppose each run of the world has one definite random web, matter's place shapes it as Einstein's weak field would, and the law is linear in matter's quantum state. Then at Planck density a rubidium atom held half a metre apart loses its coherence within nanoseconds, so the points would have to be at least about 10¹⁰ Planck lengths apart. Adding webs in amplitudes doesn't help if different webs never interfere and past points never change.**
+
+- **Why:** The web's order keeps a record of where the mass was. The fraction of related pairs in one interval already gives it away.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** The principle is known (Oppenheim and others, 2203.01982). We found nobody who holds the view it rules out. It assumes that a single atom sources Einstein's field. The breaker's own additions are unchecked, and the experiment's figures weren't read at source.
+- **Used in:** [D207](DIRECTIONS.md#d207)
+- **Source:** [notes](explorations/changing-mass/breaker/REPORT.md)
+
+<a id="r479"></a>
+### R479 · ❌ False
+
+**Four dimensions turns up in two of our calculations, the most entangled state at fixed spacetime volume and the wobble of a ball's edge on a random web, for one shared reason.**
+
+- **Why:** The wobble is only units and square-root counting. The entanglement rule picks four because gravitons have conformal symmetry only there. Change the field or the scatter and one moves without the other.
+- **Source:** [notes](explorations/why-four/link/REPORT.md)
+
+<a id="r480"></a>
+### R480 · 🔢 Numerical
+
+**For a very heavy particle, lowest energy 16, and a 1/r⁸ edge field, the critical charge peaks at 1.00309 of the weak gravity charge. That was predicted beforehand as 1.0032 ± 0.0003 from the limit where the two charges meet.**
+
+- **Why:** Four grids, three box sizes and a second set of coordinates agree to 0.000015. The tester hadn't seen the prediction.
+- **Weak point:** The peak's position, 7.117, just missed its predicted range of 7.16 ± 0.04. Most of the formula beyond its first term was read off older peaks. It uses the same equations and code as before.
+- **Source:** [notes](explorations/charge-limit/exact-reason/test/RESULT.md)
+
+<a id="r481"></a>
+### R481 · ❌ False
+
+**One exact identity or simple formula explains why the critical charge is so close to the weak gravity charge.**
+
+- **Why:** The gap changes with the shape of the edge field, and for a heavy star the first correction changes sign with the number of dimensions. The derived formula misses the measured peaks by 0.5 to 4.3 points, worse than assuming no gap.
+- **Source:** [notes](explorations/charge-limit/exact-reason/REPORT.md)
+
+<a id="r482"></a>
+### R482 · ✅ Proved
+
+**In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension.**
+
+- **Why:** One agent proved it, and a cold reader derived it again. A third had the case with no trace by another route. Exact fractions agree for 70 random sources in three to seven dimensions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** First order and flat space only. Erices has it for tiny balls (Zenodo 25606173, equation 4). Nobody has searched for the full version, so we don't say it's ours.
+- **Source:** [G37](PAPERS.md#g37)
+
+<a id="r483"></a>
+### R483 · 🔢 Numerical
+
+**In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%.**
+
+- **Why:** Two agents found the same strength by different methods. One derived the logarithm in it exactly.
+- **Weak point:** The fix doesn't help sharp fronts or early times. It was tried on four-dimensional webs at one density only.
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r484"></a>
+### R484 · 🔢 Numerical
+
+**The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05.**
+
+- **Why:** A long chain of points meets every change, so the changes add up without limit. Two programs by different agents agree, and the median grows too.
+- **Weak point:** One pair of masses and one period. At four times the density it still grows, but more slowly.
+- **Used in:** [D208](DIRECTIONS.md#d208)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r485"></a>
+### R485 · ✅ Proved
+
+**A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case.**
+
+- **Why:** Conjugations cancel through an adaptive experiment. Reset one bit between two calls and the phase around a square becomes readable. The maximum absolute square angle α gives full replacement contrast sin(min(α,π/2)) and blank-input contrast sin(α/2).
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This compares full candidate matrix algebras or distinct channels in fixed ports. No common experiment can distinguish two descriptions of one device. A reset needs calibration on coherent spectators.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/ECHO.md)
+
+<a id="r486"></a>
+### R486 · ✅ Proved
+
+**In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it.**
+
+- **Why:** All device differences move to one reset. On its occupied branch the spectator phase reduces to unitary discrimination. The returned sources attain the extremal convex average.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Two specified alternatives, a coherent source controller and a joint decision on the sources. Finding the best words from unrestricted tables may require exponential work.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/RESET.md)
+
+<a id="r487"></a>
+### R487 · ✅ Proved
+
+**For any fixed degree r ≥ 3, one time-independent two-body Hamiltonian admits subsystem descriptions indexed by simple r-regular graphs on the sources. All give the same independently writable and readable copies, time and strength budgets. Their full one-step influence graphs recover the indexing graphs, so non-isomorphic choices remain different under every dynamical symmetry.**
+
+- **Why:** Pair the written targets along each edge with a controlled phase. In that chart the Hamiltonian subdivides each edge twice. At the copying time each target has exactly the two endpoint sources as neighbours. A separate operator argument controls disagreement given approximate transverse calibrations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pointer labels and source controls are fixed. Continuous retention after writing needs a hold window with the drive off. This structured example says nothing about generic spectra.
+- **Source:** [notes](explorations/records-select-locality/BLIND.md)
+
+<a id="r488"></a>
+### R488 · ✅ Proved
+
+**In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests.**
+
+- **Why:** Use permutation routing, a parallel expander decoder and a uniform fault bound. Across a grid bisection even entanglement-assisted communication has a finite bit budget.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Trusted clocks, control programme, supplied coded settings, readout and heat disposal. The request rewards connectivity. This does not select a graph dynamically.
+- **Source:** [notes](explorations/records-select-locality/NETWORK.md)
+
+<a id="r489"></a>
+### R489 · ❌ False
+
+**Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation.**
+
+- **Why:** R485 and R487 allow inequivalent neighbourhoods. R488 supplies a fast-growing alternative. Reversing the blank preparation and tick convention preserves preparation-relative copying data. An asymmetric feedback rule can supply direction separately.
+- **Source:** [notes](explorations/records-select-locality/TIME.md)
+
+<a id="r502"></a>
+### R502 · ✅ Proved
+
+**For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor.**
+
+- **Why:** Bound two successive commutators with the missing phase by propagating through overlapping interactions. A symmetric weighted shift cancels the first difference and its two leakage errors enter as a product. There is a separate bound for a known propagation region.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Units with reduced Planck constant one. Requires uniform calibration on coherent spectator states. Bit tests alone cannot supply this. The estimate is useful only when the bound is below one.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/STABILITY.md)

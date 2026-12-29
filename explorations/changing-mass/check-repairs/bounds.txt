@@ -1,0 +1,14 @@
+1. exact series for W against the closed form c I0(kappa tau)/(4 sqrt(4mu0^2+c^2)), c=lam/2
+  mu0=1 lam=1 tau=10: series 0.19892  closed form 0.19660  kappa=0.2481
+  mu0=1 lam=1 tau=20: series 1.59826  closed form 1.59651  kappa=0.2481
+  mu0=1 lam=1 tau=30: series 15.41946  closed form 15.41910  kappa=0.2481
+  mu0=1 lam=0.25 tau=10: series 0.02568  closed form 0.01715  kappa=0.0625
+  mu0=1 lam=0.25 tau=20: series 0.02532  closed form 0.02230  kappa=0.0625
+  mu0=1 lam=0.25 tau=30: series 0.03222  closed form 0.03260  kappa=0.0625
+2. transform: int_0^inf J0(m t)^2 K0(p t) t dt = 1/(p sqrt(p^2+4m^2))
+   0.7 0.6741845402614414 0.674184540261441
+   2.0 0.17677669529668397 0.17677669529663687
+3. x/(e^x-1) at 1, 10, 100: ['0.582', '0.000454', '3.72e-42']
+4. accuracy constant 0.31716155903717835
+5. 4D gradient floor, coefficient of g/(tau sqrt rho): quoted 1/(24 sqrt3 pi^2) = 0.0024374088604381342  with exp(-p) instead of 1-p: 0.002715926628433402
+6. small-tau slope in mu of the 4D massive wave -sqrt(mu)J1(sqrt(mu)t)/(4 pi t):  -0.0397887253284314  against -1/(8pi) = -0.039788735772973836

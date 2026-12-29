@@ -1,0 +1,4 @@
+Lam=0.1 lam=2.0: rate 0.0153(0.0013) predicted 0.0159  final/initial 9.01
+Lam=0.2 lam=2.0: rate 0.0310(0.0021) predicted 0.0318  final/initial 11.57
+Lam=0.4 lam=1.0: rate 0.0304(0.0019) predicted 0.0318  final/initial 9.51
+Lam=0.4 lam=2.0: rate 0.0566(0.0040) predicted 0.0637  final/initial 9.91

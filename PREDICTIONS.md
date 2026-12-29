@@ -29,6 +29,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P20](#p20) | A spin sensing a random field phase should lose high harmonics below a fixed interaction time | ✅ Came true | R421 |
 | [P22](#p22) | An engineered spin chain should turn a charge cat into a parity signal at half the mirror time | ✅ Came true | R420 |
 | [P23](#p23) | A bounded five-setting sensor keeps contrast at the first harmonic deadline | ✅ Came true | R422 |
+| [P28](#p28) | Resetting one archive bit between two copies reveals a hidden pair phase | ✅ Came true | R414, R485 |
+| [P33](#p33) | Weak phase links give different contrasts with blank and freely prepared memories | ✅ Came true | R485, R486 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -48,6 +50,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P19](#p19): A large outer speed excess survives even an optimally chosen local average in SPARC
 - [P21](#p21): Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
 - [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
+- [P28](#p28): Resetting one archive bit between two copies reveals a hidden pair phase
+- [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
 
 ## What the labels mean
 
@@ -356,3 +360,29 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** explorations/persistent-histories/EXPERIMENT.md. 18 settings, 4,000 shots each, secret interleaving, phase setting fixed beforehand, no discarded runs. Tolerances are simultaneous 99% margins plus calibration allowances, which are a judgement.
 - **We'd be wrong if:** On a calibrated device, the lower limit on the gap doesn't exceed the sealed-record ceiling S₂₅₆ at the upper limit on word error, unread or with the random reader. Or a gap beyond 0.07 appears with a reading before the pulse. Or watching doesn't lower the split-pulse error. If calibration misses its allowances, report unclear.
 - **Who else would predict it:** Ordinary quantum theory predicts all of it, so passing supports nothing new. It would rule out the blunt rule that a word which could be read has lost its coherence. The inequality in R444 is not seriously tested at this noise. Collapse models make no useful prediction for these qubits.
+
+<a id="p28"></a>
+### P28 · Resetting one archive bit between two copies reveals a hidden pair phase
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For the specified two-call circuit X+iY gives the mixed phase ratio. With no reset it gives 1, and dephasing the probed copy gives 0. The full-input witness reaches sin(min(α,π/2)). Matching repetition probabilities without and with feedback are 1/3 and 1/2, or 1/3 and 1 given two passes.
+- **Why:** D211. One shared pointer basis permits invisible phase changes. The reset interrupts the cancellation. The perfect outside witness in R414 supplies the zero-contrast control.
+- **Follows from:** [R414](RESULTS.md#r414), [R485](RESULTS.md#r485)
+- **Where to look:** explorations/records-select-locality/FREEZE.md. All three-vertex sign graphs, three held-out four-bit phase tables and an exact four-port matching experiment.
+- **We'd be wrong if:** Any absolute error above 1e-10 on any circuit check or unequal exact matching fraction.
+- **Who else would predict it:** Ordinary quantum mechanics and elementary conditional probability predict these values. The test checks algebra and physical operations in a finite model.
+- **What happened (2026-12-29):** Frozen at fd75fcf8. All 112 basis tests, 240 reset contexts and 42 receiver tests passed with largest absolute error below 9e-16. Four matching fractions exact. All 42 optimal-distance cases were endpoints, prompting the separate P33 freeze.
+
+<a id="p33"></a>
+### P33 · Weak phase links give different contrasts with blank and freely prepared memories
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At the six signed angles the full and blank contrasts are sin(min(|θ|,π/2)) and sin(|θ|/2). The reset echo against zero phase gives the latter. Three equally weighted phase roots give perfect discrimination, pairs give √3/2. A conjugated reset removes the effect.
+- **Why:** R485–486. Supplement motivated by P28 testing only the endpoints for the full distance.
+- **Follows from:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486)
+- **Where to look:** explorations/records-select-locality/SUPPLEMENT.md. Six two-block tables and one three-block table. Deterministic.
+- **We'd be wrong if:** Any absolute error above 1e-10 in the added distance tests.
+- **Who else would predict it:** Standard unitary discrimination predicts the same answers. These are checks of the model only.
+- **What happened (2026-12-29):** Frozen as P29 at 3696ea64 before the supplement, renamed P33 after a branch collision. All 26 distances passed with largest absolute error below 3.34e-16. Integer enumeration independently reproduced P28 endpoint coverage.

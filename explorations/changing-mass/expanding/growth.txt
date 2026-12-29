@@ -1,0 +1,61 @@
+Radiation, density fixed at 200 per unit volume (H at t is 1/2t), mass 10; then a switch 7.07 to 10 half way
+geo 2 t 0.1..1.1 m 10->10 at 99 rho 200: N=105 tau=1 tauV=1.024  EXACT -0.13714 (grid change 2.7e-07)  flat-size amp 0.1262
+  step by step                       mean  -0.13303 +- 0.00504   rms  0.23633  sd/|amp|   1.548
+  frozen, counts only                mean  -0.12499 +- 0.00056   rms  0.12683  sd/|amp|   0.171
+  frozen, chain clock                mean  -0.07649 +- 0.00143   rms  0.09450  sd/|amp|   0.440
+  frozen, chain clock + volume       mean  -0.07998 +- 0.00172   rms  0.10418  sd/|amp|   0.529
+  longest-chain time/true time       mean   1.02173 +- 0.00257   rms  1.02657  sd/|amp|   0.100
+geo 2 t 0.1..1.1 m 7.0711->10 at 0.6 rho 200: N=105 tau=1 tauV=1.024  EXACT -0.01022 (grid change -1.2e-06)  flat-size amp 0.1262
+  step by step                       mean  -0.01421 +- 0.00408   rms  0.15879  sd/|amp|   1.254
+  frozen, counts only                mean  -0.00917 +- 0.00244   rms  0.09475  sd/|amp|   0.748
+  frozen, chain clock                mean   0.00097 +- 0.00305   rms  0.11817  sd/|amp|   0.937
+  frozen, chain clock + volume       mean   0.02273 +- 0.00346   rms  0.13593  sd/|amp|   1.062
+  longest-chain time/true time       mean   1.01993 +- 0.00263   rms  1.02500  sd/|amp|   0.102
+geo 2 t 0.1..2.1 m 10->10 at 99 rho 200: N=427 tau=2 tauV=2.067  EXACT 0.09712 (grid change -4.6e-06)  flat-size amp 0.0892
+  step by step                       mean   0.08955 +- 0.00875   rms  0.35061  sd/|amp|   3.800
+  frozen, counts only                mean   0.04559 +- 0.00102   rms  0.06038  sd/|amp|   0.444
+  frozen, chain clock                mean   0.03841 +- 0.00137   rms  0.06540  sd/|amp|   0.593
+  frozen, chain clock + volume       mean   0.04943 +- 0.00151   rms  0.07670  sd/|amp|   0.657
+  longest-chain time/true time       mean   1.01040 +- 0.00157   rms  1.01223  sd/|amp|   0.061
+geo 2 t 0.1..2.1 m 7.0711->10 at 1.1 rho 200: N=427 tau=2 tauV=2.067  EXACT -0.10848 (grid change 5.7e-06)  flat-size amp 0.0892
+  step by step                       mean  -0.11291 +- 0.00571   rms  0.24822  sd/|amp|   2.478
+  frozen, counts only                mean  -0.10917 +- 0.00237   rms  0.14260  sd/|amp|   1.028
+  frozen, chain clock                mean  -0.04784 +- 0.00296   rms  0.12432  sd/|amp|   1.286
+  frozen, chain clock + volume       mean  -0.05320 +- 0.00354   rms  0.14713  sd/|amp|   1.538
+  longest-chain time/true time       mean   1.01288 +- 0.00152   rms  1.01458  sd/|amp|   0.059
+geo 2 t 0.1..4.1 m 10->10 at 99 rho 200: N=1742 tau=4 tauV=4.174  EXACT 0.00136 (grid change -5.5e-05)  flat-size amp 0.0631
+  step by step                       mean  -0.02588 +- 0.02676   rms  1.03683  sd/|amp|  16.432
+  frozen, counts only                mean  -0.06156 +- 0.00029   rms  0.06258  sd/|amp|   0.178
+  frozen, chain clock                mean  -0.00133 +- 0.00114   rms  0.04409  sd/|amp|   0.699
+  frozen, chain clock + volume       mean   0.00290 +- 0.00133   rms  0.05172  sd/|amp|   0.819
+  longest-chain time/true time       mean   1.00913 +- 0.00101   rms  1.00988  sd/|amp|   0.039
+geo 2 t 0.1..4.1 m 7.0711->10 at 2.1 rho 200: N=1742 tau=4 tauV=4.174  EXACT -0.01794 (grid change -4.3e-05)  flat-size amp 0.0631
+  step by step                       mean  -0.00745 +- 0.01087   rms  0.42104  sd/|amp|   6.674
+  frozen, counts only                mean  -0.08612 +- 0.00238   rms  0.12601  sd/|amp|   1.458
+  frozen, chain clock                mean  -0.00783 +- 0.00291   rms  0.11302  sd/|amp|   1.787
+  frozen, chain clock + volume       mean   0.00378 +- 0.00359   rms  0.13907  sd/|amp|   2.204
+  longest-chain time/true time       mean   1.00830 +- 0.00098   rms  1.00902  sd/|amp|   0.038
+geo 2 t 0.1..8.1 m 10->10 at 99 rho 200: N=7083 tau=8 tauV=8.416  EXACT -0.04703 (grid change 2.5e-04)  flat-size amp 0.0446
+  step by step                       mean   0.21321 +- 0.27058   rms 10.48163  sd/|amp| 234.949
+  frozen, counts only                mean  -0.00564 +- 0.00056   rms  0.02241  sd/|amp|   0.486
+  frozen, chain clock                mean  -0.00448 +- 0.00080   rms  0.03114  sd/|amp|   0.691
+  frozen, chain clock + volume       mean  -0.00655 +- 0.00096   rms  0.03779  sd/|amp|   0.834
+  longest-chain time/true time       mean   1.00582 +- 0.00063   rms  1.00612  sd/|amp|   0.024
+geo 2 t 0.1..8.1 m 7.0711->10 at 4.1 rho 200: N=7083 tau=8 tauV=8.416  EXACT 0.01302 (grid change 3.2e-04)  flat-size amp 0.0446
+  step by step                       mean   0.06110 +- 0.05025   rms  1.94696  sd/|amp|  43.629
+  frozen, counts only                mean   0.04346 +- 0.00231   rms  0.09937  sd/|amp|   2.003
+  frozen, chain clock                mean   0.00186 +- 0.00292   rms  0.11301  sd/|amp|   2.533
+  frozen, chain clock + volume       mean  -0.00456 +- 0.00346   rms  0.13392  sd/|amp|   3.001
+  longest-chain time/true time       mean   1.00611 +- 0.00062   rms  1.00640  sd/|amp|   0.024
+geo 2 t 0.1..12.1 m 10->10 at 99 rho 200: N=16067 tau=12 tauV=12.68  EXACT 0.05364 (grid change 1.2e-04)  flat-size amp 0.0364
+  step by step                       mean  -2.27015 +- 3.11807   rms 120.78353  sd/|amp| 3315.977
+  frozen, counts only                mean   0.03402 +- 0.00020   rms  0.03488  sd/|amp|   0.211
+  frozen, chain clock                mean   0.00378 +- 0.00065   rms  0.02541  sd/|amp|   0.690
+  frozen, chain clock + volume       mean   0.00465 +- 0.00080   rms  0.03122  sd/|amp|   0.848
+  longest-chain time/true time       mean   1.00528 +- 0.00048   rms  1.00545  sd/|amp|   0.019
+geo 2 t 0.1..12.1 m 7.0711->10 at 6.1 rho 200: N=16067 tau=12 tauV=12.68  EXACT 0.03109 (grid change -8.0e-04)  flat-size amp 0.0364
+  step by step                       mean  -0.10339 +- 0.26051   rms 10.09009  sd/|amp| 277.046
+  frozen, counts only                mean  -0.01652 +- 0.00217   rms  0.08562  sd/|amp|   2.307
+  frozen, chain clock                mean  -0.00202 +- 0.00296   rms  0.11476  sd/|amp|   3.151
+  frozen, chain clock + volume       mean   0.00021 +- 0.00357   rms  0.13813  sd/|amp|   3.793
+  longest-chain time/true time       mean   1.00478 +- 0.00047   rms  1.00494  sd/|amp|   0.018

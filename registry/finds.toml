@@ -3483,3 +3483,102 @@ why = "The input nearly contains the answer. Useful as a warning about what 'the
 [[skip]]
 result = "R463"
 why = "Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption."
+
+
+[[find]]
+id = "N238"
+title = "Letting a wave's mass change on a random spacetime"
+size = "useful"
+results = ["R469", "R470", "R472", "R473"]
+use = "People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way."
+closest = "Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts."
+ours = "We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one."
+search = "full"
+searched = "28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened."
+paper = "G13"
+paper_note = "Section 9 of version 11."
+notes = "explorations/changing-mass/README.md"
+
+[[find]]
+id = "N239"
+title = "When exactly right means hopelessly noisy"
+size = "useful"
+results = ["R471", "R475", "R476"]
+use = "People designing wave rules for causal sets can stop asking for an exact average on every background, and say how much error they accept."
+closest = "The statistics is textbook (Last and Penrose, 0909.3205). Bhatt (zenodo.23029357, section 10) bounds the noise of one family of average-preserving rules. Chen and Dalang (1401.6506) have the massless rate."
+ours = "We found no earlier use on causal sets showing that an exact average on every nearly flat web forces the step-by-step rule."
+search = "full"
+searched = "28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened."
+paper = "maybe"
+paper_note = "R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook."
+notes = "explorations/changing-mass/expanding/THEOREM.md"
+
+[[find]]
+id = "N240"
+title = "A definite random web would give away where an atom is"
+size = "small"
+results = ["R478"]
+use = "Anyone proposing a rule for growing a causal set with matter gets a test: webs with different pasts must be able to interfere."
+closest = "Oppenheim, Sparaciari, Soda and Weller-Davies (2203.01982) have the trade-off between a record and lost coherence for any classical gravity."
+ours = "We found no earlier example with the noise set by a web's density, or a number from the order alone."
+search = "light"
+searched = "29 December 2026, a quick search by two agents: arXiv, INSPIRE, Zenodo and the web."
+paper = "no"
+paper_note = "It needs a full search and a referee for the breaker's additions."
+notes = "explorations/changing-mass/breaker/REPORT.md"
+
+[[skip]]
+result = "R474"
+why = "The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13."
+
+[[skip]]
+result = "R477"
+why = "The first half is the known uncertainty bound, and the second is one line of algebra on a published rule."
+
+[[skip]]
+result = "R480"
+why = "A check of a limit we argued for. Nobody has searched for it separately."
+
+[[skip]]
+result = "R482"
+why = "A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest."
+
+[[skip]]
+result = "R483"
+why = "A flaw in one of our own rules, with a fix. It matters only to people who use that rule."
+
+[[skip]]
+result = "R484"
+why = "A limit on our own rule in N238. The paper states it next to the rule."
+
+[[find]]
+id = "N243"
+title = "One working recorder can have many quantum neighbourhoods"
+size = "useful"
+results = ["R485", "R486", "R487"]
+use = "Anyone inferring locality from public records can separate what the bit tests show from what depends on trusted controls. One reset on a coherent trial can uncover a link invisible to every ordinary record test."
+closest = "Cotler, Penington and Ranard 1702.06142 have two-local duals. Riedel 1608.05377 supplies spatial sites. Milz et al. 1610.02152 restrict process reconstruction to available operations. Hirche 2023 studies discrimination through a recoverable side channel."
+ours = "We found no earlier example combining one Hamiltonian, independent sources, fixed readers and matched two-body descriptions for every regular graph of a fixed degree. In a related phase model we classify all indistinguishable devices under partial reset access and attain the exact one-reset advantage with two writes."
+search = "full"
+searched = "29 December 2026. START, PRIOR, NETWORK-PRIOR and PRIOR-FINAL in explorations/records-select-locality. Primary texts, follow-ups and indexed code and deposits, with recent indexing gaps and some abstracts only."
+paper = "no"
+paper_note = "The construction is structured and the discrimination uses known methods. First try to certify the reset against coherent disturbances without presupposing the graph."
+notes = "explorations/records-select-locality/ECHO.md"
+
+[[find]]
+id = "N244"
+title = "Influence can be stable even when one site lacks a phase reference"
+size = "small"
+results = ["R502"]
+use = "People measuring quantum influence by the largest commutator can put an absolute error bar on a comparison between subsystem choices, even with arbitrarily many weak couplings."
+closest = "Ormrod et al. 2605.07090 §9 propose a commutator measure. Rouzé and Stilck França 2107.03333 control Lipschitz growth with fixed factors. Ozawa 1211.2712 and Gerhold and Shalit 2406.05864 compress shifts."
+ours = "We found no earlier example of this linear comparison with one uncontrolled phase reference. A propagated second commutator bounds the error of the symmetric average. The other two compression errors enter as a product, so the estimate needs no count of sites."
+search = "full"
+searched = "29 December 2026. PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality include the follow-up on the precise bound, recent literature, indexed code and deposits. Some texts required mirrors."
+paper = "maybe"
+paper_note = "First test whether the uniform calibration hypothesis can be obtained operationally or the time dependence shown sharp. A specialist has not checked this proof."
+notes = "explorations/records-select-locality/STABILITY.md"
+
+[[skip]]
+result = "R488"
+why = "The comparison combines known permutation routing, expander decoding and a communication cut. It rules out a proposed inference under an explicit resource model. We claim no improvement in any of those methods."

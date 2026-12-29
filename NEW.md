@@ -186,6 +186,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N243](#n243) | One working recorder can have many quantum neighbourhoods | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -255,6 +258,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N208](#n208) | The boundary cost of using one length on a flat patch | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N217](#n217) | Isotropic pressure does not force an energy-only particle population | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
+| [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -3360,6 +3365,73 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
 - **Working notes:** [explorations/persistent-histories/THEOREM.md](explorations/persistent-histories/THEOREM.md)
 
+<a id="n238"></a>
+### N238 · Letting a wave's mass change on a random spacetime
+
+🔢 Numerical · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way.
+- **Closest earlier work:** Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts.
+- **What we add:** We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one.
+- **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
+- **Paper:** Section 9 of version 11.
+- **The full record:** [R469](RESULTS.md#r469), [R470](RESULTS.md#r470), [R472](RESULTS.md#r472), [R473](RESULTS.md#r473)
+- **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
+
+<a id="n239"></a>
+### N239 · When exactly right means hopelessly noisy
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing wave rules for causal sets can stop asking for an exact average on every background, and say how much error they accept.
+- **Closest earlier work:** The statistics is textbook (Last and Penrose, 0909.3205). Bhatt (zenodo.23029357, section 10) bounds the noise of one family of average-preserving rules. Chen and Dalang (1401.6506) have the massless rate.
+- **What we add:** We found no earlier use on causal sets showing that an exact average on every nearly flat web forces the step-by-step rule.
+- **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
+- **Paper:** R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook.
+- **The full record:** [R471](RESULTS.md#r471), [R475](RESULTS.md#r475), [R476](RESULTS.md#r476)
+- **Working notes:** [explorations/changing-mass/expanding/THEOREM.md](explorations/changing-mass/expanding/THEOREM.md)
+
+<a id="n240"></a>
+### N240 · A definite random web would give away where an atom is
+
+🔗 Conditional · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone proposing a rule for growing a causal set with matter gets a test: webs with different pasts must be able to interfere.
+- **Closest earlier work:** Oppenheim, Sparaciari, Soda and Weller-Davies (2203.01982) have the trade-off between a record and lost coherence for any classical gravity.
+- **What we add:** We found no earlier example with the noise set by a web's density, or a number from the order alone.
+- **What we searched:** 29 December 2026, a quick search by two agents: arXiv, INSPIRE, Zenodo and the web.
+- **Weak point:** The principle is known (Oppenheim and others, 2203.01982). We found nobody who holds the view it rules out. It assumes that a single atom sources Einstein's field. The breaker's own additions are unchecked, and the experiment's figures weren't read at source.
+- **Paper:** It needs a full search and a referee for the breaker's additions.
+- **The full record:** [R478](RESULTS.md#r478)
+- **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
+
+<a id="n243"></a>
+### N243 · One working recorder can have many quantum neighbourhoods
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Anyone inferring locality from public records can separate what the bit tests show from what depends on trusted controls. One reset on a coherent trial can uncover a link invisible to every ordinary record test.
+- **Closest earlier work:** Cotler, Penington and Ranard 1702.06142 have two-local duals. Riedel 1608.05377 supplies spatial sites. Milz et al. 1610.02152 restrict process reconstruction to available operations. Hirche 2023 studies discrimination through a recoverable side channel.
+- **What we add:** We found no earlier example combining one Hamiltonian, independent sources, fixed readers and matched two-body descriptions for every regular graph of a fixed degree. In a related phase model we classify all indistinguishable devices under partial reset access and attain the exact one-reset advantage with two writes.
+- **What we searched:** 29 December 2026. START, PRIOR, NETWORK-PRIOR and PRIOR-FINAL in explorations/records-select-locality. Primary texts, follow-ups and indexed code and deposits, with recent indexing gaps and some abstracts only.
+- **Paper:** The construction is structured and the discrimination uses known methods. First try to certify the reset against coherent disturbances without presupposing the graph.
+- **The full record:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486), [R487](RESULTS.md#r487)
+- **Working notes:** [explorations/records-select-locality/ECHO.md](explorations/records-select-locality/ECHO.md)
+
+<a id="n244"></a>
+### N244 · Influence can be stable even when one site lacks a phase reference
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People measuring quantum influence by the largest commutator can put an absolute error bar on a comparison between subsystem choices, even with arbitrarily many weak couplings.
+- **Closest earlier work:** Ormrod et al. 2605.07090 §9 propose a commutator measure. Rouzé and Stilck França 2107.03333 control Lipschitz growth with fixed factors. Ozawa 1211.2712 and Gerhold and Shalit 2406.05864 compress shifts.
+- **What we add:** We found no earlier example of this linear comparison with one uncontrolled phase reference. A propagated second commutator bounds the error of the symmetric average. The other two compression errors enter as a product, so the estimate needs no count of sites.
+- **What we searched:** 29 December 2026. PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality include the follow-up on the precise bound, recent literature, indexed code and deposits. Some texts required mirrors.
+- **Weak point:** Units with reduced Planck constant one. Requires uniform calibration on coherent spectator states. Bit tests alone cannot supply this. The estimate is useful only when the bound is below one.
+- **Paper:** First test whether the uniform calibration hypothesis can be obtained operationally or the time dependence shown sharp. A specialist has not checked this proof.
+- **The full record:** [R502](RESULTS.md#r502)
+- **Working notes:** [explorations/records-select-locality/STABILITY.md](explorations/records-select-locality/STABILITY.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3405,4 +3477,11 @@ Every result that still stands is either above or here.
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
 | [R462](RESULTS.md#r462) | The input nearly contains the answer. Useful as a warning about what 'the same average' means. |
 | [R463](RESULTS.md#r463) | Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption. |
+| [R474](RESULTS.md#r474) | The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13. |
+| [R477](RESULTS.md#r477) | The first half is the known uncertainty bound, and the second is one line of algebra on a published rule. |
+| [R480](RESULTS.md#r480) | A check of a limit we argued for. Nobody has searched for it separately. |
+| [R482](RESULTS.md#r482) | A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest. |
+| [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
+| [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
+| [R488](RESULTS.md#r488) | The comparison combines known permutation routing, expander decoding and a communication cut. It rules out a proposed inference under an explicit resource model. We claim no improvement in any of those methods. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
