@@ -3879,3 +3879,31 @@ why = "Short fixed-observable consequence of established algebra projection and 
 [[skip]]
 result = "R551"
 why = "Two numerical checks of a designed construction, not an independent empirical signal."
+
+[[find]]
+id = "N260"
+title = "How well can a finite clock read a signal while keeping a network on time?"
+size = "useful"
+results = ["R553","R554","R555"]
+use = "Quantum reference and clock-network researchers can optimise one finite preparation across interaction times while controlling disturbance to an external array."
+closest = "Giovanakis et al. classify the algebra. Bartlett et al. solve the unperturbed phase test. Massar and Spindel use cyclic Harper operators. Berger treats gravitational visibility under a different readout."
+ours = "We found no earlier example of this joint hard-ladder optimum, the constrained finite-interval crossover and exact eventual equality of the two analyser optima. The independent mark factor is standard."
+search = "full"
+searched = "29 December 2026. SEARCH, FINAL-SEARCH, PRIOR-CHANNEL and REVIEW cover clocks, batteries, Harper operators, channel correction, recent preprints, GitHub and Zenodo. Incomplete index coverage."
+paper = "worth writing"
+paper_note = "A focused mathematical paper on the constrained crossover and exact eventual centring, with the gravity assumptions explicit."
+notes = "explorations/finite-gravitating-clocks/README.md"
+
+[[write]]
+title = "One finite reference for two timing tests"
+finds = ["N260"]
+why = "An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks."
+needs = "Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out."
+
+[[skip]]
+result = "R556"
+why = "The unrestricted binary result follows from Picozzi's unitary correction theorem. The product comparison is a useful protocol control."
+
+[[skip]]
+result = "R557"
+why = "A frozen synthetic check of the finite protocol and a standard distinction between independent and copied marks."

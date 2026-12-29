@@ -557,6 +557,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R550](#r550) | A contraction in a finite factor has normalised trace variance at most its mean half squared commutator with a translated factor plus twice the mean leakage of that factor back out of the original. | ✅ Proved | 👀 Read only | [notes](explorations/finite-modular-dilation/NEAR.md) |
 | [R551](#r551) | P44 passed all five frozen clock cases. In the largest hold-out a trace-distance perturbation below 1.1 times ten to the minus seven took the peak phase comparison error from 0.0183 to 1.904. | 🔢 Numerical |  | [notes](explorations/finite-modular-dilation/RESTART.md) |
 | [R552](#r552) | Matching controlled dilation tests on a fixed code for two species determines whether they travel equally far in one tick on the marked network. | ❌ False |  | [notes](explorations/finite-modular-dilation/TWINS.md) |
+| [R553](#r553) | For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/FRONTIER.md) |
+| [R554](#r554) | Without the network cap a path with cosine edge weights gives the exact two-setting bias. Across an interval of small shear h, the large-ladder bias deficit crosses from π²/(2M²) to h/4 through a Dirichlet oscillator at fixed hM², with M two above maximum occupation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/LADDER.md) |
+| [R555](#r555) | At bounded scaled shear and scaled network width and tolerance in compact positive ranges, the prescribed and adjustable optima coincide exactly for all sufficiently large finite ladders. The common bias deficit is the constrained Dirichlet energy divided by M² with uniform O(M⁻⁴) error. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/EQUALITY.md) |
+| [R556](#r556) | For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/NETWORK.md) |
+| [R557](#r557) | P45 matched all 86 numerical checks and 12 exact symbolic biases. Independent records left 36% contrast while copies left 60% at the same 10% marginal error. | 🔢 Numerical |  | [notes](explorations/finite-gravitating-clocks/TESTS.md) |
+| [R558](#r558) | Arbitrarily small worst rejection in the product Ramsey test guarantees small error against one deterministic timing law for coherent network probes uniformly in network size. | ❌ False |  | [notes](explorations/finite-gravitating-clocks/REVIEW.md) |
 
 ## Details
 
@@ -6037,3 +6043,62 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two fixed successor dynamics agree exactly on every permitted transcript including controlled words. A localised input in the previously uniform coordinate gives different verified displacements. A separate near-inclusion construction can pass in both directions at once.
 - **Source:** [notes](explorations/finite-modular-dilation/TWINS.md)
+
+<a id="r553"></a>
+### R553 · ✅ Proved
+
+**For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus.**
+
+- **Why:** Extreme-mode return is necessary and exact on symmetric populations within the phase arc. Reflection and positive adjacent coherences attain the prescribed bound. A separate calculation recovered the adjustable programme. Review challenged asymmetric inputs, battery phases and mixed marks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Separate tests on identical preparations, charged external control assumptions, short phase arcs, fixed midpoint and no leaked sector label. General Q0755 remains open.
+- **Used in:** [D234](DIRECTIONS.md#d234)
+- **Source:** [notes](explorations/finite-gravitating-clocks/FRONTIER.md)
+
+<a id="r554"></a>
+### R554 · ✅ Proved
+
+**Without the network cap a path with cosine edge weights gives the exact two-setting bias. Across an interval of small shear h, the large-ladder bias deficit crosses from π²/(2M²) to h/4 through a Dirichlet oscillator at fixed hM², with M two above maximum occupation.**
+
+- **Why:** Endpoint averaging and recursively chosen phases agree. A separate reader checked the centring, the boundary interpolation and the large-window cutoff. The Weyl inequality is known.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Single-copy product-twirl sign test. Full invariant readout removes the shear cost.
+- **Source:** [notes](explorations/finite-gravitating-clocks/LADDER.md)
+
+<a id="r555"></a>
+### R555 · ✅ Proved
+
+**At bounded scaled shear and scaled network width and tolerance in compact positive ranges, the prescribed and adjustable optima coincide exactly for all sufficiently large finite ladders. The common bias deficit is the constrained Dirichlet energy divided by M² with uniform O(M⁻⁴) error.**
+
+- **Why:** Two routes reached the continuum limit. A uniform spectral gap and positive shift curvature enforce exact finite centring. Separate reviews checked the interpolation rate, transition budget, derivatives and both boundary arguments.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No explicit onset. Width and error scale as M⁻². No implication for proximity to collapse.
+- **Source:** [notes](explorations/finite-gravitating-clocks/EQUALITY.md)
+
+<a id="r556"></a>
+### R556 · ✅ Proved
+
+**For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences.**
+
+- **Why:** Balanced inputs maximise product rejection. A coherent superposition of extreme strings witnesses the unrestricted optimum. A reader checked both minimax steps, the source retention test and local parity implementation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One conserved source and a restricted product test. A shared random classical phase law fits the discarded-source channel exactly.
+- **Used in:** [D234](DIRECTIONS.md#d234)
+- **Source:** [notes](explorations/finite-gravitating-clocks/NETWORK.md)
+
+<a id="r557"></a>
+### R557 · 🔢 Numerical
+
+**P45 matched all 86 numerical checks and 12 exact symbolic biases. Independent records left 36% contrast while copies left 60% at the same 10% marginal error.**
+
+- **Why:** A separate implementation evolved and traced the joint state, then checked exact projection amplitudes. The balanced return costs were 1/8 and 1/4.
+- **Weak point:** Synthetic phase gates only.
+- **Source:** [notes](explorations/finite-gravitating-clocks/TESTS.md)
+
+<a id="r558"></a>
+### R558 · ❌ False
+
+**Arbitrarily small worst rejection in the product Ramsey test guarantees small error against one deterministic timing law for coherent network probes uniformly in network size.**
+
+- **Why:** With m equal phase differences π/m the product rejection tends to zero but the best deterministic unitary stays at half-diamond distance 1/2.
+- **Source:** [notes](explorations/finite-gravitating-clocks/REVIEW.md)

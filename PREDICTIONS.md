@@ -43,6 +43,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P42](#p42) | Six flashes give forbidden arrival rankings in a static product and a vacuum wave | ✅ Came true | R515 |
 | [P43](#p43) | A paired failure check alters reach and the next sealed record law | ✅ Came true | R543 |
 | [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
+| [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -587,3 +588,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any bound, control, monotonicity or independent implementation tolerance fails.
 - **Who else would predict it:** An externally programmed boost can keep working after changing the state. This tests the boost computed from the reference.
 - **What happened (2026-12-29):** Frozen as P43 at 80ad03d0 and renumbered to avoid the earlier D229 reservation. Five cases passed, including both held-out sizes. Scaled peaks 0.9716 to 0.9969 (outward rounded). The mixture gave peaks above 1.29. Independent reports agreed within 1.1e−13. Synthetic only.
+
+<a id="p45"></a>
+### P45 · Two independent marks and two copies of one mark give different clock fringes
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At network error 1/8, a three-level reference gives endpoint bias √3/4. Two sealed marks with 10% read error reduce it by 9/25 if independent, by 3/5 if copied.
+- **Why:** The same adjacent coherences govern the two readouts. Tracing the memories multiplies those coherences by the joint overlap.
+- **Follows from:** [R553](RESULTS.md#r553)
+- **Where to look:** explorations/finite-gravitating-clocks/FREEZE.md. Synthetic controlled phases and calibrated memories.
+- **We'd be wrong if:** Any specified bias, error or return differs by more than 1e-11 or disagrees with exact arithmetic.
+- **Who else would predict it:** Ordinary gates produce these phases. They do not identify gravity.
+- **What happened (2026-12-29):** Frozen at 2e949c65. All 86 numerical checks and 12 symbolic biases matched. Return failure 1/8 and 1/4. Synthetic only. See TESTS.md.

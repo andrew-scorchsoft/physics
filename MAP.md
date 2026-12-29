@@ -433,6 +433,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R534](RESULTS.md#r534) A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair. | None | [D228](DIRECTIONS.md#d228) |
 | [R546](RESULTS.md#r546) For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F. | None | [D233](DIRECTIONS.md#d233) |
 | [R549](RESULTS.md#r549) In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap. | None | [D233](DIRECTIONS.md#d233) |
+| [R553](RESULTS.md#r553) For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | None | [D234](DIRECTIONS.md#d234) |
+| [R556](RESULTS.md#r556) For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences. | None | [D234](DIRECTIONS.md#d234) |
 
 ## The thread running through it
 
