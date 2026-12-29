@@ -1471,6 +1471,7 @@ score_note = "Deep formal obstruction with no finite first calculation, though s
 
 [[problem]]
 id = "Q0755"
+status = "active"
 title = "How much can an observer learn before their clock collapses into a black hole?"
 question = "A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?"
 quote = "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work."
