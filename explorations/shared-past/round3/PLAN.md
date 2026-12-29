@@ -41,3 +41,11 @@ Andrew asked this while the first two agents were at work ("Isn't the clock itse
 **Question.** Put every clock in as a finite quantum system, with nothing outside. Which clocks must come to the meeting, how much does stamping the event tell a clock of a given size and energy, and is there then a least total cost for finding the influence?
 
 **Kill tests.** It reduces to known results (reference frames, Salecker–Wigner clocks, conservation-law limits on measurement) or to our own R669 and the hidden-recorder result in [ORDER](../ORDER.md). Or a clock can stamp an event for free, so that calling it an observer changes nothing.
+
+## Progress
+
+| Line | State, 29 December 2026 |
+|---|---|
+| Search | [Detection with an unknown pattern is KNOWN](SEARCH-CLOCK.md): Deutsch and Jozsa. Only the price in record error looks open |
+| The signal's clock | **Kill condition 1 is met** ([note](CLOCK.md)). S can read its slot as a wave. Its clock error is then an overall phase and drops out. What sets the price is how well the two *records agree with each other*, not whether anyone knows the true time. The test becomes almost certain and not certain. A referee is checking it |
+| The clock as an observer | An agent is building the model with every clock inside it |
