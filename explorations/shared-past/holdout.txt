@@ -1,0 +1,49 @@
+P57 holdout, seed 20261229
+  1 M=10 G=0.6: probe contact, delta (G=0.600000)            predicted 0.020421  obtained 0.020421  PASS
+  1 M=10 G=0.6: full unreduced SDP minimum                   predicted 0.020421  obtained 0.020421  PASS
+      certified lower bound on delta (repaired dual) 0.020421;  rival two-path law 0.100
+  1 M=10 G=1: probe contact, delta (G=1.000000)              predicted 0.113726  obtained 0.113726  PASS
+  1 M=10 G=1: full unreduced SDP minimum                     predicted 0.113726  obtained 0.113724  PASS
+      certified lower bound on delta (repaired dual) 0.113724;  rival two-path law 0.500
+  check, all 1024 dimensions at M=4, 6 random flip settings: G 1.000000..1.000000, delta_A,B 0.271447..0.271447; reduced M=4 device G=1.000000 delta=0.271447
+  1 M=12 G=0.6: probe contact, delta (G=0.600000)            predicted 0.017032  obtained 0.017032  PASS
+  1 M=12 G=0.6: full unreduced SDP minimum                   predicted 0.017032  obtained 0.017032  PASS
+      certified lower bound on delta (repaired dual) 0.017032;  rival two-path law 0.100
+  1 M=12 G=1: probe contact, delta (G=1.000000)              predicted 0.095248  obtained 0.095248  PASS
+  1 M=12 G=1: full unreduced SDP minimum                     predicted 0.095248  obtained 0.095246  PASS
+      certified lower bound on delta (repaired dual) 0.095246;  rival two-path law 0.500
+  perturbation -3% probe time, M=12: G=0.998890 (need >=0.995), delta=0.090021, shift -0.005227 (need <=0.012)  PASS
+  perturbation +3% probe time, M=12: G=0.998890 (need >=0.995), delta=0.100584, shift +0.005336 (need <=0.012)  PASS
+  2 n=2 delta=0.05: predicted 0.19000  LOCC protocol 0.190000 (all flip settings 0.190000..0.190000, worst error 0.050000)  separable optimum 0.190000  PPT bound 0.190000  PASS
+      rival coherent value 0.435890, no protocol at all 0
+  2 n=2 delta=0.15: predicted 0.51000  LOCC protocol 0.510000 (all flip settings 0.510000..0.510000, worst error 0.150000)  separable optimum 0.510000  PPT bound 0.510000  PASS
+      rival coherent value 0.714143, no protocol at all 0
+  2 n=3 delta=0.05: predicted 0.12990  LOCC protocol 0.129904 (all flip settings 0.129904..0.129904, worst error 0.050000)  separable optimum 0.129904  PPT bound 0.140440  PASS
+      rival coherent value 0.435890, no protocol at all 0
+  2 n=3 delta=0.15: predicted 0.38971  LOCC protocol 0.389711 (all flip settings 0.389711..0.389711, worst error 0.150000)  separable optimum 0.389711  PPT bound 0.412976  PASS
+      rival coherent value 0.714143, no protocol at all 0
+  3 delta=0.05: gap with rewriting, unflipped                predicted 0.43589   obtained 0.435890  PASS
+      unflipped audit error A,B [0.05 0.05]; joint-measurement minimum error at this gap 0.050000 (certified >= 0.050000)
+      flip audit, worst error over 16 settings 1.000000 (predicted >= 0.25)  PASS;  mean over settings of Alice's error 0.7500
+  3 delta=0.15 (not frozen, extra): gap with rewriting, unflipped predicted 0.71414   obtained 0.714143  PASS
+      unflipped audit error A,B [0.15 0.15]; joint-measurement minimum error at this gap 0.149999 (certified >= 0.149999)
+      flip audit, worst error over 16 settings 1.000000 (predicted >= 0.25)  PASS;  mean over settings of Alice's error 0.7500
+  4 readings law of a row: same for every slot and uniform, max deviation 1.7e-17; quiet error, miss from evolved pointers 0.02, 0.1
+  4 true pair                                                predicted 1         obtained 1.000000  PASS
+  4 Bob swapped for an independent copy, same decoder        predicted 0.04      obtained 0.040000  PASS
+  4 best decoder without Bob (trace distance)                predicted 0.2       obtained 0.200000  PASS
+      rows without S (Alice alone, Bob alone, or both): state is sum_i |c_i z_i|^2 (row_i)(row_i)*, change with x = 0.0e+00
+      Monte Carlo true: 1.00000 +- 0.00000 (400000 shots per setting), exact 1.0
+      Monte Carlo swapped: 0.03987 +- 0.00086 (400000 shots per setting), exact 0.04
+  5a full coalition, no third row                            predicted 1         obtained 1.000000  PASS
+  5a full coalition, unheld third row                        predicted 0.2       obtained 0.200000  PASS
+      named and quiet states of S, A, B are multiplied by the third row's norm: named 2.2e-16, quiet 0.0e+00 from 1, so unchanged
+  5b stopping at i*tau, Gaussian clock, halves: best decoder predicted 0.7244    obtained 0.724408  PASS
+      other readings: fixed projector on c_z 0.6575; two-energy clock of the same spread, best decoder 0.7292
+  5b stopping at i*tau, Gaussian clock, alternating: best decoder predicted 0.9942    obtained 0.994171  PASS
+      other readings: fixed projector on c_z 0.7955; two-energy clock of the same spread, best decoder 0.9966
+  5c late-only: D of sealed systems at T                     predicted 0         obtained 0.000000  PASS
+      with the late packet added at T'>T: D = 1.000000. True by construction, so weak evidence.
+  6 M=4 n=2 delta=0.05 (conjecture 0.19): explicit LOCC 0.190000..0.190000, worst error 0.050000
+      PPT upper bound, independent pointer flips: 0.190000 (Clarabel, optimal_inaccurate), 0.190000 (SCS, optimal); bound certified by repaired duals 0.190000; without PPT (coherent) 0.596565
+      other label groups (address shifted, not pointers flipped), PPT bound: cyclic, halves 0.190000; cyclic, alternating 0.190000; bitwise 0.190000
