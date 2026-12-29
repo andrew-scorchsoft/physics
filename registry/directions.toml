@@ -3145,6 +3145,112 @@ searched = "28 December 2026. KEPT-REVIEW.md in explorations/persistent-historie
 notes = "explorations/persistent-histories/KEPT-REVIEW.md"
 
 [[direction]]
+id = "D197"
+title = "When can separate quantum records certify the same distances?"
+status = "done"
+outcome = "R455–460, P25 and P26. Two matched, independently incomplete orders identify a fixed metric in law with full overlap support. A finite pair gives a sharp rate for volume under stronger restrictions. Shared omissions can exactly imitate a change of scale."
+verdict = "PARTIAL. Conditional reconstruction, no emergence, universal physical cost, selected outcome or gravitational dynamics. D200 and D201 isolate the remaining observational tests."
+question = "Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then?"
+why = "An experimenter comparing archives needs to know whether their agreement tests a path, the record channel or the physical geometry."
+first = "Separate a physical signal from a common cause. Try to make two different propagation times or geometries give exactly the same entire accessible record process. Compare the causal cut for retaining a witness with that for learning a delay."
+kill = "The reconstruction reads hidden coordinates or a synchronised clock, presumes the paths it claims to learn, or uses a later comparison as a verdict available earlier."
+from = ["F08","R413","R420","R429","R442","D139"]
+spark = "Protection of a record restricts who can compare it by a deadline. Neither that protection nor a count says which physical distance or size the record measures."
+closest = "Riedel, Zurek and Zwolak on redundant records, Giarmatzi and Costa on causal discovery, and arXiv:2607.13096 on events. Check the full assumptions and finite timing bounds."
+searched = "Initial search 28 December 2026. See the five source notes including PRIOR-FINAL under explorations/shared-geometry."
+notes = "explorations/shared-geometry"
+
+[[direction]]
+id = "D200"
+title = "Can two incomplete orders calibrate diamonds with unseen tips?"
+status = "done"
+outcome = "R464–465, F09. One bounded fit controls all regular diamonds even at unseen tips on a four-dimensional conformal Minkowski diamond. An ordinary subset meets the deterministic curvature count tests."
+verdict = "YES in this class, including the null rim, under exact matching, a known joint floor and profile regularity. General caustics remain open."
+question = "Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates?"
+why = "A positive answer would remove one obstruction to using curvature reconstruction methods with missing events."
+first = "Test bounded Lipschitz efficiencies on a fixed Minkowski diamond. Try controlling the empirical process of boundary crossings for a single fit. Compare to equal profiles near null edges."
+kill = "Using ground-truth tips in the fit, or replacing a fixed window by a nearest observed one at a cost greater than the tolerance. A counterexample should defeat all order-based weights."
+from = ["R457"]
+spark = "The fitted measure controls all intervals with matched tips. Sampled tips can be spaced much further apart than the required error on a large interval."
+closest = "Madsen 2610.36695 Definition 2.1, homogeneous counts. Approximate balancing on measured features is known."
+searched = "28 December 2026. See PRIOR-FINAL in explorations/shared-geometry."
+notes = "explorations/shared-geometry/calibration/WINDOWS.md"
+
+[[direction]]
+id = "D201"
+title = "Which independent checks can distinguish shared loss from weak curvature?"
+status = "done"
+outcome = "R466–468, P27, F09. Matched replays certify worst loss under lower mass and regularity assumptions. At counting precision simultaneous volume recovery has linear worst-case cost. Both frozen shell contrasts passed."
+verdict = "CONDITIONAL. Representative repeatable addresses and logs that include joint misses suffice. A gate recognising tests defeats calibration. A clock alone cannot certify coverage."
+question = "Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response?"
+why = "Two accurate records can share a common gate that hides a genuine geometric signal."
+first = "Use the shell in R459. Fix the injection budget and place ports by the observed order alone. Seek two matched laws including the calibration traffic, or derive a coverage guarantee from a physical lower bound on transport."
+kill = "Access to all positions or missed-event counters changes the problem. A gate responding differently to calibrations destroys the inference."
+from = ["R458","R459","P26"]
+spark = "The present calibration bound needs an independently certified cover. Even known total dark counts would not certify each location."
+closest = "Conditional capture–recapture and coefficient-of-dependence sensitivity analyses use additional calibration or covariates."
+searched = "28 December 2026. See REVIEW-LOSS, PRIOR-COUNTS and PRIOR-FINAL in explorations/shared-geometry."
+notes = "explorations/shared-geometry/calibration/GATE.md"
+
+[[direction]]
+id = "D203"
+title = "How much calibration buys curvature alone?"
+status = "next"
+question = "What is the minimax replay cost for scalar curvature to stated accuracy at the same designated interior targets, under quantitative smoothness and unknown shared losses?"
+why = "A curvature measurement may need far fewer repeat observations than an accurate volume map of every region."
+first = "Compare uniform thinning with a local experiment on conformal perturbations in four dimensions. Fix the target points, derivative bounds and tolerance before varying the budget. R494 gives a four-clock benchmark. D214 asks what happens without clock tags."
+kill = "Moving the targets to whatever survives thinning, or inferring a curvature gap from a volume gap alone."
+from = ["F09","R465","R466"]
+spark = "The linear lower bound in R466 recovers many volume bits. Its bumps can have vanishing curvature."
+closest = "Madsen 2610.36695 Corollary 4.11 gives a sufficient rate for a homogeneous sampling model. It does not price replays at fixed targets."
+searched = "28 December 2026. FOLLOWUP and PRIOR-FINAL under shared-geometry/calibration."
+notes = "explorations/shared-geometry/calibration/FOLLOWUP.md"
+
+[[direction]]
+id = "D204"
+title = "Can a scheduled pulse certify the losses of ordinary events?"
+status = "next"
+question = "How accurately do repeat trials at previously successful addresses measure ordinary joint detection when a common transport gate has memory?"
+why = "A repeatable local recording probability is the critical extra input in the calibration argument."
+first = "Interleave upstream pulses under varying load with a withheld independent trial log. Include long outages and downstream injections. Compare the error with the smaller P27 contrast. See the P27 bias test in explorations/histories-select-geometry/CALIBRATION.md. The bench trial remains open."
+kill = "A control bypassing the gate passes undetected, or differential bias could account for the contrast."
+from = ["F09","R467","P27"]
+spark = "Perfectly regular passive histories can remain indistinguishable during declared calibration if the gate treats tests differently."
+closest = "Abe et al. hep-ph/9802357 measure pair live time. Kornilov 1311.4827 tests dead time under load. Neither certifies these replay addresses."
+searched = "28 December 2026. See FOLLOWUP under shared-geometry/calibration."
+notes = "explorations/shared-geometry/calibration/FOLLOWUP.md"
+
+[[direction]]
+id = "D205"
+title = "Can rough shared losses hide nonzero Weyl curvature from a finite order?"
+status = "done"
+outcome = "D210, R491–493. A strict 62-event order excludes a single causally convex conformal Minkowski chart. It has an explicit power bound for constructed vacuum waves under independent thinning above a floor. D213 asks for an ordinary plane wave."
+verdict = "Yes for specified alternatives with faithful comparisons. No uniform finite exposure over all nonzero waves."
+question = "Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor?"
+why = "This could distinguish a genuine geometric effect without trusting a calibration pulse or inferring local scale."
+first = "Seek a stable curved order witness impossible by ball inclusion in three-space. Compare with reconstruction on the conformally rescaled metric for smooth gates."
+kill = "A flat realisation defeats a proposed witness. Empty sampled intervals do not certify exact null relations."
+from = ["R458","R465","F09"]
+spark = "The common gate rescales volume within one conformal class, while vanishing of the Weyl tensor is conformally invariant."
+closest = "Nenashev and Baranovskii 2302.12209 require exact lightlike incidence, absent almost surely in this sample."
+searched = "28 December 2026. See FOLLOWUP under shared-geometry/calibration."
+notes = "explorations/shared-geometry/calibration/FOLLOWUP.md"
+
+[[direction]]
+id = "D206"
+title = "Does the volume fit survive focused null cones?"
+status = "parked"
+question = "Can order-only positive weights reach the R464 guarantee in a general four-dimensional sampling diamond with caustics and no outside anchors?"
+why = "A group requiring accurate boundary volumes could use a general fit. For interior curvature, check the local chart route first."
+first = "Test a regular sampling diamond approaching an antipodal focus in the Einstein static universe. Verify the window and domain assumptions separately."
+kill = "Failure of the centroid proof alone would not rule out another estimator."
+from = ["F09","R464"]
+spark = "A widening boundary strip cancels a small comparison probability in flat coordinates. The comparison geometry can change at a focus."
+closest = "Madsen 2610.36695 Lemma 2.11 needs an interior point for its inverse comparison. Chruściel, Grant and Minguzzi 1301.2909 treat weighted volume regularity."
+searched = "28 December 2026. See FOLLOWUP and SEARCH-CURVATURE under shared-geometry/calibration."
+notes = "explorations/shared-geometry/calibration/FOLLOWUP.md"
+
+[[direction]]
 id = "D202"
 title = "Is there a dark law that isn't the shadow of a quantum field?"
 status = "idea"
@@ -3205,11 +3311,11 @@ searched = "29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVE
 id = "D210"
 title = "What can imperfect histories rule out about dimension and conformal geometry?"
 status = "done"
-outcome = "R491–496 and R502. A 62-event order excludes flat four-space. Smooth vacuum waves can realise any two-layer order. Trusted negative comparisons remain essential. D213 and D214 continue the physics."
+outcome = "R491–496 and R506. A 62-event order excludes flat four-space. Smooth vacuum waves can realise any two-layer order. Trusted negative comparisons remain essential. D213 and D214 continue the physics."
 verdict = "Geometric exclusion under specified inputs. No selection of 3+1 or gravitational dynamics."
 question = "Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress?"
 why = "A causal-set experiment needs a test of geometric consistency before it interprets clocks or fits curvature."
-first = "Test the Weyl question of PR #103 (D205), with fixed-target replay and pulse controls (D203–204). Keep record generation separate."
+first = "Test the Weyl question D205, with fixed-target replay and pulse controls (D203–204). Keep record generation separate."
 kill = "A flat realisation, hidden timing or unjustified sampling destroys a proposed certificate. Test on a second family of signals."
 from = ["D132","D139","D161","D186"]
 spark = "A detector can change volume while leaving all retained comparisons intact."

@@ -186,10 +186,13 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N235](#n235) | Two incomplete records can recover spacetime volume without event coordinates | ✅ Proved | 🔎 Full search | In [F09](PAPERS.md#f09) |
+| [N236](#n236) | Two incomplete orders can meet a curvature theorem’s count tests even at unseen tips | ✅ Proved | 🔎 Full search | In [F09](PAPERS.md#f09) |
+| [N237](#n237) | How many repeat readings calibrate one volume, all volumes or the worst shared loss? | ✅ Proved | 🔎 Full search | In [F09](PAPERS.md#f09) |
 | [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N241](#n241) | Weak vacuum waves in four dimensions can realise every two-layer order | ✅ Proved | 🔎 Full search | Worth a paper |
-| [N243](#n243) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N246](#n246) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -288,7 +291,7 @@ The strongest case comes first. None of these is ready yet.
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 | **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
-| **Small curvature does not bound the VC dimension of fixed-radius balls** | [N243](#n243) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
+| **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
 
 ## Details
 
@@ -3367,6 +3370,45 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
 - **Working notes:** [explorations/persistent-histories/THEOREM.md](explorations/persistent-histories/THEOREM.md)
 
+<a id="n235"></a>
+### N235 · Two incomplete records can recover spacetime volume without event coordinates
+
+✅ Proved · 🔎 Full search · In [F09](PAPERS.md#f09)
+
+- **Who could use it:** Causal-set reconstruction and survey researchers can ask when overlap corrects unknown spatial selection, how much shared failure can pass for a metric change and which interval counts a finite observer can trust.
+- **Closest earlier work:** Braun extends dense chronological maps. Conditional capture–recapture, the coefficient of source dependence, partial graph overlaps, balancing weights and Madsen’s homogeneous counting bounds have direct precedents.
+- **What we add:** We found no earlier example in the checked material of the matched-order criterion together with a root-density estimator using only comparison rows, or one fitted positive measure controlling every matched-tip interval under these retention assumptions.
+- **What we searched:** 28 December 2026. Five source notes including PRIOR-FINAL in explorations/shared-geometry. Separate searches and a final comparison, including recent preprints and citations. Several texts and deposits inaccessible.
+- **Paper:** F09 contains the identification argument and the next simultaneous construction. The packing-only and matched-tip estimates remain in the supporting notes. No specialist review.
+- **The full record:** [R455](RESULTS.md#r455), [R456](RESULTS.md#r456), [R457](RESULTS.md#r457), [R458](RESULTS.md#r458)
+- **Working notes:** [explorations/shared-geometry/README.md](explorations/shared-geometry/README.md)
+
+<a id="n236"></a>
+### N236 · Two incomplete orders can meet a curvature theorem’s count tests even at unseen tips
+
+✅ Proved · 🔎 Full search · In [F09](PAPERS.md#f09)
+
+- **Who could use it:** Causal-set researchers can supply a single induced order of distinct events to a count-based reconstruction in the stated geometry.
+- **Closest earlier work:** Madsen supplies the deterministic curvature theorem and homogeneous counts. Local capture–recapture and Chapman corrections have established precedents.
+- **What we add:** We found no earlier example of the uniform construction across the null rim from the two censored orders, or the resulting subset with the required count bounds.
+- **What we searched:** 28 December 2026. SEARCH-ORDER, SEARCH-CURVATURE and PRIOR-FINAL under shared-geometry/calibration, including citation searches, preprints, GitHub and Zenodo. Some recent texts inaccessible.
+- **Paper:** The passive measure and its reduction to unit counts are the central methods result. No independent specialist review.
+- **The full record:** [R464](RESULTS.md#r464), [R465](RESULTS.md#r465)
+- **Working notes:** [explorations/shared-geometry/calibration/WINDOWS.md](explorations/shared-geometry/calibration/WINDOWS.md)
+
+<a id="n237"></a>
+### N237 · How many repeat readings calibrate one volume, all volumes or the worst shared loss?
+
+✅ Proved · 🔎 Full search · In [F09](PAPERS.md#f09)
+
+- **Who could use it:** A detector group can distinguish measuring an integral from certifying its largest local failure or recovering every interval at counting precision.
+- **Closest earlier work:** Lee, Doucet and Łatuszyński already use reciprocal acceptance. Nacu and Peres supply exponential tails. Geometric resampling, median elimination and the cost scale for many noisy decisions are known.
+- **What we add:** We found no earlier example combining the matching replay budgets with a smooth clock-preserving family having identical passive histories and no map of missed ports.
+- **What we searched:** 28 December 2026. See SEARCH-GATE, REVIEW-GATE and PRIOR-FINAL under shared-geometry/calibration. Recent deposit coverage is incomplete.
+- **Paper:** The active half of the same observation problem. Sharpness concerns volume accuracy. GATE and BLIND-REPLAY contain supplementary proofs.
+- **The full record:** [R466](RESULTS.md#r466), [R467](RESULTS.md#r467)
+- **Working notes:** [explorations/shared-geometry/calibration/REPLAY.md](explorations/shared-geometry/calibration/REPLAY.md)
+
 <a id="n238"></a>
 ### N238 · Letting a wave's mass change on a random spacetime
 
@@ -3417,11 +3459,11 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example prescribing arbitrary strict signs by a local four-dimensional vacuum profile, with a competitor bound, a single smooth example containing all finite sizes and an explicit shared-loss test.
 - **What we searched:** 29 December 2026. SEARCH, CONTINUUM and FINAL-SEARCH under histories-select-geometry. Includes sphere orders, finite supports, null scattering, inverse geometry, wave causality and recent preprints. Index and access gaps remain.
 - **Paper:** A local representation theorem with a sharp analytic contrast. The worked density is impractical. No specialist review.
-- **The full record:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492), [R502](RESULTS.md#r502)
+- **The full record:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492), [R506](RESULTS.md#r506)
 - **Working notes:** [explorations/histories-select-geometry/VACUUM.md](explorations/histories-select-geometry/VACUUM.md)
 
-<a id="n243"></a>
-### N243 · Even a nearly flat metric can give unit balls infinite VC dimension
+<a id="n246"></a>
+### N246 · Even a nearly flat metric can give unit balls infinite VC dimension
 
 ✅ Proved · 🔎 Full search · Worth a paper
 
@@ -3477,8 +3519,11 @@ Every result that still stands is either above or here.
 | [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
 | [R453](RESULTS.md#r453) | A direct consequence of known results on quantum combs, phrased for records. |
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
+| [R459](RESULTS.md#r459) | A control from established higher-curvature gravity and small-diamond geometry. No new dynamical principle. |
+| [R460](RESULTS.md#r460) | Finite controls for N235 and the F08 circuit. They test implementation and scope. |
 | [R462](RESULTS.md#r462) | The input nearly contains the answer. Useful as a warning about what 'the same average' means. |
 | [R463](RESULTS.md#r463) | Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption. |
+| [R468](RESULTS.md#r468) | Frozen simulation of the selection correction with known synthetic profiles. No field equation is being tested. |
 | [R474](RESULTS.md#r474) | The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13. |
 | [R477](RESULTS.md#r477) | The first half is the known uncertainty bound, and the second is one line of algebra on a published rule. |
 | [R480](RESULTS.md#r480) | A check of a limit we argued for. Nobody has searched for it separately. |

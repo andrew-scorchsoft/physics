@@ -473,6 +473,17 @@ None of this says whether a result matters, or whether specialists already know 
 | [R452](#r452) | Requiring records to last picks out a direction of time. | ❌ False |  | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R453](#r453) | Every set of statistics from interventions at fixed times on given registers has one mechanism in which the record was left alone between those times and another in which it was blanked and rebuilt. No later test at those times tells them apart. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R454](#r454) | If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
+| [R455](#r455) | Two incomplete chronological orders with exact matches identify a fixed metric in law up to time-oriented isometry. Assume equal known Poisson density, smooth connected globally hyperbolic candidates of the same dimension at least three and finite volume, independent captures conditional on location and overlap of full support on both sides. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-geometry/RIGIDITY.md) |
+| [R456](#r456) | From one pair of incomplete orders with matches but no coordinates, root mean square error of order ρ^(−1/2) is attainable for a fixed volume at known Poisson density ρ. This is optimal in rate over the specified scale family. Assume independent captures, positive lower coverage, Lipschitz efficiencies in the comparison profile and packing at most C r^(−4). | ✅ Proved | 👥 Found twice | [notes](explorations/shared-geometry/VOLUME.md) |
+| [R457](#r457) | In the atomless R456 model one positive weight per matched event suffices simultaneously for all intervals with matched tips, with volume errors O(√(v log ρ / ρ) + log ρ / ρ) at true volume v and failure probability O(ρ^(−2)). This bounds maximal proper-time errors by O((log ρ / ρ)^(1/d)) on causally convex subsets of Minkowski spacetime in dimensions two through four. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-geometry/DIAMONDS.md) |
+| [R458](#r458) | With positive probabilities and absolute log joint-to-product detection ratio at most η, the whole archive law allows an exact band of conformal volume forms. Two compatible proper times can differ by a factor exp(2η/d). The worst fixed-volume error has order η + ρ^(−1/2) on the specified regular classes. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-geometry/LOSS.md) |
+| [R459](#r459) | Even a common vacuum archive law and stationary Ricci-flat area coefficient fail to fix the response. A weak static external shell changes an interior fixed-clock diamond volume in metric R + αR² theory relative to Einstein gravity. For α positive the leading small-duration fractional response difference is −S₀τ²/90 per unit source amplitude. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-geometry/REVIEW-METRIC.md) |
+| [R460](#r460) | The order estimate beat pooling on all 80 preselected simulations. Two devices with equal passive marked histories gave early flag gaps 7/64 and 63/128 on scheduled tests. A permanent extra copy suppressed both. | 🔢 Numerical |  | [notes](explorations/shared-geometry/TESTS.md) |
+| [R464](#r464) | One positive weight per match, fitted without coordinates, controls volume simultaneously in every bounded-boost diamond, even with unseen tips. The error is O(√(v log ρ / ρ) + log ρ / ρ). Assume a four-dimensional conformal Minkowski sampling diamond, exact induced orders, known density ρ, independent captures with joint floor and profile-Lipschitz visible probabilities. | ✅ Proved | 👥 Found twice | [F09](PAPERS.md#f09) |
+| [R465](#r465) | The same passive data give an ordinary induced order satisfying Madsen’s deterministic counting hypotheses. Invoking that preprint gives uniform curvature error O((log ρ / ρ)^(1/32)) at eligible retained bases under its geometric assumptions and construction thresholds. | ✅ Proved | ✍️ Worked out again | [F09](PAPERS.md#f09) |
+| [R466](#r466) | With a known positive joint floor below one and arbitrary shared losses, representative replays at matched ports can supply a homogeneous Poisson order. The worst-case replay budget for simultaneous volume accuracy as in R464 is linear in ρ, even allowing adaptive tests. For estimates on sampled labels a common sublinear cap cannot work eventually on every fixed smooth model. | ✅ Proved | 👀 Read only | [F09](PAPERS.md#f09) |
+| [R467](#r467) | At fixed confidence a worst log shared-loss certificate of width e on the specified non-degenerate four-dimensional Lipschitz class needs order e^(−4) expected matches and e^(−6) scheduled attempts. For one selectable volume bounded above and below both costs have order e^(−2). | ✅ Proved | ✍️ Worked out again | [F09](PAPERS.md#f09) |
+| [R468](#r468) | In P27 a gate reproduced both passive shell contrasts. Replaying through the first joint success separated the two models at both clock durations, within the frozen half-gap tolerances. | 🔢 Numerical |  | [notes](explorations/shared-geometry/calibration/TEST-SHELL.md) |
 | [R461](#r461) | If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else. | ❌ False |  | [notes](explorations/dark-means-quantum) |
 | [R462](#r462) | If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dark-means-quantum) |
 | [R463](#r463) | Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added. | ✅ Proved | ⚪ No separate check | [notes](explorations/dark-means-quantum/check/REPORT.md) |
@@ -498,9 +509,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R494](#r494) | For scalar curvature at a fixed interior event with four calibrated reference clocks, smoothness s>2 and fixed confidence, directed replay costs order e^(−2s/(s−2)) at accuracy e. Passive exposure and uniform replay each cost order e^(−(2s+4)/(s−2)). | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/CALIBRATION.md) |
 | [R495](#r495) | Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response. | ❌ False |  | [notes](explorations/histories-select-geometry/SELECTION.md) |
 | [R496](#r496) | The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly. | 🔢 Numerical |  | [notes](explorations/histories-select-geometry/TESTS.md) |
-| [R502](#r502) | In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/LOCAL.md) |
 | [R503](#r503) | Upper bounds on curvature and any fixed finite list of its derivative norms do not bound the VC dimension of fixed-radius balls in dimension four. One smooth metric on a compact torus arbitrarily close to flat works simultaneously at every radius up to a prescribed cutoff. One complete example on Euclidean space works at every positive radius. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/BALLS.md) |
 | [R504](#r504) | In three dimensions even arbitrarily small bounds on curvature and its first covariant derivative permit unbounded unit-ball VC dimension across metrics on a fixed torus, and infinite dimension on one complete noncompact example. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/BALL-BLIND.md) |
+| [R506](#r506) | In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/LOCAL.md) |
 
 ## Details
 
@@ -4696,7 +4707,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Sum charges to the left of neighbouring cuts and tilt both propagators. A path spectrum bounds even operator-valued hopping blocks. Half a mirror transfer and occupation parity attain the full gap. P22 checks the protocol.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Independent d-spin reference optimised, neutral processing unrestricted. The sharp coefficient excludes delivery of the final bit. Extra charged links or prior input access change the model.
-- **Used in:** [D184](DIRECTIONS.md#d184)
+- **Used in:** [D184](DIRECTIONS.md#d184), [D197](DIRECTIONS.md#d197)
 - **Source:** [notes](explorations/diamond-observers/CHAIN.md)
 
 <a id="r421"></a>
@@ -4806,7 +4817,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels.
-- **Used in:** [D194](DIRECTIONS.md#d194)
+- **Used in:** [D194](DIRECTIONS.md#d194), [D197](DIRECTIONS.md#d197)
 - **Source:** [F08](PAPERS.md#f08)
 
 <a id="r414"></a>
@@ -4877,7 +4888,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Differences of two infinite past counts are finite. Use them to divide the web into slabs, purify inside each, restore omitted links and average the origin. Concentration and graph projection estimates control the random boundaries.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A global prescription with auxiliary scales. The state can be mixed. This does not show dynamical preparation, uniqueness, convergence on the uncut pure prescription or any need for cosmic acceleration.
-- **Used in:** [D188](DIRECTIONS.md#d188)
+- **Used in:** [D188](DIRECTIONS.md#d188), [D197](DIRECTIONS.md#d197)
 - **Source:** [notes](explorations/quiet-tests/CLOCK.md)
 
 <a id="r430"></a>
@@ -5024,7 +5035,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A common spherical Coulomb field gives no quadrupole. Gaussian boundary crossings determine the high-energy tail of the projected vacuum. Energy support forces the loss. Amplifying the accessible transition amplitudes compensates clock overlap. REF186 checks a projection implementation.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Free linear radiation, static prescribed source, no local control restriction. The limit may leave the weak-field range for a physical clock. Uniform operator norm error is at least 1/2. No state count follows.
-- **Used in:** [D193](DIRECTIONS.md#d193)
+- **Used in:** [D193](DIRECTIONS.md#d193), [D197](DIRECTIONS.md#d197)
 - **Source:** [notes](explorations/observer-limits/SHARP.md)
 
 <a id="r443"></a>
@@ -5145,6 +5156,121 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
 - **Weak point:** A short step from Debarba, Huber and Friis. The best accuracy of a single copy for any starting spectrum is in the same note.
 - **Source:** [notes](explorations/persistent-histories/ARROW-AND-SELF.md)
+
+<a id="r455"></a>
+### R455 · ✅ Proved
+
+**Two incomplete chronological orders with exact matches identify a fixed metric in law up to time-oriented isometry. Assume equal known Poisson density, smooth connected globally hyperbolic candidates of the same dimension at least three and finite volume, independent captures conditional on location and overlap of full support on both sides.**
+
+- **Why:** Dense matches complete missing comparisons in coupled infinite samples. Braun extends the chronology map. The same map transports three intensity measures, forcing its volume multiplier to be one. REVIEW-METRIC also works from the matched subset alone.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Uses the entire law, including every count. An open gap in overlap permits an invisible conformal bump. Persistence alone does not imply a sampling or order model.
+- **Source:** [notes](explorations/shared-geometry/RIGIDITY.md)
+
+<a id="r456"></a>
+### R456 · ✅ Proved
+
+**From one pair of incomplete orders with matches but no coordinates, root mean square error of order ρ^(−1/2) is attainable for a fixed volume at known Poisson density ρ. This is optimal in rate over the specified scale family. Assume independent captures, positive lower coverage, Lipschitz efficiencies in the comparison profile and packing at most C r^(−4).**
+
+- **Why:** Split off independent shared landmarks. Groups of nearby rows estimate successive terms of an inverse probability expansion. Symmetry cancels linear bias, packing bounds squared diameters and geometric tails control reuse. BLIND-RATE gives the same statistic with different centre selection. REVIEW-VOLUME checks both the proof and an anchor reduction.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** True induced orders and exact matching. Profile regularity is substantive. The finite test P25 uses a fixed truncation with persistent bias and tests neither the optimal rate nor a universal critical dimension.
+- **Source:** [notes](explorations/shared-geometry/VOLUME.md)
+
+<a id="r457"></a>
+### R457 · ✅ Proved
+
+**In the atomless R456 model one positive weight per matched event suffices simultaneously for all intervals with matched tips, with volume errors O(√(v log ρ / ρ) + log ρ / ρ) at true volume v and failure probability O(ρ^(−2)). This bounds maximal proper-time errors by O((log ρ / ρ)^(1/d)) on causally convex subsets of Minkowski spacetime in dimensions two through four.**
+
+- **Why:** Use global anchors, independent Poisson splits and medians. Insert each pair of tips to control selection. The inaccessible inverse probabilities certify a bounded linear fit to all interval estimates and the total. See REVIEW-DIAMONDS.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The fit needs a coverage bound. These tips do not cover every prescribed continuum test window. Even a flat periodic spatial direction can invalidate the time inversion.
+- **Used in:** [D200](DIRECTIONS.md#d200)
+- **Source:** [notes](explorations/shared-geometry/DIAMONDS.md)
+
+<a id="r458"></a>
+### R458 · ✅ Proved
+
+**With positive probabilities and absolute log joint-to-product detection ratio at most η, the whole archive law allows an exact band of conformal volume forms. Two compatible proper times can differ by a factor exp(2η/d). The worst fixed-volume error has order η + ρ^(−1/2) on the specified regular classes.**
+
+- **Why:** Transport the visible intensities. Every smooth form in the band dominating visible mass is realised by assigning the remaining probability to missing both. Constant changes attain the endpoints. The group estimator recovers the invariant weighted volume. REVIEW-LOSS checks the construction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Independent marks across events, no independent clock or stronger detector calibration. Dependence sensitivity and the log coefficient are known. A literal common gate followed by independent readers has a smaller one-sided range.
+- **Used in:** [D201](DIRECTIONS.md#d201), [D205](DIRECTIONS.md#d205)
+- **Source:** [notes](explorations/shared-geometry/LOSS.md)
+
+<a id="r459"></a>
+### R459 · ✅ Proved
+
+**Even a common vacuum archive law and stationary Ricci-flat area coefficient fail to fix the response. A weak static external shell changes an interior fixed-clock diamond volume in metric R + αR² theory relative to Einstein gravity. For α positive the leading small-duration fractional response difference is −S₀τ²/90 per unit source amplitude.**
+
+- **Why:** Remove the constant central clock shift. The massive scalar profile increases radially in the cavity. Integration of the conformal volume perturbation gives the sign. REVIEW-DIAMONDS recomputes the integral and checks the tensor equation.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Known theories in linear response, positive nonzero shell, central proper time τ, central scalar curvature derivative S₀ and no free radiation. No self-supporting nonlinear shell or laboratory reach claimed.
+- **Used in:** [D201](DIRECTIONS.md#d201)
+- **Source:** [notes](explorations/shared-geometry/REVIEW-METRIC.md)
+
+<a id="r460"></a>
+### R460 · 🔢 Numerical
+
+**The order estimate beat pooling on all 80 preselected simulations. Two devices with equal passive marked histories gave early flag gaps 7/64 and 63/128 on scheduled tests. A permanent extra copy suppressed both.**
+
+- **Why:** P25 and P26 frozen at 926cdfef before a separate tester ran the two geometries and two delayed-copy placements. A different grouping calculation and integer gate paths cross-check the simulations.
+- **Weak point:** Synthetic tests. The volume estimates still run low. A source that knows the schedule can fake end records and a classical scheduled trial can also expose misses.
+- **Source:** [notes](explorations/shared-geometry/TESTS.md)
+
+<a id="r464"></a>
+### R464 · ✅ Proved
+
+**One positive weight per match, fitted without coordinates, controls volume simultaneously in every bounded-boost diamond, even with unseen tips. The error is O(√(v log ρ / ρ) + log ρ / ρ). Assume a four-dimensional conformal Minkowski sampling diamond, exact induced orders, known density ρ, independent captures with joint floor and profile-Lipschitz visible probabilities.**
+
+- **Why:** The vanishing profile variation at the null rim offsets the widening strip of possible crossings. Complete groups cancel first derivatives. Independent proofs use a positive polynomial and clipped Chapman weights. See WINDOWS, BLIND-ORDER and their reviews in shared-geometry/calibration.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Membership is evaluated in the true embedding. This does not locate an unseen event. Dependent readers target a different volume form.
+- **Used in:** [D206](DIRECTIONS.md#d206)
+- **Source:** [F09](PAPERS.md#f09)
+
+<a id="r465"></a>
+### R465 · ✅ Proved
+
+**The same passive data give an ordinary induced order satisfying Madsen’s deterministic counting hypotheses. Invoking that preprint gives uniform curvature error O((log ρ / ρ)^(1/32)) at eligible retained bases under its geometric assumptions and construction thresholds.**
+
+- **Why:** Independently retain matches in proportion to bounded weights. Group concentration covers the extra randomisation. REVIEW-WINDOWS checks the height cutoff, closed boundaries, unweighted counts, interior bases and frames.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The subset need not be Poisson. A 50% marginal floor gives conservative nominal density ρ/5929. We did not reprove the underlying preprint. No demonstration of practical accuracy or physical emergence.
+- **Used in:** [D203](DIRECTIONS.md#d203), [D205](DIRECTIONS.md#d205)
+- **Source:** [F09](PAPERS.md#f09)
+
+<a id="r466"></a>
+### R466 · ✅ Proved
+
+**With a known positive joint floor below one and arbitrary shared losses, representative replays at matched ports can supply a homogeneous Poisson order. The worst-case replay budget for simultaneous volume accuracy as in R464 is linear in ρ, even allowing adaptive tests. For estimates on sampled labels a common sublinear cap cannot work eventually on every fixed smooth model.**
+
+- **Why:** Apply known reciprocal Bernoulli factories before a cost cap. Many disjoint smooth changes preserve every passive law and central clocks. Two derivations bound joint decoding, by posterior factorisation and by neighbouring alternatives. BLIND-REPLAY adds the fixed-model argument, separately checked in REVIEW-REPLAY.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The fixed-model refinement is in the supporting note only, checked by reading. Tests do not receive metric-dependent tips in that refinement. The cap can fail with exponentially small probability. No lower bound for curvature alone.
+- **Used in:** [D203](DIRECTIONS.md#d203)
+- **Source:** [F09](PAPERS.md#f09)
+
+<a id="r467"></a>
+### R467 · ✅ Proved
+
+**At fixed confidence a worst log shared-loss certificate of width e on the specified non-degenerate four-dimensional Lipschitz class needs order e^(−4) expected matches and e^(−6) scheduled attempts. For one selectable volume bounded above and below both costs have order e^(−2).**
+
+- **Why:** A near-maximum mass guarantee and successive halving suffice. Invisible bumps preserve the passive law and central clock. Geometric resampling estimates one volume. GATE and REVIEW-GATE give the proofs, lower examples and confidence dependence.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Independent representative trials with double misses logged, room for volume and response to vary and a positive coverage floor below one. A scalar maximum is not a map of bad locations.
+- **Used in:** [D204](DIRECTIONS.md#d204)
+- **Source:** [F09](PAPERS.md#f09)
+
+<a id="r468"></a>
+### R468 · 🔢 Numerical
+
+**In P27 a gate reproduced both passive shell contrasts. Replaying through the first joint success separated the two models at both clock durations, within the frozen half-gap tolerances.**
+
+- **Why:** A separate implementation ran all 24 frozen seeds. A closed expression, series and quadrature check the contrasts.
+- **Weak point:** Synthetic response profiles. This neither tests the curvature algorithm nor measures gravity.
+- **Source:** [notes](explorations/shared-geometry/calibration/TEST-SHELL.md)
 
 <a id="r461"></a>
 ### R461 · ❌ False
@@ -5389,16 +5515,6 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Targeted occupancy and integral checks. The full random spacetime was not simulated. No physical data.
 - **Source:** [notes](explorations/histories-select-geometry/TESTS.md)
 
-<a id="r502"></a>
-### R502 · ✅ Proved
-
-**In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4.**
-
-- **Why:** Accumulate complete subset tables in shrinking null bands. Use definability of the analytic inverse exponential and the known four-parameter trace bound for the contrast. Tetrahedral sources give the matching power. A separate reader checked both limits.
-- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Zero uniform margin. The analytic constant depends on the metric and neighbourhood. This compares existence, not typicality.
-- **Source:** [notes](explorations/histories-select-geometry/LOCAL.md)
-
 <a id="r503"></a>
 ### R503 · ✅ Proved
 
@@ -5418,3 +5534,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** In the compact three-dimensional construction the metric can depend on the requested size. Only derivatives through the first curvature derivative are controlled.
 - **Source:** [notes](explorations/histories-select-geometry/BALL-BLIND.md)
+
+<a id="r506"></a>
+### R506 · ✅ Proved
+
+**In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4.**
+
+- **Why:** Accumulate complete subset tables in shrinking null bands. Use definability of the analytic inverse exponential and the known four-parameter trace bound for the contrast. Tetrahedral sources give the matching power. A separate reader checked both limits.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Zero uniform margin. The analytic constant depends on the metric and neighbourhood. This compares existence, not typicality.
+- **Source:** [notes](explorations/histories-select-geometry/LOCAL.md)

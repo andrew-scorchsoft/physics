@@ -850,3 +850,19 @@ Can a phase test leave an apparently reliable measurement record? We compare a f
 - **AI used:** OpenAI Codex
   - OpenAI Codex: searches, proofs, independent calculations and adversarial reviews, numerical optimisation, text, figure and final reading
 - **Checks so far:** Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review.
+
+<a id="f09"></a>
+## F09 · Recovering geometry from two incomplete causal orders
+
+🟢 Current · 2026-12-28 · [PDF](papers/foundations/foundations-09/causal-archives.pdf) · [Source and files](papers/foundations/foundations-09)
+
+Two observers keep different lists of events. Can they estimate curvature if they recognise common entries but have no coordinates?
+
+**Verdict:** Yes under explicit capture and geometry assumptions. One fit controls regular windows even with unseen tips. A shared gate can fake a volume change. Representative replays recover a homogeneous sample. No specialist review.
+
+- **Results:** [R464](RESULTS.md#r464), [R465](RESULTS.md#r465), [R466](RESULTS.md#r466), [R467](RESULTS.md#r467)
+- **What it leaves open:** Can the passive fit survive caustics? How many probes suffice for curvature alone? How can real probes certify their own representativeness?
+- **Questions it raised:** [D203](DIRECTIONS.md#d203), [D204](DIRECTIONS.md#d204), [D206](DIRECTIONS.md#d206)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, proofs, independent constructions, adversarial checks, code, simulation, manuscript and final reading
+- **Checks so far:** Two order estimators and two replay derivations, separate checks of the geometry, statistics and calibration costs, exact polynomial tests and a frozen simulation. See explorations/shared-geometry/calibration. No human review.
