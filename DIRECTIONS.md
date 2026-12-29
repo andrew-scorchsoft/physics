@@ -225,7 +225,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Idea | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
 | Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Done | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
 | Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Done | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
-| Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Idea | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
+| Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Active | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
 | Not yet | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](#d267) | Idea | Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -3292,7 +3292,7 @@ With two holders who can read their own labels and messages only, what is the sm
 <a id="d266"></a>
 ### D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error?
 

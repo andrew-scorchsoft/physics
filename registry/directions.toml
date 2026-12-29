@@ -4150,7 +4150,7 @@ verdict = "Between the two kill conditions. The exponent lies between 1/2 and 2/
 [[direction]]
 id = "D266"
 title = "If the signal's own clock is uncertain too, does the lock on hidden influences come back?"
-status = "idea"
+status = "active"
 question = "Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error?"
 why = "Our result that dating an event exposes what influenced it needs the signal's holder to know its slot exactly. Nobody has such a clock. If the result survives, a shared datable past does limit what can stay hidden. If it fails, finding hidden causes needs one perfect clock somewhere, and that would be the real missing resource."
 first = "Shift the signal's label by an unknown amount inside a window in the model of DATED.md, with the sign fixed in the event's own frame. Solve small cases for the best separable test, then look for a protocol in which the three compare offsets first."
