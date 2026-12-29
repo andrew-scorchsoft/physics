@@ -3403,4 +3403,6 @@ Every result that still stands is either above or here.
 | [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
 | [R453](RESULTS.md#r453) | A direct consequence of known results on quantum combs, phrased for records. |
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
+| [R462](RESULTS.md#r462) | The input nearly contains the answer. Useful as a warning about what 'the same average' means. |
+| [R463](RESULTS.md#r463) | Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

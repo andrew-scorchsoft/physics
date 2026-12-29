@@ -473,6 +473,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R452](#r452) | Requiring records to last picks out a direction of time. | ❌ False |  | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R453](#r453) | Every set of statistics from interventions at fixed times on given registers has one mechanism in which the record was left alone between those times and another in which it was blanked and rebuilt. No later test at those times tells them apart. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R454](#r454) | If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
+| [R461](#r461) | If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else. | ❌ False |  | [notes](explorations/dark-means-quantum) |
+| [R462](#r462) | If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dark-means-quantum) |
+| [R463](#r463) | Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added. | ✅ Proved | ⚪ No separate check | [notes](explorations/dark-means-quantum/check/REPORT.md) |
 
 ## Details
 
@@ -5117,3 +5120,33 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
 - **Weak point:** A short step from Debarba, Huber and Friis. The best accuracy of a single copy for any starting spectrum is in the same note.
 - **Source:** [notes](explorations/persistent-histories/ARROW-AND-SELF.md)
+
+<a id="r461"></a>
+### R461 · ❌ False
+
+**If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else.**
+
+- **Why:** Add a second hidden quantum field, in its vacuum, coupled to two kinds of matter at the same point. It gives joint kicks, is causal, keeps everything dark and leaves the pull of stress on stress alone. One agent found it from the question, and a fresh checker reached the same law before reading that proof. The added field is quantum, so this doesn't give a non-quantum gravity.
+- **Used in:** [D202](DIRECTIONS.md#d202)
+- **Source:** [notes](explorations/dark-means-quantum)
+
+<a id="r462"></a>
+### R462 · ✅ Proved
+
+**If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed.**
+
+- **Why:** Equal averages force the kicks to match up to an isometry, and one-way energy loss removes the rest. Two agents proved it separately and a third followed both proofs.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Proved for bounded kicks. For real fields it's formal. The input is very strong, since those averages already say that matter only loses energy. One of the two provers was told the idea.
+- **Source:** [notes](explorations/dark-means-quantum)
+
+<a id="r463"></a>
+### R463 · ✅ Proved
+
+**Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added.**
+
+- **Why:** Darkness puts the noise on the cone where matter gives up energy, positivity removes the cross terms, and Einstein's response fixes what's left.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation.
+- **Used in:** [D202](DIRECTIONS.md#d202)
+- **Source:** [notes](explorations/dark-means-quantum/check/REPORT.md)

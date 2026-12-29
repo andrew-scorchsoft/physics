@@ -3077,22 +3077,24 @@ closest = "Jacobson (1505.04753) gets Einstein's equations from entanglement in 
 searched = "28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed."
 from = ["R219", "R308", "R370"]
 notes = "explorations/quiet-principle/README.md"
-outcome = "No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed."
+outcome = "No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument that a referee later found to hold with repairs."
 verdict = "Keep as a map, not a result. The later steps were already joined for a flat horizon. The step from a dark vacuum to gravitons carries on as D196."
 
 [[direction]]
 id = "D196"
 title = "If gravity leaves everything dark, can it be anything but quantum?"
-status = "idea"
+status = "done"
 question = "Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?"
 why = "It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it."
 first = "Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md."
 kill = "A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise."
 spark = "The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem."
 closest = "Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons."
-searched = "28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof."
+searched = "28 December 2026, full: explorations/dark-means-quantum/search/SEARCH.md and test/REPORT.md. arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web. Three passivity and detailed-balance papers were blocked."
 from = ["R176", "R177", "R219"]
-notes = "explorations/quiet-principle/BREAK.md"
+notes = "explorations/dark-means-quantum/README.md"
+outcome = "False as worded. A second hidden quantum field in its vacuum, coupled to two kinds of matter at one point, has the same pull of stress on stress, is causal and stays dark. But it is quantum, so this is not a non-quantum gravity. If kicks happen at single points, the graviton noise and force are still there in full (R463, not refereed)."
+verdict = "Stop here. What fails is 'only gravitons', not 'quantum'. Most of what survives is known physics. The one open door is a dark law with kicks that are not at single points (D202)."
 
 [[direction]]
 id = "D194"
@@ -3137,3 +3139,17 @@ spark = "The square root comes entirely from fragments being fresh. The proof sa
 closest = "Riedel, Zurek and Zwolak on several events in separate sub-environments, and Strasberg on redundant records."
 searched = "28 December 2026. KEPT-REVIEW.md in explorations/persistent-histories. Imperfect-detection and collision-model papers were searched only lightly."
 notes = "explorations/persistent-histories/KEPT-REVIEW.md"
+
+[[direction]]
+id = "D202"
+title = "Is there a dark law that isn't the shadow of a quantum field?"
+status = "idea"
+question = "Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle?"
+why = "If it does, there's a causal, exactly dark law that no quantum field in its vacuum gives, and it can heat matter from nowhere. If it can't, the assumption that kicks happen at single points might be derived, and darkness would then force the graviton part for every law."
+first = "Bound how fast the swap steps must weaken with depth in the past for a massive free field, for one velocity. The sum needs them to fall faster than about depth to the minus four. Then sum over velocities."
+kill = "A proof that somebody acting in the middle always makes the sum diverge, or a paper that already derives single-point kicks from causality."
+from = ["R461", "R463"]
+spark = "One swap event was proved exactly dark and causal, but it picks out a place, so it isn't a law. The checker could neither prove nor break the sum."
+closest = "Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses."
+searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting."
+notes = "explorations/dark-means-quantum/counterexample/REPORT.md"

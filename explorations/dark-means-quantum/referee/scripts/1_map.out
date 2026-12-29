@@ -1,0 +1,15 @@
+h+q=-F21^*, h-q=-F12 give q equal to Im M: True
+time-ordered formula vs exact evolution     : 0.03365402203497325 of 26.848091174348777
+cross part K_12 = (n+ih) T1T2               : 1.432144669219779e-14
+K_11: without noise term, error 1.592572139581759 ; with it 1.048812149433311e-14
+K_22: without noise term, error 13.427226829775579 ; with it 3.0796070791659745e-14
+M(+P)=0.0000 (kicks that add energy), M(-P)=100.2651
+n(P)/(i q(P)) =  (-1-0j)  so n = -i q, not +i q, in the no-entangling proof's convention
+2 Im F(P) = 100.265  M(-P) = 100.265
+circuit: |[Tx,O]|=0.30 (in the past), |[Ty,O]|=5.1e-16 (not)
+  effect on O of switching on y, symmetric K: 0.321
+  effect on O of switching on y, time-ordered K: 6.11e-16
+BREAK sign: eigenvalues of [[M11,M12],[M21,M22]]/2ImF = [0. 2.]  i.e. emission by T1-T2
+--- half the time step, then half the coupling
+time-ordered formula vs exact evolution     : 0.033654942048364944 of 26.848110777527232
+time-ordered formula vs exact evolution     : 0.008417338443123867 of 26.870721917614247
