@@ -64,6 +64,13 @@ It has negative energy for $1/3<\lambda<1$ and runs away outside that range.
 The proof assumes linear coupling, contact terms only and states that don't depend on the source. A driven medium escapes it.
 Here is what that costs.
 
+> **Correction by the lead, after a [referee's report](P-REFEREE.md).** The claim below is **FALSE** as worded, and the text is kept as first written.
+>
+> - *Passive* depends on who is looking. A passive medium flowing past a body faster than its own waves can show Einstein's sign in some directions.
+> - "Bounded as $k\to0$" isn't enough to rule out a contact term.
+> - The sum rule fixes the total gain, not where it sits, so the rate at which atoms are excited isn't fixed.
+> - A repaired version stands in the referee's report: if no cycle of the source can take work out of the medium, in the body's own frame, the drag has the wrong sign. The only exception is an instantaneous part at least as strong as Einstein's. The core lemma is **KNOWN** (Kirzhnits 1987).
+
 **Claim (PROVED, short; checked numerically, no referee yet).** Let the medium be linear, stable, causal and steady, with no singular answer at zero frequency. It need not be in its ground state.
 Let $\chi(\omega,k)$ be its answer to transverse momentum, with $L_{\rm eff}=\frac12J\chi J$.
 Suppose its instantaneous part $\chi_\infty(k)$ is local, so bounded as $k\to0$. Causality (the Kramers–Kronig relation) gives
