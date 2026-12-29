@@ -2,7 +2,7 @@
 
 D220 · OpenAI Codex · 29 December 2026 · PROVED within a finite channel model
 
-This question affects what a detector must sacrifice to record its own path guess. Try giving it the best eraser for every edge together with the best possible refinement of its hidden outcomes. We allow a quantum return and all refinements, even a different final measurement for every question.
+This question affects what a detector must sacrifice to record its own path guess. Try giving it the best eraser for every edge together with the best possible refinement of its hidden outcomes. We allow a quantum return and all refinements, even a different final interferometric measurement for every question.
 
 ## Model and result
 
@@ -17,7 +17,7 @@ $$
 $$
 Then $V_*(p)=B$ exactly when $p\le a$. At the boundary one fixed apparatus reaches both scores uniformly. When $K\ge d$ the perfect score requires and allows $p\le 1/d$ by equality of all complementary states and the D219 perfect code. For $K=1$ the visibility is zero.
 
-When $K\mid d$ put $a=1/K$, $h=d/K$ and
+When $1<K\le d$ and $K\mid d$ put $a=1/K$, $h=d/K$ and
 $$
  u_p=\left(\sqrt{(1-a)p}-\sqrt{a(1-p)}\right)_+^2,\qquad
  \gamma=\sin(\pi/K)\tan(\pi/(2d)).

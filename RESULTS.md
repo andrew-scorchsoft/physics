@@ -529,9 +529,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R510](#r510) | With N spectator words, basis population error at most ε and real fringe defect at most α, cycling the probe phase gives the R509 graph estimates with an extra worst-case term of order √(N min(ε,α)), capped at one. The dimension cost is necessary for these tests. | ✅ Proved | 👀 Read only | [notes](explorations/record-access-and-interference/BASIS.md) |
 | [R511](#r511) | For a reset preceded only by pair phases between the bit and spectators, the largest coherent disturbance on k accessible spectators is the sine of half the sum of the k largest absolute principal angles, with that sum capped at π. Up to three coherently prepared words suffice. | ✅ Proved | 👀 Read only | [notes](explorations/record-access-and-interference/SPARSE.md) |
 | [R512](#r512) | Establishing a causal link to an unread detector is sufficient to restore interference, and the first human reading must be what removes the local fringe. | ❌ False |  | [notes](explorations/record-access-and-interference/RETURN.md) |
-| [R513](#r513) | A constant-profile linearly polarised vacuum plane wave realises the 55-event two-sided comparison table before first focus. Thickening short arcs gives a sufficient Poisson intensity of order a^-3 at fixed miss risk and independent gate floor as wave amplitude a decreases on a fixed region. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/TILTED.md) |
-| [R514](#r514) | One fixed 50-event induced order occurs arbitrarily near every point of nonzero Weyl curvature in smooth strongly causal four-dimensional spacetime. Local absence around each point is equivalent to local conformal flatness. For the constructed geometry-dependent windows of scale l a sufficient intensity is of order l^-10 under independent retention above a floor. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/FIFTY.md) |
-| [R515](#r515) | The original six-source 62-event two-layer order also occurs in a constant-profile vacuum wave and near every nonzero Weyl point in the same local setting. It needs only the future side of the anchors. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/SIX.md) |
+| [R513](#r513) | A constant-profile linearly polarised vacuum plane wave realises the 55-event two-sided comparison table before first focus. Thickening short arcs gives a sufficient Poisson intensity of order a^-3 at fixed miss risk and independent gate floor as wave amplitude a decreases on a fixed region. | ✅ Proved | 👀 Read only | [F11](PAPERS.md#f11) |
+| [R514](#r514) | One fixed 50-event induced order occurs arbitrarily near every point of nonzero Weyl curvature in smooth strongly causal four-dimensional spacetime. Local absence around each point is equivalent to local conformal flatness. For the constructed geometry-dependent windows of scale l a sufficient intensity is of order l^-10 under independent retention above a floor. | ✅ Proved | 👀 Read only | [F11](PAPERS.md#f11) |
+| [R515](#r515) | The original six-source 62-event two-layer order also occurs in a constant-profile vacuum wave and near every nonzero Weyl point in the same local setting. It needs only the future side of the anchors. | ✅ Proved | 👀 Read only | [F11](PAPERS.md#f11) |
 | [R516](#r516) | The P37 displacements give the prescribed complete first derivative for every anchor and witness. | ❌ False |  | [notes](explorations/histories-select-geometry/PLANE-TESTS.md) |
 | [R517](#r517) | P38 reproduced all 250 required comparisons and ten anchor pairs in both constant and oscillating waves at four settings. The smallest exact constant-wave cross-margin divided by amplitude was 0.1309887421. | 🔢 Numerical |  | [notes](explorations/histories-select-geometry/PLANE-RETEST-RESULTS.md) |
 
@@ -5747,7 +5747,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Five tilted anchors supply two freely adjustable second harmonics. A parabola meets the projection of every requested sign choice. The transverse action bound excludes competing paths. A separate reader checked the signs, tube Jacobians and sampling statement.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Fine placement and exact comparisons. The profile is an idealised source. No claim of an optimal rate or a practical measurement.
-- **Source:** [notes](explorations/histories-select-geometry/TILTED.md)
+- **Source:** [F11](PAPERS.md#f11)
 
 <a id="r514"></a>
 ### R514 · ✅ Proved
@@ -5758,7 +5758,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A positive observation rules out one chart with inherited Minkowski comparisons. Topology or missing routes can invalidate that null. Nearby occurrence need not imply nonzero Weyl at the centre. No uniform exposure bound.
 - **Used in:** [D222](DIRECTIONS.md#d222)
-- **Source:** [notes](explorations/histories-select-geometry/FIFTY.md)
+- **Source:** [F11](PAPERS.md#f11)
 
 <a id="r515"></a>
 ### R515 · ✅ Proved
@@ -5768,7 +5768,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** An independent solver used a cubic angular interpolation and explicit competing-path bounds. A separate reader checked every mask case, the high-boost extension, diamond and volume estimates.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The explicit margins in the symmetric wave are conservative. A programmable channel can reproduce all 336 signs in a flat laboratory.
-- **Source:** [notes](explorations/histories-select-geometry/SIX.md)
+- **Source:** [F11](PAPERS.md#f11)
 
 <a id="r516"></a>
 ### R516 · ❌ False
