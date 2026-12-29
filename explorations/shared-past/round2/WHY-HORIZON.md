@@ -16,6 +16,7 @@ Charge, spin and a cosmological constant break the equality. The law in part 1 p
 > * With two holes and a smooth outer axis, the ratio between them is 28.5, not 31.
 > * "Up to 4 times" for radial splitting is for charge only. For a mass it reaches 36 in one way of holding the laboratory.
 > * The map to H³ is shown only for s = 0. The review gives the line needed for s = 1 and 2.
+> * **Credit.** Teukolsky's 1973 Caltech thesis, Part VI(a), already has the exact sum over modes for the drag on a scalar charge held outside a hole, at every radius, and every ingredient for an electric charge. He printed only the far limit for the electric case. So for s = 1 what is added here is the closed form, its reading as noise, and the link to uniform acceleration ([search](SEARCH-HORIZON2.md)).
 > * No author "asked for this". They left open whether something deeper lies behind the scalar case.
 
 ## 1. The identity (PROVED)
