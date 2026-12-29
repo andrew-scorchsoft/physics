@@ -3693,7 +3693,7 @@ id = "D236"
 title = "Does the cost of a visible interval survive a change of interaction?"
 status = "done"
 outcome = "F16, R572–576. A non-parity interaction attains the no-log rates. A fixed comparison pays extra for the binomial orbit. Calibrated mirror or local record access can already expose the failure."
-verdict = "Solved for window distance in the free-column family. The fixed-comparison optimum and an autonomous physical restriction remain open."
+verdict = "Solved for window distance in the free-column family. F20 later settles the fixed-comparison optimum for both F15 allocations. A general autonomous physical restriction remains open."
 question = "Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?"
 why = "The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity."
 first = "Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter."
@@ -3747,9 +3747,27 @@ searched = "29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument
 notes = "explorations/causal-classicality/RESTART.md"
 
 [[direction]]
+id = "D237"
+title = "Does a record of energy that nobody can erase force gravity?"
+status = "done"
+question = "Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant?"
+why = "The bridge from quantum records to gravity stops because geometry alone doesn't fix how it responds to energy. A record principle would supply the missing step without counting states."
+first = "Search for the whole chain and each link. Separately test whether free conversion of energy forces a universal response, whether an unerasable outside record excludes scalar and vector fields, and whether agreement between slicings fixes the dynamics."
+kill = "It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition."
+from = ["R568", "R413", "R482"]
+spark = "F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside."
+closest = "Gomes and Butterfield 2010.16199, Gomes and Shyam 1608.08236, Hinterbichler et al. 2205.12272, Marolf 1409.2509, Andrade, Marolf and Deffayet 1010.2535, Zongmin Liu zenodo.21907559."
+searched = "29 December 2026. arXiv, INSPIRE, Zenodo and the web. GitHub search returned nothing usable. Several older papers read as abstracts only."
+notes = "explorations/unerasable-energy/README.md"
+outcome = "No, as worded. Free conversion leaves room for an extra field. An exact, prompt record needs a massless graviton in a simple linear setting, but scalar-tensor gravity passes too. Agreement between slicings gives general relativity only with inputs we cannot derive from records, and that is published. A slightly wrong record can live on local parts."
+verdict = "Failed as a route to Einstein's equations. It produced D241 and D242."
+
+[[direction]]
 id = "D238"
 title = "How much does one fixed reverse comparison cost?"
-status = "idea"
+status = "done"
+outcome = "F20 and R606–607. The matching full-window powers on log M are 1/12 for refined copies and 1/3 for equal copies. The same construction covers shrinking uniform windows and has a matching right action cost."
+verdict = "Solved for fixed success in the stated free-column model. A target tending to one and general nonuniform cut laws require further estimates."
 question = "For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?"
 why = "It decides whether an apparent interval can be tested without manufacturing a different witness for each cut."
 first = "Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts."
@@ -3758,7 +3776,7 @@ from = ["R573", "R574"]
 spark = "The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost."
 closest = "Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate."
 searched = "29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses."
-notes = "explorations/records-and-access/RESTART.md"
+notes = "explorations/physical-observer/README.md"
 
 [[direction]]
 id = "D239"
@@ -3777,7 +3795,9 @@ notes = "explorations/records-and-access/RESTART.md"
 [[direction]]
 id = "D240"
 title = "Can the transport hardware enforce an asymmetric choice of controls?"
-status = "idea"
+status = "next"
+outcome = "R608–611. A sharp contact law and a shared autonomous processor exclude this explanation for calibrated direct writes and the specified source. A single forward translation per shot also suffices with the two reusable transports."
+verdict = "No separation on these devices. Still open for autonomous media without the prescribed readout path or a supplied compiler. Test partial leakage in D254."
 question = "Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?"
 why = "Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction."
 first = "Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input."
@@ -3786,7 +3806,71 @@ from = ["R572","R575","R576"]
 spark = "F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases."
 closest = "Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader."
 searched = "29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found."
-notes = "explorations/records-and-access/RESTART.md"
+notes = "explorations/physical-observer/README.md"
+
+[[direction]]
+id = "D241"
+title = "Does entanglement through gravity prove as much if matter and field aren't separate systems?"
+status = "done"
+question = "With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase?"
+why = "Planned experiments rest on treating the two masses and the field as separate systems. Our own G23 may do the same."
+first = "Two agents who can't see each other's work compare the entangling phase for two masses with the size of the correction from the constraints. A third searches. A fourth checks what G23 assumes."
+kill = "Already done for gravity, the correction is negligible in every formulation, or its size depends only on convention."
+from = ["R568", "G23"]
+spark = "The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems."
+closest = "Spalvieri, Garmier and Giacomini 2512.19806, Di Biagio 2511.02683, Boulle and Franzmann 2512.17024, Xu 2612.42534."
+searched = "29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web. No theorem or counterexample found for gravity itself."
+notes = "explorations/entangling-without-parts/README.md"
+outcome = "The experiments keep their meaning: the correction is about 1e-25 rad against a phase of 0.25. A classical field with its own state still cannot entangle two masses. One fixed entirely by the masses can. The attack on G23 found its theorems sound and its headline too strong."
+verdict = "Harmless for experiments, and the caveat is mostly published. Parked."
+
+[[direction]]
+id = "D242"
+title = "Does exact agreement on a network always stop signals?"
+status = "done"
+question = "If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock?"
+why = "Lattice and loop approaches to quantum gravity want that freedom to hold exactly. If exactness, local rules and signals can't coexist, those programmes have to choose one to give up."
+first = "One agent referees the short proof from the claim alone. One searches the loop quantum gravity work on propagation. One tries to remove the clock condition or build a counterexample."
+kill = "The general statement is already published, the proof fails, or a local network with exact agreement and travelling signals exists once the clock condition goes."
+from = ["R568"]
+spark = "A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead."
+closest = "Wall 1201.2489, Smolin gr-qc/9609034, Bahr, Dittrich and He 1011.3667, Lemm and Wessel 2411.19241, Haah and others 1801.03922."
+searched = "29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web for the first claim. One short round for the sharper ones."
+notes = "explorations/exact-agreement/README.md"
+outcome = "Yes for strictly local, analytic rules that close exactly with smooth coefficients (R578). No once the rules have exponentially small tails (R579), or sudden pulses. The hoped-for light cone from agreement fails as worded."
+verdict = "A useful no-go for lattice gravity with its way out, close to folklore. Not a breakthrough."
+
+[[direction]]
+id = "D243"
+title = "Does empty space shine in a published classical gravity with a preferred frame?"
+status = "done"
+question = "In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable?"
+why = "Gravity 23 leaves this theory as 'yes, if'. A clear answer would either hand its authors a surviving theory or give a number that data can limit."
+first = "Two agents work from the published equation, one of them blind. Compare the noise with the least that the theory's average response allows, over all energies and directions."
+kill = "Already done, the equation doesn't fix the noise at the energies that matter, or it follows from Gravity 23 with nothing to add."
+from = ["G23"]
+spark = "A fresh referee of Gravity 23 found that this row of its table could be settled by a direct calculation."
+closest = "Oppenheim 1811.03116 eqs 129-130 and Diosi 2404.07723 eq 29 on local noise heating the vacuum. Oppenheim and Sajjad 2605.05375. Gravity 23, Theorem 3."
+searched = "29 December 2026. arXiv, INSPIRE with citing papers, and the web, by two agents. Zenodo search was of no use."
+notes = "explorations/preferred-frame-glow/README.md"
+outcome = "It shines for every allowed coupling, at an infinite rate as written, and no choice of noise helps while the average pull is Einstein's. Two derivations agree, one of them blind."
+verdict = "Settles this row of Gravity 23's table. The next version of the theory has to change its average response, not its noise."
+
+[[direction]]
+id = "D244"
+title = "Does the best way of slicing time reveal the signal speed?"
+status = "done"
+question = "For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v?"
+why = "For one chosen family the answer is no. If it holds for the best family, the light cone would follow from asking observers to agree, which is the step the records programme needs."
+first = "Take free fermions on a chain, where v is known exactly. Search over switching rules for the largest clock difference that keeps the tails exponential, and compare it with 1/v."
+kill = "A system where every family needs a much smaller clock difference than 1/v, or a published theorem on switched evolutions that already settles it."
+from = ["R578", "R579"]
+spark = "A referee showed that wasteful pulses can shrink the allowed clock difference without changing the physics, so only the best family could carry meaning. The free-fermion tails stopped being exponential near clock difference times speed equal to 1."
+closest = "Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 for a continuum relative. Petrat and Tumulka 1308.1065. Wilming and Werner 2006.10062."
+searched = "29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub."
+notes = "explorations/exact-agreement/README.md"
+outcome = "Yes in one dimension (R582): over all families, the largest allowed clock difference per site is one over the signal speed of the whole system. In more dimensions only the upper bound is proved."
+verdict = "Agreement gives back the signal cone, but sites, distance and locality go in by hand. Parked. Come back if someone finds a family in two dimensions with clocks varying in every direction."
 
 [[direction]]
 id = "D245"
@@ -3895,6 +3979,34 @@ spark = "Increasing the gate delay from 0.01 to 0.05 already erases the unit-bud
 closest = "Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open."
 searched = "29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination."
 notes = "explorations/common-modes/APERTURE.md"
+
+[[direction]]
+id = "D253"
+title = "How much does a nearly perfect fixed comparison cost?"
+status = "idea"
+question = "For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0?"
+why = "A fixed positive probability and a near-perfect comparison could require different interaction costs, even though both directions already have large operator distance."
+first = "Optimise the width and spectral taper of a localised packet frame as the required missed weight shrinks. Compare it with the common parity construction on the entire interval."
+kill = "A fixed-probability construction has a uniform error constant at vanishing defect, or an existing time-band theorem already gives the sharp high-confidence order."
+from = ["D238","R606"]
+spark = "The localisation constants in the matched fixed-p proof deteriorate when more and more packet mass must be captured. The suffix controls operator distance only."
+closest = "F15 Theorem 6 treats common parity. R574 and F20 use a single fixed pair without that assumption."
+searched = "29 December 2026. Physical-observer PRIOR and UPPER, including the paired-field, block sensitivity, localisation and time-band checks. No general high-confidence law located."
+notes = "explorations/physical-observer/LOWER.md"
+
+[[direction]]
+id = "D254"
+title = "When does leakage from a recorder restore a dark packet?"
+status = "idea"
+question = "What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder?"
+why = "A hidden phase programme can defeat all calibrated dark effects, while a fully disclosed programme can let a collective detector undo the operation."
+first = "Use an even flat bank, direct occupation contacts and a binary noisy side channel of measured trace-distance leakage. Calibrate named, quiet and packet inputs with the same spectator and require two separately readable acquisitions."
+kill = "A general instrument trade-off already fixes the full value, or the best countertest needs neither the records nor the hidden phases and reaches the same deadline."
+from = ["D240","R608","R609"]
+spark = "A private mask gives an exactly invertible hit curve, but the very clock that delivers the answer could disclose the mask. A marginal return test does not detect this."
+closest = "Bagan et al. 1708.03968 Theorem 2 covers path and phase discrimination. It does not include the apparatus contact budget or partial leakage to this adversarial effect."
+searched = "29 December 2026. Physical-observer PRIOR, CONTACT and PHYSICAL-REVIEW include coherent recovery, reference return, multipath marking and quantum speed limits. No solution for this joint score located."
+notes = "explorations/physical-observer/CONTACT.md"
 
 [[direction]]
 id = "D255"

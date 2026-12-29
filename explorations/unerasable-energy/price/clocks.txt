@@ -1,0 +1,22 @@
+1. n equal spins, unit gap, all in |+>. Pointer: Gaussian amplitude of sd eps centred on the block energy
+   n= 1: record sd 1.0000, floor Fisher/2 0.4412, no-record value 0.500; one clock's visibility 0.8825; clock-clock coherence nan; pointer check 1e-15
+   n= 2: record sd 1.0000, floor Fisher/2 0.5729, no-record value 0.707; one clock's visibility 0.8825; clock-clock coherence 1.0000; pointer check 1e-15
+   n= 4: record sd 1.0000, floor Fisher/2 0.7049, no-record value 1.000; one clock's visibility 0.8825; clock-clock coherence 1.0000; pointer check 7e-16
+   n= 6: record sd 1.0000, floor Fisher/2 0.7734, no-record value 1.225; one clock's visibility 0.8825; clock-clock coherence 1.0000; pointer check 1e-15
+   n= 8: record sd 1.0000, floor Fisher/2 0.8158, no-record value 1.414; one clock's visibility 0.8825; clock-clock coherence 1.0000; pointer check 9e-16
+   n=10: record sd 1.0000, floor Fisher/2 0.8447, no-record value 1.581; one clock's visibility 0.8825; clock-clock coherence 1.0000; pointer check 1e-15
+   blur 1/(2 eps)=0.5 predicts visibility exp(-1/8) = 0.8825
+2. matter = 4 spins, cells h_x = bond + field terms, records in a separate factor
+   smallest eigenvalues of sum ad(h)^2: 1.1e-17, 0.6879 (one zero: nothing commutes with every cell energy)
+   probe   0.0: worst cell error 1.5079  largest flow 0.5763 (limit 4.6954)  distance^2 from featureless 0.75937 <= 40.82983  ok
+   probe   0.3: worst cell error 0.4239  largest flow 0.1571 (limit 1.0903)  distance^2 from featureless 0.04702 <= 0.77710  ok
+   probe   1.0: worst cell error 0.1475  largest flow 0.0040 (limit 0.4043)  distance^2 from featureless 0.01066 <= 0.04769  ok
+   probe   3.0: worst cell error 0.0216  largest flow 0.0000 (limit 0.0634)  distance^2 from featureless 0.00023 <= 0.00040  ok
+   probe  10.0: worst cell error 0.0011  largest flow 0.0000 (limit 0.0026)  distance^2 from featureless 0.00000 <= 0.00000  ok
+   probe  30.0: worst cell error 0.0000  largest flow 0.0000 (limit 0.0000)  distance^2 from featureless 0.00000 <= 0.00000  ok
+3. the joint model's own tick counter: K equally spaced levels, slot tau=1
+   K=   2: overlap of successive ticks 6e-17, record error with no outside help 1.5708, floor pi/2 = 1.5708
+   K=   3: overlap of successive ticks 1e-16, record error with no outside help 1.7101, floor pi/2 = 1.5708
+   K=   8: overlap of successive ticks 4e-17, record error with no outside help 1.7996, floor pi/2 = 1.5708
+   K=  64: overlap of successive ticks 2e-17, record error with no outside help 1.8136, floor pi/2 = 1.5708
+   K=1024: overlap of successive ticks 8e-17, record error with no outside help 1.8138, floor pi/2 = 1.5708

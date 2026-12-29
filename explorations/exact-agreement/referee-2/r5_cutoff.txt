@@ -1,0 +1,6 @@
+tilt/delta*=0: worst disagreement of neighbours, cut at n=2: 6.65e-03
+tilt/delta*=0.5: worst disagreement of neighbours, cut at n=2: 3.15e-02
+tilt/delta*=1: worst disagreement of neighbours, cut at n=2: 7.65e-02
+tilt/delta*=5: worst disagreement of neighbours, cut at n=2: 3.61e-01
+tilt/delta*=20: worst disagreement of neighbours, cut at n=2: 9.63e-01
+tilt/delta*=60: worst disagreement of neighbours, cut at n=2: 1.27e+00

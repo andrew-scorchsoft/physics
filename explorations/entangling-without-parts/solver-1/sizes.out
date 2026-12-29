@@ -1,0 +1,10 @@
+G m^2 t/(hbar d) = 0.6328919370315393 = (m/mP)^2 (ct/d): (m/mP)^2= 2.1111002633413117e-13  ct/d= 2997924580000.0
+entangling phase phi= -0.2511475940601347  C=|sin(phi/2)|= 0.1252440329045398  D=|phi|/4= 0.06278689851503368
+Gm/(c^2 d) (relative [X_A^platform,p_B]/i hbar) = 3.713080134559332e-38
+Weyl phase: kick k=m*s/t/hbar= 1.1853151960346766e+16  displacement s of B: 1.1002925768969146e-25  ratio to phi 4.381059595711121e-25
+with d/c-duration kick, v->c upper limit: 2.6388753291766406e-13
+max |phi| from the direct term before light crosses, t=d/c: 8.377381997386162e-14  crossing time 6.671281903963041e-13
+mass for G m^2/(hbar c)=1: 2.176434342051127e-08
+integrated Coulomb-dressing failure, |phase of [U_A(flip),W_B(t)]| = 0.12557379703006735  (=2D; between ZZ eigenphases, equals phi/2)
+free-fall displacement 0.5 g t^2: 3.3371499999999995e-17  m
+minimum D implied by observed C=0.05,0.125: [np.float64(0.025010428402885008), np.float64(0.0626639155840327)]

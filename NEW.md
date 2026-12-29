@@ -210,10 +210,13 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N263](#n263) | Variable and fixed witnesses in a finite modular experiment | ✅ Proved | 🔎 Full search | In [F16](PAPERS.md#f16) |
 | [N264](#n264) | A fast core survives rewiring by real error reports | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N265](#n265) | What local record calibration guarantees for a coherent packet | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N266](#n266) | Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N267](#n267) | A preferred frame in the noise doesn't keep empty space dark in a published classical gravity | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N269](#n269) | How often a frequency shift can keep enough signal | ✅ Proved | 🔎 Full search | In [F17](PAPERS.md#f17) |
 | [N270](#n270) | A sharp exterior slope test for thick sources and a tolerance for stray mass | ✅ Proved | 🔎 Full search | In [G41](PAPERS.md#g41) |
 | [N272](#n272) | How many settings can imitate a slower clock with several tuned modes? | ✅ Proved | 🔎 Full search | In [F19](PAPERS.md#f19) |
 | [N273](#n273) | When does a static clock comparison limit the production of slow scalar waves? | ✅ Proved | 🔎 Full search | In [G42](PAPERS.md#g42) |
+| [N275](#n275) | The all-input cost of one fixed two-field verifier | ✅ Proved | 🔎 Full search | In [F20](PAPERS.md#f20) |
 | [N277](#n277) | How strongly can a clock constrain energy that stays in bound vibrations? | ✅ Proved | 🔎 Full search | In [G43](PAPERS.md#g43) |
 
 ## Small, but we found nobody who'd done it
@@ -290,8 +293,10 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N255](#n255) | When a missing flash matters in a finite test of flat geometry | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N268](#n268) | On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N271](#n271) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
 | [N274](#n274) | A finite disk pulse and steady mask with a sharp common cost | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N276](#n276) | When a bounded ordinary write defeats a calibrated dark detector | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3795,6 +3800,48 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
 - **Working notes:** [explorations/records-and-access/ACCESS.md](explorations/records-and-access/ACCESS.md)
 
+<a id="n266"></a>
+### N266 · Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People building canonical gravity on lattices or tetrahedra, who want constraints that close exactly. It says which condition to relax, and by how little.
+- **Closest earlier work:** Wall 1201.2489 and Smolin gr-qc/9609034 on ultralocal constraints. Bahr, Dittrich and He 1011.3667 suggest non-local theories may be needed. Lemm and Wessel 2411.19241 for commuting quantum terms. Haah and others 1801.03922 for commutators and tails.
+- **What we add:** We found no earlier example of a proof without site clocks, of analyticity as the deciding condition, or of the pair of results together.
+- **What we searched:** 29 December 2026. A full round for the first version of the claim. One short round for these sharper versions. Zenodo record 24561963 was restricted.
+- **Paper:** A short note for the lattice gravity community. It first needs a full search on the sharper claims, a referee for the final wording and a worked gravity example.
+- **The full record:** [R578](RESULTS.md#r578), [R579](RESULTS.md#r579)
+- **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
+
+<a id="n267"></a>
+### N267 · A preferred frame in the noise doesn't keep empty space dark in a published classical gravity
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Groups building classical, noisy theories of gravity. The next version has to change gravity's average response to matter above some energy, because no choice of noise is enough.
+- **Closest earlier work:** Oppenheim 1811.03116 eqs 129-130 and Diosi 2404.07723 eq 29 already have infinite heating from local noise. Our Gravity 23 implies the infinity.
+- **What we add:** We found no earlier example of the rate for this kernel, or of a floor for gravity that no coupling can beat.
+- **What we searched:** 29 December 2026. arXiv, INSPIRE with citing papers, and the web, by two agents. Zenodo search was of no use.
+- **Weak point:** Lowest order. It takes the smallest decoherence the paper allows, which the paper doesn't state for this kernel. The authors expect couplings to change with energy. That can't help, but a change in the average response could.
+- **Paper:** It could go into the next version of Gravity 23, which needs nine repairs anyway.
+- **Who might want to know:** It bears on Oppenheim and Sajjad's Appendix C, which they call brief and leave for future work. Andrew hasn't written to them. Not yet worth an email: it needs a fresh referee and a check of the sky limit first.
+- **The full record:** [R580](RESULTS.md#r580)
+- **Working notes:** [explorations/preferred-frame-glow/README.md](explorations/preferred-frame-glow/README.md)
+
+<a id="n268"></a>
+### N268 · On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People simulating chains with regions at different times, and people building lattice models where each site has its own time. In the records programme, it lets reachability on a chain be read from local rules.
+- **Closest earlier work:** Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 conjecture a continuum relative of the upper limit. Space-time meshing, cs/0206002.
+- **What we add:** We found no earlier example of the largest clock difference being exactly one over the speed. It may be folklore.
+- **What we searched:** 29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub.
+- **Weak point:** One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v.
+- **Paper:** It would strengthen a note built on N266.
+- **The full record:** [R582](RESULTS.md#r582)
+- **Working notes:** [explorations/exact-agreement/best-tilt/REPORT.md](explorations/exact-agreement/best-tilt/REPORT.md)
+
 <a id="n269"></a>
 ### N269 · How often a frequency shift can keep enough signal
 
@@ -3874,6 +3921,32 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep the design with F18 until a shorter and easier mask is available.
 - **The full record:** [R601](RESULTS.md#r601)
 - **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
+<a id="n275"></a>
+### N275 · The all-input cost of one fixed two-field verifier
+
+✅ Proved · 🔎 Full search · In [F20](PAPERS.md#f20)
+
+- **Who could use it:** Researchers comparing restricted algebra tests and finite controllers can separate a single reusable witness from a separately optimised witness at each time.
+- **Closest earlier work:** F16 gives the path lower bound, Tal studies scalar block sensitivity, and commutant averaging is known. F15 gives the restricted parity comparison.
+- **What we add:** We found no earlier example of this matching occupation construction, the two allocation laws or the matching single-group interaction action in the stated class.
+- **What we searched:** 29 December 2026. Time bands, approximate inclusions, CAR influences, localised frames, block sensitivity and charged controllers, including arXiv and indexed GitHub and Zenodo. See PRIOR and UPPER.
+- **Paper:** Keep the probability fixed and distinguish right control action from the total apparatus.
+- **The full record:** [R606](RESULTS.md#r606), [R607](RESULTS.md#r607)
+- **Working notes:** [explorations/physical-observer/UPPER.md](explorations/physical-observer/UPPER.md)
+
+<a id="n276"></a>
+### N276 · When a bounded ordinary write defeats a calibrated dark detector
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Detector designers pricing isolation, calibrated collective effects and independent occupation records.
+- **Closest earlier work:** Channel speed limits and the phase versus path discrimination bound are known. F16 analyses fixed masks and retained reports.
+- **What we add:** We found no earlier example of the exact bounded-contact game with this calibrated effect and its all-cut comparison with fresh writes.
+- **What we searched:** 29 December 2026. Autonomous detectors, balanced signs, coherence distillation, multipath discrimination, Hamiltonian speed and constrained recovery. See CONTACT and PRIOR.
+- **Paper:** Keep the physical benchmark with F20 until the leakage and interface assumptions are better justified.
+- **The full record:** [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
+- **Working notes:** [explorations/physical-observer/CONTACT.md](explorations/physical-observer/CONTACT.md)
 
 <a id="n277"></a>
 ### N277 · How strongly can a clock constrain energy that stays in bound vibrations?
@@ -3970,6 +4043,7 @@ Every result that still stands is either above or here.
 | [R588](RESULTS.md#r588) | A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17. |
 | [R600](RESULTS.md#r600) | A conditional corollary combining the independent-boson line formula with the comparison in G42. Separate priority is uncertain. |
 | [R602](RESULTS.md#r602) | The propagation of deterministic errors is a method for testing G41. The prospective test has no outcome yet. |
+| [R610](RESULTS.md#r610) | Conditional application of the established weighted computation path and an explicitly supplied receiver. This tests a proposed mechanism without claiming a new clock construction. |
 | [R614](RESULTS.md#r614) | An application of resonant splitting and reversible beating to this particular trace. Prior work already treats avoided crossings in related systems. |
 | [R616](RESULTS.md#r616) | A synthetic test of line projections using established Coulomb and finite-size effects. |
 | [R617](RESULTS.md#r617) | A conditional mass and energy comparison with published measurements, without a new observation. |

@@ -754,6 +754,22 @@ tested_on = "2026-12-29"
 outcome = "Pushed at 20eaecef. Flat and synthetic hold-out lower limits 80017.80 and 54546.11. Both controls inconclusive. All intervals covered truth. See explorations/common-modes/TESTS.md. No observed galaxy tested."
 
 [[prediction]]
+id = "P51"
+title = "Will a fixed neighbourhood of packet pairs survive a late choice of cut?"
+expect = "Range two exceeds 0.80 at every frozen cut, range zero dips below 0.65 in each series. At five sixths of the transfer time the two 128-hop port locations straddle 63/64."
+because = "The binomial packet stays concentrated in a nearby band of the orthogonalised frame. The paid delivery stage spreads over a binomial clock distribution."
+from = ["R572","R574","R575"]
+where = "explorations/physical-observer/FREEZE.md. Ideal synthetic sector and clock controls."
+fails_if = "Any frozen threshold fails, or an amplitude, marker, allocation or delivery check misses its stated tolerance."
+rivals = "Known perfect transfer explains the clock. An unlocked cut-dependent programme would test a different question."
+status = "failed"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, independent complex packet and clock simulation with a separate kernel replay and integer bound"
+outcome = "Pushed at f5c42eeb before testing. Both long-chain ports exceeded 63/64. The late port gave 0.994647370578, contrary to the forecast. The packet and formula checks passed. See explorations/physical-observer/TESTS.md."
+date = "2026-12-29"
+by = "OpenAI Codex lead before sector and clock tests"
+
+[[prediction]]
 id = "P53"
 title = "Does the second radial line see the same temporal zero?"
 expect = "For three fixed eight-cycle plucks, second-to-first bound line energy ratios within 1% of 1/8, 1/8 and 1/128, and a resolved core shift coefficient within 1% of 0.8."

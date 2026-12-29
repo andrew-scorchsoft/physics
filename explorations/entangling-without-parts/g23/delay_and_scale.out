@@ -1,0 +1,9 @@
+sum over polarisations |T_ij|^2 / s^2 = 2.0 (paper: 2); times 1/8pi * 1/2 = s^2/8pi
+L=40 um: least delay 5.93e-22 s (paper: 5.9e-22 at 40, 4.4e-22 at 52) True
+L=52 um: least delay 4.40e-22 s (paper: 5.9e-22 at 40, 4.4e-22 at 52) True
+pulsar: rho=2.30e+17, T_d < 9.5e-29 s
+energy made per Hubble time, cut at 7.1e+05 eV: 6.3e-09 of critical density
+energy made per Hubble time, cut at 1.0e+09 eV: 1.8e+01 of critical density
+cut at which it equals the critical density: 0.38 GeV
+Theorem 1(a) at Einstein strength: r~1e-61, floor over the age of the universe ~1e-18 per m^3
+noise components allowed at timelike P (k!=0): conserved only 6 ; and constraints of one frame exact 3

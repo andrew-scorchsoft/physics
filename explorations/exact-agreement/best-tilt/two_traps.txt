@@ -1,0 +1,18 @@
+(a) clocks independent and random in [0,1000]: furthest an advance reaches outside its block of 4: 2 sites; equal clocks correct: True
+(b) smallest |h| in the zone: 1.0
+    edge band after the cut: fastest slope |dE/dky| = 1.0 ; found at 116 of 128 momenta
+    bulk exp(-iHt) = cos t - iH sin t: largest entry at 12,24,48 sites for ANY t: 2e-05 3e-09 1e-16
+    slab clocks, block 12: tail of an advance 12,24,48 sites past the cut
+      tilt 0.1: 2e-05 2e-09 9e-17
+      tilt 10: 2e-05 2e-09 4e-16
+      tilt 1000: 2e-05 2e-09 4e-15
+    half-plane, start on the edge site: furthest |y| with amplitude above 0.02 after time t (window 128, so t kept small)
+      t=0: 0
+      t=5: 7
+      t=10: 12
+      t=20: 23
+      t=30: 33
+
+real	0m5.251s
+user	0m5.177s
+sys	0m0.068s

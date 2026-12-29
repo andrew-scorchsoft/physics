@@ -1,0 +1,24 @@
+== C1 dressed conversion, environment qubit: h_a=sz, h_b=sx
+  [W,H]= 0.0  bare swap [sx x 1,H]= 1.414
+== C1' two charges g on one oscillator, bare energies offset by g^2/w. Two methods
+  low spectra (diagonalised): [0. 1. 2. 3.] [0. 1. 2. 3.]
+  displacement maps h_0 to h_1, error on low block 1.7e-13
+  field <a+a^dag> held by each kind: 0.0 -1.6
+== Resonance bound: |delta| <= 2k sqrt(1/p-1); evolve and compare
+  delta=0: p_max evolved 1.000000 formula 1.000000  bound 0.0000
+  delta=0.02: p_max evolved 0.961538 formula 0.961538  bound 0.0200
+  delta=0.1: p_max evolved 0.500000 formula 0.500000  bound 0.1000
+  delta=0.3: p_max evolved 0.100000 formula 0.100000  bound 0.3000
+== Work cycle, energies e_i(phi)=E+a_i phi, conversion battery cost fixed at its phi0 value
+  yield -0.06  (a_a-a_b)(p1-p0) = -0.06 ; reverse cycle gives the opposite sign
+  honest Hamiltonian cost at each phi: yield 0.0
+== R568 devices, clock part: states AB in {00,01,10,11}, clock qubit
+  Device I      [bare H,U]=0.0e+00 [convert,U]=0.0000 non-additivity -0.900
+  Device II     [bare H,U]=0.0e+00 [convert,U]=0.8699 non-additivity +0.000
+  Device linear [bare H,U]=0.0e+00 [convert,U]=0.0000 non-additivity +0.000
+  2 sin(phi/2)= 0.8699 ; gate at phi=2pi commutes although generator does not: 0.0
+== C5 virial: H=p^2/2+x^4/4 and p^2/2+x^2/2; <2T> against <x V'> and <T>/E, finite difference grid
+  x^2/2 n=0: stress 2T-xV' = +1.4e-05   T/E=0.5000
+  x^2/2 n=3: stress 2T-xV' = +3.5e-04   T/E=0.5000
+  x^4/4 n=0: stress 2T-xV' = +1.7e-05   T/E=0.6667
+  x^4/4 n=3: stress 2T-xV' = +9.5e-04   T/E=0.6667

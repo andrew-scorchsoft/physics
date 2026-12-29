@@ -1,0 +1,30 @@
+A. identity on random global states, H random on the whole system (da<=db)
+  dims 2x2: least squares 2.22018605  Fisher/2 2.22018605  Bures step 2.220184
+  dims 2x4: least squares 2.14953119  Fisher/2 2.14953119  Bures step 2.149529
+  dims 3x5: least squares 1.98346226  Fisher/2 1.98346226  Bures step 1.983459
+  dims 4x4: least squares 2.97641726  Fisher/2 2.97641726  Bures step 2.976408
+  dims 4x8: least squares 2.33676236  Fisher/2 2.33676236  Bures step 2.336746
+  largest |difference| over 200 cases 2.3e-14; speed limit violations 0/200
+B. local chain, 9 spins, mixed-field Ising. Region A = 3 left spins; record on the right n-3-g spins, read after delay T
+   Fisher floor for a clock in A at t=0: 1.5464;  sd of H itself 2.6152
+   gap 0 delay 0.00: best error 1.5464  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2243 (ok)  comm 2.8e-16
+   gap 0 delay 0.25: best error 1.5134  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2273 (ok)  comm 7.9e-03
+   gap 0 delay 0.50: best error 1.5144  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2339 (ok)  comm 1.4e-02
+   gap 0 delay 1.00: best error 1.5639  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2495 (ok)  comm 2.3e-02
+   gap 0 delay 2.00: best error 1.4089  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2664 (ok)  comm 6.2e-02
+   gap 0 delay 4.00: best error 0.9104  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2986 (ok)  comm 1.7e-01
+   gap 0 delay 8.00: best error 0.7220  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3041 (ok)  comm 2.0e-01
+   gap 2 delay 0.00: best error 2.1342  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3095 (ok)  comm 2.8e-16
+   gap 2 delay 0.25: best error 2.0694  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3001 (ok)  comm 9.4e-07
+   gap 2 delay 0.50: best error 1.9872  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2882 (ok)  comm 5.9e-05
+   gap 2 delay 1.00: best error 1.9238  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2812 (ok)  comm 2.2e-03
+   gap 2 delay 2.00: best error 1.8156  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.2855 (ok)  comm 2.2e-02
+   gap 2 delay 4.00: best error 1.7760  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3156 (ok)  comm 5.8e-02
+   gap 2 delay 8.00: best error 1.7683  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3687 (ok)  comm 1.1e-01
+   gap 4 delay 0.00: best error 2.2645  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3284 (ok)  comm 2.4e-16
+   gap 4 delay 0.25: best error 2.2798  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3306 (ok)  comm 3.7e-12
+   gap 4 delay 0.50: best error 2.2621  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3281 (ok)  comm 3.7e-09
+   gap 4 delay 1.00: best error 2.3034  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3340 (ok)  comm 5.4e-07
+   gap 4 delay 2.00: best error 2.3324  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3398 (ok)  comm 1.6e-03
+   gap 4 delay 4.00: best error 2.4379  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3562 (ok)  comm 2.7e-03
+   gap 4 delay 8.00: best error 2.4755  floor 1.5464  rate 0.2243 <= 2e sd + |<[M(T),O]>| = 0.3686 (ok)  comm 9.6e-03

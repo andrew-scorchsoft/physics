@@ -1,0 +1,9 @@
+PPT-passing generators: 454  violations of (pull) or (sharp): 0  largest |F|/bound: 0.946
+control, h only: PT eigenvalue -0.3
+D1=0.0  least u1+u2 found 0.999   bound 1.000
+D1=0.5  least u1+u2 found 0.617   bound 0.618
+D1=2.0  least u1+u2 found 0.266   bound 0.236
+
+real	0m34.804s
+user	0m26.518s
+sys	0m0.111s

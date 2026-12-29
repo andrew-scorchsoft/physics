@@ -5079,7 +5079,7 @@ status = "proved"
 checked = "read"
 claim = "For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M."
 why = "Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling."
-weak = "Requires a full free column, all-input norm estimates and uniform cuts. The exponent is a lower bound only."
+weak = "Requires a full free column, all-input norm estimates and uniform cuts. F16 gives a lower bound. F20 later matches it for refined copies."
 
 [[result]]
 id = "R575"
@@ -5106,6 +5106,50 @@ status = "numerical"
 claim = "P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128."
 why = "Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings."
 weak = "Synthetic controls only."
+
+[[result]]
+id = "R578"
+exploration = "explorations/exact-agreement/README.md"
+status = "proved"
+checked = "again"
+claim = "On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed."
+why = "Closure lets the constraints that touch the distant data be moved to where they act trivially. Every derivative along the history then agrees, and analyticity carries that along the whole history. A second agent proved a repaired version their own way."
+weak = "Far data can still set how long a local clock runs. It doesn't cover the continuum, changing lattices, finite moves or approximate closure. The moral is close to folklore."
+
+[[result]]
+id = "R579"
+exploration = "explorations/exact-agreement/clock-free/REPORT.md"
+status = "proved"
+checked = "again"
+claim = "Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ)."
+why = "Switch each term off smoothly according to its own clock. The advances are then a change of basis of independent clock derivatives, and a Lieb-Robinson sum bounds their reach. A second agent rederived the constant and supplied the correct prefactor."
+weak = "The prefactor grows quickly when the switching is slower than the clock difference. Infinite systems are only sketched. The ingredients are known. It doesn't cover gravity's own constraints."
+
+[[result]]
+id = "R580"
+exploration = "explorations/preferred-frame-glow/README.md"
+status = "proved"
+checked = "blind"
+claim = "In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG."
+why = "The tensor part of the noise is the same for every observer and acts at every timelike momentum. Its two parts scale as the coupling and its inverse, so they can't both be small. Two agents agree, one of them given only the source paper."
+weak = "Lowest order. It takes the smallest decoherence the paper allows, which the paper doesn't state for this kernel. The authors expect couplings to change with energy. That can't help, but a change in the average response could."
+
+[[result]]
+id = "R581"
+exploration = "explorations/unerasable-energy/README.md"
+status = "false"
+claim = "An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity."
+why = "Scalar-tensor gravity and other rivals pass. An extra field can absorb the difference between kinds of energy. A scalar alone gives a record that is right eventually. Agreement gives general relativity only with extra inputs, and that is published."
+weak = "In a simple linear setting, an exact and prompt record does need a massless graviton. That proof has had no fresh referee."
+
+[[result]]
+id = "R582"
+exploration = "explorations/exact-agreement/best-tilt/REPORT.md"
+status = "proved"
+checked = "again"
+claim = "Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v."
+why = "Each clock moves once in a tent argument, which gives the upper limit. Cutting the chain into blocks and evolving only what lies to the right of each cut reaches it, because a cut never sends anything away faster than the whole system does. A referee proved both halves from the claim alone."
+weak = "One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v."
 
 [[result]]
 id = "R583"
@@ -5304,6 +5348,58 @@ checked = "read"
 claim = "For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one."
 why = "Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers."
 weak = "Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a."
+
+[[result]]
+id = "R606"
+paper = "F20"
+status = "proved"
+checked = "read"
+claim = "For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies."
+why = "Trim the field-path comparison to the populated energy lines. A localised list of packet directions and a joint occupation flag with a linear taper attain the bound even at high occupation."
+weak = "β is peak group amplitude. Requires the free vacuum column, specified multiplicities and a fixed probability target. A separate suffix preserves window distance."
+
+[[result]]
+id = "R607"
+paper = "F20"
+status = "proved"
+checked = "read"
+claim = "At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ."
+why = "The free column and conjugation transfer the left tests to right groups. Commutant averaging and integration allow shared auxiliary control. A prefix of field flips attains the order."
+weak = "Prices integrated interaction norms for individual group terms. It does not charge the full translation or imply local spin access to odd fields."
+
+[[result]]
+id = "R608"
+exploration = "explorations/physical-observer/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2)."
+why = "The relative speed from the blank limits packet survival. A collective dark effect gives the converse. A balanced private phase list attains it. Repeated lines admit a single all-cut bracket."
+weak = "Each site can use strength J. Requires an isolated controller and a common binary decoder with the same spectator. The adversarial effect is abstract."
+
+[[result]]
+id = "R609"
+exploration = "explorations/physical-observer/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model."
+why = "Sum the separate conditional ray angles. Equal simultaneous rotations attain them. Two different occupied sites differ at two pointers in each row."
+weak = "No relay or unpriced multi-pointer operation. A copied write need not improve the score. Delivery and preparation are separate."
+
+[[result]]
+id = "R610"
+exploration = "explorations/physical-observer/MACHINE.md"
+status = "proved"
+checked = "read"
+claim = "In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail."
+why = "Tracing the orthogonal head gives one common erased sector. A path-preserving write and OR on the same ports attain both bounds. A common lapse changes both deadlines together."
+weak = "Requires valid delivery, the stated input and output interactions, and one fixed inspection. The graph, time and phase controls are supplied. This is an exclusion on that apparatus."
+
+[[result]]
+id = "R611"
+exploration = "explorations/physical-observer/TESTS.md"
+status = "false"
+claim = "P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time."
+why = "The delivery probability is between 0.9946473704 and 0.9946473707 by an integer enclosure. The 32-hop port is below threshold. All 480 ideal packet cuts passed their separate forecast."
 
 [[result]]
 id = "R612"
