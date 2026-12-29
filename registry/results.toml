@@ -5715,10 +5715,10 @@ weak = "The keepers cannot read their own shifted records. Labels, shifts, seal 
 id = "R646"
 exploration = "explorations/shared-past/MESSAGES.md"
 status = "proved"
-checked = "author"
+checked = "again"
 claim = "With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders."
-why = "Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. The separate P58 tester rebuilt the first protocol."
-weak = "Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee."
+why = "Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. A separate referee redid both arguments and simulated them with its own code to twelve slots."
+weak = "Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. Labels chosen after the coins defeat both."
 
 [[result]]
 id = "R647"
@@ -5760,10 +5760,10 @@ weak = "The pooling bounds are elementary. Both machines carry influence both wa
 id = "R651"
 exploration = "explorations/shared-past/STABILITY.md"
 status = "proved"
-checked = "author"
-claim = "With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N."
+checked = "again"
+claim = "With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4(δ₀+δ₁) for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N."
 why = "Bound the common wrong readings of the two rows by amplitude ratios. An explicit message protocol gives the counterexample."
-weak = "Hiding the address must include all shared secret randomness. No separate referee."
+weak = "Hiding the address must include all shared secret randomness. The referee corrected a constant and one measurement in the example."
 
 [[result]]
 id = "R652"

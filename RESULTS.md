@@ -662,12 +662,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R643](#r643) | For a slow, non-rotating spherical body the static tidal response is its moment of inertia times the average of one over its squared quadrupole frequencies. So some mode that carries the tide has squared frequency at most 3GI/(k₂R⁵). Doubling every inner frequency at fixed mass and density cuts the tidal change in nearby clock rates to a quarter. | ✅ Proved | 👥 Found twice | [notes](explorations/same-mass-clocks/TIDE.md) |
 | [R644](#r644) | A stable, local, isotropic medium with a 1/r field can drag a small gyroscope Einstein's way near a large body. The large body flips the medium inside itself in the true ground state, and the small one can't. | 🔢 Numerical | ⚪ No separate check | [notes](explorations/same-mass-clocks/BREAK.md) |
 | [R645](#r645) | Let a sender act on a signal whose address two separate rows record, and shift each row by its own secret uniform amount on every run. Any comparison by local operations and messages finds a gap of at most D_rec + 4δ(1−δ), where D_rec is the difference left once the address is recorded and δ is each row's audit error. It holds for any number of addresses and is matched for a balanced sign on an even flat packet. | ✅ Proved | 👀 Read only | [notes](explorations/shared-past/THEOREM.md) |
-| [R646](#r646) | With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/MESSAGES.md) |
+| [R646](#r646) | With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/MESSAGES.md) |
 | [R647](#r647) | At two addresses, n original records and messages only, the largest gap at audit error δ is the concave envelope of (2√(δ(1−δ)))ⁿ. That is 4δ(1−δ) for two records and 2.598δ up to δ = 1/4 for three. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/TRADEOFF-BLIND.md) |
 | [R648](#r648) | F20's write contact makes the influence a joint property. A group holding the signal but missing a set of rows sees a gap equal to the product of the missing rows' overlaps. One contact with a probe reads the whole gap at action ½ arcsin G, which is the least possible for a probe that starts independent, and it attains R413's address cost. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/DEVICE.md) |
 | [R649](#r649) | With leaked phase keys, the best miss in F20's hidden packet game is a one-shot coherence quantity of Regula and others for each value of the leak. For independent signs copied with flip rate p it is e+(1−e)(cos²α+(1−2p)²sin²α). Trace distance to an independent leak only bounds the effect: equal distances give gains of 0.0001 and 0.49. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/LEAKAGE.md) |
 | [R650](#r650) | Pooling two receivers can raise the visible influence by at most the distance of their joint state from a product, summed over the two settings. Hiding one full bit from every n−1 of n holders needs at least one bit of correlation. Two machines with the same routing can show opposite one-way signalling for sign settings, depending on where one unheld record sits. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/ORDER.md) |
-| [R651](#r651) | With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/STABILITY.md) |
+| [R651](#r651) | With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4(δ₀+δ₁) for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/STABILITY.md) |
 | [R652](#r652) | Two independent original records, audited in the worst case over latch settings, limit every message-only test to 4δ(1−δ) at any number of slots. | ❌ False |  | [notes](explorations/shared-past/MESSAGES.md) |
 | [R653](#r653) | Observers who can read independent, lasting and checkable records of an event must fail to find, or must agree about, every influence that existed by the same deadline. | ❌ False |  | [notes](explorations/shared-past/README.md) |
 
@@ -7223,9 +7223,9 @@ None of this says whether a result matters, or whether specialists already know 
 
 **With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders.**
 
-- **Why:** Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. The separate P58 tester rebuilt the first protocol.
-- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
-- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee.
+- **Why:** Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. A separate referee redid both arguments and simulated them with its own code to twelve slots.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. Labels chosen after the coins defeat both.
 - **Used in:** [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262)
 - **Source:** [notes](explorations/shared-past/MESSAGES.md)
 
@@ -7272,11 +7272,11 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r651"></a>
 ### R651 · ✅ Proved
 
-**With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N.**
+**With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4(δ₀+δ₁) for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N.**
 
 - **Why:** Bound the common wrong readings of the two rows by amplitude ratios. An explicit message protocol gives the counterexample.
-- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
-- **Weak point:** Hiding the address must include all shared secret randomness. No separate referee.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Hiding the address must include all shared secret randomness. The referee corrected a constant and one measurement in the example.
 - **Source:** [notes](explorations/shared-past/STABILITY.md)
 
 <a id="r652"></a>

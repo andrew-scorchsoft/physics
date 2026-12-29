@@ -6,6 +6,14 @@
 
 Error means what it meant before: for every fixed $(i_S,i_A,i_B)$, equal or not, each holder returns its own label wrongly with probability at most $\delta$. Labels are chosen without knowing the protocol's coins.
 
+> **Corrections, 29 December 2026.** [A separate referee](round2/REVIEW3.md) redid both theorems and simulated them exactly. They stand. These points are changed, with exact wording in the review:
+> * Theorem 7 needs an even $s$ that divides $M$. With uneven blocks, about $0.77/\sqrt M$ holds for every large even $M$, powers of 4 included. For three or more holders the constant is about 1.08.
+> * At $M=12$ a perfect test costs $\delta=0.2326$, by mixing block sizes 4 and 6 with a public coin.
+> * The small-$\delta$ range shrinks as $4/M^2$, so that statement says nothing about a fixed $G$.
+> * "No label is copied" is true only for small $y$. At $y=1$ neither holder has kept anything.
+> * "Protection independent of $M$ needs $M=2$ or…" is **FALSE** as worded. [Independent secret shifts](THEOREM.md) also protect.
+> * Both protocols fail if the labels are chosen after the public coins. $\delta$ here is the worse holder's error.
+
 ## Why the expected bound fails
 
 Damage is needed only when the two labels really are being compared. Two facts make that rare for unequal labels.

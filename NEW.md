@@ -4074,7 +4074,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, on local tests that must return the state. Neither asks only for the labels.
 - **What we add:** Explicit protocols with a gap of Mδ at small error and a perfect gap at error of order one over the square root of M. We found no earlier example.
 - **What we searched:** 29 December 2026. PRIOR.md and FINAL-SEARCH.md, same subject. The protocols were found after the first search, and the final search covered the same question.
-- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee.
+- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. Labels chosen after the coins defeat both.
 - **Paper:** The best possible rate is unknown. D262 asks for it.
 - **The full record:** [R646](RESULTS.md#r646)
 - **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)

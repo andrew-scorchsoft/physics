@@ -12,7 +12,7 @@ A particle takes one of twelve slots. Alice and Bob each keep a separate record 
 
 * **Before they meet,** Alice knows her slot. Bob knows his, and it matches. Neither record holds any trace of the sign. Nor do the two together.
 * **When they meet and bring the particle too,** the three together can read the sign perfectly. The influence was there by the seal time $T$. They only learn of it later.
-* **The price.** With a joint quantum test, a named slot is misread afterwards 9.5% of the time. With phone calls only and labels they can read, the best protocol we have costs 33%. With labels locked by keys neither holds, it costs 50%, and does so for any number of slots.
+* **The price.** With a joint quantum test, a named slot is misread afterwards 9.5% of the time. With phone calls only and labels they can read, the best protocol we have costs 23%. (An earlier version said 33%, a cruder limit. [A referee](round2/REVIEW3.md) found the better figure.) With labels locked by keys neither holds, it costs 50%, and does so for any number of slots.
 
 ## One table, one machine
 
@@ -23,7 +23,7 @@ $M=12$ equal slots, balanced sign with half-period opposite, two perfect rows wr
 | Alice, Bob, or both rows without the signal | $G=0$ | PROVED |
 | Signal plus all rows but one, that row untouched and reading wrongly 1/64 of the time | $G=1/64$ | PROVED |
 | Messages, labels **locked** by independent secret shifts on every run | $G=4\delta(1-\delta)$, so $G=1$ costs $\delta=0.5$ | PROVED, matched |
-| Messages, labels **readable**, originals kept, shifts only on calibration runs | $G=0.286$ at $\delta=0.024$. $G=1$ at $\delta=0.333$ | PROVED upper limits on the cost |
+| Messages, labels **readable**, originals kept, shifts only on calibration runs | $G=0.286$ at $\delta=0.024$. $G=1$ at $\delta=0.233$ (0.333 in an earlier version) | PROVED upper limits on the cost |
 | Messages, labels readable, audited only when all labels agree | $G=1$ at $\delta=0.0952$. The surviving records can be **rebuilt copies** | PROVED, matched |
 | Joint quantum test, labels locked or readable | $G=1$ at $\delta=0.0952$ | KNOWN, our own R413 |
 | Same machine, one extra record nobody holds (its error 1/64) | $G\le1/64$ even for the full joint test | PROVED |
