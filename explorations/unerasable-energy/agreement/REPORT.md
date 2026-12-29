@@ -2,6 +2,8 @@
 
 29 December 2026, Claude (Opus 5.6), working blind to the parent question. Nobody else has checked the proofs here. No physicist has.
 
+> **Corrected after a [referee's report](../../exact-agreement/referee/REPORT.md), 29 December 2026.** The lattice theorem holds only on a fixed graph, for normalised advances, with clocks that tick, and when records are compared at the same nearby clock readings. **The "best single statement" in the verdict below leaves those out and is FALSE as written.** Two exits were missing: a graph that is itself part of the state, and stopped clocks. There is also no robust version when the allowed slices are restricted. Smolin argued the core point for one loop quantum gravity constraint in 1996 ([gr-qc/9609034](https://arxiv.org/abs/gr-qc/9609034)).
+
 **Bar met? No.** The headline hoped for, "agreement whatever the order forces general relativity", is **KNOWN**. What survives is a short no-go about lattices, and two exact sensitivity formulas inside one family of theories.
 
 ## The answers in brief
@@ -149,7 +151,7 @@ and $f$ is close to linear, whatever $\mu$ is.
 
 ## Verdict
 
-**Best single statement (PROVED).** If site-by-site advances on a lattice agree exactly in any order, up to relabelling, with finite range, analytic flows, finitely many records per site and a clock owned by each site, then no signal ever travels more than twice the range.
+**Best single statement (FALSE as written, see the note at the top).** If site-by-site advances on a lattice agree exactly in any order, up to relabelling, with finite range, analytic flows, finitely many records per site and a clock owned by each site, then no signal ever travels more than twice the range.
 
 **Hypotheses.** Those six. Dropping analyticity, finite range, finite records or continuous advance each opens a known exit.
 
