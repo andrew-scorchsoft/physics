@@ -4085,6 +4085,37 @@ searched = "29 December 2026. D257 SEARCH and FINAL-SEARCH on positioning, stati
 notes = "explorations/oscillating-phase/REFEREE.md"
 
 [[direction]]
+id = "D259"
+title = "At fixed total energy, does a body's inner motion change the passage of time around it?"
+status = "done"
+question = "Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed?"
+why = "It separates an explanation of gravitational time dilation from a small extra effect and from a rewording of known gravity. A theorem or a measurable correction would tell people testing clocks and the equivalence principle which source swaps are worth making."
+first = "Derive the static charge, the propagator pole, the clock response and the light response from one explicit action. Compare a bound quantum system, a radiation cavity with dynamical walls, the G43 sphere and a structureless source at equal energy."
+kill = "If a structureless source of equal energy gives every prediction, the oscillation adds nothing to the universal law. If the inverse-distance pole, the universal coupling or the light cone enters as an input, it isn't derived. A published equivalent ends any priority claim."
+from = ["D257","G45","G43","R631","R635"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). The equilibrium field in G45 stayed when the vibration stopped. Could the dynamics that lets matter exist also make a field that sets its own rate of time, even in a ground state?"
+closest = "G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone."
+searched = "29 December 2026. Forty sources at the start, then separate searches on source swaps, tides and spin, and a final one. GitHub barely searched."
+notes = "explorations/same-mass-clocks/README.md"
+outcome = "At fixed total energy the inner frequencies drop out of the steady field in every mechanism that passes the tests. They return in tides, waves and noise. An isotropic medium that settles around matter is excluded by frame dragging. P59 passed and P60 failed on Mars."
+verdict = "No mechanism, and not a breakthrough. The main arguments were already published by Suassuna, Bachas and Matsui. What's left is matter that carries the charge of a momentum constraint, D260."
+
+[[direction]]
+id = "D260"
+title = "Do lattice models with emergent gravitons drag frames Einstein's way?"
+status = "idea"
+question = "In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?"
+why = "Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing."
+first = "Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality."
+kill = "The model's matter can't move or carries no momentum charge, the pull isn't 1/r, or someone has already computed the sign."
+from = ["D259","R637"]
+spark = "The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards."
+closest = "Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone."
+searched = "29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search."
+notes = "explorations/same-mass-clocks/README.md"
+
+
+[[direction]]
 id = "D261"
 title = "Does lacking a common clock lock observers' records?"
 status = "next"

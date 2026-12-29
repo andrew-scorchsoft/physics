@@ -247,6 +247,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](DIRECTIONS.md#d255) 🌱 Ours | Not linked to one yet |
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
+| [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](DIRECTIONS.md#d260) 🌱 Ours | Not linked to one yet |
 | [D261 · Does lacking a common clock lock observers' records?](DIRECTIONS.md#d261) 🌱 Ours | Not linked to one yet |
 | [D262 · What does a perfect message-only test cost two readable records?](DIRECTIONS.md#d262) 🌱 Ours | Not linked to one yet |
 

@@ -880,3 +880,36 @@ by = "Claude, lead, before the tests"
 tested_on = "2026-12-29"
 tested_by = "Claude agent, a separate program. It had read the proof, so it was not blind."
 outcome = "Pushed at 5487a429 before testing. All four items pass. The six-slot optimum is 0.360000 from both sides. The calibration-only instrument gives 0.551283, just above the frozen 0.55, and its formula had already fixed that value. Ten of ten uneven pairs stay at least 0.076 below the bound. Imperfect rows obey it too. The joint rival at error 0.1 is 0.902, not the 0.87 written here. See TESTS2.md. Synthetic only."
+
+
+[[prediction]]
+id = "P59"
+title = "Must a medium that slows clocks by settling around matter drag frames the wrong way?"
+expect = "Synthetic medium: frame dragging −0.26116 of Einstein's and α₁ = −8.4893 with no fit, clock noise fixed by clock shift, and the reversed spin response positive. Like pairs in new strongly interacting media keep the lower energy when parallel. Real LARES 2 data: if such a medium were all of gravity, the dragging would be zero or negative."
+because = "The free energy of a medium in equilibrium is concave in the source. That gives attraction for mass and the opposite of Einstein's sign for mass flow."
+from = ["R637","R638"]
+where = "explorations/same-mass-clocks/FREEZE.md, frozen there as P57 and renumbered because a parallel branch used the number first. An independent lattice code, and the latest published frame-dragging result using LARES 2."
+fails_if = "Harmonic numbers off by over 2%, shift and noise differing by over three standard errors, a non-positive spin response, or any resolved like-pair violation. The mechanism survives the data if the measured dragging is within five sigma of zero or negative."
+rivals = "Einstein's gravity gives +1 because the field enforces a constraint. It ties no noise to the steady shift."
+status = "passed"
+date = "2026-12-29"
+by = "Claude Code, lead, before any holdout"
+outcome = "Passed on every part. New lattice code gave −0.2620 and −8.496, noise fixed the shift at 33 separations, and 1,360 like pairs showed no violation. LARES 2 gives 1.001 ± 0.001 ± 0.002, which excludes such a medium as all of gravity. The synthetic parts test our algebra, and the data exclude a rival that others had already argued against."
+tested_on = "2026-12-29"
+tested_by = "a separate Claude Code tester agent with its own code, after the freeze was pushed at 1337d204"
+
+[[prediction]]
+id = "P60"
+title = "Does a body's tide set a floor on its slowest quadrupole ring?"
+expect = "Published models put the Moon's fundamental quadrupole mode between 918 and 1070 s and Mars's between 2280 and 2730 s. Polytropes give weighted mean squares 2.1420 and 7.826."
+because = "The tidal response is the moment of inertia times the average of one over the squared mode frequency. The sum rule is Reisenegger's (1994)."
+from = ["R643"]
+where = "explorations/same-mass-clocks/FREEZE.md, frozen there as P58 and renumbered. Published normal-mode calculations and an independent polytrope mode code."
+fails_if = "A published fundamental period outside its range, or a converged polytrope average off by more than 1%."
+rivals = "No rival theory of gravity. This tests ordinary dynamics and whether the bound is tight enough to be useful."
+status = "failed"
+date = "2026-12-29"
+by = "Claude Code, lead, before looking up either period. An earlier agent recalled lunar values near 1 mHz."
+outcome = "Failed on Mars. Published models gave 2742 s, 12 s too long, and 2260 and 2267 s, up to 20 s too short. The Moon passed at 952 to 980 s in three tabulated models, but it wasn't blind. The polytropes passed at 2.14198 and 7.82640. The miss refutes our range, not the sum rule. One Mars model said to match the measured tide rings faster than our floor, and we couldn't check its stiffness table."
+tested_on = "2026-12-29"
+tested_by = "a separate Claude Code tester agent with its own mode code, after the freeze was pushed at 1337d204"

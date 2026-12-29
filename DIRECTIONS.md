@@ -222,6 +222,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](#d256) | Idea | Find a matching upper time for the D252 return bound and predict the distribution of the first sustained local rise under the finite signed measurement. |
 | Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
+| Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Done | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
+| Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Idea | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
 | Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Next | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
 | Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Idea | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
@@ -3222,6 +3224,37 @@ Do calibrated proper accelerations and finite two-way optical links at three rad
 - **What we saw:** An inverse-square pattern of support displacements spoofs the three-clock difference. Holding physical circumference changes the predicted coefficient by a factor of three.
 - **Closest published work:** Coll and Pozo on emission coordinates, G45 section 4 and the D257 support counterexample. This asks about prescribed spherical exterior dynamics and finite trajectory data. Searched: 29 December 2026. D257 SEARCH and FINAL-SEARCH on positioning, station keeping, scalar radiation, accelerometry and clock transfer. No matching identifiability theorem located.
 - **Working notes:** [explorations/oscillating-phase/REFEREE.md](explorations/oscillating-phase/REFEREE.md)
+
+<a id="d259"></a>
+### D259 · At fixed total energy, does a body's inner motion change the passage of time around it?
+
+**Not scored yet · Done**
+
+Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed?
+
+- **Why it matters:** It separates an explanation of gravitational time dilation from a small extra effect and from a rewording of known gravity. A theorem or a measurable correction would tell people testing clocks and the equivalence principle which source swaps are worth making.
+- **First step:** Derive the static charge, the propagator pole, the clock response and the light response from one explicit action. Compare a bound quantum system, a radiation cavity with dynamical walls, the G43 sphere and a structureless source at equal energy.
+- **What would kill it:** If a structureless source of equal energy gives every prediction, the oscillation adds nothing to the universal law. If the inverse-distance pole, the universal coupling or the light cone enters as an input, it isn't derived. A published equivalent ends any priority claim.
+- **How it ended:** At fixed total energy the inner frequencies drop out of the steady field in every mechanism that passes the tests. They return in tides, waves and noise. An isotropic medium that settles around matter is excluded by frame dragging. P59 passed and P60 failed on Mars.
+- **Grows from:** [D257](DIRECTIONS.md#d257), [G45](PAPERS.md#g45), [G43](PAPERS.md#g43), [R631](RESULTS.md#r631), [R635](RESULTS.md#r635)
+- **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The equilibrium field in G45 stayed when the vibration stopped. Could the dynamics that lets matter exist also make a field that sets its own rate of time, even in a ground state?
+- **Closest published work:** G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone. Searched: 29 December 2026. Forty sources at the start, then separate searches on source swaps, tides and spin, and a final one. GitHub barely searched.
+- **Working notes:** [explorations/same-mass-clocks/README.md](explorations/same-mass-clocks/README.md)
+
+<a id="d260"></a>
+### D260 · Do lattice models with emergent gravitons drag frames Einstein's way?
+
+**Not scored yet · Idea**
+
+In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?
+
+- **Why it matters:** Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing.
+- **First step:** Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality.
+- **What would kill it:** The model's matter can't move or carries no momentum charge, the pull isn't 1/r, or someone has already computed the sign.
+- **Grows from:** [D259](DIRECTIONS.md#d259), [R637](RESULTS.md#r637)
+- **What we saw:** The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards.
+- **Closest published work:** Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone. Searched: 29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search.
+- **Working notes:** [explorations/same-mass-clocks/README.md](explorations/same-mass-clocks/README.md)
 
 <a id="d261"></a>
 ### D261 · Does lacking a common clock lock observers' records?

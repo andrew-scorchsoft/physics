@@ -4355,6 +4355,45 @@ result = "R636"
 why = "Benchmark scale using G43 and the stated clock law. No material second-order calibration."
 
 [[find]]
+id = "N283"
+title = "How could a settling medium still drag a small gyroscope Einstein's way?"
+size = "small"
+results = ["R644"]
+use = "People arguing that frame dragging rules out gravity as the response of a medium. The argument needs one response for every body."
+closest = "Suassuna, Zenodo 25295497, says any substrate with an ordinary response fails. Ogden and others 1707.06458 have a small body repelled near a large one in a scalar field."
+ours = "A stable, local, isotropic medium with a 1/r field, in which a large body flips the medium inside itself. Small bodies near it then feel the opposite sign. No earlier example with frame dragging found."
+search = "light"
+searched = "29 December 2026. Final search on nonlinear media, screened bodies and frame dragging: arXiv, Zenodo, INSPIRE and the web. GitHub barely searched."
+paper = "no"
+paper_note = "A contrived model. It narrows a published argument and hasn't been fitted to orbits."
+notes = "explorations/same-mass-clocks/BREAK.md"
+
+[[skip]]
+result = "R637"
+why = "Known. Suassuna posted the argument on 16 December 2026, and the equality is in Will and Nordtvedt 1972."
+
+[[skip]]
+result = "R638"
+why = "Follows at once from Bachas 2006. Beig, Gibbons and Schoen 2009 drew the same even and odd distinction for Einstein's equations."
+
+[[skip]]
+result = "R640"
+why = "The core is in Matsui 2611.40160. Our version for mixtures and unbounded energies is a technical extension."
+
+[[skip]]
+result = "R641"
+why = "Textbook ingredients put together. No priority claimed."
+
+[[skip]]
+result = "R642"
+why = "A numerical check of the known charge rule for broken scale symmetry."
+
+[[skip]]
+result = "R643"
+why = "The sum rule is Reisenegger's from 1994 and the link to inertia is in Chan and others 2014."
+
+
+[[find]]
 id = "N284"
 title = "How much can two observers learn about a hidden influence if their records are locked?"
 size = "small"
