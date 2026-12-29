@@ -10,7 +10,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Discrete spacetime}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 13}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 10\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}29 December 2026, version 11\quad\textperiodcentered\quad AI-assisted manuscript}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
 \setlength{\emergencystretch}{1.6em}
@@ -36,7 +36,7 @@
 \newcommand{\re}{\operatorname{Re}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V9 / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V11 / \quad DECEMBER 2026}
 
 \vspace{8mm}
 {\sffamily\bfseries\fontsize{27}{32}\selectfont\color{ink}Why noise blows up on a\\random spacetime, and how to stop it\par}
@@ -83,8 +83,9 @@ The method isn't ours either. For the wave equation in $1+1$ dimensions with noi
 \item A general lower bound at weak noise in $D=4$ (Theorem~4). For the six- and eight-layer rules, the leading rate is exact both for typical magnitudes and for the root mean square (Theorem~15). With true volumes, Proposition~B4 gives the full mean-square rate.
 \item An exact pair of fields with the same average and opposite behaviour (Theorem~1), and a test for which functions of a weight are safe (Theorems 6 to 8).
 \item A deterministic limiting log rate in probability for signed point responses in four dimensions (Theorem~13), with interval bounds (Theorems~10 and 12). These apply to every fixed non-trivial smearing in~(\ref{smeared}).
+\item A rule for a mass that changes in time, using only the order and the local mass, with a limit on what any exact rule can do (Section~9). The method is known in probability. The use on causal sets is what we add.
 \end{enumerate}
-We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
+We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026, and again for Section~9 on 28 and 29 December. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
 
 \section{The setting}
 The sprinkling has density $\rho$ in $D$-dimensional Minkowski space, so $\ell=\rho^{-1/D}$ is the typical spacing. An interval of proper time $\tau$ has volume $V=c_D\tau^D$, with $c_2=\frac12$ and $c_4=\frac\pi{24}$. We write $y\prec x$ if $y$ is in the past of $x$, and $\zeta\cdot\zeta'$ for the Minkowski product, which is positive for two future-pointing timelike vectors. A star means convolution: $(f*g)(x)=\int f(x-y)g(y)\,d^Dy$.
@@ -376,13 +377,15 @@ Equation (H10) expresses $g$ as a limit of finite integrals. The absolute-weight
 
 These are ceilings at $\eps=0.03$, and probably very loose ones. With volumes in place of counts the exact RMS rates there are 0.198 and 0.168, about seven times lower. We cannot infer which actual rate is lower there, even though Theorem~15 orders them for sufficiently small $\eps$. Kaneko's initial layer and signed tube median remain separate questions.
 
+\input{changing.tex}
+
 \section{Limits, checks and open questions}
 \sub{What this doesn't cover}
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item \textbf{Flat spacetime only.} The growth uses steps with enormous boosts. Curvature, a finite age, or any failure of Lorentz symmetry at extreme boosts could cut it off.
+\item \textbf{Flat spacetime only.} Our quiet kernels have the wrong average in an expanding universe (Section~9). The growth uses steps with enormous boosts. Curvature, a finite age, or any failure of Lorentz symmetry at extreme boosts could cut it off.
 \item \textbf{A classical field on a fixed sprinkling.} In a quantum theory of causal sets one sums over orders, and the noise might cancel. At any finite order in a mass or coupling, nothing here grows exponentially. The growth belongs to the full sum.
 \item \textbf{Typical growth.} Section~8 assumes an exponentially decaying count weight in four dimensions. The variance result has wider scope.
-\item \textbf{A uniform background.} Most known elementary masses come from a uniform Higgs field. Our cure needs that mass inside the kernel, and we know no rule for changing the kernel when the background changes.
+\item \textbf{A uniform background.} Most known elementary masses come from a uniform Higgs field. Our cure needs that mass inside the kernel. Section~9 lets it change in time, within limits, but not from place to place.
 \item \textbf{Other kernels.} That \emph{every} quiet kernel that depends on order alone is spoiled by some uniform mass is a \lab{CONJECTURE}. We cover bounded functions of the count and entire functions of one weight.
 \end{itemize}
 
@@ -393,13 +396,15 @@ These are ceilings at $\eps=0.03$, and probably very loose ones. With volumes in
 \item \textbf{Rates.} Separate AI readers checked Appendix~I, the use of the linked estimates in Appendix~J, the jumps over the selected points, and the accumulation of errors. Integer interval calculations enclose the two coefficients. The four-point identity passed 768 exact tests.
 \item \textbf{Simulations.} Theorem~1 agrees with simulations at five times. Separate programs reproduce the pattern in Table~2, though late values at $m=1.1$ differ by a factor of about 2. They agree on the binding well within the errors quoted. A separate simulation matched Proposition~B4 within about $1\%$. Two programs that share no code agree on the point responses behind Table~1.
 \item \textbf{The whole of version 8.} Five fresh AI referees took one block of proofs each, and found no error in a theorem. They did find claims that went further than the evidence, above all about bound states. Version 9 corrected those. Version 10 adds the oscillator after Theorem~2 and the credit to~\cite{bhs}. One agent derived the oscillator's rate and another repeated the algebra.
+\item \textbf{Section 9, added in version 11.} Several AI agents checked what it rests on. Two proved the no-go separately, one of them told only the question. A fresh referee rederived Theorem~16, the drift bound and the no-go, and found one skipped step in the proof of (a), which is now filled. Another rederived the numbers for curved spacetime and the extra massless wave with new code. A second program repeated the runs in $D=4$. READER13 Reports are in the \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/changing-mass}{records}.
 \item \textbf{Earlier work.} The source checks led to 17 requested corrections. Some later sources could be checked only from the abstract. Details are in the review records.
 \item \textbf{Nobody outside this project, and no specialist, has checked anything here.}
 \end{itemize}
 
 \sub{What this leaves open}
 \begin{enumerate}\setlength{\itemsep}{1pt}
-\item \textbf{Is there a quiet rule for a mass that changes from place to place?} That's what a Higgs field would need. We have one only for a mass that never changes.
+\item \textbf{Is there a quiet rule for a mass that differs from place to place?} Section~9 has one for a mass that changes in time. For a wall standing still we have none that uses only the order, except by rebuilding positions first, which assumes flat spacetime from the start.
+\item \textbf{Is there a quiet massive rule for an expanding universe that isn't told how fast it expands?} The longest chain of elements is another clock. It gets the phase right, but in $D=2$ its own jitter wastes the gain.
 \item \textbf{Does noise break up a bound state on a \emph{typical} sprinkling?} In one simulated well the mean square grows, but rare sprinklings drive it, and the median hardly moves. A proof for the mean square would use the averaged response with the well included, in place of $h$.
 \item \textbf{Does a sum over causal sets cancel the growth?}
 \item \textbf{At fixed smearing, is there a gap between the typical and RMS rates?} Does the RMS rate itself converge?
@@ -670,6 +675,10 @@ This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|
 \bibitem{bd} D. M. T. Benincasa and F. Dowker, \emph{The scalar curvature of a causal set}, Phys. Rev. Lett. \textbf{104}, 181301 (2010). \arx{1001.2725}.
 \bibitem{asl} S. Aslanbeigi, M. Saravani and R. D. Sorkin, \emph{Generalized causal set d'Alembertians}, JHEP 06 (2014) 024. \arx{1403.1622}.
 \bibitem{lp} G. Last and M. D. Penrose, \emph{Poisson process Fock space representation, chaos expansion and covariance inequalities}, Probab. Theory Relat. Fields \textbf{150}, 663 (2011). \arx{0909.3205}, Theorem 1.1.
+\bibitem{bally} V. Bally and A. Kohatsu-Higa, \emph{A probabilistic interpretation of the parametrix method}, Ann. Appl. Probab. \textbf{25}, 3095 (2015). \arx{1510.06909}, eqs. (1.5) to (1.7).
+\bibitem{hltt} P. Henry-Labord\`ere, X. Tan and N. Touzi, \emph{Unbiased simulation of stochastic differential equations} (2015). \arx{1504.06107}, eqs. (2.6) and (2.7).
+\bibitem{chen} L. Chen and R. C. Dalang, \emph{Moment bounds in spde's with application to the stochastic wave equation} (2014). \arx{1401.6506}, Theorem 3.1 and Corollary 3.3.
+\bibitem{gs} G. W. Gibbons and S. N. Solodukhin, \emph{The geometry of small causal diamonds}, Phys. Lett. B \textbf{649}, 317 (2007). \arx{hep-th/0703098}.
 \bibitem{dlmf} \emph{NIST Digital Library of Mathematical Functions}, \href{https://dlmf.nist.gov/18.14.E8}{eq. 18.14.8}.
 \bibitem{mecke} G. Last and M. Penrose, \emph{Lectures on the Poisson Process}, \href{https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf}{Theorem 4.4 and Corollary 5.9}.
 \end{thebibliography}
