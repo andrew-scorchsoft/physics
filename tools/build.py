@@ -144,6 +144,7 @@ def page_map():
     short["F14"] = "The finite cost of modular dilation"
     short["F15"] = "Access to a finite interval"
     short["F16"] = "What a fixed verifier can see"
+    short["F20"] = "Optimal error for a fixed verifier"
     short["F11"] = "Local conformal flatness from 50 events"
     short["F12"] = "One bit after many path records"
     short["F13"] = "Ball packing and independent evidence"
