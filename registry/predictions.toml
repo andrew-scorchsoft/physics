@@ -848,3 +848,16 @@ by = "OpenAI Codex lead before the fixed-radius tests"
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex independent Chebyshev evolution and separate Gauss collocation"
 outcome = "Pushed at 04d2adea before testing. Both pulse parities, both support rules and link predictions passed after fixing an interpolation error. Failed refinement and finite-amplitude sign reversal retained in explorations/oscillating-phase/REPLAY.md. Synthetic only."
+
+[[prediction]]
+id = "P57"
+title = "How much does finding a hidden influence cost the records, with and without a quantum link?"
+expect = "A joint quantum test reads the influence fully and spoils only 9.52% of named addresses at 12 slots. With messages only and two original latches at two slots, error 0.05 allows a gap of at most 0.19, against 0.436 for a joint test. Rebuilt records hide the difference."
+because = "A joint test only has to disturb the two packet states out of M. Messages must disturb each original record separately, so the amplitudes multiply."
+from = ["D254", "D240", "R608"]
+where = "explorations/shared-past/FREEZE.md. Synthetic finite Hamiltonian model, six parts."
+fails_if = "Any number in parts 1 to 5 misses the stated tolerance, or an optimiser beats a stated optimum by more than 0.001. Part 6 fails if any message-only protocol beats 0.19 at four slots."
+rivals = "The two-path law with no dependence on the number of slots gives 0.5. The view that messages do as well as a quantum link gives 0.436."
+status = "waiting"
+date = "2026-12-29"
+by = "Claude, lead, before the holdout runs"
