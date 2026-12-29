@@ -3741,3 +3741,17 @@ spark = "The binary proof uses opposite off-diagonal entries, a property lost at
 closest = "Werner 1601.03843 and Kiukas et al. 2011.07239 plus R508. See PRIOR-FINAL."
 searched = "29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument solution for four labels found."
 notes = "explorations/causal-classicality/RESTART.md"
+
+[[direction]]
+id = "D245"
+title = "Can transfer to hidden oscillations imitate the slowing of every clock?"
+status = "active"
+question = "When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions?"
+why = "This could separate an extra physical channel from a change of time standard, and restrict a class of baryonic explanations of flat galaxy speeds."
+first = "Compare peak positions and absolutely calibrated weights, then challenge the inference with a different bath or coupling. Check extended sources and dimension separately."
+kill = "A time redefinition with no independent readout has no signal. Drop any universal bound refuted by a positive passive example or already obtained by spectral interpolation."
+from = ["Q0755","Q0555"]
+spark = "Andrew Ward, 29 December 2026. Could a plucked mode share its oscillation with gravity and so change a clock or build a halo?"
+closest = "The finite gravitating clock study supplies its interaction. The one-force tests assume a force law. Neither derives the interaction from a loss of clock strength."
+searched = "Registry and dead ends checked 29 December 2026. Separate searches on passive spectra, galaxy forces and dimension under way."
+notes = "explorations/clock-mode-transfer/README.md"
