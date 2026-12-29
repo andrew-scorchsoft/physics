@@ -2,7 +2,9 @@
 
 29 December 2026 · Claude Opus 5.6 (team C) for Andrew Ward · [Frozen game](GAME.md) · [Checks](order.py), about ten seconds. Not refereed. No specialist has checked it.
 
-**Verdict.** Conditions for a shared past make every incomplete group of record holders agree, and that agreement can be wrong about influence. Two models below give the same complete statistics (with ideal records) to everyone who lacks Alice or lacks Bob, yet have opposite directions for the declared influence. What decides the matter is whether a further record of the path lies **outside** the group. Order inferred this way belongs to a coalition, a set of allowed interventions and a preparation. It is not a property of the interactions alone, and no metric appears anywhere.
+**Corrected after [review](REVIEW.md).** The two models do not have opposite causal orders. Their routing is identical and influence runs both ways in each. They have opposite *detectable signalling for phase settings*, because an unheld recorder W sits on a different carrier. They look identical to every group that lacks W **and** lacks Alice or Bob. Those groups see no influence at all, so they are uninformed, not misled into a wrong direction. Read the verdict below with that correction.
+
+**Original verdict.** Conditions for a shared past make every incomplete group of record holders agree, and that agreement can be wrong about influence. Two models below give the same complete statistics (with ideal records) to everyone who lacks Alice or lacks Bob, yet have opposite directions for the declared influence. What decides the matter is whether a further record of the path lies **outside** the group. Order inferred this way belongs to a coalition, a set of allowed interventions and a preparation. It is not a property of the interactions alone, and no metric appears anywhere.
 
 ## Definitions, with no order assumed
 

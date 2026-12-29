@@ -4,6 +4,8 @@
 
 Labels: PROVED means the argument is written here. NUMERICAL means a search or solver only. CONJECTURE and OPEN mean what they say.
 
+**Corrections after [review](REVIEW.md) and [the message protocols](MESSAGES.md).** (1) Theorem 3 needs $m$ to be the fully resolved branch, **including all shared randomness**. With only the *public* transcript address-blind it is FALSE: a secret shared key gives gap 1 at error 0.141 for $M=8$. (2) The $\log_2M$ in Q4 is a private correlation, quantum or classical. It is **not** an entanglement cost. (3) $\delta$ in Theorem 3 is the mean of two holders' errors. In the stability line add the named probability $\eta$ of branches that break the ratio. (4) The question marked OPEN in 2d is answered: messages alone reach $G=M\delta$ at small $\delta$, so $G/\delta$ is unbounded when influence runs are not shifted. (5) Theorem 1 restates this repo's [R413](../record-survival/CALIBRATION.md).
+
 ## Notation
 
 $|i_L\rangle=|i\rangle_S|i\rangle_1\cdots|i\rangle_n$, packets $|\chi_x\rangle=M^{-1/2}\sum_i z_i^x|i_L\rangle$, $u(G)=\sqrt{1+G}+\sqrt{1-G}$, $F_n(\delta)=[4\delta(1-\delta)]^{n/2}$, and $\widehat F_n$ is the smallest concave function above $F_n$ on $[0,\tfrac12]$, equal to 1 beyond $\tfrac12$. "Swap" is the map that exchanges each $+$ slot with a chosen $-$ slot.

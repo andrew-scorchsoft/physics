@@ -2,6 +2,8 @@
 
 29 December 2026 · Claude for Andrew Ward (team B) · [frozen game](GAME.md) · [replay](device.py), about 11 seconds. Proofs below are written by their author and have had **no** independent referee, no literature search and no specialist check. Physical contact time is supplied, as in F20.
 
+**Corrections after [review](REVIEW.md).** (1) FALSE below: "if the only record is the sign class the law is the one at $M=2$". On uniformly named slots it is $\delta=(1-\sqrt{1-G^2})/M$. (2) FALSE below: the conjecture for local protocols in which S acts repeatedly. Alice and S can make Fourier readings first, and Bob then tests his own latch at cost $1.17/M$. What limits messages is the pair of original records under secret shifts, [here](THEOREM.md). (3) The contact floor assumes the answer is read from a probe that starts independent of $x$, and it prices an operator norm. (4) The coherent damage law is a relabelling of this repo's [R413](../record-survival/CALIBRATION.md) and is not new.
+
 **Verdict.** The hidden influence is absent from both rows, almost absent from the signal plus one row, and fully present in all three. But damage to address records does **not** protect it. A joint measurement on all three reads it with certainty and spoils a named address with probability about $1.17/M$. That is the exact optimum. What does cost something is touching every row: leave Bob's alone and the gap is at most his row's overlap, 1/64 here.
 
 ## Hardware
