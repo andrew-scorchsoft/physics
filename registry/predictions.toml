@@ -352,3 +352,16 @@ rivals = "Ordinary quantum theory predicts all of it, so passing supports nothin
 status = "waiting"
 date = "2026-12-28"
 by = "D194 experiment design agent. For a future independent hardware test."
+
+[[prediction]]
+id = "P28"
+title = "Resetting one archive bit between two copies reveals a hidden pair phase"
+expect = "For the specified two-call circuit X+iY gives the mixed phase ratio. With no reset it gives 1, and dephasing the probed copy gives 0. The full-input witness reaches sin(min(α,π/2)). Matching repetition probabilities without and with feedback are 1/3 and 1/2, or 1/3 and 1 given two passes."
+because = "D211. One shared pointer basis permits invisible phase changes. The reset interrupts the cancellation. The perfect outside witness in R414 supplies the zero-contrast control."
+from = ["R414"]
+where = "explorations/records-select-locality/FREEZE.md. All three-vertex sign graphs, three held-out four-bit phase tables and an exact four-port matching experiment."
+fails_if = "Any absolute error above 1e-10 on any circuit check or unequal exact matching fraction."
+rivals = "Ordinary quantum mechanics and elementary conditional probability predict these values. The test checks algebra and physical operations in a finite model."
+status = "waiting"
+date = "2026-12-29"
+by = "OpenAI Codex, D211 lead, before independent implementation"
