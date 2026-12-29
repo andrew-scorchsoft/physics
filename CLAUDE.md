@@ -9,6 +9,9 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Failed ideas count when they rule something out. Write down what they rule out and what that points to next.
 - When you report, say plainly whether anything has met the bar. So far nothing has.
 
+**Research history and Andrew’s steering**
+- Keep [RESEARCH-JOURNEY.md](RESEARCH-JOURNEY.md) concise and current. When Andrew contributes a useful physics question, thought experiment, connection or steering decision in a chat, record the date, the idea (quote accurately or label a paraphrase), what it changed, and a link to the resulting public work. Record material failed ideas and meaningful Claude/OpenAI handovers too. Credit the actual contribution; distinguish Andrew’s steering from AI derivations, checks and specialist validation. Do not infer attribution from branch names alone; use signed commits and paper-specific records, or mark it uncertain. Link detailed origin notes instead of copying transcripts, and omit private chat links or unrelated details. Update on meaningful turning points, not every exchange.
+
 **Balancing big questions and small steps**
 - Big discoveries often grow out of small results, so small work is welcome. It goes wrong when we stop asking where it leads. "It's easy to finish" and "it might lead somewhere" are both excuses.
 - Before a small step, write one line saying what it feeds: a bigger question, someone who'd use it, or something odd it might explain. "It's the next case" isn't an answer.
