@@ -3569,3 +3569,17 @@ spark = "Andrew proposed working backwards from the continuum signature, separat
 closest = "Half-sided modular inclusions and geometric modular action. See the search in the linked exploration."
 searched = "29 December 2026. Initial repository and source check. Independent priority review under way."
 notes = "explorations/finite-modular-dilation/START.md"
+
+[[direction]]
+id = "D231"
+title = "Can a local finite simulator keep a nontrivial interval as the modular error shrinks?"
+status = "next"
+question = "For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states?"
+why = "Faithful simulation of a proper interval needs an observable that is not washed out by treating the two algebras as the same. Uniform whole-factor tests obstruct that limit."
+first = "Fix the range, total pulse budget, preparation probability and word length. Seek a lower bound on how many independent excitations must be inaccessible. Compare the heavy-level clock with a local thermal chain at matched generator width."
+kill = "An existing local approximation meets the same sharp input and budgets, or the chosen ensemble is rich enough that the whole-factor variance obstruction already rules out the interval."
+from = ["D230"]
+spark = "The constructed clock passes arbitrarily accurate algebra tests in both directions at once. The finite average test exposes this failure of properness."
+closest = "Christensen near inclusions, Zanardi and Lewis on algebra leakage, local Gibbs learning and lattice modular models. See FINAL-SEARCH."
+searched = "29 December 2026. Two sweeps including finite-N inclusions, clocks, locality, quantum state learning and relative commutants. No matching result located."
+notes = "explorations/finite-modular-dilation/NEAR.md"
