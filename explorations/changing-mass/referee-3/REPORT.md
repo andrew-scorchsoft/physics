@@ -102,7 +102,7 @@ New web program ([web.cpp](web.cpp)), whole causal region, no box or tube. All r
 | Tester | – | 5.0 | 19 | 520 | 780 | – |
 | **Frozen, total error** | 0.40 | 0.66 | 0.85 | **2.5** | **1.1** | **1.2** |
 
-**Higher density, switch half-way.**
+**Higher density, and one longer run, switch half-way.**
 
 | Density | τ | Webs | Frozen, noise | Frozen, total | Step by step, noise |
 | --- | --- | --- | --- | --- | --- |
@@ -111,7 +111,10 @@ New web program ([web.cpp](web.cpp)), whole causal region, no box or tube. All r
 | 4 | 16 | 60 | 0.34 | 0.78 | – |
 | 16 | 6 | 40 | 0.06 | 0.08 | 0.36 |
 | 16 | 8 | 60 | 0.08 (tester 0.08) | 0.13 | – (tester 1.0) |
-| 16 | 12 | – | *running* | | – |
+| 16 | 12 | 8 | 0.09 ± 0.02 | 0.13 | – |
+| 1 | 36 | 17 | 0.70 ± 0.15 | 1.2 | – |
+
+The last two rows rest on 8 and 17 webs, because the runs were stopped early. They're too few to sharpen anything, but they match the formula below (0.11 and 0.68).
 
 **When does noise pass the signal?** To reach late times I worked out the main part of the blurred noise as an integral, with no webs ([blur_noise.py](blur_noise.py), [off_echo.py](off_echo.py)). It drops correlations between counts. With source and receiver scatter added where the switch is half-way, it's within about 30% of the webs wherever both exist.
 
@@ -160,7 +163,7 @@ Total error over signal on the same webs, switch half-way:
 ## Limits of this check
 
 - One pair of masses (mass squared 1 and 2), one blur, everything at rest, flat space, one classical wave.
-- Beyond τ = 30 the blurred noise is a formula that drops some correlations, not a simulation.
+- Beyond τ = 30 (one thin run at 36 apart) the blurred noise is a formula that drops some correlations, not a simulation.
 - The drift's noise was only run to τ = 16. I didn't re-run the wall.
 - I read Theorem 15 only far enough to check that its power of τ is right for four dimensions.
 - At density 1024 the drift figure used a grid of 0.05/M, about a third of the spacing.
