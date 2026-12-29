@@ -3153,3 +3153,17 @@ spark = "One swap event was proved exactly dark and causal, but it picks out a p
 closest = "Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses."
 searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting."
 notes = "explorations/dark-means-quantum/counterexample/REPORT.md"
+
+[[direction]]
+id = "D211"
+title = "Do enduring, independently testable records select their own neighbours?"
+status = "active"
+question = "Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity?"
+why = "Geometry from archives assumes an order. Before using it we need to know which comparisons recover it, even in principle."
+first = "Keep the instruments and their physical prices fixed. Look for two descriptions with different quantum influences and identical record statistics."
+kill = "A symmetry of the full experiment relates the descriptions, or the difference vanishes when the controls are priced equally."
+from = ["F08", "R448", "R449", "R450"]
+spark = "The archive in D197 forwards ancestry on a given network. The earlier persistence bound already has named cells."
+closest = "Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites."
+searched = "29 December 2026. Initial screen and tests in PLAN.md, independent searches under way."
+notes = "explorations/records-select-locality/PLAN.md"
