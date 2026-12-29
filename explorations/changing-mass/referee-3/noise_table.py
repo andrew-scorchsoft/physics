@@ -20,7 +20,7 @@ for f in sorted(glob.glob(D+'/*.txt'), key=lambda s: [float(v) for v in re.finda
     if len(d) < 4: continue
     if mode == 'blur': s, g, av = sig(ts, T)
     else: s, g, av = pamp(ts, T), np.nan, np.nan
-    print(f"\n{mode} rho={r} T={T:g} switch={ts:g} webs={len(d)} points~{d[:,1].mean():.0f} signal amp={s:.3e} true={g:.3e} averaged frozen rule (modes)={av:.3e}")
+    print(f"\n{mode} rho={r} T={T:g} switch={ts:g} webs={len(d)} points~{d[:,1].mean():.0f} signal amp={s:.3e} true={g:.3e} averaged frozen rule at density 1 (modes)={av:.3e}")
     print("  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share")
     for i, n in enumerate(names):
         x = d[:, 2+i]

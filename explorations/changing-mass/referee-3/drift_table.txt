@@ -16,3 +16,9 @@ drift rho=4 T=8 webs=60 signal=2.609e-03 true=-1.656e-03 averaged frozen=-7.649e
   step              mean -4.046e-02 ± 1.1e-03  noise/signal    3.427  full error/signal   15.256
   old+ins           mean -3.476e-03 ± 7.5e-05  noise/signal    0.224  full error/signal    0.732
   new+ins           mean -3.460e-04 ± 3.8e-05  noise/signal    0.115  full error/signal    0.515
+drift rho=1 T=16 webs=25 signal=9.032e-04 true=2.193e-04 averaged frozen=3.718e-05   (webs keep the label at 2 after T; solver too)
+  frozen            mean -3.707e-05 ± 4.9e-05  noise/signal    0.277  full error/signal    0.393
+  average mass 1.5  mean  7.879e-05 ± 1.8e-05  noise/signal    0.104  full error/signal    0.186
+  step              mean -5.488e-01 ± 5.3e-02  noise/signal  298.582  full error/signal  674.626
+  old+ins           mean  6.906e-04 ± 1.1e-04  noise/signal    0.599  full error/signal    0.786
+  new+ins           mean -7.867e-04 ± 2.0e-04  noise/signal    1.106  full error/signal    1.554
