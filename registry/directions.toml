@@ -3308,7 +3308,9 @@ searched = "29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVE
 [[direction]]
 id = "D212"
 title = "Which physical resources must independent learners keep replacing?"
-status = "active"
+status = "done"
+outcome = "R498–R501. The simultaneous noisy memory test has a sharp support cost. Two learning banks pass with identical records in reset, reversible and quantum implementations. P29 and P32 passed their frozen finite checks."
+verdict = "PARTIAL. The proposed coding inequality holds under the declared assumptions. Inference of reversibility, conserved charge or spatial growth from this test is FALSE. Production from unselected starts remains open."
 question = "Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset?"
 why = "The D123 cooling argument leaves ordinary data and distributed computers unresolved. A counterexample could stop us inferring spatial structure from successful learners."
 first = "Search across noisy computing, information theory and artificial life. Freeze the task and look for a cheap reactive device or concealed shared store."
@@ -3316,13 +3318,15 @@ kill = "A paid broadcaster, reversible simulation or correlated fault evades the
 from = ["D123"]
 spark = "A protected logical register and many separately challenged learners need not pay the same price."
 closest = "The heat calculation in explorations/scaling-limits concerns protected qubits. Check prior work on ordinary bits and independent audits."
-searched = "29 December 2026. Initial repository check. External screen pending."
+searched = "29 December 2026. PRIOR.md, STORAGE-SOURCES.md, SCOPE.md and FINAL-SEARCH.md. Independent initial and final searches."
 notes = "explorations/requirements-for-complexity/README.md"
 
 [[direction]]
 id = "D216"
 title = "Does using only linear storage double the best read budget?"
-status = "active"
+status = "done"
+outcome = "R497, F10. Distinct noisy cells plus total input support must reach twice the leading unrestricted support cost, even with protected information. Separate short codes approach the leading frontier."
+verdict = "PROVED within the fixed-support independent-fault model. The constant at a specified positive rate remains open in D217."
 question = "With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips?"
 why = "A bound on the price of sharing would tell memory designers what happens when they remove the huge private repetition banks."
 first = "Test whether the number of distinct cells plus the sum of output support sizes has to reach twice the leading private cost. Compare with very low positive rates."
@@ -3330,8 +3334,8 @@ kill = "A hub or sparse parity code below that trade-off, or a prior rate versus
 from = ["D212"]
 spark = "Near-minimum rows in the sharp independent proof almost repeat their target. A cell cannot look like many unrelated targets at once."
 closest = "Grover and Sahai Theorem 5 on average bit error, Lu, He and Tang 2612.37062 on degree and positive-rate codes, Tanabe 2611.35518 on disjoint blocks."
-searched = "29 December 2026. Initial check against all three, with a separate search on the final claim."
-notes = "explorations/requirements-for-complexity/BOUND.md"
+searched = "29 December 2026. Final claim search in FINAL-SEARCH.md and reference review in PAPER-CHECK.md."
+notes = "explorations/requirements-for-complexity/SHARING-CHECK.md"
 
 [[direction]]
 id = "D217"
@@ -3345,4 +3349,4 @@ from = ["R497"]
 spark = "Both proof methods charge a shared cell at most once. Neither extracts a strict rate penalty from having only k/R cells."
 closest = "Lu, He and Tang 2612.37062 Theorem 10, Grover and Sahai Theorem 5 and the zero-rate exponents reviewed by Merhav 1406.7092."
 searched = "29 December 2026. FINAL-SEARCH.md, local decoding and error exponents, no fixed-rate constant found."
-notes = "explorations/requirements-for-complexity/SHARING.md"
+notes = "explorations/requirements-for-complexity/RATE-NEXT.md"

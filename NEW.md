@@ -191,6 +191,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N237](#n237) | How many repeat readings calibrate one volume, all volumes or the worst shared loss? | ✅ Proved | 🔎 Full search | In [F09](PAPERS.md#f09) |
 | [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
 
 ## Small, but we found nobody who'd done it
 
@@ -3445,6 +3446,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R478](RESULTS.md#r478)
 - **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
 
+<a id="n242"></a>
+### N242 · When linear storage doubles the leading cost of reliable decoding
+
+✅ Proved · 🔎 Full search · In [F10](PAPERS.md#f10)
+
+- **Who could use it:** Coding theorists and memory designers can separate the number of distinct cells from the number of noisy inputs each output may depend on.
+- **Closest earlier work:** Lu, He and Tang (2612.37062) give a logarithmic degree requirement. Tanabe (2611.35518) treats disjoint blocks. The classical zero-rate exponent explains the upper construction with separate blocks.
+- **What we add:** We found no earlier example of the matching lower trade-off across arbitrary overlapping supports, the second term with unrestricted space or the growing error allowance with a conditional noise floor.
+- **What we searched:** 29 December 2026. PRIOR.md, STORAGE-SOURCES.md and FINAL-SEARCH.md in explorations/requirements-for-complexity. Recent preprints can be poorly indexed.
+- **Paper:** F10 treats R497. The second term and conditional extension are separate research notes.
+- **The full record:** [R497](RESULTS.md#r497), [R498](RESULTS.md#r498), [R499](RESULTS.md#r499)
+- **Working notes:** [explorations/requirements-for-complexity/SHARING.md](explorations/requirements-for-complexity/SHARING.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3500,3 +3514,4 @@ Every result that still stands is either above or here.
 | [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
 | [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
+| [R501](RESULTS.md#r501) | The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify. |

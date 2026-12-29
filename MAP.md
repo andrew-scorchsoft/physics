@@ -70,6 +70,7 @@ flowchart TD
     F07["F07<br/>Multipath boundary"]
     F08["F08<br/>Record survival"]
     F09["F09<br/>Incomplete causal orders"]
+    F10["F10<br/>Shared storage and decoding"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -412,6 +413,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R474](RESULTS.md#r474) Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era. | None | [D209](DIRECTIONS.md#d209) |
 | [R478](RESULTS.md#r478) Suppose each run of the world has one definite random web, matter's place shapes it as Einstein's weak field would, and the law is linear in matter's quantum state. Then at Planck density a rubidium atom held half a metre apart loses its coherence within nanoseconds, so the points would have to be at least about 10¹⁰ Planck lengths apart. Adding webs in amplitudes doesn't help if different webs never interfere and past points never change. | None | [D207](DIRECTIONS.md#d207) |
 | [R484](RESULTS.md#r484) The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05. | None | [D208](DIRECTIONS.md#d208) |
+| [R497](RESULTS.md#r497) Let k independent fair bits cross a noisy memory with b protected bits, n=k−b growing. Let m count distinct noisy cells and L add the sizes of the fixed sets of cells that can affect each answer. A fixed positive chance of getting every answer right requires L+m ≥ (2−o(1))n ln(n)/A. Here A is −ln p for independent erasures and −ln(2√(p(1−p))) for independent flips below half. | None | [D217](DIRECTIONS.md#d217) |
 
 ## The thread running through it
 

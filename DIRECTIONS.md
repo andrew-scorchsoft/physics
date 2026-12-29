@@ -168,6 +168,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D207 · Can a growing causal set let one mass be in two places?](#d207) | Idea | Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all? |
 | Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
 | Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
+| Not yet | [D212 · Which physical resources must independent learners keep replacing?](#d212) | Done | Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset? |
+| Not yet | [D216 · Does using only linear storage double the best read budget?](#d216) | Done | With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips? |
+| Not yet | [D217 · What is the read cost at a specified storage rate?](#d217) | Idea | For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2393,6 +2396,53 @@ On a four-dimensional random web in an expanding universe, does a massive wave k
 - **What we saw:** In two dimensions the longest chain fixes the phase but its jitter wastes the gain. A rough scaling says that the jitter should be tiny in four.
 - **Closest published work:** X, Dowker and Surya (1701.07212) use the longest chain as a clock for a massless wave in flat 2+1 dimensions. Rideout and Wallden warn that it reads low at finite size. Xu (2607.26672, section 17.4) has a cut-up clock with no waves. Searched: 29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVED.md. No use in a massive kernel in curved space found.
 - **Working notes:** [explorations/changing-mass/expanding/REPORT.md](explorations/changing-mass/expanding/REPORT.md)
+
+<a id="d212"></a>
+### D212 · Which physical resources must independent learners keep replacing?
+
+**Not scored yet · Done**
+
+Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset?
+
+- **Why it matters:** The D123 cooling argument leaves ordinary data and distributed computers unresolved. A counterexample could stop us inferring spatial structure from successful learners.
+- **First step:** Search across noisy computing, information theory and artificial life. Freeze the task and look for a cheap reactive device or concealed shared store.
+- **What would kill it:** A paid broadcaster, reversible simulation or correlated fault evades the bound at the same cost, or an earlier result settles it.
+- **How it ended:** R498–R501. The simultaneous noisy memory test has a sharp support cost. Two learning banks pass with identical records in reset, reversible and quantum implementations. P29 and P32 passed their frozen finite checks.
+- **Grows from:** [D123](DIRECTIONS.md#d123)
+- **What we saw:** A protected logical register and many separately challenged learners need not pay the same price.
+- **Closest published work:** The heat calculation in explorations/scaling-limits concerns protected qubits. Check prior work on ordinary bits and independent audits. Searched: 29 December 2026. PRIOR.md, STORAGE-SOURCES.md, SCOPE.md and FINAL-SEARCH.md. Independent initial and final searches.
+- **Working notes:** [explorations/requirements-for-complexity/README.md](explorations/requirements-for-complexity/README.md)
+
+<a id="d216"></a>
+### D216 · Does using only linear storage double the best read budget?
+
+**Not scored yet · Done**
+
+With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips?
+
+- **Why it matters:** A bound on the price of sharing would tell memory designers what happens when they remove the huge private repetition banks.
+- **First step:** Test whether the number of distinct cells plus the sum of output support sizes has to reach twice the leading private cost. Compare with very low positive rates.
+- **What would kill it:** A hub or sparse parity code below that trade-off, or a prior rate versus neighbourhood theorem with the same block guarantee.
+- **How it ended:** R497, F10. Distinct noisy cells plus total input support must reach twice the leading unrestricted support cost, even with protected information. Separate short codes approach the leading frontier.
+- **Grows from:** [D212](DIRECTIONS.md#d212)
+- **What we saw:** Near-minimum rows in the sharp independent proof almost repeat their target. A cell cannot look like many unrelated targets at once.
+- **Closest published work:** Grover and Sahai Theorem 5 on average bit error, Lu, He and Tang 2612.37062 on degree and positive-rate codes, Tanabe 2611.35518 on disjoint blocks. Searched: 29 December 2026. Final claim search in FINAL-SEARCH.md and reference review in PAPER-CHECK.md.
+- **Working notes:** [explorations/requirements-for-complexity/SHARING-CHECK.md](explorations/requirements-for-complexity/SHARING-CHECK.md)
+
+<a id="d217"></a>
+### D217 · What is the read cost at a specified storage rate?
+
+**Not scored yet · Idea**
+
+For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes?
+
+- **Why it matters:** A memory designer has a specified number of cells. Optimising over all positive rates hides that limit.
+- **First step:** At a low fixed rate, compare the short-block reliability exponent with a lower bound that charges variance lost by conditioning on several nearby targets.
+- **What would kill it:** An existing local block-error converse gives the constant, or overlapping supports reach the zero-rate coefficient at a positive rate.
+- **Grows from:** [R497](RESULTS.md#r497)
+- **What we saw:** Both proof methods charge a shared cell at most once. Neither extracts a strict rate penalty from having only k/R cells.
+- **Closest published work:** Lu, He and Tang 2612.37062 Theorem 10, Grover and Sahai Theorem 5 and the zero-rate exponents reviewed by Merhav 1406.7092. Searched: 29 December 2026. FINAL-SEARCH.md, local decoding and error exponents, no fixed-rate constant found.
+- **Working notes:** [explorations/requirements-for-complexity/RATE-NEXT.md](explorations/requirements-for-complexity/RATE-NEXT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
