@@ -1,0 +1,2 @@
+  regrid core s=0.5871 ds=0.0129 th=0.0034 -> nw=44 ns=142 L=0.021 kap=13.45
+A12t1. a=7.176000 res=1.00 grid 44x142 s0=-4 s1=7  qc/qW=1.00368268 (T 5e-04) K=48400 phi=0.4600 lapse=0.0853 xi2=2e-07 tail=1e-06 node=5.2e-09  143s nf=2
