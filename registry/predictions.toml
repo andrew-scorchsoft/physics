@@ -448,3 +448,16 @@ by = "D211 lead before supplemental outputs"
 tested_on = "2026-12-29"
 tested_by = "D211 separate unitary-dilation tester"
 outcome = "Frozen as P29 at 3696ea64 before the supplement, renamed P33 after a branch collision. All 26 distances passed with largest absolute error below 3.34e-16. Integer enumeration independently reproduced P28 endpoint coverage."
+
+[[prediction]]
+id = "P37"
+title = "One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave"
+expect = "At both 1e-8 and 1e-9 every signed cross-margin divided by amplitude exceeds 0.08 in the constant wave. The held-out cosine profile preserves all signs. The flat matched coordinates fail, but a filtered flat channel mimics the device table."
+because = "D213 gives a nonzero first variation for every mask and an all-path remainder. The two-sided order test requires faithful negative comparisons."
+from = ["D213"]
+where = "explorations/histories-select-geometry/PLANE-FREEZE.md. Deterministic exact propagation and competitor bounds, no observations."
+fails_if = "Any wrong or uncertified required sign, wrong orientation, missed threshold or failed control at either scale."
+rivals = "A device channel can suppress responses even on available timelike routes. The order alone cannot select one particular curved source."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D213 investigation lead"
