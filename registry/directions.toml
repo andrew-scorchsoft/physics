@@ -3675,7 +3675,9 @@ notes = "explorations/finite-gravitating-clocks/REVIEW.md"
 [[direction]]
 id = "D235"
 title = "Can a changing socket schedule generate the required packing?"
-status = "active"
+status = "done"
+outcome = "R570–571. The specified changing-socket law fails for every fixed logarithmic coefficient. A prepared family can cross the threshold using real addresses."
+verdict = "Negative for the F15 controller from uniform, open with substantial adaptive schedule feedback."
 question = "On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?"
 why = "The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry."
 first = "Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses."
@@ -3684,12 +3686,14 @@ from = ["D232","R559","R560","R561"]
 spark = "Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient."
 closest = "F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller."
 searched = "29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located."
-notes = "explorations/joint-network-limit/RESTART.md"
+notes = "explorations/records-and-access/RESTART.md"
 
 [[direction]]
 id = "D236"
 title = "Does the cost of a visible interval survive a change of interaction?"
-status = "active"
+status = "done"
+outcome = "F16, R572–576. A non-parity interaction attains the no-log rates. A fixed comparison pays extra for the binomial orbit. Calibrated mirror or local record access can already expose the failure."
+verdict = "Solved for window distance in the free-column family. The fixed-comparison optimum and an autonomous physical restriction remain open."
 question = "Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?"
 why = "The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity."
 first = "Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter."
@@ -3698,7 +3702,7 @@ from = ["D231","R564","R565","R566"]
 spark = "F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action."
 closest = "Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH."
 searched = "29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located."
-notes = "explorations/joint-network-limit/RESTART.md"
+notes = "explorations/records-and-access/RESTART.md"
 
 [[direction]]
 id = "D224"
@@ -3741,3 +3745,45 @@ spark = "The binary proof uses opposite off-diagonal entries, a property lost at
 closest = "Werner 1601.03843 and Kiukas et al. 2011.07239 plus R508. See PRIOR-FINAL."
 searched = "29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument solution for four labels found."
 notes = "explorations/causal-classicality/RESTART.md"
+
+[[direction]]
+id = "D238"
+title = "How much does one fixed reverse comparison cost?"
+status = "idea"
+question = "For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?"
+why = "It decides whether an apparent interval can be tested without manufacturing a different witness for each cut."
+first = "Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts."
+kill = "A construction exceeds the forward budget on a high-occupation input, or a stronger paired-field inequality closes the gap."
+from = ["R573", "R574"]
+spark = "The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost."
+closest = "Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate."
+searched = "29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses."
+notes = "explorations/records-and-access/RESTART.md"
+
+[[direction]]
+id = "D239"
+title = "Can a local controller build the long branches it can exploit?"
+status = "idea"
+question = "Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs?"
+why = "The fixed schedule leaves a fast core. Real addresses can move packing when the geometry is already prepared."
+first = "Allow a fixed finite record alphabet per vertex with extensive changes to roles. Test survival of the reverse-mask cancellation and hold out independent transport."
+kill = "The schedule uses subleading information or the joint graph and record transition preserves a sufficiently small incoming moment."
+from = ["R570", "R571"]
+spark = "Sparse adaptive schedule deviations fail for every fixed C. The remaining possibility is substantial local feedback."
+closest = "The switch literature in GRAPH-SEARCH treats other update laws or supplies a topology score."
+searched = "29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses."
+notes = "explorations/records-and-access/RESTART.md"
+
+[[direction]]
+id = "D240"
+title = "Can the transport hardware enforce an asymmetric choice of controls?"
+status = "idea"
+question = "Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?"
+why = "Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction."
+first = "Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input."
+kill = "Both single-operation calibrations and the joint comparison can be implemented at the verification budget, or the only visible history lies in a spectator degree of freedom."
+from = ["R572","R575","R576"]
+spark = "F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases."
+closest = "Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader."
+searched = "29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found."
+notes = "explorations/records-and-access/RESTART.md"

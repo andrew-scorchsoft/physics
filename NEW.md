@@ -207,6 +207,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N250](#n250) | How accurate an archive can be at the maximum late-choice fringe | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N251](#n251) | When independence changes the decay rate of recoverable interference | ✅ Proved | 🔎 Full search | In [F12](PAPERS.md#f12) |
 | [N253](#n253) | Bits and qubits become equivalent for a single late phase question on a large block | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N263](#n263) | Variable and fixed witnesses in a finite modular experiment | ✅ Proved | 🔎 Full search | In [F16](PAPERS.md#f16) |
+| [N264](#n264) | A fast core survives rewiring by real error reports | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N265](#n265) | What local record calibration guarantees for a coherent packet | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3746,6 +3749,45 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R527](RESULTS.md#r527), [R528](RESULTS.md#r528)
 - **Working notes:** [explorations/causal-classicality/ASYMPTOTIC.md](explorations/causal-classicality/ASYMPTOTIC.md)
 
+<a id="n263"></a>
+### N263 · Variable and fixed witnesses in a finite modular experiment
+
+✅ Proved · 🔎 Full search · In [F16](PAPERS.md#f16)
+
+- **Who could use it:** A simulator designer can distinguish what an operator distance promises from what one fixed experiment delivers.
+- **Closest earlier work:** F15 common parity, programmable channels, amplitude amplification, fermionic gradients, Tal on block sensitivity and forward-only correlator protocols.
+- **What we add:** We found no earlier example of the paired-field estimate on a fixed vector or the matching free-column costs with a uniform interval and cut-dependent witnesses.
+- **What we searched:** 29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim.
+- **Paper:** Proposition 1 and Theorems 2–3 distinguish three experiments.
+- **The full record:** [R572](RESULTS.md#r572), [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
+- **Working notes:** [explorations/records-and-access/COUPLING.md](explorations/records-and-access/COUPLING.md)
+
+<a id="n264"></a>
+### N264 · A fast core survives rewiring by real error reports
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** A researcher can reject this proposed generator of slow reach even after the short information bound expires.
+- **Closest earlier work:** Regular graph flips, biased proposal chains, Rényi event comparisons, adaptive information bounds and the F13 upper tail.
+- **What we add:** We found no earlier example of the pilot-dependent reverse column bound through quadratic logarithmic time with the contrasting prepared-arm family.
+- **What we searched:** 29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim.
+- **Paper:** The graph note stands separately. Test extensive local memory before extending it.
+- **The full record:** [R570](RESULTS.md#r570), [R571](RESULTS.md#r571)
+- **Working notes:** [explorations/records-and-access/SWITCH.md](explorations/records-and-access/SWITCH.md)
+
+<a id="n265"></a>
+### N265 · What local record calibration guarantees for a coherent packet
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** An experimentalist can bound a coherent miss from named errors and measured input cones, or choose a phase insertion when those cones are too large.
+- **Closest earlier work:** Pointer overlap, dark states, fractional colour verification and projective toric designs.
+- **What we add:** We found no earlier example of this sharp input exclusion bound with shared ancillary systems or the repeated-line Walsh blind bank.
+- **What we searched:** 29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim.
+- **Paper:** A companion operational test to F16.
+- **The full record:** [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
+- **Working notes:** [explorations/records-and-access/ACCESS.md](explorations/records-and-access/ACCESS.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3824,3 +3866,4 @@ Every result that still stands is either above or here.
 | [R563](RESULTS.md#r563) | Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition. |
 | [R567](RESULTS.md#r567) | Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open. |
 | [R568](RESULTS.md#r568) | A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics. |
+| [R577](RESULTS.md#r577) | Prospective synthetic check of the accompanying analytical bounds and controls. |

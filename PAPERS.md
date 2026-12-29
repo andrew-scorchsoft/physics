@@ -960,3 +960,19 @@ A detector keeps several reports and sends one bit before anyone chooses a pair 
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, proofs, constructions, adversarial reviews, simulations, writing, figure and final reading. Andrew Ward set the question and directed the programme.
 - **Checks so far:** Separate reviews of the graph bounds, uniform recovery and dephased comparison. Fresh reader checked the seven-page manuscript, five-path design and sources. One related deposit was accessible only as a description. No external specialist review.
+
+<a id="f16"></a>
+## F16 · What a fixed verifier can see
+
+🟢 Current · 2026-12-29 · [PDF](explorations/records-and-access/fixed-verifier.pdf) · [Source and files](explorations/records-and-access)
+
+Can a finite modular experiment hide forward errors while the same verifier consistently sees a reverse signal?
+
+**Verdict:** A programmable interaction removes the shared parity penalty for operator distance. A fixed input and operation cost a growing factor for the binomial packet. Two calibrated transports can expose a forward error without reversing time.
+
+- **Builds on:** [F15](PAPERS.md#f15)
+- **Results:** [R572](RESULTS.md#r572), [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
+- **What it leaves open:** Is the fixed-verifier exponent optimal? Can a propagating device provide these calibrations while restricting the reusable operations?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: under Andrew Ward’s direction the agents supplied the derivations, literature comparison, counterexamples, experiments, manuscript and internal checks.
+- **Checks so far:** Separate AI readers checked the programmable coupling, fixed-input estimate, physical interfaces and revised manuscript. No human specialist review.

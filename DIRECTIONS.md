@@ -197,8 +197,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232) | Done | Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control? |
 | Not yet | [D233 · How much does a finite energy width reduce the cost of a boost?](#d233) | Idea | At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests? |
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
-| Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
-| Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
+| Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Done | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
+| Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Done | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
+| Not yet | [D238 · How much does one fixed reverse comparison cost?](#d238) | Idea | For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability? |
+| Not yet | [D239 · Can a local controller build the long branches it can exploit?](#d239) | Idea | Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs? |
+| Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Idea | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2824,32 +2827,79 @@ With local energy conservation and a finite shared reference as the only coheren
 <a id="d235"></a>
 ### D235 · Can a changing socket schedule generate the required packing?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?
 
 - **Why it matters:** The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry.
 - **First step:** Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses.
 - **What would kill it:** The transition admits a stationary density of subleading log range relative to uniform, or every fixed C has a subleading effective inverse count. Reject a rule which encodes a target layout.
+- **How it ended:** R570–571. The specified changing-socket law fails for every fixed logarithmic coefficient. A prepared family can cross the threshold using real addresses.
 - **Grows from:** [D232](DIRECTIONS.md#d232), [R559](RESULTS.md#r559), [R560](RESULTS.md#r560), [R561](RESULTS.md#r561)
 - **What we saw:** Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient.
 - **Closest published work:** F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller. Searched: 29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located.
-- **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
 
 <a id="d236"></a>
 ### D236 · Does the cost of a visible interval survive a change of interaction?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?
 
 - **Why it matters:** The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity.
 - **First step:** Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter.
 - **What would kill it:** A calibrated adversarial input restores the parity lower bound for all allowed couplings, or the apparent improvement relies on changing the observer, weakening separation or silently excluding a reusable filter.
+- **How it ended:** F16, R572–576. A non-parity interaction attains the no-log rates. A fixed comparison pays extra for the binomial orbit. Calibrated mirror or local record access can already expose the failure.
 - **Grows from:** [D231](DIRECTIONS.md#d231), [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
 - **What we saw:** F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action.
 - **Closest published work:** Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH. Searched: 29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located.
-- **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
+
+<a id="d238"></a>
+### D238 · How much does one fixed reverse comparison cost?
+
+**Not scored yet · Idea**
+
+For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?
+
+- **Why it matters:** It decides whether an apparent interval can be tested without manufacturing a different witness for each cut.
+- **First step:** Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts.
+- **What would kill it:** A construction exceeds the forward budget on a high-occupation input, or a stronger paired-field inequality closes the gap.
+- **Grows from:** [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
+- **What we saw:** The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost.
+- **Closest published work:** Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate. Searched: 29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses.
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
+
+<a id="d239"></a>
+### D239 · Can a local controller build the long branches it can exploit?
+
+**Not scored yet · Idea**
+
+Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs?
+
+- **Why it matters:** The fixed schedule leaves a fast core. Real addresses can move packing when the geometry is already prepared.
+- **First step:** Allow a fixed finite record alphabet per vertex with extensive changes to roles. Test survival of the reverse-mask cancellation and hold out independent transport.
+- **What would kill it:** The schedule uses subleading information or the joint graph and record transition preserves a sufficiently small incoming moment.
+- **Grows from:** [R570](RESULTS.md#r570), [R571](RESULTS.md#r571)
+- **What we saw:** Sparse adaptive schedule deviations fail for every fixed C. The remaining possibility is substantial local feedback.
+- **Closest published work:** The switch literature in GRAPH-SEARCH treats other update laws or supplies a topology score. Searched: 29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses.
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
+
+<a id="d240"></a>
+### D240 · Can the transport hardware enforce an asymmetric choice of controls?
+
+**Not scored yet · Idea**
+
+Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?
+
+- **Why it matters:** Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction.
+- **First step:** Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input.
+- **What would kill it:** Both single-operation calibrations and the joint comparison can be implemented at the verification budget, or the only visible history lies in a spectator degree of freedom.
+- **Grows from:** [R572](RESULTS.md#r572), [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
+- **What we saw:** F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases.
+- **Closest published work:** Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader. Searched: 29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found.
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

@@ -994,3 +994,20 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: literature searches, proofs, constructions, adversarial reviews, simulations, writing, figure and final reading. Andrew Ward set the question and directed the programme."]
 read = "final"
 checks = "Separate reviews of the graph bounds, uniform recovery and dephased comparison. Fresh reader checked the seven-page manuscript, five-path design and sources. One related deposit was accessible only as a description. No external specialist review."
+
+[[paper]]
+id = "F16"
+title = "What a fixed verifier can see"
+date = "2026-12-29"
+line = "foundations"
+status = "current"
+folder = "explorations/records-and-access"
+pdf = "fixed-verifier.pdf"
+summary = "Can a finite modular experiment hide forward errors while the same verifier consistently sees a reverse signal?"
+verdict = "A programmable interaction removes the shared parity penalty for operator distance. A fixed input and operation cost a growing factor for the binomial packet. Two calibrated transports can expose a forward error without reversing time."
+leaves_open = "Is the fixed-verifier exponent optimal? Can a propagating device provide these calibrations while restricting the reusable operations?"
+builds_on = ["F15"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: under Andrew Ward’s direction the agents supplied the derivations, literature comparison, counterexamples, experiments, manuscript and internal checks."]
+read = "final"
+checks = "Separate AI readers checked the programmable coupling, fixed-input estimate, physical interfaces and revised manuscript. No human specialist review."
