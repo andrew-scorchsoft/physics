@@ -112,3 +112,5 @@ with $c$ sufficiently small makes that outside norm at most $(\sqrt a-\sqrt w)/2
 For $d=2$ a fixed positive passing length requires second-mode energy of order at least $1/\epsilon$, and the construction supports some fixed positive length at that order. This is the energy of the independently prepared control mode relative to the chosen spectral origin. It is distinct from energy lost by the clock. The known high-order contact of indefinite pencils is discussed in [the search record](CLOCK-SEARCH.md). The issue here is an estimate uniform over spectra and across an arbitrary successful set, with matching mean-energy and full-ceiling costs.
 
 The joint limit of a vanishing slope gap, vanishing weight slack and a finite energy bound remains open. Near-equality controls, a general uncalibrated slope operator and setting-dependent coupling require separate tests.
+
+The [two-mode refinement](THREE-POINT.md) treats a shrinking positive slope gap with the weight fixed strictly below the target ratio.

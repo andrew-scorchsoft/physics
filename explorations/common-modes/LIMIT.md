@@ -144,3 +144,5 @@ Run `python limit_check.py` here with mpmath. The [script](limit_check.py) check
 ## Interpretation and limits
 
 At $w=a$, the best length is of order $\min(1,(\epsilon/r)^{1/3})$ even with positive cross-sensitivity on a second mode. If $w<a$ with slack much larger than $r$, the extra factor above can matter. These are **uniform order estimates** with unspecified constants. They do not provide a finite-precision exclusion threshold without tracking the constants. The narrowest remaining question is which parts survive a fixed upper bound on the whole Hamiltonian, especially the $\eta>a$ construction and the approach $w\uparrow1$. See [the search log](CLOCK-SEARCH.md) for mathematical precedents and priority limits.
+
+**Follow-up.** For fixed ratio and weight below it see [the fifth-root law](CEILING.md) and [two energy calibrations](THREE-POINT.md).

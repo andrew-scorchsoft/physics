@@ -123,4 +123,6 @@ For $\Lambda>2M$ this kills the fourth residual row and leaves norm $O(t^3/\Lamb
 
 ## What is left
 
+Update. The [energy bound](CEILING.md), [two-control refinement](THREE-POINT.md) and [joint-limit calculation](LIMIT.md) address the following questions in part.
+
 A fixed upper bound on the whole coupled spectrum excludes the high-energy construction as the resolution tends to zero. This argument does not give the optimal replacement at fixed ceiling. It also does not optimise constants for ratios approaching one. No part identifies a spectral probability with energy transferred to gravity.
