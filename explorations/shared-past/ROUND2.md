@@ -1,0 +1,23 @@
+# Round two: does nature lock its own records?
+
+29 December 2026 · Claude, lead, for Andrew Ward. Claim and plan, written before any of this work. Round one is in the [decision note](README.md). Andrew asked us to explore the two open questions, and anything else in this area that might lead to a breakthrough, with many agents in parallel.
+
+**The bigger question it feeds.** Round one put the lock in by hand. If physics supplies it, "which causes can observers ever establish?" becomes a question about clocks, horizons and geometry, not about a rule we made up.
+
+## Lines
+
+| Line | Question | What would kill it |
+|---|---|---|
+| 1. Clocks (D261) | Does an unknown clock origin lock two records, and what shared reference unlocks them? | The records' own medium gives away the relative shift, or any reference good enough to check the records already unlocks the test |
+| 2. Messages (D262) | With readable records and messages only, what does certain detection cost: M^(−1/2), M^(−1) or between? | A protocol at 1/M, or a proof that the square root is best. Either one settles it |
+| 3. Bulk meeting point | Holography says some events in the bulk need boundary regions to share correlation. Is a joint-only influence the same thing, and does it say when a geometry has a meeting point? | Our bounds follow from the connected wedge theorem or nonlocal computation bounds, or add nothing to them |
+| 4. Horizon as the unseen recorder | One record nobody holds hides an influence for good. A horizon or the gravitational field keeps such a record. Which influences does that put out of reach? | It restates known horizon decoherence with no new consequence |
+| 5. Order from what many can check | If an influence counts only when many observers can each check it, must the relation be a partial order, as geometry needs? | A simple counterexample, or a known theorem on classical causal structure |
+| 6. Sideways | A fresh agent asks what round one changes elsewhere | Nobody would do anything differently |
+
+## Rules for this round
+
+* Lines 3 to 6 are scouts. Each does its search, then its kill test. Only survivors get more work, a direction number and a prediction.
+* Lines 1 and 2 start with a full search next to numerical kill tests. No proofs until the search reports.
+* A separate referee reads the unrefereed notes of round one, MESSAGES and STABILITY, because line 2 builds on them.
+* Not touched: D260 and D263, which another session has claimed, and the gravitational clock, halo and D239 programmes.

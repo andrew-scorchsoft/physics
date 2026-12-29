@@ -2,7 +2,7 @@
 
 **Decision · 29 December 2026.** **Not a past the observers can read.** If observers can read their own records, comparing notes can uncover an influence every one of them had missed, and with many alternatives the records barely change. Protection returns when each record is locked with a secret its keeper doesn't hold, and then it is exact: $G\le D_{\rm rec}+4\delta(1-\delta)$, however many alternatives there are. It needs no quantum link between the parties. None of this meets the programme's bar, and no metric, dimension or gravity follows from it.
 
-[Theorem and proof](THEOREM.md) · [Message protocols that break the conjecture](MESSAGES.md) · [Device and prices](DEVICE.md) · [Causal order](ORDER.md) · [Key leakage, D254](LEAKAGE.md) · [Tests](TESTS.md), [second test](TESTS2.md) · [Prior work](PRIOR.md), [final search](FINAL-SEARCH.md) · [Reviews](REVIEW.md), [second](REVIEW2.md) · [Reproduce or continue](RESTART.md)
+[Theorem and proof](THEOREM.md) · [Message protocols that break the conjecture](MESSAGES.md) · [Device and prices](DEVICE.md) · [Causal order](ORDER.md) · [Key leakage, D254](LEAKAGE.md) · [Tests](TESTS.md), [second test](TESTS2.md) · [Prior work](PRIOR.md), [final search](FINAL-SEARCH.md) · [Reviews](REVIEW.md), [second](REVIEW2.md) · [Reproduce or continue](RESTART.md) · [Round two, in progress](ROUND2.md)
 
 Andrew Ward asked whether the physical conditions for a durable, checkable past also force independent observers to agree about which events could have influenced which. He asked for the decisive test at the moment they meet. Claude agents did the derivations, attacks, tests, searches and writing. No specialist has checked any of it.
 
