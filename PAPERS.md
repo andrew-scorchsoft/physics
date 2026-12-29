@@ -970,7 +970,7 @@ Can one fixed set of hidden modes move a clock line by a common fraction and kee
 
 **Verdict:** The best weakest line has an exact ceiling. With unresolved lines, the length of the passing set scales as the cube root of the tolerance up to a weight threshold, then linearly above it. This tests one calibrated interaction, with no inference that gravity uses it.
 
-- **Results:** [R582](RESULTS.md#r582), [R583](RESULTS.md#r583), [R584](RESULTS.md#r584), [R585](RESULTS.md#r585), [R586](RESULTS.md#r586)
+- **Results:** [R583](RESULTS.md#r583), [R584](RESULTS.md#r584), [R585](RESULTS.md#r585), [R586](RESULTS.md#r586), [R587](RESULTS.md#r587)
 - **What it leaves open:** How much of the test survives a measured slope on a second mode (D246)?
 - **AI used:** OpenAI Codex
   - OpenAI Codex: independent prior searches, derivations, counterexamples, primary and exact numerical checks, writing and internal reviews. Andrew Ward supplied the plucked-string question.
@@ -985,7 +985,7 @@ Can any positive mixture of attractive Yukawa forces keep circular speeds flat o
 
 **Verdict:** No for this class past a sharp clearance of three source half-heights. Smooth force averages give a sharp allowance for stray matter given a separate spectral calibration. No measured galaxy has been tested here.
 
-- **Results:** [R588](RESULTS.md#r588), [R589](RESULTS.md#r589)
+- **Results:** [R589](RESULTS.md#r589), [R590](RESULTS.md#r590)
 - **What it leaves open:** Can finite telescope data certify the smooth force statistic in the presence of streaming motions (D248)?
 - **AI used:** OpenAI Codex
   - OpenAI Codex: spectral and galactic literature, ring and aperture proofs, counterexamples, writing, figure and internal reviews. Andrew Ward proposed the source-linked halo hypothesis.
@@ -1000,7 +1000,7 @@ How much planar spectral weight reproduces both a steady force and the frequency
 
 **Verdict:** A known continuum matches every linear on-plane waveform. With finite total weight, a matching bound and a matrix test price exact and noisy static readings combined with a frequency band. The field and geometry assumptions are explicit.
 
-- **Results:** [R590](RESULTS.md#r590)
+- **Results:** [R591](RESULTS.md#r591)
 - **What it leaves open:** How much positive weight suffices when an aperture and finite pulses replace ideal frequency data (D247)?
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature, spectral matching, constructive proof, limitations, manuscript and independent internal checks. Andrew Ward suggested reversing the inference from force law to dimension.

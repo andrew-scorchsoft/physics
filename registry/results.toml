@@ -5037,7 +5037,7 @@ why = "The replication used path-basis diagonalisation and FFTs. P40 failed sepa
 weak = "Synthetic tests of quantum channels only."
 
 [[result]]
-id = "R582"
+id = "R583"
 paper = "F17"
 status = "proved"
 checked = "blind"
@@ -5046,7 +5046,7 @@ why = "A single positive energy form bounds all lines. Its Schur complement give
 weak = "The calibrated bare mode alone changes. The optimum may require a zero energy eigenvalue at the first setting."
 
 [[result]]
-id = "R583"
+id = "R584"
 paper = "F17"
 status = "proved"
 checked = "read"
@@ -5055,7 +5055,7 @@ why = "The two endpoint Schur complements force a compatible Gram quotient even 
 weak = "Uses classical boundary interpolation forms. These are exact atoms and interior frequencies."
 
 [[result]]
-id = "R584"
+id = "R585"
 paper = "F17"
 status = "proved"
 checked = "read"
@@ -5064,7 +5064,7 @@ why = "Separated spectral projections yield a common energy matrix. A discrete H
 weak = "The constants depend on the scan and shift. The statement is not uniform at zero shift."
 
 [[result]]
-id = "R585"
+id = "R586"
 paper = "F17"
 status = "proved"
 checked = "blind"
@@ -5073,7 +5073,7 @@ why = "Packing successful settings bounds their spread. Two hidden modes realise
 weak = "Supremum over devices for each resolution, with one fixed interaction during each scan. No bounds here on experimental weight-estimation errors."
 
 [[result]]
-id = "R586"
+id = "R587"
 paper = "F17"
 status = "proved"
 checked = "read"
@@ -5082,7 +5082,7 @@ why = "An interior complex response excludes approximation on too much of the ba
 weak = "Counts coupled frequencies. It does not count particles or imply a universal energy cost."
 
 [[result]]
-id = "R587"
+id = "R588"
 exploration = "explorations/clock-mode-transfer/TESTS.md"
 status = "numerical"
 claim = "P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001."
@@ -5090,7 +5090,7 @@ why = "Full diagonalisation agrees with exact cofactor residues. Two rational en
 weak = "A synthetic benchmark at a deliberately large shift."
 
 [[result]]
-id = "R588"
+id = "R589"
 paper = "G41"
 status = "proved"
 checked = "read"
@@ -5099,7 +5099,7 @@ why = "Two angular identities and a single sign change give the inequality for e
 weak = "Needs an exterior and the whole exchange potential to have the specified sign. Circular speeds need additional symmetry and dynamical assumptions."
 
 [[result]]
-id = "R589"
+id = "R590"
 paper = "G41"
 status = "proved"
 checked = "read"
@@ -5108,7 +5108,7 @@ why = "Weak differentiation moves the derivative onto the measurement weights. E
 weak = "This measures forces. Beam-averaged velocities and uncalibrated spectra do not give that statistic directly."
 
 [[result]]
-id = "R590"
+id = "R591"
 paper = "F18"
 status = "proved"
 checked = "read"
@@ -5117,14 +5117,14 @@ why = "Factor the band attenuation and apply positive-real interpolation to the 
 weak = "A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling."
 
 [[result]]
-id = "R591"
+id = "R592"
 exploration = "explorations/clock-mode-transfer/PLANE.md"
 status = "false"
 claim = "An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane."
 why = "The known planar scalar continuum with constant mass density in spectral space reproduces the entire restricted linear response. Its total weight is infinite."
 
 [[result]]
-id = "R592"
+id = "R593"
 exploration = "explorations/clock-mode-transfer/SCAN.md"
 status = "false"
 claim = "A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model."

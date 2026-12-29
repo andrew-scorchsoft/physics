@@ -2881,7 +2881,7 @@ With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-
 - **Why it matters:** In a laboratory the knob may tune more than one bare mode. A bound that survives measured cross-sensitivity could distinguish a genuine additional interaction from that fault.
 - **First step:** Bound the difference of the two projected resolvents and seek exact affine eigenbranches in a positive three-mode pencil. Keep the first moment and both slopes calibrated.
 - **What would kill it:** A two-mode example tracks any desired slope with arbitrarily small leakage, or an existing matrix spectral estimate gives the sharp law.
-- **Grows from:** [D245](DIRECTIONS.md#d245), [R585](RESULTS.md#r585)
+- **Grows from:** [D245](DIRECTIONS.md#d245), [R586](RESULTS.md#r586)
 - **What we saw:** One fixed mode permits cubic contact with a redshifted line. A coupling tuned from scratch each time escapes the obstruction.
 - **Closest published work:** Rank-one and finite-rank spectral averaging in FINAL-CLOCK.md. Searched: 29 December 2026. Finite-rank spectral averaging, matrix Clark measures, eigenvalue speed and concentration near moving spectral targets. No sharp cross-sensitivity law located.
 - **Working notes:** [explorations/clock-mode-transfer/FRACTION.md](explorations/clock-mode-transfer/FRACTION.md)
@@ -2896,7 +2896,7 @@ For a source and detector of known finite aperture, which time gates and steady 
 - **Why it matters:** The continuum frequency constraint costs spectral weight, while point samples can miss resonances. A real probe has finite time and size.
 - **First step:** Choose radial source and receiver profiles, compact time gates and an error box. Form the moment cone of the smeared retarded kernels and compare optimal dual filters with the ideal band bound.
 - **What would kill it:** Published bounds on smeared spectra already give the same optimal gates, or no finite protocol separates a calibrated budget.
-- **Grows from:** [D245](DIRECTIONS.md#d245), [R590](RESULTS.md#r590)
+- **Grows from:** [D245](DIRECTIONS.md#d245), [R591](RESULTS.md#r591)
 - **What we saw:** A continuum on a plane can reproduce every linear bulk pulse at infinite spectral cost. Neither the sharp front nor a continuous frequency band is a finite record.
 - **Closest published work:** PLANE-SEARCH.md and work on bounding smeared spectral functions. Searched: 29 December 2026. Finite-aperture Huygens tests, finite-time matching, positive spectral reconstruction and noisy moment optimisation. No solution for the joint aperture design found.
 - **Working notes:** [explorations/clock-mode-transfer/PLANE.md](explorations/clock-mode-transfer/PLANE.md)
@@ -2911,7 +2911,7 @@ With a known telescope beam, bounded departures from circular motion and a resol
 - **Why it matters:** The exterior test survives a limited amount of unmodelled mass. A galaxy survey measures emission and projected velocities, so relating them to this statistic is the remaining hurdle.
 - **First step:** Use an axisymmetric thin tracer with inclination bounds. Forward model line profiles and optimise the two smoothed force windows over admissible brightness and streaming errors before choosing a galaxy.
 - **What would kill it:** Admissible velocity and brightness rearrangements make every certificate vacuous or a published inversion already supplies this bound.
-- **Grows from:** [D245](DIRECTIONS.md#d245), [R589](RESULTS.md#r589)
+- **Grows from:** [D245](DIRECTIONS.md#d245), [R590](RESULTS.md#r590)
 - **What we saw:** Squaring a beam-averaged speed misses its within-beam variance. A tiny ring defeats abrupt radial bins.
 - **Closest published work:** The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md. Searched: 29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located.
 - **Working notes:** [explorations/clock-mode-transfer/APERTURE.md](explorations/clock-mode-transfer/APERTURE.md)

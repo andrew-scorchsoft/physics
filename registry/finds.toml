@@ -4017,10 +4017,10 @@ result = "R529"
 why = "The prescribed simulations check the device formulas and the search procedures. The stronger P41 witness has its own exact verification."
 
 [[find]]
-id = "N268"
+id = "N269"
 title = "How often a frequency shift can keep enough signal"
 size = "useful"
-results = ["R582","R583","R584","R585","R586"]
+results = ["R583","R584","R585","R586","R587"]
 use = "Spectroscopists and designers of quantum simulators who can tune one bare transition and measure the normalised spectral return of that same mode."
 closest = "Bolotnikov and Sakhnovich give the two boundary interpolation forms. De Snoo, Winkler and Wojtylak describe cubic contact for a generalised Nevanlinna function. Fixed-band spectral averaging is standard."
 ours = "We found no earlier example of this scan law. The optimised length has exponent 1/3 through the threshold and 1 above it, even for unresolved mixtures. We also give the exact weakest line, uniform grid orders and a finite mode cost."
@@ -4031,14 +4031,14 @@ paper_note = "A mathematical working paper. The mapping to any particular physic
 notes = "explorations/clock-mode-transfer/FRACTION.md"
 
 [[skip]]
-result = "R587"
+result = "R588"
 why = "A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17."
 
 [[find]]
-id = "N269"
+id = "N270"
 title = "A sharp exterior slope test for thick sources and a tolerance for stray mass"
 size = "useful"
-results = ["R588","R589"]
+results = ["R589","R590"]
 use = "Researchers testing positive spectral changes of the static force or modelling forces outside a disc of known thickness."
 closest = "Dhiman and Sharma use a point Yukawa source. Banks and McCullough discuss spectral mixtures. Fayet treats spherical form factors. Compensated filters and decreasing rearrangements are established tools."
 ours = "We found no earlier example of the sharp uniform clearance of three half-heights for this slope bound or the sharp cost of arbitrary extra mass for these smooth force averages at fixed integrated coupling."
@@ -4049,10 +4049,10 @@ paper_note = "A conditional result. The observational question still needs beam 
 notes = "explorations/clock-mode-transfer/HALO.md"
 
 [[find]]
-id = "N270"
+id = "N271"
 title = "A noisy static and pulsed test for a planar field"
 size = "small"
-results = ["R590"]
+results = ["R591"]
 use = "Researchers comparing a reduced field with a higher-dimensional scalar channel using a calibrated total coupling."
 closest = "The defect continuum is known. The logarithmic bandwidth and zero terms are classical Bode–Fano matching costs. Positive-real interpolation is established."
 ours = "We found no earlier example of this specific dimension test, including the finite static error bars, realisation of the residual, coupling normalisation and sharp endpoint distinction. General matching theory receives the mathematical credit."

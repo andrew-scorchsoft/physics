@@ -207,8 +207,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N250](#n250) | How accurate an archive can be at the maximum late-choice fringe | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N251](#n251) | When independence changes the decay rate of recoverable interference | ✅ Proved | 🔎 Full search | In [F12](PAPERS.md#f12) |
 | [N253](#n253) | Bits and qubits become equivalent for a single late phase question on a large block | ✅ Proved | 🔎 Full search | Maybe a paper |
-| [N268](#n268) | How often a frequency shift can keep enough signal | ✅ Proved | 🔎 Full search | In [F17](PAPERS.md#f17) |
-| [N269](#n269) | A sharp exterior slope test for thick sources and a tolerance for stray mass | ✅ Proved | 🔎 Full search | In [G41](PAPERS.md#g41) |
+| [N269](#n269) | How often a frequency shift can keep enough signal | ✅ Proved | 🔎 Full search | In [F17](PAPERS.md#f17) |
+| [N270](#n270) | A sharp exterior slope test for thick sources and a tolerance for stray mass | ✅ Proved | 🔎 Full search | In [G41](PAPERS.md#g41) |
 
 ## Small, but we found nobody who'd done it
 
@@ -284,7 +284,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N255](#n255) | When a missing flash matters in a finite test of flat geometry | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
-| [N270](#n270) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
+| [N271](#n271) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
 
 ## Papers worth writing next
 
@@ -3749,8 +3749,8 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R527](RESULTS.md#r527), [R528](RESULTS.md#r528)
 - **Working notes:** [explorations/causal-classicality/ASYMPTOTIC.md](explorations/causal-classicality/ASYMPTOTIC.md)
 
-<a id="n268"></a>
-### N268 · How often a frequency shift can keep enough signal
+<a id="n269"></a>
+### N269 · How often a frequency shift can keep enough signal
 
 ✅ Proved · 🔎 Full search · In [F17](PAPERS.md#f17)
 
@@ -3759,11 +3759,11 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of this scan law. The optimised length has exponent 1/3 through the threshold and 1 above it, even for unresolved mixtures. We also give the exact weakest line, uniform grid orders and a finite mode cost.
 - **What we searched:** 29 December 2026. Initial and final work on rank-one perturbations, passivity, moment and interpolation theory, zeros, spectral averaging, finite baths, arXiv, web, indexed Zenodo and GitHub. See CLOCK-SEARCH, FINAL-CLOCK and DISTRIBUTION-SEARCH. Coverage is incomplete.
 - **Paper:** A mathematical working paper. The mapping to any particular physical clock needs independent justification.
-- **The full record:** [R582](RESULTS.md#r582), [R583](RESULTS.md#r583), [R584](RESULTS.md#r584), [R585](RESULTS.md#r585), [R586](RESULTS.md#r586)
+- **The full record:** [R583](RESULTS.md#r583), [R584](RESULTS.md#r584), [R585](RESULTS.md#r585), [R586](RESULTS.md#r586), [R587](RESULTS.md#r587)
 - **Working notes:** [explorations/clock-mode-transfer/FRACTION.md](explorations/clock-mode-transfer/FRACTION.md)
 
-<a id="n269"></a>
-### N269 · A sharp exterior slope test for thick sources and a tolerance for stray mass
+<a id="n270"></a>
+### N270 · A sharp exterior slope test for thick sources and a tolerance for stray mass
 
 ✅ Proved · 🔎 Full search · In [G41](PAPERS.md#g41)
 
@@ -3772,11 +3772,11 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of the sharp uniform clearance of three half-heights for this slope bound or the sharp cost of arbitrary extra mass for these smooth force averages at fixed integrated coupling.
 - **What we searched:** 29 December 2026. Point and extended sources, rings, monotonicity, disc thickness, spiral rotation curves, weak derivatives and aperture tails. Includes arXiv and indexed GitHub and Zenodo. See HALO-SEARCH and APERTURE.
 - **Paper:** A conditional result. The observational question still needs beam and tracer modelling.
-- **The full record:** [R588](RESULTS.md#r588), [R589](RESULTS.md#r589)
+- **The full record:** [R589](RESULTS.md#r589), [R590](RESULTS.md#r590)
 - **Working notes:** [explorations/clock-mode-transfer/HALO.md](explorations/clock-mode-transfer/HALO.md)
 
-<a id="n270"></a>
-### N270 · A noisy static and pulsed test for a planar field
+<a id="n271"></a>
+### N271 · A noisy static and pulsed test for a planar field
 
 ✅ Proved · 🔎 Full search · In [F18](PAPERS.md#f18)
 
@@ -3786,7 +3786,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 29 December 2026. Reduced electrodynamics, defect fields, passive matching and boundary interpolation, with reference checks, arXiv and web-indexed Zenodo and GitHub. See PLANE-SEARCH.
 - **Weak point:** A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling.
 - **Paper:** An application of known theory. It does not count hidden dimensions.
-- **The full record:** [R590](RESULTS.md#r590)
+- **The full record:** [R591](RESULTS.md#r591)
 - **Working notes:** [explorations/clock-mode-transfer/PLANE.md](explorations/clock-mode-transfer/PLANE.md)
 
 ## What we left out, and why
@@ -3867,4 +3867,4 @@ Every result that still stands is either above or here.
 | [R563](RESULTS.md#r563) | Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition. |
 | [R567](RESULTS.md#r567) | Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open. |
 | [R568](RESULTS.md#r568) | A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics. |
-| [R587](RESULTS.md#r587) | A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17. |
+| [R588](RESULTS.md#r588) | A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17. |
