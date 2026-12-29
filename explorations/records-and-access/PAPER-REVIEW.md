@@ -1,0 +1,36 @@
+# Independent proof check of Foundations 16
+
+29 December 2026 · OpenAI Codex · D236. I read the [manuscript](manuscript.tex) against [F15](../joint-network-limit/manuscript.tex), the supporting proofs and the apparatus notes. This was a mathematical AI review. I ran no numerical tests and did no independent priority search.
+
+**Verdict.** Proposition 1 and Theorems 2 and 3 hold under the stated hypotheses. The fixed comparison costs a growing factor relative to the optimal **one-letter** error for this packet. The proof supplies a lower bound. It leaves the optimal exponent open.
+
+I checked the revised text after the clarifications to the witness choices, cut range, calibration errors, complex extension of the rotation, F15 references and physical controls, including the tree correction below.
+
+## What a forward comparison certifies
+
+In [Proposition 1](MIRROR.md), anti-linearity reverses the sign in the exponential, so $JUJ=U^*$. The second term after applying $J$ to the reverse commutator simplifies to $BUA\Omega$ because $U^*\Omega=\Omega$. In either order test the replacements cost the two summands of $d$ exactly once each. Commuting the opposite laboratories gives the same comparison vector in both cases. The forward commutator with $A'$ annihilates every left approximant and has norm at most twice the approximation error. This justifies $(g-d)/2$ without an implemented inverse. The measured $g$ still requires the calibration bound on $d$.
+
+For the visibility correction, each estimated complex overlap has error at most $u=2\sqrt2\,\xi$. Dividing by the estimated idle overlap costs at most $2u/(v-u)$ in complex error since $|z|\le1$. Taking the real part and halving gives the stated probability tolerance. This assumes the same scalar visibility and counts failed acquisitions. A branch-dependent environment need not admit this correction.
+
+## Why the broader interaction class matters
+
+In [Theorem 2](COUPLING.md), the decisive norm step uses the **entire** right-vacuum column. Restriction to that column is isometric on left operators, including those with a retained address. A single left approximant to $D_aVD_a^*$ must therefore approximate $V$ there and hence everywhere. Agreement only on the designated lines would leave a gap.
+
+* The subset average commutes with each block field because toggling one generator only changes a sign in the product. The field norm is the Euclidean coefficient norm. Summing the resulting bounds over blocks and both flavours gives the factor $8\sqrt{\lceil M/L\rceil}$. In the address argument the adjoint compression gives the same sine factor back. The reflected vector has coordinates $(\sin 3z,\cos 3z)$ after one iteration, so the query count is odd. For $k\le\sqrt M$ one has $kz\le\pi/2$ by the sine chord. Choosing the largest permitted odd integer therefore gives the claimed saturated rate.
+* The multiplicities sum within budget, and each packet mass per group is at most $2/M$ for large $r$. The time differences stay in a compact subset of $(0,8)$, so the uniform overlap estimate follows for sufficiently small fixed $c$. F15 §3 applies with accuracy $1/M$ and maximal energy $E_r$. On every positive-particle vacuum column both dressings are inert, including after the boost. The direct sums and exterior powers preserve the stated estimates. The spectrum of the finite Gibbs exponent gives $\log\kappa=2\pi d_*(\lambda_0+\pi(n-1)/2)$, of the stated order.
+* The program bits occupy spare energy eigenmodes and their projections commute with the packet fields. The two parts of the generator of $W$ commute even though different $A_i$ need not. The Hamming ramps have disjoint supports. Trimming the touched groups changes any selected number by at most $2\sqrt{2L/M}$, and the removed packet overlap is at most $2L/M$. Resetting the touched coefficient bits can change the active label, but at most two labels contribute at a given string. The resulting operator error is at most $8L/h_0$. Taking commutators doubles it. These arguments hold on every input, including superpositions of programs. The two uses of $W$ and the rotation error give $2B_L+\tau$. The packet commutator estimate has the same order for $L^3\le M/2$. Coherent words use the maximum over the one-letter blocks followed by telescoping.
+* For reverse separation, the reflection error is at most twice the distance of the nearest packet from the desired direction, bounded by $2E_r M^{-8}$. The same left approximant acts in both program blocks. Half their separation is therefore unavoidable. The right spin flip can vary with the cut while the reference stays fixed. F15 Propositions 1–2 apply because the undressed backwards column has exactly one A particle and the quiet expectation is at most $M^{-11}$. The two mirror calibrations are exact on the undressed vacuum row and column and change by $O(M^{-6})$ on restoring $T$.
+
+## Attempt to break the fixed-input bound
+
+The vulnerable step in [Theorem 3](FIXED.md) is the dependence of the final input on all the sampled directions. Moving to $D_2$ first works because $2-a\in[0,1]$. The commutator pays twice the replacement error $\tau+2\delta$. For either remaining fixed vector the real field map has squared Hilbert–Schmidt norm at most $2M(2\delta)^2$. This bound applies to each intermediate input separately.
+
+For $j<i$ the insertion changes $A_iA_{j-1}\cdots A_1 C_i$ to $A_i A_j\cdots A_1 C_i$ exactly. Conditional reflection of the fresh direction preserves the norm of its second moment, even for repeated samples. For the last step one must condition on the whole list. The index is still uniform and the cross-flavour sign cancels. The off-diagonal Gram terms have expected squared sum $k(k-1)\operatorname{tr} H_\mu^2$. Cauchy–Schwarz gives the stated last cost. The floor in $k$ is harmless even at $\lambda=1$. The two inputs together give coefficient $4\sqrt2(2+\sqrt3)<24$. The Gaussian row integral bounds the real kernel norm by $\sqrt{128/(\pi r)}$, yielding the exponent $1/12$.
+
+The constant mean test and pointwise near-unit separation ask different questions. A constant mean alone would allow individual bad cuts. Conversely, when the right operation may depend on the cut, the program construction gives a large signal on the same reference throughout the interval.
+
+## Physical qualifications
+
+I flagged the tree preparation wording during review. The [apparatus](MACHINE.md) splits **squared** amplitudes in proportion to subtree masses. An amplitude going to a child of conditional mass $p$ has modulus $\sqrt p$. The two passes cost order $R$ depth at bounded degree with preloaded controls. The $2R$ obstruction uses a fresh challenge and receipt of the actual response over shortest paths. A parallel sign layer assumes supplied group switches or enough mode controls for the tested sector. On the full mode array one can phase every A mode for the same vacuum and single-A comparison. The loose synthesis budget for $W$ allows reversible counting, fermionic swaps and undoing each selected rotation. It excludes preparation and the separate synthesis of the free evolution and $T$.
+
+**Open.** Can a fixed physical comparison achieve the lower order for the binomial orbit, and what restriction on the hardware could exclude the corresponding reusable mirror controls?

@@ -1,0 +1,5 @@
+Characters and full mask counts verified
+45 Fourier and independent/copy checks, error below 1e-10
+16 graph rows including both launch delays verified
+Reverse column totals 127/128 1 1 1
+PASS

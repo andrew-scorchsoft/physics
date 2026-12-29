@@ -5037,6 +5037,77 @@ why = "The replication used path-basis diagonalisation and FFTs. P40 failed sepa
 weak = "Synthetic tests of quantum channels only."
 
 [[result]]
+id = "R570"
+exploration = "explorations/records-and-access/SWITCH.md"
+status = "proved"
+checked = "read"
+claim = "The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step."
+why = "Summing inverse masks cancels forest terms. Short physical cycles control high moments of incoming probability. Iteration preserves small probabilities of bad cuts. The independent review also finds a real move with no reverse path."
+weak = "Uniform initial four-regular graph, prearranged roles, fresh fair pilots, real or split law. The core can vary. Sparse adaptive changes are covered separately."
+
+[[result]]
+id = "R571"
+exploration = "explorations/records-and-access/ALTERNATIVES.md"
+status = "proved"
+checked = "read"
+claim = "On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail."
+why = "A matched cover and disjoint tip balls give the exact packing in every orientation. The independent check covers the graph completion and the shared shuffle."
+weak = "The prepared geometry and matching schedule supply the long arms at the start."
+
+[[result]]
+id = "R572"
+paper = "F16"
+status = "proved"
+checked = "read"
+claim = "In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation."
+why = "The reverse and forward order vectors both reduce up to calibration error to one measured joint comparison with a single forward call per trial."
+weak = "The corresponding linear gates, reusable control and order-sensitive phase calibration must actually be available. The antiunitary is never a gate."
+
+[[result]]
+id = "R573"
+paper = "F16"
+status = "proved"
+checked = "read"
+claim = "For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes."
+why = "Subset averaging and an amplified address block give lower bounds. Separated programs with smooth coefficients control rank-one packet phases and match both orders."
+weak = "F15 words, one outer translation, calibrated lines and cut-dependent norm witnesses. F15 Theorem 6 still holds for common parity."
+
+[[result]]
+id = "R574"
+paper = "F16"
+status = "proved"
+checked = "read"
+claim = "For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M."
+why = "Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling."
+weak = "Requires a full free column, all-input norm estimates and uniform cuts. The exponent is a lower bound only."
+
+[[result]]
+id = "R575"
+exploration = "explorations/records-and-access/ACCESS.md"
+status = "proved"
+checked = "read"
+claim = "A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound."
+why = "Within a colour, replacing joint miss by a smaller list of required misses kills off-diagonal contributions, up to explicit false counts. A retained pointer certifies an order discrepancy."
+weak = "Same apparatus and spectator, causal exclusions on the full implementation. The channel need not be an available unitary letter."
+
+[[result]]
+id = "R576"
+exploration = "explorations/records-and-access/MASKS.md"
+status = "proved"
+checked = "read"
+claim = "With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error."
+why = "Large energy and XOR classes support a blind projection. A known phase design instead leaves classes of size at most two."
+weak = "The bank cannot be given the secret setting. The blind example requires collective circuitry."
+
+[[result]]
+id = "R577"
+exploration = "explorations/records-and-access/TESTS.md"
+status = "numerical"
+claim = "P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128."
+why = "Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings."
+weak = "Synthetic controls only."
+
+[[result]]
 id = "R583"
 paper = "F17"
 status = "proved"

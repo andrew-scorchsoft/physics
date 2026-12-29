@@ -4017,6 +4017,52 @@ result = "R529"
 why = "The prescribed simulations check the device formulas and the search procedures. The stronger P41 witness has its own exact verification."
 
 [[find]]
+id = "N263"
+title = "Variable and fixed witnesses in a finite modular experiment"
+size = "useful"
+results = ["R572", "R573", "R574"]
+use = "A simulator designer can distinguish what an operator distance promises from what one fixed experiment delivers."
+closest = "F15 common parity, programmable channels, amplitude amplification, fermionic gradients, Tal on block sensitivity and forward-only correlator protocols."
+ours = "We found no earlier example of the paired-field estimate on a fixed vector or the matching free-column costs with a uniform interval and cut-dependent witnesses."
+search = "full"
+searched = "29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim."
+paper = "F16"
+paper_note = "Proposition 1 and Theorems 2–3 distinguish three experiments."
+notes = "explorations/records-and-access/COUPLING.md"
+
+[[find]]
+id = "N264"
+title = "A fast core survives rewiring by real error reports"
+size = "useful"
+results = ["R570", "R571"]
+use = "A researcher can reject this proposed generator of slow reach even after the short information bound expires."
+closest = "Regular graph flips, biased proposal chains, Rényi event comparisons, adaptive information bounds and the F13 upper tail."
+ours = "We found no earlier example of the pilot-dependent reverse column bound through quadratic logarithmic time with the contrasting prepared-arm family."
+search = "full"
+searched = "29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim."
+paper = "maybe"
+paper_note = "The graph note stands separately. Test extensive local memory before extending it."
+notes = "explorations/records-and-access/SWITCH.md"
+
+[[find]]
+id = "N265"
+title = "What local record calibration guarantees for a coherent packet"
+size = "useful"
+results = ["R575", "R576"]
+use = "An experimentalist can bound a coherent miss from named errors and measured input cones, or choose a phase insertion when those cones are too large."
+closest = "Pointer overlap, dark states, fractional colour verification and projective toric designs."
+ours = "We found no earlier example of this sharp input exclusion bound with shared ancillary systems or the repeated-line Walsh blind bank."
+search = "full"
+searched = "29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim."
+paper = "no"
+paper_note = "A companion operational test to F16."
+notes = "explorations/records-and-access/ACCESS.md"
+
+[[skip]]
+result = "R577"
+why = "Prospective synthetic check of the accompanying analytical bounds and controls."
+
+[[find]]
 id = "N269"
 title = "How often a frequency shift can keep enough signal"
 size = "useful"
