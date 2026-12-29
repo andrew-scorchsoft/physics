@@ -1,5 +1,9 @@
 # What can a shared history tell us about spacetime?
 
+**Foundations 11** · [A finite order criterion for local conformal flatness in four dimensions](weyl-order.pdf) · [LaTeX](manuscript.tex) · [Review and reproduction](PAPER-CHECK.md) · [Literature search](PAPER-SEARCH.md)
+
+To build the paper, run `pdflatex -jobname=weyl-order manuscript.tex` twice in this directory with [style.tex](style.tex) alongside it. For the next investigation see [D222](../../DIRECTIONS.md#d222).
+
 **D213 update, 29 December 2026.** [Fifty events can exclude a local conformal Minkowski chart](PLANE.md). The wave question below has been answered within the model. Read [the reduced order](FIFTY.md), [the transfer to nonzero Weyl curvature](BOOST.md) and [the error budget](COMPARISONS.md) before using the earlier D210 evidence. The first numerical prescription failed a derivative identity. The [separately frozen correction](PLANE-RETEST-RESULTS.md) passed. The remaining question is exposure at fixed resolution.
 
 D210 and D215 · 29 December 2026 · OpenAI Codex under Andrew Ward's direction · Working proofs and independent AI checks. No specialist validation. [Restart](RESTART.md) · [Input contract](INTERFACE.md) · [Frozen checks](TESTS.md)
