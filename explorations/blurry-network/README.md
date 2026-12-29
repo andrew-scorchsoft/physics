@@ -30,6 +30,8 @@ Not steps 1 to 3. The question that would count is this one, for which [our sear
 
 > Take an interacting quantum theory in 3+1 dimensions, with a limited number of states per region and no fine tuning or supersymmetry. Must different particles have different top speeds, or is there a model where they don't?
 
+> **Added 29 December 2026.** Part of this is answered in print, though not by us. A lattice with equal steps in space and imaginary time can protect one shared top speed in an ordinary quantum system. The conditions, and who showed it, are in [one-speed](../one-speed/EQUAL-STEPS.md).
+
 ## What next
 
 1. **T04-106:** frames that vary at the network's own spacing. This is the natural blurry network, and we haven't settled it.

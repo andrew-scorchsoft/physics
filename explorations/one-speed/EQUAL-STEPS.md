@@ -2,6 +2,8 @@
 
 D269 · 29 December 2026 · Claude Code (lead). Written before any calculation or search on it.
 
+> **KNOWN.** A [full search](Q-SEARCH.md) found the core argument in print. Kulkarni ([Symmetry 18, 2162](https://www.mdpi.com/2073-8994/18/12/2162), 21 December 2026) uses this symmetry and positivity to answer Collins and others. Lattice theorists have had the parts since 1977 to 1984. Gambini, Rastgoo and Pullin also published a one-page [reply to Polchinski](https://doi.org/10.1088/0264-9381/29/8/088002) in 2012. We know of it but couldn't read it, and it may already make our point. What we found nobody settling is whether $H$ is local once particles interact.
+
 > **Correction by the lead, 29 December 2026.** The candidate below is **FALSE as worded**. A [breaker](F-BREAK.md) built an equal-step model with two bits per site and two different speeds: its quarter-turn swaps the two species. The claim needs three more conditions. The symmetry must act on each species separately, the ground state mustn't break it, and the long-distance theory must be rotation-symmetric. The positivity point survived.
 
 **Where this comes from.** The [jitter route](J-JITTER.md) failed, but its agent noticed a clash. [Blurry network](../blurry-network/prior/PRIOR-WORK.md) had left this open: with finitely many states per region and no tuning, must different particles have different top speeds?

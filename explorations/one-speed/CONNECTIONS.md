@@ -29,6 +29,8 @@ So it looks like a third option between our two families: **keep the hidden fram
 
 ## What it corrects
 
+The answer itself isn't ours: it's [already published](Q-SEARCH.md). These are gaps in our own pages.
+
 - [Pick two](../pick-two/README.md) says any grid model "needs a reason why the leak doesn't happen". This is a candidate reason.
 - [Blurry network](../blurry-network/README.md) asked whether a finite, untuned model with one top speed exists, and said an answer would count. This is a partial answer, if it holds. Its own search calls supersymmetry the one known protection.
 
