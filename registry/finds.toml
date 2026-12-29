@@ -3907,3 +3907,47 @@ why = "The unrestricted binary result follows from Picozzi's unitary correction 
 [[skip]]
 result = "R557"
 why = "A frozen synthetic check of the finite protocol and a standard distinction between independent and copied marks."
+
+[[find]]
+id = "N261"
+title = "The price of keeping an interval visible throughout a finite window"
+size = "useful"
+results = ["R564","R565","R566"]
+use = "A designer of a finite modular simulator can calculate which test sequences expose a failure of inclusion and how an address register changes the required accuracy."
+closest = "Araki and Zsidó on exact inclusions, Banerjee et al. on simple time-band products and the vacuum filter, amplitude amplification, and one-body estimates in fermionic linear optics."
+ours = "We found no earlier example of the simultaneous matched forward operator errors for ordinary and coherent access with uniform near-maximal reverse separation in this class of finite parity implementations."
+search = "full"
+searched = "29 December 2026. ALGEBRA-SEARCH, REFEREE, PAPER-REVIEW and LAST-REVIEW cover finite modular theory, time bands, analytic continuation, query access, fermion estimates and recent indexed results. Some recent full texts unavailable."
+paper = "F15"
+paper_note = "Sections 2–11 derive the detector tests, construction and matched rates. These require an engineered translation and restricted access."
+notes = "explorations/joint-network-limit/README.md"
+
+[[find]]
+id = "N262"
+title = "When a pilot report can identify packing but cannot produce it"
+size = "useful"
+results = ["R559","R560","R561"]
+use = "Researchers studying adaptive networks can distinguish learning the effect of shared sources from steering a rare network through feedback."
+closest = "Maximal leakage and adaptive group testing, read-k bounds, Chen and Shao on local dependence, incidence reconstruction, neighbourhood reconstruction and two-fold isomorphism."
+ours = "We found no earlier example of this specific labelled and shuffled pilot comparison for the F13 packing event coupled to a logarithmic acquisition bound and the even and odd reach ambiguity."
+search = "full"
+searched = "29 December 2026. GRAPH-SEARCH and GRAPH-REVIEW compare equivalent channel and graph problems, adjacent fields and indexed recent work. Individual information bounds and inversion methods have precedents."
+paper = "maybe"
+paper_note = "Pursue D235 before deciding whether a separate paper would help."
+notes = "explorations/joint-network-limit/GRAPH.md"
+
+[[skip]]
+result = "R562"
+why = "Frozen synthetic checks of a relabelling and a compression."
+
+[[skip]]
+result = "R563"
+why = "Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition."
+
+[[skip]]
+result = "R567"
+why = "Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open."
+
+[[skip]]
+result = "R568"
+why = "A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics."

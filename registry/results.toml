@@ -4833,3 +4833,99 @@ exploration = "explorations/finite-gravitating-clocks/REVIEW.md"
 status = "false"
 claim = "Arbitrarily small worst rejection in the product Ramsey test guarantees small error against one deterministic timing law for coherent network probes uniformly in network size."
 why = "With m equal phase differences π/m the product rejection tends to zero but the best deterministic unitary stays at half-diamond distance 1/2."
+
+[[result]]
+id = "R559"
+exploration = "explorations/joint-network-limit/GRAPH.md"
+status = "proved"
+checked = "read"
+claim = "On the uniform four-regular ensemble with fresh fair one-hop OR frames, fixed-history inverse-image cost o(N log N) and the F13 one-third event, two full labelled frames per epoch for floor(log₂ N) epochs fail with probability tending to one. Shuffled addresses require Ω(N log N) frames. The single-frame maximal leakages have orders N and one bit."
+why = "Compare complete instruction histories with independent reports. A read-five tail controls labelled likelihoods. Two independent smoothing sets give a summable count envelope. A separate review checked the exponents and hidden-memory premise."
+weak = "Two necessary budgets. No successful adaptation time follows. Access to hidden source labels or a graph-writing controller can evade the model."
+
+[[result]]
+id = "R560"
+exploration = "explorations/joint-network-limit/GRAPH.md"
+status = "proved"
+checked = "read"
+claim = "A parallel conditional switch changes fresh pair overlap and a second carrier's endpoint probability. With fixed socket indices its orbit has at most 2^floor(N/5) elements at any horizon, insufficient for the packing target. A sparse inverse code also constrains changing schedules."
+why = "Central edges and dedicated leaf pairs are invariant. Count reversible toggles or decode sparse masks backwards. A separate reader challenged changes of roles, shared triggers and inverse eligibility."
+weak = "A supplied rewiring primitive and restricted socket rule. No conclusion about arbitrary switching laws."
+
+[[result]]
+id = "R561"
+exploration = "explorations/joint-network-limit/GRAPH.md"
+status = "proved"
+checked = "read"
+claim = "On any fixed simple four-regular graph, O(log(N/risk)) labelled fair one-hop OR frames recover the fractional packing profile at every radius and all labelled even-radius reach tables. Logarithmically many frames are necessary for the labelled square under the uniform prior. Some odd-radius tables stay ambiguous forever."
+why = "Invert bounded-order miss probabilities to learn the incidence columns with multiplicity. Alternating products cancel the unknown permutation on even powers and preserve it on odd ones. A separate reader checked the lifts, sample count and random graph argument."
+weak = "Requires the homogeneous sensor law and a frozen network. The sample lower bound is for the labelled square. The constants and computational costs can be large."
+
+[[result]]
+id = "R562"
+exploration = "explorations/joint-network-limit/TESTS.md"
+status = "numerical"
+claim = "P46 passed both replays. The graph fixture changes pair overlap by −1/32768 and the withheld walk by −1/4096 but merely transposes two labels. The one-particle packet passed the 35 settings."
+why = "Exact seed enumeration versus intersection counts, joint-state evolution versus scalar overlaps."
+weak = "Small synthetic fixtures. No improvement of unlabelled geometry or full-radius packing."
+
+[[result]]
+id = "R563"
+exploration = "explorations/joint-network-limit/ALT.md"
+status = "proved"
+checked = "read"
+claim = "At fixed positive translation offset, bounded arity and bounded incident strength, a fixed-support observable with a visible present commutator cannot have vanishing commutator throughout a later fixed window. A prescribed finite grid suffices. The largest negative log error for this test alone scales as support times log(1+offset/width) for short windows."
+why = "Strip analyticity, finite Blaschke interpolation and matching block reflections. A second reader checked the residue coefficients, support and stationarity restrictions."
+weak = "Autonomous translation with a fixed time convention. The examples attain a necessary test alone. The analytic mechanism is established."
+
+[[result]]
+id = "R564"
+paper = "F15"
+status = "proved"
+checked = "read"
+claim = "A quiet detector bank with spectral weight above or at one on the backwards excitation exposes an interval commutator of at least order √(L/M) for ordinary products and min(L/√M,1) for coherent choices, in the stated ranges. Both orders are attained with a positive calibrated modular translation comparison and visible reverse separation."
+why = "Average products and two-reflection rotations give vacuum tests. Two independent packet constructions and operator estimates give upper bounds. Readers checked the full manuscript and enlarged access counterexamples."
+weak = "Requires fixed positive weight and vanishing total reference occupation. Ordinary matching for L³≤M/2. Query costs differ and a reusable vacuum filter defeats the example."
+
+[[result]]
+id = "R565"
+paper = "F15"
+status = "proved"
+checked = "read"
+claim = "For the specified parity coupling, polynomially close to maximal separation throughout the window forces logarithmic effective rank when forward error is polynomially small. With one operation the optimal forward error has order √(log M/M)."
+why = "A column test bounds parity on wedges. A low-rank subspace cannot approximate an entire unitary orbit segment and miss its extrapolation to the reference time with exponentially better accuracy. Separate root-reflection and Cayley–Hamilton arguments and hostile checks."
+weak = "One common parity dressing, calibrated modes and operator-norm verification. An isolated cut or weaker separation changes the problem."
+
+[[result]]
+id = "R566"
+paper = "F15"
+status = "proved"
+checked = "read"
+claim = "For K=log M and 1≤L≤(M/2)^(1/3), the optimal forward error in that family is of order min(L√(K/M), K√(L/M)) for products and L√(K/M) for coherent queries. The same witness and a fixed right test can separate every cut."
+why = "Compare right columns, add principal angles in exterior powers and select modes by principal minors. Independent coherent arguments use a filled wedge or a random subset. A symmetric-spin and a Fourier construction meet the orders. Separate readers checked both estimates."
+weak = "Uniform strong reverse distance and universal operator testing. Externally compiled group action and private controls. No inference of a microscopic translation or spacetime."
+
+[[result]]
+id = "R567"
+exploration = "explorations/joint-network-limit/REFERENCE.md"
+status = "proved"
+checked = "read"
+claim = "The binary phase comparison's calibrated shot cost is of order ((1−v)+vε²)/(v²ε⁴). With one nondegenerate fixed-total-charge ladder pair, invariant product ancillas and only local invariant operations and classical messages, the worst Bell parity probability error in the one-call hidden phase test is at least 1/4, attained with exact return."
+why = "Bernoulli affinity gives the testing rate. A local twirl leaves a separable input and four hidden phases isolate a single coherence. The reference calculation was checked against the clock frontier."
+weak = "Known techniques. The one-call task is narrower than general D234. A charged quantum path or extra resources change it."
+
+[[result]]
+id = "R568"
+exploration = "explorations/joint-network-limit/LEDGER.md"
+status = "proved"
+checked = "read"
+claim = "Two conservative buffer rules agree on the entire specified reference subspace and every calibration of source A, yet give respectively one tick or zero extra delay per excitation of B on both dedicated edge probes with A in its ground state."
+why = "The source-controlled swaps are identical when B is unoccupied. Direct one-edge launch and upstream timing separate them."
+weak = "A response counterexample for a circuit with supplied clocks and controls. No gravitational interpretation of the delay."
+
+[[result]]
+id = "R569"
+exploration = "explorations/joint-network-limit/TESTS.md"
+status = "false"
+claim = "At L=floor(√M/2) the P47 coherent probability exceeds 0.70 on the frozen sizes."
+why = "The formula is sin²(L arcsin(1/√M)). The argument tends to half a radian, not one radian. The actual probabilities are about 0.23."

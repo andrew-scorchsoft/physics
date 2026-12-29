@@ -74,6 +74,7 @@ flowchart TD
     F11["F11<br/>Local conformal flatness from 50 events"]
     F13["F13<br/>Ball packing and independent evidence"]
     F14["F14<br/>The finite cost of modular dilation"]
+    F15["F15<br/>Access to a finite interval"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -141,6 +142,7 @@ flowchart TD
   G29 --> G34
   G35 --> G38
   F08 --> F13
+  F14 --> F15
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -435,6 +437,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R549](RESULTS.md#r549) In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap. | None | [D233](DIRECTIONS.md#d233) |
 | [R553](RESULTS.md#r553) For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | None | [D234](DIRECTIONS.md#d234) |
 | [R556](RESULTS.md#r556) For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences. | None | [D234](DIRECTIONS.md#d234) |
+| [R559](RESULTS.md#r559) On the uniform four-regular ensemble with fresh fair one-hop OR frames, fixed-history inverse-image cost o(N log N) and the F13 one-third event, two full labelled frames per epoch for floor(log₂ N) epochs fail with probability tending to one. Shuffled addresses require Ω(N log N) frames. The single-frame maximal leakages have orders N and one bit. | None | [D235](DIRECTIONS.md#d235) |
+| [R560](RESULTS.md#r560) A parallel conditional switch changes fresh pair overlap and a second carrier's endpoint probability. With fixed socket indices its orbit has at most 2^floor(N/5) elements at any horizon, insufficient for the packing target. A sparse inverse code also constrains changing schedules. | None | [D235](DIRECTIONS.md#d235) |
+| [R561](RESULTS.md#r561) On any fixed simple four-regular graph, O(log(N/risk)) labelled fair one-hop OR frames recover the fractional packing profile at every radius and all labelled even-radius reach tables. Logarithmically many frames are necessary for the labelled square under the uniform prior. Some odd-radius tables stay ambiguous forever. | None | [D235](DIRECTIONS.md#d235) |
+| [R564](RESULTS.md#r564) A quiet detector bank with spectral weight above or at one on the backwards excitation exposes an interval commutator of at least order √(L/M) for ordinary products and min(L/√M,1) for coherent choices, in the stated ranges. Both orders are attained with a positive calibrated modular translation comparison and visible reverse separation. | None | [D236](DIRECTIONS.md#d236) |
+| [R565](RESULTS.md#r565) For the specified parity coupling, polynomially close to maximal separation throughout the window forces logarithmic effective rank when forward error is polynomially small. With one operation the optimal forward error has order √(log M/M). | None | [D236](DIRECTIONS.md#d236) |
+| [R566](RESULTS.md#r566) For K=log M and 1≤L≤(M/2)^(1/3), the optimal forward error in that family is of order min(L√(K/M), K√(L/M)) for products and L√(K/M) for coherent queries. The same witness and a fixed right test can separate every cut. | None | [D236](DIRECTIONS.md#d236) |
 
 ## The thread running through it
 

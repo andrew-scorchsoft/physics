@@ -910,7 +910,6 @@ If errors can spread, how rare is a network that still guarantees many effective
 - **Builds on:** [F08](PAPERS.md#f08)
 - **Results:** [R537](RESULTS.md#r537), [R538](RESULTS.md#r538), [R539](RESULTS.md#r539)
 - **What it leaves open:** Can local feedback using the addresses of failed witnesses select those graphs (D232)? Can the propagation test certify every potential source of shared noise?
-- **Questions it raised:** [D232](DIRECTIONS.md#d232)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature, derivations, independent calculations and proof attacks, paper, diagram, code and final checks. Andrew Ward directed the synthesis.
 - **Checks so far:** Independent counts, a weighted tree argument, a separate short-ball derivation, blind finite tests and a final paper referee. See paper_review.md. No specialist review.
@@ -929,3 +928,19 @@ How large must a quantum device be to make a boost rescale translations on one c
 - **AI used:** OpenAI Codex
   - OpenAI Codex: source searches, independent mathematical derivations, construction, hostile proof reviews, two blind numerical implementations, manuscript, figure and final reading. Andrew Ward asked the inverse question and directed the programme.
 - **Checks so far:** Independent clock solution and check of corrected constants. Separate readers examined standard form, the cap, removal of the cap, full manuscript, references and revised text. See explorations/finite-modular-dilation/RESTART.md. No external specialist review.
+
+<a id="f15"></a>
+## F15 · How access limits a finite interval
+
+🟢 Current · 2026-12-29 · [PDF](explorations/joint-network-limit/finite-interval-access.pdf) · [Source and files](explorations/joint-network-limit)
+
+How well can a finite modular simulator preserve the operations of one laboratory while leaving an observable outside the translated laboratory throughout a time window?
+
+**Verdict:** For a shared parity coupling we match the optimal forward errors for both ordinary words and coherent detector choices. The latter expose larger errors for long tests. A separate local obstruction excludes the fixed-strength, fixed-support limit.
+
+- **Builds on:** [F14](PAPERS.md#f14)
+- **Results:** [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
+- **What it leaves open:** Can a physical controller enforce the word restrictions while the same modes actually propagate? Can another coupling avoid the logarithmic cost of sustaining the interval (D236)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature comparisons, proof and counterexample attempts, finite constructions, independent orbit and detector arguments, adversarial reviews, calculations and manuscript. Andrew Ward posed and steered the shared-system question.
+- **Checks so far:** Separate AI readers checked commutation, parity, spectral multiplicity, rank, the two lower bounds and the revised manuscript. Two independent synthetic replays include a failed numerical threshold. No external specialist review.
