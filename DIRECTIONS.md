@@ -201,6 +201,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Active | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Active | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
+| Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Active | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2882,6 +2883,21 @@ With gravity's constraints imposed, so that a mass can't be separated from its f
 - **What we saw:** The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems.
 - **Closest published work:** Spalvieri, Garmier and Giacomini 2512.19806 on lattice electromagnetism. Boulle and Franzmann 2512.17024. Opening pages only so far. Searched: 29 December 2026. A quick look by one agent. A full search is under way.
 - **Working notes:** [explorations/entangling-without-parts/QUESTION.md](explorations/entangling-without-parts/QUESTION.md)
+
+<a id="d242"></a>
+### D242 · Does exact agreement on a network always stop signals?
+
+**Not scored yet · Active**
+
+If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock?
+
+- **Why it matters:** Lattice and loop approaches to quantum gravity want that freedom to hold exactly. If exactness, local rules and signals can't coexist, those programmes have to choose one to give up.
+- **First step:** One agent referees the short proof from the claim alone. One searches the loop quantum gravity work on propagation. One tries to remove the clock condition or build a counterexample.
+- **What would kill it:** The general statement is already published, the proof fails, or a local network with exact agreement and travelling signals exists once the clock condition goes.
+- **Grows from:** [R568](RESULTS.md#r568)
+- **What we saw:** A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead.
+- **Closest published work:** Bahr, Dittrich and He 1011.3667 expect perfect lattice actions to be non-local. Wieland 2305.01803 leaves many cells open. Searched: 29 December 2026. arXiv and web by one agent. Zenodo, GitHub and the loop quantum gravity propagation papers still to do.
+- **Working notes:** [explorations/exact-agreement/QUESTION.md](explorations/exact-agreement/QUESTION.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

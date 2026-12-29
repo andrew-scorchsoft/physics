@@ -3769,3 +3769,17 @@ spark = "The energy record in D237 lives partly outside the mass that carries it
 closest = "Spalvieri, Garmier and Giacomini 2512.19806 on lattice electromagnetism. Boulle and Franzmann 2512.17024. Opening pages only so far."
 searched = "29 December 2026. A quick look by one agent. A full search is under way."
 notes = "explorations/entangling-without-parts/QUESTION.md"
+
+[[direction]]
+id = "D242"
+title = "Does exact agreement on a network always stop signals?"
+status = "active"
+question = "If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock?"
+why = "Lattice and loop approaches to quantum gravity want that freedom to hold exactly. If exactness, local rules and signals can't coexist, those programmes have to choose one to give up."
+first = "One agent referees the short proof from the claim alone. One searches the loop quantum gravity work on propagation. One tries to remove the clock condition or build a counterexample."
+kill = "The general statement is already published, the proof fails, or a local network with exact agreement and travelling signals exists once the clock condition goes."
+from = ["R568"]
+spark = "A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead."
+closest = "Bahr, Dittrich and He 1011.3667 expect perfect lattice actions to be non-local. Wieland 2305.01803 leaves many cells open."
+searched = "29 December 2026. arXiv and web by one agent. Zenodo, GitHub and the loop quantum gravity propagation papers still to do."
+notes = "explorations/exact-agreement/QUESTION.md"

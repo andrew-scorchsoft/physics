@@ -6230,7 +6230,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The source-controlled swaps are identical when B is unoccupied. Direct one-edge launch and upstream timing separate them.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A response counterexample for a circuit with supplied clocks and controls. No gravitational interpretation of the delay.
-- **Used in:** [D237](DIRECTIONS.md#d237), [D241](DIRECTIONS.md#d241)
+- **Used in:** [D237](DIRECTIONS.md#d237), [D241](DIRECTIONS.md#d241), [D242](DIRECTIONS.md#d242)
 - **Source:** [notes](explorations/joint-network-limit/LEDGER.md)
 
 <a id="r569"></a>

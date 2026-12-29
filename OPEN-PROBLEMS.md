@@ -244,6 +244,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
 | [D237 · Does a record of energy that nobody can erase force gravity?](DIRECTIONS.md#d237) 🌱 Ours | Not linked to one yet |
 | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](DIRECTIONS.md#d241) 🌱 Ours | Not linked to one yet |
+| [D242 · Does exact agreement on a network always stop signals?](DIRECTIONS.md#d242) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
