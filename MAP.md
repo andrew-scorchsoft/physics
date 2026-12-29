@@ -63,6 +63,7 @@ flowchart TD
     G42["G42<br/>Clock shifts and slow radiation"]
     G43["G43<br/>Bound modes of a plucked sphere"]
     G44["G44<br/>The signed causal-set signal"]
+    G45["G45<br/>Three clocks and a reversed pulse"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -162,6 +163,8 @@ flowchart TD
   G42 --> G43
   G13 --> G44
   G21 --> G44
+  G42 --> G45
+  G43 --> G45
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -499,6 +502,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R620](RESULTS.md#r620) At fixed positive density, a count rule with nonzero link and exponentially bounded tail transfers the point log rate to live signed terminal windows of fixed depth in probability. For the exact two lists, an early fall then eventual recovery holds with high probability in successive limits. | None | [D256](DIRECTIONS.md#d256) |
 | [R621](RESULTS.md#r621) At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient. | None | [D256](DIRECTIONS.md#d256) |
 | [R624](RESULTS.md#r624) The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises. | None | [D256](DIRECTIONS.md#d256) |
+| [R630](RESULTS.md#r630) At fixed radii a, 2a and 4a, the quiet-subtracted log count combination with weights 1, −3, 2 averaged over reversed leading histories of zero gate mean is 3 Var(Q)/(16a²) through second weak order. Holding physical circumference instead of Einstein radius triples it. | None | [D258](DIRECTIONS.md#d258) |
 
 ## The thread running through it
 

@@ -300,6 +300,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N274](#n274) | A finite disk pulse and steady mask with a sharp common cost | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N276](#n276) | When a bounded ordinary write defeats a calibrated dark detector | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N280](#n280) | Count and analytic-volume discrepancies for a clamped causal-set field | ✅ Proved | 🔎 Full search | In [G44](PAPERS.md#g44) |
+| [N281](#n281) | Three clocks distinguish a reversed pulse from its curvature tail | 🔗 Conditional | 🔎 Full search | In [G45](PAPERS.md#g45) |
+| [N282](#n282) | How much contamination lets local wave power imitate inverse-radius clock differences? | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -4005,6 +4007,33 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R622](RESULTS.md#r622), [R626](RESULTS.md#r626)
 - **Working notes:** [explorations/kaneko-tube/PAIRED.md](explorations/kaneko-tube/PAIRED.md)
 
+<a id="n281"></a>
+### N281 · Three clocks distinguish a reversed pulse from its curvature tail
+
+🔗 Conditional · 🔎 Full search · In [G45](PAPERS.md#g45)
+
+- **Who could use it:** Researchers predicting phase counts from simulations of spherical scalar radiation.
+- **Closest earlier work:** Gómez and Winicour give the characteristic equations, Barreto and collaborators the mass expansion, and Sarbach Eq. 16 the monopole scattering integral.
+- **What we add:** We found no prior derivation of this common-gate count test comparing two support rules at fixed radii, including the term that survives the end of the pulse and cancels on reversal.
+- **What we searched:** 29 December 2026. See D257 PRIOR, GEOMETRY-SEARCH, SEARCH and FINAL-SEARCH. One recent pulsar timing preprint remained unverified.
+- **Paper:** The paper focuses on the finite-radius result and the distinct motions behind the factor of three.
+- **The full record:** [R629](RESULTS.md#r629), [R630](RESULTS.md#r630)
+- **Working notes:** [explorations/oscillating-phase/TAIL.md](explorations/oscillating-phase/TAIL.md)
+
+<a id="n282"></a>
+### N282 · How much contamination lets local wave power imitate inverse-radius clock differences?
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** People testing quadratic redshift proposals with several baseline lengths.
+- **Closest earlier work:** Known spherical Hankel identities, radiating surface inequalities and coherent mass interference. See ATTACK.
+- **What we add:** No earlier sharp local error and two-mode visibility thresholds for this three-radius contrast found.
+- **What we searched:** 29 December 2026. D257 ATTACK and the primary and final searches on exterior wave response, mixed masses, clock comparisons and spherical means.
+- **Weak point:** Flat three-space, common response, stationary spectral average or complete square-integrable signal. The visibility threshold concerns only the two-mode example.
+- **Paper:** Elementary corollaries with tight restrictions on angular coverage and coherence. Retain as a test and failure catalogue.
+- **The full record:** [R631](RESULTS.md#r631)
+- **Working notes:** [explorations/oscillating-phase/ATTACK.md](explorations/oscillating-phase/ATTACK.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4093,3 +4122,7 @@ Every result that still stands is either above or here.
 | [R617](RESULTS.md#r617) | A conditional mass and energy comparison with published measurements, without a new observation. |
 | [R627](RESULTS.md#r627) | A synthetic forward check of R626. Retain in P54 and G44 with the shared bias. |
 | [R628](RESULTS.md#r628) | A prospective synthetic check of the finite response, with detector-specific results in G44 and P52. |
+| [R633](RESULTS.md#r633) | A synthetic test of R629 and the acoustic trace. P55 records it. |
+| [R634](RESULTS.md#r634) | Synthetic test of R630 under P56, including the failed refinement. |
+| [R635](RESULTS.md#r635) | Specialisation of conformal scalar gravity and rapid-motion averaging to this comparison. |
+| [R636](RESULTS.md#r636) | Benchmark scale using G43 and the stated clock law. No material second-order calibration. |

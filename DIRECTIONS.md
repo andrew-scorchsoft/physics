@@ -220,6 +220,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D254 · When does leakage from a recorder restore a dark packet?](#d254) | Idea | What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder? |
 | Not yet | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](#d255) | Idea | For a stratified radial body with a measured interface thickness, internal actuator stress, damping and drift, bound the scalar energy beyond a specified radius one coherence time after a finite release with no incoming population. |
 | Not yet | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](#d256) | Idea | Find a matching upper time for the D252 return bound and predict the distribution of the first sustained local rise under the finite signed measurement. |
+| Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
+| Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3186,6 +3188,37 @@ Find a matching upper time for the D252 return bound and predict the distributio
 - **What we saw:** A finite early drop can coexist with conditional terminal growth. Reassigning receivers alone can reverse a late fit.
 - **Closest published work:** Kaneko §6 and §7 problem 4, G13 J.1 for points, G21 Theorems 1–4 for linear detectors and G44 for fixed-depth terminal bins. Searched: 29 December 2026. The D252 prior-art review found no sharp return scale for this nonlinear signal.
 - **Working notes:** [explorations/kaneko-tube/README.md](explorations/kaneko-tube/README.md)
+
+<a id="d257"></a>
+### D257 · Can field oscillations made by matter explain the phase counts of distant clocks?
+
+**Not scored yet · Done**
+
+At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer?
+
+- **Why it matters:** This would give clock networks a way to distinguish a proposed microscopic source of gravitational time dilation from changes of line strength, modulation and a supplied lapse.
+- **First step:** Compare matched emission and reception counts for two preparations. Test the distance law with several radii and vary coherence. Derive matter and light characteristics independently.
+- **What would kill it:** Reject a candidate for a wrong sign, non-additivity, wrong radial law, loss in quiet matter, species dependence, no observable, missing bending or a prescribed answer. A counterexample or prior theorem defeats a proposed exclusion.
+- **How it ended:** R631 excludes a diagonal wave-power class. G45 links three phase counts to the pulse and support motion. P55 and P56 passed synthetic tests. The independent scalar model misses light bending.
+- **Grows from:** [D249](DIRECTIONS.md#d249), [F19](PAPERS.md#f19), [G42](PAPERS.md#g42), [G43](PAPERS.md#g43)
+- **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The field might change relative quantum phase without draining the clock. Does the same microphysics also give geometry?
+- **Closest published work:** G43 section 7 points to phase accumulation. G42 supplies the conformal coupling. Neither the F19 tuning boundary D250 nor the finite release optimisation D255 is claimed. Searched: 29 December 2026. D257 predecessor audit, independent primary-source screens, scalar characteristic equations, clock networks, motion and repeated final priority search.
+- **Working notes:** [explorations/oscillating-phase/README.md](explorations/oscillating-phase/README.md)
+
+<a id="d258"></a>
+### D258 · Can a clock network distinguish a spherical pulse from motion of its supports?
+
+**Not scored yet · Idea**
+
+Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping?
+
+- **Why it matters:** An imperceptible radial motion can give exactly the signal assigned to a field, even in flat spacetime.
+- **First step:** Linearise all outgoing and returning time tags and inertial readings about the same known quiet source. Separate a change of time labels from a changed physical path. Find the null space and test stability against timing error.
+- **What would kill it:** Exhibit two weak exteriors and support histories with identical calibrated records through second order but unequal intrinsic pulse residuals, or prove a reconstruction bound that survives finite sampling.
+- **Grows from:** [G45](PAPERS.md#g45), [R630](RESULTS.md#r630)
+- **What we saw:** An inverse-square pattern of support displacements spoofs the three-clock difference. Holding physical circumference changes the predicted coefficient by a factor of three.
+- **Closest published work:** Coll and Pozo on emission coordinates, G45 section 4 and the D257 support counterexample. This asks about prescribed spherical exterior dynamics and finite trajectory data. Searched: 29 December 2026. D257 SEARCH and FINAL-SEARCH on positioning, station keeping, scalar radiation, accelerometry and clock transfer. No matching identifiability theorem located.
+- **Working notes:** [explorations/oscillating-phase/REFEREE.md](explorations/oscillating-phase/REFEREE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

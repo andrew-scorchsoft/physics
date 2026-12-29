@@ -248,6 +248,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D254 · When does leakage from a recorder restore a dark packet?](DIRECTIONS.md#d254) 🌱 Ours | Not linked to one yet |
 | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](DIRECTIONS.md#d255) 🌱 Ours | Not linked to one yet |
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
+| [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

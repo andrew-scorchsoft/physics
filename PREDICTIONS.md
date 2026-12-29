@@ -53,6 +53,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P52](#p52) | Does element RMS turn before the last window for a prescribed layer? | ✅ Came true | R140, R141 |
 | [P53](#p53) | Does the second radial line see the same temporal zero? | ✅ Came true | R597 |
 | [P54](#p54) | Can the analytic-volume layer equation predict the finite turn in RMS without fits? | ✅ Came true | R155, R626 |
+| [P55](#p55) | Does the variation on an outgoing light link predict a three-clock count difference? | ✅ Came true | D257 |
+| [P56](#p56) | Does changing the support triple the weak three-clock coefficient? | ✅ Came true | D257 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -778,3 +780,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any nonterminal miss fails the joint tolerance. Score both shape conditions jointly. Inconclusive if data missing or grid change exceeds 1%.
 - **Who else would predict it:** The squared deterministic mean lacks the renewal term. This forecast does not apply to counts or signed medians.
 - **What happened (2026-12-29):** Forecast and numerical values pushed at 63d8e6a6 before any of these six runs. Largest nonterminal error 9.42% or less. W9 errors −11.17%, −9.21%. Minima W2, W3. Ratios 2.668, 2.044. All 18 correlated readings were below prediction. See forward.txt.
+
+<a id="p55"></a>
+### P55 · Does the variation on an outgoing light link predict a three-clock count difference?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** After subtracting quiet curvature and restoring the change of mean squared mass, half the link variance predicts the result within 0.5% for both exterior bursts. Two elastic overtones give negative quadratic log count changes.
+- **Why:** The radial Einstein constraints cancel the explicit scalar square in the lapse at second order. The next scalar coefficient is conserved and the clocks sample a common outgoing cone.
+- **Follows from:** [D257](#d257)
+- **Where to look:** explorations/oscillating-phase/FREEZE.md. Synthetic characteristic data, acoustic sources and two clock species.
+- **We'd be wrong if:** Any resolved miss of the two paired predictions, mass losses or control thresholds in the freeze. Failed convergence is unresolved.
+- **Who else would predict it:** A linear multiplier, a different averaging protocol and a pressure-free source differ from the forecast.
+- **What happened (2026-12-29):** Pushed at 245af741 before testing. Both corrected coefficients agree within 6 × 10⁻⁸ of target in relative error. Acoustic, loss and null controls passed. Synthetic only. See explorations/oscillating-phase/REPLAY.md.
+
+<a id="p56"></a>
+### P56 · Does changing the support triple the weak three-clock coefficient?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At 1, 2 and 4 m, even driven curvature over squared amplitude tends to 0.00078125 and 0.0009375 square metres at fixed Einstein radius, three times each at fixed physical radius. The odd part follows a fixed history integral.
+- **Why:** A support of constant physical circumference moves in the Einstein frame. Even averaging cancels the linear curvature tail for opposite first-order waves.
+- **Follows from:** [D257](#d257)
+- **Where to look:** explorations/oscillating-phase/FIXED-FREEZE.md. Synthetic spherical scalar exterior, two support rules.
+- **We'd be wrong if:** Resolved discrepancies over 1% of the even scale for either sign, combination or link predictor. Refinement and independent checks as frozen.
+- **Who else would predict it:** Neglecting scattering drops the odd part. Fixed Einstein radius alone omits the physical support factor.
+- **What happened (2026-12-29):** Pushed at 04d2adea before testing. Both pulse parities, both support rules and link predictions passed after fixing an interpolation error. Failed refinement and finite-amplitude sign reversal retained in explorations/oscillating-phase/REPLAY.md. Synthetic only.

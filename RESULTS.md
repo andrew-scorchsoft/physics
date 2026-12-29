@@ -645,6 +645,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R626](#r626) | For deterministic volume weights in the clamped problem, omitting the layer subtraction only in the noise forcing changes RMS by at most 1.01π/√630 relative to the resulting continuous approximation. | ✅ Proved | 👀 Read only | [G44](PAPERS.md#g44) |
 | [R627](#r627) | The frozen analytic-volume forecast at 0.05 and 6000 passed the joint 20% test for sixteen nonterminal amplitudes and separately the two terminal amplitudes. All 18 lay below prediction. | 🔢 Numerical |  | [G44](PAPERS.md#g44) |
 | [R628](#r628) | All 18 new independent six-layer count runs at 0.03 and 4200 passed P52 before the final window. Four of six signed trios met both late signs. For one pooled 18-cloud signal the slope over windows 5–7 was −0.107. | 🔢 Numerical |  | [G44](PAPERS.md#g44) |
+| [R629](#r629) | For fixed Einstein radii on common outgoing light fronts, the large-radius log count coefficient after quiet subtraction and correction for the change of mean squared mass is half the change in variance of the leading link waveform. | 🔗 Conditional | 👥 Found twice | [G45](PAPERS.md#g45) |
+| [R630](#r630) | At fixed radii a, 2a and 4a, the quiet-subtracted log count combination with weights 1, −3, 2 averaged over reversed leading histories of zero gate mean is 3 Var(Q)/(16a²) through second weak order. Holding physical circumference instead of Einstein radius triples it. | 🔗 Conditional | ✍️ Worked out again | [G45](PAPERS.md#g45) |
+| [R631](#r631) | For a positive quadratic full-sphere response diagonal in frequency and mass to free outgoing or decaying Klein–Gordon fields, the two successive radial drops at r, qr, q²r have first at least q² times second for q>1. Faking a positive inverse-radius law requires a relative correction of at least (q−1)²/(q²+1) somewhere. This is sharp. | ✅ Proved | ✍️ Worked out again | [notes](explorations/oscillating-phase/ATTACK.md) |
+| [R632](#r632) | A positive local square law can never match the two clock differences of an inverse-radius law at three radii. | ❌ False |  | [notes](explorations/oscillating-phase/ATTACK.md) |
+| [R633](#r633) | The two corrected P55 count coefficients were 0.00008826264 and 0.00010993826 m². Both acoustic overtones had the predicted signed link amplitudes and negative direct quadratic means. | 🔢 Numerical | ✍️ Worked out again | [G45](PAPERS.md#g45) |
+| [R634](#r634) | Two independent fixed-radius evolutions passed P56 for both signs, both support rules and both pulses, including the odd history terms. The limiting even coefficients had ratio three. | 🔢 Numerical | ✍️ Worked out again | [G45](PAPERS.md#g45) |
+| [R635](#r635) | In a flat variable-mass scalar model with matched rapid motion, the averaged force on a slow free body has an extra positive gradient-energy contribution to its effective potential compared with the held clock. A common scalar mass scaling still yields no vacuum light bending. | 🔗 Conditional | 👀 Read only | [notes](explorations/oscillating-phase/GEOMETRY.md) |
+| [R636](#r636) | A 0.75 mJ acoustic pluck of the specified 10 kg sphere gives a 25 kHz fractional link amplitude of 1.97 × 10⁻⁴⁷ at 0.2 and 0.4 m for relative scalar strength 10⁻⁶. The direct exponential mean alone is −2.92 × 10⁻⁹⁴. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/oscillating-phase/SOURCE.md) |
 
 ## Details
 
@@ -7020,3 +7028,82 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent scoring of the same elements, signed medians and changing aperture. Omitting the terminal window reversed the pooled late sign. Enlarging the window-7 aperture reduced the geometric K/A ratio across trios by 41%.
 - **Weak point:** Only the paired element RMS reversal was confirmatory. Trio scatter and the observation schedule prevent inferring a universal signed onset.
 - **Source:** [G44](PAPERS.md#g44)
+
+<a id="r629"></a>
+### R629 · 🔗 Conditional
+
+**For fixed Einstein radii on common outgoing light fronts, the large-radius log count coefficient after quiet subtraction and correction for the change of mean squared mass is half the change in variance of the leading link waveform.**
+
+- **Why:** The scalar square cancels from the metric coefficient. The next scalar coefficient is conserved. Integrate the rate before taking the logarithm and remove the inverse-radius slope.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Smooth null expansion, common initial scalar coefficient, controlled supports and a prescribed universal matter metric. The leading link alone need not fix the mass loss.
+- **Source:** [G45](PAPERS.md#g45)
+
+<a id="r630"></a>
+### R630 · 🔗 Conditional
+
+**At fixed radii a, 2a and 4a, the quiet-subtracted log count combination with weights 1, −3, 2 averaged over reversed leading histories of zero gate mean is 3 Var(Q)/(16a²) through second weak order. Holding physical circumference instead of Einstein radius triples it.**
+
+- **Why:** Integrate the characteristic equations about the common static field. The support velocity contributes to the retarded rate. Reversal cancels the two linear history terms including the launch.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Spherical scalar exterior with prescribed matter metric, bounded gate and smooth weak family. Requires opposite whole histories and nonzero leading variance for a ratio. The error need not be small compared with a material signal.
+- **Used in:** [D258](DIRECTIONS.md#d258)
+- **Source:** [G45](PAPERS.md#g45)
+
+<a id="r631"></a>
+### R631 · ✅ Proved
+
+**For a positive quadratic full-sphere response diagonal in frequency and mass to free outgoing or decaying Klein–Gordon fields, the two successive radial drops at r, qr, q²r have first at least q² times second for q>1. Faking a positive inverse-radius law requires a relative correction of at least (q−1)²/(q²+1) somewhere. This is sharp.**
+
+- **Why:** Positive radial powers times attenuation are convex in inverse squared radius. The extremal corrections to a monopole alternate in sign. For doubling radii two coherent propagating monopoles of distinct mass can imitate the differences with minimum visibility 3√2/19.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Flat three-space, common response, stationary spectral average or complete square-integrable signal. The visibility threshold concerns only the two-mode example.
+- **Source:** [notes](explorations/oscillating-phase/ATTACK.md)
+
+<a id="r632"></a>
+### R632 · ❌ False
+
+**A positive local square law can never match the two clock differences of an inverse-radius law at three radii.**
+
+- **Why:** Coherent mixing of masses can interpolate even the absolute readings. A finite gate also retains a doubled harmonic. A single ray allows interference between different multipoles.
+- **Source:** [notes](explorations/oscillating-phase/ATTACK.md)
+
+<a id="r633"></a>
+### R633 · 🔢 Numerical
+
+**The two corrected P55 count coefficients were 0.00008826264 and 0.00010993826 m². Both acoustic overtones had the predicted signed link amplitudes and negative direct quadratic means.**
+
+- **Why:** Independent inverse-radius series and full radial collocation, resolved light gates and high-precision acoustic integrals.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Synthetic. Extrapolation matters. The benchmark clock law and the controlled acoustic transfer are inputs.
+- **Source:** [G45](PAPERS.md#g45)
+
+<a id="r634"></a>
+### R634 · 🔢 Numerical
+
+**Two independent fixed-radius evolutions passed P56 for both signs, both support rules and both pulses, including the odd history terms. The limiting even coefficients had ratio three.**
+
+- **Why:** Chebyshev and Gauss evolutions tested two extrapolation windows. A failed refinement exposed a missing interpolation factor. The corrected calculation used the original grids and tolerances.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Synthetic exterior pulses. One finite-amplitude response had the opposite sign to the extrapolated limit on every sampled amplitude.
+- **Source:** [G45](PAPERS.md#g45)
+
+<a id="r635"></a>
+### R635 · 🔗 Conditional
+
+**In a flat variable-mass scalar model with matched rapid motion, the averaged force on a slow free body has an extra positive gradient-energy contribution to its effective potential compared with the held clock. A common scalar mass scaling still yields no vacuum light bending.**
+
+- **Why:** Expand the free trajectory including its oscillatory displacement before averaging. The Maxwell characteristics are unchanged by a pure conformal factor.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Ideal scale limit, matched launch, weak periodic drive and given background cone. Neither the common scaling nor the tensor dynamics follows from these assumptions.
+- **Source:** [notes](explorations/oscillating-phase/GEOMETRY.md)
+
+<a id="r636"></a>
+### R636 · 🔢 Numerical
+
+**A 0.75 mJ acoustic pluck of the specified 10 kg sphere gives a 25 kHz fractional link amplitude of 1.97 × 10⁻⁴⁷ at 0.2 and 0.4 m for relative scalar strength 10⁻⁶. The direct exponential mean alone is −2.92 × 10⁻⁹⁴.**
+
+- **Why:** Retard the trace including pressure and moving boundary, then integrate the two clock rates over full periods. Independent high-precision check in DEVICE.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Linear acoustic input and prescribed clock response. Unknown nonlinear source shifts and detector motion preclude interpreting the direct term as the total preparation effect.
+- **Source:** [notes](explorations/oscillating-phase/SOURCE.md)
