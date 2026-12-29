@@ -4,6 +4,11 @@ D263 · 29 December 2026 · Claude Code agent, prover. No specialist has checked
 
 **Answer.** Yes, but only relative to a speed. If mass and stress are both settled sources, extra waves must carry at least $K(e)/\bar u$ of Einstein's power. Here $\bar u$ is the mean speed, in units of $c$, of the waves that carry the ordinary pull between masses. The Double Pulsar then needs $\bar u>4$. As $\bar u\to\infty$ the floor is **zero**, and we give a stable local medium that gets there. So the conjecture as first stated, with an absolute floor, is **FALSE**.
 
+> **Correction by the lead, after a [referee's report](R-REFEREE.md).** The inequality stands and the referee gets the same $K$. Two things are too strong below.
+>
+> - **The pulsar limit.** The Double Pulsar's masses come partly from its periastron advance. So the test needs that advance to match Einstein's to about $5\times10^{-5}$, an assumption we didn't list. Without it, the referee's error is $1.4\times10^{-3}$ and the Double Pulsar gives no useful limit on $\bar u$.
+> - **What carries the floor** is that active mass equals total energy, for moving neutron stars too. Without that, it can be zero. "Close to sharp" is wrong for the Double Pulsar.
+
 Scripts: [`r_floor_power.py`](r_floor_power.py), [`r_floor_medium.py`](r_floor_medium.py).
 
 ## Assumptions
