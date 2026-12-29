@@ -2,6 +2,14 @@
 
 D260 · 29 December 2026 · Claude Code agent, mathematical physicist (route A). No specialist has checked this.
 
+> **Correction by the lead, after a [referee's report](A-REFEREE.md).** The algebra stands, but the note claims too much. The text below is kept as first written.
+>
+> - **The fork is a map, not a theorem.** Nonlinear coupling without constraints, and dressed constraints, sit outside both branches.
+> - **Constraints.** "The charge can't be matter's own momentum or moving energy" is **FALSE** as worded. Safe wording: *undressed commuting constraints can't have as charge the generator of matter's translations, or matter's own Hamiltonian density. Conserved labels are not excluded.* Fixed labels can move and collide. Nothing puts an atom's binding energy into such a label, and that is the real problem.
+> - **Mirror theorem.** The inequality is right, but it doesn't cover ordinary matter. If a number such as baryon number is conserved, either nothing crosses the mirror or the image is antimatter, as Bachas says. Two identical free bosons on coaxial rings go the other way. "One positivity gives both signs" is **FALSE**: the choice of mirror operation sets the sign.
+> - **Squeeze.** True but nearly empty. Its assumptions already forbid an ordinary drag field.
+> - **"Stable gravitons force masses to attract"** is **KNOWN**: [Jacobson](https://arxiv.org/abs/0801.1547) has it as $c_{14}<2$. It needs a stable vacuum, not only stable gravitons.
+
 **Answer.** No sign rule holds for every local lattice Hamiltonian that is bounded below. What survives is a fork:
 
 - **No constraint tying matter to the field.** For linear coupling, a true $1/r$ drag of Einstein's sign is excluded (KNOWN). If the system is also reflection positive and the drag comes from its own matter's orbital motion, the $1/r$ part is exactly zero.
